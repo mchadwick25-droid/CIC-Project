@@ -10,7 +10,7 @@ canon_cells:
 use_note:
   means: "In our view, a bishop's duty to answer for his people is the root of the road back, the font, and disagreement without a break."
   not_for:
-    - "a claim that any source states this link, since it is our own reading"
+    - "a claim that any text of ours states this link, since it is our own reading"
     - "a claim that answerability settles every hard case, such as the font answered twice in opposite ways"
     - "a claim that the two bishops answered the font question alike"
   years: {from: 246, to: 430}

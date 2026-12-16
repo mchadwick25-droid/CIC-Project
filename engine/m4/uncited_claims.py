@@ -50,12 +50,14 @@ from engine.prose import SCAFFOLD_MARKERS, SELF_NAMING_MARKER, claim_markers, qu
 # (engine.m4.turn._other_tradition_directive) - the voice is TOLD to say
 # these words, so an exact (case-insensitive) match is the right bar
 # here, not a guess.
-R26_HONEST_LIMIT_SENTENCE = "our record doesn't mention that christian tradition"
+R26_HONEST_LIMIT_SENTENCE = "we have no word of our own about that christian tradition"
 
 # The fleet's own real honest-limit forms a live battery's offense list
 # actually showed - "How it ended among us is not in our record.",
 # "Here is the honest limit.", "No rule of ours survives that explains the
-# difference." - a closed list local to this rule's own detection, deliberately
+# difference." - and the in-world forms the voice is told to use for a limit
+# ("we did not write that down", "no letter of ours tells it") - a closed
+# list local to this rule's own detection, deliberately
 # NOT added to engine.prose.SCAFFOLD_MARKERS: that vocabulary also feeds
 # engine.m4.grounding_net.verdict_for_sentence's own withhold/ok decision
 # fleet-wide, and widening it would change more than this check's own
@@ -66,6 +68,16 @@ _RECORD_ABSENCE_PHRASES = (
     "our record does not",
     "our record is silent",
     "the honest limit",
+    "did not write",
+    "didn't write",
+    "never wrote",
+    "did not set down",
+    "never set down",
+    "none of us wrote",
+    "none of us set down",
+    "no letter of ours",
+    "no word of ours",
+    "we have no word",
 )
 # "survives"/"reached us" negations - a record-
 # absence claim doesn't always use one of the fixed phrases above ("No
@@ -338,7 +350,7 @@ def known_tradition_names(registry: dict, *, exclude_world_key: str) -> list[str
 
 
 # A real fix: _other_tradition_directive's own honest-limit sentence
-# ("Our record doesn't mention that
+# ("We have no word of our own about that
 # Christian tradition.") fires unconditionally on ANY other_tradition
 # routing, regardless of whether the SPEAKING world's own records already
 # name the tradition asked about - false for ijc on Donatism, whose own

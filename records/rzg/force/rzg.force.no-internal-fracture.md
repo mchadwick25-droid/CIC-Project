@@ -18,7 +18,7 @@ relations:
   target: rzg.gravity.council-led-authority-vs-consistorial-independence
 name: No internal fracture closes this world within the window
 kind: ending
-description: 'No internal fracture that ends our common life is attested in our years. We are one tradition
+description: 'No internal fracture that ends our common life appears in our years. We are one tradition
   with two strands, not a tradition split in two. On one question we never converged: whether church discipline
   answers to the city council (Zurich) or stands apart from it (Geneva). That lasting non-convergence
   is a held tension, not a rupture. It is what makes this a standing difference rather than a past episode

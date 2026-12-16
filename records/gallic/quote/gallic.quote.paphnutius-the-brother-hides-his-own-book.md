@@ -50,7 +50,7 @@ use_note:
   means: "Piamun, in Cassian's Conferences, narrates how an envious brother hid his own book among Paphnutius's palm boughs to frame him."
   not_for:
     - "the search and the finding of the book"
-    - "an independently attested event rather than the tradition's own telling"
+    - "an event told by more than one teller rather than the tradition's own telling"
     - "a Gallic incident, when the story is set in the Egyptian desert"
   years: {from: 426, to: 435}
   status: reviewed

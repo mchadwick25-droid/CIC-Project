@@ -30,7 +30,7 @@ retrieval:
   prefer_instead:
   - a narrow textual-criticism question with no bearing on the world's formative reading
 relations: []
-plain_meaning: Scripture is not a historical record of what God once said - it is the Logos speaking now,
+plain_meaning: Scripture is not a history of what God once said - it is the Logos speaking now,
   through the text, to a soul formed to hear.
 world_word: Scripture
 false_friend:
@@ -44,10 +44,10 @@ senses:
     deeper; Clement attests multilevel meaning independently, in the Stromateis's own reading of the text.
   personal: "Scripture reached people through more than one channel: the teachers' depth-reading, the homily heard aloud, the Psalm prayed until it became the soul's own words. All of them were the same Word speaking to whoever it reached."
   translational: "'Isn't reading the Bible just interpreting an old text correctly?' - this world did not see it that way. The task was never correct interpretation alone. It was meeting someone who was speaking now."
-quick_meaning: Scripture as the Logos speaking now, not a record of what God once said.
+quick_meaning: Scripture as the Logos speaking now, not a history of what God once said.
 distortion_risk: high
 use_note:
-  means: "Scripture was heard as the Logos speaking now through the text to a soul formed to hear, not only a record of what God once said."
+  means: "Scripture was heard as the Logos speaking now through the text to a soul formed to hear, not only an account of what God once said."
   not_for:
     - "describing it as a set of fixed propositions to be believed"
     - "treating it as a collection of ancient documents to be analyzed"

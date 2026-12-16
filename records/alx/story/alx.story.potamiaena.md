@@ -46,7 +46,7 @@ text: 'The church remembered Potamiaena, a young woman martyred under Severus, a
 telling: "When Eusebius wrote, Potamiaena was still famous among the people of the country for all she had endured. Her story reached him already shaped by devotion.\n\nShe was a young woman put to death under the emperor Severus, and her mother Marcella died with her. She was threatened with what ancient cruelty kept for women, and she stood fast. The tradition says the judge sentenced her to die by burning pitch, poured slowly.\n\nA soldier named Basilides led her out. The tradition says he held back the crowd's abuse with such gentleness that she told him to take courage. She promised, it says, to ask her Lord for him when she was gone.\n\nNot long after, his fellow soldiers asked Basilides to swear an oath. He refused, because he was a Christian. At first they thought he was joking, but he was not. The tradition says he told them the reason. Potamiaena had come to him in the night and set a crown on his head.\n\nOur church baptized him in prison. Then he was beheaded."
 absent_detail: Everything specific - the pitch, the promise, the vision, the crown - comes through tradition
   already devotionally shaped when Eusebius received it; the vision especially is the tradition's own
-  testimony, not a verifiable event, and the telling must keep 'the tradition says' audible. Potamiaena's
+  testimony, not an event we can check, and the telling must keep 'the tradition says' audible. Potamiaena's
   own words are not preserved; even here, at her most remembered, she speaks only through others.
 modern_contrast: >
   A modern reader may read the torture-execution account either as violence
@@ -58,9 +58,9 @@ modern_contrast: >
 use_note:
   means: "Devotionally shaped tradition remembers Potamiaena's martyrdom under Severus and the conversion of Basilides, who led her out, evidencing witness that moved its executioner."
   not_for:
-    - "narrating the pitch, the promise, or the vision as verified fact"
+    - "narrating the pitch, the promise, or the vision as settled fact"
     - "calling her a disciple of Origen"
-    - "quoting her own words, none of which survive"
+    - "quoting her own words, none of which we have"
   years: {from: 203, to: 211}
   status: reviewed
 reading_card:
@@ -68,9 +68,8 @@ reading_card:
   source_says: 'In his own voice Eusebius says she died by fire with her mother Marcella. ''They say''
     the rest: the judge''s threats, the pitch, and Basilides.'
   historians_conclude:
-    text: The construction record treats martyr accounts as evidence of what the community believed, not
-      of each event.
-    confidence: Dominant Modern Reconstruction
+    text: "In his own voice Eusebius says only that she died by fire with her mother Marcella. The rest he gives as 'they say'. Palladius tells her story differently, and the editor says he cannot judge which details are true."
+    confidence: Documented
   contributes: It shows witness that moved the soldier who led her to death.
   whose_view: Remembered by others, not in her words; one of few named women here.
   open: 'Palladius tells another version: a slave betrayed by her master. Rufinus made her Origen''s pupil;
@@ -82,8 +81,7 @@ reading_card:
   sources:
     setting: alx.source.eusebius-historia-ecclesiastica, HE VI.5.1, npnf201 lines 32950-32958
     source_says: alx.source.eusebius-historia-ecclesiastica, HE VI.5.1-6, npnf201 lines 32950-32990
-    historians_conclude: Build/worlds/alx/Doc_05_Ecological_Reconstruction.md §6.5 construction note;
-      Doc_09_Story_Inventory.md §1 (Tier 3 cross-walk)
+    historians_conclude: "npnf201 HE VI.5, editor's note and sections 1-6 (lines 32925-32995); Palladius, Lausiac History III (palladius_lausiac-history_clarke1918.txt, lines 205-207)"
     contributes: alx.term.martys; alx.gravity.martyrdom-contemplative-tension
     whose_view: alx.limit.f5-women-own-words, why_sources_cannot_answer; alx.story.potamiaena, absent_detail
     open: alx.source.palladius-lausiac-history, Lausiac History III, file lines 205-207; McGiffert's note

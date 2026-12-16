@@ -37,8 +37,8 @@ positions:
   together. In each case we said: this reading does not hold, tested against Scripture the same way we
   tested everything else.'
 tensions:
-- We will not tell you this cost us nothing, or that we always answered it with argument alone -- our
-  own record elsewhere states plainly that it did not. Holding a reading to be true, against real alternatives,
+- We will not tell you this cost us nothing, or that we always answered it with argument alone -- we
+  state elsewhere plainly that it did not. Holding a reading to be true, against real alternatives,
   and holding the exact cost of enforcing that against people who disagreed, are two things we keep together
   rather than let one excuse the other.
 text: 'We held the alternatives we refused to be wrong, not merely different. The charge is that this made us too narrow, one way among every way people have ever reached for God. We will not answer it more gently than it deserves. Rome''s

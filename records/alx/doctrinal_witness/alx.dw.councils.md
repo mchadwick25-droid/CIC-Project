@@ -19,9 +19,13 @@ sources:
   license: public-domain
 - source_id: alx.source.eusebius-historia-ecclesiastica
   locus: >-
-    VI.8 (Demetrius condemning Origen's ordination - "Demetrius... wrote of his deed as most
-    foolish to the bishops throughout the world" and later "accused him bitterly" over the
-    ordination)
+    VI.8.4-5 (Demetrius wrote to bishops everywhere that Origen's boyhood deed was most foolish;
+    after the bishops of Caesarea and Jerusalem ordained Origen a presbyter, Demetrius, "having
+    nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+    and included those bishops in the accusation, npnf201 lines 33217-33233). The doctrinal ground is
+    McGiffert's, not Eusebius's: his note on Origen and Demetrius (npnf201 lines 51969-52090) says
+    the synods' grounds were an irregular ordination and heterodoxy, and cites later witnesses for
+    it (the synodical letter of the Egyptian bishops in Mansi, Jerome, Rufinus)
   license: public-domain
 - source_id: alx.source.eusebius-historia-ecclesiastica
   locus: >-
@@ -38,7 +42,7 @@ text: >-
   teachers, then the bishop, and at the end the council. Early on,
   teachers argued. They used books, lectures, and letters. Authority
   went to proven wisdom. In the middle years, the bishop's judgment
-  grew. Demetrius condemned Origen's ordination. Dionysius was a teacher
+  grew. Demetrius accused Origen bitterly after bishops in Palestine ordained him. Dionysius was a teacher
   who had become bishop. He settled the Arsinoite dispute by sitting
   with the village presbyters and teachers, and any of the brethren who
   wished to come, from morning to evening for three days. At the end
@@ -63,7 +67,7 @@ use_note:
     - "a claim that the Nicene council voted Jesus into being God"
     - "a claim that Dionysius's patient persuasion was the world's only or usual way of deciding"
     - "the Nepos exchange in Dionysius's own words"
-    - "a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination"
+    - "saying Eusebius reports a doctrinal charge against Origen, when he gives the boyhood deed as Demetrius's only charge and a doctrinal ground comes from later writers"
   years: {from: 180, to: 352}
   status: reviewed
 ---

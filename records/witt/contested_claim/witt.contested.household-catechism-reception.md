@@ -51,7 +51,7 @@ relations:
   target: witt.gravity.household-catechism
 claim: >-
   The household catechism program the founder and the confessional voice prescribed from 1529 onward
-  substantially failed at the parish level: the Saxon visitation records show a program that was preached,
+  substantially failed at the parish level: the reports of the Saxon visitations show a program that was preached,
   printed and administered, but that Saxon households and congregations did not, in fact, learn or hold.
 held_against:
 - >-
@@ -104,9 +104,9 @@ use_note:
   means: "The claim that the household catechism program failed in Saxon parishes is contested, and the visitation records it rests on are held only as a named absence."
   not_for:
     - "the program's failure as established, when we do not hold the visitation protocols"
-    - "the prescribed program itself, which is attested"
+    - "the prescribed program itself, which both voices state in full"
     - "the prescription as proof of practice"
-    - "any study of the visitation records, since we hold none"
+    - "any study of the Saxon visitation reports, since we hold none"
   years: {from: 1529, to: 1531}
   status: reviewed
 ---

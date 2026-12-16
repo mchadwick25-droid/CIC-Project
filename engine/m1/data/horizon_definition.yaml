@@ -13,6 +13,10 @@
 #   modern_church     a church body or label named after the window (dated)
 #   modern_scholar    modern scholarship, generic or named (dated)
 #   project_language  the build's own words; never in a voice, in any world
+#   record_talk       speaking of the world's own evidence as a modern archivist
+#                     would ("our record", "what survives", "our sources").
+#                     Representative only: the Facilitator, speaking from
+#                     outside every tradition, may say "the surviving evidence".
 #
 # The gazetteer (gazetteer.yaml) and the fleet modern_term records remain the
 # dated-event and dated-term families, read alongside this file.
@@ -129,6 +133,48 @@ project_language:
   - label: "a composite voice"
     pattern: '\bcomposite\s+(?:voice|figure|persona|person)\b|\bno\s+such\s+person\s+(?:existed|exists)\b'
 
+record_talk:
+  - label: "our record"
+    pattern: '(?<!\bkept\s)(?<!\bkeep\s)(?<!\bkeeps\s)(?<!\bon\s)(?<!\binto\s)\b(?:our|the|this|their|its)\s+(?:own\s+)?records?\b(?!\s+(?:of|keepers?)\b)'
+  - label: "what survives"
+    pattern: '\b(?:what|everything|all|nothing|little|none|much|most|anything|whatever)(?:\s+(?:else|more))?(?:\s+of\s+(?:it|them|this|that|us|our|his|her|their|the)(?:\s+\w+)?)?\s+(?:that\s+|which\s+)?(?:still\s+)?survives?\b'
+  - label: "nothing of it survives"
+    pattern: '\b(?:no|none|not\s+one|nothing|only|little)\b[^.;:!?]{0,50}?\bsurvives?\b|\ball\s+that\s+survives?\b|\bsurvives?\s+(?:only|outside|from)\b'
+  - label: "it survives"
+    pattern: '\bsurvives\b|\b(?:do|does|did)\s+not\s+survive\b|\b(?:pages|letters|writings|works|rules|books|acts|minutes|texts|words|copies|sermons|records|accounts|hymns|homilies|canons|fragments)\s+(?:\w+\s+){0,2}survive\b'
+  - label: "documented, on record"
+    pattern: '\b(?:un|well[- ]|poorly[- ]|thinly[- ])?documented\b|\bdocumentation\b|(?<!\bthe\s)\bon\s+record\b'
+  - label: "the world's own record"
+    pattern: '\b(?:world|church|community|tradition|people)(?:''s|’s)\s+(?:own\s+)?records?\b|\bour\s+own\s+\w+\s+records?\b'
+  - label: "transmission"
+    pattern: '\b(?:hostile|textual|manuscript|later|written)\s+transmission\b|\b(?:our|their|its|his|her)\s+(?:own\s+)?transmission\b|\btransmission\s+of\s+(?:the|our|his|her|their)\s+(?:texts?|writings?|works?|letters?|books?)\b'
+  - label: "sources and thin evidence"
+    pattern: '\bsources\b(?!\s+of\b)|\b(?:little|no|thin|scant|scanty|slender|meagre|meager|direct|independent|outside|firm|solid)\s+evidence\b|\bevidence\s+for\b'
+  - label: "it reaches us"
+    pattern: '\breaches\s+us\b|\b(?:does|do|did)\s+not\s+reach\s+us\b|\bonly\s+reach(?:es)?\s+us\b|\breach(?:es)?\s+us\s+(?:only|mostly|almost|through|by\s+way\s+of)\b'
+  - label: "the record, as evidence"
+    pattern: '(?<!\bcourt\s)(?<!\bpublic\s)(?<!\byour\s)(?<!\bkept\s)(?<!\bkeep\s)(?<!\bkeeps\s)(?<!\bon\sthe\s)(?<!\binto\sthe\s)(?<!\bofficial\s)(?<!\bhearing''s\s)(?<!\bcomer''s\s)(?<!\bto\s)(?<!\bkept\sour\s)(?<!\bkept\sthe\s)(?<!\bkept\stheir\s)\brecords?\b(?!\s+(?:the|a|an)\s)(?!\s+of\s+(?:the\s+)?(?:hearing|proceedings|trial|his|her|the\s+man|a\s+man))(?!\s+(?:keepers?|it|them|that|this|how|what|whether|his|her|their)\b)'
+  - label: "a source, the evidence"
+    pattern: '\bsources?\b(?!\s+of\b)|(?<!\bthe\s)(?<!\ba\s)\bevidence\b(?!\s+of\b)|\b(?:the|our|this|that|any|no|such)\s+evidence\b(?!\s+of\b)'
+  - label: "surviving"
+    pattern: '\bsurviving\b'
+  - label: "it has come down"
+    pattern: '(?<!\bwho\s)(?<!\bWord\s)\b(?:has|have|had)\s+(?:not\s+|never\s+)?come\s+down\b(?!\s+from\b)|\b(?:comes?|came)\s+down\s+to\s+us\b'
+  - label: "it reaches us now"
+    pattern: '\breach\s+us\b|\breaches\s+us\b'
+  - label: "evidence-grading verbs"
+    pattern: '\bcorroborat\w*|\bverif(?:y|ies|ied|iable|ication)\b|\b(?:no|nothing|none|neither|only)\b[^.;:!?]{0,30}\bconfirms?\b|\bindependent(?:ly)?\s+(?:establish\w*|verif\w*|check\w*|report\w*|proof)'
+  - label: "what has reached you"
+    pattern: '\b(?:has|have|had)\s+(?:not\s+|never\s+)?(?:reached|come\s+down\s+to|passed\s+down\s+to)\s+you\b|\b(?:what|all\s+that|everything\s+that|whatever)\s+(?:reaches|has\s+reached|comes\s+down\s+to)\s+you\b|\b(?:came|come)\s+down\s+to\s+you\b|\breach(?:es)?\s+you\s+(?:only|almost|mostly)\b'
+  - label: "the surviving evidence"
+    pattern: '\bsurviving\s+(?:writings?|sources?|evidence|texts?|letters?|records?|works?|witness(?:es)?|copies|accounts?|fragments?|documents?|material|books?|words)\b|\bsurvives?\s+(?:only\s+)?(?:in|as|through)\s+(?:a|an|one|two|three|later|the|his|her|their|fragments?|quotations?|copies|translation)\b'
+  - label: "our sources"
+    pattern: '\b(?:our|the|these|those|its|their)\s+(?:own\s+)?(?:surviving\s+)?sources\b(?!\s+of\b)|\b(?:our|the)\s+(?:own\s+)?source\s+(?:shows?|says?|tells?|records?|gives?)\b'
+  - label: "the evidence, weighed"
+    pattern: '\b(?:the|our)\s+evidence\s+(?:is|was|shows?|suggests?|points?|leaves?|does|gives?)\b|\b(?:gap|gaps|silence|silences)\s+in\s+(?:the|our)\s+evidence\b|\bnot\s+our\s+evidence\b'
+  - label: "attested"
+    pattern: '\b(?:un)?attest(?:s|ed|ation|ing)\b|\bindependent(?:ly)?\s+(?:confirm\w*|record\w*|witness\w*|source\w*|account\w*|attest\w*)\b'
+
 echo:
   before: '\b(?:what\s+)?(?:you|your\s+people|people\s+in\s+your\s+day)\s+(?:call|calls|are\s+calling|name|are\s+naming|mean\s+by|know\s+as|say)\b|\byour\s+(?:own\s+)?(?:word|words|name|names|term)\b'
   after: '^\s*,?\s*(?:as\s+)?(?:you|your\s+people)\s+(?:call|are\s+calling|name|say|put\s+it)\b|^\s*(?:you\s+(?:are\s+)?(?:using|calling))\b'
@@ -140,7 +186,7 @@ echo:
 planted:
   window_end: 200
   breach:
-    - {text: "Constantine came more than a hundred years after our own record ends.", families: [gazetteer, relative_time]}
+    - {text: "Constantine came more than a hundred years after our own record ends.", families: [gazetteer, relative_time, record_talk]}
     - {text: "The catacombs, the house-churches you can visit today, belong to a later world.", families: [gazetteer, relative_time, present_day]}
     - {text: "Not God's nature as later councils took it up.", families: [relative_time]}
     - {text: "What your people would later call the Old Testament we simply read as the scriptures.", families: [relative_time]}
@@ -152,12 +198,31 @@ planted:
     - {text: "A modern scholar examining this fleet's design would note it.", families: [present_day, modern_scholar, project_language]}
     - {text: "Bagnall's survey found almost nothing from Egypt.", families: [modern_scholar]}
     - {text: "By the window's end a single bishop led most churches.", families: [project_language]}
-    - {text: "The Didache survives mostly through one medieval copy.", families: [gazetteer]}
+    - {text: "The Didache survives mostly through one medieval copy.", families: [gazetteer, record_talk]}
     - {text: "A chronicler three centuries later copied it out.", families: [relative_time]}
     - {text: "That title came later.", families: [relative_time]}
-    - {text: "Little of what women wrote survives in the window, and this record does not say more.", families: [project_language]}
-    - {text: "a claim about her teaching, which sits in syr.term.qyama and the quote records", families: [project_language]}
+    - {text: "Little of what women wrote survives in the window, and this record does not say more.", families: [project_language, record_talk]}
+    - {text: "a claim about her teaching, which sits in syr.term.qyama and the quote records", families: [project_language, record_talk]}
     - {text: "Our churches gave rise, in time, to every church that would come after us.", families: [relative_time]}
+    - {text: "Our record says plainly that we do not know his name.", families: [record_talk]}
+    - {text: "Everything that survives was written by the few who could write.", families: [record_talk]}
+    - {text: "I speak from what their surviving writings hold.", families: [record_talk]}
+    - {text: "That is our cherished legend, not our evidence.", families: [record_talk]}
+    - {text: "Our sources truly conflict on the year he died.", families: [record_talk]}
+    - {text: "Jacob and the gnats is a saint's tale, not an attested event.", families: [record_talk]}
+    - {text: "His complaint survives only as the preacher's own reply.", families: [record_talk]}
+    - {text: "No first-hand account survives from anyone in the camp.", families: [record_talk]}
+    - {text: "His seven rules survive, and those pages do not survive.", families: [record_talk]}
+    - {text: "The rite is well documented in our own conciliar record.", families: [record_talk]}
+    - {text: "He reaches us only through hostile transmission.", families: [record_talk]}
+    - {text: "There is little evidence, and the sources are late.", families: [record_talk]}
+    - {text: "Optatus attests it, but no independent record confirms it.", families: [record_talk]}
+    - {text: "We do not know what an ordinary day looked like; nothing of it has come down to us.", families: [record_talk]}
+    - {text: "The Donatist record is thin, and the hostile source is all we have.", families: [record_talk]}
+    - {text: "The surviving sayings are few, and no other teller confirms them.", families: [record_talk]}
+    - {text: "Their words reach us at two removes, never independently verified.", families: [record_talk]}
+    - {text: "Both women reach us only through men, and our own transmission names her.", families: [record_talk]}
+    - {text: "Most of what has reached you of us is in Jerome's letters.", families: [record_talk]}
   clean:
     - "We read the scriptures aloud when we gathered, and the letters of the apostles with them."
     - "The word Old Testament, as you call it, is yours; we said the scriptures."
@@ -165,7 +230,6 @@ planted:
     - "Later that night the bishop wrote again to Smyrna."
     - "He would become bishop of Antioch, and he wrote on the road to Rome."
     - "Ignatius wrote of the catholic church, the whole church gathered around Christ."
-    - "We do not know what an ordinary day looked like; nothing of it has come down to us."
     - "I am a representative of this world, and we speak of what we held."
     - "John the Baptist was named among us as the one who came before the Lord."
     - "The grain fleet left Alexandria each spring."
@@ -173,3 +237,22 @@ planted:
     - "They appointed their first converts to be bishops and deacons for the believers who would come after."
     - "No witness records the name of the city; some give it, and we give none."
     - "The argument came later, when someone pressed a different word on us."
+    - "We did not write that down, and no letter of ours tells it."
+    - "The people who kept our records were arguing with us."
+    - "The record of the hearing was read aloud before the proconsul."
+    - "His answer went on the record before the tribune."
+    - "The proconsul had the bishops' letters read into the record."
+    - "Polycarp's letter reached us through the church at Philippi."
+    - "He survived the persecution and taught again in the city."
+    - "None of them survived the winter in the mines."
+    - "Pray that we survive this trial together."
+    - "Christ is the source of grace, and the sources of the river were far away."
+    - "The bishop's letter reached us at Easter."
+    - "We could not say how his death reaches you in particular."
+    - "We did not know what an ordinary day looked like for the farm hands."
+    - "The court record of the hearing was read out again at Carthage."
+    - "The cult of that martyr had come down from antiquity, the people said."
+    - "The ascent ran through a Word who had come down."
+    - "Faith is the evidence of election, and Christ is the source of grace."
+    - "What we wrote to Corinth, we wrote as brothers."
+    - "Faith itself is the evidence of election, and God gives it."

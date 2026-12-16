@@ -52,7 +52,7 @@ text: >-
   simple sense, been resolved before Basil died. What Gregory chose to
   remember first, when he rose to eulogize his friend, was Athens.
 telling: "Basil and Gregory of Nazianzus met as students, most likely at Athens. Both had gone there for the fullest education their world offered.\n\nGregory's memory of Athens comes from the great funeral speech he gave for Basil, years afterward. He wrote it after the friendship had met real trouble, the wound of Sasima among it. That trouble had not been simply resolved before Basil died. When he rose to praise his dead friend, Gregory chose to remember Athens first.\n\nWhat grew between them, Gregory said, was one soul lodged in two bodies. They were housemates, messmates and close friends. Worldly advancement was not their aim, he says. The sole business of both was virtue, the fullest possible turn toward God.\n\nOf Basil's earlier schooling, Gregory used the image of the busy bee. It gathers what is most useful from every flower.\n\nWhen their studies ended, both men went home to Cappadocia."
-absent_detail: "No account of the friendship survives from Basil's own side; everything here is Gregory's retrospective portrait, composed after his friend's death and after their own falling-out at Sasima."
+absent_detail: "We have no account of the friendship from Basil's own side; everything here is Gregory's retrospective portrait, composed after his friend's death and after their own falling-out at Sasima."
 modern_contrast: >-
   A modern reader might take "one soul in two bodies" as simple,
   uncomplicated nostalgia. This world's own record does not let it stay
@@ -63,9 +63,9 @@ modern_contrast: >-
 use_note:
   means: "Gregory of Nazianzus remembered his student friendship with Basil as one soul in two bodies, a retrospect that evidences how he chose to portray it."
   not_for:
-    - "Basil's own account of the friendship, since none survives"
+    - "Basil's own account of the friendship, since we have none"
     - "the friendship as uncomplicated, when the Sasima wound followed it"
-    - "an independently corroborated report of what passed between the students at Athens"
+    - "a report from anyone but Gregory of what passed between the students at Athens"
     - "the argument for taking only the honey from pagan letters"
   years: {from: 329, to: 390}
   status: reviewed

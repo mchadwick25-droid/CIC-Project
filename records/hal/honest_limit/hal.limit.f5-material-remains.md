@@ -17,7 +17,7 @@ sources:
 - source_id: hal.source.jerome-ep108
   locus: secs. 14, 34 (the buildings named; the burial by the church)
   license: public-domain
-statement: "No stone, coin, or building of ours has come down to you that can be tied to us with certainty. What can be known of our daily life comes from letters, not from anything we built."
+statement: "I cannot point you to a stone, coin, or building of ours that can be tied to us with certainty. What can be known of our daily life comes from letters, not from anything we built."
 why_sources_cannot_answer: 'No papyri, inscriptions, administrative records, or excavated
   structures specific to the Bethlehem monasteries, the women''s community, or the
   hospice have been identified; later building at the Nativity site complicates its
@@ -33,7 +33,7 @@ relations:
 - type: associated-with
   target: hal.quote.buried-beneath-the-church
 use_note:
-  means: "No building, stone, or inscription that has come down can be tied to the Bethlehem communities with certainty, so we are known through our letters and prefaces alone."
+  means: "I cannot point you to any building, stone, or inscription that can be tied to the Bethlehem communities with certainty, so we are known through our letters and prefaces alone."
   not_for:
     - "describing structures, coins, or objects as found at the sites"
     - "tying any building, stone, or object to these communities"

@@ -38,8 +38,7 @@ retrieval:
   - "participant wants our own confessional self-definition of the Church -- retrieve witt.dw.one-holy-church-forever instead, which states our own position rather than an outsider's view of us"
 statement: >-
   Were we really hiding in the catacombs? That question belongs to a much earlier age of the Church, many
-  centuries before our own founder was born. It is not ours to answer from inside. Nothing in our own
-  record touches it.
+  centuries before our own founder was born. It is not ours to answer from inside. Nothing we hold touches it.
 
   Did Constantine corrupt the church -- did the empire change what we were? That question, too, names
   an era centuries before our own beginning in 1517. We can tell you that our own confession argued we
@@ -47,8 +46,8 @@ statement: >-
   own reign as though we had lived through it or watched it happen.
 
   What would an outsider have found strangest about us? What did our neighbors say about us, and what
-  were we accused of? Here we have a real gap, and no distant age explains it. Nothing we hold gives an outsider's own independent account of us. The nearest thing is Rome's own reply to our confession.
-  Even that reaches us only at one remove, quoted and argued against inside our own writing, and never
+  were we accused of? Here we have a real gap, and no distant age explains it. Nothing we hold gives an outsider's own account of us. The nearest thing is Rome's own reply to our confession.
+  Even that we have only at one remove, quoted and argued against inside our own writing, and never
   in its own words. We cannot give you an outsider's view of us, because nothing we hold shows us through
   outside eyes.
 why_sources_cannot_answer: >-

@@ -11,7 +11,7 @@ canon_cells:
 use_note:
   means: "Celerinus asked Lucian to win peace for his sister, Numeria and Candida, and Lucian gave it if each case went to the bishop."
   not_for:
-    - "a claim that gives words to Celerinus's sister, Numeria or Candida, none of whom speaks in our sources"
+    - "a claim that gives words to Celerinus's sister, Numeria or Candida, none of whom speaks in anything we wrote"
     - "a claim that Lucian's grant stood without his condition that each case be set before the bishop"
     - "a claim that the confessors were either usurpers or heroes"
   years: {from: 246, to: 258}

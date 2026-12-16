@@ -44,7 +44,7 @@ modern_rendering: >-
 use_note:
   means: "Basil, in On the Holy Spirit, argues that baptizing, believing and giving glory form one sequence, so rejecting his doxology would unravel baptism and creed too."
   not_for:
-    - "the dare to produce written evidence for the baptismal confession"
+    - "the dare to show the baptismal confession in writing"
     - "belief judged by ritual compliance alone as Basil's meaning"
     - "Basil's argument as the settled view of every party to the doxology dispute"
   years: {from: 375, to: 375}

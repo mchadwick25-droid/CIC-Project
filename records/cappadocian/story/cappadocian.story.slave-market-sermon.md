@@ -52,9 +52,8 @@ text: >-
   the relationship itself. Both facts belong together: the sharpest
   surviving protest against slavery in antiquity comes from within our own
   record, and we did not act on it.
-absent_detail: No response, agreement, disagreement, or practical consequence to this sermon survives
-  anywhere else in our own writings. Whether Gregory's own household held slaves, and how he squared that
-  with his own argument here, is not addressed in the text and not otherwise attested.
+absent_detail: We have no response, agreement, disagreement, or practical consequence to this sermon anywhere else in our own writings. Whether Gregory's own household held slaves, and how he squared that
+  with his own argument here, is not addressed in the text and told nowhere else.
 modern_contrast: >-
   A modern reader might want this sermon to be evidence that this world
   opposed slavery as an institution. This world's own record will not
@@ -67,7 +66,7 @@ use_note:
   means: "Gregory of Nyssa preached that no one can price a human being who bears God's image, which evidences a lone protest in a world that kept slaves."
   not_for:
     - "this world's general practice or self-image on slavery"
-    - "any reception or reform that followed the sermon, since none is attested"
+    - "any reception or reform that followed the sermon, since no one tells of any"
     - "a verbatim line, since the familiar quotation is a paraphrase"
     - "the image-of-God teaching in full"
   years: {from: 372, to: 394}

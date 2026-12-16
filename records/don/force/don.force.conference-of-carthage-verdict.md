@@ -40,7 +40,7 @@ description: >-
 
   Sustained penal legislation followed the verdict.
 
-  The acts record Emeritus of Caesarea and the other Donatist bishops there speaking at length for their own side. We can read their words on the verdict directly. We cannot say how ordinary Donatists back home took it.
+  The acts show Emeritus of Caesarea and the other Donatist bishops there speaking at length for their own side. We can read their words on the verdict directly. We cannot say how ordinary Donatists back home took it.
 
   What the acts do show is a conviction. A council's verdict does not settle who the true church is, however large the council or formal its calling. We held to it throughout. Here it met its sharpest test.
 

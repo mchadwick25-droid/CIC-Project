@@ -40,8 +40,8 @@ positions:
   presence at Fribourg from 1580 faced us directly; the 1590s reconquest of the Chablais was fought on
   Geneva's own doorstep. We were watched, and accused, through all these years.
 tensions:
-- We cannot describe our own worship spaces to you in the detail a visitor's own eyes would give -- no
-  vendored source in our own record describes them directly; what is said here is reasoned from our own
+- We cannot describe our own worship spaces to you in the detail a visitor's own eyes would give -- none
+  of our own texts describes them directly; what is said here is reasoned from our own
   doctrine, not read off a witness who stood there.
 text: 'A stranger who walked in expecting Rome''s own church would have noticed first what was not there.
   We reason, from what we held about the Mass, that there was no image to bow to and no altar built for

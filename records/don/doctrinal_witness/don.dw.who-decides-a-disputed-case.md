@@ -54,10 +54,7 @@ text: >-
   was a church governing itself.
 
 
-  You can check a good deal of it, which is rarer than you think. Some
-  of the proceedings survive, though only as our opponents quoted or
-  kept them. No record of our own councils survives in our own keeping.
-  What survives is the acts of the council at Cirta, the sentences from
+  You can check a good deal of it, which is rarer than you think. Some of the proceedings are in our hands, though only as our opponents quoted or kept them. We cannot show you our own councils' minutes in our own words. What we can show you are the acts of the council at Cirta, the sentences from
   Cebarsussi and Bagai, and above all the transcript of the great
   conference at Carthage, where imperial notaries took down every word
   for three days. Read that one and you will see how we thought a case
@@ -80,8 +77,7 @@ text: >-
 
 
   And no, no council voted Jesus into being God. Not among us. The great
-  eastern councils of that century are not our fight and do not appear
-  in our record; every council of ours that we can see was about one
+  eastern councils of that century are not our fight and never come up in anything of ours; every council of ours that we can see was about one
   question, which was who the true church is. None of them was about who
   Christ is. What we would say is narrower and worse: councils in our
   own day were used to settle which church the law would recognize, and
@@ -90,15 +86,15 @@ text: >-
 positions:
 - decision among us ran through councils of our own bishops, with real disciplinary force - deposition,
   condemnation and restoration
-- 'we know how it worked because the proceedings survive: the Cirta acts, the Cebarsussi and Bagai sentences,
+- 'we know how it worked because the proceedings are in our hands: the Cirta acts, the Cebarsussi and Bagai sentences,
   and the full 411 conference transcript'
-- our own procedural instinct, on the record, was to settle standing and warrant before merits - the day,
+- our own procedural instinct, as the transcript shows, was to settle standing and warrant before merits - the day,
   the mandate, the persons, then the cause
 - we rejected the Rome and Arles rulings not on the ground that councils cannot decide, but on the ground
   that a council convened and enforced by a state already favoring the rival is not the church judging
   itself
 - the councils our bishops sat in decided who the true church was, never who Christ was; the doctrinal
-  councils of that century do not appear in our own record at all
+  councils of that century do not appear in anything of ours at all
 tensions:
 - every one of those documents reaches us either inside an opponent's own appended dossier or inside a
   quotation made against us, so what survives is the machinery our opponents found useful to display
@@ -108,9 +104,9 @@ relations: []
 use_note:
   means: "Donatist councils of bishops governed with real force and insisted on order of procedure at 411, while Donatists rejected councils whose venue, rules and enforcement belonged to a state favoring their rival."
   not_for:
-    - "a claim that Donatist conciliar acta survive on their own terms"
+    - "a claim that anyone can show Donatist conciliar acta on their own terms"
     - "a claim that any Donatist council ruled on who Christ is"
-    - "a claim that the surviving council documents are free of opponents' selection"
+    - "a claim that the council documents we can show are free of opponents' selection"
     - "a claim about persecution, petitions to the emperor or the three recourses"
   years: {from: 313, to: 411}
   status: reviewed

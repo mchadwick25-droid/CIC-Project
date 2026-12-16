@@ -141,7 +141,7 @@ use_note:
     - "a codified Rule, or the Institutes as a theology textbook"
     - "Vincent's rule of faith"
     - "the content of one custom, such as the psalm system or the dress"
-    - "documented Gallic practice, when Cassian admits no one in our monasteries kept Egypt's perseverance unbroken even for a year"
+    - "Gallic practice any text of ours tells, when Cassian admits no one in our monasteries kept Egypt's perseverance unbroken even for a year"
   years: {from: 397, to: 435}
   status: reviewed
 ---

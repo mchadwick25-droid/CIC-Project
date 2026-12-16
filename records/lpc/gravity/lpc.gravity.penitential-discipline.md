@@ -120,8 +120,7 @@ description: >-
   Grace and human incapacity reshapes it without continuing it. It competes with the confessor tension.
 
 
-  We know Cyprian's own conduct from his letters, from De Lapsis and from Pontius's narrative. None of
-  it runs short of evidence for Cyprian's years.
+  We know Cyprian's own conduct from his letters, from De Lapsis and from Pontius's narrative. For Cyprian's years we are not short of his own words on any of it.
 
 
   It is itself an ongoing pressure within our own life. Four forces connect to it. The Decian persecution

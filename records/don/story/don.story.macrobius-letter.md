@@ -97,7 +97,7 @@ text: >-
   tells them, are waiting with their arms stretched out from heaven, and
   he urges the living to hurry after them.
 telling: "Maximianus, a soldier of Christ in the letter's words, was chosen to face the Roman proconsul first. The night before, at a shared meal, the wine in his cup seemed to take the shape of a crown. It shone with the colors of blood and light. Our bishop Macrobius told the story in a letter to the people of Carthage. He took it as an omen of what the next day would ask.\n\nMaximianus was beaten with leaded whips and then with rods. Isaac was flogged beside him. He called his floggers traditores, men who had handed over the scriptures, and told them to come and heal their madness of unity. Both men were sentenced to exile and shut in prison, and there Isaac died.\n\nThat night, Macrobius writes, Maximianus dreamed he fought the emperor's officials and then the emperor himself, and struck out his eye. Then a bright youth crowned him. The proconsul wanted neither man honored as a relic. He had both bodies weighted with jars of sand and thrown into the sea. By the letter's account, Maximianus was still alive.\n\nThe sea would not keep them. For six days, Macrobius says, the bodies were driven back toward the shore, until they came up whole to the people waiting. Macrobius closes by telling his readers that the two martyrs wait for them with arms stretched out from heaven. He urges the living to hurry after them."
-absent_detail: Nothing survives from the proconsul's side, or from anyone who was not already ours - no
+absent_detail: We have nothing from the proconsul's side, or from anyone who was not already ours - no
   court record of the interrogation, no independent notice of the deaths. Macrobius does not say how he
   knew what Maximianus dreamed, and the letter does not report what either man said in his own words at
   the end.
@@ -112,8 +112,8 @@ modern_contrast: >-
 use_note:
   means: "Macrobius writes to the church at Carthage about Isaac, who died in prison, and Maximianus, whom the proconsul sank alive, and the sea gave both bodies back."
   not_for:
-    - "a claim that the letter is a report filed for the record rather than preparation of its readers for the same fate"
-    - "a claim that any proconsul-side or independent record of the deaths survives"
+    - "a claim that the letter is a plain report of what happened rather than preparation of its readers for the same fate"
+    - "a claim that a proconsul-side account of the deaths, or any account from outside this letter, can be shown"
   years: {from: 347, to: 348}
   status: reviewed
 ---

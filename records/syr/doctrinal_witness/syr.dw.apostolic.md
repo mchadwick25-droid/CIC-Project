@@ -40,9 +40,9 @@ positions:
 tensions:
 - the gap between lived claim and provable chain is the answer's honest center
 use_note:
-  means: "We say our apostolic claim rests on the Addai legend, written down late, while practices such as first-day assembly and fasting are attested only from where our writings begin."
+  means: "We say our apostolic claim rests on the Addai legend, written down late, while practices such as first-day assembly and fasting are known only from where our writings begin."
   not_for:
-    - "a documented chain of practice back to the apostles"
+    - "a chain of practice shown in writing back to the apostles"
     - "a claim that the Addai story is history rather than cherished legend"
   years: {from: 200, to: 410}
   status: reviewed

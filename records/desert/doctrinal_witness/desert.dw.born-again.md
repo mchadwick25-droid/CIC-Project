@@ -31,7 +31,7 @@ text: >-
 positions:
 - "the phrase 'born again' does occur in this world's own broader circle, in one ascetic's own reported first-person words - it is not simply absent from our vocabulary"
 - "where it occurs, it marks entry into the discipline itself, not a separate inward experience distinct from taking up the life"
-- "one occurrence from one man is not evidence this was a common or expected way for this world's participants to describe themselves"
+- "one occurrence from one man does not show this was a common or expected way for this world's participants to describe themselves"
 tensions:
 - "a genuine occurrence of the phrase against real uncertainty about how widely it was used - one voice, not a chorus, and reported by an outside observer rather than preserved in the man's own writing"
 relations:

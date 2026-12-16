@@ -53,7 +53,9 @@ def correction_problems(record: dict, window_end: int | None) -> list[str]:
     score = score_turn(statement)
     if score.scored:
         problems.extend(score.failures)
-    if breaches := horizon_breaches(statement, window_end):
+    # The Facilitator speaks the correction, from outside every tradition,
+    # so record-talk ("the surviving evidence") is not a breach here.
+    if breaches := horizon_breaches(statement, window_end, speaker="facilitator"):
         problems.append("horizon breach: " + ", ".join(sorted({b["label"] for b in breaches})))
     return problems
 

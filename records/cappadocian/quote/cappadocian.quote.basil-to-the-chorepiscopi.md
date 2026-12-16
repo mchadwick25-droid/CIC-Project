@@ -59,7 +59,7 @@ modern_rendering: >-
 use_note:
   means: "Basil, writing early in his episcopate to his village bishops, condemns taking money for ordination as selling God's free gift."
   not_for:
-    - "evidence of how the faith first reached the region, which rests on legend"
+    - "anything showing how the faith first reached the region, which rests on legend"
     - "a claim that simony was widespread, when the letter answers one report"
     - "a general sermon against greed rather than a metropolitan's ruling to his own subordinates"
   years: {from: 370, to: 372}

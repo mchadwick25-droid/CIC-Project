@@ -48,13 +48,13 @@ text: 'He told the story against himself, in a letter meant to teach. On the roa
   the classics.'
 telling: "On the road to Jerusalem, Jerome could give up everything except his library. So he said in a letter meant to teach. He told the story against himself.\n\nHe fasted, and then he read Cicero. He wept over his sins, and then he took up Plautus again. When he made himself go back to the prophets, their style seemed crude to him, and it repelled him.\n\nThen a fever took him, so deep that his funeral was being prepared. In spirit, he said, he was dragged before the judgment seat. Asked who he was, he answered that he was a Christian. The Judge told him that he lied. You are a follower of Cicero and not of Christ, the Judge said, for where your treasure is, there your heart will be also.\n\nJerome said he was flogged, and his conscience burned worse than the lash. He swore an oath that if he ever again owned worldly books, he would have denied his Lord. He woke with his eyes drenched. From then on, he tells us, he read the divine books with more zeal than he had ever given to the books of men.\n\nHis enemies, Rufinus among them, later mocked him over the dream and the oath. They pointed out that his pages never stopped quoting the classics."
 absent_detail: 'Whether the dream happened as told, or at all, cannot be established; Rufinus later mocked him with exactly that
-  question, and with the oath''s apparent breach. What the story reliably attests is the
+  question, and with the oath''s apparent breach. What the story reliably shows is the
   tension it dramatizes: we loved the polish of pagan letters and the plainness of scripture with the same trained ear, and we never made the two loves easy together.'
 modern_contrast: 'A modern reader often hears this as either a literal supernatural event or a joke not to be taken seriously. This world''s own record frames it differently: a recognized rhetorical device of the age for dramatizing a real, lived tension - between a trained love of classical style and a duty to scripture''s plainer prose - that this world never resolved (his own pages never stopped quoting the classics he swore off).'
 use_note:
-  means: "Jerome's self-told dream of the Judge, which evidences a lived tension between classical style and scripture rather than a verifiable event."
+  means: "Jerome's self-told dream of the Judge, which shows a lived tension between classical style and scripture rather than a known event."
   not_for:
-    - "presenting the dream as a literally verified event"
+    - "presenting the dream as a literally known event"
     - "dismissing it as a joke"
     - "claiming Jerome kept the oath not to read the classics"
   years: {from: 384, to: 384}

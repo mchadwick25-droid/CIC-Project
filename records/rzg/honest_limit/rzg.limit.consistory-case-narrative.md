@@ -28,7 +28,7 @@ statement: 'When someone among us at Geneva wronged the community, how was it ha
   the standing power of censure. Its harshest step was excommunication. That meant exclusion from the
   Supper and from the visible church. Readmission was held open to genuine repentance. What we cannot give
   you is a single real case: a named person, a real hearing, what was said, what happened to them afterward.
-  That record exists, in Geneva''s consistory registers. It has not reached us.'
+  Such cases were written down in Geneva''s consistory registers. We do not hold them.'
 why_sources_cannot_answer: 'Doc_09_Story_Inventory.md SS7 item 4 states this as this world''s own single
   largest disclosed story-genre absence: ''Geneva''s consistory registers... remain unvendored (Registry
   row 13, Confidence D, confirmed copyrighted in the one identified edition)... the specific, individually-named

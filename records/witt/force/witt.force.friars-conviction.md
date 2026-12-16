@@ -36,7 +36,7 @@ name: A friar-professor's conviction that the church's practice rested on an aut
 kind: initiating
 matrix_cell: 1B
 description: 'This was a conviction "argued first over the specific, bounded question of indulgence sales, then rapidly
-  generalized." Its documented target is something the church claimed to hold and hand out: a treasury of merit
+  generalized." Its target, as our own texts name it, is something the church claimed to hold and hand out: a treasury of merit
   that could be exchanged to release people from penalty. This is the specific mechanism the Theses attack, and
   the occasion that gave rise to this world.
 
@@ -48,8 +48,7 @@ description: 'This was a conviction "argued first over the specific, bounded que
   showing how the founder told this world its own beginning rather than established fact.
 
   The conviction''s substance appears in its own first words, where giving to the poor is "a better work than
-  buying pardons" (Th. 43). "No one is sure that his own contrition is sincere" (Th. 30). This world also refused,
-  on record, to make the founder''s own person its organizing force: "I did nothing; the Word did it all" (v2
+  buying pardons" (Th. 43). "No one is sure that his own contrition is sincere" (Th. 30). This world also refused, in its own words, to make the founder''s own person its organizing force: "I did nothing; the Word did it all" (v2
   14931).
 
   This force gave rise to the teaching that we are justified by faith alone, in its first, limited form. Through

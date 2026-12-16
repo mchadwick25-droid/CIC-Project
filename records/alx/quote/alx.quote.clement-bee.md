@@ -46,12 +46,11 @@ use_note:
   status: reviewed
 reading_card:
   setting: Clement opens his Stromateis, notes kept against forgetting, by recalling his teachers.
-  source_says: He names teachers from Greece to the East. The last, found hidden in Egypt, gave him rest;
-    such men kept the apostles' tradition.
+  source_says: He gives his teachers' lands, not their names - Greece, Magna Graecia, Syria, Egypt and
+    the East. The last, found hidden in Egypt, gave him rest; such men kept the apostles' tradition.
   historians_conclude:
-    text: Clement names no one; the editor and Eusebius take him to be Pantaenus. Scholars divide on whether
-      a formal school existed then.
-    confidence: Contested
+    text: "Clement does not name this teacher here. Eusebius notes that in another book Clement names Pantaenus as his teacher. He says 'it seems to me' Clement means the same man here, and the editor says 'Most likely Pantænus'. Clement's words here do not describe a school."
+    confidence: Widely Accepted
   contributes: 'It shows the teacher''s authority from inside: wide learning planted in hearers.'
   whose_view: Clement's personal tribute, written for the educated; most believers do not appear.
   open: Clement never describes a formal school headed by this teacher or himself.
@@ -61,10 +60,8 @@ reading_card:
   - alx.contested.didaskaleion-institution
   sources:
     setting: alx.source.clement-stromateis, Stromateis I.1, anf02 lines 27476-27483
-    source_says: alx.source.clement-stromateis, Stromateis I.1, anf02 lines 27483-27500
-    historians_conclude: anf02 editor's note at line 27489 ('Most likely Pantaenus'); alx.source.eusebius-historia-ecclesiastica,
-      HE V.11.2, npnf201 line 28702 ('It seems to me that he alludes to'); alx.contested.didaskaleion-institution;
-      Build/worlds/alx/Doc_01_World_Identification_Boundaries_Orientation.md §1.2
+    source_says: alx.source.clement-stromateis, Stromateis I.1, anf02 lines 27483-27500 (lands at lines 27483-27489; the last teacher, 'concealed in Egypt', at lines 27491-27492)
+    historians_conclude: "anf02 editor's note (line 27489); npnf201 HE V.11.2 (lines 28690-28703)"
     contributes: alx.term.didaskalos; alx.gravity.learning-formation
     whose_view: 'Build/worlds/alx/Doc_02_Source_Ecology.md §3.2 (Clement: representativeness partial)'
     open: alx.contested.didaskaleion-institution, held_against

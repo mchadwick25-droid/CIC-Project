@@ -95,9 +95,8 @@ text: >-
   shown, in advance, what completing his own formation would look like,
   and then given exactly that.
 telling: "We remember Marculus as a man who had already turned from worldly advancement and given his life to the church. Our account of his suffering, the Passio Marculi, names no author. It gives a day but no year.\n\nWhen Macarius's persecution came into Numidia, ten of our bishops were sent to meet him, and Marculus was among them. He was seized at Vegesela, bound to columns and flogged. The account says he bore it without visible pain and praised God the whole time. Then he was paraded through several towns of Numidia and held four days at a cliff called Novapetra.\n\nThere, the account says, he fasted and was given a vision. A cup, a crown and a palm were shown to him together. Before dawn he was thrown from the cliff.\n\nWe hold that his body did not break in the fall. It came down gently, we say, as though something carried it. A bright cloud covered it, and flashes of light showed the brothers where he lay, so that they could take him for burial."
-absent_detail: The Passio names no author and gives no year - only a day. Nothing survives of what Marculus
-  himself said under interrogation in his own words, and no independent witness confirms the vision, the
-  fall, or the light. What the hostile record supplies is only that he was killed, and an argument about
+absent_detail: The Passio names no author and gives no year - only a day. Nothing tells us what Marculus himself said under interrogation in his own words, and no other teller backs the vision, the
+  fall, or the light. What the hostile accounts supply is only that he was killed, and an argument about
   whether that killing counts.
 modern_contrast: >-
   A modern reader is likely to hear the vision, the unbroken body and the
@@ -111,7 +110,7 @@ modern_contrast: >-
 use_note:
   means: "In the Passio, Marculus is shown a cup, crown and palm before being thrown from a cliff, and his body comes down gently under a light."
   not_for:
-    - "a claim that the vision, the fall or the light is independently confirmed"
+    - "a claim that the vision, the fall or the light happened, when only the Passio tells it"
     - "a claim that the Passio names its author or a year"
   years: {from: 347, to: 348}
   status: reviewed

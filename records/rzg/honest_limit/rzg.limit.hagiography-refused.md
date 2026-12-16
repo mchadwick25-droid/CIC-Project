@@ -44,7 +44,7 @@ use_note:
     statement, the reverence that genre is written to produce.
   not_for:
   - a claim that we hold a saint's life or martyr's legend
-  - a claim that the missing hagiography is a hole in our sources rather than our own refusal
+  - a claim that the missing hagiography is something we could not find rather than our own refusal
   years:
     from: 1519
     to: 1650

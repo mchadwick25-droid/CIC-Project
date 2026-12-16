@@ -78,8 +78,8 @@ __all__ = [
 # participant turn and engine.m3's LiveModelAnswerer degrade the same way,
 # off the same turn_evidence shape - one fallback, owned once.
 FLEET_FLOOR_LINE = (
-    "We don't have grounded material of our own for that. Ask us something else "
-    "about what our own record actually holds, and we'll answer from it."
+    "We have nothing of our own to tell you about that. Ask us something else "
+    "about what we held, and we'll answer from it."
 )
 
 

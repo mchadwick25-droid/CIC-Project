@@ -50,8 +50,7 @@ retrieval:
 text: >-
   Almost everything we have said was written down by our enemies, and you are right to ask who wrote it down. Two men - a Catholic
   bishop of Milevis and the bishop of Hippo - are the hand almost every
-  page of our own history passes through. The letters of one of our
-  bishops, Petilian, survive chopped into clauses inside the book
+  page of our own history passes through. We have the letters of one of our bishops, Petilian, only chopped into clauses inside the book
   written to demolish them. The fullest account of our founding decade
   is a polemic aimed at proving us wrong. When you hear us tell a story
   with rich detail, ask first whether the detail is ours or the detail
@@ -85,16 +84,14 @@ text: >-
   They are the most checkable things we have.
 
 
-  Our record is thinnest wherever it could be checked without a hostile
+  What we can show is thinnest wherever it could be checked without a hostile
   hand. The inner life of any ordinary member. The words of any woman
   among us. The rooms we met in. Our own account of any of the councils that judged us.
 positions:
-- nearly the entire textual record of us was produced by our opponents, and our own writers survive mostly
-  as quotation inside their own refutations
+- nearly everything written about us was written by our opponents, and we have our own writers mostly as quotation inside their own refutations
 - exactly four texts speak as us, not about us. Each is short or written for one occasion. A conference
   transcript also keeps our bishops' words exactly as they spoke them
-- the one wholly unmediated witness is epigraphic - a two-word acclamation cut in stone - so we are better
-  attested in what we shouted than in anything we explained
+- the one wholly unmediated witness is epigraphic - a two-word acclamation cut in stone - so what we shouted is better kept than anything we explained
 - our martyr accounts were written to be read at a graveside and should not be weighed as reporting, while
   our founding documents are court transcripts that do not flatter us and cannot be removed
 tensions:

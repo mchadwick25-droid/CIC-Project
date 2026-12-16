@@ -52,7 +52,7 @@ use_note:
   means: "Jerome's lives of Malchus and Hilarion, which show what this community imagined a formed life could look like; whether each event happened is left open."
   not_for:
     - "presenting the adventures as biography or history"
-    - "treating Malchus or Hilarion's deeds as documented"
+    - "treating Malchus or Hilarion's deeds as proven fact"
   years: {from: 390, to: 391}
   status: reviewed
 ---

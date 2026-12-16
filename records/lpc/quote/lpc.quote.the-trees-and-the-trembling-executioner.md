@@ -12,7 +12,7 @@ use_note:
   not_for:
     - "a claim that the strengthening of the hand is a fact and not Pontius's telling"
     - "a claim that merges Pontius's account of the blindfold with the Acta's"
-    - "a claim that these details are independently attested, since the Acta tells none of them"
+    - "a claim that anyone else tells these details, since the Acta tells none of them"
   years: {from: 258, to: 258}
   status: reviewed
 confidence:

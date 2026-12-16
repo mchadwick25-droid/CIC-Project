@@ -48,7 +48,7 @@ text: This is how it would have been, in the life of one of us in prison - thoug
   or shut up in the prisons, for nothing but their fidelity to the cause of God's Church.' Together, these
   two outside accounts - one mocking, one defending - describe the same pattern from opposite directions.
   We organized real material and personal help around one of our own facing exactly this kind of threat.
-absent_detail: "No account survives from the imprisoned member's own side - not even a name. What is reconstructed here is entirely the pattern of support around such a person, never that person's own experience of it."
+absent_detail: "We hold no account from the imprisoned member's own side - not even a name. What is reconstructed here is entirely the pattern of support around such a person, never that person's own experience of it."
 modern_contrast: >
   A modern reader often hears "widows and orphans at the prison gates,
   officials bribed, visitors traveling at communal expense" as

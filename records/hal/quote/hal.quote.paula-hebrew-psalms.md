@@ -35,7 +35,7 @@ retrieval:
 use_note:
   means: "Jerome's 404 memorial says Paula learned Hebrew well enough to chant the psalms in it and speak it without a Latin accent."
   not_for:
-    - "an independently verified measure of Paula's fluency; it is epitaph praise from one hand"
+    - "a measure of Paula's fluency that any other teller backs; it is epitaph praise from one hand"
     - "a claim that all the women of the community learned Hebrew"
   years: {from: 386, to: 404}
   status: reviewed

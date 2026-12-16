@@ -34,8 +34,7 @@ sources:
   license: public-domain
 claim: >-
   The Nicene minority's reign-by-reign endurance under the Homoian court church of Constantius and
-  Valens, and its sudden establishment under Theodosius, is fairly told by the surviving Nicene
-  sources' own account of that reversal - persecution and exile under a hostile establishment,
+  Valens, and its sudden establishment under Theodosius, is fairly told by the Nicene account we hold of that reversal - persecution and exile under a hostile establishment,
   vindication under a friendly one.
 held_against:
 - The Homoian establishment's own voice does not survive - per this world's own source ecology, its
@@ -80,9 +79,9 @@ retrieval:
   prefer_instead:
   - "participant asks about how the contest with the court ranks beside the other pulls on our life - retrieve cappadocian.gravity.contested-church instead"
 use_note:
-  means: "Whether the Nicene account of long persecution and sudden vindication tells the whole story is open, because the Homoian establishment's own voice does not survive."
+  means: "Whether the Nicene account of long persecution and sudden vindication tells the whole story is open, because we do not have the Homoian establishment's own voice."
   not_for:
-    - "the Homoian court church's own reasons, which survive nowhere in its own words"
+    - "the Homoian court church's own reasons, which we do not have in its own words"
     - "Philostorgius as a Homoian voice, when he is a Eunomian historian known only through a hostile epitome"
     - "historians who did not live in these years as our own witnesses"
     - "how the contest with the court ranks beside the other pulls on our life"

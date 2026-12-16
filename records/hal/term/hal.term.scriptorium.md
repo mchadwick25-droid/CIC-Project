@@ -28,7 +28,7 @@ retrieval:
   prefer_instead:
   - presenting this as a documented, named institution rather than a reasonable inference
 relations: []
-plain_meaning: "A guessed space for copying books at Bethlehem. No surviving source names it."
+plain_meaning: "A guessed space for copying books at Bethlehem. No text of ours names it."
 world_word: scriptorium
 false_friend:
 - a formally documented, named institution
@@ -48,9 +48,9 @@ senses:
 quick_meaning: A guessed space for copying books, never directly named.
 distortion_risk: high
 use_note:
-  means: "An inferred space for copying books at Bethlehem, never named in any surviving source."
+  means: "An inferred space for copying books at Bethlehem, never named in any text of ours."
   not_for:
-    - "presenting a scriptorium as a documented, named institution"
+    - "presenting a scriptorium as an institution any text of ours names"
     - "describing a distinct building or office for copying"
   years: {from: 386, to: 420}
   status: reviewed

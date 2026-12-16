@@ -67,7 +67,7 @@ telling: |-
 
   In 372 Cappadocia was divided into two provinces. A rival bishop claimed authority over the new province's land. Basil moved to secure his authority as metropolitan, the chief bishop of the province. He created new sees and consecrated allies to hold them. Sasima was one, and Basil named his close friend, Gregory of Nazianzus, to it.
 
-  Gregory felt the appointment as a wound. Gregory's bitter letters and poems tell it, and so does the long poem about his life that he wrote years later. No account from Basil's side survives.
+  Gregory felt the appointment as a wound. Gregory's bitter letters and poems tell it, and so does the long poem about his life that he wrote years later. We have no account from Basil's side.
 
   Gregory had been pressed into an office he had not sought, in a miserable little village. As Gregory understood it, he was sent there more for Basil's need in the fight than for Gregory's own good.
 
@@ -82,7 +82,7 @@ modern_contrast: >-
   his own favor, and this story is told as exactly that - not as a
   balanced verdict on which of the two men was right.
 use_note:
-  means: "In 372 Basil made his friend Gregory of Nazianzus bishop of Sasima in a jurisdictional fight, and Gregory, feeling wounded, left, with only his side surviving."
+  means: "In 372 Basil made his friend Gregory of Nazianzus bishop of Sasima in a jurisdictional fight, and Gregory, feeling wounded, left, and we have only his side."
   not_for:
     - "Basil's own motives or view, which are not recorded"
     - "a balanced verdict on which man was right"

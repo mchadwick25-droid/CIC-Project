@@ -48,14 +48,14 @@ text: Paula went down to the harbor at Portus, with her children
   first, then in the monasteries her fortune built, for the rest of her life.
 telling: "Paula went down to the harbor at Portus, and her children stood on the shore. Jerome's memorial of her says her eyes were dry and lifted toward heaven as the ship pulled out. Her little son stretched out his hands from the beach.\n\nShe sailed east by way of Cyprus, where the bishop Epiphanius kept her for ten days. She went on to Antioch. Then she traveled the whole length of the holy places, with scripture in hand at every stop. At the cave in Bethlehem she wept, Jerome says. In his telling, she greeted the town by name, the house of bread, where the Bread from heaven was born.\n\nShe went on into Egypt, to Nitria. There the bishop Isidore came out to meet her with a great crowd of monks. Paula wished to press deeper into the desert and stay among the monks' settlements. Instead she turned back to Bethlehem. She lived in a poor lodging at first. Then, Jerome writes, she lived in the monasteries her fortune built, for the rest of her life."
 absent_detail: 'The telling is Jerome''s epitaph for Paula, written for her daughter -
-  idealizing by genre; her dry eyes and her words at the manger are his report. In the Nitria passage Jerome names famous desert fathers, but only Bishop Isidore and an unnamed crowd of monks are attested as having met her. No
-  itinerary date, ship, or route detail beyond the letter''s sequence is attested.'
+  idealizing by genre; her dry eyes and her words at the manger are his report. In the Nitria passage Jerome names famous desert fathers, but only Bishop Isidore and an unnamed crowd of monks are said to have met her. No
+  itinerary date, ship, or route detail beyond the letter''s sequence is given.'
 modern_contrast: 'A modern reader often hears the scene-level detail - dry eyes at the harbor, the famous desert fathers named as if lined up to receive her at Nitria - as precise eyewitness reportage. This world''s own record frames it differently: it is Jerome''s epitaph for Paula, idealizing by genre, and the named-individuals list at Nitria is a rhetorical flourish rather than a documented roster - one of the very men it names had not yet reached the desert when she visited; only Bishop Isidore and an unnamed monastic crowd are actually attested as met.'
 use_note:
   means: "Paula's journey from Rome through the holy places and Egypt to a life at Bethlehem, as Jerome's idealizing epitaph for her tells it."
   not_for:
     - "presenting the dry eyes and her words at the manger as eyewitness reportage"
-    - "treating the list of desert fathers at Nitria as a documented reception"
+    - "treating the list of desert fathers at Nitria as a reception we know happened"
     - "adding dates, ship, or route detail beyond the letter"
   years: {from: 385, to: 386}
   status: reviewed

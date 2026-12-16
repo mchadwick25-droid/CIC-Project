@@ -39,7 +39,7 @@ use_note:
   not_for:
     - "stating Jerome's birth year or death day as settled"
     - "giving a single death year for Eustochium or Fabiola"
-    - "presenting the 360s-370s Aventine household dating as documented"
+    - "presenting the 360s-370s Aventine household dating as settled"
   years: {from: 384, to: 420}
   status: reviewed
 ---

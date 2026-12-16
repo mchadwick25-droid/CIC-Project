@@ -19,8 +19,7 @@ sources:
   license: public-domain
 statement: >-
   You ask about the quiet inside: prayer that meets silence, a mind that will not settle, how to
-  forgive someone who is not sorry. Our record comes from men who wrote law and doctrine, and it does
-  not tell us how any of them prayed alone. Two things we can say. When soldiers surrounded a basilica
+  forgive someone who is not sorry. Our writings come from men who wrote law and doctrine, and they do not tell us how any of them prayed alone. Two things we can say. When soldiers surrounded a basilica
   full of our people, they kept watch in the church. They sang hymns and psalms together, so that
   sorrow would not wear them down. And when the emperor who had ordered a massacre was not yet sorry,
   our bishop did not hand him forgiveness. He barred him from the altar and waited. Forgiveness came
@@ -37,7 +36,7 @@ relations:
 - type: associated-with
   target: ijc.quote.sin-is-not-done-away-but-by-tears
 use_note:
-  means: "The record does not tell how its writers prayed alone; it shows public worship, such as hymn and psalm singing under siege, and forgiveness that followed shown repentance."
+  means: "None of us wrote how the writers prayed alone; we tell of public worship, such as hymn and psalm singing under siege, and forgiveness that followed shown repentance."
   not_for:
     - "a claim about private prayer, silence in prayer, or inner struggle among believers"
   years: {from: 312, to: 451}

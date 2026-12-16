@@ -63,7 +63,7 @@ description: >-
   Constantius, Julian, Valens and Theodosius. It brought exile and endurance. A minority held on.
   Then it was suddenly established. This is the condition all our other pulls worked inside. The
   contest with the emperors was found on all sides. It made exiles. It forced diplomacy across the
-  churches. It shaped each public act. But the tools of formation that our sources show are
+  churches. It shaped each public act. But the tools of formation that we see at work are
   household teaching, baptism, psalm singing, festival, the brotherhood and alms. The contest
   conditioned these. It did not constitute them. The arrival of the imperial church created it
   outright. Shifts in imperial policy exercised it reign by reign. Theodosius's settlement ended it.
@@ -83,8 +83,8 @@ use_note:
   not_for:
     - "ordinary Christians' formation as constituted by the imperial contest, when it was only conditioned by it"
     - "a settled ranking of this contest above the other pulls on our life, which stays open"
-    - "the Homoian establishment's own account, which survives only through opponents"
-    - "the Julian episode as typical of the whole arc, since both sides' words survive only there"
+    - "the Homoian establishment's own account, which we have only through opponents"
+    - "the Julian episode as typical of the whole arc, since we have both sides' words only there"
   years: {from: 360, to: 381}
   status: reviewed
 ---

@@ -58,7 +58,7 @@ relations:
 use_note:
   means: "Not grasping God fully was never the same as not knowing him, and delaying baptism out of fear was a struggle our preachers answered."
   not_for:
-    - "a first-person account of doubt from an ordinary believer, which the record says does not survive"
+    - "a first-person account of doubt from an ordinary believer, which we do not have from any ordinary believer of ours"
     - "the sermon against delay as an argument about doubt"
     - "doubt left unchallenged as this world's counsel"
   years: {from: 360, to: 379}

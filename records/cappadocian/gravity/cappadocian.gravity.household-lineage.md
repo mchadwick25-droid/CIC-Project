@@ -82,7 +82,7 @@ use_note:
     - "the households of villagers, which are invisible where no one wrote"
     - "a claim that every Christian family formed its leaders as Macrina's did"
     - "the household's conversion into a community"
-    - "Macrina's own teaching, which reaches us only through her brother"
+    - "Macrina's own teaching, which we have only through her brother"
   years: {from: 327, to: 379}
   status: reviewed
 ---

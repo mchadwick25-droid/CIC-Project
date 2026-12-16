@@ -47,15 +47,15 @@ relations:
 name: 'The popular-insurrectionary force: 1521-22 and Luther''s 1525 writings as held [2A - ongoing/external]'
 kind: ongoing
 matrix_cell: 2A
-description: 'Some of this force is documented. The first item is An Earnest Exhortation for All Christians, Warning Them
+description: 'Some of this force is told in our own texts. The first item is An Earnest Exhortation for All Christians, Warning Them
   Against Insurrection and Rebellion, from December 1521 or January 1522. It shows sympathy for "the common man"
   who "has been brooding over the injury he has suffered in property, in body and in soul," and only then does it
   forbid insurrection. The flail in the Karsthans pamphlet is also on this list, although the pamphlet itself
-  rests on a widely accepted, not documented, basis. The Large Catechism speaks of an unnamed "murder, and riot of
-  our enemies" quelled by prayer (LC 3190-3196); the text is documented, but it does not name the event.
+  rests on what is widely accepted, not on a text we hold. The Large Catechism speaks of an unnamed "murder, and riot of
+  our enemies" quelled by prayer (LC 3190-3196); we hold the text, but it does not name the event.
 
   The 1525 writings are held. They are the Admonition to Peace (1525), Against the Robbing and Murdering
-  Hordes of Peasants (1525), and the Open Letter Concerning the Hard Book Against the Peasants (1525). We give six passages from them, and no wording beyond those. The war itself, its course and its timing, is known to us only from a source several steps removed, not from these texts.
+  Hordes of Peasants (1525), and the Open Letter Concerning the Hard Book Against the Peasants (1525). We give six passages from them, and no wording beyond those. The war itself, its course and its timing, we know only from a telling several steps removed, not from these texts.
 
   Inside this world, 1522 is remembered as bloodshed the Word made unnecessary: "I could have brought great
   bloodshed upon Germany... I did nothing; I left it to the Word" (v2 14932-14935). The wrong had a real cause,

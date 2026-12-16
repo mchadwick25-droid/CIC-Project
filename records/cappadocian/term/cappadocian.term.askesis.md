@@ -69,7 +69,7 @@ use_note:
   not_for:
     - "a self-improvement regimen"
     - "extreme practice as admired for its own sake"
-    - "the radicals' own account of their practice, which survives only through Gangra"
+    - "the radicals' own account of their practice, which we have only through Gangra"
     - "the common life itself"
   years: {from: 340, to: 379}
   status: reviewed

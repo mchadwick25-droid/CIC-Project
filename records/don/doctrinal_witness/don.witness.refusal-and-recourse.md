@@ -61,23 +61,20 @@ tensions:
 text: >-
   We held that the emperor had no standing to judge us. Our primate is
   reported to have said as much in one line when the emperor's almoners
-  came to Carthage: "What has the Emperor to do with the Church?" It
-  reaches us only in a book written against us. The state ruled against
+  came to Carthage: "What has the Emperor to do with the Church?" We have it only from a book written against us. The state ruled against
   us more than once. We held that a ruling from a power with no standing
-  to judge the question was no verdict at all. But our own record also
-  shows that three times we went to that same power ourselves, when it
+  to judge the question was no verdict at all. But three times we went to that same power ourselves, when it
   served our case. Once we petitioned the emperor himself for a hearing.
   Once we asked a different emperor for our seized buildings back. Once
-  we used the imperial law against heretics on our own dissidents. No
-  account survives of how we explained those three times to ourselves.
+  we used the imperial law against heretics on our own dissidents. We can show no account of how we explained those three times to ourselves.
   We do not hide them. Refusal was our settled stance, and the three
-  exceptions stand beside it in the record.
+  exceptions stand beside it.
 use_note:
   means: "In a Donatist voice, denying the emperor standing to judge the church is the settled stance, and the three recourses of 313, 361 and the 390s are owned openly in the same breath."
   not_for:
     - "a claim that the Donatists described their own stance as principled refusal with pragmatic exceptions"
     - "a claim that the Donatists never sought imperial rulings"
-    - "a claim that Donatus's retort survives other than in Optatus's report"
+    - "a claim that Donatus's retort can be shown anywhere but in Optatus's report"
     - "a claim about the rejected Rome and Arles rulings or the daylight seizures of basilicas"
   years: {from: 313, to: 411}
   status: reviewed

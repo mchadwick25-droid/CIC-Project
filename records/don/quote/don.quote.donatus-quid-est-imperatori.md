@@ -65,7 +65,7 @@ use_note:
   not_for:
     - "a claim that Donatus affirmed a general principle of church-state separation"
     - "a claim that the Donatists never sought imperial help or judgment"
-    - "a claim that these words survive in Donatus's own hand or in a Donatist text"
+    - "a claim that these words can be shown in Donatus's own hand or in a Donatist text"
     - "a claim that the Council of Cirta shows Donatist rigor or resolve"
   years: {from: 346, to: 348}
   status: reviewed

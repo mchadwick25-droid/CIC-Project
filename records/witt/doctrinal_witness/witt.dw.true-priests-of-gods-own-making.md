@@ -44,8 +44,8 @@ retrieval:
   - "participant wants the martyrs' own reported last words treated as verified reportage rather than a ballad's own commemorative voice"
   - "the participant asks about the event itself as told (retrieve witt.story.brussels-martyrs)"
 text: >-
-  We have no independent account of our worship by an outsider. What comes closest is Rome's reply to
-  our confession, and even that reaches us only at one remove, quoted and argued against inside our own
+  We have no account of our worship by an outsider. What comes closest is Rome's reply to
+  our confession, and even that we have only at one remove, quoted and argued against inside our own
   Apology. We never have it in its own words.
 
   We do not have a whole cult of martyrdom. So we cannot answer broadly whether wanting to die as a martyr,
@@ -59,7 +59,7 @@ text: >-
   it cost these two men, once.
 positions:
 - "we hold no independent outside account of our own worship -- only Rome's own reply reaching us at one remove, quoted and answered inside our own Apology"
-- "John and Henry, two named men, were burned at Brussels for refusing to recant. In our record, no one else lost their life for the movement's teaching"
+- "John and Henry, two named men, were burned at Brussels for refusing to recant. Among all we hold, no one else lost their life for the movement's teaching"
 - "the ballad our founder wrote of their deaths names its own point plainly: by that refusal, they became true priests of God's own making, no ordination needed"
 - "we would not call that faithfulness a death wish -- we would call it a promise held at its real cost, though we do not claim our one ballad can settle the question for someone who doubts it"
 tensions:
@@ -69,7 +69,7 @@ relations: []
 use_note:
   means: "This witness holds that we have no independent outside account of our worship, and that John and Henry were burned at Brussels, celebrated in our founder's ballad."
   not_for:
-    - "the martyrs' reported words and cheerfulness as verified reportage rather than the ballad's commemorative voice"
+    - "the martyrs' reported words and cheerfulness as reported fact rather than the ballad's commemorative voice"
     - "a claim that we held a broad cult or theology of martyrdom"
     - "the Roman Confutation as an outside account we hold in its own words"
     - "the event itself as told"

@@ -35,7 +35,7 @@ dates:
     a title he is recorded claiming.'
 narratable: true
 bridge_line: The bishop the movement is named after. He is remembered asking an emperor's
-  commissioners what the emperor had to do with the church. Not one page of his own survives.
+  commissioners what the emperor had to do with the church. We can show not one page of his own.
 relations:
 - type: associated-with
   target: don.story.passio-donati-sermon

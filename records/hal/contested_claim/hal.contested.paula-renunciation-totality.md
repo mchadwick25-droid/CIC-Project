@@ -38,7 +38,7 @@ use_note:
   not_for:
     - "asserting ledger-level totality of her renunciation as fact"
     - "denying that she spent an enormous fortune on foundations and charity"
-    - "treating Ep. 108's debt claim as independently checked"
+    - "treating Ep. 108's debt claim as backed by any other teller"
   years: {from: 382, to: 404}
   status: reviewed
 ---

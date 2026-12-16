@@ -49,7 +49,7 @@ use_note:
   means: "Lactantius reports a dream before the battle at the Milvian Bridge, the earlier and plainer account, kept beside Eusebius's later vision without being harmonized or ranked."
   not_for:
     - "a claim that the plainer account is the more reliable one"
-    - "a claim that the record adjudicates between the two accounts"
+    - "a claim that we judge between the two accounts"
   years: {from: 312, to: 312}
   status: reviewed
 ---

@@ -35,21 +35,18 @@ exchange:
     the same party would not be dislodged, we went to the imperial and
     proconsular authorities and used the law against heretics on them — the
     very law and the very machinery we had spent a century saying had no
-    standing to judge the church at all. Not one page survives of anyone on
-    our side explaining how those two things go together. We are not going
+    standing to judge the church at all. We can show you not one page from anyone on our side explaining how those two things go together. We are not going
     to invent the page.
 
 
-    What we will not accept is being told this was hidden. It was not. It
-    sits in our own conciliar record, in the same documents where our
+    What we will not accept is being told this was hidden. It was not. It sits in the acts of our councils, in the same documents where our
     doctrine is at its hardest. If you want to press us on inconsistency,
     you do not need a hostile witness to do it. You need our own minutes.
 
 
     And you should have the other one too, since you are asking. In the year
     320 an official heard sworn witnesses on a charge against one of our
-    bishops, a charge that named four hundred pieces of silver, and read our
-    bishops' letters into the record. One had written to another urging him
+    bishops, a charge that named four hundred pieces of silver, and had our bishops' letters read out in court. One had written to another urging him
     to settle a charge quietly, before the flame burst out — and said in the
     same letter that he knew the accusation was true. Another wrote: let us
     not come into a public court and be condemned by the gentiles. Several

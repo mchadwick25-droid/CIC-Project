@@ -70,9 +70,9 @@ text: >-
   sides survive in their own words - the emperor's own edict and letters,
   and our own furious reply - rather than one side
   reconstructed only through the other's report.
-telling: "Julian spent part of his boyhood at Macellum, an estate in Cappadocia. His family had been purged, and he was kept there under Christian tutors he did not choose. As a grown man he rejected that schooling entirely. He turned back to the old gods and to the classical culture.\n\nJulian ruled as emperor from 361 to 363. He issued a school law. Separately, he issued a second, narrower ruling aimed at Christian teachers. Those who taught Homer and the old poets, he ruled, must believe in the gods those texts honored, or stop teaching them. His reasoning survives in his own words. A Christian teacher who explained stories he said he did not believe was dishonest, Julian argued, at the very root of his craft.\n\nThe measure struck at the Greek learning, our paideia, which our leaders had spent their lives mastering. They had defended it as compatible with their faith. Julian is also remembered for taking measures against Caesarea itself, in the region of his own schooling, because of its Christian loyalties.\n\nJulian died on campaign in Persia in 363. The fury of Gregory of Nazianzus outlived him. Gregory wrote a pair of speeches against the dead emperor, ferocious even for attacks of that kind. They refused Julian any of the honor a dead emperor might expect."
-absent_detail: No account survives of how an ordinary Christian schoolteacher, forced out of a livelihood
-  by this measure, actually experienced or responded to it; what survives is the emperor's own legal reasoning
+telling: "Julian spent part of his boyhood at Macellum, an estate in Cappadocia. His family had been purged, and he was kept there under Christian tutors he did not choose. As a grown man he rejected that schooling entirely. He turned back to the old gods and to the classical culture.\n\nJulian ruled as emperor from 361 to 363. He issued a school law. Separately, he issued a second, narrower ruling aimed at Christian teachers. Those who taught Homer and the old poets, he ruled, must believe in the gods those texts honored, or stop teaching them. We have his reasoning in his own words. A Christian teacher who explained stories he said he did not believe was dishonest, Julian argued, at the very root of his craft.\n\nThe measure struck at the Greek learning, our paideia, which our leaders had spent their lives mastering. They had defended it as compatible with their faith. Julian is also remembered for taking measures against Caesarea itself, in the region of his own schooling, because of its Christian loyalties.\n\nJulian died on campaign in Persia in 363. The fury of Gregory of Nazianzus outlived him. Gregory wrote a pair of speeches against the dead emperor, ferocious even for attacks of that kind. They refused Julian any of the honor a dead emperor might expect."
+absent_detail: We have no account of how an ordinary Christian schoolteacher, forced out of a livelihood
+  by this measure, actually experienced or responded to it; we have only the emperor's own legal reasoning
   and our own leadership's furious retrospective reply.
 modern_contrast: >-
   A modern reader might expect a law like this argued in the vocabulary of
@@ -82,11 +82,11 @@ modern_contrast: >-
   kind of fraud against the students - a framing neither side's modern
   equivalents typically use.
 use_note:
-  means: "Julian, once schooled in Cappadocia, barred Christian teachers from the classics as emperor, and Gregory of Nazianzus answered with invectives, both sides surviving in their own words."
+  means: "Julian, once schooled in Cappadocia, barred Christian teachers from the classics as emperor, and Gregory of Nazianzus answered with invectives, we have both sides in their own words."
   not_for:
-    - "Julian's measures against Caesarea as firmly attested, since they rest on weak sources"
+    - "Julian's measures against Caesarea as firmly known, since they rest on weak tellings"
     - "the school law and the rescript as one settled measure, when their relationship is debated"
-    - "the experience of ordinary Christian teachers, which does not survive"
+    - "the experience of ordinary Christian teachers, which we do not have"
     - "the church's inner tension over dialectic"
   years: {from: 361, to: 363}
   status: reviewed

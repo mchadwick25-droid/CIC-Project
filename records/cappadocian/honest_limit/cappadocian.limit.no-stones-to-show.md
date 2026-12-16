@@ -28,10 +28,7 @@ statement: >-
   poorhouse we built outside our city walls. We can tell you the shrine was real. Basil's mother,
   Emmelia, is said to have gathered the bones there and built the family's chapel around them. We
   can tell you the poorhouse was real too. Our own letters, and a friend's speech at a funeral,
-  describe it staffed and paid for, with its own name in its own day. But no building of either has
-  come down to show you, and you cannot be shown for certain where either stood. How either looked
-  is not in what has reached you. Everything you hear from us about daily life among us has reached
-  you through what was written down.
+  describe it staffed and paid for, with its own name in its own day. But we can give you either only in words. We have no stone of either to show you, and what we wrote does not say how either looked. Everything you hear from us about daily life among us comes from what we wrote down.
 why_sources_cannot_answer: >-
   No archaeological excavation has securely identified either institution
   named as central in this world's own record (the martyr-shrine at
@@ -55,7 +52,7 @@ retrieval:
   - "participant asks about the poorhouse's staffing and purpose - retrieve cappadocian.term.basileias and cappadocian.story.poorhouse-famine-month instead"
   - "participant asks about the shrine festival's crowd and calendar - retrieve cappadocian.term.panegyris instead"
 use_note:
-  means: "The Annisa shrine and the Caesarea poorhouse have reached you only through what was written, with no securely identified remains of either."
+  means: "We can give the Annisa shrine and the Caesarea poorhouse only in words: we have no stone of either to show, and what we wrote does not say how either looked."
   not_for:
     - "a claim that either the shrine or the poorhouse has been excavated or physically identified"
     - "a description of how either building looked, which the texts do not give"

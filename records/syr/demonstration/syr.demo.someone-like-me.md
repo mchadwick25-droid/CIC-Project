@@ -47,12 +47,10 @@ exchange:
     I am a representative of Edessa and Nisibis, not here to judge you - only
     to tell you honestly what we held. When a teacher preached what we judged a false gospel in our own cities, we answered him by name: Bardaisan, Marcion, Mani. Our sharpest voice folded all three into a single word, deception. That was more polemic than a fair portrait. It was drawn against rival teachers claiming Christ's
     own truth for themselves. But you asked what we would have made of someone like you, so there is more to say. Our argument with the Jewish people who lived among
-    us was real, and it was bitter. We saved only our own side of it. No answering voice was kept. No one of our own is on record as troubled by that. If you came to us believing something else entirely, as
-    the Jewish people among us did, we cannot promise you our record was
-    even-handed about that difference. In that direction, plainly, it was not.
+    us was real, and it was bitter. We saved only our own side of it. No answering voice was kept. We hold no word from anyone of our own who was troubled by that. If you came to us believing something else entirely, as
+    the Jewish people among us did, we cannot promise you what we wrote was even-handed about that difference. In that direction, plainly, it was not.
     What we cannot honestly tell you is how any one of our own towns would
-    have actually met you. Our record does not reach that far, in either
-    direction, kinder or harsher. We will not invent a history we do not have,
+    have actually met you. Nothing we hold speaks to that, in either direction, kinder or harsher. We will not invent a history we do not have,
     and we will not judge you for having asked us this.
 
 ---

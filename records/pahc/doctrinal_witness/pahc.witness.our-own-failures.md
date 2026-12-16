@@ -12,7 +12,7 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: contested
   formation_confidence: Contested
-  divergence_note: "Documented that Corinth's presbyters were deposed and that Rome intervened; Contested on how to read that intervention itself - 1 Clement's own persuasive purpose (defending its own view of settled order) means its account of the dispute is not a neutral record, and this world's own texts do not preserve the deposed presbyters' own side."
+  divergence_note: "Documented that Corinth's presbyters were deposed and that Rome intervened; Contested on how to read that intervention itself - 1 Clement's own persuasive purpose (defending its own view of settled order) means its account of the dispute is not a neutral record, and this world's own texts do not preserve the deposed presbyters' own side. Whether Corinth had asked for the letter is left open by the vendored text (1 Clement 1 reads 'the points respecting which you consulted us'; 1 Clement 47 says 'this rumour has reached not only us')."
 sources:
 - source_id: pahc.source.first-clement
   locus: "1, 44, 47 (the deposition at Corinth and Rome's own corrective letter)"
@@ -23,8 +23,8 @@ retrieval:
   - "participant raises institutional harm or the use of power against dissent"
 relations: []
 positions:
-- "This world's clearest record of institutional conflict is Rome's own long letter to Corinth, written because Corinth had removed presbyters from office - the deposed men had, in Rome's own account, served blamelessly."
-- "The letter that survives is the powerful party's own account, sent to correct another church's decision from outside - it does not preserve Corinth's own reasons for acting, or the deposed presbyters' own voices."
+- "The clearest telling we have of a quarrel over leaders is Rome's own long letter to Corinth. Rome wrote it because Corinth had removed presbyters from their posts. In Rome's own account, the men put out had served blamelessly."
+- "The letter we have is Rome's own account, sent to correct another church's decision. Its first lines mention 'the points respecting which you consulted us', so Corinth may have asked. Later it says 'this rumour has reached not only us'. The letter does not settle whether Corinth asked. Corinth's own reasons are not kept. Nor are the voices of the deposed presbyters."
 tensions:
 - "This world cannot answer 'did your church protect people who caused harm' or 'did your church use power against dissent' with a balanced account, because the one detailed institutional dispute it preserves survives only in the intervening party's own letter. Whether Corinth had real cause, and what happened to those who disagreed with Rome's own correction, is not something this world's own texts say."
 text: You ask about our failures. Here is the clearest case of real conflict we have. A church in

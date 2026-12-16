@@ -26,7 +26,7 @@ retrieval:
   retrieve_when:
   - how a community split between Rome and Bethlehem held together
   - distance, absence, and staying connected
-plain_meaning: The letter. Among us it was not just a record of life. It was how teaching, guidance,
+plain_meaning: The letter. Among us it was not just a written account of life. It was how teaching, guidance,
   and belonging actually moved across distance.
 world_word: epistula
 false_friend:

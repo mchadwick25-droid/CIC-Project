@@ -68,7 +68,7 @@ use_note:
   not_for:
     - "Basil's answer from unwritten custom"
     - "a claim that one changed word alone, without the wider dispute over the Spirit, provoked the attack"
-    - "the objectors' own words, which survive only in Basil's report"
+    - "the objectors' own words, which we have only in Basil's report"
   years: {from: 375, to: 375}
   status: reviewed
 ---

@@ -13,10 +13,17 @@ confidence:
   verification_state: verified-via-authority
   evidentiary_weight: load-bearing
   formation_confidence: Widely Accepted
-  divergence_note: Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.
+  divergence_note: >-
+    Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a
+    reading drawn from modern scholarship. In the vendored texts neither Aphrahat nor Ephrem says that the
+    vowed share Christ's singleness. Ephrem does call the lone pearl a 'type exact of the Only-Begotten'
+    (Pearl hymn II).
 sources:
 - source_id: syr.source.aphrahat-select-demonstrations
   locus: VI.8 and the covenant teaching; VII.20 in the Hallock set
+  license: public-domain
+- source_id: syr.source.ephrem-hymns-on-faith-pearl
+  locus: Hymn II (the pearl as type exact of the Only-Begotten)
   license: public-domain
 - source_id: syr.source.griffith-qyama-studies
   locus: the ihidaya studies
@@ -50,19 +57,19 @@ false_friend:
 senses:
   informational: 'The ''Single One'': at once the designation of this world''s vowed celibates (near-synonym
     of covenant membership in Aphrahat) and the christological title ''Only-Begotten'' - one root, yhd,
-    ''one'', heard in both. Whether our teachers meant both senses on purpose, they do not say.'
+    ''one'', heard in both. Ephrem calls the lone pearl a ''type exact of the Only-Begotten''. Neither he nor Aphrahat says that the vowed share Christ''s singleness.'
   evidential: Genuinely dual-attested in both primary voices inside the window (Aphrahat's Demonstrations;
     Ephrem's hymns) - unlike the later choir-leadership traditions. The later semantic drift toward 'monk'
     postdates this world.
-  personal: To be named ihidaya was to be told, in your own title, that your undivided life shares in
-    the undividedness of the Only-Begotten - vocation as likeness.
+  personal: To be named ihidaya was to bear, in your own title, the word that was also Christ's name as the
+    Only-Begotten. Neither Aphrahat nor Ephrem says in his writings that the vowed share Christ's singleness.
   translational: '''Solitary'' misleads: the ihidaye lived among the congregation, not in isolation; the
     singleness is of heart and allegiance, not of address.'
 quick_meaning: 'The Single One: our word for the vowed celibate - and, at the same time, our
   title for Christ the Only-Begotten.'
 distortion_risk: medium
 use_note:
-  means: "Ihidaya, the Single One, names both the vowed celibate and Christ as the Only-Begotten, two senses sharing the root yhd and attested together in Aphrahat and Ephrem."
+  means: "Ihidaya, the Single One, names both the vowed celibate and Christ as the Only-Begotten, two senses sharing the root yhd and found together in Aphrahat and Ephrem."
   not_for:
     - "a claim that an ihidaya was a solitary, hermit or monk"
     - "a claim that our usage matches the sense of monk"
@@ -77,4 +84,4 @@ contribution. NPNF's 'Of Monks' title for Demonstration VI is the
 translator's convention; the record never uses 'monk' as this world's
 own category.
 
-canon_cells includes C-I: "Who was Jesus, to you and your people?" - the Ihidaya is this world's own title for Christ as the Only-Begotten, the word that binds its answer to its way of life.
+canon_cells includes C-I: "Who was Jesus, to you and your people?" - the Ihidaya is this world's own title for Christ as the Only-Begotten, and also the name of its vowed life.

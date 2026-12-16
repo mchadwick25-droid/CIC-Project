@@ -96,9 +96,9 @@ text: >-
   This is what we can say: this was the program, stated repeatedly, in Luther's own strongest and most
   demanding language. Whether any household, anywhere in Saxony, carried it out this way, week after week,
   we do not know.
-telling: "The two catechisms set out a program for every household, in detail. No source names a single household that kept it.\n\nMornings were to begin with the sign of the cross and a short prayer. It asked that \"the evil enemy will not gain power over me.\" Afterward one might \"go about your work and perhaps sing a song inspired by the Ten Commandments or your own thoughts.\" A father was to teach the Commandments in what the Small Catechism calls \"the simple way,\" one at a time.\n\nThe Small Catechism gave a servant words for confession. The servant was to say he had \"served my master unfaithfully.\" The master or lady of the house was given words too, confessing they had \"not faithfully led my children, servants or wife to God's glory.\"\n\nThe Large Catechism's preface made the weekly duty plain. A father was \"to question and examine his children and servants at least once a week.\" The youngest were to learn the parts \"word for word\" and recite them each day. The preface says that \"until they repeat them, they should be given neither food nor drink.\"\n\nA head of the house was to hold his servants to the same standard. He was \"not to keep them in his house if they do not know these things and are unwilling to learn them.\""
-absent_detail: No source of ours names a single household, a single father, or a single child who actually
-  lived through this routine - no visitation record, no parish register, no lay witness confirms that
+telling: "The two catechisms set out a program for every household, in detail. No text of ours names a single household that kept it.\n\nMornings were to begin with the sign of the cross and a short prayer. It asked that \"the evil enemy will not gain power over me.\" Afterward one might \"go about your work and perhaps sing a song inspired by the Ten Commandments or your own thoughts.\" A father was to teach the Commandments in what the Small Catechism calls \"the simple way,\" one at a time.\n\nThe Small Catechism gave a servant words for confession. The servant was to say he had \"served my master unfaithfully.\" The master or lady of the house was given words too, confessing they had \"not faithfully led my children, servants or wife to God's glory.\"\n\nThe Large Catechism's preface made the weekly duty plain. A father was \"to question and examine his children and servants at least once a week.\" The youngest were to learn the parts \"word for word\" and recite them each day. The preface says that \"until they repeat them, they should be given neither food nor drink.\"\n\nA head of the house was to hold his servants to the same standard. He was \"not to keep them in his house if they do not know these things and are unwilling to learn them.\""
+absent_detail: No text of ours names a single household, a single father, or a single child who actually
+  lived through this routine - no visitation report, no parish register, no lay witness tells that
   the program was carried out anywhere as written. Every detail above is the prescription itself, not
   a report of its being followed.
 modern_contrast: A modern reader might assume that because a practice is prescribed in careful, repeated
@@ -113,8 +113,8 @@ use_note:
     drill children and servants weekly, withholding food from the children until they repeat the parts.
   not_for:
   - >-
-    the prescription as a report of any actual household keeping it, since no visitation record or register
-    confirms it
+    the prescription as a report of any actual household keeping it, since no visitation report or register
+    tells of it
   - a named father, child or household as the scene's subject
   - "Luther's own table"
   - "the claim that the program failed, which is contested"

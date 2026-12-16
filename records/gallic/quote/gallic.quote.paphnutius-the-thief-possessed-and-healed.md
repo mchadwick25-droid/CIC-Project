@@ -72,7 +72,7 @@ modern_rendering: >-
 use_note:
   means: "Piamun tells, in Cassian's Conferences, that the accuser was possessed, confessed his plot, and was healed only through Paphnutius's prayers."
   not_for:
-    - "a verified possession and cure rather than the tradition's own supernatural claim"
+    - "a possession and cure known to have happened rather than the tradition's own supernatural claim"
     - "Isidore's healing gift as unreliable, when the passage says it had never failed before"
     - "Paphnutius's penance"
   years: {from: 426, to: 435}

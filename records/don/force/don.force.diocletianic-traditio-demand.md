@@ -43,7 +43,7 @@ matrix_cell: 1A
 description: >-
   From 303 to 305, Diocletian and his fellow emperors carried out a general persecution of Christians. It included a specific demand. Clergy had to hand over scripture and sacred vessels to the persecuting authorities, to be destroyed.
 
-  That demand is documented, and so is our divided response to it. Our account of how we began rests on both. Specific accusations of traditio also back it up. Optatus's Appendix of Documents keeps these accusations, in the Acta Purgationis Felicis of 314.
+  We know that demand, and we know our divided response to it. Our account of how we began rests on both. Specific accusations of traditio also back it up. Optatus's Appendix of Documents keeps these accusations, in the Acta Purgationis Felicis of 314.
 
   As we saw it, the persecutor did not just ask for property. He asked for the scriptures themselves. What a minister did in that moment was not a side issue for his standing afterward.
 

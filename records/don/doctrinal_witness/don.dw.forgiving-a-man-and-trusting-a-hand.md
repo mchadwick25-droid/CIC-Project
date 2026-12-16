@@ -74,7 +74,7 @@ text: >-
   Two things we cannot take up: what we offered a person whose own mind
   would not go quiet, and whether we knew the silence of praying and
   hearing nothing back. Not one of us left a word on either. That does
-  not mean our people had no inner life. Whoever kept our record was
+  not mean our people had no inner life. Whoever wrote about us was
   arguing against us and had no reason to write that down.
 positions:
 - we held pardoning a person and trusting his office to be two separate questions, and our whole argument

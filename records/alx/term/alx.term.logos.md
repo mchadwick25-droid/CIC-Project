@@ -37,13 +37,13 @@ false_friend:
 - a mere word or saying
 senses:
   informational: 'The Word of God: the one through whom God made and orders all things, who became flesh
-    in Jesus - the center this world''s whole faith turns on.'
+    in Jesus - the center of the teachers'' faith.'
   evidential: The term is John's (John 1:1-14); this tradition, heir to a city where Logos already meant
     the divine mediator, built its account of God, Scripture, and the world on that identification.
   personal: The Word is not an idea to master but a person to love - the New Song that re-makes the one
     who listens.
   translational: '''Was Jesus God?'' - this world answers through the Logos: God''s own Word made flesh;
-    after 325, ''of one substance with the Father.'''
+    at Nicaea in 325, ''of one substance with the Father.'''
 quick_meaning: God's own Word and reason, made flesh in Jesus.
 distortion_risk: high
 use_note:
@@ -51,7 +51,7 @@ use_note:
   not_for:
     - "describing it as logic or a method of argument"
     - "reducing it to a mere word or saying"
-    - "using the post-325 phrase of one substance for earlier voices"
+    - "using the Nicene phrase of one substance for earlier voices"
   years: {from: 180, to: 325}
   status: reviewed
 ---
@@ -60,7 +60,7 @@ hearing: 'logos' as rhetoric/logic jargon. World hearing: the living
 center of everything. Author-gravity: attested across all three major
 figures - low single-source risk.
 
-The translational sense's "after 325, 'of one substance with the
+The translational sense's "at Nicaea in 325, 'of one substance with the
 Father'" phrase is in the Creed of Nicaea itself (npnf214, line 2412:
 "being of one substance (ὁμοούσιον, consubstantialem) with the
 Father"), cited via alx.source.nicene-creed-325.

@@ -40,7 +40,7 @@ nearest_material:
 - desert.story.pachomius-founding
 relations: []
 use_note:
-  means: "The sources disagree on who began the monastic life: Antony is best remembered, Jerome sides with a claim for Paul of Thebes, Cassian points to Jerusalem, and Pachomius stands for the shared life."
+  means: "Those who wrote disagree on who began the monastic life: Antony is best remembered, Jerome sides with a claim for Paul of Thebes, Cassian points to Jerusalem, and Pachomius stands for the shared life."
   not_for:
     - "a single named founder of desert monasticism"
     - "a claim that Cassian credits Pachomius with the shared life, which his chapters V-VI do not"

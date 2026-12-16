@@ -40,7 +40,7 @@ text: >-
   still doing in our own streets.
 positions:
 - The apostles saw what they told. They died for it, and they gained nothing from it.
-- the church's own fearlessness before death is treated as ongoing evidence
+- the church's own fearlessness before death is treated as an ongoing sign
 - The argument is public. It was made to a hostile critic. It was not whispered among believers.
 tensions:
 - ancient standards of testimony vs modern evidential expectations - the gap is stated, not hidden

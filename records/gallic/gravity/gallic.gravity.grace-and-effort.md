@@ -134,13 +134,12 @@ description: >-
 
   At Lérins, the current runs the other way, though how far Vincent himself took part is genuinely
   disputed. He quotes Pope Celestine's own words, that novelty must give way to old and settled
-  teaching. He reads those words as backing his own side. But nothing in his surviving text names
-  Augustine, or the fight itself, outright.
+  teaching. He reads those words as backing his own side. But nothing in his text names Augustine, or the fight itself, outright.
 
   This argument is Cassian's own, within our own voices. No other founding voice holds it
   independently. Yet it matters enormously wherever it appears. Several other parts of our own
   writings depend on it. It turned one whole Conference, out of twenty-four, into a direct answer to
-  a crisis in formation. And it explains a great deal of what survives about Prosper, Celestine, and
+  a crisis in formation. And it explains a great deal of what we hold about Prosper, Celestine, and
   a Roman critique of Cassian himself. But it does not appear evenly across our whole span. Tours
   has nothing to say about it, for reasons of plain timing, not disagreement. Within the southern
   house alone, it is the leading concern.

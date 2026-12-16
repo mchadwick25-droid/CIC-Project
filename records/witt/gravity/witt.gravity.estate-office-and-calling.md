@@ -85,7 +85,7 @@ description: '''It is pure invention that pope, bishops, priests and monks are t
   Its reach shows in the first of the "three walls," which traces to it, as do the appeal to the Teutonic Order,
   the Home Chart''s own shape, and the climax of the martyrs'' ballad.
 
-  It lasts across both of this world''s voices, with two documented changes. First, the wording splits: one side
+  It lasts across both of this world''s voices, with two changes our own texts show. First, the wording splits: one side
   uses "office" and "estate," while Melanchthon uses "calling." Second, by 1522-30 a limit appears that the 1520
   text did not have: a person must be "regularly called."
 

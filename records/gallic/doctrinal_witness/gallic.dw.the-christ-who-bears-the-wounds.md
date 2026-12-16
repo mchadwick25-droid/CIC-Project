@@ -118,7 +118,7 @@ use_note:
   means: "This witness says we knew Jesus as the crucified one met in the poor, kept his death and rising at the hours, and preached grace drawing the unwilling."
   not_for:
     - "a Gallic treatise on the atonement, which no one in this world wrote"
-    - "the Christ with wounds as independently witnessed, when one author reports Martin's word"
+    - "the Christ with wounds as seen by anyone but Martin, when one author reports Martin's word"
     - "the books read at the hours, or a reading of Scripture by Martin, which the witness lacks"
     - "the question of Christ's divinity"
   years: {from: 397, to: 426}

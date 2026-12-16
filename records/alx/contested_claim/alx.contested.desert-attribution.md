@@ -30,7 +30,7 @@ use_note:
   not_for:
     - "presenting Antony, Pachomius, or the desert sayings as Alexandrian formation practice"
     - "denying that real transmission from Alexandria toward the desert occurred"
-    - "resting any Alexandrian gravity, story, or claim on desert evidence"
+    - "resting any Alexandrian gravity, story, or claim on what the desert texts show"
   years: {from: 270, to: 362}
   status: reviewed
 ---

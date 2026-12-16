@@ -87,7 +87,7 @@ use_note:
   means: "The Triune God confessed with exactness at the edge of the knowable is our core conviction, formed in worship, baptism and the fight over a doxology."
   not_for:
     - "the Trinity as one agreed technical scheme, which is contested"
-    - "Eunomius' position as fairly stated, which reaches us only through refuters"
+    - "Eunomius' position as fairly stated, which we have only through refuters"
     - "the argument over Basil's reserve about the Spirit"
     - "a claim that the confession's militancy outlived the settlement of 381"
   years: {from: 325, to: 381}

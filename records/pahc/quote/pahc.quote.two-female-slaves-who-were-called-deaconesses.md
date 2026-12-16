@@ -40,7 +40,7 @@ modern_rendering: So I thought it all the more needed to question two female sla
 speaker_or_author: Pliny the Younger, governor of Bithynia, to the emperor Trajan
 license: verbatim
 modern_lens_note: >-
-  Two things a reader should hold together and usually cannot. This is the earliest outside evidence that women held a titled office in these communities - ministrae, which Pliny reaches for a Latin word to render - and the only reason we have it is that two enslaved women were tortured. The office is attested by the interrogation. There is no version of this evidence without that.
+  Two things a reader should hold together and usually cannot. This is outside evidence that women held a recognized service in these communities, which Pliny names with a Latin word, ministrae. Whether it was an office is not settled. The only reason we have it is that two enslaved women were tortured. There is no version of this evidence without that.
 retrieval:
   tier: 1
   retrieve_when:
@@ -58,16 +58,12 @@ relations:
 use_note:
   means: "Pliny reports torturing two enslaved women called ministrae, deaconesses, and finding nothing but a depraved and immoderate superstition."
   not_for:
-    - "evidence for the women's office detached from the torture that produced it"
+    - "anything showing the women's service, detached from the torture that produced it"
     - "a claim that ministrae was the community's own word rather than Pliny's"
     - "a neutral survey of Christian practice rather than findings from interrogation"
   years: {from: 111, to: 113}
   status: reviewed
 ---
-This quote serves three cells at once - F3-E, F5-E and F6-P - each of which cites this same
-letter: pahc.witness.outsider-view for Pliny's own report, pahc.limit.material-remains for the
-only outside description of this world's worship, and pahc.term.ministrae for the word itself.
-
 Deliberately one record rather than three. The office and the torture are in the same sentence in
 the source, and splitting them across cells would let a turn reach the ministrae without the
 interrogation that produced the word.

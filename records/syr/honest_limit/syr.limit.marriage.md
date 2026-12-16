@@ -26,8 +26,11 @@ statement: 'You ask what marriage meant to our people - our weddings, our homes.
   describe the married one.'
 why_sources_cannot_answer: 'The surviving corpus is clerical-ascetic: marriage appears mainly as the state
   the covenanter forgoes, and no in-window text describes this world''s own wedding practice or married
-  household life in any detail. The one surviving survey of marriage customs in the region is the comparandum
-  dialogue''s ethnographic catalog, not a description of Christian practice.'
+  household life in any detail. The comparandum dialogue on the laws of countries surveys the marriage
+  customs of many peoples, then adds a short passage on Christians: in Parthia they take no second wife,
+  in Persia they do not marry their daughters, and in Edessa they do not kill a wife or sister who
+  commits impurity but withdraw from her. That passage gives a few rules of conduct, not weddings or
+  household life.'
 nearest_material:
 - syr.term.qyama
 - syr.dw.cost-distance
@@ -36,7 +39,7 @@ relations:
 - type: associated-with
   target: syr.quote.the-wedding-feast-continues-for-but-seven-days
 use_note:
-  means: "Surviving voices are vowed celibates who praise the single life, so our writings give marriage mainly as what the covenanter forgoes and describes no Christian wedding or household practice of ours."
+  means: "The voices we hold are vowed celibates who praise the single life, so our writings give marriage mainly as what the covenanter forgoes, with a few rules of Christian marriage conduct but no account of our weddings or household life."
   not_for:
     - "a claim describing this world's Christian wedding customs"
     - "a claim that most people did not marry, or that marriage was disparaged"

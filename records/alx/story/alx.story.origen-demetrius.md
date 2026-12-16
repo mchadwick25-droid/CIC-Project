@@ -45,8 +45,8 @@ text: >-
   The church kept both memories: the office that had to be honored, and the
   teacher. What each man said, and with what
   heart, the record does not let us hear. What remains is the wound itself.
-telling: "For years the teacher and the bishop held together. Demetrius governed our church and Origen taught, and the fame of the school filled the city.\n\nNearly all we know of what came next comes from Eusebius. He admired Origen, and he was hostile to the memory of Demetrius.\n\nThe break came over authority. On a journey through Palestine, Origen was ordained a presbyter by the bishops there. His own bishop had not agreed to it. Demetrius condemned the ordination, and the teacher with it.\n\nAround his forty-sixth year, Origen left Alexandria for Caesarea. He never taught in the city again.\n\nThe church kept both memories, the office that had to be honored and the teacher. What each man said, and with what heart, we cannot hear. Nothing of the synods' rulings from the break has come down to us."
-absent_detail: Nearly every particular reaches us through Eusebius's selection, and he is an interested
+telling: "For years the teacher and the bishop held together. Demetrius governed our church and Origen taught, and the fame of the school filled the city.\n\nNearly all we know of what came next comes from Eusebius. He admired Origen, and he was hostile to the memory of Demetrius.\n\nThe break came over authority. On a journey through Palestine, Origen was ordained a presbyter by the bishops there. His own bishop had not agreed to it. Demetrius condemned the ordination, and the teacher with it.\n\nAround his forty-sixth year, Origen left Alexandria for Caesarea. He never taught in the city again.\n\nThe church kept both memories, the office that had to be honored and the teacher. What each man said, and with what heart, we cannot hear. We do not have the synods' rulings from the break."
+absent_detail: We have nearly every particular through Eusebius's selection, and he is an interested
   narrator (an admirer of Origen, hostile to Demetrius's memory). The inner motives of both men are unrecoverable;
   this telling deliberately refuses them. The synodal documents are lost.
 modern_contrast: >
@@ -68,8 +68,7 @@ reading_card:
   source_says: Palestinian bishops ordained Origen presbyter; Demetrius attacked him. About 231 Origen
     moved to Caesarea, leaving the school to Heraclas.
   historians_conclude:
-    text: The construction record treats the conflict as well attested, its particulars as Eusebius-shaped;
-      McGiffert names irregular ordination and heterodoxy.
+    text: "Eusebius names one charge, the boyhood deed. He links the break to Origen's ordination in Palestine. McGiffert, the editor, adds that later writers show a charge of false teaching."
     confidence: Widely Accepted
   contributes: It shows the teacher-bishop tension breaking open.
   whose_view: Eusebius admired Origen; Demetrius's side is not preserved.
@@ -82,8 +81,7 @@ reading_card:
     setting: alx.source.eusebius-historia-ecclesiastica, HE VI.8, VI.23, VI.26
     source_says: alx.source.eusebius-historia-ecclesiastica, HE VI.8.4 and VI.26, npnf201 lines 33218-33224,
       36325-36335
-    historians_conclude: Build/worlds/alx/Doc_08_Forces_Document.md 3B-1; McGiffert, Note 16 'Origen and
-      Demetrius', npnf201 lines 52014-52060
+    historians_conclude: "npnf201 HE VI.8.4-5 (lines 33217-33233); McGiffert, note 'Origen and Demetrius' (lines 51969-52090)"
     contributes: alx.gravity.teacher-bishop-tension; alx.gravity.learning-formation; alx.force.origen-demetrius-conflict
     whose_view: alx.story.origen-demetrius, absent_detail
     open: alx.story.origen-demetrius, absent_detail; Build/worlds/alx/Doc_05_Ecological_Reconstruction.md

@@ -37,12 +37,12 @@ narrative_tier_justification: "Tier 2 (Collected and Traditional Material): attr
 tellable_as: a leaking basket of sand behind him - my own sins run out behind me and I do not see them
 text: 'The tradition tells that a brother at Scetis had done wrong, and the congregation was gathered to judge him. Abba Moses refused to come at first. When they sent the priest of the church to him, he got up and came, carrying a basket with a hole in it, filled with sand. The sand ran out behind him. When the others asked what it meant, he said: these are my sins, running out behind me, and I cannot see them. And today I have come to judge faults that are not mine. Hearing this, those gathered set the brother free and said nothing more to him.'
 telling: "Our sayings tell of a brother at Scete, the camp of the monks, who committed an offense. A congregation met on the matter. They sent for Abba Moses, but he refused to come. Then they sent the priest of the church to him, saying, \"Come. All the people are waiting for you.\" Moses got up and came.\n\nHe took a basket with a hole in it, filled it with sand, and carried it on his shoulders. Those who went out to meet him asked, \"What does this mean, father?\" He said the sand was \"my sins, running down behind me. I cannot see them.\" And this day, he said, he had come to judge faults that were not his own.\n\nWhen they heard this, they set the brother free and said nothing more to him."
-absent_detail: "Whether this specific council and this specific exchange happened as narrated, or condenses a teaching Moses gave more generally into one memorable scene, is not something our tradition can settle - it is told as tradition, not as verified single-event history."
+absent_detail: "Whether this specific council and this specific exchange happened as narrated, or condenses a teaching Moses gave more generally into one memorable scene, is not something our tradition can settle - it is told as tradition, not as a single event we know happened."
 modern_contrast: "No significant modern-misreading risk identified for this story. The image (a basket of sand with a hole in it, the sand running out behind him as sins he cannot see, while he goes to judge someone else) is self-interpreting and reads plainly to a modern ear the same way it read then."
 use_note:
   means: "Abba Moses, summoned to judge an erring brother at Scetis, carried a leaking load to picture his own unseen sins, and they released the brother."
   not_for:
-    - "Presenting the council scene as verified single-event history"
+    - "Presenting the council scene as a single event known to have happened"
     - "Presenting the jug of water as the image in our telling, which has a basket of sand"
     - "Presenting it as a community making a wrong right, which no account we hold supplies"
   years: {from: 320, to: 430}

@@ -11,7 +11,7 @@ use_note:
   means: Our writings cannot say if Christians hid in catacombs or what outsiders thought odd.
   not_for:
   - a claim that Christians hid in catacombs
-  - a claim that an outsider's own words survive
+  - a claim that we have an outsider's own words
   - a claim that Augustine asked whether Constantine corrupted the church in those words
   years:
     from: 246

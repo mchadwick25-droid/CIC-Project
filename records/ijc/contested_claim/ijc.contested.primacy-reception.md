@@ -48,7 +48,7 @@ divergence_partners:
 - modern historical scholarship reading the same window as a developing discourse, not yet settled papal
   authority (Demacopoulos 2013)
 use_note:
-  means: "On one reading, Rome's primacy claim was generally received as binding in our years; our sources show it contested, so this is disputed."
+  means: "On one reading, Rome's primacy claim was generally received as binding in our years; what we wrote shows it contested, so this is disputed."
   not_for:
     - "a claim that Canon 28 or Julius's opponents accepted Rome's review"
     - "a claim that Rome's claim in our years was already a settled, universally acknowledged office"

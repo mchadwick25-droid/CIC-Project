@@ -54,11 +54,11 @@ relations:
 - type: associated-with
   target: hal.gravity.ascetic-renunciation
 use_note:
-  means: "The deliberate, public giving-up of wealth, marriage, and rank for Christ, attested for Paula, Eustochium, and Fabiola through one author's idealizing genre."
+  means: "The deliberate, public giving-up of wealth, marriage, and rank for Christ, told of Paula, Eustochium, and Fabiola through one author's idealizing genre."
   not_for:
     - "asserting Paula's self-impoverishment was literally total"
     - "reading it as private, voluntary simplicity"
-    - "counting three letters as three independent witnesses"
+    - "counting three letters as three tellers who do not share one author"
   years: {from: 382, to: 404}
   status: reviewed
 ---

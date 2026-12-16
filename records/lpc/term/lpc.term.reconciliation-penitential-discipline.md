@@ -35,7 +35,7 @@ use_note:
   not_for:
     - "a claim that it was a private confession said alone"
     - "a claim that it was complete once both parties felt differently"
-    - "a claim that the reconciled believer's own account survives"
+    - "a claim that we have the reconciled believer's own account"
   years: {from: 246, to: 258}
   status: reviewed
 confidence:

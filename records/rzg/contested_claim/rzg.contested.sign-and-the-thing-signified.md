@@ -39,7 +39,7 @@ concedes: 'The suspicion that this was more diplomacy than doctrine cannot be cl
   own vendored record. What can be said: the document''s own two signatories did not treat it as empty
   diplomacy at the time - each stood behind it as their own confession, not a mere accommodation - but
   that is evidence of sincerity, not proof against the elastic-language reading, since a diplomatically
-  useful formula and a sincerely-held one are not mutually exclusive. This world''s own record carries
+  useful formula and a sincerely-held one are not mutually exclusive. We carry
   both readings forward, tagged, rather than resolving to one (Doc_06 SS2).'
 divergence_partners: []
 use_note:
@@ -47,7 +47,7 @@ use_note:
     memorial view and Calvin's spiritual presence, not merely a formula both parties could sign.
   not_for:
   - a claim that the formula was only deliberately elastic diplomatic language
-  - a claim that our sources settle whether the formula was synthesis or accommodation
+  - a claim that anything we hold settles whether the formula was synthesis or accommodation
   years:
     from: 1549
     to: 1650

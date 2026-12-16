@@ -50,7 +50,7 @@ use_note:
   not_for:
     - "presenting the martyr as one who seeks death"
     - "describing the martyr as a victim"
-    - "narrating martyrs' interior experience, which the sources attest only thinly"
+    - "narrating martyrs' interior experience, which our writings tell only thinly"
   years: {from: 180, to: 215}
   status: reviewed
 ---

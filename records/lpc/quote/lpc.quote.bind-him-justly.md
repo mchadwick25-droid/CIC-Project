@@ -41,7 +41,7 @@ retrieval:
     and the Cyprian-phase material give that
 claim_guards:
 - The passage does not describe formal public penance, excommunication or a bishop readmitting a penitent,
-  and must not be used as evidence that the sermons show any of them.
+  and must not be used to claim that the sermons show any of them.
 - It needs the Matthew 18 steps Augustine quotes just before it; 'hold thy brother for a publican' refers
   to them and must not be read without them.
 relations:

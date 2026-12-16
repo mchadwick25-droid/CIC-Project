@@ -77,16 +77,14 @@ text: >-
   silver rather than gold.
 
 
-  Marriage and weddings we cannot speak to. Not a line survives from us
-  about what a marriage was, how one was made, or what we thought it was
+  Marriage and weddings we cannot speak to. We have not a line of our own about what a marriage was, how one was made, or what we thought it was
   for. That is a real hole and we would rather show it to you than paper
   it over.
 positions:
-- there was real wealth among us and it is documented by name and by sum - four hundred pieces of silver from a Carthaginian laywoman, testified under oath in a consular hearing
+- there was real wealth among us and we can show it by name and by sum - four hundred pieces of silver from a Carthaginian laywoman, testified under oath in a consular hearing
 - 'everything we can show about money comes out of proceedings into its misuse: a bishop charged as a thief of
   the goods of the poor, a fuller paying for a priesthood, a treasury quietly kept back'
-- the phrase 'the goods of the poor' is used in court for church property without needing explanation,
-  which is the nearest thing to a doctrine of wealth our record contains
+- the phrase 'the goods of the poor' is used in court for church property without needing explanation, which is the nearest thing we have to a doctrine of wealth
 - refusal of worldly advancement is presented in our own martyr literature as part of what formed the
   man, rather than as a rule for everyone
 tensions:
@@ -97,7 +95,7 @@ tensions:
   about it
 relations: []
 use_note:
-  means: "What survives on Donatist money comes from inquiries into its misuse, Lucilla's four hundred pieces, a bought priesthood and a pilfered treasury, where church property was called the goods of the poor."
+  means: "What we can show of Donatist money comes from inquiries into its misuse, Lucilla's four hundred pieces, a bought priesthood and a pilfered treasury, where church property was called the goods of the poor."
   not_for:
     - "a claim that the Donatists were a social protest movement of the rural poor"
     - "a claim about Donatist teaching on wealth beyond the court phrase 'the goods of the poor'"

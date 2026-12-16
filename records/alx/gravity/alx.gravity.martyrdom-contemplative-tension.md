@@ -37,7 +37,7 @@ name: Martyrdom-as-Formation vs Contemplative-Ascent-as-Formation [TENSIONAL]
 description: |-
   Two pictures of the fully formed life compete. One is the martyr's witness unto death. The other is the soul's long contemplative climb. They belonged to different practices and different groups of people.
 
-  Martyrdom is the one confirmed way of formation that did not stop at the literate. It reached everyone. But its inner life survives only in saints' lives and martyr records. So what we know of it is inferred and thin.
+  Martyrdom is the one confirmed way of formation that did not stop at the literate. It reached everyone. But we know its inner life only from saints' lives and martyr accounts. So what we know of it is inferred and thin.
 
   Once toleration came in 311 and 313, the martyr pole faded into memory.
 manifestations:
@@ -49,7 +49,7 @@ classification: tensional
 use_note:
   means: "Two pictures of the fully formed life compete, the martyr's witness unto death and the contemplative ascent, with the martyr pole's interior known only thinly."
   not_for:
-    - "narrating martyrs' inner life as attested beyond saints' lives and martyr records"
+    - "narrating martyrs' inner life as known beyond what saints' lives and martyr accounts tell"
     - "describing martyrs and contemplatives as the same people practicing one path"
   years: {from: 202, to: 313}
   status: reviewed

@@ -102,7 +102,7 @@ description: 'Scripture''s authority stands against pope, councils and "doctrine
   But this reads as one rule stated two ways, not as two rules.
 
   The voice from outside the founders is Karsthans''s fictional peasant, demanding "the divine truth in our language."
-  Its reception is not attested beyond Wittenberg''s own congregation, which the founder himself says has "the pure
+  Nothing we hold tells of its reception beyond Wittenberg''s own congregation, which the founder himself says has "the pure
   Word of God" (v2 14744-14745).
 
   It began as a refusal: the papacy claimed the authority to bind conscience apart from Scripture, and this world

@@ -25,8 +25,8 @@ relations:
 statement: 'Two women stand at the center of our own history. One, Lucilla, a wealthy woman of Carthage,
   is named directly: her grievance and her money are said to have made the rival consecration happen that
   gave us our first bishop. A second woman is said to have stirred up the schism inside our own schism,
-  years later, but her name is not given, even by the one source that draws the comparison. Lucilla had
-  wealth and influence. Neither woman''s own words survive. Everything we know of either of them, we know
+  years later, but her name is not given, even by the one writer who draws the comparison. Lucilla had
+  wealth and influence. We have neither woman''s own words. Everything we know of either of them, we know
   through a man''s pen, written to explain why something happened, not to let her speak for herself.'
 why_sources_cannot_answer: 'Doc_02_Source_Ecology.md SS6 (Gender, Article 20) states the vendored corpus''s
   own gender finding in full: Lucilla is reconstructed ''only to the bound Optatus''s own hostile text
@@ -46,10 +46,10 @@ nearest_material:
 - don.story.lucilla-consecration-dispute
 - don.witness.one-formation-aim
 use_note:
-  means: "Lucilla and an unnamed second woman stand at the center of Donatist history, but neither's words survive; all that is known comes from men's pens."
+  means: "Lucilla and an unnamed second woman stand at the center of Donatist history, but neither's words can be shown; all that is known comes from men's pens."
   not_for:
-    - "a claim that either woman's own account or motives survive"
-    - "a claim that Lucilla's character is established beyond what the hostile source supports"
+    - "a claim that anyone can show either woman's own account or motives"
+    - "a claim that Lucilla's character is known beyond what the hostile writer says"
   years: {from: 311, to: 439}
   status: reviewed
 ---

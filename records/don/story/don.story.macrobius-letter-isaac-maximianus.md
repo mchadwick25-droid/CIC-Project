@@ -83,7 +83,7 @@ text: >-
   Macrobius closes his letter by turning to his readers directly. The two
   martyrs, he tells them, are waiting with their arms stretched out from
   heaven, and he urges the living to hurry after them.
-absent_detail: 'The wine-cup omen and Maximianus''s combat-vision are Macrobius''s own reported interpretation of these events, not independently verified occurrences. Isaac''s own cry to his tormentors is given as reported speech, not as his exact words.'
+absent_detail: 'The wine-cup omen and Maximianus''s combat-vision are Macrobius''s own reported interpretation of these events, not events anyone else tells of. Isaac''s own cry to his tormentors is given as reported speech, not as his exact words.'
 modern_contrast: 'A modern reader may assume a bishop writing to comfort a grieving congregation would
   soften what happened. Macrobius''s letter does the opposite: it closes by telling the living that the
   two are waiting for them and that they should hurry after them -- using a specific, recent death as a direct formation instrument
@@ -91,7 +91,7 @@ modern_contrast: 'A modern reader may assume a bishop writing to comfort a griev
 use_note:
   means: "Macrobius wrote to the Carthage congregation about the deaths of Isaac and Maximianus, including an omen and a vision that are his own interpretation."
   not_for:
-    - "a claim that the wine-cup omen and the combat-vision are independently verified occurrences"
+    - "a claim that the wine-cup omen and the combat-vision are told of by anyone but Macrobius"
     - "a claim that Isaac's cry is a verbatim quotation"
     - "a claim that the letter comforts without asking anything of the living"
   years: {from: 347, to: 348}

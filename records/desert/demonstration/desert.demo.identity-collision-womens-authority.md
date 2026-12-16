@@ -25,8 +25,7 @@ exchange:
     authority among you, and what did it cost her?
 - speaker: representative
   text: >-
-    We will not pretend this was common ground for us. Most of what survives in our own voice
-    about discernment - diakrisis, our own word for it - and authority is attributed to men. But
+    We will not pretend this was common ground for us. Most of what we have kept in our own voice about discernment - diakrisis, our own word for it - and authority is attributed to men. But
     we do have one clear case. Amma Sarah used to say to her brothers, in words we still have:
     it is I who am a man, and you who are women. Those words were passed down among us the
     same way our best sayings from any elder were. An apophthegma, we called such a word: a

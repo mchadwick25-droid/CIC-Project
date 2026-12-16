@@ -91,11 +91,11 @@ description: 'The three parts every Christian must know are to be taught by the 
 
   This is a claim about the program only. It never claims that any household actually held to it.
 
-  As a prescribed program it holds fully. It is the most fully specified way of forming people in all we hold. It reaches down to reciting at mealtimes and to food withheld until the lessons are repeated (LC 333-336). As formation actually achieved, we cannot say. No visitation record, parish register, or lay witness confirms that any household did it.
+  As a prescribed program it holds fully. It is the most fully specified way of forming people in all we hold. It reaches down to reciting at mealtimes and to food withheld until the lessons are repeated (LC 333-336). As formation actually achieved, we cannot say. No visitation report, parish register, or lay witness tells that any household did it.
 
   It persists across kinds of writing from 1520 to 1543. Nothing shows the program in any household or parish outside Wittenberg.
 
-  The mechanism of the father in the household is Luther''s alone. We have no evidence of how it was received.
+  The mechanism of the father in the household is Luther''s alone. We hold nothing that tells how it was received.
 
   It arose in response to a question: what would replace indulgence, confession, and sacrament as the way lay people were formed? That question itself arose from the laity''s need for assurance. Between 1520 and 1529 its audience shifted from "the ordinary Christian, who cannot read" to the negligent pastor and the father of the household. That shift came from the territorial church''s own need to inspect.
 
@@ -115,7 +115,7 @@ manifestations:
 use_note:
   means: "The household catechism names this world's prescribed formation mechanism: the father teaches the three parts, examines weekly and leads morning and evening prayer, in a program specified in detail."
   not_for:
-    - "the prescription as attested practice in any household, which is contested"
+    - "the prescription as what any household actually did, which is contested"
     - "a typical household's routine"
     - "Luther's own table"
     - "the definitions of the catechism and the household"

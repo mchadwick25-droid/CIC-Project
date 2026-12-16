@@ -61,7 +61,7 @@ text: >-
   specific dates.
 absent_detail: 'No specific festival at any one named shrine is described here; this is pieced together
   from the shared pattern of several homilies, not a single dated occasion. The market-and-crowd detail
-  rests on the thinnest sources we have: a general pattern across our region with no single text of its
+  rests on very little: a general pattern across our region with no single text of its
   own, and one martyr homily we cannot check. It is told here with exactly that hedge.'
 modern_contrast: >-
   A modern reader might picture a religious festival and a nearby market as
@@ -72,7 +72,7 @@ use_note:
   means: "A martyr's feast at a countryside shrine, with vigil, retold passion and market crowd, pieced together from the festal homilies and Basil's Longer Rule XL on trade at the tombs."
   not_for:
     - "one named festival or dated occasion"
-    - "the market and crowd detail as well attested, since it is the weakest-sourced part"
+    - "the market and crowd detail as firmly known, since it is the weakest-sourced part"
     - "the family's private estate chapel at Annisa"
     - "the meaning of the word panegyris"
   years: {from: 325, to: 394}

@@ -95,7 +95,7 @@ positions:
 - we rejected the Rome and Arles rulings on the ground that a court convened and enforced by a state that
   has already named the other side the church is not the church judging itself
 - we used imperial machinery three times ourselves - in 313, again for our confiscated basilicas, and
-  against our own breakaway party - and our record states this openly alongside the doctrine at its most
+  against our own breakaway party - and our own texts state this openly alongside the doctrine at its most
   absolute
 - 'what struck outsiders was the completeness of the duplication: two bishops and two altars per town with no
   doctrinal difference between them'
@@ -112,7 +112,7 @@ relations:
 use_note:
   means: "Donatists held that empire changed the church, met persecution as daylight seizures rather than catacombs, refused the Rome and Arles rulings, and owned three recourses to imperial power."
   not_for:
-    - "a claim that Donatus's retort survives other than in Optatus's hostile framing"
+    - "a claim that Donatus's retort can be shown anywhere but in Optatus's hostile framing"
     - "a claim that the charges of Circumcellion violence are settled fact"
     - "a claim that the Donatists never used imperial machinery"
     - "a claim about how Donatist councils governed and judged their own cases"

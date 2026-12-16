@@ -80,7 +80,7 @@ nearest_material:
 - don.term.liber-regularum
 - don.core.donatism
 use_note:
-  means: "Sharing their rivals' creed, Donatists argued only who may give the sacraments; nothing of theirs survives on inherited guilt, the bread, or faith against works."
+  means: "Sharing their rivals' creed, Donatists argued only who may give the sacraments; nothing of theirs on inherited guilt, the bread, or faith against works can be shown."
   not_for:
     - "a claim that Donatists held a distinctive position on inherited guilt, the eucharistic bread, or faith against works"
     - "a claim that the Donatist creed differed from the rival church's"

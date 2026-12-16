@@ -118,3 +118,28 @@ def test_the_gate_reads_voice_craft_and_exempts_guards_and_quote_wording():
     }
     findings = gates.gate_horizon(records, {}, registry)
     assert sorted(f.split(":")[0] for f in findings) == ["w.limit.a.statement", "w.voice.craft.identity"]
+
+
+def test_record_talk_binds_the_representative_only():
+    line = "Your question treats one point as known, and the surviving evidence does not show it."
+    assert {b["family"] for b in horizon_breaches(line, 200)} == {"record_talk"}
+    assert horizon_breaches(line, 200, speaker="facilitator") == []
+
+
+def test_an_unknown_speaker_is_refused():
+    with pytest.raises(ValueError):
+        horizon_breaches("We held it.", 200, speaker="narrator")
+
+
+def test_record_talk_in_a_quote_rendering_is_the_source_speaking():
+    from engine.m1 import gates
+
+    assert "record_talk" not in gates._SOURCE_VOICE_FAMILIES
+    assert "record_talk" in gates._GUARD_FAMILIES
+
+
+def test_the_horizon_gate_reads_each_flavor_note_the_voice_is_given():
+    from engine.m1 import gates
+
+    craft = {"record_type": "voice_craft", "flavor_notes": [{"segment": "place", "tag": "x", "note": "Our record is thin here."}]}
+    assert gates._voiced_texts(craft, "flavor_notes") == ["Our record is thin here."]

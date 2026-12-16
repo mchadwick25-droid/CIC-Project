@@ -43,7 +43,7 @@ use_note:
   means: "Ambrose urges Theodosius to humble himself, insisting sin is done away only by tears and penitence, and the Lord forgives only those who repent."
   not_for:
     - "a claim that this letter is a disinterested pastoral text rather than also a political act"
-    - "a claim that this world's record says what the wronged should do while awaiting repentance"
+    - "a claim that anything we wrote says what the wronged should do while awaiting repentance"
   years: {from: 390, to: 390}
   status: reviewed
 ---

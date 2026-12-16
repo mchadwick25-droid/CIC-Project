@@ -81,8 +81,7 @@ telling: 'Wittenberg''s first hymn-book was printed in 1524, and it held eight h
 
   A tradition tells of an unnamed wanderer who came down from Prussia. He stood beneath Luther''s window and sang
   Speratus''s hymn, and the singing moved Luther deeply.'
-absent_detail: No date, no name for the singer, and no independent confirmation that the scene happened
-  at all - only the tradition itself. No text of ours states that the wanderer and Speratus were the same person.
+absent_detail: No date, no name for the singer, and no one else tells that the scene happened at all - only the tradition itself. No text of ours states that the wanderer and Speratus were the same person.
 modern_contrast: A modern reader given this story as "Speratus sang under Luther's window" would be hearing
   a tidier tale than the source actually tells. The source's own wanderer is anonymous; only the hymn
   is Speratus's. What the tradition actually preserves is smaller and more honest about its own limits
@@ -91,7 +90,7 @@ modern_contrast: A modern reader given this story as "Speratus sang under Luther
 use_note:
   means: "A tradition relates, without date, name or confirmation, that a Prussian wanderer sang Speratus's hymn under Luther's window and moved him deeply."
   not_for:
-    - "verified fact about a specific dated encounter"
+    - "sure fact about a specific dated encounter"
     - "a claim that the singer was Speratus himself, since the text names only 'a wanderer from Prussia'"
     - "the hymn's vernacular purpose"
   years: {from: 1524, to: 1546}

@@ -7654,3 +7654,11 @@ Across every registered world the two changed texts score FK 6.0 to 7.3 and FRE 
 **Noted, not changed.** The short voice_historicity line, which this change order does not touch, scores above the bar for witt (FK 8.8, FRE 56.7) and aec because of their long world names.
 
 **What stays open.** The flag is still the reader's judgement, checked by code only for a real record id. Nothing is re-measured until a blind re-run. Gap entries: alx, pahc and syr, "The present-day line and the false-premise flag, 2026-12-16"; lpc, "The analytic contested claim's gist, 2026-12-16".
+
+## 2026-12-16 - Cap ruling: rzg record-talk sweep, the Zwingli last-words guard (project lead)
+
+**Mark's ruling (2026-12-16), in his words:** "Use the reviewer's wording with one review". This answers the build thread's cap escalation, sent through the project manager thread.
+
+**The escalation.** rzg's record-talk sweep took three rounds (R1 REVISE with 4 findings, R2 REVISE with 1, R3 REVISE with 1). The last finding was in two guard lines, `rzg.quote.zwinglis-last-words` and `rzg.witness.not-a-death-he-sought` (`use_note.not_for`). Round 3 had narrowed "independently witnessed direct speech" to "Myconius heard these words himself", and Myconius himself reports the words as hearsay.
+
+**What changes.** Both guards take the round-3 reviewer's wording: "a claim that we hold these words from someone who heard them spoken" (in the witness record, "his last words"). One review follows, ordered by Mark. It does not count toward the cap: `rzg_recordtalk_CapRuling_review.md`. If it clears, rzg ships in the record-talk pull request. If it does not, the finding goes to Mark and nothing is revised again.

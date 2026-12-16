@@ -35,7 +35,7 @@ narratable: true
 bridge_line: >-
   the bishop across the sea who would not give way on the old Greek text of
   the Old Testament. He was the most serious outsider in the long argument
-  over Jerome's Hebrew-first translation, and his objections reach us in his
+  over Jerome's Hebrew-first translation, and we have his objections in his
   own words
 relations:
 - type: associated-with

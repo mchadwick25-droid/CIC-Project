@@ -68,7 +68,7 @@ def test_a_withheld_sentence_with_an_allowed_uncited_shape_still_passes():
     # The withheld/untagged distinction never mattered to the three
     # allowed-uncited kinds - a withheld honest-limit-shaped sentence is
     # still allowed uncited, same as an untagged one would be.
-    sentences = [sent("Our record doesn't mention that Christian tradition.", tags=["w.dw.example"], verdict="withhold")]
+    sentences = [sent("We have no word of our own about that Christian tradition.", tags=["w.dw.example"], verdict="withhold")]
     assert find_uncited_claims(sentences) == []
 
 
@@ -78,7 +78,7 @@ def test_a_question_back_to_the_participant_is_allowed_uncited():
 
 
 def test_r26_own_honest_limit_sentence_is_allowed_uncited():
-    sentences = [sent("Our record doesn't mention that Christian tradition.")]
+    sentences = [sent("We have no word of our own about that Christian tradition.")]
     assert find_uncited_claims(sentences) == []
 
 
@@ -395,7 +395,7 @@ def test_find_uncited_paragraphs_a_properly_cited_paragraph_passes():
 
 
 def test_find_uncited_paragraphs_an_honest_limit_only_paragraph_passes():
-    tagged = "Our record doesn't mention that Christian tradition."
+    tagged = "We have no word of our own about that Christian tradition."
     result = check_turn_with_paragraph_coverage(tagged, _REAL_REPOSITORY)
     assert find_uncited_paragraphs(result) == []
 
@@ -503,7 +503,7 @@ _INHERITED_EXEMPTION_REPOSITORY = {
 def test_find_uncited_paragraphs_never_counts_r26s_own_fixed_sentence_as_inherited_ungrounded():
     tagged = (
         "The synod met and decided the matter after long debate [[x.rec]]. "
-        "Our record doesn't mention that Christian tradition."
+        "We have no word of our own about that Christian tradition."
     )
     result = check_turn_with_paragraph_coverage(tagged, _INHERITED_EXEMPTION_REPOSITORY)
     offenses = find_uncited_paragraphs(result)
@@ -735,3 +735,14 @@ def test_conversation_revealed_excerpts_counts_only_the_facilitator_s_introducti
         {"speaker": "facilitator", "kind": "bridge", "text": "The Donatists come later in this story."},
     ]
     assert conversation_revealed_excerpts(transcript, _registry()["don"], speaking_world_key="alx") == []
+
+
+def test_an_in_world_limit_is_an_honest_limit_not_an_uncited_claim():
+    from engine.m4.uncited_claims import _is_honest_limit
+
+    for sentence in (
+        "We did not write that down, and no letter of ours tells it.",
+        "No letter of ours tells how the bishop was chosen.",
+        "None of us set down his words.",
+    ):
+        assert _is_honest_limit(sentence.lower())

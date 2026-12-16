@@ -50,7 +50,7 @@ use_note:
   not_for:
     - "treating Paula, Marcella, and Fabiola as one interchangeable type"
     - "reading it as housewife or as an empty title of nobility"
-    - "presenting Paula's ancestry as independently confirmed"
+    - "presenting Paula's ancestry as backed by any other teller"
   years: {from: 382, to: 410}
   status: reviewed
 ---

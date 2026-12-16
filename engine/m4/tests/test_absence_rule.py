@@ -51,7 +51,7 @@ def test_self_stance_with_no_topic_passes(records):
 
 
 def test_fixed_other_tradition_sentence_passes():
-    assert check_absence("Our record doesn't mention that Christian tradition.", []) is None
+    assert check_absence("We have no word of our own about that Christian tradition.", []) is None
 
 
 def test_prohibition_field_is_not_support(records):
@@ -91,7 +91,7 @@ def test_a_claim_that_inverts_or_widens_the_record_is_withheld(records, sentence
 
 
 def test_the_fixed_sentence_with_more_after_it_is_checked():
-    assert check_absence("Our record doesn't mention that Christian tradition, and no text a man wrote survives either.", []) is not None
+    assert check_absence("We have no word of our own about that Christian tradition, and no text a man wrote survives either.", []) is not None
 
 
 def test_a_possessive_is_matched_as_its_word():

@@ -50,19 +50,18 @@ text: >-
   more than once.
 
   We need to be careful here. That testimony is his own. It is real, and he gave it more than once, but
-  it is testimony. No report from an actual parish stands beside it to check it against. We do not have
-  the records that would tell us whether he was right about how bad it really was, only that he believed
+  it is testimony. No report from an actual parish stands beside it to check it against. We do not have the parish reports that would tell us whether he was right about how bad it really was, only that he believed
   it and said so.
 
   On this same question of coldness, we hold one more voice, briefer, closer to home. At our founder's
   own table, his wife Katharina asked why some prayed with such fervor under the old system while we,
   under the new one, prayed so coldly and carelessly. Our founder answered her plainly: the devil drives
   his own servants hard, and they take great pains at their false worship, while we, at the true one,
-  grow ice-cold and negligent. That answer comes down to us in the notes kept at his table, though the
+  grow ice-cold and negligent. We have that answer in the notes kept at his table, though the
   exact words are not certain.
 positions:
 - "our own founder testified, more than once and across a decade, that pastors were negligent and that ordinary people held the Gospel too lightly -- not a stranger's charge, but his own"
-- "that testimony is real, but it is testimony, not a verified report from any actual parish -- we do not let it stand as proof of what any specific congregation was actually like"
+- "that testimony is real, but it is testimony, not a report from any actual parish -- we do not let it stand as proof of what any specific congregation was actually like"
 - "the same coldness was named from inside our own household: a question, asked once at our founder's own table, about why prayer under the new teaching felt colder than it had under the old"
 tensions:
 - "we cannot tell you whether our founder's own complaint was accurate -- the records that could confirm or correct it, the parish visitations themselves, are not held in our library"
@@ -75,7 +74,7 @@ relations:
 use_note:
   means: "This witness holds that our founder repeatedly complained that pastors were negligent and people cold, testimony that cannot show what any actual congregation was like."
   not_for:
-    - "evidence that any actual Saxon congregation was in fact cold, ignorant, or negligent"
+    - "anything showing that any actual Saxon congregation was in fact cold, ignorant, or negligent"
     - "the founder's complaint as an ordinary parish report rather than his own testimony"
     - "Katharina's table question as a general account of household piety"
     - "the open question of whether the catechism program was received"

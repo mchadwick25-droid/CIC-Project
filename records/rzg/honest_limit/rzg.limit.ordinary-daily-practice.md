@@ -20,11 +20,11 @@ sources:
     like'''
   license: public-domain
 relations: []
-statement: 'Walk you through an ordinary day among us? We cannot. What survives from our hand is confession,
-  catechism, disputation record, and confessional argument. It is the richest part of what we hold. But
-  what an ordinary citizen of Zurich or Geneva did, waking to sleeping, has not reached us in our words.
+statement: 'Walk you through an ordinary day among us? We cannot. What we hold in our own hand is confession,
+  catechism, the texts of disputations, and confessional argument. It is the richest part of what we hold. But
+  what an ordinary citizen of Zurich or Geneva did, waking to sleeping, we do not hold in our own words.
   How a Sunday service felt to sit through, what a Consistory summons felt like to receive: none of that
-  has reached us either. We would rather tell you plainly than describe a day we cannot show you.'
+  do we hold either. We would rather tell you plainly than describe a day we cannot show you.'
 why_sources_cannot_answer: 'Doc_09_Story_Inventory.md SS7 item 1 states this directly: ''no surviving
   account exists of what an ordinary Sunday service, a consistory summons, or an ordinary citizen''s own
   experience of either Reformation actually felt like,'' this world''s own ''central, already-established
@@ -40,10 +40,10 @@ nearest_material:
 - rzg.gravity.scripture-sole-authority-disputation-catechesis
 - rzg.witness.one-conviction-two-enactments
 use_note:
-  means: We hold confession, catechism, disputation record and doctrinal argument, not any account of
+  means: We hold confession, catechism, the texts of disputations and doctrinal argument, not any account of
     how an ordinary citizen lived or felt a day, a service or a summons.
   not_for:
-  - a claim that an ordinary citizen's day or experience of a service or summons is documented
+  - a claim that we hold a written account of an ordinary citizen's day, or of how a service or summons felt
   years:
     from: 1519
     to: 1650

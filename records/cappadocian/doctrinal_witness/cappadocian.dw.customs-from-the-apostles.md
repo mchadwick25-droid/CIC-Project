@@ -38,7 +38,7 @@ text: >-
   planted in the east. We stood rather than knelt to pray on the Lord's own
   day. We plunged the baptized three times into the water. We blessed the
   water with words no scripture gives. Over the bread and cup we added
-  words, before and after what the Gospel records, that came to us
+  words, before and after what the Gospel gives, that came to us
   unwritten. None of it was written down as law anywhere we can point to,
   and every church we knew kept it anyway.
 positions:
@@ -56,7 +56,7 @@ relations:
 use_note:
   means: "We held unwritten customs such as facing east and threefold immersion to be apostolic, handed down in a mystery rather than written."
   not_for:
-  - a documentary chain back to the apostles, which the record says does not exist
+  - a documentary chain back to the apostles, which none of us can show
   - the challenge to show written warrant for the creed
   - these customs as uniform in every detail across all churches
   years:

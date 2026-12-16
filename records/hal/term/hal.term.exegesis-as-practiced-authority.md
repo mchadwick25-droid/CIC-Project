@@ -47,7 +47,7 @@ senses:
 quick_meaning: "Being asked about hard Bible questions because of what you knew, not an office. Only Jerome's letter on Marcella says so."
 distortion_risk: high
 use_note:
-  means: "Standing to be consulted on hard scriptural questions through learning rather than office, attested only in Jerome's obituary for Marcella and therefore contested."
+  means: "Standing to be consulted on hard scriptural questions through learning rather than office, told only in Jerome's obituary for Marcella and therefore contested."
   not_for:
     - "presenting Marcella's consulted standing as settled fact"
     - "equating it with ordained clerical authority"

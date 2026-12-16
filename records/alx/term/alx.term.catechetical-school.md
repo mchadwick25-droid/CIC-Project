@@ -48,7 +48,7 @@ retrieval:
 relations:
 - type: associated-with
   target: alx.term.didaskalos
-plain_meaning: What our sources show well is the teachers and students. That it was a formal school
+plain_meaning: What our writings show well is the teachers and students. That it was a formal school
   rests almost entirely on Eusebius.
 world_word: the didaskaleion
 false_friend:
@@ -73,11 +73,11 @@ senses:
 quick_meaning: Real teachers and real students. That it was a formal school rests almost entirely on Eusebius.
 distortion_risk: high
 use_note:
-  means: "What is well attested is a remembered line of teachers and students in Alexandria, while that a formal school stood behind it rests almost entirely on Eusebius."
+  means: "What we know well is a remembered line of teachers and students in Alexandria, while that a formal school stood behind it rests almost entirely on Eusebius."
   not_for:
-    - "calling it a documented ancient university with a founding date or a faculty"
+    - "calling it an established ancient university with a founding date or a faculty"
     - "naming continuous, dated office-holders of the school"
-    - "taking Eusebius's tidy succession as established, or treating Eusebius as attesting Didymus's place in it"
+    - "taking Eusebius's tidy succession as established, or reading Eusebius as vouching for Didymus's place in it"
   years: {from: 180, to: 398}
   status: reviewed
 ---

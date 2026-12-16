@@ -51,7 +51,7 @@ use_note:
   not_for:
     - "describing it as Aristotelian excellence built through repeated practice"
     - "presenting it as correct moral choices reached by good reasoning"
-    - "treating Antony as plain evidence for Alexandrian virtue, since he sits at the boundary of the school and desert traditions"
+    - "treating Antony as plainly showing Alexandrian virtue, since he sits at the boundary of the school and desert traditions"
   years: {from: 180, to: 362}
   status: reviewed
 ---

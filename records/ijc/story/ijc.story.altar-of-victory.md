@@ -50,7 +50,7 @@ text: >-
   confident. It is also the rare place in our record where the defeated side
   is heard making its own case, in its own words, at full strength.
 telling: "The altar of Victory stood in the Senate house in Rome. Constantius had it removed and Julian put it back, and then Gratian removed it again.\n\nIn the year 384, Symmachus petitioned the young emperor to bring the altar back. He was prefect of Rome and the old religion's most eloquent voice. Rome's ancient worship, he said, had guarded Rome's ancient greatness, and so great a secret could not be reached by one road alone.\n\nAmbrose answered him twice in writing. A Christian emperor's state, Ambrose argued, may not fund what the faith knows to be false. What Symmachus called reverence for the past was, to Ambrose, the past's own long error.\n\nThe altar stayed removed."
-absent_detail: "Ordinary pagans' religion - as against a senatorial orator's - is not what the Memorial preserves; and the emperor's own deliberation survives only as its outcome. The wider legal suppression of the old cults is carried at the level the sources allow (the laws' existence is documented; their enforcement's texture is not in our sources)."
+absent_detail: "Ordinary pagans' religion - as against a senatorial orator's - is not what the Memorial speaks of; and we know the emperor's own deliberation only as its outcome. The wider legal suppression of the old cults is carried only as far as we wrote of it (we know the laws existed; we did not write down how they were enforced)."
 modern_contrast: >-
   A modern reader may hear this as a free-speech or minority-religious-rights dispute - a lone
   dissenting voice silenced by an intolerant establishment. That is not quite this world's own
@@ -60,7 +60,7 @@ modern_contrast: >-
   own logic (what an already-Christian state may fund), not as a debate between a neutral state and
   two private religions.
 use_note:
-  means: "In 384 Symmachus asked for the Altar of Victory's return and Ambrose answered twice; the altar stayed removed; both sides survive in their own words."
+  means: "In 384 Symmachus asked for the Altar of Victory's return and Ambrose answered twice; the altar stayed removed; both sides speak in their own words."
   not_for:
     - "a claim that this was a free-speech or minority-rights dispute against a neutral state"
     - "a claim that Symmachus sought private toleration rather than restored state funding"

@@ -48,7 +48,7 @@ text: >-
   recorded as severe, his mother's especially, and Macrina is remembered as
   the one who held the household together and kept her mother from despair
   in the aftermath.
-absent_detail: "Nothing survives of Naucratius's own voice or of Chrysapius's; both are known only through the family's grief as Gregory records it."
+absent_detail: "We have nothing in Naucratius's own voice or in Chrysapius's; both are known only through the family's grief as Gregory records it."
 modern_contrast: >-
   A modern reader might read solitary renunciation and later organized
   monastic rule as one continuous thing. This world's own record marks
@@ -59,7 +59,7 @@ use_note:
   means: "Naucratius left a rhetorician's career for solitary life, fed the poor by hunting and fishing, and died young, which evidences renunciation before any rule existed."
   not_for:
     - "life in an organized brotherhood"
-    - "Naucratius's own voice or Chrysapius's, which do not survive"
+    - "Naucratius's own voice or Chrysapius's, which we do not have"
     - "a factual account of his death beyond the family's memory as Gregory records it"
     - "ordered monastic rule as already available to him"
   years: {from: 351, to: 357}

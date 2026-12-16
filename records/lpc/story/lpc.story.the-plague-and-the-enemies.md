@@ -11,9 +11,9 @@ use_note:
   means: "Pontius says that in the plague Cyprian preached love of enemies, and help reached beyond believers."
   not_for:
     - "a claim that the persecutors themselves were helped"
-    - "a claim that any source outside Pontius describes the relief"
-    - "a claim that the sermon survives in Cyprian's own hand"
-    - "a claim that a pagan Carthaginian's account of being helped survives"
+    - "a claim that any text outside Pontius describes the relief"
+    - "a claim that we have the sermon in Cyprian's own hand"
+    - "a claim that we have a pagan Carthaginian's account of being helped"
   years: {from: 246, to: 258}
   status: reviewed
 confidence:
@@ -85,7 +85,7 @@ telling: 'A dreadful plague broke out in our city and went from house to house, 
 
   Our deacon Pontius judged that more was done here than in the story of Tobias, who gathered up only the dead of his own people.'
 absent_detail: Whether the persecutors themselves were among those helped is not something Pontius says
-  one way or the other, and no source outside him describes the relief operation at all. No pagan Carthaginian
+  one way or the other, and no text outside his own describes the relief operation at all. No pagan Carthaginian
   of ours left a word about being helped by us during this epidemic.
 modern_contrast: 'A modern listener may hear ''love your enemies'' as a maxim available anywhere. What
   is not available everywhere is the specific setting: said to a frightened congregation, in a city where

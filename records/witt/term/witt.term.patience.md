@@ -72,7 +72,7 @@ use_note:
   not_for:
   - patience as mere temperament
   - >-
-    Luther's remark as a first-hand account, since it reaches us through the Table Talk's collection
+    Luther's remark as a first-hand account, since we have it through the Table Talk's collection
   years:
     from: 1522
     to: 1546

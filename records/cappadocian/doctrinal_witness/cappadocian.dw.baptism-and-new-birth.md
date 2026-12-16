@@ -37,7 +37,7 @@ text: >-
   preachers argued hard against that delay, calling it a dangerous game with an uncertain hour of
   death. They did not argue against the seriousness behind it. We cannot tell you with confidence
   how common infant baptism was among us specifically, set against this adult, often-delayed
-  pattern. Our own clearest evidence is the delay, not the cradle.
+  pattern. What we can point to most clearly is the delay, not the cradle.
 positions:
 - adult baptism, often put off on purpose until near the end of life, is the pattern our writings show
   best. Our own preachers argued against it
@@ -53,7 +53,7 @@ relations:
 use_note:
   means: "Most baptisms we can document were adult ones, many delayed on purpose and some until death against preachers' warnings; we called baptism illumination and new birth, and we cannot say how common infant baptism was."
   not_for:
-  - a settled claim about how common infant baptism was, which the record says it cannot supply
+  - a settled claim about how common infant baptism was, which we cannot tell
   - the preachers' warnings as proof that most people delayed
   - "being born again as a single moment of personal decision"
   - Basil's own homily wording against delay

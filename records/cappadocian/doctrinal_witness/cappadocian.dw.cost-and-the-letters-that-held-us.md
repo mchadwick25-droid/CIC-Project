@@ -49,7 +49,7 @@ text: >-
   psalm carried it elsewhere in our life. It was portable and personal. It could cross a closed
   mountain pass when a council or a bishop's own presence could not.
 positions:
-- belonging cost real friendships and family peace, documented in specific, named cases, not only asserted
+- belonging cost real friendships and family peace, told in specific, named cases, not only asserted
   in general
 - letters held us together across real distance. Our scattered flocks and leaders lived far apart. No
   single central church did that
@@ -60,7 +60,7 @@ tensions:
 use_note:
   means: "Belonging cost friendships and family peace, as Sasima and Naucratius show, and letters held our scattered communities together."
   not_for:
-    - "the Sasima wound as a two-sided account, when only the wounded friend's side survives"
+    - "the Sasima wound as a two-sided account, when we have only the wounded friend's side"
     - "Naucratius's wilderness life as typical lay practice"
     - "letters as the only bond, set against the psalms and customs other witnesses name"
   years: {from: 357, to: 379}

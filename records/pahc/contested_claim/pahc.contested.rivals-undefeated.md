@@ -42,7 +42,7 @@ use_note:
   means: "Marcion, the followers of Valentinus and the New Prophecy were living neighbors of our communities, not distant or defeated."
   not_for:
     - "any outcome of the rivals as already visible"
-    - "evidence for these movements beyond what hostile accounts report"
+    - "anything showing these movements beyond what hostile accounts report"
   years: {from: 70, to: 200}
   status: reviewed
 ---

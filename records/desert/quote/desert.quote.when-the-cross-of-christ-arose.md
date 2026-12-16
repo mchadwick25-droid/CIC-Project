@@ -43,7 +43,7 @@ use_note:
   not_for:
     - "despising death as contempt for life"
     - "certainly Antony's own words, when it is Athanasius's narrative"
-    - "historical evidence for the decline of pagan cults"
+    - "proof that pagan cults declined"
   years: {from: 313, to: 356}
   status: reviewed
 ---

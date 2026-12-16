@@ -33,7 +33,7 @@ nearest_material:
 - alx.story.leonides-martyrdom
 - alx.figure.dionysius
 use_note:
-  means: "Surviving Alexandrian Christian writings are all men's, so women appear as taught, baptized, remembered, or martyred but never in their own words."
+  means: "The Alexandrian Christian writings we have are all men's, so women appear as taught, baptized, remembered, or martyred but never in their own words."
   not_for:
     - "supplying invented first-person accounts by Alexandrian women"
     - "presenting men's reports about women as the women's own testimony"

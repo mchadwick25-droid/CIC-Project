@@ -49,11 +49,11 @@ quick_meaning: Fabiola's hospital in Rome - the sick gathered in from the street
   for.
 distortion_risk: medium
 use_note:
-  means: "Fabiola's hospital for the sick in Rome, attested only through Jerome's obituary for her."
+  means: "Fabiola's hospital for the sick in Rome, known only through Jerome's obituary for her."
   not_for:
     - "confusing it with the travelers' hospice at Bethlehem"
     - "imagining a large hospital or a trained staff"
-    - "treating the foundation as independently attested"
+    - "treating the foundation as told by anyone but Jerome"
   years: {from: 382, to: 399}
   status: reviewed
 ---

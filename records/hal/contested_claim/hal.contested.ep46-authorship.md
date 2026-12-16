@@ -35,7 +35,7 @@ use_note:
   not_for:
     - "quoting Ep. 46 as the women's own words"
     - "presenting its authorship as settled in either direction"
-    - "dismissing it as worthless as evidence"
+    - "dismissing it as worthless as showing anything"
   years: {from: 386, to: 404}
   status: reviewed
 ---

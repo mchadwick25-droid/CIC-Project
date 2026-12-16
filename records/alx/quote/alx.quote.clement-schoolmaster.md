@@ -58,12 +58,13 @@ use_note:
   status: reviewed
 reading_card:
   setting: Clement, in Stromateis I, in the chapter headed 'Philosophy the Handmaid of Theology'.
-  source_says: Before Christ, philosophy helped the Greeks toward righteousness; now it trains those reaching
-    faith by reasoning. God gave it, as he gave the law.
+  source_says: Before the Lord came, philosophy was necessary to the Greeks for righteousness; now it trains
+    those who reach faith by demonstration. Clement says God caused it by consequence. Then he adds
+    'Perchance' it was given to the Greeks directly, a schoolmaster toward Christ, as the law was for the
+    Hebrews.
   historians_conclude:
-    text: The construction record names Clement as setting the faith-and-philosophy template, citing van
-      den Hoek (1988) on his use of Philo.
-    confidence: Widely Accepted
+    text: "Clement says philosophy led the Greeks to Christ. The law did this for the Hebrews. The editor says Clement uses the word 'justified' in a loose way. He says Clement knows no justification apart from Christ's merits."
+    confidence: Documented
   contributes: It shows truth as one, so learning rightly used prepares for faith.
   whose_view: Clement's view, against believers wanting bare faith; he may overstate ordinary comfort
     with philosophy.
@@ -72,9 +73,9 @@ reading_card:
     to school and kept him in line. It is not a teacher or headmaster.'
   sources:
     setting: alx.source.clement-stromateis, Stromateis I.5 chapter heading, anf02 line 27876
-    source_says: alx.source.clement-stromateis, Stromateis I.5, anf02 lines 27877-27895
-    historians_conclude: Build/worlds/alx/Doc_02_Source_Ecology.md §3.2 (Influence), §3.5 and §4 (van
-      den Hoek 1988)
+    source_says: alx.source.clement-stromateis, Stromateis I.5, anf02 lines 27877-27895 ('necessary to the Greeks for righteousness' at line 27882; 'Perchance' at line 27890)
+    historians_conclude: alx.source.clement-stromateis, Stromateis I.5, anf02 lines 27890-27895; ANF
+      editor's Elucidation VI, anf02 lines 31722-31738
     contributes: alx.force.philonic-inheritance; alx.force.platonic-environment
     whose_view: alx.limit.faith-alone-later-frame, why_sources_cannot_answer (Stromateis I.9); Build/worlds/alx/Doc_02_Source_Ecology.md
       §3.2 (Limitations)

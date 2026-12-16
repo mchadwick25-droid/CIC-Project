@@ -62,7 +62,7 @@ modern_rendering: >-
 use_note:
   means: "Piamun, in Cassian's Conferences, tells how a monk accused Paphnutius of theft and three elders found the hidden book in Paphnutius's cell."
   not_for:
-    - "an eyewitness record, when Piamun tells events from Paphnutius's youth decades later"
+    - "an eyewitness account, when Piamun tells events from Paphnutius's youth decades later"
     - "theft as common in the desert, when the passage calls it unheard of"
     - "the brother's scheme to plant the book"
     - "a Gallic event, when the story is set in Egypt"

@@ -70,7 +70,7 @@ relations:
 use_note:
   means: "Belonging began at baptism, deepened in ascetic brotherhoods with common goods and fixed prayer, and allowed a graded path of penance back."
   not_for:
-    - "the shape of the shared Eucharistic meal, which the record says it does not supply"
+    - "the shape of the shared Eucharistic meal, which we do not have in any detail"
     - "the brotherhood's entry terms as the life of every ordinary believer"
     - "the argument against solitary life"
   years: {from: 360, to: 379}

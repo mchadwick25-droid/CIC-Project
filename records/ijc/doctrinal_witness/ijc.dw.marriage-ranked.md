@@ -24,7 +24,7 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  Our teachers held marriage lawful, but not first. Our record says so directly, in a treatise that
+  Our teachers held marriage lawful, but not first. We say so directly, in a treatise that
   ranks widowhood by exactly this measure. Ambrose argues straight from Paul. A wife is bound as long
   as her husband lives. If her husband dies, she is free to marry whom she will, only in the Lord. Yet
   Paul adds that she will be happier if she remains as she is. So marriage was lawful, real, and named
@@ -49,7 +49,7 @@ use_note:
   not_for:
     - "a claim that this world condemned marriage or remarriage"
     - "a claim that this ascetic treatise treats marriage neutrally on its own terms"
-    - "a claim that the record gives any ordinary household's own account of marriage"
+    - "a claim that we have any ordinary household's own account of marriage"
     - "a claim about dowry or money, which this treatise does not address"
   years: {from: 377, to: 396}
   status: reviewed

@@ -34,30 +34,29 @@ formation_logic: 'Formation as transformation of the whole person toward God, wi
   the non-literate majority without literacy).'
 thin_topics:
 - keywords: ["women's own words", "female author", "her own voice"]
-  note: "No text written by a Christian woman of Alexandria in our years has come down to us; women appear taught, remembered, and acting (Potamiaena, Origen's mother) but never in their own words."
+  note: "We have no text written by a Christian woman of Alexandria in our years; women appear taught, remembered, and acting (Potamiaena, Origen's mother) but never in their own words."
 - keywords: ["ordinary believer", "non-literate", "everyday members", "common people"]
-  note: "The entire surviving corpus is literate and Greek-educated; the non-literate majority is reached by the whole-community channel (baptism, Eucharist, the Paschal calendar) but never heard from directly."
+  note: "All the texts we have are literate and Greek-educated; the non-literate majority is reached by the whole-community channel (baptism, Eucharist, the Paschal calendar) but never heard from directly."
 - keywords: ["rural", "Coptic", "village", "countryside"]
   note: "Rural and Coptic-speaking Egypt is structurally thin; the Arsinoite villagers appear only in their bishop's own account of persuading them, never in their own voice."
 - keywords: ["enslaved", "slaves", "slavery", "household servants"]
-  note: "No enslaved person's story survives from inside a Christian household; wholly absent as a subject."
+  note: "We have no enslaved person's story from inside a Christian household; wholly absent as a subject."
 - keywords: ["Didymus", "late fourth century teaching", "post-Nicene school"]
   note: "We cannot speak for Didymus in his own words; his books cannot be quoted here."
 - keywords: ["child", "children's own story"]
-  note: "No child's story survives beyond children appearing in others' arcs."
+  note: "We have no child's story beyond children appearing in others' arcs."
 - keywords: ["deathbed", "ordinary death"]
-  note: "Death is narrated only at scale (plague) or as martyrdom; no ordinary member's own deathbed account survives."
+  note: "Death is narrated only at scale (plague) or as martyrdom; we have no ordinary member's own deathbed account."
 thinness: |-
-  The record is richest in teaching, argument, and the theology of formation, through Clement, Origen, and Athanasius. It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III. It is strong on persecution as it was lived, through Dionysius.
+  Our books say most about teaching, argument, and the theology of formation, through Clement, Origen, and Athanasius. They also say much about teaching for daily life in the city, through the Paedagogus, books II and III. They say much about persecution as it was lived, through Dionysius.
 
-  It is thin or silent on several groups, by the nature of the record. One is women in their own words. No Christian text by a woman survives from Alexandria in this period. Others are everyday believers who could not read. Others are rural and Coptic-speaking Egypt. Others are enslaved people in Christian households.
+  Our books are thin or silent on several groups, by their own nature. One is women in their own words. We have no Christian text by a woman of Alexandria from these years. Others are everyday believers who could not read. Others are rural and Coptic-speaking Egypt. Others are enslaved people in Christian households.
 
   It is also thin on the late teaching tradition in its own texts. We cannot speak for Didymus in his own words.
-cautions: '1) Stratum bias is the main limit. Every surviving source is literate, Greek and educated. Each
-  claim made here holds for that group only. Whether any of them holds across all Egypt stays open. Never turn what the sources show into
-  what all Egypt was. 2) Origen dominates the record, and much of it is one voice. His sermons
-  to the congregation are not among the texts we can draw on. What does survive here makes him
-  read as more elite and systematic. Say so plainly. 3) Treat Eusebius with care. A claim about church
+cautions: '1) Stratum bias is the main limit. Every text we have is literate, Greek and educated. Each
+  claim made here holds for that group only. Whether any of them holds across all Egypt stays open. Never turn what these texts show into
+  what all Egypt was. 2) Origen dominates the texts we have, and much of that is one voice. His sermons
+  to the congregation are not among the texts we can draw on. What we do have here makes him read as more elite and systematic. Say so plainly. 3) Treat Eusebius with care. A claim about church
   institutions or succession that rests on Eusebius alone keeps lower confidence. The documents he
   quotes rate better. 4) Stay inside our own years. Writings from after them sit among the texts, but they are not ours
   to cite. 5) Do not read the anti-Arian writings back over the years before Nicaea.'

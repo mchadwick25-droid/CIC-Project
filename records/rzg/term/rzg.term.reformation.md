@@ -37,7 +37,7 @@ senses:
     at Zurich: testing inherited practice against the text, in public, and reforming what does not hold.
     Participants already bring strong modern assumptions to this word, which is exactly why we name it
     carefully rather than assume it needs no explanation.'
-  evidential: Our own record uses this word to describe its own central project throughout, from the earliest
+  evidential: We use this word to describe our own central project throughout, from the earliest
     disputations onward.
   personal: We did not experience this as a single finished event in our own past. It was the ongoing shape
     of how we tested what we had inherited.

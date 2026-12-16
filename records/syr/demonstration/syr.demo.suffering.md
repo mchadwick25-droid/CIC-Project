@@ -41,10 +41,9 @@ exchange:
     blood crying out from the ground. Jacob, persecuted, fled into exile.
     Joseph, persecuted, sold and thrown into a pit. Moses, persecuted, fled to
     Midian. The roll-call goes on past what we tell here. David was persecuted at the hands of Saul. Jesus was persecuted, and the martyrs came after him. The persecuted, he meant, were not abandoned. They stood in a long line that ran through Scripture. We
-    will not tell you that faith kept the blow away. Our own record shows it
-    landing - sometimes turned aside, and sometimes not. What we held instead
+    will not tell you that faith kept the blow away. What befell us shows it landing - sometimes turned aside, and sometimes not. What we held instead
     was that God's answer was never exemption. It was presence, and
-    resurrection after. We cannot speak for what happened to your own people. Our record does not reach that far.
+    resurrection after. We cannot speak for what happened to your own people. We have no word of it.
 
 ---
 Ordinary worked exchange for the F6-P (suffering) cell, grounded

@@ -62,7 +62,7 @@ text: >-
   of exile was later signed and never carried out, because the emperor's son
   fell ill. Basil was not removed.
 telling: "As Gregory of Nazianzus told it in his funeral speech for Basil, Modestus threatened the bishop with confiscation, exile, torture and death. Modestus was the praetorian prefect of the emperor Valens, and the emperor had sent him to bring Basil of Caesarea into line.\n\nThis was in 371 and 372. Valens backed a different creed from Basil's. In those same years he split Cappadocia into two provinces, with real consequences for the churches. The prefect came ahead of the emperor's own visit.\n\nBasil replied, the story goes, that a man who owns nothing has nothing to confiscate. No place is exile, he said, to one who counts the whole earth as God's. A man already given over to God in this life has nothing left that death can take.\n\nThe prefect, astonished, is said to have reported that no one had ever spoken to him that way. Basil is remembered replying that perhaps the prefect had never yet met a bishop.\n\nThe next Epiphany, Valens came to Caesarea himself. Gregory says he found the church crowded to its doors for the feast. The singing filled the whole building like the sea, and Basil presided in full order, unafraid. The emperor was shaken by what he saw, Gregory says.\n\nAccording to Gregory, a decree of exile was later signed. It was never carried out, he says, because the emperor's son fell ill. Basil was not removed."
-absent_detail: "No account of the confrontation or the visitation survives from Modestus's or Valens's own side; both scenes come entirely through Gregory's public telling, given in his funeral speech for Basil, years later, to an audience that included people who had been present."
+absent_detail: "We have no account of the confrontation or the visitation from Modestus's or Valens's own side; both scenes come entirely through Gregory's public telling, given in his funeral speech for Basil, years later, to an audience that included people who had been present."
 modern_contrast: >-
   A modern reader might expect a confrontation this famous to rest on a
   court transcript. This world's own record is a friend's funeral oration,
@@ -75,7 +75,7 @@ use_note:
     - "a court transcript of the dialogue"
     - "Valens as persuaded to abandon his policy, since the pressure continued"
     - "the doctrinal content of the confession"
-    - "Valens's or Modestus's own side, which does not survive"
+    - "Valens's or Modestus's own side, which we do not have"
   years: {from: 371, to: 372}
   status: reviewed
 ---

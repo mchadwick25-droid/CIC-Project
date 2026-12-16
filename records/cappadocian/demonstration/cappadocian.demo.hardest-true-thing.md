@@ -30,8 +30,7 @@ exchange:
     argued through questions of price. A human being bears the very image of
     God, and no sum on earth pays the price of a soul. So who could buy the
     image of God? We give you that as the substance of his argument, not his
-    exact words. It is the sharpest surviving protest against slavery from
-    our whole age, and it came from our own pulpit. And we have no word that
+    exact words. It is the sharpest protest against slavery that we have from our whole age, and it came from our own pulpit. And we have no word that
     anything came of it. No one is recorded taking the argument up, debating
     it, or freeing anyone because of it. Our households kept slaves. Our own
     rule sent a runaway slave back to the owner rather than ending the

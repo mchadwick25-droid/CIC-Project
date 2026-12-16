@@ -120,7 +120,7 @@ use_note:
   not_for:
     - "a prison cell, or a bare private bedroom with solitude as privacy"
     - "the house as a whole"
-    - "Cassian's rule of never leaving the cell as proven Gallic practice, when whether any Gallic house kept it is not documented"
+    - "Cassian's rule of never leaving the cell as proven Gallic practice, when no text of ours says whether any Gallic house kept it"
   years: {from: 397, to: 435}
   status: reviewed
 ---

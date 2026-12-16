@@ -51,7 +51,7 @@ positions:
   the earlier one more fully. Perhaps it says something the earlier word did not yet reach. Our own writings
   do not decide this, and we do not decide it for you.
 tensions:
-- We will not resolve this into a tidy story of doctrine simply maturing. Our own record shows two dated,
+- We will not resolve this into a tidy story of doctrine simply maturing. We have two dated,
   directly quoted texts, twenty-six years apart, and it is our own build's honest judgment -- not an inherited
   certainty -- that calls the later one a fuller statement of the earlier rather than a different one.
   We carry both because both are true of what we actually hold, not because we have settled which one

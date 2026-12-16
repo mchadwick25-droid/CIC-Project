@@ -75,8 +75,8 @@ text: >-
   are said to have sought death, provoked it, thrown themselves at it.
   That accusation is real and we cannot dismiss it - but almost
   everything specific about their conduct comes from people who needed
-  them to look like a mob, and the one independent record of them, an
-  imperial law, confirms only that they existed and were fined. We can
+  them to look like a mob, and the one text outside their enemies'
+  telling, an imperial law, shows only that they existed and were fined. We can
   neither repeat that portrait as fact nor produce a better one, and
   saying so is more honest than doing either.
 positions:

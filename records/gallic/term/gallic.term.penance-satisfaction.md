@@ -120,7 +120,7 @@ use_note:
     - "sacramental penance as private confession with absolution by formula"
     - "penance as self-punishment, or satisfaction as a scholastic category"
     - "the disclosure of thoughts before sin"
-    - "documented Gallic practice, when whether any Gallic house kept the graded scale is not recorded"
+    - "Gallic practice any text of ours tells, when no text of ours says whether any Gallic house kept the graded scale"
   years: {from: 404, to: 435}
   status: reviewed
 ---

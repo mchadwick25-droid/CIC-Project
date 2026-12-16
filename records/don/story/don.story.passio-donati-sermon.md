@@ -93,9 +93,8 @@ text: >-
   congregation that was not there and cannot check every particular, and
   reads it anyway, because the day itself is how we have chosen to keep
   faith with what we believe was done to our own.
-absent_detail: The preacher does not name himself and the sermon does not date itself clearly. Nothing survives from the other side of that day - no account by the soldiers,
-  the count, the duke, or the bishop the sermon holds responsible - and no independent record of the deaths
-  it narrates.
+absent_detail: The preacher does not name himself and the sermon does not date itself clearly. We have nothing from the other side of that day - no account by the soldiers,
+  the count, the duke, or the bishop the sermon holds responsible - and no word from anyone else of the deaths it narrates.
 modern_contrast: >-
   A modern reader might expect a persecution account this specific to
   come from an inquest or a contemporary report. This one is a sermon,
@@ -110,7 +109,7 @@ use_note:
   not_for:
     - "a claim that the account comes from an inquest or a contemporary report"
     - "a claim that the preacher or the sermon's date is firmly established"
-    - "a claim that any independent record of the deaths survives"
+    - "a claim that any account of the deaths from outside this sermon can be shown"
   years: {from: 317, to: 340}
   status: reviewed
 ---

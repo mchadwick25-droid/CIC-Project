@@ -70,7 +70,7 @@ relations:
 use_note:
   means: "An unnamed Egyptian elder, in Cassian's Institutes, explains breaking his fast for guests because receiving Christ in them commands charity, and he will fast afterwards."
   not_for:
-    - "evidence that Gallic houses broke fasts for guests, which Cassian does not say"
+    - "anything showing that Gallic houses broke fasts for guests, which Cassian does not say"
     - "a Gallic teaching rather than Egypt's, received through Cassian's book"
     - "Christ shown in the beggar at Amiens"
   years: {from: 415, to: 426}

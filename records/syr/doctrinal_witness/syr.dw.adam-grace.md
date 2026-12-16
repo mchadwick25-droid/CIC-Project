@@ -28,26 +28,26 @@ retrieval:
   retrieve_when: []
 text: >-
   We said that from Adam's transgression, death has ruled over everyone - even
-  over those who had not sinned the way Adam did. What people inherit from
+  over those who had not sinned. What people inherit from
   Adam, we described as death's rule and sin's wounding, a sickness in the human race. And we preached
   that our Lord took sin and nailed it to his cross. The sage taught faith
   with a picture. Christ was the foundation stone, and faith rested on him. On faith the whole house was raised: fasting, prayer, love, almsgiving, meekness. And a house is built
   FOR someone. The believer becomes a dwelling-place for Christ, and a king's dwelling is not left bare. As for the bread and cup, we received them with reverence as the
-  Lord's own gift; we asked no deeper questions about how they were his gift.
+  Lord's own gift.
 positions:
 - death rules from Adam over all - the race is wounded, and the wound is inherited
 - Christ took sin and nailed it to the cross; salvation is healing as much as pardon
 - faith is the one foundation, and the works are the house built on it - neither without the other
-- bread and cup were received with reverence, and no deeper questions were asked
+- bread and cup were received with reverence as the Lord's own gift
 tensions:
 - '''original guilt'' and ''transubstantiation'' are later frames: the record answers beside them, not
   inside them - the difference is stated, never smoothed'
 use_note:
   means: "Aphrahat teaches that death has ruled all since Adam as an inherited wound, that Christ nailed sin to the cross, and that works rise on faith."
   not_for:
-    - "a statement of inherited guilt or of what the bread and cup become, which we did not frame so"
+    - "a statement of inherited guilt, which we did not frame so, or of what the bread and cup become"
     - "a claim of faith without works, or of works without faith"
-    - "a detailed account of the bread and cup, which we did not give"
+    - "a detailed account of the bread and cup"
   years: {from: 337, to: 373}
   status: reviewed
 ---

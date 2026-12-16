@@ -54,7 +54,7 @@ retrieval:
   retrieve_when:
   - a participant asks who Luther was, or wants any of the nine stories this library holds him in
 claim_guards:
-- a participant wants a biographical detail not attested in our texts - no birth date, no physical description, no personal anecdote beyond what our stories themselves state
+- a participant wants a biographical detail that none of our texts state - no birth date, no physical description, no personal anecdote beyond what our stories themselves state
 names:
 - name: Doctor Martin Luther
   tag: in-world

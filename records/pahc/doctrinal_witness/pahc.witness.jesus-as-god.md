@@ -12,10 +12,13 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: contested
   formation_confidence: Contested
-  divergence_note: "Documented that Ignatius's letters repeatedly call Jesus Christ 'our God,' in salutations and closings across several letters; Contested on how far this can be pressed toward a developed doctrine - this world's own six primary voices never use the word 'Trinity' and never work out a relation between Father, Son, and Spirit the way later doctrine does. The phrase is devotional and confessional, not systematic."
+  divergence_note: "Documented that Ignatius's letters repeatedly call Jesus Christ 'our God,' in salutations and closings across several letters; Contested on how far this can be pressed toward a developed doctrine - this world's own six primary voices never use the word 'Trinity' and never work out a relation between Father, Son, and Spirit the way later doctrine does. Justin gives one account (First Apology 13, 46, 65): Christ as first-born of God and the Word, held in the second place, with the Spirit in the third. Ignatius's phrase is devotional and confessional, not systematic."
 sources:
 - source_id: pahc.source.ignatius-letters
   locus: "the salutations and closings across several letters, e.g. the Ephesians salutation ('by the will of the Father, and Jesus Christ, our God')"
+  license: public-domain
+- source_id: pahc.source.justin-first-apology
+  locus: "13, 46 (Christ as the Son of the true God, first-born of God and the Word, held in the second place, the Spirit in the third); 65 (praise to the Father through the name of the Son and the Holy Spirit)"
   license: public-domain
 retrieval:
   tier: 1
@@ -29,13 +32,17 @@ relations:
   target: pahc.quote.jesus-christ-our-god
 positions:
 - "Ignatius repeatedly names Jesus Christ 'our God' - in the salutation and closing of several of his letters, not as a single passing phrase but as a recurring way of naming him."
-- "This is confession, offered in worship and in greeting. It is not an argued doctrine. None of this world's own six primary voices explains how calling Jesus God relates to calling the Father God. None sets it out as a settled teaching."
+- "In Ignatius this is confession, offered in worship and in greeting. It is not an argued doctrine, and he does not say how calling Jesus God fits with calling the Father God. Justin gives one account: Christ is the first-born of God and the Word, held in the second place, with the Spirit in the third (First Apology 13, 46). None of this world's voices sets out one settled teaching on it."
 tensions:
 - "A participant asking about 'the Trinity' by that name is asking a question this world's own vocabulary does not use - not because the word did not exist anywhere yet (a related Greek word is attested elsewhere in this same period, just not in any of this world's own six primary voices), but because none of this world's own texts happens to use it. This world can honestly say it called Jesus God, without being able to say it worked out anything resembling later, developed Trinitarian doctrine."
-text: Ignatius called Jesus Christ our God again and again, in how he opened his letters and in how he
-  closed them. It was not one passing phrase; he reached for it often. But it was worship, not an argument
-  worked out. No one whose writing survives explained how calling Jesus God fits together with calling the Father God, with there being one God. We can tell you plainly that we called him God.
-  We cannot tell you we had worked out how he could be God when the Father is God, and God is one.
+text: >-
+  Ignatius called Jesus Christ our God again and again, in how he opened his letters and in how he
+  closed them. It was not one passing phrase; he reached for it often. But in his letters it was
+  worship, not an argument worked out. He does not say how calling Jesus God fits with calling the
+  Father God, with there being one God. Justin gave one way of saying it. He said Christ is the
+  first-born of God, and the Word, held in the second place, with the Spirit in the third. We
+  worshipped Jesus as the Son of the true God. We cannot tell you we had one settled account of
+  how he could be God when the Father is God, and God is one.
 use_note:
   means: "Ignatius repeatedly calls Jesus Christ 'our God' in worship and greeting, without working out how this fits with there being one God."
   not_for:

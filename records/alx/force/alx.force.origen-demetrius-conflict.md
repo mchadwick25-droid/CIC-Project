@@ -29,7 +29,7 @@ relations:
   target: alx.story.origen-daring-deed
 name: The Origen-Demetrius Conflict and Its Aftermath, c. 230s [3B - ending/internal]
 kind: ending
-description: 'The teacher-bishop tension reached sharp institutional form. Origen left for Caesarea (c. 231-234). Demetrius condemned the irregular ordination. The school tradition''s most fruitful period was broken. Teacher and office came into open conflict. The one the school most prized for his seeing was sent away. This was a wound within the household. It was not an attack from outside. The structure is well attested. The details rest on Eusebius.'
+description: 'The teacher-bishop tension reached sharp institutional form. Origen left for Caesarea (c. 231-234). Demetrius turned on Origen and accused him after the Palestinian bishops ordained him. The school tradition''s most fruitful period was broken. Teacher and office came into open conflict. The one the school most prized for his seeing was sent away. This was a wound within the household. It was not an attack from outside. The break itself is clear. Its details rest on Eusebius.'
 manifestations:
 - Origen's Caesarean period as the rupture's visible result (Contra Celsum written there)
 - the beginning of learning-formation's attenuation

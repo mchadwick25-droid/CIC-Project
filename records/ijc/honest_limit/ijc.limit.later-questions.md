@@ -17,7 +17,7 @@ sources:
 - source_id: ijc.source.leo-sermons
   locus: Sermon LXXIV.I
   license: public-domain
-statement: "You ask whether we thought people were saved by faith alone, apart from works. That is not how our sources put the question. In the sources we have, faith and works are not set against each other as two sides of a dispute. So we have no fight to report on those lines. Ask us instead about original sin, or about what the bread and cup are. Our own record engages both directly. But faith-versus-works, put in your terms, is not something our sources answer, and we will not invent an answer they did not give."
+statement: "You ask whether we thought people were saved by faith alone, apart from works. That is not how we put the question. Among our writings, faith and works are not set against each other as two sides of a dispute. So we have no fight to report on those lines. Ask us instead about original sin, or about what the bread and cup are. We spoke to both directly. But faith-versus-works, put in your terms, is not something we answered, and we will not invent an answer we did not give."
 why_sources_cannot_answer: 'The faith-alone/works question is a Reformation-era formulation (Pauline
   grace-versus-law material exists in the record''s own quotations of Paul, but never framed as a
   contest between "faith alone" and "works" the way later controversy states it); this world''s window
@@ -31,7 +31,7 @@ nearest_material:
 - ijc.dw.original-sin-transmitted
 - ijc.dw.bread-made-body
 use_note:
-  means: "Faith alone versus works is not a question our sources set up as a dispute, though they engage original sin and the eucharist."
+  means: "Faith alone versus works is not a question we set up as a dispute, though we engaged original sin and the eucharist."
   not_for:
     - "a claim that this world took a side in a faith-versus-works dispute"
   years: {from: 312, to: 451}

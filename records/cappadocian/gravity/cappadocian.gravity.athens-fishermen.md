@@ -70,7 +70,7 @@ use_note:
   means: "The learned instrument stands against the simplicity it serves, pressed from outside by Julian's edict and from inside by impatience with dialectic."
   not_for:
     - "a plateau-wide tension, when it was felt chiefly where the lettered ladder reached"
-    - "the fishermen's own voice, which survives only in the learned reports of their critics"
+    - "the fishermen's own voice, which we hear only in the learned reports of their critics"
     - "Julian's edict as ordinary schooling practice, when it was a brief imperial measure of 361 to 363"
     - "the conversion of Greek schooling as a whole"
   years: {from: 361, to: 379}

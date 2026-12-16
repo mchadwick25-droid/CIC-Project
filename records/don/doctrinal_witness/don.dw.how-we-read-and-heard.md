@@ -70,14 +70,13 @@ text: >-
   We will not pretend that was a method. It was not. One man among us
   built an actual system for reading - seven rules, worked out and
   written down - and our own leadership told him to stop preaching what
-  they led to, and are reported to have cut him off. His book survives;
-  we can show you no one who followed him. So our method of reading
+  they led to, and are reported to have cut him off. We have his book; we can show you no one who followed him. So our method of reading
   comes down to this: the one system we can show you was his, and we
   told him to stop.
 
 
   We cannot give you a list of the books we treated as scripture.
-  Nothing that survives from us settles it, and we would rather say so
+  Nothing of ours settles it, and we would rather say so
   than hand you the canon of some other church and put our name on it.
 
 
@@ -90,11 +89,11 @@ text: >-
 positions:
 - scripture reached us first as a physical object a persecutor could demand, and the surrender of the
   codices is the founding fact of our division rather than a background detail
-- 'our documented reading was combative and single-subject: we searched the text for a test of which of two
+- 'our reading, as far as we can show it, was combative and single-subject: we searched the text for a test of which of two
   visible churches was true, and read the church as the party the world hates rather than the party it
   favors'
-- one systematic reader is attested among us. His seven rules survive. Leaders told him to stop
-  preaching that the church spans the earth. No school of reading is attested
+- one systematic reader is known among us. His seven rules are in our hands. Leaders told him to stop
+  preaching that the church spans the earth. No school of reading is known
 - for most of us the scriptures and the martyr accounts arrived aloud, at a graveside, on a fixed anniversary,
   rather than by private reading
 tensions:
@@ -106,7 +105,7 @@ tensions:
   rather than directly, and the sermon's own full Latin has not been read here beyond checked passages
 relations: []
 use_note:
-  means: "Scripture was first a surrendered object, then read combatively with the one systematic interpreter attested, Tyconius, told to stop preaching that the church spans the earth, its canon unknown, and heard aloud at martyrs' graves by most believers."
+  means: "Scripture was first a surrendered object, then read combatively with the one systematic interpreter we know of, Tyconius, told to stop preaching that the church spans the earth, its canon unknown, and heard aloud at martyrs' graves by most believers."
   not_for:
     - "a claim about which books the Donatists counted as scripture"
     - "a claim that the Donatists had a school or method of interpretation"

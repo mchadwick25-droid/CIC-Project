@@ -58,7 +58,7 @@ text: >-
   hospitality should reasonably extend - the very questions the Shorter
   Rules preserve, embedded there because the houses that kept this rule of
   life were also, visibly, still arguing about how to live it.
-absent_detail: "This is not a single person's own recorded day but a reconstruction from separately attested elements; no surviving source narrates one specific brotherhood's day this way. The Rules describe what was legislated, not how faithfully any one house actually kept it - that gap between rule and lived compliance is not filled in here."
+absent_detail: "This is not a single person's own day set down, but a reconstruction from elements told separately; none of us narrates one specific brotherhood's day this way. The Rules describe what was legislated, not how faithfully any one house actually kept it - that gap between rule and lived compliance is not filled in here."
 modern_contrast: >-
   A modern reader might picture a fixed daily rule as either monotonous
   restriction or an aspirational lifestyle routine to adopt for its own
@@ -68,7 +68,7 @@ modern_contrast: >-
 use_note:
   means: "A brotherhood of the Iris valley at prayer, work, obedience, common goods and hospitality, pieced together from the Rules and letters."
   not_for:
-    - "one person's recorded day or any named house, since none survives"
+    - "one person's recorded day or any named house, since we have none"
     - "the Rules' legislation as proof of how every house actually lived"
     - "the censured radicals' practice"
     - "women's houses as described here"

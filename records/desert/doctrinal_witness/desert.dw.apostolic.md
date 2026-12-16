@@ -31,7 +31,7 @@ text: >-
   nowhere.
 positions:
 - "no claimed unbroken institutional line to the apostles"
-- "a real, if less documented, predecessor practice existed before this world's own founding figure"
+- "a real predecessor practice, though one less told of, existed before this world's own founding figure"
 - "this world's own practice is remembered as an intensification of an inherited substrate, not an invention"
 tensions:
 - "a modest continuity claim (an inherited substrate) against the wider, larger claim the question actually asks (an apostolic line) - we can support the first; on the second we stay silent"
@@ -43,7 +43,7 @@ use_note:
   not_for:
     - "an unbroken institutional line from the apostles"
     - "Antony as the inventor of monasticism from nothing"
-    - "the village hermit as evidence of a widespread, well-documented movement before Antony"
+    - "the village hermit as evidence of a widespread movement, much written of, before Antony"
   years: {from: 268, to: 275}
   status: reviewed
 ---

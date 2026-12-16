@@ -37,7 +37,7 @@ relations:
 use_note:
   means: "In a Christmas sermon Leo invites saint, sinner, and gentile alike to rejoice, as each is drawn to victory, pardon, or life."
   not_for:
-    - "a claim that such direct personal invitation is typical of this world's surviving record rather than its closest approach to it"
+    - "a claim that such direct personal invitation is typical of what this world wrote rather than its closest approach to it"
     - "a claim that 'gentile' carries any sense but non-Jew"
     - "a claim that this sermon can be dated to a particular year"
   years: {from: 440, to: 451}

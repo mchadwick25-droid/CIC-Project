@@ -54,10 +54,7 @@ text: >-
   about shipwrecked men whose bodies cover the shore and cannot find so
   much as burial - and afterwards took two of those same condemned
   bishops back into office without baptizing or ordaining either one
-  again. One of our own bishops came with soldiers to see it done. Not
-  one line survives of anyone on our side explaining how those two acts
-  fit together. We were not hiding it: the exception sits in the
-  surviving record of our councils, in the same documents where the
+  again. One of our own bishops came with soldiers to see it done. We can show you no line from anyone on our side explaining how those two acts fit together. We were not hiding it: the exception sits in the acts of our councils, in the same documents where the
   doctrine is at its most absolute. We seem to have been able to hold
   both without feeling we owed anyone a reconciliation of them. That is
   the hardest true thing about us, and we would rather say it plainly
@@ -87,13 +84,12 @@ text: >-
   to preach it again. He did not recant and he did not leave. It is
   reported that we cut him off, and we never took him back. 
 positions:
-- our own absolute rule was suspended once, inward, at Bagai, and no reasoning for the suspension survives
-  from our side
-- 'the exception was never concealed: it stands in our own conciliar record beside the doctrine at its most
+- our own absolute rule was suspended once, inward, at Bagai, and we can show no reasoning for the suspension from our side
+- 'the exception was never concealed: it stands in the acts of our councils beside the doctrine at its most
   absolute, and we appear to have held both without treating the gap as owing a resolution'
 - our founding council found its own purity test unusable on itself and reserved the question to God rather
   than finish it
-- our own bishops are documented, in letters read into a court record, telling each other to keep a true
+- our own bishops are shown, in letters read out in court, telling each other to keep a true
   accusation out of public view
 - Tyconius was told to stop preaching his view. It is reported he was cut off. He was not taken back
 tensions:

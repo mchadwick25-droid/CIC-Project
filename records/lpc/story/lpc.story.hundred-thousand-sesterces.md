@@ -86,7 +86,7 @@ telling: 'Word came to us that our brothers and sisters had been carried off, an
 
   We sent them a sum of one hundred thousand sesterces and asked them to use it for the captives as carefully as they could.'
 absent_detail: We do not know whether the ransom worked. Cyprian never wrote again about the outcome,
-  and the eight bishops' own reply, if there was one, does not survive. The story ends with the money
+  and we do not have the eight bishops' own reply, if there was one. The story ends with the money
   leaving Carthage.
 modern_contrast: A modern listener may reach at once for a currency conversion -- how much was that, really?
   Our own record licenses none. What it tells plainly is that it was collected from one congregation's

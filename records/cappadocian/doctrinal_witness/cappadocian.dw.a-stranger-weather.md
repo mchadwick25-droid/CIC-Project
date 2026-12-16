@@ -70,7 +70,7 @@ relations:
 use_note:
   means: "We lived just after the persecutions, under a court backing a rival creed, and Julian accused our teachers of dishonest teaching."
   not_for:
-    - "what leaders did with power after 381, which the record says it cannot document"
+    - "what leaders did with power after 381, which we cannot show"
     - "Julian's rescript wording as this witness's own"
     - "the marketplace complaint as a census, when it is rhetorical exaggeration"
     - "Christians of this period hiding from persecution as their daily life"

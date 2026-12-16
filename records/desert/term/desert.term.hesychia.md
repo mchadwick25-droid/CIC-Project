@@ -24,7 +24,7 @@ retrieval:
   - a participant says they cannot quiet their own head
   - questions about silence, stillness, or peace of mind
 claim_guards:
-- questions about a prayer technique beyond what our sources describe - that must not be supplied
+- questions about a prayer technique beyond what our writings describe - that must not be supplied
 relations:
 - type: associated-with
   target: desert.term.anachoresis
@@ -48,7 +48,7 @@ use_note:
   means: "Hesychia meant stillness of body and mind, sought as both the condition and the fruit of ascetic life."
   not_for:
     - "Hearing it as relaxation or stress relief"
-    - "Supplying a method of prayer that our sources do not give"
+    - "Supplying a method of prayer that none of our writings give"
     - "Presenting it as a systematized practice in this world's own time"
   years: {from: 270, to: 430}
   status: reviewed

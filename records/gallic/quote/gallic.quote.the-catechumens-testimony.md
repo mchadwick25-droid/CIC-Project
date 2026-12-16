@@ -65,7 +65,7 @@ relations:
 use_note:
   means: "Sulpitius says the restored catechumen lived many years, became his first witness to Martin's powers, and that Martin's fame as holy and apostolic grew from then."
   not_for:
-    - "an independently confirmed witness, when the man is unnamed and known only through Sulpitius"
+    - "a witness any other teller backs, when the man is unnamed and known only through Sulpitius"
     - "the raising itself"
     - "the catechumen's vision of the tribunal, which this excerpt omits"
   years: {from: 397, to: 397}

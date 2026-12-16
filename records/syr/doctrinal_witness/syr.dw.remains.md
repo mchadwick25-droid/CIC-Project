@@ -30,7 +30,7 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  At Nisibis we built a baptistery where we worshipped. Its own inscription dates it to the years of our bishop and the siege. It is the only building of ours that we can date for you. At Edessa we can show you almost nothing: the church the flood destroyed lives only in a chronicler's line. What is known of us comes from a few things. Our letters date themselves to the year. Our hymns were copied into books. A short city chronicle was drawn out of real archives. And legend has to be sorted carefully from record.
+  At Nisibis we built a baptistery where we worshipped. Its own inscription dates it to the years of our bishop and the siege. It is the only building of ours that we can date for you. At Edessa we can show you almost nothing: the church the flood destroyed lives only in a chronicler's line. What is known of us comes from a few things. Our letters date themselves to the year. Our hymns were copied into books. A short city chronicle was drawn out of real archives. And legend has to be sorted carefully from fact.
 positions:
 - our baptistery at Nisibis names its own date
 - at Edessa the church the flood destroyed is known only from a chronicler's line

@@ -104,7 +104,7 @@ telling: >-
   church library and all its books be carefully kept for those who came after.
 absent_detail: >-
   We know the last weeks only through one friend who was there: the psalms, the request, the ten days.
-  The death itself is known by its date and the siege around it, but no second source gives the interior
+  The death itself is known by its date and the siege around it, but no second teller gives the interior
   of the sickroom. No one who fled Hippo told what leaving the city was like, either.
 modern_contrast: 'A modern listener may expect this told as a serene death. Possidius''s own text does
   not support serenity: a man who taught repentance wept freely and constantly for days, looking at psalms

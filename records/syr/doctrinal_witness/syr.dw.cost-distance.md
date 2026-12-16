@@ -42,7 +42,7 @@ tensions:
 use_note:
   means: "We say belonging could cost Persian-side Christians their lives and Roman-side Christians their standing, while a shared name and practice held a scattered people together."
   not_for:
-    - "a claim that ordinary members' inward costs are well documented, since leaders' and martyrs' dominate"
+    - "a claim that ordinary members' inward costs are well told, since leaders' and martyrs' dominate"
     - "a claim that Roman-side Christians faced the same persecution as Persian-side ones"
     - "a claim that the covenant's vowed members left their families"
   years: {from: 200, to: 410}

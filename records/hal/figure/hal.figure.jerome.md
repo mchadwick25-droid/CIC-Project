@@ -41,7 +41,7 @@ narratable: true
 bridge_line: >-
   the scholar at the center of it all: translator, letter-writer, and fierce
   arguer. His authority rested on learning and patronage, never on a bishop's
-  seat. His hand wrote nearly all that survives of the circle
+  seat. Nearly everything we can tell you of the circle comes from his hand
 ---
 SYSTEMIC AUTHOR-GRAVITY FLAG (operative through every later step, the hal
 counterpart of Alexandria's Origen flag): Jerome authored, or is the

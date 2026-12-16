@@ -65,7 +65,7 @@ description: >-
 
   Imperial law paid it sustained attention. Rebaptizing Catholics was itself a targeted offense. It also shaped the concerns of the 411 Conference. It held from our beginning through 411.
 
-  Petilian argues for the practice in his own words, as Augustine quotes them. His words reach us inside a hostile text. Augustine's own writing attests the practice directly and repeatedly.
+  Petilian argues for the practice in his own words, as Augustine quotes them. We have his words only inside a hostile text. Augustine's own writing speaks of the practice directly and repeatedly.
 
   Its roots lie in the rebaptism theology of Cyprian of Carthage.
 manifestations:
@@ -74,7 +74,7 @@ manifestations:
 - Gregory the Great's letter to Columbus, bishop of Numidia (592), ordering an inquiry into a bishop said to have been bribed to let a Donatist bishop be made, and reporting that Donatist rebaptism was spreading
 classification: primary
 use_note:
-  means: "Rebaptism is the enacted rite of entry into the communion, marking who truly belongs, a central practice attested from the origin through 411 on which membership and the 419 canons depend."
+  means: "Rebaptism is the enacted rite of entry into the communion, marking who truly belongs, a central practice we can show from the origin through 411 on which membership and the 419 canons depend."
   not_for:
     - "a claim about the doctrine that a tainted hand confers nothing, the rite's doctrinal ground"
     - "a claim that the Maximianist reception shows rebaptism was not the normal rule"

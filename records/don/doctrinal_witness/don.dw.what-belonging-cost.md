@@ -63,7 +63,7 @@ text: >-
   own country members were assessed at ten pounds of silver - and ours
   is the only rank that law reckons in silver rather than gold. Somebody
   in an imperial office worked out what we were worth and set a price on
-  us, and the document survives.
+  us, and the law itself is there to read.
 
 
   And now and then it cost everything. A bishop of ours wrote to the
@@ -75,8 +75,7 @@ text: >-
   What we cannot give you is the smaller ledger: what belonging cost
   inside one family or one street. Whether a man lost his brother over
   which font he walked to. Whether a household split. Whether the
-  neighbors stopped speaking. That much nobody among us wrote down, and
-  the people who kept our records were arguing with us and had no reason
+  neighbors stopped speaking. That much nobody among us wrote down, and the people who wrote about us were arguing with us and had no reason
   to.
 
 
@@ -92,8 +91,7 @@ text: >-
   reading every year, not silence.
 
 
-  No text of ours says what held us together across distance. The record
-  shows three ordinary, physical things. We met: three hundred and ten
+  No text of ours says what held us together across distance. We can name three ordinary, physical things. We met: three hundred and ten
   of our bishops in one place in one year, and by one count two hundred and
   seventy-nine of our bishops in another room seventeen years later,
   gathered from across the African provinces. We wrote: bishop to
@@ -104,10 +102,10 @@ text: >-
   everyone they love, that was a date, and something that happened on it
   whether you were there or not.
 positions:
-- 'the institutional cost is documented from the state''s own side: confiscated buildings, exiled clergy, an
+- 'the institutional cost is told from the state''s own side: confiscated buildings, exiled clergy, an
   edict of unity, and fines graded by rank, with our own country members assessed at ten pounds of silver'
 - at times the cost was death. Our own bishop's letter about it ends by urging the readers to follow the two, who waited for them
-- our own commemorative sermon records family-level grief directly - kin searching the dead for each
+- our own commemorative sermon gives family-level grief directly - kin searching the dead for each
   other after the Carthage massacre - though it names no one and gives no number
 - what held us together across distance was ordinary and physical - large councils, working correspondence
   between bishops, and fixed commemorative dates observed simultaneously in towns with no other contact
@@ -126,7 +124,7 @@ relations:
 use_note:
   means: "Belonging cost confiscation, exile, fines graded by rank and sometimes death, the commemorative sermon kept family grief in Donatist voice, and councils, letters and fixed commemoration days held scattered Donatists together."
   not_for:
-    - "a claim that Donatist households were documented as split by the schism"
+    - "a claim that Donatist households are shown to have split by the schism"
     - "a claim that the imperial laws show personal or family costs"
     - "a claim resting on the commemorative sermon's family grief as a certified translation"
     - "a claim about Donatist money, wealth or the goods of the poor"

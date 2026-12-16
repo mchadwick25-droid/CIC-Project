@@ -33,10 +33,7 @@ false_friend:
 - the modern nuclear family in a private home
 - a sphere kept separate from the community's formation life
 senses:
-  informational: The oikos held everyone under one roof and one economy - the householder, spouse,
-    children, enslaved and freed persons, dependents - sometimes fifteen to forty people spanning several
-    social positions. For most believers, this was where formation actually happened, far more than the
-    school or even the weekly Eucharist.
+  informational: "The oikos was everyone under one roof: the head of the house, spouse, children, enslaved and freed people, and dependents. Clement spoke to the head, who answered for how the house lived. We did not write down how far that reached ordinary believers."
   evidential: Clement's Paedagogus instructs householders directly on daily household life - eating,
     relationships, possessions - treating the household itself as where formation is tested and lived
     out, not a private space set apart from it.
@@ -48,7 +45,7 @@ use_note:
   means: "The oikos was the household, not a private family, and a place where formation was put to the test."
   not_for:
     - "describing it as a small family in a private home"
-    - "narrating the inner formation of enslaved persons, women, or dependents, which the evidence does not reach"
+    - "narrating the inner formation of enslaved persons, women, or dependents, which our writings do not reach"
   years: {from: 180, to: 215}
   status: reviewed
 ---

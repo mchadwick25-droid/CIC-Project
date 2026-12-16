@@ -60,7 +60,7 @@ use_note:
   not_for:
     - "a verbatim transcript, when Palladius was not present"
     - "renunciation of property as renunciation of rank or birth"
-    - "her further advice on handling senseless men, which is in the source but not quoted here"
+    - "her further advice on handling senseless men, which is in the same text but not quoted here"
   years: {from: 419, to: 420}
   status: reviewed
 ---

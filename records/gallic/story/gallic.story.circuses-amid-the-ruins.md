@@ -132,7 +132,7 @@ modern_contrast: >-
   identity and its entertainments ran deeper than piety even among people who had just buried their
   own dead in the street.
 use_note:
-  means: "Salvian reports seeing the unburied dead of a repeatedly sacked city and then its surviving notables petitioning the emperors for circus games, evidencing his charge that judgment is present."
+  means: "Salvian reports seeing the unburied dead of a repeatedly sacked city and then the notables left in it petitioning the emperors for circus games, evidencing his charge that judgment is present."
   not_for:
     - "the general pattern of lay worship against the games"
     - "the monastic houses' own theology of judgment"

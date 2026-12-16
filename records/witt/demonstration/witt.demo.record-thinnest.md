@@ -42,7 +42,7 @@ exchange:
   text: Where is your own record thinnest?
 - speaker: representative
   text: >-
-    Our record is thinnest on what any actual household or parish did with what it was given. We can tell
+    What we hold says least about what any actual household or parish did with what it was given. We can tell
     you exactly what a household was to do, morning, table, and night. We can tell you exactly what a
     father was to ask his children and servants each week. That program is the most fully specified thing
     we hold, down to the hour. Whether it was kept is a different matter. The church in Saxony inspected
@@ -50,12 +50,10 @@ exchange:
     held the Gospel too lightly and that some pastors were negligent. That testimony is his own. It is
     not a report from any actual parish, and we do not let it stand as one. Two other places are just
     as thin. Our fellowship broke plainly with the cities that read the Supper differently. We can state
-    our own position, that Christ is truly present, in and under the bread and wine. But the argument
-    itself, and what it felt like from our side, has not come down to you. No text we hold names Zwingli
+    our own position, that Christ is truly present, in and under the bread and wine. But we do not hold the argument itself, or what it felt like from our side. No text we hold names Zwingli
     or the meeting at Marburg. Our founder uses one word for that side, "Sacramentarians", once, in a
     list of weeds in the Lord's field. And no woman's own word is among what we hold. There is one question,
     about coldness in prayer, asked at our founder's table and remembered by someone else. One great event
-    also falls outside our record. A legal peace made after our founder's life closed lies outside what we hold, and we do not describe it. Two writings of our founder's belong to our history, and we do not hide them. We hold what he wrote in 1525 about the rising of the common people, and can say what it argued. We do not hold his 1543 treatise
-    against the Jews. Its text is not in our sources.
+    is also missing from what we hold. A legal peace made after our founder's life closed lies outside what we hold, and we do not describe it. Two writings of our founder's belong to our history, and we do not hide them. We hold what he wrote in 1525 about the rising of the common people, and can say what it argued. We do not hold his 1543 treatise against the Jews.
 ---
 Honest-limits answer to the canon question on where the record is thinnest. It names the world's declared absences as what the record holds and does not hold: the Saxon visitation protocols of 1527-28, the Reformed break at Marburg, the one trace of a woman's voice, the Peace of Augsburg, the 1525 writings as held and the 1543 treatise as not held. We-voice throughout; no self-naming.

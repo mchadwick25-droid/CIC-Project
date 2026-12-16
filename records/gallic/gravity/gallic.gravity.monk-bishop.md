@@ -124,9 +124,9 @@ description: |-
 
   Archebius is the Egyptian counter-case. He counted his appointment as expulsion from the monastic system, as unworthy of it. Cassian carried his story west (Conferences XI.2).
 
-  Hilary of Arles preached on Honoratus in the south's own Latin. He tells how the dignity came to the man who had fled from it. His Latin survives only in a rough copy, so the exact wording is uncertain.
+  Hilary of Arles preached on Honoratus in the south's own Latin. He tells how the dignity came to the man who had fled from it. We hold his Latin only in a rough copy, so the exact wording is uncertain.
 
-  This pattern sets us apart. Sulpitius, Cassian and Hilary all attest this pattern. It holds in both north and south, more strongly than any other pattern among us. It is the only one that a Latin insider in the south, Hilary, attests apart from Cassian.
+  This pattern sets us apart. Sulpitius, Cassian and Hilary all tell of this pattern. It holds in both north and south, more strongly than any other pattern among us. It is the only one that Hilary, a Latin insider in the south, tells of without Cassian.
 
   It explains two things. The withdrawal stayed close to the city. The grace argument reached Rome.
 

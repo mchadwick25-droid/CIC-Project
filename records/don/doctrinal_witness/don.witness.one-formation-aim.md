@@ -60,8 +60,7 @@ tensions:
   either fact as proof the doctrine was hollow, and we do not smooth it away. It is held, openly, inside
   the same conviction that states its own rule at full strength.
 text: >-
-  You could read our life as one conviction seen from four sides, and not four separate beliefs. Nothing we wrote that
-  survives puts it that way. A tainted hand gave nothing, so we were
+  You could read our life as one conviction seen from four sides, and not four separate beliefs. No text of ours that we can show puts it that way. A tainted hand gave nothing, so we were
   washed again, and that washing was our true entry, not a second
   attempt at something that had already worked. We remembered our dead
   by name, at the grave, on the appointed day. And we would not grant
@@ -71,8 +70,7 @@ text: >-
   rule we stated absolutely did not hold everywhere: our councils
   received some Maximianist clergy back without washing or ordaining
   them again. The refusal we held as principle, we set aside three times
-  when it served us. No account of how we explained this to ourselves
-  survives.
+  when it served us. We can show no account of how we explained this to ourselves.
 use_note:
   means: "Purity, rebaptism, martyr memory and refusal of the state are presented together as one Donatist conviction seen from four sides, with its two unresolved strains named alongside it."
   not_for:

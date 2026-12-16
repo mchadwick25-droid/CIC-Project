@@ -12,7 +12,7 @@ use_note:
   not_for:
     - "a claim that the two answered alike"
     - "a claim that the disagreement broke communion"
-    - "a claim that the question is thinly evidenced"
+    - "a claim that our writings say little on the question"
   years: {from: 246, to: 430}
   status: reviewed
 confidence:
@@ -89,7 +89,7 @@ description: >-
 
 
   Both sides are well grounded in our writings: On Baptism I.1.2, the 256 preface, and Book III, chapter
-  2. Neither side runs short of evidence.
+  2. Neither side lacks a text of ours behind it.
 
 
   The Donatist schism, a steady push from outside, makes the question urgent for the church as a whole,

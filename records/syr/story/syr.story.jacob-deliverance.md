@@ -45,7 +45,7 @@ text: >-
   numberless camp, he called down no other curse than the smallest of plagues: mosquitoes and gnats. The clouds of them came. They
   maddened the elephants and the horses. The Persians left their camp and fled. The city sang of its rescue afterward.
 telling: "Ephrem's hymns sing that Nisibis was saved when Shapur, king of Persia, laid siege to it. They say nothing of gnats. The story of Jacob's prayer is a tale told of the siege, and Ephrem does not sing it. We cannot say which siege it belongs to, whether that of 338, 346 or 350.\n\nShapur's army lay against the walls, and the river had been turned against the city. In the tale, Ephrem begged the aged bishop Jacob to go up on the wall and curse the enemy. The old man agreed and climbed into a tower, where he looked out over the numberless camp.\n\nThen, as the tale has it, he called down no other curse on them than mosquitoes and gnats. Clouds of them came after his prayer and drove the elephants and the horses wild, until the Persians left their camp and fled."
-absent_detail: 'The miracle is the tradition''s own telling, not verified event; even which siege it belongs
+absent_detail: 'The miracle is the tradition''s own telling, not an event we can vouch for; even which siege it belongs
   to (338, 346, or 350) is unsettled. The roles must never be reversed: the tradition credits Jacob''s
   prayer, with Ephrem as the one who urges and sings - crediting the miracle to Ephrem is a misattribution we reject.'
 modern_contrast: 'A modern reader might take the account of insect swarms routing an
@@ -55,9 +55,9 @@ modern_contrast: 'A modern reader might take the account of insect swarms routin
   which Ephrem''s own in-window hymns commemorate without narrating this specific
   miracle''s particulars.'
 use_note:
-  means: "A tale says that Bishop Jacob's prayer brought gnats that broke Shapur's siege of Nisibis, a saint's tale, not an attested event."
+  means: "A tale says that Bishop Jacob's prayer brought gnats that broke Shapur's siege of Nisibis, a saint's tale, not an event we know to have happened."
   not_for:
-    - "a claim that the gnat miracle is attested history"
+    - "a claim that the gnat miracle is history we can vouch for"
     - "a claim that the siege year is known, as 338, 346 and 350 are candidates"
     - "a claim that Ephrem's hymns attest the miracle's particulars"
   years: {from: 338, to: 350}

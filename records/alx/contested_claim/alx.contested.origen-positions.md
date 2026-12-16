@@ -43,7 +43,7 @@ relations:
 - type: associated-with
   target: alx.term.nous
 use_note:
-  means: "The claim that Origen taught the positions his critics charged him with as settled doctrine is contested, since his texts survive through Rufinus and Jerome."
+  means: "The claim that Origen taught the positions his critics charged him with as settled doctrine is contested, since much of his teaching can be given here only in the Latin of Rufinus and Jerome."
   not_for:
     - "stating that Origen held pre-existence, universal restoration, graded rational beings, or the Son's subordination as settled doctrine"
     - "citing a formal condemnation of Origen as a fact of this world"

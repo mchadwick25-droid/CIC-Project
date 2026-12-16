@@ -24,12 +24,12 @@ sources:
   locus: "the sayings tradition's own comparable silence about Melitian ascetics as a named, ongoing presence (compiler-mediated, per this source's own compiler screen)"
 name: "The Melitian schism as a persistent, doctrinally distinct rival ascetic movement [2A - ongoing/external]"
 kind: ongoing
-description: "The Melitians were a rival ascetic movement, separate from the Nicene church this world's sources come from.
+description: "The Melitians were a rival ascetic movement, separate from the Nicene church this world's own writings come from.
   Throughout their active life they occupied the same land and the same social world as this world's own Nicene
   community. They had their own ways of organizing.
 
 
-  Our Nicene sources say almost nothing about Melitian ascetics as a live, named rival. We read that silence as possibly meaningful, not neutral. The reason is Athanasius. He was the Melitian schism's most powerful opponent in the church.
+  Our Nicene writings say almost nothing about Melitian ascetics as a live, named rival. We read that silence as possibly meaningful, not neutral. The reason is Athanasius. He was the Melitian schism's most powerful opponent in the church.
 
 
   Much of our written picture of ourselves was produced under his influence. He wrote the Life of Antony for his own purposes, and in it Antony will have nothing to do with the Melitians. From both points we draw a conclusion of our own. This writing had reason not to dwell on Melitian ascetic communities as rightful partners in the same way of forming a life."

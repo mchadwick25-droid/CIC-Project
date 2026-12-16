@@ -90,7 +90,7 @@ description: '''the parts sung in Latin are interspersed here and there with Ger
 
   It grew from print as a medium, together with the laity''s need for assurance. It grew sharper when the German Testament became the target of Duke George''s ban, which was the territorial-princely force at work. Under the imperial force, it shifted into the Apology''s explicit two-level rule: Latin for learners, German for the people.
 
-  By 1543 it was corrupted at its own edge, as the hymns were "perverted the more they are printed" and had to be fenced in. That was print turned inward, the same force that first carried it. It was also the state of the parishes, an inner force the founder''s own testimony records late in this world''s life.'
+  By 1543 it was corrupted at its own edge, as the hymns were "perverted the more they are printed" and had to be fenced in. That was print turned inward, the same force that first carried it. It was also the state of the parishes, an inner force the founder''s own testimony tells of late in this world''s life.'
 manifestations:
 - '"the parts sung in Latin are interspersed here and there with German hymns, which have been added to
   teach the people" (AC 789-794)'

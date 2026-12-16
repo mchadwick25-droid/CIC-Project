@@ -34,7 +34,7 @@ use_note:
   not_for:
     - "a claim that the tension was resolved in favor of either model"
     - "a ranking of the rule above the elder or the elder above the rule"
-    - "the Apophthegmata's emphasis on obedience as independently verified here"
+    - "the Apophthegmata's emphasis on obedience as backed by any other teller here"
   years: {from: 320, to: 430}
   status: reviewed
 ---

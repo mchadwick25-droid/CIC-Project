@@ -47,7 +47,7 @@ description: "In some of this world's communities, a death for the name is read 
   completes a person's formation, and it is remembered each year. This is not true everywhere among
   them.
 
-  The evidence is thinner than for the stronger patterns. Inside this world
+  What we have is thinner than for the stronger patterns. Inside this world
   there are exactly two witnesses: Ignatius's own letters and the Martyrdom of
   Polycarp. Both come from Antioch and Asia Minor. Other patterns do depend on
   this one, but less than it first seems. The dependence runs mostly one way.
@@ -55,25 +55,22 @@ description: "In some of this world's communities, a death for the name is read 
   firm boundaries, not the reverse. The yearly remembrance of a martyr's death
   day, kept as a 'birthday,' is not yet part of this world's own worship.
 
-  It clearly shaped the particular people in the record. For an ordinary member, not a leader and not
+  It clearly shaped the particular people our texts show. For an ordinary member, not a leader and not
   facing death soon, that is far less certain. It explains the shape of Ignatius's writing well. It does
   not explain the Roman material at all: 1 Clement and Hermas show nothing like this devotion to
-  martyrs. It appears in two people's own experience, not across regions, communities, or kinds of
-  evidence.
+  martyrs. It appears in two people's own experience, not across regions, communities, or kinds of witness.
 
   It connects with leadership, the letter network, state pressure, and
   boundary-drawing. But all four links rest on single Ignatius passages, each
-  used for several links at once. That is not independent confirmation. No
+  used for several links at once. That is not a second voice backing it. No
   link with shared worship is shown, because this world's own worship is not
   yet organized around the yearly remembrance.
 
   With only two witnesses, both from Antioch and Asia Minor, the risk that this reflects a few voices rather than
-  common belief is high. This is the clearest case where the
-  evidence has to check the impression. The material is dramatic and easy to quote. It is easy to read
+  common belief is high. This is the clearest case where the texts have to check the impression. The material is dramatic and easy to quote. It is easy to read
   as the heart of this whole world's piety. But it recurs little and is not seen across places, and how
   typical it was is disputed and thinly supported. Treating it as central because it reads so vividly
-  would be exactly the mistake to avoid. Both witnesses come from Antioch and Asia Minor, and nothing
-  comparable survives from Rome. That is an absence of evidence, not proof that Rome lacked it."
+  would be exactly the mistake to avoid. Both witnesses come from Antioch and Asia Minor, and we have nothing comparable from Rome. That is an absence of texts, not proof that Rome lacked it."
 manifestations:
 - "Ignatius's own sustained self-presentation as one eager to be 'food for wild beasts' (Romans 4)"
 - "the community at Smyrna collecting Polycarp's bones as 'more precious than the most exquisite jewels' and marking his dies natalis (Martyrdom of Polycarp 18)"

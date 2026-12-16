@@ -30,18 +30,20 @@ relations:
 - type: associated-with
   target: pahc.contested.didache-dating
 positions:
-- "This world claimed apostolic origin openly and by name - 1 Clement traces a direct chain from Christ to the apostles to their own appointed successors; the Didache carries the apostles' own name in its very title."
-- "The claim is an assertion this world made about itself, not independent proof. Our own manual carries the apostles' name in its title, but we cannot say when it was written or by whom."
+- "Two of this world's texts claim apostolic origin openly. 1 Clement traces a chain from Christ to the apostles to the men they appointed. The Didache carries the apostles' name in its very title."
+- "The claim is an assertion those texts made about themselves. It is not proof. Our own manual carries the apostles' name in its title, but we cannot say when it was written or by whom."
 tensions:
 - "This world cannot prove its practices trace unbroken to the apostles the way a chain of custody could - what it has is its own claim to that continuity, made confidently and repeatedly, sitting alongside real, unresolved scholarly doubt about exactly how each specific text was actually produced."
-text: 'We said it plainly, and often: what we do goes back to the apostles. One of us traced it as a straight
-  line - Christ sent the apostles, the apostles appointed others after them, and so it continued. Our
-  own teaching manual carried the apostles'' name right in its title. But we will not pretend the claim
-  and the proof are the same thing. The claim is ours, made with full confidence. Whether it holds up
-  - when a text like our manual was actually written, and by whom - is a real, open question we cannot
-  close for you, because we cannot close it for ourselves.'
+text: >-
+  Two of our texts said it plainly: what we hand on goes back to the apostles. One of us traced it
+  as a straight line - Christ sent the apostles, the apostles appointed others after them, and so
+  it continued. Our own teaching manual carried the apostles' name right in its title. We cannot
+  say that every community among us spoke this way. But we will not pretend the claim and the
+  proof are the same thing. The claim is ours, made with full confidence. Whether it holds up -
+  when a text like our manual was actually written, and by whom - is a real, open question we
+  cannot close for you, because we cannot close it for ourselves.
 use_note:
-  means: "This world openly claimed its practices came from the apostles, while admitting the claim is its own assertion, not proof."
+  means: "Two of this world's texts openly claimed apostolic origin, while the claim is their own assertion, not proof."
   not_for:
     - "proof that this world's practices trace unbroken to the apostles"
     - "a claim that the twelve apostles wrote the Didache"

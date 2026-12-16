@@ -76,7 +76,7 @@ use_note:
   means: "The Bagai council of 394 condemned the Maximianist party in figurative language of shipwrecked, unburied bodies, as Augustine quotes it."
   not_for:
     - "a claim that anyone actually drowned or was physically killed"
-    - "a claim that the voted wording of the decree is attested independently of Augustine"
+    - "a claim that anyone but Augustine gives the voted wording of the decree"
     - "a claim that the condemned Maximianist bishops were never received back"
   years: {from: 394, to: 394}
   status: reviewed

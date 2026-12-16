@@ -25,7 +25,7 @@ name: Yazdegerd I's Accession and Formal Toleration (399) [3A-1 - ending/externa
 kind: ending
 description: 'With Yazdegerd I''s accession in 399 the Persian crown''s posture turns: after decades of
   persecution and fragile quiet, the church receives its first formal toleration - the hinge without which
-  the synod of 410 could not have met. No surviving text narrates what the end of the killing meant from
+  the synod of 410 could not have met. No text of ours narrates what the end of the killing meant from
   inside.'
 manifestations:
 - the succession from persecution through Qayyoma's quieter years to Isaac's patriarchate

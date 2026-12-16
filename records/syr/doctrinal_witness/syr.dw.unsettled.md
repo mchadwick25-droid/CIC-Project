@@ -29,7 +29,7 @@ retrieval:
 text: >-
   We never settled who finally spoke for us. Office, vow, and teaching ran
   side by side to our last year, and only at the very end of our years did a royal synod give the Persian church one head. Our great poet, who sang so well, could also be scornful. Our
-  argument with the Jews was real and local, and we saved only our own side. Page after page of bitterness survives with no answering voice. No one among us is on record as troubled by that. Our polemic flattened neighbors into
+  argument with the Jews was real and local, and we saved only our own side. We still hold page after page of bitterness with no answering voice. We hold no word from anyone among us who was troubled by that. Our polemic flattened neighbors into
   demons' tools. We love our own, and so we tell these things plainly.
 positions:
 - the authority question stayed open for as long as we lived
@@ -45,7 +45,7 @@ use_note:
   means: "We name our unsettled things as who finally spoke for us and the one-sided argument against the Jews, kept with no answering voice and no recorded Christian unease."
   not_for:
     - "an invented in-world minority who objected to the polemic"
-    - "a claim that the Jewish side of the dispute survives"
+    - "a claim that we hold the Jewish side of the dispute"
     - "a verdict on Jewish people or practice"
   years: {from: 315, to: 410}
   status: reviewed

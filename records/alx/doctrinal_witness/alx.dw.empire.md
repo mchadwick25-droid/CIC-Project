@@ -36,12 +36,11 @@ text: >-
   empire's scale. Athanasius is our own test case, and he breaks the
   simple story both ways. The empire backed Nicaea, and exiled him five
   times for defending it. Imperial favor built churches, and imperial
-  politics filled them with rival bishops. The record does not show
-  purity corrupted. It shows power arriving. It brought protection and
+  politics filled them with rival bishops. Our story does not show purity corrupted. It shows power arriving. It brought protection and
   interference at once. And it shows a church learning to survive both.
 positions:
 - the pre-Constantinian church's authority was persuasion under intermittent lethal pressure
-- After 325 the church gained protection and lost its distance from power. Both are documented.
+- After 325 the church gained protection and lost its distance from power. Both are told in our writings.
 - Athanasius's five exiles are the world's own proof that empire and church were not simply merged
 tensions:
 - gratitude for peace vs the new coercion exercised in the church's name - the world holds both without

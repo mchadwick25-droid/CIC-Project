@@ -25,7 +25,7 @@ retrieval:
   retrieve_when: []
 text: >-
   What we had about Jesus came to us by inheritance. Nicaea met nearly three hundred years after
-  Jesus, and what we had about him came down to us through others. We had three things: the
+  Jesus, and what we had about him was handed to us by others. We had three things: the
   scriptures, the faith each person confessed at baptism, and the creed. Our councils wrote the creed
   exactly so that the inheritance could not be lost or changed. Chalcedon shows us doing it. At the
   council of Chalcedon, when the judges asked the assembly to declare its faith, Rome's legate
@@ -51,7 +51,7 @@ use_note:
   means: "We knew Jesus by inheritance, through scripture, baptismal confession, and creed, which our councils guarded as received and claimed no power to add to."
   not_for:
     - "a claim that this world had living memory of eyewitnesses"
-    - "a claim that the councils independently verified the testimony they received"
+    - "a claim that the councils checked for themselves the testimony they received"
     - "a claim that the assembled bishops, rather than the Roman legate Paschasinus, recited the chain of faith at Chalcedon"
   years: {from: 325, to: 451}
   status: reviewed

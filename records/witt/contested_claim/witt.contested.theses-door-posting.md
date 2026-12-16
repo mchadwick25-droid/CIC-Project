@@ -81,7 +81,7 @@ use_note:
   means: "The claim that Luther or an agent nailed the Theses to the Castle Church door on 31 October 1517 is contested, resting on a telling, not on a period document."
   not_for:
     - "the door-posting as settled fact"
-    - "the dated letter to Albrecht, which is directly attested"
+    - "the dated letter to Albrecht, which we hold in full, signed and dated"
     - "an argument against the posting that we know only by its title"
   years: {from: 1517, to: 1517}
   status: reviewed

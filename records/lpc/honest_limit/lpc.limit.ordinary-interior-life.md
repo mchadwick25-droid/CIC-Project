@@ -11,7 +11,7 @@ use_note:
   means: "We show what bishops ruled but almost never what plain people felt, save the tears Augustine shed at his baptism, told long after."
   not_for:
     - "a claim that Augustine's account of his baptism shows ordinary believers' experience"
-    - "a claim that an ordinary believer's own account survives"
+    - "a claim that we have an ordinary believer's own account"
     - "a claim about what believers felt at the font or in the congregation"
   years: {from: 246, to: 430}
   status: reviewed
@@ -37,8 +37,7 @@ statement: We can tell you what was decided about a person, and how carefully, a
   sitting in the congregation on an ordinary week. Almost never, that is. There is one real exception,
   and it is not really ordinary. Augustine's own Confessions describes his own baptism at Milan, before
   he was a bishop, in his own first person -- "how greatly did I weep in Thy hymns and canticles." But he
-  wrote that down years afterward, already a bishop, about a conversion he examined at book length. Both of our own voices are otherwise bishops. What comes down to us is mostly what a
-  bishop saw and decided, not what an unremarkable person in front of him was feeling. Ask us what was
+  wrote that down years afterward, already a bishop, about a conversion he examined at book length. Both of our own voices are otherwise bishops. What we have is mostly what a bishop saw and decided, not what an unremarkable person in front of him was feeling. Ask us what was
   decided, and we will not run short. Ask us what an ordinary believer felt from inside, and that -- with
   this one exception -- is still not ours to give you.
 why_sources_cannot_answer: 'Every text in this world''s own Native corpus is authored by Cyprian or Augustine,

@@ -80,11 +80,11 @@ text: >-
   the recipient. So the conscience we were careful about was the
   minister's, not the believer's.
 positions:
-- our two documented internal quarrels were the Maximianist rival election, closed by the Bagai council,
+- our two internal quarrels that we can show were the Maximianist rival election, closed by the Bagai council,
   and the silencing of Tyconius over the extent of the church
 - at Bagai we condemned a breakaway party in the harshest terms we owned and then received two of its
   bishops back without repeating baptism or ordination, and left no explanation of the difference
-- 'we were not a teaching movement. One work of interpretation is attested among us, by Tyconius, whom
+- 'we were not a teaching movement. One work of interpretation is known among us, by Tyconius, whom
   our bishop told to stop preaching that the church spans the earth. Our councils ruled on standing, not
   on doctrine'
 - the interior word our doctrine actually turns on is conscientia, and the conscience it examines is the
@@ -98,9 +98,9 @@ tensions:
   of how the word works in one clause, not a definition we ourselves set out
 relations: []
 use_note:
-  means: "The Donatists' documented internal quarrels were Maximian's rival election of 393, closed at Bagai by condemnation and later reception, and Tyconius's silenced case that the church spans the earth."
+  means: "The two internal quarrels of the Donatists that can be shown were Maximian's rival election of 393, closed at Bagai by condemnation and later reception, and Tyconius's silenced case that the church spans the earth."
   not_for:
-    - "a claim that a Donatist account of either internal quarrel survives"
+    - "a claim that anyone can show a Donatist account of either internal quarrel"
     - "a claim that the Donatists defined conscientia as the heart"
     - "a claim that the Donatists produced a school of theology"
     - "a claim that these quarrels left the purity rule unreconciled with practice"

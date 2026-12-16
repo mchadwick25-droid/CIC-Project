@@ -38,14 +38,13 @@ description: >-
   Nazianzus gathered his own letters into a collection and put Basil's letters first. Gregory of
   Nyssa finished his brother's unfinished work. He also wrote the family's memorial, the Life of
   Macrina. Bishops and ascetics copied the circle's works through their letter networks. Someone in
-  the circle's orbit put together an anthology of Origen, the Philocalia. Who put it together has
-  not come down to you for certain. Opponents are known mainly through the replies that quote them.
+  the circle's orbit put together an anthology of Origen, the Philocalia. Opponents are known mainly through the replies that quote them.
   The sisterhood's teacher is known only through her brother's account. The ordinary brothers appear
   only as questions inside the Rules. We saw ourselves as handing down an inheritance. That
   inheritance was the fathers' faith, the founder's customs and the family's dead. So we wrote that
   way. A brother finished a brother's book. A friend praised a friend before the whole church.
   Letters were kept like deeds in a strongbox. We kept things as a household does. Where our view of
-  ourselves goes beyond the evidence, we say so.
+  ourselves goes beyond what we can show, we say so.
 manifestations:
 - Gregory Nazianzen gathering his own letter collection, with Basil's letters placed first (Letters LII-LIII)
 - Gregory of Nyssa completing his brother's unfinished works and writing the family's memorials (the Vita)

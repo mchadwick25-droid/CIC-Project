@@ -69,7 +69,7 @@ classification: primary
 description: >-
   Renunciation was ordered into a common life that faces the city. The household became a community.
   The community kept a guest-door, wealth was put on trial in famine, and the poor were treated as
-  bearers of the image. Our sources do not let us split the monastic life from love of the poor.
+  bearers of the image. What we wrote does not let us split the monastic life from love of the poor.
   They hold the two as one. This pull took in the radical ferment. The disorder at Gangra became the
   ordered brotherhood. It answered the famine with the poorhouse. It checked wealth through the
   homilies. It took each social force of the age and turned it into a shape for formation. In the
@@ -91,9 +91,9 @@ retrieval:
 use_note:
   means: "Renunciation was ordered into common life that faces the city, so that the monastic project and love of the poor form one pull."
   not_for:
-    - "the radicals' own aims, which survive only through their censors"
+    - "the radicals' own aims, which we know only through their censors"
     - "the ordered brotherhood as an unchallenged ideal, when it was one side of a quarrel"
-    - "the Rules as a record of any one house's actual daily life"
+    - "the Rules as an account of any one house's actual daily life"
   years: {from: 340, to: 379}
   status: reviewed
 ---

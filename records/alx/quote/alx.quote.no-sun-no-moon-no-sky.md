@@ -57,9 +57,8 @@ reading_card:
   source_says: The Spirit wove in some events that never happened, to make readers search; sunless days
     are one example.
   historians_conclude:
-    text: The construction record holds deep reading central to the literate tradition; Origen's worked-out
-      method is his own.
-    confidence: Dominant Modern Reconstruction
+    text: "Origen asks who with understanding would think the first days existed 'without a sun, and moon, and stars'. He says such details point to 'certain mysteries'. The English is from Rufinus's Latin."
+    confidence: Documented
   contributes: It shows hard passages taken as a call to read deeper.
   whose_view: Origen argues against literal readers in his own church; Nepos's churches later opposed
     allegorists.
@@ -72,8 +71,7 @@ reading_card:
   sources:
     setting: alx.source.origen-de-principiis, De Principiis IV.1, anf04
     source_says: alx.source.origen-de-principiis, De Principiis IV.1.15-16, anf04 lines 33683-33740
-    historians_conclude: alx.gravity.scripture-formative, body (systematized method Origen-concentrated,
-      caps at DMR); Build/worlds/alx/Doc_04_Gravity_Discovery.md §4 table (C1)
+    historians_conclude: "anf04 De Principiis IV.1.16 (lines 33725-33740)"
     contributes: alx.term.allegoria; alx.term.interpretation
     whose_view: alx.quote.no-sun-no-moon-no-sky, use_note.not_for; alx.contested.allegory-from-within,
       held_against

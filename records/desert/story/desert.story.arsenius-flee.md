@@ -38,7 +38,7 @@ use_note:
   not_for:
     - "Quoting the Latin triad flee, be silent, be still as Arsenius's own words or this telling's wording"
     - "Merging the two separate sayings, flee from men and flee and keep silence, into one"
-    - "Presenting his wider court biography, such as the tutor role, as verified here"
+    - "Presenting his wider court biography, such as the tutor role, as backed by any other teller here"
     - "Claiming more than the sayings themselves state"
   years: {from: 320, to: 430}
   status: reviewed

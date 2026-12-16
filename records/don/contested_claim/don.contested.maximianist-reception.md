@@ -40,7 +40,7 @@ relations:
 - type: associated-with
   target: don.gravity.rebaptism-boundary-marking
 claim: The mainstream (Primianist) Donatist party's own reception of returning Maximianist clergy without
-  repeating either ordination or baptism is decisive evidence that the two Donatist bodies shared one
+  repeating either ordination or baptism is a decisive sign that the two Donatist bodies shared one
   formation pattern all along -- proof the two bodies were never truly distinct communions, not merely a
   rhetorical embarrassment Augustine happened to exploit.
 held_against:
@@ -80,7 +80,7 @@ use_note:
   means: "Whether receiving Maximianist clergy without repeating ordination or baptism proves the two Donatist bodies were never distinct communions is contested; the reception itself is not."
   not_for:
     - "a claim that the reception proves the two bodies were never truly distinct communions"
-    - "a claim that a first-hand Maximianist or mainstream Donatist statement of the reception's justification survives"
+    - "a claim that a first-hand Maximianist or mainstream Donatist statement of the reception's justification can be shown"
   years: {from: 393, to: 411}
   status: reviewed
 ---

@@ -17,6 +17,9 @@ sources:
 - source_id: syr.source.aphrahat-select-demonstrations
   locus: "XVII.1 (cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, line 27100)"
   license: public-domain
+- source_id: syr.source.aphrahat-demonstrations-parisot
+  locus: XI, XII, XIII, XV, XVI, XVII, XVIII, XIX and XXI (the scope of the same argument; the quoted line itself is verified in the NPNF text above)
+  license: public-domain
 text: a reply against the Jews, who blaspheme the people gathered from among the Gentiles
 modern_rendering: >-
   This is a reply against the Jews, who blaspheme the people gathered from
@@ -29,10 +32,9 @@ modern_lens_note: >-
   his own church. He casts the Jews who lived beside it as its accusers,
   and he writes to answer them. Only his side survives. No Jewish reply
   from that time and place was kept, and no Christian of this world is on
-  record objecting to his words. This line is the one directly checked
-  against the source. Scholars trace the same argument across about four
-  of his Demonstrations and in Ephrem too, but that wider pattern is not
-  yet fully verified here. It was a real argument between neighbors in
+  record objecting to his words. This line is the one directly quoted
+  here. The same argument runs across at least nine of his Demonstrations
+  (XI to XIII, XV to XIX and XXI, read in Parisot's Latin) and in Ephrem too. It was a real argument between neighbors in
   the fourth century. It stands as a fault in the record this world left,
   not as a verdict on Jewish people or practice today.
 retrieval:
@@ -44,7 +46,7 @@ retrieval:
 use_note:
   means: "Aphrahat opens Demonstration XVII, written in Persia in 344, by framing it as a reply against Jews who, he says, blaspheme the church gathered from the Gentiles."
   not_for:
-    - "a claim that Jewish neighbors actually said what Aphrahat alleges, since no Jewish reply survives"
+    - "a claim that Jewish neighbors actually said what Aphrahat alleges, since we hold no Jewish reply"
     - "a verdict on Jewish people or Jewish practice"
     - "a claim that this one line establishes the full extent of the polemic across his other Demonstrations"
   years: {from: 344, to: 344}

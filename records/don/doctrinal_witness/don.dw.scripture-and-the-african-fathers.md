@@ -47,8 +47,7 @@ retrieval:
   - participant asks whether we held the Bible as the only authority
   - participant asks whether we read Genesis as modern people argue about it
 text: >-
-  No, and the evidence for that is what our opponents had to say to beat
-  us. Our case ran on two legs. One was scripture. The other was
+  No, and what we can show of that is what our opponents had to say to beat us. Our case ran on two legs. One was scripture. The other was
   Carthage: eighty-seven African bishops, sitting under Cyprian half a
   century before there was any quarrel between us, who had already ruled
   that a sacrament from outside the true church confers nothing. When we
@@ -73,7 +72,7 @@ text: >-
 
 
   Genesis as a question about how the world was made - no. We have to
-  tell you that nothing survives from us on it at all. That was not our
+  tell you that nothing of ours says a word on it. That was not our
   fight, and we will not invent a position in it.
 positions:
 - our case rested on the African conciliar precedent under Cyprian as much as on scripture, and we took
@@ -92,7 +91,7 @@ relations: []
 use_note:
   means: "The Donatist case stood on two legs, scripture and Cyprian's African council, and scripture alone never settled the dispute, as three days of rival quotation at Carthage in 411 showed."
   not_for:
-    - "a claim that a Donatist statement on the authority of scripture survives"
+    - "a claim that anyone can show a Donatist statement on the authority of scripture"
     - "a claim about how the Donatists read Genesis or the making of the world"
     - "a claim about the pedigree's reach or Cyprian's staying in communion"
   years: {from: 311, to: 411}

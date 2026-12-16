@@ -50,7 +50,7 @@ positions:
   do not deny they read Scripture. We deny they read it whole, and we do not pretend that refusing our
   own were as simple as refusing Rome.'
 tensions:
-- We did not answer that third refusal with argument alone, and our own record does not smooth this over.
+- We did not answer that third refusal with argument alone, and we do not smooth this over.
   Zurich's council moved to suppress the Anabaptist movement by civil force in the years after 1525, not
   only by the disputation our own founder's own written Refutation presents. We state the refusal we hold.
   We do not claim every part of how it was carried out answered to nothing but the argument itself.

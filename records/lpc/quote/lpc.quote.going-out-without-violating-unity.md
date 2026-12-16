@@ -40,7 +40,7 @@ claim_guards:
 - 'The discipline in this passage is tied to rank: the sentence before it says going out is done ''according
   to each one''s grade and condition'' (NPNF line 15205). The passage does not give every hearer the same
   power to discipline, and must not be read as if it did.'
-- The passage quotes 'go ye out from thence' without its source and without the reading it answers; it
+- The passage quotes 'go ye out from thence' without naming where it comes from and without the reading it answers; it
   does not name the Donatists, and the Isaiah context must not be omitted when it is told.
 - The passage does not show bishops disagreeing with bishops.
 relations:

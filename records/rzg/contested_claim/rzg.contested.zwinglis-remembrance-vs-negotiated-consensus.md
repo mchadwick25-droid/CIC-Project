@@ -39,18 +39,18 @@ held_against:
   one way or the other, and Doc_04''s own gravity discovery states plainly that ''the degree to which
   the Consensus''s own formula softens or modifies Zwingli''s own original emphasis... is this document''s
   own interpretive judgment, not an inherited finding.'''
-concedes: 'This world''s own vendored record does not adjudicate which reading is correct, and this claim
+concedes: 'None of our own texts decides which reading is correct, and this claim
   itself is this world''s own stated preference, not a settled finding. What is not in question: both
   texts are genuinely ours, both are directly quoted and dated, and the institutional/textual separation
   between them (1523 and 1549, Zurich alone and both cities together) is real. We hold both because both
-  are true of our own record, without needing to decide which one finally speaks for us.'
+  are true of what we wrote, without needing to decide which one finally speaks for us.'
 divergence_partners: []
 use_note:
   means: The Reformed side claims the 1549 Consensus Tigurinus deepens and completes Zwingli's 1523 remembrance
     doctrine rather than replacing it.
   not_for:
   - a claim that the 1549 statement marks a real theological shift away from Zwingli
-  - a claim that our sources settle which reading is correct
+  - a claim that anything we hold settles which reading is correct
   years:
     from: 1523
     to: 1650

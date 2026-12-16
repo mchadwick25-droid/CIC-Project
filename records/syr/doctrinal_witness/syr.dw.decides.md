@@ -15,13 +15,19 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.aphrahat-select-demonstrations
-  locus: X (Of Pastors); the Demonstration 14 synodal-letter tradition
+  locus: X (Of Pastors)
+  license: public-domain
+- source_id: syr.source.aphrahat-demonstrations-parisot
+  locus: XIV (the exhortation written in the bishops' name to the church of Seleucia and Ctesiphon, 344), sections 1, 10, 13, 22 and 25
   license: public-domain
 - source_id: syr.source.ephrem-nisibene-hymns
   locus: I-XXI (the bishops' line remembered)
   license: public-domain
 - source_id: syr.source.socrates-historia-ecclesiastica
-  locus: VII.8 (the synod's door opened at the close)
+  locus: VII.8 (Marutha's embassy; the king's leave to build churches; the chapter names no synod)
+  license: public-domain
+- source_id: syr.source.bar-hebraeus-chronicon-ecclesiasticum
+  locus: the entry on Isaac (the synod of 410, held with Marutha present) and the editor's note on the vacancy after Barba'shmin (about twenty years by the Acts, longer by Elias of Nisibis)
   license: public-domain
 retrieval:
   tier: 2
@@ -34,14 +40,15 @@ relations:
   target: syr.gravity.authority-ambiguity
 text: >-
   The right to decide disputed belief was still being worked out among us, and
-  our record shows the working. There were bishops - Nisibis remembered its line of them with love, and our tradition remembers that one of them sat at the great council of Nicaea.
+  we can see the working in how we lived. There were bishops - Nisibis remembered its line of them with love, and our tradition remembers that one of them sat at the great council of Nicaea.
   There were synods: the sage himself drafted a letter in the name of
-  assembled bishops and clergy. There were teachers whose word carried because
-  their teaching held. But no settled machinery stood over the whole. The
-  Persian bishops fought over their own chief's claim to first place. The
-  persecution left the chief seat empty for twenty years. And only at the very
-  end of our years did a synod under royal protection give the Persian church
-  a settled order. In practice, disputed belief was met with teaching, with
+  assembled bishops and clergy. He wrote it in the year 344 to the church of
+  Seleucia and Ctesiphon. It warns its leaders against pride, envy and
+  quarreling. There were teachers whose word carried because
+  their teaching held. But no settled machinery stood over the whole. They say the persecution left the chief seat empty for about twenty years.
+  Some count it longer. And only at the very end of our years did a
+  synod under the king's protection give the Persian church a settled order.
+  In practice, disputed belief was met with teaching, with
   answers in writing, and with our own boundary - not with a standing court.
 positions:
 - 'episcopal authority was real: local bishops, occasional synods, one bishop at Nicaea'
@@ -51,7 +58,7 @@ positions:
 tensions:
 - whether the sage himself held office is unknown, and the Persian hierarchy's early shape is knowable
   only through later tradition - both stay open
-- '''how do we know how that worked'' - thinly: the record is teaching texts and later chronicle, not
+- '''how do we know how that worked'' - thinly: we have teaching and letters, not
   minutes'
 use_note:
   means: "We say the right to settle disputed belief lay unsettled among bishops, occasional synods and trusted teachers until a royally protected synod at the end of our years."

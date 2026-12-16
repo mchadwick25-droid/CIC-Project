@@ -66,7 +66,7 @@ retrieval:
   - "participant asks about the meaning of the word agennetos - retrieve cappadocian.term.agennetos instead"
   - "participant asks about the defeated Homoian court church's silence - retrieve cappadocian.contested.homoian-nicene-reversal instead"
 use_note:
-  means: "Whether our summary of Eunomius' agennetos argument is fair is open, because most of his position reaches you only through his refuters."
+  means: "Whether our summary of Eunomius' agennetos argument is fair is open, because we have most of his position only through his refuters."
   not_for:
     - "Eunomius' own words as given by this world's summary of him, which is hostile paraphrase"
     - "Basil's Against Eunomius as a checked primary text, when only a scholarly summary and one short letter are held"

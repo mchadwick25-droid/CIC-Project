@@ -74,12 +74,11 @@ text: >-
   boy.
 
 
-  Nothing survives on tithing or on how we decided what to give. Money
+  Nothing of ours tells of tithing or of how we decided what to give. Money
   moved among us - a wealthy woman's silver is said to have bought a
   consecration, a bishop left the church's whole treasury with laymen
   and an inventory with an old woman, a fuller is said to have paid
-  twenty pieces to be made a priest - but every one of those reaches you
-  inside an accusation of corruption, and none of it is a rule about
+  twenty pieces to be made a priest - but every one of those is told inside an accusation of corruption, and none of it is a rule about
   giving.
 
 
@@ -94,7 +93,7 @@ positions:
   and imperial legislation was written specifically against it
 - we cannot say whether infants were baptized among us; what we can show is that unbaptized young catechumens
   were present in our congregations
-- nothing survives of any rule of giving among us, and what money there is in our record comes out of
+- no rule of giving among us is in our hands, and the money we hear of comes out of
   corruption proceedings rather than out of teaching
 tensions:
 - the one figure among us reported to have expounded the Apocalypse is the interpreter our own council

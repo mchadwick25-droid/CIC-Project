@@ -103,7 +103,7 @@ use_note:
   - >-
     the father's examination and withholding of food as domestic abuse
   - "the catechism's content apart from its household setting"
-  - "the prescribed routine as attested practice, since we hold the prescription only"
+  - "the prescribed routine as what households actually did, since we hold the prescription only"
   years:
     from: 1529
     to: 1546

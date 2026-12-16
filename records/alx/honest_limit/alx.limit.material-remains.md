@@ -18,7 +18,7 @@ sources:
   locus: II-III (daily-life instruction without architecture)
   license: public-domain
 statement: >-
-  Little that we built, buried or carved has come down to show you. Our own writings
+  We cannot show you what we built, buried or carved. Our own writings
   describe souls and books far more than rooms and walls.
 why_sources_cannot_answer: Alexandria's own Christian archaeology for this window is famously meager (continuous
   rebuilding; coastal subsidence), and the world's literary sources rarely describe physical meeting places.
@@ -31,10 +31,10 @@ relations:
 - type: associated-with
   target: alx.quote.couches-and-trenchers-and-bowls
 use_note:
-  means: "Alexandria's Christian meeting places left little physical trace and the sources describe souls and books more than rooms, so the look of our meeting places cannot be told."
+  means: "Our writings describe souls and books more than rooms, and nothing of our meeting places can be shown, so their look cannot be told."
   not_for:
-    - "describing buildings or meeting rooms as if attested"
-    - "claiming papyrus evidence from Egyptian towns as part of this world's account"
+    - "describing buildings or meeting rooms as if our writings described them"
+    - "claiming papyri from Egyptian towns as part of this world's account"
     - "inferring layouts or locations of meeting places"
   years: {from: 150, to: 400}
   status: reviewed

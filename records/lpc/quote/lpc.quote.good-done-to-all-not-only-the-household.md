@@ -11,7 +11,7 @@ use_note:
   means: "Pontius says plague relief in Carthage reached all, not only believers, and outdid what is told of Tobias."
   not_for:
     - "a claim about who received help, how much, or whether persecutors were among them"
-    - "a claim that any source outside Pontius describes the relief"
+    - "a claim that any text outside Pontius describes the relief"
     - "a claim that Tobias is anyone other than Tobit of the Book of Tobit"
   years: {from: 246, to: 258}
   status: reviewed

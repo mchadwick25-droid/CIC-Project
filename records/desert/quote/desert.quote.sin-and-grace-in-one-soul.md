@@ -40,7 +40,7 @@ relations:
 use_note:
   means: "A Macarian homily of uncertain authorship says a soul dying with both sin and grace in it goes where its mind aims and its love is."
   not_for:
-    - "a desert elder's own words, when the Macarius ascription rests on no external evidence"
+    - "a desert elder's own words, when nothing outside backs the Macarius ascription"
     - "settled desert or church teaching"
     - "reassurance that the struggle does not matter, when it says hating the war is one's own part"
   years: {from: 380, to: 430}

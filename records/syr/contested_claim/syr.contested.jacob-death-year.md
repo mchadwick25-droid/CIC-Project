@@ -38,7 +38,7 @@ concedes: Jacob's episcopate from c. 309, his presence at Nicaea in 325, and his
   date is to be silently adopted.
 divergence_partners: []
 use_note:
-  means: "The claim that Jacob of Nisibis's death year is settled is contested, since our sources give 338 in one account and 350 in another."
+  means: "The claim that Jacob of Nisibis's death year is settled is contested, since one account gives 338 and another gives 350."
   not_for:
     - "a claim that Jacob died in 338"
     - "a claim that Jacob died in 350"

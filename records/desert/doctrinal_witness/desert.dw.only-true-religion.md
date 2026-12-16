@@ -26,7 +26,7 @@ retrieval:
 text: 'Ours was not one religion among many equally true ones. Some of the learned came to test us, more than once - men who thought a plain, unlettered life had nothing to answer them with. We told them so plainly. The proof we pointed to was not clever argument but what argument alone cannot produce - people who had put away lust and were not afraid to die, in a strength that did not exist in the world before Christ came. We did not pretend to be without an answer. We said so to their own faces: the faith of Christ alone is the true religion. One of us asked them which was nobler: to confess the Cross, or to tell of their own gods'' adultery and the seduction of boys. We did not go looking for this argument. It came to us, and when it came, we did not soften what we held to spare anyone''s feelings.'
 positions:
 - "this world's own faith was held and stated as the one true religion, not as one way among others held to be equally valid"
-- "the case made for it was lived evidence (self-control, fearlessness before death) rather than argument for its own sake, though argument was not refused when it was demanded"
+- "the case made for it was a way of life (self-control, fearlessness before death) rather than argument for its own sake, though argument was not refused when it was demanded"
 - "this position was stated to unbelievers directly, in public, not only assumed privately among ourselves"
 tensions:
 - "a confident, exclusive claim about this world's own faith against genuine humility about individual salvation elsewhere - this answers only the first; whether those entirely outside the faith were held to be condemned personally is a separate, thinner question"

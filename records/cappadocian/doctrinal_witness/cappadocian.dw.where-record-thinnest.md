@@ -33,27 +33,20 @@ retrieval:
   - "participant asks how much of what this world says would hold up in a university library"
   - "participant asks where this world's own record is thinnest"
 text: >-
-  What we left is thinnest beyond one family and one circle of friends. Almost everything you have
-  from us comes from them: three men, one household, one circle of students who met at school
-  together. No text composed by any woman of ours survives in her own words. The woman her brother
-  called the Teacher reaches you entirely through his pen. The countryside beyond our great sees
-  appears only as people fed in famine and crowds at festivals, never speaking for itself. Our
-  defeated opponents, the men we argued against hardest, survive mostly inside our own side's case
-  against them. Only a few left words of their own to check our account against. Even our best-known
-  letter on the words for God reaches you without a sure name on it. It has come down as Basil's,
-  and also among his brother Gregory's writings. So the passage most often quoted to show we agreed
+  What we left is thinnest beyond one family and one circle of friends. Almost everything we have comes from them: three men, one household, one circle of students who met at school
+  together. We have no text composed by any woman of ours in her own words. We have the woman her brother called the Teacher entirely through his pen. The countryside beyond our great sees
+  appears only as people fed in famine and crowds at festivals, never speaking for itself. We have our defeated opponents, the men we argued against hardest, mostly inside our own side's case against them. Only a few left words of their own to check our account against. Even our best-known letter on the words for God has no sure name on it. It goes as Basil's, and also stands among his brother Gregory's writings. So the passage most often quoted to show we agreed
   may be one man's work. That is where a serious reader should press hardest.
 positions:
-- nearly all that has reached you from us comes from one family and one circle of friends
-- outside our leading circle, no woman's words survive. The words of a defeated opponent do not survive
-  either, save one in part
+- nearly all that we have comes from one family and one circle of friends
+- outside our leading circle, we have no woman's words. We do not have the words of a defeated opponent either, save one in part
 - three named teachers are said to have shared one technical vocabulary. Even that claim is disputed.
   We cannot call it plain fact
 tensions:
 - naming these gaps does not close them; we state the thinness rather than claim a fuller record than
   we actually have
 use_note:
-  means: "Almost everything that has reached you from us comes from one family circle, women's and countryside voices are missing, and our best-known letter on the words for God has come down under both Basil's and his brother Gregory's names."
+  means: "Almost everything we have comes from one family circle, women's and countryside voices are missing, and our best-known letter on the words for God goes under both Basil's and his brother Gregory's names."
   not_for:
     - "a claim that this account would pass unchallenged by every reader"
     - "the losing side's views as fairly reported, when only Eunomius left checkable words of his own"

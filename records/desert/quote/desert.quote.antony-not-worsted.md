@@ -43,7 +43,7 @@ use_note:
   not_for:
     - "the scene as a neutral factual report of a supernatural event"
     - "the demons' beast shapes as primitive superstition with nothing to say"
-    - "Antony's words as independently attested speech outside Athanasius's Vita"
+    - "Antony's words as speech known from any writing outside Athanasius's Vita"
   years: {from: 356, to: 362}
   status: reviewed
 ---

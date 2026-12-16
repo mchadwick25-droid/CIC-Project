@@ -1680,6 +1680,9 @@ _UNVOICED_FIELDS = {("quote", "text"), ("story", "text")}
 # dated name or project language the rendering itself adds is a breach.
 _SOURCE_VOICE_FIELDS = {("quote", "modern_rendering")}
 _SOURCE_VOICE_FAMILIES = frozenset({"gazetteer", "modern_term", "year", "century", "modern_church", "modern_scholar", "project_language"})
+# Guard text compiles into the voice's prompt, so the voice can repeat it:
+# no build words, and no talk of evidence as an archivist would speak of it.
+_GUARD_FAMILIES = frozenset({"project_language", "record_talk"})
 
 
 def horizon_fields(record_type: str) -> list[str]:
@@ -1707,6 +1710,9 @@ def _voiced_texts(record: dict, field: str) -> list[str]:
         return [t.get("text") or "" for t in record.get("exchange") or [] if isinstance(t, dict) and t.get("speaker") == "representative"]
     if field == "thin_topics.note":
         return [t.get("note") or "" for t in record.get("thin_topics") or [] if isinstance(t, dict)]
+    if field == "flavor_notes":
+        # The compiler hands the voice each note's text under "How we word things".
+        return [n.get("note") or "" for n in record.get("flavor_notes") or [] if isinstance(n, dict)]
     if field == "setting":
         setting = record.get("setting")
         return [str(v) for v in setting.values() if isinstance(v, str)] if isinstance(setting, dict) else []
@@ -1726,7 +1732,8 @@ def gate_horizon(records, fleet, registry) -> list[str]:
     """A voiced record speaks only from inside the world's own time: no
     dated event, modern term, year or century after the window's end, no
     narration of what came later, no present-day framing, no modern church
-    or modern scholar, and no project language (engine.m1.horizon,
+    or modern scholar, no project language, and no talk of its own evidence
+    as a modern archivist would speak of it (engine.m1.horizon,
     engine/m1/data/horizon_definition.yaml). Its use note's meaning is read
     too, since the evidence block gives it to the voice."""
     from .horizon import dated_terms, horizon_breaches
@@ -1750,11 +1757,11 @@ def gate_horizon(records, fleet, registry) -> list[str]:
         # (engine.m2.builders._guard_section and _record_limits, engine.m4.evidence.limit_lines):
         # it may name the thing it keeps out, but never in the build's words.
         for field, texts in _guard_texts(r):
-            breaches = [b for text in texts for b in horizon_breaches(text, None) if b["family"] == "project_language"]
+            breaches = [b for text in texts for b in horizon_breaches(text, None) if b["family"] in _GUARD_FAMILIES]
             if breaches:
                 named = ", ".join(dict.fromkeys(f"{b['family']}: '{b['match']}'" for b in breaches))
-                findings.append(f"{rid}.{field}: guard text uses the build's own words ({named}); "
-                                "write the limit in plain words, and move a pointer to another record into retrieval.prefer_instead")
+                findings.append(f"{rid}.{field}: guard text uses the build's own words or speaks of evidence as an archivist would ({named}); "
+                                "write the limit in plain words, as the world's own people would say it, and move a pointer to another record into retrieval.prefer_instead")
     return findings
 
 

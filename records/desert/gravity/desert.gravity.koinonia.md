@@ -60,7 +60,7 @@ use_note:
   not_for:
     - "Applying koinonia to solitary or semi-solitary monks"
     - "Presenting it as the organization of the whole world"
-    - "Presenting Rule detail as verified when it reaches us only at second hand"
+    - "Presenting Rule detail as first-hand when we have it only at second hand"
   years: {from: 318, to: 430}
   status: reviewed
 ---

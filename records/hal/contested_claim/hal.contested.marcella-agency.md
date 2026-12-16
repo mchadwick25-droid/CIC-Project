@@ -35,9 +35,9 @@ concedes: Documented that Jerome makes this specific claim, in detail, about a w
 divergence_partners:
 - hal.source.jerome-ep127
 use_note:
-  means: "The claim that Marcella exercised independent female exegetical authority is contested, since only Jerome's post-mortem obituary attests it."
+  means: "The claim that Marcella exercised independent female exegetical authority is contested, since only Jerome's obituary of her, written after her death, tells of it."
   not_for:
-    - "presenting Marcella's consulted authority as documented fact"
+    - "presenting Marcella's consulted authority as settled fact"
     - "denying her scriptural learning, which his letters independently show"
     - "generalizing from Marcella to women's authority in this world"
   years: {from: 385, to: 410}

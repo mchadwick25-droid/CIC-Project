@@ -23,7 +23,7 @@ from engine.prose import sentences
 REASON_ABSENCE_UNSUPPORTED = "states an absence that no record it cites states"
 REASON_ABSENCE_SCOPE = "states an absence wider than the record it cites keeps"
 
-R26_SENTENCE = "our record doesn't mention that christian tradition"
+R26_SENTENCE = "we have no word of our own about that christian tradition"
 
 _CUES = tuple(
     re.compile(pattern, re.IGNORECASE)

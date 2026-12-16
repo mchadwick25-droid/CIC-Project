@@ -59,7 +59,7 @@ text: >-
   checkable fact. Basil himself appealed to the Thaumaturgan inheritance as
   a living authority in his own day, which is real evidence we actually
   leaned on the legend, whatever its underlying facts.
-absent_detail: "Nothing survives in Gregory Thaumaturgus's own voice describing these events; the seventeen-to-seventeen figures are not census data and are not treated as such here."
+absent_detail: "We have nothing in Gregory Thaumaturgus's own voice describing these events; the seventeen-to-seventeen figures are not census data and are not treated as such here."
 modern_contrast: >-
   A modern reader might hear "seventeen Christians became seventeen
   pagans" as an attempted historical statistic. This world's own record
@@ -70,7 +70,7 @@ use_note:
     in his city of Neocaesarea and left seventeen pagans, which evidences a founding legend.
   not_for:
   - census data on conversion
-  - events in Thaumaturgus's own voice, since none survive
+  - events in Thaumaturgus's own voice, since we have none
   - the night vision of the creed as history
   - Basil's grandmother's teaching
   years:

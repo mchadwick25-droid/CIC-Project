@@ -21,7 +21,7 @@ sources:
 - source_id: ijc.source.sozomen-he
   locus: VII.4 (law addressed to whole populations, experienced how - unrecorded)
   license: public-domain
-claim: "Our sources keep a Christianity of office and law. Ordinary Christians in Rome, Milan, and Constantinople lived that same faith. The shape of our sources matches the shape of the church."
+claim: "What we wrote down is a Christianity of office and law. Ordinary Christians in Rome, Milan, and Constantinople lived that same faith. The shape of what we wrote matches the shape of the church."
 held_against:
 - Every Native voice in the record is a bishop, an emperor, a court, or their circle; no ordinary
   believer's own testimony to ANY event in this window survives in this world's base
@@ -37,7 +37,7 @@ concedes: 'Confirmed for the office-holding, literate, urban actors the record a
   invention.'
 divergence_partners: []
 use_note:
-  means: "On one reading, the juridical, office-centered Christianity the record preserves was also what ordinary Christians lived; the record's silence on their lives leaves this open."
+  means: "On one reading, the juridical, office-centered Christianity we wrote down was also what ordinary Christians lived; we wrote nothing of their lives, so this stays open."
   not_for:
     - "a claim about how ordinary believers received the laws and canons addressed to them"
   years: {from: 312, to: 451}

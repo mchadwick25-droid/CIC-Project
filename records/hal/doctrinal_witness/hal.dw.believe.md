@@ -50,7 +50,7 @@ use_note:
   means: "This witness holds that people of divided or broken faith, such as Jerome in his dream and the remarried Fabiola, were received rather than turned away."
   not_for:
     - "a claim that this world was gentle in exhortation; the same hand scalded the lax"
-    - "a claim that everyone who sought restoration received it; only the advocate's success stories survive"
+    - "a claim that everyone who sought restoration received it; we have only the advocate's success stories"
     - "a claim that belief was not expected of those received"
   years: {from: 384, to: 400}
   status: reviewed

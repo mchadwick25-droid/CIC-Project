@@ -101,8 +101,7 @@ description: >-
   beginner in the ascetic life feels (Conf. XI.6) - not an expectation about the end of the world at
   all.
 
-  This gravity is well attested wherever it appears, but it organizes far less of our founding
-  writings than the strength of that evidence might suggest: it is Salvian's own entire book, and it
+  This gravity is stated plainly wherever it appears, but it organizes far less of our founding writings than that plain statement might suggest: it is Salvian's own entire book, and it
   supplies Vincent's stated occasion for writing, but in Sulpitius and Cassian it shows up more as a
   recurring note than as something that shapes the whole.
 

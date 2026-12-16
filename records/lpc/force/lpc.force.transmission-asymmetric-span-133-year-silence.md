@@ -27,7 +27,7 @@ relations:
 name: 'Transmission: an Unevenly Attested Span and a 133-Year Silence'
 kind: ending
 description: >-
-  Our closing decades are much better attested than our opening ones. Between our two bishops lies a silence
+  Our closing decades are told in far more writings than our opening ones. Between our two bishops lies a silence
   of roughly 133 years, from Cyprian's martyrdom to Augustine's ordination. We have read no voice of ours
   continuous with Cyprian's ordinary pastoral mode that dates from within that gap. Nine sermons that
   may come from those years are not yet read, and a manuscript names one of them as a sermon of Optatus
@@ -53,8 +53,7 @@ description: >-
   not fill the silence from them.
 
 
-  Third, some of our concerns appear in one phase only, and that may reflect what has come down to us
-  as well as how we lived. Penitential discipline and the confessor-versus-bishop tension are attested
+  Third, some of our concerns appear in one phase only, and that may reflect what we hold as well as how we lived. Penitential discipline and the confessor-versus-bishop tension are found
   only in the first phase. The concern with grace and human incapacity shapes only the second. Each of
   these limits rests on a positive check, not on silence.
 manifestations:

@@ -55,7 +55,7 @@ use_note:
   means: "Sulpitius, in his own voice in the Sacred History, states Martin's position that expulsion sufficed for the heretics and that a secular judge in a church cause was unheard of."
   not_for:
     - "a separate witness from the other passage, which carries the same sentence"
-    - "independent corroboration of the Dialogues' Treves account, when both come from the same author"
+    - "the Dialogues' Treves account as backed by any other teller, when both come from the same author"
     - "a claim that Martin thought the condemned were not heretics"
   years: {from: 397, to: 406}
   status: reviewed

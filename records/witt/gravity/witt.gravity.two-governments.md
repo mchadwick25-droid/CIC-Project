@@ -120,13 +120,11 @@ description: 'The temporal sword is ordained by God and is to be obeyed "save on
   means a territorial ruler. Under the territorial princes it changed direction three times: in 1520 the princes
   were summoned as priests, in 1523 came the limit of obedience, and in 1530 the princes stood as confessors.
 
-  Popular uprising intensified it in 1521-22. Its climax, in 1525, reaches us through the founder''s own writings,
+  Popular uprising intensified it in 1521-22. We have its climax, in 1525, through the founder''s own writings,
   not through a text of the war itself. In 1530 the movement''s own radicals reshaped it: Article XVI names the
   Anabaptists as the reason civil office must be affirmed.
 
-  In the confessional and territorial change at the end of the period, its princes-as-confessors side is attested
-  at the Diet. Its legal settlement of 1555 lies outside every text we hold. Its hardest test, in 1525, reaches
-  us only through the founder''s own writings of that year.'
+  In the confessional and territorial change at the end of the period, its princes-as-confessors side is shown at the Diet. Its legal settlement of 1555 lies outside every text we hold. We have its hardest test, in 1525, only through the founder''s own writings of that year.'
 manifestations:
 - '"these people need no secular sword or law. And if all the world were composed of real Christians...
   no prince, king, lord, sword, or law would be needed" (v3 12139-12191)'
@@ -143,7 +141,7 @@ use_note:
   not_for:
     - "the word 'kingdom' as one settled system across the founder's career, which is contested"
     - "the obedience limit as a general right of resistance"
-    - "the 1525 Peasants' War itself as told from a text of the war (we hold the founder's 1525 writings; the war is known to us only from a source several steps removed)"
+    - "the 1525 Peasants' War itself as told from a text of the war (we hold the founder's 1525 writings; we know the war only from a telling several steps removed)"
     - "the term-level definition"
   years: {from: 1520, to: 1531}
   status: reviewed

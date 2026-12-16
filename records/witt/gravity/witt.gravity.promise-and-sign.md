@@ -94,7 +94,7 @@ description: 'The sacrament is God''s own promise joined to an element and recei
   Article XXIV. It accounts too for the world''s boundary against those who read the Supper differently, which is
   carried by the bodily presence in the Supper.
 
-  It lasts from 1519 to 1531, with a documented shift inside the world. In 1520 the logic was to abolish. In 1522
+  It lasts from 1519 to 1531, with a shift inside the world that our own texts show. In 1520 the logic was to abolish. In 1522
   the question was pace. By 1530 the Mass is "retained." We hold no service order of our own.
 
   It grew from the refusal of the inherited system of seven sacraments and of the mass as a sacrifice. Papal pressure

@@ -65,7 +65,7 @@ relations:
 use_note:
   means: "A council did not vote Jesus into being God; councils wrote down what baptism and doxology already confessed."
   not_for:
-    - "proof of every bishop's motive or vote, which the record says it cannot show"
+    - "proof of every bishop's motive or vote, which we cannot show"
     - "Basil's account of the accusation itself"
     - "a claim that no one in the church held a different creed before 381"
   years: {from: 325, to: 381}

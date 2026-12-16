@@ -41,7 +41,7 @@ relations:
 - type: associated-with
   target: desert.story.sarapion-anthropomorphite
 use_note:
-  means: "Cassian records Abbot Sarapion of Scete crying that they have taken away his God, after losing the bodily image of God he prayed before."
+  means: "In Cassian, Abbot Sarapion of Scete cries that they have taken away his God, after losing the bodily image of God he prayed before."
   not_for:
     - "a transcript, when it is Cassian's literary reconstruction"
     - "the Abbot Serapion of Conference V, a different elder"

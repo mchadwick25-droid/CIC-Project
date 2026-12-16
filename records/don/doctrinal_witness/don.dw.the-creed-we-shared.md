@@ -57,8 +57,7 @@ retrieval:
   - participant asks whether we would call Jesus our personal Lord and Savior
 text: >-
   Father, Son and Holy Spirit, one God - we held that as plainly as the
-  men we spent a century fighting held it. No creed of ours survives, so
-  we cannot show you our words.
+  men we spent a century fighting held it. No text of ours gives our creed, so we cannot show you our words.
   For most of a century our opponents called us schismatics, not
   heretics, because no one charged us with a different creed. By about 400
   Augustine was calling us heretics, and he said why: our separation
@@ -73,8 +72,7 @@ text: >-
   question of who had the right to say the words at all.
 
 
-  Nobody among us wrote down, for or against, whether he died to take our punishment, in our place, for our sins. Our whole surviving
-  argument is about one thing - whose hand may give what the church
+  Nobody among us wrote down, for or against, whether he died to take our punishment, in our place, for our sins. All the argument of ours we can show is about one thing - whose hand may give what the church
   gives - and we never turned it toward how the cross saves. We would
   rather tell you we do not know what we thought than hand you a
   confident sentence nobody here ever said.
@@ -109,7 +107,7 @@ use_note:
   not_for:
     - "a claim that the Donatists were heretics or held a different creed"
     - "a claim about Donatist teaching on substitutionary atonement, for or against"
-    - "a claim that a Donatist creed survives as a separate document"
+    - "a claim that we have a Donatist creed as a separate document"
     - "a claim about the Christ Donatists kept nearest, condemned before lawful authority"
   years: {from: 311, to: 411}
   status: reviewed

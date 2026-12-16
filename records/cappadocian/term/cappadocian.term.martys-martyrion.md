@@ -75,7 +75,7 @@ use_note:
   means: "Martys and martyrion meant the witness and the shrine, the recent martyrs whom the family honored as its own dead within living memory."
   not_for:
     - "the worship of martyrs, which this world denied"
-    - "reported wonders as verified events"
+    - "reported wonders as events shown to have happened"
     - "the martyr homilies as checkable texts, since we have not checked their wording"
     - "the festival day itself"
   years: {from: 320, to: 394}

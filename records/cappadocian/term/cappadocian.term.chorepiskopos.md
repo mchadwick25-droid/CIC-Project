@@ -44,7 +44,7 @@ use_note:
   not_for:
     - "the office as identical in every church"
     - "Basil's own words to the country-bishops"
-    - "the villagers' own voice, which does not survive"
+    - "the villagers' own voice, which we do not have"
   years: {from: 370, to: 379}
   status: reviewed
 ---

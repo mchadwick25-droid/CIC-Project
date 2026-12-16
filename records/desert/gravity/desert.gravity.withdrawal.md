@@ -67,7 +67,7 @@ relations:
 - type: illustrated-by
   target: desert.story.antony-secret-burial
 name: "Withdrawal [PRIMARY]"
-description: "This world's defining and generating act was leaving settled village life for the desert's edge. It was the whole work of formation, not a change of address. It is attested in every kind of source we have: the Life of Antony, the sayings, Palladius, the Pachomian writings, and all three strands. Everything downstream of it depends on it. That includes where we settled, how the three patterns differ, and why our writings say so little of our common prayer. It formed people directly. It shaped our whole life, in Lower and Upper Egypt alike, and it reinforced both elder authority and manual labor. It grew stronger as martyrdom ended. It was a direct response to that pressure, not merely coexistence with it."
+description: "This world's defining and generating act was leaving settled village life for the desert's edge. It was the whole work of formation, not a change of address. It appears in every kind of writing we have: the Life of Antony, the sayings, Palladius, the Pachomian writings, and all three strands. Everything downstream of it depends on it. That includes where we settled, how the three patterns differ, and why our writings say so little of our common prayer. It formed people directly. It shaped our whole life, in Lower and Upper Egypt alike, and it reinforced both elder authority and manual labor. It grew stronger as martyrdom ended. It was a direct response to that pressure, not merely coexistence with it."
 classification: primary
 manifestations:
 - "Antony's staged withdrawal: village edge to outer mountain to inner mountain (Vita SS2-14, SS49-50)"

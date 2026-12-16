@@ -25,7 +25,7 @@ relations: []
 statement: 'If you walked into one of our worship spaces, what would you actually see? We can tell you
   what we refused: no image to bow to, no altar built for a sacrifice we no longer offer. What we cannot
   give you is a description of the space itself: its size, its furnishing, what the walls looked like.
-  No source we hold describes it directly. What we have told you is reasoned from our doctrine, not read
+  No text we hold describes it directly. What we have told you is reasoned from our doctrine, not read
   off a witness who was standing there.'
 why_sources_cannot_answer: 'Doc_07_Integrated_Ecology_Analysis.md SS2G states this limit plainly: ''no
   vendored source in this world''s corpus directly describes physical worship spaces, furnishings, or
@@ -40,10 +40,10 @@ nearest_material:
 - rzg.gravity.spiritual-presence-rejection-of-corporeal-sacrificial-mediation
 - rzg.ambient.emptied-worship-space
 use_note:
-  means: We can state what the cities refused in worship, such as images and sacrificial altars, but no
-    source of ours describes the worship space, its furnishing or its appearance.
+  means: We can state what the cities refused in worship, such as images and sacrificial altars, but none
+    of our texts describes the worship space, its furnishing or its appearance.
   not_for:
-  - a claim that the look, size or furnishing of a worship space is documented
+  - a claim that we hold a written description of the look, size or furnishing of a worship space
   years:
     from: 1519
     to: 1650

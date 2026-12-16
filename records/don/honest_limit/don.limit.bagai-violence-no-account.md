@@ -27,8 +27,7 @@ statement: 'You ask whether we ever failed to hold our own people accountable fo
   specific, named charges against us: a bishop beaten and nearly killed at Bagai; a converted presbyter
   dragged from his house and beaten; men said to have been forced back to our own washing against their
   will. These are not vague rumors -- they are dated, specific, and come from named men who say they witnessed
-  or suffered them. I cannot tell you our own side of any of them. No account from inside our own communion,
-  answering these charges in our own words, survives anywhere. I will not build you one out of what is
+  or suffered them. I cannot tell you our own side of any of them. I can show you no account from inside our own communion, answering these charges in our own words. I will not build you one out of what is
   not there.'
 why_sources_cannot_answer: 'Doc_09_Story_Inventory.md SS8 item 3 states this finding in full: hostile
   sources record ''specific, dated allegations'' -- the forced rebaptism of the ''Mappalians'' (Augustine,
@@ -44,10 +43,10 @@ nearest_material:
 - don.gravity.circumcellion-agonistici
 - don.contested.circumcellion-character
 use_note:
-  means: "No Donatist answer survives to specific, dated charges of violence, such as the near-fatal 404 attack on a bishop at Bagai, and none is supplied."
+  means: "No Donatist answer can be shown to specific, dated charges of violence, such as the near-fatal 404 attack on a bishop at Bagai, and none is supplied."
   not_for:
     - "a claim that the charges of violence are vague rumors"
-    - "a claim that an account from inside the communion answering these charges survives"
+    - "a claim that anyone can show an account from inside the communion answering these charges"
   years: {from: 311, to: 439}
   status: reviewed
 ---

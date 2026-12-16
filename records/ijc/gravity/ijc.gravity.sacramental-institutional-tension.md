@@ -34,13 +34,13 @@ relations:
 - {type: associated-with, target: ijc.force.imperial-policy-oscillation}
 name: Sacramental/Moral Authority vs. Institutional/Positional Authority [TENSIONAL]
 classification: tensional
-description: "Two grounds of authority never merge in our sources. One is authority from holiness and sacrament: a bishop's moral hold, a martyr's standing. The other is authority from office and position: a see's rank, a canon's force. Ambrose sets the first directly against the imperial form of the second. Damasus MANAGES the tension rather than resolving it. He takes martyr-holiness, a moral register, into service for Rome's claim of rank. Leo preaches Peter and Paul, martyrs, as the ground of Rome's rank. The tension is held through all our years. It is never resolved. An account that resolves it gets us wrong."
+description: "Two grounds of authority never merge among us. One is authority from holiness and sacrament: a bishop's moral hold, a martyr's standing. The other is authority from office and position: a see's rank, a canon's force. Ambrose sets the first directly against the imperial form of the second. Damasus MANAGES the tension rather than resolving it. He takes martyr-holiness, a moral register, into service for Rome's claim of rank. Leo preaches Peter and Paul, martyrs, as the ground of Rome's rank. The tension is held through all our years. It is never resolved. An account that resolves it gets us wrong."
 manifestations:
 - Ambrose's leverage over Theodosius - moral-sacramental authority outranking positional command, once
 - Damasus's epigraphy - sanctity converted into primacy-supporting institutional capital
 - Leo's preaching - the apostle-martyrs as the argument for the see's rank
 use_note:
-  means: "Authority from sanctity and sacrament and authority from office never merge in our sources; the tension is managed, never resolved, in all our years."
+  means: "Authority from sanctity and sacrament and authority from office never merge among us; the tension is managed, never resolved, in all our years."
   not_for:
     - "a claim that the tension between sacramental and positional authority was resolved"
   years: {from: 312, to: 451}

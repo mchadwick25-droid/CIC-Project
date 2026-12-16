@@ -56,7 +56,7 @@ use_note:
   not_for:
     - "a power Martin could command at will, when he perceives it and waits"
     - "the whole raising narrative"
-    - "a verified miracle rather than the hagiographer's account of one"
+    - "a miracle known to have happened rather than the hagiographer's account of one"
   years: {from: 397, to: 397}
   status: reviewed
 ---

@@ -51,7 +51,7 @@ text: 'Reconstructed from the prefaces, the shape of the labor was this. A reque
   commissioned the work. Then come copies, correction, and dispatch to Rome, to Gaul, to Africa.
   There congregations would stumble on a changed word and write angry letters, and the answers
   would be written too. Book by book, for more than a decade, that was the work.'
-absent_detail: 'No source narrates one actual instance of this process end to end; the
+absent_detail: 'No text of ours tells one actual instance of this process end to end; the
   night-coming teacher belongs to Jerome''s own accounts of his study and is his
   self-presentation; the depth of his unaided Hebrew is contested; and the labor was one
   man''s - this is a picture of HIS typical practice, not a community''s, and the
@@ -60,9 +60,9 @@ modern_contrast: 'A modern reader often hears this as a documented account of on
 use_note:
   means: "A picture of Jerome's typical method of rendering a book from Hebrew to Latin, with no single translation narrated start to finish."
   not_for:
-    - "presenting it as a documented account of one translation"
+    - "presenting it as a plain account of one translation"
     - "attributing the method to the whole community"
-    - "treating the secret Hebrew teacher as independent evidence of fluency"
+    - "treating the secret Hebrew teacher as proof of fluency that anyone but Jerome tells"
   years: {from: 386, to: 420}
   status: reviewed
 ---

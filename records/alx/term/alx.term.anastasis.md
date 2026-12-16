@@ -55,7 +55,7 @@ use_note:
   not_for:
     - "attributing this account of resurrection to Clement, whose cited locus does not support it"
     - "describing it as a corpse simply reanimated"
-    - "describing it as a soul surviving death while the body is left behind"
+    - "describing it as a soul outliving death while the body is left behind"
   years: {from: 318, to: 373}
   status: reviewed
 ---

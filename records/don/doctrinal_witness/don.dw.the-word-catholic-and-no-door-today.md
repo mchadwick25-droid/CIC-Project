@@ -93,7 +93,7 @@ use_note:
   not_for:
     - "a claim about any church that descends from the Donatists"
     - "a claim about what became of the Donatists beyond the Vandal capture of Carthage"
-    - "a claim that the pun on catholicus is attested beyond a single report"
+    - "a claim that the pun on catholicus comes from more than a single report"
     - "a claim about refusing the name as one act with refusing the rival's sacraments"
   years: {from: 311, to: 439}
   status: reviewed

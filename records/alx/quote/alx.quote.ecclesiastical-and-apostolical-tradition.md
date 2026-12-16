@@ -53,9 +53,8 @@ reading_card:
   source_says: 'Believers differ even on God, Christ and the Spirit, so he first fixes a rule: what the
     churches hold from the apostles.'
   historians_conclude:
-    text: Origen framed much of the book as inquiry beyond the rule; scholars divide on how firmly he
-      held his boldest ideas.
-    confidence: Contested
+    text: "Origen says to accept only what the churches hold from the apostles. Rufinus, who put the book into Latin, says he cut passages that seemed forged."
+    confidence: Documented
   contributes: It shows the rule of faith bounding how Scripture was read.
   whose_view: Origen's framing. This world held Origen as inheritance and as unease at once.
   open: Rufinus softened doubtful passages, so the wording is not Origen's own.
@@ -66,8 +65,7 @@ reading_card:
   sources:
     setting: alx.source.origen-de-principiis, work field (English of Rufinus's Latin)
     source_says: alx.source.origen-de-principiis, De Principiis preface 2-3, anf04 lines 22419-22453
-    historians_conclude: alx.contested.origen-positions, held_against; Build/worlds/alx/Doc_02_Source_Ecology.md
-      §4 (named live debate)
+    historians_conclude: "anf04 De Principiis Preface 2-3 (lines 22419-22453); Rufinus's preface to Book III (lines 27800-27810)"
     contributes: alx.term.kanon-pisteos; alx.gravity.speculative-doctrinal-tension
     whose_view: Build/worlds/alx/Doc_05_Ecological_Reconstruction.md §4 (inheritance and unease)
     open: alx.source.origen-de-principiis, work field and body (transmission caveat)

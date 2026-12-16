@@ -89,7 +89,7 @@ description: '''A Christian man is a perfectly free lord of all, subject to none
   It explains the 1522 transition and the arc of the mass across the period, as well as why the Large Catechism
   of 1529 has to rebuke the opposite fault.
 
-  It persists from 1520 to 1530, and its direction is documented as reversing: in 1522 it holds back those going
+  It persists from 1520 to 1530, and its direction is shown reversing in our own texts: in 1522 it holds back those going
   too fast, and in 1529 it goads the slack.
 
   This is the lasting counter-force inside the reform that pushes against the reform''s own logic. The Word gives

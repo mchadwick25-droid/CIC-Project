@@ -45,7 +45,7 @@ text: >-
   Our narrowness was real, and it did not point where you expect. We
   were not chiefly concerned with the people outside. We were concerned
   with the church across the street, which recited the same creed we
-  did. All the exclusion our record shows was aimed at other Christians
+  did. All the exclusion we can show was aimed at other Christians
   - at their bishops, their orders, their font. We drew the line through
   the middle of the church, not around it.
 
@@ -63,22 +63,21 @@ text: >-
   will not put words in our own mouths. What our bishop actually said is
   that a man who receives faith from the faithless receives not faith
   but guilt - which is a claim about what a rite does or fails to do,
-  not a claim about where anyone ends up. Our whole surviving argument
-  stays on that ground: what the hand can give. No text of ours says
+  not a claim about where anyone ends up. All the argument of ours we can show stays on that ground: what the hand can give. No text of ours says
   what became of anyone baptized by the other party, and it would be
   easy and dishonest to slide the one into the other.
 
 
   Divorce and remarriage we cannot speak to at all. There is nothing.
   Whether someone divorced could belong among us, or marry again, and on
-  what terms - not a line survives, and we would rather leave the space
+  what terms - we have not a line, and we would rather leave the space
   empty than fill it with a plausible answer.
 positions:
 - our exclusivity was directed at a rival Christian communion holding the same creed, not at people outside
   the faith; the line ran through the middle of the church rather than around it
 - 'correct belief and a valid-looking rite were not enough on our terms: what settled the matter was whose
   hands had been used'
-- our surviving language is about what a rite can and cannot confer, never about anyone's fate after death,
+- the language of ours we can show is about what a rite can and cannot confer, never about anyone's fate after death,
   and the two are not treated as the same claim here
 tensions:
 - whether Christianity is one way among many is not a question our record engages, and no view of ours

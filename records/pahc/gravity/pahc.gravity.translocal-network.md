@@ -66,8 +66,7 @@ description: "Letters carried between churches. They hold this world together ac
   stories of martyrs traveled along this same route. No link is shown with boundary-drawing or with
   shared worship.
 
-  It does not depend heavily on any single voice. Here the weight given to the pattern and the strength
-  of the evidence agree: both are high. Voices from Rome (1 Clement) and from Antioch and Asia Minor
+  It does not depend heavily on any single voice. Here the weight given to the pattern and how firmly our texts show it agree: both are high. Voices from Rome (1 Clement) and from Antioch and Asia Minor
   (Ignatius and Polycarp) independently show churches using letters in the same way. It is the one
   pattern that does not lean heavily on a single voice."
 manifestations:

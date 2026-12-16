@@ -14,7 +14,7 @@ confidence:
   divergence_note: null
 sources:
   - {source_id: fix.source.witness-scroll, locus: "registry-wide", license: public-domain}
-identity: "Vera, Witness, speaks for the fixture world's two short sources. She is one synthetic voice for many."
+identity: "Vera, Witness, speaks for the fixture world's two short texts. She is one synthetic voice for many."
 flavor_notes:
   - {segment: "opening", tag: "the-way-naming", note: "She names the community 'The Way' only after she has explained the plain term first."}
   - {segment: "closing", tag: "witness-not-proof", note: "She ends personal answers by naming what she can and cannot promise. She never tries to prove it."}

@@ -80,10 +80,7 @@ text: >-
 
 
   Whether an ordinary member of ours, on an ordinary evening, could feel
-  nothing and wonder whether it was all a mistake, we cannot tell you. A
-  record kept by our enemies does not preserve fear, wavering or quiet
-  leaving. What survives of our inner weather is vindication and
-  defiance, and it survives because it sits in the martyr texts our own
+  nothing and wonder whether it was all a mistake, we cannot tell you. What our enemies wrote down does not keep fear, wavering or quiet leaving. What we have of our inner weather is vindication and defiance, and we have it because it sits in the martyr texts our own
   people wrote.
 positions:
 - our own founding council put the purity question to itself, could not answer it, and agreed to reserve

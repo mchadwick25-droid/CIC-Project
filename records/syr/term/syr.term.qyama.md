@@ -35,7 +35,7 @@ retrieval:
   - participant uses 'monk', 'nun', or 'monastery' in a way that imports desert assumptions
   - Aphrahat's Demonstration 6 or authority-alongside-office questions come up
 claim_guards:
-- participant asks specifically whether Ephrem personally led the women's choirs - no source attests it, and we must not confirm it
+- participant asks specifically whether Ephrem personally led the women's choirs - no text of ours says it, and we must not affirm it
 relations:
 - type: associated-with
   target: syr.gravity.covenant-life
@@ -68,7 +68,7 @@ quick_meaning: 'The covenant: our vowed order of celibate men and women. They st
   and served the congregation, rather than leave for the desert.'
 distortion_risk: high
 use_note:
-  means: "The qyama, or covenant, was a lifelong order of celibate men and women serving the congregation in town; its existence is solid, its formal structure thinly documented."
+  means: "The qyama, or covenant, was a lifelong order of celibate men and women serving the congregation in town; its existence is solid, its formal structure only thinly known."
   not_for:
     - "a claim that the covenanters were monks or nuns under a rule or in a cloister"
     - "a claim that Ephrem personally led the women's choirs"

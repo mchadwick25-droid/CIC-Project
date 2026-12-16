@@ -44,7 +44,7 @@ relations:
 - type: illustrated-by
   target: hal.story.marcella-standing
 name: Independent female exegetical authority - Marcella [TENSIONAL]
-description: "A woman was recognized, in her own right and in her own house, as the one to whom Roman clergy brought disputed questions of scripture after 385. She held the same standing Jerome held: learning in scripture, freely recognized, outside any office. She held it from a position that did not depend on him. This runs against the system of patronage and reputation around Jerome, and our story is not honest without it. It was based in Rome, it rests on one source, and it ended with the sack of 410."
+description: "A woman was recognized, in her own right and in her own house, as the one to whom Roman clergy brought disputed questions of scripture after 385. She held the same standing Jerome held: learning in scripture, freely recognized, outside any office. She held it from a position that did not depend on him. This runs against the system of patronage and reputation around Jerome, and our story is not honest without it. It was based in Rome, only one writer tells it, and it ended with the sack of 410."
 manifestations:
 - clergy, sometimes priests, bringing disputed scriptural questions to her house for resolution (Ep.
   127's claim - the sole attestation)
@@ -55,9 +55,9 @@ manifestations:
 - her materially independent position - her own settled wealth, needing no patron
 classification: tensional
 use_note:
-  means: "Marcella's reported independent standing as a scriptural authority runs against the patronage around Jerome, yet only one source, written after her death, attests it."
+  means: "Marcella's reported independent standing as a scriptural authority runs against the patronage around Jerome, yet only one writer, in a text written after her death, tells of it."
   not_for:
-    - "presenting it as documented independent female authority"
+    - "presenting it as independent female authority that more than one writer tells of"
     - "treating it as a rival pole to the patronage system"
     - "claiming it outlived the 410 sack"
   years: {from: 385, to: 410}

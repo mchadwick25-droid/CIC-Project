@@ -76,7 +76,7 @@ description: >-
   Sulpitius shows the same standard applied to one local case, not stated as doctrine. Martin once
   hesitated over a tomb some had venerated as a martyr's. He kept asking his elders for the martyr's
   name and the date he had died. He did so, he said, because he had real doubts: no steady tradition
-  about it had come down from antiquity (Vita XI).
+  about it had been handed down from antiquity (Vita XI).
 
   Nothing here comes from any one teacher. It is the reason the south takes Egypt as its standard: a
   custom counts because it was received, not invented. It also made our communities wary of any

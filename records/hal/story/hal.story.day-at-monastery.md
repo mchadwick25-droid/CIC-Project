@@ -27,7 +27,7 @@ retrieval:
   - an ordinary day at Bethlehem
   - daily life, food, work, prayer
 claim_guards:
-- never with schedule-level precision (hours, specific psalms) - not attested
+- never with schedule-level precision (hours, specific psalms) - no text of ours gives it
 relations:
 - type: illustrates
   target: hal.force.monastic-template
@@ -50,17 +50,16 @@ text: 'Put together, from scattered notices, a typical day might be told like th
   rebuke had not. The men lived in a house of their own, and at its center, by one visitor''s
   account, an old man was always at his books, day and night, reading or writing something.
   Pilgrims came and went at the guest house. Either no one wrote down which psalms they sang and how the two houses shared their worship, or nothing that was written survived.'
-absent_detail: 'The schedule itself: which hours, which psalms, how the men''s and
-  women''s worship divided - not attested; the women''s regimen is one letter''s
+absent_detail: 'The schedule itself: which hours, which psalms, how the men''s and women''s worship divided - no text of ours gives it; the women''s regimen is one letter''s
   memorial summary, the men''s is a visitor''s sketch of one man. The unnamed members of
   both houses - their number aside from one uncorroborated headcount, their names, their
-  own days - have not reached you in any source, and we will not invent them.'
+  own days - are in no text of ours, and we will not invent them.'
 modern_contrast: 'A modern reader often hears this as a documented daily schedule, like a monastery''s recovered timetable. This world''s own record frames it differently: it is explicitly a composite built from scattered notices, offered only as a putting-together - no hours, psalms, or liturgical schedule are attested, and this telling invents none.'
 use_note:
-  means: "A day at Bethlehem pieced together from scattered notices, offered as a picture and not as any documented schedule."
+  means: "A day at Bethlehem pieced together from scattered notices, offered as a picture and not as any schedule a text of ours gives."
   not_for:
     - "giving hours, psalms, or a liturgical timetable"
-    - "narrating it as a documented specific day"
+    - "narrating it as one specific day that truly happened"
     - "inventing names or lives for the unnamed members"
   years: {from: 386, to: 420}
   status: reviewed

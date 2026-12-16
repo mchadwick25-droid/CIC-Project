@@ -46,7 +46,7 @@ relations:
 use_note:
   means: "Aphrahat reports in Demonstration XXI that an unnamed Jewish sage taunted him that Christian prayer had not stopped the persecution, and judges the man a blasphemer."
   not_for:
-    - "a claim that the Jewish questioner's words survive anywhere except in Aphrahat's hostile retelling"
+    - "a claim that we hold the Jewish questioner's words anywhere except in Aphrahat's hostile retelling"
     - "a claim that the questioner is a named or identifiable historical person"
     - "a picture of Jewish-Christian relations in this world as the Jewish side saw them"
   years: {from: 344, to: 344}

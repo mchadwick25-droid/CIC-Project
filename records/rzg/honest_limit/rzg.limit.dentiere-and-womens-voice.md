@@ -20,8 +20,7 @@ sources:
   license: public-domain
 relations: []
 statement: Could a woman carry real authority among us, and what did it cost her? One woman among us stands
-  out. She is Marie Dentiere. In 1539 a work defending women's voice came out with no name on it. Our
-  sources link it to her. Geneva's authorities seized it, and its printer was prosecuted. What it cost
+  out. She is Marie Dentiere. In 1539 a work defending women's voice came out with no name on it. The texts we hold link it to her. Geneva's authorities seized it, and its printer was prosecuted. What it cost
   her herself, nothing we hold says. What she actually argued, in her own words and her own reasoning,
   has not reached us. We can tell you she wrote. We cannot yet show you what she said.
 why_sources_cannot_answer: 'Doc_02_Source_Ecology.md SS6 states this world''s own gender finding directly:
@@ -35,7 +34,7 @@ nearest_material:
 - rzg.core.the-reformed-cities-zurich-and-geneva
 - rzg.gravity.consistorial-church-discipline
 use_note:
-  means: Our sources link the anonymous 1539 work defending women's voice to Marie Dentiere and say Geneva's
+  means: The texts we hold link the anonymous 1539 work defending women's voice to Marie Dentiere and say Geneva's
     authorities seized it and prosecuted its printer, but we do not hold what she argued.
   not_for:
   - a claim that her arguments or reasoning can be reconstructed from what we hold

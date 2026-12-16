@@ -46,7 +46,7 @@ description: 'Many hands passed on our writings in our own years. The printers o
   can do it better" (Hy 909-912). By 1543 it was also ours to guard. If others changed it without leave, it was
   "not our book published at Wittenberg" (Hy 1093-1094).
 
-  What we hold is chiefly our founder''s argued teaching, from Wittenberg. No book of the parish''s own life has come down to you. The visitors wrote down what they found in the parishes, but we do not hold their reports.'
+  What we hold is chiefly our founder''s argued teaching, from Wittenberg. We hold no book of the parish''s own life. The visitors wrote down what they found in the parishes, but we do not hold their reports.'
 manifestations:
 - 'the survivorship finding: "which forces threatened the community''s literary output? On the evidence
   in hand, none did... What shaped survival was selection, not suppression"'

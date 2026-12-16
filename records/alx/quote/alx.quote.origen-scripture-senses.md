@@ -51,9 +51,8 @@ reading_card:
   source_says: Scripture has flesh, soul and spirit. The plain sense builds up simple believers; deeper
     senses serve the advanced.
   historians_conclude:
-    text: The construction record holds Scripture read at depth as the main tool of formation for the
-      literate; its wider reach is open.
-    confidence: Widely Accepted
+    text: "Origen says that 'as man consists of body, soul, and spirit, so too does Scripture'. The simple are built up by its flesh, the more advanced by its soul, the perfect by its spirit."
+    confidence: Documented
   contributes: It shows each reader met at the level they can receive.
   whose_view: Origen's scheme; his systematized method is his own, not every reader's.
   open: Allegory was disputed in Egypt. Here Origen also blames Jewish and heretical errors on bare-letter
@@ -65,7 +64,7 @@ reading_card:
   sources:
     setting: alx.source.origen-philocalia, work field; Philocalia I, file line 76
     source_says: alx.source.origen-philocalia, Philocalia I.11-13, file lines 76-78
-    historians_conclude: Build/worlds/alx/Doc_04_Gravity_Discovery.md §4 table (C1); alx.contested.ecology-wide-primacy
+    historians_conclude: "Philocalia I.11 (origen_philocalia_lewis1911.txt, line 76); De Principiis IV.1.11, in Rufinus's Latin (anf04 lines 33480-33490)"
     contributes: alx.gravity.scripture-formative; alx.term.interpretation
     whose_view: alx.gravity.scripture-formative, body (systematized method Origen-concentrated); Build/worlds/alx/Doc_02_Source_Ecology.md
       §3.1

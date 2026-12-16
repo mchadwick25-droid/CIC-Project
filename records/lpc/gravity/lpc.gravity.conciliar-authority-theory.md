@@ -60,7 +60,7 @@ name: 'What Councils Can Decide: Cyprian and Augustine'
 description: >-
   This is one of our real concerns, though a secondary one. Each bishop stated a theory of what a council
   can decide, in his own words. Whether those theories shaped much of our life is a separate question,
-  and the evidence for that is far thinner.
+  and on that we have far less to show.
 
 
   The concern names two competing theories of conciliar authority. Cyprian held that no bishop forces
@@ -70,15 +70,14 @@ description: >-
   Baptism he appeals to the authority of plenary councils.
 
 
-  A real limit sits here too. Both theories recur beyond their main source, but only in bishops' writing.
+  A real limit sits here too. Both theories recur beyond their main text, but only in bishops' writing.
   Cyprian's formula appears at length in the 256 preface. He states the same freedom of each bishop in
   his letters to Jubaianus and Magnus, and in the letter he and his council sent to Stephen. Augustine's
   theory recurs within On Baptism. He also speaks of plenary Councils in two of his letters, Letter 43,
   section 19, and Letter 54, section 1.
 
 
-  Its reach is narrow in every direction. There is no evidence that ordinary believers, catechumens, or
-  most clergy in either phase were shaped by this question. Some did hear it. Presbyters, deacons and
+  Its reach is narrow in every direction. Nothing we have shows that ordinary believers, catechumens, or most clergy in either phase were shaped by this question. Some did hear it. Presbyters, deacons and
   a large part of the congregation were present in 256 when Cyprian stated his formula. It explains the
   shape of the rebaptism dispute between Cyprian and Stephen, and Augustine's long argument against Cyprian's
   ruling. It explains nothing else in our wider life. It connects clearly with collegial communion and
@@ -92,8 +91,7 @@ description: >-
   by over a century. That sets it apart from grace and human incapacity, which belongs to one phase only.
 
 
-  That both formulas exist, in their own words, is solidly attested. The evidence that they organized
-  much of our life is much weaker. We stay cautious about how central this is. We do not ask the 411 Gesta,
+  That both formulas exist, in their own words, is certain. That they organized much of our life is far less clear. We stay cautious about how central this is. We do not ask the 411 Gesta,
   the proceedings of that year, to settle it. We have not read them in full.
 
 

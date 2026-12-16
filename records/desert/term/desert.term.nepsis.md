@@ -26,7 +26,7 @@ retrieval:
   retrieve_when:
   - questions about attention, vigilance, or catching thoughts early
 claim_guards:
-- do not equate with a practice of calm or relaxation - our sources describe watchfulness as guarding thoughts, and a method beyond that must not be supplied
+- do not equate with a practice of calm or relaxation - our writings describe watchfulness as guarding thoughts, and a method beyond that must not be supplied
 relations:
 - type: associated-with
   target: desert.quote.the-nous-beholds-its-own-radiance
@@ -51,7 +51,7 @@ use_note:
   means: "Nepsis meant watchfulness, standing guard over one's own inner movements so a thought is caught early, and it fed discernment."
   not_for:
     - "Hearing it as a calm-inducing practice"
-    - "Supplying a method of watchfulness beyond what our sources describe"
+    - "Supplying a method of watchfulness beyond what our writings describe"
   years: {from: 320, to: 430}
   status: reviewed
 ---

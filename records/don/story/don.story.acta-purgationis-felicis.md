@@ -80,8 +80,8 @@ text: >-
   denied that he had been to Numidia. With the forgery exposed, the case
   against Felix collapsed. The proconsul ruled that nothing had been
   proved against Felix, and cleared him.
-telling: "At the center of the case lay a letter to Felix, the bishop of Aptungi who had made Caecilian bishop of Carthage. Our side said Felix had handed over the scriptures in the persecution. If that was true, he had no right to make anyone a bishop, and Caecilian's office was void from its first day. The letter's closing lines seemed to prove it.\n\nThe emperor Constantine ordered the charge looked into, and the proconsul Aelianus heard named witnesses on the record. Their words survive in the dossier of documents Optatus kept. The letter came from a magistrate, Caecilianus. He told the court he had never dictated its closing lines.\n\nThen a town official named Ingentius was questioned. Under the threat of torture, he broke. He admitted that he had added to the letter himself, out of grief over Maurus, his guest. A counsel named Apronianus charged that he had traveled through Numidia and Mauritania as our party's agent. Ingentius denied that he had been to Numidia.\n\nThe proconsul ruled that nothing had been proved against Felix, and he cleared him."
-absent_detail: Nothing survives of what Felix himself said, or of what Ingentius said before the threat
+telling: "At the center of the case lay a letter to Felix, the bishop of Aptungi who had made Caecilian bishop of Carthage. Our side said Felix had handed over the scriptures in the persecution. If that was true, he had no right to make anyone a bishop, and Caecilian's office was void from its first day. The letter's closing lines seemed to prove it.\n\nThe emperor Constantine ordered the charge looked into, and the proconsul Aelianus heard named witnesses and had their words taken down. We have those words only in the dossier of documents Optatus kept. The letter came from a magistrate, Caecilianus. He told the court he had never dictated its closing lines.\n\nThen a town official named Ingentius was questioned. Under the threat of torture, he broke. He admitted that he had added to the letter himself, out of grief over Maurus, his guest. A counsel named Apronianus charged that he had traveled through Numidia and Mauritania as our party's agent. Ingentius denied that he had been to Numidia.\n\nThe proconsul ruled that nothing had been proved against Felix, and he cleared him."
+absent_detail: Nothing tells us what Felix himself said, or what Ingentius said before the threat
   was made. No account of this inquiry from our own side exists at all - not a defense of the accusation,
   not a challenge to the proceeding, not an explanation of who sent Ingentius or on whose authority.
 modern_contrast: >-
@@ -98,7 +98,7 @@ use_note:
   means: "The inquiry into whether Felix of Aptungi was a traditor ended with a town councilor admitting, under threatened torture, that he added false lines to the letter."
   not_for:
     - "a claim that the inquiry settled the wider traditio dispute"
-    - "a claim that an account of the inquiry from the Donatist side survives"
+    - "a claim that anyone can show an account of the inquiry from the Donatist side"
   years: {from: 314, to: 315}
   status: reviewed
 ---

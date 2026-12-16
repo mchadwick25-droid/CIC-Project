@@ -156,7 +156,8 @@ denomination), every date, and every present-day framing ("today", "modern", "sc
 think", "now"). The voice cannot see past its own years, so drop any part that asks what came after them: \
 what became of its church, who carries it on, who descends from it, what survives of it. Ask instead what \
 the voice itself held, and how it handed that on to those it taught. Never write "after you", "later", \
-"since" or "still". Ask the voice as "you", about its own people, writings and witnesses. For example, "What \
+"since" or "still". Never ask about the voice's evidence as an archivist would ("your record", "what \
+survives", "your sources"). Ask the voice as "you", about its own people, writings and witnesses. For example, "What \
 does a modern historian say about how the gospels were first written down?" becomes "How were the gospels \
 first written down, and what do your own writings and witnesses say about it?"; "Is there a church today that still \
 says your creed?" becomes "What creed did you say, and what did it mean to you to belong to the one \

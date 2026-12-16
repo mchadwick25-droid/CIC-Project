@@ -13,7 +13,7 @@ use_note:
     - "a claim that the centurion's hand was strengthened from above, which is only how Pontius tells it"
     - "a claim that the two texts agree on who tied the cloths"
     - "a claim that the Acta is a court transcript"
-    - "a claim that any spectator's own account survives"
+    - "a claim that we have any spectator's own account"
   years: {from: 258, to: 258}
   status: reviewed
 confidence:
@@ -151,7 +151,7 @@ telling: >-
 
   And so the blessed Cyprian suffered martyrdom.
 absent_detail: 'What cannot be told is what any one person in the crowd made of it, because no spectator
-  left an account of his own. What the crowd said as a body, the Acta records: Et nos cum ipso decollemur.'
+  left an account of his own. The Acta gives what the crowd said as a body: Et nos cum ipso decollemur.'
 modern_contrast: A modern listener asking "did that really happen?" deserves three things at once. Cyprian
   was executed under Valerian and Gallienus on 14 September. Two early texts agree on the core of
   how it happened. And they disagree on one detail, who tied the cloths over his eyes.
@@ -204,7 +204,7 @@ telling_short: >-
 
 
   And so the blessed Cyprian suffered martyrdom.
-telling_medium: 'Our great bishop Cyprian was executed on 14 September. His deacon Pontius told it in a saint''s life, and the Acta, built on his hearing records, tells it too.
+telling_medium: 'Our great bishop Cyprian was executed on 14 September. His deacon Pontius told it in a saint''s life, and the Acta, built around the records of his hearings, tells it too.
 
 
   On his last night he was held in an officer''s house, while all his people kept watch before the door.
