@@ -37,7 +37,7 @@ CARD_WEIGHT = 3.0
 
 def ranked_weighted(db: Path, wording: str, world: str, depth: int = 100, weight: float = CARD_WEIGHT) -> list[str]:
     import sqlite3
-    from index.retrieve import fts_query
+    from cic.engine.passage_finding.search.fulltext import fts_query
     match = fts_query(" ".join(bench.query_terms(wording)))
     if not match:
         return []

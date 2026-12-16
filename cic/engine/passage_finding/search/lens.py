@@ -20,7 +20,7 @@ WHOLE_FILE = "whole-file"
 
 
 def world_rows(world: str) -> dict[str, list[dict]]:
-    """The world's corpus-map rows by vendored file: row_id and locus_ids of each."""
+    """The world's corpus-map rows by vendored file: row_id, locus_ids, role, dated window, work and author of each."""
     from engine.m1.registry import load_registry
     from engine.m9.loader import read_bucket_rows
 
@@ -30,7 +30,9 @@ def world_rows(world: str) -> dict[str, list[dict]]:
     for row in read_bucket_rows(load_registry()[world]["census_id"]):
         name = row.get("source_file")
         if name and (TEXTS_DIR / name).is_file():
-            by_file.setdefault(name, []).append({"row_id": row.get("row_id"), "locus_ids": row.get("locus_ids")})
+            by_file.setdefault(name, []).append({"row_id": row.get("row_id"), "locus_ids": row.get("locus_ids"),
+                                                 "role": row.get("role"), "date": row.get("date") or {},
+                                                 "work": row.get("work"), "author": row.get("author")})
     return by_file
 
 

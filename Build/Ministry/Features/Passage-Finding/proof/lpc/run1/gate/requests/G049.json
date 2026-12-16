@@ -1,0 +1,31 @@
+{
+ "item_id": "G049",
+ "reader": "R2",
+ "work": "Sermon 32 (NPNF numbering",
+ "section_heading": "On the words of the Gospel, Matt. xviii. 15, ‘If thy brother sin against thee, go, shew him his fault between thee and him alone;’ and of the words of Solomon, he that winketh with the eyes deceitfully, heapeth sorrow upon men; but he that reproveth openly, maketh peace.",
+ "text_before": "we have heard to-day, “If thy brother shall sin against thee, rebuke him between thee and him alone.” If thou shall neglect this, thou art worse than he. He hath done an injury, and by doing an injury, hath stricken himself with a grievous wound; wilt thou disregard thy brother’s wound? Wilt thou see him perishing, or already lost, and disregard his case? Thou art worse in keeping silence, than he in his reviling. Therefore when any one sins against us, let us take great care, not for ourselves, for it is a glorious thing to forget injuries; only forget thine own injury, not thy brother’s wound. Therefore “rebuke him between thee and him alone,” intent upon his amendment, but sparing his shame. For it may be that through shame-facedness he will begin to defend his sin, and so thou wilt make him whom thou desirest to amend, still worse.",
+ "passage": "“Rebuke him” therefore “between him and thee alone. If he shall hear thee, thou hast gained thy brother;” because he would have been lost, hadst thou not done it. But “if he will not hear thee,” that is, if he will defend his sin as if it were a just action, “take with thee one or two more, that in the mouth of two or three witnesses every word may be established; and if he will not hear them, refer it to the Church; but if he will not hear the Church, let him be unto thee as an heathen man and a publican.” Reckon him no more amongst the number of thy brethren. But yet neither is his salvation on that account to be neglected. For the very heathen, that is, the Gentiles and Pagans, we do not reckon among the number of brethren; but yet are we ever seeking their salvation. This then have we heard the Lord so advising, and with such great carefulness enjoining, that He even added this immediately, “Verily I say unto you, Whatsoever ye shall bind on earth, shall be bound in heaven; and whatsoever ye shall loose on earth, shall be loosed in heaven.” Thou hast begun to hold thy brother for a publican; “thou bindest him on earth;” but see that thou bind him justly. For unjust bonds justice doth burst asunder. But when thou hast corrected, and been “reconciled to thy brother,” thou hast “loosed him on earth.” And when “thou shalt have loosed him on earth, he shall be loosed in heaven also.” Thus thou doest a great thing, not for thyself, but for him; for a great injury had he done, not to thee, but to himself.",
+ "text_after": "8. But since this is so, what is that which Solomon says, and which we heard first to-day out of another lesson, “He that winketh with the eyes deceitfully, heapeth sorrow upon men; but he that reproveth openly, maketh peace”? If then “he that reproveth openly, maketh peace;” how “rebuke him between him and thee alone”? We must fear, lest the divine precepts should be contrary to one another. But no: let us understand that there is the most perfect agreement in them, let us not follow the conceits of certain vain ones, who in their error think that the two Testaments in the Old and New Books are contrary to each other; that so we should think that there is any contradiction here, because one is in the book of Solomon, and the other in the Gospel. For if any one unskilful in, and a reviler of the divine",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine",
+   "to_whom": "his hearers",
+   "occasion": "a sermon on the Gospel rule for a brother who sins against you",
+   "answers": "how to treat a brother who sins and will not hear a private rebuke"
+  },
+  "claim": "The passage shows that the word \"publican\" means a keeper of a pub."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

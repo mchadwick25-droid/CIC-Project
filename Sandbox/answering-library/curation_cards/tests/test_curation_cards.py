@@ -8,8 +8,9 @@ if str(ROOT) not in sys.path:
 
 import pytest  # noqa: E402
 
-from index.contract import Passage  # noqa: E402
-from curation_cards import cardcheck, cards, claimcheck, leads, resolve, topic, verify  # noqa: E402
+from cic.engine.passage_finding.contract import Passage  # noqa: E402
+from cic.engine.passage_finding.signposts import leads, resolve  # noqa: E402
+from curation_cards import cardcheck, cards, claimcheck, topic, verify  # noqa: E402
 
 
 def _leads(text, style="arabic"):
