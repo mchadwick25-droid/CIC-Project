@@ -11,7 +11,7 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: illustrative
   formation_confidence: Contested
-  divergence_note: "Contested for incident-level attribution, the same basis desert.quote.antony-nicene-formula carries for material from this Vita: reported speech inside a bishop-author's own constructed narrative, written for his own purposes. The words themselves are quoted verbatim from the vendored file."
+  divergence_note: "Contested for incident-level attribution, the standing bound on this Vita: the narrator's own statement inside a bishop-author's constructed exemplar, written for his own purposes. The wording is verbatim from the vendored file."
 sources:
 - source_id: desert.source.athanasius-vita-antonii
   locus: "SS84 - the narrator, not Antony, on how Antony's healings actually worked (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 33320-33323)"

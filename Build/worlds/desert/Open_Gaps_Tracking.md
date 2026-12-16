@@ -1124,3 +1124,14 @@ Status: CLOSED. Owner: this world's build thread.
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `desert.limit.communal-wrong-unrepaired` (statement). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/desert.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-56. Speakers of two Life of Antony quotes corrected to Athanasius, 2026-12-16.
+
+The second follow-up item of the "Live-reply claim check findings re-confirmed and fixed" entry (2026-10-23) noted that two records named `desert.figure.antony` as speaker over narrated or indirect speech. In the answering-from-sources design record (an artifact outside the repo, https://claude.ai/artifact/EPwipcVuKpfqcCbRm9M1cU, section 8), a blind Opus checker flagged the same two records. The PM session asked for them to be fixed. Checked against the vendored Life (`cic/texts/npnf204_athanasius-select-works-letters.xml`):
+- `desert.quote.he-healed-by-the-name` (§84) is Athanasius's own narration, since §83 closes Antony's speech with "Such are the words of Antony". Its speaker is now "Athanasius, Life of Antony", and its divergence_note no longer calls the passage reported speech.
+- `desert.quote.antony-nicene-formula` (§69) is indirect report ("he taught the people that..."). Its speaker is now "Athanasius, Life of Antony, reporting Antony's teaching".
+- `desert.limit.doubt-and-doctrine` and `Build/worlds/desert/build/STEP4-INDEX.md` were brought into line.
+
+The other seven quotes credited to Antony were checked and are all direct speech Athanasius puts in Antony's mouth, so their speaker stands. Reviews: `Build/Ministry/Features/Horizon-Guard/reviews/desert_speaker_R1_review.md` (REVISE: two prose fields and the index), then the R2 recheck.
+
+This resolves the speaker half of that follow-up item. The `register: emic` question, whether a sympathetic outsider's report counts as emic, stays open for the project lead as a fleet-wide methodology question.

@@ -28,7 +28,7 @@ Tier distribution matches Doc_09a's own exactly: 3 Tier 1, 3 Tier 2, 1 Tier 3, 1
 | `desert.quote.antony-not-worsted` | verbatim | `desert.figure.antony` | F4-P |
 | `desert.quote.antony-dying-daily` | verbatim | `desert.figure.antony` | F4-I |
 | `desert.quote.antony-arians-serpents` | verbatim | "Athanasius, narrating Antony's own action" | F3-T |
-| `desert.quote.antony-nicene-formula` | verbatim | `desert.figure.antony` | C-T |
+| `desert.quote.antony-nicene-formula` | verbatim | Athanasius, Life of Antony, reporting Antony's teaching | C-T |
 | `desert.quote.pachomius-angel-tablet` | verbatim | "an angel" | F4-I |
 | `desert.quote.sarah-man-among-you` | paraphrase-only | `desert.figure.sarah` | F6-P |
 | `desert.quote.moses-sins-run-out` | paraphrase-only | "Abba Moses" | F4-P |
