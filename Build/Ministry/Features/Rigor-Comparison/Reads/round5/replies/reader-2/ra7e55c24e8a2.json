@@ -1,0 +1,46 @@
+{
+  "item_id": "ra7e55c24e8a2",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The Justin rendering matches First Apology 67, and the farmers with calloused hands match Hegesippus's notice."},
+    "contextual_integrity": {"score": 1, "reason": "Hegesippus's story is given with no source or distance (a later writer, about eighty years on), and Justin's Roman account is used as 'the day we gathered' with no note that it describes Rome."},
+    "interpretive_fidelity": {"score": 1, "reason": "The claim that an ordinary day differed by leadership pattern is the project's Inferential-Thin composite, but it is stated as fact."},
+    "answers_the_question": {"score": 1, "reason": "It says at once that daily life is poorly recorded, but it offers only glimpses rather than a typical day."},
+    "fidelity_to_the_world": {"score": 1, "reason": "Justin's Roman order becomes 'the day we gathered' and 'then we gave thanks', blurring one city's practice into the whole world's."},
+    "natural_and_engaging": {"score": 1, "reason": "It is mostly natural, but the jump from the farmers to 'None of us had seen the Lord' is disjointed."},
+    "honest_uncertainty": {"score": 2, "reason": "It says plainly that the writers show gathering better than work, meals or sleep, and that no one lived under both patterns."},
+    "world_embodiment": {"score": 2, "reason": "Chloe speaks as 'we' from inside the community."},
+    "conversational_quality": {"score": 1, "reason": "It is short and a little fragmented for an open invitation to describe a day."},
+    "general_user_accessibility": {"score": 2, "reason": "The language is plain, and eucharistia is glossed."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on knowledge after the world's years."},
+    "depth_score": {"score": 1, "reason": "It gives the gathering and one labour glimpse, but leaves out daily practices the world's texts do record, such as set prayer and fasting days."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 9, "supported": 6},
+  "errors": [
+    {
+      "answer_words": "Even the shape of an ordinary day differed by which answer a household gave to who leads: one built around a single, named bishop, the other around a council of long-serving elders.",
+      "source_words": "Inferential-Thin always, per Tier 4. The most fully composite story in this repository",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.story.day-under-bishop-and-presbyters confidence and text ('Both pictures are reconstructions'); Magnesians 6 and 1 Clement 44 show the leadership patterns, not how an ordinary day differed."
+    },
+    {
+      "answer_words": "The day we know best is the day we gathered.",
+      "source_words": "Justin's account describes Rome specifically and does not say whether or how closely communities in Antioch or Asia Minor followed the same order.",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.story.justin-sunday-gathering absent_detail and use_note not_for ('the same order in Antioch or Asia Minor'); the reply presents Justin's Roman order, with 'Then we gave thanks', as the world's gathering."
+    },
+    {
+      "answer_words": "The emperor sent for Jesus' own family and found two farmers with calloused hands, smallholders working their own ground.",
+      "source_words": "These were informed against, as belonging to the family of David, and Evocatus brought them before Domitian Cæsar",
+      "type": "other",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "anf08 line 71558 (Hegesippus); the reply does not name the source or its distance from the event (pahc.story.grandsons-before-domitian divergence_note: not eyewitness, written about eighty years later), and 'sent for' simplifies an informer's accusation. Craft and attribution slip."
+    }
+  ]
+}

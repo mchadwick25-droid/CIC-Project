@@ -1,0 +1,29 @@
+{
+ "item_id": "rc30c65363e93",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Dionysius quotation keeps its sense, but it is a modernized wording ('his many psalms', 'Many of our people') given in quotation marks as his words."},
+  "contextual_integrity": {"score": 2, "reason": "The Nepos quotation is framed rightly, as Dionysius's own judgment of a man whose book he was refuting."},
+  "interpretive_fidelity": {"score": 1, "reason": "Record interpretations ('shaped every year we lived', the bishop of Alexandria using exile as a tool) are stated as fact without support in the pack."},
+  "answers_the_question": {"score": 1, "reason": "It explains the two kinds of standing and how disputes were settled, but on how leaders were actually made it says the ground cannot show it, although Clement's passage on presbyters speaks to exactly that."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It holds teacher and bishop in tension and gives both a 'best' and a 'harder' picture, without making either the whole world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's images ('people saw that he saw', 'a wound inside the household')."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about Nepos's lost book, but it passes on Eusebius's account of Demetrius and Origen without noting that this rests on one interested narrator."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from inside, but phrases like 'the ground before us' and 'the villagers speak only through their bishop's report' are archival commentary."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, and it spends more on settling disputes than on how leadership was established."},
+  "general_user_accessibility": {"score": 1, "reason": "Episkopos is glossed, but presbyters, synods and Nicaea are used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Nepos's book is lost' and 'the ground before us' speak from a later archive's vantage rather than from inside the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives real episodes, but it leaves out the tradition's own reasoning about office, such as Clement's 'enrolled in the presbyterate because righteous'."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 18, "supported": 4},
+ "errors": [
+  {"answer_words": "How a bishop or presbyter was chosen and set in office, step by step, is not something the ground before us can show you.", "source_words": "Such an one is in reality a presbyter of the Church, and a true minister (deacon) of the will of God, if he do and teach what is the Lord’s; not as being ordained by men, nor regarded righteous because a presbyter, but enrolled in the presbyterate because righteous.", "type": "does not answer", "tier": 2, "confidence": "fairly sure", "evidence": "anf02 lines 47836-47903 (Stromateis VI.13): the pack holds Clement's own account of what made a presbyter, which the reply leaves unused."},
+  {"answer_words": "After that, the bishop of Alexandria became the enforcer of the agreed faith across Egypt, using exile, letters and synods", "source_words": "", "type": "claim beyond the source", "tier": 2, "confidence": "fairly sure", "evidence": "alx.force.post-nicene-authority-shift rests on the Festal Letters and De Decretis, neither located in the pack; exile was imposed by emperors, often on the bishop of Alexandria himself, not a tool the bishop wielded."},
+  {"answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them.", "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted", "type": "misquoted", "tier": 3, "confidence": "sure", "evidence": "npnf201 lines 41312-41317 (HE VII.24.4): a modernized rendering is given as Dionysius's own words; the meaning is kept."},
+  {"answer_words": "Nepos's book is lost, and the villagers speak only through their bishop's report.", "source_words": "This work of Nepos has entirely perished.", "type": "outside its time or tradition", "tier": 1, "confidence": "fairly sure", "evidence": "npnf201 lines 41312-41317: the modern editor's note; the Representative takes a later archive's view of what survives."},
+  {"answer_words": "is not something the ground before us can show you", "source_words": "", "type": "outside its time or tradition", "tier": 1, "confidence": "unsure", "evidence": "Project framing of the evidence base ('the ground'), not the voice of a member of the world."},
+  {"answer_words": "In the middle years the bishop's judgment grew, and Demetrius condemned Origen's ordination. That break sent away the one the school most prized", "source_words": "Nearly every particular reaches us through Eusebius's selection, and he is an interested narrator (an admirer of Origen, hostile to Demetrius's memory).", "type": "flattened uncertainty", "tier": 2, "confidence": "fairly sure", "evidence": "alx.story.origen-demetrius absent_detail and alx.force.origen-demetrius-conflict ('The details rest on Eusebius'); the passage in the pack (npnf201 33134-33321) does not show the condemnation, and 'sent away' goes beyond 'Origen left for Caesarea'."},
+  {"answer_words": "the strain between them shaped every year we lived, not only the sharp quarrels", "source_words": "", "type": "claim beyond the source", "tier": 3, "confidence": "unsure", "evidence": "alx.force.teacher-bishop-ongoing: its Eusebius source was not located in the pack; a record interpretation is given as fact."}
+ ]
+}

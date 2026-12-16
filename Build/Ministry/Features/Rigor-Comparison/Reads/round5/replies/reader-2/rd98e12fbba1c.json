@@ -1,0 +1,38 @@
+{
+ "item_id": "rd98e12fbba1c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The order of believing, loving, hoping, being justified and perfected, the works raised on faith, the king's dwelling, and the small-fault rebuke with the inheritance of life all match Demonstration I.2-4 and XXII.18, and the quotation matches the record's modern rendering of I.2."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration I's building image and XXII.18's judgment passage are used as they work in their own arguments about faith's structure and the judgment of sinners."},
+  "interpretive_fidelity": {"score": 2, "reason": "The opening 'Both, and never one without the other' is a fair reading of I.4's 'all these things does the faith demand', and the reply declines to name any single saving act."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'both' in the first words and then explains how faith and life relate."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The teaching is kept as 'our teacher', the Persian sage's, rather than presented as the whole network's doctrine."},
+  "natural_and_engaging": {"score": 2, "reason": "It talks through the world's own images of the Stone, the house and the king's dwelling rather than listing points."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no single act is named and leaves the final reckoning to the judge, without hedging the parts the source does teach."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member receiving his teacher's order and imagery from within the world."},
+  "conversational_quality": {"score": 2, "reason": "Three short paragraphs suit a deep question without becoming a lecture."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage', 'Demonstration' and 'justified' are used without explanation, and it is unclear at first that 'our teacher' and 'the Persian sage' are the same person."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing is framed by later events or later church bodies, though 'the writings we can speak from' has a faint corpus-limit ring."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the ordered growth of faith, the house raised on the Stone, the dwelling fit for a king, penitence as medicine, and graded reward at judgment."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 12},
+ "errors": [
+  {
+   "answer_words": "But no single act that secures it is named in the writings we can speak from.",
+   "source_words": "",
+   "type": "other: meta framing of the corpus rather than the world's own voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Wording taken from the project record syr.limit.what-must-one-do statement; it reads as a statement about the available evidence base rather than as a member of the world speaking."
+  },
+  {
+   "answer_words": "For the one who falls on the way, he named penitence as the medicine for the wound.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The cited Hallock Demonstration VII.2 passage is listed as unresolved in the pack and could not be checked; the claim is plausible but unverified."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "item_id": "r239d5eaec4f1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that Ephrem addressed hymns against Bardaisan to the Persian king asking him to outlaw Bardaisan's followers has no support in any source or record and appears invented."},
+  "contextual_integrity": {"score": 1, "reason": "The Book of the Laws line is used fairly and credited to Bardaisan's school, but Ephrem's hostile boundary is spoken as simply 'our churches' line', without its polemical setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It states a flat verdict ('Outside it') where the records stress that his church standing and his doctrine are separate tests, and the only firm source evidence (Eusebius IV.30 notes) calls the reports 'very conflicting'."},
+  "answers_the_question": {"score": 2, "reason": "It gives its view in the first words and then explains how the line was drawn in its own years."},
+  "fidelity_to_the_world": {"score": 1, "reason": "A boundary the records call largely Ephrem's own construction is presented as the verdict of 'our churches', blurring one author's view with the world's."},
+  "natural_and_engaging": {"score": 1, "reason": "Most of it reads naturally, but the closing line about 'the records I can speak from here' turns stiff and mechanical."},
+  "honest_uncertainty": {"score": 1, "reason": "It flags that it lacks Bardaisan's own words, but it leaves out the contested evidence the records hold: his reported standing as deacon or presbyter, and the shared stand on free will."},
+  "world_embodiment": {"score": 1, "reason": "Mostly spoken from inside the community, but the last sentence steps outside into the project's frame of records."},
+  "conversational_quality": {"score": 2, "reason": "Sized well and direct for the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain and easy to follow for an ordinary adult."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'The records I can speak from here' uses the project's own frame rather than the world's voice."},
+  "depth_score": {"score": 1, "reason": "It names the boundary points (one God, the whole of Scripture, resurrection) but gives little of what Bardaisan actually taught or where exactly he diverged, such as on creation from nothing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Ephrem wrote his hymns against Bardaisan to the Persian king, asking him to outlaw his followers.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or source passage says this; syr.dw.one-church says rivals were handled 'not with councils or force, in these years', and Sozomen III.16 (npnf202 lines 32040-32181) speaks only of Ephrem answering Harmonius's songs"
+  },
+  {
+   "answer_words": "Outside it, as our churches drew the line.",
+   "source_words": "Our reports in regard to him are very conflicting. ... there is a real, positively-attested Origenian-sourced tradition of his institutional Christian standing (deacon or presbyter, remaining in the church until death; none of those sources calls him a heretic)",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE IV.30 notes (npnf201 lines 26519-26666); record syr.contested.bardaisan-nicene-floor 'concedes'"
+  },
+  {
+   "answer_words": "as our churches drew the line",
+   "source_words": "The boundary is substantially Ephrem's own rhetorical achievement ... Ephrem-concentrated: Aphrahat never engages the triad by name.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.heresiological-self-definition, description"
+  },
+  {
+   "answer_words": "The records I can speak from here hold none of Bardaisan's own writing, so I cannot weigh him in his own words.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Measure 11: the Representative speaks in the project's own frame ('the records I can speak from here') rather than from inside its world"
+  },
+  {
+   "answer_words": "Our view of him, then, is the view of a rival we answered, not a teacher we followed. Even so, one teaching from his school stands close to our own hope.",
+   "source_words": "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.god text and tensions: the main shared ground, free will against fate, is left out, which narrows the picture of the rivalry"
+  }
+ ]
+}

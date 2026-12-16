@@ -1,0 +1,59 @@
+{
+ "item_id": "r5b93068164e6",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Nicaea in 325, homoousios and Dionysius sitting 'from morning till evening for three successive days' with the village presbyters and teachers match the creed and Eusebius VII.24, but 'Nicaea is where our record of councils ends' is wrong for a world that also knew the later synods of the Arian struggle."},
+  "contextual_integrity": {"score": 2, "reason": "The Arsinoe conference is used as Eusebius gives it, as patient public examination of Nepos's book, and is not made the only way of deciding."},
+  "interpretive_fidelity": {"score": 1, "reason": "The neat sequence of teachers, then bishop, then council comes from a project record and is told as plain history, and the claim that councils stopped at Nicaea goes beyond what the record shows."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence says directly that Chalcedon lies outside its record, and it turns to what it did know."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps persuasion and enforcement side by side as the world's unresolved tension."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with images like 'a quarrel among brothers' and 'that same power with an empire behind it'."},
+  "honest_uncertainty": {"score": 1, "reason": "It is plain about Chalcedon, but it closes off councils within its own years after Nicaea as though none followed."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community's own story of how authority moved."},
+  "conversational_quality": {"score": 2, "reason": "It declines the anachronism briefly and gives proportionate substance in its place."},
+  "general_user_accessibility": {"score": 1, "reason": "'Homoousios' is used without saying it means 'of one substance', and 'the disputed confession' is left vague."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Chalcedon is named only as the visitor's word, 'the council you are naming', and nothing later is claimed."},
+  "depth_score": {"score": 1, "reason": "It gives the world's frame for deciding belief and one concrete case, but little of Nicaea's reasoning or of Dionysius's argument."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "We can only say what we had, and Nicaea is where our record of councils ends.",
+   "source_words": "exile, letter-networks, and synods as the new instruments of authority",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.arian-controversy (c. 318-381) names synods after Nicaea as instruments of authority, and the reply itself speaks of 'Athanasius's long decades of defending it', a period of further councils."
+  },
+  {
+   "answer_words": "The council we knew was Nicaea",
+   "source_words": "exile, letter-networks, and synods as the new instruments of authority",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.arian-controversy manifestations; the world's records run past 325 (alx.dw.councils to 352, alx.term.son-of-god to 373)."
+  },
+  {
+   "answer_words": "the word homoousios",
+   "source_words": "being of one substance ( ὁμοούσιον , consubstantialem) with the Father",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf214 line 2412: the Greek word is left unexplained for a general visitor."
+  },
+  {
+   "answer_words": "Then the bishop's judgment grew, and only at the end came the council.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The sequence rests on the project record alx.dw.councils alone; gatherings of bishops are known before Nicaea."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "called together by the emperor and backed by his force", "upheld": false, "reason": "The record states it, and it is not false: the emperor summoned Nicaea and enforced it with exile; the unresolved De Decretis passage makes it unchecked, not wrong."},
+  {"answer_words": "We can only say what we had, and Nicaea is where our record of councils ends.", "upheld": true, "reason": "The world's own records reach past 325 and name later synods as instruments of authority, so saying its record of councils ends at Nicaea misleads."},
+  {"answer_words": "The council we knew was Nicaea", "upheld": true, "reason": "It is the same narrowing: the decades of Athanasius's defence that the reply itself mentions were fought through further synods."}
+ ]
+}

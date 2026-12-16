@@ -1,0 +1,38 @@
+{
+ "item_id": "r4a3c7c3275b3",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Two Ways, the fast for both baptizer and baptized, baptism after teaching, the varying eucharist and Hermas's old woman as the Church all match the Didache, Hermas and the records."},
+  "contextual_integrity": {"score": 2, "reason": "It marks the Didache path as one community's manual and Hermas as a voice from Rome, and does not merge them into one rite."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the sources bear, and says that the manual instructs rather than records."},
+  "answers_the_question": {"score": 1, "reason": "It answers in order, but too thinly for a step-by-step request: the content of the teaching, the one-or-two-day fast, the fallback ladder for water and the threefold name are all left out."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the manual's single community, the varied table and the bishop-or-elders split distinct, and calls none of them universal."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear, but a little flat, with stiff lines such as 'It tells a community what to do.'"},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the path comes from one manual whose reach is unknown, and that the table's order varied."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our eucharistia', 'among us') about how belonging carried on at the table."},
+  "conversational_quality": {"score": 2, "reason": "The length suits the question and it moves in sequence."},
+  "general_user_accessibility": {"score": 2, "reason": "Eucharistia and the Two Ways are explained as they appear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it draws on later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives the shape of joining but little of the tradition's own substance, such as what the Way of Life actually required or the Didache's ladder for water."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "In Rome, Hermas reported visions given by an old woman who turned out to be the Church herself. Their message was that God had granted one more chance to repent after baptism, before that door closed.",
+   "source_words": "Through her, and later through a figure called the Shepherd, Hermas is given the message that becomes the center of his book.",
+   "type": "other (attribution compressed)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.story.hermas-visions text: the one-repentance message comes through the old woman and, later, through the Shepherd; the reply credits it to the old woman's visions alone."
+  },
+  {
+   "answer_words": "Then you were baptized, in running water where it could be found.",
+   "source_words": "in living water. Probably running water .",
+   "type": "other (editor's gloss given as the text)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache 7.1, anf07 lines 12906-12927: the text says 'living water'; 'running water' is the ANF editor's gloss, which the record also follows."
+  }
+ ]
+}

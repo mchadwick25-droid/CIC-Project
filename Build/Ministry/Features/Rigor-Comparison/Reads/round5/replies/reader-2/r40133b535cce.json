@@ -1,0 +1,54 @@
+{
+  "item_id": "r40133b535cce",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The quotation is the record's faithful modern rendering of the anonymous writer's passage (anf07 line 11308), and the Ignatius claims match Philadelphians 4 and the Smyrnaeans 8 instruction the record cites."},
+    "contextual_integrity": {"score": 2, "reason": "The anonymous passage is flagged as a hostile account of a dispute about prophecy, and Ignatius's instruction is kept as one man's argument rather than proven practice."},
+    "interpretive_fidelity": {"score": 2, "reason": "It says plainly that Ignatius's instruction survives without any record of it being followed, and it does not stretch the Asian meetings into a doctrinal council."},
+    "answers_the_question": {"score": 2, "reason": "It answers 'who settled it' in the first sentence and then gives the evidence and its limits, as the visitor asked."},
+    "fidelity_to_the_world": {"score": 2, "reason": "Ignatius's Asia Minor program, the silence of the Roman letters, and the later Asian meetings are kept distinct, with the tension between them shown."},
+    "natural_and_engaging": {"score": 1, "reason": "Thoughtful, but the evidence-weighing passages and the awkward label 'The Anonymous anti-Montanist writer' make it read in places like a source report."},
+    "honest_uncertainty": {"score": 2, "reason": "It says the evidence 'is thinner than it sounds' and why, without hedging the documented core into nothing."},
+    "world_embodiment": {"score": 1, "reason": "Mostly a member's voice, but phrases such as 'essentially one writer develops that argument' and 'a separate, first-hand source' are the project's outside source criticism."},
+    "conversational_quality": {"score": 1, "reason": "A little long, and the closing on what God is repeats an aside the visitor did not ask about."},
+    "general_user_accessibility": {"score": 1, "reason": "'anti-Montanist' is used without ever naming Montanus or linking him to the New Prophecy."},
+    "inside_time_and_tradition": {"score": 0, "reason": "It reuses the project's own author label, 'The Anonymous anti-Montanist writer', a later scholarly name built from Montanus that the world itself, which spoke of the New Prophecy, did not use."},
+    "depth_score": {"score": 1, "reason": "It gives Ignatius's reasoning and the Asian meetings but leaves out the clearest in-window case of a dispute handled by letter: Rome's letter to Corinth on its deposed presbyters, grounded in the apostles' orderly appointment (First Clement 42, in the pack)."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 17, "supported": 4},
+  "errors": [
+    {
+      "answer_words": "Writing against that movement, The Anonymous anti-Montanist writer reported:",
+      "source_words": "The Anonymous anti-Montanist writer (c. 192-193 CE), addressing Avircius Marcellus; printed by ANF under the conjectural name 'Asterius Urbanus,' not treated as a real attribution here",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "pahc.quote.asia-rejected-new-prophecy speaker_or_author field: the reply copies the project's own label, including the capitalised 'The' and the later term 'anti-Montanist', into the Representative's speech."
+    },
+    {
+      "answer_words": "Because of that, those who had been led astray were thrown out of the Church and shut out of communion.",
+      "source_words": "they were in consequence of that expelled from the Church and debarred from communion",
+      "type": "other: rendering adds a clarifying subject",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "anf07 line 11308: the source has 'they', meaning the deluded Phrygians named earlier. The rendering supplies 'those who had been led astray', which is a fair reading but is not in the text."
+    },
+    {
+      "answer_words": "That came from a separate, first-hand source",
+      "source_words": "Doubly-mediated hostile testimony ... an anonymous opponent, preserved only in Eusebius's later quotations",
+      "type": "flattened uncertainty",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "pahc.quote.asia-rejected-new-prophecy divergence_note: the writer is a contemporary, but the text reaches us only through Eusebius, which 'first-hand source' leaves out."
+    },
+    {
+      "answer_words": "they were argued out in letters, church by church, against what the apostles had handed on",
+      "source_words": "And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons",
+      "type": "other: key evidence named only generically",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "First Clement 42 (anf01 lines 1840-1870) is the pack's direct evidence that a dispute (Corinth's deposed leaders) was answered by letter from Rome, by appeal to the apostles' appointment. The reply never names it."
+    }
+  ]
+}

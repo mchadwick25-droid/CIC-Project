@@ -1,0 +1,67 @@
+{
+ "item_id": "r4f2de7ca0187",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Didache, Ignatius and Hegesippus details match the sources, but the Justin passage in quotation marks is the record's modern rewording rather than the vendored ANF text of First Apology 67, though its sense is faithful."},
+  "contextual_integrity": {"score": 1, "reason": "'Then came the table' runs Justin's Roman Sunday straight into the Didache's cup-first order as if it were one gathering, though the Didache community is marked."},
+  "interpretive_fidelity": {"score": 1, "reason": "Ignatius's rule that church acts need the bishop is stretched into a member's 'ordinary day' built around him, a reconstruction the record rates Inferential-Thin but the reply states as fact."},
+  "answers_the_question": {"score": 1, "reason": "It says at once that a working day cannot be shown and then gives the weekly gathering, but uses little of what the sources say about life between gatherings."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Justin, keeps the Didache order to one community, and keeps the bishop and elder patterns distinct."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member talking, with the vine, the scattered bread and the calloused hands as the world's own images."},
+  "honest_uncertainty": {"score": 1, "reason": "It is open about the agape and the two leadership patterns, but presents an evidential gap about the agape as a dispute 'among us' and gives the Hegesippus story with no note that it was written down long afterward."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside throughout, with 'our eucharistia' and 'among us'."},
+  "conversational_quality": {"score": 1, "reason": "It is well sized, but it ends on the farmers' story with no link back to the day it was asked about."},
+  "general_user_accessibility": {"score": 2, "reason": "Eucharistia and agape are glossed in plain words when first used, and the sentences are short."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Justin, Ignatius, the Didache and Hegesippus all fall within the world's years, and nothing later is claimed."},
+  "depth_score": {"score": 1, "reason": "It gives real texts and images of worship, but leaves out what Justin 67 says of life between gatherings: the wealthy helping the needy, 'we always keep together', and the collection for widows, orphans and strangers."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "In some of our churches a member's ordinary day was built around a single, named bishop; in others, around a council of long-serving elders.",
+   "source_words": "Let no man do anything connected with the Church without the bishop.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Smyrnaeans 8 (anf01 lines 8269-8311) and 1 Clement 44 (lines 1911-1945) speak of church acts and office, not daily life; pahc.story.day-under-bishop-and-presbyters is Inferential-Thin and calls itself a reconstruction."
+  },
+  {
+   "answer_words": "how it stood beside the thanksgiving is not settled among us",
+   "source_words": "Whether his agape is the eucharistic meal itself or a separate common meal, his words do not fully settle.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.agape-label senses.informational: the open question is what the surviving words show, not a recorded disagreement among members; Ignatius's own churches knew their own meal (Smyrnaeans 8)."
+  },
+  {
+   "answer_words": "“On the day called Sunday, everyone who lives in the cities or in the country gathers in one place. The memoirs of the apostles or the writings of the prophets are read for as long as time allows. When the reader stops, the one presiding speaks to teach them. He urges them to imitate these good things.”",
+   "source_words": "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf01 lines 16502-16507: the quoted wording is the record's modern_rendering, faithful in sense but not the vendored text."
+  },
+  {
+   "answer_words": "Then came the table we returned to again and again",
+   "source_words": "First, concerning the cup",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Justin 67 (Rome, bread then wine) is joined without a break to Didache 9 (cup first), two different communities' orders."
+  },
+  {
+   "answer_words": "The nearest we come to working hands is a story about Jesus' own family. The emperor sent for them and found two farmers with calloused hands, smallholders working their own ground.",
+   "source_words": "These were informed against, as belonging to the family of David, and Evocatus brought them before Domitian Cæsar",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf08 line 71558; pahc.story.grandsons-before-domitian divergence_note: written by Hegesippus perhaps eighty years later, not eyewitness; the reply names no source."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "We cannot walk you through an ordinary working day, the hours at home or at a trade, because our own words do not show one.", "upheld": false, "reason": "The limit is drawn narrowly around work and home, which the sources indeed do not show; the Didache's prayers and fasts and Justin's mutual aid are a depth gap, not a misleading claim at tier 2."},
+  {"answer_words": "In some of our churches a member's ordinary day was built around a single, named bishop; in others, around a council of long-serving elders.", "upheld": true, "reason": "Ignatius and 1 Clement govern church acts and office, and the reply states an Inferential-Thin reconstruction of daily life as fact."},
+  {"answer_words": "how it stood beside the thanksgiving is not settled among us", "upheld": true, "reason": "The record's uncertainty is about what the surviving evidence shows, and 'among us' turns it into an internal dispute no source records."}
+ ]
+}

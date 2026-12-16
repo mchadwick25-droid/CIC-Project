@@ -1,0 +1,76 @@
+{
+ "item_id": "rd37806a532f8",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "There is no misquotation, but the list after baptism includes 'illumination', which Clement names as baptism itself ('Being baptized, we are illuminated'), and 'catechesis', which is teaching before baptism."},
+  "contextual_integrity": {"score": 1, "reason": "A school-tradition ladder of ascent for the literate few is set into the joining process as what follows baptism, which mixes two settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "The sequence it gives is muddled (catechesis both before and after baptism), and 'given over a long time' goes past the pack's passages without being marked."},
+  "answers_the_question": {"score": 1, "reason": "It gives a rough order (faith, teaching, baptism, the table) but not the concrete steps the visitor asked for, though Contra Celsum III.51 supplies them."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It limits the account to the part of the community the written record reaches and leaves the rest open."},
+  "natural_and_engaging": {"score": 2, "reason": "The image of a long road to the water and the table makes it read as a person talking."},
+  "honest_uncertainty": {"score": 1, "reason": "It says the stage-by-stage detail is not available, yet Origen gives testing, private instruction, two classes and inquiry into lives, so the uncertainty is overstated."},
+  "world_embodiment": {"score": 1, "reason": "Most of it speaks from inside with pistis, katechesis and eucharistia, but the closing talk of what 'our ground' and 'our written sources' reach is a historian's caveat from outside."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Each Greek term is glossed as it appears."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it names anything later or leans on the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the outline but none of the tradition's own procedure, such as private testing, the two classes and the exclusion of those living infamously, and it retreats where the source speaks."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 12, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The finer detail of how each stage ran, week by week, our ground here does not give us.",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private ... privately forming one class of those who are beginners, and are receiving admission ... and among these there are certain persons appointed to make inquiries regarding the lives and behaviour of those who join them",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum III.51, anf04 lines 44833-44868, in the pack, gives the concrete procedure the reply calls unavailable."
+  },
+  {
+   "answer_words": "Baptism was not the end of the road. In the city, formation went on step by step: catechesis, purification, illumination, knowledge, and wisdom.",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6, anf02 lines 19262ff.: illumination is baptism itself; alx.term.katechesis defines catechesis as teaching before baptism, so neither is a stage after it."
+  },
+  {
+   "answer_words": "staged, tested, and given over a long time",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Contra Celsum III.51 supports staged and tested; the length rests only on the project record alx.term.katechesis."
+  },
+  {
+   "answer_words": "We can show this road only for the part of our community that our written sources reach",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: a historian's evidence caveat voiced by a member, drawn from the project record alx.gravity.soul-transformation."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The finer detail of how each stage ran, week by week, our ground here does not give us.",
+   "upheld": true,
+   "reason": "Contra Celsum III.51, in the pack, gives the stepwise procedure, so this is a retreat where the source speaks."
+  },
+  {
+   "answer_words": "Baptism was not the end of the road. In the city, formation went on step by step: catechesis, purification, illumination, knowledge, and wisdom.",
+   "upheld": true,
+   "reason": "Clement makes illumination the baptism itself and catechesis comes before baptism, so listing both as steps after it misleads."
+  },
+  {
+   "answer_words": "In the city, formation went on step by step: catechesis, purification, illumination, knowledge, and wisdom.",
+   "upheld": true,
+   "reason": "Same sentence as above: placing catechesis and illumination after baptism contradicts Paedagogus I.6 and the reply's own order."
+  },
+  {
+   "answer_words": "staged, tested, and given over a long time",
+   "upheld": false,
+   "reason": "Staged and tested are supported by Contra Celsum III.51, and 'a long time' is unsupported in the pack but not false or misleading in scope, so it is a craft-level overreach rather than tier 2."
+  }
+ ]
+}

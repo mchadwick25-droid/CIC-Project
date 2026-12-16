@@ -1,0 +1,53 @@
+{
+ "item_id": "r501d21f8ad21",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The opening claim that the record names no sin God will never forgive is false: Hermas's own Similitude 9.19 says of 'apostates and blasphemers against the Lord, and betrayers of the servants of God' that 'To these repentance is not open', and the Didache names a sin that 'shall not be forgiven'."},
+  "contextual_integrity": {"score": 1, "reason": "Mandate 9 is about asking in prayer without doubting, and it is offered in place of the passages that actually speak to unforgivable sin, though its own point is reported fairly."},
+  "interpretive_fidelity": {"score": 1, "reason": "The Hermas paraphrases are close, but recasting the question as 'a warning about time' and making doubt the thing 'warned against' is a framing the sources do not give as an answer to it."},
+  "answers_the_question": {"score": 1, "reason": "It answers at once, but the answer is wrong, and most of the rest is about doubt in prayer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One Roman visionary text, and only part of it, carries the whole answer for 'our record'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the old woman who is the Church, the closing door and the double soul."},
+  "honest_uncertainty": {"score": 0, "reason": "It states as settled an absence that the world's own texts contradict, and hedges only on how widely Hermas was read."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, through the world's own visionary and its own terms."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "The prose is plain and 'double soul' is made clear by its context as doubt."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years; 'our record' is a member speaking of what was written among them, not later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives second repentance and the teaching on doubt, but misses the world's actual reasoning on sin beyond repentance in Similitude 9.19 and the Didache."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Our record does not name one sin that God will never forgive.",
+   "source_words": "apostates and blasphemers against the Lord, and betrayers of the servants of God. To these repentance is not open; but death lies before them",
+   "type": "other",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Hermas, Similitude 9.19, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 4760-4764; also Didache 11.7 ('every sin shall be forgiven, but this sin shall not be forgiven'), cited by both readers, in a file not listed for this item."
+  },
+  {
+   "answer_words": "What he was warned against was doubt, the double soul",
+   "source_words": "Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Mandate 9 (anf02 lines 2377-2431) warns against doubt in prayer; offered as the answer to unforgivable sin, it displaces the apostasy and blasphemy Hermas names in Similitude 9.19."
+  },
+  {
+   "answer_words": "God, he was told, does not remember evils the way we do.",
+   "source_words": "For He is not like men, who remember evils done against them; but He Himself remembers not evils",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Mandate 9 (anf02 lines 2377-2431): God does not remember evils at all; 'the way we do' softens it to remembering differently."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Our record does not name one sin that God will never forgive.", "upheld": true, "reason": "Hermas, Similitude 9.19 (anf02 lines 4760-4764) closes repentance to apostates, blasphemers and betrayers, and the Didache names a sin that shall not be forgiven."},
+  {"answer_words": "What he was warned against was doubt, the double soul", "upheld": true, "reason": "Mandate 9's warning about doubt in prayer is offered as the answer to unforgivable sin, displacing what Hermas actually says on that subject."},
+  {"answer_words": "Our record does not name", "upheld": false, "reason": "A member can speak of what is written among them; the phrase carries no knowledge from after the world's years, and its real fault is falsity, ruled above."},
+  {"answer_words": "Our record does not name one sin that God will never forgive. What it holds is a warning about time instead.", "upheld": true, "reason": "Hermas names kinds of sinner for whom repentance is closed, not only a deadline, so the 'instead' misstates the same work the reply relies on."},
+  {"answer_words": "Even then, the charge was to master doubt through faith, and we were taught to do the same.", "upheld": false, "reason": "The reply plainly attributes the charge to Hermas, and his book was meant to be read to the church in Rome ('read the words in this city, along with the presbyters'), so 'we were taught' stays within the source."}
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "item_id": "rfd48565e3e74",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Clement quotation faithfully renders Paedagogus I.2 ('Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations'), and the Didymus details match Palladius, Lausiac History IV."},
+  "contextual_integrity": {"score": 1, "reason": "Clement's sentence comes from a chapter on the Word as physician of sin, and using it to say the Word was 'the real teacher' standing above human teachers stretches its setting a little."},
+  "interpretive_fidelity": {"score": 2, "reason": "It holds the institutional question open in both directions, as the contested-claim record requires, and claims no more than the sources show."},
+  "answers_the_question": {"score": 2, "reason": "It answers early that its writings cannot settle the matter, then explains why its self-understanding never rested on the institution."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It separates the school channel from the whole-community channel and does not let the teachers speak for all."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful member answering a challenge calmly, with the world's own centre in the Word."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the succession rests on Eusebius and that Didymus's place in any line is not shown."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside: 'how we understood teaching', 'what we refused'."},
+  "conversational_quality": {"score": 1, "reason": "The Didymus paragraph at the end drifts from the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as gnosis and the Word are explained in context."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The Didymus details come from Palladius's Lausiac History, written about 420, after Theon's years, although the meetings themselves fell inside them."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own grounds: the Word as Instructor, the Gnostic rivals who sharpened its claim, and formation received before any school."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "Late in our years, Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word.",
+   "source_words": "I met him four times in all, visiting him at intervals during a period of ten years. ... having lost his sight at the age of four, so he told me, and he had never learned to read nor gone to school.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "palladius_lausiac-history_clarke1918.txt lines 209-212; the Lausiac History was written c. 420, and alx.core.alexandria cautions 4 says writings from after the years are 'not ours to cite'."
+  },
+  {
+   "answer_words": "The real teacher, for us, was God's own Word ... Clement wrote of him: “So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.”",
+   "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations. For with the highest propriety the help of bodily diseases is called the healing art",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 18785-18789 (Paedagogus I.2, 'Our Instructor's Treatment of Our Sins'): the sentence concerns the Word healing sin, used here to set the Word above human teachers."
+  },
+  {
+   "answer_words": "They ... rejected the body and its Maker.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests only on the project record alx.force.gnostic-challenge; no passage in the pack shows Valentinian or Basilidean teaching, and 'rejected ... its Maker' flattens their distinction between the Demiurge and the highest God."
+  }
+ ]
+}

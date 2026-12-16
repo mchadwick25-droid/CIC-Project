@@ -1,0 +1,66 @@
+{
+ "item_id": "rf878e54335ac",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is offered, and the named facts (Tatian's harmony c. 172, Aphrahat quoting it, Ephrem commenting on it, the unsure date of the name da-Mhallete) match the records and are not false."},
+  "contextual_integrity": {"score": 2, "reason": "The harmony is described as it worked in the world, as the Gospel heard in worship, and the Rabbula matter is kept at the world's edge."},
+  "interpretive_fidelity": {"score": 1, "reason": "The firm 'not four separate books' and 'simply take it for granted' are stated as settled when the pack shows no passage behind them, which is mild overreach rather than an invention."},
+  "answers_the_question": {"score": 1, "reason": "The visitor asked for a judgment on Rabbula's choice, and the reason the Representative cannot give one comes only in the last paragraph."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the sage's use and the poet's use distinct and does not let one author speak for the whole world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own image of the one woven story."},
+  "honest_uncertainty": {"score": 1, "reason": "The Facilitator's 'Some scholars see it another way' is vague and never says that only Rabbula's personal role is disputed, and the Representative's closing line leaves the replacement itself sounding uncertain."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member for whom 'the Gospel' simply meant the one story heard in church."},
+  "conversational_quality": {"score": 2, "reason": "Short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "The harmony and its Syriac name are explained, but 'the sage' and 'the poet' are never named, so an ordinary visitor cannot tell who is meant."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative calls 'Peshitta' the visitor's word and declines to speak of a change after its years, while later scholarship stays with the Facilitator."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of what the one woven Gospel meant, but little of the world's own reasoning about it, such as how Ephrem read it."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Some scholars see it another way.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.rabbula-peshitta, 'concedes': the displacement is accepted and only the personal causal claim is contested; the Facilitator never says which point is disputed"
+  },
+  {
+   "answer_words": "Whether anyone ever put four separate books in its place, and who, our own writings do not say.",
+   "source_words": "",
+   "type": "other: leaves the accepted displacement sounding doubtful",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.contested.rabbula-peshitta, not_for 'a claim that the harmony displacement did not happen'; the line is in-world and makes no false claim, but with the vague Facilitator note it may mislead"
+  },
+  {
+   "answer_words": "the sage quotes it, and the poet comments on it.",
+   "source_words": "",
+   "type": "other: unnamed referents, unverifiable in the pack",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat and Ephrem are never named; the Aphrahat 'Gospel citations passim' locus is unresolved in source_passages_unresolved"
+  },
+  {
+   "answer_words": "For us the Gospel was one continuous woven story, read and heard in worship, not four separate books.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on syr.gravity.diatessaron-normative only; no passage resolved, and the absolute 'not four separate books' is stated more firmly than the pack can show"
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "For us the Gospel was one continuous woven story, read and heard in worship, not four separate books.",
+   "upheld": false,
+   "reason": "The line speaks of the Gospel as heard in worship, which the world's records hold as Documented, so it is not misleading at tier 2; it is at most a craft overstatement."
+  },
+  {
+   "answer_words": "Some scholars see it another way.",
+   "upheld": true,
+   "reason": "The Facilitator never says the dispute concerns only Rabbula's personal role, so the visitor may think the replacement itself is in doubt, against the record's 'concedes'."
+  }
+ ]
+}

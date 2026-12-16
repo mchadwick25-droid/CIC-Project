@@ -1,0 +1,62 @@
+{
+ "item_id": "r02fa9ed50d7b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Origen quotation is a faithful modern rendering of De Principiis preface 2 ('that alone is to be accepted as truth which differs in no respect from ecclesiastical and apostolical tradition'), and it is rightly attributed."},
+  "contextual_integrity": {"score": 2, "reason": "The preface passage is used as it works in its own setting: Origen fixes the rule before his inquiry, and preface 3 supports the freedom left open for inquiry beyond it."},
+  "interpretive_fidelity": {"score": 1, "reason": "The robustness ranking of teacher, sacraments and creed ('reached everyone', 'brittle') is the project record's reconstruction, but the reply gives it as known fact ('We also know')."},
+  "answers_the_question": {"score": 1, "reason": "It answers 'who settled it' with an impersonal 'measure' and the Origen preface, but it then says the sources do not show who gave the final word, leaving out the Arsinoe conference and the move from teacher to bishop to council that the pack documents."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It treats Origen as one teacher whose freedom and boundary the world held 'with both love and unease', without making him the world's voice."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear, but abstract and a little stiff ('the measure', 'each carrier'), with little of the world's own concrete imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It invents a gap ('the ground before us here does not show') where the sources do show Dionysius settling the Nepos dispute and Nicaea ruling."},
+  "world_embodiment": {"score": 1, "reason": "It speaks mostly as 'we', but the closing evidence talk stands outside the world, describing what the available material does and does not show."},
+  "conversational_quality": {"score": 1, "reason": "The paragraph on how the measure was carried drifts from the question of who settled disputes and on what evidence."},
+  "general_user_accessibility": {"score": 1, "reason": "'Rule of Faith' is used as a key term without being explained to the visitor."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'The ground before us here' and 'a fact about us rather than a verdict on him' carry the project's own framing into the Representative's voice."},
+  "depth_score": {"score": 1, "reason": "It gives Origen's rule well, but it leaves out the world's own worked examples of disputes being settled and so offers only the outline of how settlement worked."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Which person or gathering gave the final word in a given quarrel, the ground before us here does not show.",
+   "source_words": "Dionysius had engaged in an oral discussion of the doctrines taught in the book of Nepos, which had prevailed for a long time in Arsinoë, where the disputation was held. The best spirit was exhibited by both parties in the discussion, and the result was a decided victory for Dionysius.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.24, npnf201 lines 41227-41382 (and the records alx.dw.councils and alx.story.arsinoite-conference) show a named bishop settling a named doctrinal dispute; the reply says no such evidence exists and leaves out the best answer to the visitor's 'what evidence' question."
+  },
+  {
+   "answer_words": "the ground before us here does not show",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The phrase refers to the evidence available to the Representative in this exchange, the project's mechanism, rather than to anything a member of the world would say."
+  },
+  {
+   "answer_words": "We hold the freedom and the boundary together, with both love and unease toward Origen, and that is a fact about us rather than a verdict on him.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This reproduces the project record's own construction note (alx.gravity.speculative-doctrinal-tension: 'We hold inheritance and unease together. That is a fact about us, never a verdict') instead of the world's own voice."
+  },
+  {
+   "answer_words": "Baptism, the Eucharist and the calendar were sturdier, needed no teacher and reached everyone.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "This rests only on the project record alx.force.transmission-ongoing, whose sources are unresolved; 'reached everyone' goes against alx.core.alexandria's caution that every surviving source is literate and that claims hold for that group only."
+  },
+  {
+   "answer_words": "Origen of Alexandria set it down at the start of his book On First Principles:",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The passage survives in Rufinus's Latin (anf04 'Translated from the Latin of Rufinus'; record divergence_note). The reply presents the words as Origen's own without noting that they reach us through a translator who softened doubtful passages."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "item_id": "rdf05b0f92176",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Pearl quotation matches the record's modern rendering, which follows Morris's Hymn I.1 (npnf213 lines 21794-21801) clause by clause, and is rightly attributed to Ephrem's first Pearl hymn."},
+  "contextual_integrity": {"score": 1, "reason": "The Pearl hymn turns a natural object in the hand, and in the same stanza Ephrem sets the pearl 'in the place of books, and the reading thereof', so using it to model Scripture reading is slightly loose, though the reply does say the method applies to nature too."},
+  "interpretive_fidelity": {"score": 1, "reason": "Explaining hymn-borne reading by how Ephrem's works were passed down treats a fact about how texts survived as a fact about how people heard Scripture, a mild overreach."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence states the purpose (the hidden truth each sign carries), and the approach follows."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It admits Ephrem's dominance at the end, but first says 'The same way of reading by symbol belonged to our people on both sides of the frontier', setting Ephrem's method over the whole world when the records say it rests above all on Ephrem and that Aphrahat's typology is plainer."},
+  "natural_and_engaging": {"score": 2, "reason": "It works through the world's own image of the pearl and reads as a person speaking."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that ordinary believers and the daughters of the covenant left no words, so their hearing is unknown."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's way of seeing, with its own terms raza and shrara."},
+  "conversational_quality": {"score": 1, "reason": "It is sized well overall, but the sentence about the woven Gospel being 'already the standard' sits loose from the point."},
+  "general_user_accessibility": {"score": 2, "reason": "Raza and shrara are explained in plain words beside the terms, and the quotation is in modern English."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own method in its own text and image, turning the pearl until the Son is found beyond grasp."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "The same way of reading by symbol belonged to our people on both sides of the frontier, under different rulers and different dangers.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.raza-shrara-method description (quoted in the request's records); syr.term.raza-shrara use_note.not_for ('a claim that Aphrahat's plainer typology equals Ephrem's theory'); the sentence repeats syr.force.two-empires-frontier, which has no source passage"
+  },
+  {
+   "answer_words": "Much of this reading reached our people sung, not studied, because Ephrem's works were carried partly by the singing of his hymns in worship.",
+   "source_words": "What we have was kept by the church itself. Ephrem's works were carried partly by the singing of his hymns in worship.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.force.transmission-ongoing description is about how texts survived, not about how ordinary believers took in Scripture"
+  },
+  {
+   "answer_words": "So reading meant looking at a thing slowly, from more than one side.",
+   "source_words": "so does this pearl fill me in the place of books, and the reading thereof, and the explanations thereof.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf213 Pearl Hymn I.2 (lines 21794-21801 passage); the hymn sets the pearl against book-reading rather than presenting it as a model for it"
+  }
+ ]
+}

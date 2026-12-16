@@ -1,0 +1,70 @@
+{
+ "item_id": "rea25e2ab034c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Timothy rendering and the Didymus facts match their sources, but the claim that Palladius does not record what Didymus's days were like is contradicted by Palladius's own account of a day of fasting and a vision."},
+  "contextual_integrity": {"score": 1, "reason": "Timothy's answers are headed as questions 'concerning Bishops and Clerics', yet the reply offers them as 'ordinary people's questions', and the urban household teaching is set around a rural farmer."},
+  "interpretive_fidelity": {"score": 1, "reason": "The fasting gloss ('the body's hunger training the soul's wanting') and the household-as-formation claim are project interpretations given as plain teaching, and the cited Paedagogus II.1 passage is about plain eating, not fasting."},
+  "answers_the_question": {"score": 1, "reason": "It says early and honestly that no farmer's account of his prayer survives, but then fills the space with rulings that say nothing about prayer at all."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Timothy's rulings, Dionysius's disputation and Palladius's memory each tied to its own author and does not make one speak for all Egypt."},
+  "natural_and_engaging": {"score": 1, "reason": "The reply is correct in tone but stiff, built around a long block quotation with little of the world's own imagery of prayer."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the inner experience of an illiterate farmer is not recorded and does not invent one."},
+  "world_embodiment": {"score": 1, "reason": "Phrases like 'what literate sources reach' and 'seen from the outside' describe the world as a historian would, not as a member speaks."},
+  "conversational_quality": {"score": 1, "reason": "A long quotation on catechumens, new mothers and incestuous marriages is not sized to a question about prayer."},
+  "general_user_accessibility": {"score": 1, "reason": "'Catechumen', 'illuminated', 'the offering' and 'Paschal fast' are used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The opening sentence reuses the project's own record wording ('reaches only the part of our community that literate sources reach ... left open'), a source-critic's frame rather than the world's own voice."},
+  "depth_score": {"score": 1, "reason": "It leaves out what the world does say about prayer, such as Clement's 'we cultivate our fields, praising' and prayer as converse with God, so the visitor gets no content on prayer itself."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 13, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "But he was a teacher of the city, not a farmer, and Palladius does not record what his days were like.",
+   "source_words": "by reason of my thoughts I had not tasted bread even up to late evening----it happened that as I sat in my seat I was overcome by sleep and I saw in a trance white horses",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "palladius_lausiac-history_clarke1918.txt line 211 (Lausiac History IV.3-4): Palladius records Didymus's day of fasting, his prayer request and a vision; only his lessons and methods go unrecorded (record absent_detail)."
+  },
+  {
+   "answer_words": "The nearest we come to ordinary people's questions is a bishop answering them, late in our years.",
+   "source_words": "The Canonical Answers of Timothy the Most Holy Bishop of Alexandria ... to the Questions Proposed to Him concerning Bishops and Clerics.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214_seven-ecumenical-councils.xml lines 44111-44129: the series is framed as questions on clergy practice, and record reading_card says 'A bishop's rulings from the 380s, not lay voices.'"
+  },
+  {
+   "answer_words": "Fasting was the body's hunger training the soul's wanting",
+   "source_words": "But the Instructor enjoins us to eat that we may live. For neither is food our business, nor is pleasure our aim",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Paedagogus II.1 (anf02 lines 21205-21670) is about plain eating, not fasting; the Festal Letters source for the fasting record did not resolve. The phrasing is the project record's gloss, presented as the world's teaching."
+  },
+  {
+   "answer_words": "The household was not a private family but a place of formation.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.term.oikos rests on Clement's Paedagogus II-III, which addresses city householders (source unresolved in the pack); the record itself says 'How far it reached those who could not read is not attested', yet the reply places it around the illiterate farmer."
+  },
+  {
+   "answer_words": "What we can show of a soul being formed reaches only the part of our community that literate sources reach, and whether it held for everyone else is left open.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Lifted from alx.gravity.soul-transformation description ('We can show this only for the part of the community that literate sources reach. Whether it held for the whole community is left open'): the project's own source-critical wording in the Representative's mouth."
+  },
+  {
+   "answer_words": "Timothy answered such questions put to him: \u201cQuestion I. Suppose a boy of seven ...",
+   "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen ...",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf214 lines 44111-44129: none of Questions I, VIII, X, XI concerns prayer or a farmer's daily life, so the long quotation does not answer the question asked."
+  }
+ ]
+}

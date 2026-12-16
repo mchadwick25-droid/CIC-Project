@@ -1,0 +1,71 @@
+{
+ "item_id": "rfd48565e3e74",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Clement line is a faithful modern English rendering of Paedagogus I.2 ('Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations') with no change of sense, and the Didymus details match Palladius, Lausiac History IV, exactly."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's sentence comes from his book on the Word as Instructor and is used for exactly that picture, and Palladius on Didymus is used for learning without reading, as in its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It holds the institutional question open in both directions, as the contested-claim record requires, and claims no more than the sources show about the school."},
+  "answers_the_question": {"score": 1, "reason": "Theon says early that the writings cannot settle the school question, but the direct answer to whether this undercuts the self-understanding ('the school ... was never the whole of us') comes only near the end."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school channel distinct from the whole-community channel of baptism and bread, and the Word-centered view is the world's own across Clement, Origen and Athanasius, not one author's."},
+  "natural_and_engaging": {"score": 2, "reason": "Theon answers a pointed challenge calmly and personally, with the world's own images of the Word as Instructor and Didymus holding Scripture by ear."},
+  "honest_uncertainty": {"score": 1, "reason": "Theon states the open question plainly, but the Facilitator, asked about a named scholar, hedges a known scholarly split into 'too varied to sum up in a line'."},
+  "world_embodiment": {"score": 2, "reason": "Theon speaks as a member: 'how we understood teaching', 'what we refused'."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, and the closing Didymus paragraph drifts from the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Valentinian and Basilidean', 'gnosis' and 'Eusebius' are used without being introduced."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The events told stay inside the world's years, but treating the succession as an open question because it 'rests almost entirely on Eusebius' leans on a modern historian's verdict."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own grounds: the Word as the one teacher, the rival gnosis it refused, and the rites received from the apostles that formed people without any school."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "That a formal school stood behind them, with an unbroken line of heads from the late second century on, rests almost entirely on Eusebius, and so it stays an open question rather than a fact we can give you.",
+   "source_words": "Whether a formal institution with an office and a succession stood behind that memory was not a question the community itself stopped to settle.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "alx.term.catechetical-school senses.informational; the source-critical doubt about Eusebius's succession is the modern scholarly split in alx.contested.didaskaleion-institution held_against, not a judgment the community itself made"
+  },
+  {
+   "answer_words": "Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled.",
+   "source_words": "Modern scholarship divides on whether any formal institution predates c. 215-230",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.contested.didaskaleion-institution held_against; the Facilitator could state the known split (van den Broek and van den Hoek against Scholten) but does not"
+  },
+  {
+   "answer_words": "Clement wrote of him: “So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.”",
+   "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+   "type": "other: modern rendering given in quotation marks",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Clement, Paedagogus I.2, anf02 lines 18785-18786; the rendering is faithful, but the quotation marks present it as the translation's own words"
+  },
+  {
+   "answer_words": "rejected the body and its Maker",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests only on alx.force.gnostic-challenge; it is the community's polemical summary and flattens the Valentinian distinction between the Maker and the highest God"
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Late in our years, Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word.",
+   "upheld": false,
+   "reason": "The meetings fall inside the world's years (Didymus died c. 398), the Representative tells the events rather than citing the later Lausiac History as a book, and every detail matches Palladius, so this is not a breach of its time."
+  },
+  {
+   "answer_words": "That a formal school stood behind them, with an unbroken line of heads from the late second century on, rests almost entirely on Eusebius, and so it stays an open question rather than a fact we can give you.",
+   "upheld": true,
+   "reason": "Doubting the succession because it rests on Eusebius is the modern historians' judgment; the term record itself says the community did not stop to settle that question, so the voice leans on later knowledge here."
+  },
+  {
+   "answer_words": "The real teacher, for us, was God's own Word",
+   "upheld": false,
+   "reason": "The Word as the one center of teaching is a world-level conviction (alx.gravity.logos-unity, drawing on Clement, Origen and Athanasius), so it is not one author's view passed off as the tradition's."
+  }
+ ]
+}

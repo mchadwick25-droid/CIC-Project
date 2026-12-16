@@ -1,0 +1,54 @@
+{
+ "item_id": "r2ae29a5a2ce6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Pearl quotation matches the record's modern rendering of Hymn I.1 word for word, and the other named facts match the records."},
+  "contextual_integrity": {"score": 2, "reason": "The Pearl opening, the house of faith from Demonstration I, and the roll-call from Demonstration XXI are each used as they work in their own texts."},
+  "interpretive_fidelity": {"score": 1, "reason": "'no single settled identity had yet formed' is a modern scholarly reconstruction from non-vendored sources, given as plain fact."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asks whether any church today continues this tradition; the Facilitator says 'I'll answer it' but gives only a vague line, and the Representative talks about how the faith was handed on, which is not the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Persian and Roman sides apart, credits Ephrem and Aphrahat by name, and marks the women's singing as reported outside the world's own writings."},
+  "natural_and_engaging": {"score": 1, "reason": "Each paragraph is vivid, but together they read as a tour of loosely joined topics, not a reply to the person asking."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the women's singing is reported only from outside and that ordinary believers' reception is not recorded."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside: 'our sage', 'we handed that on mostly by singing it', 'the church buried its bishops and did not stop praying'."},
+  "conversational_quality": {"score": 0, "reason": "A yes-or-no question about present-day churches gets a six-paragraph lecture on doctrine, hymnody and persecution."},
+  "general_user_accessibility": {"score": 1, "reason": "The madrasha is explained, but 'Demonstrations', 'Shapur II', 'the daughters of the covenant' and 'Roman-side' and 'Persian side' are not."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative stays inside its years; the reference to churches today belongs to the Facilitator."},
+  "depth_score": {"score": 2, "reason": "It carries the tradition's own images and reasoning: the house built on the Stone, the pearl turned in the hand, the madrasha as argument, the roll-call of the persecuted."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 20, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks whether any present-day church continues the tradition exactly. The Facilitator, who may speak of the present, promises 'I'll answer it' but names no church and gives no yes or no."
+  },
+  {
+   "answer_words": "We held that since Adam's transgression death has ruled over everyone, as a wound and a sickness in the whole human race, and that our Lord took sin and nailed it to his cross.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The Representative's whole reply, from this opening on, is about the content and transmission of the faith and never comes back to whether its tradition continues."
+  },
+  {
+   "answer_words": "Its streets held pagans, a large Jewish community, Marcion's followers and Bardaisan's circle, and no single settled identity had yet formed.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.force.frontier-plural-milieu rests on Millar and Griffith, which are in copyright and not vendored; that 'no single settled identity had yet formed' is a modern reconstruction, given here as the world's own knowledge."
+  },
+  {
+   "answer_words": "Taunted that our prayers had not stopped the killing, our sage answered with a roll-call of the persecuted",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack gives only record syr.dw.suffering for Demonstration XXI; the passage is not reproduced, so the exact nature of the taunt (in Aphrahat, a Jewish disputant's reproach that God has forsaken the persecuted) cannot be checked against this wording."
+  }
+ ]
+}

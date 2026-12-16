@@ -1,0 +1,54 @@
+{
+ "item_id": "rd8f788098e89",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that 'every Christian in Alexandria prayed three times a day without fail' appears in no record or source passage in the pack and is invented."},
+  "contextual_integrity": {"score": 1, "reason": "Clement calls baptism itself illumination, yet the reply lists 'illumination' (and 'catechesis') as steps that come after baptism, which loosens the sources' own sequence."},
+  "interpretive_fidelity": {"score": 1, "reason": "The five-stage list is the project record's construction, and the reply presents it as the community's own sequence without marking it as reconstruction."},
+  "answers_the_question": {"score": 1, "reason": "It gives a rough sequence (faith, instruction, baptism, eucharist, further formation), but it leaves out the concrete steps the sources record and puts a stray claim about prayer in place of a step."},
+  "fidelity_to_the_world": {"score": 0, "reason": "It presents a prayer practice as universal ('every Christian in Alexandria ... without fail'), the exact failure this measure names."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening image of 'a long road to the water and the table' is good, but the 'So every Christian ...' line is a non sequitur and the close slips into stiff, source-talk phrasing."},
+  "honest_uncertainty": {"score": 1, "reason": "It says the sources do not give the finer detail of the stages when Origen's Contra Celsum III.51 does describe testing, private instruction, two classes and inquiry into candidates' lives."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member describing 'our' road into the community, using the community's own terms."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a step-by-step question."},
+  "general_user_accessibility": {"score": 2, "reason": "Pistis, katechesis and eucharistia are each glossed in plain words when they first appear."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The closing talk of what 'our written sources reach' and what 'our ground here' gives repeats the project's own evidence-caution language rather than a member's voice."},
+  "depth_score": {"score": 1, "reason": "It gives an outline of the road, but it leaves out the sources' own concrete steps (private testing, beginners' class, inquiry into conduct) and Clement's reasoning about illumination."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "So every Christian in Alexandria prayed three times a day without fail.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or source passage in the pack mentions fixed prayer three times a day; the claim is also universalized ('every Christian ... without fail') against alx.core.alexandria's caution never to turn what the sources show into what all Egypt was, and it does not follow from the sentence before it."
+  },
+  {
+   "answer_words": "In the city, formation went on step by step: catechesis, purification, illumination, knowledge, and wisdom.",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6, anf02 lines 19262-19924: illumination is baptism itself, not a later stage, and the reply has already placed catechesis before baptism. The five-step list comes only from the project record alx.gravity.soul-transformation."
+  },
+  {
+   "answer_words": "The finer detail of how each stage ran, week by week, our ground here does not give us.",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private ... privately forming one class of those who are beginners, and are receiving admission, but who have not yet obtained the mark of complete purification; and another ... and among these there are certain persons appointed to make inquiries regarding the lives and behaviour of those who join them",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum III.51, anf04 lines 44833-44868, gives exactly the stepwise detail of entry that the visitor asked for; the reply retreats into 'not given' where the source speaks."
+  },
+  {
+   "answer_words": "We can show this road only for the part of our community that our written sources reach; whether it held the same way for everyone stays open.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This repeats the project's own evidence caution (alx.gravity.soul-transformation: 'We can show this only for the part of the community that literate sources reach') in the Representative's voice, speaking as a historian about 'our written sources' rather than as a member of the world."
+  }
+ ]
+}

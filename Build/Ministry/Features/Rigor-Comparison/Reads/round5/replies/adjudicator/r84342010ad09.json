@@ -1,0 +1,43 @@
+{
+ "item_id": "r84342010ad09",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The New Song making men out of stones and tuning the world matches Protrepticus I (anf02 line 15213) and the baptismal confession matches Ad Afros 11, but placing On the Incarnation 'near the end of our years' is a loose slip for a work the records date about 318."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's New Song and Athanasius's sentence are each used for what they say in their own works."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks that exact wording about the Son came only late and gives no pre-Nicene writer Nicene precision, and its paraphrase of Athanasius stays within the theosis sense."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence says directly who Jesus was: the Logos come in flesh."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Clement and Athanasius behind its images and closes by saying the record holds the teachers' words, not those of the many who could not read."},
+  "natural_and_engaging": {"score": 2, "reason": "It speaks with the world's own images: the New Song, men made out of stones, the world put back in tune, the doctor entering the sickness."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the wording was the work and wound of the last years and that the non-literate left no record."},
+  "world_embodiment": {"score": 2, "reason": "It is confession from inside: 'To us Jesus is the Logos'."},
+  "conversational_quality": {"score": 2, "reason": "Four short paragraphs suit a personal question."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos, Christ and anastasis are each glossed in plain words as they appear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names nothing after its years; saying Christ is a confession, not a name, was a point Greek-speaking Christians of the time could make themselves."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the Word entering what he made to remake it, healing from within, and a share in God's life, through its own texts."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Near the end of our years, Athanasius carried the same conviction into one sentence about the Word becoming human so that we might share God's own life.",
+   "source_words": "Athanasius, in a book usually dated about 318, put the same conviction in one sentence",
+   "type": "other: loose date placement",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus earlier wording; alx.term.theosis years from 318; in a world of c. 150-400 a work of about 318 (or the 330s) is late but not near the end."
+  },
+  {
+   "answer_words": "So his death is the doctor entering the sickness, and his resurrection - the anastasis - is unbreakable life let loose in human flesh.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The images come from project record alx.dw.jesus; the De Incarnatione passages for them are unresolved in the pack."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "To us Jesus is the Logos", "upheld": false, "reason": "The reply names its teachers as the voices behind its account and ends by saying the record keeps only what the teachers wrote, so the community claim is properly bounded."},
+  {"answer_words": "Christ was not his surname but our confession that he is the Anointed One", "upheld": false, "reason": "This claims no later knowledge; that 'Christ' is the Anointed and not a personal name was understood and taught in Greek within the world's own years."},
+  {"answer_words": "Near the end of our years, Athanasius carried the same conviction into one sentence about the Word becoming human so that we might share God's own life.", "upheld": false, "reason": "On the Incarnation falls in the later part of the world's span (about 318 or the 330s), so the placement is loose but not misleading; it is a tier 3 slip, not a tier 2 error."}
+ ]
+}
