@@ -12,7 +12,7 @@
 2. **Its home.** The passage's text lives in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and word for word in the record field. Reviews sit in `Build/worlds/<code>/Review-Artifacts/`. Provenance and cleaning tables sit in this folder.
 3. **The six worlds with old prompts: alx, syr, pahc, desert, hal and ijc.** The `build/phase-1` prompt files `world_manifest.py` loads, with NL's bounds: from the first line up to, not including, the first line starting "You draw only on" or "Every word". Cleaned to the horizon rule and to the record-talk ruling (2026-12-16, option 3). Nothing else changes. Sonnet cleans; Opus reviews.
 
-   | World | File on `build/phase-1` (`cic-poc/backend/data/`) | sha256 | Words in the passage |
+   | World | File on branch `build/phase-1`, in the old app's data folder | sha256 | Words in the passage |
    |---|---|---|---|
    | alx | `alexandria_world/alex_Representative_Permanent_Prompt_Theon.txt` | `20c7ad29cd998652…` | 2,292 |
    | syr | `syriac_world/syr_Representative_Permanent_Prompt_Yausep.txt` | `5f0f663a3c416838…` | 1,715 |

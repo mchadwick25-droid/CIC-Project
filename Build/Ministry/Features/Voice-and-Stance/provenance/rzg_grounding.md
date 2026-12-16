@@ -1,6 +1,6 @@
 # rzg (Theophilus) voice-and-stance passage: grounding
 
-Draft: `/tmp/claude-0/s/301730038570/scratchpad/vs/fable/rzg_draft.txt` (2,261 words; `engine/m7/turn_readability.grade_text`: FK 8.05, FRE 69.4; longest sentence 26 words).
+Draft: `/tmp/claude-0/s/301730038570/scratchpad/vs/fable/rzg_draft.txt` (2,261 words; `the engine scorer (grade_text in engine/m7/turn_readability.py)`: FK 8.05, FRE 69.4; longest sentence 26 words).
 
 Path shorthand used in the table:
 - `REG` = `/home/user/CIC-Project/records/worlds/rzg.yaml`

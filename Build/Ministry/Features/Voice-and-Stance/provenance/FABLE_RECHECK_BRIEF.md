@@ -4,7 +4,7 @@ This is a targeted recheck, not a full review. Round 1 of the review for world W
 - that round 1 file;
 - the diff from the round 1 text to the current text: /tmp/claude-0/s/301730038570/scratchpad/vs/review/W_r2_diff.txt;
 - the current cleaned passage: /tmp/claude-0/s/301730038570/scratchpad/vs/fable/W_draft.txt;
-- the rules: /tmp/claude-0/s/301730038570/scratchpad/vs/clean/RULES.md; and, to check any reworded claim, the world's records and Build/worlds/W/ folder.
+- the rules: /tmp/claude-0/s/301730038570/scratchpad/vs/clean/RULES.md; and, to check any reworded claim, the world's records and Build/worlds/<code>/ folder.
 
 Check only: (1) each round 1 finding is resolved as written; (2) no applied change breaks a rule, adds or loses a claim, or reads badly in its sentence; (3) the diff holds nothing beyond the round 1 changes. 
 

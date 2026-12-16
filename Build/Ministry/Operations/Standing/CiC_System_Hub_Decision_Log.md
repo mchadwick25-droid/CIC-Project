@@ -7784,3 +7784,12 @@ After each passage-finding run, every question the strict reader answered "none"
 Worlds with no decided Representative (aec, hus, jes, latap, meth, obel, rcg, wsyr) get no passage; the fixture world is out of scope. The PM session corrected the build thread's first scope the same day: desert, hal and ijc also had old prompts, so they are cleaned, not drafted by Fable.
 
 No metered spend. Nothing is promoted to live. Work and results: `Build/Ministry/Features/Voice-and-Stance/`.
+
+## 2026-12-17 - Voice and stance, round 1: syr and pahc go live, alx does not
+
+Under "Rigor comparison, option 5: an in-world voice-and-stance section for every world" (2026-12-16). The blind test of alx, syr and pahc ran by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md`; results in that folder's `Report.md`. Both readers caught all 18 seeded errors; a third reader ruled on 82 answers.
+
+- **syr and pahc meet the rule** and go live: the reviewed passage is set as `voice_craft.voice_and_stance`, kept in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and both packages are rebuilt and repinned. pahc's honest uncertainty fell (−0.33, −0.53 to −0.12), outside the rule; reported to the PM session.
+- **alx does not meet the rule** (time plus embodiment −0.16, tier 1 errors +0.15 per answer) and stays without the section. Its numbers went to the PM session.
+- **Reviews.** All six old-prompt passages and the six Fable passages were reviewed by Opus within the cap. The don role-label question was withdrawn without a ruling: Mark's 2026-10-20 ruling ("The Representative's role is removed everywhere", Conversation-Chooser Decision-Log) already settles it, and the passage carries no role label.
+- **Cost per turn.** The section adds about 2,500 to 4,200 tokens to the world prompt, inside the cached system block; voice redrafts were 9 in B and 10 in V across 60 turns.
