@@ -1217,7 +1217,8 @@ def _protected_ids(selected: list[dict], cell_matches: list[dict]) -> set[str]:
     """The records the cap never leaves out: the first record appended and the
     top-scored record of each cell, every record of an entity-matched,
     hint-word or carried cell, every quote (the placement may use any), every
-    honest limit, and every full-text-fallback or scope-completion record."""
+    honest limit, every full-text-fallback or scope-completion record, and
+    the record a false premise is grounded in."""
     cells = {m["cell"]: m for m in cell_matches}
     protected: set[str] = set()
     cells_seen: set[str] = set()
@@ -1234,7 +1235,7 @@ def _protected_ids(selected: list[dict], cell_matches: list[dict]) -> set[str]:
                 top[cell] = (score, c["id"])
         if (
             c["record_type"] in ("quote", "honest_limit") or c.get("fulltext_fallback") or c.get("scope_completion")
-            or match.get("from_entity") or match.get("from_hint_word") or match.get("from_prior_turn") or match.get("from_sub_question")
+            or c.get("premise_ground") or match.get("from_entity") or match.get("from_hint_word") or match.get("from_prior_turn") or match.get("from_sub_question")
         ):
             protected.add(c["id"])
     protected.update(rid for _, rid in top.values())
@@ -1280,8 +1281,13 @@ def assemble_evidence(
     words_asked: bool = False,
     sub_question: str | None = None,
     passage_candidates: list[dict] | None = None,
+    premise_record: str | None = None,
 ) -> dict:
     """The full pipeline, Stages A -> E, deterministic, no model call.
+
+    premise_record is the record a false premise in the question is grounded
+    in (engine.m5.routing.vetted_premise). It is always offered, and never
+    capped out, so the voice can cite the record it corrects the premise from.
 
     passage_candidates (engine.m4.passage_offer.candidates) are leaf passages offered beside
     the records, after the records' own cap and exclusion; their budget is the offer's own.
@@ -1450,6 +1456,24 @@ def assemble_evidence(
                 "scope_completion": True,
             }
         )
+
+    if premise_record and (record := repository_records.get(premise_record)) is not None:
+        if premise_record in seen_ids:
+            selected = [{**c, "premise_ground": True} if c["id"] == premise_record else c for c in selected]
+        else:
+            seen_ids.add(premise_record)
+            selected.append(
+                {
+                    "id": premise_record,
+                    "record_type": record.get("record_type"),
+                    "score": None,
+                    "head": _head_text(record),
+                    "confidence": (record.get("confidence") or {}).get("formation_confidence"),
+                    "classification": record.get("classification"),
+                    "cell": None,
+                    "premise_ground": True,
+                }
+            )
 
     uncapped = selected
     selected, capped = _cap_offered(selected, cell_matches, OFFER_CAP)

@@ -223,10 +223,10 @@ def test_draft_and_rewrite_instructions_forbid_added_detail():
 
 
 def test_the_rewrite_request_shows_a_kept_placement_as_its_marker_alone(records):
-    units = [_unit("A", [WITNESS]), _unit("In today's English, Augustine says: Love.", [QUOTE], QUOTE), _unit("Second unit.", [QUOTE], QUOTE)]
+    units = [_unit("A", [WITNESS]), _unit("Augustine says: Love.", [QUOTE], QUOTE), _unit("Second unit.", [QUOTE], QUOTE)]
     user = ac.rewrite_request("Q?", units, {"unsupported": {}, "dropped": []}, records)["user"]
     assert user.count("PLACED") == 1 and f"[[quote:{QUOTE}]]" in user
-    assert "In today's English, Augustine says" not in user and "Second unit." not in user
+    assert "Augustine says: Love." not in user and "Second unit." not in user
 
 
 def test_the_story_line_keeps_the_lead_in_from_telling_the_story():
