@@ -1,0 +1,101 @@
+{
+ "item_id": "rae8621d27eab",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The three-fold baptismal naming and the testing of prophets are sound, but the hymn 'to Christ as to God' comes from an outside governor's report, here told as the speaker's own practice with no attribution, and 'because the Son is met there' has no source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny's report from Bithynia and the Didache's prayers are blended into one 'we' practice, losing their separate settings."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We give thanks to the Father over the bread and the cup, because the Son is met there' presents an interpretation as teaching; the Didache gives thanks for what was 'made known to us through Jesus Thy Servant'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers through practice but gives almost nothing on Jesus's divine status, which the pack's sources do address (Justin: Christ 'the first-born of God', the Word; Melito: 'both God and perfect man')."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Practices from different places and texts (Didache, Pliny's Bithynia) are presented as one universal 'we'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking, with concrete images: the water, the hymn before dawn, the test of prophets."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It honestly says no settled account exists, but 'we were never told' understates what the world's own voices did say about the Son and the Word."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the community's rites."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Short for a deep question, and it leaves out the core of what was asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain, with baptism glossed."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'A settled account of the rest has not reached our door' leans on knowledge that a settled account would later exist."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Only the outline: it names the rites but gives none of the tradition's own reasoning about the Son (Justin's Word, Ignatius's 'our God')."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "When we gather before dawn, we sing to Christ as to God.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Not in the pack's passages; this is Pliny's outside report on Bithynian Christians (Letters 10.96), presented as the whole community's own practice."
+  },
+  {
+   "answer_words": "We give thanks to the Father over the bread and the cup, because the Son is met there.",
+   "source_words": "We thank thee, our Father, for the holy vine of David Thy servant, which Thou madest known to us through Jesus Thy Servant",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 9 (anf07 lines 12954-12977): the thanks is for what was made known through Jesus; no text in the pack gives 'the Son is met there' as the reason."
+  },
+  {
+   "answer_words": "How the three stand toward one another, set out in careful words, we were never told.",
+   "source_words": "We have been taught that Christ is the first-born of God, and we have declared above that He is the Word of whom every race of men were partakers",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706); also Melito fragment VII (anf08 lines 71176-71206), 'being at once both God and perfect man'."
+  },
+  {
+   "answer_words": "A settled account of the rest has not reached our door.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Implies a settled account existed elsewhere or later, which leans on later knowledge."
+  },
+  {
+   "answer_words": "Those are the first words a new member hears spoken over their own head, after the teaching and the fast.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack does not cover it; 'first words' is a rhetorical overstatement, since the member has already heard the teaching."
+  }
+ ]
+}

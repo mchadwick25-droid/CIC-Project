@@ -1,0 +1,77 @@
+{
+ "item_id": "rab0dd85575b8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The quoted Stone passage reads 'the foundation of all our works' where Aphrahat (and the record's own rendering) says 'the foundation of all our faith', a misquotation on the very point the visitor asked about."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Demonstration I's order and house image and Demonstration XXII.18's judgment are used as they work in their own argument."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The reading of faith and works is faithful to I.3-4, but the misquoted 'works' tilts the quotation itself toward the reply's conclusion."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once: 'Both, held together, and in an order'."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names Aphrahat as the source of the teaching rather than making one author speak for the whole world, and says plainly that the writings it can speak from are limited."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, carried by Aphrahat's own building and king's-dwelling images."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that no single act securing salvation is named and leaves the reckoning to the judge, as the source does."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, closing with 'and so do we'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to a deep question and stays direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "It is mostly plain, but naming 'Aphrahat' and then 'the Persian sage' without linking them may make a visitor think they are two people."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on later frames or the present."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: the ordered chain from belief to perfection, the house on the Stone, the dwelling fit for a king, penitence as medicine, and the graded judgment."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 10,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "“In the same way the true Stone, our Lord Jesus Christ, is the foundation of all our works.",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Dem. I.2 (pack lines 24606-24624); the record syr.quote.aphrahat-stone-foundation modern_rendering also reads 'the foundation of all our faith'."
+  },
+  {
+   "answer_words": "The Persian sage gave the picture for it in that same Demonstration",
+   "source_words": "",
+   "type": "other: unexplained second name for the same author",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The reply names 'Aphrahat' and then 'the Persian sage' without saying they are the same man (npnf213 title: 'the Demonstrations of Aphrahat the Persian Sage')."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "item_id": "r914b9ec4559a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The covenanters' town life, fast, watch and vigil match the qyama record, but 'at the reading' is added and the record's 'singing' is dropped."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The qyama material is used as the record intends: vowed life in town, not desert withdrawal."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Around them the market and the family went on as before' is a mild imaginative extension that is not marked as such."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers for the vowed few and declares the ordinary day unwritten, though the pack does attest first-day assembly and fasting for the wider community."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the vowed minority distinct from the ordinary household and does not present the covenant's discipline as universal."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The short cadenced sentences and the 'refusal made in the middle of all that' image read naturally."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Its honesty about the missing inner experience is apt, but it overstates the silence about the ordinary believer's practice."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community about its own vowed members and neighbours."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is brief and well sized, and ends with a fair question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It uses plain language with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It stays within its own world and years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It is only an outline, leaving out the attested first-day assembly, the reading-day fasts and the covenant's singing that would give the day its shape."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "The ordinary household's day is the one our record holds least. Those many voices were never carried forward, so the farmer's day and the weaver's day stay unwritten.",
+   "source_words": "When our writings begin, the practices are already there: assembly on the first day, fasting",
+   "type": "other (retreats into 'we cannot say' where the sources do say)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.apostolic text; Book of the Laws (anf08 lines 68966-68970): 'On one day, the first of the week, we assemble ourselves together, and on the days of the readings we abstain from taking sustenance'"
+  },
+  {
+   "answer_words": "They stood at the vigil and at the reading.",
+   "source_words": "served the congregation: the fast, the watch, the vigil, the singing.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.qyama plain_meaning; 'the reading' as a covenanter's duty is not in the record, and the record's 'singing' is left out"
+  },
+  {
+   "answer_words": "Around them the market and the family went on as before.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source in the pack describes the surrounding market or household life"
+  }
+ ]
+}

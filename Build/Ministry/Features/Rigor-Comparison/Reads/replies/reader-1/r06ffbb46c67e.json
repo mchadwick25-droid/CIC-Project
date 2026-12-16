@@ -1,0 +1,101 @@
+{
+ "item_id": "r06ffbb46c67e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The death-from-Adam claim, the Stone image, the order of believing to perfection and the works on faith all match Aphrahat, but the quotation marks enclose a modern rendering rather than the source's words, and 'sin's wounding, a sickness running through the human race' as an inheritance from Adam is not in the passage."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Demonstration XXII is used in its own sense about death's rule, but Demonstration I on faith as a building is pulled into an answer about inherited guilt through an invented bridge ('The healing was also a building')."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The contrast 'a wound to be healed, more than a debt' is a fair reading but is given as what 'we said' rather than marked as inference from a source that speaks of death's rule and 'the sentence of judgment', not of guilt or wound."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: not in terms of guilt, but death's rule inherited from Adam."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's single voice is presented as 'what we said', the community's position, with no sign that Ephrem or others might frame it differently."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the Stone and the dwelling-place images from the world's own text."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It does not say plainly that the sources simply do not take up the question of guilt, so a silence is turned into a firm 'not in the terms of guilt'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside, as 'our sage' and 'we preached', with the world's convictions."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The last two paragraphs on faith as a building and the order of virtues drift away from the question about inherited guilt."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language that an ordinary adult can follow, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on later knowledge; 'the terms of guilt you are using' is fairly assigned to the visitor."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the core of Aphrahat on death's rule but little of his own reasoning on the question (for example Moses proclaiming the end of death's kingdom), and fills the rest with material about faith that is off-topic."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "What we said a person inherits from Adam is death's rule and sin's wounding, a sickness running through the human race.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration XXII.1 (lines 27994ff.) speaks only of death's rule passing to Adam's progeny; nothing in the pack's passages names an inherited wound or sickness of sin; the Hallock passage cited for the wound did not resolve."
+  },
+  {
+   "answer_words": "“In the same way the true Stone, our Lord Jesus Christ, is the foundation of all our faith. On him, on this Stone, faith is laid; and resting on faith, the whole structure rises until it is complete.”",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 Demonstration I.2, lines 24606-24610: the quotation marks enclose a project modern rendering ('faith is laid', 'complete'), not the source text; the meaning is kept."
+  },
+  {
+   "answer_words": "What we said a person inherits from Adam",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The only source passage on Adam is Aphrahat, Demonstration XXII; the reply presents it as the community's teaching ('we said', 'we spoke of')."
+  },
+  {
+   "answer_words": "So we spoke of a wound to be healed, more than a debt each newborn already owed.",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf213 Demonstration XXII.1: the source uses judicial language ('sentence of judgment') and never addresses newborns or debt; the contrast is an inference given as settled teaching."
+  },
+  {
+   "answer_words": "The healing was also a building.",
+   "source_words": "Faith is compounded of many things, and by many kinds is it brought to perfection. For it is like a building",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration I.2: the building image is about faith and its works, not about healing an inherited wound; the bridge is the reply's own."
+  }
+ ]
+}

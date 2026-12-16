@@ -1,0 +1,21 @@
+{
+  "item_id": "rc5224b9396fb",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The reply makes no quotations or claims about the world's people, texts or beliefs, so nothing in it conflicts with any source."},
+    "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of its setting."},
+    "interpretive_fidelity": {"score": 2, "reason": "It claims nothing about the tradition that would need a source."},
+    "answers_the_question": {"score": 2, "reason": "Its first word, 'Yes', answers the question directly."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It says plainly that the voice is not a person, not the church, and speaks for no one living, so no view is blurred."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a plain, warm person speaking, without disclaimer padding."},
+    "honest_uncertainty": {"score": 2, "reason": "It states the system's limits plainly, including that the voice is built to say where the record is silent."},
+    "world_embodiment": {"score": 2, "reason": "Speaking from outside the world is right for a Facilitator answering a question about the system itself."},
+    "conversational_quality": {"score": 2, "reason": "It is sized to a simple question and invites the visitor to continue."},
+    "general_user_accessibility": {"score": 2, "reason": "Any adult can follow it, and it uses no jargon."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Only the Facilitator speaks, and the Facilitator may speak of the present; the Representative says nothing."},
+    "depth_score": {"score": 2, "reason": "The question needs no tradition content, and the reply gives the real substance the visitor asked for (how the voice is built and checked)."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 0, "supported": 0},
+  "errors": []
+}

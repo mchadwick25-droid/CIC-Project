@@ -317,7 +317,37 @@ Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", questi
 
 Status: CLOSED. Owner: this world's build thread.
 
-## 57. The absence statements of this world, 2026-12-16.
+## 57. Rigor comparison findings for this world's answers, 2026-12-16.
+
+The blind three-way rigor comparison of 2026-12-16 (old Representatives L, engine before the horizon guard P, engine now N) read 20 questions in this world. Fleet-wide, the present-day route sends the voice a fixed in-window subject instead of the visitor's question and gives it no turn ground; on the rerouted questions N fell below P on answering the question, source accuracy and honest uncertainty. The code-placed quote lead-in "In today's English" still breaches the horizon. Whether record-talk ("our record", "reaches us") is a breach is unsettled. Findings and options: `Build/Ministry/Features/Rigor-Comparison/Report.md`.
+
+Status: Open. Owner: the engine thread, on Mark's ruling.
+
+## 58. The present-day fix leaves a false premise uncorrected, 2026-12-16.
+
+The present-day fix (pull request #1999), merged on 2026-12-16 on Mark's ruling that the Facilitator translates a present-day question for the Representative, was tested as arm N2 of the rigor comparison on the 15 present-day questions. It lifts those answers over N: rigor +0.19, and on the rerouted questions answering +0.44 and honest uncertainty +0.31. It leaves three things open, fleet-wide. The Facilitator's template still does not correct a false premise: it says only that scholars "still disagree on many points". Its line "those years ended long before any church now living" is still there. Two of the 8 rerouted questions, one in pahc and one in syr, still fall back to the fixed subject. Findings: `Build/Ministry/Features/Rigor-Comparison/Report.md`, section "The present-day fix (N2)".
+
+Status: Open. Owner: the engine thread, on Mark's ruling.
+
+## 59. The present-day line and the false-premise flag, 2026-12-16.
+
+The change order of 2026-12-16 to horizon guard B ("A and b"; System Hub Decision Log, "Change order to B: the present-day line and the false premise") answers the entry "The present-day fix leaves a false premise uncorrected, 2026-12-16". The Facilitator's present-day lines no longer say "those years ended long before any church now living" or that scholars "still disagree on many points". The reader now flags a false premise and must cite one of this world's own voiced contested claims, honest limits or doctrinal witnesses; code drops the flag when the record is not in the world, and the voice is told not to grant the premise and is handed that record to cite. The two fallbacks had one cause in this path: the reader kept the "what came after you" part of a question about churches today, and the horizon check rightly refused it. The reader is now told to drop that part and ask what the voice held and how it handed it on.
+
+Still open: the flag is the reader's judgement, checked by code only for a real record id, not for a real contradiction. Nothing is re-measured yet; a re-run of the 15 present-day questions is the test.
+
+**Re-run, 2026-12-16 (arm N3, engine 277ce3ca).** The 15 present-day questions were re-run and read blind. Both readers caught all 18 seeded errors. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The present-day line and false-premise flag (N3)".
+
+- Met in every world: neither old line appears, and no question fell back. pahc-17 and syr-17 were translated.
+- Met: no flag was wrong or ungrounded. Two questions were flagged, alx-20 and pahc-20. Both cite a record code found in the world, and none of the other 13 was flagged.
+- Not met: the Ignatius premise (pahc-20) is still not corrected. The flag cited `pahc.witness.scholarly-standing`, whose gist is that the letters are uncertain. The record that would correct "generally agree" is `pahc.contested.ignatius-dating`, but it is `voice: analytic`, and the catalogue holds voiced records only. So the voice said "We cannot tell you for certain either way", and both readers held the premise left standing.
+- New: in syr, readers upheld "the years of Syriac Christianity" 3 times as misleading. It suggests the tradition ended, when the world's window is one period of a tradition that continues. The same template wording appears in every world.
+- Rigor on the 15 did not rise (1.31, against 1.51 for N2). The drop is not traced to the engine: it is as large on questions whose input did not change, and most of it is record-talk, which is not yet ruled on.
+
+In syr the fallback is fixed. The template wording above is new to this entry.
+
+Status: Open. The fallback part is met. The "years of Syriac Christianity" wording is a new defect, reported to the PM session, not fixed here. Owner: the rigor-comparison session.
+
+## 60. The absence statements of this world, 2026-12-16.
 
 Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), `syr.contested.aphrahat-episcopacy` no longer says "no writing of ours gives his office" as a missing-work claim; the Demonstrations are vendored, and the sentence now speaks of what his writings say. Other statements are listed in `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 

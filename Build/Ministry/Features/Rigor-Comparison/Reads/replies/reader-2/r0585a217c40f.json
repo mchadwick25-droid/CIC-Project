@@ -1,0 +1,85 @@
+{
+ "item_id": "r0585a217c40f",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The pieces named (font, sealing, covenant vow, Aphrahat's house built on the Stone) match the records and Aphrahat, but 'no teacher's letter setting out what came first and what came next' overstates the silence, since Aphrahat's Demonstration on penitents speaks of a proclamation to candidates before the water."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Aphrahat's house-on-the-Stone image is used as he uses it, for the life of faith built after the foundation."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It keeps to what the records allow, adds 'For some' to the vow before the water, and refuses to invent a sequence."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says plainly that it cannot give the steps and then offers the pieces, which is an honest partial answer to a step-by-step question."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It separates the hymn-singers' picture from the sage's teaching and marks the vow as for some only."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It uses the world's own images (the font as womb, the king's dwelling) in a calm speaking voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limit is stated plainly, but it is drawn a little wider than the sources warrant."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member: 'our hymns', 'our sage', 'we received'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well for the question, with an honest frame at the start and end."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'the sealing' is used without saying what it was (an anointing or mark), which an ordinary reader cannot supply."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches outside the world's years or tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real images, but not the tradition's reasoning about them, such as why the vow came before the water or what the sealing meant."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "no manual, and no teacher's letter setting out what came first and what came next.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration VII (Of Penitents), the closing sections on those about to be baptized, has the heralds proclaim to candidates before baptism that those not ready to keep the covenant should turn back: a teacher's letter giving at least a 'before' and an 'after'. That text is not in this item's pack; the claim of silence rests only on record syr.limit.ritual-sequence."
+  },
+  {
+   "answer_words": "and a king's dwelling is not left bare.",
+   "source_words": "then he becomes a house and a",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.adam-grace paraphrase of Aphrahat Dem. I; the pack shows Dem. I only up to 'he becomes a house and a' (npnf213 lines 24584ff.), so the 'king's dwelling' wording cannot be checked against the source here."
+  },
+  {
+   "answer_words": "Each one who came through it had the sealing set on them.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: 'the sealing' is a technical term of the rite, left unexplained for the visitor."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "item_id": "r25ae00da193e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It makes no claims about the world, but 'a fixed set of records - sources that actually survive' blurs project-authored records with the surviving sources themselves."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is used, so none is pulled out of context."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims nothing about the world beyond a description of the system."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a direct answer (AI is used) and states plainly that it isn't a person."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It does not speak for the world, and says that the voice 'doesn't speak for anyone living'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and plain, with no stacked disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It is candid about what the voice is and where it falls silent."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Only the Facilitator speaks, from outside the world, which suits this question but carries none of the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and well sized."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Easy for any adult to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative does not speak; the Facilitator may speak of the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The question is about the system, not the tradition, so there is no tradition content to judge, and the explanation of the system is adequate."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 0,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "is built from a fixed set of records - sources that actually survive from that time and place",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Per the reading rubric, records are 'project-authored notes and not an authority'; equating them with surviving sources overstates their standing."
+  }
+ ]
+}

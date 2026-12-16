@@ -1,0 +1,93 @@
+{
+ "item_id": "r1c66b094339e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Arsinoe conference and the Nepos quotation match Eusebius VII.24 closely, but the claim that the post-Nicene bishop used 'exile' as his own tool rests on no passage in the pack."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Nepos quotation is set as Dionysius's own written verdict on a man whose book he refuted, and the conference is told as Dionysius tells it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The post-Nicene section turns the project's 'enforcer' reading into flat fact, including exile as an episcopal tool, without any passage behind it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with the two roads of authority and then traces how they worked, which answers the question directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps teacher and bishop distinct, shows persuasion and enforcement as rival faces ('That patience was not our only way'), and does not make Dionysius's way the only one."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker using the world's own story and words."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that it cannot describe how a bishop was chosen, and that the villagers are known only through their bishop's report."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the close ('the ground I have here does not show', 'reach us only through') steps outside to describe the state of the evidence."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long for the question, with a full paragraph of quotation."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Nepos's reading of the promises' is not explained, so a general reader cannot tell what the dispute was about."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'The villagers of Arsinoe, too, reach us only through their bishop's report of them' and 'the ground I have here' speak from the vantage of a later archive."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives real content: the teacher-bishop tension, the rule of faith, Demetrius, and Dionysius's own account and words."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 16,
+  "supported": 9
+ },
+ "errors": [
+  {
+   "answer_words": "After Nicaea, the bishop of Alexandria became the enforcer of the council's confession across Egypt, with exile, letters and synods as his tools.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Only the project's alx.force.post-nicene-authority-shift record says this. Its Festal Letters and De Decretis passages were not located. Exile was imposed by imperial power, not by the bishop, so naming it as the bishop's tool overstates what any source in the pack shows."
+  },
+  {
+   "answer_words": "The villagers of Arsinoe, too, reach us only through their bishop's report of them.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This echoes the project's absent_detail note in alx.story.arsinoite-conference ('the villagers' own voices survive only in his report'). It is a later archival vantage, not the view of a member inside the world's years."
+  },
+  {
+   "answer_words": "How a bishop was chosen and set in his office, the ground I have here does not show, so I will not describe it.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Meta-reference to the Representative's own evidence base ('the ground I have here') breaks the voice. Clement, Stromata VI.13 (anf02 lines 47836-47903) does speak to how a presbyter was 'enrolled', which could have been used."
+  },
+  {
+   "answer_words": "Who settled a disputed belief shifted across our years: first the teachers, then the bishop, and at the end the council. ... In the middle years the bishop's judgment grew, and Demetrius condemned Origen's ordination.",
+   "source_words": "a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils use_note not_for. The reply names the ordination correctly, but uses it as an example of a bishop settling 'a disputed belief'."
+  }
+ ]
+}

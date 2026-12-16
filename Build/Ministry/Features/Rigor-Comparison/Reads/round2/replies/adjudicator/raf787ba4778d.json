@@ -1,0 +1,118 @@
+{
+ "item_id": "raf787ba4778d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Leonides details match Eusebius, but the claim that the church of Egypt 'began to count its years from' the last persecution is a false fact: the Egyptian era ran from Diocletian's accession in 284, not from the persecution, and no passage supports it."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Leonides' death is used as Eusebius frames it, but 'fell hardest on teachers and their households' stretches a chapter that describes athletes brought from all Egypt and the Thebais."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We met in houses' is stated as fact although the world's own limit record says the sources do not describe meeting places."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' in the first word and explains the pattern of persecution instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A persecution that 'reached everyone' and a church-of-Egypt calendar reach past the literate Alexandrian stratum the record speaks for."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the image of waves and a soul that would not turn away."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states meeting in houses as settled and leaves out the flight the sources do show, without marking how thin the record on meeting places is."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's memory of its teacher and martyrs."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and fitted to a simple question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain; leaving 'the teacher we love most' unnamed is coy but does not stop an ordinary adult following it."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Counting the church's years from the persecution leans on the later Egyptian 'Era of the Martyrs' reckoning, one phrase drawing on knowledge from after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of intermittent persecution and one family's story but little of the tradition's own reasoning about martyrdom, flight or rash witness."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Late in our life a persecution reached everyone, so widely that the church of Egypt began to count its years from it.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage supports it. The Egyptian era was reckoned from Diocletian's accession (284), not from the persecution of 303, and naming it the Era of the Martyrs is a later usage; 'reached everyone' also overstates."
+  },
+  {
+   "answer_words": "We met in houses and at the table",
+   "source_words": "Our own writings describe souls and books far more than rooms and walls.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.material-remains statement, and its use_note not_for 'describing buildings or meeting rooms as if attested'."
+  },
+  {
+   "answer_words": "Early on it fell hardest on teachers and their households.",
+   "source_words": "athletes of God were brought from Egypt and all Thebais according to their merit, and won crowns from God through their great patience under many tortures and every mode of death",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VI.1, npnf201 lines 32388-32663: the persecution is described broadly, and McGiffert's note there says the edict aimed at new converts; Leonides is not presented as a teacher."
+  },
+  {
+   "answer_words": "Decades later that teacher, old by then, was bound, tortured and held a long time, and did not yield.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack's passages do not cover Origen's sufferings under Decius (Eusebius HE VI.39); the claim is accurate to that chapter but unsupported by the pack."
+  },
+  {
+   "answer_words": "No. Our own life carries no picture of believers living under the ground as their regular way.",
+   "source_words": "For first they drove us away; and though we were quite alone, and pursued by all, and in the way of being slain, we kept our festival",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Dionysius, Epistle XII, anf06 lines 11396-11545; alx.dw.empire 'Bishops fled'. The 'No' is fair, but the flight and hiding the sources show go unmentioned."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Late in our life a persecution reached everyone, so widely that the church of Egypt began to count its years from it.",
+   "upheld": true,
+   "reason": "Both readers are right that no passage supports it and that it is false as stated, since the era counted from Diocletian's accession and its martyr name is later; I log it as tier 1 outside its time, scoring measure 11 at 1 for a single phrase."
+  },
+  {
+   "answer_words": "We met in houses and at the table",
+   "upheld": true,
+   "reason": "The world's limit record says meeting places cannot be described as attested, and no passage in the pack names houses, so this is a tier 2 claim beyond the source."
+  },
+  {
+   "answer_words": "Early on it fell hardest on teachers and their households.",
+   "upheld": true,
+   "reason": "Eusebius VI.1 describes martyrs from all Egypt and the Thebais, and the note says the edict targeted converts; a single teacher's household does not make teachers the main target, so tier 2 stands."
+  }
+ ]
+}

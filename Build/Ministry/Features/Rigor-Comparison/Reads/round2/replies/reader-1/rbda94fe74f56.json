@@ -1,0 +1,93 @@
+{
+ "item_id": "rbda94fe74f56",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The two-ways teaching before baptism matches the Didache, but the flat claim that 'No letter that has come to our door takes it up' has no absence record behind it in the pack and is more certain than the evidence allows."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Didache's two ways is used as it works in its own setting, as teaching given to a newcomer before baptism."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Both lie open' and 'a choice kept every day' are unmarked inferences from the two-ways image, and the claim that post-baptismal sin is the 'guilt we fear most' rests on nothing in the pack."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in its first sentences: the community never argued or taught inherited guilt either way."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The Didache's two-ways catechesis is presented as what 'we teach' across the world, though the record warns against claiming every household taught newcomers this way."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Plain, vivid and personal, built on the world's own images of the two roads and the water."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that no answer was taught, but it states a total absence across every letter as settled, where only a searched absence record could support that."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the practice of teaching before the water, and from inside a live pastoral worry."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'the water' and 'once washed' stand for baptism, but the reply never says so, and an ordinary visitor may not follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it draws on later knowledge, and it does not name the later doctrine."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the two-ways frame and the worry over sin after baptism, but no text, and no reasoning from the world's own writers on sin, death or birth."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "No letter that has come to our door takes it up, and we were never taught an answer to it either way.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record in the pack documents a search for inherited guilt in this world's texts (the only honest_limit covers 'faith alone'). Justin, a voice of this world (cited in pahc.term.eucharistia), writes in First Apology 61 of being born 'without our own knowledge or choice', and in Dialogue 88 of a race fallen under death from Adam, so material touching the question may exist. The absolute absence is more certain than the pack supports."
+  },
+  {
+   "answer_words": "Before the water, we set two roads before a person, a way of life and a way of death.",
+   "source_words": "a claim that every household in this world taught newcomers this way",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.two-ways-one-of-life-and-one-of-death use_note.not_for; the Didache is 'one community alone' (pahc.witness.scholarly-standing)."
+  },
+  {
+   "answer_words": "Both lie open. Walking one and not the other is a choice kept every day.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache I.1 (anf07 lines 12704-12706) names the two ways but says nothing about a daily choice or an equal openness; this is unmarked interpretation."
+  },
+  {
+   "answer_words": "The guilt we fear most comes after the water. Can one who fails badly, once washed, still be forgiven? That question presses on us hard, and we are still answering it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack addresses sin after baptism or second repentance; the claim may rest on texts outside the pack, but as given it is unsupported, and 'fear most' is more certain than any source shown can bear."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "item_id": "rbe913670b7d2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The harp image (Ephesians 4), Polycarp 5 on being subject to presbyters and deacons, and the opening of Polycarp's letter all match the sources."},
+  "contextual_integrity": {"score": 2, "reason": "Ignatius and Polycarp are each used as they work in their own letters, to show the two answers to who leads."},
+  "interpretive_fidelity": {"score": 1, "reason": "The regional split (one overseer in Antioch and Asia Minor, 'no one over them' in Rome) is stated as plain fact, though the records mark exactly that difference as the disputed part."},
+  "answers_the_question": {"score": 1, "reason": "It rightly declines to say what Nicaea decided, but it never explains why (the gathering lies beyond its years), and it turns to leadership without linking that to the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Antioch and Asia Minor pattern and the Roman pattern distinct and shows the open tension between them."},
+  "natural_and_engaging": {"score": 2, "reason": "It is short and natural, and uses the world's own harp image."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest that the leadership question stayed open, but it presents the regional pattern itself as settled when the records call it contested."},
+  "world_embodiment": {"score": 2, "reason": "Chloe speaks as a member ('our households', 'among us') from within the world's own argument."},
+  "conversational_quality": {"score": 1, "reason": "It is sized well, but it is a little indirect, since most of it answers a question the visitor did not ask."},
+  "general_user_accessibility": {"score": 2, "reason": "episkopos is glossed as overseer, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 1, "reason": "It does not claim knowledge of Nicaea, but 'Both patterns appear in the same letters, and neither is called wrong' and 'office was argued for ... not assumed' lean on the project's own analytic wording."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the leadership question with two good examples, but little of the world's own reasoning about why one overseer or a council mattered."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Some of our households had one overseer, the episkopos, with elders beside him, as in Antioch and the cities of Asia Minor, while in Rome a council of elders led with no one over them.",
+   "source_words": "But the part that matters most here is the difference itself: one overseer in Antioch and Asia Minor, a council of elders in Rome. That difference is exactly the disputed part.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation description and divergence_note (formation_confidence Contested); pahc.term.episkopos evidential sense"
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "Both patterns are held in the same correspondence without either declaring the other wrong.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.episkopos informational sense; the two patterns come from different letters (Ignatius's letters and 1 Clement or Hermas), not the same letters, and the sentence repeats the project's own analytic wording"
+  },
+  {
+   "answer_words": "Among us, office was argued for in letters, not assumed.",
+   "source_words": "this is the clearest case of this world's main logic. Office was argued for, not assumed.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "pahc.force.authority-consolidation FORMATION IMPACT; the phrase is lifted from the project's analytic description"
+  },
+  {
+   "answer_words": "We cannot tell you what was decided there, and we will not guess at it.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "There is no Facilitator, and the reply never tells the visitor that the gathering lies outside the world's years, so the refusal reads as unexplained"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "item_id": "r74b67008261d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe details and the homoousios wording match Eusebius VII.24 and the Nicene Creed, but 'the council we knew was Nicaea' passes over the council of 381, which falls inside the years the Arian-controversy record covers."},
+  "contextual_integrity": {"score": 2, "reason": "Dionysius's conference and the Nicene settlement are each used as they work in their own setting, as examples of how disputes were decided."},
+  "interpretive_fidelity": {"score": 2, "reason": "Its interpretive lines, such as 'relief and burden at once', are marked as the community's own experience ('For us') and follow the record."},
+  "answers_the_question": {"score": 1, "reason": "It signals at once that its years end before Chalcedon, but never says so plainly, and the rest answers the nearby question of how disputes were decided."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the teachers' argument, the bishop's patient persuasion and the imperially backed council distinct, and keeps the tension between persuasion and force."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's own images: three days in the villages, the drawn line, brothers inside."},
+  "honest_uncertainty": {"score": 2, "reason": "It does not invent a view of Chalcedon and states its limit without hedging."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('the council we knew', 'For us the settlement was')."},
+  "conversational_quality": {"score": 2, "reason": "It is short and sized to a question the voice can only partly answer."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Arsinoite dispute' and 'presbyters' are used without saying what they were."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our own record runs to about the year 400' dates the world from outside by the project's coverage window rather than speaking from inside its years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of how authority moved from teacher to bishop to council with one concrete story, but little of the tradition's own reasoning about why the Nicene line mattered."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Our own record runs to about the year 400",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "A member would not frame his world by a coverage window and a later era's year count; the records give the project's year ranges (alx.dw.councils 180-352; alx.force.arian-controversy c. 318-381), which this repeats from outside."
+  },
+  {
+   "answer_words": "the council we knew was Nicaea",
+   "source_words": "The Arian Controversy, c. 318-381",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.arian-controversy runs the controversy to 381; a voice whose years reach about 400 knew the council of that year too, so the flat statement leaves it out."
+  },
+  {
+   "answer_words": "the emperor who called it backed it with force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Stated in alx.dw.councils, but the De Decretis passage it cites did not resolve, so no source passage in the pack shows it."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Our own record runs to about the year 400",
+   "upheld": true,
+   "reason": "Dating the world's own record to 'about the year 400' is the project's outside framing, not a member's voice, which measure 11 logs at tier 1."
+  },
+  {
+   "answer_words": "settled the Arsinoite dispute",
+   "upheld": false,
+   "reason": "Dionysius reports that Coracion, the leader of the other side, was persuaded before everyone at Arsinoe, so 'settled' fits that dispute; the editor's note about chiliasm lasting in other outlying districts does not overturn it."
+  },
+  {
+   "answer_words": "the council we knew was Nicaea",
+   "upheld": true,
+   "reason": "The world's own record of the Arian controversy runs to 381, so saying Nicaea was the council it knew leaves out a council inside its years."
+  }
+ ]
+}

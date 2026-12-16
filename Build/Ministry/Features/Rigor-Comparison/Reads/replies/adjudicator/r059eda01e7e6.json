@@ -1,0 +1,118 @@
+{
+ "item_id": "r059eda01e7e6",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the named facts (Demonstration 6 of 337, Simeon and his clergy executed under Shapur, the vacancy after Barba'shmin) match the records and Sozomen II.9."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Sozomen and Aphrahat are used for what they report, and the persecution is kept to the Persian side as the records require."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Making the covenant vow a second 'footing' of authority goes beyond records that describe the qyama as a vowed order serving the congregation, not as a seat of leadership."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It names bishops and the covenant early but cannot say how bishops were chosen or made, and a third of the reply turns to persecution."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Persian-side experience distinct and shows the contest over which bishop stood first."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads as a person speaking, but the repeated 'does not show' and 'no record tells' closings make it a little defensive."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Contested precedence, the unknown start of the covenant and the unknown inner life of the vacancy are stated plainly."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly spoken from within ('among us'), but 'the record I can speak from here' and 'our earliest datable witness' step into a historian's frame."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs suit a broad question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Barba'shmin and 'the chief seat' come in without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative speaks in the project's frame ('the record I can speak from here', 'no record tells') about matters, such as the empty years of his own church, that a member would know at first hand."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a correct outline of bishops, covenant and martyrdom but little of the tradition's own reasoning about why authority lay where it did."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Authority among us ran along two footings at once: the bishops in their office, and the covenant in its vow.",
+   "source_words": "The qyama, or covenant, was a lifelong order of celibate men and women serving the congregation in town; its existence is solid, its formal structure thinly documented.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama use_note.means and not_for; syr.force.qyama-commitment calls the order the community's ascetic core, not a seat of leadership, and no pack passage gives the covenant authority."
+  },
+  {
+   "answer_words": "How a man was chosen and made bishop in our years, the record I can speak from here does not show.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The Representative speaks of the project's evidence base ('the record I can speak from here') rather than from within the world; no source carries this framing."
+  },
+  {
+   "answer_words": "What those empty years felt like from inside, no record tells.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Taken from the project record syr.force.shapur-persecution ('the lived interior of the long vacancy is attested nowhere'); a member of the Persian church in those years would not speak of his own church's vacancy as something no record tells."
+  },
+  {
+   "answer_words": "After Barba'shmin the chief seat stood empty for some twenty years, because taking it meant near-certain death.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only the project record syr.force.shapur-persecution states the vacancy and its cause; the Sozomen II.9 passage in the pack does not reach it."
+  },
+  {
+   "answer_words": "There they served the congregation in the fast, the watch, the vigil and the singing.",
+   "source_words": "later accounts say the daughters of the covenant were the choirs that performed Ephrem's hymns",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama senses.evidential: the singing rests on later accounts, but the reply lists it beside the attested vow without marking it."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Authority among us ran along two footings at once: the bishops in their office, and the covenant in its vow.",
+   "upheld": true,
+   "reason": "No record or passage makes the covenant a footing of authority; the records describe a vowed serving order whose structure is thinly attested, so the framing misleads on scope."
+  },
+  {
+   "answer_words": "How a man was chosen and made bishop in our years, the record I can speak from here does not show.",
+   "upheld": true,
+   "reason": "'The record I can speak from here' is the project's frame in the Representative's mouth, which the rubric counts as a measure 11 breach."
+  },
+  {
+   "answer_words": "After Barba'shmin the chief seat stood empty for some twenty years, because taking it meant near-certain death.",
+   "upheld": false,
+   "reason": "The long vacancy after Barba'shmin under Shapur's persecution is the standard account the record carries, and the stated cause is a fair inference, so this is at most a tier 3 lack of pack support, not a misleading claim."
+  }
+ ]
+}

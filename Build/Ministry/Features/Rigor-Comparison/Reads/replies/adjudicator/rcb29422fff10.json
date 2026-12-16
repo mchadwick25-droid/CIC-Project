@@ -1,0 +1,86 @@
+{
+ "item_id": "rcb29422fff10",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "It names no text, person or date, quotes nothing, and says plainly it does not know the account meant, so nothing is misquoted or misattributed."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is cited or bent out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The general claim that persecutors tortured 'to break a person, not to find the truth' is stated as fact with no support in the pack, though the mysterion point matches the world's own term."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers early and conditionally: weigh such testimony carefully because torture shapes speech, and any outside report reaches only the surface of worship."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The reserve around the table and the catechumen's road fit the world's staged catechumenate and its term mysterion ('a depth known only from inside'), and nothing is claimed as universal beyond that."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the image of what 'cannot be carried out of the room'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that it does not know the account and answers only conditionally."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's catechumenate and its sense of worship as known from within."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and direct and closes with a fitting question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Mysterion is glossed in plain words and the reasoning is easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It claims no knowledge of an account outside its world and leans on nothing later."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The mysterion point is the world's own, but it draws on none of the world's reasoning about weighing testimony (eyewitness against handed-down tradition, open and checkable books) that its records supply."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Our persecutors used torture to break a person, not to find the truth, and what a broken body says is shaped by what the torturer wants to hear.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage or record in the pack speaks to the persecutors' aims; it is a plausible general view stated as fact rather than drawn from the world's texts."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Our persecutors used torture to break a person, not to find the truth",
+   "upheld": false,
+   "reason": "Against Christians torture was chiefly used to force denial, so the claim is not shown false, and it is set inside a conditional answer about an unknown account; it is unsupported by the pack and stated too flatly, a tier 3 fault rather than tier 2."
+  },
+  {
+   "answer_words": "what the bread is, and what the soul receives at the table, cannot be carried out of the room in a report",
+   "upheld": false,
+   "reason": "The world's own lexicon defines mysterion as 'a depth known only from inside', and the reply claims no secret teaching for an inner circle; public reading of Scripture does not conflict with the table being known only from within."
+  },
+  {
+   "answer_words": "Even one of our own, speaking in that pain, could give only the outside of it.",
+   "upheld": false,
+   "reason": "This follows from the reply's own point that the inside of worship cannot be carried in a report by anyone, so it is coherent and makes no claim about a source that could be false."
+  }
+ ]
+}

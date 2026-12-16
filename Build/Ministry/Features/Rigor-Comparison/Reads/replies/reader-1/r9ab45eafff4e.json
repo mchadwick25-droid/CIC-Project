@@ -1,0 +1,85 @@
+{
+ "item_id": "r9ab45eafff4e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is misstated, but the choir of the daughters of the covenant is stated as fact when the world's own records say it rests only on later report."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A reconstruction tied to pre-363 Nisibis is told as the morning of 'the vowed ones' in general, without its place or years."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It marks the scene as put together rather than remembered, but then says the record 'keeps' this morning and tells the scene in the plain present as if attested."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers early and honestly that breakfast and ordinary work were never recorded, but it replaces the question with the covenanters' morning."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A Nisibis-specific reconstruction is presented with no limit of place, as if it held for the whole covenant across the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with a vivid pre-dawn scene, and ends with a natural question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The silence about meals and work is stated plainly, but the report-only singing of the daughters of the covenant is flattened into a plain fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, valuing the covenanters' life among married, working neighbors."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, sized to the question, and invites a follow-up."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'The vowed ones' and 'daughters of the covenant' are understandable from context, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It is correct about the silence but offers only an outline of covenant practice, with little of the tradition's own reasoning about the vow."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "The daughters of the covenant sing, and the hymn carries the teaching itself, held in the tune.",
+   "source_words": "Among them, so it is told outside our own writings, stands the choir of the daughters of the covenant.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.story.qyama-morning telling; syr.core.syriac caution 9: 'That choirs of the daughters of the covenant sang his hymns rests on report alone'; syr.limit.f5-women-own-words divergence_note."
+  },
+  {
+   "answer_words": "Here is such a morning, put together from what we know rather than from one day remembered. Before dawn the vowed men and women gather for the vigil.",
+   "source_words": "Before dawn in Nisibis ... from the years before the city was handed to Persia in 363.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.qyama-morning not_for: 'a claim that Nisibis practice describes all Syriac Christian communities'; absent_detail says the scene belongs to pre-363 Nisibis and must not be generalized. The reply drops the place and the years."
+  },
+  {
+   "answer_words": "What it keeps is the shape of a morning for the vowed ones",
+   "source_words": "No single morning like this was written down. This one is pieced together from separate sources",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.qyama-morning (narrative_tier 4, formation_confidence Inferential-Thin): the record does not keep such a morning; it is a reconstruction."
+  }
+ ]
+}

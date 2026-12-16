@@ -1,0 +1,93 @@
+{
+ "item_id": "r432370e303a1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The one quotation is a faithful modern rendering of Paedagogus I.2, \"Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations,\" and is correctly attributed to Clement."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's passage is about the Word healing sin as a physician, and it is used for exactly that healing picture."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The flat claim that the community did not work out why it baptized infants, and the categorical \"No,\" go further than the pack can bear, since the fall and baptism claims rest on unresolved sources."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first word and explains the distinction between inherited guilt and inherited death and weakness straight away."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Origen's speculation apart as his, but it lets Clement's physician image stand for 'us' as a whole, which the quote record warns against."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own doctor-versus-courtroom imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names open questions, but the opening \"No\" settles a question on which a teacher of this world, Origen, tied infant baptism to the stains of birth."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, as 'our teachers' and 'we baptized,' with the world's convictions about wound and healing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four short paragraphs are well sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It explains hamartia as soon as it uses it, and the rest is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own distinction between inherited mortality and guilt, the consent of each soul, and the physician image with a text."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "We baptized infants as a received custom, and we did not work out a defined account of why.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage covers infant baptism; outside the pack, Origen (Homilies on Luke 14; Homilies on Leviticus 8) gives a reason, linking infant baptism to the stains of birth and remission of sins, so 'did not work out ... why' and the flat 'No' may be too clean"
+  },
+  {
+   "answer_words": "Adam's fall cast its shadow over every soul: death and disorder came down to all of us, and no one reached God unwounded.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests only on project record alx.dw.original-sin, whose De Principiis source did not resolve; the Clement passages in the pack do not speak of Adam or inheritance"
+  },
+  {
+   "answer_words": "Jesus's death, to us, was the doctor entering the sickness.",
+   "source_words": "the all-sufficient Physician of humanity, the Saviour, heals both body and soul.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Paedagogus I.2, anf02 lines 18785-18786, gives the Word as physician but says nothing of his death as entering the sickness; the phrasing comes from project record alx.dw.jesus"
+  },
+  {
+   "answer_words": "the doctor's picture weighed more with us than the courtroom's",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.quote.clement-instructor not_for: 'Clement's picture generalized as the teaching of all Alexandrian Christians'"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "item_id": "rfe27e854feb7",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents a fact: Pliny's letter was a Roman governor's own report to Trajan, drawn from interrogation, not 'a confession of our faith that our own leaders wrote out for the emperor'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "A hostile governor's interrogation report is recast as the community's own written confession, which changes its occasion, author and audience."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'because the Son is met there' gives a reason for the thanksgiving that the Didache's prayers do not state (they give thanks for the vine of David and for life and knowledge made known through Jesus)."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers through practice (the naming, the hymn, the thanks) but never says directly what the community held about Jesus's divine status."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A practice reported from Bithynia by an outsider becomes 'we gather before dawn' for the whole world, and the world's own voices on Christ (Justin, Ignatius) are not distinguished or used."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Spoken simply, with concrete images of the water, the hymn and the table."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "'we were never told' hedges a matter on which the world's own sources do speak, such as Justin's 'Christ is the first-born of God... the Word'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside worship practice rather than as outside description."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Brief and direct, sized to the question's register."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Baptism is glossed and the language is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing from after the world's years is claimed."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into 'we were never told' where the sources in the pack say a good deal: Justin calls Christ the first-born of God and the Word in whom every race of men shares, and Melito calls him 'at once both God and perfect man'."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Pliny's report that we sang to Christ as to God was a confession of our faith that our own leaders wrote out for the emperor.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Pliny, Letters 10.96 (not among this pack's passages; vendored in npnf201 lines 19502-19507): the governor writes to Trajan himself, reporting what accused and lapsed Christians 'affirmed' under examination and what he learned by torturing two ministrae. No Christian leaders wrote it."
+  },
+  {
+   "answer_words": "When we gather before dawn, we sing to Christ as to God.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The only witness is Pliny's outside report on Christians in Bithynia (Letters 10.96). Giving it as the practice of 'we' across the world makes one province's reported custom universal and drops the hostile source."
+  },
+  {
+   "answer_words": "We give thanks to the Father over the bread and the cup, because the Son is met there.",
+   "source_words": "We thank thee, our Father, for the holy vine of David Thy servant, which Thou madest known to us through Jesus Thy Servant... We thank Thee, our Father, for the life and knowledge which Thou madest known to us through Jesus Thy Servant",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 9 (anf07 lines 12954ff.). The reason given for the thanks is what was made known through Jesus; 'because the Son is met there' is an unmarked interpretation and is not the Didache's own."
+  },
+  {
+   "answer_words": "How the three stand toward one another, set out in careful words, we were never told.",
+   "source_words": "We have been taught that Christ is the first-born of God, and we have declared above that He is the Word of whom every race of men were partakers",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "anf01 Justin, First Apology 46 (lines 15674-15706). Also anf08 Melito fr. VII (lines 71176-71206): 'being at once both God and perfect man likewise... the true God existing before all ages'. The world's own voices do set out Christ's relation to God, so 'never told' denies what the sources show."
+  },
+  {
+   "answer_words": "Those are the first words a new member hears spoken over their own head, after the teaching and the fast.",
+   "source_words": "But if thou have not either, pour out water thrice upon the head into the name of Father and Son and Holy Spirit.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 7 (anf07 lines 12910-12920). Words over the head belong only to the pouring fallback, and 'first words' overstates, since the candidate has already been taught. The triune baptismal name itself is correct."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "item_id": "r74b67008261d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoite detail (presbyters and teachers, morning to evening, three days) and the homoousios wording match Eusebius VII.24.6-7 and the Nicene Creed, but 'about the year 400' matches no record window, which run to 352, 373 and 381."},
+  "contextual_integrity": {"score": 2, "reason": "Dionysius's conference and the Nicene anathema are used as they work in their own settings, as examples of how disputes were decided."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying Dionysius 'settled' the dispute goes slightly past Eusebius's note that chiliasm still prevailed in outlying districts, and 'relief and burden at once' is the record's interpretation presented without being marked as such."},
+  "answers_the_question": {"score": 1, "reason": "It says at once that Chalcedon lies beyond its years, which is honest, but the rest answers a nearby question about how disputes were decided rather than the one asked."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Dionysius's way and the imperial council distinct, and shows the tension between persuasion and enforcement."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking and uses the world's own images: three days in the villages, the drawn line, relief and burden."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly declines to speak about a council outside its years and does not invent an opinion of Chalcedon."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the world ('the council we knew', 'for us the settlement was')."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to a question it can only partly answer."},
+  "general_user_accessibility": {"score": 1, "reason": "'Arsinoite' and 'presbyters' are used without explanation, though homoousios is glossed."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our own record runs to about the year 400' frames the speaker by the project's coverage window rather than from inside its own years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of how authority moved from teacher to bishop to council, with one concrete story, but little of the tradition's own reasoning about Nicaea."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Our own record runs to about the year 400",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record use_note year ranges (alx.dw.councils 180-352; alx.term.son-of-god 203-373; arian-controversy c. 318-381); 'our record' with an end date is the project's window framing, not a member's own voice."
+  },
+  {
+   "answer_words": "settled the Arsinoite dispute",
+   "source_words": "His work, like his disputation, undoubtedly had considerable effect, but chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf201 Eusebius HE VII.24 editor's note (pack passage, lines 41227-41382); Dionysius himself reports only Coracion's conversion (lines 41374-41381)."
+  },
+  {
+   "answer_words": "the emperor who called it backed it with force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Supported only by the record alx.dw.councils; its cited De Decretis passage did not resolve in the vendored text, so no source passage in the pack shows it."
+  }
+ ]
+}

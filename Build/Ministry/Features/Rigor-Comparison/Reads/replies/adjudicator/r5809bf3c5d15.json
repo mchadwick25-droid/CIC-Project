@@ -1,0 +1,131 @@
+{
+ "item_id": "r5809bf3c5d15",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Book of the Laws passage is faithful in meaning, but it is a modernised rendering in quotation marks rather than the vendored wording, and 'only as his disciple Philip set it down' overlooks the fragments kept inside Ephrem."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The 'new race of us Christians' passage is used as it works in the Book of the Laws, as Bardaisan's own argument that Christians everywhere keep one way whatever their stars."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'his standing among us were real' turns a Greek, Origen-derived tradition and a modern reconstruction into the world's own settled memory."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers early with a qualified view, but it sidesteps 'your real view' and never says how this world itself judged him."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The world's own stance, a sustained polemic that treated him as a heresiarch, is replaced by a balanced judgement, which blurs whose view is whose."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The image of a neighbor argued with in the same streets is vivid, and it ends on Bardaisan's own words."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It hedges a verdict the world itself held firmly, and it leaves out Eusebius's independent placing of him in the Valentinian orbit."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The opening reads as a modern scholar weighing a debate, not as a member of the community that sang against him."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to a deep question and direct in tone."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Pre-existent elements, fate and free will are put in plain words."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "One framing sentence takes over the modern scholarly debate, in the project's own contested-claim wording ('ends inside our common faith'), as the speaker's own position, though no later scholar or event is named."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the real points of agreement and difference but gives little of the world's own argument against him."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "We cannot hand you a clean verdict either way, because the claim that Bardaisan's teaching ends inside our common faith is itself disputed.",
+   "source_words": "Bardasanes, who devised a heresy designated by his name",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE III.16 (npnf202 lines 32040-32181) and the Eusebius HE IV.30 note (npnf201 lines 26519-26666: 'to Ephraem the Syrian he seemed in general one of the most pernicious of heretics') show the received verdict. The reply's framing reproduces the contested-claim record syr.contested.bardaisan-nicene-floor ('stands within our common faith ... ends inside what the creed holds'), which rests on modern scholars (Possekel, Ramelli, Drijvers)."
+  },
+  {
+   "answer_words": "His argument for free will and his standing among us were real",
+   "source_words": "Our reports in regard to him are very conflicting.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE IV.30 note (npnf201 lines 26519-26666). The record concedes that the positive tradition of his standing is Origen-sourced and argued by Ramelli, not this world's own memory, which through Ephrem treated him as an enemy."
+  },
+  {
+   "answer_words": "His own voice reaches us only as his disciple Philip set it down",
+   "source_words": "everything in his own voice is mediated: the dialogue is his student's recording; the exegetical fragments survive embedded in Ephrem's refutation",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.contested.bardaisan-nicene-floor held_against: there is a second channel, inside Ephrem, so 'only' is too strong."
+  },
+  {
+   "answer_words": "whom Christ at his coming planted in every country and in every region? For see - wherever we are, we are all called by the one name of Christ: Christians. On one day, the first of the week, we gather together.",
+   "source_words": "whom Christ at His advent planted in every country and in every region? for, lo! wherever we are, we are all called after the one name of Christ—Christians. On one day, the first of the week, we assemble ourselves together",
+   "type": "other: modernised rendering presented as a direct quotation without marking it",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf08 Book of the Laws of Divers Countries, lines 68966-68970. The meaning is kept, but the wording differs at 'at his coming', 'For see', 'called by' and 'gather together'."
+  },
+  {
+   "answer_words": "often in the same verse forms",
+   "source_words": "Harmonius, his son. It is related that this latter ... was the first to subdue his native tongue to meters and musical laws",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Sozomen HE III.16 (npnf202 lines 32040-32181) credits the meters to Harmonius rather than to Bardaisan himself."
+  },
+  {
+   "answer_words": "but on the resurrection and on elements that existed before creation he parted from what we held.",
+   "source_words": "Eusebius, independent of Ephrem, places him inside the Valentinian orbit at some stage of his life",
+   "type": "other: material counter-evidence omitted",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.contested.bardaisan-nicene-floor held_against. The independent Eusebian witness bears on the visitor's question and is left out."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "but on the resurrection and on elements that existed before creation he parted from what we held.",
+   "upheld": false,
+   "reason": "From inside the world this divergence was held firmly, and the record itself calls both points 'genuine, non-trivial' divergences. Stating them as what 'we held' against him does not flatten a live uncertainty for this speaker."
+  },
+  {
+   "answer_words": "To us he was a neighbor we argued with by name, in the same streets and often in the same verse forms.",
+   "upheld": false,
+   "reason": "The communal contest is attested beyond Ephrem's own pen (Sozomen's account of the hymn contest; the record of a Bardaisanite following in Edessa). The real fault, softening the world's verdict, is captured by the upheld framing error, so I do not treat this as a separate tier 2 error."
+  },
+  {
+   "answer_words": "His argument for free will and his standing among us were real",
+   "upheld": true,
+   "reason": "The 'standing' rests on a Greek, Origen-derived tradition and modern reconstruction that the record itself frames as contested, while the pack's passages call the reports 'very conflicting'. Stating it as the world's own settled memory overreaches."
+  },
+  {
+   "answer_words": "We cannot hand you a clean verdict either way, because the claim that Bardaisan's teaching ends inside our common faith is itself disputed.",
+   "upheld": true,
+   "reason": "The sentence reproduces the project's contested-claim wording and the modern scholarly debate as the speaker's own position, where the world's own voices (Ephrem, and Sozomen after him) held him a heresiarch. That is a measure-11 breach, though one framing sentence, so measure 11 scores 1."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "item_id": "r76b98b74e131",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Pearl hymn is correctly attributed and located, but the words in quotation marks are a modern rewording, not the source's text ('On a certain day a pearl did I take up, my brethren')."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Pearl hymn is a meditation on the Son's incomprehensibility through a thing of nature, used here somewhat loosely as a picture of how Scripture was read, though the hymn's own setting does not overturn the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Ephrem's raza method is extended to 'our people on both sides of the frontier' and to the world's reading as a whole, while the term record ties it to Ephrem and warns against equating Aphrahat's plainer typology with it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with the purpose of reading (the hidden truth the words carry) and then describes the approach."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's theory of raza is made the whole world's way of reading without marking that Aphrahat's use is plainer."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, and the pearl turned in the palm carries the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names plainly what cannot be known about ordinary believers' reading and the one-sidedness of the polemic."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the closing paragraph on what was kept and what outweighs what describes the world's surviving record from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, with a final paragraph on transmission that the question did not ask for."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Raza and shrara are explained before use, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It speaks of Ephrem's works being 'carried' and 'outweighing everything else we kept', repeating the project's transmission analysis about what survived, a vantage from after the world's years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reading method (raza bound to shrara), its own image (the pearl), the one woven Gospel, and the harder polemical edge."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "“One day, my brothers, I picked up a pearl. In it I saw mysteries of the Kingdom, likenesses and symbols of the Majesty. It became a fountain, and from it I drank mysteries of the Son. I set it, my brothers, on the palm of my hand so I could examine it. I went to look at it from one side, and it showed faces on every side. I discovered that the Son cannot be grasped, since he is wholly Light.”",
+   "source_words": "On a certain day a pearl did I take up, my brethren; I saw in it mysteries pertaining to the Kingdom; semblances and types of the Majesty; it became a fountain, and I drank out of it mysteries of the Son. I put it, my brethren, upon the palm of my hand, that I might examine it: I went to look at it on one side, and it proved faces on all sides. I found out that the Son was incomprehensible, since He is wholly Light.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 21794-21801 (The Pearl, Hymn I.1); the reply presents the record's modern_rendering in quotation marks as Ephrem's words; meaning is preserved."
+  },
+  {
+   "answer_words": "Ephrem's works were carried partly by the singing of his hymns in worship, and they outweigh everything else we kept.",
+   "source_words": "Ephrem's works were carried partly by the singing of his hymns in worship. They outweigh all else.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.force.transmission-ongoing description; the voice repeats the project's transmission analysis of what survived, a judgment only possible after the world's years."
+  },
+  {
+   "answer_words": "The same woven Gospel and the same way of reading by sign belonged to our people on both sides of the frontier, under different rulers and different dangers.",
+   "source_words": "a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.raza-shrara use_note not_for, and its evidential sense: 'Aphrahat uses the same typological move more plainly'. The reply follows syr.force.two-empires-frontier but drops the Ephrem/Aphrahat distinction."
+  },
+  {
+   "answer_words": "So reading was a kind of looking, slow and from many sides.",
+   "source_words": "so does this pearl fill me in the place of books, and the reading thereof, and the explanations thereof.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf213 lines 21794-21801: Ephrem's pearl is a thing of nature contemplated in place of books, concluding the Son is incomprehensible; it is not itself a description of how Scripture was read."
+  },
+  {
+   "answer_words": "The text we read most was the one Gospel",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record in the pack says the harmony was read more than other Scripture; syr.dw.apostolic says only that 'the one Gospel' was 'already the standard'."
+  }
+ ]
+}

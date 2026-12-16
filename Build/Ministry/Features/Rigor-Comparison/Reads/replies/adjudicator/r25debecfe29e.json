@@ -1,0 +1,115 @@
+{
+ "item_id": "r25debecfe29e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Its named facts (persecution from the 340s, bishops and clergy slain, the covenant's first dated witness in 337, the untitled and contested Persian headship, the twenty-year vacancy after Barba'shmin) agree with Sozomen II.9 and the records, with no misquotation."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The record on how Scripture was received (syr.dw.reading) is turned into the reason teachers 'carried weight', which is not what that record argues."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The 'since' clause builds a causal argument for teachers' authority that no source in the pack makes."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It names the footings of authority but never says how a bishop was made or a teacher came to be trusted, which is the 'how established' the visitor asked about."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The account leans almost wholly on the Persian side, and the closing 'On our side' blurs whether the martyr models belong to the Persian church only, as the record insists."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with a clear arc from office to vow to teaching to the test of persecution."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the Persian headship was contested and untitled, marks 'Catholicos' as the visitor's word, and claims no settled ranking that no source shows."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within ('our vowed order', 'that is your word, not ours')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The one-sentence paragraphs on teachers and ranking feel disjointed, and the persecution section is only loosely about how authority was established."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Barba'shmin and 'the first seat' appear without explanation, though qyama and Catholicos are explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Everything named falls inside the world's years, and 'Catholicos' is kept as the visitor's word; 'first datable witness' is stiff but claims no later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline (bishops, covenant, teachers, martyrs) but little of the world's own reasoning about what made authority legitimate, such as Aphrahat's teaching on pastors."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 16,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Teachers carried weight too, since Scripture always reached us through the church's worship, our teachers and the covenant's practice.",
+   "source_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading answers whether Scripture was the only authority; the reply turns it into a causal argument ('since') for how teachers gained authority, which the record does not make, and the record's own sources are unresolved in the pack."
+  },
+  {
+   "answer_words": "On our side, those martyred bishops and clergy became the community's models.",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Craft, scope: syr.gravity.persecution-endurance description; 'On our side' may mean the church against the crown, but it leaves unclear that this holds for the Persian side only."
+  },
+  {
+   "answer_words": "when our first datable witness to it was written in 337",
+   "source_words": "Its first datable witness is Demonstration 6, from 337.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: syr.force.qyama-commitment; the historian's phrase 'first datable witness' is copied from the record into the Representative's voice, though the fact itself (Aphrahat dates his own work) is within the world's knowledge."
+  },
+  {
+   "answer_words": "Authority among us rested on more than one footing, and we never had one settled head. On the Persian side we had many bishops",
+   "source_words": "When, in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen II.9 (npnf202, lines 28868-29198) touches on how clergy were appointed; the reply never says how leaders were made, and leaves out the Roman-side bishops."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Teachers carried weight too, since Scripture always reached us through the church's worship, our teachers and the covenant's practice.",
+   "upheld": true,
+   "reason": "Upheld at tier 2: the wording is lifted from syr.dw.reading, a record about how Scripture was received, and the reply makes it the reason teachers held authority, which that record does not argue."
+  },
+  {
+   "answer_words": "when our first datable witness to it was written in 337",
+   "upheld": false,
+   "reason": "Not upheld at tier 1: Aphrahat dates his own Demonstrations, so an insider can know the earliest writing on the covenant is from 337; the phrasing is borrowed from the record and stiff, a craft fault logged at tier 3, but it claims no knowledge from after the world's years."
+  },
+  {
+   "answer_words": "After Barba'shmin the first seat stood empty for some twenty years, because taking it meant near-certain death.",
+   "upheld": false,
+   "reason": "Not upheld: syr.force.shapur-persecution (Widely Accepted) gives both the vacancy and this very reason; its caution that 'the lived interior of the long vacancy is attested nowhere' concerns how people experienced it, which the reply does not describe."
+  },
+  {
+   "answer_words": "Which footing finally outranked the others is left open in our own record.",
+   "upheld": false,
+   "reason": "Not upheld: no source in the pack shows a settled ranking of bishops, covenant and teachers, and the Catholicos record shows even the bishops' headship was contested, so the statement is neither false nor more certain than the sources bear; it is not invented uncertainty."
+  }
+ ]
+}

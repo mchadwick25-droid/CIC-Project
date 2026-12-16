@@ -1,0 +1,117 @@
+{
+ "item_id": "r72d3fa1b2f7d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Nothing is misquoted or false: the Addai scene and the gods Bel, Nebo and Tar'atha belong to the world's own Doctrine of Addai tradition, and raza is glossed correctly, though neither appears in this pack's passages."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A founding legend about turning a city from idols is made the 'first letter' of the world's teaching on God's nature, a job the legend was not doing, though its anti-idol point is real."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'God calls a people away from many masters to himself' is the reply's own lesson from the legend, given as the community's teaching without being marked."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives oneness and how God is known, defers the rest, and leaves out the world's core teaching: one Maker, good and just in the same person, creating from nothing."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The raza method, which the records tie above all to Ephrem, is given simply as 'we'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The 'first letter / second stage / harder letter' staging and the closing check-in feel contrived."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks the Addai account as carried 'for what it teaches, not as a court record', which is the world's own stance on its legend."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, with the world's founding story and its own word raza."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short for a broad question and holds back most of the substance for a later turn."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Raza is explained as it is used, and the sentences are short and plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Addai tradition and the stance of telling it as legend both sit inside the world's records and years, and nothing leans on later knowledge."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It gives a generic monotheism with one distinctive term, and none of the world's own reasoning on God's character against Marcion, Bardaisan and Mani or on free will."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "What he asks of those he calls is the harder letter, still to come. Does this first stage hold for you?",
+   "source_words": "We believed in one God, maker of all things, good and just in the same person.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.god text and positions: the world's central teaching on God's character is in the pack and left out, while the reply defers the substance."
+  },
+  {
+   "answer_words": "It sets the first letter of our case. God calls a people away from many masters to himself.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "No record makes the Addai legend the ground of the world's teaching on God; the lesson is the reply's own framing, though it fits the legend's call from idols to the one God."
+  },
+  {
+   "answer_words": "We call such a thing a sign tied to a hidden truth (raza). Scripture, light, water and the vine all carry something of him.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.raza-shrara-method description; the records name the pearl, not light, water or the vine, and the Ephrem sources did not resolve in the pack."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Addai stood before the people of Edessa and named the gods they served, Bel, Nebo and Tar'atha.",
+   "upheld": false,
+   "reason": "The Doctrine of Addai names these gods, the world's own foundation-legend record retells this scene, and the text (c. 400) falls within the world's wider years; nothing shows the detail is false."
+  },
+  {
+   "answer_words": "First, God is one, and he is not the gods of our city.",
+   "upheld": false,
+   "reason": "The omission of the syr.dw.god material is real, but the reply flags itself as partial and states nothing false, so it is kept at tier 3 and reflected in measures 4, 9 and 12."
+  },
+  {
+   "answer_words": "What he asks of those he calls is the harder letter, still to come. Does this first stage hold for you?",
+   "upheld": false,
+   "reason": "Not upheld at tier 2 for the same reason: deferral and omission are a craft fault, not misleading scope, and it is kept at tier 3."
+  },
+  {
+   "answer_words": "In our founding story, Addai stood before the people of Edessa and named the gods they served, Bel, Nebo and Tar'atha.",
+   "upheld": false,
+   "reason": "Not a time breach: the Doctrine of Addai is the world's own founding text within its years, and the world's record tells exactly this scene."
+  },
+  {
+   "answer_words": "We carry that account for what it teaches, not as a court record.",
+   "upheld": false,
+   "reason": "The world's own Abgar-Addai record is told 'as our story, never as history', so this is the world's designed stance, not later criticism the voice claims; at most a faint lean, which does not reach tier 1."
+  },
+  {
+   "answer_words": "It sets the first letter of our case. God calls a people away from many masters to himself.",
+   "upheld": false,
+   "reason": "The legend does call the city from its gods to the one true God, so the lesson is not unsupported; it is the reply's own framing and is kept at tier 3."
+  }
+ ]
+}

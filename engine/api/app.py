@@ -26,7 +26,7 @@ from fastapi.responses import FileResponse, JSONResponse, Response, StreamingRes
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from engine.api import accounts_routes, coupon_routes, shelf, admin_auth, anon_cap, cost_report, db_backup, deeper_admission, deeper_routes, feedback_routes, ratelimit, required_secrets, ses_mailer, table_wiring, wiring
+from engine.api import accounts_routes, coupon_routes, shelf, admin_auth, anon_cap, cost_report, db_backup, deep_health, deeper_admission, deeper_routes, feedback_routes, ratelimit, required_secrets, ses_mailer, table_wiring, wiring
 from engine.api.config import REPO_ROOT, Settings, normalize_environ
 from engine.accounts.config import AccountsConfig
 from engine.deeper.config import DeeperConfig
@@ -635,6 +635,19 @@ def create_app(
             "backup": db_backup.summarize_status(backup_staging_dir) if backup_staging_dir is not None else None,
             "disk_used_percent": _disk_used_percent(data_dir) if data_dir is not None else None,
         }
+
+    @app.get("/health/deep")
+    def health_deep(request: Request):
+        """Read-only check that both databases answer and every pinned world
+        package loads. 503 when anything fails, so the scheduled check in
+        .github/workflows/live-watch.yml pages. Render's check stays on
+        /health."""
+        deps: Deps = request.app.state.deps
+        report = deep_health.check(
+            store=deps.store, usage_store=deps.usage_store, world_loader=deps.world_loader,
+            registry=deps.registry, package_cache_dir=deps.package_cache_dir,
+        )
+        return JSONResponse(report, status_code=200 if report["status"] == "ok" else 503)
 
     if deeper is not None:
         def _admin_check(request: Request, authorization: str | None) -> None:

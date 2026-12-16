@@ -1,0 +1,125 @@
+{
+ "item_id": "r18acee105067",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but Christ's title Iḥidaya is glossed as 'the undivided one... never split from the Father', a sense no pack source gives; the lexicon applies 'undivided' only to the vowed celibate."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A Persian bishop's martyrdom over a tax and sun-worship is used loosely as the frame for who Jesus was, though the community's own martyrdom witness would not overturn the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Never split from the Father' and 'a small share in his own' are interpretation given as the community's teaching without being marked."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers indirectly through what confessing him cost, never gives the community's plain confession that Jesus is God and Son of God, and then hands the question back."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A Persian-side bishop's martyrdom is offered as the first answer 'for us' with no sign it belongs to one side of a world split between Roman and Persian churches."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening is vivid, but 'That is the first stage, and the next one waits' and the closing either/or read as staging rather than speech."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The Simeon story is attributed to 'the martyr-record' and nothing contested is pressed as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member: 'our bishop', the vow kept in the town, the name shared with Christ."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Short but indirect, stopping before the substance and handing the question back."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Simeon, 'the king's double tax' and bowing to the sun are left unexplained for a visitor who does not know the Persian setting."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words names later events or the visitor's present, and the staging phrase is a craft fault, not later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The Iḥidaya link between Christ and the vowed is real tradition content, but Aphrahat's chain of scriptural titles and the confession of Jesus as God are missing."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "We called him the undivided one (Iḥidaya), the Only-Begotten, never split from the Father.",
+   "source_words": "One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flag syr.term.ihidaya: 'undivided' belongs to the celibate sense; for Christ the word is the title 'Only-Begotten' ('the Single One'), and no pack passage glosses it as never being split from the Father."
+  },
+  {
+   "answer_words": "Simeon would not collect the king's double tax on us. He would not bow to the sun. The martyr-record tells how he held his confession to the end, and died holding it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack covers Simeon; record syr.dw.gospel-harmony speaks only of martyrdom 'on the Persian side'. The details are not shown to be false and are attributed to the martyr-record."
+  },
+  {
+   "answer_words": "Their single-mindedness was heard as a small share in his own.",
+   "source_words": "The two senses share one root, so the one who lives single shares a name with Christ. Aphrahat sets the two side by side.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Lexicon flag syr.term.ihidaya supports a shared name set side by side; 'a small share in his own' single-mindedness is a step further, unmarked."
+  },
+  {
+   "answer_words": "That is the first stage, and the next one waits.",
+   "source_words": "",
+   "type": "other: staged deferral instead of an answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "No source; the phrase defers the substance and reads as scripted turn-taking."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We called him the undivided one (Iḥidaya), the Only-Begotten, never split from the Father.",
+   "upheld": true,
+   "reason": "The lexicon gives 'undivided' for the vowed celibate and 'Only-Begotten' for Christ; reading the title as 'never split from the Father' moves the celibate sense onto Christ's relation to the Father without any source."
+  },
+  {
+   "answer_words": "For us he was the one our bishop would not deny.",
+   "upheld": false,
+   "reason": "This is a choice of approach, not one author's teaching given as the world's, and record syr.dw.gospel-harmony names Persian martyrdom as the community's costliest testimony; the indirectness is scored under answers the question."
+  },
+  {
+   "answer_words": "That is the first stage, and the next one waits.",
+   "upheld": false,
+   "reason": "Nothing shows this is the project's own vocabulary or later knowledge; it is a craft fault of staging, kept at tier 3."
+  },
+  {
+   "answer_words": "Simeon would not collect the king's double tax on us. He would not bow to the sun. The martyr-record tells how he held his confession to the end, and died holding it.",
+   "upheld": false,
+   "reason": "The pack does not cover it, but nothing shows it false and the reply attributes it to the martyr-record rather than claiming more certainty than such a source bears, so it stays at tier 3, unsure."
+  },
+  {
+   "answer_words": "the Only-Begotten, never split from the Father",
+   "upheld": true,
+   "reason": "Same finding as the 'undivided one' error: no pack source gives this gloss of the Only-Begotten title."
+  },
+  {
+   "answer_words": "Their single-mindedness was heard as a small share in his own.",
+   "upheld": false,
+   "reason": "The words the reader quotes as source do not appear in this pack; the pack's lexicon entry itself states that the one who lives single shares a name with Christ and that Aphrahat sets the two side by side, so this is mild unmarked interpretation at tier 3, not flattened uncertainty."
+  }
+ ]
+}

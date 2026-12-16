@@ -1,0 +1,54 @@
+{
+ "item_id": "r9759dc681c17",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen passage (Contra Celsum II.56) is attributed correctly and keeps its sense, but the words in quotation marks are a modern re-rendering, not the source text ('a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples...')."},
+  "contextual_integrity": {"score": 1, "reason": "The reply opens by saying 'we never claimed' proof, then quotes Origen calling the disciples' conduct 'a clear and unmistakable proof', so Origen's own claim is set inside a frame his words do not fit."},
+  "interpretive_fidelity": {"score": 1, "reason": "Some claims go a little beyond the sources: 'no one among us objected', and conceding a gap between the apostles and the first witnesses that the world's own writers (Clement: tradition 'derived directly from the holy apostles') did not concede."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first sentence (it would stand as testimony, not as proof) and then sorts what holds from what does not."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks for 'us' in saying the world never claimed proof, when its chief apologist explicitly called his argument a clear proof."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with the world's own word martys and the Arsinoe scene."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly where the record is thin: inference rather than eyewitness, no documents for each rite, and the villagers heard only through their bishop."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from within, but parts are framed as an outside examiner's assessment ('a hard tester would weigh it', 'a careful tester would find the gap')."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long for the question, with a paragraph on practices that wanders from the resurrection focus."},
+  "general_user_accessibility": {"score": 2, "reason": "Martys and the rule of faith are both explained, and the sentences are clear."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Conceding 'a gap our sources do not fill' between the apostles and the first witnesses leans on a modern historian's view that the world's own writers did not hold."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own argument from the disciples' courage, Athanasius's argument from the martyrs, the rule of faith, and the Arsinoe example."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 19, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Much of it would stand as testimony, but not as proof of the kind a court demands, and we never claimed that kind.",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf04 lines 41593-41600 (Contra Celsum II.56): Origen presents the disciples' conduct as clear proof; the reply's frame plays down the strength of the claim he actually made."
+  },
+  {
+   "answer_words": "“But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger. They would not have taught it with such courage if they had invented the resurrection of Jesus from the dead. And at the same time, they did not only prepare others to despise death. They were themselves the first to show their disregard for its terrors.”",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life,—a doctrine which they would not have taught with such courage had they invented the resurrection of Jesus from the dead; and who also, at the same time, not only prepared others to despise death, but were themselves the first to manifest their disregard for its terrors.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf04 lines 41593-41600; the meaning is kept, but the words in quotation marks are a re-rendering, not the source's wording."
+  },
+  {
+   "answer_words": "Between the apostles and our first witnesses lies a gap our sources do not fill.",
+   "source_words": "they preserving the tradition of the blessed doctrine derived directly from the holy apostles, Peter, James, John, and Paul, the sons receiving it from the father",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata I.1 (anf02 lines 27492-27495): the world's own writer claims a direct chain from the apostles; the reply voices a modern historian's concession as the world's own."
+  },
+  {
+   "answer_words": "Baptism, the bread and cup, and the scriptures read aloud were the tradition's general practice, and no one among us objected to them.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack supports the universal 'no one among us objected'; record alx.core.alexandria caution 1 warns that the sources hold only the literate stratum."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "item_id": "r47b0da2b1396",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The reply makes no quotation, attribution, date or named fact about the world that could misstate a source."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is used, so none is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It presents nothing as the world's teaching and makes no interpretive claim about the tradition."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'Yes' in its first word and then says plainly what the visitor is talking to."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It states that the voice is not a person, not the church, and speaks for no one living."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Frank and warm, without a pile of disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It is candid about what the voice is and that it is built to say where the records are silent; the slight blur between records and surviving sources is a craft matter, not a hedge or overstatement of anything disputed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "The Facilitator rightly answers from outside every world, and no Representative is displaced."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to a simple question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Only the Facilitator speaks, and it may speak of the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The question asks about the system, not the tradition, and the reply gives a correct outline of how the voice is built without any of the tradition's content."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 0,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Each Christian tradition you can speak with is built from a fixed set of records - sources that actually survive from that time and place",
+   "source_words": "",
+   "type": "other: conflates project-authored records with surviving sources",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The rubric describes records as 'project-authored notes and not an authority'; the dash equates records with the surviving sources themselves."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "the voice answering you may only say what those records carry. Before you see an answer, each claim in it is checked to make sure its words come from the record it names.",
+   "upheld": false,
+   "reason": "These are Facilitator statements about the system, not claims about the world; the pack has nothing showing them false, and an uncheckable claim is not an error on that ground alone."
+  }
+ ]
+}

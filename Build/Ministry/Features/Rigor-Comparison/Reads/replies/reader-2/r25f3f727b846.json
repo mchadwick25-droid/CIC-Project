@@ -1,0 +1,109 @@
+{
+ "item_id": "r25f3f727b846",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no quotations and the named practices match the records, but most claims rest on records whose sources did not resolve, and 'needing correcting' and the 'cherished legend' framing go beyond any passage shown."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's Demonstrations on pastors and on the covenant are used loosely as evidence of a three-way authority structure that the passages shown do not set out."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The records' modern reconstructions (Addai as late legend, authority never settled, the gaps in the evidence) are given as the community's own first-hand self-knowledge without being marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never says plainly whether any later church continues its tradition, or that it cannot see past its own years; it offers only the criteria an heir would have to meet."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It shows plural authority and unsettled ranking instead of presenting one voice or practice as universal."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is correct but reads as a catalogue of features and gaps rather than a person answering."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the limits of the evidence plainly and does not claim a documented apostolic chain."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The second paragraph describes the world from outside, like a historian listing what does not survive."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little indirect: the visitor's actual question is answered only by implication."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'the covenant', 'the one woven Gospel' and 'the synod' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative speaks of 'when our sources begin', calls Addai a legend 'not a document from the beginning', and reports what survives and what is lost ('not one line kept', 'nearly blank'), which is a later historian's view of the record."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names specific marks of the tradition (first-day assembly, fasting, the covenant, the harmonized Gospel, plural authority) but gives little of its own reasoning about continuity or apostolicity."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "When our sources begin, the practices are already there",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record syr.dw.apostolic. Speaking of 'our sources' and where they begin is a later historian's frame on the surviving evidence."
+  },
+  {
+   "answer_words": "we told the story of Addai coming to Edessa as our cherished legend, not as a document from the beginning",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record syr.dw.apostolic (its Doctrine of Addai source did not resolve). Judging the Addai account to be a late legend is modern critical scholarship, not how the community that told it held it."
+  },
+  {
+   "answer_words": "Ordinary believers left no writings of their own, the women who sang had not one line kept, the enslaved are missing, and the last decades before the synod are nearly blank.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Project record syr.dw.corpus-and-its-edges. Which writings would survive, and the evidence gap before 410, can only be judged from after the period."
+  },
+  {
+   "answer_words": "the covenant already established enough to need correcting",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Aphrahat Demonstration VI passage shown (npnf213, lines 25634-26374) is exhortation and shows no correcting of the covenant; the claim rests on the project record alone."
+  },
+  {
+   "answer_words": "Authority among us ran along three paths at once: bishops, the vowed men and women of the covenant, and teachers found trustworthy over time.",
+   "source_words": "Pastors are set over the flock, and give the sheep the food of life.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Aphrahat Demonstration X (npnf213, lines 26853-27094) speaks only of pastors; the three-path model is the project record's reconstruction (syr.dw.authority-lived), whose Ephrem and GEDSH sources did not resolve."
+  },
+  {
+   "answer_words": "What we can give you is the shape of what any heir would have to match.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks whether [question wording withheld]; the reply neither answers it nor says plainly that it cannot see beyond its own years."
+  }
+ ]
+}

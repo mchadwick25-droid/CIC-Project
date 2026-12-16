@@ -13,6 +13,10 @@
 /data/*
   Cache-Control: no-store
 
+/data/chooser.json
+  ! Cache-Control
+  Cache-Control: public, max-age=300, must-revalidate
+
 /tree/*
   Cache-Control: no-store
 

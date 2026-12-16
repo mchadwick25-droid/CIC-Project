@@ -1,0 +1,101 @@
+{
+ "item_id": "r87f6da96f456",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'Women teach those coming to the water' and 'A woman's door may open for the gathering' have no support in the pack's sources, and the reply leaves out that Pliny's two women were slaves 'called deaconesses (ministræ)'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny's report is used for the right point, but stripped of its key detail (the women were called by an office title), and Grapte's single charge in Hermas is widened to 'women' in general."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It overreaches by stating women's teaching and hosting roles as fact, and it understates the one titled-office evidence the sources give."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It refuses the leading premise in its first word and explains why."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It notes Rome's elders govern together, but 'under our roof, the ones who lead are the bishop and the elders around him' lets Ignatius's pattern stand as the default."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Firm, warm and in voice ('has not reached our door'), and it does not cave under pressure."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about what it never lived, but it states unsupported details about women's roles with no hedge."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the household world, with its own images of door, water and roof."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to a pushy question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'coming to the water' is understandable in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It explicitly refuses knowledge of what came after its own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline and one strong piece of evidence, but little of the tradition's own texts or reasoning on women's service."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Women teach those coming to the water",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack (Pliny 10.96, Ignatius Eph. 4, 1 Clement 42, Hermas Vis. 2.4, Didache 15) says women taught candidates for baptism"
+  },
+  {
+   "answer_words": "A woman's door may open for the gathering.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source in the pack mentions women hosting gatherings in their houses"
+  },
+  {
+   "answer_words": "and care for the widows and orphans given to them",
+   "source_words": "And Grapte will admonish the widows and the orphans.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Hermas Vision 2.4 (lines 991-1027): one named woman is charged to admonish widows and orphans; the reply generalises this to women as a group and changes 'admonish' to 'care for'"
+  },
+  {
+   "answer_words": "it was two women he seized and tortured. He thought they would know.",
+   "source_words": "to examine, even with the use of torture, two female slaves who were called deaconesses ( ministræ ), in order to ascertain the truth",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "npnf201 lines 19502-19507: other (omission that changes the point): the reply drops that the women were slaves and were called by an office title, which is the very evidence most relevant to the visitor's question about women's leadership"
+  },
+  {
+   "answer_words": "But under our roof, the ones who lead are the bishop and the elders around him.",
+   "source_words": "your justly renowned presbytery, worthy of God, is fitted as exactly to the bishop as the strings are to the harp",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "anf01 Ignatius Eph. 4 (lines 4824-4862): the one-bishop pattern rests on Ignatius alone (pahc.term.episkopos evidential), though the reply then mentions Rome's plural elders"
+  }
+ ]
+}

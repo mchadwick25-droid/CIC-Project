@@ -851,6 +851,12 @@ const retiredMovementIds = new Set();
 // --- release and identifier promise ---
 if (!d.meta?.release?.number || !/^\d{4}-\d{2}-\d{2}$/.test(d.meta?.release?.date ?? "")) errs.push("meta.release: needs number and date (YYYY-MM-DD)");
 if (!d.meta?.identifiers) errs.push("meta.identifiers: the permanence statement is missing");
+// The credit line is the release number and date written out, so it can never name another release.
+if (d.meta?.release?.number && /^\d{4}-\d{2}-\d{2}$/.test(d.meta.release.date ?? "")) {
+  const longDate = new Intl.DateTimeFormat("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" }).format(new Date(`${d.meta.release.date}T00:00:00Z`));
+  const expectedCredit = `From the Church Family Tree by Faithways Studio, Inc., release ${d.meta.release.number} (${longDate}), CC BY-NC 4.0.`;
+  if (d.meta.license?.credit !== expectedCredit) errs.push(`meta.license.credit must read exactly: ${expectedCredit}`);
+}
 
 // --- permanence against a base version: nothing published disappears unretired ---
 if (basePath) {
@@ -860,8 +866,16 @@ if (basePath) {
     for (const e of base.edges ?? []) if (e.id && !edgeIds.has(e.id) && !retiredLinkIds.has(e.id)) errs.push(`link ${e.id} was published and is gone without a retiredLinks entry`);
     for (const m of base.movements ?? []) if (!byId.has(m.id) && !retiredMovementIds.has(m.id)) errs.push(`movement ${m.id} was published and is gone without a retiredMovements entry`);
     for (const r of base.retiredLinks ?? []) if (!retiredLinkIds.has(r.id)) errs.push(`retired link ${r.id} dropped from retiredLinks`);
-    if (base.meta?.release?.number && base.meta.release.number === d.meta?.release?.number && JSON.stringify(base.edges) !== JSON.stringify(d.edges))
-      errs.push("links changed but meta.release.number did not");
+    // The whole file is published, so any change to it is a new release: a higher number and a date that does not go back.
+    const published = o => JSON.stringify({ ...o, meta: { ...o.meta, release: undefined, license: { ...o.meta?.license, credit: undefined } } });
+    const bn = base.meta?.release?.number, bd = base.meta?.release?.date;
+    const cn = d.meta?.release?.number, cd = d.meta?.release?.date;
+    if (bn && cn) {
+      if (cn < bn) errs.push(`meta.release.number ${cn} is lower than the published ${bn}`);
+      else if (cn === bn && (cd !== bd || published(base) !== published(d)))
+        errs.push(`the census changed but meta.release.number is still ${bn}; every change to a published field needs a new release number and date`);
+      else if (cn > bn && cd < bd) errs.push(`meta.release.date ${cd} is earlier than the published release ${bn} (${bd})`);
+    }
   }
 }
 

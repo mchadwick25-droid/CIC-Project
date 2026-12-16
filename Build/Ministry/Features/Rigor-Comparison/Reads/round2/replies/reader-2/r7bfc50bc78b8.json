@@ -1,0 +1,85 @@
+{
+ "item_id": "r7bfc50bc78b8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The one attributed paraphrase, Justin on those who believe and undertake to live accordingly being brought to the water, matches First Apology 61, and nothing else is quoted or misattributed."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's baptismal-admission rule is used to answer a question about salvation itself, which shifts it from its setting of who is brought to the washing to what saves."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The reply turns entry conditions into an answer on salvation and presents the continuing-choice reading of Didache 16, which the record marks as interpretation, as plain teaching."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once that faith and life are not pulled apart."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It leaves out the world's own faith-and-grace voices (First Clement 32, Polycarp 1), so one strand of the world stands in for its whole answer."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's image of the water and the table."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states as settled that the way of life is a daily choice after baptism, a reading the sources leave open, and says nothing of how its writers hold grace and works side by side."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the community, of 'our table' and 'the water'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and direct, with a closing question that suits the exchange."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout, and 'the water' is clear from its setting."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It cites Justin's Roman practice, a text of about 150-155 at the very edge of the world's years, without any later framing, so at most one lean on a borderline source."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline (belief and life together before the water) but none of the tradition's own reasoning on faith, grace and works from First Clement and Polycarp."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 6,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "One without the other does not get you to the water at all.",
+   "source_words": "And we, too, being called by His will in Christ Jesus, are not justified by ourselves, nor by our own wisdom, or understanding, or godliness, or works which we have wrought in holiness of heart; but by that faith through which, from the beginning, Almighty God has justified all men",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 32 (anf01 lines 1527-1546) and Polycarp, Philippians 1 (anf01 3256-3258): the world's own writers say justified by faith and saved by grace; the reply answers 'what saves' only with entry conditions for baptism, close to the 'list of steps' the honest_limit record rules out"
+  },
+  {
+   "answer_words": "Walking the way of life is a choice you keep making, every day after, at the market and at home and at our table.",
+   "source_words": "It can be read as a continuing choice and not a nature settled once at baptism. That is an interpretation.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.force.two-ways-catechetical-inheritance description on Didache 6:1 and 16:2; the reply states the reading as teaching, and the market and home are not in the passages"
+  },
+  {
+   "answer_words": "In Rome, Justin puts it the same way: those who believe, and who commit to the life, are the ones brought to the water.",
+   "source_words": "",
+   "type": "other: source not in the pack and at the edge of the world's years",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Justin, First Apology 61 (anf01), c. 150-155; the paraphrase is accurate, but the pack's records give years to 150 and do not cite Justin"
+  }
+ ]
+}

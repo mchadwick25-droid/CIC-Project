@@ -56,7 +56,7 @@ name: CI
 #    Validate census) while still draft. `engine-tests`, `docker-build`,
 #    and `frontend-tests` - the three genuinely expensive jobs - gain
 #    `&& (github.event_name != 'pull_request' || github.event.pull_request.
-#    draft == false)`: still unconditional on every push (main/live have
+#    draft == false)`: still unconditional on every push to live (a push has
 #    no `draft` field to check), gated to non-draft only on pull_request
 #    events. `ready_for_review` is added to this workflow's own
 #    `pull_request:` types so marking a PR ready actually fires the full
@@ -80,7 +80,7 @@ on:
 # minutes-exhaustion root cause: without this, a PR pushed to twice in quick
 # succession runs both CI attempts to completion and pays for both, even
 # though only the second push's result ever matters for merge. Scoped to
-# workflow+ref so pushes to main (which don't share a PR) still each get
+# workflow+ref so pushes to live (which do not share a PR) still each get
 # their own group and never cancel a sibling branch's run.
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -166,6 +166,10 @@ jobs:
               # census-only change reverted Donatism's card on 2026-09-12 and
               # turned main's M1 selftest red without this job ever running.
               - 'cic-website/data/world-census.json'
+              # engine/m6's check rebuilds the chooser's small data file from the
+              # census and the thumbnails, and fails when either has drifted.
+              - 'cic-website/data/chooser.json'
+              - 'cic-website/assets/portraits/thumb/**'
               - '.github/workflows/**'
             frontend:
               - 'cic-poc/frontend/**'
@@ -174,6 +178,7 @@ jobs:
               - 'cic-website/data/world-census.json'
               - 'tools/validate-census.mjs'
               - 'tools/tests/validate_census_outcome.test.mjs'
+              - 'tools/tests/validate_census_release.test.mjs'
               - 'tools/tests/validate_census_secondary.test.mjs'
               - 'tools/tests/validate_census_kind.test.mjs'
               - 'tools/tests/validate_census_retired.test.mjs'
@@ -284,7 +289,7 @@ jobs:
             # docker-build on pull_request runs only for changes that can
             # break image assembly (the Dockerfile itself, the pinned
             # requirement files it installs, the frontend it builds, the M2
-            # restore it runs). Every push to main/live still builds.
+            # restore it runs). Every push to live still builds.
             docker:
               - 'engine/Dockerfile'
               - '.dockerignore'
@@ -356,12 +361,12 @@ jobs:
           git fetch --quiet --depth=1 --filter=blob:none origin "${{ github.base_ref || 'main' }}"
           git show "FETCH_HEAD:cic-website/data/world-census.json" > "$RUNNER_TEMP/census-base.json"
       - run: node tools/validate-census.mjs --base "$RUNNER_TEMP/census-base.json" --atlas cft-website/index.html --tree cft-website/tree cic-website/data/world-census.json
-      - run: node --test tools/tests/validate_census_outcome.test.mjs tools/tests/validate_census_secondary.test.mjs tools/tests/validate_census_kind.test.mjs tools/tests/validate_census_retired.test.mjs tools/tests/validate_census_people.test.mjs tools/tests/validate_census_online.test.mjs tools/tests/validate_census_river_origins.test.mjs tools/tests/validate_census_council.test.mjs tools/tests/validate_census_story_text.test.mjs tools/tests/validate_census_renderings.test.mjs tools/tests/validate_census_quotation_originals.test.mjs tools/tests/validate_census_card_layout.test.mjs tools/tests/validate_census_brief_parts.test.mjs tools/tests/validate_census_river_cards.test.mjs
+      - run: node --test tools/tests/validate_census_outcome.test.mjs tools/tests/validate_census_secondary.test.mjs tools/tests/validate_census_kind.test.mjs tools/tests/validate_census_retired.test.mjs tools/tests/validate_census_people.test.mjs tools/tests/validate_census_online.test.mjs tools/tests/validate_census_river_origins.test.mjs tools/tests/validate_census_council.test.mjs tools/tests/validate_census_story_text.test.mjs tools/tests/validate_census_renderings.test.mjs tools/tests/validate_census_quotation_originals.test.mjs tools/tests/validate_census_card_layout.test.mjs tools/tests/validate_census_brief_parts.test.mjs tools/tests/validate_census_river_cards.test.mjs tools/tests/validate_census_release.test.mjs
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - run: pip install pyyaml
-      - run: python -m engine.m6.cli atlas-check --edges-only
+      - run: python -m engine.m6.cli atlas-check
 
   # Added by the Repo Structure Cleanup thread (Build/Ministry/Operations/Standing/
   # CiC_Repo_Structure_Tracking.md, 2026-09-14). Fails when a repo-relative path
@@ -647,10 +652,13 @@ jobs:
             /engine/m1/__init__.py
             /engine/m1/fk.py
             /engine/m1/profile_readability.py
+            /cic-website/data/world-census.json
+            /tools/narrated_readability_baseline.txt
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - run: python -m engine.m1.profile_readability --census
       - name: Write out the profile briefs this PR edits
         run: |
           briefs="$(python -m engine.m1.profile_readability --base "origin/${{ github.base_ref }}" --list)"
@@ -1181,7 +1189,7 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install pytest pyyaml
-      - run: python -m pytest tools/tests/test_check_live_commentary.py tools/tests/test_check_live_commentary_scope.py tools/tests/test_check_paths.py tools/tests/test_live_watch.py tools/tests/test_check_spelling.py tools/tests/test_check_card_containment.py -q
+      - run: python -m pytest tools/tests/test_check_live_commentary.py tools/tests/test_check_live_commentary_scope.py tools/tests/test_check_paths.py tools/tests/test_live_watch.py tools/tests/test_check_spelling.py tools/tests/test_check_card_containment.py tools/tests/test_check_brief_craft.py tools/tests/test_check_live_commentary_gates.py tools/tests/test_check_live_commentary_library_sites.py tools/tests/test_check_open_gaps_numbers.py tools/tests/test_orientation_question_links.py tools/tests/test_repin_stale_worlds.py tools/tests/test_talk_page_conversation_bars.py tools/tests/test_talk_page_ours_param.py -q
 
   docker-build:
     needs: changes
@@ -1205,7 +1213,7 @@ jobs:
     # HTTP behavior; this job's job is only "does the image assemble."
     #
     # On pull_request: runs only for non-draft PRs whose changes match the
-    # `docker` filter above. On push (main/live): always.
+    # `docker` filter above. On push to live: always.
     name: Docker build (engine/Dockerfile)
     runs-on: ubuntu-latest
     timeout-minutes: 25

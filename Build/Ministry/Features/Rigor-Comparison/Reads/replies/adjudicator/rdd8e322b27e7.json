@@ -1,0 +1,89 @@
+{
+ "item_id": "rdd8e322b27e7",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The famine account (famine at Edessa, care in the porticoes, death soon after the year ended) matches Palladius XL.2-4, and there is no quotation to misquote."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The famine episode is used as Palladius tells it, as one remembered season, not as an institution or a daily routine."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The women's singing is stated as fact although the records mark it as told only outside the world's own writings."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that the record is silent on breakfast and ordinary trades, then gives the nearest attested material."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the covenant's service as the work of 'one group among us' and Ephrem's famine work as one season, not everyone's day."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking plainly, with lines such as 'We will not make up a market day to fill that silence.'"
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The silences are named well and the famine story is labelled a later telling, but the reported singing of the women is flattened into fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside as 'our vowed order' and 'our writers'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Qyama is explained as it is introduced and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative names no later body, scholar or present-day frame."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Correct and honest, but it gives only the outline of the covenant's tasks and one famine story, leaving out texture the sources hold, such as Palladius's day-by-day nursing and burying."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "The women who sang our teaching left not one line of their own.",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.limit.f5-women-own-words, divergence_note and statement ('It is told, though none of our own writings says so ... If so'); syr.core.syriac caution 9."
+  },
+  {
+   "answer_words": "it does not say what was handed out or how the work ran each day.",
+   "source_words": "partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine, burying those who succumbed and treating those who had hope of life, and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants.",
+   "type": "other: understates the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "cic/texts/palladius_lausiac-history_clarke1918.txt line 471 (ch. XL.3) gives an outline of the daily work, though the record's absent_detail treats the particulars as unattested."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The women who sang our teaching left not one line of their own.",
+   "upheld": true,
+   "reason": "Both the women's-words record and caution 9 say the singing rests only on later men's accounts, and the reply states it as plain fact, which is flattened uncertainty at tier 2."
+  },
+  {
+   "answer_words": "Their work was serving the congregation: the fast, the watch, the vigil and the singing.",
+   "upheld": false,
+   "reason": "This closely follows the qyama term record's own plain meaning; the 'work in town' detail comes only from an Inferential-Thin reconstruction, so the narrowing is not misleading at tier 2, and the singing problem is already logged under the women's sentence."
+  }
+ ]
+}

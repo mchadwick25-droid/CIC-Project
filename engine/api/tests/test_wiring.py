@@ -674,6 +674,30 @@ def test_a_world_still_building_is_neither_listed_nor_seated_with_enforcement_of
         wiring.create_session(store=store, world_loader=world_loader, registry=building, world_key="pahc", require_admitted=False)
 
 
+def test_replay_transcript_gives_the_voice_the_recorded_translation_not_the_participants_words():
+    from types import SimpleNamespace
+
+    def event(kind, **payload):
+        return SimpleNamespace(event_type=kind, payload=payload)
+
+    asked = "Van den Broek says the Gnostics came out of Alexandrian Judaism. Was he right?"
+    translation = "Did the teachers you call Gnostics come out of the Jewish community of Alexandria?"
+    state = SimpleNamespace(
+        raw_events=[
+            event("participant_message", text=asked),
+            event(
+                "gate_decision", route="present_day_turn", out_of_scope={"class": "modern_scholarship"},
+                directive={"asks": [{"order": 1, "text": translation}], "register_note": None, "suspend_register_statement_1": False, "ambiguity_options": [], "kind": "did_it_happen"},
+                modern_terms=[], in_window_question=translation, in_window_fallback=None,
+            ),
+        ],
+        transcript=[{"speaker": "participant", "text": asked}, {"speaker": "vera", "text": "Our witnesses do not say."}],
+    )
+    memory = wiring.replay_transcript(state, set())
+    assert memory[0]["text"] == translation
+    assert "Van den Broek" not in str(memory)
+
+
 def test_replay_transcript_gives_the_voice_the_present_day_subject_not_the_participants_words():
     from types import SimpleNamespace
 

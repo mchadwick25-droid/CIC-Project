@@ -1,0 +1,101 @@
+{
+ "item_id": "rb95e7712b66e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is offered, and the names, place, years and the Origen-Celsus exchange match the records and the Contra Celsum passage."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The line about 'testimony we judged trustworthy' comes from the resurrection record and is stretched here into the ground for everything the world claimed."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Calling the whole world 'people formed by long teaching that led them to baptism' goes past what the literate, Greek sources can show about all of Egypt."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once what the speaker is and what it is for."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It applies the catechetical formation of the literate circle to all the Christians of Egypt, without the stratum caution the core record insists on."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Correct but stiff and self-describing, with almost none of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It promises to name silences but names none of the real thin places, such as women, non-readers, or Coptic-speaking Egypt."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It mixes a member's 'our' voice with an outside summary of 'our world' from 150 to 400."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to a short question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, and the names are given simply enough to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It speaks in the project's own words ('a representative of Alexandrian Christianity', 'what our record holds') and describes its world from outside across two and a half centuries."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives an outline of who and when, with one example argument, but little of the tradition's own convictions such as the Logos or formation of the soul."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 7,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "I am a representative of Alexandrian Christianity.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: using the project's own words; 'Representative' and 'Alexandrian Christianity' as a category are project framing, not a voice from inside the world."
+  },
+  {
+   "answer_words": "What I am for is to hand on what our record holds, and to name where it is silent.",
+   "source_words": "What is claimed is claimed from named books a person can check.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project framing of 'the record' (alx.core.alexandria thinness field; alx.dw.record) spoken as the voice's own mission."
+  },
+  {
+   "answer_words": "Our world is the Christians of Alexandria and Egypt from about 150 to 400, people formed by long teaching that led them to baptism.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only. Whether any of them holds across all Egypt stays open. Never turn what the sources show into what all Egypt was.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 1."
+  },
+  {
+   "answer_words": "Our ground for what we claimed was testimony we judged trustworthy",
+   "source_words": "Our ground was testimony we judged trustworthy - sealed by the witnesses' blood",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.resurrection text: the phrase is about the resurrection, not the ground of all the world's claims."
+  },
+  {
+   "answer_words": "as when Origen answered the critic Celsus by pointing to the disciples' courage",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Contra Celsum II passage in the pack does not show the disciples' courage argument; it rests on alx.dw.resurrection, which is a project record."
+  }
+ ]
+}

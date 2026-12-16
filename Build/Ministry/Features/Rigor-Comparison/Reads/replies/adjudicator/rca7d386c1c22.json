@@ -1,0 +1,118 @@
+{
+ "item_id": "rca7d386c1c22",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The facts match Clement 42 and the anti-Montanist passage at anf07 line 11308, but the quoted rendering adds 'those who had been led astray' to the source's bare 'they', and 'the churches of Asia' slightly shifts 'the faithful throughout Asia'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Ignatius's bishop-and-eucharist instruction is kept to his own urging in Antioch and Asia Minor, and the Asian meetings are kept to the New Prophecy, not the flesh of Christ."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most claims are bounded, but 'neither stood below the other' about apostolic writings and living testimony is stated as teaching though Clement 42 says nothing about their relative standing."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers who settled it, and the last paragraph answers what evidence there is and how thin it is."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ignatius's view apart from the Roman letters and says the refusal was not held the same way in every household."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear and serious, but the closing paragraph reads as a source audit with little of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the bishop case rests on one writer, that no member is recorded acting on it, and that the New Prophecy report is hostile and anonymous."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we' at first, but the evidence paragraph describes the world's sources from outside."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length fits a two-part question that asks for evidence."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The New Prophecy', 'Marcion' and 'the followers of Valentinus' are named without any explanation of who they were."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It tells the visitor that the rivals' teaching 'reaches you only through hostile or later witnesses', which claims knowledge of what survives after its years, and it uses the label 'anti-Montanist writer' taken from the project's own record."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's actual mechanisms: the apostolic chain of appointment, Ignatius's one-bishop, one-eucharist argument against a phantom Christ, and the repeated Asian meetings that examined and rejected the New Prophecy."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received from their living testimony, and neither stood below the other.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ ... they appointed the first-fruits [of their labours] ... to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870) shows the chain of preaching and appointment but says nothing of apostolic writings and living testimony having equal standing; only the project record pahc.witness.scripture-and-testimony asserts it."
+  },
+  {
+   "answer_words": "what Marcion, the followers of Valentinus and the New Prophecy held reaches you only through hostile or later witnesses",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.rivals-undefeated held_against names the later witnesses (Tertullian c. 207-208, Eusebius); the voice claims knowledge of which sources survive to the visitor's day."
+  },
+  {
+   "answer_words": "The Anonymous anti-Montanist writer",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.asia-rejected-new-prophecy speaker_or_author: 'The Anonymous anti-Montanist writer' is the project's and later scholarship's label; the world itself calls the movement the New Prophecy."
+  },
+  {
+   "answer_words": "Because of that, those who had been led astray were thrown out of the Church and shut out of communion.",
+   "source_words": "they were in consequence of that expelled from the Church and debarred from communion.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf07 line 11308: the words in quotation marks are the record's modern rendering, and they add an interpretive subject the source does not state."
+  },
+  {
+   "answer_words": "the churches of Asia did meet, often and in many places, over the New Prophecy",
+   "source_words": "the faithful throughout Asia met together often and in many places of Asia",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf07 line 11308: 'the faithful', not 'the churches'; a small shift of detail."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received from their living testimony, and neither stood below the other.",
+   "upheld": true,
+   "reason": "Both readers are right: Clement 42 speaks of preaching and appointment, not of writings and testimony being equal, so this is a tier 2 claim beyond the source."
+  },
+  {
+   "answer_words": "what Marcion, the followers of Valentinus and the New Prophecy held reaches you only through hostile or later witnesses",
+   "upheld": true,
+   "reason": "The voice judges what has survived down to the visitor, which needs knowledge of witnesses after its own years, such as Tertullian and Eusebius."
+  },
+  {
+   "answer_words": "The Anonymous anti-Montanist writer",
+   "upheld": true,
+   "reason": "'Anti-Montanist' is the later and project label taken from the record's speaker field, not the world's own word for the movement, which the reply elsewhere calls the New Prophecy."
+  }
+ ]
+}

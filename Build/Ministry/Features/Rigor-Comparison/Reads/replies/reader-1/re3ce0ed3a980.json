@@ -1,0 +1,93 @@
+{
+ "item_id": "re3ce0ed3a980",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Aphrahat XVII.2 quotation faithfully renders the npnf213 list of titles, and no stated fact contradicts a source passage, though the Ephrem material cannot be checked in the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The 'sure thing with us' confession is lifted out of Demonstration XVII's reply against the Jews, and the same sentence's 'we grant to them that He is man' is dropped, though the confession itself is not distorted."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'To us Jesus is God' leaves out the humanity Aphrahat states in the same breath, and the claims about the Ephrem hymns and the warnings against prying rest on records whose sources did not resolve."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with who Jesus was to the community and goes on to fill that out."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It credits the sage and the poet by name, but 'Our teachers' and 'our churches' make broad world-level claims, and the polemical setting the world's own record flags is smoothed away."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with Scripture's titles, the font and Sheol as its own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that no living eyewitnesses were claimed and that a long gap stood between the community and the events."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, through the community's confession, worship and martyrdom."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits an open question, and it is direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Sheol is glossed, and the rest is plain enough for an ordinary adult."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'In today's English' frames the quotation by the visitor's present day."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own titles for Christ, its doxological way of speaking of God, the harmony, and the resurrection as pledge."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "In today's English, the Persian sage says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: a Representative must not frame things by 'today'; the phrase sets the voice in the visitor's present."
+  },
+  {
+   "answer_words": "To us Jesus is God, and we said it in Scripture's own names rather than in a philosopher's definition. In today's English, the Persian sage says: “It is a sure thing with us that Jesus our Lord is God",
+   "source_words": "(This is) a reply against the Jews ... while we grant to them that He is man, and (while) we at the same time honour Him and call Him God and Lord",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration XVII.1-2, lines 27096-27119; record syr.quote.aphrahat-sure-thing not_for: 'a confession detached from its setting in a polemical reply to Jewish objections'. The confession is given without its polemical setting or the humanity it affirms in the same sentence."
+  },
+  {
+   "answer_words": "Our poet confesses him as the Only-Begotten, who was with God and came to dwell among us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Ephrem Three Homilies source for this did not resolve in the vendored text (source_passages_unresolved); the record's own wording is 'who was with Deity'."
+  },
+  {
+   "answer_words": "our baptismal hymns sing the Father rejoicing with his Son and the Spirit over the baptized. Our teachers warned against prying into the Godhead",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Ephrem Epiphany hymns and Pearl hymns sources did not resolve (source_passages_unresolved), so neither claim could be checked."
+  }
+ ]
+}

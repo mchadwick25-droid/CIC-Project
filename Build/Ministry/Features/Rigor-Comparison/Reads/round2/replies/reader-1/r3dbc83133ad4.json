@@ -1,0 +1,93 @@
+{
+ "item_id": "r3dbc83133ad4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It names a sign-and-truth charge as 'the heart of the quarrel', which no record or passage supports, and it credits the metered hymn to Bardaisan where Sozomen credits his son Harmonius."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Ephrem's polemical triad is presented as plain community self-knowledge, though the records call it his rhetorical construction."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It invents the substance of the dispute and leaves out the documented points of difference (creation from nothing, pre-existent elements, resurrection)."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives its view in the first sentence."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "'For us Bardaisan stood outside' makes Ephrem's verdict the world's verdict, though the records say the boundary is 'substantially Ephrem's own rhetorical achievement' and note a tradition of Bardaisan's standing in the church."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice is confident and has some imagery, but 'Now the open stage' is stiff scaffolding."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "A matter the records tag Contested is presented as settled, and the honest agreement with Bardaisan on free will is left out."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the community remembering its own rivals in its own streets."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is compact and direct, and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It explains the sign-truth idea in plain words and needs no specialist terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It speaks from its own years and does not draw on later scholars or events as known."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the rivalry and the hymn contest but replaces the tradition's real arguments on creation, the elements and the resurrection with an unsupported one."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Ephrem charged him with cutting the sign away from the truth it is bound to. For us, a story or a thing in creation carries the truth it signifies, and read wrongly, that bond is broken. That was the heart of the quarrel as our record holds it.",
+   "source_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god text; syr.contested.bardaisan-nicene-floor held_against (resurrection, pre-existent elements); Eusebius IV.30 note (polytheism charge, docetism, resurrection); no source names a raza/shrara charge"
+  },
+  {
+   "answer_words": "For us Bardaisan stood outside, and not by any later measure.",
+   "source_words": "The boundary is substantially Ephrem's own rhetorical achievement ... and his triad flattens three distinct systems into one 'deception'.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.gravity.heresiological-self-definition description; syr.contested.bardaisan-nicene-floor concedes 'a real, positively-attested ... tradition of his institutional Christian standing'"
+  },
+  {
+   "answer_words": "Bardaisan sang his teaching first, and the sung, metered hymn was already his before Ephrem took it up",
+   "source_words": "and Harmonius, his son. It is related that this latter was deeply versed in Grecian erudition, and was the first to subdue his native tongue to meters and musical laws",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen III.16, npnf202 lines 32040-32181"
+  },
+  {
+   "answer_words": "We named him in our own streets, in our own years, beside Marcion and Mani, among the rivals we knew ourselves against.",
+   "source_words": "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.god text and tensions ('honesty requires saying so'); syr.contested.bardaisan-nicene-floor formation_confidence Contested"
+  }
+ ]
+}

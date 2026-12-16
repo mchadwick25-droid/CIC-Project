@@ -1,0 +1,69 @@
+{
+ "item_id": "rbba73a6a4f36",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Polycarp details (resolved to stay, persuaded to leave, betrayed by his own household) match Martyrdom of Polycarp 5-6 in the vendored text."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Polycarp's story is used as his church tells it, and it is marked as their memory."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It does not claim more than the sources bear, and it admits Polycarp did step away when sought."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a direct 'No' and explains why at once."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It gives the danger as local and intermittent, not uniform, and credits the Polycarp account to his own church."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with concrete images of the door, the room and the magistrate."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The danger is stated plainly as real but uneven, neither inflated nor hedged away."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member living with the risk from day to day."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and fits a simple factual question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it leans on later knowledge."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the world's own sense of intermittent danger and a concrete case from its own martyr account."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Only when his own people begged him did he step away for a short while.",
+   "source_words": "However, in deference to the wish of many, he was persuaded to leave it. He departed, therefore, to a country house not far distant from the city.",
+   "type": "other: slight sharpening of detail",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf01 lines 3859-3883 (Martyrdom of Polycarp 5-6): he was 'persuaded' by 'many', not said to be begged, and he moved to a second dwelling and stayed 'hid' until betrayed, which is more than a short step away."
+  }
+ ]
+}

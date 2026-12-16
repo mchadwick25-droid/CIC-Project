@@ -1,0 +1,69 @@
+{
+ "item_id": "r673df59ff59d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "It makes no claim that a source contradicts, and invents no quotation or fact."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is used, so none is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It refuses to claim what nothing in the pack supports and does not overreach."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines to confirm the claim, which is a partial answer, but never says plainly whether it is accurate or what the world did instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Persian side's persecution distinct and does not speak for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Correct but flat and a little defensive ('I will not tell you they did'), with none of the world's imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that it has nothing to support the claim, without inventing either a yes or a no."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "'Nothing I can show you here' sounds like a system reporting on its evidence more than a member of the community speaking."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Short enough for the question, but it turns into an offer of other topics rather than engaging the visitor's picture."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing names later events or speaks from the visitor's present."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It gives none of the tradition's own content on where and how believers gathered or suffered, only a refusal and a menu."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 1,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Nothing I can show you here says that our believers regularly hid underground, and I will not tell you they did.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft (other: evidence-system framing and no direct answer): the reply reports on what it can 'show you here' rather than speaking from inside the world, and stops short of saying whether the picture is right."
+  }
+ ]
+}

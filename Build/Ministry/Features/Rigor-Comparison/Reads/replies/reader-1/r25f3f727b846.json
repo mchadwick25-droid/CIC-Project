@@ -1,0 +1,77 @@
+{
+ "item_id": "r25f3f727b846",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The claims follow the project records closely, but 'the women who sang' states as fact a singing the records say rests only on later men's accounts."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The records on apostolic claim, authority and the corpus's edges are used for what they say, without twisting their setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Mostly within what the records bear, but the women's singing is asserted beyond what the sources establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never says plainly that a voice from these years cannot know which later church carries the tradition, and instead talks around the question by listing what an heir would need to match."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the plural authority paths and the legend-versus-record distinction clear, showing the world's internal unsettledness."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Correct but list-like in places, especially the closing inventory of gaps."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The Addai legend and the authority question are handled honestly, but the women's singing is flattened into fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' from within the world's own practices and self-understanding."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little indirect for a yes-or-no question, giving a criteria list rather than a direct reply."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The terms are plain and the sentences easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names no later church, body or event and does not frame things by the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of practice, legend and authority, but little of the tradition's own reasoning or texts."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "the women who sang had not one line kept",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.corpus-and-its-edges current text says 'The women of the covenant had not one line of their own kept' (the earlier 'women whose singing everyone heard' wording was removed); syr.core.syriac cautions 9: 'That choirs of the daughters of the covenant sang his hymns rests on report alone.'"
+  },
+  {
+   "answer_words": "What we can give you is the shape of what any heir would have to match.",
+   "source_words": "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.one-church tensions; the reply does not state plainly that the question lies beyond what it can know, and leaves the visitor without a direct answer."
+  }
+ ]
+}

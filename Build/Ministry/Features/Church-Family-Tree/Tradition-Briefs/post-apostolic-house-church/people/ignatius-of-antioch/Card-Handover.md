@@ -87,7 +87,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | The brief says | Their own reckoning | How it is reached | Rows |
 |---|---|---|---|
 | "early in the second century"; "in the second century" | Eusebius's Chronicle: under Trajan's persecution, in Trajan's tenth and eleventh years; Jerome: the eleventh year of Trajan | Rough: his letters give no year, and later writers put his death in Trajan's reign | R101, R111 |
-| "on 23 August", with no year | The day before the ninth of the Kalends of September | Fixed: the day only, in his own letter | R10, R140 |
+| "on 24 August", with no year | The ninth day before the Kalends of September (old Latin "ante IX. Kalendas Septembris"); the printed English has "the day before the ninth of the Kalends", and its "twenty-third day of August" is a gloss the edition itself says crept into the text | Fixed: the day only, in his own letter | R10, R140 |
 | "about 180", for Irenaeus | While Eleutherus held the see of Rome | Worked out from Irenaeus's own list of Rome's bishops | R89 |
 | "writing in the third century", for Origen | Origen wrote in the third century | Rough | R98 |
 | "early in the fourth", for Eusebius | Early in the fourth century | Rough | R92, R101 |

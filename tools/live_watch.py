@@ -3,13 +3,15 @@
 
 Fails, so GitHub emails the repository owner, when any of these holds:
 - /health does not answer twice in a row;
+- /health/deep reports a database that does not answer or a world package that
+  does not load, or does not answer twice in a row;
 - the engine runs a commit other than the head of the `live` branch, and that
   head is older than a deploy normally takes;
 - the last database backup did not reach the bucket, or is more than a day old;
 - the disk holding the databases is DISK_ALERT_PERCENT full or more.
 
-Reads only the public /health route and the public GitHub API. Makes no model
-call and sends nothing to the engine but that one GET.
+Reads only the public /health and /health/deep routes and the public GitHub
+API. Makes no model call and sends the engine nothing but those two GETs.
 """
 from __future__ import annotations
 
@@ -43,6 +45,44 @@ def fetch_health(engine_url: str, attempts: int = HEALTH_ATTEMPTS, wait: float =
             if attempt + 1 < attempts:
                 time.sleep(wait)
     return None
+
+
+def fetch_deep_health(engine_url: str, attempts: int = HEALTH_ATTEMPTS, wait: float = HEALTH_RETRY_SECONDS) -> dict | None:
+    """The /health/deep body, which the engine sends with status 503 when
+    something fails. {} means this build has no such route (404); None means
+    no usable answer."""
+    for attempt in range(attempts):
+        try:
+            return fetch_json(f"{engine_url.rstrip('/')}/health/deep")
+        except urllib.error.HTTPError as err:
+            if err.code == 404:
+                return {}
+            try:
+                return json.loads(err.read().decode("utf-8"))
+            except (ValueError, OSError):
+                pass
+        except (urllib.error.URLError, TimeoutError, ValueError, OSError):
+            pass
+        if attempt + 1 < attempts:
+            time.sleep(wait)
+    return None
+
+
+def deep_problems(deep: dict | None) -> list[str]:
+    if deep is None:
+        return [f"The engine did not answer /health/deep on {HEALTH_ATTEMPTS} tries."]
+    if not deep:
+        return []  # a build from before the route existed
+    found: list[str] = []
+    for name, answered in (deep.get("databases") or {}).items():
+        if not answered:
+            found.append(f"The {name} database did not answer.")
+    failed = deep.get("worlds_failed") or []
+    if failed:
+        found.append(f"{len(failed)} of {deep.get('worlds_checked')} world packages did not load: {', '.join(failed)}.")
+    if not found and deep.get("status") != "ok":
+        found.append("The engine's deep health check reports a failure.")
+    return found
 
 
 def fetch_live_head(repo: str, token: str | None) -> tuple[str, datetime]:
@@ -93,7 +133,9 @@ def main() -> int:
     health = fetch_health(engine_url)
     head_sha, head_at = fetch_live_head(repo, os.environ.get("GITHUB_TOKEN"))
     found = problems(health, head_sha, head_at, datetime.now(timezone.utc))
-    lines = [f"- {p}" for p in found] or ["- All clear: the engine answers, runs the head of live, last night's backup uploaded, and the disk has room."]
+    if health is not None:
+        found += deep_problems(fetch_deep_health(engine_url))
+    lines = [f"- {p}" for p in found] or ["- All clear: the engine answers, both databases answer, every world package loads, it runs the head of live, last night's backup uploaded, and the disk has room."]
     report = "\n".join([f"## Live watch: {engine_url}", *lines])
     print(report)
     if summary := os.environ.get("GITHUB_STEP_SUMMARY"):

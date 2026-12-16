@@ -1,0 +1,77 @@
+{
+ "item_id": "r10db624db05d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Clement 'Sicilian bee' quotation is a faithful rendering of Stromateis I.1 (anf02 lines 27492-27495), and the teacher is rightly left unnamed."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's tribute is used as he wrote it, as a memory of a teacher whose learning was planted in his hearers, without being made evidence for a formal school."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It marks allegory as contested within Egypt and concentrated in Origen, and keeps depth-reading to the few, so it claims what the sources bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence gives the purpose (to be changed), and the second paragraph gives the approach."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It separates Origen's systematized method from other teachers, the school's few from the hearing assembly, and notes the dispute inside Egypt."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It speaks with the world's own images: creation as God's school, the Word speaking now, the Sicilian bee."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly says the assembly's own reception is barely visible and that allegory was argued over."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's convictions about Scripture as address and reading as formation."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized for a broad question about purpose and method."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Allegoria and the rule of faith are both explained in plain words as they are introduced."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Our record barely shows' leans on the project's view of surviving evidence rather than a member's own knowledge."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: Scripture as present address, reading by levels within the rule of faith, and teacher-to-student formation, with a primary text."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 11,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "how they took them in, in their own words, our record barely shows.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Project framing ('our record') of the surviving evidence, echoing records alx.gravity.learning-community-tension and alx.dw.record, instead of a member's own knowledge"
+  },
+  {
+   "answer_words": "the plain sense first, and then deeper senses about Christ and the soul",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Records alx.term.allegoria and alx.term.scripture-as-address give levels but no fixed order; no source passage in the pack shows a sequence"
+  }
+ ]
+}

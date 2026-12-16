@@ -1,0 +1,69 @@
+{
+ "item_id": "rdd8e322b27e7",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The famine account matches Palladius (famine at Edessa, the porticoes, death about a month after the year ended), and the covenant and silence claims match the records."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The famine story is used as Palladius tells it, as a single remembered season, and it is not turned into an institution or a daily routine."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The women's singing is stated as fact, though the record says it is told only outside the world's own writings and hedges it with 'If so'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that the record is silent on breakfast and ordinary trades, then gives the nearest attested material."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the covenant's service as 'one group among us', not as everyone's day, and keeps Ephrem's famine work as one remembered season."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking plainly ('We will not make up a market day to fill that silence')."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is clear about the silences and labels the famine story a later telling, but it flattens the reported singing of the women into fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within ('our vowed order', 'our writers'), though it refers to Ephrem in the third person."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms like qyama are explained as they appear, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "There is no later knowledge or present-day framing in the Representative's words."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Honest and correct, but on daily life it gives only the outline: the covenant's tasks and one famine story, with little of the tradition's own reasoning."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "The women who sang our teaching left not one line of their own.",
+   "source_words": "It is told, though none of our own writings says so, that the daughters of the covenant sang our teaching in the churches. If so, their voices carried our faith.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.limit.f5-women-own-words, statement and divergence_note ('This rating does not cover their singing in the churches. That rests only on later men's accounts.'); syr.core.syriac caution 9."
+  }
+ ]
+}

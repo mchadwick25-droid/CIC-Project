@@ -1,0 +1,85 @@
+{
+ "item_id": "r1f671fc4a29e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents a dated fact: no source has Clement setting out 'the order of his teaching in a letter to the bishop of Antioch in the year 202'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Nepos's attack on the allegorists and the Origen-Demetrius rupture are used as they work in Eusebius and the records."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It properly holds the school's form open, but states as settled that the teaching line 'weakened in our later years' as the weight of formation moved to the bishop, a reading the pack does not establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Theon meets the challenge at once, conceding a line of teachers more than an institution, and closes by saying what that means for the world's self-understanding."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It shows tensions inside the world (Nepos against the allegorists, the contested cosmology, teacher against bishop, school against community) without letting one voice speak for all."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member answering a hard challenge, with the world's own images (open ground, one center, the villages up the river)."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly what the sources cannot show (a formal school, the community side) and marks the contested cosmology as contested."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Theon speaks from within, of 'our teachers', 'our greatest teacher' and 'we held both'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long, and the Facilitator preface repeats a generic disclaimer before the answer begins."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'the allegorists' is used without saying what allegorical reading is, though 'deeper senses' partly prepares it."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Theon does not name van den Broek or any later scholarship, and he speaks only of events within his years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: the Logos as the one center, the fixed-versus-open line, and the two channels of formation."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 16,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Clement set out the order of his teaching in a letter to the bishop of Antioch in the year 202.",
+   "source_words": "Clement's own writings never describe a formal school institution he headed",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No pack record or passage reports such a letter or the date. alx.contested.didaskaleion-institution held_against says Clement never describes the institution. The known Antioch link is a letter of Alexander of Jerusalem that Clement carried (Eusebius HE VI.11), not a letter by Clement on his teaching."
+  },
+  {
+   "answer_words": "That line also weakened in our later years. After the break between Origen and Demetrius, and as the bishop's authority grew after Nicaea, the weight of formation moved toward the bishop's teaching.",
+   "source_words": "The community remembered a line of teachers - Pantaenus, Clement, Origen, on to Didymus",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.term.catechetical-school (informational sense) has the teaching line continuing to Didymus in the late fourth century; no pack passage establishes that the line weakened. The claim is an interpretation stated as fact."
+  },
+  {
+   "answer_words": "Even our way of reading Scripture by its deeper senses was not shared by all, since Nepos attacked the allegorists from inside Egypt.",
+   "source_words": "he wrote a book on this subject, entitled Refutation of Allegorists.",
+   "type": "other: term not explained",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VII.24.2 (npnf201 lines 41290-41382) supports the claim itself; the only issue is that 'allegorists' is left unexplained for a general reader."
+  }
+ ]
+}

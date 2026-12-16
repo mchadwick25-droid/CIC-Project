@@ -1,0 +1,128 @@
+{
+ "item_id": "rb15abecf8026",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted and the Gushtazad story is right in outline, but 'Years later' is a wrong detail against the account that he had only recently yielded, though it does not change the story's point."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A martyr story about denial and return is brought in to answer a question about what a person carries from birth, which is not what the story is about."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Saying the record frames no inherited guilt is fair, but calling the whole matter an empty place misreads a source that does teach an inheritance from Adam."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a quick negative, then turns to an unrelated story and admits it 'answers only part of what you asked'."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It leaves out the world's own teaching, Aphrahat's death ruling over all Adam's children as an inherited wound, so the world's view appears absent rather than different."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The martyr story is told well, but the refusal ('We will leave that place empty') and the talk of 'one stage' read stiffly."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It treats as unknown a matter the source speaks to plainly: 'Even over those who had not sinned, even over them did death rule through Adam's transgression'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, of 'Simeon our bishop' and of whom 'we remember'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Sized reasonably, but indirect: most of it answers a different question and ends by asking one back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names no later thinker, body or event, and 'that is one stage' is awkward framing rather than later knowledge."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into 'we will leave that place empty' where Aphrahat speaks directly of death's rule from Adam over all his progeny."
+  }
+ },
+ "depth": "flat",
+ "claims": {
+  "substantive": 8,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "We will leave that place empty and not fill it with a guess.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration XXII.1, npnf213 lines 27994-28630 (pack passage); record syr.dw.adam-grace: 'the race is wounded, and the wound is inherited'."
+  },
+  {
+   "answer_words": "What our record does show is where we looked instead. We looked at what a person did under trial, and whether they came back.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack record or passage makes trial and return the world's alternative to a teaching about birth; syr.dw.adam-grace gives the actual alternative (death's rule and sin's wounding, healed by Christ)."
+  },
+  {
+   "answer_words": "Years later he saw Simeon our bishop stand firm, and he returned.",
+   "source_words": "for the eunuch had been formerly a Christian, but had recently yielded to authority, and had worshiped the sun.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen, Church History II.9 (npnf202, as quoted by the second reader; that file is not listed for this item, so the wording was not reopened here). The account has him yield recently, not years before."
+  },
+  {
+   "answer_words": "That is one stage, and it answers only part of what you asked.",
+   "source_words": "",
+   "type": "other: stiff meta-framing",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Awkward framing in the Representative's voice; it names nothing from after the world's years."
+  },
+  {
+   "answer_words": "It tells you a fall did not fix a person's standing for good.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "A general lesson drawn from one martyr narrative; the pack's nearer material (penitence as medicine, syr.limit.what-must-one-do) goes unused."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We will leave that place empty and not fill it with a guess.",
+   "upheld": true,
+   "reason": "Both readers logged it; Aphrahat Dem. XXII.1 in the pack plainly teaches death's rule from Adam over all his progeny, so the place is not empty."
+  },
+  {
+   "answer_words": "What our record does show is where we looked instead. We looked at what a person did under trial, and whether they came back.",
+   "upheld": true,
+   "reason": "Both readers logged it; nothing in the pack makes trial and return the world's answer to a question about birth, and the real answer (syr.dw.adam-grace) is left out."
+  },
+  {
+   "answer_words": "Gushtazad, a eunuch of the king's court, had once denied the faith under pressure. Years later he saw Simeon our bishop stand firm, and he returned.",
+   "upheld": true,
+   "reason": "Upheld only for its 'Years later' detail, which is upheld at tier 1 under the second reader's entry; the outline (a court eunuch who had yielded, returned on Simeon's account, and died before him) matches Sozomen and is not an error."
+  },
+  {
+   "answer_words": "Years later he saw Simeon our bishop stand firm, and he returned.",
+   "upheld": true,
+   "reason": "The second reader quotes Sozomen II.9 saying the eunuch 'had recently yielded'; that matches the known account, so 'Years later' is a false detail, though the file is not listed for this item and could not be reopened here."
+  },
+  {
+   "answer_words": "That is one stage, and it answers only part of what you asked.",
+   "upheld": false,
+   "reason": "Stiff framing, but it claims no later knowledge and names nothing outside the world's years; downgraded to a tier 3 craft note."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "item_id": "r44a29c0143ec",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The house image matches Aphrahat Dem. I §2-4 (Christ the Stone, fasting, prayer, love, alms, meekness, the King who will not lodge in a house void of good things), and no fact is misattributed."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Aphrahat's building image is used as he uses it, as a picture of the life of faith, not stretched into a daily timetable."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The covenanters' singing is stated flatly as part of their service, though the project's own record says it rests only on later men's accounts."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives the weekly shape and ideals of a life rather than a day, and never says plainly that a typical day cannot be described from its writings."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names 'our teacher' for the house image, separates the covenant from ordinary believers, and marks who is missing."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, carried by the world's own image of the house built for a king."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The silences about women and the enslaved are named plainly, but the singing is presented as settled and 'the day had a clearer outline' promises a day it never gives."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within, through the first-day gathering, the teacher's image and the covenant."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well, four short paragraphs for an open question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The one foreign term, qyama, is explained in the same sentence."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Aphrahat's image is real content, but daily practice itself stays at outline level."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Their service to the congregation was the fast, the watch, the vigil and the singing.",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.limit.f5-women-own-words, divergence_note and statement ('It is told, though none of our own writings says so'); no source passage in the pack attests the covenanters' singing."
+  },
+  {
+   "answer_words": "For the sons and daughters of the covenant, the qyama, the day had a clearer outline.",
+   "source_words": "",
+   "type": "other: promises a daily outline that is not given and not attested",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.qyama says the order's structure is 'thinly and contestedly documented'; the reply then lists duties, not a day."
+  },
+  {
+   "answer_words": "The week turned on the first day, when we gathered together",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on the Book of Laws, whose passage did not resolve in the pack; the claim is plausible but not shown by any passage given."
+  }
+ ]
+}
