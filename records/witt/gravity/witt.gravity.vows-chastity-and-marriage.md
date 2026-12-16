@@ -70,7 +70,7 @@ name: Vows, "false chastity," and marriage [SUPPORTING]
 classification: supporting
 description: 'This world refuses the monastic estate and affirms the married household and the married pastor. The Teutonic Knights are told to ''give up your unchaste chastity and to marry'' (v3 20887-20908). Marriage is ''the most common and noblest estate, which pervades all Christendom'' (LC 1687-1727). ''Men, and that, priests, are cruelly put to death, contrary to the intent of the Canons, for no other cause than marriage'' (AC 751-767).
 
-  The Teutonic Order was turned into a secular state, which we have only at one remove. Other gravities rest on it. The household catechism''s setting is the married household. Estate, office, and calling speaks of "the most common and noblest estate," and under the two governments, magistrates punish "the scandals" of impure celibacy.
+  The Teutonic Order was turned into a secular state, which we see only at one remove. Other gravities rest on it. The household catechism''s setting is the married household. Estate, office, and calling speaks of "the most common and noblest estate," and under the two governments, magistrates punish "the scandals" of impure celibacy.
 
   It shaped the world through teaching and through the founder''s own household, which we see only at one remove, through Kate.
 
@@ -82,7 +82,7 @@ description: 'This world refuses the monastic estate and affirms the married hou
 
   It grew from the refusal of the monastic system this world inherited. The founder was a friar, the world''s martyrs were monks, and the "unchaste chastity" it names was its own former estate.
 
-  Papal and territorial-princely pressure intensified it, pushing from both sides. Married priests "cruelly put to death" is the Confession''s own report of persecution. The Teutonic Order''s change into a hereditary duchy, which we have only at one remove, is this gravity''s largest effect on institutions. Under the Emperor''s ongoing pressure, it held firm in the Confession, in Articles XXIII and XXVII. We do not hold the treatise that argued it in full, On Monastic Vows.'
+  Papal and territorial-princely pressure intensified it, pushing from both sides. Married priests "cruelly put to death" is the Confession''s own report of persecution. The Teutonic Order''s change into a hereditary duchy, which we see only at one remove, is this gravity''s largest effect on institutions. Under the Emperor''s ongoing pressure, it held firm in the Confession, in Articles XXIII and XXVII. We name the treatise that argued it in full, On Monastic Vows, and do not quote it.'
 manifestations:
 - the Teutonic Knights told to "give up your unchaste chastity and to marry" (v3 20887-20908)
 - marriage as "the most common and noblest estate, which pervades all Christendom" (LC 1687-1727)

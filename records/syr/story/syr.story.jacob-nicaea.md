@@ -45,9 +45,8 @@ text: >-
   confessed the Son as true God. The lists that record the council's signers were pieced together by later hands. They carry his name among the assembled bishops.
   His own city remembered him afterward as its father and guardian, and
   Ephrem's hymns for Nisibis sing of Jacob first among its bishops.
-telling: "Jacob, bishop of Nisibis, is remembered among the bishops at the great council of Nicaea. In the year 325, bishops from the whole world gathered there to answer Arius. Our tradition holds Jacob to be one voice from our Syriac-speaking frontier. He stood with those who confessed the Son as true God.\n\nWe have nothing of what Jacob said or did at the council. No document from the fourth century itself confirms that he was there.\n\nAt home in Nisibis, Ephrem praised Jacob as the city's wall."
-absent_detail: No account of what Jacob said or did at the council survives - only the memory of his presence
-  and his stand. The telling keeps 'the tradition
+telling: "Jacob, bishop of Nisibis, is remembered among the bishops at the great council of Nicaea. In the year 325, bishops from the whole world gathered there to answer Arius. Our tradition holds Jacob to be one voice from our Syriac-speaking frontier. He stood with those who confessed the Son as true God.\n\nNo speech of Jacob's at the council is told here. One later writer calls him a champion of the faithful there. No document from the fourth century itself confirms that he was there.\n\nAt home in Nisibis, Ephrem praised Jacob as the city's wall."
+absent_detail: No speech of Jacob's at the council is told here - only the memory of his presence and his stand, and one later writer's word that he was a champion of the faithful there. The telling keeps 'the tradition
   remembers' audible rather than claiming a contemporary document.
 modern_contrast: 'A modern reader might assume a bishop''s attendance at so famous a
   council is as firmly documented as the council''s more famous participants. This

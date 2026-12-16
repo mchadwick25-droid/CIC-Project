@@ -26,4 +26,4 @@ citation: Geneva General Council, Ordonnances Ecclesiastiques de l'Eglise de Gen
 kind: vendored
 shelf_row: calvin-geneva-council_ordonnances-ecclesiastiques-fra_tournes1735--ordonnances-ecclesiastiques-de-l-eglise-de-geneve-1576
 ---
-The Ordinances in the form the Genevan church lived under after 1576: the four offices, the Consistory, and marriage discipline. A reply that rests on this file rests on the 1576 revision, and should say so. It is not the 1541 founding text, which this world does not hold (see rzg.source.ecclesiastical-ordinances-1541). No record cites this file yet, so the confidence fields describe the file's identity only, not any checked passage.
+The Ordinances in the form the Genevan church lived under after 1576: the four offices, the Consistory, and marriage discipline. A reply that rests on this file rests on the 1576 revision, and should say so. It is not the 1541 founding text, which stands in Calvin's Opera X.1 (see rzg.source.ecclesiastical-ordinances-1541). No record cites this file yet, so the confidence fields describe the file's identity only, not any checked passage.

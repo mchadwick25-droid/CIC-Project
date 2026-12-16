@@ -108,7 +108,7 @@ telling: "At Erfurt, on the road to Worms, a herald asked Luther whether he stil
 absent_detail: Our text of Luther's retelling does not include the words "Here I stand,
   I cannot do otherwise" in any form, at the moment of his final refusal or anywhere else - it does go on
   to quote his actual answer the next day at length ("God's Word is not my word..." and the exchange that
-  followed), just not that particular sentence, in that particular wording. We do not hold that sentence as his.
+  followed), just not that particular sentence, in that particular wording. We do not give that sentence as his.
 modern_contrast: A modern reader almost certainly knows Worms through one sentence - "Here I stand, I
   cannot do otherwise, so help me God" - treated as something close to a verified motto. What Luther's
   own later retelling, as this library holds it, actually gives at the comparable moment of decision is

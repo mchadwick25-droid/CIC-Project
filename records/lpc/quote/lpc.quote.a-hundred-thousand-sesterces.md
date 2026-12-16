@@ -35,7 +35,7 @@ retrieval:
   prefer_instead:
   - participant wants the whole story of the ransom -- lpc.story.hundred-thousand-sesterces gives that
 claim_guards:
-- The speaker must not convert the sum into modern money; no source of ours supports a conversion.
+- The speaker must not convert the sum into modern money.
 - The passage does not say whether the ransom freed anyone; the speaker must not supply an outcome.
 relations:
 - type: associated-with

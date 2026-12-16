@@ -23,3 +23,21 @@
 ## What does not change
 
 No Representative's name, role or identity. No quote's source wording. No source record. No Article 29 determination. No safety route.
+
+# Change order: a gap in the Library is never voiced as the tradition's own absence (2026-12-16)
+
+**Authority.** Mark's ruling of 2026-12-16, "yes, fix the horizon rule and correct the statements", logged in the System Hub Decision Log as "Fleet method: a gap in the Library is never voiced as the tradition's own absence". Evidence: `Build/Ministry/Operations/Audits/2026-12-16_full-system-review_N1_Independent-Recheck.md`. Mark chose this over correcting only the 12 false sentences (a fix on the symptom) and over removing every absence statement from the voice.
+
+**Why.** The 2026-12-14 change order bans the Library's own words in voiced and guard fields (`project_language`). It said nothing of a Library gap, which is not later knowledge. A writer told to take "unvendored" out of a voiced field had one in-world way left to say it, "we do not hold it". Twelve of the 24 absence statements the re-check tested were false against files mapped to the world.
+
+## What changes
+
+1. **The rule (`engine/m1/data/horizon_definition.yaml`, `absence`).** Two kinds of absence. A work the tradition lost, or never had, may be voiced in the tradition's own terms ("has not come down to you"). A gap in our Library, a work the tradition had that we lack, is never voiced. It stays in an unvoiced field (`why_sources_cannot_answer`, `confidence.divergence_note`, a source record's edition note) or the Facilitator says it. The ban on library words in the voice stands. The gap leaves the voice; the words do not come back into it.
+2. **Gate A (`gate_absence_voiced`).** A voiced or guard field fails when its first-person absence statement names a work the world's corpus map lists with a vendored file in `cic/texts/`, or says no text names a person that a mapped file does name. It reads the map and the files, not a list. It misses a statement that names no work; the record sweep below closes those.
+3. **Gate B (`gate_unvendored_but_mapped`).** A source record marked `kind: unvendored` fails when its world's corpus map lists a vendored file for the work. A record for modern in-copyright scholarship is left alone.
+4. **Both gates run in `engine/m9/enforce.py`, not in `GATES`,** for the reason `gate_retrieve_when_questions` gives: registering them would stale every pinned package.
+5. **The records.** Every first-person absence statement in `records/` is re-tested and classed in `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`. A truly lost work may stay voiced. A Library gap leaves the voiced and guard fields and is kept in library form in an unvoiced field. A false claim is corrected against the vendored text, with the file and line. The horizon sweep's absence rewrites are undone where they made a Library gap first-person. The Tier 4 wording of `pahc` and the Contra Gaudentium disclosure of `don` are restored.
+
+## What does not change
+
+No quote's source wording. No Representative's name, role or identity. No Article 29 determination. No safety route; the Donatist record on those who end their own lives changes only its source disclosure.

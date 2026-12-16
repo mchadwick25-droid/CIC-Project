@@ -55,8 +55,7 @@ description: 'After the bull, the papal force continues in three documented form
   adversaries." The second is the confession''s own report that "men, and that, priests, are cruelly put to
   death... for no other cause than marriage" (AC 765-766). That the confession makes this argument is documented,
   while the practice the argument takes for granted is widely accepted. The third is the Easter communion law, the
-  fast, and the seven hours, which the world remembers as compulsions it had left behind. The Roman side of this
-  period appears in our texts only as the answering side quotes it. We say so rather than correct it.
+  fast, and the seven hours, which the world remembers as compulsions it had left behind. We give the Roman side of this period only as the answering side quotes it.
 
   Inside this world, the name for this force changes with the kind of writing. The sermons call it "the pope...
   the Antichrist," the catechism calls it "the old way under the Pope" (LC 4327), and the confession speaks of

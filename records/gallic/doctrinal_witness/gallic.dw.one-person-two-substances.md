@@ -78,7 +78,7 @@ positions:
 - Savior and Helper - God calls the unwilling and helps the striving, the double name the fathers taught us to give him in prayer
 tensions:
 - the fine arguments about the two natures were not where our life pressed; Vincent's formula is a proof-case for his rule of antiquity and consent, and our formation books dwell on it nowhere else
-- the seven books Cassian wrote against Nestorius at the end of his life are in our record only as a title; what they say cannot be spoken from our own read texts
+- the seven books Cassian wrote against Nestorius at the end of his life are not drawn on here
 - the sixth-hour sentence is Cassian's reason for hours of prayer he took from Palestine and Mesopotamia; it explains an hour of prayer and is not a teaching on what his death achieved; no one among us wrote a treatise on what his death accomplished
 - personal Lord and Savior is not our phrase; the our in our Lord and Savior is a house at prayer, not one man's confession, and our record speaks as houses
 relations:

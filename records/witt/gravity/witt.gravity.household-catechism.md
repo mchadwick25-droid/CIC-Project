@@ -93,9 +93,9 @@ description: 'The three parts every Christian must know are to be taught by the 
 
   As a prescribed program it holds fully. It is the most fully specified way of forming people in all we hold. It reaches down to reciting at mealtimes and to food withheld until the lessons are repeated (LC 333-336). As formation actually achieved, we cannot say. No visitation record, parish register, or lay witness confirms that any household did it.
 
-  It persists across kinds of writing from 1520 to 1543. Nothing shows the program in any household or parish outside Wittenberg.
+  It persists across kinds of writing from 1520 to 1543. Luther''s letter to the Elector of May 1530 says the young people were well taught in Scripture and the catechism.
 
-  The mechanism of the father in the household is Luther''s alone. We have no evidence of how it was received.
+  The mechanism of the father in the household is Luther''s alone. Our only report of how it was received is two letters of Luther''s from 1530.
 
   It arose in response to a question: what would replace indulgence, confession, and sacrament as the way lay people were formed? That question itself arose from the laity''s need for assurance. Between 1520 and 1529 its audience shifted from "the ordinary Christian, who cannot read" to the negligent pastor and the father of the household. That shift came from the territorial church''s own need to inspect.
 

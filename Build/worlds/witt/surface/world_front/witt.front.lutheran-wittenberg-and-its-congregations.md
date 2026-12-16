@@ -205,9 +205,7 @@ orientation:
       come from Luther himself.
     grounded_in: [witt.figure.johann-walter, witt.story.first-german-mass-sung]
     hedge: >-
-      Walter wrote in his old age, about events some forty years back. His letter
-      reaches this record only as quoted by a later editor, through three earlier
-      hands. It praises Luther throughout, and no second witness confirms it.
+      Walter wrote in his old age, about events some forty years back. We give his letter as a later editor quotes it, through three earlier hands. It praises Luther throughout, and we cannot check it against a second witness.
   floor_note:
     text: >-
       On who Jesus is, this world gives the answer its households said each week.
@@ -240,8 +238,7 @@ orientation:
       Rome answered with a bull in 1520 and a written reply at Augsburg in 1530. It
       also set limits against the radicals of 1522, and its confession names and condemns
       the Anabaptists. And it broke with the cities that read the Supper differently,
-      at Marburg in 1529. The Roman side reaches this record only as quoted by the
-      side that answered it.
+      at Marburg in 1529. We give the Roman side only as the side that answered it quotes it.
     grounded_in: [witt.force.papal-force-initiating, witt.force.papal-force-ongoing,
       witt.force.internal-radical-force, witt.force.reformed-rival-by-absence, witt.limit.no-outsider-witness]
   sourcing:

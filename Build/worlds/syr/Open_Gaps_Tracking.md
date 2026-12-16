@@ -381,3 +381,15 @@ Reported, not fixed. Status: Open. Owner: the engine thread, on Mark's ruling.
 On the sealed question about believers hiding (syr-09), the turn ground offers only `syr.term.catholicos`, which does not bear on the question. The record that answers it, `syr.dw.outsiders-empire` ("We were not hiding"), is not offered, so the voice can only state a limit. The same single record was offered in arms P and N of the rigor comparison, and again in NR and NL (engine 44f4fe54). Two stand-in drafters reported it independently. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
 
 Reported, not fixed. Status: Open. Owner: the engine thread.
+
+## 62. The absence statements of this world, 2026-12-16.
+
+Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), `syr.contested.aphrahat-episcopacy` no longer says "no writing of ours gives his office" as a missing-work claim; the Demonstrations are vendored, and the sentence now speaks of what his writings say. Other statements are listed in `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+## 63. The absence statements after the independent review, 2026-12-16.
+
+`syr.story.jacob-nicaea` said nothing of Jacob at the council survives; Theodoret's Religious History (through an editor's note, npnf203:11110-11118) calls him a champion of the faithful there, and the story now says so. `syr.core.syriac` no longer says the Diatessaron "reaches us only" in citations. `syr.limit.f5-enslaved` was re-tested: the Synodicon's canons on slaves begin after the synod of 410, so the claim holds inside the window. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
