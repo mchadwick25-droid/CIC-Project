@@ -13,6 +13,8 @@ when a conversation calls it and speaks only from its own records; the atlas;
 the interview engine; the table engine; the facilitator; and the build and audit
 tooling around them.
 
+New to the system? Read `Build/Ministry/Communication/CiC_System_Overview.md` first: what the two products are, how they are built and checked, and what is still open.
+
 Every top-level entry belongs to one of four kinds. Nothing else sits at the root.
 
 `LICENSE` at the root states the terms for the whole repository: software and methods all rights reserved, published data and writing as the license policy at `churchfamilytree.com/license.html` allows.
