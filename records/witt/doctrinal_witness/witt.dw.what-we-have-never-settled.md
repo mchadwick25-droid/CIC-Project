@@ -49,7 +49,7 @@ text: >-
   Here is what we never settled. The first is the household program we prescribed: the catechism said
   morning, table, and night, with the father's weekly question. We cannot tell you from the inside whether
   it was actually learned and held, or only preached and printed while households let it slide. We hold
-  our own founder's own complaint that people held the Gospel too lightly. We cannot give you one village's own report of itself.
+  our own founder's own complaint that people held the Gospel too lightly. This account does not give you one village's own report of itself.
 
   The second is a point in our own confession. It states, in one breath, that faith makes us accounted
   righteous and that faith makes an unrighteous person righteous. It never says which of those two comes

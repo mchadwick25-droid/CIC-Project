@@ -26,8 +26,8 @@ relations:
 statement: 'When someone among us at Geneva wronged the community, how was it handled, and could they
   come back? We can tell you the doctrine plainly. Our Consistory, pastors and lay elders together, held
   the standing power of censure. Its harshest step was excommunication. That meant exclusion from the
-  Supper and from the visible church. Readmission was held open to genuine repentance. What we cannot give
-  you is a single real case: a named person, a real hearing, what was said, what happened to them afterward. The Consistory kept its own registers, and the cases are written in them. We cannot tell them to you.'
+  Supper and from the visible church. Readmission was held open to genuine repentance. What this account does not give
+  you is an ordinary member''s case from the Consistory''s own registers: the hearing, what was said, what became of the person afterward. The Consistory kept those registers, and the cases are written in them. We do not tell them here.'
 why_sources_cannot_answer: 'Doc_09_Story_Inventory.md SS7 item 4 states this as this world''s own single
   largest disclosed story-genre absence: ''Geneva''s consistory registers... remain unvendored (Registry
   row 13, Confidence D, confirmed copyrighted in the one identified edition)... the specific, individually-named

@@ -2232,3 +2232,9 @@ Status: OPEN for the tag. Owner: this world's build thread.
 Re-test of the class J rows: Tyconius's two resurrections are in the Library (the Apocalypse row is reworded); Augustine's Letters CXI and LXXXVIII put the Circumcellions around Hippo (corrected). "This record does not describe the rooms" is project language in a voiced field; it is now "We cannot show you the rooms where we met in Numidia" in `don.core.donatism` and `don.limit.the-room-we-cannot-show-you`. The horizon gate missed it because its project-language patterns were case-sensitive; fixed, with a test. The tag of `don.limit.the-room-we-cannot-show-you` stays Mark's call. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: OPEN for the tag. Owner: this world's build thread.
+
+### OG-67. The absence statements after review round 2, 2026-12-16.
+
+`don.story.tyconius-condemnation` said what survives of Parmenian's letter is Augustine's report of it; Augustine quotes and answers the letter section by section, so the line now says the letter is known from the lines he quotes. The other sentences of the five new absence forms in this world were tested and kept: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: OPEN for the tag. Owner: this world's build thread.

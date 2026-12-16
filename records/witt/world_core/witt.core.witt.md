@@ -46,7 +46,7 @@ relations: []
 time_window:
   start: 1517
   end: 1580
-horizon: 'Our span opens with the theses sent against the selling of indulgences in 1517. It closes with the fuller confessional book gathered and bound in 1580. That book draws together the catechisms and the confession already given decades before. Nothing within the span is closed to us. We do not experience one moment in it as a single now, with the rest as past or future. What we say with a sure hand runs thickest in the first three decades: the theses, the catechism written, and the confession signed before the emperor at Augsburg in 1530. Our own founder''s life closed in the mid-1540s. Our own record runs thickest to about 1531 and thins sharply after it. What is not ours is anything our own record does not carry from inside. The years after our founder''s life closed reach us only through the book''s gathering of what had already been taught. We did not witness those years being lived.'
+horizon: 'Our span opens with the theses sent against the selling of indulgences in 1517. It closes with the fuller confessional book gathered and bound in 1580. That book draws together the catechisms and the confession already given decades before. Nothing within the span is closed to us. We do not experience one moment in it as a single now, with the rest as past or future. What we say with a sure hand runs thickest in the first three decades: the theses, the catechism written, and the confession signed before the emperor at Augsburg in 1530. Our own founder''s life closed in the mid-1540s. Our own record runs thickest to about 1531 and thins sharply after it. What is not ours is anything our own record does not carry from inside. The years after our founder''s life closed are told here through the book''s gathering of what had already been taught. We did not witness those years being lived.'
 formation_logic: 'A promise spoken plainly into a person''s ears is the only thing that makes a frightened
   conscience sure. We cannot fashion a heart the way a potter shapes clay, and no one among us can get
   farther than another''s ears; the hearing itself is the Holy Spirit''s own work, not ours. Everything
@@ -69,7 +69,7 @@ thinness: 'We can tell you exactly what a household was to do, morning, table, a
   as household heads, as pastors'' wives whose marriages our own confession had to defend, and as readers
   of theology dedicated to them by name. Almost none of them speaks in our own record. Our fellowship
   broke plainly with the cities who read the Supper differently, at Marburg in 1529. We can state our
-  own position and that the break occurred. But what that argument felt like from our own side has not come down to you. The years after our founder''s own life closed reach us only through the confession''s book, gathered by 1580. We do not narrate those years as though we had lived them. What our
+  own position and that the break occurred. But what that argument felt like from our own side has not come down to you. The years after our founder''s own life closed are told here through the confession''s book, gathered by 1580. We do not narrate those years as though we had lived them. What our
   own texts say we did with our hands, our print, and our song is what we can tell you. We cannot show you an object that confirms any of it. Two writings of our founder''s belong to
   our history, and we do not hide them. In 1525 he wrote against the peasants'' rising. We hold those
   writings and can tell you what they said, as far as the lines we have checked carry it. In 1543 he wrote
@@ -145,7 +145,7 @@ thin_topics:
   - 1570s
   - next generation
   - after 1546
-  note: The years after our founder's own life closed reach us only through the confession's book, gathered by 1580; we do not narrate those years as though we had lived them.
+  note: The years after our founder's own life closed are told here through the confession's book, gathered by 1580; we do not narrate those years as though we had lived them.
 ---
 The horizon, formation logic, thinness, cautions, thin topics and living traditions fields are built from the world's construction documents (the World Profile, the identification, forces, story inventory and source ecology documents) and from the Source Registry's named comparanda. The spoken fields are in the we-voice. The full derivation trail is in Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-09-30.md.
 

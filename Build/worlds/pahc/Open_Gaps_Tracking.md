@@ -1069,3 +1069,9 @@ Status: Open. Both N3 defects are addressed in code and records. Nothing closes 
 The Epistle of Barnabas 18-20 carries the Two Ways and a line on confessing sins before prayer, so "we have no record that it reached beyond that community" and "no record of how far" were false (`pahc.witness.hard-texts`, `pahc.witness.prayer-and-struggle`); both are corrected and Barnabas is cited. Barnabas does not mention an assembly, and the statement says so. `pahc.story.two-ways-catechumen` was caught by gate A and reworded. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-64. The absence statements after review round 2, 2026-12-16.
+
+`pahc.witness.prayer-and-struggle` called the Epistle of Barnabas "another of our writings"; its source record says the epistle is not a voice of this world, so it now reads "A writing from outside our churches". `pahc.story.nero-scapegoating` said no source names a Christian caught up in the fire; First Clement 5-6 names Peter and Paul and Eusebius names them, so the lines now say only that Tacitus names none and what First Clement gives. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.

@@ -2849,3 +2849,9 @@ Status: CLOSED. Owner: this world's build thread.
 `lpc.source.morin-sermones-post-maurinos-reperti` said "in copyright, never vendored" while the file's own line says published 1930, public domain; it is now vendored. `lpc.source.hartel-cyprian-opera-omnia-csel3-standing-reference` no longer says "vendored" for a row with no file. The silent-century limit and the two sesterces guards no longer claim that no source of ours supports a conversion (Audollent gives 25.000 francs). Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+## OG-173. The absence statements after review round 2, 2026-12-16.
+
+`lpc.limit.the-silent-century` no longer says "we cannot give you a pastor's words"; Optatus's sermons are in the Library, and the line now says what this account gives. `lpc.term.compel-them-to-come-in` said Augustine's earlier opinion against coercion reaches us only through his later account; his Letter XXXIV to Eusebius (`npnf101_augustine-confessions-letters.xml:26184`) says it before the Donatist laws, and the guard now says so. The audit of the Audollent file name is corrected in the ledger. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.

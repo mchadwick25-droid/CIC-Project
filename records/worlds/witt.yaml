@@ -31,8 +31,8 @@ public_open: true
 thinness_statement: "Richest in the founder's own catechisms, treatises, and confessional documents and in the movement's own account of its founding decade (1517-1531); thinner on any household's or parish's own report of receiving that formation (the Saxon visitation records exist but are not in this library), women's own formation and voice (no text a woman wrote survives here), the felt experience of the 1529 Marburg break with the Reformed cities, the years after 1531 within the window's own declared close of 1580, and material culture and lived worship independent of the movement's own account of itself. Luther's 1525 writings on the peasants' rising are held here, and six checked passages from them are quoted. His 1543 treatise against the Jews is real and part of this tradition's own history, but it is not held here, and its text is not in this library."
 living_tradition_flag: true
 package:
-  manifest_hash: sha256:65803ec8b01a2a9988702997238e578aa907c09e85ef9dd05546dc0df985a6a5
-  location: packages/witt/2026-12-16T16-07-02Z
+  manifest_hash: sha256:9af61636f593ee5c092421f0cc0e6ed3a00a65db6816caa0fb23c29e253a1f15
+  location: packages/witt/2026-12-16T17-44-51Z
 story_placement: false
 card:
   portrait: "assets/portraits/nikolaus.jpg"

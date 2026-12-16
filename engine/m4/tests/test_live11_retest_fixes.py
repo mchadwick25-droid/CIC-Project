@@ -311,8 +311,10 @@ def test_the_replay_over_all_42_retest_drafts():
     # behind it. The horizon check withholds 3 more (hal Q3's "the modern
     # word", pahc Q6's "people who came after us" and "a later world"), and
     # the absence rule a fourth: syr Q2's claim that the harmony survives only
-    # in fragments, which no voiced record states.
-    assert counts["cuts"] == 23
+    # in fragments, which no voiced record states. The someone-like-me record
+    # now says "our record keeps no such words", so ijc's recorded "no such
+    # words were saved" is a fifth.
+    assert counts["cuts"] == 24
     # still cut: ijc Q2's creed clauses, ijc Q3's homoios phrases and desert
     # Q5's reworded saying, which the records they cite do not hold as theirs
     assert counts["overcuts_still_cut"] == 3

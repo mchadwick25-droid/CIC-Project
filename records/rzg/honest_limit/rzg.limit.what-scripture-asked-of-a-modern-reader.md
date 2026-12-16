@@ -22,7 +22,7 @@ sources:
   license: public-domain
 relations: []
 statement: You ask what a reader might miss in these texts, or whether the violence in some of them troubled
-  our people. We can answer the second only in part. Calvin read the slaughter at Shechem in Genesis 34. He judged it far more atrocious and wicked than Shechem's own act, that the sons of Jacob should murder a whole people to avenge the private fault of one man. That is a reader weighing a violent passage. We cannot tell you how ordinary people felt about it. We cannot tell you what a reader might miss, beyond the reading method we can already show you.
+  our people. We can answer the second only in part. Calvin read the slaughter at Shechem in Genesis 34. He judged it far more atrocious and wicked than Shechem's own act. The sons of Jacob murdered a whole people to avenge the private fault of one man. That is a reader weighing a violent passage. We cannot tell you how ordinary people felt about it. We cannot tell you what a reader might miss, beyond the reading method we can already show you.
 why_sources_cannot_answer: 'Checked directly against every term, story, and quote in this world''s own
   corpus: F2-I''s own substantive material (rzg.term.sola-scriptura, rzg.term.catechism, rzg.quote.taught-better-from-scripture,
   rzg.story.first-zurich-disputation) states HOW this world read scripture -- its own reading method and

@@ -19,7 +19,7 @@ sources:
   license: public-domain
 relations: []
 statement: What did marriage mean to us, or how did we regard wealth and poverty? Our teachers did write
-  on both, but we cannot give you that teaching here. Our pastor at Geneva was a married man. That much
+  on both, but we do not give you that teaching here. Our pastor at Geneva was a married man. That much
   is a biographical fact. We cannot tell you how ordinary people lived out their marriages, or lived with wealth and want.
 why_sources_cannot_answer: 'Checked directly against every term, story, quote, and gravity in this world''s own records: none carries marriage, weddings, or a teaching on wealth and poverty as such. The records are doctrinal and confessional (predestination, the Supper, scriptural authority, church discipline). Two texts on marriage are in the Library and are carried by no record: the draft marriage ordinance of Geneva, 10 November 1545 (Calvin, Opera X.1, file line 2785 of calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt) and Institutes IV.19.34, Marriage not a sacrament (file line 21645 of calvin_institutes-christian-religion-vol3_beveridge1845.txt). The Consistory registers of Geneva, with their marriage cases, are not in the Library. This is the same imbalance (doctrine richly carried, daily and social teaching hardly carried) named at world_core''s own thinness field and Doc_07 SS5, restated here at this cell.'
 nearest_material:
@@ -28,7 +28,7 @@ use_note:
   means: The cities' teachers wrote on marriage and on wealth, but that teaching is not given here, and we cannot tell you how ordinary people lived with marriage, wealth or want.
   not_for:
   - a claim about Geneva's marriage ordinance beyond what a checked record carries
-  - a claim that these cities had a recorded teaching on wealth and poverty
+  - a claim about the cities' teaching on wealth and poverty beyond what a checked record carries
   years:
     from: 1519
     to: 1650

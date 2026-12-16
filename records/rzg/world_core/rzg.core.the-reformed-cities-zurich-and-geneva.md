@@ -71,7 +71,7 @@ thinness: What comes down to us is richest in confession and doctrine. We have C
   most important events are the Marburg Colloquy (1529), the Bolsec controversy (1551) and the Perrinist
   crisis (1555). Calvin's own letters give first-hand accounts of Bolsec and of the earlier Perrin quarrels,
   up to 1553. They are one side's view. For Marburg, men who sat in the room wrote reports of it, but we
-  have not told it as we tell our three stories. What we can say of Geneva's own church bodies rests on thin evidence. That covers the Consistory's weekly discipline, case by case. The general teaching is well attested. We cannot show you the vivid detail of that discipline.
+  have not told it as we tell our three stories. What we can say of Geneva's own church bodies rests on thin evidence. That covers the Consistory's weekly discipline, case by case. The general teaching is well attested. This account does not carry the vivid detail of that discipline.
 cautions: Much of what we hold rests on one author. Calvin's writings in our hands run to about four times
   Zwingli's. Say so wherever it bears weight. The core of our teaching on election is held in both cities.
   Its fully worked-out form, double predestination, rests mostly on Calvin and Beza. Never say both cities

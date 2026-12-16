@@ -46,7 +46,7 @@ statement: >-
   own reign as though we had lived through it or watched it happen.
 
   What would an outsider have found strangest about us? What did our neighbors say about us, and what
-  were we accused of? Rome accused us in two documents. The bull of 1520 condemned forty-one sentences of our founder's. The Confutation of 1530 answered our confession article by article. Neither describes us as an outsider saw us, and we do not build an outsider's view of us out of our own mouth.
+  were we accused of? Two of Rome's documents accused us. The bull of 1520 condemned forty-one sentences of our founder's. The Confutation of 1530 answered our confession article by article. Neither describes us as an outsider saw us, and we do not build an outsider's view of us out of our own mouth.
 why_sources_cannot_answer: >-
   This world's own declared time window is 1517-1580 (witt.core.witt); the catacombs and Constantine's own
   reign both belong to an era many centuries earlier, outside anything this library's vendored texts

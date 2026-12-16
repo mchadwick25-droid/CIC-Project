@@ -26,8 +26,8 @@ why_sources_cannot_answer: 'Marie Dentiere wrote and was prosecuted for it, a re
   attested. Her Epistre tres utile (1539), addressed to Marguerite of Navarre, is in the Library in the editor''s
   shortened text (Herminjard, letter 785, file lines 14943-15389 of the 1538-1539 volume), with the Froment
   manuscript note on the seizure of the copies and the printer''s jailing. The Library lacks the unabridged 1539
-  edition, and no source in it says what the writing cost her herself. Doc_07 SS7 carries the cost as a standing,
-  disclosed gap: a genuine Article 20 marginalized-voice case.'
+  edition, and no source in it says what the writing cost her herself. Doc_07 SS7 records that her argument is not
+  reconstructed: a genuine Article 20 marginalized-voice case.'
 nearest_material:
 - rzg.core.the-reformed-cities-zurich-and-geneva
 - rzg.gravity.consistorial-church-discipline
@@ -41,4 +41,4 @@ use_note:
     to: 1650
   status: reviewed
 ---
-Celled to F6-P ('You've told me what women's days were like -- but could a woman carry real authority among you, and what did it cost her?') -- the fleet's own direct match, and the same cell don's own analogous womens-own-voice honest_limit uses for the identical shape of finding (consequential agency attested, the woman's own words not). No rzg.figure.* record for Dentiere exists in this world's own build (her own works remain unacquired, per Doc_02 SS6), so relations[] carries no edge -- unlike don's own analogous record, which could link to an already-built figure record; nearest_material lists the two records that come closest to her own context instead.
+Celled to F6-P ('You've told me what women's days were like -- but could a woman carry real authority among you, and what did it cost her?') -- the fleet's own direct match, and the same cell don's own analogous womens-own-voice honest_limit uses for the identical shape of finding (consequential agency attested, the woman's own words not). No rzg.figure.* record for Dentiere exists in this world's own build (the Epistre is in the Library in Herminjard's abridgement), so relations[] carries no edge -- unlike don's own analogous record, which could link to an already-built figure record; nearest_material lists the two records that come closest to her own context instead.

@@ -88,8 +88,6 @@ def test_the_shape_asks_for_the_speaker_in_the_markers_own_sentence_and_whole_id
 
 @pytest.mark.parametrize("world, q, sentence", [
     ("rzg", 5, "What it does hold is the doctrine itself, in his own words, and the institutions he shaped."),
-    ("ijc", 6, "What an ordinary believer would have said to you, in their own words, we cannot show you; "
-               "no such words were saved."),
     ("pahc", 2, "Beyond that - what he taught, where he walked, the particular things he said and did before the "
                 "cross - our own record does not lay those out the way a connected account would."),
 ])
@@ -281,8 +279,11 @@ def test_the_replay_over_all_66_drafts():
     # The cold-and-careless record now says "We cannot tell you whether he was
     # right" and not "We do not have the records that would tell us", so witt
     # Q6's recorded sentence, which says the old wording, is one more cut.
-    assert counts["cuts"] == 54
-    assert counts["overcuts_still_cut"] == 6
+    # The someone-like-me record now says "our record keeps no such words", so
+    # ijc Q6's recorded "no such words were saved" is one more cut.
+    assert counts["cuts"] == 55
+    # ijc Q6, listed as an overcut, is the sentence the someone-like-me record no longer words that way.
+    assert counts["overcuts_still_cut"] == 7
     assert counts["placed_quotes"] == 12 and counts["placed_without_speaker_named"] == 0
     assert counts["stray_punctuation_sentences"] == 1
 
