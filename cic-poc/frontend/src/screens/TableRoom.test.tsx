@@ -260,3 +260,16 @@ describe('TableRoom - the more menu and feedback', () => {
     expect(onEnd).toHaveBeenCalledTimes(1);
   });
 });
+
+describe('TableRoom - landmarks', () => {
+  it('has exactly one main and one h1, also with the About panel open', () => {
+    const { container } = render(<TableRoom {...baseProps} turns={asked} />);
+    expect(container.querySelectorAll('main')).toHaveLength(1);
+    expect(container.querySelectorAll('h1')).toHaveLength(1);
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('The Table');
+    fireEvent.click(screen.getByRole('button', { name: 'More' }));
+    fireEvent.click(screen.getByRole('menuitem', { name: 'About the table' }));
+    expect(container.querySelectorAll('main')).toHaveLength(1);
+    expect(container.querySelectorAll('h1')).toHaveLength(1);
+  });
+});
