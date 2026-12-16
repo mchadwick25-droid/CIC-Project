@@ -1,0 +1,85 @@
+{
+ "item_id": "r52fa5ab4d24f",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement New Song images and Athanasius's charter line are faithfully paraphrased, but 'a book usually dated about 318' states one side of a disputed dating as the usual view."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's New Song is used as he uses it, in the opening of his Exhortation, and Athanasius's line from On the Incarnation 54 keeps its sense of a share in God's life."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The doctor image and 'unbreakable life' are offered as how 'we saw' him, which fairly marks them as the community's reading."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence says directly who Jesus was for them, and the rest fills it out."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Clement (c. 200) and Athanasius are fused into 'the same conviction' with no word of the earlier teachers' subordinationist-sounding Logos language that the record names as a tension."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It speaks warmly and uses the world's own images: the New Song, the doctor stepping into the sickness."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limit on unlettered voices is stated plainly, but the disputed dating is presented as settled, and the pre-Nicene unevenness on the Logos is passed over."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the last paragraph describes the evidence base from outside ('every surviving source is literate, Greek and educated')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to an open question and stays direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos and Christ are explained at first use, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The voice cites a scholarly dating ('usually dated about 318') and lifts the project's own caution wording about 'every surviving source', both views from outside and after its own time."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own images, texts and reasoning: the Logos, the New Song, the healing Incarnation and the share in God's life."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Athanasius, in a book usually dated about 318,",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "A scholarly dating convention spoken by the Representative; the current record alx.dw.jesus removed this phrase, keeping it only in the earlier wording. The dating of On the Incarnation is also disputed (early, c. 318, against later, c. 335-337), so 'usually' overstates agreement."
+  },
+  {
+   "answer_words": "because every surviving source is literate, Greek and educated",
+   "source_words": "Every surviving source is literate, Greek and educated.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Taken word for word from the project's world-core cautions (alx.core.alexandria, cautions 1); 'surviving source' is a later historian's frame on the evidence, not a member's speech."
+  },
+  {
+   "answer_words": "Athanasius ... gathered the same conviction into one line",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.jesus tensions: 'the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out'; the reply presents Clement and Athanasius as one unbroken conviction."
+  }
+ ]
+}

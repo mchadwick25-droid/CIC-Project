@@ -1,0 +1,93 @@
+{
+ "item_id": "rdad9ce82eed5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims match the records, but \"driven out by his own bishop\" goes beyond Eusebius, who has Origen leaving for Caesarea with Demetrius's condemnation following."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Demetrius rupture, Arsinoe and Nicaea are each used as they work in the world's own account of how authority shifted."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The neat three-stage movement from teacher to bishop to council, and the school-versus-community split (a 'Dominant Modern Reconstruction' in its record), are stated as plain fact, not marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly that the voice will not name an heir, and the rest explains why no 'exact' continuation is possible."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It shows the world's own internal tensions (teacher against bishop, persuasion against coercion, school against community) rather than one uniform tradition."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member speaking candidly, without disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It declines to claim an heir and plainly marks the thinness of the record on the wider community."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, with 'catholic' in the world's own sense and its own marks of belonging."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "\"the rule of faith\" and \"Nicaea\" are used without explanation, and \"Our greatest teacher\" is never named."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "\"We speak from before the divisions that shaped the churches you know\" leans on knowledge that later divisions came."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the world's own definition of 'catholic', its marks of communion, and the real threads any claimant would have to choose between."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 10,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "We speak from before the divisions that shaped the churches you know",
+   "source_words": "a claim about any church outside this world's own years",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.one-church use_note.not_for (current wording); the line acknowledging 'the splits that made today's map' was removed from the record, and the voice here still claims to know that later divisions came."
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop",
+   "source_words": "Origen left Alexandria for Caesarea, around his forty-sixth year, and never taught in the city again.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.story.origen-demetrius as cited from HE VI.26 has Origen leaving, with Demetrius's condemnation following; 'driven out' compresses this and overstates the bishop's agency (the wording does follow alx.dw.church-failure)."
+  },
+  {
+   "answer_words": "Who settled disputed belief moved from the teachers to the bishop and finally to a council backed by an emperor.",
+   "source_words": "a claim that Dionysius's patient persuasion was the world's only or usual way of deciding",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils gives this three-stage scheme as the project's reconstruction; the reply states it as plain fact and offers no source."
+  },
+  {
+   "answer_words": "the rule of faith",
+   "source_words": "",
+   "type": "other: craft, an unexplained term",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "It is used without a gloss for a general reader (lexicon alx.term.kanon-pisteos)."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "item_id": "raec48a279cd9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most details match their sources (1 Clement 42, Justin 67, Hegesippus), but the claim that no one wrote down country life is contradicted by Justin's 'all who live in cities or in the country' and by the reply's own story of the two farmers."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Hegesippus story of Jesus' kinsmen before Domitian is brought in where it has no bearing on whether Ignatius wrote his letters."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The limits it names are drawn fairly from the records, but 'no one among us wrote down' country life overreaches."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "Neither voice answers: the Facilitator does not say whether the visitor's claim of general agreement is true, and Chloe talks about tradition, farmers, docetism and persecution without ever touching who wrote Ignatius's letters."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Ignatius as one voice rather than the world's, but it misses the world's own witness on the letters: Polycarp collecting them and sending them on to Philippi."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Individual sentences are clear, but the reply reads as disjointed recited blocks rather than a person answering."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Chloe names real limits, but the Facilitator's 'still disagree on many points' is vague and lets the false premise (that historians generally agree the letters are forgeries) stand, when the records show a three-way split with authenticity as the defended consensus."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The first paragraph speaks from within, but the rest is source-criticism language ('our witnesses fall silent', 'a city record') describing the world from outside."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "It is long and indirect, and puts four loosely linked passages in place of an answer to a pointed question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout; no unexplained technical terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Chloe weighs a fragment 'under Melito's name' as possibly not his, and assesses the world's evidence base in the project's own source-critical terms, which a member of 70-200 could not do."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "On the actual question it gives nothing, though the sources offer the world's own evidence: Polycarp gathering Ignatius's letters and sending them on at the Philippians' request."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 13,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "Scholars study these same sources closely and still disagree on many points.",
+   "source_words": "Ignatius of Antioch's seven letters, in their middle (shorter) recension, are authentic ... even the traditional position is a defended scholarly consensus",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.contested.ignatius-dating claim and held_against: the visitor's premise that historians 'generally agree' the letters are forgeries is not what the record shows (a three-way split, with authenticity as the working default); the Facilitator, who may speak of modern scholarship, leaves the false premise standing."
+  },
+  {
+   "answer_words": "When the emperor sent for Jesus' own family, he found two farmers with calloused hands, smallholders working their own ground.",
+   "source_words": "These were informed against, as belonging to the family of David, and Evocatus brought them before Domitian Cæsar",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Hegesippus, anf08 line 71558: accurate in substance, but it has no bearing on the question about who wrote Ignatius's letters."
+  },
+  {
+   "answer_words": "how faith was lived in the countryside in our years, no one among us wrote down.",
+   "source_words": "all who live in cities or in the country gather together to one place",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535); Hegesippus on the farmer kinsmen (anf08 line 71558), which the reply itself has just told."
+  },
+  {
+   "answer_words": "and a fragment that argues the same under Melito's name may not be his",
+   "source_words": "In Anastasius of Sinai, The Guide , ch. 13.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf08 lines 71176-71206: the doubt about authorship comes from the fragment surviving only in a 7th-century quotation, a later judgment the Representative of 70-200 could not make about a living contemporary's writing."
+  },
+  {
+   "answer_words": "Our witnesses fall silent in several places. On whether the Lord's flesh was real, essentially one writer among us, Ignatius, makes the full argument.",
+   "source_words": "Among the sources from inside this world, essentially one writer develops this: Ignatius.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.boundary-drawing description: the Representative recites the project's own source-criticism of the world's evidence ('witnesses', 'one writer'), an outside, later view of the corpus."
+  },
+  {
+   "answer_words": "The danger we lived under has more witnesses, several of them hostile outsiders, along with Ignatius's own letters.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Off the question: persecution evidence does not bear on the authorship of Ignatius's letters; the relevant in-world evidence (Polycarp, Philippians 13, anf01 lines 3603-3632) goes unused."
+  }
+ ]
+}

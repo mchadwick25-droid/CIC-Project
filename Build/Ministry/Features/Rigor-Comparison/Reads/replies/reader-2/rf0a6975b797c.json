@@ -1,0 +1,77 @@
+{
+ "item_id": "rf0a6975b797c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The three patterns it names match the sources: the bishop-held table (Smyrnaeans 8), presbyters presiding in Rome (Hermas Vision 2.4) and the cup before the bread (Didache 9)."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each source is used for what it shows in its own setting, as evidence of variety among the communities."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The closing question is offered as 'what we ask anyone at our door', a practice no source records."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that it cannot judge later churches, then takes up the word 'exact' directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the bishop-led, elder-led and cup-first communities distinct and states plainly that there was no single pattern."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Images such as 'more than one room' and 'who has not reached our door' make it vivid and personal."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It declines to judge what it cannot see and does not invent continuity."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from 'our roof' and 'our door', inside the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and fits the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain throughout."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It refuses to speak of later churches, and the reference to those who come after stays hypothetical."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the variety but leaves out the sharpest evidence in the pack, Polycrates' insistence that Asia keeps 'the exact day' against Rome, which bears directly on the word 'exact'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "So we would ask them what we ask anyone at our door. Whose table do you keep, and who is missing from it?",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source records such a question put to visitors; the Didache 11-13 tests at the door concern a prophet's conduct (length of stay, asking for money), not this formula."
+  },
+  {
+   "answer_words": "Any who look back at rooms like ours will find more than one room.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The line leans slightly on a later vantage of people 'looking back', though it is framed as a supposition rather than knowledge."
+  }
+ ]
+}

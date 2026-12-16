@@ -1,0 +1,101 @@
+{
+ "item_id": "r9eb9066b5fae",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It credits the singing daughters to a named later author, Jacob of Serugh, whom no record or passage in the pack names; the records say only 'later accounts'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "It presents the vow as symmetrical and leaves out Aphrahat VI's framing of women as 'daughters of Eve' through whom the adversary attacks, which is exactly the setting the visitor's charge touches."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'A woman who took it was not sent behind a wall' and 'one vow ... alike' are stated as fact, where the records only say that enclosure and structure are not attested in our years."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers the charge at once and directly, and concedes what is true in it."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It concedes that the record is men's words, but speaks of 'the vow' as one uniform practice from a single author's Demonstration."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is steady, unruffled under pushback, and ends with a real question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The silence of the women's own voices is stated plainly and well, but the absence of enclosure is turned into a settled 'was not'."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but leans on 'our record' and on a later author's memory, which reads partly from outside."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to a pointed question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and the 'sons and daughters of the covenant' are explained in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It names Jacob of Serugh, 'writing long after', as a known witness, so it speaks from after its own years, and its repeated 'our record' borrows the project's own word."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the shape of the covenant life but none of Aphrahat's own reasoning on it, such as the ihidaya ideal or his counsel that woman dwell with woman."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "And Jacob of Serugh, writing long after, remembered the daughters singing the teaching in the churches, so the whole city learned it through them. That is his memory, named as his.",
+   "source_words": "choirs of the daughters of the covenant performing the madrashe (later accounts report the performance; Ephrem's personal leadership of it rests on later memory alone)",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.gravity.covenant-life manifestations and syr.term.qyama evidential sense say only 'later accounts'; Jacob of Serugh (late fifth to early sixth century) is outside the Representative's years and appears in no record or passage."
+  },
+  {
+   "answer_words": "Jacob of Serugh, writing long after, remembered the daughters singing the teaching in the churches, so the whole city learned it through them",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage in the pack names this author or this detail ('the whole city learned it through them'); the attribution is unsupported by the pack."
+  },
+  {
+   "answer_words": "A woman who took it was not sent behind a wall.",
+   "source_words": "no rule text, enclosure practice, or hierarchy is attested in the one firmly dated in-window source (Demonstration 6)",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.contested.qyama-structure held_against: enclosure is unattested, and the inner constitution is something 'we mostly cannot see'; that does not show positively that there was none."
+  },
+  {
+   "answer_words": "The vow was one vow, for the sons of the covenant and the daughters alike.",
+   "source_words": "If he inflames them with the desire of Eve, they dwell alone, and not with the daughters of Eve. For it was through Eve that he came in upon Adam",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Dem. VI.2-4 (lines 25806-25840): Aphrahat addresses the vowed life mainly from the men's side and casts women as the adversary's means of attack; the reply leaves this asymmetry out while answering a charge about control of women."
+  },
+  {
+   "answer_words": "We would not say that. Our record shows otherwise.",
+   "source_words": "",
+   "type": "other: project vocabulary in the voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "'Our record' (used three times) is the project's own term for its evidence base, not a word a fourth-century member would use."
+  }
+ ]
+}

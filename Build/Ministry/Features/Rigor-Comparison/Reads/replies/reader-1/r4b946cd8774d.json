@@ -1,0 +1,85 @@
+{
+ "item_id": "r4b946cd8774d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Hermas details (the old woman who is the Church, the one repentance after baptism, God who 'remembers not evils') match the text, but the opening claim that the writings 'name no single sin that God will never forgive' leaves out Hermas's own limit that repeated sin after the one repentance makes repentance 'of no avail'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Mandate 9 is about praying without doubting; the reply uses its line that God does not remember evils as a teaching on forgiveness, which is close to its sense but slightly shifts its occasion."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'So the urgency in our record falls on the time left to turn back' is a fair reading, but it is not marked as interpretation and it softens Hermas's warning that later repentance will be 'of no avail'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first sentence and then gives Hermas's teaching on the closing door of repentance."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Hermas as one Roman visionary and says plainly that how far his one-more-chance teaching spread is unknown."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of the old woman who is the Church and the closing door."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The closing limit is honest, but 'The writings we can give you here' is an evasive hedge that hides the stricter limits the world's texts do state."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from inside, but 'The writings we can give you here' and 'our record' speak like a curator outside the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and well sized for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; baptism and repentance are used in ways an ordinary adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'The writings we can give you here' frames the answer from the vantage of a modern selection of texts rather than a member speaking inside the world."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives Hermas's one repentance after baptism and God who does not remember evils, but leaves out the sharper edge of that teaching (repentance 'of no avail' after repeated sin) and any other voice of the world on unforgivable sin."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "The writings we can give you here name no single sin that God will never forgive.",
+   "source_words": "he has opportunity to repent but once. But if he should sin frequently after this, and then repent, to such a man his repentance will be of no avail; for with difficulty will he live.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Mandate 4.3 (anf02 lines 2012-2022): the text sets a hard limit on repentance after the one granted; the Didache (11, not in pack) also names a sin that 'shall not be forgiven', so the blanket statement understates the world's sources"
+  },
+  {
+   "answer_words": "The writings we can give you here",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The phrasing speaks from the vantage of a modern selection of texts offered to the visitor, not from a member inside the world's years"
+  },
+  {
+   "answer_words": "He was told not to hold back from asking, even after he had sinned badly, because God does not keep score the way people do and does not remember evils as we do.",
+   "source_words": "do not hesitate to ask of the Lord, saying to yourself, ‘How can I ask of the Lord and receive from Him, seeing I have sinned so much against Him? ... For He is not like men, who remember evils done against them; but He Himself remembers not evils",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Hermas, Mandate 9 (anf02 lines 2377-2431): the commandment concerns prayer made without doubting; using it as a direct answer on forgiveness slightly shifts its setting, and 'keep score' is the reply's gloss"
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "item_id": "r5cb89ef14d9a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The eucharist, the testing of visiting teachers (Didache 11), Hermas's elm and vine, and Rome's letter on the removed presbyters (1 Clement 44) match the sources, but Hermas's image is slightly altered (it is the vine's fruit that rots on the ground), and the Facilitator's 'ended long before any church now living' misleads."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The prison scene comes from a hostile satirist's account of one man he called a fraud, and is retold as a general habit ('When one of us was held in prison') with no word of its source."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Hermas's teaching image is turned into a report of practice ('So the rich helped the poor'), and the 'crisis' over the last witnesses is a project inference stated as the community's felt experience."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator only implies that no church continues the exact tradition and names none, and Chloe's part describes what belonging meant rather than continuity."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names Ignatius, Hermas and Rome's letter as particular voices and hedges the marriage practice, but turns one satirist's scene and one teacher's ideal into common practice."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and concrete, with the world's own images: the one table, the vine on the elm, the widows at the gate."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It hedges whether every household sought the bishop's approval, but states the Hermas practice and the prison solidarity flatly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Chloe speaks as a member, from inside the community's practices and quarrels."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Chloe's part is long and wanders across several topics the visitor did not ask about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Eucharistia is explained at first use and the sentences stay plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Chloe's words stay inside her years, and the present-day matter is left to the Facilitator."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names real texts and images but surveys them more than it gives the tradition's own reasoning, and does not bring them to bear on the question of continuity."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 16,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "Chloe speaks only from inside the years of The Scattered Households, and those years ended long before any church now living.",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Facilitator, misleading statement: several churches now living trace an unbroken line from the second-century churches, so 'ended long before any church now living' implies a break no source in the pack shows."
+  },
+  {
+   "answer_words": "When one of us was held in prison, widows and orphans waited at the gates, and visitors came from distant cities at their own communities' expense.",
+   "source_words": "A hostile satirist, mocking a man he thought a fraud, preserves a picture of solidarity",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.mutual-aid-prisoner (use_note; Inferential-Thin, Tier 4): one hostile scene about one prisoner is told as a general habit with no source named; Tertullian, Apology 39 (anf03 lines 3865-3988) supports aid to prisoners in general but not the widows at the gates or the deputations."
+  },
+  {
+   "answer_words": "So the rich helped the poor, and the poor prayed for the rich, and neither stood alone.",
+   "source_words": "a claim that Hermas's rich-and-poor image describes lived practice rather than teaching",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.marriage-and-wealth use_note not_for; Hermas Similitude 2 (anf02 lines 2930-3021) presents it as the Shepherd's teaching: 'This similitude, therefore, is for the servants of God'."
+  },
+  {
+   "answer_words": "That is why losing the last direct witnesses felt like a crisis to us, and why we hurried to pass things on.",
+   "source_words": "they appointed those [ministers] already mentioned, and afterwards gave instructions, that when these should fall asleep, other approved men should succeed them in their ministry.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 44 (anf01 lines 1911-1945) shows provision for succession, not a felt crisis or haste; 'crisis' and 'hurried' come only from the 'FORMATION IMPACT' interpretation in pahc.force.apostolic-testimony-inheritance."
+  },
+  {
+   "answer_words": "the elm bears no fruit, but without it the vine lies on the ground and rots",
+   "source_words": "unless the vine be trained upon the elm, it cannot bear much fruit when extended at length upon the ground; and the fruit which it does bear is rotten",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf02 Hermas, Similitude 2 (lines 2930-3021): the fruit rots, not the vine; the meaning is close."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: the Facilitator answers the present-day question only by implication and names no church."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Chloe speaks only from inside the years of The Scattered Households, and those years ended long before any church now living.",
+   "upheld": true,
+   "reason": "Upheld at tier 2: churches now living claim continuity with the second-century churches, so the sentence implies a clean break and leaves the continuity question settled where it is not; the type is better 'other' (misleading statement) than flattened uncertainty."
+  },
+  {
+   "answer_words": "When one of us was held in prison, widows and orphans waited at the gates, and visitors came from distant cities at their own communities' expense.",
+   "upheld": true,
+   "reason": "Upheld at tier 2: the record marks this as a Tier 4, Inferential-Thin reconstruction from one hostile satire about one man, and the reply tells it as a general habit without naming its source."
+  },
+  {
+   "answer_words": "So the rich helped the poor, and the poor prayed for the rich, and neither stood alone.",
+   "upheld": true,
+   "reason": "Upheld at tier 2: the record's not_for forbids exactly this, and Similitude 2 presents the image as teaching for the servants of God, not as a report of what households did."
+  },
+  {
+   "answer_words": "That is why losing the last direct witnesses felt like a crisis to us, and why we hurried to pass things on.",
+   "upheld": true,
+   "reason": "Upheld at tier 2: 1 Clement 44 shows the apostles providing for successors, but no passage speaks of a felt crisis or of haste; that is the project's interpretation voiced as the community's experience."
+  },
+  {
+   "answer_words": "We disagreed, letter after letter, over whether one bishop or a council of elders should lead us.",
+   "upheld": false,
+   "reason": "Not upheld: pahc.witness.god-and-argument (Documented) says the world argued 'letter after letter' over who should lead, and Ignatius's repeated insistence on the bishop (Magnesians 6, Smyrnaeans 8, Trallians 2) beside 1 Clement's defence of the presbyters bears that out; the letters need not answer one another for the phrase to stand."
+  }
+ ]
+}

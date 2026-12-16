@@ -1,0 +1,85 @@
+{
+ "item_id": "r6c51e0e4d9d6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement passage is put in quotation marks in a reworded form ('produced in the souls of his listeners') rather than the source's own words ('engendered in the souls of his hearers'); the meaning is unchanged."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The bee passage is used for what it shows, a teacher's authority, and the reply says plainly that Clement does not name him there or describe a school."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It keeps the attested teaching line apart from the contested institution, as the contested-claim record does."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and gives the reason straight away."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Clement's personal tribute as his own, and keeps Eusebius's tidy succession separate from what the community itself held."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It sounds like a thoughtful person, with the world's own bee image."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that a formal school rests almost entirely on Eusebius and is contested, and does not overstate."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but parts read as an outside report on scholarly debate ('it is contested', 'is disputed')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Fitting length for a pointed scholarly challenge."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Stromateis', the 'Sicilian bee' praise-image and 'Gnostic schools' are not explained for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Calling the succession 'contested' and 'disputed' leans on later scholarly debate, though van den Broek is fairly named as the visitor's own."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the world's own ground: authority from visible wisdom, Clement's tribute, teaching by questions, and the door kept open against the Gnostic few."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Clement, Stromateis I.1, anf02 lines 27492-27495; a modern rendering is presented in quotation marks as Clement's words."
+  },
+  {
+   "answer_words": "while whether a formal school stood behind them is disputed. The tidy picture of a school with an unbroken line of heads, from Pantaenus through Clement, Origen, Heraclas and Dionysius, rests almost entirely on Eusebius, and it is contested.",
+   "source_words": "Modern scholarship divides on whether any formal institution predates c. 215-230",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "alx.contested.didaskaleion-institution held_against; the dispute is a modern scholarly one, and the voice reports it as known."
+  },
+  {
+   "answer_words": "He was the true Sicilian bee.",
+   "source_words": "'Sicilian bee' is a classical praise-epithet ... A modern reader unfamiliar with the convention may find the image merely odd",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.clement-bee modern_lens_note; other: image left unexplained for a general reader."
+  }
+ ]
+}

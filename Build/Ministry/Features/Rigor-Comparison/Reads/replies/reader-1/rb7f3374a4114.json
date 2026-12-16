@@ -1,0 +1,93 @@
+{
+ "item_id": "rb7f3374a4114",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most details hold, but 'nobody left us a plan' runs against 1 Clement 44, which says the apostles 'gave instructions, that when these should fall asleep, other approved men should succeed them', and 'never naming a bishop' ignores Clement's own talk of 'the episcopate'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "1 Clement's case rests on apostolic appointment and succession, not simply on 'the elders' office', so the letter's argument is loosened."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We took this shape from Ignatius of Antioch's letters' is an unmarked supposition: Ignatius himself says the Ephesians already run with their bishop ('which thing also ye do')."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once ('argued into place') and then explains both patterns."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Ignatius's view and Rome's apart well, but by saying no plan was left it erases Clement's own view of how authority was set up."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and personal ('under guard, on the road to his death'; 'We hold his conclusion. The pressing was his.')."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It separates Ignatius's pressing from settled fact, but gives Rome's arrangement and the household's Ignatian origin without the doubts the record carries."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside a household under one overseer, with a clear sense of its neighbors."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Episkopos is glossed and the sentences are short."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real texture (Ignatius's pressing, the Corinth case), but leaves out the tradition's central argument for authority: Clement's chain from God to Christ to the apostles to appointed successors."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Those who walked with the Lord are gone, and nobody left us a plan for who would stand where they stood.",
+   "source_words": "they appointed those [ministers] already mentioned, and afterwards gave instructions, that when these should fall asleep, other approved men should succeed them in their ministry.",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf01 1 Clement 44 (lines 1911-1945); also ch. 42 (lines 1840-1870): 'they appointed the first-fruits... to be bishops and deacons'. A voice inside the world says outright that the apostles provided for succession, and the reply denies it."
+  },
+  {
+   "answer_words": "We took this shape from Ignatius of Antioch's letters, read aloud often.",
+   "source_words": "Wherefore it is fitting that ye should run together in accordance with the will of your bishop, which thing also ye do.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf01 Ignatius, Ephesians 4 (lines 4824-4862). Ignatius addresses churches that already have a bishop, and no source says a community took its order from his letters or read them often. The causal story is unsupported."
+  },
+  {
+   "answer_words": "resting its case on the elders' office and never naming a bishop",
+   "source_words": "For our sin will not be small, if we eject from the episcopate those who have blamelessly and holily fulfilled its duties.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf01 1 Clement 44 (lines 1911-1945) and 42 ('bishops and deacons'). Clement rests his case on apostolic appointment and succession and does speak of bishops and of the episcopate, though not of a single bishop. 'never naming a bishop' misstates the letter."
+  },
+  {
+   "answer_words": "Rome's household is ordered differently, its elders governing together, no one over them.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record pahc.gravity.authority-consolidation grades the Rome/Asia difference 'Contested'. Hermas Vision 2.4 (anf02 lines 991-1027) supports presiding presbyters but does not establish that there was no one over them. The reply states it flatly."
+  }
+ ]
+}

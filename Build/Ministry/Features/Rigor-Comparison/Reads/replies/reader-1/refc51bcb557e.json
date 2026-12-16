@@ -1,0 +1,85 @@
+{
+ "item_id": "refc51bcb557e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Nothing is misquoted, and the main claims (the Word made flesh, the Spirit not a creature, the hope of sharing God's life) match Clement's Paedagogus I, Athanasius's Ad Afros 11 and On the Incarnation 54."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Athanasius's argument that only God can give a share in God's life is used as it works in his writing against those who called the Son a creature."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The Nicene and late fourth-century teaching on the Son and Spirit is given as the community's plain belief without marking that it was reached late, and the Spirit's work in Scripture, baptism and prayer is asserted with no source behind it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once on the Son, then on the Spirit, then on how the three are prayed to."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The Athanasian position is given as the world's own across its whole span, with no sign that Clement and Origen spoke of the Logos in ways later ruled out."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a believer speaking warmly, with images of light let in at baptism and the Spirit praying through us."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It admits the fight with those who called the Son a creature, but presents the Spirit's full divinity as settled when the world's own record says clearer teaching on the Spirit came only late."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside: 'we had to fight that', 'we pray to the Father, through the Son, in the Spirit'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is concise, direct and closes with a fitting question back."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Of one being with the Father' and 'born before all ages' are technical creedal phrases that are not explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "All the doctrinal language falls within the world's years to c. 400, and nothing later is named."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives Athanasius's core reason, that only God can deify, but cites no text and gives none of Clement's or Origen's own reasoning about the Word."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "The Son is truly God, of one being with the Father, born before all ages and never made.",
+   "source_words": "a claim that all pre-Nicene language was already Nicene, when some sounds subordinationist",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.was-jesus-god use_note.not_for and tensions ('pre-Nicene subordinationist-sounding language vs the Nicene settlement - the world's own development, told as development'); alx.dw.god not_for: 'a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea'."
+  },
+  {
+   "answer_words": "The Spirit too is truly God, never a creature, and he works in every ordinary thing we do.",
+   "source_words": "The baptismal faith names the Spirit from the start. Clearer teaching about the Spirit only begins late in our years.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.was-jesus-god positions; the only passage in the pack is Athanasius, Ad Afros 11 (c. 369, npnf204 line 60954), which is late in the world's span."
+  },
+  {
+   "answer_words": "He breathed the depths into Scripture and opens the reader's eye to see them. In baptism he lets the light in, and in prayer he prays through us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack speaks to the Spirit's work in Scripture, baptism or prayer; the wording follows project term records (pneuma-hagion, photismos), not a cited text."
+  }
+ ]
+}

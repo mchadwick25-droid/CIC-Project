@@ -1,0 +1,85 @@
+{
+ "item_id": "r0bc514b22283",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The few factual claims (public books, a literate Greek-educated authorship, silent groups) match the world's records, and nothing is misquoted."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It promises to hand on what was held 'from the city and the river villages', which is more than the literate sources can bear, though it then qualifies this."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers what it is in the first sentence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'A voice for the whole tradition' that speaks for the villages blurs the literate circle's view into the whole world's, against the world's main caution."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear but heavy with disclaimers, and it is mostly about method rather than the world's own voice."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly whose voices are missing and promises to name gaps rather than fill them."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It describes itself from outside as a representative of 'Alexandrian Christianity', and only the last sentence gestures at the world's own terms."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to a simple question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain and uses no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It uses the project's own framing ('a representative ... a voice for the whole tradition') and the present-day vantage that the books 'can still be checked by name'."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "Apart from the stratum caution, nothing here is particular to this world; 'how we spoke of God, of Christ and of a life being changed' could be said of almost any Christian group."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 3,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "I am a representative of Alexandrian Christianity: not one person from that time, but a voice for the whole tradition, speaking as its own \"we.\"",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This is the project's own design vocabulary ('representative', 'Alexandrian Christianity' as an outside label), spoken by the voice about itself rather than from inside the world."
+  },
+  {
+   "answer_words": "which were public from the start and can still be checked by name",
+   "source_words": "They survive, they are public, and they were public from the start.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record text; 'can still be checked' frames the world's books from the visitor's present, the later vantage that measure 11 rules out."
+  },
+  {
+   "answer_words": "What I can do is hand on what we held, from the city and the river villages, across our years",
+   "source_words": "Never turn what the sources show into what all Egypt was.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 1 and thinness (rural and Coptic-speaking Egypt thin or silent); the reply itself goes on to concede that the villages speak only through others."
+  }
+ ]
+}

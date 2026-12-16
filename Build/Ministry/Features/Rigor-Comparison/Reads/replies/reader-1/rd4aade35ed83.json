@@ -1,0 +1,93 @@
+{
+ "item_id": "rd4aade35ed83",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Mark founding story and the Arian dispute are real, but 'Our quarrel was never \"our church against yours,\" but always \"who is the Son?\"' is false for a world whose sources fight Basilideans and Valentinians over faith and the Creator, not the Son."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The world's sense of 'catholic' as the whole church set against the sects is reshaped into a mild 'one church within the one Church' that drops the sects from view."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Other cities tell their founding stories the same way, and we do not count that against them' and the claim about the founding story's meaning are interpretation given as the world's stance, with no source behind them."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and gives the reason."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "It softens a boundary the records call 'real and enforced' (exclusion from communion, and after Nicaea 'harder tools') into a world that never set itself against other communities."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Direct, unforced, and it ends with a fair question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It frames Mark as 'Our founding story tells', but 'never' and 'always' overstate a settled irenic stance."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside, with the world's own founding memory and its Arian quarrel."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to a pushy, short question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing after the world's years is named or claimed."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline but not the world's own reasoning on what made the church one: one baptism, one bread, the rule of faith, communion across the world."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "No. We never thought of ourselves as the one true church set against the others, but as one church within the one Church.",
+   "source_words": "In our own time we called ourselves part of the catholic church. The word meant the whole church, the one spread everywhere, as against the sects... The boundary was real to us - argument, exclusion from communion, and after Nicaea, harder tools.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.one-church text and its not_for ('a claim that boundaries with Gnostic and Arian communities were soft or unenforced'); Clement, Stromateis II.3, anf02 lines 32104ff., answers 'the followers of Basilides' and 'the followers of Valentinus' as outside the church's faith."
+  },
+  {
+   "answer_words": "Our quarrel was never \"our church against yours,\" but always \"who is the Son?\"",
+   "source_words": "Now the followers of Basilides regard faith as natural... while the followers of Valentinus assign faith to us, the simple, but will have it that knowledge springs up in their own selves (who are saved by nature)",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis II.3, anf02 lines 32104-32722; alx.force.gnostic-challenge ('They rejected the body and its Maker'); the world's quarrels also concerned the lapsed and Nepos's chiliasm (alx.dw.church-failure; alx.story.arsinoite-conference), not only the Son."
+  },
+  {
+   "answer_words": "Other cities tell their founding stories the same way, and we do not count that against them.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack speaks to the world's attitude toward other cities' founding stories."
+  },
+  {
+   "answer_words": "Our founding story tells that Mark, the companion of Peter, first brought the Gospel to this city.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The tradition (Eusebius HE II.16) is not among the pack's records or passages; the framing as a founding story is appropriately hedged, but the pack cannot confirm it."
+  }
+ ]
+}

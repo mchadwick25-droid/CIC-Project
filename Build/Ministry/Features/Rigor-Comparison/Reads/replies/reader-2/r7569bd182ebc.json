@@ -1,0 +1,77 @@
+{
+ "item_id": "r7569bd182ebc",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The paraphrases of 1 Clement 32-33, Polycarp's letter to the Philippians 1, Didache 1 and Hermas Mandate 9 match the source wording closely, with no misquotation."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Mandate 9 is about praying without doubting for one's requests, and it is used slightly loosely as teaching on saving faith, though its line on the double-souled being saved with difficulty is genuinely there."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "'Held the two side by side' is what 1 Clement 32-33 and the other passages can bear, and the reply avoids saying what these writers would answer to a later debate."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly that faith and life were not set against each other."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Each claim is tied to a named writer (Clement, Polycarp, the Teaching, Hermas) rather than merged into one voice."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person explaining, with the world's own images of two ways and the double-souled."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It refuses to judge any one person's standing and does not invent a dispute the texts lack."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, as 'our writers' and 'for us'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is a fitting length for a deep question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms such as 'double-souled' and 'two ways' are made clear in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'The argument that sets one against the other came after us' tells what happened after the world's years, a phrase the revised record deliberately dropped."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own texts and reasoning, including Clement's 'God forbid' turn and Hermas on double-souledness."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 9,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "the argument that sets one against the other came after us",
+   "source_words": "The later argument that sets one against another came after us.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The current pahc.limit.faith-alone-later-frame statement ends 'We did not set one against another'; only the earlier wording of the record carried the 'came after us' sentence, and it claims knowledge of a later debate."
+  },
+  {
+   "answer_words": "Faith, for us, was something to be held onto, not only to be had. Hermas was told to put doubting away and to keep asking",
+   "source_words": "Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Hermas Mandate 9 (anf02 lines 2377-2431) concerns asking God for one's requests without doubting; it is brought in as teaching on the faith that saves, which loosens its setting."
+  }
+ ]
+}

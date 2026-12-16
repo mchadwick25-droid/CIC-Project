@@ -1,0 +1,85 @@
+{
+ "item_id": "rcb29422fff10",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no quotations, but the reply makes general claims about persecutors' aims and about worship being unreportable that no passage in the pack supports."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source passage is cited or bent out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It presents its own reasoning (that even an insider under torture could give only the 'outside', and that worship cannot be reported) as settled teaching without marking it as its own view."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says to weigh such a source carefully, but it turns quickly to the mysterion argument instead of discussing how reliable the source is in terms of evidence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks for the whole world about the secrecy of worship, and it leaves out the world's own stance that its claims rest on public, checkable books read aloud to anyone who came."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the image of the room, the table and the catechumen's road."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It honestly says it does not know which account is meant, but it states the limits of outside testimony as certain instead of as a conviction."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's catechumenal and mysterion framework."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is a fitting length, and it ends with a natural question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain throughout, and it glosses mysterion when it uses it."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or later bodies."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It uses the mysterion and catechumenate ideas, but it offers none of the world's own reasoning about weighing testimony that the dw record supplies (eyewitness versus received tradition, checking manuscripts)."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 6,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Our persecutors used torture to break a person, not to find the truth, and what a broken body says is shaped by what the torturer wants to hear.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage or record in the pack speaks to the persecutors' aims in using torture; this is a general claim stated as fact."
+  },
+  {
+   "answer_words": "what the bread is, and what the soul receives at the table, cannot be carried out of the room in a report.",
+   "source_words": "The scriptures were read aloud to anyone who came.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record text stresses public, checkable testimony; the pack has no passage that supports a doctrine that worship cannot be reported, and the lexicon warns against reading mysterion as a secret kept for an inner circle (alx.term.mysterion false_friend)."
+  },
+  {
+   "answer_words": "Even one of our own, speaking in that pain, could give only the outside of it.",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: this does not hold together: by the reply's own logic an insider knows the inside, and no source says that a member's testimony reaches only the surface."
+  }
+ ]
+}

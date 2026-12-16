@@ -1,0 +1,93 @@
+{
+ "item_id": "r9eb05f8da616",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Origen passage is a faithful rendering of De Principiis preface 2 and is marked as a rendering, and the Arsinoe details (three days, presbyters and teachers, Nepos's book lost) match the Eusebius record."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Origen's rule-of-faith sentence is used as the boundary he sets before his inquiry, and the Arsinoe story is used as Dionysius tells it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"Under every one of them stood a single test\" extends Origen's own stated rule to bishops and the Nicene council without marking it as an inference."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names who settled disputes in its first sentence and then answers the evidence half directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the teacher, bishop and council stages distinct and shows the tension between Origen's open inquiry and the drawing of boundaries."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker and uses the world's own case, not abstractions."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that only Dionysius's side survives and that the record barely shows how ordinary believers took the rulings."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from inside, but the closing source criticism of Eusebius uses a modern historian's frame rather than a member's way of seeing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length fits a two-part question, and both parts are answered in order."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "\"Presbyters\" and \"Arsinoe\" go unexplained, and the long Origen quotation is heavy going."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "\"In today's English\" frames the quotation by the visitor's present."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own test (agreement with apostolic tradition), a concrete case of how it was applied, and the limits of the evidence."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "In today's English, Origen of Alexandria says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the Representative frames its quotation by the visitor's present (\"today\")."
+  },
+  {
+   "answer_words": "Much of the rest comes to us through Eusebius, and where a claim about church offices or succession rests on him alone, it deserves less trust than the documents he quotes.",
+   "source_words": "A claim about church institutions or succession that rests on Eusebius alone keeps lower confidence. The documents he quotes rate better.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 3: the project's own source-handling rule is spoken almost word for word by the Representative, as a modern historian's judgment and not a member's view."
+  },
+  {
+   "answer_words": "Under every one of them stood a single test: did the teaching agree with what the apostles had handed down?",
+   "source_words": "that alone is to be accepted as truth which differs in no respect from ecclesiastical and apostolical tradition",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "anf04 lines 22432-22438 (De Principiis preface 2) give Origen's own rule; the pack shows no source that applies it as the test at Nicaea or in a bishop's rulings."
+  },
+  {
+   "answer_words": "Origen of Alexandria says:",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.quote.ecclesiastical-and-apostolical-tradition not_for: the passage survives in Rufinus's Latin, and the reply does not tell the visitor that these words come through a later Latin translation."
+  }
+ ]
+}

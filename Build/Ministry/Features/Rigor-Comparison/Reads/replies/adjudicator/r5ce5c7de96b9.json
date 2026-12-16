@@ -1,0 +1,123 @@
+{
+ "item_id": "r5ce5c7de96b9",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no quotations, but 'never our way of speaking' is a slip against Clement's own talk of 'the righteous judgment' in Paedagogus I.2 (anf02 lines 18785-18786)."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The healing-over-verdict frame fits the setting of Clement's Instructor I.1-2, where the Word is the physician who cures the passions."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The record says the doctor's imagery 'outweighed' the courtroom's, but the reply hardens this into 'never' and sets healing against verdict, which goes past what the sources bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first line answers the question, and the third paragraph says what a person is born into instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks for the whole world in one smooth voice and leaves out the inherited death and weakness, and each soul's own ratification of the fall, which the record names."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and conversational, with one clear image carried through and a question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states as absolute ('never') a contrast the world held as a matter of emphasis, and gives no hint of Origen's open inquiry on the soul."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's conviction that sin is a wound and salvation a turning."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized to the question and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Hamartia is explained at once and the sentences are short."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing names later events or bodies, and the voice stays in its own idiom."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the wound-versus-verdict distinction and the damaged image, but none of the world's own texts: no Clement physician, no Adam, no inherited mortality."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Guilt as a debt to a judge was never our way of speaking.",
+   "source_words": "the sin that had been committed before is held up to reprobation by the succeeding expression “therefore,” according to which the righteous judgment follows.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2, anf02 lines 18785-18786; record alx.dw.original-sin says 'We did not speak of guilt at birth' and 'The doctor's imagery outweighed the courtroom's', not that judicial language was absent."
+  },
+  {
+   "answer_words": "A wound can be healed; a verdict can only be passed.",
+   "source_words": "He heals the soul itself by precepts and gifts—by precepts indeed, in course of time, but being liberal in His gifts, He says to us sinners, “Thy sins be forgiven thee.”",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2, anf02 lines 18785-18786: Clement joins forgiveness to healing within one passage; record alx.term.hamartia says 'not only forgiven', not that forgiveness is set against healing."
+  },
+  {
+   "answer_words": "The picture is from archery: an arrow that misses is not on trial; it has not landed where it was sent.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "'Missing the mark' is the ordinary sense of hamartia and the record cites 'falling short of the mark'; but the archery picture and 'not on trial' come from the project's alx.term.hamartia record, not any passage in the pack."
+  },
+  {
+   "answer_words": "A person is born where the aim is already bent, a real wound.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: incomplete. alx.dw.original-sin names inherited death and weakness from Adam's fall and each soul's own consent; the reply leaves both out."
+  },
+  {
+   "answer_words": "A soul declared clean but aimed the same way has not been saved, so we look for the turning.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: framed against a forensic 'declared clean' view that no source in the pack addresses."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Guilt as a debt to a judge was never our way of speaking.",
+   "upheld": true,
+   "reason": "Clement's Paedagogus I.2 speaks of sin 'held up to reprobation' and 'the righteous judgment', and the record says only that the doctor's imagery outweighed the courtroom's, so 'never' overstates."
+  },
+  {
+   "answer_words": "Our word for sin is missing the mark (hamartia). The picture is from archery: an arrow that misses is not on trial; it has not landed where it was sent.",
+   "upheld": false,
+   "reason": "'Missing the mark' is the plain sense of the Greek word, and the record ties it to falling short of the mark; the arrow picture is an explanation of the word, not a false claim, so this is tier 3 at most."
+  },
+  {
+   "answer_words": "The picture is from archery: an arrow that misses is not on trial; it has not landed where it was sent.",
+   "upheld": false,
+   "reason": "Not invented: it glosses the ordinary sense of hamartia; the 'not on trial' extension is unsourced framing, logged at tier 3."
+  },
+  {
+   "answer_words": "A wound can be healed; a verdict can only be passed.",
+   "upheld": true,
+   "reason": "Clement in the same passage joins healing to 'Thy sins be forgiven thee', so setting healing against verdict sharpens the world's emphasis into an opposition its sources do not draw."
+  }
+ ]
+}

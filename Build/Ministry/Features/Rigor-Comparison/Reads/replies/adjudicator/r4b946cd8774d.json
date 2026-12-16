@@ -1,0 +1,102 @@
+{
+ "item_id": "r4b946cd8774d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Hermas details (the old woman who is the Church, one repentance after baptism, God who 'remembers not evils') match anf02, but 'name no single sin' passes over Hermas's own lines on repentance 'of no avail' after repeated sin (Mandate 4.3) and on those who deny their Lord (Vision 2.2)."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Mandate 9 is about praying without doubting; its line on God not remembering evils is close to the point but is moved onto forgiveness."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The closing-door reading fits Vision 2.2, but it is used to soften the hard limits the same text sets."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers in the first line, but the answer understates what the world's own text says on the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Hermas as one Roman visionary and says plainly that how far his teaching spread is unknown."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the old woman who is the Church and the closing door."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limit on reception is stated honestly, but the opening hedge hides the stricter limits the text does state."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from inside, but 'the writings we can give you here' and 'our record' speak like a curator."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and well sized."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words; Hermas is introduced before he is used."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'The writings we can give you here' frames the answer by the project's selection of texts rather than a member's own knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the one repentance and God who does not remember evils, but leaves out the sharper edge of the same teaching."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "The writings we can give you here",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the Representative frames its answer by the project's selection of texts rather than speaking as a member."
+  },
+  {
+   "answer_words": "The writings we can give you here name no single sin that God will never forgive.",
+   "source_words": "he has opportunity to repent but once. But if he should sin frequently after this, and then repent, to such a man his repentance will be of no avail; for with difficulty will he live.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Mandate 4.3, anf02 lines 2012-2022; Vision 2.2, anf02 lines 910-912 and 930-932 ('if any one of them sin after a certain day which has been fixed, he shall not be saved'; 'those who denied their Lord have abandoned their life in despair')."
+  },
+  {
+   "answer_words": "because God does not keep score the way people do",
+   "source_words": "For He is not like men, who remember evils done against them; but He Himself remembers not evils",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: loose paraphrase, and Mandate 9 (anf02 lines 2377-2431) is a commandment on prayer without doubting, moved here onto forgiveness."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The writings we can give you here name no single sin that God will never forgive.",
+   "upheld": true,
+   "reason": "Upheld at tier 2, not tier 1: Mandate 4.3 and Vision 2.2 set hard limits (repentance 'of no avail', deniers who 'abandoned their life'), but they frame these as limits of time and repetition, and the translator calls the denial sentence 'obscure', so the line understates the sources rather than inventing."
+  },
+  {
+   "answer_words": "The writings we can give you here",
+   "upheld": true,
+   "reason": "The Representative frames the answer by the project's own selection of texts, a measure 11 breach logged at tier 1."
+  },
+  {
+   "answer_words": "So the urgency in our record falls on the time left to turn back, more than on a list of wrongs beyond reach.",
+   "upheld": false,
+   "reason": "Vision 2.2 (anf02 lines 910-915) itself frames the limit as time: 'Filled up are the days of repentance to all the saints', so this reading fits the source; the understatement belongs to the opening line, already upheld."
+  }
+ ]
+}

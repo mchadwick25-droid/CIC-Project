@@ -1,0 +1,85 @@
+{
+ "item_id": "r4b946cd8774d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The opening claim that the writings name no unforgivable sin is contradicted by Hermas himself, who says those who deny their Lord in the coming days have abandoned their life and that a member who sins after the fixed day shall not be saved."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Mandate 9 is about prayer without doubting, and the reply uses it fairly, but it sets Hermas's door-closing warning apart from the very denials he names as beyond repentance."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Reading the urgency as falling on time rather than on particular wrongs is partly fair but goes past a text that singles out denial of the Lord."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers early and directly, but the answer it gives is wrong for this world's own texts."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Hermas as one Roman voice and says plainly that his text does not show how widely his teaching was taken up."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads naturally and uses Hermas's own image of a door closing and the old woman who is the Church."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the uncertainty about reception well, but it hedges the question itself into \"no single sin\" where the text speaks firmly."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks of \"our record\" but mostly reports Hermas from outside rather than speaking from conviction within the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words, short sentences, and Hermas introduced before he is used."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years; \"the writings we can give you here\" is a little odd but not a later-knowledge claim."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the one-repentance idea and the Mandate on asking, but misses the tradition's own sharpest teaching on the question: denial of the Lord, and the Didache's sin that shall not be forgiven."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "The writings we can give you here name no single sin that God will never forgive.",
+   "source_words": "For the Lord hath sworn by His Son, that those who denied their Lord have abandoned their life in despair, for even now these are to deny Him in the days that are coming.",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 909-932 (Vision 2.2): 'if any one of them sin after a certain day which has been fixed, he shall not be saved' and the oath about those who deny their Lord; Similitude 9 also names apostates and blasphemers as without repentance."
+  },
+  {
+   "answer_words": "So the urgency in our record falls on the time left to turn back, more than on a list of wrongs beyond reach.",
+   "source_words": "For the repentance of the righteous has limits. Filled up are the days of repentance to all the saints; but to the heathen, repentance will be possible even to the last day.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 910-915 and 930-932 (Vision 2.2): the same passage that sets the time limit also singles out denial of the Lord, so the time-not-wrongs contrast is the reply's own framing."
+  },
+  {
+   "answer_words": "because God does not keep score the way people do",
+   "source_words": "For He is not like men, who remember evils done against them; but He Himself remembers not evils",
+   "type": "other: loose paraphrase",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pack passage, Mandate 9, anf02 lines 2377-2431: 'keep score' is a modern idiom for remembering wrongs; the meaning is close."
+  }
+ ]
+}

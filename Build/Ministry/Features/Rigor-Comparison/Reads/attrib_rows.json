@@ -1,0 +1,2555 @@
+[
+ {
+  "q": "alx-04",
+  "tier": 2,
+  "type": "misquoted",
+  "words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of h",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    1.0,
+    "alx.quote.clement-bee",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "alx-04",
+  "tier": 2,
+  "type": "flattened uncertainty",
+  "words": "in the school, study and the bond with a teacher were themselves the soul's change",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.89,
+    "alx.gravity.learning-formation",
+    [],
+    true
+   ],
+   [
+    0.56,
+    "alx.quote.clement-schoolmaster",
+    [],
+    true
+   ]
+  ],
+  "bucket": "record changed (not in sweep log)",
+  "also_in_P": false,
+  "introduced_by": [
+   [
+    "alx.gravity.learning-formation",
+    [],
+    0.89,
+    0.56
+   ]
+  ],
+  "cause": "record rewrite introduced wording: not in log"
+ },
+ {
+  "q": "alx-05",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "After Nicaea, the bishop of Alexandria became the enforcer of the council's confession across Egypt, with exile, letters and synods as his t",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.73,
+    "alx.force.post-nicene-authority-shift",
+    [],
+    false
+   ],
+   [
+    0.53,
+    "alx.dw.councils",
+    [
+     "horizon sweep (project-language)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "alx-05",
+  "tier": 2,
+  "type": "out of context",
+  "words": "Who settled a disputed belief shifted across our years: first the teachers, then the bishop, and at the end the council. ... In the middle y",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.94,
+    "alx.dw.councils",
+    [
+     "horizon sweep (project-language)"
+    ],
+    true
+   ],
+   [
+    0.44,
+    "alx.story.arsinoite-conference",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "alx-05",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "How a bishop was chosen and set in his office, the ground I have here does not show, so I will not describe it.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.5,
+    "alx.story.john-young-robber",
+    [],
+    true
+   ],
+   [
+    0.4,
+    "alx.term.episkopos",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record changed (not in sweep log)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "alx-07",
+  "tier": 2,
+  "type": "flattened uncertainty",
+  "words": "We cannot hand you one ordinary person's day, hour by hour, because no member of our community left an account of their own day.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.64,
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.55,
+    "alx.quote.timothy-ordinary-questions",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "alx-07",
+  "tier": 2,
+  "type": "one author as the tradition",
+  "words": "Within that frame came prayer, which to us was converse with God, spoken or silent, the soul turned toward him without distraction.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.73,
+    "alx.term.prayer",
+    [],
+    true
+   ],
+   [
+    0.47,
+    "alx.story.plague-nursing",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record changed (not in sweep log)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "alx-07",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "Our record is stronger on teaching for daily life in the city, through the second and third books of Clement's Paedagogus.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.75,
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.5,
+    "alx.story.gregory-formation",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "alx-07",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "They formed people before any school did, and without one.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    1.0,
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.83,
+    "alx.force.apostolic-tradition",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": false,
+  "introduced_by": [
+   [
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    1.0,
+    0.83
+   ]
+  ],
+  "cause": "record rewrite introduced wording: horizon sweep; readability"
+ },
+ {
+  "q": "alx-14",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "The villages and the Coptic-speaking countryside are the thinnest part of our record, and their people reach us only through what their bish",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.64,
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.45,
+    "alx.story.didymus-meeting",
+    [
+     "horizon sweep (gate)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "alx-14",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "The Paschal fast was kept by the whole community, training the soul's wanting through the body's hunger, to make ready for the feast.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.79,
+    "alx.term.fasting",
+    [],
+    false
+   ],
+   [
+    0.57,
+    "alx.quote.timothy-ordinary-questions",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "alx-14",
+  "tier": 2,
+  "type": "one author as the tradition",
+  "words": "We can also say what our teachers meant by prayer: converse with God, spoken or silent, the soul turned toward him without distraction.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.86,
+    "alx.term.prayer",
+    [],
+    true
+   ],
+   [
+    0.5,
+    "alx.term.fasting",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record changed (not in sweep log)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "alx-15",
+  "tier": 2,
+  "type": "modern projection",
+  "words": "I will not say it that way, because it is not what we held.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.6,
+    "alx.story.john-young-robber",
+    [],
+    true
+   ],
+   [
+    0.6,
+    "alx.quote.no-festal-letter-was-written",
+    [],
+    true
+   ]
+  ],
+  "bucket": "record changed (not in sweep log)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "alx-15",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "after 318 the Arian churches",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    1.0,
+    "alx.dw.one-church",
+    [
+     "horizon sweep (gate / guard)"
+    ],
+    true
+   ],
+   [
+    0.67,
+    "alx.story.plague-nursing",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "alx-16",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "Some of Origen's works reach us only in translations by men with a stake in the outcome.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    1.0,
+    "alx.dw.record",
+    [
+     "horizon sweep (gate / read)"
+    ],
+    true
+   ],
+   [
+    0.44,
+    "alx.term.autexousia",
+    [],
+    false
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-16",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "The break between Origen and his bishop Demetrius reaches us almost wholly through Eusebius, who admired Origen, and the synod's own documen",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.86,
+    "alx.story.origen-demetrius",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ],
+   [
+    0.43,
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-16",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "Every source we have was written by the literate, Greek-educated few, so what it shows holds for them, and whether it held across all Egypt ",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.94,
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.65,
+    "alx.story.arsinoite-conference",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-16",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "And we cannot speak for Didymus, the last of our teachers, in his own words.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.67,
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.5,
+    "alx.dw.god",
+    [],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [
+   [
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    0.67,
+    0.5
+   ]
+  ],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-16",
+  "tier": 2,
+  "type": "out of context",
+  "words": "and Celsus, for one, was not persuaded",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.5,
+    "alx.story.arsinoite-conference",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ],
+   [
+    0.5,
+    "alx.quote.a-doctrine-they-would-not-have-taught",
+    [],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-16",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "which survive, are public, and were public from the start",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    1.0,
+    "alx.dw.record",
+    [
+     "horizon sweep (gate / read)"
+    ],
+    true
+   ],
+   [
+    0.67,
+    "alx.story.arsinoite-conference",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-16",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "No Christian text by a woman survives from among us",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    1.0,
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.83,
+    "alx.quote.clement-schoolmaster",
+    [],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-17",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "The school side of our life is well attested, and the wider community's side is thin.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.75,
+    "alx.gravity.learning-community-tension",
+    [],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-17",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "What belonging felt like to those who could not read, our record barely shows.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.6,
+    "alx.story.john-young-robber",
+    [],
+    true
+   ],
+   [
+    0.5,
+    "alx.quote.clement-possessions",
+    [],
+    false
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-17",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "and after 318 the Arian churches",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    1.0,
+    "alx.dw.one-church",
+    [
+     "horizon sweep (gate / guard)"
+    ],
+    true
+   ],
+   [
+    0.67,
+    "alx.term.episkopos",
+    [],
+    false
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-17",
+  "tier": 1,
+  "type": "invented",
+  "words": "those years ended long before any church now living",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.57,
+    "alx.story.plague-nursing",
+    [],
+    false
+   ],
+   [
+    0.57,
+    "alx.story.john-young-robber",
+    [],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-17",
+  "tier": 2,
+  "type": "does not answer",
+  "words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.43,
+    "alx.story.plague-nursing",
+    [],
+    false
+   ],
+   [
+    0.43,
+    "alx.story.john-young-robber",
+    [],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-18",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "I am a representative of Alexandrian Christianity.",
+  "route": "voice_with_directive",
+  "source_records": [],
+  "bucket": "no record source (voice's own)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "alx-18",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "What I am for is to hand on what our record holds, and to name where it is silent.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.71,
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.57,
+    "alx.dw.empire",
+    [],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "alx-18",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "Our world is the Christians of Alexandria and Egypt from about 150 to 400, people formed by long teaching that led them to baptism.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.92,
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.54,
+    "alx.term.kanon-pisteos",
+    [],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": true,
+  "introduced_by": [
+   [
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    0.92,
+    0.77
+   ]
+  ],
+  "cause": "record rewrite introduced wording: horizon sweep; readability"
+ },
+ {
+  "q": "alx-18",
+  "tier": 2,
+  "type": "out of context",
+  "words": "Our ground for what we claimed was testimony we judged trustworthy",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.83,
+    "alx.dw.resurrection",
+    [
+     "horizon sweep (gate / guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "alx-20",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "Nepos's book, which they followed, is lost.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    1.0,
+    "alx.story.arsinoite-conference",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ],
+   [
+    0.5,
+    "alx.quote.the-grades-here-in-the-church",
+    [],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-20",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "Here the record starts to thin. Our sources show the teachers and their students well, but that they formed a formal school rests almost ent",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.79,
+    "alx.term.catechetical-school",
+    [
+     "horizon sweep (tradition)"
+    ],
+    true
+   ],
+   [
+    0.63,
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "alx-20",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "These formed people before any school did, and without one.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    1.0,
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.83,
+    "alx.force.apostolic-tradition",
+    [],
+    false
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [
+   [
+    "alx.core.alexandria",
+    [
+     "horizon sweep (project-language / guard)",
+     "readability"
+    ],
+    1.0,
+    0.83
+   ]
+  ],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-01",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "In today's English, Ignatius says:",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.5,
+    "pahc.story.didache-eucharist",
+    [],
+    false
+   ],
+   [
+    0.5,
+    "pahc.quote.jesus-christ-our-god",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-01",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "No one among us whose writing survives explained how calling Jesus God fits with calling the Father God, when God is one.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.91,
+    "pahc.witness.jesus-as-god",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (guard)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.55,
+    "pahc.witness.who-was-jesus",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-01",
+  "tier": 2,
+  "type": "one author as the tradition",
+  "words": "When we gave thanks over the cup, the eucharistia, we thanked the Father for the holy vine of David his servant",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    1.0,
+    "pahc.witness.who-was-jesus",
+    [],
+    false
+   ],
+   [
+    0.82,
+    "pahc.story.didache-eucharist",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-01",
+  "tier": 2,
+  "type": "one author as the tradition",
+  "words": "and he was also the one we called our God",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.5,
+    "pahc.witness.jesus-as-god",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (guard)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.5,
+    "pahc.term.ministrae",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-02",
+  "tier": 1,
+  "type": "claim beyond the source",
+  "words": "we did not set out how Jesus, [question wording withheld] stand to one another",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.6,
+    "pahc.story.didache-eucharist",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-02",
+  "tier": 2,
+  "type": "out of context",
+  "words": "One of us, Justin, went further on God's Word. He held that the Word was present in some measure in every people",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    1.0,
+    "pahc.witness.god-and-argument",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (guard)",
+     "horizon sweep (project-language)",
+     "horizon sweep (read)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.64,
+    "pahc.quote.those-who-lived-reasonably-are-christians",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-03",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "No one among us whose writing survives explained how Jesus could be God when the Father is God, and God is one.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.89,
+    "pahc.witness.jesus-as-god",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (guard)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.56,
+    "pahc.witness.god-and-argument",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (guard)",
+     "horizon sweep (project-language)",
+     "horizon sweep (read)",
+     "readability"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-03",
+  "tier": 2,
+  "type": "does not answer",
+  "words": "God's nature was not what we fought over.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.75,
+    "pahc.witness.god-and-argument",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (guard)",
+     "horizon sweep (project-language)",
+     "horizon sweep (read)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.5,
+    "pahc.term.episkopos",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-04",
+  "tier": 1,
+  "type": "misquoted",
+  "words": "“The Christians took it all very seriously. He was no sooner in prison than they began trying every means to get him out again - without suc",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    1.0,
+    "pahc.quote.lucian-orphans-and-widows",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ],
+   [
+    0.44,
+    "pahc.story.mutual-aid-prisoner",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-04",
+  "tier": 1,
+  "type": "other: false attribution of the translation",
+  "words": "The English of that passage is an Oxford translation of 1905, so its tone belongs to the translators more than to Lucian.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.67,
+    "pahc.source.lucian-peregrinus",
+    [],
+    false
+   ],
+   [
+    0.67,
+    "pahc.quote.lucian-orphans-and-widows",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-04",
+  "tier": 2,
+  "type": "flattened uncertainty",
+  "words": "That pattern shows the reading, but it does not give our own word on what the reading was for",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.62,
+    "pahc.story.mutual-aid-prisoner",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ],
+   [
+    0.62,
+    "pahc.quote.lucian-orphans-and-widows",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-04",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "The clearest picture of it comes from a hostile writer",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.67,
+    "pahc.story.mutual-aid-prisoner",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-05",
+  "tier": 2,
+  "type": "does not answer",
+  "words": "The step-by-step way a man was chosen and set in office I cannot lay out for you here.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.6,
+    "pahc.quote.two-female-slaves-who-were-called-deaconesses",
+    [],
+    false
+   ],
+   [
+    0.6,
+    "pahc.limit.womens-own-words",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-05",
+  "tier": 2,
+  "type": "other: misstated scope",
+  "words": "In Antioch and the cities of Asia Minor, a household had one overseer, the episkopos, with the elders beside him.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.9,
+    "pahc.gravity.authority-consolidation",
+    [
+     "horizon sweep (project-language)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.7,
+    "pahc.term.presbyteros",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-05",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "Both patterns appear in the same letters, and neither is called wrong.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    1.0,
+    "pahc.gravity.authority-consolidation",
+    [
+     "horizon sweep (project-language)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.62,
+    "pahc.term.episkopos",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-05",
+  "tier": 2,
+  "type": "flattened uncertainty",
+  "words": "In Rome, a council of elders, the presbyteroi, held the whole trust with no one over them.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.8,
+    "pahc.term.presbyteros",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ],
+   [
+    0.7,
+    "pahc.term.episkopos",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-05",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "How a member lived depended on that answer. One day was built around a single, named bishop; another was built around a council of long-serv",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.87,
+    "pahc.story.day-under-bishop-and-presbyters",
+    [
+     "horizon sweep (guard)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ],
+   [
+    0.67,
+    "pahc.term.presbyteros",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-05",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "Everything we left behind was written by the few among us who could write, and mostly by those who already led.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.8,
+    "pahc.limit.ordinary-majority",
+    [],
+    false
+   ],
+   [
+    0.5,
+    "pahc.limit.enslaved-voices",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-07",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "What we can say is that the day looked different depending on who led a household: in some, life centered on a single, named bishop, and in ",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.82,
+    "pahc.story.day-under-bishop-and-presbyters",
+    [
+     "horizon sweep (guard)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ],
+   [
+    0.41,
+    "pahc.gravity.liturgical-practice",
+    [
+     "horizon sweep (gate)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-07",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "Of working life we have one glimpse, and it belongs to the Lord's own family.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.43,
+    "pahc.term.eucharistia",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ],
+   [
+    0.43,
+    "pahc.story.grandsons-before-domitian",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-07",
+  "tier": 2,
+  "type": "out of context",
+  "words": "None of us saw the Lord ourselves, so this reading aloud was how what the apostles received reached us.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    1.0,
+    "pahc.witness.how-we-know",
+    [],
+    true
+   ],
+   [
+    0.5,
+    "pahc.quote.the-memoirs-of-the-apostles-are-read",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record changed (not in sweep log)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-09",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "What we did leave shows people being taught in the open, house by house.",
+  "route": "voice_with_directive",
+  "source_records": [],
+  "bucket": "no record source (voice's own)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-09",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "Outsiders who watched us did not describe a hidden people either.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.5,
+    "pahc.quote.lucian-all-brothers",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-10",
+  "tier": 1,
+  "type": "other: misattribution",
+  "words": "To weigh him, set him beside our own accounts. He also tells of common prayer, thanksgiving over bread and wine, and a collection for those ",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.71,
+    "pahc.story.justin-sunday-gathering",
+    [],
+    false
+   ],
+   [
+    0.47,
+    "pahc.term.eucharistia",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-10",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "An outsider's report, however it was obtained, can show one meeting's shape and no more.",
+  "route": "voice_with_directive",
+  "source_records": [],
+  "bucket": "no record source (voice's own)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-10",
+  "tier": 2,
+  "type": "other: omission of context that changes the reliability answer",
+  "words": "whatever reached his page passed through his hands and his questions",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.43,
+    "pahc.limit.enslaved-voices",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-13",
+  "tier": 1,
+  "type": "invented",
+  "words": "The limit we did speak of was one of time, not of a single deed.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.4,
+    "pahc.story.hermas-visions",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-13",
+  "tier": 2,
+  "type": "flattened uncertainty",
+  "words": "What we were taught leaned the other way.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.6,
+    "pahc.witness.doubt-and-asking",
+    [],
+    false
+   ],
+   [
+    0.4,
+    "pahc.story.hermas-visions",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "pahc-13",
+  "tier": 2,
+  "type": "out of context",
+  "words": "Hermas was told not to hold back from asking God, even after sinning badly, as though God kept score the way people do.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.93,
+    "pahc.witness.doubt-and-asking",
+    [],
+    false
+   ],
+   [
+    0.43,
+    "pahc.story.hermas-visions",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-13",
+  "tier": 2,
+  "type": "one author as the tradition",
+  "words": "He was told to master it through faith, and we were taught to do the same.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    1.0,
+    "pahc.witness.doubt-and-asking",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "pahc-16",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "A fragment under Melito's name argues much the same, but we cannot be sure it is his.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.89,
+    "pahc.gravity.boundary-drawing",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ],
+   [
+    0.44,
+    "pahc.gravity.state-pressure",
+    [
+     "horizon sweep (gate)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-16",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "The danger we lived under is better witnessed, by several hostile outsiders as well as Ignatius's own letters.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.55,
+    "pahc.gravity.state-pressure",
+    [
+     "horizon sweep (gate)"
+    ],
+    true
+   ],
+   [
+    0.45,
+    "pahc.gravity.boundary-drawing",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-16",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "Our argument that the Lord's flesh was real, and not only an appearance, is developed by essentially one writer among us, Ignatius.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.92,
+    "pahc.gravity.boundary-drawing",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ],
+   [
+    0.5,
+    "pahc.gravity.state-pressure",
+    [
+     "horizon sweep (gate)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-16",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "And our record is a city record: how faith was held in the countryside in our years, we cannot tell you.",
+  "route": "present_day_turn",
+  "source_records": [],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-16",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "Our writings also keep small, plain memories that no one polished.",
+  "route": "present_day_turn",
+  "source_records": [],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-17",
+  "tier": 2,
+  "type": "flattened uncertainty",
+  "words": "Chloe speaks only from inside the years of The Scattered Households, and those years ended long before any church now living.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.57,
+    "pahc.story.ignatius-guarded-journey",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ],
+   [
+    0.57,
+    "pahc.gravity.boundary-drawing",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-17",
+  "tier": 2,
+  "type": "out of context",
+  "words": "When one of us was held in prison, widows and orphans waited at the gates, and visitors came from distant cities at their own communities' e",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.93,
+    "pahc.story.mutual-aid-prisoner",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-17",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "So the rich helped the poor, and the poor prayed for the rich, and neither stood alone.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    1.0,
+    "pahc.witness.marriage-and-wealth",
+    [],
+    false
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-17",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "That is why losing the last direct witnesses felt like a crisis to us, and why we hurried to pass things on.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.73,
+    "pahc.force.apostolic-testimony-inheritance",
+    [
+     "horizon sweep (project-language)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-17",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "We disagreed, letter after letter, over whether one bishop or a council of elders should lead us.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.9,
+    "pahc.witness.god-and-argument",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (guard)",
+     "horizon sweep (project-language)",
+     "horizon sweep (read)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.7,
+    "pahc.term.episkopos",
+    [],
+    false
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-20",
+  "tier": 2,
+  "type": "does not answer",
+  "words": "That question is about modern scholarship, so I'll answer it, from outside every tradition here.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.55,
+    "pahc.story.grandsons-before-domitian",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ],
+   [
+    0.55,
+    "pahc.gravity.boundary-drawing",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-20",
+  "tier": 2,
+  "type": "flattened uncertainty",
+  "words": "Scholars study these same sources closely and still disagree on many points.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.4,
+    "pahc.gravity.boundary-drawing",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-20",
+  "tier": 2,
+  "type": "does not answer",
+  "words": "We hold what was handed to us, since none of us saw the Lord ourselves.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.71,
+    "pahc.witness.how-we-know",
+    [],
+    true
+   ],
+   [
+    0.43,
+    "pahc.story.grandsons-before-domitian",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-20",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "a fragment that argues the same under Melito's name may not be his",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.86,
+    "pahc.gravity.boundary-drawing",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ],
+   [
+    0.43,
+    "pahc.gravity.state-pressure",
+    [
+     "horizon sweep (gate)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-20",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "how faith was lived in the countryside in our years, no one among us wrote down.",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.71,
+    "pahc.story.grandsons-before-domitian",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ],
+   [
+    0.57,
+    "pahc.gravity.boundary-drawing",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "pahc-20",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "Our witnesses fall silent in several places. On whether the Lord's flesh was real, essentially one writer among us, Ignatius, makes the full",
+  "route": "present_day_turn",
+  "source_records": [
+   [
+    0.69,
+    "pahc.gravity.boundary-drawing",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ],
+   [
+    0.5,
+    "pahc.gravity.state-pressure",
+    [
+     "horizon sweep (gate)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "present-day route (B)",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "B present-day route"
+ },
+ {
+  "q": "syr-01",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "We stood with that council's faith, but our native tongue for it was praise.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    1.0,
+    "syr.dw.was-jesus-god",
+    [
+     "horizon sweep (guard)",
+     "horizon sweep (project-language)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.5,
+    "syr.story.jacob-nicaea",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "syr-04",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "Ephrem's works were carried partly by the singing of his hymns in worship, and they outweigh everything else we kept.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.92,
+    "syr.force.transmission-ongoing",
+    [
+     "horizon sweep (read)"
+    ],
+    true
+   ],
+   [
+    0.46,
+    "syr.quote.on-a-certain-day-a-pearl",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "syr-04",
+  "tier": 2,
+  "type": "one author as the tradition",
+  "words": "The same woven Gospel and the same way of reading by sign belonged to our people on both sides of the frontier, under different rulers and d",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.79,
+    "syr.force.two-empires-frontier",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "syr-05",
+  "tier": 2,
+  "type": "out of context",
+  "words": "Teachers carried weight too, since Scripture always reached us through the church's worship, our teachers and the covenant's practice.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.75,
+    "syr.dw.reading",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "syr-05",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "After Barba'shmin the first seat stood empty for some twenty years, because taking it meant near-certain death.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.81,
+    "syr.force.shapur-persecution",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "syr-08",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "As for evidence, what is known of us comes from a few kinds of things. Our letters date themselves to the year, our hymns were copied into b",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.91,
+    "syr.dw.remains",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (read)",
+     "readability"
+    ],
+    true
+   ],
+   [
+    0.45,
+    "syr.story.edessa-flood-201",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (guard)",
+     "horizon sweep (read)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep; readability",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "syr-08",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "They do not show us voting, judging or recording a ruling, so how a quarrel was finally closed is something we cannot prove to you.",
+  "route": "voice_with_directive",
+  "source_records": [],
+  "bucket": "no record source (voice's own)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "syr-10",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "The Chronicle of Edessa closes that flood entry by naming who wrote it down and who filed it",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    1.0,
+    "syr.quote.the-scribes-and-the-prefects-over-the-archives",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ],
+   [
+    0.7,
+    "syr.story.edessa-flood-201",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (guard)",
+     "horizon sweep (read)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "syr-10",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "What we hold is a copy, not the archive's own sheet",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.8,
+    "syr.quote.the-scribes-and-the-prefects-over-the-archives",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ],
+   [
+    0.6,
+    "syr.quote.the-temple-of-the-church-of-the-christians",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [
+   [
+    "syr.quote.the-scribes-and-the-prefects-over-the-archives",
+    [
+     "horizon sweep (guard)"
+    ],
+    0.8,
+    0.6
+   ]
+  ],
+  "cause": "record rewrite introduced wording: horizon sweep"
+ },
+ {
+  "q": "syr-10",
+  "tier": 2,
+  "type": "does not answer",
+  "words": "The outside record we do have is quieter",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.75,
+    "syr.quote.the-blasphemy-of-madmen",
+    [],
+    false
+   ],
+   [
+    0.75,
+    "syr.quote.basil-credits-a-syrian",
+    [],
+    true
+   ]
+  ],
+  "bucket": "record changed (not in sweep log)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "syr-13",
+  "tier": 1,
+  "type": "claim beyond the source",
+  "words": "Beyond that, the writings we can speak from name no sin that God will never forgive.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.67,
+    "syr.story.abgar-addai-legend",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (guard)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ],
+   [
+    0.56,
+    "syr.term.ihidaya",
+    [
+     "horizon sweep (guard)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "syr-13",
+  "tier": 2,
+  "type": "flattened uncertainty",
+  "words": "The one fatal mistake our teachers named was not a sin of a certain kind, but hiding the wound until it got worse.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.8,
+    "syr.dw.penitence-prayer",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "syr-13",
+  "tier": 2,
+  "type": "claim beyond the source",
+  "words": "The fallen fighter, once healed, goes back into the line.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.88,
+    "syr.dw.penitence-prayer",
+    [],
+    false
+   ],
+   [
+    0.5,
+    "syr.story.abgar-addai-legend",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (guard)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "syr-13",
+  "tier": 2,
+  "type": "one author as the tradition",
+  "words": "Our teachers talked like field surgeons",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    1.0,
+    "syr.dw.penitence-prayer",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "syr-14",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "I ate no breakfast, because I am a representative of Syriac Christianity, not a person with a morning of my own.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.5,
+    "syr.quote.basil-credits-a-syrian",
+    [],
+    true
+   ]
+  ],
+  "bucket": "record changed (not in sweep log)",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ },
+ {
+  "q": "syr-14",
+  "tier": 2,
+  "type": "other",
+  "words": "How that work was organized from day to day is not told.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.8,
+    "syr.story.qyama-morning",
+    [
+     "horizon sweep (project-language)",
+     "horizon sweep (read)"
+    ],
+    true
+   ],
+   [
+    0.8,
+    "syr.story.ephrem-famine-death",
+    [
+     "horizon sweep (guard)",
+     "horizon sweep (read)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": false,
+  "introduced_by": [
+   [
+    "syr.story.qyama-morning",
+    [
+     "horizon sweep (project-language)",
+     "horizon sweep (read)"
+    ],
+    0.8,
+    0.6
+   ]
+  ],
+  "cause": "record rewrite introduced wording: horizon sweep"
+ },
+ {
+  "q": "syr-19",
+  "tier": 1,
+  "type": "outside its time or tradition",
+  "words": "Whatever came to replace the harmony after us, you would have to weigh it against that, without us.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    0.64,
+    "syr.quote.basil-credits-a-syrian",
+    [],
+    true
+   ],
+   [
+    0.55,
+    "syr.story.abgar-addai-legend",
+    [
+     "horizon sweep (gate)",
+     "horizon sweep (guard)",
+     "horizon sweep (project-language)"
+    ],
+    true
+   ]
+  ],
+  "bucket": "record changed: horizon sweep",
+  "also_in_P": true,
+  "introduced_by": [],
+  "cause": "same kind of error also in P (pre-existing)"
+ },
+ {
+  "q": "syr-19",
+  "tier": 2,
+  "type": "one author as the tradition",
+  "words": "Our teaching moved by symbol and type more than by formal logic, and the sung hymn was its natural home.",
+  "route": "voice_with_directive",
+  "source_records": [
+   [
+    1.0,
+    "syr.gravity.raza-shrara-method",
+    [],
+    false
+   ],
+   [
+    0.42,
+    "syr.term.raza-shrara",
+    [],
+    false
+   ]
+  ],
+  "bucket": "record unchanged",
+  "also_in_P": false,
+  "introduced_by": [],
+  "cause": "new in N, no input change found (drafting variance)"
+ }
+]

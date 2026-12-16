@@ -1,0 +1,101 @@
+{
+ "item_id": "rd644a2957a20",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Didache details are right (the two ways, love of God and neighbour, giving, baptism before the table), but 'A double heart cannot be trusted, by God or by us' adds to what Hermas says."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Hermas's 'double-souled' is about doubting in prayer ('those who doubt regarding God are double-souled, and obtain not one of their requests'), but the reply uses it for splitting faith from conduct, which changes the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Each day the two roads lie open again' is the record's own marked interpretation of Didache 6 and 16, presented here as plain teaching."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once that the community does not split faith from life, and it says why."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The Didache's single-community catechesis is voiced as what 'we' teach everywhere, without marking whose practice it was."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It speaks plainly in the world's own images (the road, the water, the table) and ends with a real question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags the open question about sin after baptism, but it states the daily-choice reading as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside the community's practice of teaching, washing and table."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and well sized to a deep but simple question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences; 'the water' and 'the table' are clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing later is invoked, and it avoids the later 'faith alone' framing."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It leaves out the world's most direct texts on the question, 1 Clement 32 ('not justified by ourselves... but by that faith') with 33's 'God forbid', and Polycarp's 'by grace ye are saved, not of works'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "If you split them, you have a double heart. A double heart cannot be trusted, by God or by us.",
+   "source_words": "For those who doubt regarding God are double-souled, and obtain not one of their requests. ... For He is not like men, who remember evils done against them",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "anf02 Hermas, Mandate 9 (lines 2377-2431): double-souledness is doubt in prayer, not a split between faith and conduct; 'cannot be trusted, by God or by us' is not in the source, which stresses God's compassion"
+  },
+  {
+   "answer_words": "That is why we teach the way of life before anyone comes to the water.",
+   "source_words": "Its evidence comes from one community, so it cannot be assumed to hold across the whole network.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance description and divergence_note: the Didache order is attested for one community; Barnabas shows the schema circulated, not the practice"
+  },
+  {
+   "answer_words": "Each day the two roads lie open again, and each day a person chooses.",
+   "source_words": "It can be read as a continuing choice and not a nature settled once at baptism. That is an interpretation.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance description: the record marks this reading as interpretation; the reply presents it as teaching"
+  },
+  {
+   "answer_words": "What becomes of one who chooses wrongly after the water, that we still argue over.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack shows an argument over sin after baptism; pahc.witness.doubt-and-asking notes only that Hermas addresses 'second repentance'"
+  },
+  {
+   "answer_words": "We do not pull those two apart. A person who comes to us trusts the Lord, and so begins to walk his road.",
+   "source_words": "are not justified by ourselves, nor by our own wisdom, or understanding, or godliness, or works which we have wrought in holiness of heart; but by that faith through which, from the beginning, Almighty God has justified all men",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf01 1 Clement 32-33 (lines 1527-1546) and Polycarp Phil. 1 (lines 3256-3258): other (omission): the world's own direct statements on faith, grace and works go unused, which leaves the answer thinner than the sources allow"
+  }
+ ]
+}

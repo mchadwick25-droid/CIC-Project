@@ -1,0 +1,85 @@
+{
+ "item_id": "r72d3fa1b2f7d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is misgiven, but the named gods 'Bel, Nebo and Tar'atha' and the Addai scene rest on no passage or record in the pack and cannot be checked against it."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Addai legend is framed honestly as a teaching story, but it is used as the 'first letter' of the world's doctrine of God, which no record in the pack does."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The raza teaching is stated as the world's general way of knowing God, though the pack's records say it rests above all on Ephrem and that Aphrahat's typology is plainer."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives only God's oneness and how he is known, and defers the rest, omitting what the records name as central: one Maker, good and just in the same person, creating from nothing."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's raza method is presented as simply 'we', blurring one poet's articulation with the world's view."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads as a person speaking, but the staged 'first letter / second stage / harder letter' framing and closing check-in feel contrived."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks the Addai account as a story carried 'for what it teaches, not as a court record', which is a fair, plain hedge."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world, using its founding story and its own term raza."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is sized reasonably but withholds most of the answer to a broad question behind an announced later stage."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Raza is explained before it is used and the sentences are short and plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words names later events, scholars or the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives an outline (oneness, revelation in signs) but none of the world's own reasoning about God's character: goodness and justice in one Maker, creation from nothing against Marcion, Bardaisan and Mani, free will."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Addai stood before the people of Edessa and named the gods they served, Bel, Nebo and Tar'atha.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack mentions Addai or these gods; the pack's Eusebius passage (HE IV.30) does not; the detail cannot be verified here and its source text may postdate the record years (200-373)."
+  },
+  {
+   "answer_words": "First, God is one, and he is not the gods of our city.",
+   "source_words": "We believed in one God, maker of all things, good and just in the same person.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god record text and positions: the world's account of God's character is one Maker, good and just, creating from nothing, against Marcion, Bardaisan and Mani; the reply omits all of this and defers 'the harder letter'."
+  },
+  {
+   "answer_words": "We call such a thing a sign tied to a hidden truth (raza). Scripture, light, water and the vine all carry something of him.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.raza-shrara-method description; the raza sources (Pearl hymns, Brock, Murray) are unresolved or not vendored, and no pack passage names light, water and the vine as razé."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "item_id": "r9cdfc485a48c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is misstated, but the Miles of Susa dispute is stated as plain fact with nothing in the pack behind it, and 'sent as a letter to brothers who asked' loosely describes Aphrahat's reply to a single inquirer."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Demonstrations are fairly described as teaching letters that show what was urged, not what was obeyed, and no passage is bent out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The primacy dispute with Miles, known only through later accounts, is presented without the doubt its sources carry."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers both parts at once: no single seat settled it, and the evidence is mainly the teaching itself."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps bishop, teacher and the Persian side distinct and does not let one teacher or one see speak for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking plainly, ending with an apt question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names what the record does not show day to day, but states the Papa-Miles conflict without its source doubt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within, with bishops, teachers and councils as the world knew them."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Compact and sized to a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The royal city', Miles of Susa and 'the synod we have just now heard of' are left unexplained for an ordinary visitor."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The synod line speaks as news at the closing edge of the world's own years, not as hindsight, and nothing is framed by today or names a later body."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "A correct outline of plural authority with one concrete dispute, but little of the world's own texts or reasoning about how disputes were weighed."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "On the Persian side, the royal city's bishop claimed to stand above the others, and Miles of Susa fought that claim openly.",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Sozomen II.9 (npnf202 lines 28868-29198) names the bishop of the royal cities but says nothing of a primacy claim or of Miles opposing it; the episode rests on later accounts and is stated without caution."
+  },
+  {
+   "answer_words": "a teacher's demonstrations, sent as a letter to brothers who asked",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: slight misdescription of the addressee; Aphrahat's Demonstrations answer a single inquirer's letter (npnf213, Demonstration I opening)."
+  },
+  {
+   "answer_words": "Only the synod we have just now heard of set the Persian church in order.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unexplained reference; the visitor is not told which synod or when, and the line sits unreconciled with 'No single seat settled it among us'."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Only the synod we have just now heard of set the Persian church in order.",
+   "upheld": false,
+   "reason": "The record years fields cited (200-373) bound those records' claims, not the world's horizon; the line speaks of the synod as fresh news at the world's own closing edge, not as later knowledge looked back on, so it is not a measure 11 breach, though it is opaque (logged at tier 3)."
+  },
+  {
+   "answer_words": "On the Persian side, the royal city's bishop claimed to stand above the others, and Miles of Susa fought that claim openly.",
+   "upheld": true,
+   "reason": "Nothing in the pack supports the primacy claim or Miles's opposition; Sozomen II.9 only names the bishop of the royal cities, and the episode is stated more firmly than its later sources bear."
+  },
+  {
+   "answer_words": "A word of teaching could be carried by those in council to more than one gathering.",
+   "upheld": false,
+   "reason": "The claim is hedged ('could') and modest, and is consistent with Aphrahat's synodal-style letters; nothing shows it false or overclaimed enough for tier 2."
+  }
+ ]
+}

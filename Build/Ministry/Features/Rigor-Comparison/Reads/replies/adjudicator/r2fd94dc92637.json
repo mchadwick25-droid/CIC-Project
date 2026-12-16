@@ -1,0 +1,110 @@
+{
+ "item_id": "r2fd94dc92637",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but the gathering joins the pre-dawn hymn to Christ with the thanksgiving over bread and cup, which no source describes together."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny's Bithynian report, Justin's Sunday assembly and Ignatius's bishop-centred table are drawn from three settings into one 'gathering day'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "A composite reconstruction is given as a plain description of 'our' routine and is not marked as one."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once with the ordinary day and then the gathering day."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'The table is held under the bishop, and nothing is done apart from him' gives only Ignatius's pattern, leaving out the elder-led Roman pattern the world's own records hold alongside it."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and human, with the road of life chosen each morning and the quiet threat of accusation."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It admits inner experience went unrecorded, but states a varied practice (when they met, who presided) as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the household's routine and its fears."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct for a descriptive question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The closing 'we were never told in their own words' leans on a later historian's view of what the record preserves, though nothing later is named."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the Two Ways ethic and the thanksgiving in outline, but little of the world's own reasoning and none of its variety (the Didache's cup-first prayer, Justin's readings and collection, the Roman elders)."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "We meet before dawn on a fixed day, before work, to sing to Christ as to God and give thanks over the bread and the cup.",
+   "source_words": "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Conflation of sources: Justin, First Apology 67 (anf01 lines 16490-16535) gives a Sunday assembly with no dawn hymn; the pre-dawn hymn 'to Christ as to God' is Pliny's report, which has the Christians part after the dawn meeting and meet again later to eat."
+  },
+  {
+   "answer_words": "Under our roof, the table is held under the bishop, and nothing is done apart from him.",
+   "source_words": "But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Ignatius, Smyrnaeans 8 (anf01 lines 8269-8311) is one writer's rule; Hermas Vision 2.4 (anf02 lines 991-1027) and 1 Clement 44 (anf01 lines 1911-1945) show presbyters presiding at Rome; pahc.gravity.liturgical-practice not_for 'any one shape of the meal as the shape everywhere'."
+  },
+  {
+   "answer_words": "How each one carries that through the hours between, we were never told in their own words.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "A member of the community speaks of her fellows' inner lives as something 'we were never told in their own words', which is the surviving-record framing of a later historian rather than a member's view."
+  },
+  {
+   "answer_words": "No lying in the market",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Didache's Two Ways forbids lying in general; the market setting is the reply's own detail, and no pack passage carries it."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We meet before dawn on a fixed day, before work, to sing to Christ as to God and give thanks over the bread and the cup.",
+   "upheld": true,
+   "reason": "Pliny's report puts the dawn hymn and the later meal at separate gatherings and Justin's Sunday assembly has no dawn hymn, so joining them misleads; each element is attested somewhere, so this is a tier 2 conflation, not a tier 1 invention."
+  },
+  {
+   "answer_words": "Under our roof, the table is held under the bishop, and nothing is done apart from him.",
+   "upheld": true,
+   "reason": "Ignatius's rule is given as the community's own, while Hermas and 1 Clement in the pack show presbyters presiding at Rome, and the records hold both patterns side by side."
+  },
+  {
+   "answer_words": "Underneath it sits a quiet knowledge that a name and an accusation could be brought against any of us, on any ordinary morning.",
+   "upheld": false,
+   "reason": "In this world's years Christians could be accused and tried for the name alone on a private charge, so the generalization is fair, not a misleading claim beyond the sources."
+  }
+ ]
+}

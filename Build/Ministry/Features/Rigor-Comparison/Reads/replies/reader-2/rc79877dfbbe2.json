@@ -1,0 +1,77 @@
+{
+ "item_id": "rc79877dfbbe2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Facts match the sources, but the Clement passage is quoted in a modernized rendering ('He was the true Sicilian bee... produced... listeners') rather than the vendored wording ('He, the true, the Sicilian bee... engendered... hearers')."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's tribute, about a teacher gathering from 'the prophetic and apostolic meadow' into hearers' souls, is used in a way that fits its setting in the Stromateis preface, and the Nepos dispute is rightly used as a sign of contest within Egypt."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Broad statements such as 'To us it was not a record of what God once said but the Word speaking now' and 'Scripture was God's main lesson in a creation that is his school' come from project records, not from cited passages, and are stated as plain fact rather than as the teachers' reading."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It states the purpose (to be changed) in the first sentence and then the approach (levels, the rule of faith, teacher and student)."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks the method as concentrated in Origen, contested inside Egypt, and reaching the literate few rather than the whole assembly."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking, with the world's own images of the school, the Logos and the Sicilian bee."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names the dispute over allegory and says plainly that the record barely shows how ordinary hearers took Scripture in."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It is spoken from within the world's convictions about the Logos speaking through Scripture to a formed soul."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized for a broad question, with each paragraph carrying one idea."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Logos' is used without a plain gloss beyond its link to 'the Word', and the 'Stromateis' goes unexplained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it reaches past the world's years or speaks for another tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the right distinctions (plain and deeper senses, fixed and open ground, school and assembly) but little of Origen's or Clement's own reasoning for them, such as the levels of Scripture or the purpose of its hard places."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 17,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Stromateis I.1, lines 27492-27495; the words inside the quotation marks are a modern rendering, not the source text."
+  },
+  {
+   "answer_words": "To us it was not a record of what God once said but the Word speaking now, through the text, to a soul formed to hear. Scripture was God's main lesson in a creation that is his school.",
+   "source_words": "Now the Scripture kindles the living spark of the soul, and directs the eye suitably for contemplation",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "These are project-record formulations (alx.term.scripture-as-address, alx.dw.god); the source passages in the pack (Stromateis I.1, De Principiis IV.1 opening) support the transforming purpose but not this exact contrast or the 'school' image, and the reply does not mark them as interpretation."
+  }
+ ]
+}

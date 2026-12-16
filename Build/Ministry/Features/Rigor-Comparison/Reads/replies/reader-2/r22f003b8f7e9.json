@@ -1,0 +1,93 @@
+{
+ "item_id": "r22f003b8f7e9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is misgiven, but the household list adds 'sometimes lodgers', which neither the oikos record nor any pack passage supplies."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's teaching on prayer through the whole of life and the household as place of formation are used in their own sense."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Most believers were formed there, not in a school' is stated as fact, though the record itself says how far household formation reached non-readers is not attested and the Paedagogus passage is unresolved."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the day's fixed points in the first sentence and says plainly what cannot be reconstructed."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Clement's instruction to literate householders is presented as the shape of every believer's day, with no mark that this is one author addressing one stratum."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with a concrete closing question."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that the hour-by-hour shape and the experience of slave, wife and child are not recorded and will not be invented."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's convictions about household, table and teaching."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to the question, four short paragraphs."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The parenthetical '(Divine Pedagogy)' is a label dropped in without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The capitalized gloss '(Divine Pedagogy)' reads as an outside analytic label rather than the world's own speech."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline (prayer, Scripture, weekly table, household) but little of Clement's own reasoning, such as holding festival in the whole of life while farming and sailing."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "dependent relatives, sometimes lodgers",
+   "source_words": "the householder, spouse, children, enslaved and freed persons, dependents",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.oikos, senses.informational; no pack passage mentions lodgers."
+  },
+  {
+   "answer_words": "Most believers were formed there, not in a school.",
+   "source_words": "How far it reached those who could not read is not attested.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.oikos, senses.translational; Paedagogus II-III passage unresolved; alx.core.alexandria cautions on stratum bias."
+  },
+  {
+   "answer_words": "one day in seven, the whole community gathered at the table for the bread and the cup",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage attests a weekly gathering of the whole community; Clement Strom. VII.7 (anf02 50695ff) stresses honouring God 'not on special days'."
+  },
+  {
+   "answer_words": "every ordinary hour belonged to God's ongoing teaching (Divine Pedagogy)",
+   "source_words": "Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ).",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Clement, Paedagogus I.1 (anf02 18661-18731) names the Word as Instructor; the capitalized parenthetical label is an outside analytic term, not the world's own wording."
+  }
+ ]
+}

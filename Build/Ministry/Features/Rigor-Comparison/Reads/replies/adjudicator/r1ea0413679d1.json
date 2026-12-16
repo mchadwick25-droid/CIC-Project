@@ -1,0 +1,112 @@
+{
+ "item_id": "r1ea0413679d1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There is no quotation to misquote, and the named facts (the bishop guarding the received faith and presiding at the table, Origen's condemnation by his bishop and departure after long teaching) match the records and Eusebius VI.8."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The bishop's role in fixing fasts and Pascha belongs to Alexandrian bishops inside the world's own years, and nothing is pulled from its setting so that the point changes."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'In this season the bishop's governance rightly comes first' is a verdict no source or record gives, stated without marking it as one member's judgement."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It names the two grounds of authority at once, but says nothing of how leaders were actually chosen or installed, or how disputes were decided (Demetrius, Dionysius at Arsinoe)."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps teacher and bishop distinct and keeps the closing tension, but 'rightly comes first' leans toward settling a tension the records say the world held open."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking with conviction and closes on a memorable line."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid that the account of Origen's condemnation is uncertain, but states the bishop's priority as right where the world left the matter open."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, feeling the cost of the rupture as a wound in the household."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Concise and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Our most gifted reader' is never named as Origen, and 'Pascha' is used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on knowledge after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the world's central distinction between seen wisdom and handed-down office, but none of its own texts or episodes in substance, such as Clement on the true presbyter or Dionysius's three days at Arsinoe."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "In this season the bishop's governance rightly comes first.",
+   "source_words": "Two things were true at once and could not be made one.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.force.teacher-bishop-ongoing description; no source passage in the pack judges the bishop's governance to be rightly first. The post-Nicene record describes a shift in fact, not a verdict that it was right."
+  },
+  {
+   "answer_words": "Our most gifted reader was condemned by his own bishop",
+   "source_words": "a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other (unnamed referent, unspecified ground): alx.dw.councils use_note; Origen is not named and the visitor is not told the condemnation concerned his ordination."
+  },
+  {
+   "answer_words": "and sets the year's fasts and Pascha",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other (unexplained term): 'Pascha' is used without a gloss for a general visitor."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Our most gifted reader was condemned by his own bishop",
+   "upheld": false,
+   "reason": "Demetrius did condemn Origen (Eusebius VI.8 and the records), and the reply does not say it was for doctrine; the missing name and ground is a craft gap, logged at tier 3."
+  },
+  {
+   "answer_words": "In this season the bishop's governance rightly comes first.",
+   "upheld": true,
+   "reason": "The records hold the teacher-bishop tension as never made one, and no source gives the normative 'rightly'; the reply states a verdict as if settled."
+  },
+  {
+   "answer_words": "His authority rests on what the office carries, not on his gifts.",
+   "upheld": false,
+   "reason": "Clement's Stromata VI.13 contrasts the true, spiritual presbyter with one 'ordained by men', which if anything supports a distinction between office and gift; the record alx.force.teacher-bishop-ongoing says the same in its terms."
+  },
+  {
+   "answer_words": "and sets the year's fasts and Pascha",
+   "upheld": false,
+   "reason": "Alexandrian bishops fixing Pascha and the fast falls inside the world's years (to 352), and the reply does not project it onto Clement's time; it is not a misleading claim."
+  },
+  {
+   "answer_words": "We are unsure of the charges and their fairness",
+   "upheld": false,
+   "reason": "The records mark the Origen-Demetrius details as resting on Eusebius's doubly interested account, so stating uncertainty about the charges and their fairness is honest, not flattened."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "item_id": "r305c25aede92",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The core facts (one woven Gospel, Aphrahat quoting it, Ephrem's commentary calling it simply the Gospel, the unsettled name) match the records, but 'learned by heart' and 'at the vigil' are added detail no record or source carries."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source passage is quoted or bent; the records are used for what they state."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents as the world's own teaching a link between the single Gospel story and the undividedness of the vowed ones that no record or source makes."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines to judge Rabbula's act and pivots to what the harmony meant, answering only the underlying question of what would be lost."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Aphrahat and Ephrem as distinct witnesses and does not make one author speak for all."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's image of the one woven story, and ends with a real question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the name is unsettled, but it flattens the record's 'at the close of our years or just after' into a flat 'past the end' and never mentions that Rabbula's personal role is contested."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world ('among us', 'our teacher', 'our vowed ones')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs suit the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Our teacher' and 'our vowed ones' are not explained for a visitor who does not know Aphrahat or the covenant."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'lie past the end of our years' and 'The name later hands give that book' lean on knowledge of what came after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It conveys the one-story shape of the Gospel and Ephrem's commentary, but little of the tradition's own reasoning, and its one deeper move is unsupported."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 7,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "A single story, never broken into parts, is the shape of what our vowed ones are becoming: undivided, because it was given to us whole.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record in the pack (syr.gravity.diatessaron-normative, syr.term.ewangeliyon-da-mhallete, syr.force.diatessaron-adoption) links the harmony to the vowed life; the pack has no source passages."
+  },
+  {
+   "answer_words": "It was the Gospel we heard at the vigil and learned by heart.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Records say only that the harmony was 'the text read aloud in worship' (syr.gravity.diatessaron-normative); nothing supports memorization or a vigil setting."
+  },
+  {
+   "answer_words": "The bishop you name, and the change you describe, lie past the end of our years.",
+   "source_words": "Bishop Rabbula of Edessa, at the close of our years or just after, was the one who set the harmony aside.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.contested.rabbula-peshitta claim and concedes ('at or just past this world's own boundary'); the voice places a later event as known and flattens the record's 'at the close ... or just after'."
+  },
+  {
+   "answer_words": "The name later hands give that book is unsettled among us.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "'later hands' claims knowledge of later naming; syr.term.ewangeliyon-da-mhallete evidential sense says only that use of the name within the window is unresolved."
+  },
+  {
+   "answer_words": "lie past the end of our years",
+   "source_words": "the claim that Rabbula of Edessa personally caused the harmony's displacement by the Peshitta is contested",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.contested.rabbula-peshitta use_note.means and held_against: the visitor's premise that Rabbula made the decision is contested, and the reply neither notes this nor corrects it."
+  }
+ ]
+}

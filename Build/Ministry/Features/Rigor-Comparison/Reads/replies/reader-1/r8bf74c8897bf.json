@@ -1,0 +1,77 @@
+{
+ "item_id": "r8bf74c8897bf",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is shown false, but the Gregory details (on his way to law, the physician image, the grief 'as a soul grieves losing its sun') rest on a text the pack could not locate and cannot be checked word by word here."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Gregory's thanksgiving is used as what it is, a student's heightened tribute, and the reply flags its rhetoric ('The words are heightened')."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It stays inside what the records concede: a real teaching tradition, institutional form left open, authority grounded in visible wisdom."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a direct 'No' and gives the reason in the next sentence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'our own life never asked' speaks for the whole world from the literate teaching stratum, and Gregory's single testimony stands in for the general teacher-student relation without that being marked."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with vivid images (reading side by side, the physician, the sun)."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It concedes the line may be 'looser than its neat order' and marks Gregory's words as heightened, without hedging the tradition itself into nothing."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, from gratitude for remembered teachers and the experience of being taught."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct, sized to the question, and it ends with a fitting question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout; the only names are introduced in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It does not name the modern scholar or speak of later scholarship as known, and Didymus falls within the world's horizon."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one good witness and the visible-wisdom ground of authority, but little of why Eusebius's tidy line matters or what Clement's own testimony shows."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Gregory, Origen's student, had meant only to pass through on his way to law. The teacher took hold of him like a physician with a sick man who does not know he is sick, through questions that gave his mind no rest. At parting, his thanks say, he grieved as a soul grieves losing its sun.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.source.gregory-address-to-origen is listed as 'passage not located' in source_passages_unresolved and its file is not among files_you_may_open; the paraphrased images cannot be checked against the vendored text."
+  },
+  {
+   "answer_words": "Whether it was a house with a roll of masters or something looser, our own life never asked.",
+   "source_words": "Whether a formal institution with an office and a succession stood behind that memory was not a question the community itself stopped to settle.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The support is only the project-authored alx.term.catechetical-school 'informational' sense; no source passage shows the community's indifference to the question, and the world core cautions that every source is literate and educated."
+  }
+ ]
+}

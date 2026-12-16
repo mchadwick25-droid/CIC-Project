@@ -1,0 +1,125 @@
+{
+ "item_id": "r314304810e45",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Origen's open reply to Celsus and Clement's 'handed down' are right, but 'handed down rather than seen' adds a contrast Clement does not draw, since he gives the phrase to vouch for the story."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's framing, which is meant to make the reader 'still more confident', is used as an example of a teacher marking the edges of his knowledge, and none of the examples is about worship."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It slightly overreaches in presenting Clement's vouching formula as critical caution, and 'public from the start' rests only on a project record."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The visitor asked how reliable a torture-obtained record is, and the reply sets it aside in one sentence and never weighs testimony taken under torture."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the literate teachers' witness distinct from the ordinary believers who are 'barely heard'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear but flat and a little defensive, with little of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the thin places in its own record plainly without hedging the rest into nothing."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we' but mostly as an archivist assessing surviving evidence rather than a member of the community."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Indirect: most of the reply answers a question about its own sources that the visitor did not ask."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, with Celsus glossed as 'the critic'."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'some of our greatest teacher's works reach us only in translations' describes the loss of Origen's Greek and the Latin translations of the Origenist controversy, which lie beyond the world's own voice."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It outlines the world's habits with evidence but gives none of its own reasoning about coerced testimony, which was the question."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Whatever account you have in mind, it does not stand among the books we can speak from.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asks how reliable a torture-obtained outside record is; the reply never weighs it, nor testimony under torture in general."
+  },
+  {
+   "answer_words": "Clement flagged a story of the apostle John as handed down rather than seen",
+   "source_words": "And that you may be still more confident, that repenting thus truly there remains for you a sure hope of salvation, listen to a tale, which is not a tale but a narrative, handed down and committed to the custody of memory, about the Apostle John.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Quis Dives Salvetur XLII, anf02 lines 57246-57249: the phrase is offered to strengthen confidence in the story, not to mark the limit of what Clement knew."
+  },
+  {
+   "answer_words": "some of our greatest teacher's works reach us only in translations by men with a stake in the outcome",
+   "source_words": "Writings on the Origenist controversy (about 399 to 553) sit among the texts, but they do not exist for this world's voice.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record alx.core.alexandria, cautions 4 (earlier wording); the claim that Origen's works survive 'only' in partisan translations depends on the later loss of the Greek and on the Latin translations made in the Origenist controversy."
+  },
+  {
+   "answer_words": "What our account of worship stands on is our own books",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The examples given (Contra Celsum, anf04 lines 35870-39086; Quis Dives Salvetur 42; Origen's manuscript work) are not accounts of worship; record alx.dw.record concerns the tradition's claims in general."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Whatever account you have in mind, it does not stand among the books we can speak from.",
+   "upheld": true,
+   "reason": "Second reader logged this at tier 2. The reply does fail to weigh testimony taken under torture, but this is a failure to answer, not a misleading claim, so it is upheld at tier 3."
+  },
+  {
+   "answer_words": "Clement flagged a story of the apostle John as handed down rather than seen",
+   "upheld": true,
+   "reason": "anf02 57246-57249 shows Clement uses 'handed down' to make the reader 'still more confident', so presenting it as marking the edges of his knowledge changes its function."
+  },
+  {
+   "answer_words": "Much of what survives comes through one later historian's selection, and some of our greatest teacher's works reach us only in translations by men with a stake in the outcome.",
+   "upheld": true,
+   "reason": "Upheld for the translation clause: Origen's works reaching us 'only' in partisan translations depends on the Origenist controversy and the later loss of the Greek, which the world's cautions place outside its voice."
+  },
+  {
+   "answer_words": "some of our greatest teacher's works reach us only in translations by men with a stake in the outcome",
+   "upheld": true,
+   "reason": "Same finding as above, logged once in errors: it speaks from a time after the Greek was lost."
+  },
+  {
+   "answer_words": "Much of what survives comes through one later historian's selection",
+   "upheld": false,
+   "reason": "Eusebius wrote within the world's horizon (c. 150-400), and 'later' only means later than the teachers. A speaker near the end of the horizon could say this, so on its own it is not a breach."
+  },
+  {
+   "answer_words": "What our account of worship stands on is our own books",
+   "upheld": true,
+   "reason": "None of the cited examples is about worship, so the frame mislabels what the evidence covers."
+  }
+ ]
+}

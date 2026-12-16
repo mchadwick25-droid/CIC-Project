@@ -1,0 +1,85 @@
+{
+ "item_id": "rfaa0c0d52255",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Trallians 9 rendering follows the source clause by clause (and correctly drops the bracketed 'truly' before 'died'), and the Didache cup prayer matches chapter 9.2."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Trallians 9 is correctly placed as Ignatius answering those who said Christ only seemed to suffer (Trallians 10), and the Didache prayer is used as a thanksgiving prayer."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'None of us whose writing survives explained how calling Jesus God fits with calling the Father God' overreaches, since Justin, a voice inside this world, does try to set out the Son's relation to the Father."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: a real man of flesh, and our God."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names Ignatius and keeps his views separate, but 'To us Jesus was a real man of flesh... and he was our God' and the Didache's 'we thanked' blur one writer's or one handbook's words into the whole community's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a believer speaking, carried by the world's own words and images (the holy vine of David)."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that calling Jesus God was worship, not a worked-out doctrine."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, quoting its own teacher and its own table prayer."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The long block quotation makes it a little heavy for a request to describe Jesus 'in your own words'."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Clear modern English, with eucharistia glossed as 'the thanksgiving'."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own argument (the repeated 'truly' against those who said he only seemed to suffer), its confession and its prayer text."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 8,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "None of us whose writing survives explained how calling Jesus God fits with calling the Father God, when God is one.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Not covered by the pack's passages (the record's Ignatius locus did not resolve); Justin, one of this world's voices, gives an account of the Son as God in second place after the Father (First Apology 13, 63), which this sentence passes over."
+  },
+  {
+   "answer_words": "To us Jesus was a real man of flesh, not one who only seemed to be, and he was our God.",
+   "source_words": "the emphatic, repeated 'truly' language is Strand A's own polemical register (Ignatius, arguing against docetic teaching) rather than a formula shared network-wide",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.witness.who-was-jesus divergence_note; the 'our God' naming is Ignatius's (pahc.witness.jesus-as-god), not shown for the other strands."
+  },
+  {
+   "answer_words": "Some among our neighbors said he only seemed to suffer",
+   "source_words": "But if, as some that are without God, that is, the unbelieving, say, that He only seemed to suffer",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf01 Trallians 10, lines 6671-6673: Ignatius calls the opponents 'without God' and 'unbelieving' teachers, which is more pointed than 'neighbors'."
+  }
+ ]
+}

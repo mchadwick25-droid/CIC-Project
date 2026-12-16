@@ -1,0 +1,85 @@
+{
+ "item_id": "rc7f1536943ff",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Origen and Leonides details match Eusebius's account as the record gives it, and the later torture and imprisonment match Eusebius's report of Origen under Decius; there are no quotations."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Leonides story is used as it works in Eusebius, as the cost of persecution falling on a household."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"When a wave came, it found people where they lived\" overreaches; Dionysius's own letter says the Christians were driven out and pursued, and kept their festival in field, desert, ship, inn and prison."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers \"No\" at once and gives reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It makes one family's experience stand for how persecution met everyone, and leaves out the flight and scattering that the world's own bishop describes."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads naturally, with vivid closing images: no tunnels, only a household and a man in chains."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It hedges the clothes story with \"We are told,\" but the rest leans on Eusebius alone without saying so, and it presents a settled picture where the sources show flight as well."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, as 'our most gifted teacher' and 'among us.'"
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language that any adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one well-chosen story, but not the tradition's own record of persecution, such as Dionysius's letters on flight, exile and worship in scattered places."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "When a wave came, it found people where they lived.",
+   "source_words": "For first they drove us away; and though we were quite alone, and pursued by all, and in the way of being slain, we kept our festival, even at such a time. And every place that had been the scene of some of the successive sufferings which befell any of us, became a seat for our solemn assemblies",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Dionysius, Epistle XII (anf06 lines 11396-11545) and HE VII.22.4 (npnf201 lines 41084-41090: 'field, desert, ship, inn, prison'): persecution also drove believers out and scattered their gatherings, which the reply's picture leaves out"
+  },
+  {
+   "answer_words": "Between them we gathered, prayed and taught, and seekers came to this city to learn and found us. A community in hiding could not have received them.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage speaks to seekers coming to Alexandria; the closing inference is the speaker's argument, not a source claim"
+  },
+  {
+   "answer_words": "As an old man he was bound, tortured and long imprisoned, and did not yield.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Not in the pack; Eusebius HE VI.39 reports it, but alx.core.alexandria cautions that claims resting on Eusebius alone carry lower confidence, and the reply states it flatly"
+  }
+ ]
+}

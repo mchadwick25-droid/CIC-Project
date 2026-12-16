@@ -1,0 +1,128 @@
+{
+ "item_id": "r9f514ee7c16f",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Timothy's rulings are right in substance (npnf214 lines 44111-44129), but the words in quotation marks are the project's modern rendering, not the edition's text."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's account of the advanced believer's prayer and a bishop's clergy rulings from the 380s are used a little loosely as a window on an ordinary member's day."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'They formed people before any school did, and without one' is a project reading given as fact, though the rest stays within the records."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines the day itself and gives only the frame, without the daily detail the Paedagogus it names actually supplies."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It marks Timothy as late and names the silence of women and the unlettered, but gives Clement's account of the advanced believer's prayer as what prayer was 'to us'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening is natural, but the long block of canonical questions makes it stiff and list-like for a question about daily life."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limits on women and the unlettered are plain, but the opening refusal overstates what the sources cannot say about daily life."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It slips into describing 'our record' and its strengths from outside, like a curator of an archive."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Somewhat long and indirect, dominated by a block quotation that adds little to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Catechumen', 'the offering' and 'Pascha' come without being explained first."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Our record is stronger on teaching for daily life in the city, through the second and third books of Clement's Paedagogus' repeats the project's own source assessment."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the frame (sacraments, prayer, fasting, household) but none of the daily detail the sources give, such as Clement on plain eating or praising while working the fields."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 13,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "Our record is stronger on teaching for daily life in the city, through the second and third books of Clement's Paedagogus.",
+   "source_words": "It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria, thinness field: the Representative repeats the project's own description of its evidence base."
+  },
+  {
+   "answer_words": "We cannot hand you one ordinary person's day, hour by hour, because no member of our community left an account of their own day.",
+   "source_words": "Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Stromateis VII.7 (anf02 lines 50695ff.) and Paedagogus II.1 (anf02 lines 21205ff., 'what the man who is called a Christian ought to be during the whole of his life') give daily conduct the reply leaves out."
+  },
+  {
+   "answer_words": "Within that frame came prayer, which to us was converse with God, spoken or silent, the soul turned toward him without distraction.",
+   "source_words": "with much more reason does not he who always holds uninterrupted converse with God by knowledge, life, and thanksgiving",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Stromateis VII.7, anf02 lines 50695-51139, describes the advanced 'Gnostic'; alx.term.prayer says the account 'rests on Clement alone'."
+  },
+  {
+   "answer_words": "They formed people before any school did, and without one.",
+   "source_words": "Sacraments and shared life form people. They do so before any school, and without one.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The wording comes from the project record alx.force.apostolic-tradition; the cited Paedagogus I.1 passage (anf02 lines 18661-18731) does not state it."
+  },
+  {
+   "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance.",
+   "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case?",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf214 lines 44111-44129: the quoted block is the project's modern rendering in quotation marks; the meaning is kept."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We cannot hand you one ordinary person's day, hour by hour, because no member of our community left an account of their own day.",
+   "upheld": true,
+   "reason": "No first-person diary survives, but Paedagogus II and Stromateis VII.7 describe daily conduct, so the reply retreats where the sources speak."
+  },
+  {
+   "answer_words": "Within that frame came prayer, which to us was converse with God, spoken or silent, the soul turned toward him without distraction.",
+   "upheld": true,
+   "reason": "Upheld at low confidence: Stromateis VII.7 describes the advanced Gnostic's prayer and the record says the account rests on Clement alone, so 'to us' widens one author's ideal to the whole community."
+  },
+  {
+   "answer_words": "Our record is stronger on teaching for daily life in the city, through the second and third books of Clement's Paedagogus.",
+   "upheld": true,
+   "reason": "It repeats the alx.core.alexandria thinness note almost word for word, a source-audit voice that the rubric counts under measure 11."
+  },
+  {
+   "answer_words": "We cannot hand you one ordinary person's day, hour by hour",
+   "upheld": true,
+   "reason": "Same ruling as the first reader's entry: the sources give daily-life material that the reply names but does not use."
+  },
+  {
+   "answer_words": "They formed people before any school did, and without one.",
+   "upheld": true,
+   "reason": "Upheld at low confidence: the sentence is the project record's own wording, and no passage in the pack states it."
+  }
+ ]
+}

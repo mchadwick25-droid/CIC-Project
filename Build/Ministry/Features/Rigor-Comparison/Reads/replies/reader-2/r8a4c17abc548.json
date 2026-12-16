@@ -1,0 +1,85 @@
+{
+ "item_id": "r8a4c17abc548",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Gospel saying is reported correctly, but the reply gives the world an account of the unforgivable sin that differs from the one its chief teacher actually wrote down."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The images of sin as a mis-aimed soul and of healing come from the world's own vocabulary, but they are applied to a saying the world's sources read in a different way."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "\"Only a soul that refuses the one who heals\" is put forward as the world's teaching, but no pack source gives it, and Origen (De Principiis I.3.7) instead names the sin as relapse by one who has received the Holy Spirit."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once that the Gospel names one such sin and then explains it."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks as \"we\" with one smooth reading and hides the world's real tension: Origen's relapse reading and the hard fight over readmitting the lapsed."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm and vivid, using the world's own pictures of the soul's aim and of healing."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It never says the world's teachers read the saying differently or argued over whether a fall after baptism could be healed, so a disputed matter sounds settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's way of seeing sin as a wound and forgiveness as healing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to the question, ending with a gentle question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, and metanoia is explained when it is used."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the world's picture of sin and healing but leaves out its own reading of the passage, Origen's account of blasphemy against the Spirit."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Now read it again. What could not be healed? Only a soul that refuses the one who heals.",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23765-23772 (De Principiis I.3.7, Rufinus's Latin): Origen identifies the sin as relapse after receiving the Spirit, not a general refusal of healing, and no pack source gives the reply's reading."
+  },
+  {
+   "answer_words": "While a soul can still turn, the door stands open.",
+   "source_words": "The strict party demanded they stay out. The tradition that won here brought the repentant back in",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure and alx.term.lapsi record a bitter dispute over whether those who fell could return; the reply gives only the side that won, as if the matter were never contested."
+  },
+  {
+   "answer_words": "A hard place in the text is God's invitation to look longer.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This hermeneutic principle sounds Alexandrian, but no pack passage states it; it is given as the world's view with no source behind it."
+  }
+ ]
+}

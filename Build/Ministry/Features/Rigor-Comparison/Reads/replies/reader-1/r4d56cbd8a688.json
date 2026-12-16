@@ -1,0 +1,85 @@
+{
+ "item_id": "r4d56cbd8a688",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Dionysius quotation is a faithful modern rendering of Eusebius HE VII.24.4, and the Arsinoe details (presbyters, teachers, any who wished, morning to evening, three days, leader persuaded) match HE VII.24.6-9."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Dionysius's words are used as the refuting bishop's own, with the note that Nepos's book is lost and the villagers are heard only through him."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claim that the bishop of Alexandria guarded the confession 'with exile' goes beyond any passage in the pack, and the stage sequence is a project schema given as fact."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The first paragraph addresses how authority was held, but most of the reply turns to how disputed belief was settled, which is a related but different question."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps teacher and bishop as two distinct sources of authority and shows the tension between persuasion and enforcement without making either the whole picture."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking, with the world's own phrase that the teacher was trusted 'because people saw that he saw'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the record does not show how a bishop was chosen and that the villagers are known only through Dionysius."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community: 'our greatest teacher', 'a wound inside our own household'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long and drifts from leadership into a history of doctrinal disputes."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Ordination', 'presbyters', 'synods' and 'the disputed confession' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Everything named falls within the world's years, from Demetrius to the aftermath of Nicaea."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It says the record cannot show how leaders were set in office, yet leaves out Clement's own teaching in the pack that a man is 'not regarded righteous because a presbyter, but enrolled in the presbyterate because righteous'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 15,
+  "supported": 9
+ },
+ "errors": [
+  {
+   "answer_words": "From then on the bishop of Alexandria guarded that confession across Egypt with exile, letters and synods",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Rests only on the project record alx.force.post-nicene-authority-shift, whose sources (Festal Letters, De Decretis) are unresolved in the pack; exile was an imperial penalty, not a bishop's tool, and no passage shows the bishop using it."
+  },
+  {
+   "answer_words": "How a bishop was chosen or set in his office, step by step, our record here does not show.",
+   "source_words": "not as being ordained by men, nor regarded righteous because a presbyter, but enrolled in the presbyterate because righteous",
+   "type": "other: retreats from evidence the pack holds",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis VI.13, anf02 lines 47836-47903: the pack holds the world's own statement of how standing in church office was understood, and the reply does not use it."
+  },
+  {
+   "answer_words": "Who settled disputed belief shifted over our years.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked [question wording withheld]; three of the four paragraphs answer how doctrinal disputes were settled (project record alx.dw.councils)."
+  }
+ ]
+}

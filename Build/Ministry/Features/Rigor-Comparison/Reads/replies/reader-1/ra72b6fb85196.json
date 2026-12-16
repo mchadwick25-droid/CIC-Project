@@ -1,0 +1,77 @@
+{
+ "item_id": "ra72b6fb85196",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents a fact, that 'Clement set out these levels in a letter to the bishop of Antioch in the year 202', which no record or source supports, though the Sicilian bee quotation matches Stromateis I.1."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The bee passage is used as Clement uses it, as praise of his last teacher's gathering of prophetic and apostolic teaching into his hearers' souls."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Apart from the invented letter, the claims follow the records and mark the limits, but several of them rest on records whose passages were not located."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Its first sentence gives the purpose (to be changed), and the following paragraphs give the approach."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It says the method was concentrated in Origen, argued over within Egypt, and reached the few, while the wider assembly heard Scripture read aloud."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful insider, with the world's own images: the school of creation and the Sicilian bee."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that how ordinary hearers took Scripture in is barely shown, and that the method was disputed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about Scripture as the Logos speaking now."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to a broad question, and each paragraph carries one idea."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Logos' is used without explanation for a general reader, though allegoria and the rule of faith are explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'how those hearers took them in, our record barely shows' speaks of the surviving record from a later vantage."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: multiple senses, the Logos as speaker, the rule of faith as bounds, and teacher-to-student formation, with Clement's own words."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Clement set out these levels in a letter to the bishop of Antioch in the year 202.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or passage in the pack mentions such a letter or date. The levels of Scripture are credited by alx.term.allegoria and alx.term.scripture-as-address to Origen (Philocalia, De Principiis IV) and to the Stromateis, not to a letter. The sentence also sits out of place, after a sentence about creation as God's school."
+  },
+  {
+   "answer_words": "how those hearers took them in, our record barely shows",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This echoes the project's alx.gravity.learning-community-tension ('The community side is thin') and speaks of the surviving record from a later vantage."
+  }
+ ]
+}
