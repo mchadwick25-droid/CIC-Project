@@ -1108,3 +1108,21 @@ Status: CLOSED for the cleanup itself. The items above stay OPEN. Owner: this wo
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `cappadocian.dw.power-and-its-discipline` (text). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/cappadocian.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-70. The absence statements of this world, 2026-12-16.
+
+Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), two source records were marked `unvendored` although the corpus map names a vendored file: Gregory of Nyssa's homilies on the Song of Songs, Ecclesiastes and the Beatitudes (Migne PG 44) and the Nicene subscription lists (Gelzer, Hilgenfeld, Cuntz). Both are now `kind: vendored` with a shelf row. `cappadocian.force.family-archive-transmission` no longer voices the Philocalia's compiler as a missing work. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-71. The absence statements after the independent review, 2026-12-16.
+
+The widened gate B found two more source records marked `unvendored` although the corpus map names a vendored file: `cappadocian.source.basil-martyr-homilies-forty-gordius-julitta-mamas` (Migne PG 31, the homilies on the Forty Martyrs, Julitta and Mamas; none on Gordius was found) and `cappadocian.source.imperial-communion-law-of-381` (Mommsen-Meyer, Codex Theodosianus 16.1.3). Both are now `kind: vendored`. OG-70 said "three" and named two; it now says two. Gate A found three voiced statements (`cappadocian.contested.homoian-nicene-reversal`, `cappadocian.story.forty-sebaste`, `cappadocian.story.valens-caesarea`) and they are reworded. `cappadocian.demo.where-was-god` said no teacher's word closes the question; Basil's homily that God is not the author of evil is in the Library, and the line now says so. The `m9:voicing-pair/cappadocian` waiver is 18 and `m9:emic-vendored-only/cappadocian` is 31 (together 57 to 49): four records now cite context-role rows with no voice_of that became vendored. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-72. The absence statements after review round 2, 2026-12-16.
+
+The homily on Gordius is in the Library: `basil_opera-omnia-pg31-grc-lat_migne1857.txt` at about file line 37021. OG-71 said none was found; this entry corrects it, and `cappadocian.source.basil-martyr-homilies-forty-gordius-julitta-mamas` now says four homilies. Five voiced or guard statements of the new absence forms were false and are corrected: `cappadocian.dw.psalms-teach-the-singer` (Gregory's Life of Moses and Basil's Psalm homilies are in the Library), `cappadocian.dw.where-record-thinnest` (Eunomius's First Apology is whole; most defeated opponents survive only inside the case against them), `cappadocian.gravity.triune-confession` (only Eunomius's reply to Basil reaches us through refuters), `cappadocian.story.famine-open-barns` (Basil's famine homily is in PG 31, and Gregory of Nazianzus's funeral oration tells the effect) and `cappadocian.story.julian-schools` (Socrates iii.16 tells the two Apollinares). Still open: `cappadocian.source.basil-against-eunomius` says `unvendored`, but PG 29 carries Against Eunomius I-III on a tradition row; it is not fixed here because it moves the `m9` waiver counts. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: OPEN for the one item named. Owner: this world's build thread.

@@ -41,8 +41,7 @@ dates:
     source gives either man's birth date or age.
 narratable: true
 bridge_line: >-
-  Two young monks, John and Henry, were burned at Brussels in 1523 for refusing to recant. Nothing we hold shows other people whose lives the movement's teaching cost, and Luther wrote his only martyr-ballad
-  for them.
+  Two young monks, John and Henry, were burned at Brussels in 1523 for refusing to recant. Luther wrote his only martyr-ballad for them. He later named others who died for the teaching. Henry of Zutphen was burned in Holstein in 1524, Caspar Tauber at Vienna, and George the bookseller in Hungary.
 relations:
 - type: associated-with
   target: witt.story.brussels-martyrs

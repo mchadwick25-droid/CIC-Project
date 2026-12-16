@@ -25,7 +25,7 @@ relations:
 - type: associated-with
   target: desert.quote.whence-canst-thou-prove-to-us
 use_note:
-  means: "Scripture was used as counsel for one struggle at a time, and we do not have how participants read hard passages, Genesis, or scripture's authority."
+  means: "Scripture was used as counsel for one struggle at a time, and we do not say how participants read hard passages, Genesis, or scripture's authority."
   not_for:
     - "Narrating how desert monks read violent or difficult passages or Genesis"
     - "Presenting the silence as proof the questions never occurred to anyone"

@@ -382,6 +382,18 @@ On the sealed question about believers hiding (syr-09), the turn ground offers o
 
 Reported, not fixed. Status: Open. Owner: the engine thread.
 
+## 62. The absence statements of this world, 2026-12-16.
+
+Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), `syr.contested.aphrahat-episcopacy` no longer says "no writing of ours gives his office" as a missing-work claim; the Demonstrations are vendored, and the sentence now speaks of what his writings say. Other statements are listed in `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+## 63. The absence statements after the independent review, 2026-12-16.
+
+`syr.story.jacob-nicaea` said nothing of Jacob at the council survives; Theodoret's Religious History (through an editor's note, npnf203:11110-11118) calls him a champion of the faithful there, and the story now says so. `syr.core.syriac` no longer says the Diatessaron "reaches us only" in citations. `syr.limit.f5-enslaved` was re-tested: the Synodicon's canons on slaves begin after the synod of 410, so the claim holds inside the window. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
 ## 65. The present-day lines and the Rabbula correction, fixed; syr-09's ground handed on, 2026-12-16
 
 This closes "The present-day lines and the Rabbula correction, findings of the N4 re-run, 2026-12-16". The Facilitator now answers a question about churches today from the world's registry flag, without naming a church or saying whether the tradition ended. The modern-scholarship text no longer evades. No present-day text calls Mar Yausep "it". `syr.contested.rabbula-peshitta` `use_note.means` now says the four-gospel Peshitta may be older than Rabbula, so he may have spread it rather than made it. Opus wrote and reviewed these (R1 REVISE with 2 findings, R2 PASS). Decision Log: "Rigor round 5: the Facilitator's present-day texts and the Rabbula correction" (2026-12-16). PR #2018.

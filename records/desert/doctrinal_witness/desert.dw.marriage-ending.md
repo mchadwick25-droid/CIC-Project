@@ -29,7 +29,7 @@ positions:
 - "the one who left an unfaithful marriage was received into this world's own life, not turned away for having been married and left"
 - "age and a plain, guileless background were treated as real obstacles worth naming honestly, not as disqualifications - the same man who was almost refused became one of the most trusted among us"
 tensions:
-- "this answers only the marriage-ending question - whether we held people entirely outside the Christian faith to be condemned is a question we have no answer to give; whether we saw our own way as one among many is answered elsewhere, not here"
+- "this answers only the marriage-ending question - whether we held people entirely outside the Christian faith to be condemned is a question this answer does not take up; whether we saw our own way as one among many is answered elsewhere, not here"
 relations:
 - type: associated-with
   target: desert.quote.good-good-i-dont-mind

@@ -38,7 +38,6 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | The letter's own readings: sufferings not worth comparing with the glory to come; one crown of many flowers for the Father; the pagans' anger at the bodies, "that the Scripture might be fulfilled" | R69, R71, R72 | the card | not yet made |
 | Why the prisoners refused the name of witness: the Greek against the printed English | R73 | the card | not yet made |
 | The second half of "they spoke up for everyone": "they set everyone free and bound no one", and their prayer for their torturers, like Stephen's | R43 | the card | not yet made |
-| The letter's judgment on those who stayed outside, that they never had a trace of faith | R34 | the card | not yet made |
 | Blandina glad as if called to a wedding feast, and the pagans' own admission that no woman among them had suffered so much | R38 | the card | not yet made |
 | Details of scenes the brief tells more briefly: the commander of the soldiers at the market square; Sanctus's silence on whether he was slave or free, and "nothing painful where Christ's glory is"; the crowd shouting at Pothinus "as if he were Christ himself"; the run between the whips and the fumes of the iron chair; Blandina "small and weak and despised"; the Beast made to cast up alive those it had swallowed; the peace the witnesses left; Eusebius's cause of the outbreak, "an insurrection of the masses in the cities"; "through the grace of Christ", the letter's reason for Sanctus's healing; the burners' own account of the Christians' hope, "through trust in which they … despise terrible things, and are ready even to go to death with joy" | R6, R17, R19, R20, R24, R28, R30, R41, R44, R47 | the card | not yet made |
 | The witnesses' letter to Eleutherus of Rome commending Irenaeus; his errand to Rome; his following Pothinus as overseer of Lyon | R46, R54, R55, R56, R67, R68 | irenaeus-of-lyon | yes |
@@ -63,7 +62,6 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 - That the slaves' charges were false is the letter's word. No other account of the charges survives.
 - Several things are told as what the people in the story believed or saw, because the letter gives them as its writers' own reading: that Satan wanted the slanders from the prisoners' mouths, that Christ suffered in Sanctus, that the others saw in Blandina the one crucified for them, and that the church was a mother receiving her children alive.
 - The letter sets the picture of the church as a mother just before the festival, running into it. The brief gives it at the festival's close.
-- Most of those who had denied confessed at the festival, not all. The letter says some stayed outside, and judges that these never had any faith.
 - Pothinus's age differs in the old writers: the letter says more than ninety, Eusebius later says ninety, and Jerome nearly ninety.
 - Gregory of Tours says the martyrs' ashes were gathered and a great church built over them. The letter says they were swept into the Rhône so that no trace was left.
 

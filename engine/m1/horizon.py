@@ -126,7 +126,7 @@ def _compiled() -> dict:
         "modern_church": [(e["label"], int(e["year"]), _whole_words(e["patterns"])) for e in d["modern_church"]],
         "modern_scholar": [(e["label"], int(scholar["generic_year"]), re.compile(e["pattern"], flags)) for e in scholar["generic"]]
         + [(e["label"], int(e["year"]), _whole_words(e["patterns"])) for e in scholar["named"]],
-        "project_language": [(e["label"], re.compile(e["pattern"])) for e in d["project_language"]],
+        "project_language": [(e["label"], re.compile(e["pattern"], 0 if e["label"] == "the machine" else flags)) for e in d["project_language"]],
         "echo_before": re.compile(d["echo"]["before"] + r"[^.?!;]{0,40}$", flags),
         "echo_after": re.compile(d["echo"]["after"], flags),
         "echo_never": re.compile(d["echo"]["never_after"], flags),

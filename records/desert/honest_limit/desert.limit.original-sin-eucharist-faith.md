@@ -23,8 +23,7 @@ sources:
   license: public-domain
 statement: >-
   Were people born already guilty, carrying Adam's sin? Was the bread and cup at communion the
-  very body and blood of Christ? On those two we have no answer to give - no letter and no story
-  of ours speaks to either in so many words. Faith and works is different. One of us set that
+  very body and blood of Christ? On those two we give no answer here. Faith and works is different. One of us set that
   one down at length, as a whole conference, though not in those words. He reported an abbot's
   teaching, and he wrote it far away, years later. The conclusion was that the main share in our
   salvation belongs not to the merit of our own works but to heavenly grace - a share, not the

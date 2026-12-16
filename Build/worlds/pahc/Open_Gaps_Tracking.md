@@ -1083,6 +1083,24 @@ The blind re-run of 2026-12-16 (arms N4a, N4b and NL, engine 44f4fe54) upheld th
 
 Reported, not fixed. Status: Open. Owner: the engine thread, on Mark's ruling.
 
+### OG-64. The absence statements after the independent review, 2026-12-16.
+
+The Epistle of Barnabas 18-20 carries the Two Ways and a line on confessing sins before prayer, so "we have no record that it reached beyond that community" and "no record of how far" were false (`pahc.witness.hard-texts`, `pahc.witness.prayer-and-struggle`); both are corrected and Barnabas is cited. Barnabas does not mention an assembly, and the statement says so. `pahc.story.two-ways-catechumen` was caught by gate A and reworded. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-65. The absence statements after review round 2, 2026-12-16.
+
+`pahc.witness.prayer-and-struggle` called the Epistle of Barnabas "another of our writings"; its source record says the epistle is not a voice of this world, so it now reads "A writing from outside our churches". `pahc.story.nero-scapegoating` said no source names a Christian caught up in the fire; First Clement 5-6 names Peter and Paul and Eusebius names them, so the lines now say only that Tacitus names none and what First Clement gives. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-66. Reading level of the round 2 absence wording, 2026-12-16.
+
+The pull request's world gate (`regate pahc`) failed two edited fields above the reading ceiling: `pahc.witness.hard-texts` positions[2] (FK 13.0, FRE 59.8) and `pahc.witness.prayer-and-struggle` positions[1] (FK 15.5, FRE 37.3). Both are split into shorter sentences with the same content, now FK 5.8 / FRE 78.8 and within the limits. Word changes: "difficult narrative" is "difficult stories"; "communally" is "together"; "reconciliation was a precondition for worship there" is "There, reconciliation came before worship". This wording is the coordinator's own and had no independent review; it is listed for the project lead with the N1 items. `m1:readability/pahc` is tightened from 63 to 59. Package rebuilt and repinned.
+
+Status: CLOSED. Owner: this world's build thread.
+
 ### OG-68. The present-day church line, fixed, 2026-12-16.
 
 This closes the present-day church finding in OG-63 (rigor round 5). The line "Many churches today trace part of their story back to traditions like this one" was upheld as not answering. The Facilitator now answers from this world's registry flag: "A church living today counts this tradition as part of its own story. Chloe cannot speak for that church, and I have no account of it to give you here." It names no church and does not say whether the tradition ended or continues. The modern-scholarship text and the "its" wording were fixed fleet-wide. Opus reviewed: R1 REVISE, R2 PASS. Decision Log: "Rigor round 5: the Facilitator's present-day texts and the Rabbula correction" (2026-12-16). PR #2018.

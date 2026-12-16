@@ -2,12 +2,11 @@
 
 ## Writers named aloud (as the brief stands after the mend)
 
-This list follows Mark's ruling of 2026-12-14: judge each story. Two writers are named. Eusebius is named once, and "he" carries him into the next sentence. Palladius is named once. No other sentence carries a credit verb.
+This list follows Mark's ruling of 2026-12-14: judge each story. One writer is named: Eusebius, twice, once for the record and once, after the outside review's mend, for his count of Origen's pupils. Palladius was named once until Mark's ruling of 2026-12-16 ("a") took his telling out of the audio and onto the card. No other sentence carries a credit verb.
 
 | Writer | The sentences that name them | Why |
 |---|---|---|
-| Eusebius of Caesarea | ¶3, right after the background on the persecution: "Eusebius of Caesarea wrote her story down about a century later, from what the people of her own country still told and sang of her. He names seven pupils of Origen, the Christian teacher at Alexandria. All seven died as martyrs, people killed for their faith. Only the seventh belongs to her story: Basilides, the soldier who escorted her to her death." | One source, written long after. The whole happening rests on him, at second hand. The same place carries the center's change (the soldier became a martyr) and the tie to the home tradition. |
-| Palladius | ¶7, after her death, once: "Palladius, a bishop who wrote down stories of the desert monks more than two centuries after these events, gave a different telling of her death. In his, she is a slave who refused her master, and she dies lowered little by little into a cauldron of pitch." | The sources differ: rows R27 and R30 are Contested against Eusebius (R14) on who she was and how she died. The cauldron version is the one most later tellings carry, so a listener who knows it would otherwise hear a contradiction. |
+| Eusebius of Caesarea | ¶4, right after the background on the persecution: "Eusebius of Caesarea wrote her story down about a century later, from what the people of her own country still told and sang of her." After the outside review's mend, also ¶10, after Basilides's death: "Eusebius counts him among the martyrs who had studied with Origen, the Christian teacher at Alexandria, but does not say when Basilides did." | One source, written long after. The whole happening rests on him, at second hand. The second sentence carries the tie to the home tradition, told after Basilides's death so that it does not make him a pupil on the road. |
 
 Not writers, and not credits:
 - The wonders stay in the record's own hedges, not in a named writer's mouth. For the vision (R17), "he is said to have told them": the speaker is Basilides, a person in the story. For the dreams (R19), "it was said".

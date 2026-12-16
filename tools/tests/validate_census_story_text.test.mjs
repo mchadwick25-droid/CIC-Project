@@ -68,7 +68,7 @@ test("history's own records are not builder notes", () => {
 });
 
 test("the census holds the gap stories, and a missing list fails", () => {
-  assert.equal(stories.length, 61);
+  assert.equal(stories.length, 60);
   assert.ok(run([]).some(l => l.includes("stories: missing or empty")));
 });
 

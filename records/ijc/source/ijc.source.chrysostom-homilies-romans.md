@@ -23,7 +23,7 @@ relations:
 - type: associated-with
   target: ijc.source.chrysostom-eutropius
 author: "John Chrysostom (c. 347-407), preaching at Antioch"
-work: "Homilies on the Epistle to the Romans, Homily XXIII on Romans 13:1 - 'Let every soul be subject unto the higher powers'. Registered for that homily; the volume also carries the Homilies on Acts, which this world does not open"
+work: "Homilies on the Epistle to the Romans, Homily XXIII on Romans 13:1 - 'Let every soul be subject unto the higher powers', and Homily V on Romans 1:28 (file line 40367). Registered for those two homilies; the volume also carries the Homilies on Acts, which this world does not open"
 edition: "Nicene and Post-Nicene Fathers, first series, vol. 11, vendored as cic/texts/npnf111_chrysostom-homilies-acts-romans.xml - Homily XXIII at file line 53993"
 citation: John Chrysostom, Homilies on the Epistle to the Romans, Homily XXIII, Nicene and Post-Nicene Fathers, first series, vol. 11
 kind: vendored

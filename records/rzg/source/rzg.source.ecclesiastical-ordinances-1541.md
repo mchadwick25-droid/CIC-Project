@@ -11,15 +11,14 @@ confidence:
   verification_state: unverified
   evidentiary_weight: illustrative
   formation_confidence: Inferential-Thin
-  divergence_note: 'The 1541/1561 wording is not vendored, and this record names only that unvendored text. The 1576 Geneva Council revision of the same ordinances, in a 1735 printing, is vendored as `calvin-geneva-council_ordonnances-ecclesiastiques-fra_tournes1735.txt`.'
+  divergence_note: The 1541 draft is vendored in Opera X.1 (file line 1362) and the 1561 revision in the same volume (file line 6759). The 1576 Geneva Council revision, in a 1735 printing, is vendored separately as `calvin-geneva-council_ordonnances-ecclesiastiques-fra_tournes1735.txt`.
 sources: []
 relations: []
 author: Geneva city council and John Calvin (jointly promulgated)
 work: John Calvin's 'Ecclesiastical Ordinances' of 1541
-edition: 'The 1541 text (revised 1561) is not held, and no verified public-domain English edition has been located. Held instead, as a different text: the 1576 General Council revision in French, Geneva: Freres de Tournes, 1735 reprint, held as the Library file calvin-geneva-council_ordonnances-ecclesiastiques-fra_tournes1735.txt (see rzg.source.ordonnances-ecclesiastiques-1576)'
-rights_status: "The 1541 text itself is public domain by date but is not held. A 1977 modern translation of Calvin's Ordinances exists in the Library of Christian Classics (in-copyright); it is not vendored and no record rests on it. The 1576 revision is vendored; its rights are stated on its own record"
-attribution_status: jointly promulgated by Geneva's city council and Calvin; the underlying 1541/1561
-  ordinances themselves are Native to this world, but no specific edition is currently held.
+edition: French, Calvin's 1541 draft, 'Projet d'ordonnances ecclesiastiques', September and October 1541, in Calvin, Opera omnia vol. X part 1 (Baum, Cunitz, Reuss, 1871); vendored as cic/texts/calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt, from file line 1362. The 1561 revision stands in the same volume. No verified public-domain English edition has been located.
+rights_status: public-domain; 1871 imprint, as recorded in cic/texts/REGISTRY.yaml. A 1977 modern translation of Calvin's Ordinances exists in the Library of Christian Classics (in-copyright); it is not vendored and no record rests on it
+attribution_status: jointly promulgated by Geneva's city council and Calvin; the 1541 draft is Native to this world and the edition is held
 discovery_channel: Source_Registry.md row 14, added 2026-09-15; Schaff's History of the Christian Church
   Vol. VIII (CCEL) confirmed this pass to be paraphrase/summary only, not a direct translation - do not
   cite Schaff's HCC8 discussion as if it were the Ordinances' own text. A 1977 archive.org item carrying
@@ -27,6 +26,7 @@ discovery_channel: Source_Registry.md row 14, added 2026-09-15; Schaff's History
 external_ids:
   rzg_source_registry_row: 14
 citation: Geneva city council and John Calvin, John Calvin's 'Ecclesiastical Ordinances' of 1541
-kind: unvendored
+kind: vendored
+shelf_row: calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871--ordonnances-ecclesiastiques-1541-and-1561
 ---
-Consistory authority-structure claims (Doc_01 SS5 Strand Determination limb 2), once acquired - not currently usable for any claim (Confidence E). T1's own Geneva pole (the Consistory's own founding instrument) currently rests on Doc_01's general historical account rather than this text directly.
+Consistory authority-structure claims (Doc_01 SS5 Strand Determination limb 2), no claim rests on this text yet (Confidence E). T1's own Geneva pole (the Consistory's own founding instrument) currently rests on Doc_01's general historical account rather than this text directly.

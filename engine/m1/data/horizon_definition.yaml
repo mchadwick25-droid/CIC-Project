@@ -14,6 +14,9 @@
 #   modern_scholar    modern scholarship, generic or named (dated)
 #   project_language  the build's own words; never in a voice, in any world
 #
+# Absence is a separate rule, below (absence). A work the tradition lost, or
+# never had, may be voiced in its own terms. A gap in our Library never is.
+#
 # The gazetteer (gazetteer.yaml) and the fleet modern_term records remain the
 # dated-event and dated-term families, read alongside this file.
 #
@@ -429,6 +432,31 @@ project_language:
     pattern: '\b(?:alx|aec|cappadocian|desert|don|gallic|hal|hus|ijc|jes|latap|lpc|meth|obel|pahc|rcg|rzg|syr|witt|wsyr|fix)\.[a-z_]+\.[a-z0-9-]+\b|\b(?:quote|story|term|source|search|witness)\s+record(?:\b|s\b(?!\s+(?:the|a|an|that|how|his|her|its|their|no|only|what|who|whether)\b))|\bvendored\b|\bunacquired\b|\bSource\s+Registry\b|\bDoc_\d+\b'
   - label: "a composite voice"
     pattern: '\bcomposite\s+(?:voice|figure|persona|person)\b|\bno\s+such\s+person\s+(?:existed|exists)\b'
+
+# Two kinds of absence, and only one belongs in a voice.
+#   lost work    the tradition itself lost it, or never had it: "has not come
+#                down to you". It may be voiced, in the tradition's own terms.
+#   library gap  our Library lacks it, though the tradition had it. It is a
+#                fact about us, never about the tradition. It is not voiced,
+#                in the first person or any other: it stays in an unvoiced
+#                field (why_sources_cannot_answer, divergence_note, locus) or
+#                the Facilitator says it. The ban on library words in a voice
+#                (project_language) stands; the gap moves out of the voice.
+# The gates read the corpus map, not a list: a voiced or guard field that
+# says, in the first person, that the tradition holds nothing of a work the
+# world's corpus map lists with a vendored file fails
+# (engine.m1.absence, gate_absence_voiced); so does a source record marked
+# unvendored when that map names a vendored file for the work
+# (gate_unvendored_but_mapped).
+absence:
+  first_person: '\b(?:we\s+(?:do\s+not|don''t|cannot|never)\s+(?:yet\s+)?(?:hold|have)\b(?!\s+(?:as|it\s+as|this\s+rule|indulgences|the\s+keys)\b)|we\s+(?:hold|have)\s+(?:no|none|nothing|neither)\b|we\s+(?:hold|have)\s+only\s+at\s+one\s+remove\b|(?:no|nothing)\s+(?:text|word|account|writing|record|source|document)s?\s+(?:we\s+hold|of\s+ours|we\s+have)\b|nothing\s+(?:we\s+hold|of\s+ours)\b|none\s+of\s+our\s+(?:texts|writings|sources|records|books)\b|(?:is|are|was|were)\s+not\s+in\s+our\s+(?:hands|sources|possession|library)\b|(?:has|have)\s+not\s+come\s+down\s+to\s+(?:you|us)\b|(?:not\s+in|outside)\s+(?:what\s+)?we\s+hold\b|(?:is|are|was|were)\s+lost\b|(?:does|do|did)\s+not\s+survive\b|no\s+(?:text|word|account|writing|record|source|document)s?\s+(?:tells?|says?|shows?|gives?|names?|records?|survives?)\b|reach(?:es)?\s+us\s+only\b|we\s+(?:cannot|can\s*not|can''t)\s+(?:show|give)\s+you\b)'
+  lost_work:
+    - "Her own letters have not come down to you."
+    - "The account the council kept is lost; we know it only from one bishop's retelling."
+  library_gap:
+    - "We do not hold the 1541 Ordinances."
+    - "No text we hold names Zwingli."
+    - "Rome's reply is not in our hands."
 
 echo:
   before: '\b(?:what\s+)?(?:you|your\s+people|people\s+in\s+your\s+day)\s+(?:call|calls|are\s+calling|name|are\s+naming|mean\s+by|know\s+as|say)\b|\byour\s+(?:own\s+)?(?:word|words|name|names|term)\b'
