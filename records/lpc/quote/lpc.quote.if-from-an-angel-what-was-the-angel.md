@@ -3,7 +3,7 @@ id: lpc.quote.if-from-an-angel-what-was-the-angel
 world_id: latin-pastoral-congregational-christianity
 record_type: quote
 schema_version: 2
-status: draft
+status: ready
 register: emic
 canon_cells:
 - F1-I
@@ -14,7 +14,7 @@ use_note:
     - "a claim about why the first will turned bad, since the passage only says where it arose"
     - "a claim that all the writer's own people agreed with this account"
   years: {from: 418, to: 420}
-  status: draft
+  status: reviewed
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -23,7 +23,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: lpc.source.augustine-on-marriage-and-concupiscence
-  locus: "On Marriage and Concupiscence, chapter 48, 'Original Sin Arose from Adam's Depraved Will. Whence the Corrupt Will Sprang'; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13929-13933"
+  locus: "On Marriage and Concupiscence, Book II, chapter 48, 'Original Sin Arose from Adam's Depraved Will. Whence the Corrupt Will Sprang'; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13929-13933"
   license: public-domain
 retrieval:
   tier: 2
@@ -42,5 +42,11 @@ setting:
   said_by: "Augustine, writing in his own voice."
   occasion: "A written reply in a dispute over original sin, asking where the corrupt will itself came from."
   answers: "Where the corrupt will, and so evil, came from."
+modern_rendering: >-
+  If it came from an angel, what was the angel but the good work of God? If it came from man, what was
+  he too but the good work of God? Indeed, the corrupt will arose in the angel from an angel, and in
+  man from man. Before evil arose within them, what were both of these but the good work of God, with
+  a good and praiseworthy nature? See, then: evil arises out of good. There was no other source it
+  could arise from, but good.
 ---
-Augustine, On Marriage and Concupiscence, chapter 48. English in the NPNF translation at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13929-13933. The passage is the last part of the chapter's answer to an opponent who argued that if sin comes from nature, then nature is evil.
+Augustine, On Marriage and Concupiscence, Book II, chapter 48. English in the NPNF translation at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13929-13933. The passage answers an opponent who argued that if sin comes from nature, then nature is evil.

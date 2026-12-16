@@ -3,7 +3,7 @@ id: lpc.quote.origen-was-even-more-indulgent
 world_id: latin-pastoral-congregational-christianity
 record_type: quote
 schema_version: 2
-status: draft
+status: ready
 register: emic
 canon_cells:
 - F6-T
@@ -14,7 +14,7 @@ use_note:
     - "a claim about what Gregory of Nyssa or any other writer taught"
     - "a claim that the Church held a council or issued a formal text on this point, since the passage names none"
   years: {from: 413, to: 426}
-  status: draft
+  status: reviewed
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -43,5 +43,14 @@ setting:
   occasion: "A chapter arguing with Christians who deny that anyone is punished eternally"
   answers: "Whether all, even the devil, are finally saved"
 modern_lens_note: "A modern reader may hear 'indulgent' as spoiling or weakness. Here it means lenient: Origen was more lenient than the tender-hearted Christians the chapter has just described."
+modern_rendering: 'On this matter Origen was even more lenient. He believed that even the devil himself
+  and his angels would be set free from their torments. This would come after they had suffered the
+  harsher and longer pains their sins deserved. Then they would be joined with the holy angels. But the
+  Church condemned him for this, and not without reason. It condemned him for other errors too. Above
+  all, it condemned his theory that happiness and misery take turns without ceasing. In that theory
+  there are endless passings from one state to the other, at fixed periods of ages. By it he lost even
+  the credit of being merciful. He gave the saints real miseries to atone for their sins. And he gave
+  them a false happiness. It brought them no true and secure joy, that is, no fearless certainty of
+  eternal blessedness.'
 ---
 City of God, Book XXI, chapter 17, headed 'Of Those Who Fancy that No Men Shall Be Punished Eternally'. English in the NPNF translation at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 43949-43970.

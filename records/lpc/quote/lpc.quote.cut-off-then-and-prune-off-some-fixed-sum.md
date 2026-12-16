@@ -3,7 +3,7 @@ id: lpc.quote.cut-off-then-and-prune-off-some-fixed-sum
 world_id: latin-pastoral-congregational-christianity
 record_type: quote
 schema_version: 2
-status: draft
+status: ready
 register: emic
 canon_cells:
 - F4-T
@@ -15,7 +15,7 @@ use_note:
     - "a claim that giving a tenth earned forgiveness of sins"
     - "a claim about what Augustine's own church collected or how it spent it"
   years: {from: 391, to: 430}
-  status: draft
+  status: reviewed
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -44,5 +44,9 @@ setting:
   to_whom: "His hearers, addressed as \"ye\" and \"thou\"."
   occasion: "A sermon on the Psalm, urging believers to set aside a fixed share of their means for giving."
   answers: "How much a believer should set aside to give, and why a fixed sum is needed."
+modern_rendering: 'So cut off and prune away some fixed sum, from your yearly profits or your daily
+  gains. Otherwise you seem, as it were, to give from your capital. Then your hand is bound to hesitate
+  when you reach out to what you have not vowed. Cut off some part of your income. Take a tenth if you
+  choose, though that is only a little.'
 ---
 Augustine, Expositions on the Psalms, Psalm CXLVII, section 13. English in the NPNF translation at cic/texts/npnf108_augustine-exposition-psalms.xml, lines 28341-28363. The preacher goes on to set the tenth beside what the Pharisees gave.

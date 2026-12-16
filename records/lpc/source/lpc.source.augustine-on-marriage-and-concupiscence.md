@@ -10,7 +10,7 @@ confidence:
   citation_specificity: A
   verification_state: verified-direct
   evidentiary_weight: load-bearing
-  formation_confidence: Dominant Modern Reconstruction
+  formation_confidence: Documented
   divergence_note: null
 sources: []
 relations: []

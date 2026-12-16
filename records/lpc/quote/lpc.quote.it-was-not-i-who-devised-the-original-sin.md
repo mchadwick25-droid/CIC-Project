@@ -3,7 +3,7 @@ id: lpc.quote.it-was-not-i-who-devised-the-original-sin
 world_id: latin-pastoral-congregational-christianity
 record_type: quote
 schema_version: 2
-status: draft
+status: ready
 register: emic
 canon_cells:
 - F1-T
@@ -14,7 +14,7 @@ use_note:
     - "a claim about how original sin passes from parent to child"
     - "a claim that unbaptised infants are lost"
   years: {from: 418, to: 420}
-  status: draft
+  status: reviewed
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -23,7 +23,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: lpc.source.augustine-on-marriage-and-concupiscence
-  locus: "On Marriage and Concupiscence, chapter 25, 'Augustin Not the Deviser of Original Sin'; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13578-13583"
+  locus: "On Marriage and Concupiscence, Book II, chapter 25 [XII.], 'Augustin Not the Deviser of Original Sin'; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13578-13583"
   license: public-domain
 retrieval:
   tier: 2
@@ -43,5 +43,9 @@ setting:
   occasion: "A written reply in On Marriage and Concupiscence to an opponent who said Augustine invented original sin."
   answers: "Whether original sin is Augustine's invention and whether people are born in sin."
 modern_lens_note: "A modern reader may hear 'catholic' as a denomination. Here it names the faith held by the church throughout the world."
+modern_rendering: 'It was not I who invented original sin. The faith of the whole Church has held it
+  from ancient times. But you, who deny it, are beyond doubt a heretic who brings in something
+  new. In God’s judgment all are born in sin and are in the devil’s power, unless they are reborn in
+  Christ.'
 ---
-Augustine, On Marriage and Concupiscence, chapter 25. English in the NPNF translation at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13578-13583. The passage closes the chapter, which answers an opponent's claim that original sin was Augustine's own invention.
+Augustine, On Marriage and Concupiscence, Book II, chapter 25. English in the NPNF translation at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13578-13583. The passage closes the chapter, which answers an opponent's claim that original sin was Augustine's own invention.

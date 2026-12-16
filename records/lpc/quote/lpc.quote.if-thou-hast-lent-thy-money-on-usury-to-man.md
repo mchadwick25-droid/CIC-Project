@@ -3,7 +3,7 @@ id: lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man
 world_id: latin-pastoral-congregational-christianity
 record_type: quote
 schema_version: 2
-status: draft
+status: ready
 register: emic
 canon_cells:
 - F5-T
@@ -14,7 +14,7 @@ use_note:
     - "a claim about how lenders in Hippo actually acted or what they charged"
     - "a claim that clergy were disciplined for lending"
   years: {from: 391, to: 430}
-  status: draft
+  status: reviewed
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -43,5 +43,10 @@ setting:
   occasion: "An exposition of a psalm that speaks of lending"
   answers: "Whether lending for gain is acceptable"
 modern_lens_note: "A modern listener may hear 'usurer' as a lender who charges a cruel rate. Here it means any lender who expects back more than he gave, whether in money, wheat, wine or oil."
+modern_rendering: >-
+  You may have lent your money to a man for gain. That is, you have lent your money to someone from
+  whom you expect to get back more than you gave. It need not be money only, but anything: wheat, or
+  wine, or oil, or whatever else you like. If you expect to get back more than you gave, you are
+  lending for gain. In this you deserve not praise, but blame.
 ---
 Augustine, Expositions on the Psalms, Psalm XXXVII, Part 3. English in the NPNF translation at cic/texts/npnf108_augustine-exposition-psalms.xml, lines 5102-5109.

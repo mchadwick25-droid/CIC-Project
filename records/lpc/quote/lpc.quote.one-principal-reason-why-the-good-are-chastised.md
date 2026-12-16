@@ -3,7 +3,7 @@ id: lpc.quote.one-principal-reason-why-the-good-are-chastised
 world_id: latin-pastoral-congregational-christianity
 record_type: quote
 schema_version: 2
-status: draft
+status: ready
 register: emic
 canon_cells:
 - F6-P
@@ -14,7 +14,7 @@ use_note:
     - "a claim about why a child falls sick or why a prayer for healing goes unanswered"
     - "a claim that Augustine gives this as the only reason the good suffer"
   years: {from: 413, to: 426}
-  status: draft
+  status: reviewed
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -30,7 +30,7 @@ retrieval:
   retrieve_when:
   - "why does god let bad things happen"
   - "Why does God allow suffering like this? Where was he when it happened to your people?"
-  - "What did you say to someone whose prayer wasn't answered?"
+  - "Why did good people suffer along with the wicked when disaster struck your city?"
   prefer_instead: []
 claim_guards:
 - "The speaker must not say this passage explains the suffering of one sick child or one unanswered prayer, or that it is Augustine's only answer on suffering."
@@ -43,5 +43,12 @@ setting:
   to_whom: "Readers of The City of God"
   occasion: "A chapter on why correction falls on the bad and the good together"
   answers: "Why the good suffer along with the wicked when God sends temporal punishments"
+modern_rendering: >-
+  So this seems to me one main reason why the good are punished along with the wicked. It happens when
+  God chooses to visit the depraved ways of a community with punishments in this life. They are
+  punished together, but not because they have lived equally corrupt lives. It is because the good,
+  like the wicked, love this present life, though not as much as the wicked do. Yet the good ought to
+  hold it cheap. Then the wicked, warned and reformed by their example, might lay hold of eternal
+  life.
 ---
 City of God, Book I, chapter 9, headed 'Of the Reasons for Administering Correction to Bad and Good Together'. English in the NPNF translation at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 1888-1926.

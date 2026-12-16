@@ -3,7 +3,7 @@ id: lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching
 world_id: latin-pastoral-congregational-christianity
 record_type: quote
 schema_version: 2
-status: draft
+status: ready
 register: emic
 canon_cells:
 - F2-I
@@ -14,7 +14,7 @@ use_note:
     - "a claim about how every preacher in his world read John 1"
     - "a claim about what Augustine taught on the Word beyond this exclamation"
   years: {from: 391, to: 430}
-  status: draft
+  status: reviewed
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -41,5 +41,7 @@ setting:
   said_by: "Augustine, preaching and quoting the opening of John's Gospel"
   to_whom: "His congregation"
   occasion: "A sermon on the Gospel lesson just read, John 1, the start of John."
+modern_rendering: '“In the beginning was the Word, and the Word was with God, and the Word was God.”
+  What glorious preaching!'
 ---
 Augustine, Sermon LXIX (CXIX in the Benedictine numbering), section 2. English in the NPNF translation at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 18435-18462.

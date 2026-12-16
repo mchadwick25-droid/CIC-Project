@@ -3,7 +3,7 @@ id: lpc.quote.if-the-souls-of-the-dead-took-part
 world_id: latin-pastoral-congregational-christianity
 record_type: quote
 schema_version: 2
-status: draft
+status: ready
 register: emic
 canon_cells:
 - F6-T
@@ -14,7 +14,7 @@ use_note:
     - "a claim that all Christians shared Augustine's view of the dead"
     - "a claim about where the dead are or what they do"
   years: {from: 421, to: 421}
-  status: draft
+  status: reviewed
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -41,5 +41,9 @@ setting:
   said_by: "Augustine, writing in his own voice"
   occasion: "A discussion of whether the dead who appear in dreams take part in the lives of the living"
   answers: "Whether the dead are close to the living and visit them"
+modern_rendering: 'Suppose the souls of the dead took part in the affairs of the living. Suppose it were
+  truly they themselves who speak to us in sleep, when we see them. Then, to say nothing of others, take
+  my own case. My devoted mother would not miss a single night of visiting me. She is the mother who
+  followed me by land and sea so that she could live with me.'
 ---
 On Care to Be Had for the Dead, section 16. English in the NPNF translation at cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 44235-44264.
