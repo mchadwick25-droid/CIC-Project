@@ -55,6 +55,6 @@ Mark ruled on 2026-12-16 ("A", option 5 of the rigor comparison) that today's en
 
 Token counts are characters divided by 3.8, not a tokenizer. The section compiles into the world prompt, which the voice call sends as its second system block with `cache_control`, so it is cached with the rest of the prompt. Redrafts are any voice call after the first in a turn; the change is within draw noise (9 in B, 10 in V across 60 turns).
 
-**What went live.** syr and pahc: `voice_craft.voice_and_stance` set word for word from the reviewed passage, the passage kept in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and the packages rebuilt and repinned. `deployed` passes for both.
+**What went live.** syr and pahc: `voice_craft.voice_and_stance` set word for word from the reviewed passage (after the test, its British spellings were changed to American, as the records require; nothing else changed), the passage kept in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and the packages rebuilt and repinned. `deployed` passes for both.
 
 **Files.** `passages/` holds every reviewed passage; `provenance/` holds the briefs, the cleaning tables and the Fable grounding tables; `Reads/round1/` holds the key, the final per-answer scores, the comparison and the cost data. Sealed question wording appears nowhere in this folder.
