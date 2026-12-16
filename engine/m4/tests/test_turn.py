@@ -1719,7 +1719,7 @@ def test_a_present_day_turn_hands_the_voice_the_in_window_subject_not_the_partic
     [facilitator] = result.facilitator_events
     assert facilitator["kind"] == "threshold"
     assert facilitator["text"].startswith("That question is about churches in our own day")
-    assert "Church and Empire" in facilitator["text"] and "Vera" in facilitator["text"]
+    assert "the years AD 100 to 200" in facilitator["text"] and "Vera" in facilitator["text"]
     assert result.voice_event is not None
     sent = _json.dumps(client.messages.captured_stream_calls[-1][1])
     assert facilitator_turns.PRESENT_DAY_SUBJECTS["present_church"] in sent
