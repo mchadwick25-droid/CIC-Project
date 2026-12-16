@@ -132,3 +132,14 @@ def test_project_language_is_caught_at_the_start_of_a_sentence(text):
 
 def test_a_place_called_ai_is_not_the_machine():
     assert horizon_breaches("The men of Ai went out against Israel.", None) == []
+
+def test_a_facilitator_text_may_name_a_modern_scholar():
+    line = "Peter Lampe, a scholar, holds that elders led the Christians of Rome."
+    assert {b["family"] for b in horizon_breaches(line, 200)} == {"modern_scholar"}
+    assert horizon_breaches(line, 200, speaker="facilitator") == []
+    assert horizon_breaches("Today scholars agree.", 200, speaker="facilitator") != []
+
+
+def test_an_unknown_speaker_is_refused():
+    with pytest.raises(ValueError):
+        horizon_breaches("We held it.", 200, speaker="narrator")

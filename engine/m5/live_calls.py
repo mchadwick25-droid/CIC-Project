@@ -228,7 +228,7 @@ _READER_TOOL = {
 }
 
 
-def _forced_tool_call(client, model_id: str, *, system: str, tool: dict, user_content: str, timeout: float = 4.0) -> CallOutcome:
+def _forced_tool_call(client, model_id: str, *, system: str | list[dict], tool: dict, user_content: str, timeout: float = 4.0) -> CallOutcome:
     try:
         response = client.messages.create(
             model=model_id,
@@ -335,4 +335,8 @@ def call_reader(
     client, model_id: str, *, message: str, sub_question_catalogue: str | None = None, premise_catalogue: str | None = None,
 ) -> CallOutcome:
     system, tool = reader_prompt(sub_question_catalogue=sub_question_catalogue, premise_catalogue=premise_catalogue)
-    return _forced_tool_call(client, model_id, system=system, tool=tool, user_content=message)
+    # The reader prompt and the world's catalogues are the same on every turn of a world, so they go in one
+    # cached system block; the participant's message stays outside it. A prefix under the model's minimum
+    # cacheable length is sent uncached, at no extra cost.
+    cached = [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}]
+    return _forced_tool_call(client, model_id, system=cached, tool=tool, user_content=message)
