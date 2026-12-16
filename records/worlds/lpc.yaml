@@ -28,8 +28,8 @@ safety_adjacent: true
 living_tradition_flag: true
 state: built
 package:
-  manifest_hash: "sha256:e7b0ad7ca29afa98242d3480432f4d78d12605cbd905072e96419af49a1f6a29"
-  location: "packages/lpc/2026-12-16T15-36-36Z"
+  manifest_hash: sha256:3ebc425162b56af84095653612767eee8c0edd8ff04724f46a04ea7e29da28ae
+  location: packages/lpc/2026-12-16T16-08-05Z
 story_placement: false
 card:
   portrait: "assets/portraits/datus.jpg"
