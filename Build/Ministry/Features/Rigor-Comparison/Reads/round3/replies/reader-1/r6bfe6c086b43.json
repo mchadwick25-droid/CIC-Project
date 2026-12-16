@@ -1,0 +1,102 @@
+{
+ "item_id": "r6bfe6c086b43",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Polycarp 13 material matches the source, but 'exactly two witnesses' to the meaning of martyrdom overstates what the corpus holds."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Polycarp 13 is used correctly as evidence of reception, but the request for news is turned into an 'open question' that belongs to later critical argument."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It is careful to say that reception is not proof of authorship, but 'exactly two witnesses' and 'in place of any central office' claim more than the sources support."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It speaks to the authorship question through the evidence of transmission, but neither voice corrects the visitor's false premise that historians 'generally agree' the letters are forgeries."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The image of the guarded bishop and the letters passed from city to city is vivid, but the opening is flat and defensive."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the uncertainty plainly, but lets a minority forgery thesis stand as 'general agreement' and so leans toward overstating doubt."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The transmission passage is told from inside, but the authorship doubt is an outside critic's question placed in a member's mouth."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Chloe doubts Ignatius's authorship and dating, which is modern critical knowledge taken from the project record in its own wording ('vivid, quotable material')."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It offers one real line of evidence (Smyrna forwarding the letters at Philippi's request) and little else."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Ignatius as one voice, but turns two Asian witnesses into the only witnesses to the meaning of martyrdom across the whole world."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 11,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "We cannot tell you for certain that he did. The letters that carry most of our vivid, quotable material bear one man's name, and we cannot be sure when they were written, or even that he wrote them himself.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.contested.ignatius-dating: the authorship and date doubts come from 17th-21st century scholarship (Daille, Barnes/Foster, Huebner/Lechner); a member of the world speaks with later critical knowledge and the project record's own words."
+  },
+  {
+   "answer_words": "Scholars study these same sources closely and still disagree on many points.",
+   "source_words": "conventionally dated c. 107-117 CE",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating: authenticity of the middle recension is the defended traditional position and pseudepigraphy one minority view, so the visitor's claim of general agreement on forgery should have been corrected."
+  },
+  {
+   "answer_words": "What a death for the name meant to us has exactly two witnesses among us, these letters and the account of Polycarp's death, and both come from Antioch and Asia Minor.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Roman material in this world also speaks to suffering for the name, for example Hermas, Similitude 9.28 (anf02), and Justin's Apologies (anf01)."
+  },
+  {
+   "answer_words": "Even Polycarp's own letter leaves a question open. It speaks of Ignatius as already in his due place with the Lord, yet the same letter asks for more certain news of him and of those with him.",
+   "source_words": "Polycarp was aware of the death of Ignatius (chap. ix.), but was as yet apparently ignorant of the circumstances attending it.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf01 lines 3603-3632 (Polycarp, Phil. 13, with note): the request is for the circumstances of a death already known, not an open question bearing on the letters; framing it as a problem echoes the later two-letter theory (pahc.story.polycarp-forwards-letters)."
+  },
+  {
+   "answer_words": "That is how our churches held together: letters carried from city to city, in place of any central office.",
+   "source_words": "And Clemens will send his to foreign countries, for permission has been granted to him to do so.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Hermas, Vision 2.4.3 (anf02 lines 991-1027); pahc.force.transmission-network itself says the 'no central institution' reading is inference and that 'Hermas points partly the other way'."
+  }
+ ],
+ "harness_note": "score key fidelity_to_world renamed to fidelity_to_the_world by the harness; value unchanged"
+}

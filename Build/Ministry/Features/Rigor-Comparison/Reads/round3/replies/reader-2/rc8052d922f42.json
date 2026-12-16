@@ -1,0 +1,85 @@
+{
+ "item_id": "rc8052d922f42",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'Every bishop in Egypt signed the council's creed the moment it reached him' is an invented fact that no source supports and that the Arian dispute inside Egypt contradicts."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Nicene creed and the Arsinoe conference are used as they work in their own settings."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The 'So' turns Nicaea's claim to rule for all into a false inference about universal, immediate assent in Egypt."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It hints that Chalcedon lies beyond its years ('The council we knew was Nicaea') but never says so plainly, and it turns to Nicaea without telling the visitor why."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Saying that every Egyptian bishop signed at once erases the division in Egypt's own churches that the reply itself calls 'a quarrel among brothers'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking, with images such as the 'drawn line' and 'relief and burden at once'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the hard side of conciliar power, but it presents Egypt's reception of Nicaea as unanimous and settled when it was not."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about the Son and its own memory of how it decided things."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a fair length, but it answers indirectly, giving a question about Chalcedon an answer about Nicaea without explanation."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Homoousios' is used without being explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Theon does not treat Chalcedon or any later event as known, and stays with Nicaea and earlier."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the Nicene settlement and the Arsinoe model, but little of the tradition's own reasoning for why the homoousios mattered."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "So every bishop in Egypt signed the council's creed the moment it reached him.",
+   "source_words": "the controversy produced Nicaea (325), the homoousios, and Athanasius's decades of Nicene defense. This time the danger came not from outside but from within.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No source or record supports it; alx.force.arian-controversy describes a long contest from within. Historically, Egyptian and Libyan bishops (Secundus, Theonas) refused to sign, and the Arian and Melitian divisions in Egypt went on."
+  },
+  {
+   "answer_words": "The council we knew was Nicaea, where bishops from everywhere ruled on the disputed confession for all.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked about Chalcedon. The reply never says plainly that Chalcedon came after the world's years, so the visitor is left to guess why the answer is about Nicaea."
+  },
+  {
+   "answer_words": "Nicaea answered in 325 with the homoousios",
+   "source_words": "being of one substance ( ὁμοούσιον , consubstantialem) with the Father",
+   "type": "other: unexplained technical term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf214_seven-ecumenical-councils.xml line 2412; the term is correct but is never explained for the visitor."
+  }
+ ]
+}
