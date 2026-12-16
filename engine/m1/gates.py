@@ -1766,9 +1766,10 @@ def gate_absence_voiced(records, fleet, registry) -> list[str]:
     (engine.m1.absence). NOT registered in GATES, for the reason
     gate_retrieve_when_questions gives: registering it would stale every
     pinned package. engine/m9/enforce.py calls it under its own key."""
-    from .absence import absence_statements, census_id_for, file_naming, named_rows, names_claimed_absent
+    from .absence import absence_statements, census_id_for, file_naming, named_rows, names_claimed_absent, window_for
 
     census_id = census_id_for(records, registry)
+    window = window_for(records, registry)
     findings = []
     for rid, r in sorted(voiced_records(records).items()):
         rtype = r.get("record_type")
@@ -1780,7 +1781,7 @@ def gate_absence_voiced(records, fleet, registry) -> list[str]:
                 for sentence, context in absence_statements(text):
                     advice = ("a gap in the Library is not the tradition's own absence: move it to an unvoiced field, "
                               "or correct the claim against the file")
-                    for row, shared in named_rows(census_id, context, need=2)[:1]:
+                    for row, shared in named_rows(census_id, context, need=2, window=window, own=sentence)[:1]:
                         findings.append(
                             f"{rid}.{field}: says in its own voice that the tradition holds no work that the corpus map lists "
                             f"({row['source_file']}; shared: {', '.join(shared)}) - {sentence!r}; {advice}")
