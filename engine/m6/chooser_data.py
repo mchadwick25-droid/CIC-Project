@@ -24,10 +24,19 @@ ENTRY_FIELDS = (
 _PORTRAIT = re.compile(r"portraits/([^/]+)\.[a-z]+$")
 
 
-def thumb_path(entry: dict) -> str:
-    """The small webp that goes with a card's portrait, or "" if it has none."""
+def _small_path(entry: dict, folder: str) -> str:
     image = entry.get("portrait") or entry.get("icon") or ""
-    return _PORTRAIT.sub(r"portraits/thumb/\1.webp", image) if _PORTRAIT.search(image) else ""
+    return _PORTRAIT.sub(rf"portraits/{folder}/\1.webp", image) if _PORTRAIT.search(image) else ""
+
+
+def thumb_path(entry: dict) -> str:
+    """The 192 px webp that goes with a card's portrait, or "" if it has none."""
+    return _small_path(entry, "thumb")
+
+
+def card_path(entry: dict) -> str:
+    """The 480 px webp for the face of a card, or "" if it has none."""
+    return _small_path(entry, "card")
 
 
 def _pick(source: dict, fields: tuple[str, ...]) -> dict:
@@ -36,7 +45,8 @@ def _pick(source: dict, fields: tuple[str, ...]) -> dict:
 
 def build_chooser(census: dict, thumb_exists) -> dict:
     """The chooser subset of the census. `thumb_exists(path)` says whether a
-    thumbnail file is present; a card without one keeps its full image."""
+    file is present; a card without a thumbnail keeps its full image, and one
+    without a 480 px file uses its thumbnail on the card face."""
     movements = []
     for m in census.get("movements", []):
         entry = m.get("entry")
@@ -48,6 +58,9 @@ def build_chooser(census: dict, thumb_exists) -> dict:
         thumb = thumb_path(entry)
         if thumb and thumb_exists(thumb):
             out["entry"]["thumb"] = thumb
+        card = card_path(entry)
+        if card and thumb_exists(card):
+            out["entry"]["card"] = card
         movements.append(out)
     return {"eras": [_pick(e, ERA_FIELDS) for e in census.get("eras", [])], "movements": movements}
 

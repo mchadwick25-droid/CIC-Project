@@ -11,9 +11,9 @@
 
   var ROLE = /^[a-z_]{1,32}$/;
 
-  function joinUrl(appOrigin, link, role) {
+  function joinUrl(link, role) {
     if (!LINK.test(link || "") || !ROLE.test(role || "")) return null;
-    return appOrigin.replace(/\/+$/, "") + "/#cic-pilot=" + link + "&role=" + role;
+    return "index.html#cic-pilot=" + link + "&role=" + role;
   }
 
   var api = { linkOf: linkOf, joinUrl: joinUrl };
@@ -28,7 +28,7 @@
   var form = root.document.getElementById("pilot-form");
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();
-    var target = joinUrl(config.app, link, form.elements.role.value);
+    var target = joinUrl(link, form.elements.role.value);
     if (target) root.location.assign(target);
   });
   root.document.getElementById("pilot-offer").hidden = false;

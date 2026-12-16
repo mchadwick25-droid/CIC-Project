@@ -77,13 +77,9 @@ def test_each_page_reads_at_the_target_level(page):
     assert score.passed, (page, score.failures)
 
 
-def _without_pack_figures(html: str) -> str:
-    return re.sub(r'\$<span data-ops="pack-\d-price">[\d.]+</span>', "<span>", html)
-
-
 @pytest.mark.parametrize("page", PAGES)
-def test_no_page_shows_a_price_or_money_figure_outside_the_pack_lines(page):
-    html = _without_pack_figures((SITE / page).read_text())
+def test_no_page_shows_a_price_or_money_figure(page):
+    html = (SITE / page).read_text()
     text = " ".join(_text_of(html))
     assert not re.search(r"[$€£]|\b(USD|dollars?|cents?)\b|\d+\s*%", text, re.I), text
 
@@ -95,9 +91,6 @@ def _ops_figures() -> dict:
         "solo-open": rates.solo_open, "solo-round": rates.solo_round, "solo-round-later": rates.solo_round_later,
         "free-tokens": rates.free_window,
     }
-    for n, pack in enumerate(ops.packs, start=1):
-        figures[f"pack-{n}-price"] = f"{pack.price_usd}.00"
-        figures[f"pack-{n}-tokens"] = pack.tokens
     return figures
 
 
@@ -120,14 +113,6 @@ def test_the_page_names_no_count_of_conversations_or_rounds_a_free_allowance_buy
     assert not re.search(r"\babout\b|free conversation lasts|conversations of", text, re.I)
     assert "free-rounds" not in (SITE / "go-deeper.html").read_text()
 
-
-def test_each_pack_card_shows_its_price_and_tokens_and_a_choose_button():
-    ops = load_ops()
-    html = (SITE / "go-deeper.html").read_text()
-    for n, pack in enumerate(ops.packs, start=1):
-        figures = re.search(rf'id="pack-{n}-figures">(.*?)</div>', html, re.S).group(1)
-        assert re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", figures)).strip() == f"${pack.price_usd}.00 More conversations: {pack.tokens:,} tokens"
-        assert re.search(rf'<button[^>]*id="buy-pack-{n}"[^>]*aria-labelledby="buy-pack-{n} pack-{n}-figures"[^>]*hidden>Choose</button>', html)
 
 
 def test_the_expiry_and_refund_draft_is_left_off_the_page_until_the_lawyer_clears_it():
@@ -173,17 +158,6 @@ def test_no_script_puts_a_code_or_reference_in_the_console_or_the_page_address()
         assert "console." not in (SITE / name).read_text(), name
 
 
-def test_the_buy_buttons_start_hidden_and_the_page_script_opens_them_for_the_set_links():
-    html = (SITE / "go-deeper.html").read_text()
-    assert re.search(r'id="state-open" hidden', html)
-    for pack in ("1", "2", "3"):
-        assert re.search(rf'<button[^>]*id="buy-pack-{pack}"[^>]*hidden>', html), pack
-
-
-def test_sales_are_suspended_until_accounts_exist_so_no_pack_has_a_link():
-    html = (SITE / "go-deeper.html").read_text()
-    block = html.split("var PAYMENT_LINKS = ")[1].split("};")[0]
-    assert dict(re.findall(r'"(\d)": "([^"]*)"', block)) == {"1": "", "2": "", "3": ""}
 
 
 def test_the_page_makes_no_promise_about_accounts_until_accounts_exist():
@@ -191,23 +165,7 @@ def test_the_page_makes_no_promise_about_accounts_until_accounts_exist():
     assert not re.search(r"your home|with an account", text, re.I)
 
 
-def test_the_page_stays_closed_with_no_link_set():
-    out = _node("buyPage", "{}")
-    assert out == {"open": False, "closed": True, "shown": [], "went": []}
 
-
-def test_a_pack_with_an_empty_link_shows_no_button_and_the_page_opens_for_the_others():
-    out = _node("buyPage", json.dumps({"2": "https://buy.stripe.test/b", "3": ""}))
-    assert out["open"] and not out["closed"]
-    assert out["shown"] == ["buy-pack-2"]
-    assert out["went"] == ["https://buy.stripe.test/b"]
-
-
-def test_with_all_three_links_set_three_buttons_show_and_each_opens_its_own_link():
-    links = {"1": "https://buy.stripe.test/a", "2": "https://buy.stripe.test/b", "3": "https://buy.stripe.test/c"}
-    out = _node("buyPage", json.dumps(links))
-    assert out["shown"] == ["buy-pack-1", "buy-pack-2", "buy-pack-3"]
-    assert out["went"] == [links["1"], links["2"], links["3"]]
 
 
 def test_a_reference_is_128_bits_unguessable_and_new_for_each_click():
@@ -330,7 +288,8 @@ def test_the_privacy_page_tells_what_a_purchase_keeps_and_how_long():
     html = (SITE / "privacy.html").read_text()
     section = html[html.index('id="go-deeper"'):html.index('id="retention"')]
     text = " ".join(_text_of("<main>" + section + "</main>"))
-    assert "You pay on Stripe's own page" in text
+    assert "Tokens are not on sale. Your free tokens refill every 30 days." in text
+    assert "If a code came from a payment, you paid on Stripe's own page" in text
     assert "We keep only the payment's ID and its amount" in text and "never your name or email" in text
     assert "deleted after 90 days" in text
     from engine.deeper.meter import FUNDS_RETENTION_DAYS

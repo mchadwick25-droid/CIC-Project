@@ -336,10 +336,10 @@ describe('Conversation - facilitator turns', () => {
   it("shows the Facilitator's pause with the reason beneath it and keeps the room open for another message", () => {
     const turns: ConversationTurn[] = [
       { speaker: 'participant', text: 'May I go on?' },
-      { speaker: 'facilitator', kind: 'limit', text: 'This sitting has reached its limit for now.', note: 'Your tokens have run out. Add more to carry on.' },
+      { speaker: 'facilitator', kind: 'limit', text: 'This sitting has reached its limit for now.', note: 'Your tokens have run out. Free tokens refill every 30 days.' },
     ];
     const { container, queryByText } = render(<Conversation {...baseProps} turns={turns} />);
-    expect(container.querySelector('.turn__note')?.textContent).toBe('Your tokens have run out. Add more to carry on.');
+    expect(container.querySelector('.turn__note')?.textContent).toBe('Your tokens have run out. Free tokens refill every 30 days.');
     expect(container.querySelector('textarea')).not.toBeDisabled();
     expect(queryByText('Meet another tradition')).toBeNull();
   });
