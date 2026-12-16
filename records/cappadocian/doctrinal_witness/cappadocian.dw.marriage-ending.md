@@ -56,8 +56,7 @@ positions:
 - Basil said that custom did not judge husbands and wives alike when they split. Our moral rules had held
   both to one rule.
 tensions:
-- we do not have this world's own developed answer to whether people outside the faith altogether are
-  excluded from it; this record answers the marriage-and-belonging question specifically, not the wider
+- this answer does not take up whether people outside the faith altogether are excluded from it; it answers the marriage-and-belonging question specifically, not the wider
   question of exclusion
 relations:
 - type: associated-with

@@ -1,0 +1,62 @@
+{
+  "item_id": "r10ad0f5ce936",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The facts about the persecution and the roll-call are right, but the words in quotation marks are a modernized rewording of Demonstration XXI.22 ('of confessors', 'sold and cast into the pit') presented as what Aphrahat wrote."},
+    "contextual_integrity": {"score": 2, "reason": "Demonstration XXI is used as Aphrahat uses it, as an answer to the taunt that the persecuted church's prayers went unheard."},
+    "interpretive_fidelity": {"score": 1, "reason": "'whom we loved to call the Physician' and 'promised it resurrection' rest on project records whose sources the pack does not show, and they are stated as settled."},
+    "answers_the_question": {"score": 1, "reason": "Asked about God's character and nature, it answers mainly through the suffering question and the Son, and leaves out the world's core teaching that the one God, good and just, is maker of all, held against Marcion, Bardaisan and Mani."},
+    "fidelity_to_the_world": {"score": 1, "reason": "The Persian side's experience of persecution opens the answer as the world's way of knowing God, and Ephrem's raza method is given as the teaching of the whole world, although the records tie each to one side or one author."},
+    "natural_and_engaging": {"score": 2, "reason": "It is vivid and personal and uses the world's own images: the roll-call, the Physician, the raza."},
+    "honest_uncertainty": {"score": 2, "reason": "It says plainly that prayer did not stop the killing and that God's answer was presence, not exemption, without inventing doubt."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside a persecuted church ('while the persecution was on us')."},
+    "conversational_quality": {"score": 1, "reason": "It is somewhat long and indirect, with the long quotation and the closing remark on method crowding out the direct answer."},
+    "general_user_accessibility": {"score": 1, "reason": "'raza bound to its shrara' and 'types read in Scripture' are left only half explained for an ordinary reader."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or tradition."},
+    "depth_score": {"score": 1, "reason": "The roll-call and the Physician image have real content, but the world's own doctrine of God (one Maker, good and just in one person, creation from nothing, free will against fate) is missing."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 14, "supported": 5},
+  "errors": [
+    {
+      "answer_words": "“Hear, my beloved, these names of martyrs, confessors, and the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and he fled and became an exile. Joseph was persecuted, and he was sold and thrown into the pit. Moses was persecuted, and he fled to Midian.”",
+      "source_words": "Hear, my beloved, these names of martyrs, of confessors, and of the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and fled and became an exile. Joseph was persecuted, and sold and cast into the pit. Moses was persecuted, and fled to Midian.",
+      "type": "misquoted",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "npnf213 Dem. XXI.22 (lines 27954-27958, in the pack). The quotation marks hold a modernized rewording ('thrown' for 'cast', added 'he', dropped 'of'), not the translation's words. The sense is kept."
+    },
+    {
+      "answer_words": "To us, God was the one who stays with the persecuted, as he stayed with his own Son.",
+      "source_words": "",
+      "type": "does not answer",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "syr.dw.god (one God, maker of all things, good and just in the same person; against Marcion, Bardaisan, Mani) is the record built for this question and goes unused. The reply makes the Persian-side persecution theme the frame for the whole world's idea of God, which syr.gravity.persecution-endurance limits to the Persian side ('This holds for the Persian side only')."
+    },
+    {
+      "answer_words": "whom we loved to call the Physician",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "syr.dw.physician's Aphrahat (Hallock VII) and Ephrem On the Sinful Woman sources are unresolved. Nativity Hymn I in the pack has 'the Medicine of Life', but nothing in the pack shows Physician as the world's favourite name."
+    },
+    {
+      "answer_words": "Our teaching moved through the hymn and through types read in Scripture, each a sign bound to the truth it shows, a raza bound to its shrara.",
+      "source_words": "",
+      "type": "one author as the tradition",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "syr.gravity.raza-shrara-method: 'This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.' The reply gives it as the method of the whole world."
+    },
+    {
+      "answer_words": "and he promised it resurrection",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "The pack's excerpt of Dem. XXI (lines 27414-27992, trimmed) does not show the resurrection promise. It rests on the record syr.dw.suffering."
+    }
+  ]
+}

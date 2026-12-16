@@ -46,7 +46,7 @@ use_note:
   not_for:
     - "a saying of a named abba, when the elder is unnamed"
     - "the parable's plain sense, or this world's only way of reading scripture"
-    - "engagement with difficult passages, which we do not have"
+    - "engagement with difficult passages"
     - "a precise date for the saying"
   years: {from: 320, to: 430}
   status: reviewed

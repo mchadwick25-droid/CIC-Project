@@ -1,0 +1,54 @@
+{
+ "item_id": "r2153acdd1109",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The quotation matches the record's rendering of Hallock VII.2, but the claim that Aphrahat wrote that Demonstration 'to the Roman emperor, to win his favour for the church' is invented."},
+  "contextual_integrity": {"score": 1, "reason": "The physician and battle passages of Demonstration VII are used as they work, but they come from a different setting than the visitor's question about a sin God will never forgive."},
+  "interpretive_fidelity": {"score": 1, "reason": "'not to sort the wounded into the healable and the lost' goes past Aphrahat, who says the gangrenous wound 'is not able to be healed' and that a second wound is hard to heal and bars the man from bearing arms again."},
+  "answers_the_question": {"score": 1, "reason": "It never says yes or no, or whether its teachers named an unforgivable sin; it moves to a 'different' danger and only implies an answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our teachers warned' and 'Our teachers talked like field surgeons' present one Demonstration of Aphrahat as the voice of all the community's teachers."},
+  "natural_and_engaging": {"score": 2, "reason": "The field-surgeon image is vivid and drawn from the world's own text."},
+  "honest_uncertainty": {"score": 1, "reason": "It does not say what its writings do or do not teach about an unforgivable sin, so the real gap is left unstated."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, through the community's own pastoral image."},
+  "conversational_quality": {"score": 1, "reason": "It is a good length but indirect: it turns from the question before it ever answers it."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language and concrete images make it easy to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the tradition's real image of penitence as medicine, but not its reasoning on the actual question, and it leaves out Aphrahat's own limits on healing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Aphrahat wrote that demonstration to the Roman emperor, to win his favour for the church.",
+   "source_words": "So, beloved, he who is laboring in our conflict, and his enemy comes against him and smites him, it is fitting to give to him the medicine of penitence",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Hallock Dem. VII.2-4 (cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 39-41) addresses 'beloved' and 'physicians, disciples of our illustrious Physician'; no record or passage names any emperor as the addressee"
+  },
+  {
+   "answer_words": "That is what the teaching was for: not to sort the wounded into the healable and the lost, but to bring the wound into the open where it can be treated.",
+   "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hallock Dem. VII.3 (line 40); VII.6 (line 43): 'the healing of him who has been smitten a second time will be difficult for a skilled physician ... he will not be able to wear arms'"
+  },
+  {
+   "answer_words": "The danger our teachers warned of was a different one: the only fatal mistake is hiding the wound until it gets worse.",
+   "source_words": "a fixed sacramental rite of private confession",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer and syr.quote.aphrahat-medicine-penitence rest on Aphrahat Dem. VII alone; nothing in the pack shows other teachers making this point or naming 'the only fatal mistake'"
+  },
+  {
+   "answer_words": "The danger our teachers warned of was a different one",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether any sin is never forgiven; the reply does not say whether the world's writings name one, and the pack has no record on the question"
+  }
+ ]
+}

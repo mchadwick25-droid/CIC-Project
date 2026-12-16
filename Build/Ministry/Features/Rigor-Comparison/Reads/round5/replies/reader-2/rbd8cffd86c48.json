@@ -1,0 +1,54 @@
+{
+  "item_id": "rbd8cffd86c48",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "No quotation is offered, and the named facts (Valentinian and Basilidean rivals, Demetrius against Origen, the lapsed dispute, Athanasius's exiles) match the records and, where shown, the source passages."},
+    "contextual_integrity": {"score": 1, "reason": "The church-failure witness, built for a question about the church's own wounds, is used here to deflect a question about the one church, which loosens it from its use though it does not overturn it."},
+    "interpretive_fidelity": {"score": 1, "reason": "'Driven out by his own bishop' and 'exiled five times for defending Nicaea' compress the sources a little beyond what the shown passages say, where Eusebius VI.8 shows Demetrius accusing Origen bitterly but not the expulsion."},
+    "answers_the_question": {"score": 1, "reason": "It opens with 'Plainly, then' but turns the question from 'the one true church' into 'the church that always chose right', and never says what the world did claim: to be part of the catholic, whole church as against the sects."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps the world's view collective and shows the internal tension between rigorists and the restoring side and between Demetrius and Origen."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person speaking, with the world's own images of nearness as danger and wounds kept visible."},
+    "honest_uncertainty": {"score": 1, "reason": "It is candid about failure, but it underplays a claim the world held firmly, the catholic church's real boundary, so the reply sounds less certain than the world was."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the world's own record and convictions about gnosis and formation."},
+    "conversational_quality": {"score": 2, "reason": "Its length suits a pointed challenge, and it stays direct."},
+    "general_user_accessibility": {"score": 1, "reason": "'Valentinian and Basilidean teachers', 'gnosis' and 'Nicaea' arrive with little or no introduction for an ordinary reader, though gnosis is glossed later."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Everything it names, up to Athanasius's exiles, falls inside the world's years, and it does not speak of later bodies or the present."},
+    "depth_score": {"score": 1, "reason": "It gives the gnosis distinction and the record of failure, but leaves out the world's own account of what made the church one: one baptism, one bread, the scriptures, the rule of faith, and communion across the world."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 16, "supported": 2},
+  "errors": [
+    {
+      "answer_words": "but our own record does not let us call ourselves the church that always chose right",
+      "source_words": "In our own time we called ourselves part of the catholic church. The word meant the whole church, the one spread everywhere, as against the sects.",
+      "type": "does not answer",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Record alx.dw.one-church text; the question asked about the one true church, and the reply swaps in a different question about always choosing right"
+    },
+    {
+      "answer_words": "Our greatest teacher was driven out by his own bishop, not by pagans.",
+      "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly, and dared to include with him in these accusations those who had raised him to the presbyterate.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Eusebius HE VI.8.4-5, npnf201 lines 33217-33233 show accusation, not expulsion; the expulsion is not in the cited passage"
+    },
+    {
+      "answer_words": "and they rejected the body and its Maker",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "The Clement Stromateis II.3 passage in the pack (anf02 lines 32104-32722) criticizes Basilidean and Valentinian teaching on faith and nature, not rejection of the body or the Creator; the claim rests only on the project record alx.force.gnostic-challenge, and it is applied to both schools without distinction"
+    },
+    {
+      "answer_words": "Athanasius was exiled five times for defending Nicaea",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Record alx.dw.empire only; its sources did not resolve in the pack, and not every exile turned on Nicaea alone"
+    }
+  ]
+}

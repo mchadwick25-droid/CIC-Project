@@ -1,0 +1,54 @@
+{
+ "item_id": "rdc1fd04207ae",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Death's rule from Adam even over those who had not sinned matches Demonstration XXII.1, but the 'sickness in the whole human race' passed down from Adam is the record's paraphrase, which no shown passage states."},
+  "contextual_integrity": {"score": 1, "reason": "'Aphrahat leaves the reckoning to the judge' is lifted from a record about what secures eternal life and applied to newborns, a setting it was not made for."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat 'We did not put it in terms of guilt' goes a little past the source, which speaks of 'the sentence of judgment' and a 'sentence of death ... passed upon his progeny'."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first sentence and then explains the alternative frame."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is spoken as 'we' for the whole community, though it names him for the medicine and the judge."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, using the world's own wound-and-medicine image."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly says the writings give no reckoning of a newborn's standing, without hedging the rest."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's preaching about Adam, the cross and penitence."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to the question, with a fitting question back."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences, no unexplained terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks from within its own frame and does not name later doctrines or bodies."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the wound-versus-debt contrast but little of Aphrahat's own reasoning, such as his reading of Romans 5 on death's rule 'from Adam unto Moses' and its ending at the resurrection."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "We did not put it in terms of guilt.",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment ... the sentence of death was passed upon his progeny",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1-2, lines 27994-28630: judicial language is used of the inheritance from Adam, so the flat denial over-claims"
+  },
+  {
+   "answer_words": "What we said every person receives from Adam is death's rule and sin's wounding, a sickness in the whole human race.",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 XXII.1 supports death's rule only; the 'sickness' inherited by the whole race is record paraphrase, and the Hallock VII passage cited for it did not resolve"
+  },
+  {
+   "answer_words": "Aphrahat leaves the reckoning to the judge.",
+   "source_words": "No single act that secures it is named in the writings I can speak from. Aphrahat leaves the reckoning to the judge.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.limit.what-must-one-do, made for the question of inheriting eternal life (XXII.18), reused here for a newborn's standing"
+  },
+  {
+   "answer_words": "We did not put it in terms of guilt. What we said",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "All resolved passages are Aphrahat's; the Ephrem source in syr.dw.adam-grace did not resolve"
+  }
+ ]
+}

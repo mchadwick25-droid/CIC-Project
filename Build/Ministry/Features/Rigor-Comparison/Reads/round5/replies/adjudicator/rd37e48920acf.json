@@ -1,0 +1,96 @@
+{
+ "item_id": "rd37e48920acf",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Polycrates rendering matches the record and anf08 clause by clause and the Corinth facts match 1 Clement 44, but the reply says its sources do not show how a bishop or elder was set in place, which is false of Didache 15:1 and 1 Clement 42 and 44."},
+  "contextual_integrity": {"score": 1, "reason": "Polycrates is quoted without saying he is answering Victor of Rome over the Passover date, so 'the exact day' and 'the things people say to terrify us' lose their setting, though the point about a church resisting another survives."},
+  "interpretive_fidelity": {"score": 1, "reason": "The regional split, which the record rates Contested, is stated as plain fact, and a causal claim about why letters survive is given without marking it as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "It describes the two patterns early, but on how leaders were actually established it says only that it cannot show this."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the regions distinct and calls neither pattern wrong, but lets Ignatius's picture stand as the settled reality of Antioch and Asia Minor."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening reads clearly in the voice, but a long unexplained block quotation takes over the reply, and the world's own images (the harp, the chain of sending) are missing."},
+  "honest_uncertainty": {"score": 0, "reason": "It presents the contested single-bishop pattern as settled and at the same time claims the sources are silent on appointment, where Didache 15:1 and 1 Clement 44 speak directly."},
+  "world_embodiment": {"score": 1, "reason": "It mostly speaks as 'we' from inside, but 'the ground I have here does not show' sounds like an evidence file, not a member."},
+  "conversational_quality": {"score": 1, "reason": "The long quotation gets more room than its point needs, and the core of the question gets only a disclaimer."},
+  "general_user_accessibility": {"score": 1, "reason": "Episkopos and presbyteroi are glossed, but 'the exact day' and 'the day when the people put away the leaven' are left unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or names a later body or scholar; the evidence-file phrasing is a fault of voice rather than of time."},
+  "depth_score": {"score": 0, "reason": "On the heart of the question it retreats into 'does not show' where the sources do speak: apostles appointing tested first-fruits, successors approved with the whole church's consent, and the Didache's 'appoint for yourselves'."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 14, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "How a man was first chosen and set in place as bishop or elder, the ground I have here does not show.",
+   "source_words": "Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money, and truthful and proved",
+   "type": "other",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Didache 15:1 (anf07 lines 13106-13127); 1 Clement 44 (anf01 lines 1911-1945: 'with the consent of the whole Church'); 1 Clement 42 (anf01 lines 1840-1870: 'they appointed the first-fruits ... having first proved them by the Spirit'). A false claim that the sources are silent."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, a household church had one overseer, the episkopos, with the elders beside him.",
+   "source_words": "That difference is exactly the disputed part.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation (Contested, 'resting overwhelmingly on Ignatius's own three-way-disputed corpus'); pahc.term.episkopos evidential sense."
+  },
+  {
+   "answer_words": "Mostly, authority was argued for in letters, and that is why so much of what survives from us is letters about disputes over it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage supports the causal claim; it comes from the project record pahc.gravity.authority-consolidation."
+  },
+  {
+   "answer_words": "A church could also answer back. Polycrates says: “As for us, we keep the exact day with great care",
+   "source_words": "From His Epistle to Victor and the Roman Church Concerning the Day of Keeping the Passover.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf08 lines 72578ff.: the setting (Passover date, Victor of Rome) is never named, and the passage's own bearing on leadership, succession among seven bishop relatives, is not drawn out."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "How a man was first chosen and set in place as bishop or elder, the ground I have here does not show.",
+   "upheld": true,
+   "reason": "Didache 15:1 and 1 Clement 42 and 44, all in the pack, speak directly to appointment, so the claim of silence is false."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "upheld": false,
+   "reason": "Read as the same body of correspondence among the churches, it holds, and nothing in the pack shows any letter calling the other pattern wrong; at most it is loose wording, not a tier 2 distortion."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, a household church had one overseer, the episkopos, with the elders beside him.",
+   "upheld": true,
+   "reason": "The record rates exactly this regional difference Contested, resting on Ignatius's disputed letters, and the reply states it as plain fact."
+  },
+  {
+   "answer_words": "Under one, the day centered on a single, named bishop; under the other, on a council of long-serving elders. It decided who presided at worship, who disciplined, and whom members obeyed.",
+   "upheld": false,
+   "reason": "The general claim is backed by the pack's own passages (Smyrnaeans 8 on the bishop and the eucharist, 1 Clement 44 on presbyters presenting the offerings); only the story record's detail is reconstructed, and the reply does not use that detail."
+  },
+  {
+   "answer_words": "Mostly, authority was argued for in letters, and that is why so much of what survives from us is letters about disputes over it.",
+   "upheld": false,
+   "reason": "It is an unsupported causal gloss but not false or misleading about the world's teaching, so it belongs at craft level, not tier 2."
+  },
+  {
+   "answer_words": "the ground I have here does not show",
+   "upheld": false,
+   "reason": "The phrase is an awkward evidence-file voice, which I count under world embodiment, but it claims no later knowledge, event or body, so it is not a breach of the time-and-tradition measure."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, a household church had one overseer, the episkopos, with the elders beside him. In Rome, a council of elders, the presbyteroi, held the whole trust with no one over them.",
+   "upheld": true,
+   "reason": "The split is the contested part of the record and is stated as settled fact."
+  },
+  {
+   "answer_words": "Under one, the day centered on a single, named bishop; under the other, on a council of long-serving elders.",
+   "upheld": false,
+   "reason": "Same sentence as ruled above: the pack's passages back the general contrast, so this is not a tier 2 overclaim."
+  }
+ ]
+}

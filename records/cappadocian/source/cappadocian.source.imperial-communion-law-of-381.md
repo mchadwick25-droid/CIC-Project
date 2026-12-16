@@ -30,7 +30,7 @@ work: >-
   bishops whose communion is the test of catholicity -- among them four of this world's own circle
   (Amphilochius of Iconium; Helladius of Caesarea, Otreius of Melitene, Gregory of Nyssa)
 edition: >-
-  The Pharr 1952 English translation is copyrighted and excluded (row 80). The Latin text is public
+  The Mommsen-Meyer scan is vendored as cic/texts/theodosianus-16_mommsen-meyer1905.txt; the law's list of bishops begins at about file line 83671. The Pharr 1952 English translation is copyrighted and excluded (row 80). The Latin text is public
   domain and was read directly 2026-09-09 in two witnesses -- Mommsen-Meyer 1905 (Theodosiani libri XVI,
   Weidmann, scanned; book 16 at the rubric "XVI, 1, 3 (381 Iul. 30)", with its apparatus) and The Latin
   Library's plain text of the Code (at the label "CTh.16.1.3"). They agree on every substantive word and
@@ -47,7 +47,8 @@ edition: >-
   substance and its bishop list, which three witnesses agree on; it is not a basis for any claim turning
   on an exact variant reading
 citation: Codex Theodosianus 16.1.3 (30 July 381), the imperial communion law, Latin text ed. Mommsen and Meyer (1905); English trans. Clyde Pharr (1952)
-kind: unvendored
+kind: vendored
+shelf_row: theodosianus-16_mommsen-meyer1905--the-imperial-communion-law-of-381-cth-16-1-3-30-july-381
 rights_status: "public-domain (the Latin text; the Pharr English translation is separately in-copyright and excluded). Independently verified 2026-09-09 by direct reading of both Latin witnesses, confirmed present and textually matching this row's own named bishops"
 attribution_status: attributed
 discovery_channel: >-

@@ -16,8 +16,7 @@ confidence:
     Load-bearing for how our own belief disputes were actually decided: a signed, dated, institutional
     confession, defended in writing against a written reply -- this library's own strongest evidentiary
     class (witt.story.diet-of-augsburg-1530). Thin, and named as thin, for the Roman Confutation's own
-    content: it is not independently vendored, and reaches us only at one remove, quoted and answered
-    inside our own Apology (witt.source.roman-confutation-of-the-augsburg-confession).
+    content: its own Latin and German text is in the Library (Corpus Reformatorum 27) and is not quoted here; this record rests on our own Apology's quoting of it and answer to it (witt.source.roman-confutation-of-the-augsburg-confession).
 sources:
 - source_id: witt.story.diet-of-augsburg-1530
   locus: >-
@@ -55,14 +54,14 @@ positions:
 - "the 1530 Confession was signed corporately, by princes and city councils together, not by one preacher claiming authority to decide alone"
 - "whether Christ is God was never a question our own history had to settle -- we received that confession already made, and confessed it, rather than deciding it ourselves"
 tensions:
-- "we hold no direct, vendored text of the Roman Confutation itself -- only what our own Apology quotes and answers from it, so we cannot fully represent the other side's own words in its own voice"
+- "this record gives the Roman Confutation only as our own Apology quotes and answers it, so it cannot fully represent the other side's own words in its own voice"
 - "we do not narrate the Diet's own proceedings as an eyewitness would -- we hold the Confession's own text and its signatures, not a description of the room, the Emperor's own reaction, or what was said aloud beyond the document itself"
 relations: []
 use_note:
   means: "This witness holds that our 1530 belief dispute was carried by a corporately signed confession, Rome's written reply, and our written Apology, not by a vote."
   not_for:
     - "a narrated eyewitness account of the Diet's proceedings, the Emperor's reaction, or what was said in the room"
-    - "the Roman Confutation's own words, which we hold only as quoted inside our Apology"
+    - "the Roman Confutation's own words, which are not quoted and are not ours to voice"
     - "a claim about what happened at the early ecumenical councils, which we do not narrate"
     - "the confession's own signing story"
   years: {from: 1530, to: 1531}

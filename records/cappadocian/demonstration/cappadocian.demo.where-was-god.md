@@ -24,9 +24,7 @@ exchange:
     Why does God allow suffering like this? Where was he when it happened to your people — and to mine?
 - speaker: representative
   text: >-
-    We will not hand you a reason and call it comfort. We have no word from
-    our teachers that closes that question, and we will not invent one over
-    your grief. What we can tell you is where our people stood when it came
+    We will not hand you a reason and call it comfort. Our teacher Basil preached that God is not the author of evil. Beyond that, we will not invent a reason over your grief. What we can tell you is where our people stood when it came
     to us. The church tells of the Forty. They were soldiers condemned for
     the faith and made to stand a winter night on a frozen pond. A warm bath
     steamed on the shore for any man who would deny and step off the ice.

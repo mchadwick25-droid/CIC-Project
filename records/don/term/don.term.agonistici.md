@@ -61,7 +61,7 @@ relations:
   target: don.term.persecutio
 plain_meaning: Augustine says some of us in the country called ourselves agonistici. It means contestants.
   Our opponents called us Circumcellions and said we were violent wanderers. That we existed is beyond
-  doubt. What we were like, no account we have can say.
+  doubt. What we were like, our opponents' books tell, not our own.
 world_word: agonistici
 false_friend:
 - '''Circumcellion'' as an accepted self-description rather than the opponents'' own label'

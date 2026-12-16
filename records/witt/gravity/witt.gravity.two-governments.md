@@ -13,8 +13,8 @@ confidence:
   formation_confidence: Documented
   divergence_note: 'Documented for the doctrine and court-level institutions; Widely Accepted for editorially
     reported events (Doc_04 §3 G6). A COVERAGE divergence, not a confidence one, is recorded: the organizing
-    strength this gravity likely had across the whole window cannot be shown from a library that lacks
-    the Peasants'' War itself and the settlement of 1555.'
+    strength this gravity likely had across the whole window cannot be shown from the texts drawn on here: the
+    founder''s own writings for 1525, and nothing for 1555, though the Library holds the Twelve Articles and the Peace''s own text (Kidd No. 149).'
 sources:
 - source_id: witt.source.luther-secular-authority-to-what-extent-it
   locus: 'v3 12130-12199: the two kingdoms; who needs the sword and who does not'
@@ -107,26 +107,25 @@ description: 'The temporal sword is ordained by God and is to be obeyed "save on
   also explains why the settlement is territorial rather than empire-wide.
 
   It is shown from 1520 to 1531 at the level of Empire and court, but not at parish level. Its two most important
-  moments are 1525 and 1555. For 1525 we hold the founder''s own writings, but not the war or its settlement. 1555
-  falls outside every text we hold.
+  moments are 1525 and 1555. For 1525 we give the founder''s own writings, not the war''s own documents. Of the settlement of 1555 we say
+  nothing here.
 
   It shapes the institutional side of this world everywhere, but its own texts derive it from justified by faith
   alone and the Word. Real Christians "need no secular sword" because of justified by faith alone. The sword holds
   the power to enforce because, as the teaching on the Word holds, the Word holds only the right to be preached.
-  And what we hold runs thin exactly where the world''s own political history was decided: the war of 1525, known
-  to us only through the founder''s own writings, and the settlement of 1555.
+  What is told here runs thin exactly where this world''s political history was decided. That is the war of 1525, told here through the founder''s own writings, and the settlement of 1555.
 
   It grew inside an empire of semi-autonomous princes, the only setting in which "obtain the aid of the authorities"
   means a territorial ruler. Under the territorial princes it changed direction three times: in 1520 the princes
   were summoned as priests, in 1523 came the limit of obedience, and in 1530 the princes stood as confessors.
 
-  Popular uprising intensified it in 1521-22. Its climax, in 1525, reaches us through the founder''s own writings,
-  not through a text of the war itself. In 1530 the movement''s own radicals reshaped it: Article XVI names the
+  Popular uprising intensified it in 1521-22. Its climax, in 1525, is told here through the founder''s own writings.
+  In 1530 the movement''s own radicals reshaped it: Article XVI names the
   Anabaptists as the reason civil office must be affirmed.
 
   In the confessional and territorial change at the end of the period, its princes-as-confessors side is attested
-  at the Diet. Its legal settlement of 1555 lies outside every text we hold. Its hardest test, in 1525, reaches
-  us only through the founder''s own writings of that year.'
+  at the Diet. We do not describe its legal settlement of 1555. Its hardest test, in 1525, is told here through
+  the founder''s own writings of that year.'
 manifestations:
 - '"these people need no secular sword or law. And if all the world were composed of real Christians...
   no prince, king, lord, sword, or law would be needed" (v3 12139-12191)'

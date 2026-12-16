@@ -16,11 +16,11 @@ sources: []
 relations: []
 author: The Council of Nicaea (325, collective conciliar record)
 work: Nicaea (325), subscription lists
-edition: No open edition of the subscription lists themselves located; attested via secondary literature
-  rather than an acquired primary edition
+edition: Latin recensions of the Nicene subscription lists, Gelzer, Hilgenfeld and Cuntz, Patrum Nicaenorum nomina (Teubner, 1898); vendored as cic/texts/patrum-nicaenorum-nomina_subscription-lists-lat_gelzer-hilgenfeld-cuntz1898.txt, Latin lists from about file line 4780. The Greek, Coptic, Syriac, Arabic and Armenian columns are not recovered in this OCR.
 citation: The Council of Nicaea (325), subscription lists
-kind: unvendored
-rights_status: "not independently verified; not yet acquired as an open text - named for completeness (every source a claim rests on gets a row, acquired or not)"
+kind: vendored
+shelf_row: patrum-nicaenorum-nomina_subscription-lists-lat_gelzer-hilgenfeld-cuntz1898--nicene-subscription-lists-latin-recensions
+rights_status: public-domain; 1898 imprint (pd-us-by-date), as recorded in cic/texts/REGISTRY.yaml
 attribution_status: attributed
 discovery_channel: builder-prior-knowledge; Source Registry row 77; a specific named source (author, translator,
   edition, or witness) that this session did not independently check against primary content -- either

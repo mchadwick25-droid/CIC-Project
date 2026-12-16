@@ -1,0 +1,62 @@
+{
+ "item_id": "r6ec54adf8cf9",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Lucian rendering tracks the Fowler text, but 'Centuries later the great councils fixed this rule for every church in the empire' is an invented fact with no source and no clear referent."},
+  "contextual_integrity": {"score": 1, "reason": "An incidental detail in a satire about a fraud's imprisonment is made the main evidence for a community's approach to reading, though the reply does flag Lucian's hostility."},
+  "interpretive_fidelity": {"score": 1, "reason": "'the reading went wherever our people were, even into a prison cell' and 'The reading sat inside that care' turn one satirical scene into a general pattern."},
+  "answers_the_question": {"score": 1, "reason": "The first sentence touches the approach (aloud, to a gathering), but the purpose of reading is never answered and is in the end disclaimed."},
+  "fidelity_to_the_world": {"score": 1, "reason": "A hostile outsider's single scene stands in for the world's own practice, while the world's own voices on reading (Tertullian's Apology 39 in the pack) go unused."},
+  "natural_and_engaging": {"score": 1, "reason": "The long block quotation dominates, and the sentence about later councils jars as a non sequitur."},
+  "honest_uncertainty": {"score": 0, "reason": "It invents a settled later conciliar rule, and it hedges the purpose of reading into 'this outsider does not tell you' when the world's own sources state it."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but describes the community mostly through an outsider's eyes."},
+  "conversational_quality": {"score": 1, "reason": "A long quotation about prison visiting crowds out the question asked."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, with Lucian and his satire introduced before the quotation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'Centuries later the great councils fixed this rule for every church in the empire' tells what came after the Representative's years."},
+  "depth_score": {"score": 0, "reason": "It falls back on 'Why we read, in our own words, this outsider does not tell you' when Tertullian's Apology 39 says 'with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast' and Justin describes reading followed by exhortation."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 11, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Centuries later the great councils fixed this rule for every church in the empire.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No source or record in the pack mentions any council or rule. The world's years end about 200, so 'centuries later' councils lie outside them. No 'rule' has been stated for the sentence to refer to."
+  },
+  {
+   "answer_words": "Centuries later the great councils fixed this rule for every church in the empire.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "There is no evidence in the pack for any conciliar rule about reading scripture to prisoners or at prison visits. The claim is unsupported and has no clear referent."
+  },
+  {
+   "answer_words": "Why we read, in our own words, this outsider does not tell you",
+   "source_words": "with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast; and no less by inculcations of God's precepts we confirm good habits",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Tertullian, Apology 39 (anf03, lines 3865-3988), in the pack, gives the community's own stated purpose for reading. The reply implies that no such account is available."
+  },
+  {
+   "answer_words": "the reading went wherever our people were, even into a prison cell",
+   "source_words": "Elegant dinners were conveyed in; their sacred writings were read",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lucian, Death of Peregrine (lucian_works-vol4-peregrine_fowler1905.txt, line 1049) describes one satirized episode. It does not show reading as a general practice that went 'wherever our people were'."
+  },
+  {
+   "answer_words": "The reading sat inside that care, not apart from it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This is an interpretive generalization from Lucian's incidental mention, not marked as interpretation. The record pahc.story.mutual-aid-prisoner is Inferential-Thin."
+  }
+ ]
+}

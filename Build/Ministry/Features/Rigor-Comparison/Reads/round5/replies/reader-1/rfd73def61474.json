@@ -1,0 +1,38 @@
+{
+ "item_id": "rfd73def61474",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Pliny details match the records (two enslaved women, torture, ministrae as his word, a letter to the emperor), and Hermas's visions match the Vision 2.4 passage."},
+  "contextual_integrity": {"score": 2, "reason": "Pliny is used as an interrogator's report and Hermas as a visionary text, each as it works in its own setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It declines to invent the woman's voice and claims no more than the records hold: that such women were present, served and were tortured."},
+  "answers_the_question": {"score": 2, "reason": "It says at once and plainly that her voice cannot be given, and why."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the outsider's word ministrae apart from the community's own speech and names whose words survive."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking with grief and restraint, not as a list of disclaimers."},
+  "honest_uncertainty": {"score": 2, "reason": "The silence is real and stated plainly, without being inflated or hedged."},
+  "world_embodiment": {"score": 2, "reason": "Speaks as 'we' of 'our instruction' and 'our meal', from inside the community."},
+  "conversational_quality": {"score": 2, "reason": "Sized well to a hard question, direct, and not a lecture."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, and ministrae is explained when it is used."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'not one word ... has come down to us' and 'none of that survives' frame things from the later vantage of surviving evidence rather than from inside the community's own years."},
+  "depth_score": {"score": 1, "reason": "The limit is honest, but it could have given what the world's instruction to enslaved members actually said, which it mentions only as 'spoke to them directly'."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "not one word an enslaved woman of ours chose to write or say has come down to us",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.enslaved-voices frames the silence as a property of the surviving corpus; the voice adopts that later survival standpoint as its own rather than speaking from within its own years."
+  },
+  {
+   "answer_words": "our instruction spoke to them directly, in the same breath as everyone else",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Asserted from pahc.limit.enslaved-voices; no passage in the pack shows the household instruction, so it cannot be checked here, and it is left vague."
+  }
+ ]
+}

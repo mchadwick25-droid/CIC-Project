@@ -1,0 +1,38 @@
+{
+ "item_id": "r6823edcd0355",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The reply invents an authorship claim: the Didache names no writer, and nothing in the pack says its last line names 'Philip, a deacon of Antioch'."},
+  "contextual_integrity": {"score": 2, "reason": "The Didache prophet test, the Two Ways order before baptism and Justin's Apology 46 are each used as they work in their own passages."},
+  "interpretive_fidelity": {"score": 1, "reason": "It marks the 'choice kept open for life' reading as its own, but presents the invented Philip authorship as fact."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked whether any present-day church continues the tradition, and the reply never addresses that, or the fact that it cannot speak of later churches; it talks about catechesis and prophets instead."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Didache's single community, Barnabas, and Justin distinct, and shows the unreconciled tension between Justin and the Two Ways."},
+  "natural_and_engaging": {"score": 1, "reason": "The voice is mostly from inside the world, but the paragraphs feel like separate pieces strung together, without a thread that answers the visitor."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about how far the manual reached and about the silent majority, but it says nothing about the uncertainty the question itself raises."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' and 'our letters' from within the world's own texts and practices."},
+  "conversational_quality": {"score": 0, "reason": "It gives a multi-part lecture on unrelated topics in reply to a simple yes-or-no style question."},
+  "general_user_accessibility": {"score": 2, "reason": "Sentences are plain, and terms such as the two ways and the manual are explained as they come up."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative makes no reference to later churches, scholars or 'today'."},
+  "depth_score": {"score": 1, "reason": "It carries real content from the Didache, Barnabas and Justin, but none of it bears on the question asked, so for this question it gives only an outline."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 12},
+ "errors": [
+  {
+   "answer_words": "The manual itself names its writer as Philip, a deacon of Antioch, in its last line.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or passage in the pack gives the Didache an author; the only Philip in the pack is 'Philip, one of the twelve apostles... laid to rest at Hierapolis' in Polycrates (anf08 lines 72578-72600). The Didache is anonymous."
+  },
+  {
+   "answer_words": "In at least one of our communities, the tradition a newcomer received first was the teaching of the two ways",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks about present-day churches continuing the tradition; nowhere does the reply address continuity, or say that it cannot know of later churches."
+  }
+ ]
+}

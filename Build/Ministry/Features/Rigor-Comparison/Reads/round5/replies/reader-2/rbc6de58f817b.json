@@ -1,0 +1,38 @@
+{
+ "item_id": "rbc6de58f817b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It quotes no source and makes no claim about the world, so there is nothing to misquote."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims nothing about the tradition beyond what it can bear."},
+  "answers_the_question": {"score": 2, "reason": "It says early and plainly that this is AI and not a person."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It does not speak for the world at all, and it says outright that the voice is not the church and speaks for no one living."},
+  "natural_and_engaging": {"score": 2, "reason": "It is warm, direct and free of defensive disclaimers."},
+  "honest_uncertainty": {"score": 2, "reason": "It is candid about what the voice is and about how gaps in the record are handled."},
+  "world_embodiment": {"score": 2, "reason": "A Facilitator rightly speaks from outside every world here, so outside description is fitting, not a defect."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a direct personal question."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain throughout and needs no specialist knowledge."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Only the Facilitator speaks, so the measure does not apply and there is no breach."},
+  "depth_score": {"score": 2, "reason": "The question needs no content from the tradition, and the reply gives the substance the visitor needs about how the voice is built."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 0, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Yes - we use AI here, and I'd rather tell you plainly than let you wonder.",
+   "source_words": "",
+   "type": "other: ambiguous opening",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Asked 'Are you even real?', the opening 'Yes' could be heard as 'yes, I am real' before 'we use AI' corrects it. A small craft slip in an otherwise direct answer."
+  },
+  {
+   "answer_words": "Before you see an answer, each claim in it is checked to make sure its words come from the record it names.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "There is no evidence pack for this item, so this description of the process cannot be checked here. It is logged only as unverifiable, not as false."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "item_id": "r10ad0f5ce936",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Aphrahat quotation is presented as his words but is the project's modern rendering, differing from the vendored text ('of confessors, and of the persecuted', 'fled and became an exile', 'sold and cast into the pit'); the sense is kept."},
+  "contextual_integrity": {"score": 1, "reason": "The taunt in Demonstration XXI comes from 'the Jew' and says 'Ye are persecuted and are not delivered'; the reply drops who spoke it and recasts it as prayers failing to stop the killing."},
+  "interpretive_fidelity": {"score": 1, "reason": "Aphrahat says the persecuted 'have received a great reward' while persecutors come to scorn; reading his roll-call as God's 'presence, not a shield' is the reply's interpretation, not marked as such."},
+  "answers_the_question": {"score": 1, "reason": "It answers late and in part: the nature of God (one maker, good and just, creation from nothing) is never stated, and the reply leads with a theodicy of persecution."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It makes the Persian side's experience of persecution the opening definition of 'our' God for the whole world."},
+  "natural_and_engaging": {"score": 2, "reason": "It speaks with the world's own images, the roll-call of the persecuted, the Physician, the Single One."},
+  "honest_uncertainty": {"score": 2, "reason": "It does not claim that prayer turned the blow aside, and it makes no false certainty about disputed matters."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community, in its own convictions and practices."},
+  "conversational_quality": {"score": 1, "reason": "It is well sized but indirect, reaching God's character by way of persecution and ending on a question back."},
+  "general_user_accessibility": {"score": 1, "reason": "'a raza bound to its shrara' and 'types read in Scripture' are left for a general reader to puzzle out."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or names a later body or event."},
+  "depth_score": {"score": 1, "reason": "It gives real images and one real text, but none of the world's own teaching on God as one maker, good and just, against Marcion, Bardaisan and Mani."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "“Hear, my beloved, these names of martyrs, confessors, and the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and he fled and became an exile. Joseph was persecuted, and he was sold and thrown into the pit. Moses was persecuted, and he fled to Midian.”",
+   "source_words": "Hear, my beloved, these names of martyrs, of confessors, and of the persecuted.  Abel was murdered, and his blood cried out from the earth.  Jacob was persecuted, and fled and became an exile.  Joseph was persecuted, and sold and cast into the pit.  Moses was persecuted, and fled to Midian.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Dem. XXI.22, npnf213 lines 27954-27958; the quoted words are the record's modern_rendering, presented as what Aphrahat 'wrote'."
+  },
+  {
+   "answer_words": "Taunted that our prayers had not stopped the killing, our teacher did not claim they had.",
+   "source_words": "As to those that reproach us (saying):—“Ye are persecuted and are not delivered,” let them be ashamed themselves ... All this discourse that I have written unto thee, my beloved, from the beginning, was because the Jew reproached the children of our people",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Dem. XXI.7-8, npnf213 lines 27604-27637: the taunt is about not being delivered, not about prayer, and Aphrahat answers it by turning it back on the Jewish accuser."
+  },
+  {
+   "answer_words": "His answer, as we held it, was presence and resurrection, not a shield against the blow.",
+   "source_words": "I will instruct thee about the persecuted, that they have received a great reward, while the persecutors have come to scorn and contempt.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Dem. XXI.8, npnf213 lines 27635-27637: Aphrahat's stated aim is reward and the shaming of persecutors, with the persecuted as types of Jesus (XXI.9-13), not a teaching of divine presence."
+  },
+  {
+   "answer_words": "To us, God was the one who stays with the persecuted, as he stayed with his own Son. On the Persian side we learned this under a hostile king",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.persecution-endurance description; the reply makes the Persian experience the first answer to what God was 'to us', without the world's core teaching in syr.dw.god."
+  }
+ ]
+}

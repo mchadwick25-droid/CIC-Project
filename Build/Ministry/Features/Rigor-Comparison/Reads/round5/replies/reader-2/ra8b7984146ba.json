@@ -1,0 +1,46 @@
+{
+  "item_id": "ra8b7984146ba",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "No quotation is misquoted, but 'Both patterns appear in the same letters' does not match the sources, where the one-bishop pattern comes from Ignatius and the council pattern from 1 Clement and Hermas."},
+    "contextual_integrity": {"score": 1, "reason": "Ignatius's demand for one bishop is softened into a pattern that is 'held side by side' and that 'neither is called wrong', which loses the urgency of his argument."},
+    "interpretive_fidelity": {"score": 1, "reason": "'Neither is called wrong' claims more than the sources allow, since Ignatius insists that nothing be done without the bishop."},
+    "answers_the_question": {"score": 1, "reason": "It says at once that the council is not in its record, which is right, but it then turns to leadership without saying why that bears on the question."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It keeps the regional difference, but it blurs whose letters carry which pattern."},
+    "natural_and_engaging": {"score": 1, "reason": "It is correct in tone but stiff, and it restates the presbyteroi definition awkwardly in the middle of the paragraph."},
+    "honest_uncertainty": {"score": 1, "reason": "It flags that the matter was still being argued, but it states the Rome-versus-Antioch split as fact although the records call that difference 'exactly the disputed part'."},
+    "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but the body reads as a description of the records from outside."},
+    "conversational_quality": {"score": 1, "reason": "The pivot to leadership comes unannounced and has no clear tie to what the visitor asked."},
+    "general_user_accessibility": {"score": 2, "reason": "Its terms are glossed and its sentences are plain."},
+    "inside_time_and_tradition": {"score": 1, "reason": "It rightly does not claim knowledge of Nicaea, but 'What we left behind' speaks as if from after the world's own time."},
+    "depth_score": {"score": 1, "reason": "It gives the outline of the leadership question but none of its reasoning, such as Clement's chain of appointment or Ignatius's harp image."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 7, "supported": 4},
+  "errors": [
+    {
+      "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+      "source_words": "Wherefore it is fitting that ye should run together in accordance with the will of your bishop... your justly renowned presbytery, worthy of God, is fitted as exactly to the bishop as the strings are to the harp.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Ignatius, Ephesians 4 (anf01 lines 4824-4862) presses the single-bishop pattern, while 1 Clement 42 and Hermas Vision 2.4 show plural leaders, so the patterns come from different authors' letters; Ignatius elsewhere makes the bishop necessary to a valid eucharist (Smyrnaeans 8, cited in pahc.force.authority-consolidation). This sentence comes from project record pahc.gravity.authority-consolidation and is wrong there too"
+    },
+    {
+      "answer_words": "In Rome, a council of elders led with no one over them.",
+      "source_words": "But the part that matters most here is the difference itself: one overseer in Antioch and Asia Minor, a council of elders in Rome. That difference is exactly the disputed part.",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.gravity.authority-consolidation description; Hermas Vision 2.4 has Clemens alone sending books abroad alongside 'the presbyters who preside', so Rome's leadership is contested rather than settled"
+    },
+    {
+      "answer_words": "What we left behind is letters, arguments about who should lead, and instructions for how to gather.",
+      "source_words": "",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "'Left behind' speaks of the world's writings as a legacy seen from a later time, not as a member inside 70-200"
+    }
+  ]
+}

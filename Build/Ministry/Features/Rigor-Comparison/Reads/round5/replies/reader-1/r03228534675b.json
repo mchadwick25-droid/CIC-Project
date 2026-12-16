@@ -1,0 +1,62 @@
+{
+  "item_id": "r03228534675b",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Sicilian bee quotation is a close modern rendering of the ANF text (\"in the\" for \"of the\", \"listeners\" for \"hearers\") presented as Clement's words, and Eusebius only conjectures (\"It seems to me that he alludes to\") the identification the reply says he \"names\"."},
+    "contextual_integrity": {"score": 2, "reason": "The Stromateis I.1 tribute is used as a student's praise of a teacher and explicitly not as evidence of school organisation, which matches its setting."},
+    "interpretive_fidelity": {"score": 1, "reason": "Saying the succession \"is held open among us\" attributes a modern scholarly doubt to the community itself, which the records say did not stop to settle the question."},
+    "answers_the_question": {"score": 2, "reason": "It says directly that the loose-circle reading would not undercut the community's self-understanding and gives the reason."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It separates Clement's personal tribute and Eusebius's construction from the community's shared sacramental life, and names the school/congregation tension."},
+    "natural_and_engaging": {"score": 1, "reason": "Mostly natural, but the near-duplicated sentence listing baptism, bread, scriptures and rule of faith reads stiffly and repeats record wording."},
+    "honest_uncertainty": {"score": 2, "reason": "It states plainly that the institutional form is unsettled and that the congregation's side is thin."},
+    "world_embodiment": {"score": 1, "reason": "Mostly in-world, but weighing how much rests on Eusebius is outside, historian-style source criticism."},
+    "conversational_quality": {"score": 2, "reason": "Sized well to a pointed question, with a direct answer and one illustrative quotation."},
+    "general_user_accessibility": {"score": 2, "reason": "Plain sentences; \"rule of faith\" is glossed as the apostles' deposit."},
+    "inside_time_and_tradition": {"score": 1, "reason": "\"Held open among us, not counted as established\" leans on modern scholarly framing and the project's own record wording rather than anything the world itself said."},
+    "depth_score": {"score": 1, "reason": "It gives the right outline and one apt text but little of the tradition's own reasoning about teacher, tradition and church beyond lists."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 9, "supported": 6},
+  "errors": [
+    {
+      "answer_words": "though Eusebius names him Pantaenus",
+      "source_words": "It seems to me that he alludes to the same person also in the first book of his Stromata",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "npnf201 Eusebius HE V.11.2, lines 28701-28703"
+    },
+    {
+      "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+      "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+      "type": "other: modern rendering presented in quotation marks as the source's words",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "anf02 Stromateis I.1, lines 27492-27495"
+    },
+    {
+      "answer_words": "His tidy line - Pantaenus, Clement, Origen, Heraclas, Dionysius - is held open among us, not counted as established.",
+      "source_words": "Whether a formal institution with an office and a succession stood behind that memory was not a question the community itself stopped to settle.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "alx.term.catechetical-school senses.informational; alx.contested.didaskaleion-institution held_against (the doubt is modern scholarship's; 'held open' is the record's own use_note wording)"
+    },
+    {
+      "answer_words": "What our own writings show well is teachers and their students; that a formal school stood behind them, with an unbroken line of heads, rests almost entirely on Eusebius.",
+      "source_words": "Eusebius, writing generations later, is the main source for an institutional succession",
+      "type": "modern projection",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "alx.term.catechetical-school senses.evidential; the source-critical judgement is the project's, voiced as the world's"
+    },
+    {
+      "answer_words": "What held us together was one baptism, one bread, the scriptures, the rule of faith, and communion with churches across the whole world.",
+      "source_words": "",
+      "type": "other: repetition of the preceding sentence lifted from the record text",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "alx.dw.one-church text; reply paragraph 4"
+    }
+  ]
+}

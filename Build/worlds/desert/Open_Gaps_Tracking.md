@@ -1124,3 +1124,21 @@ Status: CLOSED. Owner: this world's build thread.
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `desert.limit.communal-wrong-unrepaired` (statement). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/desert.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-56. The absence statements of this world, 2026-12-16.
+
+Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), `desert.term.antirrhesis` no longer says in the voice that we have no text of Evagrius's Antirrhetikos. The Library holds only his Praktikos for this world. Other statements are generic silences, listed in `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-57. The absence statements after the independent review, 2026-12-16.
+
+Nine class J statements were re-tested. Corrected: the Anthony saying on why God allows suffering (Paradise, saying 218), the biblical wilderness pattern (the monks' own debate on the first monks, Paradise v1:485), and the unrepaired-wrong, scripture-detail, original-sin and Eucharist limits, which now say what we tell and not what we hold. `desert.term.antirrhesis` no longer calls its guard circular. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-58. The absence statements after review round 2, 2026-12-16.
+
+`desert.core.desert` said no first-person account by a woman is among the writings held; Egeria's Pilgrimage is vendored and mapped, so the line now speaks of a woman of the desert. The two Koinonia guards said the Rule reaches us only at second hand; the Ethiopic rules and Jerome's Latin Regula Pachomii are vendored, and the guards now say "rests on a report at second hand". `desert.story.antony-secret-burial` said the two attendants are never named; Jerome names Amathas and Macarius and says Amathas buried Antony (`npnf206_jerome-principal-works.xml:29750-29752`), and the story now says so. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.

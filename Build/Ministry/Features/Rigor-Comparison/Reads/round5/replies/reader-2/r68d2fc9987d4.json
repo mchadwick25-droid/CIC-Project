@@ -1,0 +1,70 @@
+{
+ "item_id": "r68d2fc9987d4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "No fact is invented, but the Lucian passage is given in quotation marks as his words, and it is a modern rewording, not the vendored Fowler text."},
+  "contextual_integrity": {"score": 1, "reason": "The Lucian lines are about belief, not visibility; the part of his passage that does show Christians in public (crowds at the prison, deputations sent from other cities) is not used, so the quote is applied a little loosely to the question."},
+  "interpretive_fidelity": {"score": 1, "reason": "Two steps go past what the sources show: 'taught openly' and the claim that Lucian's words prove he had seen Christians, neither marked as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' in the first word and grounds the answer in what the record holds."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The Didache's two-ways teaching, from one community's manual, is presented as what the whole city record 'shows'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking plainly, and it is candid about the satirist's hostility."},
+  "honest_uncertainty": {"score": 1, "reason": "It ends well, admitting the record is silent on household caution, but the flat 'No' turns an absence of evidence into a stated fact, and it does not say that legal danger was real but local and occasional."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we', from within the community and its own record."},
+  "conversational_quality": {"score": 2, "reason": "Direct and sized to the question, though the quoted block is long."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, and the outside witness is introduced before he is quoted."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Lucian (about 165) falls within the world's years, and nothing later or 'modern' is invoked."},
+  "depth_score": {"score": 1, "reason": "Correct in outline, but it gives little of the world's own evidence about how and where it gathered, such as the prison visits or the pre-dawn meetings."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "It shows people taught openly to choose between a way of life and a way of death",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 1:1 (anf07 lines 12696ff.) gives the two-ways teaching but says nothing about whether it was given openly; 'openly' is added to support the answer."
+  },
+  {
+   "answer_words": "What we left is a city record, from Antioch, the towns of Asia Minor and Rome ... It shows people taught openly to choose between a way of life and a way of death, and told to come together often.",
+   "source_words": "DIDACHE SCOPE: one church's manual (plausibly Syrian). Never spread it to the practice of the whole network.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church caution 5; pahc.force.two-ways-catechetical-inheritance divergence_note (Inferential-Thin on network-wide use)."
+  },
+  {
+   "answer_words": "Still, it is not how anyone writes about people they never see.",
+   "source_words": "You see, these misguided creatures start with the general conviction that they are immortal for all time...",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "lucian_works-vol4-peregrine_fowler1905.txt line 1049: the quoted lines report beliefs, which could come from hearsay; the evidence of Christians acting in public in the same passage ('Orphans and ancient widows might be seen hanging about the prison') is not the part quoted."
+  },
+  {
+   "answer_words": "\u201cYou see, these misguided people start from a general belief that they will live forever. That explains why they scorn death, and why so many of them give themselves up of their own free will.",
+   "source_words": "You see, these misguided creatures start with the general conviction that they are immortal for all time, which explains the contempt of death and voluntary self-devotion which are so common among them",
+   "type": "other: a modern rewording presented in quotation marks as the author's own words",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "lucian_works-vol4-peregrine_fowler1905.txt line 1049; the reply's wording matches the record's modern_rendering, not the vendored text."
+  },
+  {
+   "answer_words": "No. Nothing our writers left says we lived hidden underground",
+   "source_words": "We have no word of hiding underground.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.outsider-view text, and pahc.core.house-church caution 4 (legal danger real, local, sporadic): the record supports silence, not a flat denial; the reply does qualify it at the end."
+  },
+  {
+   "answer_words": "and it is not a fair account of what we believed",
+   "source_words": "What survives his contempt is a list: immortality, contempt of death, universal brotherhood on conversion, refusal of the gods of Greece, and property held loosely.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.quote.lucian-all-brothers modern_lens_note: the record treats the content of the list as largely surviving his framing, so calling the account unfair overstates."
+  }
+ ]
+}

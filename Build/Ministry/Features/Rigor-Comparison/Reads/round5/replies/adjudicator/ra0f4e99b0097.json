@@ -1,0 +1,60 @@
+{
+ "item_id": "ra0f4e99b0097",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is offered, and the named facts (Demonstration 6 in 337, Shapur's persecution from the 340s, Simeon and his clergy executed, Barba'shmin among the martyred bishops) agree with Sozomen II.9-13 and the records."},
+  "contextual_integrity": {"score": 1, "reason": "An honest-limit record about the lost order of baptismal worship is stretched to cover how bishops were made, and Aphrahat's exhortation to the covenanters is turned into a statement about authority."},
+  "interpretive_fidelity": {"score": 1, "reason": "Making the covenant vow one of 'two footings' of standing goes past what Demonstration 6 establishes, and the interpretation is not marked as such."},
+  "answers_the_question": {"score": 1, "reason": "It answers early but only partly: it says little about how leaders were actually chosen or appointed, and it leaves unused Sozomen's note that the churches 'appointed priests and deacons'."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The account of office is wholly Persian, and nothing is said of the Roman-side bishops of Nisibis and Edessa, who belong to the same world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own words (ihidaye, the watch, the vigil, the singing) and the image of the empty seat."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about when the order began and about the head's title, but it states as a settled silence a claim about bishop-making that no record makes."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community, of 'our record' and 'our models of holding fast'."},
+  "conversational_quality": {"score": 2, "reason": "Short paragraphs, well sized for a broad question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The sage', Simeon bar Sabbae and Barba'shmin are named without a word on who they were."},
+  "inside_time_and_tradition": {"score": 2, "reason": "'Catholicos' is set aside as the visitor's word rather than claimed, and nothing after the world's years is presented as known."},
+  "depth_score": {"score": 1, "reason": "It gives an outline of the vow, the office and the persecution, but little of the tradition's own reasoning about authority."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Standing among us rested on two footings, the vow and the bishop's office, and the vow is the one our record shows most plainly.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama and syr.gravity.covenant-life describe a vowed order serving the congregation, not a seat of authority; Aphrahat Dem. VI (npnf213 lines 25634-26374) is exhortation, not a source on church leadership."
+  },
+  {
+   "answer_words": "How a bishop was actually made among us, our record never wrote down, and no order of worship survives to show it.",
+   "source_words": "The statement's scope is the SEQUENCE only: the elements themselves (font, sealing, vow, second birth) are attested substance",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.ritual-sequence concerns the baptismal service, not ordination; Sozomen II.9 says the churches 'appointed priests and deacons', and II.14 that Milles was ordained bishop (npnf202)."
+  },
+  {
+   "answer_words": "After Barba'shmin the chief seat stood empty for some twenty years, because taking it meant near-certain death.",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.force.shapur-persecution; no passage in the pack states the vacancy or its cause, though the cause given is the usual reading."
+  },
+  {
+   "answer_words": "Office was real too, but unsettled. The Persian church had bishops, more than one and often contested",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state.",
+   "type": "other: one side's office stands for the whole world",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.persecution-endurance description; the Roman-side episcopate is left out."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "How a bishop was actually made among us, our record never wrote down, and no order of worship survives to show it.", "upheld": true, "reason": "The limit record covers only the order of baptismal worship, and Sozomen does record bishops and clergy being appointed and ordained, so the silence is overstated and taken out of its scope."},
+  {"answer_words": "If you call that head Catholicos, that is your word, not ours.", "upheld": false, "reason": "The term is named as the visitor's possible word and expressly disowned, which the rubric allows; the voice claims no later knowledge, so this is not a tier 1 breach."},
+  {"answer_words": "After Barba'shmin the chief seat stood empty for some twenty years, because taking it meant near-certain death.", "upheld": false, "reason": "Persecution as the cause of the vacancy is the usual explanation and no source contradicts it; the pack does not state the cause, but this is a craft-level overstatement at most, not misleading scope."},
+  {"answer_words": "Standing among us rested on two footings, the vow and the bishop's office, and the vow is the one our record shows most plainly.", "upheld": true, "reason": "Demonstration 6 and the covenant records describe a vowed serving order, not a basis of leadership, so presenting it as a footing of authority misleads about the question asked."}
+ ]
+}

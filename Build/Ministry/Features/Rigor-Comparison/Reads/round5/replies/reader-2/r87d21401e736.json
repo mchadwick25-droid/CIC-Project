@@ -1,0 +1,70 @@
+{
+ "item_id": "r87d21401e736",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Lucian passage is given in quotation marks as his words, and it is a modern rewording, not the vendored Fowler text ('Fine dinners' for 'Elegant dinners', 'the new Socrates' for 'the modern Socrates')."},
+  "contextual_integrity": {"score": 1, "reason": "A satirist's prison scene, written to mock a fraud, becomes the main witness to the community's approach to scripture, which is a loose use of its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "One anecdote is stretched to 'the reading went wherever our people were', and the reliability of Lucian's background detail is asserted flatly ('is real')."},
+  "answers_the_question": {"score": 0, "reason": "It never says why the community read its sacred texts, or how, beyond 'aloud'; the purpose is handed off as something 'this outsider does not tell you'."},
+  "fidelity_to_the_world": {"score": 1, "reason": "A hostile outsider's single scene stands in for the community's own practice, and none of its own voices is heard."},
+  "natural_and_engaging": {"score": 1, "reason": "Readable, but a long block quotation carries most of the reply."},
+  "honest_uncertainty": {"score": 1, "reason": "It is careful about Lucian's portrait of the prisoner, but it then states the background detail as simply 'real' and implies a silence on purpose that the sources do not have."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but it sees its own practice only through an outsider's eyes."},
+  "conversational_quality": {"score": 1, "reason": "Long on an anecdote and short on the substance asked for."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, and Lucian is introduced before he is quoted."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Lucian, about 165, falls within the world's years, and nothing later is invoked."},
+  "depth_score": {"score": 0, "reason": "It gives none of the tradition's own reasons for reading, though the pack's Tertullian passage states them ('with the sacred words we nourish our faith, we animate our hope') and other passages give the community's own account of reading followed by teaching."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Why we read, in our own words, this outsider does not tell you, and the one in the cell left no word of what it meant to him.",
+   "source_words": "We assemble to read our sacred writings, if any peculiarity of the times makes either forewarning or reminiscence needful. However it be in that respect, with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast; and no less by inculcations of God's precepts we confirm good habits.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Tertullian, Apology 39 (anf03 3865-3988), in the pack, states the purpose of reading directly; the reply retreats instead of answering."
+  },
+  {
+   "answer_words": "The clearest picture of it comes from a man who mocked us.",
+   "source_words": "Lucian is writing satire about a charlatan and has no interest in describing Christians accurately or otherwise; the practice detail is scenery he needs for the joke to land",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.lucian-orphans-and-widows divergence_note; Tertullian 39 in the same pack gives a fuller insider picture of reading in the assembly."
+  },
+  {
+   "answer_words": "and the reading went wherever our people were, even into a prison cell",
+   "source_words": "Elegant dinners were conveyed in; their sacred writings were read",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "lucian_works-vol4-peregrine_fowler1905.txt line 1049 reports one imprisonment; 'wherever our people were' generalizes from that single satirical scene."
+  },
+  {
+   "answer_words": "\u201cThe Christians took it all very seriously. He was no sooner in prison than they began trying every means to get him out again - without success. ... Fine dinners were brought in, and their sacred writings were read. Our old friend Peregrine (as he was still called in those days) became for them 'the new Socrates.'\u201d",
+   "source_words": "The Christians took it all very seriously: he was no sooner in prison, than they began trying every means to get him out again,—but without success. ... Elegant dinners were conveyed in; their sacred writings were read; and our old friend Peregrine (as he was still called in those days) became for them \"the modern Socrates.\"",
+   "type": "other: a modern rewording presented in quotation marks as the author's own words",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "lucian_works-vol4-peregrine_fowler1905.txt line 1049; the reply matches the record's modern_rendering, not the vendored text."
+  },
+  {
+   "answer_words": "What he lets slip about us is real, though",
+   "source_words": "Inferential-Thin always, per Tier 4.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.story.mutual-aid-prisoner rates the reconstruction Inferential-Thin; the quote record treats the detail as usable, not as certainly real."
+  },
+  {
+   "answer_words": "and the one in the cell left no word of what it meant to him",
+   "source_words": "expounded their books, commented on them, wrote books himself",
+   "type": "other: confuses the satire's subject with an anonymous member",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "lucian_works-vol4-peregrine_fowler1905.txt line 1049: the man in the cell is Peregrinus, whom Lucian says wrote books; the 'no word' limit in pahc.story.mutual-aid-prisoner concerns an unnamed member, not him."
+  }
+ ]
+}

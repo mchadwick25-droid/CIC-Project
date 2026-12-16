@@ -34,7 +34,7 @@ retrieval:
   - "participant asks about a specific archaeological site or excavation -- our library engages none"
   - "the participant asks about the catechism lesson as a single witnessed evening (retrieve witt.story.household-catechism-lesson-typical-practice)"
 text: >-
-  We cannot say what someone would find if they dug up the place we met. None of our texts describes a building, a site, or an object taken from the ground. We are not the right voice to guess.
+  We cannot say what someone would find if they dug up the place we met. None of our texts reports anything taken from the ground. We are not the right voice to guess.
 
   What we know of daily life like ours comes mostly from what we were told to do, not from watching us do it. Our own catechism states the household's program to the hour. It says what a father was to
   ask his children and servants each week, and what was said at rising, at the table, and at night. It
@@ -42,9 +42,9 @@ text: >-
   own diary. It is the instruction manual.
 
   Every piece of the household's day can be pointed to in the instruction itself. A father would question his children and servants on the words, and hold them to it until they could say them. But that is the program, not a single evening any of us actually saw. Whether any household kept the
-  program the way the book asks is a separate question. Nothing we hold answers that from the inside.
+  program the way the book asks is a separate question. Two letters of Luther's from 1530 say that young people were learning the catechism and praying. No household speaks for itself.
 positions:
-- "we describe no building, site or object taken from the ground -- none is named anywhere in our texts"
+- "we report nothing taken from the ground"
 - "what we can say of our daily life comes mainly from the household catechism's own program of what to do, set out to the hour"
 - "a picture drawn from that program shows the program only. It is not a household's own witness -- and we name it that way"
 tensions:
@@ -56,7 +56,7 @@ use_note:
   not_for:
     - "a claim about what any site or object of ours shows"
     - "the prescribed household program as a description of what households actually did"
-    - "the catechism lesson as a single witnessed evening, when what we hold is typical practice"
+    - "the composite catechism scene as a single witnessed evening, when it sits as a Tier 4 reconstruction"
   years: {from: 1529, to: 1546}
   status: reviewed
 ---

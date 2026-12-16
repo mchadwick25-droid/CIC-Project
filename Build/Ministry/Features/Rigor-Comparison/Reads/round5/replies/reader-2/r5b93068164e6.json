@@ -1,0 +1,46 @@
+{
+  "item_id": "r5b93068164e6",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Arsinoe and Nicaea details match the record, but 'Nicaea is where our record of councils ends' is wrong for a world whose years run to about 400."},
+    "contextual_integrity": {"score": 2, "reason": "Dionysius at Arsinoe is used in its own setting, as patient argument over Nepos's book."},
+    "interpretive_fidelity": {"score": 1, "reason": "The neat sequence of teachers, then bishop, then council comes from a project record, and the reply presents it as the world's plain history, although bishops' synods judged Origen well before Nicaea."},
+    "answers_the_question": {"score": 2, "reason": "It says at once that Chalcedon lies outside its record and turns to the councils it did know."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps the two faces, persuasion and enforcement, in tension and does not pick one."},
+    "natural_and_engaging": {"score": 2, "reason": "The images of 'quarrel among brothers' and 'relief and burden at once' give it voice."},
+    "honest_uncertainty": {"score": 1, "reason": "It says plainly that it cannot speak to Chalcedon, but it closes off later councils within its own years (Tyre 335, Constantinople 381) as if none existed."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member who lived through the change."},
+    "conversational_quality": {"score": 2, "reason": "It is short and proportionate."},
+    "general_user_accessibility": {"score": 1, "reason": "'Homoousios' and 'the disputed confession' are used without explanation."},
+    "inside_time_and_tradition": {"score": 2, "reason": "It names nothing after its years and treats Chalcedon as the visitor's word."},
+    "depth_score": {"score": 1, "reason": "It names Arius and homoousios but gives none of the reasoning behind Nicaea, and the Arsinoe example is only mentioned in passing."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 10, "supported": 2},
+  "errors": [
+    {
+      "answer_words": "We can only say what we had, and Nicaea is where our record of councils ends.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "The world's horizon runs to c. 400 (alx.core.alexandria), so it spans later councils that bore directly on Alexandria (Tyre 335, Constantinople 381, which Timothy of Alexandria attended); the record cited (alx.dw.councils) only reaches 352, and the reply turns that limit into a claim that the councils stopped."
+    },
+    {
+      "answer_words": "The council we knew was Nicaea",
+      "source_words": "exile, letter-networks, and synods as the new instruments of authority",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Project record alx.force.arian-controversy (manifestations) itself names synods after Nicaea; Athanasius's exiles came through councils such as Tyre."
+    },
+    {
+      "answer_words": "Then the bishop's judgment grew, and only at the end came the council.",
+      "source_words": "Nothing of the synods' rulings from the break has come down to us.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Project record alx.story.origen-demetrius (telling) refers to synods ruling on Origen c. 231, so gatherings of bishops came well before Nicaea; the neat teacher-bishop-council sequence comes from alx.dw.councils, not from a source passage."
+    }
+  ]
+}

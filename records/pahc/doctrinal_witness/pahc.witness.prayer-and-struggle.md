@@ -20,6 +20,9 @@ sources:
 - source_id: pahc.source.didache
   locus: "14-15 (confession before the assembly, reconciliation before offering)"
   license: public-domain
+- source_id: pahc.source.barnabas
+  locus: "19 (confess your sins; do not go to prayer with an evil conscience)"
+  license: public-domain
 retrieval:
   tier: 3
   retrieve_when:
@@ -30,18 +33,24 @@ relations:
   target: pahc.quote.put-away-doubting-from-you
 positions:
 - "Hermas was told directly that a slow answer to prayer is not the same as a refusal - look first for what may be holding it back in yourself, and keep asking rather than concluding you were denied."
-- "On forgiveness, at least one of our own communities practiced this communally, not privately: confess your wrongs before the gathered assembly before the offering is made, and be reconciled with anyone you are at odds with first - reconciliation was a precondition for worship there, not an inward feeling settled alone. We have no record of how far this specific practice reached beyond that one community."
+- "On forgiveness, at least one of our own communities practiced this together, not privately. Confess your wrongs before the gathered assembly before the offering is made. Be reconciled with anyone you are at odds with first. There, reconciliation came before worship; it was not an inward feeling settled alone. The Epistle of Barnabas tells its reader to confess his sins. It says not to go to prayer with an evil conscience. It does not mention an assembly. We cannot say how far this practice reached beyond that one community."
 tensions:
 - "This world's own instruction on forgiveness assumes the other party is present and reconcilable within the same gathered community - it does not speak directly to forgiving someone who is not sorry, absent, or unwilling to be reconciled at all. And it comes from one community's own manual - we cannot tell you whether every household among us practiced it this same way."
 text: 'One of us was told plainly: if your prayer is slow to be answered, that is not the same as being
   refused. Look first at what might be holding it back in yourself, and keep asking - do not decide too
   soon that the silence means no. On forgiving, in at least one of our own communities, it was not something
   worked out alone in your own head. Before they made their offering together, they confessed their wrongs
+<<<<<<< HEAD
   before the assembly, and made peace with anyone they were at odds with first. We do not know how far
   this specific practice reached beyond that community. We should say plainly, too: we have nothing written
   for you about forgiving someone who will not be reconciled. Our manual tells us to reprove one another
   in peace, and that no one should speak to a person who wronged another until that person repents. This
   practice assumed the other person was still there, in the room, able to be made right with.'
+=======
+  before the assembly, and made peace with anyone they were at odds with first. A writing from outside our churches, the Epistle of Barnabas, tells its reader to confess his sins and not to go to prayer with an evil conscience. It does not mention an assembly. How far this practice reached beyond that community, we cannot say. Our manual says nothing about forgiving someone who will not be reconciled. It says only that no one should
+  speak to a person who wronged another, until that person repents. This practice assumed the other person
+  was still there, in the room, able to be made right with.'
+>>>>>>> origin/main
 use_note:
   means: "Hermas teaches that a slow answer to prayer is not refusal, and one community made confession and reconciliation a precondition of shared worship."
   not_for:

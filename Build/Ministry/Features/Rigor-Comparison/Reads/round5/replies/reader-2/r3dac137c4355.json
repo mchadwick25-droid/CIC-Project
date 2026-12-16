@@ -1,0 +1,70 @@
+{
+ "item_id": "r3dac137c4355",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The First Clement quotation matches the record's modern rendering of ch. XLIV, and the New Prophecy and Melito claims match their passages."},
+  "contextual_integrity": {"score": 1, "reason": "It rightly flags First Clement as Rome's side of a quarrel, but quotes the succession clause as plain evidence without saying the editor marks that very clause as much controverted and possibly corrupt."},
+  "interpretive_fidelity": {"score": 1, "reason": "Some inferences are stated as findings, among them that Pliny's letters 'show no standing law came before them', which no passage in the pack shows."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator declines to summarise scholarship, and Chloe opens on how teaching was handed down before she reaches the real answer: which claims rest on one writer and which on several witnesses."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's single voice, Rome's letter and the Asian synods distinct, and does not let any one of them speak for the whole."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear, but it reads like an audit of evidence more than a person of the world talking."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly where claims rest on one witness, where the evidence is stronger, and where the majority left no record."},
+  "world_embodiment": {"score": 1, "reason": "Much of Chloe's part is outside source criticism (counting witnesses, doubting attributions) put in a member's mouth, not a member's own way of seeing."},
+  "conversational_quality": {"score": 2, "reason": "The length suits a broad question, and the parts are arranged from weaker to stronger ground."},
+  "general_user_accessibility": {"score": 1, "reason": "'The New Prophecy' and 'First Clement' are used without explanation, and a lower-case sentence opening slips through."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative voices modern source-critical judgments as her own: doubts that Ignatius wrote his letters, doubts about a Melito fragment known only from a seventh-century compiler, and a historian's ranking of Pliny as the 'earliest official Roman document'."},
+  "depth_score": {"score": 1, "reason": "It gives a sound outline of which claims are strong and which weak, but little of the tradition's own reasoning about how it tested what it received."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "We cannot be sure when his letters were written, or even that he wrote them himself.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The doubt about the authorship of Ignatius's letters is a modern scholarly dispute (the record pahc.story.ignatius-guarded-journey divergence_note names Huebner and Lechner); no source in the pack shows a member of the world doubting it."
+  },
+  {
+   "answer_words": "A fragment under Melito's name argues much the same against a phantom Christ, but we cannot be sure it is his.",
+   "source_words": "VII. On the Nature of Christ. In Anastasius of Sinai, The Guide , ch. 13.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf08 lines 71176-71206: the fragment survives only through a seventh-century compiler, so doubt about its attribution rests on knowledge from after the world's years."
+  },
+  {
+   "answer_words": "A Roman governor's letters to his emperor are the earliest official Roman document about us, and they show no standing law came before them.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The Pliny passage is unresolved in the pack (source_passages_unresolved, pahc.gravity.state-pressure / pahc.source.pliny-letters); 'earliest official Roman document' is a historian's judgment taken from the project's force record, not something a member could know."
+  },
+  {
+   "answer_words": "“So, for this reason, because they knew this fully in advance, they appointed those named before. Later they gave instructions that, when these men died, other approved men should follow them in their ministry.”",
+   "source_words": "The meaning of this passage is much controverted. Some render, “left a list of other approved persons;” while others translate the unusual word ἐπινομή , which causes the difficulty, by “testamentary direction,” and many others deem the text corrupt.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf01 lines 1922-1925 (1 Clement 44); the record's not_for excludes 'a claim resting on a secure text, when the key clause is much controverted and possibly corrupt'."
+  },
+  {
+   "answer_words": "Our quarrel with the New Prophecy stands on firmer ground",
+   "source_words": "",
+   "type": "other (unexplained term)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: 'the New Prophecy' is not explained for an ordinary visitor."
+  },
+  {
+   "answer_words": "the letter known as First Clement says:",
+   "source_words": "",
+   "type": "other (craft: sentence begins lower case)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text, first Chloe paragraph."
+  }
+ ]
+}

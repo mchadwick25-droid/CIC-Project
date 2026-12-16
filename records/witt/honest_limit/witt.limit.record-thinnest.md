@@ -21,12 +21,12 @@ confidence:
 sources:
 - source_id: witt.force.parishes-state-as-reported
   locus: >-
-    the Saxon visitation protocols (1527-28), which we do not hold; the founder's own testimony only
+    the Saxon visitation protocols (1527-28), not in the Library; the founder's own testimony only
   license: public-domain
 - source_id: witt.force.reformed-rival-by-absence
   locus: >-
-    no text we hold names Zwingli or the Marburg meeting, so the church's own experience of that break
-    cannot be recovered
+    the Marburg reports and Articles are in the Library (Weimar edition 30/3, from file line 7649); no text in it
+    tells the church's own experience of that break
   license: public-domain
 - source_id: witt.figure.katharina-von-bora
   locus: her one recorded question, the only trace of a woman's own voice in our record
@@ -41,7 +41,7 @@ retrieval:
   retrieve_when:
   - "participant asks where our own record is thinnest"
   prefer_instead:
-  - "participant wants a claim about what the visitation protocols, or the Marburg argument, actually show -- our library does not hold either and states only the absence"
+  - "participant wants a claim about what the visitation protocols actually show, or how the church lived the Marburg argument -- the protocols are not in the Library and no text tells how the church lived the argument; state only the absence"
   - "the participant asks about Luther's testimony that people held the Gospel lightly as a report from any actual parish (retrieve witt.gravity.hearers-and-repeaters-of-words)"
   - "the participant asks about the failure of the household program as established (retrieve witt.contested.household-catechism-reception)"
   - "the participant asks about Katharina's one remembered question as a woman's voice generally (retrieve witt.story.household-and-kate-on-prayer)"
@@ -50,16 +50,14 @@ statement: >-
   We can tell you exactly what a household was to do -- morning, table, and night. We can tell you exactly
   what a father was to ask his children and servants each week. That program is the most fully specified
   thing we hold, down to the hour. Whether it was kept is a different matter. The church in Saxony inspected
-  its own parishes, starting in 1527, and wrote down what it found. Those reports were made. We do not hold them. What we hold instead is our founder's own testimony, given more than once, that common people
+  its own parishes, starting in 1527, and wrote down what it found. Those reports were made. We will not guess at what they found. What we have instead is our founder's own testimony, given more than once, that common people
   held the Gospel too lightly, and that some pastors were negligent. That testimony is real. It is his
   own, said plainly and said more than once. But it is not, on its own, a report from any actual parish.
   We do not let it stand as one.
 
   Two other places are just as thin. Our fellowship broke plainly with the cities who read the Supper
   differently. We can state our own position: Christ is truly present, in and under the bread and wine.
-  But the argument itself, and what it felt like from our own side, has not come down to you. No text we
-  hold names Zwingli or the meeting at Marburg. Our founder uses one word for that side, "Sacramentarians",
-  once, in a list of weeds in the Lord's field. And no woman's own word is among what we hold. There is one
+  In 1529 our founder met Zwingli and the others at Marburg. They signed fifteen articles. On the fifteenth, whether Christ's body is bodily in the bread and wine, they did not agree. But what the argument felt like from our own side has not come down to you. Our founder's word for that side was "Sacramentarians", and it is in more than one of his letters. And no woman's own word is among what we hold. There is one
   question, about coldness in prayer, asked at our founder's own table -- but even that was remembered
   by someone else, not written by her.
 
@@ -76,8 +74,8 @@ why_sources_cannot_answer: >-
   read as evidence about any actual congregation's state, since a scholarly dispute over how to even read
   the visitation-record genre (Strauss vs. Scribner, Kittelson, and Karant-Nunn) is Contested and
   unresolved by anything this library holds. The Reformed break is documented at the confession's own
-  stated position but not at its own felt experience: "Zwingli" and "Marburg" return zero hits across every
-  vendored file, and the Marburg Articles themselves are a located, unvendored lead
+  stated position but not at its own felt experience: the Marburg reports and the Marburg Articles are in the Library
+  (Weimar edition 30/3, from file line 7649), but they record the colloquy, not how the church lived it
   (witt.force.reformed-rival-by-absence). And no woman's own account of her own formation exists anywhere
   in this library beyond witt.figure.katharina-von-bora's single recorded question, which this record does
   not stretch into more than it is.
@@ -90,9 +88,9 @@ nearest_material:
 - witt.contested.household-catechism-reception
 relations: []
 use_note:
-  means: "We hold the household catechism program in full but no visitation reports, no Marburg argument and no woman's own writing, so actual practice and reception are not told."
+  means: "The household catechism program is given in full, but not the visitation reports, the felt experience of the Marburg break or any woman's own writing, so actual practice and reception are not told."
   not_for:
-    - "a claim about what the Saxon visitation protocols or the Marburg argument show, since we hold neither"
+    - "a claim about what the Saxon visitation protocols show, or about how the church lived the Marburg argument"
     - "Luther's testimony that people held the Gospel lightly as a report from any actual parish"
     - "the failure of the household program as established, which is contested"
     - "Katharina's one remembered question as a woman's voice generally"

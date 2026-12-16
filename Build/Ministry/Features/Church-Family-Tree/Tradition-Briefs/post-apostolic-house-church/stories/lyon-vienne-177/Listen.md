@@ -1,8 +1,8 @@
 # The listen: the witnesses of Vienne and Lyon, about 177
 
-Heard once, whole and straight through, as a first-time listener. The changed sentences are those under Changed in the mend in `Evidence.md`: 1.2, 3.2, 3.4, 4.2, 5.4, 10.1, 12.1, 13.3 and 13.4, 15.4, 16.1. Each changed sentence was heard in its place and reads cleanly; none jumps, loses its person or repeats a nearby shape. The repeated "Attalus" in 12.1 is heard as clarity, not as an echo.
+Heard once, whole and straight through, as a first-time listener. The changed sentences are those under The outside review marked changed or changed in part in `Evidence.md`: 1.3, 3.2, 3.3, 3.4, 5.4, 6.2, 7.1 and 7.2, 10.1, 10.2, 14.1, 14.2, 15.1, 15.2, 15.3, 15.4 to 15.6, 16.2, 17.3, 18.1, 18.3. Each was heard in its place. All but one read cleanly: none jumps, loses its person or credit, or tells a matter twice. "The citizen Attalus" makes the exception plain at once, and "go free" in 14.2 and 15.2 is heard as one thread, not an echo.
 
-Mark's rulings stand as written and are not counted: the bull sentence (17.5), the Alexander clause (16.2), and the letter's reason on Blandina's last day (17.2).
+Mark's rulings stand word for word and are not counted: the bull sentence (17.5), the Alexander clause (16.2), the letter's reason on Blandina's last day (17.2), and the judgment sentence (15.5).
 
 No chain was heard.
 
@@ -10,8 +10,9 @@ No chain was heard.
 
 | Part | Paragraph | Sentence | Stumble | Settled by | Rows |
 |---|---|---|---|---|---|
-| 1 | 6 | 1 | An older stumble, a garden path. On one hearing, "They all trembled for Blandina, a slave, and her mistress" is heard as fear for both women, until "a prisoner herself, feared" forces the listener back to hear the mistress as the one who fears. | "They all trembled for Blandina, a slave. Her mistress, a prisoner herself, feared she was too weak in body to confess boldly." (a full stop after "a slave"; "and her" becomes "Her") | R14, R15 |
+| 1 | 18 | 1 | A garden path. In a story full of trials, "the Christians tried by night" is first heard as the Christians put on trial at night, until "but could not bury them" sends the listener back. | "For six days the remains lay in the open under guard, and the Christians tried by night to bury them, with money and with pleading, but could not." ("bury them" moves up after "tried by night"; the end becomes "but could not") | R39 |
 
 ## Notes, not stumbles
 
-- **Length.** 1,256 words, past the plan's ceiling of about 1,250. A note only.
+- **"Trace".** "Never had a trace of faith" (15.5, Mark's wording) and "no trace of them would be left on earth" (18.2) are about two hundred words apart. Both are the letter's (R34, R41). Heard once, the second did not call back the first. A note only.
+- **Length.** 1,250 words, at Mark's ruled ceiling. A note only.
