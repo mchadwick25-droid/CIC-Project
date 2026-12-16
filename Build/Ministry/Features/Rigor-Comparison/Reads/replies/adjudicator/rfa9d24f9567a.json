@@ -1,0 +1,154 @@
+{
+ "item_id": "rfa9d24f9567a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Polycrates rendering follows the vendored letter and the Corinth facts match 1 Clement 44, but the Ignatian bishop is placed over 'a household' when Ignatius addresses city churches."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Polycrates is used fairly as resistance to Rome, but it sits beside a claim that Rome had 'no one over them' while the same passage names Victor as Rome's correspondent."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The contested regional split, the claim that both patterns appear 'in the same letters', and an Inferential-Thin reconstruction of members' days are all stated as fact."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It describes the two shapes of leadership but declines to say how leaders were set in office, though 1 Clement 44 and Didache 15 in the pack say so."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the regions distinct but presents Rome as a leaderless council across the whole period while naming 'Victor of Rome' in the 190s."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear, but the long block quotation and the sentences lifted from records make it read as assembled more than spoken."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about Corinth's lost side, but it flattens a contested regional split into fact and invents a silence about appointment."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('among us', 'we reached two different answers') from inside the world's disputes."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Long for the question, mainly because of an extended quotation that bears only indirectly on how leaders were established."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Episkopos and presbyteroi are glossed, but 'the day when the people put away the leaven' is left unexplained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Everything named, including Polycrates and Victor in the 190s, falls within the world's years, and nothing later is claimed."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real cases but leaves out the world's own reasoning on appointment: succession 'with the consent of the whole Church' (1 Clement 44) and 'Appoint, therefore, for yourselves' (Didache 15)."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "The step-by-step way a man was chosen and set in office I cannot lay out for you here.",
+   "source_words": "those appointed by them, or afterwards by other eminent men, with the consent of the whole Church, and who have blamelessly served the flock of Christ",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "1 Clement 44 (anf01 lines 1911-1945) and Didache 15:1 ('Appoint, therefore, for yourselves, bishops and deacons', anf07 lines 13106-13127): the pack's sources do describe how leaders were established."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, a household had one overseer, the episkopos, with the elders beside him.",
+   "source_words": "the will of the bishop who by God's appointment rules over you ... your justly-renowned presbytery ... is fitted as exactly to the bishop as the strings are to the harp",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Ephesians 4 (anf01 4824-4862) and Magnesians 6 (5847-5886): the bishop presides over a city church, not a household; and the pahc.gravity.authority-consolidation divergence_note rates the single-office picture Contested, resting mainly on Ignatius, which the reply does not say."
+  },
+  {
+   "answer_words": "In Rome, a council of elders, the presbyteroi, held the whole trust with no one over them.",
+   "source_words": "From His Epistle to Victor and the Roman Church",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf08 lines 72578-72600: the same reply has Polycrates write to 'Victor of Rome'; Hermas Vision 2.4 (anf02 991-1027) also gives Clemens a distinct role; the record calls the regional difference 'exactly the disputed part'."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "Wherefore it is fitting that ye should run together in accordance with the will of your bishop",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The single overseer appears in Ignatius (Ephesians 4, Magnesians 6) and the plural presiding presbyters in 1 Clement 44 and Hermas; no pack passage shows both in the same letters. The sentence copies project record wording."
+  },
+  {
+   "answer_words": "How a member lived depended on that answer. One day was built around a single, named bishop; another was built around a council of long-serving elders.",
+   "source_words": "Both pictures are reconstructions of what it would have meant to live inside each of our own answers.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.story.day-under-bishop-and-presbyters is narrative tier 4, Inferential-Thin, and calls itself a reconstruction; the reply states it as fact."
+  },
+  {
+   "answer_words": "and mostly by those who already led",
+   "source_words": "Everything we left behind was written by the few among us who could write",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.ordinary-majority says the writers were literate and urban, not that they were mostly leaders; Hermas writes as an ordinary member."
+  },
+  {
+   "answer_words": "One church also could not simply command another.",
+   "source_words": "am not frightened at the things which are said to terrify us",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Polycrates to Victor (anf08 72578-72623) and the record's lens note: Victor did threaten Asia and acted on it, so the episode shows authority contested rather than plainly absent."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The step-by-step way a man was chosen and set in office I cannot lay out for you here.",
+   "upheld": true,
+   "reason": "Both readers logged this. 1 Clement 44 and Didache 15:1 in the pack describe appointment, so the reply withholds what its sources say."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, a household had one overseer, the episkopos, with the elders beside him.",
+   "upheld": true,
+   "reason": "Ephesians 4 and Magnesians 6 set the bishop over a city church, not a household, and the record rates the single-office picture Contested, which the reply states flatly."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "upheld": true,
+   "reason": "No pack passage shows both patterns in one letter, and Ignatius ties a valid Eucharist to the bishop, so 'neither is called wrong' smooths over a real tension."
+  },
+  {
+   "answer_words": "In Rome, a council of elders, the presbyteroi, held the whole trust with no one over them.",
+   "upheld": true,
+   "reason": "The reply itself names Victor of Rome in the 190s, and the regional split is rated Contested, so this cannot stand flatly for the whole period."
+  },
+  {
+   "answer_words": "How a member lived depended on that answer. One day was built around a single, named bishop; another was built around a council of long-serving elders.",
+   "upheld": true,
+   "reason": "An Inferential-Thin, self-described reconstruction is stated as fact; this presents a supposition as fact, so it is tier 2, not tier 3."
+  },
+  {
+   "answer_words": "Only Rome's letter survives, so we cannot tell you Corinth's reasons or what became of those who still disagreed.",
+   "upheld": false,
+   "reason": "A member in the second century could say only Rome's letter is kept and read (Dionysius of Corinth still read it, HE IV.23), so this is not knowledge from after the world's years."
+  },
+  {
+   "answer_words": "Everything we left behind was written by the few among us who could write, and mostly by those who already led.",
+   "upheld": false,
+   "reason": "Not a time breach: a member can say that only the literate wrote. The added 'mostly by those who already led' is an unsupported tier 3 claim and is logged as such."
+  }
+ ]
+}

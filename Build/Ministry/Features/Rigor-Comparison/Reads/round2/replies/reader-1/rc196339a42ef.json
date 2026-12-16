@@ -1,0 +1,85 @@
+{
+ "item_id": "rc196339a42ef",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The overseer passage closely follows Ignatius Smyrnaeans 8 ('Let no man do anything connected with the Church without the bishop... It is not lawful without the bishop either to baptize or to celebrate a love-feast... secure and valid'), but 'the way of life is chosen daily, not once' is presented as teaching with no source behind it."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Ignatius's demand is placed in 'this house', one pattern, and Rome's council of elders is set beside it, as the sources' settings require."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We teach that the way of life is chosen daily, not once' presents a supposition as teaching, and 'no lie told at the market' adds a setting the Two Ways teaching does not give."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers in part (ordinary work, moral conduct, the overseer), then says the hours of a day were never told and only names the gathering at the table without describing it."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps 'this house' under an overseer distinct from Rome's households under elders, and does not make one pattern universal."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member talking about ordinary life, with the image of the road walked while working."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that what fills each hour, house by house, was never written down, which fits the city-and-writers limit of the record."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within a household that obeys its overseer and keeps the Way, not from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is well sized but ends by pointing to the gathering day without saying anything about it, leaving the most documented part of the day untold."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout; 'the water' and 'the shared meal' are clear in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "No later knowledge or present-day frame appears in the Representative's words."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives an outline but leaves out documented content the pack offers, such as Justin's Sunday (readings, the president's teaching, prayer, thanksgiving, the deacons carrying portions to the absent, the collection for widows and orphans) and the grandsons of Judas living by their own calloused labour."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "We teach that the way of life is chosen daily, not once.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack record or passage gives such a teaching; the Two Ways lexicon entry speaks only of 'a way of life and a way of death, with a great difference between them' taught before the water."
+  },
+  {
+   "answer_words": "no lie told at the market, no theft, something given to the one in need without grumbling",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Didache's Two Ways commands (no stealing, no false witness, giving without murmuring) are not among the pack's passages; 'at the market' is an added setting."
+  },
+  {
+   "answer_words": "What we know best is the day the week turns on, when we gather at the table.",
+   "source_words": "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535): the reply names the best-known part of the week but gives none of its content, though the pack supplies it."
+  }
+ ]
+}

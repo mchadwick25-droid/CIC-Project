@@ -1,0 +1,109 @@
+{
+ "item_id": "r16e91736dfa8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says the catechumen was 'not tested', when Origen says Christians first 'tested the souls' of would-be hearers and appointed people to look into their lives."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "No source is quoted, but the sequence is built loosely and leaves out the setting the one direct witness, Contra Celsum III.51, gives."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Details such as prayer at set hours and the great fast before the Easter feast are given as fact with no source behind them in the pack."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers step by step, as asked, from the start."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'The shape many walked' presents a literate-sourced pattern as general, without the core record's caution that the sources reach only part of the community."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It flows, but phrases like 'a cycle that waited for no one but drew each along' are vague, and the closing question feels forced."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It does not say how thin the evidence for each stage is, or that the stages are shown mainly by Origen."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member describing 'us' and 'the table' from inside."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The table' and 'the great fast and the feast that follows' are left unexplained for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives an outline of stages but drops the tradition's own distinctive content, such as the private testing, the two classes of entrants and the inquiry into lives in Contra Celsum III.51, or Clement's 'being baptized, we are illuminated'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "received as a catechumen, one who is hearing, not tested but formed",
+   "source_words": "The Christians, however, having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum III.51, anf04 lines 44833-44868; also 'certain persons appointed to make inquiries regarding the lives and behaviour of those who join them'."
+  },
+  {
+   "answer_words": "prayer at set points in the day",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack ties fixed hours of prayer to catechumens."
+  },
+  {
+   "answer_words": "worship with us, though not yet at the table",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage shows catechumens' exclusion from the eucharist; plausible, but unsupported here."
+  },
+  {
+   "answer_words": "The year carried them through the great fast and the feast that follows, a cycle that waited for no one but drew each along.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Pack passages do not tie the catechumenate to a pre-Easter fast; core record names only 'the Paschal calendar' as a whole-community channel."
+  },
+  {
+   "answer_words": "This was the shape many walked, not one person's story.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 1."
+  },
+  {
+   "answer_words": "Their life was shaped too: generous, honest, patient, awake to the poor.",
+   "source_words": "when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Contra Celsum III.51: other: generic list of virtues stands in for the source's actual test of a changed life before admission."
+  }
+ ]
+}

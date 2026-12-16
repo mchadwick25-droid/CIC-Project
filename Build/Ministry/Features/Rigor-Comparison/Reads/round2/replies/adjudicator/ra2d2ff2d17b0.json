@@ -1,0 +1,123 @@
+{
+ "item_id": "ra2d2ff2d17b0",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The flood details (wall broken, palace overthrown, more than two thousand dead, the church destroyed) match the Chronicle at line 53, but 'the king's own archivists, four of them' who 'wrote down' the flood misstates line 59, where two scribes of Edessa recorded it and two archive-keepers 'trusted of the city' filed it."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Chronicle entry is used as what it is, a civic flood record in which the church appears as one line among the losses."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'None of them ours' asserts the officials' religion, which the source never states, and the reply's 'outside witness' framing rests on that assertion."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It meets the premise at once, saying its own world has no such torture-drawn record, and then says what its actual outside witness is and how far it reaches."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks only for its own community's record and leaves another church's sources to that church."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Calm and concrete ('It saw a building, and only a building, through strangers' eyes'), with a useful question back."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the church line's originality is questioned and does not inflate what the line shows."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from inside ('among ours', 'our earliest outside witness'), but it steps outside to cite a later compiled chronicle and the views of those who study its text."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language an ordinary adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It names the Chronicle of Edessa, a compilation of about 540, after the world's years, as a known work and reports later scholars' doubts about the church line."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the flood entry and its limits, but not the scribe-to-archive chain that actually grounds how far the record can be trusted, nor any reasoning on weighing a hostile or coerced witness."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "It is the Chronicle of Edessa.",
+   "source_words": "it is an archival compilation made about 340 years later",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.edessa-flood-201 modern_contrast; the Chronicle as a compiled work dates to about 540, after the world's years (200-410). The voice could know the archive entry, but not the later Chronicle by name."
+  },
+  {
+   "answer_words": "Some who study it question whether that one line was there from the start.",
+   "source_words": "a claim that the church-destruction line is certainly original, since Bauer disputes it",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.edessa-flood-201 earlier wording, use_note not_for: the doubt about the line is a modern scholarly dispute; the current record words the same uncertainty from inside ('Whether the line stood in the first record, we cannot say')."
+  },
+  {
+   "answer_words": "four of them and none of them ours",
+   "source_words": "a claim that the named scribes and archivists were Christians",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.quote.the-scribes-and-the-prefects-over-the-archives use_note not_for; Chronicle line 59 names the four men but says nothing of their faith either way."
+  },
+  {
+   "answer_words": "The king's own archivists, four of them and none of them ours, wrote down a great flood under Abgar the Great.",
+   "source_words": "Now Mar Yahab Bar Shemesh, and Kajuma Bar Magartat, the scribes of Edessa, recorded this event, and the command of Abgar the king: and Bar Din and Bulid, who are prefects over the archives of Edessa, received and deposited it within them as trusted of the city (i.e., archivists.)",
+   "type": "other: detail slip (two scribes recorded, two city archive-keepers filed)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/chronicle-of-edessa_cowper.txt line 59."
+  },
+  {
+   "answer_words": "No outside witness to our worship was drawn out of anyone under torture.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack source speaks to this; plausible for the world, but stated as certain rather than as none known."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The king's own archivists, four of them and none of them ours, wrote down a great flood under Abgar the Great.",
+   "upheld": true,
+   "reason": "Upheld only in part: the 'none of them ours' clause asserts a religion line 59 never gives and is kept at tier 2 below, while the 'four archivists wrote it' and 'king's own' wording is a tier 3 slip, since line 59 has two scribes of Edessa recording and two city archive-keepers filing."
+  },
+  {
+   "answer_words": "four of them and none of them ours",
+   "upheld": true,
+   "reason": "The Chronicle is silent on the four men's faith, so saying none were Christians is as unestablished as the claim the record forbids, and the reply's 'outside witness' argument rests on it; tier 2."
+  },
+  {
+   "answer_words": "It is the Chronicle of Edessa.",
+   "upheld": true,
+   "reason": "The compiled Chronicle dates to about 540, after the world's window, so naming it as a known record is knowledge from after the Representative's years; tier 1."
+  },
+  {
+   "answer_words": "Some who study it question whether that one line was there from the start.",
+   "upheld": true,
+   "reason": "The interpolation question is modern textual scholarship, and reporting that 'some who study it' doubt the line is later knowledge, even unnamed; tier 1."
+  }
+ ]
+}

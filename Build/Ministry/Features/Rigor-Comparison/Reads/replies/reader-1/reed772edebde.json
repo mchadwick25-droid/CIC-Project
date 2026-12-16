@@ -1,0 +1,109 @@
+{
+ "item_id": "reed772edebde",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement quotation is a modern re-rendering (\"in the prophetic\", \"produced\", \"listeners\") set in quotation marks rather than the vendored wording (\"of the prophetic\", \"engendered\", \"hearers\"), though the meaning holds and the other named facts check out."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The bee passage is used as Clement's tribute to a teacher, not as evidence of school organization, and the Arsinoe conference is used as Dionysius's own account, as in Eusebius VII.24."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claim that the handed-down practices \"formed people before any school did, and without one\" comes from a project record, and the Paedagogus passage cited for it does not establish it."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The reply never says plainly whether the loose-circle reading undercuts Alexandria's self-understanding; the answer is only implied, and the Celsus and silent-voices paragraphs drift from the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Clement, Origen, Dionysius and Eusebius are kept distinct, and the reply marks that the literate few do not speak for women, villagers or the unlettered."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The bee image gives it some life, but the last two paragraphs read like an inventory of source limits rather than a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that a formal school rests almost entirely on Eusebius and that the Origen story is uncorroborated, without hedging the well-attested teacher-student bond."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly in the first person plural, but phrases like \"Here the record starts to thin\" and \"Every source we have\" take the stance of a modern historian assessing surviving evidence."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is somewhat long and indirect for a pointed question, with a resurrection-apologetic aside that does not bear on the school question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "\"the hard verse young Origen is said to have taken at its word\" is opaque to an ordinary reader, who is not told what verse or what act is meant."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative says Nepos's book \"is lost\", a fact from long after a time when Dionysius describes the book as still widely relied on, and frames the world by what sources survive."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the tradition's distinction between handed-down practice and school, plus one real image, but little of the tradition's own reasoning about teaching authority."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 17,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "Nepos's book, which they followed, is lost.",
+   "source_words": "This work of Nepos has entirely perished.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE VII.24 lines 41290-41382: the loss is the modern editor's note; Dionysius himself speaks of the book as one 'they bring forward' and 'on which they rely confidently', so in the Representative's own time it was not lost."
+  },
+  {
+   "answer_words": "Here the record starts to thin. Our sources show the teachers and their students well, but that they formed a formal school rests almost entirely on Eusebius.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This frames the world by its surviving 'record' and 'sources', a later historian's view, and repeats the project record's own wording (alx.term.catechetical-school plain_meaning)."
+  },
+  {
+   "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf02 Stromateis I.1 lines 27492-27495; the words in quotation marks are the project's modern_rendering, not the edition's text."
+  },
+  {
+   "answer_words": "These formed people before any school did, and without one.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The claim comes from alx.force.apostolic-tradition; the cited Paedagogus I.1 passage (anf02 lines 18661-18731) concerns the Instructor's office and says nothing about practice preceding or forming people without a school."
+  },
+  {
+   "answer_words": "such as the hard verse young Origen is said to have taken at its word",
+   "source_words": "",
+   "type": "other: craft, an unexplained allusion",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Neither the verse nor the act is named, so a general reader cannot follow it."
+  },
+  {
+   "answer_words": "Origen answered the critic Celsus point by point, and pointed to the disciples, who ran at the arrest and then taught at the risk of their lives.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "This resurrection-apologetic point (alx.dw.resurrection) does not bear on whether the school was a formal institution."
+  }
+ ]
+}

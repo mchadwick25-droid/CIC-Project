@@ -1,0 +1,93 @@
+{
+ "item_id": "r88ec8568f97c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No outright misquotation, but Pliny's report that Christians sang 'to Christ as to a god' is rendered 'as to God', and the claim that the community has 'not set out' how the three relate sits badly with Justin's own Logos account in the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Ignatius's anti-docetic line, which the record confines to Antioch and Asia Minor, is spoken as the whole community's table rule, and a hostile governor's interrogation report is endorsed as simply 'right'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The reply over-claims in saying the community has not put the relation into words, when Justin 46 calls Christ 'the first-born of God' and 'the Word' acting 'according to the will of God the Father'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It touches Christ's divine status (hymn 'as to God') and the threefold baptismal naming, but says little about how the Son relates to the Father or the Spirit, which is what was asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The refusal of a phantom Christ, documented essentially from Ignatius alone and 'not the same in every household', is presented as what 'we' all fight for."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with concrete images of the water, the dawn hymn and the table."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It plainly admits the community has no worked-out formula, but presents the Ignatian boundary as settled across the world when the record marks it Inferential-Thin beyond his addressees."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the community's practices of washing, dawn singing and the shared table."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized reasonably for a conversational turn."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The households that keep the handbook' is never explained, so an ordinary reader will not know which text or communities are meant."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later councils, terms or events; the voice stays inside its own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives practice-level evidence but omits the world's own reasoning on the question, notably Justin's Word who is 'the first-born of God' and present in every race."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "How the three are held together, in fine words, we have not set out. We have no school arguing it the way the philosophers argue.",
+   "source_words": "We have been taught that Christ is the first-born of God, and we have declared above that He is the Word of whom every race of men were partakers ... through the power of the Word, according to the will of God the Father and Lord of all",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706): Justin, a philosopher-teacher in Rome, does set out the Son's relation to the Father in Logos terms; the denial erases the world's main surviving reasoning on the question."
+  },
+  {
+   "answer_words": "What we fight for is closer to the ground. The Son truly came in flesh, and truly suffered. Whoever says otherwise does not sit at our table.",
+   "source_words": "The refusal is urgent, and it is not the same in every household. ... Among the sources from inside this world, essentially one writer develops this: Ignatius. ... It belongs to Antioch and Asia Minor only.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record pahc.gravity.boundary-drawing, description and use_note not_for 'a refusal held the same way in every household'."
+  },
+  {
+   "answer_words": "we sing to Christ as to God. A governor in Bithynia wrote that down about us, and he had it right.",
+   "source_words": "",
+   "type": "other: slight misrendering of the source (Pliny, Ep. 10.96, 'quasi deo', 'as to a god') and uncritical endorsement of an outsider's interrogation report",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Pliny's letter is not in the pack's passages; the lexicon flag on 'ministrae' marks Pliny's words as 'not the community's own'."
+  },
+  {
+   "answer_words": "That naming is the same in Rome as in the households that keep the handbook.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage gives the baptismal formula for Rome (Justin, First Apology 61) or the Didache; likely true, but unsupported here and 'the handbook' is unexplained."
+  }
+ ]
+}

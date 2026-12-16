@@ -1,0 +1,105 @@
+{
+ "item_id": "rcf45a15db3e1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Stone quotation matches the record's rendering of Dem. I.2 and the works list matches I.4, but the reply says Aphrahat 'opened' the Demonstration with it, when section 1 is a letter greeting, and the sequence drops 'consummated'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The XXII.18 promise to those with a small fault is given without the preceding XXII.17 statement that the wicked with many sins and the nations that know not God turn straight back to Sheol, so 'leaves the reckoning to the judge' sounds milder than Aphrahat's setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The claims about faith as foundation and works raised on it stay within what Dem. I bears, and it declines to name a single saving act."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "'Both, held in one order' answers at once and the rest explains the order."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Everything rests on Aphrahat, yet 'was not our teaching' generalizes his order to the whole world, which the honest-limit record warns against."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It talks naturally, using the world's own images of the Stone, the house rising course by course, and the king's dwelling."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that no single act is named in the writings it can speak from, without hedging the teaching that does exist."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member citing 'our sage' from inside the tradition."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and well sized for a deep question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, short sentences, images explained as they come."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or later frames."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives Aphrahat's own sequence, the Stone image, the works raised on faith, the king's dwelling, penitence as medicine and reward by works."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 13,
+  "supported": 10
+ },
+ "errors": [
+  {
+   "answer_words": "So faith without the life built on it was not our teaching, and neither was a life without the faith beneath it.",
+   "source_words": "a claim that Aphrahat's order was the whole network's teaching",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.what-must-one-do use_note not_for; every passage cited is Aphrahat's Demonstrations (npnf213 lines 24606-24668, 28373-28380), yet the conclusion is stated as 'our teaching'."
+  },
+  {
+   "answer_words": "those with a small fault the judge will rebuke, then give them the inheritance of life. No single act that secures salvation is named in the writings I can speak from, and Aphrahat leaves the reckoning to the judge.",
+   "source_words": "so of the wicked also whose sins are many, and the measure of whose offences is overflowing, it shall not be required that they should draw nigh unto the judgment, but when they have risen again they shall turn back to Sheol",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 lines 28354-28377 (Dem. XXII.17-18): the hopeful sentence for those with a little shortcoming follows the statement that the wicked with many sins and the nations that know not God do not come to judgment but turn back to Sheol; the reply gives only the hopeful part."
+  },
+  {
+   "answer_words": "The Persian sage opened that same Demonstration this way:",
+   "source_words": "1. I have received thy letter, my beloved, and when I read it, it greatly gladdened me",
+   "type": "other: misplaced locus",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 24606-24610: Dem. I opens with section 1 acknowledging a letter; the Stone sentence is in section 2."
+  },
+  {
+   "answer_words": "a person believes, and believing, loves; loving, hopes; hoping, is justified, and then is made perfect.",
+   "source_words": "When he is justified, he is perfected. When he is perfected, he is consummated.",
+   "type": "other: sequence shortened",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 Dem. I.3 (pack passage lines 24618-24624): the final stage 'consummated' is dropped."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "So faith without the life built on it was not our teaching, and neither was a life without the faith beneath it.",
+   "upheld": true,
+   "reason": "The only evidence is Aphrahat's Demonstrations, and the record's not_for bars presenting his order as the whole network's teaching; 'our teaching' does exactly that."
+  },
+  {
+   "answer_words": "those with a small fault the judge will rebuke, then give them the inheritance of life",
+   "upheld": true,
+   "reason": "Dem. XXII.17 immediately before says the wicked with many sins and the nations that know not God turn back to Sheol without judgment, so giving only the hopeful sentence and saying Aphrahat 'leaves the reckoning to the judge' softens his picture."
+  }
+ ]
+}

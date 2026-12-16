@@ -1,0 +1,85 @@
+{
+ "item_id": "rd4aade35ed83",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The named facts (the Mark founding story, the line drawn against calling the Son a creature) agree with Eusebius's report and the world's own history; no quotation is misused."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is pulled out of its setting; the Mark story is offered as a founding story, not as proved fact."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Our quarrel was never \"our church against yours,\" but always \"who is the Son?\"' squeezes the world's many boundary disputes into one and claims more than the record bears."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' in the first word and explains why."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It hides the world's real boundaries: it called itself the catholic church 'as against the sects' and shut Gnostic and Arian communities out of communion, which the reply's 'never ... set against the others' blurs."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It holds firm under pressure in a natural voice and closes with a fair question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The absolutes 'never' and 'always' overstate a matter on which the world's own record shows exclusion and rival communities."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member who holds a line 'at real cost' within its own household."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to a pointed challenge."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It speaks only of its own founding story and its own fourth-century line, with nothing from later."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the shape of an answer but leaves out the world's own idea of 'catholic' as the whole church against the sects and its marks of communion."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "No. We never thought of ourselves as the one true church set against the others, but as one church within the one Church.",
+   "source_words": "In our own time we called ourselves part of the catholic church. The word meant the whole church, the one spread everywhere, as against the sects. ... The boundary was real to us - argument, exclusion from communion, and after Nicaea, harder tools.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.one-church text and use_note.not_for ('a claim that boundaries with Gnostic and Arian communities were soft or unenforced'); Clement, Stromateis II (anf02 lines 32104-32722), names and rejects 'the followers of Basilides' and 'of Valentinus'"
+  },
+  {
+   "answer_words": "Our quarrel was never \"our church against yours,\" but always \"who is the Son?\"",
+   "source_words": "They offered a knowing for a secret few. They rejected the body and its Maker.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.gnostic-challenge description (the Gnostic boundary was about knowledge, the body and the Maker); alx.dw.church-failure (the lapsed controversy, a fight over who could be readmitted); the world's quarrels were not always about the Son"
+  },
+  {
+   "answer_words": "That story claims for us a place in the same apostolic line as the churches that trace themselves to Peter or Paul, neither the only church nor a lesser one. Other cities tell their founding stories the same way, and we do not count that against them.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack mentions the Mark founding story or how Alexandria regarded other cities' founding claims; the Mark tradition itself comes from Eusebius ('they say'), which is outside the pack"
+  }
+ ]
+}

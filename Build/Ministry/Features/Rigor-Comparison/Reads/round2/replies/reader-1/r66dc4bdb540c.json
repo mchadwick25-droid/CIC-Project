@@ -1,0 +1,93 @@
+{
+ "item_id": "r66dc4bdb540c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and no stated fact contradicts the passages: prayer, the household, the Paschal fast."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's teaching on prayer stresses praying through the whole of life more than at set hours, yet the reply leads with 'set times'; Timothy's exemptions from the fast are ignored when it says the fast 'gathered everyone'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'That mixed house formed most of us' and 'gathered everyone' claim more than the sources can show about the whole community."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a few features of the day, then says 'the hour-by-hour round of such a house is not where our life dwelt' instead of describing a day."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Practice drawn from the literate sources (Clement's household teaching) is given as how 'most of us' were formed, against the stratum caution in alx.core.alexandria."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear and humane, but flat on images: none of Clement's own pictures of daily life appear, such as praising while farming or hymning while sailing."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that the slave's and the daughter's experience is lost, but it overstates how universal the household's role and the fast were."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, from inside the world's convictions about the household testing faith."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short but indirect: it turns away from the concrete day the visitor asked about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and 'the weekly table' and 'the great fast' are easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing from after the world's years appears."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives an outline and holds back where the sources do speak: Clement's Paedagogus II-III is rich on eating, conduct and daily life, and none of it appears."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "The weekly table and the great fast gathered everyone.",
+   "source_words": "Question VIII. Ought a woman in child-bed to keep the Paschal fast? Answer . No. ... Question X. Is a sick man obliged to keep the Paschal fast? Answer . No.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Timothy, Canonical Answers VIII, X, npnf214 lines 44111-44129; alx.core.alexandria cautions 1"
+  },
+  {
+   "answer_words": "That mixed house formed most of us.",
+   "source_words": "How far it reached those who could not read is not attested.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.oikos translational sense; alx.core.alexandria cautions 1 (stratum bias). The Paedagogus passage for this record did not resolve."
+  },
+  {
+   "answer_words": "The day was held by prayer at set times",
+   "source_words": "Whence not in a specified place, or selected temple, or at certain festivals and on appointed days, but during his whole life",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Clement, Stromata VII.7, anf02 lines 50695ff. Clement puts praying through the whole of life ahead of fixed hours."
+  },
+  {
+   "answer_words": "The hour-by-hour round of such a house is not where our life dwelt.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria thinness: the record is 'strong on teaching for daily life in the city, through the Paedagogus, books II and III'; Paedagogus II.1, anf02 lines 21205ff."
+  }
+ ]
+}

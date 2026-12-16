@@ -1,0 +1,101 @@
+{
+ "item_id": "r72d3fa1b2f7d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but the Addai details and the list of symbols ('light, water and the vine') have no support in this pack's passages, and the Addai telling may come from a text later than the speaker."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A founding legend about turning a city from idols is made the 'first letter' of the world's teaching on God's nature, a job the legend was not doing."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'God calls a people away from many masters to himself' is the reply's own lesson drawn from the legend, stated as the community's teaching."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives oneness and how God makes himself known, but holds back the rest ('the harder letter, still to come') and never says what the world held about God's character: good and just in one person, maker of all from nothing, giver of free will."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The raza method, which the records tie above all to Ephrem, is presented as simply 'we', without marking whose method it is."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The 'first letter' and 'second stage' framing feels staged and stiff, and holding content back for a later turn feels contrived."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The Addai story is marked as an account carried 'for what it teaches, not as a court record'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, with the world's own word raza and its founding story."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A deep question gets a fragment that defers the substance and asks the visitor whether to go on."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Raza is explained before it is used, and the sentences are short."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Calling the founding story something kept 'not as a court record' is a later critical judgement about the Abgar-Addai tradition, which writers of the speaker's own time treated as an archive document."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It leaves out the world's core teaching on God (one good and just Maker against Marcion, creation from nothing against Bardaisan, refusing Mani's two powers, free will) and gives only a generic monotheism with one distinctive term."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "What he asks of those he calls is the harder letter, still to come. Does this first stage hold for you?",
+   "source_words": "We believed in one God, maker of all things, good and just in the same person. ... Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god. Against Bardaisan we held that God made all things from nothing",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.god text: the world's central teaching on God's character is in the pack and left out, while the reply puts off the substance to a later turn."
+  },
+  {
+   "answer_words": "In our founding story, Addai stood before the people of Edessa and named the gods they served, Bel, Nebo and Tar'atha.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "No passage in this pack. The named gods come from the Doctrine of Addai, usually dated around 400, which may be later than the Representative's years. The earlier Eusebian kernel (HE I.13) does not name them."
+  },
+  {
+   "answer_words": "We carry that account for what it teaches, not as a court record.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE I.13 presents the correspondence as drawn from the Edessa archives; treating the founding story as non-historical reflects later critical judgement voiced from inside."
+  },
+  {
+   "answer_words": "It sets the first letter of our case. God calls a people away from many masters to himself.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source or record presents the Addai legend as the foundation of the world's teaching on God's nature; the lesson is the reply's own construction."
+  },
+  {
+   "answer_words": "Scripture, light, water and the vine all carry something of him.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.raza-shrara and syr.gravity.raza-shrara-method name the pearl, not light, water or the vine; plausible for Ephrem but not shown in the pack."
+  }
+ ]
+}

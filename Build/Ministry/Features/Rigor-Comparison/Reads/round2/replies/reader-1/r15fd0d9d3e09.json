@@ -1,0 +1,93 @@
+{
+ "item_id": "r15fd0d9d3e09",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The handling of the school question matches the records, but two specific images credited to Gregory ('a guide a little further up the same road', grieving 'as a soul grieves losing its own sun') cannot be checked against any pack passage and may not be his."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The remembered line and the dispute over the school are used as the records frame them, with Eusebius's tidiness named as his own."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'No one appointed it' and 'passed on only by reading beside someone' overstate the case; Eusebius reports that Demetrius entrusted the catechetical teaching to Origen."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and explains why a loose circle does not undercut the world's self-understanding."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the remembered line, the later teller's tidiness and the teacher's own authority distinct."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person, using the world's own image of seeing passed from teacher to student."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that whether a formal school with an unbroken line existed cannot be told."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the teaching tradition and its idea of authority as visible wisdom."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to a pointed challenge."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and each name is set in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It does not name the modern scholar or speak of modern scholarship; Didymus and Eusebius fall within the world's years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning about authority from visible wisdom and illustrates it with a student's witness."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Gregory, Origen's student, called him a guide a little further up the same road, near enough for the student to see what he saw.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The Gregory Thaumaturgus Address to Origen is unresolved in the pack and its file is not among the files that may be opened, so this attributed image cannot be verified. It may be a paraphrase invented and credited to Gregory."
+  },
+  {
+   "answer_words": "Parting from him, Gregory grieved as a soul grieves losing its own sun.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage supports it, and the Gregory source is unresolved. The specific 'sun' image is attributed to Gregory without verification."
+  },
+  {
+   "answer_words": "No one appointed it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.didaskalos says authority rested on visible wisdom 'not on appointment or title'. But Eusebius (HE VI.3, npnf201, not in the pack) reports that Demetrius committed the catechetical instruction to Origen, so the flat denial is too strong."
+  },
+  {
+   "answer_words": "The seeing passed on only by reading beside someone until their own eye opened.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria formation_logic names a second, whole-community channel (baptism, Eucharist, the Paschal calendar) that formed people without literacy, so 'only' overstates."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "item_id": "rd709e04a4bf5",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is given and no named fact, date or attribution is wrong."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The rule of faith and the Word speaking through Scripture are used in the sense the records and their sources give them."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The surface is real' is stated without limit, though Origen held that some passages carry stumbling blocks whose plain sense did not happen, which the scripture-as-address record itself notes."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence states the purpose and the rest gives the approach with an example."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The teachers' layered reading is given as simply 'we', with no sign that it was concentrated in Origen and contested inside Egypt (Nepos)."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the door-and-wall image and a closing question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The real disagreement inside Egypt over allegorical reading is passed over, so a contested method sounds settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the conviction that the Word speaks now to a reader being formed."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized well to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; the layered reading is shown by a concrete example rather than jargon."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing after the world's years is named or assumed."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: Scripture as present address, levels of reading by formation, typology grounded in one Word, and the rule of faith as boundary."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 11,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "The surface is real: the Red Sea crossing happened",
+   "source_words": "Origen names the levels of Scripture and the \"stumbling blocks\" placed to drive the reader deeper",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.scripture-as-address, senses.evidential (Origen, De Principiis IV): not every plain sense was held to be historical, so 'the surface is real' over-generalizes."
+  },
+  {
+   "answer_words": "We read to be changed, not to gather facts.",
+   "source_words": "presenting allegorical reading as the uncontested practice of all Egyptian Christians",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.allegoria use_note not_for and senses.evidential ('It was contested even inside Egypt - Nepos wrote against it'); Eusebius HE VII.24."
+  }
+ ]
+}

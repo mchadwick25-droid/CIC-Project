@@ -1,0 +1,107 @@
+{
+ "item_id": "r52fa5ab4d24f",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Clement's New Song images and Athanasius's line are faithfully paraphrased, but 'a book usually dated about 318' presents one side of a disputed dating as the usual view."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's New Song keeps its place at the opening of his Exhortation, and Athanasius's line keeps its sense of a share in God's life."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The gloss 'share God's own life' is a fair reading the theosis record supports, and the doctor and unbreakable-life images are marked as how 'we saw' him."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence says directly who Jesus was for the community, and the rest fills it out."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It credits each image to a named teacher and says plainly that the unlettered majority's own words are not kept, so the teachers do not stand in for everyone."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and vivid, with the world's own images of song, the doctor and the water."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limit on unlettered voices is stated plainly, but the disputed date of Athanasius's book is given as settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the last paragraph describes the evidence base from outside, in a historian's terms."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs suit an open 'in your own words' question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos and Christ are explained at first use, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The voice cites a modern scholarly dating ('usually dated about 318') and repeats the project's own caution wording ('every surviving source is literate, Greek and educated'), both views from after its own time."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own images and reasoning: the Logos, the confession of the Anointed, healing from within, the New Song, the share in God's life, and the sacramental channel."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Athanasius, in a book usually dated about 318,",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "A modern scholarly dating convention, with an era year-count the world did not use, spoken by the Representative; the current alx.dw.jesus record drops the phrase, keeping it only in its earlier wording; the dating of On the Incarnation is also disputed (about 318 against the mid-330s), so 'usually' overstates agreement."
+  },
+  {
+   "answer_words": "because every surviving source is literate, Greek and educated",
+   "source_words": "Every surviving source is literate, Greek and educated.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Copied word for word from the project's world-core cautions (alx.core.alexandria, cautions 1); 'surviving source' is a later historian's view of the evidence, not a member's own speech."
+  },
+  {
+   "answer_words": "Our teachers gave him an old name for that Word, the Logos",
+   "source_words": "The term is John's (John 1:1-14)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: alx.term.logos (evidential); 'gave him an old name' is loose wording for a name the teachers took up from John's Gospel, though 'old' signals it was not theirs."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Athanasius, in a book usually dated about 318",
+   "upheld": true,
+   "reason": "Upheld at tier 1: 'usually dated' is the voice of later scholarship on a contested date, not something a member of the world would say."
+  },
+  {
+   "answer_words": "Our teachers gave him an old name for that Word, the Logos, meaning God's own reason and speech.",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: 'an old name' signals that the term came before the teachers, and they did build their teaching on it, so the meaning is not misleading; the loose verb 'gave' is a craft fault, logged at tier 3."
+  },
+  {
+   "answer_words": "because every surviving source is literate, Greek and educated",
+   "upheld": true,
+   "reason": "Upheld at tier 1: the sentence copies the project's own caution wording, and 'surviving source' looks back on the evidence from after the world's years."
+  },
+  {
+   "answer_words": "Athanasius ... gathered the same conviction into one line",
+   "upheld": false,
+   "reason": "Not upheld: the shared conviction claimed (the Word made flesh to remake what he made) is common to Clement and Athanasius, as alx.dw.jesus states; the subordinationist tension concerns how the Logos relates to the Father, which the reply does not address."
+  }
+ ]
+}

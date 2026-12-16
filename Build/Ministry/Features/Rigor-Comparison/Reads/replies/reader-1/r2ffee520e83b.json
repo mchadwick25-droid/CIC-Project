@@ -1,0 +1,85 @@
+{
+ "item_id": "r2ffee520e83b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The core facts match Aphrahat VI, but 'among their own kin' and 'the singing' come from project records, not from the in-window source, and are stated without qualification."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Demonstration VI is used for what it is, a teaching addressed to an established order of men and women."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The vow was never laid on women alone' is offered as a refutation of the control charge, which it does not by itself establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers 'no' at once, but its reason addresses who took the vow, not whether it controlled women."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It does not show the tension inside its own chief source, where Aphrahat calls woman 'the weapon of Satan' yet also presents virginity as release from 'the curses' of marriage and childbirth."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is calm, unhurried and uses the world's own image of the single ones."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It honestly says the structure of the order is disputed and that women's own experience is not on record, but 'we will not say for her' hedges where Aphrahat's text does speak, both harshly and in the virgins' favour."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the covenant tradition."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct and sized to a challenging question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The terms ihidaye and the covenant are explained in plain words."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing is spoken from after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline (both sexes, life in town, the single ones) but none of Aphrahat's own reasoning about women, Eve, betrothal to Christ, or the virgin's right to refuse a monk's cohabitation."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "No, we would not say that, because the vow was never laid on women alone",
+   "source_words": "for she is the weapon of Satan, and through her he fights against the champions.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Dem. VI.6 (around lines 25888-25892): the chief source frames women as Satan's instrument, which bears directly on the visitor's charge and goes unmentioned."
+  },
+  {
+   "answer_words": "So whether a woman lived it as freedom or as a fence, we will not say for her.",
+   "source_words": "are redeemed from the condemnation of the daughters of Eve; for they are not wedded to men so as to receive the curses and come into the pains.",
+   "type": "other: retreat into silence where the source speaks",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Dem. VI.6-7 (lines 25933-25961): Aphrahat presents virginity as release for women and gives virgins words to refuse a monk's cohabitation."
+  },
+  {
+   "answer_words": "They stayed in town among their own kin and served the congregation through the fast, the watch, the vigil and the singing.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Taken from the record syr.term.qyama; the record itself says the choirs of the daughters rest on 'later accounts', and Demonstration VI (lines 25634-26374) does not show residence among kin."
+  }
+ ]
+}

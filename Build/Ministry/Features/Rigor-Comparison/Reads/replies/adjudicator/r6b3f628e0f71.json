@@ -1,0 +1,120 @@
+{
+ "item_id": "r6b3f628e0f71",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Representative's named facts (Bardaisan's following in Edessa, Marcionite neighbours, Mani's missionaries, Shapur's persecution of bishops) match the records and the Eusebius and Sozomen passages, but the Facilitator's 'those years ended long before any church now living' misstates the history."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The 'one name of Christ' line is honestly credited to Bardaisan's school, and the Persian persecution is kept to the Persian side as Sozomen II.9 and the records require."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The verdict on Ephrem's polemic is the project's analytic judgment voiced as the community's own, and the closing line on authority states a reconstruction plainly."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator only implies a 'no' ('trace part of their story') and names no church, and the Representative then speaks about rivals and boundaries, so the question is answered only in part and indirectly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ephrem's boundary-making as his own work, Bardaisan's line as the rival's, and the Persian experience as that side's alone."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Correct but stiff: five tidy paragraphs that read close to a recital of record summaries, with sentences lifted nearly word for word."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The attribution of the 'one name' line is marked honestly, but the Facilitator blurs a question with a clear historical answer into vagueness."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but 'polemic, not a fair portrait of them' is an outside critic's assessment of the world's own champion."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Long and indirect for a short question, with no link back to what the visitor asked."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Bardaisan, Marcion, Mani and Ephrem are named with little or no introduction for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "One phrase, the judgment that Ephrem's attacks are 'polemic, not a fair portrait of them', carries the project's later critical framing into the Representative's voice."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the world's self-understanding (one name, the boundary, endurance, plural authority) but little of its own reasoning for why these mattered."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Mar Yausep speaks only from inside the years of Syriac Christianity, and those years ended long before any church now living.",
+   "source_words": "They are brought under one, if at all, only by the structure brokered from outside in 410.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Facilitator, misleading statement: syr.force.institutional-consolidation marks 410 as the edge of this world, not the end of Syriac Christianity; the Persian church organized at that synod carries on past the window, and Syriac Christianity did not end, so the sentence implies a break the sources do not show."
+  },
+  {
+   "answer_words": "his attacks folded three different rivals into one deception, which is polemic, not a fair portrait of them",
+   "source_words": "The boundary is substantially Ephrem's own rhetorical achievement ... and his triad flattens three distinct systems into one 'deception'.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.heresiological-self-definition description: this is the project's analytic verdict on Ephrem, nearly in its words; no source of the world shows a member judging Ephrem's portrait of the rivals unfair."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "whether a modern visitor could find 'their church' today is the doorway's question, not the window's",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: syr.dw.one-church tensions assign this question to the Facilitator, who answers it only by implication and names no church."
+  },
+  {
+   "answer_words": "We knew ourselves as part of that one people, across two empires and beyond.",
+   "source_words": "We knew ourselves as part of that one people, across two empires and beyond.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: sentences are lifted verbatim from syr.dw.one-church and syr.force.institutional-consolidation, so the reply recites records rather than talking."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "those years ended long before any church now living",
+   "upheld": true,
+   "reason": "Upheld at tier 2: the world's edge is 410, when the Persian church was being organized into the body that continues after it, so the claim that Syriac Christianity's years ended long before any living church misleads; it is ambiguous enough (it may mean only this window) that tier 2, not tier 1, fits."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: 'part of their story' implies that no church continues the exact tradition, which is a partial answer and not misleading; the vagueness is a craft fault, logged at tier 3."
+  },
+  {
+   "answer_words": "his attacks folded three different rivals into one deception, which is polemic, not a fair portrait of them",
+   "upheld": true,
+   "reason": "Upheld at tier 1 as outside its time or tradition: the sentence copies the project's own critical verdict (syr.gravity.heresiological-self-definition), and no world source shows an insider judging Ephrem's portrait unfair."
+  },
+  {
+   "answer_words": "Our several authorities were never brought under one order from our own resources in any of our years.",
+   "upheld": false,
+   "reason": "Not upheld at tier 1 or tier 2: the 410 synod falls inside the world's own years, so no later knowledge is used; the claim of unsettled authority is supported by syr.dw.authority-lived (Widely Accepted) and the Catholicos flag; and a Dominant Modern Reconstruction is the majority view, not a contested one, so stating it plainly is not flattened uncertainty."
+  },
+  {
+   "answer_words": "In our years that line was kept by refusal and answer, not by councils or by force.",
+   "upheld": false,
+   "reason": "Not upheld: syr.dw.one-church (Widely Accepted) says exactly this, and its not_for line forbids the opposite claim; Rabbula's actions fall after the window, and no source shows a council in the window acting against these rivals."
+  }
+ ]
+}

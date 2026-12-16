@@ -1024,3 +1024,9 @@ Status: CLOSED. Owner: this world's build thread.
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `pahc.witness.our-own-failures` (text). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/pahc.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-60. Rigor comparison findings for this world's answers, 2026-12-16.
+
+The blind three-way rigor comparison of 2026-12-16 (old Representatives L, engine before the horizon guard P, engine now N) read 20 questions in this world. Fleet-wide, the present-day route sends the voice a fixed in-window subject instead of the visitor's question and gives it no turn ground; on the rerouted questions N fell below P on answering the question, source accuracy and honest uncertainty. The code-placed quote lead-in "In today's English" still breaches the horizon. Whether record-talk ("our record", "reaches us") is a breach is unsettled. Findings and options: `Build/Ministry/Features/Rigor-Comparison/Report.md`. In this world N's depth also fell below P's (−0.35, range −0.53 to −0.18); no record change explains it, and a second draw is proposed before any rewrite.
+
+Status: Open. Owner: the engine thread, on Mark's ruling.

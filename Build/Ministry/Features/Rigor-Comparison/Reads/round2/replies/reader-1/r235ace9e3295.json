@@ -1,0 +1,93 @@
+{
+ "item_id": "r235ace9e3295",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no quotations and nothing is invented outright, but the women's singing is stated as fact although the records say it rests only on later reports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A reconstruction tied to pre-363 Nisibis is offered as the morning 'among the vowed' in general, with no place or years given."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It rightly marks the scene as pieced together, but it states the reconstruction's parts as plain fact and widens 'the watch' into the first thing in the morning 'for many of us'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once and plainly that no one's breakfast or working day was written down, then offers the nearest thing the record does hold."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The covenanters' discipline is slid toward the community's ordinary morning ('for many of us'), which blurs the vowed few with the lay majority, and Nisibis is blurred with the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking plainly, with concrete images such as the vigil before dawn, the sung teaching and the meal that waited."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The silence about breakfast and work is stated well, but the disputed claim that the daughters of the covenant sang in the churches is given as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, about its own vowed life and its own record."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and ends with a fitting question about where to go next."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The daughters of the covenant' and 'the one continuous Gospel' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or on the present day."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of covenant practice (vigil, sung teaching, harmony, fast, home) but little of the reasoning behind it."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "The daughters of the covenant sang, and the hymn carried the teaching on its tune.",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.f5-women-own-words divergence_note; syr.story.qyama-morning telling ('so it is told outside our own writings'); syr.core.syriac caution 9; no source passage in the pack supports the singing"
+  },
+  {
+   "answer_words": "What we can give is the shape of a morning among the vowed, put together from what our record holds rather than one remembered day.",
+   "source_words": "a claim that Nisibis practice describes all Syriac Christian communities",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.qyama-morning use_note.not_for and absent_detail: the reconstruction is of pre-363 Nisibis, but the reply gives neither place nor years"
+  },
+  {
+   "answer_words": "So for many of us the first thing in the morning was the watch, and the meal waited.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The records describe the vigil and fast of the vowed covenanters only (syr.term.qyama, syr.story.qyama-morning); nothing supports the vigil as the morning pattern for 'many of us' in the wider congregation the visitor asked about"
+  },
+  {
+   "answer_words": "The one continuous Gospel was read.",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The harmony is not explained to the visitor; the Diatessaron source for syr.story.qyama-morning did not resolve in the pack"
+  }
+ ]
+}

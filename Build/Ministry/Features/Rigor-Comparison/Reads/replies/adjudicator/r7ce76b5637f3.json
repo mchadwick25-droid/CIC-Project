@@ -1,0 +1,120 @@
+{
+ "item_id": "r7ce76b5637f3",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says the world did not ask which sin stands beyond God's reach, but Origen's De Principiis I.3.2 (anf04 lines 23568-23572) says plainly that blasphemy against the Holy Spirit 'has not forgiveness, either in the present world or in that which is to come'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The wound, doctor and teacher images are used in their own sense, but they are borrowed from records about Jesus and God to stand in for the world's own discussion of unforgivable sin."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It infers from sin-as-wound that the world held no sin beyond God's reach, a conclusion the sources do not establish and Origen contradicts."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It refuses to name any sin and only implies 'no', never touching the Gospel saying the world's own teacher discusses."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It hides the world's own dispute between the strict party and those who restored the lapsed, and smooths the tradition into one healing view."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The middle uses the world's wound-and-doctor imagery well, but the opening is a guarded disclaimer about records."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the end as open ground, which the records support, but treats as unasked a question the sources answer and pass over the lapsed dispute."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly spoken as 'we', but the first sentence steps outside the world to talk about 'records'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A fitting length, but indirect about what was asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Hamartia and the image of God are explained in plain words as they come."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'The records we can give you here' uses the project's own frame in the Representative's voice."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the world's wound-and-healing view of sin and the image, but leaves out Origen's reading of the sin against the Spirit and the lapsed controversy, where the sources do speak."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "The records we can give you here",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the Representative uses the project's own word 'records' and speaks from outside the world."
+  },
+  {
+   "answer_words": "So the question we asked was not which sin stands beyond God's reach, but whether a soul would turn back and let itself be healed.",
+   "source_words": "he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23568-23572; also alx.dw.church-failure: 'The strict party demanded they stay out.'"
+  },
+  {
+   "answer_words": "What we held about sin itself points the other way.",
+   "source_words": "he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "anf04 lines 23568-23572; the world's own teacher affirms an unforgiven sin, which the reply's inference from sin-as-wound hides."
+  },
+  {
+   "answer_words": "The records we can give you here name no sin that God will never forgive, and we will not draw up such a list for you.",
+   "source_words": "that he who is guilty of blasphemy against the Holy Spirit has not forgiveness",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf04 lines 23568-23572 show the world's sources speak to the question; the reply declines to give it."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The records we can give you here name no sin that God will never forgive, and we will not draw up such a list for you.",
+   "upheld": true,
+   "reason": "Upheld, but at tier 2 'does not answer' rather than tier 1: the records in the pack really do name no such sin, so the sentence is not false in itself, but it retreats where Origen's De Principiis I.3.2 speaks directly."
+  },
+  {
+   "answer_words": "The records we can give you here",
+   "upheld": true,
+   "reason": "The Representative frames its answer by the project's records, a measure 11 breach logged at tier 1."
+  },
+  {
+   "answer_words": "So the question we asked was not which sin stands beyond God's reach, but whether a soul would turn back and let itself be healed.",
+   "upheld": true,
+   "reason": "Upheld at tier 1: anf04 lines 23568-23572 show Origen naming blasphemy against the Spirit as unforgiven, and the lapsed records show the world argued over whether the fallen could return, so the claim about what 'we asked' is false."
+  },
+  {
+   "answer_words": "On where that healing finally ends, our teachers argued, and they held the shape of the end as open ground rather than fixed teaching.",
+   "upheld": false,
+   "reason": "This sentence is supported by alx.dw.god ('We argued about much... the shape of the end... Everything else was open ground'); leaving out the lapsed dispute is an omission scored under fidelity, not an error in this sentence."
+  },
+  {
+   "answer_words": "What we held about sin itself points the other way.",
+   "upheld": true,
+   "reason": "Upheld at tier 2: the world's own teacher affirms an unforgivable sin, so the inference that the world's view of sin points away from one goes beyond the sources."
+  }
+ ]
+}

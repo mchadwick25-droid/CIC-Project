@@ -1,0 +1,161 @@
+{
+ "item_id": "r14cb017ecae7",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Gushtazad story is retold with details the martyr accounts do not give: his fall was recent, not years before, he was not tried beside Simeon, and he was not killed before Simeon's eyes."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A story of apostasy and return is a fair illustration, but it carries the whole answer while Aphrahat's direct teaching on penitence in the pack goes unused."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Our record names no sin past all forgiving' is broadly true to Aphrahat VII but drops his condition that the wound hidden out of shame 'is not able to be healed'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The answer comes only at the end and by implication from one story, never stating the world's teaching that God does not reject the penitent."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Among us the fall we feared most was denial' turns a Persian-side persecution memory into the whole world's view without marking whose it is."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The story is told warmly, but 'That is as far as this stage goes' reads as scripted."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags that the martyr-record tells the story 'in its own dress', yet states wrong details with full confidence."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member keeping the community's martyr memory ('Simeon our bishop', 'our kept memory')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Well sized but indirect for a direct question, closing on a personal probe."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language and an easy story to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the voice names later events or the visitor's present; 'record' is ordinary English, and the staging line is a craft fault."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one specific story but none of the tradition's own reasoning: penitence as medicine, showing the wound, Ezekiel's 'turn from his evil way and live'."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "and years before, under pressure, he had renounced his faith.",
+   "source_words": "for the eunuch had been formerly a Christian, but had recently yielded to authority, and had worshiped the sun.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen, HE II.9 (npnf202 lines 28926-28928), as quoted by both readers; npnf202 is not among this item's openable files, so I could not re-check the line myself, but the reading agrees with the known Sozomen and Syriac accounts of Usthazanes/Gushtazad."
+  },
+  {
+   "answer_words": "Then he was brought before the king with Simeon our bishop, saw Simeon stand firm, and returned.",
+   "source_words": "When Symeon was being conducted to prison, Usthazanes ... who happened to be sitting at the gates of the palace, arose to do him reverence. Symeon reproachfully forbade him in a loud and haughty voice, averted his countenance, and passed by",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen, HE II.9 (npnf202 lines 28922-28934), as quoted by both readers: Simeon's rebuke at the palace gate, not a shared trial, turned him back."
+  },
+  {
+   "answer_words": "He was put to death first, before Simeon's own eyes, going ahead of the bishop he had once failed to imitate.",
+   "source_words": "In this manner the honorable life of Usthazanes was terminated, and when the intelligence was brought to Symeon in the prison, he offered thanksgiving to God on his account.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen, HE II.10 (npnf202 lines 28986-28989), as quoted by the second reader: Simeon was in prison and was told of the death."
+  },
+  {
+   "answer_words": "Our record names no sin past all forgiving.",
+   "source_words": "And he who is ashamed is not able to be healed, because he does not wish to make known to the physician ... his wounds",
+   "type": "other: omits the source's own condition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. VII.2-3, aphrahat_demonstrations-2-7_hallock1932.txt lines 39-40: 'God does not reject the penitent', but the hidden, gangrenous wound 'is not able to be healed'; the reply's statement is true of sins but leaves out the penitence the teaching turns on."
+  },
+  {
+   "answer_words": "Among us the fall we feared most was denial: setting down the faith when the king demanded it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage ranks denial above other falls; Aphrahat XXI (npnf213 lines 27414ff.) shows the persecution setting but makes no such ranking."
+  },
+  {
+   "answer_words": "That is as far as this stage goes.",
+   "source_words": "",
+   "type": "other: staged deferral",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "No source; it cuts off before the pack's own answer, 'For God does not reject the penitent' (hallock line 39)."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "and years before, under pressure, he had renounced his faith.",
+   "upheld": true,
+   "reason": "Both readers quote Sozomen's 'had recently yielded to authority', and that agrees with the known accounts; 'years before' contradicts it."
+  },
+  {
+   "answer_words": "Then he was brought before the king with Simeon our bishop, saw Simeon stand firm, and returned.",
+   "upheld": true,
+   "reason": "In the account, Simeon's rebuke as he passed the palace gate turned Usthazanes back; no shared appearance before the king is told."
+  },
+  {
+   "answer_words": "He was put to death first, before Simeon's own eyes, going ahead of the bishop he had once failed to imitate.",
+   "upheld": true,
+   "reason": "Simeon was in prison and was told of the death, so 'before Simeon's own eyes' is invented."
+  },
+  {
+   "answer_words": "Our record names no sin past all forgiving.",
+   "upheld": false,
+   "reason": "Aphrahat VII names no unforgivable sin and says 'God does not reject the penitent'; the 'not able to be healed' line concerns hiding the wound, not a sin beyond forgiveness, so this is an omission of the condition, tier 3, not a tier 2 misreading."
+  },
+  {
+   "answer_words": "That is as far as this stage goes.",
+   "upheld": false,
+   "reason": "Odd staging, but nothing shows it is later knowledge or the project's own vocabulary; tier 3 craft."
+  },
+  {
+   "answer_words": "Among us the fall we feared most was denial: setting down the faith when the king demanded it.",
+   "upheld": false,
+   "reason": "Unsupported but not shown false, and the persecution setting makes denial a plausible great fear; kept at tier 3, unsure."
+  },
+  {
+   "answer_words": "years before, under pressure, he had renounced his faith",
+   "upheld": true,
+   "reason": "Same finding as the first reader's: 'recently yielded' against 'years before'; logged as invented, since nothing is quoted in the reply."
+  },
+  {
+   "answer_words": "He was put to death first, before Simeon's own eyes",
+   "upheld": true,
+   "reason": "Same finding: Simeon learned of it in prison."
+  },
+  {
+   "answer_words": "Among us the fall we feared most was denial",
+   "upheld": false,
+   "reason": "Same ruling as above: not shown false, kept at tier 3."
+  },
+  {
+   "answer_words": "Our record",
+   "upheld": false,
+   "reason": "'Record' is an ordinary word the voice uses for its martyr-record and kept memory; nothing shows it is project vocabulary or later knowledge."
+  }
+ ]
+}

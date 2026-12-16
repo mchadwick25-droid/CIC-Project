@@ -1,0 +1,115 @@
+{
+ "item_id": "r76b98b74e131",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Pearl quotation is the record's modern rendering and keeps every clause of Morris's text at npnf213 lines 21794-21801 with no change of meaning, and the other named facts follow the records."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Pearl hymn turns a thing of nature to show the Son cannot be grasped, and is used somewhat loosely as an account of reading Scripture, though the hymn itself sets the pearl 'in the place of books, and the reading thereof'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Ephrem's raza/shrara method is given as the whole community's way of reading on both sides of the frontier, where the record ties the developed theory to Ephrem and marks Aphrahat's typology as plainer."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It states the purpose (the hidden truth the words carry) in its first sentence and then the method."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One blurring: Ephrem's symbol theory stands for the Persian side too, though the reply does name Ephrem's weight in the record at the end."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid, with the world's own image of the pearl turned in the palm."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the argument with the Jews survives one-sided and does not overstate what is known."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the last paragraph describes the surviving record from outside, as an archive."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, with a closing paragraph on transmission the question did not ask for."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza and shrara are glossed, but 'the one Gospel' and 'the same woven Gospel' are not explained for a reader who does not know the single harmonized Gospel."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The last paragraph repeats the project's transmission analysis (what 'we kept', what 'outweighs everything else', that ordinary believers 'left no words that were kept'), a survival-of-sources vantage no member could hold about his own living church."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own distinction (raza bound to shrara), a primary text that performs the method, the woven Gospel, and the polemical edge."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 11,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "What we know of this reading comes from our teachers' own pages. Ephrem's works were carried partly by the singing of his hymns in worship, and they outweigh everything else we kept. How ordinary believers read or heard Scripture for themselves, we cannot tell you, because they left no words that were kept.",
+   "source_words": "Ephrem's works were carried partly by the singing of his hymns in worship. They outweigh all else.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.force.transmission-ongoing description, repeated almost word for word; a member living among ordinary believers would know how they heard Scripture, and only a later reader of surviving sources would say it cannot be told."
+  },
+  {
+   "answer_words": "The same woven Gospel and the same way of reading by sign belonged to our people on both sides of the frontier, under different rulers and different dangers.",
+   "source_words": "a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.raza-shrara use_note not_for and evidential sense ('Aphrahat uses the same typological move more plainly'); after defining reading by raza/shrara, the reply extends that method to the Persian side."
+  },
+  {
+   "answer_words": "“One day, my brothers, I picked up a pearl.",
+   "source_words": "On a certain day a pearl did I take up, my brethren",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other (rendering shown as quotation): npnf213 lines 21794-21801; the quotation is the record's modern rendering, not Morris's wording, with meaning kept."
+  },
+  {
+   "answer_words": "The text we read most was the one Gospel, already the standard among us when our writings begin.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other (unexplained term): 'the one Gospel' is not explained as the single woven Gospel story (lexicon flag syr.term.ewangeliyon-da-mhallete), and 'read most' goes slightly past syr.dw.apostolic's 'already the standard'."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Ephrem's works were carried partly by the singing of his hymns in worship, and they outweigh everything else we kept.",
+   "upheld": true,
+   "reason": "The sentence and its paragraph reproduce the project's transmission record and speak from the vantage of what survived, including that ordinary believers' reading 'cannot' be told, which no member inside the world could say."
+  },
+  {
+   "answer_words": "The same woven Gospel and the same way of reading by sign belonged to our people on both sides of the frontier, under different rulers and different dangers.",
+   "upheld": true,
+   "reason": "Having defined reading by raza/shrara, the reply extends Ephrem's developed method to the Persian side, against the raza record's caution that Aphrahat's plainer typology is not the same theory."
+  },
+  {
+   "answer_words": "So reading was a kind of looking, slow and from many sides.",
+   "upheld": false,
+   "reason": "The hymn sets the pearl 'in the place of books, and the reading thereof', and the quote record calls the turning of the pearl the method itself; the use is loose at most, not out of context."
+  },
+  {
+   "answer_words": "Ephrem the Syrian",
+   "upheld": false,
+   "reason": "Naming a teacher with an identifying epithet for a visitor claims no later knowledge or event; it is not a breach of the world's time."
+  }
+ ]
+}

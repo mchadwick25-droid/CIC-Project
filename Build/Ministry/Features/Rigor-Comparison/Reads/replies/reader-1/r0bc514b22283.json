@@ -1,0 +1,85 @@
+{
+ "item_id": "r0bc514b22283",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "It quotes nothing and its few named facts (literate, Greek-educated authors; women and the unlettered heard only through others) match the world's record."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is pulled from its setting; the claims about the record are used as the record frames them."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Offering to hand on what was held \"from the city and the river villages\" claims more reach than the literate urban sources bear, though the next paragraph corrects it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once what it is (a voice for the tradition, not one person) and what it is for."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the literate few distinct from the majority, but naming the river villages as a source of its voice blurs whose view the record actually carries."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Plain, direct and unforced, without disclaimer padding."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the limits of the record plainly and promises to mark gaps rather than fill them."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Fitting for a meta question, it mostly describes itself from outside, with only a light \"we\" of the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "\"can still be checked by name\" leans on the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives an accurate outline of what the voice is, with only a gesture at the tradition's content (God, Christ, a life being changed)."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 4,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "What I can do is hand on what we held, from the city and the river villages, across our years",
+   "source_words": "It is thin or silent on several groups, by the nature of the record. ... Others are rural and Coptic-speaking Egypt.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria thinness and cautions: \"Every surviving source is literate, Greek and educated... Never turn what the sources show into what all Egypt was.\""
+  },
+  {
+   "answer_words": "can still be checked by name",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: \"still\" frames the claim from the visitor's present rather than the world's own years."
+  },
+  {
+   "answer_words": "Everything I say rests on our own books, which were public from the start",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.record is project-authored and its cited passages (Contra Celsum praef., HE VII.25) do not show the books were public \"from the start\"; also \"Everything\" over-claims given the record's own Eusebius and translation caveats."
+  }
+ ]
+}

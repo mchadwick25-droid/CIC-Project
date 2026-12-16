@@ -1,0 +1,85 @@
+{
+ "item_id": "r8da469938dca",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The facts named (Aphrahat writing to the vowed as an established order, Abgar's letter and Addai's coming to Edessa) match the Doctrine of Addai, Eusebius I.13 and the Demonstrations."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Doctrine of Addai presents itself as an archival record (Hannan 'the keeper of the archives' who 'wrote down everything'), so calling it 'no record of what happened' in the community's own voice reverses how the text works in its own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It puts a modern critical verdict on the Abgar story into the mouth of a community whose own texts offered it as history, without marking that as a later judgment."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers early by sorting claims into firm and weak ground, with one example of each."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It implies the community already held the Addai story as legend, when Eusebius and the Doctrine of Addai itself treated the letter as genuine; it blurs the record's view with the world's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Reads as a person talking, with the vivid image of 'a witness from inside the room'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states uncertainty well in places but settles the legend's status from a vantage the world did not hold, and 'much that is neither firm nor empty' stays vague."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but its judgment on the founding story speaks from outside the world's own convictions."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and closes with a fitting question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It declines to speak for a later searcher, but its verdict that the Abgar story 'is no record of what happened' leans on later critical knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a sound outline of the strong and weak cases, but little of why the vow evidence is firm beyond its date."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "It is no record of what happened, and a searcher would be right not to take it as one.",
+   "source_words": "Hannan, the keeper of the archives, wrote down everything which he saw that Christ did",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/addai_doctrine-of-addai.txt lines 18-274 present the story as archival record; Eusebius I.13 (npnf201 lines 9436-9793) gives it as genuine, and only the modern editor's note calls it 'forged'. The judgment that it is not history is later scholarship voiced by the Representative."
+  },
+  {
+   "answer_words": "We carry it because it shows how we understood our right to stand where we stood.",
+   "source_words": "The community wrote its longing for legitimate origin into its past.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.story.abgar-addai-legend absent_detail: this is the project's analytic reading of the legend's function, voiced as the community's own self-understanding."
+  },
+  {
+   "answer_words": "He spoke to the vowed men and women as an order already standing, already needing correction.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Dem. VI passage in the pack (npnf213 lines 25634-26374, trimmed) shows only general exhortation; 'needing correction' rests on the record syr.dw.apostolic, not on a shown passage."
+  }
+ ]
+}

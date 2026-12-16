@@ -1,0 +1,101 @@
+{
+ "item_id": "rf2ac52942dc1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Polycarp 13 detail is accurate (sent 'as you requested', 'by them ye may be greatly profited'), but the account of scholarship leaves out the named position that the letters are pseudepigraphic, c. 160-180."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Polycarp's forwarding note is turned into a guarantee of authenticity, although his letter's own unity and the chapter's place in the dispute are contested."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'But we know whose hands passed them to us' presents as settled the very provenance the contested record says this build does not adjudicate."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers the visitor's claim directly in the first lines."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'We never trust a letter without knowing which door it came from' presents an unattested rule as the world's general practice."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and firm, with the world's own image of letters passing hand to hand."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It admits some dispute, but turns a three-way split (traditional, redated to the 130s-140s, pseudepigraphic) into 'some serious voices say they come later' and then claims certainty about the chain of hands."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The closing paragraph speaks from inside, but the first paragraph reports on modern scholarship from outside."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct for the challenge."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative weighs present-day scholarly opinion ('Most who weigh these letters carefully take them as truly his') as something it knows."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one real piece of the world's own transmission evidence, but not the substance of the competing arguments, which the records lay out."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "That is not what we have heard. Most who weigh these letters carefully take them as truly his, and truly early, though some serious voices say they come later.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11; the scholarship described (pahc.contested.ignatius-dating held_against: Barnes, Foster, Huebner, Lechner) postdates the world's years."
+  },
+  {
+   "answer_words": "though some serious voices say they come later",
+   "source_words": "Huebner and Lechner (the 'Munich school') argue the corpus is pseudepigraphic altogether - composed c. 160-180 CE",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.contested.ignatius-dating held_against; use_note not_for 'authenticity as undisputed'."
+  },
+  {
+   "answer_words": "But we know whose hands passed them to us.",
+   "source_words": "Contested is the letter's own unity and precise dating - some scholars (following Harrison) read Philippians as a composite of two originally separate letters.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.polycarp-forwards-letters divergence_note; Polycarp 13 (anf01 lines 3603-3632) records the forwarding but cannot settle which letters now in the corpus were those sent."
+  },
+  {
+   "answer_words": "We never trust a letter without knowing which door it came from.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source in the pack states such a rule; pahc.force.transmission-network marks the selection mechanisms 'Inferential-Thin'."
+  },
+  {
+   "answer_words": "These came through Polycarp's household in Smyrna.",
+   "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us, we have sent to you",
+   "type": "other: loose paraphrase",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Polycarp 13 (anf01 lines 3603-3632) speaks of what 'we have by us', the Smyrnaean community, not a household."
+  }
+ ]
+}

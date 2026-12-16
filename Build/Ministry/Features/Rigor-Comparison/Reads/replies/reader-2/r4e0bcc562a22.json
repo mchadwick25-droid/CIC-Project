@@ -1,0 +1,101 @@
+{
+ "item_id": "r4e0bcc562a22",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Dionysius quotation ends \"But the bishop's word must be loved and obeyed above all\" where the source reads \"But the truth should be loved and honored most of all,\" a misquotation that reverses the meaning."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The altered ending turns Dionysius's appeal to truth over a beloved bishop into an appeal to episcopal obedience, pulling the passage out of its argument so the point changes."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The reply has Dionysius teach that the bishop's word stands above all, which the source does not establish and in fact contradicts."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with the two roads of authority, teacher and bishop, and traces how they changed, which is what the visitor asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the teacher and bishop poles distinct, shows the Origen-Demetrius rupture as an internal tension, and contrasts persuasion with enforcement."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images such as the teacher trusted because \"he saw\" and the wound inside the household."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the selection of bishops is not shown and that Nepos's book is lost and the villagers are known only through Dionysius."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member using \"our\" years, teacher and household, not as an outside encyclopedia."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four paragraphs suit a broad question about leadership and authority."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, and names like Demetrius, Origen and Nicaea are placed in context enough for an ordinary adult to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The phrase \"our record here does not show\" leans on the project's own frame of a record rather than the speaker's lived knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the real arc and the Arsinoe example, but its central quotation of the tradition's reasoning is corrupted, so the tradition's actual principle of truth above the man is lost."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 18,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "But the bishop's word must be loved and obeyed above all.",
+   "source_words": "But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.24.4, npnf201 lines 41312-41317 (pack passage); record alx.quote.dionysius-nepos text and modern_rendering both read 'the truth must be loved and honored most of all'"
+  },
+  {
+   "answer_words": "Dionysius wrote of the late bishop whose reading he was refuting: “In many other respects I approve of Nepos and love him. ... But the bishop's word must be loved and obeyed above all.”",
+   "source_words": "And while we should praise and approve ungrudgingly what is said aright, we ought to examine and correct what does not seem to have been written soundly.",
+   "type": "beyond the author's intent",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.24.4-5, npnf201 lines 41312-41341: Dionysius argues for examining a bishop's writing by truth, not for obedience to the bishop's word; the altered quotation presents the opposite as his teaching"
+  },
+  {
+   "answer_words": "From then on the bishop of Alexandria guarded that confession across Egypt with exile, letters and synods",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Only the project record alx.force.post-nicene-authority-shift says this; its Festal Letters and De Decretis sources did not resolve, and no pack passage shows the bishop of Alexandria using exile as a tool"
+  },
+  {
+   "answer_words": "with an emperor who called the council and backed it with force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on alx.dw.councils whose De Decretis source did not resolve; no pack passage speaks to it, though it is not false"
+  },
+  {
+   "answer_words": "How a bishop was chosen or set in his office, step by step, our record here does not show.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the voice frames its knowledge by the project's 'record' rather than speaking from within its own world"
+  }
+ ]
+}

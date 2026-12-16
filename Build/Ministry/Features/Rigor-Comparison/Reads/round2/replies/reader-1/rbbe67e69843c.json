@@ -1,0 +1,69 @@
+{
+ "item_id": "rbbe67e69843c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It attributes the dawn gathering, hymn, oath and meal to the two tortured women ('He wrote down what they told him'), but in Pliny those details came from accused people who said they had left the community; from the women he got only 'superstition'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Pliny letter is used appropriately as an outsider's report, but the order and sources of its testimony are rearranged."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It refuses rightly to invent the woman's voice, but it claims to know what was 'forced out of them' when the record says nothing of theirs was kept."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and honestly that her own voice cannot be given, and why."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Pliny's view distinct from the community's and does not generalize past the evidence on enslaved members."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is restrained and humane, with a strong close ('we leave it as theirs')."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the silence plainly, in line with the absent-voice records, without hedging."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member: 'two enslaved women of ours'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized for a request that has to be declined."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain and clear."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it comes after its time."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the nearest evidence and the reason for the silence, but little else (for example, how the community's teaching addressed enslaved members)."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 7,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "He wrote down what they told him: the dawn gathering, the hymn, the oath, the harmless meal. That is what was forced out of them, in his words.",
+   "source_words": "Some of the accused told him they had once been Christians but had given it up. They said they used to meet on a fixed day before dawn and sing a song in turns to Christ as God.",
+   "type": "out of context",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.pliny-interrogation 'telling' field (project record); Pliny Ep. 10.96 (passage unresolved in pack): the worship details came from lapsed Christians, and torturing the two ministrae yielded 'nothing but a depraved superstition'. The record's absent_detail ('what they, under torture, were made to say') is itself loose on this point."
+  }
+ ]
+}

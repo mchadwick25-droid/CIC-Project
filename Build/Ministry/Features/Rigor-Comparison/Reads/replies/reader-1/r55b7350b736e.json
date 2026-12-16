@@ -1,0 +1,93 @@
+{
+ "item_id": "r55b7350b736e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Polycrates rendering follows anf08 lines 72578-72623 clause by clause with the omission marked, and the 1 Clement, Ignatius and Hermas details match their passages."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Polycrates passage is dropped in with no word about its occasion (the Passover-date quarrel with Victor of Rome), so its bearing on how authority was established is left for the visitor to guess."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'In Rome, a council of elders led, with no one over them' states flatly what the records mark Contested, though the reply does say the question was never settled."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once: two patterns, never settled, then explains each."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Antioch/Asia Minor pattern and the Roman pattern distinct and names neither as the world's single view."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The first three paragraphs read well, but the unintroduced block quotation and the closing disclaimer feel bolted on."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that only Rome's letter survives, that Corinth's side is lost, and that the surviving voices are those of writers who led."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly spoken from within, but 'In today's English' and the closing remark about the page step outside the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Somewhat long, and the long quotation without a lead-in is hard to place."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Episkopos and presbyteroi are explained as they are introduced."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The Representative says 'In today's English, Polycrates says', framing the quotation by the visitor's present."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the two polities, what hangs on them (worship, discipline, boundaries), the 1 Clement argument from blameless service, and a bishop's appeal to family succession and tradition."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "In today's English, Polycrates says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the Representative frames its words by 'today'."
+  },
+  {
+   "answer_words": "“As for us, we keep the exact day with great care, adding nothing and taking nothing away.",
+   "source_words": "From His Epistle to Victor and the Roman Church Concerning the Day of Keeping the Passover.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf08 lines 72578-72623: the letter is about the Passover date, written against Rome's threat; the reply gives no occasion, so its relevance to how leadership was established (succession through bishop relatives, defying Rome) is never drawn."
+  },
+  {
+   "answer_words": "In Rome, a council of elders led, with no one over them.",
+   "source_words": "But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Hermas Vision 2.4 (anf02 lines 991-1027) supports presiding presbyters; the record pahc.gravity.authority-consolidation marks the regional contrast 'exactly the disputed part' (formation_confidence Contested)."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The patterns appear in different letters (Ignatius versus 1 Clement and Hermas); the phrase is lifted from the project record pahc.gravity.authority-consolidation, and is accurate only if it means the same body of correspondence."
+  }
+ ]
+}

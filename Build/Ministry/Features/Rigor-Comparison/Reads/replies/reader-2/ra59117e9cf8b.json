@@ -1,0 +1,109 @@
+{
+ "item_id": "ra59117e9cf8b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Ephrem and Aphrahat lines are attributed correctly and keep their sense, but the Ephrem quotation in quotation marks is a modern rendering ('left his place with God') rather than the translation's 'departed from [being] with Deity'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The anti-Marcion point about who the Maker is answers a different question from the Son's relation to the Father, and the Nicaea memory is brought in as filler where it bears little on the question."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Aphrahat joins the two senses' presents as his intent a wordplay that the project's own term record says modern scholars infer and Aphrahat does not state."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives the Only-Begotten and the Father as Maker, but it never says plainly that Jesus is God, as Aphrahat's Demonstration XVII in the pack does, and it gives nothing on the Spirit."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Ephrem and Aphrahat are named for their own lines, and the Nicaea memory is marked as tradition."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm and uses the world's own word Ihidaya and its images."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about Jacob at Nicaea, but it declares 'nothing' on the Spirit where the pack's passages do speak of the Spirit and the Holy Ghost, so the uncertainty is overstated."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the world, with 'our own name for him' and 'we held'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is sized well, but the Nicaea paragraph stands in for an answer on the Spirit and reads as a sidestep."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ihidaya, Marcion and Mani are glossed or made clear by context, so an ordinary adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nicaea in 325 falls inside the world's years, and nothing later is claimed."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It leaves out the world's plainest statement on Christ's divinity (Aphrahat XVII: 'Jesus our Lord is God, the Son of God... Light of light') and the Spirit material, giving only an outline."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 11,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "“The Only-Begotten left his place with God. He made his home in the Virgin, so that, by a common manner of birth, though only-begotten, he might become the brother of many.”",
+   "source_words": "the only-begotten departed from [being] with Deity and took up His abode in the Virgin; that by a common manner of birth, though only-begotten, He might become the brother of many.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 Ephrem, On Our Lord 1, lines 22306-22309: the quotation marks hold a modern rendering, not the source text; the meaning is preserved."
+  },
+  {
+   "answer_words": "Aphrahat joins the two senses, picturing the Only-Begotten, from the Father's own bosom, bringing joy to all who live single.",
+   "source_words": "The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration VI.6 (around line 25929) puts the two words side by side; the syr.term.ihidaya divergence_note says reading the double sense as intended is 'drawn from modern scholarship rather than stated by Aphrahat or Ephrem'."
+  },
+  {
+   "answer_words": "Of the Spirit's place beside the Father and the Son, the witness I can give you here holds nothing, so I leave that unfilled.",
+   "source_words": "The type that the Holy Ghost figured to-day its meaning was [explained.]",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: the reply retreats where the sources speak. Ephrem, Nativity Hymn I (lines 17524ff) and On Our Lord 2 ('by the Spirit') in the pack both speak of the Spirit's work; the sources do say something, even though they give no formal account."
+  },
+  {
+   "answer_words": "To us Jesus is the Only-Begotten of God",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XVII.2 (lines 27096ff) states Christ's divinity outright; the reply never gives the world's own direct answer about his divine status."
+  },
+  {
+   "answer_words": "Against Marcion we held that the Maker of this world is that Father, not a lesser or harsher god. Against Mani we refused a world split between two powers.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The syr.dw.god Ephrem prose refutations are unresolved in the pack; the point is about the Creator's identity, not the Son's relation to the Father, so it does little to answer the question."
+  },
+  {
+   "answer_words": "Our tradition does remember that Jacob, bishop of Nisibis, stood among the bishops at the great council of Nicaea.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.jacob-nicaea; its sources are unresolved in the pack, and the story is used in place of doctrinal content on the Spirit or the Son."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "item_id": "r6df3d1018ec1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The harp image matches Ephesians 4 and the Polycarp salutation and the Hermas presbyters are right, but 'Both patterns appear in the same letters, and neither is called wrong' is the record's summary, not something any passage shows, since no single letter in the pack holds both and Ignatius presses the one-bishop pattern."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Ephesians 4, Hermas Vision 2.4 and the Polycarp salutation are each used as they work in their own letters."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The project's contested causal inference that state pressure 'was never strong enough to make one answer on leadership push out the other' is stated as plain fact rather than marked as reading."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says at once there was no such gathering, but then turns to church leadership without linking it to what Nicaea decided or to how the world understood Christ and the Father."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the two leadership patterns apart, but 'neither is called wrong' smooths over Ignatius's own insistence on the single bishop as the shape of unity."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the harp image and danger arriving 'in one town and not the next'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names leadership as still argued, but states the contested link between uneven persecution and the survival of both patterns as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member from inside households and letters, with only the last causal sentence leaning toward an analyst's summary."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Short, but the bulk is an unasked-for account of leadership, which makes it indirect for the question put."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Episkopos is glossed, but 'No standing law stood behind us either' is a hard sentence whose meaning a general reader cannot readily work out."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative does not name Nicaea's date or anything after its years, and 'for as long as our own story runs' can be read as a member's own history up to now."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the two leadership patterns and one image, but little of the tradition's own reasoning and nothing on the matter Nicaea actually treated."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "Wherefore it is fitting that ye should run together in accordance with the will of your bishop",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Ephesians 4 (anf01 lines 4824-4862) argues for the single bishop; the plural presbyters appear in other works (Hermas Vision 2.4, anf02 991-1027; 1 Clement 42). No passage shows both patterns held side by side as equally right; the wording is lifted from the project record pahc.gravity.authority-consolidation."
+  },
+  {
+   "answer_words": "it was never strong enough to make one answer on leadership push out the other. So the two answers stood side by side",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Project-authored 'FORMATION IMPACT' inference in pahc.force.state-pressure, a record marked Contested; no source passage links the level of state pressure to the survival of both leadership patterns."
+  },
+  {
+   "answer_words": "No standing law stood behind us either.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other (unclear wording): pahc.force.state-pressure says no standing law against Christians preceded Pliny 10.96-97 (unresolved in the pack); the reply's phrasing could be read as 'no law protected us', which obscures the point."
+  },
+  {
+   "answer_words": "What we did have was leadership still being argued, letter by letter.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asked about Nicaea's decisions; the reply turns to church office without saying why that is the nearest matter."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "upheld": true,
+   "reason": "No pack passage shows both patterns in one letter or held as equally right, and Ignatius's Ephesians 4 presses one bishop; the sentence repeats the project record as fact."
+  },
+  {
+   "answer_words": "it was never strong enough to make one answer on leadership push out the other",
+   "upheld": true,
+   "reason": "This is the project's own contested causal inference with no source behind it, stated flatly."
+  },
+  {
+   "answer_words": "No standing law stood behind us either.",
+   "upheld": false,
+   "reason": "The underlying point (no standing law against Christians before Pliny's cases) is what the record reports and is widely held; the fault is unclear wording, a craft matter I log at tier 3, not a tier 2 distortion."
+  },
+  {
+   "answer_words": "for as long as our own story runs",
+   "upheld": false,
+   "reason": "The phrase names no later event, body or date and can be read as a member speaking of the community's history so far; it does not clearly claim knowledge from outside the world's years."
+  }
+ ]
+}

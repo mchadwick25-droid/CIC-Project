@@ -1,0 +1,97 @@
+{
+ "item_id": "rc79877dfbbe2",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Every named fact checks out (Clement opening the Stromateis, his last teacher, the dispute inside Egypt), but the words in quotation marks are a modern rendering with small wording changes from the vendored text ('in the' for 'of the', 'produced' for 'engendered', 'listeners' for 'hearers'), though the meaning holds."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's tribute is used as a personal remembrance of a teacher handing on apostolic tradition, which is how it works in Stromateis I.1, and the Nepos dispute is used only to show contest inside Egypt."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claim that in 'the school' study and the teacher bond 'were themselves the soul's change' is a project reconstruction stated as plain fact, though most other claims stay within what the records and passages bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence gives the purpose (to be changed), and the rest sets out the approach directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It places the method in Origen, notes the argument over it inside Egypt, and keeps the literate few distinct from the assembly that heard Scripture read aloud."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member speaking, using the world's own images of the school, the lesson, open ground and the bee."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is plain about the contested method and the thin record of ordinary hearers, but it speaks of 'the school' as settled when whether a formal school existed is contested."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside ('to us', 'our teachers') with the world's conviction that Scripture is the Word speaking now."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized for a broad question, one idea per paragraph."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Allegoria and the rule of faith are glossed, but 'the Logos' appears without being tied plainly to 'the Word', and the Stromateis is named without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years; even 'our record barely shows' stays within the world's own view of its witnesses."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: Scripture as present address, levels met at the depth formation allows, inquiry bounded by the rule of faith with open ground beyond, and the school/assembly divide."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf02 Stromateis I.1, lines 27492-27495: the quoted words are the project's modern_rendering, not the vendored translation; every clause survives and the meaning is unchanged."
+  },
+  {
+   "answer_words": "in the school, study and the bond with a teacher were themselves the soul's change",
+   "source_words": "Clement never describes a formal school headed by this teacher or himself.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.clement-bee reading card (historians_conclude, Contested; open) and use_note not_for 'evidence of how a catechetical school was formally organized or run'; lexicon flag alx.term.catechetical-school: 'That it was a formal school rests almost entirely on Eusebius.'"
+  },
+  {
+   "answer_words": "Our teachers called this allegoria.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack shows Clement or Origen naming the method allegoria; the record cites Philocalia I, which did not resolve."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: the words are a faithful modern English rendering of the same translated sentence, every clause is kept and nothing changes the meaning or the attribution, so it is a tier 3 craft slip in quoting, not misleading scope."
+  },
+  {
+   "answer_words": "in the school, study and the bond with a teacher were themselves the soul's change",
+   "upheld": true,
+   "reason": "Whether a formal school existed is marked Contested in the pack, and the reply speaks of 'the school' without any sign of that, then follows it with Clement's tribute, which the use note says is not evidence for a school; this is misleading scope, tier 2."
+  }
+ ]
+}

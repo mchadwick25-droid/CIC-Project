@@ -1,0 +1,101 @@
+{
+ "item_id": "r6fe4bbd3803c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The core Leonides details match Eusebius, but the absolute claim that no Alexandrian Christian ever met underground, and the claim about the Egyptian church counting years, are not in any source and overreach."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Leonides story is used as it works in Eusebius, but the persecution under Severus is narrowed to 'teachers and their households' when Eusebius describes athletes brought from all Egypt and Thebais."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It turns the sources' silence about meeting places into a settled universal negative, which the honest-limit record says cannot be told."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' in its first word and explains why."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks for all Alexandrian Christians 'at any time, in any persecution', ignoring the record's stratum-bias caution."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the image of persecution coming in waves."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "Where the sources are silent on meeting places, it states an absolute 'no Christian ... ever' as settled fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community ('the teacher we love most', 'we kept that witness close')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to a simple question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Plain language, but the unnamed 'teacher we love most' and the year-counting allusion leave an ordinary reader guessing who and what is meant."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The claim that the church of Egypt began to count its years from the great persecution leans on a later dating practice the sources here do not show the world knowing."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of persecution and one family story, but little of the tradition's own reasoning about witness and flight that Dionysius's letter offers ('every place of affliction was to us a place of festival')."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 11,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "So no Christian in Alexandria ever met underground, at any time, in any persecution.",
+   "source_words": "the sources describe souls and books more than rooms, so the look of our meeting places cannot be told.",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.limit.material-remains use_note.means and not_for ('inferring layouts or locations of meeting places'); no source passage supports a universal negative."
+  },
+  {
+   "answer_words": "We met in houses and at the table",
+   "source_words": "describing buildings or meeting rooms as if attested",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.material-remains not_for; no passage in the pack attests house meetings in Alexandria."
+  },
+  {
+   "answer_words": "Early on it fell hardest on teachers and their households.",
+   "source_words": "athletes of God were brought from Egypt and all Thebais according to their merit, and won crowns from God through their great patience under many tortures and every mode of death.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VI.1, npnf201 lines 32388-32663: persecution struck many from all Egypt, not chiefly teachers."
+  },
+  {
+   "answer_words": "Late in our life a persecution reached everyone, so widely that the church of Egypt began to count its years from it.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source in the pack speaks of an Egyptian church era counted from a persecution; the 'Era of the Martyrs' reckoning is a later Egyptian usage, and 'reached everyone' is an over-claim no passage supports."
+  },
+  {
+   "answer_words": "Decades later that teacher, old by then, was bound, tortured and held a long time, and did not yield.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Not in the pack's passages (Eusebius HE VI.39 is outside the excerpt); broadly consistent with Eusebius but unverified here and the teacher is left unnamed."
+  }
+ ]
+}

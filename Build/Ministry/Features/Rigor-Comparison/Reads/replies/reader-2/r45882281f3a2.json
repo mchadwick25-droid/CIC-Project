@@ -1,0 +1,117 @@
+{
+ "item_id": "r45882281f3a2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Basil's admiration (Sozomen III.16) and the late, forged character of the Abgar correspondence (Eusebius I.13 note) match the sources, but 'rests on mistaken identity' states as settled what the record itself only says 'may well be another man'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Sozomen and the Abgar material are used as they work in their own settings, and the Addai story is placed as foundation legend."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most judgments are fairly scaled, but the Basil correction and the 'firm ground' of the harmony are stated more firmly than the passages shown can bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once ('The core would hold...') and then sorts the claims into solid, uncertain and legendary."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the sage and the poet distinct, marks the one-sidedness of the anti-Jewish argument, and does not let one voice stand for the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a clear, candid person sorting what would hold from what would not."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It separates what is solid, what is uncertain and what is legend, and states each plainly."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Accepting the question's frame, it speaks mostly as a modern source critic would about the world, not as a member of it."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits the question, with one paragraph for each kind of claim."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'the sage', 'the poet', 'the synod' and 'diaconate' are used without being named or explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative cites a later Life of Ephrem and its modern correction, a city chronicle compiled after its years, and what 'survive[s] in ancient copies', all known only from after its own time."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives concrete grounds (self-dating letters, the chronicle, the legend's lateness) but these are modern historiography, not the tradition's own reasoning."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 16,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "A later Life says Basil ordained our poet a deacon, but that rests on mistaken identity; only Basil's admiration and the poet's diaconate are attested on their own.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record syr.story.basil-legend (its Vita source is not vendored). The later Life and the modern scholarly identification of Basil's 'Syrian' come from after the Representative's years."
+  },
+  {
+   "answer_words": "but that rests on mistaken identity",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.basil-legend says the Syrian 'may well be another man, Eusebius of Emesa'; the reply states the mistaken identity as settled."
+  },
+  {
+   "answer_words": "A short city chronicle drawn from real archives records that the flood destroyed a church building in Edessa. That is our oldest dated word, but we cannot be sure the line stood in the first record and was not added later.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record syr.dw.corpus-and-its-edges (the Chronicle of Edessa did not resolve in the pack). Judging this the 'oldest dated word', and weighing whether it was added later, is a modern text-critical view from outside the world's years."
+  },
+  {
+   "answer_words": "the poet's hymns survive in ancient copies",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This is the superseded wording of syr.dw.corpus-and-its-edges ('survive in ancient copies'); the current record changed it to 'were copied and kept among us', because speaking of survival looks back from a later time."
+  },
+  {
+   "answer_words": "Whether the sage was a bishop, no one knows",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Records syr.gravity.authority-ambiguity and syr.dw.authority-lived; the earlier record wording 'no one now knows his rank' was revised to 'no writing of ours gives his rank'. The reply's present-tense 'no one knows' leans on modern scholarship."
+  },
+  {
+   "answer_words": "the Persian bishops contested the one who claimed to lead them",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.gravity.authority-ambiguity cites GEDSH, which is not vendored; no source passage in the pack supports Papa's contested primacy."
+  },
+  {
+   "answer_words": "That our Gospel was one woven story, which both the sage and the poet knew and used, rests on that same firm ground.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Records syr.gravity.diatessaron-normative and syr.dw.gospel-harmony; their Diatessaron and Aphrahat-citation sources did not resolve in the pack."
+  }
+ ]
+}
