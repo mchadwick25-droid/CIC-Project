@@ -9190,3 +9190,5 @@ Every question on the five pages takes the recommended option. This matches the 
 **Mark:** "Review new Lyon once" (2026-12-16, relayed by the PM thread through the production coordinator).
 
 The re-planned Lyon and Vienne gets one outside review, and the other four stories (the grandsons of Jude, Pergamum's witnesses, the Scillitan martyrs, the Easter quarrel) get no further outside reviews. Whether Potamiaena and Basilides gets one is a separate question; the production coordinator asks Mark after Lyon.
+
+**Mark:** in reply to "Should Potamiaena get one outside review too?": "a" (2026-12-16, relayed by the production coordinator). Potamiaena and Basilides gets one outside review as well.
