@@ -5,23 +5,22 @@ time_window: {start: 1517, end: 1580}
 place: "Wittenberg, in Electoral Saxony, expanding into other German territorial states and, at the census's own confidence, toward Scandinavia"
 doorway_place: "Wittenberg, in Electoral Saxony, and the German territorial churches that followed it"
 doorway_description: >-
-  In 1517, Martin Luther sent theses against the sale of indulgences to
-  his archbishop. He was an Augustinian friar and professor at the young
-  university of Wittenberg. His theses opened a movement that challenged
-  the old order in two ways. It set Scripture's own authority against an
-  intervening hierarchy. And it held that a person stands before God by
-  a gift received through faith, not earned by works. Princes and city
-  councils carried the reform into their own territories, not bishops.
-  Wittenberg's own theology faculty advised them, not a separate church
-  government. The reform's most complete instrument was the household
-  catechism. It had three parts, recited at rising, at table, and at
-  night. A father or a schoolmaster examined each household every week.
-  The commandments had terrified a conscience; a promise spoken from
-  outside it made that conscience sure. German hymns were sung inside a
-  Mass that was kept, not abolished. The story runs from the Ninety-Five
-  Theses to a confession signed before the emperor at Augsburg in 1530.
-  It closes with a fuller confessional book gathered by 1580. By then
-  the movement's own founder had been dead some three decades.
+  In 1517, Martin Luther sent theses against the sale of indulgences to his
+  archbishop. He was an Augustinian friar and professor at the young university
+  of Wittenberg. His theses opened a movement that challenged the old order in
+  two ways. It set the authority of Scripture against a hierarchy standing in
+  between. And it held that a person stands before God by a gift received
+  through faith, not earned by works. Princes and city councils carried the
+  reform into their own territories. Bishops did not. Wittenberg's own theology
+  faculty advised them. A separate church government did not. The reform's most
+  complete tool was the household catechism. It had three parts, said at rising,
+  at table, and at night. Each week a father or a schoolmaster examined the
+  household. The commandments had terrified a conscience. A promise spoken from
+  outside it made that conscience sure. German hymns were sung inside a Mass
+  that was kept, not abolished. The story starts with the Ninety-Five Theses. It
+  runs to a confession signed before the emperor at Augsburg in 1530. It closes
+  with a fuller confessional book gathered by 1580. By then the movement's
+  founder had been dead some three decades.
 card_name: "The Catechized Households of Wittenberg"
 app: {order: 11, accent_color: "#579C40", portrait: "/images/portraits/thumb/nikolaus.webp"}
 representative: {name: Nikolaus}
