@@ -4,7 +4,7 @@ Implements the ruling of 2026-12-16: a gap in the Library is never voiced as the
 
 Classes: **a** = a truly lost or unattested work, or the tradition's own silence, kept in the voice (also the two restored disclosures); **b** = a Library gap, moved out of the voiced and guard fields (unvoiced field, library form) and rewritten as an in-voice limit that claims no absence; **c** = false, the work is vendored and mapped, corrected against the vendored text; **J** = left unchanged, or reworded after a gate hit that was not a missing-work claim, with no ruling in the ruling's scope; listed for Mark.
 
-Rows: 260. Counts: J 119, a 41, b 44, c 56.
+Rows: 262. Counts: J 119, a 41, b 44, c 58.
 
 Evidence paths are under `cic/texts/` unless they start with `records/` or `cic/corpus-map/`. Line numbers in map notes are OCR lines. The path:line of an edited row is the line before the edit.
 
@@ -270,6 +270,8 @@ Evidence paths are under `cic/texts/` unless they start with `records/` or `cic/
 | records/witt/world_core/witt.core.witt.md:68 | thinness | But its reports have reached you only by reference, not in hand. | Its reports are not quoted here. | b | Saxon visitation protocols (1527-28): no map row and no file in cic/texts; witt.source.saxon-visitation-protocols is unvendored |
 | records/witt/world_core/witt.core.witt.md:73 | thinness | But what that argument felt like from our own side has not come down to you. | (unchanged) | a | no work named in the sentence matches a vendored map row (gate A); the silence concerns the tradition's own voices or transmission, not a Library gap |
 | records/witt/world_core/witt.core.witt.md:74 | thinness | We hold no object and no outside witness to confirm any of it beyond our own claim. | (unchanged) | J | no work named in the sentence matches a vendored map row (gate A); a generic silence, not tested against the Library; listed for Mark |
+| records/worlds/rzg.yaml:35 | thinness_statement | Three of this tradition's own most consequential documented events - the Marburg Colloquy (1529), the Bolsec controversy (1551), and the Perrinist crisis (1555) - have no vendored primary narrative source comparable to this tradition's own three built stories. | Two of this tradition's own most consequential documented events - the Bolsec controversy (1551) and the Perrinist crisis (1555) - have no vendored primary narrative source comparable to this tradition's own three built stories. | c | cic/texts/luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt:7649 (Marburg reports), :11161 (Articles) |
+| records/worlds/rzg.yaml:35 | thinness_statement | remains Confidence E pending the Ecclesiastical Ordinances' own acquisition; | rests on the 1541 Ordinances and their 1576 revision, both vendored, and not on the Consistory's own registers, which are not in the Library; | c | cic/texts/calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt:1362-1364; calvin-geneva-council_ordonnances-ecclesiastiques-fra_tournes1735.txt |
 
 ## Listed for Mark
 
@@ -281,3 +283,4 @@ Evidence paths are under `cic/texts/` unless they start with `records/` or `cic/
 6. `don.limit.the-room-we-cannot-show-you`. Wording tightened ("whole of what survives" removed). The record's own source row (`don.source.numidian-basilica-archaeology`) names no author or site report, so no search was made. The tag is still Widely Accepted. Whether to mark it Inferential-Thin is Mark's call.
 7. Gate A recall: it fires only when a first-person absence sentence names a work that the corpus map lists with a vendored file. It misses statements that name no work. Whether to adopt the recheck's stricter rule (no first-person absence in a voiced field without a transmission-loss marker) is a rule change.
 8. `cic-website/data/worlds/lutheran-wittenberg-and-its-congregations.json` carries the Zwingli claim in its public text. It is recompiled from the records with the site JSON step below. The ijc public-page line is flagged elsewhere.
+9. `witt.force.papal-force-initiating` ("All of this reaches us only as quoted by the side that answered it") and the witt world_front line "The Roman side reaches this record only as quoted by the side that answered it" (`Build/worlds/witt/surface/world_front/`, public site JSON). The Confutation is now vendored, so the second line is false as written; whether the Bull Exsurge Domine and the Alveld and Emser tracts are vendored was not checked. Not rewritten: the line is etic site text outside the first-person scope.
