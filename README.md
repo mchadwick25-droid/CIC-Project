@@ -57,6 +57,10 @@ root `tools/`; everything else in `tools/` — scripts nothing in CI invokes —
 | `Build/Ministry/` | decisions, features, communication, scholarly review, audits. Organization and funding material is held privately, outside this repository (2026-10-07). `Build/Ministry/Operations/Standing/` holds the standing tracking documents, including the fleet-wide world registry's own decision history (`WORLDS_REGISTRY_LOG.md`, moved out of `records/` 2026-09-24 — CLAUDE.md's "Keep the live/canonical surfaces clean"); `Build/Ministry/Operations/Audits/` the dated one-off analyses and the move ledger; `Build/Ministry/Features/<name>/` each in-development feature |
 | `Build/tools/` | the building-tools subset of `tools/`: the reorganization/citation-rewrite tooling, the lexicon compliance checker, and the Church Family Tree (Atlas) page generators |
 
+## Checking everything
+
+`Build/tools/check_all.sh` runs every free check that CI runs, in one command from the repo root. It rebuilds the compiled packages first, unsets the model keys, and prints one line per check. `--quick` skips the frontend and the slowest engine suites.
+
 ## Sandbox — active next-version work
 
 | entry | what it is |
