@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseArgs, docStoryEntries, planDocStories, staleKeys, fingerprint } from './generate_docstory_narration.mjs';
+import { requirePaidDocStorySettings, parseArgs, docStoryEntries, planDocStories, staleKeys, fingerprint } from './generate_docstory_narration.mjs';
 
 const movements = [
   { id: 'a', documentedStories: [{ title: 'A0', text: 'one' }, { title: 'A1', text: '  ' }, { title: 'A2', text: 'three' }] },
@@ -39,6 +39,18 @@ test('parseArgs: reads the paid settings from flags only; rejects unknown flags'
   assert.deepEqual([o.voiceId, o.model, o.outputFormat, o.only, o.limit], ['v', 'm', 'mp3_44100_64', ['x-0', 'y-1'], 3]);
   assert.throws(() => parseArgs(['--bogus']), /unrecognized/);
   assert.throws(() => parseArgs(['--limit', '-2']), /non-negative/);
+});
+
+test('a paid run refuses without voice, model, output format or voice settings on the command', () => {
+  const full = ['--voice-id', 'v', '--model', 'm', '--output-format', 'mp3_44100_64', '--voice-settings', '{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true}'];
+  assert.doesNotThrow(() => requirePaidDocStorySettings(parseArgs(full)));
+  assert.deepEqual(parseArgs(full).voiceSettings, { stability: 0.95, similarity_boost: 0.68, style: 0, use_speaker_boost: true });
+  for (const [flag, re] of [['--voice-id', /--voice-id/], ['--model', /--model/], ['--output-format', /--output-format/], ['--voice-settings', /--voice-settings/]]) {
+    const i = full.indexOf(flag);
+    const without = full.filter((_, k) => k !== i && k !== i + 1);
+    assert.throws(() => requirePaidDocStorySettings(parseArgs(without)), re);
+  }
+  assert.throws(() => parseArgs(['--voice-settings', '{"stability":2}']), /voice-settings/);
 });
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
