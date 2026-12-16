@@ -5,9 +5,9 @@ time_window: {start: 311, end: 439}
 place: "Roman North Africa - Carthage, Numidia, Africa Proconsularis, Byzacena, Mauretania"
 doorway_place: "Carthage and the towns of Numidia"
 doorway_description: >-
-  In 311 or 312, a bishop of Carthage accused of surrendering the
-  scriptures under persecution was consecrated anyway - and a rival
-  was consecrated beside him because of it, not in his place. From
+  In 311 or 312, a new bishop of Carthage was consecrated by a man
+  accused of surrendering the scriptures under persecution. Because of
+  it, a rival was consecrated beside the new bishop, not in his place. From
   that day the same see held two bishops at once, two parallel
   hierarchies contesting town after town across Roman North Africa,
   each holding its own basilicas and its own unbroken line of
@@ -29,8 +29,8 @@ thinness_statement: "Richest in the purity doctrine and its rebaptism consequenc
 living_tradition_flag: false
 state: admitted
 package:
-  manifest_hash: sha256:1d61843d0bd86d87d60cb4ded4dc109f4b5b5f305c44a53d240c68bf113c71c6
-  location: packages/don/2026-12-16T17-43-01Z
+  manifest_hash: "sha256:3d477f44c743bd1932e6167ba84cc34254da15020609e0eb5cf655b1b02e8f33"
+  location: "packages/don/2026-12-16T23-35-18Z"
 story_placement: false
 card:
   portrait: "assets/portraits/donatism.png"

@@ -2238,3 +2238,9 @@ Status: OPEN for the tag. Owner: this world's build thread.
 `don.story.tyconius-condemnation` said what survives of Parmenian's letter is Augustine's report of it; Augustine quotes and answers the letter section by section, so the line now says the letter is known from the lines he quotes. The other sentences of the five new absence forms in this world were tested and kept: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: OPEN for the tag. Owner: this world's build thread.
+
+### OG-68. The founding charge is put on Caecilian's consecrator, not on Caecilian, 2026-12-16.
+
+The voice build found and logged this fault, and the PM session asked for it to be fixed. Four texts said "a bishop of Carthage was accused of surrendering the scriptures": `don.craft.fidelis-voice` (identity), the registry `doorway_description` (`records/worlds/don.yaml`), the Permanent Prompt, and the World Capsule Core's horizon line. But don's own `don.figure.caecilian` puts the charge on Felix of Aptungi, who consecrated Caecilian. The vendored Optatus agrees (`cic/texts/optatus_against-the-donatists.txt`, line 5797, citing Opt. i.19: nothing could be invented against Caecilian, "but concerning his ordainer, that he was falsely called a traditor").
+
+The four texts now say a new bishop of Carthage was made (or consecrated) by a man accused of surrendering the scriptures. This is a factual correction, not an identity change: the name Fidelis and everything else stay. The site's census and chooser text already said this correctly and is unchanged. The package was rebuilt and repinned. Reviews: `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/don_founding-charge_R1_review.md` (REVISE: "beside him" pointed to the accused man, and two sentences ran long; the reviewer's wording was applied) and `don_founding-charge_R2_recheck.md` (PASS). Closed.

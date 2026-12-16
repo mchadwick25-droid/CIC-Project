@@ -7744,3 +7744,13 @@ The reader runs on Haiku 4.5, whose minimum cacheable prefix is 4,096 tokens. Be
 Exact counts need the token-counting endpoint, which was not called (no spend). So the change caches for some worlds now and costs nothing where it doesn't. The safety prompt (about 1,600 tokens) is well under the minimum and is left uncached.
 
 Test: engine/m4/tests/test_turn_false_premise.py, `test_the_reader_prompt_and_catalogue_ride_in_one_cached_block_and_the_message_does_not`.
+
+## 2026-12-16 - don: the founding charge is put on Caecilian's consecrator
+
+The PM session asked that a fault the voice build had logged be fixed at the root. Four don texts said a bishop of Carthage was accused of surrendering the scriptures: the Fidelis voice identity, the registry doorway, the Permanent Prompt and the World Capsule Core. don's own Caecilian figure record, and the vendored Optatus (i.18-20), put the charge on Felix of Aptungi, who consecrated Caecilian. The four texts now say a new bishop of Carthage was made by a man accused of surrendering the scriptures, and that a rival was consecrated beside the new bishop.
+
+This is a factual correction, not an identity change. Reviews:
+- `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/don_founding-charge_R1_review.md`: REVISE. "Beside him" pointed to the accused man.
+- `don_founding-charge_R2_recheck.md`: PASS.
+
+The don package is rebuilt and repinned. Tracker: don OG-68.
