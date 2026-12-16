@@ -9198,3 +9198,9 @@ The re-planned Lyon and Vienne gets one outside review, and the other four stori
 **Mark:** in reply to "Should Lyon's story include the writers' harsh judgment on those who never came back?": "Add the judgment" (2026-12-16, relayed by the production coordinator).
 
 One sentence is added at the festival, after those who kept to their denial. It is told as the writers' own judgment and worded from the Greek of row R34. The outside reviewer's wording ("never truly shared their faith") is used only where it matches the Greek. The brief stays inside its length ceiling.
+
+## 2026-12-16 — Potamiaena: Palladius's version moves to the card (Mark)
+
+**Mark:** in reply to "Should Palladius's version move out of the story to the card?": "a" (2026-12-16, relayed by the production coordinator).
+
+Palladius comes out of the audio. The card carries the whole comparison: a later century, another emperor, no Marcella or Basilides, and no ancient source saying it is the same woman. The story goes straight from her death to Basilides.
