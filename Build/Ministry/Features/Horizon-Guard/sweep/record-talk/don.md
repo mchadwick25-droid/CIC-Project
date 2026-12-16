@@ -311,3 +311,12 @@ False hits: none. In-world uses that could not be reworded: none.
 V7 facts: untouched.
 
 Gate: rt_hits.py don TOTAL 0; `python -m engine.m10.cli records don` PASS. Edited sentences re-read on disk.
+
+### Detector widening, round 2 (after widening_R1_review)
+
+The reviewer's replacement text was applied exactly; see `reviews/don_recordtalk_widening_R1_review.md`.
+
+| record id | field | before | after |
+|---|---|---|---|
+| don.figure.augustine | bridge_line | "He kept more of our own arguments than anyone else did - by quoting them in order to take them apart - and after the Conference went wrong for us, he wrote…" | "He quoted more of our own arguments than anyone else did, so that he could take them apart. After the Conference went wrong for us, he wrote…" ("kept" was a claim about what survives today) |
+| don.dw.walking-to-one-font | positions, last item | "…without repeating either baptism or ordination, which is the one case we hold of the door being wider than the rule sounds" | "…without repeating either baptism or ordination. That is the one time we know of when the door was wider than the rule sounds" ("hold" read as doctrine; 31 words split) |

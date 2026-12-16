@@ -239,3 +239,11 @@ False hits: none. In-world uses that could not be reworded: none.
 V7 facts: untouched.
 
 Gate: rt_hits.py hal TOTAL 0; `python -m engine.m10.cli records hal` PASS. Edited sentences re-read on disk.
+
+### Detector widening, round 2 (after widening_R1_review)
+
+The reviewer's replacement text was applied exactly; see `reviews/hal_recordtalk_widening_R1_review.md`.
+
+| record id | field | before | after |
+|---|---|---|---|
+| hal.contested.ep46-authorship | claim | "Epistula 46, which goes as 'Paula and Eustochium to Marcella,'…" | "Epistula 46, which is headed 'Paula and Eustochium to Marcella,'…" ("goes as" could read as a judgment on authorship) |
