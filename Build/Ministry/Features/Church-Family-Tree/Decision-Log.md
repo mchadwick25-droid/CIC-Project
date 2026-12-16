@@ -9184,3 +9184,20 @@ Every question on the five pages takes the recommended option. This matches the 
 - Q12 (a): contested_claim records are built when each item enters.
 
 **What follows.** The rulings are carried out as chunks E10S-1 to E10S-7 in `Build-Plan.md`. Era 10 is frozen, so each addition is a change order, drafted and reviewed under the three-round cap. Nothing is on the tree yet. The handover for the session that carries them out is `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/Handover.md`.
+
+## 2026-12-16 — The era 10 Who-scan supplement, E10S-2 (coordinator, under Mark's rulings of 2026-12-14)
+
+**Mark's rulings carried out.** "Era 10 gate questions all recommended" (2026-12-14): Q1 (a), one supplement that re-scores the 27 people scored WANTED for lack of a file now held (E-89) and scores the people with held words the 2026-11-12 scan did not see (E-90 to E-98, with each candidate's ruled option). "Yes you can do step 10" (2026-12-15) started the chunk.
+
+**Outcome.** 46 rows: WHO 40, STORY 2, WANTED 1, LISTED 3. Of the 27 re-scored: WHO 22, STORY 1 (Pius XI), WANTED 1 (Kil Sŏn-ju), LISTED 3 (Machen, Bultmann, Tillich). Of the 19 new: WHO 18, STORY 1 (Sangnier). Read with the 2026-11-12 table, era 10 stands at 263 rows: WHO 46, STORY 4, LISTED 111, WANTED 102. Nothing on the tree changed; entries follow as change orders in E10S-5. Files: `Build/Ministry/Operations/Audits/2026-12-15_who-scan-era10-supplement/`.
+
+**Coordinator calls under settled rules (not Mark's words; Mark may overrule).**
+- Niebuhr, Bryan and Florovsky are WHO with a thin life flagged, on the Opus check: each has own held work plus a held witness (the Melanchthon rule). Niebuhr and Florovsky are the thinnest; LISTED is the named alternative.
+- Pius XI stays STORY: his held homily and allocution are acts of office.
+- Kil Sŏn-ju stays WANTED, as E-89 expected: the one line that would carry him beyond Pyongyang joins him by name alone.
+- Loisy stays in era 10, as the 2026-11-12 scan kept him.
+- Sundar Singh is WHO under E-93, tagged "death not in a held source (Widely Accepted)".
+- Velimirović carries a contested flag; no sentence touches his later life until a contested_claim record is built.
+- A date on a cataloguer's card or library slip is treated as a header and does not count as a held line (Schweitzer, Azariah, Barratt, Oldham). A death the census states stays usable, as ruled on 2026-11-12 (Rauschenbusch, Machen).
+
+**Not ruled here.** Five differences between held prints are shown and not settled (the supplement's S1 to S5). The Bazin French file's date and rights basis go to the Library thread (Open-Gaps 539).
