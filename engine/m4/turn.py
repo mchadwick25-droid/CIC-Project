@@ -44,7 +44,7 @@ from dataclasses import dataclass, field
 from typing import Callable
 
 from engine.m1.loader import load_fleet_records
-from engine.m4 import crisis_resources, facilitator_turns, grounding_net
+from engine.m4 import crisis_resources, evidence, facilitator_turns, grounding_net, premise
 from engine.m4.generation import stream_voice_turn
 from engine.m4 import citation_attach
 from engine.m4.citation_attach import attach_citations
@@ -76,7 +76,7 @@ from engine.m5 import live_calls
 from engine.m5.anachronism import terms_in_message
 from engine.m5.failure import CallOutcome, resolve_gate
 from engine.m5.safety_accumulation import safety_state_events
-from engine.m5.routing import Directive, PresentDayInput, check_in_reason_for, directive_without_terms, present_day_input
+from engine.m5.routing import Directive, PresentDayInput, check_in_reason_for, directive_without_terms, present_day_input, vetted_premise
 from engine.m8.usage import UsageRecord, record_usage
 
 
@@ -127,13 +127,19 @@ def run_gate(
     world_key: str | None = None,
     check_ins_shown: frozenset[str] | set[str] = frozenset(),
     sub_question_catalogue: str | None = None,
+    premise_catalogue: dict[str, str] | None = None,
 ) -> GateRun:
     """The gate half of run_turn, verbatim - see run_turn's docstring for
     the semantics of each input. world_key tags the two gate calls' usage
     records: the one-to-one interview passes its world; the Table passes
     None, since one gate call there serves several worlds. The sealed safety call still gets an empty
     window and an empty accumulator (the RECORDED, NOT CONSULTED discipline;
-    engine.m5.safety_accumulation's own module docstring)."""
+    engine.m5.safety_accumulation's own module docstring).
+
+    premise_catalogue is {record id: statement} (engine.m4.premise): the
+    world's own statements the reader may cite for a false premise. A flag
+    whose record is not in it is dropped before routing, so every directive
+    built from the reader carries only a grounded premise."""
     usage_records: list[UsageRecord] = []
 
     # Concurrent, not sequential (Build-Plan.md Stage 0a): the two calls
@@ -144,7 +150,11 @@ def run_gate(
     # which future actually completes first.
     with ThreadPoolExecutor(max_workers=2) as pool:
         safety_future = pool.submit(live_calls.call_safety, safety_client, safety_model_id, message=participant_message, recent_window=[], accumulator={})
-        reader_future = pool.submit(live_calls.call_reader, safety_client, safety_model_id, message=participant_message, sub_question_catalogue=sub_question_catalogue)
+        reader_future = pool.submit(
+            live_calls.call_reader, safety_client, safety_model_id, message=participant_message,
+            sub_question_catalogue=sub_question_catalogue,
+            premise_catalogue=premise.reader_catalogue(premise_catalogue) if premise_catalogue else None,
+        )
         safety_outcome = safety_future.result()
         reader_outcome = reader_future.result()
 
@@ -163,6 +173,14 @@ def run_gate(
     # dictionary lookup of the message, not the reader's judgement.
     if reader_outcome.value is not None:
         reader_outcome.value["modern_terms"] = terms_in_message(participant_message, load_fleet_records())
+    # The false premise, settled once the same way: only a flag grounded in
+    # the catalogue stays in the reader's output that routing reads.
+    kept_premise, dropped_premise = (None, None)
+    if reader_outcome.value is not None:
+        kept_premise, dropped_premise = vetted_premise(reader_outcome.value, premise_catalogue or {})
+        reader_outcome.value.pop("false_premise", None)
+        if kept_premise is not None:
+            reader_outcome.value["false_premise"] = kept_premise
 
     gate_result = resolve_gate(
         safety_outcome=safety_outcome, reader_outcome=reader_outcome, pressed=pressed,
@@ -171,6 +189,9 @@ def run_gate(
     gate = _gate_decision_payload(
         safety_outcome=safety_outcome, reader_outcome=reader_outcome, gate_result=gate_result
     )
+    if kept_premise is not None or dropped_premise is not None:
+        gate["false_premise"] = kept_premise
+        gate["false_premise_dropped"] = dropped_premise
     # RECORDED, NOT CONSULTED. The prior accumulator comes in from the
     # caller (same seam as `pressed`) and goes only into the next
     # safety_state payload - it is deliberately NOT passed to
@@ -241,6 +262,8 @@ def _directive_payload(directive: Directive | None) -> dict | None:
         "suspend_register_statement_1": directive.suspend_register_statement_1,
         "ambiguity_options": list(directive.ambiguity_options),
         "kind": directive.kind,
+        "premise": directive.premise,
+        "premise_record": directive.premise_record,
     }
 
 
@@ -251,6 +274,9 @@ def record_present_day_input(gate: dict, voice_input: PresentDayInput, out_of_sc
     gate["directive"] = _directive_payload(voice_input.directive)
     gate["in_window_question"] = voice_input.question
     gate["in_window_fallback"] = voice_input.fallback
+    if voice_input.premise_dropped is not None:
+        gate["false_premise_dropped"] = {"reason": voice_input.premise_dropped, "flag": gate.get("false_premise")}
+        gate["false_premise"] = None
     if voice_input.fallback is not None:
         logger.warning("present-day translation fell back to the %s question: %s", out_of_scope_class, voice_input.fallback)
 
@@ -1312,6 +1338,7 @@ def run_turn(
         world_key=world.world_key,
         check_ins_shown=check_ins_shown,
         sub_question_catalogue=world.frame.get("subquestion_catalogue") if world.frame.get("subquestion_routing") else None,
+        premise_catalogue=premise.catalogue_entries(evidence.repository_records_by_id(world.repository)),
     )
     usage_records = list(gate_run.usage_records)
     safety_outcome = gate_run.safety_outcome

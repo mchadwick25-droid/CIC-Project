@@ -990,3 +990,11 @@ Status: Open. Owner: the engine thread, on Mark's ruling.
 The present-day fix (pull request #1999), merged on 2026-12-16 on Mark's ruling that the Facilitator translates a present-day question for the Representative, was tested as arm N2 of the rigor comparison on the 15 present-day questions. It lifts those answers over N: rigor +0.19, and on the rerouted questions answering +0.44 and honest uncertainty +0.31. It leaves three things open, fleet-wide. The Facilitator's template still does not correct a false premise: it says only that scholars "still disagree on many points". Its line "those years ended long before any church now living" is still there. Two of the 8 rerouted questions, one in pahc and one in syr, still fall back to the fixed subject. Findings: `Build/Ministry/Features/Rigor-Comparison/Report.md`, section "The present-day fix (N2)".
 
 Status: Open. Owner: the engine thread, on Mark's ruling.
+
+### OG-56. The present-day line and the false-premise flag, 2026-12-16.
+
+The change order of 2026-12-16 to horizon guard B ("A and b"; System Hub Decision Log, "Change order to B: the present-day line and the false premise") answers the entry "The present-day fix leaves a false premise uncorrected, 2026-12-16". The Facilitator's present-day lines no longer say "those years ended long before any church now living" or that scholars "still disagree on many points". The reader now flags a false premise and must cite one of this world's own voiced contested claims, honest limits or doctrinal witnesses; code drops the flag when the record is not in the world, and the voice is told not to grant the premise and is handed that record to cite. The two fallbacks had one cause in this path: the reader kept the "what came after you" part of a question about churches today, and the horizon check rightly refused it. The reader is now told to drop that part and ask what the voice held and how it handed it on.
+
+Still open: the flag is the reader's judgement, checked by code only for a real record id, not for a real contradiction. Nothing is re-measured yet; a re-run of the 15 present-day questions is the test.
+
+Status: Open until the re-run. Owner: the rigor-comparison session.

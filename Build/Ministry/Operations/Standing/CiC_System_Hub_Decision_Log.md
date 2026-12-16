@@ -7594,3 +7594,24 @@ Next: start the five reviews after the reset on Friday 2026-12-18.
 **What stays.** The participant still sees that a quote is our rendering. Each placed quote's card shows the rendering under the label "In today's English" (`QUOTE_LAYER_RENDERING` in `cic-poc/frontend/src/lib/markCopy.ts`), beside the edition and the original. That label speaks from outside the world, as the app, so it is not a breach. It is unchanged. Most placed quotes never carried code's lead-in anyway, since a voice lead-in that names its speaker is kept.
 
 **Built in** PR "Rigor option 2: code's quote lead-in drops 'In today's English'".
+
+## 2026-12-16 - Change order to B: the present-day line and the false premise
+
+**Mark's ruling (2026-12-16), in his words:** "A and b". It finishes option 1 of the rigor comparison (`Build/Ministry/Features/Rigor-Comparison/Report.md`, "The present-day fix (N2)"). This is the second change order to horizon guard B, after "Change order to B: the Facilitator translates the visitor's question" (#1999).
+
+**A. The Facilitator's present-day line.** The readers upheld "those years ended long before any church now living" as an error: it is not true of every world, and some living churches began inside a world's own years. The stock "Scholars study these same sources closely and still disagree on many points" gave no correction and half-granted a false premise. Both are gone from the interview and table texts. The new lines, true for every world:
+- present_church: "{Representative} speaks only from inside the years of {tradition}, and cannot see what came after them." (table: "{names} speak only from inside their own years, and cannot see what came after them.")
+- modern_scholarship: "Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled."
+Every present-day text scores FK 3.2 to 7.6 and FRE 70 to 92 on the engine's turn scorer. The safety and crisis templates are unchanged.
+
+**B. The false-premise flag.** No new model call.
+- The reader is handed the world's premise catalogue (`engine/m4/premise.py`): every voiced contested claim, honest limit and doctrinal witness, as "id: use_note.means". At a table it gets every seated world's catalogue.
+- When the question takes for granted a claim a listed statement contradicts, the reader returns `false_premise` with the claim in one plain sentence and the record's id. A statement that something is uncertain contradicts a question that takes it as settled.
+- Code keeps the flag only when the id is in the catalogue (`engine.m5.routing.vetted_premise`). Otherwise it is dropped, and the gate record names the reason (`false_premise_dropped`). On the present-day route the premise must also pass the horizon check, and on a fallback it is dropped.
+- The voice's private directive says: "The question takes this for granted: {premise} Your record [[id]] does not bear that out. Do not grant it, and do not argue with the visitor. Say plainly what your records hold instead, cite [[id]] for it, and say where the records leave the matter open." The record is always in that turn's ground and is never capped out. At a table, only the seat whose world holds the record gets the line.
+
+**The pahc-17 and syr-17 fallbacks.** The root cause was in this path. The question asks whether a church today continues the world's tradition. The reader kept the "what came after you" part, and the horizon check rightly refused the translation ("people or a world after us"). The reader is now told to drop any part that asks what came after the voice's years and to ask what it held and how it handed that on. It is never to write "after you", "later", "since" or "still". The horizon check is unchanged.
+
+**In-plan check.** A voice-drafter stood in for the reader on 9 messages. pahc-17, syr-17 and alx-17 all translated with no fallback. The Ignatius question was flagged and grounded in `pahc.witness.scholarly-standing`. Controls with no false premise got no flag.
+
+**What stays open.** Code checks that the flag cites a real record, not that the record really contradicts the premise; that is the reader's judgement. Nothing is re-measured until the 15 present-day questions are re-run. Gap entries: alx, pahc and syr, "The present-day line and the false-premise flag, 2026-12-16".
