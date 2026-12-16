@@ -159,17 +159,17 @@ def test_the_voice_is_told_not_to_say_the_quote_before_it_is_placed():
 # ---- 3. the lead-in names the quote's speaker -----------------------------
 
 
-@pytest.mark.parametrize("world, q, lead", [
-    ("desert", 4, "It is Christ who works them, by means of those who believe in him."),  # Antony unnamed
-    ("ijc", 3, "Eusebius of Caesarea, who was at the council, hesitated before he signed"),  # Socrates' words
+@pytest.mark.parametrize("world, q, lead, code_lead", [
+    ("desert", 4, "It is Christ who works them, by means of those who believe in him.", "Antony says"),  # Antony unnamed
+    ("ijc", 3, "Eusebius of Caesarea, who was at the council, hesitated before he signed", "Socrates Scholasticus says"),  # Socrates' words
 ])
-def test_a_quote_whose_lead_in_does_not_name_its_speaker_is_placed_under_codes_lead_in(world, q, lead):
+def test_a_quote_whose_lead_in_does_not_name_its_speaker_is_placed_under_codes_lead_in(world, q, lead, code_lead):
     # the voice's lead-in goes and code writes one that names the speaker
     # and the repair is recorded with the voice's draft
     shape = _replayed(world, q)["first_net"]["reply_shape"]
     assert len(shape["placed"]) == 1
     assert [r for r in shape["repaired"] if lead.rstrip(".") in r["draft"]]
-    assert all(r["lead_in"].startswith("In today's English, ") for r in shape["repaired"])
+    assert [r["lead_in"] for r in shape["repaired"]] == [code_lead]
     assert (grounding_net.REASON_SPEAKER_UNNAMED, lead) not in _removed(world, q)
 
 

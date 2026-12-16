@@ -7580,6 +7580,21 @@ Next: start the five reviews after the reset on Friday 2026-12-18.
 11. **The server image.** Packages are compiled in CI, and the image ships only the compiled packages, without the Library.
 12. **Old remote branches.** A branch is deleted when its pull request is merged or closed and the branch has no commits after that pull request. Branches with an open pull request, with no pull request, or with later commits are kept. The list of deleted names and their last commits goes in `Build/Ministry/Operations/Audits/`.
 
+## 2026-12-16 - Rigor comparison, option 2: the quote lead-in drops "In today's English" (project lead)
+
+**Mark's ruling (2026-12-16):** "Option 2", from the rigor comparison report (`Build/Ministry/Features/Rigor-Comparison/Report.md`, PR #2000). Options 1, 3, 4 and 5 are not part of this ruling.
+
+**The defect.** When the voice's own lead-in to a quote names no speaker, or states a detail no source supports, code writes the lead-in itself. It wrote "In today's English, <speaker> says:". The report's readers scored that phrase as a breach of the world's time in both engines. A voice speaking from inside its own years does not talk about "today's English".
+
+**What changes.**
+- Code's lead-in is now "<speaker> says:" (`CODE_LEAD_IN` in `engine/m4/quote_placement.py`). It still names the speaker, so the net's placed-quote check passes it as before.
+- `leadin_support.extract_details` no longer strips a leading "In today's English". That strip existed only for code's own lead-in. The voice's prompt never asks for the phrase, so the strip had no other use.
+- The tests that pinned the old wording now pin the new one, as exact strings.
+
+**What stays.** The participant still sees that a quote is our rendering. Each placed quote's card shows the rendering under the label "In today's English" (`QUOTE_LAYER_RENDERING` in `cic-poc/frontend/src/lib/markCopy.ts`), beside the edition and the original. That label speaks from outside the world, as the app, so it is not a breach. It is unchanged. Most placed quotes never carried code's lead-in anyway, since a voice lead-in that names its speaker is kept.
+
+**Built in** PR "Rigor option 2: code's quote lead-in drops 'In today's English'".
+
 ## 2026-12-16 - Change order to B: the present-day line and the false premise
 
 **Mark's ruling (2026-12-16), in his words:** "A and b". It finishes option 1 of the rigor comparison (`Build/Ministry/Features/Rigor-Comparison/Report.md`, "The present-day fix (N2)"). This is the second change order to horizon guard B, after "Change order to B: the Facilitator translates the visitor's question" (#1999).
