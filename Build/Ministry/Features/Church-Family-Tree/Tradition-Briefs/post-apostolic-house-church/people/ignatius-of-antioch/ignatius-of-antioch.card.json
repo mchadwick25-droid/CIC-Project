@@ -4,7 +4,7 @@
   ],
   "knownFor": "Bishop of the church at Antioch in Syria. Led in chains toward Rome, where he hoped to fight the wild beasts, he wrote seven letters on the road, as the old writers count them. They say: keep together around your bishop, hold that Christ truly suffered in the flesh, and, to Rome, do not save me.",
   "shortDescription": "Ignatius, bishop of Antioch in Syria, was led in chains toward Rome, where he hoped to fight the beasts. On that road he wrote to the churches: hold to your bishop, and hold that Christ truly suffered in the flesh.",
-  "datesNote": "His letters give no year. The one to Rome is dated only by its day, 23 August. Later writers put his death in the reign of the emperor Trajan, but they give different years. Eusebius's Chronicle, in Jerome's Latin, sets it in Trajan's persecution of the Christians. Jerome, in his Lives of Illustrious Men, gives the eleventh year of Trajan. The later Martyrdom of Ignatius gives the ninth, a numeral its editors call uncertain.",
+  "datesNote": "His letters give no year. The one to Rome is dated only by its day, 24 August. Later writers put his death in the reign of the emperor Trajan, but they give different years. Eusebius's Chronicle, in Jerome's Latin, sets it in Trajan's persecution of the Christians. Jerome, in his Lives of Illustrious Men, gives the eleventh year of Trajan. The later Martyrdom of Ignatius gives the ninth, a numeral its editors call uncertain.",
   "placeNote": "Antioch in Syria; Philadelphia, Smyrna and Troas on the road to Rome",
   "role": "Bishop and martyr",
   "keyWorks": [
@@ -299,7 +299,7 @@
     "Eusebius, Church History III.36, and the later letters written under his name: seven letters as the old writers count them, and more written later under his name.",
     "Ephesians 1, Magnesians 2, Trallians 1, Polycarp 1, Magnesians 15, Ephesians 21: at Smyrna he met Polycarp, and the bishops of Ephesus, Magnesia and Tralles came to him there.",
     "Ephesians 3, Trallians 3, Romans 4: he does not issue orders as a great man or an apostle; he is only now beginning to be a disciple.",
-    "Romans 10 and the old Latin of Romans: written from Smyrna on the day before the ninth of the Kalends of September, 23 August, with no year.",
+    "Romans 10 and the old Latin of Romans: written from Smyrna on the ninth day before the Kalends of September, 24 August, with no year.",
     "Romans 1, 2 and 4: afraid of the love of the church at Rome; hard to reach God if they spared him; if they kept silent he would become God's.",
     "Romans 4, in the Syriac version, the old Latin and Ruinart's Latin of the Colbert Greek: I am God's wheat, ground by the teeth of wild beasts, so that I may be found pure bread.",
     "Romans 5 to 7: fire and cross, packs of beasts, broken bones; better to die for Jesus Christ than to rule to the ends of the earth; my love has been crucified, and the living water in him says: Come to the Father.",
@@ -787,8 +787,8 @@
           "note": "He does not say who they were."
         },
         {
-          "when": "23 August, no year given",
-          "text": "He names Smyrna as the place he writes from to Rome, on the day before the ninth of the Kalends of September, which is 23 August.",
+          "when": "24 August, no year given",
+          "text": "He names Smyrna as the place he writes from to Rome, on the ninth day before the Kalends of September, which is 24 August.",
           "reference": "Ignatius, Letter to the Romans 10, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 7309-7320; cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 6205"
         }
       ]
