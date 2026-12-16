@@ -7562,3 +7562,20 @@ Next: start the five reviews after the reset on Friday 2026-12-18.
 **What stays open.** The translation's own check is list-based. A modern scholar the horizon definition does not name could survive inside a translation, if the reader echoed the name. The reader is told to drop such names, and the blocking reply check (C) reads the same list. Adding names to `horizon_definition.yaml` is the place to close this further.
 
 **Built in** PR "Horizon guard B: the Facilitator translates the visitor's question". The rigor-comparison session reruns its 15 present-day questions on the fixed engine.
+
+## 2026-12-16 - Fix pass: the twelve open calls (project lead)
+
+**Mark's ruling (2026-12-16), in his words:** "approve all the recommendations". These are the twelve recommendations on the fix-pass open-calls page, from the December full-system review.
+
+1. **Buying tokens: option A.** Sales stay closed. The four pages that invite visitors to buy now say that tokens refill free every 30 days, and the buy lines are removed. Reopening sales is a separate decision, and the expiry, refund and lawyer items come first.
+2. **When the token check faults: option A.** The engine keeps granting the free allowance and pages Mark. The AWS budget block stays as the backstop.
+3. **The What's Next page** is retired to `Archive/`, with a redirect to the home page.
+4. **The older start screen** uses the site's words: "Talk", and "Hear two or three traditions answer together".
+5. **Pilot invitations** send invitees to the landing page.
+6. **Card faces** get one 480 px webp per portrait, made from the existing images. No new art and no paid service.
+7. **The 660 narrated texts over the reading limit: option A.** They are rewritten through the brief engine one era at a time, starting with eras 4, 7, 9 and 10. Each era is recorded once with the approved settings. Mark listens to the first era before the rest go ahead.
+8. **The suspended staging service.** Mark deletes it in the Render dashboard. Then it comes out of `render.yaml` and the README. CI builds the server image on every pull request into `live`, so a broken image is caught before promotion.
+9. **Live watch** checks both Render's own address and the public domain.
+10. **The paging rule `should_page_operator`.** The deep health check gains a read-only count of degraded turns in the last hour, and Live watch pages on it.
+11. **The server image.** Packages are compiled in CI, and the image ships only the compiled packages, without the Library.
+12. **Old remote branches.** Branches whose pull request is merged or closed are deleted. Branches with an open pull request, or with commits that no pull request merged, are kept. The list of deleted names and their last commits goes in `Build/Ministry/Operations/Audits/`.
