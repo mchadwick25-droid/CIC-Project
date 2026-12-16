@@ -56,13 +56,12 @@ reading_card:
   source_says: Origen held there is no true piety without philosophy, and won him by argument and friendship.
     Gregory gave up law, homeland and friends.
   historians_conclude:
-    text: "The editors say the Address 'abounds with faults', yet is sincere and full of thanks. Gregory himself says some of it may be 'puerile or bordering on flattery'."
+    text: "The editors say the Address 'abounds with faults', yet is sincere and thankful. Gregory himself says some of it may be 'puerile or bordering on flattery'."
     confidence: Documented
   contributes: It shows love of the Word kindled through love of a teacher.
-  whose_view: One gifted pupil's praise, at Caesarea, not the ordinary student's experience.
+  whose_view: "One gifted pupil's praise, not the ordinary student's experience."
   open: Nautin disputed its authorship and date. This formation weakened after Origen's rupture.
-  reads_differently_today: 'Little modern-lens risk: a spark and a kindled flame for a sudden love of
-    learning still read plainly.'
+  reads_differently_today: "Little modern-lens risk: a spark and a kindled flame for sudden love of learning still read plainly."
   sources:
     setting: alx.source.gregory-address-to-origen, work field; anf06 editor's introduction, lines 631-632
     source_says: alx.source.gregory-address-to-origen, Address VI, anf06 lines 2985-3025

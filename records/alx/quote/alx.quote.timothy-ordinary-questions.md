@@ -60,7 +60,7 @@ reading_card:
   source_says: A child catechumen who ate the offering is baptized; new mothers and the sick skip the
     Easter fast; no cleric blesses an incestuous marriage.
   historians_conclude:
-    text: "The heading says these are answers from Timothy, bishop of Alexandria. They reply to questions about bishops and clergy. So they give a bishop's rulings, not the voices of lay people."
+    text: "The heading says these are answers from Timothy, bishop of Alexandria, to questions about bishops and clergy."
     confidence: Documented
   contributes: It shows a bishop settling everyday questions of baptism and fasting.
   whose_view: A bishop's rulings from the 380s, not lay voices.

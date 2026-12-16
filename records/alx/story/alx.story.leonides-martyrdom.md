@@ -60,18 +60,17 @@ use_note:
   years: {from: 202, to: 203}
   status: reviewed
 reading_card:
-  setting: Eusebius, writing at Caesarea about a century later, on Origen's boyhood.
+  setting: Eusebius at Caesarea, a century later, on Origen's boyhood.
   source_says: Leonides was jailed under Severus. Origen's mother hid his clothes to stop him seeking
     death, so he wrote urging his father not to waver.
   historians_conclude:
-    text: "Eusebius puts the death of Leonides in the tenth year of Severus. McGiffert, the NPNF editor, reads that as 201 to 202. He says Eusebius's own Chronicle agrees. Only Eusebius tells the household details."
+    text: "Eusebius puts Leonides' death in Severus's tenth year, which the NPNF editor McGiffert reads as 201-202; Eusebius's Chronicle agrees."
     confidence: Widely Accepted
-  contributes: It shows persecution costing a family its father and property.
-  whose_view: Eusebius's narrative, from letters and people who knew Origen; not first-person testimony.
-  open: Eusebius credits Providence with stopping the boy, through his mother, and calls his letter the
-    first sign of his wisdom. The mother is unnamed.
-  reads_differently_today: A teenager's wish to die may sound like a crisis. Here his mother stops it,
-    and the tradition elsewhere condemns rushing on death.
+  contributes: It shows persecution taking a family's father and property.
+  whose_view: Eusebius alone tells the household details, from letters and people who knew Origen, not firsthand.
+  open: "Eusebius credits Providence with stopping the boy and calls his letter the first sign of his wisdom. The mother is unnamed."
+  reads_differently_today: A teenager's wish to die may sound like a crisis; his mother stops it, and
+    the tradition elsewhere condemns rushing on death.
   complicated_by:
   - alx.quote.clement-rash-martyrdom
   - alx.limit.f5-women-own-words

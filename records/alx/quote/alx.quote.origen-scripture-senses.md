@@ -48,17 +48,15 @@ use_note:
   status: reviewed
 reading_card:
   setting: Origen, in the Philocalia's first chapter, the Greek text of On First Principles IV.
-  source_says: Scripture has flesh, soul and spirit. The plain sense builds up simple believers; deeper
-    senses serve the advanced.
+  source_says: "The plain sense builds up simple believers; deeper senses serve the advanced."
   historians_conclude:
-    text: "Origen says that 'as man consists of body, soul, and spirit, so too does Scripture'. The simple are built up by its flesh, the more advanced by its soul, the perfect by its spirit."
+    text: "Origen says that 'as man consists of body, soul, and spirit, so too does Scripture'. The simple are built up by its flesh, the advanced by its soul, the perfect by its spirit."
     confidence: Documented
   contributes: It shows each reader met at the level they can receive.
-  whose_view: Origen's scheme; his systematized method is his own, not every reader's.
+  whose_view: "Origen's scheme: a systematized method of his own, not every reader's."
   open: Allegory was disputed in Egypt. Here Origen also blames Jewish and heretical errors on bare-letter
     reading.
-  reads_differently_today: '''Body, soul and spirit'' is this world''s own three-level reading scheme,
-    echoing 1 Thessalonians 5:23, not the modern ''mind-body-spirit''.'
+  reads_differently_today: "'Body, soul and spirit' is this world's own three-level reading scheme, echoing 1 Thessalonians 5:23, not modern 'mind-body-spirit'."
   complicated_by:
   - alx.contested.allegory-from-within
   sources:

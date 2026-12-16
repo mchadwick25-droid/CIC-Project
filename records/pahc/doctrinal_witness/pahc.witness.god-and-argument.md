@@ -62,7 +62,7 @@ text: >-
   a new prophetic movement spreading among them. But that gathering was about whether to receive a
   movement. It was not about what God is.
 use_note:
-  means: "This world believed in one Creator God, with Justin seeing the Word in every people. It argued most over leadership and over whether Christ truly suffered in the flesh, and also over Marcion and the Easter date, but no gathering decided a question about the nature of God."
+  means: "This world believed in one Creator God, with Justin seeing the Word in every people; it argued most over leadership and over whether Christ truly suffered in the flesh, and also over Marcion and the Easter date, but no gathering decided a question about the nature of God."
   not_for:
     - "a claim that any gathering in this world decided a question about God's nature"
     - "a claim that this world argued over how Christ and the Father are one"

@@ -53,18 +53,16 @@ use_note:
   years: {from: 203, to: 254}
   status: reviewed
 reading_card:
-  setting: Origen, in Book IV of On First Principles, on how to read Scripture.
+  setting: "Origen, On First Principles IV, on how to read Scripture."
   source_says: The Spirit wove in some events that never happened, to make readers search; sunless days
     are one example.
   historians_conclude:
     text: "Origen asks who with understanding would think the first days existed 'without a sun, and moon, and stars'. He says such details point to 'certain mysteries'. The English is from Rufinus's Latin."
     confidence: Documented
   contributes: It shows hard passages taken as a call to read deeper.
-  whose_view: Origen argues against literal readers in his own church; Nepos's churches later opposed
-    allegorists.
+  whose_view: "Origen argues against literal readers in his church; Nepos's churches later opposed allegorists."
   open: He adds that passages true as history far outnumber purely spiritual ones.
-  reads_differently_today: His objection to solar days in Genesis 1 is made against literal readers, not
-    science. He does not call it false; it was written to be read on several levels.
+  reads_differently_today: "Not a scientific objection to Genesis 1's solar days; he does not call it false, but written to be read on several levels."
   complicated_by:
   - alx.contested.allegory-from-within
   - alx.story.arsinoite-conference

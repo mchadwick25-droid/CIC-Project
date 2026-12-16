@@ -53,17 +53,15 @@ use_note:
 reading_card:
   setting: Origen, late in life at Caesarea, answers the pagan Celsus, who called the resurrection a conjurer's
     trick.
-  source_says: Jesus died in public, so he could not slip away like legendary heroes. The disciples' dangerous
-    preaching shows they did not invent the rising.
+  source_says: "Jesus died in public, so he could not slip away like legendary heroes. The disciples' dangerous preaching shows they did not invent the rising."
   historians_conclude:
-    text: "Origen wrote Against Celsus at Ambrose's request, as a reply to Celsus's book A True Discourse. Here he answers one charge by pointing to what the disciples did."
+    text: "Origen wrote Against Celsus at Ambrose's request, replying to Celsus's A True Discourse. He answers one charge from the disciples' conduct."
     confidence: Documented
   contributes: It shows the resurrection defended by public reasoning against an outsider.
   whose_view: Origen's own case, made outside Alexandria. His writings dominate the record, so it is not
     automatically the community's.
-  open: It infers belief from conduct; it is not eyewitness testimony.
-  reads_differently_today: Nobody dies for a story they know they made up. That shows the disciples believed
-    it, not that it happened, and Origen claims no more.
+  open: "It infers belief from conduct, not eyewitness testimony."
+  reads_differently_today: "Nobody dies for a story they made up. That shows they believed it, not that it happened; Origen claims no more."
   sources:
     setting: alx.source.origen-contra-celsum, record body (written in Caesarea, c. 248); Contra Celsum
       II.55-56, anf04 lines 41560-41593

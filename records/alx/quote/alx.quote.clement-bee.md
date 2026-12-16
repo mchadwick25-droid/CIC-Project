@@ -45,17 +45,15 @@ use_note:
   years: {from: 180, to: 215}
   status: reviewed
 reading_card:
-  setting: Clement opens his Stromateis, notes kept against forgetting, by recalling his teachers.
-  source_says: He gives his teachers' lands, not their names - Greece, Magna Graecia, Syria, Egypt and
-    the East. The last, found hidden in Egypt, gave him rest; such men kept the apostles' tradition.
+  setting: "Clement opens his Stromateis, notes kept against forgetting, recalling his teachers."
+  source_says: "He gives teachers' lands, not names: Greece, Magna Graecia, Syria, Egypt, the East. The last, found hidden in Egypt, gave him rest. Such men kept the apostles' tradition."
   historians_conclude:
-    text: "Clement does not name this teacher here. Eusebius notes that in another book Clement names Pantaenus as his teacher. He says 'it seems to me' Clement means the same man here, and the editor says 'Most likely Pantænus'. Clement's words here do not describe a school."
+    text: "Eusebius says Clement names Pantaenus as his teacher elsewhere and, 'it seems to me', means him here; the editor says 'Most likely Pantænus'."
     confidence: Widely Accepted
-  contributes: 'It shows the teacher''s authority from inside: wide learning planted in hearers.'
-  whose_view: Clement's personal tribute, written for the educated; most believers do not appear.
+  contributes: 'It shows teacherly authority from inside: wide learning planted in hearers.'
+  whose_view: "Clement's personal tribute for the educated; most believers do not appear."
   open: Clement never describes a formal school headed by this teacher or himself.
-  reads_differently_today: '''Sicilian bee'' is high praise: a bee gathers from many flowers, an old image
-    for wide reading made one''s own. It is not a belittling nickname.'
+  reads_differently_today: "'Sicilian bee' is high praise: a bee gathers from many flowers, an old image for wide reading made one's own."
   complicated_by:
   - alx.contested.didaskaleion-institution
   sources:

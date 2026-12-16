@@ -61,16 +61,14 @@ use_note:
   status: reviewed
 reading_card:
   setting: Clement, in his treatise on the rich man, on the gospel's call to sell all.
-  source_says: Selling all means casting out the soul's passions, not wealth. Wealth is a tool, good or
-    bad by the user's choice.
+  source_says: "Selling all means casting out the soul's passions, not wealth. Wealth is a tool, good or bad as used."
   historians_conclude:
-    text: "Clement says a rich man should hold his goods as God's gifts, 'more for the sake of the brethren than his own'. He adds that wealth is a tool, good or bad by how it is used."
+    text: "Clement says a rich man should hold his goods as God's gifts, 'more for the sake of the brethren than his own'."
     confidence: Documented
   contributes: It shows money held as a gift for others, part of the soul's change.
   whose_view: One teacher addressing the wealthy, not a record of ordinary Christians' money.
   open: He also warns the rich that trusting they are saved does not save them.
-  reads_differently_today: '''Poor in spirit'' is the Beatitude''s phrase for an inner posture, not lack
-    of money. So a rich person can be poor in spirit.'
+  reads_differently_today: "'Poor in spirit' is the Beatitude's phrase for an inner posture, not lack of money; a rich person can be poor in spirit."
   complicated_by:
   - alx.limit.faith-alone-later-frame
   - alx.quote.couches-and-trenchers-and-bowls

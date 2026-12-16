@@ -53,13 +53,11 @@ use_note:
   years: {from: 296, to: 373}
   status: reviewed
 reading_card:
-  setting: Athanasius, in On the Incarnation of the Word. Its editor dates it in or shortly before 318
-    and says the exact year is uncertain.
+  setting: "Athanasius, in On the Incarnation of the Word, dated by its editor in or shortly before 318, exact year uncertain."
   source_says: Martyrs and believers now scorn death. As daylight shows the sun has risen, this shows
     Christ has conquered death.
   historians_conclude:
-    text: Athanasius argues from what can be seen. Death is now scorned, so Christ has beaten it. He ties
-      this victory to the Cross and to the resurrection of Christ's body.
+    text: "Athanasius argues from what can be seen. He ties this victory to the Cross and to Christ's bodily resurrection."
     confidence: Documented
   contributes: It shows resurrection as death itself losing its strength.
   whose_view: Athanasius's own argument; his doctrinal voice may not show ordinary believers' formation.

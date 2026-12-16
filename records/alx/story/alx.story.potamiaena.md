@@ -68,7 +68,7 @@ reading_card:
   source_says: 'In his own voice Eusebius says she died by fire with her mother Marcella. ''They say''
     the rest: the judge''s threats, the pitch, and Basilides.'
   historians_conclude:
-    text: "In his own voice Eusebius says only that she died by fire with her mother Marcella. The rest he gives as 'they say'. Palladius tells her story differently, and the editor says he cannot judge which details are true."
+    text: "Palladius tells her story differently, and the editor says he cannot judge which details are true."
     confidence: Documented
   contributes: It shows witness that moved the soldier who led her to death.
   whose_view: Remembered by others, not in her words; one of few named women here.

@@ -63,10 +63,10 @@ use_note:
   years: {from: 180, to: 215}
   status: reviewed
 reading_card:
-  setting: Clement ends his treatise on the rich man with a story handed down about the apostle John.
+  setting: "Clement ends his treatise on the rich man with a story about the apostle John."
   source_says: He tells it so the truly repentant may trust in hope of salvation.
   historians_conclude:
-    text: "Clement says it is 'not a tale but a narrative', 'handed down and committed to the custody of memory'. He names no earlier witness. His editor notes that some give the city as Smyrna."
+    text: "Clement says it is 'not a tale but a narrative', 'handed down and committed to the custody of memory'."
     confidence: Documented
   contributes: It shows that one who fell could return, at real cost to those who restored him.
   whose_view: Clement vouches for a received tradition set near Ephesus; the earlier chain is lost.

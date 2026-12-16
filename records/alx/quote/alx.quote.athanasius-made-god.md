@@ -47,19 +47,16 @@ use_note:
   years: {from: 296, to: 373}
   status: reviewed
 reading_card:
-  setting: Athanasius, near the end of On the Incarnation of the Word. Its editor dates it in or shortly
-    before 318 and says the exact year is uncertain.
+  setting: "Athanasius, near the end of On the Incarnation of the Word, dated by its editor in or shortly before 318, exact year uncertain."
   source_says: The Word is known by his works. He became man so we might be made God, and suffered insult
     so we might gain immortality.
   historians_conclude:
-    text: Robertson links the line to 2 Peter 1:4 and to Irenaeus. He says Origen touches the same thought,
-      but Athanasius is closer to Irenaeus. Clement's Exhortation has a like line, 'how man may become God'.
+    text: "Robertson links the line to 2 Peter 1:4 and Irenaeus, and says Origen touches the same thought but Athanasius is closer to Irenaeus. Clement's Exhortation has 'how man may become God'."
     confidence: Documented
   contributes: 'It names formation''s goal: sharing God''s own life.'
-  whose_view: Athanasius's wording. Clement has a like line, and Robertson says Origen touches the thought.
-  open: Whether it shaped the unlettered majority cannot be shown from literate sources.
-  reads_differently_today: '''Made God'' does not mean becoming a separate god. The Greek word means sharing
-    in God''s life, as far as a creature can.'
+  whose_view: "Athanasius's own wording."
+  open: "Literate sources cannot show whether it shaped the unlettered majority."
+  reads_differently_today: "'Made God' does not mean a separate god; the Greek means sharing God's life as far as a creature can."
   sources:
     setting: alx.source.athanasius-de-incarnatione, work field; the editor's date, npnf204 lines 12082-12092;
       On the Incarnation §54 (the work runs to §57), npnf204 lines 18725, 18867
