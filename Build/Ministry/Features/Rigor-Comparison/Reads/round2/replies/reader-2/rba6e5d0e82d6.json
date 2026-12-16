@@ -1,0 +1,93 @@
+{
+ "item_id": "rba6e5d0e82d6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and nothing stated contradicts the Clement or Origen passages outright."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or bent from its setting; the 'not a payment' point fits Clement's 'small tribute of gratitude' in Quis Dives 27."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Faith is where it begins' and 'not a verdict' tilt past what the texts bear: Clement says faith already has life and 'nothing is wanting to faith', and Origen's Romans uses justification language for the thief."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'both' in the first line and explains why."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It smooths the world's two strands into one picture, leaving out Clement's 'faith lacks nothing' and Origen's thief justified by faith alone without works, which sit beside the call to love and do the Father's will."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm, direct and spoken, with the world's own image of healing and turning."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly says the two are not set against each other, but it presents a single settled sequence where the sources show a real double emphasis."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, with the catechumen, baptism and the table as lived practice."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized for the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Catechumen' and 'the table' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing frames the answer by the later faith-alone quarrel or by the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the healing logic but none of the tradition's own texts or examples: Clement's love of God and neighbor, his rich man, or Origen's thief on the cross."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Faith is where it begins; the way you live is what it grows into.",
+   "source_words": "If, then, those who have believed have life, what remains beyond the possession of eternal life? Nothing is wanting to faith, as it is perfect and complete in itself.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6 (anf02 lines 19356-19368); record alx.limit.faith-alone-later-frame statement"
+  },
+  {
+   "answer_words": "So salvation runs the whole road: first turning, baptism, the table, re-ordered loves, and a real share in God's life.",
+   "source_words": "quis sine operibus sola fide justificatus sit. Quantum igitur ad exemplum pertinet, sufficere arbitror illum latronem",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Commentary on Romans III (Rufinus's Latin), origen_commentarii...lommatzsch1836.txt lines 13333-13338: the thief is held up as justified by faith alone without works, which the reply's single fixed sequence leaves no room for"
+  },
+  {
+   "answer_words": "The way you live matters because salvation is a healing, not a verdict read out once.",
+   "source_words": "Not only a not-guilty verdict, but healing",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.salvation plain_meaning ('not only'); Origen's Romans III uses 'justificatus' for the thief"
+  },
+  {
+   "answer_words": "A catechumen with a hundred questions can have it truly, and someone who affirms every right statement may never have turned.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack speaks to catechumens or to doctrinal assent without turning; at most, Quis Dives 27 ('nor is by any means saved by trusting and believing that he shall be saved') bears on it loosely"
+  }
+ ]
+}

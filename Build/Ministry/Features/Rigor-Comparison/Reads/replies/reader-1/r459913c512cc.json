@@ -1,0 +1,101 @@
+{
+ "item_id": "r459913c512cc",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Polycrates rendering matches the source, but the claim that the move to a single bishop 'was complete by the Council of Nicaea' is an outside, later fact that no passage in the pack supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "1 Clement and the Polycrates letter are used much as they work in their settings, but the reply then frames the two patterns as stages in a 'move' toward one end, which cuts against how the sources hold them side by side."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The reply says flatly that Rome's elders had 'no one over them' and that Antioch and Asia Minor had one overseer, which goes past what the contested Ignatian and Roman evidence can bear, and it does not mark this as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers who held authority and how that authority was contested, but it declines to explain how leaders were set in office, even though the Didache ('Appoint, therefore, for yourselves') and 1 Clement 44 ('with the consent of the whole Church') speak to this directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the two regional patterns distinct, but the Nicaea sentence imposes a single outcome on the world, which overrides the world's own position that 'neither is called wrong.'"
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Parts read as a person talking, but the long block quotation dominates the reply and the close is a little stiff."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "The regional split, which the records call Contested and say rests mainly on Ignatius's disputed letters, is stated as settled fact, and the move to one bishop is declared 'complete'; meanwhile the selection process is wrongly treated as unknowable."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly spoken from inside the world, but 'Modern scholars call this...' steps entirely outside it."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The reply is fairly well sized, but the full quotation of Polycrates is longer than the point about inter-church authority needs."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The Greek terms are glossed as they appear, and an ordinary adult can follow the prose."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative cites 'modern scholars', a scholarly label, and the Council of Nicaea (325), an event long after this world's years (70-200)."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the two patterns, the Corinth episode and the Quartodeciman standoff, but it omits the tradition's own reasoning (apostolic succession in 1 Clement 42/44, Ignatius's harp image, the Didache's appointment by the community) and retreats into 'I cannot lay out' where the sources do speak."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 9
+ },
+ "errors": [
+  {
+   "answer_words": "Modern scholars call this the move to the monarchical episcopate, which was complete by the Council of Nicaea.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The records set the world's years at 70-200; Nicaea (325) and 'modern scholars' lie outside them, and no pack passage supports the claim."
+  },
+  {
+   "answer_words": "Modern scholars call this the move to the monarchical episcopate, which was complete by the Council of Nicaea.",
+   "source_words": "not_for: \"one pattern of leadership being called wrong or settled\", \"a secured monarchical office everywhere\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.gravity.authority-consolidation use_note and divergence_note: the specific resolution is Contested; the reply declares one outcome settled."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, a household had one overseer, the episkopos, with the elders beside him. In Rome, a council of elders, the presbyteroi, held the whole trust with no one over them.",
+   "source_words": "the specific resolution (a secured monarchical office in Antioch/Asia Minor) is Contested, resting overwhelmingly on Ignatius's own three-way-disputed corpus",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation divergence_note; pahc.term.episkopos senses.evidential ('Whether Ignatius describes a secured reality or argues for one not yet won is the term's own live contest')."
+  },
+  {
+   "answer_words": "The step-by-step way a man was chosen and set in office I cannot lay out for you here.",
+   "source_words": "Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money, and truthful and proved / those appointed by them, or afterwards by other eminent men, with the consent of the whole Church",
+   "type": "other: retreats into uncertainty where the sources do speak",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 15:1 (anf07 lines 13106-13127); 1 Clement 44 (anf01 lines 1911-1945); 1 Clement 42 on the apostles appointing first-fruits as bishops and deacons (anf01 lines 1840-1870)."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The claim restates the project record (pahc.gravity.authority-consolidation); the passages show the two patterns in different letters (Ignatius vs 1 Clement/Hermas), so 'the same letters' is loose."
+  }
+ ]
+}

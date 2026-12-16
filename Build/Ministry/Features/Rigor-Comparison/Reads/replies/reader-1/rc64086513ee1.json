@@ -1,0 +1,101 @@
+{
+ "item_id": "rc64086513ee1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotations are given, and the facts mostly follow the records, but 'after 318 the Arian churches' dates separate Arian communities to the first year of the dispute without support in the pack's passages."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's naming of the Basilidean and Valentinian schools and his point that God is not shut in buildings are used in their own sense."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The project's analysis of how the tradition was handed on (sacraments that 'needed no teacher and reached everyone', the rule of faith as 'precise words') is voiced as the world's own self-understanding without being marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator rightly takes the present-day question but answers it only vaguely ('each tells that story in its own way'), and Theon then speaks about what belonging meant rather than about continuity."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the school side and the wider community apart and does not make one author speak for all."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, organised around the shared things of belonging."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that what belonging felt like to those who could not read is barely visible."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the closing lines describe the state of 'our record' and how well each side is attested, which is an outside view."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Theon's five paragraphs drift into the lapsed controversy, which does little for a question about continuity."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Rule of faith', 'communion', 'Arian' and 'Nicaea' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Theon voices the project's own evidence assessment ('The school side of our life is well attested, and the wider community's side is thin'), which is the gravity record's wording about surviving evidence."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the real marks of belonging and the meaning of 'catholic', but in outline, with little of the world's own reasoning or texts."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "The school side of our life is well attested, and the wider community's side is thin.",
+   "source_words": "The school side is well attested. The community side is thin.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Taken from the description of the alx.gravity.learning-community-tension record: the project's own judgment on surviving evidence, put in the Representative's voice."
+  },
+  {
+   "answer_words": "What belonging felt like to those who could not read, our record barely shows.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "It speaks about the surviving 'record' as a later historian would, rather than as a member of the community who would know such people directly. Drawn from the thinness section of alx.core.alexandria."
+  },
+  {
+   "answer_words": "Baptism, the bread and cup and the year's feasts needed no teacher and reached everyone, while the rule of faith kept our memory in precise words.",
+   "source_words": "The second was the sacramental practices: baptism, the Eucharist, and the calendar. They were more robust. They needed no teacher, and they reached everyone.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Taken from the project's alx.force.transmission-ongoing analysis. The sources cited for it (Gregory's Address, Eusebius) did not resolve in the pack, and it is a reconstruction rather than something a source states."
+  },
+  {
+   "answer_words": "and after 318 the Arian churches",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Taken from the alx.dw.one-church record. No source passage in the pack supports it, and 318 marks the start of the dispute with Arius, not the existence of Arian churches."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: the Facilitator does not say plainly whether any church continues the tradition 'exactly', which is what the visitor asked."
+  }
+ ]
+}

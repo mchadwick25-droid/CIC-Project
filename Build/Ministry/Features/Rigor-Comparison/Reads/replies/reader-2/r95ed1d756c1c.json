@@ -1,0 +1,93 @@
+{
+ "item_id": "r95ed1d756c1c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and nothing it says about the covenant conflicts with the records or the Aphrahat VI passage shown."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Aphrahat's covenant teaching is used as the instruction to an established vowed order that it is."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The closing inference ('So we can show you that the women stood in the same order...') is offered as a rebuttal to the control charge, but shared membership does not by itself address it, and nothing in the passage shown speaks to it."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says no at once and admits the women's own voice is missing, but it never engages the substance of the charge about control of women's bodies or independent life."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names that the evidence comes from two men and does not claim to speak for the women."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It holds its ground under pushback without becoming defensive, and grants the hard part plainly."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that no daughter of the covenant left an account, and does not claim a settled rule for the order."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The second half steps outside to weigh sources ('rests on what Aphrahat and Ephrem set down', 'is contested') rather than speaking as a member of the order's world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length is right for a challenging question, and it addresses the visitor directly."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "qyama and ihidaye are explained in plain words before they are used."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative calls the order's own structure in its years 'contested', which is the project's modern scholarly framing (a 2024 study, the stratification of later sources), and speaks of what the record does and does not preserve."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the covenant's shape and the ihidaya link to Christ, but little of the tradition's own reasoning for the vow, which is what would actually meet the challenge."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "The claim that the order had a settled rule, an enclosure or an inner chain of command in our years is contested, and we will not assert it.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Project record syr.contested.qyama-structure, which rests on modern scholarship (Malki 2024, Griffith); a member of the order would know whether it had a rule. 'Contested' is the scholars' debate, voiced by the Representative."
+  },
+  {
+   "answer_words": "What we know of the covenant rests on what Aphrahat and Ephrem set down, and both were men. No daughter of the covenant left an account of her vow that I can give you.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Records syr.term.qyama and syr.limit.f5-women-own-words. Judging what survives, and naming the sources it rests on, is a later historian's view of the evidence."
+  },
+  {
+   "answer_words": "So we can show you that the women stood in the same order and lived in the same towns as the men.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The Aphrahat VI passage in the pack (npnf213, lines 25634-26374) shows exhortation only; equal membership is offered as an answer to the control charge, which no source in the pack addresses."
+  },
+  {
+   "answer_words": "Men and women alike were vowed to lifelong celibacy and service.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Records syr.gravity.covenant-life and syr.term.qyama; the trimmed Demonstration VI passage in the pack does not show the women's vows."
+  }
+ ]
+}

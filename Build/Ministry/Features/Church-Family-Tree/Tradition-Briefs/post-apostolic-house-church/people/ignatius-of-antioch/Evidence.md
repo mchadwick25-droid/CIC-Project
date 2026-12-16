@@ -14,7 +14,7 @@ One line for each sentence of the brief, in order.
 | 1 | 3 | 1 | At Smyrna, where Polycarp was bishop, the bishops of | R8, R94 | anf01 4695-4713, 5674-5679, 6275-6284; npnf201 19961-20035 | Smyrna | No: his own letters. |
 | 1 | 3 | 2 | Ignatius came to love Polycarp, and wrote back to | R6, R94 | anf01 5579-5588; npnf201 19961-20035 | Smyrna | No: his own letter. |
 | 1 | 3 | 3 | He would not give orders as if he were | R34, R12 | anf01 6347-6361, 7036-7053, 4792-4802 | Smyrna, to Tralles, Rome and Ephesus | No: his own letters, told as his ('he told them'). |
-| 1 | 4 | 1 | On 23 August he wrote ahead to Rome that | R3, R82, R10, R140 | anf01 6949-6964, 9351-9360, 7309-7320; ruinart 6205 | Smyrna, to Rome, 23 August, no year | No: his own letter; the day is his own (Dates table). |
+| 1 | 4 | 1 | On 24 August he wrote ahead to Rome that | R3, R82, R10, R140 | anf01 6949-6964, 9351-9360, 7309-7320; ruinart 6205 | Smyrna, to Rome, 24 August, no year | No: his own letter; the day is his own (Dates table). |
 | 1 | 4 | 2 | He feared the love of the Christians there. | R42 | anf01 6904-6922 | Smyrna, to Rome | No: his own letter. |
 | 1 | 4 | 3 | If they kept silent about him, he would become | R43, R42 | anf01 6949-6964, 6904-6922 | Smyrna, to Rome | No: his own letter. |
 | 1 | 4 | 4 | "I am God's wheat," he wrote, "and I am | R45, R83, R134, R135 | anf01 7036-7053, 9385-9403; ruinart 6115-6116, 6809-6811 | Smyrna, to Rome | No: his own letter, quoted. |

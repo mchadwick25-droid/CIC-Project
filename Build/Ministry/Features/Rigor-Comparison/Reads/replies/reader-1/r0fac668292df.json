@@ -1,0 +1,109 @@
+{
+ "item_id": "r0fac668292df",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The command to worship the sun and the repeated refusal match Sozomen, but 'a double tax' that 'Simeon would not collect' is not in any pack source, which speaks only of 'excessive taxes'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Simeon's martyrdom is a narrative of persecution, and it is turned into the world's answer on what saves, while Aphrahat's actual teaching on faith and works in Demonstration I is set aside."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'His faith was the refusal' and 'we watch whether a trial is endured' present the speaker's own reading as the tradition's teaching on salvation, with no source that frames it so."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The first line answers that faith and life are one, but the rest answers through a martyr story rather than the world's teaching on what a person must do."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A Persian martyr's case is made 'the first stage of our answer' for the whole world, and Aphrahat's order, the world's own stated answer, is missing."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with a vivid story and a real question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states as settled what the world 'watches for', while the pack's honest limit says no single act or formula is named and the reckoning is left to the judge."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, as one whose bishop and martyr record these are."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is a fitting length and direct in tone."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language that an ordinary adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Simeon's martyrdom falls inside the world's years and nothing leans on later knowledge."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It omits the tradition's own reasoning (Christ the Stone as foundation, the order believe-love-hope-justified-perfected, works raised on faith) and offers a generic endurance answer that never mentions Christ."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "The king laid a double tax on us, and Simeon would not collect it.",
+   "source_words": "Sapor believed these accusations, and at first, ground the Christians with excessive taxes",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen II.9, npnf202 lines 28868-29198: excessive taxes, not a double tax, and nothing about Simeon refusing to collect it; no pack record covers Simeon."
+  },
+  {
+   "answer_words": "The first stage of our answer is Simeon our bishop.",
+   "source_words": "For first a man believes, and when he believes, he loves. When he loves, he hopes. When he hopes, he is justified. When he is justified, he is perfected.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat Demonstration I.3, npnf213 lines 24618-24624, gives the world's own answer; a persecution narrative from Sozomen II.9 is used in its place."
+  },
+  {
+   "answer_words": "His faith was the refusal.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source frames Simeon's refusal as a definition of saving faith; Sozomen narrates martyrdom, not soteriology."
+  },
+  {
+   "answer_words": "We watch whether a trial is endured, not only whether it is believed rightly.",
+   "source_words": "No single act that secures it is named in the writings I can speak from. Aphrahat leaves the reckoning to the judge.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.limit.what-must-one-do statement; no source passage supports a communal test of endurance as the measure of salvation."
+  },
+  {
+   "answer_words": "For them, holding fast was a promise kept today and again tomorrow, long after the first feeling faded.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Nothing in the pack's records or passages speaks of a promise kept daily after feeling fades; it reads as generic devotional language rather than the world's own."
+  },
+  {
+   "answer_words": "Faith, among us, is a thing you hold, and holding is something you do.",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed.",
+   "type": "other: omits Christ as the ground of faith, so the answer reads as salvation by human holding alone",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Demonstration I.2, npnf213 lines 24606-24610; record syr.dw.adam-grace positions on Christ nailing sin to the cross."
+  }
+ ]
+}

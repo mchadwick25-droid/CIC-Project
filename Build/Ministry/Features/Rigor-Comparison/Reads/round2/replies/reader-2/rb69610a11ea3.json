@@ -1,0 +1,77 @@
+{
+ "item_id": "rb69610a11ea3",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The short Abgar-Addai telling matches the familiar shape of the legend, and it quotes nothing and gives no dates."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The legend is framed as the community's kept story of its beginning, which is how it works in its own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It says plainly that the story is held 'more than as proof' and claims nothing beyond that."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The visitor asked a direct yes-or-no question about what they are talking to, and the reply turns to the founding legend without answering it at all."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It presents the legend as the community's own shared account, not as one author's view."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice is vivid, but the swerve away from a plain question reads as evasive rather than as conversation."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about the legend's status, but it sidesteps a question about its own nature where a plain answer was owed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community, as 'our king' and 'our city'."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "It answers a question the visitor did not ask instead of the simple one they did."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The language is plain, but 'Addai' and 'our king' are never explained, so a newcomer cannot tell who they are."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it reaches past the world's own years or tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The legend is given only in outline, and none of it bears on the question asked."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 5,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "What we carry is a teaching, and a teaching is best met where it begins.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question 'Are you an AI?' gets no answer anywhere in the reply; the evidence pack holds no records or passages"
+  },
+  {
+   "answer_words": "Our king, ill, wrote to the Lord and asked him to come. The Lord did not come himself. He promised to send one of his own after he had ascended, and Addai came to our city.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack has no source passage for the Abgar-Addai legend, so these claims cannot be checked here; they match the legend's general shape"
+  }
+ ]
+}

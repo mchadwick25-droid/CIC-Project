@@ -1,0 +1,77 @@
+{
+ "item_id": "rba5c00373e49",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Each named fact matches the known sources: Justin's 'as long as time permits' followed by the president's exhortation (1 Apology 67), 1 Clement read at Corinth, and Ignatius's letters collected on request (Polycarp, Philippians 13). None is misquoted, though most are outside this pack."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Justin's Sunday account and the circulation of church letters are used as they work in their own settings."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We do not keep one closed bundle of writings' is fair as a description, but placing church letters beside scripture 'at our table' without naming the prophets, the core of what was read, slightly misweights what the sources show."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It states both the approach (aloud, together) and the purpose (to be changed) in the first sentence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It omits the writings of the prophets, which Justin names first among the readings, and Rome's practice under Justin is voiced as 'we' without much marking."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member describing her own gathering, with concrete detail."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Nothing contested is presented as settled; it attributes Rome's practice to Justin."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside: letters 'come to us because someone asked for them and someone copied them'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'the one presiding' and 'the Way of Life' are clear in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "All the references fall within the window, and no later canon or body is named."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a real practice and purpose but leaves out what was read (the prophets and the apostles' memoirs) and how it was read for Christ, which is the tradition's own reasoning about its texts."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "And we do not keep one closed bundle of writings. A letter from another church is read out at our table too",
+   "source_words": "We assemble to read our sacred writings",
+   "type": "other: omission that skews what was read (the prophets are not mentioned)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Tertullian Apology 39 (anf03 lines 3865-3988) speaks of 'sacred writings'; Justin 1 Apology 67 (outside the pack) names 'the memoirs of the apostles or the writings of the prophets'. The reply presents church letters as the example of what is read and never names the scriptures of the prophets."
+  },
+  {
+   "answer_words": "A letter from another church is read out at our table too, sometimes again and again.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage shows letters read 'at our table'. The repeated public reading of 1 Clement at Corinth is attested by Dionysius of Corinth (in Eusebius, outside the pack) for one church; 'our table' generalises it and ties it to the meal."
+  }
+ ]
+}

@@ -336,10 +336,10 @@ describe('Conversation - facilitator turns', () => {
   it("shows the Facilitator's pause with the reason beneath it and keeps the room open for another message", () => {
     const turns: ConversationTurn[] = [
       { speaker: 'participant', text: 'May I go on?' },
-      { speaker: 'facilitator', kind: 'limit', text: 'This sitting has reached its limit for now.', note: 'Your tokens have run out. Add more to carry on.' },
+      { speaker: 'facilitator', kind: 'limit', text: 'This sitting has reached its limit for now.', note: 'Your tokens have run out. Free tokens refill every 30 days.' },
     ];
     const { container, queryByText } = render(<Conversation {...baseProps} turns={turns} />);
-    expect(container.querySelector('.turn__note')?.textContent).toBe('Your tokens have run out. Add more to carry on.');
+    expect(container.querySelector('.turn__note')?.textContent).toBe('Your tokens have run out. Free tokens refill every 30 days.');
     expect(container.querySelector('textarea')).not.toBeDisabled();
     expect(queryByText('Meet another tradition')).toBeNull();
   });
@@ -371,5 +371,18 @@ describe('Conversation - turn feedback', () => {
       fireEvent.click(container.querySelector('.turn--voice .turn-feedback__like') as HTMLElement);
     });
     expect(JSON.parse(fetchMock.mock.calls[0][1].body).turn_index).toBe(1);
+  });
+});
+
+describe('Conversation - landmarks', () => {
+  it('has exactly one main and one h1, also with the About panel open', () => {
+    const { container } = render(<Conversation {...baseProps} turns={asked} />);
+    expect(container.querySelectorAll('main')).toHaveLength(1);
+    expect(container.querySelectorAll('h1')).toHaveLength(1);
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Conversation with Vera');
+    fireEvent.click(screen.getByRole('button', { name: 'More' }));
+    fireEvent.click(screen.getByRole('menuitem', { name: 'About Vera' }));
+    expect(container.querySelectorAll('main')).toHaveLength(1);
+    expect(container.querySelectorAll('h1')).toHaveLength(1);
   });
 });

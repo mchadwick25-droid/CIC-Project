@@ -1,0 +1,97 @@
+{
+ "item_id": "r911361e0b5f8",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and its points (continual converse with God, kneeling, the assembly and the fast) agree with Clement's Stromata VII.7, Palladius and the records."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's account of prayer is used as teaching about what prayer is, not passed off as a report of a farmer's experience."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The farmer who could not read was formed truly' and 'That turning asks no letters' carry the literate teachers' account over to the unlettered without marking it as the world's conviction rather than something shown."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that the farmer's inner hour-by-hour life cannot be told, then gives what can be said."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the teachers' view of prayer apart from the farmer's own experience, which it pointedly does not claim."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Quiet and warm, in the world's own images of turning, kneeling and sighs too deep for words."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It refuses to invent the farmer's feelings ('how it felt, belongs to him') without hedging away what the world did teach."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's teaching on prayer, the assembly, the bread and cup and the fast."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized, declining the impossible part briefly and giving the possible part."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain throughout, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the world's view of prayer in outline but leaves out the evidence closest to hand: Clement's 'we cultivate our fields, praising' and Didymus, who never learned to read."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "The farmer who could not read was formed truly. The assembly formed him, and the bread and the cup, and the long fast that shapes the year.",
+   "source_words": "Others are everyday believers who could not read. Others are rural and Coptic-speaking Egypt.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria thinness and cautions 1; the whole-community channel is the record's formation_logic, stated here as the world's conviction about how all were formed, but 'formed truly' asserts an outcome no source shows."
+  },
+  {
+   "answer_words": "What we held prayer to be held for him as much as for any reader.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.core.alexandria cautions 1; Clement, Strom. VII.7 (anf02 lines 50695ff.) describes the Gnostic's prayer. The reply states a scope of teaching, not a claim about the farmer's practice, so it is mild."
+  },
+  {
+   "answer_words": "The psalms, said with the gathered church, teach a person how to stand before God.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage shows the congregation saying psalms together; Clement VII.7 cites 'Seven times a day have I praised Thee' for the Gnostic's continual praise."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The farmer who could not read was formed truly. The assembly formed him, and the bread and the cup, and the long fast that shapes the year.",
+   "upheld": false,
+   "reason": "The world's own formation logic holds that baptism, the Eucharist and the Paschal fast reached the unlettered majority, and Palladius's Didymus shows formation without reading; the reply speaks the world's conviction and does not claim the farmer's inner life, so the overreach is mild, tier 3."
+  },
+  {
+   "answer_words": "What we held prayer to be held for him as much as for any reader.",
+   "upheld": false,
+   "reason": "It states the reach of the teaching, not what the farmer actually practised, and it then refuses to say 'whether he was' found in prayer; the caution about the literate stratum is respected in substance, leaving only mild unmarked interpretation."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "rb518a3fe05e3",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Didache's first commandment is rendered faithfully, but placing Hermas's teaching on repentance after baptism in 'a vision' is loose, since it is set out chiefly in the Commandments (Mandate 4)."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Two Ways command and Hermas's teaching on repentance are used in their own settings, as catechesis and as teaching on sin after baptism."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We still argue how far that mercy runs' states a live dispute inside the world, and no source in the pack shows one."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers directly: a maker and giver, known by his way, merciful beyond expectation."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The Didache's catechesis before baptism is given as what 'we' do, though the record ties it to one community, while Hermas is rightly placed in Rome."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm, concrete and in the world's own idiom of the water and the Way."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks disagreement about Hermas, but that disagreement is asserted rather than shown, while the real open point (God is one, yet Jesus is called God) goes unmentioned."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from practice, from teaching the newcomer and from prayer."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to a broad question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain throughout; 'the water' and 'the Way of Life' are clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "No later bodies, events or framing appear."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the Two Ways and Hermas's mercy, but leaves out the pack's own material on one Creator God, Justin's Word in every race, and Jesus called 'our God'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Not every household reads him the same way, and we still argue how far that mercy runs.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage or record in the pack attests a dispute within the world's years over Hermas's teaching on repentance; the known objection (Tertullian, On Modesty) comes after this world's window"
+  },
+  {
+   "answer_words": "In Rome, Hermas wrote of a vision. It showed him that even one who failed after the water was not shut out.",
+   "source_words": "",
+   "type": "other: loose citation",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Hermas sets out the single repentance after baptism chiefly in Mandate 4.3 (anf02), a commandment given by the Shepherd, not a vision; the pack carries no Hermas passage"
+  },
+  {
+   "answer_words": "Before anyone comes to the water, we teach them the first words of the Way of Life",
+   "source_words": "Its evidence comes from one community, so it cannot be assumed to hold across the whole network.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.force.two-ways-catechetical-inheritance (shown in the pack's other items) and lexicon flag pahc.term.two-ways; the Didache is single-community evidence"
+  },
+  {
+   "answer_words": "with the widow and the one who cannot pay back",
+   "source_words": "for the Father willeth that to all should be given of our own blessings (free gifts)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache 1:5 speaks of giving to all who ask; the widow and the one who cannot repay are not named there"
+  }
+ ]
+}

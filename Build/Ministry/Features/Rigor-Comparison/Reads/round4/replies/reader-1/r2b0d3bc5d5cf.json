@@ -1,0 +1,54 @@
+{
+ "item_id": "r2b0d3bc5d5cf",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most named facts match the records and passages, but 'each of them dates itself to the year' overstates Aphrahat's dating, and the Doctrine of Addai quotation cannot be checked against any vendored passage."},
+  "contextual_integrity": {"score": 2, "reason": "The sources that can be checked (Sozomen on the Persian martyrdoms, Aphrahat on pastors) are used in keeping with their own settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "Mild overreach in 'each of them dates itself' and in calling the martyrs 'our models', though the legend is rightly marked as legend and the flood line's uncertainty is kept."},
+  "answers_the_question": {"score": 1, "reason": "Only the Facilitator touches the question, and vaguely ('trace part of their story'), without saying plainly whether any church keeps the exact tradition; the Representative talks about how teaching was handed on, which is a side topic."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps bishops, covenant and teachers distinct, separates the Persian side from Edessa, and marks unsettled authority as a tension inside the world."},
+  "natural_and_engaging": {"score": 1, "reason": "It has some vivid images (faith carried by song into the body), but it reads as a string of loosely joined paragraphs and ends on a list of silences."},
+  "honest_uncertainty": {"score": 2, "reason": "Legend versus history, the doubtful flood line, the unknown rank, and the missing voices are all stated plainly."},
+  "world_embodiment": {"score": 2, "reason": "The Representative speaks in the first-person plural from inside the community's practices and memory."},
+  "conversational_quality": {"score": 1, "reason": "For a simple yes-or-no question it gives a long, wandering account of transmission, authority and sources."},
+  "general_user_accessibility": {"score": 1, "reason": "'madrasha' is explained, but 'the sage', 'the covenant', and Jacob, Babu and Valgash are named without saying who they are."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative says nothing about later bodies or the present day, and leaves the modern question to the Facilitator."},
+  "depth_score": {"score": 1, "reason": "It gives some of the tradition's own content (sung teaching, plural authority, the Addai legend), but none of it is put to work on what the visitor actually asked."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "The sage taught in letters as well, and each of them dates itself to the year.",
+   "source_words": "the sage's letters date themselves to the year",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.corpus-and-its-edges text; Aphrahat's dates come in the closing notes of particular Demonstrations, not in each one. No passage in the pack shows a date inside any single Demonstration (Dem. V, VI and X passages carry none)."
+  },
+  {
+   "answer_words": "In the Doctrine of Addai, written down around 400, King Abgar writes to Jesus: “I have heard about you and about your healing. I have heard that you do not heal with medicines and roots, but by your word you open the eyes of the blind.”",
+   "source_words": "",
+   "type": "other: quotation unverifiable against the vendored source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "source_passages_unresolved: syr.dw.apostolic / syr.source.doctrine-of-addai 'passage not located'. The wording reads as a modern rendering and cannot be checked word for word. The date 'around 400' goes past the record, which says only 'written down late'."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether any present-day church continues the exact tradition. The Facilitator names no church and does not say plainly that none continues it unchanged, and the Representative's part does not address it."
+  },
+  {
+   "answer_words": "the martyred bishops and clergy became our models",
+   "source_words": "he commanded that the priests and conductors of the worship of God should be slain with the sword",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Sozomen II.9 (npnf202, lines 28868-29198) supports the martyrdoms. That they became the community's 'models' is the record's own interpretation (syr.gravity.persecution-endurance), and the pack's passages do not show it."
+  }
+ ]
+}

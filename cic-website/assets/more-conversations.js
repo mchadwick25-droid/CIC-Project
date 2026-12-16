@@ -1,5 +1,10 @@
 (function () {
   "use strict";
+  var PILOT = /^#cic-pilot=[A-Za-z0-9_-]{1,64}&role=[a-z_]{1,32}$/;
+  var pilotHash = PILOT.test(window.location.hash) ? window.location.hash : "";
+  if (window.location.hash.indexOf("#cic-pilot=") === 0) {
+    window.history.replaceState(null, "", window.location.pathname + window.location.search);
+  }
   var cfg = window.GoDeeperConfig;
   var toggle = document.getElementById("more-toggle");
   var drawer = document.getElementById("more-drawer");
@@ -20,7 +25,8 @@
     toggle.setAttribute("aria-expanded", "true");
     if (!loaded) {
       loaded = true;
-      frame.src = appOrigin + "/#get-more";
+      frame.src = appOrigin + "/" + (pilotHash || "#get-more");
+      pilotHash = "";
     } else if (frame.contentWindow) {
       frame.contentWindow.postMessage({ type: "cic:panel-open" }, appOrigin);
     }
@@ -48,6 +54,7 @@
     link.addEventListener("click", function (ev) { ev.preventDefault(); open(); });
   });
   scrim.addEventListener("click", close);
+  if (pilotHash) open();
   document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") close(); });
   window.addEventListener("message", function (ev) {
     if (ev.origin !== appOrigin || ev.source !== frame.contentWindow) return;

@@ -2,3 +2,13 @@ Build/worlds/**
 !Build/worlds/*/surface/**
 !Build/worlds/*/build/records/**
 !Build/worlds/*/Review-Artifacts/**
+engine/m1/reports
+engine/m2/reports
+engine/m3/reports
+engine/m5/reports
+engine/m7/reports
+engine/m8/reports
+engine/m9/reports
+engine/provider/reports
+engine/m4/reports/**
+!engine/m4/reports/live-turn-report*.json

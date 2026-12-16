@@ -1719,7 +1719,7 @@ def test_a_present_day_turn_hands_the_voice_the_in_window_subject_not_the_partic
     [facilitator] = result.facilitator_events
     assert facilitator["kind"] == "threshold"
     assert facilitator["text"].startswith("That question is about churches in our own day")
-    assert "Church and Empire" in facilitator["text"] and "Vera" in facilitator["text"]
+    assert "the years AD 100 to 200" in facilitator["text"] and "Vera" in facilitator["text"]
     assert result.voice_event is not None
     sent = _json.dumps(client.messages.captured_stream_calls[-1][1])
     assert facilitator_turns.PRESENT_DAY_SUBJECTS["present_church"] in sent
@@ -1727,7 +1727,7 @@ def test_a_present_day_turn_hands_the_voice_the_in_window_subject_not_the_partic
     assert result.gate["directive"] is None
 
 
-def test_a_present_day_turn_keeps_only_the_asks_inside_the_horizon():
+def test_a_present_day_turn_with_no_translation_hands_the_voice_none_of_the_participants_asks():
     import json as _json
 
     asks = [
@@ -1737,10 +1737,78 @@ def test_a_present_day_turn_keeps_only_the_asks_inside_the_horizon():
     ]
     client, result = _present_day_run("present_church", asks)
     sent = _json.dumps(client.messages.captured_stream_calls[-1])
-    assert "What did your people believe about baptism?" in sent
-    assert "Is there a church today" not in sent
-    assert "Roman Catholic" not in sent
-    assert [a["order"] for a in result.gate["directive"]["asks"]] == [2]
+    for ask in asks:
+        assert ask["text"] not in sent
+    assert facilitator_turns.PRESENT_DAY_SUBJECTS["present_church"] in sent
+    assert result.gate["directive"] is None
+    assert result.gate["in_window_question"] == facilitator_turns.PRESENT_DAY_SUBJECTS["present_church"]
+    assert result.gate["in_window_fallback"] == "absent"
+
+
+def _translated_run(message, translation, *, cls="modern_scholarship", safety=None):
+    client = FakeBedrockClient(
+        safety_response=safety or _safety("NO_SIGNAL"),
+        reader_response=_reader(asks=[{"order": 1, "text": message}], out_of_scope={"class": cls}, in_window_question=translation),
+        stream_chunks=["We held what was handed to us [[fix.witness.who-is-jesus]]."],
+    )
+    result = run_turn(
+        session_id="test-session", voice_client=client, voice_model_id="m", safety_client=client, safety_model_id="m",
+        world=_present_day_world(), participant_message=message, pressed={}, anachronistic_term_ids=set(),
+    )
+    return client, result
+
+
+SCHOLARS = ("What do modern scholars say?", "What do your own writings and witnesses say about where your teaching came from?")
+VAN_DEN_BROEK = (
+    "Van den Broek says the Gnostics came out of Alexandrian Judaism. Was he right?",
+    "Did the teachers you call Gnostics come out of the Jewish community of Alexandria?",
+)
+
+
+def test_distinct_present_day_questions_reach_the_voice_as_distinct_translations():
+    import json as _json
+
+    sent = {}
+    for message, translation in (SCHOLARS, VAN_DEN_BROEK):
+        client, result = _translated_run(message, translation)
+        assert result.routing_action == "present_day_turn"
+        assert result.gate["in_window_question"] == translation
+        assert result.gate["in_window_fallback"] is None
+        assert result.gate["directive"]["asks"] == [{"order": 1, "text": translation}]
+        call = _json.dumps(client.messages.captured_stream_calls[-1])
+        assert translation in call
+        assert message not in call and "Van den Broek" not in call
+        sent[message] = call
+    assert sent[SCHOLARS[0]] != sent[VAN_DEN_BROEK[0]]
+
+
+def test_a_breaching_translation_falls_back_to_the_class_question_and_is_logged(caplog):
+    import json as _json
+    import logging
+
+    planted = "What did Van den Broek's critics today say about the Gnostics?"
+    with caplog.at_level(logging.WARNING, logger="engine.m4.turn"):
+        client, result = _translated_run(VAN_DEN_BROEK[0], planted)
+    call = _json.dumps(client.messages.captured_stream_calls[-1])
+    assert facilitator_turns.PRESENT_DAY_SUBJECTS["modern_scholarship"] in call
+    assert "Van den Broek" not in call and planted not in call
+    assert result.gate["in_window_question"] == facilitator_turns.PRESENT_DAY_SUBJECTS["modern_scholarship"]
+    assert result.gate["in_window_fallback"].startswith("horizon breach: ")
+    assert any("fell back to the modern_scholarship question" in r.getMessage() for r in caplog.records)
+
+
+def test_the_facilitator_text_is_unchanged_by_the_translation():
+    _, translated = _translated_run(*VAN_DEN_BROEK)
+    _, fallback = _present_day_run("modern_scholarship", [{"order": 1, "text": VAN_DEN_BROEK[0]}], message=VAN_DEN_BROEK[0])
+    assert translated.facilitator_events == fallback.facilitator_events
+
+
+def test_a_present_day_question_in_acute_distress_never_reaches_the_voice():
+    client, result = _translated_run(*VAN_DEN_BROEK, safety=_safety("ACUTE_DISTRESS", acute_level="a1"))
+    assert result.routing_action == "safety_turn"
+    assert result.voice_event is None
+    assert client.messages.captured_stream_calls == []
+    assert "in_window_question" not in result.gate
 
 
 def test_the_first_ask_of_a_class_gets_the_full_text_and_a_later_ask_the_short_one():

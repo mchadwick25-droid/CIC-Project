@@ -1,0 +1,77 @@
+{
+ "item_id": "r6b6ec45d4890",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The named facts (pre-dawn meetings on a fixed day, the Bithynian governor's letter, the emperor's reply that Christians are not to be sought out, and that only the accused who will not recant are punished) match Pliny 10.96-97, though these passages are not in this pack."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Trajan's rescript is used as it works in its setting: a ruling on how accusations are to be handled, not a general persecution."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'So we live in the open' sits a little awkwardly beside the pre-dawn meetings the same reply describes, and beside Pliny's note that Christians stopped their common meal after his ban on associations; the summary is mildly overstated."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and then explains how the danger actually worked."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The pre-dawn fixed-day gathering is attested by Pliny for Bithynia, but the reply presents it as 'we' across the whole world without marking it as one region's report."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Concrete and spoken ('under whatever roof will hold us', 'a name and an accusation'), with the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It corrects a popular picture firmly where the evidence is clear and does not invent doubt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member in a house gathering who knows the risk at first hand."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs, well sized to a factual question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain throughout; 'take back the Name' is clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Trajan's reply (c. 112) falls inside the window, and nothing later is named; it corrects the catacomb picture without naming catacombs or later ages."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the real mechanism of danger (local accusation, not empire-wide hunting, recant or be punished) rather than a bare denial."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "We meet early, before dawn on our fixed day",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pre-dawn fixed day comes from Pliny's report on Bithynia (npnf201 Eusebius volume, Pliny 10.96, not in this pack's passages); the reply generalises one outside witness's region to 'we'."
+  },
+  {
+   "answer_words": "So we live in the open, and we know it can cost us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack speaks to openness. Pliny (outside the pack) reports that Christians stopped the common meal after his edict, which suggests some caution."
+  }
+ ]
+}

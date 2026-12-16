@@ -1,0 +1,128 @@
+{
+ "item_id": "rfcfd2d8ec798",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The flood details (Abgar, the western wall, the church among the losses) fit the known entry, but 'not of us' adds an unsupported fact about the scribes' faith."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A single line in a civic flood report is stretched a little into a picture of a church 'standing in the city like any other'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Our record keeps the opposite' and the bishops 'found at their posts' state more firmly than one disputed line and scattered martyr memory can carry."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'For us, no' at once and then gives reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks only for its own world and explicitly marks the persecution as the Persian side's experience."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with concrete images and a question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags doubt about the church line, but states the scribes' faith and the bishops' conduct as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, of 'our city', 'our vowed ones' and 'our bishops'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is brief and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain and has no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative names the Chronicle of Edessa, a compilation from after his years, as his city's record, and reports later scholars' doubts about its text as known."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives concrete evidence, but only an outline, with little of the world's own reasoning about open witness or martyrdom."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "The earliest line our city's record gives about a church comes from the Chronicle of Edessa.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage. The Chronicle of Edessa as a named work is a compilation made after the world's c. 200-410 horizon; the current world core speaks only of 'the city's chronicle'."
+  },
+  {
+   "answer_words": "Some who study these things question whether it belongs to the first writing.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage; this reports the modern scholarly debate over whether the church line is a later addition."
+  },
+  {
+   "answer_words": "The king's own scribes, not of us, set that line down.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage. Nothing shows the scribes' religion, and the claim conflicts with the reply's own next sentence, which allows that the line may be a later addition."
+  },
+  {
+   "answer_words": "As it stands, it shows a house of the church the court knew of, standing in the city like any other.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage; 'like any other' goes a little beyond a single line naming the church among the flood's losses."
+  },
+  {
+   "answer_words": "When the king's hand fell on us on the Persian side, our bishops were found at their posts, not in hiding.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage; it fits the remembered arrests of martyred bishops such as Simeon, but is stated as true of all bishops."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The earliest line our city's record gives about a church comes from the Chronicle of Edessa.",
+   "upheld": true,
+   "reason": "The Representative names as known a compiled work from after his years; the world core itself avoids the title and speaks only of the city's chronicle."
+  },
+  {
+   "answer_words": "Some who study these things question whether it belongs to the first writing.",
+   "upheld": true,
+   "reason": "Doubt about whether the line was in the original text is later textual scholarship, reported from inside the Representative's voice as known."
+  },
+  {
+   "answer_words": "The king's own scribes, not of us, set that line down.",
+   "upheld": true,
+   "reason": "No source gives the scribes' faith, and the claim is asserted as fact while the reply also allows that the line may be a later addition; misleading at tier 2."
+  },
+  {
+   "answer_words": "As it stands, it shows a house of the church the court knew of, standing in the city like any other.",
+   "upheld": false,
+   "reason": "A church listed among the buildings the flood destroyed does stand in the city in a record tied to the court, so the inference is fair; only 'like any other' overreaches, which is tier 3."
+  },
+  {
+   "answer_words": "When the king's hand fell on us on the Persian side, our bishops were found at their posts, not in hiding.",
+   "upheld": false,
+   "reason": "It is consistent with the remembered arrests of martyred bishops on the Persian side and is correctly placed on that side; the overgeneral 'our bishops' is tier 3, not a misleading tier 2 claim."
+  }
+ ]
+}

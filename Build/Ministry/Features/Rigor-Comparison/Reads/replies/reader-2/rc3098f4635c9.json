@@ -1,0 +1,93 @@
+{
+ "item_id": "rc3098f4635c9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The two ways, of life and of death, match Didache 1, but 'we were never taught an answer to it' is a flat claim that no passage supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's two ways are used as catechesis before baptism, as in their setting, but they are offered to every person rather than as one manual's teaching."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Both lie open' and 'keeps choosing, day after day' go a little beyond what Didache 1 says, and the claim that the world had no answer is asserted, not shown."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first lines that the world never argued or taught inherited guilt, then says where its concern actually lay."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'we set two roads before every person' treats the Didache's single manual as the practice of the whole world, which the quote record warns against."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own images of the two roads and the water."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that the question of sin after baptism was unsettled, but it states with certainty that the world had nothing on the inherited-guilt question, which no search in the pack shows."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of a community: 'our table', 'before the water', 'the guilt we lose sleep over'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'the water' as a name for baptism is never explained, though 'once washed' helps a little."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge, and it does not name the later doctrine or its authors."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the two ways and the worry about sin after baptism, but leaves out what this world's writers did say about Adam and about the innocence of infants, and falls back on 'never taught an answer'."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "No letter has come to our door asking it, and we were never taught an answer to it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record in the pack searched the world's texts for this question, unlike the faith-alone honest_limit record. Writers inside the window touch on Adam's fall and the state of infants (for example Hermas and Justin in the vendored ANF volumes), so 'never taught an answer' is more certain than any source shown can bear."
+  },
+  {
+   "answer_words": "Before the water, we set two roads before every person",
+   "source_words": "a claim that every household in this world taught newcomers this way",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The not_for of pahc.quote.two-ways-one-of-life-and-one-of-death, and the scholarly-standing record ('Our teaching manual comes from one community alone'), say the Didache's practice cannot be made universal."
+  },
+  {
+   "answer_words": "Both lie open. A person walks one or the other, and keeps choosing, day after day.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 1.1 (anf07 lines 12704-12706) says nothing about both ways being open, or about choosing again each day; this is gloss presented as the teaching."
+  },
+  {
+   "answer_words": "Can one who fails badly, once washed, still be forgiven? That is the guilt we lose sleep over, and we have not settled it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack covers sin after baptism. The worry is real in this period (Hermas on repentance), but the pack does not show it."
+  }
+ ]
+}

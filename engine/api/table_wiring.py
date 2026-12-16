@@ -63,7 +63,7 @@ from engine.m4.round import (
 from engine.m4.table_governance import detect_direct_address, governance_summary
 from engine.m4.store import Store
 from engine.m5.failure import SAFETY_FAILED
-from engine.m4.turn import SAFETY_ROUTES, UnhandledRoutingAction, _maybe_record_usage, run_gate, run_voice_turn_for_world
+from engine.m4.turn import SAFETY_ROUTES, UnhandledRoutingAction, _maybe_record_usage, run_gate, run_voice_turn_for_world, world_premise_catalogue
 from engine.m4.turn_selector import Selection, select_speaker
 from engine.m4.uncited_claims import (
     build_uncited_claims_event,
@@ -238,6 +238,16 @@ def _labels(worlds: dict[str, LoadedWorld]) -> dict[str, str]:
     labels["participant"] = PARTICIPANT_LABEL
     labels["facilitator"] = FACILITATOR_LABEL
     return labels
+
+
+def _round_premise_catalogue(worlds: dict, world_keys: list[str]) -> dict[str, str]:
+    """Every seated world's premise catalogue in one: one gate call serves
+    the round, and record ids carry their world, so each seat's voice turn
+    keeps a premise only when its record is that seat's own."""
+    entries: dict[str, str] = {}
+    for key in world_keys:
+        entries.update(world_premise_catalogue(worlds[key]))
+    return entries
 
 
 def _round_anachronistic_term_ids(worlds: dict[str, LoadedWorld]) -> set:
@@ -1206,6 +1216,7 @@ def _handle_table_message_unlocked(
         track_b_accumulator=state.safety.track_b_accumulator,
         world_key=None,
         check_ins_shown=state.safety.check_ins_shown,
+        premise_catalogue=_round_premise_catalogue(worlds, state.world_keys),
     )
     grant = resolve_grant(
         grant_for, completed=state.turn_count, free_cap=round_module.TABLE_SESSION_ROUND_CAP
@@ -1220,6 +1231,7 @@ def _handle_table_message_unlocked(
         limit_text=grant.limit_text,
         present_day_explained=state.present_day_explained,
         window_ends=[(worlds[k].frame.get("time_window") or {}).get("end") for k in state.world_keys],
+        analytic_premise_records={rid: r for k in state.world_keys for rid, r in worlds[k].analytic_premise_records.items()},
     )
 
     # The gate payload is written AFTER open_table_round - the bridge branch

@@ -299,6 +299,35 @@ REFER_BACK_LINE = (
     "Where a record marked as already used bears on this answer, refer back to it in your own way "
     "rather than repeating it."
 )
+PREMISE_LINE = (
+    "The question takes this for granted: {premise} Your record [[{record}]] does not bear that out. "
+    "Do not grant it, and do not argue with the visitor. Say plainly what your records hold instead, cite "
+    "[[{record}]] for it, and say where the records leave the matter open."
+)
+
+
+# The premise rests on an analytic record, which the voice never sees or
+# cites. The Facilitator has already corrected it.
+ANALYTIC_PREMISE_LINE = (
+    "The question takes this for granted: {premise} It is not settled, so do not grant it, and do not argue "
+    "with the visitor. Answer from your own records: say plainly what they hold, and where they leave the "
+    "matter open."
+)
+
+
+def _closed(premise: str) -> str:
+    premise = premise.strip()
+    return premise if premise[-1:] in ".!?" else premise + "."
+
+
+def premise_line(premise: str, record: str | None) -> str:
+    """The directive line for a grounded false premise: citing its record
+    when the record is voiced, and the analytic line when record is None.
+    The premise is the reader's sentence, closed with a full stop if it
+    lacks one."""
+    if record is None:
+        return ANALYTIC_PREMISE_LINE.format(premise=_closed(premise))
+    return PREMISE_LINE.format(premise=_closed(premise), record=record)
 
 
 def _speaker_name(label: str) -> str:
@@ -383,6 +412,8 @@ def _build_turn_directive(
     has_ground: bool = True,
     story_offers: list[dict] | None = None,
     bound_connectives: list[str] | None = None,
+    premise_ground: str | None = None,
+    premise_analytic: bool = False,
 ) -> str | None:
     """The per-turn half of the voice's system prompt, on its own - the
     world's compiled prompt is passed separately and unmodified, so that it
@@ -450,6 +481,10 @@ def _build_turn_directive(
             parts.append(LIMIT_LINE)
         if refer_back:
             parts.append(REFER_BACK_LINE)
+        if directive.premise and premise_ground:
+            parts.append(premise_line(directive.premise, premise_ground))
+        elif directive.premise and premise_analytic:
+            parts.append(premise_line(directive.premise, None))
         if directive.register_note:
             parts.append(f"Register note: {directive.register_note}")
         if directive.suspend_register_statement_1:
@@ -587,6 +622,16 @@ def prepare_voice_turn_inputs(
     if rhythm is not None:
         asked = find_figures_used(participant_message, world.figures.get("figures") or [], already_bridged_ids=set(rhythm.figures_introduced))
         rhythm = replace(rhythm, figures_asked=frozenset(f["id"] for f in asked))
+    # A premise counts only when its record is in this world's own ground:
+    # at a table, a premise grounded in another seat's world is not this
+    # voice's to correct.
+    premise_ground = (
+        directive.premise_record
+        if directive and directive.premise and directive.premise_record in repository_records else None
+    )
+    premise_analytic = bool(
+        directive and directive.premise and directive.premise_record in world.analytic_premise_records
+    )
     sub_question = directive.sub_question if directive and world.frame.get("subquestion_routing") else None
     passage_config = world.frame.get("passage_offer")
     offered_passages = passage_offer.select(passage_config["offer"], sub_question, passage_config["budget"]) if passage_config and sub_question else []
@@ -606,6 +651,7 @@ def prepare_voice_turn_inputs(
         words_asked=quote_asked,
         sub_question=sub_question,
         passage_candidates=passage_offer.candidates(offered_passages, sub_question) if offered_passages else None,
+        premise_record=premise_ground,
     )
     if offered_passages:
         repository_records = {**repository_records, **passage_offer.records_by_id(offered_passages)}
@@ -637,6 +683,8 @@ def prepare_voice_turn_inputs(
         has_ground=bool(turn_evidence["candidates"]),
         story_offers=story_offers,
         bound_connectives=list(world.frame.get("bound_connectives") or []) if world.frame.get("bound_drafting") else None,
+        premise_ground=premise_ground,
+        premise_analytic=premise_analytic,
     )
     if correction:
         turn_directive = (turn_directive or "") + correction

@@ -32,7 +32,7 @@ divergence_partners:
 - pahc.source.eusebius-historia-ecclesiastica
 relations: []
 use_note:
-  means: "The Martyrdom of Polycarp records his death about 155 to 156, a date derived from the text's own internal details."
+  means: "The Martyrdom of Polycarp puts his death about 155 or 156, a date worked out from details in the text itself."
   not_for:
     - "Eusebius's date of 167 as settled or dismissed"
     - "a single unified contemporaneous composition"

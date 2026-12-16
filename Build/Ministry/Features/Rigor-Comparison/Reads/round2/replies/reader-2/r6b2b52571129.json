@@ -1,0 +1,101 @@
+{
+ "item_id": "r6b2b52571129",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is wrong, but 'We called it ... (Ewangeliyon da-Mhallete)' overstates a name the record says 'we cannot say how early it was used', and the claims that Aphrahat quoted from it and Ephrem commented on it stand on no passage in the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The raza idea is used fairly, but it is stretched into a general purpose for reading without the Pearl hymn that actually performs it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'reading it rightly draws the reader into that truth' and the claim that teachers 'worked it stage by stage until it stood whole' go beyond what the sources show and are not marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers both approach (one harmonized Gospel, read as one story) and purpose (reading symbol toward truth) early."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's raza method is given as 'we' and 'our teachers' without noting that it rests above all on one poet."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The lectern opening is vivid, but 'Why we read is the next stage' and 'a stage still waiting' read as scaffolding."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flattens the record's uncertainty about when the name Ewangeliyon da-Mhallete was used, and it gives the Ephrem commentary attribution as plain fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from the lectern as a member of the reading community."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a fair size, but it stops short and hands the question back to the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The terms are glossed and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on later knowledge or the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the harmony and the raza principle but gives none of the tradition's own examples, such as Ephrem's pearl turned in the hand that 'proved faces on all sides'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "We called it the harmonized Gospel (Ewangeliyon da-Mhallete).",
+   "source_words": "The name Ewangeliyon da-Mhallete, the Gospel of the Mixed, belongs to it, though we cannot say how early it was used.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.gospel-harmony text (not in this pack; the lexicon flag for syr.term.ewangeliyon-da-mhallete only glosses the term); an earlier wording says 'Later Syriac writers called it'."
+  },
+  {
+   "answer_words": "Our teachers took one word of Scripture for whatever pressed on our people, and worked it stage by stage until it stood whole.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage in the pack describes such a method; the Pearl hymn (npnf213 lines 21794-21801) shows contemplation of a single symbol, not a staged working of one word."
+  },
+  {
+   "answer_words": "Aphrahat quoted from it, and Ephrem wrote a full commentary on it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack shows either claim; both are widely held, but the commentary's attribution is given without qualification."
+  },
+  {
+   "answer_words": "and reading it rightly draws the reader into that truth",
+   "source_words": "a claim that the hidden-power articulation is this world's own stated doctrine",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.raza-shrara use_note.not_for and senses.evidential: the participatory reading is a modern synthesis of Ephrem."
+  },
+  {
+   "answer_words": "That is how we read. Why we read is the next stage.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: staged scaffolding and deferral."
+  }
+ ]
+}

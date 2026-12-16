@@ -1,0 +1,101 @@
+{
+ "item_id": "r6b3f628e0f71",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Representative's named facts match the records and passages, but the Facilitator's claim that the world's years 'ended long before any church now living' misstates the history."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The 'one name of Christ' line is credited honestly to Bardaisan's school, and Ephrem's attacks are framed as polemic rather than neutral description."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The closing claim that authority was never unified 'from our own resources' presents a modern reconstruction as settled fact."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator gives only a vague 'many churches trace part of their story', never says whether any church keeps the exact tradition, and the Representative then speaks of something else."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ephrem's boundary-making as his own, marks the Persian-side experience as that side's, and credits the 'one name' line to the rival's dialogue."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The Representative's part reads as a string of record summaries, one paragraph per point, rather than a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Uncertainty is marked on the attribution and the polemic, but the authority claim is stated as settled although the record rates it a reconstruction."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly from within, but its verdict on Ephrem's polemic is an outsider's assessment."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Long and indirect for a question the Representative was not set up to answer, with no link back to the visitor's question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Bardaisan, Marcion, Mani and Ephrem are named without any introduction for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The Representative's judgment that Ephrem's attacks are 'polemic, not a fair portrait' repeats the project's later critical framing rather than a view held inside the world."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the rivals and the boundary, but gives little of the world's own reasoning for why the line mattered."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 19,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "those years ended long before any church now living",
+   "source_words": "They close with the Synod of Seleucia-Ctesiphon in 410. At that synod the Christians of Persia were organized into a structured church with metropolitan provinces.",
+   "type": "other: factual misstatement by the Facilitator",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.force.institutional-consolidation and the world's own closing edge (the 410 synod) mark an organized church continuing past the window; Sozomen II.9 (npnf202, lines 28868-29198) shows standing churches in the period. Several living churches existed then, so the statement misleads."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asked whether [question wording withheld]; neither speaker gives a yes, a no, or a qualified answer."
+  },
+  {
+   "answer_words": "his attacks folded three different rivals into one deception, which is polemic, not a fair portrait of them",
+   "source_words": "his triad flattens three distinct systems into one 'deception'",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.heresiological-self-definition description: this is the project's critical verdict on Ephrem, voiced by the Representative as an insider judgment that no source of the world shows anyone holding."
+  },
+  {
+   "answer_words": "Our several authorities were never brought under one order from our own resources in any of our years.",
+   "source_words": "Our several authorities were never brought under one order from our own resources at any point in our years.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.force.institutional-consolidation is rated 'Dominant Modern Reconstruction' and 'corroborating'; its cited source, Aphrahat Demonstration X (npnf213, lines 26853-27094), speaks only of pastors' care and says nothing of authority never being unified. The reply copies the record's wording and states it as fact."
+  },
+  {
+   "answer_words": "Holding fast became a way the faith formed people, and the martyred bishops and clergy became our models.",
+   "source_words": "Symeon, Bishop of Persia, and Usthazanes, a Eunuch, Suffer the Agony of Martyrdom",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Sozomen II.9 (npnf202, lines 28868-29198) supports the persecution and Symeon's martyrdom; that the martyrs 'became our models' and that the faith 'formed people' this way is project framing (syr.gravity.persecution-endurance) without a passage in the pack."
+  }
+ ]
+}

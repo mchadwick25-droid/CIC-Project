@@ -7525,3 +7525,132 @@ What changed:
 - The `died` note in `ijc.figure.leo`.
 
 The ijc package is rebuilt and repinned. Records whose own content ends at 451 keep their `years`. "c. 312-451" in descriptive text is approximate and stays. On the public site, `cic-website/traditions/imperial-juridical-christianity.html` repeats the old Leo note ("a decade past this world's own 451 close"). That line is flagged to the site's owner in ijc's `Open_Gaps_Tracking.md`, not edited here.
+
+## 2026-12-16 - Full-system review of December: scope, timing, and a robustness question (project lead)
+
+Mark set the shape of the next full-system review in conversation on 2026-12-15 and 2026-12-16, one choice at a time.
+
+1. **Scope: both products.** The Church Family Tree gets its own angle, since the October review never covered it.
+2. **Angles: October's four plus a fifth for the Family Tree.** The four are engineering, safety and operations; scholarly rigor and content; participant experience and accessibility; market and sale-readiness.
+3. **Branches: review `main` and `live` as they stand.** Nothing is promoted first. Each report notes where `live` differs.
+4. **Timing: the close-out sweep this week, the five reviews early in the week after the Friday reset.** The sweep is done: `Build/Ministry/Operations/Audits/2026-12-15_october-review-close-out.md` (PR #1995, #1996).
+5. **Dashboard checks: confirmed by Mark,** in his words "We are good on all 4": AWS, Stripe, Render, and Cloudflare with branch protection and backups.
+6. **The goal is a system that is clean and robust, and that an outsider can see is so.** Mark, 2026-12-16: "It's about strength of the system, if everything is clean and someone would be able to see its robust and hearty." There is no plan to sell. Mark chose option A:
+   - every reviewer also answers "Would an outside engineer see this as robust, and what would change their mind?";
+   - a fix pass follows the reviews. It covers what they find, plus the known items: clean-up, a deeper health check with alerts, the config keys, page weight, a tested restore, and one check command that rebuilds packages first;
+   - a two-page system overview is written last, describing the cleaned-up system.
+
+   Whether the token check refuses or grants when it faults stays Mark's call.
+
+Next: start the five reviews after the reset on Friday 2026-12-18.
+
+## 2026-12-16 - Change order to B: the Facilitator translates the visitor's question
+
+**Mark's ruling (2026-12-16), in his words:** "The facilitator is supposed to translate to the representative". Then: "Open the fix".
+
+**The defect.** Part B of the horizon guard ("Fleet method: the horizon guard", 2026-12-14) was built in PR #1992. On a present-day turn the voice received one fixed in-window question for each class (`present_church`, `modern_scholarship`, `voice_historicity`). The visitor's own question was lost. The rigor-comparison session found that alx's "what do modern scholars say?" and a question about Van den Broek reached the voice as the same question.
+
+**What changes.**
+- The reader call that already runs each turn also returns `in_window_question` for these three classes. It is the visitor's whole question, rewritten so the voice can answer it from inside its own years. It keeps the real subject and drops present-day names, dates and framing. No new model call is added.
+- Code checks the translation against the shared horizon definition (`horizon_breaches`), using the world's window end, or the earliest seat's at a table. A breach, an empty result or a malformed result falls back to the class's fixed question. The fallback is logged, and the gate record names its reason (`in_window_fallback`).
+- The voice receives the translation as its question, and as the only ask in its directive. The gate record keeps what the voice was handed (`in_window_question`), so session history and a table continue replay the translation, never the visitor's wording.
+- On a fallback the voice gets the fixed question alone, with none of the visitor's asks. Until now the asks that passed the horizon check went through. But no pattern list can name every modern scholar: "Van den Broek" passes the check. So on this route the visitor's asks no longer reach the voice at all.
+- Interview and table are both wired. The Facilitator's template text and the "already explained" short text are unchanged. Safety ranks first as before.
+
+**Why the modern-term bridge keeps its own mechanism.** The bridge's underlying subject is authored once per term in the fleet's `modern_term` records, and the Facilitator speaks it verbatim to the visitor. A per-turn reader rewrite there would put unreviewed text in the Facilitator's mouth. The bridge also already passes the rest of the visitor's question through (`directive_without_terms`). The two routes share the horizon definition, not the rewrite.
+
+**What stays open.** The translation's own check is list-based. A modern scholar the horizon definition does not name could survive inside a translation, if the reader echoed the name. The reader is told to drop such names, and the blocking reply check (C) reads the same list. Adding names to `horizon_definition.yaml` is the place to close this further.
+
+**Built in** PR "Horizon guard B: the Facilitator translates the visitor's question". The rigor-comparison session reruns its 15 present-day questions on the fixed engine.
+
+## 2026-12-16 - Fix pass: the twelve open calls (project lead)
+
+**Mark's ruling (2026-12-16), in his words:** "approve all the recommendations". These are the twelve recommendations on the fix-pass open-calls page, from the December full-system review.
+
+1. **Buying tokens: option A.** Sales stay closed. The four pages that invite visitors to buy now say that tokens refill free every 30 days, and the buy lines are removed. Reopening sales is a separate decision, and the expiry, refund and lawyer items come first.
+2. **When the token check faults: option A.** The engine keeps granting the free allowance and pages Mark. The AWS budget block stays as the backstop.
+3. **The What's Next page** is retired to `Archive/`, with a redirect to the home page.
+4. **The older start screen** uses the site's words: "Talk", and "Hear two or three traditions answer together".
+5. **Pilot invitations** send invitees to the landing page.
+6. **Card faces** get one 480 px webp per portrait, made from the existing images. No new art and no paid service.
+7. **The 660 narrated texts over the reading limit: option A.** They are rewritten through the brief engine one era at a time, starting with eras 4, 7, 9 and 10. Each era is recorded once with the approved settings. Mark listens to the first era before the rest go ahead.
+8. **The suspended staging service.** Mark deletes it in the Render dashboard. Then it comes out of `render.yaml` and the README. CI builds the server image on every pull request into `live`, so a broken image is caught before promotion.
+9. **Live watch** checks both Render's own address and the public domain.
+10. **The paging rule `should_page_operator`.** The deep health check gains a read-only count of degraded turns in the last hour, and Live watch pages on it.
+11. **The server image.** Packages are compiled in CI, and the image ships only the compiled packages, without the Library.
+12. **Old remote branches.** A branch is deleted when its pull request is merged or closed and the branch has no commits after that pull request. Branches with an open pull request, with no pull request, or with later commits are kept. The list of deleted names and their last commits goes in `Build/Ministry/Operations/Audits/`.
+
+## 2026-12-16 - Rigor comparison, option 2: the quote lead-in drops "In today's English" (project lead)
+
+**Mark's ruling (2026-12-16):** "Option 2", from the rigor comparison report (`Build/Ministry/Features/Rigor-Comparison/Report.md`, PR #2000). Options 1, 3, 4 and 5 are not part of this ruling.
+
+**The defect.** When the voice's own lead-in to a quote names no speaker, or states a detail no source supports, code writes the lead-in itself. It wrote "In today's English, <speaker> says:". The report's readers scored that phrase as a breach of the world's time in both engines. A voice speaking from inside its own years does not talk about "today's English".
+
+**What changes.**
+- Code's lead-in is now "<speaker> says:" (`CODE_LEAD_IN` in `engine/m4/quote_placement.py`). It still names the speaker, so the net's placed-quote check passes it as before.
+- `leadin_support.extract_details` no longer strips a leading "In today's English". That strip existed only for code's own lead-in. The voice's prompt never asks for the phrase, so the strip had no other use.
+- The tests that pinned the old wording now pin the new one, as exact strings.
+
+**What stays.** The participant still sees that a quote is our rendering. Each placed quote's card shows the rendering under the label "In today's English" (`QUOTE_LAYER_RENDERING` in `cic-poc/frontend/src/lib/markCopy.ts`), beside the edition and the original. That label speaks from outside the world, as the app, so it is not a breach. It is unchanged. Most placed quotes never carried code's lead-in anyway, since a voice lead-in that names its speaker is kept.
+
+**Built in** PR "Rigor option 2: code's quote lead-in drops 'In today's English'".
+
+## 2026-12-16 - Change order to B: the present-day line and the false premise
+
+**Mark's ruling (2026-12-16), in his words:** "A and b". It finishes option 1 of the rigor comparison (`Build/Ministry/Features/Rigor-Comparison/Report.md`, "The present-day fix (N2)"). This is the second change order to horizon guard B, after "Change order to B: the Facilitator translates the visitor's question" (#1999).
+
+**A. The Facilitator's present-day line.** The readers upheld "those years ended long before any church now living" as an error: it is not true of every world, and some living churches began inside a world's own years. The stock "Scholars study these same sources closely and still disagree on many points" gave no correction and half-granted a false premise. Both are gone from the interview and table texts. The new lines, true for every world:
+- present_church: "{Representative} speaks only from inside the years of {tradition}, and cannot see what came after them." (table: "{names} speak only from inside their own years, and cannot see what came after them.")
+- modern_scholarship: "Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled."
+Every present-day text scores FK 3.2 to 7.6 and FRE 70 to 92 on the engine's turn scorer. The safety and crisis templates are unchanged.
+
+**B. The false-premise flag.** No new model call.
+- The reader is handed the world's premise catalogue (`engine/m4/premise.py`): every voiced contested claim, honest limit and doctrinal witness, as "id: use_note.means". At a table it gets every seated world's catalogue.
+- When the question takes for granted a claim a listed statement contradicts, the reader returns `false_premise` with the claim in one plain sentence and the record's id. A statement that something is uncertain contradicts a question that takes it as settled.
+- Code keeps the flag only when the id is in the catalogue (`engine.m5.routing.vetted_premise`). Otherwise it is dropped, and the gate record names the reason (`false_premise_dropped`). On the present-day route the premise must also pass the horizon check, and on a fallback it is dropped.
+- The voice's private directive says: "The question takes this for granted: {premise} Your record [[id]] does not bear that out. Do not grant it, and do not argue with the visitor. Say plainly what your records hold instead, cite [[id]] for it, and say where the records leave the matter open." The record is always in that turn's ground and is never capped out. At a table, only the seat whose world holds the record gets the line.
+
+**The pahc-17 and syr-17 fallbacks.** The root cause was in this path. The question asks whether a church today continues the world's tradition. The reader kept the "what came after you" part, and the horizon check rightly refused the translation ("people or a world after us"). The reader is now told to drop any part that asks what came after the voice's years and to ask what it held and how it handed that on. It is never to write "after you", "later", "since" or "still". The horizon check is unchanged.
+
+**In-plan check.** A voice-drafter stood in for the reader on 9 messages. pahc-17, syr-17 and alx-17 all translated with no fallback. The Ignatius question was flagged and grounded in `pahc.witness.scholarly-standing`. Controls with no false premise got no flag.
+
+**What stays open.** Code checks that the flag cites a real record, not that the record really contradicts the premise; that is the reader's judgement. Nothing is re-measured until the 15 present-day questions are re-run. Gap entries: alx, pahc and syr, "The present-day line and the false-premise flag, 2026-12-16".
+
+## 2026-12-16 - Change order to item 8: staging is kept (project lead)
+
+**Mark's ruling (2026-12-16), in his words:** "we suspended it because we are working on church family tree, but we will still stage before going live with a new version of church in conversation".
+
+**What changes.** Item 8 of "Fix pass: the twelve open calls" (2026-12-16) recommended deleting the suspended staging service. That is withdrawn.
+- `cic-engine-staging` stays in `render.yaml` and in Render, suspended.
+- Staging is the release step for a new version of Church in Conversation. Mark resumes it in the Render dashboard before that release, and the version is checked there before promotion to `live`.
+- While work centres on the Church Family Tree, changes go from `main` to `live` with CI as the check, as the promotion runbook already says.
+- CI still builds the server image on every pull request into `live`.
+- The README and the promotion runbook are corrected to say this.
+
+## 2026-12-16 - Change order to B: the Facilitator corrects an analytic premise
+
+**Mark's ruling (2026-12-16), in his words:** "Facilitator corrects it", then "A" on the field the correction reads. This is the third change order to horizon guard B, after #1999 ("Change order to B: the Facilitator translates the visitor's question") and #2008 ("Change order to B: the present-day line and the false premise"). It answers two defects in the rigor comparison's N3 arm (`Build/Ministry/Features/Rigor-Comparison/Report.md`, "The present-day line and false-premise flag (N3)").
+
+**Defect 1, the Ignatius premise.** The record that disproves "historians generally agree the letters are forgeries" is `pahc.contested.ignatius-dating`. It is `voice: analytic`, so #2008's catalogue, built from voiced records only, could not list it. Mark chose A, "Facilitator corrects it":
+- The reader's premise catalogue (`engine/m4/premise.py`) now also lists analytic contested claims and honest limits, read from the package's frozen record copy (`engine.m4.world_loader.analytic_premise_records`). Code still keeps a flag only when its record id is in the catalogue.
+- When the flag cites an analytic record, the Facilitator speaks the correction before any voice, in the interview and at the table (`engine.m4.facilitator_turns.with_premise_correction`). On a present-day or bridge turn the correction closes that turn's Facilitator text, so the turn still carries one Facilitator text.
+- The text is fixed in code and frames the record's own `use_note.means`: "One thing first, from outside every tradition here. Your question treats one point as settled, and it is not: scholars still argue about it. The view we start from here is this: {means} Some scholars see it another way." After another Facilitator text it opens "One more thing first." An honest limit gets "Your question treats one point as known, and the surviving evidence does not show it. {means}"
+- The "scholars still argue" frame rests on the record's own `formation_confidence` (Contested or Inferential-Thin) and its `held_against`. An analytic record is listed only when its correction can be spoken: a contested claim with something held against it, and a `means` that meets the reading bar on its own and passes `horizon_breaches()` for its world. A record that fails is left out of the catalogue, so the reader cannot cite it. A test holds every analytic record in the fleet to this, so a new one that fails is caught in CI.
+- The horizon check reads the record's sentence, not the Facilitator's frame. The Facilitator speaks from outside every tradition and may say "scholars".
+- The voice never sees or cites the analytic record. Its directive reads: "The question takes this for granted: {premise} It is not settled, so do not grant it, and do not argue with the visitor. Answer from your own records: say plainly what they hold, and where they leave the matter open." At a table only the seat whose world holds the record gets the line.
+- A flag that cites a voiced record keeps #2008's behaviour unchanged.
+- In the interview, a turn with a correction does not stream sentence by sentence, so the correction is read first. The bridge route already works this way.
+- The reader is also told, when several statements contradict a claim, to cite the one that speaks to it most directly.
+
+**The field (Mark's "A").** No existing field stated the claim plainly at the reading level. On its own, `use_note.means` failed the bar in 9 of the 10 analytic records (Ignatius: FK 14.0, FRE 32.4), and two used build-talk. Mark chose to rewrite `use_note.means` on the 10 records, with no new field and no schema change. Opus authored the sentences. Opus reviewed them: round 1 DOES NOT CLEAR (3 findings), round 2 DOES NOT CLEAR (1 finding), round 3 PASS (`Build/Ministry/Features/Horizon-Guard/reviews/premise-means_R1_review.md` to `_R3_review.md`). Each sentence now scores FK 8.6 to 10.0 and FRE 65.3 to 73.1 on its own. pahc, syr and lpc packages were rebuilt and repinned. The Ignatius sentence: "On the usual view, Ignatius wrote the seven letters in their shorter form while under guard on his way to Rome, about 107 to 117."
+
+**Defect 2, "the years of {tradition}".** The readers upheld this 3 times for Syriac Christianity: it implies the tradition ended. The present-day texts now name the voice's own years, from the world's time window, and never say whether a tradition ended or continues:
+- present_church: "{Representative} speaks only from inside the years {AD start to end}, and cannot see past them." (table: "{names} each speak only from inside their own span of years, and cannot see past it.")
+- modern_scholarship: "Scholars came long after the year {end}, so {Representative} cannot report their views or weigh in on them." (table: "Scholars came long after the years each voice here speaks from, so none of them can report their views or weigh in on them.")
+Across every registered world the two changed texts score FK 6.0 to 7.3 and FRE 71.3 to 80.7. The era is named only for years under 1000 ("AD 200 to 410", "1517 to 1580"). The safety and crisis templates are unchanged.
+
+**In-plan check.** No metered spend. A voice-drafter stood in for every gate and voice call, and the replies ran through the real turn path and vetting code. Ignatius (pahc-20): flagged on `pahc.contested.ignatius-dating`; the Facilitator's correction scored FK 6.0 and FRE 79.1; the voice did not grant the premise and did not cite or name the analytic record. Controls with no premise (pahc-18, syr-20): no flag and no correction. Voiced premise ("saved by faith alone", pahc): flagged on `pahc.limit.faith-alone-later-frame`, with no Facilitator text, and the voice corrected it citing its own record. alx-20 was not flagged this time.
+
+**Noted, not changed.** The short voice_historicity line, which this change order does not touch, scores above the bar for witt (FK 8.8, FRE 56.7) and aec because of their long world names.
+
+**What stays open.** The flag is still the reader's judgement, checked by code only for a real record id. Nothing is re-measured until a blind re-run. Gap entries: alx, pahc and syr, "The present-day line and the false-premise flag, 2026-12-16"; lpc, "The analytic contested claim's gist, 2026-12-16".

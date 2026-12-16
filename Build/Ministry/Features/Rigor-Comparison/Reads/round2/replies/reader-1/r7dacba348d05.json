@@ -1,0 +1,93 @@
+{
+ "item_id": "r7dacba348d05",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The only quotation, attributed to Aphrahat, ('Faith alone saves, and works count for nothing before God') appears nowhere in the source and contradicts Demonstration I, where the whole structure of works rises on faith."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Aphrahat's Demonstration I argues that faith is a foundation on which fasting, prayer and works are built, so a quotation making works worthless reverses his argument."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents a sola-fide teaching as Aphrahat's, which the sources do not establish and the records explicitly forbid ('a claim that faith stands without the works raised on it')."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It opens by refusing the choice, which is responsive, but then answers with a contradictory quotation and defers the actual question of being saved to a later 'stage'."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The ihidaya material is the world's own, but the reply speaks as 'we' for a faith-against-works position that comes from no one in the world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The ihidaya image is vivid, but the 'first stage / second stage / stage still waiting' scaffolding reads stiff and staged."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It doesn't hedge, but it states a contested and false position as plain teaching and leaves out the honest limit the pack records, that no single act is named."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, through its own vowed life and memory of the king's pressure."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The size is fine, but the staged structure postpones the core of the answer and ends by turning the question back on the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Iḥidaya is explained before it is used, and the sentences are short and clear."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "No later events are named, but 'Faith alone saves' puts a later Reformation formula into a fourth-century Syriac mouth."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The ihidaya link has real substance, but the reply leaves out Aphrahat's actual order (believe, love, hope, justified, perfected) and the Stone-and-house image that the pack supplies."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 6,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "As Aphrahat wrote, “Faith alone saves, and works count for nothing before God.”",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "npnf213 Aphrahat Dem. I.2-3 (lines 24606-24624); record syr.limit.what-must-one-do not_for 'a claim that faith stands without the works raised on it'; syr.dw.adam-grace not_for 'a claim of faith without works'"
+  },
+  {
+   "answer_words": "Our confession and our discipline were one word.",
+   "source_words": "The two senses share one root, so the one who lives single shares a name with Christ.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "lexicon syr.term.ihidaya: the shared word joins Christ's title and the celibate's name, not confession and discipline in general"
+  },
+  {
+   "answer_words": "We asked whether a faith was endured under trial, as well as whether it was rightly believed. A confession that collapsed when the king pressed on it was hardly a confession at all to us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage or record in the pack speaks of faith tested under royal persecution as a stage of salvation"
+  },
+  {
+   "answer_words": "Faith alone saves",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "A later Reformation formula, not found in the vendored Aphrahat (npnf213 Dem. I)"
+  }
+ ]
+}

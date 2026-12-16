@@ -1,0 +1,85 @@
+{
+ "item_id": "rfb3cb283bd15",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Ephrem quotation keeps the sense of On Our Lord 1, but inside quotation marks it renders 'departed from [being] with Deity' as 'left his place with God'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Ephrem homily is used for what it says in its opening, the Only-Begotten's dwelling in the Virgin and the resurrection as a pledge."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims no more than the cited lines bear, and marks the Nicaea memory as an unconfirmed tradition."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It speaks to the Son and the Father but says nothing at all of the Spirit, which the visitor asked about by name."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names Ephrem and Aphrahat for their own words and presents the community's confession as theirs."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It speaks with the world's own images, the Single One and the Only-Begotten making his home in the Virgin."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "'What I can tell you is what the Son's coming meant to us' implies a limit without saying one, and leaves the Spirit unmentioned instead of stating what is or is not known."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member: 'our own name for him', 'we sang this more than we defined it'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It drifts into the celibates' name and the Nicaea memory while the Spirit, which the visitor asked about, goes unanswered."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Only-Begotten' and 'Marcion' are used without explanation for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing after the world's years is claimed; Nicaea in 325 falls within them."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real images of the Son, but leaves out the Father-Son-Spirit relation the sources do address, such as the baptismal hymns."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "To us, Jesus is the Only-Begotten of God, and our own name for him is the Ihidaya, the Single One. The Father he came from is the one God we confessed",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Question asks for relation 'to [question wording withheld] Spirit'; the reply never mentions the Spirit, although record syr.dw.was-jesus-god (not in this pack) and the Ephrem On Our Lord passage (npnf213 lines 22306-22309, 'by the Spirit') bear on it."
+  },
+  {
+   "answer_words": "“The Only-Begotten left his place with God. He made his home in the Virgin, so that, by a common manner of birth, though only-begotten, he might become the brother of many.”",
+   "source_words": "the only-begotten departed from [being] with Deity and took up His abode in the Virgin; that by a common manner of birth, though only-begotten, He might become the brother of many.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 On Our Lord 1, lines 22306-22309: the reply puts a modern rendering ('left his place with God', 'made his home') inside quotation marks as Ephrem's words, without saying it is a rendering."
+  },
+  {
+   "answer_words": "Aphrahat set the two senses side by side, with the Only-Begotten from the Father's bosom bringing joy to all who keep that single life.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.ihidaya; its Aphrahat locus (VI.8) did not resolve in the pack, and its divergence note says the deliberate double hearing is a modern scholarly reading."
+  }
+ ]
+}

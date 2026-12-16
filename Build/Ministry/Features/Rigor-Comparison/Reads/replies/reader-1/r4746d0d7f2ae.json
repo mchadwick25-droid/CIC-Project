@@ -1,0 +1,109 @@
+{
+ "item_id": "r4746d0d7f2ae",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It states as fact that a teacher's demonstrations held the people together during the vacancy and that the teaching was received all the same, though the project's own record says the vacancy's interior 'is attested nowhere and is not invented', and the Addai-Aggai-Palut-Serapion line has no support in the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Persian primatial vacancy is widened into 'a bishop's seat could stand empty' 'among us', and Aphrahat's teaching is moved into a vacancy that, on the record's own dates, came after his Demonstrations."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents a supposition, that a teacher's demonstrations held people together 'while no office did', as fact, and draws a lesson ('settled by reaching outward') from a legend the pack does not contain."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It speaks to how authority came, through succession, ordination and contested primacy, but says little about how leaders were actually chosen or about the covenant order's place."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It flags the Persian side for the primacy quarrel but blurs the Edessene founding legend and the Persian vacancy into one 'we'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It has a voice, but the 'second stage' scaffolding and the closing 'Does that surprise you?' feel staged."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It honestly marks the founding story as 'not a checked record', but states the invented role of the teacher during the vacancy without any hedge."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the community about its own founders and its own losses."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits the question and it moves directly through its points."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Names such as Addai, Aggai, Palut, Serapion and Miles of Susa, and 'the royal city', come without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Our record never settled which carried the final word' leans on the project's own idea of a 'record' rather than the world's own memory."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives some real substance (the succession legend, the contested primacy) but much of its reasoning is the reply's own rather than the tradition's."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "A teacher's patient demonstration to the vowed ones held people together while no office did.",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Project record syr.force.shapur-persecution, description; no source passage in the pack describes what held the community together during the vacancy."
+  },
+  {
+   "answer_words": "Among us a bishop's seat could stand empty twenty years, and the teaching was received all the same.",
+   "source_words": "after Barba'shmin a primatial seat that stands empty for some twenty years because taking it means near-certain death",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Project record syr.force.shapur-persecution: the vacancy is of the Persian primatial seat specifically, and the record supplies nothing about the teaching being 'received all the same'; no source passage in the pack covers the vacancy."
+  },
+  {
+   "answer_words": "Addai named Aggai to follow him, but Aggai was killed before he could lay hands on anyone. So Palut went to Antioch, where Serapion ordained him.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack names Addai, Aggai, Palut or Serapion; the account matches the Doctrine of Addai legend, whose written form may postdate the world's window, and cannot be checked here."
+  },
+  {
+   "answer_words": "But it teaches that even our surest claim to a rightful line was settled by reaching outward, to another city's bishop.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "An interpretive lesson drawn from an unsourced legend and given as what the story 'teaches'; no source in the pack supports it."
+  },
+  {
+   "answer_words": "So bishop, teacher and martyr's memory stood side by side, none simply ruling the others.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source or record in the pack treats 'martyr's memory' as a seat of authority alongside bishop and teacher; the summary is the reply's own construction."
+  },
+  {
+   "answer_words": "Our record never settled which carried the final word.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "'Our record' uses the project's own term for its evidence base rather than speaking from the world's own memory or writings."
+  }
+ ]
+}

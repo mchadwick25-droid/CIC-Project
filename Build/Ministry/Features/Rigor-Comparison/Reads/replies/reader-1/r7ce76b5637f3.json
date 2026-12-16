@@ -1,0 +1,93 @@
+{
+ "item_id": "r7ce76b5637f3",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It claims the world asked \"not which sin stands beyond God's reach\", but Origen's De Principiis, a vendored source of this world, names blasphemy against the Holy Spirit as having no forgiveness in this world or the next."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The wound/physician and image records are used in their own sense, but they are set up as the whole answer to a question the world's sources answer more directly elsewhere."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It implies from the doctrine of sin as wound that no sin is beyond healing, which the sources do not establish and which Origen's reading of Matt. 12:32 contradicts."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It declines to answer (\"we will not draw up such a list\") and talks around the question rather than addressing the unforgivable sin of the Gospels or the lapsed debate."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It omits the world's own internal tension on this exact question, the rigorist party against those who restored the lapsed, and smooths the tradition into one healing view."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening reads as a guarded disclaimer, though the middle uses the world's wound-and-doctor imagery well."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "A matter the sources speak to plainly (blasphemy against the Spirit, the readmission of the lapsed) is hedged into \"open ground\"."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly in the first person of the world, but the opening steps outside it to talk about \"records\"."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a reasonable length but indirect, answering a different question from the one asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; hamartia and the image of God are explained as they come."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "\"The records we can give you here\" uses the project's own frame and speaks from outside the world's voice."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into \"we will not draw up such a list\" where the world's sources do speak, giving neither Origen's reading of the sin against the Spirit nor the lapsed controversy."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "The records we can give you here name no sin that God will never forgive, and we will not draw up such a list for you.",
+   "source_words": "he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "does not answer",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23568-23572."
+  },
+  {
+   "answer_words": "The records we can give you here",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the Representative speaks of the project's records rather than from within its world."
+  },
+  {
+   "answer_words": "So the question we asked was not which sin stands beyond God's reach, but whether a soul would turn back and let itself be healed.",
+   "source_words": "Who, then, is not amazed at the exceeding majesty of the Holy Spirit, when he hears that he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "anf04 lines 23568-23572 (De Principiis I.3.2) show Origen asking exactly which sin is unforgiven; alx.dw.church-failure and alx.term.lapsi record a rigorist party that held the lapsed could not return."
+  },
+  {
+   "answer_words": "On where that healing finally ends, our teachers argued, and they held the shape of the end as open ground rather than fixed teaching.",
+   "source_words": "The strict party demanded they stay out. The tradition that won here brought the repentant back in, even at the deathbed, and Dionysius defended doing so.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure record text; the reply passes over the world's documented dispute on forgiving the lapsed and replaces it with vague open ground about the end."
+  }
+ ]
+}

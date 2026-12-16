@@ -1,0 +1,101 @@
+{
+ "item_id": "r5229fec1638e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The rendering of Trallians 9 follows the vendored text clause by clause and rightly drops the editor's bracketed '[truly]' before 'died', and the Didache 9 thanksgiving over the cup is accurate."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Trallians 9 is used as it works, against those who said Christ only seemed to suffer, and the Didache prayer is used as a thanksgiving over the cup."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'No one among us whose writing survives explained how calling Jesus God fits with calling the Father God' is stated more firmly than the record's 'Contested' rating allows, and 'That was worship, not an argument worked out' is interpretation given as fact."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: a real man, born, crucified and raised, and the one they called God."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names Ignatius as the voice and notes 'Others among us said the same thing more quietly', but the opening 'the one we called our God' and the closing 'When we gave thanks over the cup' turn Ignatius's phrase and one manual's prayer into the whole community's."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is correct, but stitched together, with a long block quotation and record sentences reused almost word for word, so it reads a little stiff."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the relation of Jesus to the Father as God was not worked out, without hedging the clear points."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It mostly speaks from within, but 'In today's English, Ignatius says' and the summary of what writers did and did not explain take an outside stance."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The long quotation makes it a little heavy for an 'in your own words' question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Eucharistia is glossed at once as giving thanks over the cup, and the rest is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative says 'In today's English', framing her words by the visitor's present."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the world's own reasoning: the 'truly' chain against those who said he only seemed to suffer, the confession of Jesus as God in worship, and the Didache's vine-of-David thanksgiving."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 9,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "In today's English, Ignatius says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The Representative frames her words by 'today', the visitor's present, which the rubric's measure 11 forbids."
+  },
+  {
+   "answer_words": "No one among us whose writing survives explained how calling Jesus God fits with calling the Father God, when God is one.",
+   "source_words": "Contested on how far this can be pressed toward a developed doctrine",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The pahc.witness.jesus-as-god divergence_note rates this Contested, and the Ignatius passage behind the record did not resolve in the pack. Justin (cited elsewhere as a voice of this world) does argue about the Logos as distinct from the Father in his Dialogue, inside the record's years, so the flat 'no one explained' over-claims."
+  },
+  {
+   "answer_words": "and he was also the one we called our God",
+   "source_words": "Ignatius repeatedly calls Jesus Christ 'our God' in worship and greeting",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.jesus-as-god attributes the phrase to Ignatius's salutations and closings, and the reply makes it the whole community's word."
+  },
+  {
+   "answer_words": "When we gave thanks over the cup, the eucharistia, we thanked the Father for the holy vine of David his servant",
+   "source_words": "a uniform ritual with fixed prayers (the form varies community to community)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The pahc.term.eucharistia false_friend and evidential sense: the Didache 9 prayer (anf07 lines 12954-12977) is one manual's form, not the whole world's."
+  },
+  {
+   "answer_words": "Some among our neighbors said he only seemed to suffer.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Trallians 9 in the pack implies the opposing view but does not state it; Trallians 10 does, but it is not among the passages."
+  }
+ ]
+}

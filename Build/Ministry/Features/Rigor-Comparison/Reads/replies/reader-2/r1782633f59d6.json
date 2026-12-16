@@ -1,0 +1,93 @@
+{
+ "item_id": "r1782633f59d6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'The writing that forms us most is the letter from another assembly' and 'Under our roof, the letter sets the measure' are not in any source or record, and they push aside the prophets and the apostles' memoirs, which the world's own texts name as what was read."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's Sunday reading 'for as long as time allows' is used about right, but cut off from what Justin says was read: the memoirs of the apostles and the writings of the prophets."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents a supposition as teaching: that the main purpose of reading was 'to be made one people with those we will never meet', which no source in the pack says."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It speaks of how reading was done (aloud, together), but turns the question about sacred texts into one about letters between churches."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It marks the Roman practice as Rome's own, but claims for 'our roof' a letter-centered reading that no voice in the world describes."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with concrete images: the letter at the door, the room, the copying."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly says no set of writings was closed, but states its own invented claim about what 'forms us most' with full confidence."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside a household gathering ('at our table', 'under our roof')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and direct, sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms such as ekklesia are glossed, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge, and the gloss '(Sunday)' only explains the visitor's word."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives practice but none of the world's own reasoning about scripture, such as Tertullian's 'with the sacred words we nourish our faith, we animate our hope' or Justin's reading followed by exhortation to imitate what was read."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "The writing that forms us most is the letter from another assembly, the church (ekklesia).",
+   "source_words": "We assemble to read our sacred writings, if any peculiarity of the times makes either forewarning or reminiscence needful. However it be in that respect, with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Tertullian, Apology 39 (anf03 lines 3865-3988) and Lucian ('their sacred writings were read', lucian_works-vol4 line 1049) speak of sacred writings, not letters between churches, as what is read. No record ranks letters as the most formative writing."
+  },
+  {
+   "answer_words": "Under our roof, the letter sets the measure.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source or record in the pack supports letters setting the standard for reading in any household."
+  },
+  {
+   "answer_words": "We read for this above all: to be made one people with those we will never meet.",
+   "source_words": "with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast; and no less by inculcations of God’s precepts we confirm good habits",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Tertullian, Apology 39 (anf03 lines 3865-3988) gives the purposes of reading as nourishing faith and hope and confirming conduct; the reply's 'above all' purpose is the project's letter-network idea, not a stated purpose in any text."
+  },
+  {
+   "answer_words": "When one arrives at the door, we read it before everyone and argue over what it asks of us. Then we copy it and send it on to the next household that needs it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack describes this practice. Copying and passing on letters is attested in particular cases (Polycarp sending Ignatius's letters to Philippi), but not as a general household routine."
+  }
+ ]
+}

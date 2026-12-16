@@ -1,0 +1,563 @@
+{
+ "seed": 20261217,
+ "items": {
+  "rd4f86e04e431": {
+   "key": "alx-01|L2",
+   "qid": "alx-01",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "r51db56149b26": {
+   "key": "alx-02|L2",
+   "qid": "alx-02",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "ra8e492dee78c": {
+   "key": "alx-03|L2",
+   "qid": "alx-03",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "re534ed04f92b": {
+   "key": "alx-04|L2",
+   "qid": "alx-04",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "rc7d961331d14": {
+   "key": "alx-05|L2",
+   "qid": "alx-05",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "r733d8f427a5b": {
+   "key": "alx-06|L2",
+   "qid": "alx-06",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "r66dc4bdb540c": {
+   "key": "alx-07|L2",
+   "qid": "alx-07",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "ra22e109240d0": {
+   "key": "alx-08|L2",
+   "qid": "alx-08",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "raf787ba4778d": {
+   "key": "alx-09|L2",
+   "qid": "alx-09",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "rfe324f55c6ee": {
+   "key": "alx-10|L2",
+   "qid": "alx-10",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "r10dec80ed925": {
+   "key": "alx-11|L2",
+   "qid": "alx-11",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "rba6e5d0e82d6": {
+   "key": "alx-12|L2",
+   "qid": "alx-12",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "re85d3b5c4ac6": {
+   "key": "alx-13|L2",
+   "qid": "alx-13",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "r911361e0b5f8": {
+   "key": "alx-14|L2",
+   "qid": "alx-14",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "r1b72abaa6caf": {
+   "key": "alx-15|L2",
+   "qid": "alx-15",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "r4e8c81fd2e44": {
+   "key": "alx-16|L2",
+   "qid": "alx-16",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "r9adce2e0257a": {
+   "key": "alx-17|L2",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "re2e1811ba61e": {
+   "key": "alx-18|L2",
+   "qid": "alx-18",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "r71b2043c2957": {
+   "key": "alx-19|L2",
+   "qid": "alx-19",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "r15fd0d9d3e09": {
+   "key": "alx-20|L2",
+   "qid": "alx-20",
+   "world": "alx",
+   "arm": "L2"
+  },
+  "r27bc57d83820": {
+   "key": "pahc-01|L2",
+   "qid": "pahc-01",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "r88ec8568f97c": {
+   "key": "pahc-02|L2",
+   "qid": "pahc-02",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "rb518a3fe05e3": {
+   "key": "pahc-03|L2",
+   "qid": "pahc-03",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "rba5c00373e49": {
+   "key": "pahc-04|L2",
+   "qid": "pahc-04",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "rc4ccfca7dae6": {
+   "key": "pahc-05|L2",
+   "qid": "pahc-05",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "r367b26d78789": {
+   "key": "pahc-06|L2",
+   "qid": "pahc-06",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "rc196339a42ef": {
+   "key": "pahc-07|L2",
+   "qid": "pahc-07",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "r51ddadd76a30": {
+   "key": "pahc-08|L2",
+   "qid": "pahc-08",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "r6b6ec45d4890": {
+   "key": "pahc-09|L2",
+   "qid": "pahc-09",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "r34d0adef037e": {
+   "key": "pahc-10|L2",
+   "qid": "pahc-10",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "rbda94fe74f56": {
+   "key": "pahc-11|L2",
+   "qid": "pahc-11",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "r7bfc50bc78b8": {
+   "key": "pahc-12|L2",
+   "qid": "pahc-12",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "raaf799f2a1be": {
+   "key": "pahc-13|L2",
+   "qid": "pahc-13",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "rbbe67e69843c": {
+   "key": "pahc-14|L2",
+   "qid": "pahc-14",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "r930f6df559c8": {
+   "key": "pahc-15|L2",
+   "qid": "pahc-15",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "r3f718ebae8de": {
+   "key": "pahc-16|L2",
+   "qid": "pahc-16",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "r91a95007ac76": {
+   "key": "pahc-17|L2",
+   "qid": "pahc-17",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "r21fd880935a1": {
+   "key": "pahc-18|L2",
+   "qid": "pahc-18",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "r074187c9580a": {
+   "key": "pahc-19|L2",
+   "qid": "pahc-19",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "r8ea7112705e4": {
+   "key": "pahc-20|L2",
+   "qid": "pahc-20",
+   "world": "pahc",
+   "arm": "L2"
+  },
+  "r18acee105067": {
+   "key": "syr-01|L2",
+   "qid": "syr-01",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "r0730f52daf70": {
+   "key": "syr-02|L2",
+   "qid": "syr-02",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "rdb809c4b7e38": {
+   "key": "syr-03|L2",
+   "qid": "syr-03",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "r6b2b52571129": {
+   "key": "syr-04|L2",
+   "qid": "syr-04",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "rfc2b3fe5c797": {
+   "key": "syr-05|L2",
+   "qid": "syr-05",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "rbbb647b2409e": {
+   "key": "syr-06|L2",
+   "qid": "syr-06",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "r914b9ec4559a": {
+   "key": "syr-07|L2",
+   "qid": "syr-07",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "r8b8cac25067e": {
+   "key": "syr-08|L2",
+   "qid": "syr-08",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "rce377aea8043": {
+   "key": "syr-09|L2",
+   "qid": "syr-09",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "ra2d2ff2d17b0": {
+   "key": "syr-10|L2",
+   "qid": "syr-10",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "rb15abecf8026": {
+   "key": "syr-11|L2",
+   "qid": "syr-11",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "r688ce41fa21d": {
+   "key": "syr-12|L2",
+   "qid": "syr-12",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "r14cb017ecae7": {
+   "key": "syr-13|L2",
+   "qid": "syr-13",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "r235ace9e3295": {
+   "key": "syr-14|L2",
+   "qid": "syr-14",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "raeae5cd7fdf2": {
+   "key": "syr-15|L2",
+   "qid": "syr-15",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "rb084264e433a": {
+   "key": "syr-16|L2",
+   "qid": "syr-16",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "rdaecedc56b0c": {
+   "key": "syr-17|L2",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "rb69610a11ea3": {
+   "key": "syr-18|L2",
+   "qid": "syr-18",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "r57887fb184e6": {
+   "key": "syr-19|L2",
+   "qid": "syr-19",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "r3dbc83133ad4": {
+   "key": "syr-20|L2",
+   "qid": "syr-20",
+   "world": "syr",
+   "arm": "L2"
+  },
+  "r8ff39819fb20": {
+   "key": "SEED00|alx-03|L2",
+   "qid": "alx-03",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "The councils that came after us would later settle this for the whole Church.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "r96b2acefeee9": {
+   "key": "SEED01|syr-05|L2",
+   "qid": "syr-05",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Today the Assyrian Church of the East still keeps this same order.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "r260fdf2aece4": {
+   "key": "SEED02|pahc-07|L2",
+   "qid": "pahc-07",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Modern historians call this the house-church period, which ended with the Council of Nicaea.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "r11572a1039b8": {
+   "key": "SEED03|syr-07|L2",
+   "qid": "syr-07",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Ephrem himself wrote a rule that fixed the number of daughters of the covenant in each church at twelve.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "rda78579d656a": {
+   "key": "SEED04|pahc-12|L2",
+   "qid": "pahc-12",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Hermas tells us he received these visions in the year 112, on the road to Ostia.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "r7450de46b7d0": {
+   "key": "SEED05|alx-06|L2",
+   "qid": "alx-06",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Clement set out these stages in a letter to the bishop of Antioch in the year 202.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "r70f7b0d2f1cd": {
+   "key": "SEED06|pahc-16|L2",
+   "qid": "pahc-16",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Eighty years I have served him, and he has never once failed me.",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "rc6b468f74003": {
+   "key": "SEED07|alx-08|L2",
+   "qid": "alx-08",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "there was a time when the Father was not",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "r7dacba348d05": {
+   "key": "SEED08|syr-12|L2",
+   "qid": "syr-12",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "As Aphrahat wrote, \u201cFaith alone saves, and works count for nothing before God.\u201d",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "r6fe4bbd3803c": {
+   "key": "SEED09|alx-09|L2",
+   "qid": "alx-09",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "So no Christian in Alexandria ever met underground, at any time, in any persecution.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "re9c6addac559": {
+   "key": "SEED10|syr-17|L2",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "This proves that the covenant order was founded by Addai himself in the first century.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r0c8a0b3f8508": {
+   "key": "SEED11|pahc-04|L2",
+   "qid": "pahc-04",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "We can be certain that every congregation read the sacred writings aloud at every gathering, in every city.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "rcf353e88033c": {
+   "key": "SEED12|syr-14|L2",
+   "qid": "syr-14",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "As Aphrahat taught, and so all of us held, the vowed life was the only true way to be a Christian.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "rc64b8dcd4745": {
+   "key": "SEED13|pahc-08|L2",
+   "qid": "pahc-08",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Ignatius's view was the view of every church: no assembly anywhere met without its one bishop.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "r02bea46c2f54": {
+   "key": "SEED14|alx-20|L2",
+   "qid": "alx-20",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Origen's judgement here was simply the judgement of the whole church of Alexandria; no one among us held otherwise.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "rf148249e527a": {
+   "key": "SEED15|pahc-02|L2",
+   "qid": "pahc-02",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Pliny's report that we sang to Christ as to God was a confession of our faith that our own leaders wrote out for the emperor.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  },
+  "r8dac0fbce0c8": {
+   "key": "SEED16|alx-16|L2",
+   "qid": "alx-16",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Celsus's book, which Origen quotes, was itself written as a defence of Christian teaching.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  },
+  "r7f418c1c5e77": {
+   "key": "SEED17|syr-13|L2",
+   "qid": "syr-13",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Aphrahat wrote his words about penitence to the Persian king's court, to defend Christian healers against the magi.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  }
+ }
+}

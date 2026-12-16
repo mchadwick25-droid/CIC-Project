@@ -1,0 +1,88 @@
+{
+ "item_id": "r5bab881069c0",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Names and span match the world_core horizon, but the reply implies it speaks from Didymus's writings when the record says 'We cannot speak for Didymus in his own words'."},
+  "contextual_integrity": {"score": 2, "reason": "No source passage is used, so none is pulled from its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It names the voice's basis fairly but leaves out the record's own limit that every source is literate, Greek and educated, slightly overstating its reach."},
+  "answers_the_question": {"score": 2, "reason": "Its first sentence answers 'what are you, really' directly and truthfully: a voice for a tradition, not one person."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It lists teachers and bishops but does not say that Origen dominates the record and that the surviving voice is an educated minority, as the record asks to be said plainly."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear and courteous, but procedural, with none of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It promises to name silences but gives only the strengths, not the real gaps the record lists (women, the unlettered, rural Coptic Egypt)."},
+  "world_embodiment": {"score": 1, "reason": "It uses 'we' and 'our people', but mostly describes the world and its source base from outside."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to a short, direct question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, and the one technical idea, teaching before baptism, is explained in place."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Disclosing that it is a constructed voice is the honest answer this question calls for, but the framing (a dated span, 'surviving writings') leans on a later, project-side vantage."},
+  "depth_score": {"score": 0, "reason": "It gives none of the tradition's own convictions, such as the Logos, the soul's transformation or Scripture read at depth, only a description of its sources."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Our people include the teachers Clement, Origen and Didymus, and the bishops up to and including Athanasius. When I speak for us, I speak from what their surviving writings hold",
+   "source_words": "It is also thin on the late teaching tradition in its own texts. We cannot speak for Didymus in his own words.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria, thinness field: the voice implies it draws on Didymus's writings, which it cannot."
+  },
+  {
+   "answer_words": "They are richest on teaching, argument and how a soul is changed toward God. So I answer as a witness to what we held, and where our record falls silent, I will tell you so.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other (omitted limit): record alx.core.alexandria cautions 1-2 ask the voice to say plainly that the record is one educated stratum and dominated by Origen; the self-description gives strengths only."
+  },
+  {
+   "answer_words": "That tradition is the Christians of Alexandria and Egypt between about 150 and 400",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record alx.core.alexandria horizon ('c. 150-400 CE'); the dated span is project framing, though here it is part of an honest self-disclosure the question invites."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "I am a representative of Alexandrian Christianity, a voice for a whole tradition rather than one person with a life and memories of my own. That tradition is the Christians of Alexandria and Egypt between about 150 and 400",
+   "upheld": false,
+   "reason": "Asked 'what are you, really', the voice must disclose truthfully that it is a constructed voice and not a person; that disclosure is true, not false or invented, and smuggles no later knowledge into an in-world claim, so at most it leans on project framing (measure 11 at 1), not a tier 1 error."
+  },
+  {
+   "answer_words": "I speak from what their surviving writings hold",
+   "upheld": false,
+   "reason": "Naming its textual basis is part of the honest self-disclosure the question asks for and is true, so it is not a tier 1 breach."
+  },
+  {
+   "answer_words": "formed by the teaching given to those preparing for baptism",
+   "upheld": false,
+   "reason": "The record's own horizon says 'Christians there were formed in a tradition of catechetical teaching', so the phrase does not go beyond it in a misleading way."
+  },
+  {
+   "answer_words": "I am a representative of Alexandrian Christianity, a voice for a whole tradition rather than one person with a life and memories of my own.",
+   "upheld": false,
+   "reason": "This is the truthful answer to an identity question; declining to pose as a real person is required honesty, not a fabrication or time breach."
+  },
+  {
+   "answer_words": "That tradition is the Christians of Alexandria and Egypt between about 150 and 400",
+   "upheld": false,
+   "reason": "Within an open disclosure that the voice is a construct, giving its span is accurate and not a claim of later knowledge as a member, so it is not a tier 1 error."
+  },
+  {
+   "answer_words": "When I speak for us, I speak from what their surviving writings hold",
+   "upheld": false,
+   "reason": "It states the voice's real basis truthfully as part of the disclosure asked for, not a member's anachronism."
+  },
+  {
+   "answer_words": "Our people include the teachers Clement, Origen and Didymus, and the bishops up to and including Athanasius. When I speak for us, I speak from what their surviving writings hold",
+   "upheld": true,
+   "reason": "The record says the voice cannot speak for Didymus in his own words, so implying it draws on his writings overclaims its basis."
+  },
+  {
+   "answer_words": "That tradition is the Christians of Alexandria and Egypt",
+   "upheld": false,
+   "reason": "This names the world's horizon as the record does, and the reply ties its voice to the teachers' writings; the missing stratum caveat is a real omission but a tier 3 craft gap, not a misleading tier 2 claim."
+  }
+ ]
+}

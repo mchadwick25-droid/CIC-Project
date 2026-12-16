@@ -113,7 +113,10 @@ def test_check_in_turn_selects_text_by_reason():
 
 
 def _present_day(cls, **kw):
-    args = dict(representative_name="Vera", tradition="Church and Empire", living_traditions=None, explained=False)
+    args = dict(
+        representative_name="Vera", tradition="Church and Empire", time_window={"start": 312, "end": 452},
+        living_traditions=None, explained=False,
+    )
     args.update(kw)
     return facilitator_turns.present_day_turn(cls, **args)
 
@@ -124,7 +127,7 @@ def test_present_day_full_text_is_exact_for_each_class():
     assert event["present_day_class"] == "present_church"
     assert event["text"] == (
         "That question is about churches in our own day, so I'll answer it, from outside every tradition here. "
-        "Vera speaks only from inside the years of Church and Empire, and those years ended long before any church now living. "
+        "Vera speaks only from inside the years AD 312 to 452, and cannot see past them. "
         "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way. "
         "The Roman and Eastern churches each keep part of it. "
         "I'll put to Vera the part of your question its own years can answer."
@@ -134,8 +137,8 @@ def test_present_day_full_text_is_exact_for_each_class():
     event, subject = _present_day("modern_scholarship")
     assert event["text"] == (
         "That question is about modern scholarship, so I'll answer it, from outside every tradition here. "
-        "Scholars came long after the years of Church and Empire, so Vera cannot report their views or weigh in on them. "
-        "Scholars study these same sources closely and still disagree on many points. "
+        "Scholars came long after the year 452, so Vera cannot report their views or weigh in on them. "
+        "Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled. "
         "The source cards beside each answer show where the material comes from. "
         "I'll ask Vera what its own writings and witnesses say, and where they fall silent."
     )
@@ -172,6 +175,23 @@ def test_living_traditions_slot_is_empty_without_text_and_never_in_the_short_tex
     assert spoken not in _present_day("present_church", living_traditions="   ")[0]["text"]
     assert spoken not in _present_day("present_church", living_traditions=spoken, explained=True)[0]["text"]
     assert spoken not in _present_day("modern_scholarship", living_traditions=spoken)[0]["text"]
+
+
+def test_no_present_day_text_says_whether_a_tradition_ended_or_continues():
+    # The readers upheld "the years of {tradition}" as saying the tradition
+    # ended. The texts name the voice's own years instead.
+    texts = [t for cls in facilitator_turns.PRESENT_DAY_TEXT.values() for t in cls.values()]
+    texts += [t for cls in facilitator_turns.TABLE_PRESENT_DAY_TEXT.values() for t in cls.values()]
+    for text in texts:
+        assert "years of" not in text
+        assert "now living" not in text
+        assert "still " not in text
+
+
+def test_year_span_names_the_era_only_for_early_years():
+    assert facilitator_turns.year_span(70, 200) == "AD 70 to 200"
+    assert facilitator_turns.year_span(1517, 1580) == "1517 to 1580"
+    assert facilitator_turns.year_span(100, 100) == "AD 100"
 
 
 def test_present_day_turn_refuses_a_class_it_has_no_text_for():

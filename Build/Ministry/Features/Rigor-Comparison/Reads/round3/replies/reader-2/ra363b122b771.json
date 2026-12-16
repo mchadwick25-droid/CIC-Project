@@ -1,0 +1,93 @@
+{
+ "item_id": "ra363b122b771",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Ephrem line keeps the source's meaning, but inside quotation marks it is re-sentenced, with an added 'He would bring them', rather than given verbatim."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Aphrahat's seed argument and Ephrem's resurrection-as-pledge passage are both used as they work in their own texts, as grounds for the resurrection hope."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most claims stay within the records, but 'we never claimed eyewitnesses of our own' over-claims, since the community's own Addai legend makes Hannan an eyewitness recorder."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It speaks to what rests on proof and what on legend, but never says plainly what would and would not stand up, so the question is answered only in part."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Aphrahat, Ephrem and the community's legend distinct, and marks the Persian side's martyrdom as that side's own."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member speaking, with the seed image, the woven Gospel and Sheol and the Kingdom."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid that the Addai story is legend and that the start of practices is unknown, but it overstates the absence of any eyewitness claim."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Mar Yausep speaks from inside the community's own ways of knowing: received preaching, argument and witness under persecution."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and moves in a clear line from Gospel to legend to resurrection to the kind of knowing."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Sheol' and 'the covenant order' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative names no later scholar or event and speaks of his community's own sources."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: the harmony as 'the Gospel', the seed argument for resurrection, Ephrem's pledge, and 'practice older than proof'."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 16,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "“For our Lord gave his resurrection as a pledge to mortals. He would remove them from Sheol, which receives the departed without distinction. He would bring them to the Kingdom, which admits the invited with distinction.”",
+   "source_words": "For our Lord gave His resurrection as a pledge to mortals, that He would remove them from Sheol, which receives the departed without distinction, to the Kingdom which admits the invited with distinction",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Ephrem, Homily On Our Lord 1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22311-22314; the meaning is kept, but the wording inside quotation marks is split into sentences and 'He would bring them' is added."
+  },
+  {
+   "answer_words": "we never claimed eyewitnesses of our own",
+   "source_words": "And Hannan, the keeper of the archives, wrote down everything which he saw that Christ did",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt lines 18-274: the community's own foundation story presents Abgar's envoy as an eyewitness of Christ who wrote down what he saw."
+  },
+  {
+   "answer_words": "The covenant order is already settled enough to need correcting when Aphrahat first writes of it, in 337.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.tahwyata dates Demonstrations 1-10 to 336/337; the pack's passage from Demonstration VI shows no date, so a single year is more exact than the record."
+  },
+  {
+   "answer_words": "He would remove them from Sheol",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "'Sheol' and 'the covenant order' are not glossed for a general reader."
+  }
+ ]
+}

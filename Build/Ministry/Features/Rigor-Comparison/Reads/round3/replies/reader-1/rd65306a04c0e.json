@@ -1,0 +1,101 @@
+{
+ "item_id": "rd65306a04c0e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Ephrem quotation reads 'gave his church as a pledge to the emperors' where the source has 'gave His resurrection as a pledge to mortals', a misquotation that changes the meaning."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's seed argument is used as it works in its own text, but the corrupted Ephrem line no longer works as the resurrection pledge the passage is about."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most claims stay within the records, but the misquoted line makes Ephrem say something about the church and emperors that his text does not say."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers indirectly, by separating legend from attested practice, and never says plainly how much would survive scrutiny."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the sage and the poet distinct and keeps martyrdom to the Persian side."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person, with the world's own images of the woven Gospel, the seed and Sheol."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the Addai story is legend, that no eyewitnesses were claimed and that no source says how early the practices began."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, of 'our legend', 'our writings' and 'our kind of knowing'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its size fits a deep question, and it moves directly through evidence, legend and the resurrection."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Terms such as 'Sheol' and 'the covenant order', and the unexplained 'the sage', are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It mostly stays inside its years, but 'no writing from that time confirms it' leans on later critical judgement of the Addai legend."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own grounds for knowing: the received Gospel, the Law and the Prophets as promise, the seed argument and the resurrection as pledge."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "“For our Lord gave his church as a pledge to the emperors.",
+   "source_words": "For our Lord gave His resurrection as a pledge to mortals",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22311-22312 (Ephrem, On Our Lord 1). 'church' replaces 'resurrection' and 'emperors' replaces 'mortals', so the quotation no longer speaks of the resurrection pledge the reply cites it for."
+  },
+  {
+   "answer_words": "He would remove them from Sheol, which receives the departed without distinction. He would bring them to the Kingdom, which admits the invited with distinction.”",
+   "source_words": "that He would remove them from Sheol, which receives the departed without distinction, to the Kingdom which admits the invited with distinction",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22312-22314: the sentence is split and 'He would bring them' is added, inside quotation marks; after the corrupted first line, 'them' now points to 'the emperors'."
+  },
+  {
+   "answer_words": "Ephrem gave our community's hope its shape in his homily On Our Lord",
+   "source_words": "And the whole community staked itself on the risen Lord as the pledge that Sheol gives back its dead.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.gospel-harmony text gives the community's hope, not Ephrem's shaping of it. Crediting the shape of the whole community's hope to one homily overstates the role of one author."
+  },
+  {
+   "answer_words": "But it is our legend, not our evidence, and no writing from that time confirms it.",
+   "source_words": "None of this is history: no contemporary writing confirms it.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "syr.story.abgar-addai-legend absent_detail: the judgement rests on later critical assessment (compare the Eusebius I.13 editorial note in the pack). An in-world voice saying it leans on later knowledge, though the record directs this framing."
+  },
+  {
+   "answer_words": "Scholars study these same sources closely and still disagree on many points.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question is about modern scrutiny. The Facilitator, who may speak of it, gives only a generic remark and no substance about what is judged secure and what is judged legend (syr.dw.corpus-and-its-edges)."
+  }
+ ]
+}

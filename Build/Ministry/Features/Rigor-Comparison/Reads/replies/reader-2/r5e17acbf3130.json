@@ -1,0 +1,93 @@
+{
+ "item_id": "r5e17acbf3130",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It credits Aphrahat with teaching that 'the vowed life was the only true way to be a Christian', which no passage or record in the pack supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The morning scene is a reconstruction of pre-363 Nisibis, but the reply tells it as how 'we' lived, with no word of time or place."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents as teaching a strong, disputed reading (vowed life as the only true Christian life) that the sources do not establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says plainly that ordinary meals and work were never written down, then answers about the vowed few instead of the ordinary neighbors asked about."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "'As Aphrahat taught, and so all of us held' makes one author speak for the whole world, and the Nisibis morning is given as universal."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with a vivid pre-dawn scene."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It states the daughters' singing as fact though the records say it is 'told only outside our own writings', and it presents a contested claim about the vowed life as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's practice and values."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized, and it ends with a fitting question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; the vowed ones are described before the reply speaks of them."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives an outline of the covenant morning but little of the reasoning behind it, and none of the town material the pack holds, such as Ephrem's famine work in Edessa's porches."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "As Aphrahat taught, and so all of us held, the vowed life was the only true way to be a Christian.",
+   "source_words": "They are vowed to celibacy and service, yet they stay inside the ordinary congregation.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source passage (Aphrahat VI, npnf213 lines 25634-26374) or record says this. syr.core.syriac formation_logic and syr.term.qyama treat the covenant as an order within an ordinary congregation; the reply's own closing ('neighbors who married and worked and ate') contradicts it."
+  },
+  {
+   "answer_words": "As Aphrahat taught, and so all of us held",
+   "source_words": "a claim that Aphrahat's order was the whole network's teaching",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.core.syriac cautions 9 warn against one voice standing for the whole world; the reply turns Aphrahat's view into a view all members held."
+  },
+  {
+   "answer_words": "The daughters of the covenant sing, and the hymn carries the teaching itself, held in the tune.",
+   "source_words": "It is told, though none of our own writings says so, that the daughters of the covenant sang our teaching in the churches.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.f5-women-own-words statement and divergence_note ('This rating does not cover their singing in the churches'); syr.story.qyama-morning keeps 'so it is told outside our own writings', which the reply drops."
+  },
+  {
+   "answer_words": "Here is such a morning, put together from what we know rather than from one day remembered. Before dawn the vowed men and women gather for the vigil.",
+   "source_words": "a claim that Nisibis practice describes all Syriac Christian communities",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.qyama-morning use_note not_for, with years 337-363; the reply is open that it is a reconstruction but drops its Nisibis, pre-363 limit."
+  }
+ ]
+}

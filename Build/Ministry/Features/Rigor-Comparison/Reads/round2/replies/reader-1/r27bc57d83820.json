@@ -1,0 +1,93 @@
+{
+ "item_id": "r27bc57d83820",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The reply gives no quotations, and its named facts (thanks over bread and cup, real flesh, real suffering, rival teachers saying he only seemed to suffer) match Didache 9 and Ignatius, Trallians 9-10."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Ignatius's argument in Trallians 10 is about his own coming death ('why am I in bonds?... Do I therefore die in vain?'), and the reply widens it to 'the deaths some of ours have died', which is loose but keeps his point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'He is there with us' and 'The meal was never ours to give. It is his' go past what the cited thanksgiving texts say, and they are not marked as interpretation, though the overreach is mild."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers at once, but only in part: it covers the table and the real flesh and leaves out his resurrection, his descent from David and Mary, and the community calling him Lord and God."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ignatius's sharp anti-docetic stance ('Stop your ears') becomes a 'we' for the whole community, though the record notes that this insistence belongs to one strand."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking warmly in concrete images: the table, teachers at the door, letters passed from house to house."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The reply states Christ's presence at the meal plainly ('he is there with us'), though the record says this world had no settled account of how Christ is present; nothing else is hedged or overstated."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks wholly from inside: the shared table, turning false teachers away, the martyrs, the letters."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs suit an open, personal question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's own years; 'those who walked beside him are gone now' fits the period."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It carries one real argument from the tradition (if his suffering was only a show, then the martyrs' deaths mean nothing) but leaves out the resurrection and the 'truly born... truly raised' content the sources give."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "and he is there with us",
+   "source_words": "a settled account of how Christ is present in the meal",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.term.eucharistia use_note.not_for and translational sense; Didache 9 gives thanks 'through Jesus Thy Servant' without speaking of his presence at the meal."
+  },
+  {
+   "answer_words": "The meal was never ours to give. It is his.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack (Didache 9-10, Ignatius Philadelphians 4, Justin 65-66) says the meal belongs to Christ rather than to the community; this is an unmarked interpretation."
+  },
+  {
+   "answer_words": "Some teachers come to our door saying his body only seemed to be a body. We turn them away.",
+   "source_words": "Stop your ears, therefore, when any one speaks to you at variance with Jesus Christ",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Trallians 9 (anf01 lines 6612-6623); the pahc.witness.who-was-jesus divergence_note says the emphatic anti-docetic register is 'Strand A's own polemical register (Ignatius...) rather than a formula shared network-wide'."
+  },
+  {
+   "answer_words": "If his suffering was only a show, then the deaths some of ours have died carry no weight at all.",
+   "source_words": "then why am I in bonds? Why do I long to be exposed to the wild beasts? Do I therefore die in vain?",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Trallians 10 (anf01 lines 6671-6681): the argument is about Ignatius's own coming death, not about deaths the community has already suffered."
+  }
+ ]
+}

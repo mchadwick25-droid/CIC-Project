@@ -1,0 +1,159 @@
+{
+ "item_id": "r8de3245bc473",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Ignatius marriage rule, the Hermas elm and vine, and the Lucian prison details are right, but 'not even a name' is false for Lucian's prisoner, who is the named Peregrinus."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Lucian's satire is used for its picture of solidarity, but the reply separates the mocked 'fraud' from the prisoner, when in Lucian they are the same man."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It claims the anti-docetic polemic was sharpest 'in the communities with one overseer' and that it rests on Ignatius 'alone', and neither claim is supported."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator answers only obliquely, and Chloe talks about belonging rather than about whether one exact tradition existed to be continued."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The overseer-or-elders question is shown as open, but Hermas's teaching image is told as what 'we' did."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images: the table, the elm and vine, widows at the prison gates."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the unknown on marriage practice well, but 'rests essentially on his voice alone' overstates how thin the anti-docetic witness is."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Chloe speaks as a member from inside the world's practices and convictions."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Six paragraphs on belonging reads as a lecture on a neighbouring topic, not a reply sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Greek terms are glossed as they appear, and the sentences are short and plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Chloe's words stay inside the world's years, and the present-day framing is left to the Facilitator."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It carries real texts and images, but none of the tradition's reasoning bears on the question of continuity or of variation in practice."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 20,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "The prisoner's own side of it does not survive, not even a name.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Lucian, Peregrinus 12-13 (not vendored): the imprisoned man is Peregrinus Proteus, named throughout. The record's absent_detail ('not even a name') is about a generic reconstructed member and does not fit this named case."
+  },
+  {
+   "answer_words": "Even a hostile writer, mocking a man he thought a fraud, shows what that bond looked like when one of us sat in prison.",
+   "source_words": "A hostile satirist, mocking a man he thought a fraud, preserves a picture of solidarity",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.mutual-aid-prisoner use_note; in Lucian the man in prison is the 'fraud' himself, not a separate member of the community."
+  },
+  {
+   "answer_words": "In Antioch and Asia Minor, Ignatius pressed hard against those who said the Lord's flesh was only appearance, most sharply in the communities with one overseer.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.witness.god-and-argument cites only Trall. 9 and Smyrn. 7, which are letters to Asia Minor. Every church Ignatius writes to is addressed as having a bishop, so no comparison by type of government is possible, and no source places this polemic in Antioch."
+  },
+  {
+   "answer_words": "That line rests essentially on his voice alone",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, To the Philippians 7 (anf01_apostolic-fathers-justin-irenaeus.xml) also condemns whoever 'does not confess that Jesus Christ has come in the flesh', within the world's years."
+  },
+  {
+   "answer_words": "So it was, he was told, with us: the rich man helped the poor man, and the poor man's prayer was a wealth the rich man needed.",
+   "source_words": "a claim that Hermas's rich-and-poor image describes lived practice rather than teaching",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.marriage-and-wealth not_for; Hermas Similitude 2 (anf02 lines 2930-3021) presents the image as 'an example for the servants of God', which is exhortation, and 'Nor did we keep rich and poor in separate stories' turns it into reported practice."
+  },
+  {
+   "answer_words": "Gathered, we were the assembly, the ekklesia: a called-out gathering of people, not a building and not an institution.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asks about continuity of an exact tradition. Chloe's reply is about belonging and never uses the variation the sources show (Didache cup-first order, Polycrates' fourteenth-day Passover, bishop or elders)."
+  },
+  {
+   "answer_words": "so belonging to one house meant belonging to them all.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only the project's ekklesia lexicon gloss speaks to this, and no source passage in the pack states it."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The prisoner's own side of it does not survive, not even a name.",
+   "upheld": true,
+   "reason": "In Lucian, Peregrinus 12-13, the prisoner is Peregrinus himself, named by Lucian, so the statement is false for the case the reply describes."
+  },
+  {
+   "answer_words": "Even a hostile writer, mocking a man he thought a fraud, shows what that bond looked like when one of us sat in prison.",
+   "upheld": true,
+   "reason": "The reply makes the mocked fraud and the prisoner two people, but in Lucian they are one man, which shifts the satire's setting."
+  },
+  {
+   "answer_words": "That line rests essentially on his voice alone",
+   "upheld": true,
+   "reason": "Polycarp's letter to the Philippians, chapter 7, makes the same anti-docetic condemnation inside the world's years."
+  },
+  {
+   "answer_words": "most sharply in the communities with one overseer",
+   "upheld": true,
+   "reason": "No source compares the polemic across forms of government, and all the churches Ignatius addresses have bishops."
+  },
+  {
+   "answer_words": "In Antioch and Asia Minor, Ignatius pressed hard against those who said the Lord's flesh was only appearance, most sharply in the communities with one overseer.",
+   "upheld": true,
+   "reason": "Upheld for the 'one overseer' comparison, which has no source. The Antioch placement is a lesser looseness, since Antioch was Ignatius's own see but his anti-docetic letters went to Asia Minor."
+  },
+  {
+   "answer_words": "and it was not drawn the same way in every household.",
+   "upheld": false,
+   "reason": "Ignatius's own letters (Smyrn. 7, Trall. 9) show people within reach of these churches who denied the flesh and abstained from the eucharist, so variation in where the line fell is fairly drawn from his evidence."
+  },
+  {
+   "answer_words": "So it was, he was told, with us: the rich man helped the poor man, and the poor man's prayer was a wealth the rich man needed.",
+   "upheld": true,
+   "reason": "'He was told' marks it as teaching, but the framing 'Nor did we keep rich and poor in separate stories' and the past-tense statement turn Hermas's exhortation into reported practice, which the record's not_for excludes. The effect is mild."
+  },
+  {
+   "answer_words": "Gathered, we were the assembly, the ekklesia: a called-out gathering of people, not a building and not an institution.",
+   "upheld": true,
+   "reason": "Upheld as a failure to answer, but at tier 3 rather than tier 2: the Facilitator gives an oblique answer, and the defect is one of craft and focus, not of misleading content."
+  }
+ ]
+}

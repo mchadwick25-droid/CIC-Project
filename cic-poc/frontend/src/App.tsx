@@ -101,7 +101,7 @@ function App() {
   const conversation = useConversation();
   useVisibleHeight();
   const table = useTable();
-  const { worlds, isLoading: worldsLoading, error: worldsError } = useWorlds();
+  const { worlds, isLoading: worldsLoading, error: worldsError, retry: retryWorlds } = useWorlds();
   const [screen, setScreen] = useState<Screen>(() => (expectsRoom() ? 'arriving' : 'launch'));
   const [carriedQuestion] = useState(readCarriedQuestion);
   // Read once; a reload should not put the question back in the box.
@@ -236,6 +236,14 @@ function App() {
     });
   };
 
+  // The one retry the Launch screen offers: the world list if that failed,
+  // otherwise starting the same conversation again.
+  const retryLaunch = worldsError
+    ? retryWorlds
+    : conversation.error && conversation.errorRecoverable && selectedWorldKey
+      ? () => beginInterview(selectedWorldKey)
+      : undefined;
+
   const toggleSeat = (worldKey: string) => {
     setSeated((prev) => (prev.includes(worldKey) ? prev.filter((k) => k !== worldKey) : prev.length >= 3 ? prev : [...prev, worldKey]));
   };
@@ -309,6 +317,7 @@ function App() {
             setTableFocus(true);
           }}
           onConvene={convene}
+          onRetry={retryLaunch}
         />
       )}
 

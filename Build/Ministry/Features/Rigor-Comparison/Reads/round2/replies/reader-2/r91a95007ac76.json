@@ -1,0 +1,77 @@
+{
+ "item_id": "r91a95007ac76",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Each named fact matches the passages: one bishop presiding with presbyters (Magnesians 6), Rome's presiding presbyters (1 Clement 44, Hermas Vision 2.4), and the Didache's cup-first thanksgiving (Didache 9)."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each source is used for what it shows about its own community's order."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We did not share one mind' stretches differences of practice into disunity of mind, and the records describe communities that held themselves one people while their practices differed."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that it cannot know later churches, then takes on the word 'exact', which is the real question."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the house, Rome and the handbook's community distinct and shows the tensions within the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person thinking aloud, with concrete images of roof and table."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It is plain about what it cannot know and does not invent doubt where its sources are clear."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from 'under this roof' and its own table."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and well sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The handbook' is never explained, and an ordinary visitor will not know it means the Teaching of the Twelve Apostles."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It declines to know later churches, says 'a later age' without naming any, and stays inside its own time."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real distinctions of order and table, but none of the world's own reasons behind them, such as apostolic appointment or Polycrates's appeal to the received day."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "We share one name across many cities, and we did not share one mind.",
+   "source_words": "both patterns were live, unresolved answers inside the same still- forming movement, held by communities that considered themselves one people",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record pahc.story.day-under-bishop-and-presbyters modern_contrast; Ignatius, Philadelphians 4, urges 'one faith, and one [kind of] preaching'; the sources show different orders, not a split of mind"
+  },
+  {
+   "answer_words": "The handbook's table gives thanks over the cup first and tells no supper story.",
+   "source_words": "First, concerning the cup",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 9 (anf07 12954-13006) supports the content, but 'the handbook' is never named or explained to the visitor"
+  }
+ ]
+}

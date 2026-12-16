@@ -1,0 +1,85 @@
+{
+ "item_id": "rc4ccfca7dae6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Each named fact (Corinth removing blameless elders, Rome writing at length, the plural Roman presbyters, one overseer with elders beside him) matches 1 Clement 1 and 44, Hermas Vision 2.4 and Ignatius Ephesians 4 and Magnesians 6."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "1 Clement is used as it works in its own setting, a church appealing to a sister church over deposed presbyters, and not as a command from higher authority."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'With no one over them' takes the Roman plural-presbyter reading as plain fact, though the record marks the Rome/Antioch difference as the contested part."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says who leads and that leadership was argued over, but says little about how leaders were actually established: the apostles appointing men tested by the Spirit, appointment 'with the consent of the whole Church', and the Didache's 'appoint for yourselves'."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps its own house's pattern and Rome's pattern distinct and calls neither wrong, as the gravity record requires."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking from under a particular roof, with the image of letters still passing between churches."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It shows the question as still open between churches, but states Rome's council-without-head arrangement as settled fact, without the doubt the record attaches to it."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside one household's order while speaking of another church's, as a member of a letter-linked movement would."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs sized well to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'Overseer' and 'elders' are plain English, and the Corinth story is told simply."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words reaches beyond the world's years or names later bodies."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the two patterns but leaves out the tradition's own reasoning, such as Clement's chain from God to Christ to the apostles to approved successors and Ignatius's bishop presiding 'in the place of God' with the presbytery fitted to him like strings to a harp."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "There, a council of elders governs together, with no one over them.",
+   "source_words": "That difference is exactly the disputed part.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation, description and divergence_note (formation_confidence Contested); Hermas Vision 2.4 names 'the presbyters who preside over the Church' but also gives Clemens a role of sending to foreign churches, so a council 'with no one over them' is a reading, not a plain fact."
+  },
+  {
+   "answer_words": "That is their answer: appointment, faithful service, and no removal without cause.",
+   "source_words": "those appointed by them, i.e., the apostles. or afterwards by other eminent men, with the consent of the whole Church, and who have blamelessly served the flock of Christ ... cannot be justly dismissed from the ministry.",
+   "type": "other: incomplete answer to how leadership was established",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 42 and 44 (anf01 lines 1840-1870, 1911-1945): the letter grounds authority in a chain from God through Christ and the apostles to approved successors appointed with the whole Church's consent; the reply reduces this to 'appointment' and leaves out the chain the visitor asked about."
+  },
+  {
+   "answer_words": "So every household has had to argue out who leads now, and why.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.ordinary-majority: the record is a city record of a few writers; nothing shows every household arguing the question."
+  }
+ ]
+}

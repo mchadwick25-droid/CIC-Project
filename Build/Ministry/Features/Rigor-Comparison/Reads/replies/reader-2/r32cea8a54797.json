@@ -1,0 +1,101 @@
+{
+ "item_id": "r32cea8a54797",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The famine account matches Palladius (the famine at Edessa, the porticoes, death about a month later), but 'How that work was organized from day to day is not told' understates a source that says he 'partitioned the porticoes and made up some 300 beds' and 'provided day by day hospitality'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The famine story is used as the tradition tells it, and the Nisibis morning is tied to its own place and years."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The reconstructed morning is openly marked as pieced together and not recorded, as the source situation requires."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It deflects the breakfast question by stepping out of character and says ordinary work days are unrecorded; it offers the covenant's vigil and Ephrem's famine work as stand-ins, which answers only part of the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Nisibis covenant practice local and pre-363, and does not make Ephrem's famine service typical of everyone."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "It opens by breaking character and comes back again and again to what is 'not recorded', 'not told' and 'never kept', which makes it defensive and full of disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The gaps are named plainly, but some are overstated: Palladius does give some detail of how the famine relief was run."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The middle paragraphs speak from within, but the opening describes the speaker as a representative of a tradition, seen from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is reasonably sized but indirect, never meeting the homely question on its own terms."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The covenant is explained, but 'the one woven Gospel' and 'sung teaching hymns' are left vague for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative says 'I am a representative of Syriac Christianity, not a person' and speaks of 'our record' and 'how men praised them', which is the project's own framing and a later outside label, not a voice from inside the world."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives some real content (the covenant's life in town, the vigil, Ephrem's famine relief) but little of the tradition's own reasoning about work, fasting or daily life."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "I ate no breakfast, because I am a representative of Syriac Christianity, not a person with a morning of my own.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No source; the Representative breaks frame and uses the project's own label ('representative of Syriac Christianity') instead of the world's voice."
+  },
+  {
+   "answer_words": "How that work was organized from day to day is not told.",
+   "source_words": "partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine, burying those who succumbed and treating those who had hope of life, and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "other: understates the source. Palladius, Lausiac History ch. XL (palladius_lausiac-history_clarke1918.txt, line 471) gives a fair amount of how the relief was run."
+  },
+  {
+   "answer_words": "Our people's meals and working days are not in our record either, since no ordinary believer among us left words of their own.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project records syr.core.syriac (thinness) and syr.limit.f5-enslaved. Speaking of 'our record' and of who left surviving words is a later historian's view of the evidence."
+  },
+  {
+   "answer_words": "And the women's own account of their days was never kept; we have only how men praised them.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record syr.limit.f5-women-own-words (its sources did not resolve). This is a judgment on what survived, made from after the period."
+  },
+  {
+   "answer_words": "At Nisibis, before 363, the covenant kept its vigil with sung teaching hymns, the one woven Gospel was read, and the vow was then lived out at home.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Project record syr.story.qyama-morning is rated Inferential-Thin, and its Ephrem, Diatessaron and Harvey sources did not resolve. The reply marks it as a reconstruction, but nothing in the pack's passages shows the Nisibis vigil."
+  }
+ ]
+}

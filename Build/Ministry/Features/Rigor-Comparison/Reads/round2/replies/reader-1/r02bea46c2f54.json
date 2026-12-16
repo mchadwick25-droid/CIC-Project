@@ -1,0 +1,85 @@
+{
+ "item_id": "r02bea46c2f54",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It states as fact that 'Origen's judgement here was simply the judgement of the whole church of Alexandria; no one among us held otherwise', which is invented and contradicted by the record of Demetrius's open conflict with Origen."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Gregory's farewell images are used fairly for the teacher-student bond, but they cannot be checked against any passage in the pack, and the remembered line is mostly handled with care."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The claim that no one in Alexandria differed from Origen turns one teacher's view into a unanimity that no source establishes."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and explains why a loose circle does not undercut a self-understanding built on the teacher relationship."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "It makes Origen speak for the whole church of Alexandria and denies the internal dissent that the world's own records keep visible (Demetrius against Origen)."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member talking, with the world's own imagery of seeing, reading beside a teacher and the sun."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that a formal school cannot be confirmed, but it invents certainty about a church-wide consensus behind Origen."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within: the teacher's visible wisdom and the remembered line are given as the community's own convictions."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and well sized to a pointed question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; the names are placed in context, and no specialist term is left unexplained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It neither names the modern scholar nor frames the answer by later scholarship; 'its later teller' stays inside the world's own reach."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning about authority resting on visible wisdom and on a seeing passed on by accompaniment."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Origen's judgement here was simply the judgement of the whole church of Alexandria; no one among us held otherwise.",
+   "source_words": "Soon afterward, once Origen had grown famous far beyond Alexandria, the same Demetrius turned that youthful act against him. He wrote to bishops everywhere denouncing it as foolish.",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.story.origen-daring-deed (Eusebius HE VI.8, npnf201 lines 33140-33224); alx.core.alexandria cautions: 'Origen dominates the record, and much of it is one voice.' No source supports a unanimous church behind Origen."
+  },
+  {
+   "answer_words": "Gregory, Origen's student, called him a guide a little further up the same road, near enough for the student to see what he saw.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Gregory's Address is cited by alx.term.didaskalos but its passage is unresolved in the pack and the text is not among the files a reader may open; this image cannot be verified."
+  },
+  {
+   "answer_words": "Parting from him, Gregory grieved as a soul grieves losing its own sun.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Gregory's Address passage is unresolved in the pack (source_passages_unresolved for alx.term.didaskalos and alx.term.catechetical-school); the sun image cannot be checked."
+  }
+ ]
+}

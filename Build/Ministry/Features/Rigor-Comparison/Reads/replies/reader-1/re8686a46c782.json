@@ -1,0 +1,93 @@
+{
+ "item_id": "re8686a46c782",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Polycrates rendering matches the source (anf08 lines 72578-72623), and the Didache, Justin 65 and Ignatius details are accurate."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each source is used for what it shows in its own setting: the Didache's cup-first order, Justin's deacons, and Polycrates defending Asia's custom."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The project's reconstruction of 'a member's ordinary life' is given as fact, and the Didache's prophet-testing is offered as what 'our record does show plainly' for the whole world."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It explains why no single exact tradition exists to continue, but it opens mid-thought ('There is also a harder part') and never directly addresses the present-day part of the question, or says it cannot."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It shows real internal disagreement well, but presents one community's rules on prophets as a plain feature of the whole record."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening reads as a fragment, and a long block quotation crowds the middle."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that only one community's cup-first order is known and that the households did not all agree."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member describing 'our houses' and 'our record' from inside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, with a long quotation for a question that needed a short, clear framing."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The dispute over 'the day of the great feast' and 'the day when the people put away the leaven' are not explained for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'a later church could copy' and 'Any church that claims us' lean on knowledge of later churches, though no later body is named."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names real distinctions (two patterns of leadership, cup before bread, the Passover dispute) but gives little of the reasons the world itself gave for them."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "There is also a harder part to the answer: our own record does not show one exact tradition that a later church could copy.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The Representative frames its answer in terms of later churches copying or claiming it, which leans on knowledge from after its years; the opening 'also' points to a missing first part."
+  },
+  {
+   "answer_words": "Some things our record does show plainly. ... One who spoke as the Spirit prompted was welcomed where genuine and tested where doubtful.",
+   "source_words": "Documented within the Didache's own community ... but single-source; not established as universal practice across this world's other communities.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.prophetes divergence_note; Didache 11 (anf07 lines 13008-13079) is the only source."
+  },
+  {
+   "answer_words": "tested where doubtful",
+   "source_words": "And every prophet that speaketh in the Spirit ye shall neither try nor judge ... But not every one that speaketh in the Spirit is a prophet; but only if he hold the ways of the Lord.",
+   "type": "other: simplification",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache 11:7-8 (anf07 lines 13008-13079): the manual both forbids trying a prophet who speaks in the Spirit and judges prophets by their conduct; 'tested where doubtful' smooths over this."
+  },
+  {
+   "answer_words": "A member's ordinary life was shaped around a single, named bishop in some places, and around a council of long-serving elders in others.",
+   "source_words": "Both pictures are reconstructions of what it would have meant to live inside each of our own answers.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.day-under-bishop-and-presbyters is narrative_tier 4, Inferential-Thin; the reply gives the reconstruction as fact."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "item_id": "ra22e109240d0",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The main facts hold, but calling Eusebius one 'who loves order' misdescribes a historian who wrote as Origen's admirer, and 'for most of our life the bishop settled it' skips the teacher-led stage the record describes."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Eusebius's report of the Origen-Demetrius break is framed as if he leaned toward the bishop, which reverses his known sympathy and the 'doubly interested' caution on it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It says the bishop settled disputes 'for most of our life', when the world's record dates bishop-led deciding to the middle years, after the teachers."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says who settled disputes in its first lines and then turns to the evidence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It leaves out Dionysius at Arsinoe, the world's own model of settling a dispute by patient argument, and with it the tension between persuasion and enforcement that the record says the world never resolved."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with phrases like 'brothers in our own house' and 'guards the line'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the fairness of the charges against Origen cannot be known, and that the Eusebius channel limits what we can tell."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the Alexandrian church, of 'our bishop' and 'our most loved teacher'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is compact and sized to a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Of one substance with the Father' and 'the great quarrel about the Son' are not explained for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Nor did the council's word mean, in its own hour, all it came to mean' leans on hindsight about how Nicaea was later received."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the main actors but gives little of the world's own reasoning, and leaves out the best-documented case of how a dispute was actually settled."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "comes to us through Eusebius, who loves order",
+   "source_words": "The structure is well attested. The details rest on Eusebius.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.origen-demetrius-conflict (source VI.8, VI.23-26, flagged 'HIGH-risk: doubly interested transmission'). In HE VI.8 Eusebius praises Origen's deed as 'the highest proof of faith', so he writes as Origen's admirer, not as someone partial to the bishop."
+  },
+  {
+   "answer_words": "For most of our life the bishop settled it, against what had always been received.",
+   "source_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils text and positions ('decision migrated across our years: teacher's argument, bishop's judgment, council's ruling')"
+  },
+  {
+   "answer_words": "said of the Word, \"there was when he was not.\"",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The quotation is not in any pack passage, and its source is unresolved (De Decretis is not located). It is a known Arian formula, but the pack cannot verify it word for word."
+  },
+  {
+   "answer_words": "each year he wrote letters setting Egypt's fast and feast",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Festal Letters source is unresolved in the pack. 'Each year' is not verified, and Athanasius's exiles make an unbroken yearly series doubtful."
+  },
+  {
+   "answer_words": "Nor did the council's word mean, in its own hour, all it came to mean.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The phrase looks back on Nicaea's later reception. No pack record frames this development within the world's own years."
+  }
+ ]
+}

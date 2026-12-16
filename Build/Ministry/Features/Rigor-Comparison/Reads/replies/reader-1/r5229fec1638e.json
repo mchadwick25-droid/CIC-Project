@@ -1,0 +1,101 @@
+{
+ "item_id": "r5229fec1638e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Ignatius rendering follows Trallians 9 (shorter recension) clause by clause and the Didache cup prayer matches chapter 9.2, with no misquotation or wrong attribution found."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's cup-first prayer is introduced as what 'we' did over the cup, which loosens one handbook's order into the community's general practice, though the point about Jesus as the one through whom thanks is given survives."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The statement that no one whose writing survives explained how Jesus and the Father are both God overreaches if Justin, a voice the pack treats as inside this world, is counted, and the neighbors' 'only seemed to suffer' teaching is asserted without a passage in the pack that names it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: a real man, born, crucified and raised, and the one called God."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The opening 'the one we called our God' gives the whole community Ignatius's phrasing before the reply later pins it to Ignatius, and the Didache prayer is spoken as 'we' without marking it as one handbook's order."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear and carries the vine-of-David image, but the long block quote dominates and the one-line 'Others among us said the same thing more quietly' sits oddly on its own."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that calling Jesus God was worship and that no reasoned account of how this fits with one God is claimed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('to us', 'among us', 'when we gave thanks') and uses the world's own term eucharistia and its prayers."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The answer is sized reasonably for a big question, but the long verbatim quote makes it read a little more like citation than conversation."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it, and eucharistia is glossed as giving thanks over the cup."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The phrase 'In today's English' leans on the visitor's present in the Representative's own voice."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the tradition's real anti-docetic chain and its thanksgiving prayer, but offers little of the reasoning behind why the 'truly' mattered or what 'our God' meant in practice."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "In today's English, Ignatius says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the Representative frames things by 'today'; the Representative's own voice refers to the visitor's present-day language."
+  },
+  {
+   "answer_words": "No one among us whose writing survives explained how calling Jesus God fits with calling the Father God, when God is one.",
+   "source_words": "65-67 (the fullest account - one Roman writer's own)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.term.eucharistia cites Justin's First Apology as a voice of this world; Justin's own writings (e.g. First Apology 63, the Dialogue) do argue how the Son, the Word, is God alongside the Father, so 'no one ... explained' may be too absolute; the pack's jesus-as-god passage was unresolved."
+  },
+  {
+   "answer_words": "When we gave thanks over the cup, the eucharistia, we thanked the Father for the holy vine of David his servant",
+   "source_words": "one handbook gives thanks cup-first for vine and knowledge with no supper story told at all; Rome's account runs reading, discourse, prayer, thanksgiving",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.eucharistia senses.informational and not_for 'a uniform ritual with fixed prayers'; Didache 9.2 (anf07 lines 12954-12977) is one handbook's prayer, not the whole network's."
+  },
+  {
+   "answer_words": "he was also the one we called our God",
+   "source_words": "Ignatius repeatedly calls Jesus Christ 'our God' in worship and greeting",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.jesus-as-god use_note: the attested usage is Ignatius's; the opening sentence assigns it to the community before the reply narrows it to Ignatius."
+  },
+  {
+   "answer_words": "Some among our neighbors said he only seemed to suffer.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Trallians 9 passage in the pack (anf01 lines 6612-6623) does not itself name the 'seemed' teaching; this is plausibly Trallians 10 but no passage in the pack shows it."
+  }
+ ]
+}

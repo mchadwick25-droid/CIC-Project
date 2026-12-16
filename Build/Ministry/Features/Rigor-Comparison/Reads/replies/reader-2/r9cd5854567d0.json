@@ -1,0 +1,93 @@
+{
+ "item_id": "r9cd5854567d0",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There is no misquotation, but saying the figure 'carries some of its power' states as the world's own a 'hidden power' idea that the raza record marks as modern scholarly synthesis."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or pulled out of its setting; the harmonized Gospel and raza reading are used as the records frame them."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'That is the whole method' overreaches, and the 'hidden power' wording goes beyond what the world's own texts state."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It names a purpose and two features of reading, but stops at 'the next letter' and hands the question back before finishing."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's raza method and Aphrahat's plainer typology are merged into one 'we', though the record warns they are not the same."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening image is good, but the 'first stage... second stage' frame and the obscure 'next letter' make it stiff."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It presents a scholarly articulation (raza carrying hidden power) with the same certainty as attested practice."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member describing how 'we' read, from inside the practice."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It ends half-told and turns the question back on the visitor instead of finishing the answer."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Types' and 'At our plainer register' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "No later body, scholar or 'today' framing appears in the Representative's words."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names raza and the woven Gospel but gives no example of a type (Eden and the cross, the Jordan and the font) and none of Ephrem's own reasoning, such as the Pearl hymn in the pack."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "A figure or event in the old Scriptures is bound to something larger than itself, and carries some of its power.",
+   "source_words": "The 'hidden power' articulation is substantially a modern scholarly synthesis of Ephrem specifically, and is cited as such.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.term.raza-shrara senses.evidential and use_note not_for ('a claim that the hidden-power articulation is this world's own stated doctrine')."
+  },
+  {
+   "answer_words": "So we read the old stories as types reaching toward Christ. At our plainer register, that is the whole method: look at the story until you see him in it.",
+   "source_words": "a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara use_note not_for; the reply merges Ephrem's raza method and Aphrahat's typology into one 'we' with no names, and calls it 'the whole method'."
+  },
+  {
+   "answer_words": "A reader among us does not stand outside the page sorting out its meaning, for the page takes hold of the reader.",
+   "source_words": "reading is closer to meeting than decoding",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The line follows the project-authored 'personal' sense of syr.term.raza-shrara rather than any source text; the Pearl hymn (npnf213 lines 21794-21801) partly bears it out ('so does this pearl fill me in the place of books')."
+  },
+  {
+   "answer_words": "What that wholeness asks of the reader is the next letter.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The answer stops partway and puts off its own point; nothing in the pack explains 'the next letter'."
+  }
+ ]
+}

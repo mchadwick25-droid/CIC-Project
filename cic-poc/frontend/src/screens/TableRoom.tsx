@@ -79,7 +79,8 @@ export function TableRoom({
   if (streamingNow) shown.current.add(`v${turns.length}`);
 
   return (
-    <div className="conversation">
+    <main className="conversation">
+      <h1 className="visually-hidden">The Table</h1>
       <ConversationChrome
         title="The Table"
         aboutLabel="About the table"
@@ -240,6 +241,6 @@ export function TableRoom({
         />
       )}
       {!deleted && <p className="conversation__ai-line sans">These are AI-generated voices.</p>}
-    </div>
+    </main>
   );
 }

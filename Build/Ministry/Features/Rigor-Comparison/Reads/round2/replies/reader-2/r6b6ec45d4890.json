@@ -1,0 +1,77 @@
+{
+ "item_id": "r6b6ec45d4890",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Its paraphrase of Trajan's reply to Pliny (do not seek them out; punish the accused who will not deny) and the before-dawn fixed day match Pliny, Letters 10.96-97, and nothing is misattributed."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Bithynian detail of meeting before dawn is used as 'we' for every gathering, though Pliny reports it for one province."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "Its claims stay within what the period's sources bear, and it frames danger as local and accusation-driven."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with 'No' and says at once where they met instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One province's practice of meeting before dawn is given as the world's general practice."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking from a house, with plain and vivid images."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the settled point plainly and makes the danger concrete without inflating it."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside a household gathering, 'like this one'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and sized well to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'the Name' is clear enough from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "A member speaks knowingly of what a governor wrote to the emperor and was told back, an official exchange the community's members would not have held as common knowledge in their own day."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Correct outline of house gatherings and local legal danger, with little of the world's own reasoning or texts."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "We meet early, before dawn on our fixed day, and the door opens to whoever belongs.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The before-dawn meeting is Pliny's report from Bithynia (Letters 10.96), not in the pack; Justin, First Apology 67 describes a Sunday gathering in Rome without placing it before dawn"
+  },
+  {
+   "answer_words": "When a governor in Bithynia wrote to the emperor about us, he was told not to go looking for us at all.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Pliny, Letters 10.96-97 is an official exchange; the pack does not carry it or show that members knew its terms in their own years"
+  }
+ ]
+}

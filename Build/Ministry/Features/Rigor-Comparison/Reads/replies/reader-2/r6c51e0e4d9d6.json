@@ -1,0 +1,85 @@
+{
+ "item_id": "r6c51e0e4d9d6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Sicilian bee quotation is a faithful rendering of Stromateis I.1 (anf02 lines 27492-27495), and the reply correctly notes that Clement does not name the teacher there."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's tribute is used as it works in its setting, as a personal memory of a teacher, not as evidence of a school's organization."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims only a teaching tradition and marks the institutional school as contested, as the sources can bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers \"No\" at once and gives the reason straight away: the self-understanding rested on teachers and students, not an institution."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Clement's personal tribute, Eusebius's succession and the world's own view distinct."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person replying, with Clement's bee image and the open door against the Gnostics."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the dispute over a formal school plainly, without hedging the well-attested teaching tradition into nothing."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The first paragraph speaks partly as an outside historian weighing the evidence for the school, not as a member."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to a pointed question and stays on it."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "It names Pantaenus, Heraclas and the Gnostic schools without saying who they were, which an ordinary reader may not know."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It names van den Broek as the visitor's, which is allowed, but it speaks of the school's existence as 'disputed' and 'contested,' taking up the modern scholarly debate as known."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own grounds: authority from visible wisdom, Clement's own words on his teacher, and the open door set against Gnostic secrecy."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "while whether a formal school stood behind them is disputed. The tidy picture of a school with an unbroken line of heads, from Pantaenus through Clement, Origen, Heraclas and Dionysius, rests almost entirely on Eusebius, and it is contested.",
+   "source_words": "Modern scholarship divides on whether any formal institution predates c. 215-230",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.contested.didaskaleion-institution held_against: the dispute is modern scholarship's; alx.term.catechetical-school informational sense: whether a formal institution stood behind it 'was not a question the community itself stopped to settle'"
+  },
+  {
+   "answer_words": "Our teachers built their method on questions and expected a doubter to bring the question to a teacher rather than carry it alone.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on project record alx.dw.doubt; no pack passage shows it"
+  },
+  {
+   "answer_words": "Against them we kept the door open to all, and that did not depend on a building or a charter.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on project record alx.force.gnostic-challenge; consistent with Clement's 'true gnostic' argument, but no pack passage shows it"
+  }
+ ]
+}

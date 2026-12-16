@@ -1,0 +1,117 @@
+{
+ "item_id": "rb73da174ca29",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The named facts mostly check out (Origen answering Celsus by name, Dionysius on the Apocalypse, Dionysius's own account of the Arsinoe villages), but 'Celsus, for one, was not persuaded' implies Celsus answered an argument that Origen wrote decades after Celsus's treatise."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's argument from the disciples is set against Celsus as if Celsus had weighed it, when Contra Celsum answers a treatise written long before, which loosens the setting a little."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Public from the start' and 'named books a person can check' are stated as fact, though the pack itself shows Clement's concern that knowledge does not belong to all and his preference for veiled teaching, so this overreaches a little."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator rightly declines to give scholars' verdicts, and Theon answers only sideways, by listing what is checkable and what is silent rather than saying how much would hold."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Clement, Dionysius, Origen and Eusebius distinct, and says plainly that what the sources show holds only for the literate few."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker, with concrete examples such as the Arsinoe villagers."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The silences are named plainly and in specific places, without hedging into nothing."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The last two paragraphs are a historian's account of source survival and transmission bias, described from outside rather than spoken by a member of the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "With the Facilitator's preface added, it runs long, five paragraphs for one question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Apocalypse', 'synod' and 'Arsinoe' appear without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Theon speaks from the later vantage of what 'survives' and 'reaches us', including Origen's works surviving in later translations and synod documents being 'lost', which is knowledge from after the world's years and uses the project's own source-limit language."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own critical habits with specific instances (Dionysius on style, Origen comparing copies, the disciples' argument) and specific silences."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Some of Origen's works reach us only in translations by men with a stake in the outcome.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The claim depends on the later Latin translations of Origen and on which works survive to a later reader's day; no source passage in the pack shows it, and it speaks from after the world's years (from the alx.dw.record record wording)."
+  },
+  {
+   "answer_words": "The break between Origen and his bishop Demetrius reaches us almost wholly through Eusebius, who admired Origen, and the synod's own documents are lost.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This is a modern historian's verdict on what has come down to us, taken from the absent_detail of the alx.story.origen-demetrius record. A member of the world would not judge the break by Eusebius's later history, or know the documents to be lost for later readers."
+  },
+  {
+   "answer_words": "Every source we have was written by the literate, Greek-educated few, so what it shows holds for them, and whether it held across all Egypt stays open.",
+   "source_words": "Stratum bias is the main limit. Every surviving source is literate, Greek and educated.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This is the project's own wording from the cautions of alx.core.alexandria (a historian's 'surviving source' frame), put into the voice."
+  },
+  {
+   "answer_words": "And we cannot speak for Didymus, the last of our teachers, in his own words.",
+   "source_words": "We cannot speak for Didymus in his own words.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This is the thinness wording of the alx.core.alexandria record, a project limit about the vendored corpus. 'The last of our teachers' also looks back on the teaching line from after its end."
+  },
+  {
+   "answer_words": "and Celsus, for one, was not persuaded",
+   "source_words": "I know not, my pious Ambrosius, why you wished me to write a reply to the false charges brought by Celsus",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum, Book I, Preface (anf04 lines 35870ff.) answers a treatise Celsus had already written. Lardner's note in that passage places Celsus in 176, so Celsus never met Origen's argument. The record says only that Celsus 'contested' the resurrection."
+  },
+  {
+   "answer_words": "which survive, are public, and were public from the start",
+   "source_words": "And if knowledge belong not to all (set an ass to the lyre, as the proverb goes), yet written compositions are for the many.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Clement, Stromata I.1 (anf02 lines 27261-27665): Clement weighs what to set down in writing and keeps some knowledge from all. 'Public from the start' is broader than this shows, and 'survive' speaks from a later vantage."
+  },
+  {
+   "answer_words": "Clement marked the difference between what was witnessed and what was handed down",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Quis Dives passage did not resolve in the pack (source_passages_unresolved), so the claim rests on the alx.dw.record record alone."
+  }
+ ]
+}

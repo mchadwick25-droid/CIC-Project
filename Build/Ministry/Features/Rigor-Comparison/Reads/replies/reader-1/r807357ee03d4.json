@@ -1,0 +1,85 @@
+{
+ "item_id": "r807357ee03d4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The paraphrases of 1 Clement 32-33, Polycarp 1 and Hermas Mandate 9 match the vendored text closely, and nothing is misattributed."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Hermas Mandate 9 is about praying without doubting, and it is used here as a word of comfort on salvation for those who fall short, while the same passage's warning that the double-souled 'will with difficulty be saved' is left out."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "'Side by side' is supported by 1 Clement 32-33, and the reply does not claim more than the texts say about faith alone."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers the faith-or-life question directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Each witness is named as its own voice, and the Didache is explicitly limited to one community."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Correct and clear, but a little like a list of citations ('First Clement teaches... Polycarp... Hermas was told')."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "'We cannot say how far its teaching reached' plays down the Barnabas evidence, which shows the Two Ways teaching circulated beyond one community."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'our writers' and 'one of our communities', from inside the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to a large question, with three short paragraphs."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The Two Ways is explained as it is introduced, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "'We did not use the words faith alone' names the visitor's frame without claiming knowledge of the later controversy."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own texts and reasoning: justification by faith joined to 'God forbid' slothfulness, entry through the Two Ways, and continued vigilance after baptism."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 11,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "For the one who falls short, Hermas was told not to hold back from asking, even after sinning badly, because God does not remember evils the way people do.",
+   "source_words": "For every double-souled man, even if he repent, will with difficulty be saved.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 2377-2431, Commandment Ninth: the passage is about prayer without doubting, and in answer to a salvation question it also carries a stern warning that the reply leaves out."
+  },
+  {
+   "answer_words": "It comes from one community, and we cannot say how far its teaching reached.",
+   "source_words": "There are two ways of doctrine and authority, the one of light, and the other of darkness. But there is a great difference between these two ways.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Barnabas 18 (anf01 lines 13135-13286) independently gives the two-ways schema; the record pahc.force.two-ways-catechetical-inheritance says the pattern 'was known more widely than the Didache's own version.'"
+  },
+  {
+   "answer_words": "Polycarp, taking up Paul's words, taught that you are saved by grace, not by works",
+   "source_words": "into which joy many desire to enter, knowing that “by grace ye are saved, not of works,”",
+   "type": "other: slight shift of framing",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Polycarp, Philippians 1 (anf01 lines 3256-3258): a passing citation inside praise of the Philippians, not a teaching on salvation set out in its own right."
+  }
+ ]
+}

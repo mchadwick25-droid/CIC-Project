@@ -1,0 +1,118 @@
+{
+ "item_id": "rd3a95a8f8735",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Tested, staged entry and baptism as illumination match Contra Celsum III.51 and Paedagogus I.6, but illumination is then misplaced on a road 'after' the water, against Clement's own 'Being baptized, we are illuminated'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's illumination language stays with baptism, and the Paedagogus is not presented as teaching given before baptism."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The project's five-stage formation scheme is presented as a road 'our teachers traced' after baptism, which no source passage in the pack sets out."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the steps in order from the first sentence: turning, teaching, water, table."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It limits the fuller road to those the writings reach and does not make it universal."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It runs as a glossary, one term per paragraph, and ends on a broken fragment."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly where the evidence for the whole community runs out."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the close speaks about 'our written sources' from outside the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The last sentence has no referent for 'those' and leaves the answer broken off."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Each Greek term is glossed when first used."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It puts the project's own source-limit caveat, almost word for word from the soul-transformation record, in the Representative's voice."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the stages but leaves out the concrete process the sources give: private testing, the two classes, those appointed to inquire into lives, and Clement's chain from illumination to sonship."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "That fuller road we can show only for those our written sources reach, and whether it held for the whole community stays open.",
+   "source_words": "We can show this only for the part of the community that literate sources reach. Whether it held for the whole community is left open.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.gravity.soul-transformation description: the project's own caveat, copied almost word for word into the Representative's voice."
+  },
+  {
+   "answer_words": "Joining did not end at the water. Our teachers traced a longer road after it, through purification, illumination, knowledge and wisdom.",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6 (anf02 lines 19262ff.) makes illumination the baptism itself, as the reply says one paragraph earlier; alx.gravity.soul-transformation lists 'catechesis, purification, illumination, knowledge, and wisdom' as one sequence, not a road after baptism, and no source passage in the pack gives it."
+  },
+  {
+   "answer_words": "Our sources leave those to the teachers who gave them, and do not pass them on.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: broken closing sentence; 'those' has no referent, and it speaks about 'our sources' from outside the world."
+  },
+  {
+   "answer_words": "It was staged and tested, and through it a life was remade.",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: depth. Origen, Contra Celsum III.51 (anf04 lines 44833-44868) gives concrete steps that the reply reduces to a generic phrase."
+  },
+  {
+   "answer_words": "We received these practices, baptism, the bread and cup and the scriptures read aloud, as handed down from the apostles.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.apostolic names the rule of faith as the apostles' deposit and the practices as 'general, unobjected practice'; its Origen source is unresolved in the pack."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "That fuller road we can show only for those our written sources reach, and whether it held for the whole community stays open.",
+   "upheld": true,
+   "reason": "It repeats the project record's own caveat nearly verbatim, which measure 11 counts as a breach; a member would not hold his own community's practice 'open' in a historian's terms."
+  },
+  {
+   "answer_words": "Our teachers traced a longer road after it, through purification, illumination, knowledge and wisdom.",
+   "upheld": true,
+   "reason": "No source passage in the pack sets out this road, and placing illumination after the water contradicts Clement's Paedagogus I.6, which the reply itself has just used."
+  },
+  {
+   "answer_words": "Joining did not end at the water. Our teachers traced a longer road after it, through purification, illumination, knowledge and wisdom.",
+   "upheld": true,
+   "reason": "This is the same error as above, logged by the second reader; it is upheld on the same evidence."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "rfb34d503b8a1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The reply asserts an invented and plainly false fact (that nothing it holds was written down later than the year it happened), and its Ephrem quotation is re-punctuated with added words while presented in quotation marks."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Aphrahat's seed argument and Ephrem's pledge passage are used as they work in their own settings, as defences of the resurrection hope."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most interpretation is marked, but the 'So nothing we hold...' conclusion does not follow from anything said, and the covenant-order and first-day-assembly claims go beyond what the pack shows."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers early: less rests on eyewitness proof, the Abgar story would not survive, attested practice and the received witness would."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Aphrahat's and Ephrem's voices distinct and limits the martyr witness to the Persian side."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the seed and Sheol-to-Kingdom imagery of the world itself."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the legend as legend and admits no source says how early practice began, but then overstates with the claim that nothing was written later than it happened."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community: 'our legend, not our evidence', 'our kind of knowing'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a big question, direct, without lecture."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Mostly clear, but 'the covenant order' and 'Sheol' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative's words stay inside its own years; modern scholarship is left to the Facilitator."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: the harmony as the Gospel, the seed argument, Ephrem's pledge, and trust tested in martyrdom."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "So nothing we hold was ever written down later than the year it happened.",
+   "source_words": "It was written down long after the king's day to give our church an apostolic beginning.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.corpus-and-its-edges text; Eusebius HE I.13 note (npnf201 lines 9436-9793): 'the pretended correspondence was very likely forged, and foisted back'; the reply itself says 'A century and more stood between us and the events'."
+  },
+  {
+   "answer_words": "“For our Lord gave his resurrection as a pledge to mortals. He would remove them from Sheol, which receives the departed without distinction. He would bring them to the Kingdom, which admits the invited with distinction.”",
+   "source_words": "For our Lord gave His resurrection as a pledge to mortals, that He would remove them from Sheol, which receives the departed without distinction, to the Kingdom which admits the invited with distinction;",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22311-22314 (Ephrem, On Our Lord 1): the reply splits the sentence and adds 'He would bring them' inside quotation marks; the meaning is kept."
+  },
+  {
+   "answer_words": "The covenant order is already settled enough to need correcting when Aphrahat first writes of it, in 337.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage covers Aphrahat's writing on the covenant; syr.term.tahwyata dates the first ten Demonstrations to 336/337, so the single year 337 and the 'need correcting' reading are unsupported in the pack."
+  },
+  {
+   "answer_words": "When they begin, first-day assembly, fasting and the one Gospel are already there.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack speaks of first-day assembly or fasting at the start of the written record."
+  }
+ ]
+}

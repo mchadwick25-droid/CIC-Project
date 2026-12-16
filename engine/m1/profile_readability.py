@@ -11,6 +11,8 @@ ones in Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md, Part 1.
     python -m engine.m1.profile_readability --base REF
     python -m engine.m1.profile_readability --base REF --list
     python -m engine.m1.profile_readability --report PATH [PATH ...]
+    python -m engine.m1.profile_readability --census [--census-file PATH] [--baseline PATH]
+    python -m engine.m1.profile_readability --census --list-failing
 
 A PATH is a brief file or a folder searched for *.brief.txt. --base grades
 the profile briefs added or changed since the merge-base with REF; a brief
@@ -18,6 +20,14 @@ that was only moved is not graded, and one that was moved and edited is.
 --list prints those paths and grades nothing. The exit status is 1 when a
 graded brief fails, unless --report is given, and 2 when a brief cannot be
 read or git cannot answer.
+
+--census grades every census text a visitor hears or reads as a brief or story:
+each movement's longDescription, each era's longDescription, each movement's
+documentedStories texts and the top-level stories texts. The texts that already
+fail are listed in the baseline file, one key a line (movement:ID, era:NUM,
+story:ID, docstory:MOVEMENT-ID/TITLE). A failing text that is not listed fails
+the run, and so does a listed key that now passes or no longer exists, so the
+list can only shrink. --list-failing prints the keys of every failing text.
 """
 from __future__ import annotations
 
@@ -41,6 +51,8 @@ PROFILE_ROOTS = (
     "Build/Ministry/Features/Church-Family-Tree/Who-Profiles",
     "Build/Ministry/Features/Church-Family-Tree/Council-Profiles",
 )
+CENSUS_PATH = "cic-website/data/world-census.json"
+CENSUS_BASELINE = "tools/narrated_readability_baseline.txt"
 BRIEF_SUFFIX = ".brief.txt"
 _PURE_RENAME = "R100"
 
@@ -196,6 +208,69 @@ def changed_brief_names(base: str, repo: Path = REPO) -> list[str]:
     return names
 
 
+def census_texts(census: dict) -> dict[str, str]:
+    """Every census text a visitor hears or reads as a brief or a story, by key."""
+    texts: dict[str, str] = {}
+    for movement in census.get("movements", []):
+        if (movement.get("longDescription") or "").strip():
+            texts[f"movement:{movement['id']}"] = movement["longDescription"]
+        for story in movement.get("documentedStories") or []:
+            if (story.get("text") or "").strip():
+                texts[f"docstory:{movement['id']}/{story['title']}"] = story["text"]
+    for era in census.get("eras", []):
+        if (era.get("longDescription") or "").strip():
+            texts[f"era:{era['num']}"] = era["longDescription"]
+    for story in census.get("stories", []):
+        if (story.get("text") or "").strip():
+            texts[f"story:{story['id']}"] = story["text"]
+    return texts
+
+
+def failing_census_texts(census: dict) -> dict[str, ProfileScore]:
+    failing = {}
+    for key, text in census_texts(census).items():
+        score = grade_profile_text(text)
+        if score is not None and not score.passed:
+            failing[key] = score
+    return failing
+
+
+def read_baseline(path: Path) -> list[str]:
+    return [line.strip() for line in path.read_text(encoding="utf-8").splitlines() if line.strip() and not line.startswith("#")]
+
+
+def check_census(census: dict, baseline: list[str]) -> tuple[list[str], list[str]]:
+    """(new failures, stale baseline keys). Both empty means the gate passes."""
+    failing = failing_census_texts(census)
+    listed = set(baseline)
+    return sorted(set(failing) - listed), sorted(listed - set(failing))
+
+
+def _run_census(args: argparse.Namespace) -> int:
+    import json
+
+    try:
+        census = json.loads((REPO / args.census_file).read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        print(f"{args.census_file}: cannot be read: {error}", file=sys.stderr)
+        return 2
+    if args.list_failing:
+        print("\n".join(sorted(failing_census_texts(census))))
+        return 0
+    try:
+        baseline = read_baseline(REPO / args.baseline)
+    except OSError as error:
+        print(f"{args.baseline}: cannot be read: {error}", file=sys.stderr)
+        return 2
+    new, stale = check_census(census, baseline)
+    for key in new:
+        print(f"{key}: breaks the reading limits and is not in {args.baseline}")
+    for key in stale:
+        print(f"{key}: listed in {args.baseline} but now passes or is gone; remove it")
+    print(f"{len(census_texts(census))} text(s) graded, {len(baseline)} listed, {len(new)} new failing, {len(stale)} stale", file=sys.stderr)
+    return 1 if new or stale else 0
+
+
 def _collect(paths: list[str]) -> list[Path]:
     found = []
     for raw in paths:
@@ -228,7 +303,15 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--base")
     parser.add_argument("--report", action="store_true")
     parser.add_argument("--list", action="store_true")
+    parser.add_argument("--census", action="store_true")
+    parser.add_argument("--census-file", default=CENSUS_PATH)
+    parser.add_argument("--baseline", default=CENSUS_BASELINE)
+    parser.add_argument("--list-failing", action="store_true")
     args = parser.parse_args(argv)
+    if args.census:
+        if args.paths or args.base:
+            parser.error("--census takes no paths and no --base")
+        return _run_census(args)
     if bool(args.base) == bool(args.paths):
         parser.error("give either paths or --base")
     if args.list and not args.base:

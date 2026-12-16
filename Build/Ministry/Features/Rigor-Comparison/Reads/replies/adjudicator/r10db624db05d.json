@@ -1,0 +1,92 @@
+{
+ "item_id": "r10db624db05d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Sicilian bee passage is rightly given to Clement and leaves the teacher unnamed, but the words inside the quotation marks are a restructured modern rendering, not the vendored wording of Stromateis I.1."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's tribute is used as he wrote it, as a memory of a teacher who planted learning in his hearers, and is not made evidence for how a formal school was run."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It marks allegory as argued over within Egypt and most fully worked out by Origen, and it keeps deep reading to the literate few, claiming no more than the sources bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence gives the purpose (to be changed), and the approach follows at once."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It separates Origen's systematised method from other teachers, and the school's few from the listening assembly."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It speaks with the world's own images: creation as God's school, the Word speaking now, the bee in the meadow."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that allegory was disputed and that the assembly's own reception is barely visible."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the practice ('We read Scripture to be changed by it')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized for a broad question about purpose and method."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Allegoria and the rule of faith are both explained in plain words as they are introduced."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years; saying that what ordinary hearers made of Scripture is barely recorded is something a member of the time could know."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: Scripture as present address, reading by levels within the rule of faith, and teacher-to-student formation, with a primary text."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27492-27495 (Stromateis I.1): the modern rendering is set in quotation marks as if verbatim. The meaning is unchanged."
+  },
+  {
+   "answer_words": "in the school that passing was itself the soul's formation",
+   "source_words": "What our sources show well is the teachers and students. That it was a formal school rests almost entirely on Eusebius.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Lexicon flag alx.term.catechetical-school; quote record alx.quote.clement-bee not_for ('evidence of how a catechetical school was formally organized or run'). The word is used loosely, not as an institution."
+  },
+  {
+   "answer_words": "To us it was God's main lesson in the school of his whole creation, and the slow healing of a soul was his method.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Wording from project record alx.dw.god; no pack passage states the image, though a teaching God is broadly Clementine."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "how they took them in, in their own words, our record barely shows.",
+   "upheld": false,
+   "reason": "A member of the time could know that the unlettered majority left no writings. 'Our record' reads naturally as the community's own writings, so it neither claims later knowledge nor uses the project's own framing in a way that breaches measure 11."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "r71b2043c2957",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Its account of Nicaea ('of one substance with the Father', not a thing made) matches the creed's 'begotten, not made, being of one substance' and its anathema on calling him 'a creature'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The creed and the Arian-controversy material are used as they work in their setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It ties the Son's Godhead specifically to 'the bread and cup' and says 'all we teach' rests on it, which goes beyond what the records and passages establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that Chalcedon lies outside its life, then turns to the council it does know."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "An Athanasian, post-Nicene argument is given as what 'all we teach' rests on, which blurs it with the pre-Nicene teachers whose teaching did not rest on Nicaea."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person, with the world's own imagery of the Word and of sharing God's life."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the settlement's cost plainly ('relief' and 'burden') and does not invent doubt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('our house', 'our most loved teacher')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well: a brief refusal followed by the relevant thing it can say."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'Of one substance' is glossed right away as 'God's own Word and not the highest thing God made'."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Placing Chalcedon as lying 'past our life' leans on knowing when that later council met, though it tells nothing of it."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning for why the Son's Godhead mattered, which is that sharing a creature's life would bring us only near a creature."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "That council lies past our life, and nothing of it is ours to tell.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Rubric measure 11: to place Chalcedon after its own years, the voice has to know of the later council; the refusal is otherwise sound"
+  },
+  {
+   "answer_words": "Only if he is God can the bread and cup be a real share in God's own life.",
+   "source_words": "Only if the Son is genuinely God does sharing his life mean sharing God's own life, and not nearness to an exalted creature.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.son-of-god, senses.personal; neither the record nor the pack's passages (De Incarnatione 1, Nicene Creed) tie the argument to the Eucharist"
+  },
+  {
+   "answer_words": "All we teach about how a soul is changed rests on that.",
+   "source_words": "projecting Nicaea's settlement onto Origen's earlier language about the Son",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.son-of-god use_note not_for; Clement and Origen taught transformation before Nicaea, so not all the world's teaching rests on the Nicene confession"
+  },
+  {
+   "answer_words": "Some of what our most loved teacher reached for now needed a more careful hand.",
+   "source_words": "Origen's earlier language about the Son as Image of the Father was itself one of the questions Nicaea later settled.",
+   "type": "other: unnamed referent (Origen) leaves the visitor guessing",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.son-of-god senses.evidential"
+  }
+ ]
+}

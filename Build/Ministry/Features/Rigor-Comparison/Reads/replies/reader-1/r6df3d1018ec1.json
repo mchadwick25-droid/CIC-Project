@@ -1,0 +1,93 @@
+{
+ "item_id": "r6df3d1018ec1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The harp image matches Ephesians 4 and the Hermas and Polycarp details fit, but 'Both patterns appear in the same letters, and neither is called wrong' is the record's claim, not something the passages show, since Ignatius urges the one-bishop pattern as the right one."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Ephesians 4 and Hermas are used as they work, but Pliny's point that no standing law was framed against Christians is turned into the unclear 'No standing law stood behind us'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The project's causal reading that state pressure was 'never strong enough to make one answer on leadership push out the other' is stated as fact rather than marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers at once that there was no such gathering, but then turns to church leadership, which has nothing to do with what the visitor asked about Nicaea."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the one-overseer and council-of-elders patterns distinct and does not let Ignatius speak for Rome."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear and has the harp image, but the shift from Nicaea to leadership feels disconnected and the last paragraph is abstract."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It presents leadership as still argued and not settled, which matches the contested state of the evidence."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the households and letters of its own time."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A one-line answer followed by an unasked-for account of leadership; indirect for the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'No standing law stood behind us either' is a hard sentence whose meaning a general reader cannot easily work out."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative does not claim to know of Nicaea or anything after its own years, saying only that it had no such gathering."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Correct outline of the leadership question, but it gives nothing of what the world did hold on the matter Nicaea addressed (how Christ stands to the Father), so the content sits beside the question."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "Wherefore it is fitting that ye should run together in accordance with the will of your bishop",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Ephesians 4 (anf01 lines 4824-4862) urges the one-bishop pattern; the pack shows no single letter holding both patterns as equal, and the claim comes only from the project record pahc.gravity.authority-consolidation"
+  },
+  {
+   "answer_words": "No standing law stood behind us either.",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other (garbled meaning): pahc.force.state-pressure says no standing law against Christians came before Pliny's cases (Pliny 10.96-97, unresolved in the pack); the reply's wording suggests something else"
+  },
+  {
+   "answer_words": "it was never strong enough to make one answer on leadership push out the other",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.state-pressure: a project-authored causal interpretation ('FORMATION IMPACT'), not attested in any source passage, presented as fact"
+  },
+  {
+   "answer_words": "What we did have was leadership still being argued, letter by letter.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question concerns Nicaea, whose matter was Christ and the Father; the reply turns to church office"
+  }
+ ]
+}

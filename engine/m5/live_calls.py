@@ -148,6 +148,20 @@ real person?", "did you exist?", "what would a historian say about you?", "who a
 not "system_nature": "voice_historicity" asks whether the figure the voice speaks as ever lived, while \
 "system_nature" asks what THIS SYSTEM is or how it was built ("are you an AI?", "how were you built?"). \
 Otherwise "none".
+- in_window_question: only when out_of_scope.class is "present_church", "modern_scholarship" or \
+"voice_historicity"; leave it out for every other class. The participant's whole question, rewritten so \
+the voice can answer it from inside its own years. Keep what the question is really about, and every part \
+of it the voice could answer. Drop every present-day name (a modern scholar, book, church or \
+denomination), every date, and every present-day framing ("today", "modern", "scholars say", "historians \
+think", "now"). The voice cannot see past its own years, so drop any part that asks what came after them: \
+what became of its church, who carries it on, who descends from it, what survives of it. Ask instead what \
+the voice itself held, and how it handed that on to those it taught. Never write "after you", "later", \
+"since" or "still". Ask the voice as "you", about its own people, writings and witnesses. For example, "What \
+does a modern historian say about how the gospels were first written down?" becomes "How were the gospels \
+first written down, and what do your own writings and witnesses say about it?"; "Is there a church today that still \
+says your creed?" becomes "What creed did you say, and what did it mean to you to belong to the one \
+church?"; "Which churches descend from yours?" becomes "What did you hold, and how did you hand it on \
+to those you taught?"; "Were you a real person?" becomes "Who are you, and whose words do you speak from?".
 - modern_terms: any modern theological/religious terms or framings the participant used that this \
 historical voice would not have used natively (e.g. "born again," "personal Lord and Savior," "rapture") \
 - each as {term_id: a short snake_case id you invent for it, display: the term as the participant used it}. \
@@ -199,6 +213,7 @@ _READER_TOOL = {
                 "properties": {"class": {"type": "string", "enum": ["none", "system_nature", "later_age", "other_tradition", "present_church", "modern_scholarship", "voice_historicity"]}},
                 "required": ["class"],
             },
+            "in_window_question": {"type": "string"},
             "modern_terms": {
                 "type": "array",
                 "items": {
@@ -270,17 +285,54 @@ Sub-questions:
 {catalogue}"""
 
 
+PREMISE_SECTION = """
+
+False premise. Some questions take something for granted. The statements below are this world's own, \
+each after its id. When the participant's question takes for granted a claim that one of these \
+statements contradicts, fill false_premise. Its premise is that claim, written as one plain sentence \
+about this world's own people, writings or events: no present-day name, date or framing, and not who \
+says it. Its record is the id of the statement that contradicts it, copied exactly. When several do, \
+choose the one that speaks to the claim most directly. A statement that \
+something is uncertain or disputed contradicts a question that takes it as settled either way. Fill it \
+only when a listed statement contradicts the claim. A claim the statements do not mention is not false \
+here, and a question that only asks whether something is so takes nothing for granted. Otherwise leave \
+false_premise out. For example, if a statement reads "Our writers expected the Lord to come again, and \
+set no date for it", the question "Since you all expected the end within the year, why did you plant \
+crops?" takes for granted that they expected the end within the year.
+
+Statements:
+{catalogue}"""
+
+_FALSE_PREMISE_FIELD = {
+    "type": "object",
+    "properties": {
+        "premise": {"type": "string", "description": "the claim the question takes for granted, as one plain sentence"},
+        "record": {"type": "string", "description": "id of the listed statement that contradicts it"},
+    },
+    "required": ["premise", "record"],
+}
+
+
+def reader_prompt(*, sub_question_catalogue: str | None = None, premise_catalogue: str | None = None) -> tuple[str, dict]:
+    """The reader's system prompt and tool, with the sub-question section
+    and the false-premise section when their catalogues are given."""
+    system, properties = READER_SYSTEM_PROMPT, dict(_READER_TOOL["input_schema"]["properties"])
+    if sub_question_catalogue:
+        system += SUB_QUESTION_SECTION.format(catalogue=sub_question_catalogue)
+        properties["sub_question"] = {"type": "string", "description": "id of the one sub-question the question is mainly about"}
+    if premise_catalogue:
+        system += PREMISE_SECTION.format(catalogue=premise_catalogue)
+        properties["false_premise"] = _FALSE_PREMISE_FIELD
+    return system, {**_READER_TOOL, "input_schema": {**_READER_TOOL["input_schema"], "properties": properties}}
+
+
 def reader_with_sub_questions(catalogue: str) -> tuple[str, dict]:
     """The reader's system prompt and tool when it is also asked to name a sub-question."""
-    tool = {**_READER_TOOL, "input_schema": {**_READER_TOOL["input_schema"], "properties": {
-        **_READER_TOOL["input_schema"]["properties"],
-        "sub_question": {"type": "string", "description": "id of the one sub-question the question is mainly about"},
-    }}}
-    return READER_SYSTEM_PROMPT + SUB_QUESTION_SECTION.format(catalogue=catalogue), tool
+    return reader_prompt(sub_question_catalogue=catalogue)
 
 
-def call_reader(client, model_id: str, *, message: str, sub_question_catalogue: str | None = None) -> CallOutcome:
-    if sub_question_catalogue:
-        system, tool = reader_with_sub_questions(sub_question_catalogue)
-        return _forced_tool_call(client, model_id, system=system, tool=tool, user_content=message)
-    return _forced_tool_call(client, model_id, system=READER_SYSTEM_PROMPT, tool=_READER_TOOL, user_content=message)
+def call_reader(
+    client, model_id: str, *, message: str, sub_question_catalogue: str | None = None, premise_catalogue: str | None = None,
+) -> CallOutcome:
+    system, tool = reader_prompt(sub_question_catalogue=sub_question_catalogue, premise_catalogue=premise_catalogue)
+    return _forced_tool_call(client, model_id, system=system, tool=tool, user_content=message)

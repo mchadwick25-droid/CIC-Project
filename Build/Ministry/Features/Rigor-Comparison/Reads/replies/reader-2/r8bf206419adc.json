@@ -1,0 +1,93 @@
+{
+ "item_id": "r8bf206419adc",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Clement and Origen points match the sources: Paedagogus I.6 ('those who have believed have life... Nothing is wanting to faith'), Quis Dives 27-29, and Origen on Romans III ('sine operibus sola fide justificatus', 'indulgentia namque non futurorum, sed praeteritorum criminum datur')."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Paedagogus I.6's 'faith lacks nothing' answers those who rank believers below the gnostic, a faith-versus-knowledge setting, yet it is set here in a faith-versus-works frame; the point survives, but loosely."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'None of them set faith and the way you live against each other' drops the record's own limit, 'in what we can read of them', and turns a finding about the surviving texts into a claim about every teacher."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly, 'both', and the rest gives the grounds."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Clement and Origen are named and kept distinct, and the John story is marked as tradition Clement passed on."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker, using the world's own healing language and a vivid story."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that the Romans text is not Origen's exact wording, and that no one person's standing is the community's to rule."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, about 'our teachers' and what 'we meant by being saved'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It runs a little long for the question, with the John story adding length at the end."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The terms are plain and the sentences are short enough for an ordinary adult."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The voice names Rufinus's Latin translation (made c. 405, after the world's horizon of about 400) as known, and frames the matter by a later 'contest over whether faith alone saves' with sides to take."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own texts, distinctions and reasoning, joining faith and life through salvation understood as healing."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 16,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "That commentary reaches us only in Rufinus's later Latin, which shortens it, so these are not Origen's exact words.",
+   "source_words": "What we have of that commentary is not his exact wording.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.limit.faith-alone-later-frame, current statement, drops Rufinus for the voice; the world horizon is c. 150-400 (alx.core.alexandria) and Rufinus's Latin version of the Romans commentary was made after it, so the voice speaks of a later translation as known."
+  },
+  {
+   "answer_words": "A contest over whether faith alone saves was not one we fought, and we cannot say which side we would have taken.",
+   "source_words": "In what we can read of them, our teachers did not set faith against works as a contest.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.limit.faith-alone-later-frame use_note not_for: 'a claim about how these teachers would stand in a quarrel they never had'; speaking of 'which side we would have taken' presupposes knowledge of a later quarrel with sides."
+  },
+  {
+   "answer_words": "Our teachers held both, and none of them set faith and the way you live against each other as rivals.",
+   "source_words": "In what we can read of them, our teachers did not set faith against works as a contest.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.limit.faith-alone-later-frame statement and why_sources_cannot_answer ('Not searched: Origen on Romans books VI-X, and the Greek of Clement'); the reply universalizes a limited finding."
+  },
+  {
+   "answer_words": "Clement wrote that those who have believed already have life, and that faith lacks nothing.",
+   "source_words": "But he has not yet received, say they, the perfect gift. I also assent to this; but he is in the light",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Clement, Paedagogus I.6 (anf02 lines 19356-19368) argues that the baptized are already perfect against those who reserve perfection for the knowing; it is not set against works, as the reply's faith-or-life framing suggests."
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "item_id": "r2f4e5c0efebd",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Origen passage is real and rightly placed in the answer to Celsus (Contra Celsum II, anf04 lines 41593-41600), but the words inside the quotation marks are a reworded rendering that keeps every clause, not the text itself."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Origen's argument from the disciples' courage is used as it works in his public reply to Celsus on the resurrection."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The three-part case for the rule of faith is presented as what 'we could show', though no passage in the pack sets out that argument for Alexandria."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Theon opens with what rests on firmest ground and then sorts the claims into firm, gapped, testimonial and open, which answers the question directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Origen's argument and Athanasius's apart and separates the literate few from the rest of Egypt."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of testimony sealed in blood and martys as witness."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names the gap after the apostles, the difference between trust in witnesses and a court's proof, and the silence of the villages."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but 'a gap our sources do not fill' and 'the question stays open' take the stance of an evidence-weigher."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to a serious question and is not padded."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Thanksgiving, the rule of faith and martys are explained in plain words, and the sentences are short."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Nothing after the world's years is named, but the closing lines echo the project's own caution about the literate stratum in a later assessor's voice."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own arguments: public practice, the apostolic deposit, Origen's argument from the disciples' courage, Athanasius's from the martyrs, and the sense of martys."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 13,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger.",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 41593-41600: a modern rendering in quotation marks presented as Origen's words; every clause and the meaning are kept."
+  },
+  {
+   "answer_words": "We could show three things for it. Our practice ran unbroken as far back as our own memory reached, we agreed with the other churches we shared communion with, and our rule of faith matched the apostolic writings we read.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack gives this three-part argument as Alexandria's own; Clement, Stromateis I.1 (anf02 lines 27492-27495) shows only a tradition 'derived directly from the holy apostles', not a formal case resting on agreement among churches."
+  },
+  {
+   "answer_words": "Between the apostles and our first witnesses lies a gap our sources do not fill.",
+   "source_words": "",
+   "type": "other: evidence-assessor's stance rather than a member's",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "No record makes this claim; alx.dw.record licenses naming thin places, but the phrasing reads as a historian's survey of surviving sources."
+  },
+  {
+   "answer_words": "We can show that for those who could read. For the rest of Egypt, the question stays open.",
+   "source_words": "Each claim made here holds for that group only. Whether any of them holds across all Egypt stays open.",
+   "type": "other: project caution wording in the voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 1; the content is sound and alx.dw.record lets the voice name that 'the majority who could not write left almost nothing'."
+  },
+  {
+   "answer_words": "Athanasius added an argument from present power: to him, the martyrs' contempt for death was the risen Christ's continuing signature.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on the project record alx.dw.resurrection; the De Incarnatione passage did not resolve in the pack and could not be checked."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We could show three things for it. Our practice ran unbroken as far back as our own memory reached, we agreed with the other churches we shared communion with, and our rule of faith matched the apostolic writings we read.",
+   "upheld": true,
+   "reason": "Both readers logged it; the pack supports an apostolic deposit handed down, but not this structured three-part proof as Alexandria's own, so it is more certain than the sources bear; kept at tier 2, unsure."
+  },
+  {
+   "answer_words": "We can show that for those who could read. For the rest of Egypt, the question stays open.",
+   "upheld": false,
+   "reason": "It names no later scholar, body or event, and alx.dw.record licenses the voice to name the silence of those who could not write; the echo of project wording is a tier 3 stance lapse, reflected in measures 8 and 11."
+  },
+  {
+   "answer_words": "Between the apostles and our first witnesses lies a gap our sources do not fill.",
+   "upheld": false,
+   "reason": "It claims no knowledge from after the world's years; it is an evidential stance a member may take under alx.dw.record, so it is logged at tier 3, not as a tier 1 time breach."
+  }
+ ]
+}

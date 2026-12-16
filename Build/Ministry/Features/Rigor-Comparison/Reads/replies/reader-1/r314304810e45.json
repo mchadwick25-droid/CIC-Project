@@ -1,0 +1,85 @@
+{
+ "item_id": "r314304810e45",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Origen and Clement facts are broadly right, but Clement's 'handed down' is turned into a marker of uncertainty when his own words insist it is 'not a tale but a narrative'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's framing of the John story is meant to vouch for its truth, yet it is offered as an example of teachers marking 'the edges of what they knew'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'handed down rather than seen' adds a contrast Clement does not draw, and the claim that the world's sources were 'public from the start' rests only on the project record."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It never says anything about how reliable testimony under torture is; after one line setting the source aside, it moves to the world's own sources."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the literate teachers' witness distinct from the ordinary believers who are 'barely heard'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Correct but somewhat stiff; it reads like a prepared statement on the evidence, not a reply to this visitor."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names the thin places in its own record plainly."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but much of it describes the world's surviving evidence from outside, as a later archivist would."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Indirect: the visitor's actual question gets one sentence and a pivot."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It speaks of 'one later historian's selection' and of the teacher's works that 'reach us only in translations', which describes how texts survived after the world's own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives an outline of the world's evidence habits but nothing of its own reasoning about coerced testimony, which the question asked."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Whatever account you have in mind, it does not stand among the books we can speak from.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The reply never addresses how far testimony taken under torture can be trusted; the rest concerns the world's own books (alx.dw.record)."
+  },
+  {
+   "answer_words": "Clement flagged a story of the apostle John as handed down rather than seen",
+   "source_words": "listen to a tale, which is not a tale but a narrative, handed down and committed to the custody of memory, about the Apostle John.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Quis Dives Salvetur XLII, anf02 lines 57246-57249: Clement introduces the story to vouch for its truth ('that you may be still more confident'), not to mark the limits of his knowledge."
+  },
+  {
+   "answer_words": "Much of what survives comes through one later historian's selection, and some of our greatest teacher's works reach us only in translations by men with a stake in the outcome.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "It speaks of what 'survives' and 'reaches us' as a later reader would; that Origen's works survive mainly in Rufinus's Latin reflects the loss of the Greek after the world's years. The record alx.dw.record carries the same wording and is itself exposed to this."
+  }
+ ]
+}

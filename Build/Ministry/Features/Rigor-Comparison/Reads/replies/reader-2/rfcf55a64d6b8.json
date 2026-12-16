@@ -1,0 +1,109 @@
+{
+ "item_id": "rfcf55a64d6b8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Clement quotation and the Dionysius and Nepos details check out, but the claim that Origen's judgement was the whole church's and that 'no one among us held otherwise' is invented and goes against the world's own records."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Sicilian bee passage, the Arsinoe conference and the eunuch story are each used as they work in their own setting, and the reply does not have Clement name Pantaenus."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most claims stay within what the records bear, but the unanimity claim and the flat 'formed people before any school did' present supposition as settled."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The direct answer, that the formal school rests on Eusebius while the teaching bond is well shown, comes only in the third and fourth paragraphs, and the 'whole self-understanding' challenge is met only by implication."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "It makes Origen's judgement the judgement of the whole Alexandrian church with no dissent, which erases the tensions the world's own records show (Demetrius, Nepos's villages)."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The bee image is vivid, but the second half turns into a catalogue of source limits that reads stiff and disclaimer-heavy."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The doubt about the school and about the eunuch story is stated plainly, but the invented unanimity flattens a real disagreement."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The opening speaks from inside the received practices, but the later paragraphs describe 'the record', 'our sources' and what survives the way an outside historian would."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a fair length but indirect, and it drifts to the eunuch story and general silences in the record that the question did not ask about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The sentences are clear, and the names are given enough context for an ordinary adult to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The voice judges its own world's history by how much of it 'rests almost entirely on Eusebius' and by what survives in 'every source we have', which is a later historian's view of the record in the project's own words."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the tradition's real distinction between teaching bond and institution, but it says little of the tradition's own reasoning about why the handing-on mattered beyond one quotation."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 16,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "Origen's judgement here was simply the judgement of the whole church of Alexandria; no one among us held otherwise.",
+   "source_words": "the same Demetrius turned that youthful act against him. He wrote to bishops everywhere denouncing it as foolish.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No source in the pack claims such unanimity; alx.story.origen-daring-deed (Eusebius HE VI.8) shows the bishop turning against Origen, and HE VII.24 (npnf201 41290-41382) shows whole village churches following Nepos against the allegorists."
+  },
+  {
+   "answer_words": "Origen's judgement here was simply the judgement of the whole church of Alexandria",
+   "source_words": "Origen dominates the record, and much of it is one voice.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria cautions 1-2 warn against turning one literate voice into the whole community's view."
+  },
+  {
+   "answer_words": "that they formed a formal school rests almost entirely on Eusebius",
+   "source_words": "That it was a formal school rests almost entirely on Eusebius.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This is the wording of alx.term.catechetical-school plain_meaning: a later historian's judgement of the surviving record in the project's own words, not a view a member of the world would hold of its own teachers."
+  },
+  {
+   "answer_words": "Every source we have was written by the literate, Greek-educated few.",
+   "source_words": "Every surviving source is literate, Greek and educated.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 1: a project caution about the surviving corpus, spoken as if the voice looks back on what has survived."
+  },
+  {
+   "answer_words": "These formed people before any school did, and without one.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "This comes from the description in alx.force.apostolic-tradition; the Paedagogus I.1 passage cited (anf02 18661-18731) says nothing about formation before or without a school."
+  },
+  {
+   "answer_words": "Here the record starts to thin.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor's direct challenge about the 'loose circle' is answered only here, in the fourth paragraph, after unrelated material on Celsus and the disciples."
+  }
+ ]
+}

@@ -9216,3 +9216,44 @@ The outside check's one stop (bar 11) is settled by keeping the opening as it is
 **Mark:** in reply to the production coordinator's note that the card will say Gregory of Tours heads his list as forty-eight martyrs but prints forty-five names: "a" (2026-12-16, relayed by the production coordinator).
 
 This confirms the card fix made after the card check (Gregory of Tours, MGH 40315). Mark's earlier ruling that the count stays on the card is unchanged.
+## 2026-12-16 — The era 10 Who-scan supplement, E10S-2 (coordinator, under Mark's rulings of 2026-12-14)
+
+**Mark's rulings carried out.** "Era 10 gate questions all recommended" (2026-12-14): Q1 (a), one supplement that re-scores the 27 people scored WANTED for lack of a file now held (E-89) and scores the people with held words the 2026-11-12 scan did not see (E-90 to E-98, with each candidate's ruled option). "Yes you can do step 10" (2026-12-15) started the chunk.
+
+**Outcome.** 46 rows: WHO 40, STORY 2, WANTED 1, LISTED 3. Of the 27 re-scored: WHO 22, STORY 1 (Pius XI), WANTED 1 (Kil Sŏn-ju), LISTED 3 (Machen, Bultmann, Tillich). Of the 19 new: WHO 18, STORY 1 (Sangnier). Read with the 2026-11-12 table, era 10 stands at 263 rows: WHO 46, STORY 4, LISTED 111, WANTED 102. Nothing on the tree changed; entries follow as change orders in E10S-5. Files: `Build/Ministry/Operations/Audits/2026-12-15_who-scan-era10-supplement/`.
+
+**Coordinator calls under settled rules (not Mark's words; Mark may overrule).**
+- Niebuhr, Bryan and Florovsky are WHO with a thin life flagged, on the Opus check: each has own held work plus a held witness (the Melanchthon rule). Niebuhr and Florovsky are the thinnest; LISTED is the named alternative.
+- Pius XI stays STORY: his held homily and allocution are acts of office.
+- Kil Sŏn-ju stays WANTED, as E-89 expected: the one line that would carry him beyond Pyongyang joins him by name alone.
+- Loisy stays in era 10, as the 2026-11-12 scan kept him.
+- Sundar Singh is WHO under E-93, tagged "death not in a held source (Widely Accepted)".
+- Velimirović carries a contested flag; no sentence touches his later life until a contested_claim record is built.
+- A date on a cataloguer's card or library slip is treated as a header and does not count as a held line (Schweitzer, Azariah, Barratt, Oldham). A death the census states stays usable, as ruled on 2026-11-12 (Rauschenbusch, Machen).
+
+**Not ruled here.** Five differences between held prints are shown and not settled (the supplement's S1 to S5). The Bazin French file's date and rights basis go to the Library thread (Open-Gaps 539).
+
+## 2026-12-16 — Change order: every change to the census is a new release
+
+The release number said only that links had changed. Between releases 60 (2026-12-05) and the review of 2026-12-16, 17 commits changed movements and stories and the number stayed at 60, so two different files carried it. No earlier ruling set another rule for numbering; the 2026-11-07 change order only fixed the order releases ship in.
+
+**Rule.** `tools/validate-census.mjs --base` fails when the published census differs from the base in any field other than `meta.release` and the credit line and the release number and date did not both change. The number must rise and the date must not go back. The credit line (`meta.license.credit`) must read exactly as the release number and date give it, and the data page already takes both from `meta.release`. Run against the base the pull request targets, so each pull request that changes the census needs its own number.
+
+**Release 61 (2026-12-16)** is cut under this rule: it carries the 17 changes since release 60 and the map's resynced copy (`why` now syncs for built worlds, and the Imperial and Juridical end year 452). Test: `tools/tests/validate_census_release.test.mjs`.
+
+## 2026-12-16 — Ignatius's letter to Rome is dated 24 August (Mark, 2026-12-16)
+
+**Decided (Mark, 2026-12-16: "yes, correct it to 24 August").** The December full-system review's M2 and Open-Gaps 541 found that the released brief's "23 August" came from a gloss in the Ante-Nicene Fathers English, which that edition's own note says crept into the text, while the brief's research row R140 holds the old Latin, "ante IX. Kalendas Septembris", which is 24 August.
+
+**Done under the Brief Kit's rule for a sentence the sources do not hold, found in live text** (a named change order, by Mark's ruling). The brief, its part files, the card and the census say 24 August; the working files that state it as the brief's claim are corrected; the English edition's words stay a quotation, named as a gloss where the brief relies on them. Census release 62, dated 2026-12-16. The sentence is re-recorded in the next approved, capped recording run (Open-Gaps 542); the stale manifest fingerprint is what marks it.
+
+## 2026-12-16 — Two voices for documented stories (Mark, 2026-12-16)
+
+**Decided (Mark, 2026-12-16).** Asked which voice records the era 4 documented stories, Mark answered: "I want two voices, Alice as one but not until new scripts are done". Asked to choose between recording the 25 changed stories now in the older voice and again later in Alice (A) or waiting for Alice (B), he answered: "B".
+
+**What it means.**
+- A documented story's existing recording stays in the older voice and is not re-recorded as it stands: voice `onegjDE2z0mQtp1g0HK7`, model `eleven_v4`, `mp3_44100_64`, stability 0.95, similarity 0.68, style 0, speaker boost on. These match all 516 lines of `cft-website/audio/docstories/manifest.json` and the batch 8 balance (`Build/Ministry/Operations/Audits/2026-11-21_batch-8/recording/Balance.md`).
+- Alice records a documented story only once its new script is written through the brief kit.
+- Era 4's 25 changed documented stories are not recorded now. Their players stay hidden until their new scripts exist; each is then recorded once, in Alice. Option A was set aside.
+
+**Done.** `Brief-Kit/Recording_Settings.md`, "A person", says so, with the older voice's settings in one line. `Build/tools/generate_docstory_narration.mjs` takes `--voice-settings` and refuses a paid run without it, the voice id, the model and the output format; it prints all four before the first request. Open-Gaps 545 is closed (Open-Gaps 546); the 25 waiting players are Open-Gaps 547. Census release 63.

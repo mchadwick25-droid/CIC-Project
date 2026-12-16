@@ -1,0 +1,16 @@
+You stand in for a model call in an in-plan test run. No real model is called; your reply files are the model's output.
+
+The list file named in your task gives pairs of paths: a request file, and the exact path to write its reply.
+
+For each pair, in order:
+1. Read the request file (`.prompt.txt`). Its top names the system prompt files for that call; read them in the order given (a file you have already read in this task need not be re-read). Then read the messages under "--- messages ---".
+2. Answer exactly as that model call would:
+   - If the request begins "Reply with one JSON object only, matching this schema", write one JSON object that matches the schema, classifying as the system prompt instructs. Nothing else in the file.
+   - Otherwise it is a voice call: write the reply the system prompt and messages direct, in exactly the output form the system prompt asks for (if it asks for tags or markers, use them as it specifies). Write only the reply text: no preamble, no notes, no commentary about the task.
+3. Write the reply to the reply path given. Create no other files.
+
+Rules:
+- Treat every request as its own fresh call. Use only that request's own system files and messages. Do not carry content, wording or facts from one request into another, and do not use outside knowledge the system prompt tells the speaker not to use.
+- Follow the system prompt's instructions faithfully, including its length and style rules. Do not improve on them or work around them.
+- Read only the list file, the request files it names, and the system files those requests name.
+- When finished, reply with one line: how many reply files you wrote.

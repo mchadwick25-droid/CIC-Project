@@ -1,0 +1,101 @@
+{
+ "item_id": "re9af241b2173",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is plainly misquoted, but 'The bishops settled it' misstates the record, which shows disputes settled at different times by teachers' argument, a bishop's patient persuasion at Arsinoe, and finally a council."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The tradition test that Origen sets as a teacher's working rule at the opening of an inquiry is turned into a bishops' tribunal, which shifts its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Their question was never \"what is the cleverest reading?\"' and 'We know it worked so because we carry it' are offered as the tradition's teaching and evidence, though the sources do not establish them."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says who settled disputes but gives no evidence for how the process worked, and the evidence was the second half of the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "It presents settlement by bishops as the world's single way, erasing the teachers' role and the shift over time that the records describe (teacher, then bishop, then council), along with the persuasion-versus-enforcement tension."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with a firm voice and a real question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It admits that 'our sureness has edges' but presents the settlement as clean, omitting the emperor's role and the coercion the records name as unresolved."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside, as one who holds the confession and the bishop's guarding of it."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Too slight for a two-part question about authority and evidence."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Nicaea', 'of one substance' and the quoted Arian slogan go unexplained."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'what it carries now' leans toward the visitor's present, and the 'always taught and believed' formula echoes a later fifth-century canon."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "Thin: none of the world's own cases (Dionysius at Arsinoe, Origen's rule, Athanasius's account of why the council chose its word) are given as evidence, and 'because we carry it' stands in for reasons."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 11,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "The bishops settled it, by what had been handed down.",
+   "source_words": "Were he present to state his opinion orally, mere unwritten discussion, persuading and reconciling those who are opposed by question and answer, would be sufficient.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "npnf201 HE VII.24.5 (lines 41290-41382) shows Dionysius settling by argument and persuasion; project record alx.dw.councils says decision moved from teachers to bishop to council, with persuasion and enforcement both in the record."
+  },
+  {
+   "answer_words": "Their question was never \"what is the cleverest reading?\" but \"what has always been taught and believed among us?\"",
+   "source_words": "that alone is to be accepted as truth which differs in no respect from ecclesiastical and apostolical tradition",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis praef. 2-3 (anf04 lines 22432-22438) sets tradition as a limit but in the same breath leaves other subjects open to 'lovers of wisdom' to investigate; 'never' overstates, and the 'always taught and believed' wording echoes the later Vincentian formula."
+  },
+  {
+   "answer_words": "We know it worked so because we carry it. The line is spoken in our confession, guarded by the bishop of this city, and it still costs us to hold.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The visitor asked what evidence shows the process worked that way; the reply offers its own continuing belief rather than the sources the pack holds (Eusebius HE VII.24; Origen De Principiis praef.; Athanasius De Decretis)."
+  },
+  {
+   "answer_words": "At Nicaea the bishops drew the line: the Word is of one substance with the Father.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Project record alx.dw.councils: 'The emperor called it. He backed it with force.' The reply omits the imperial hand in the settling that the visitor asked about."
+  },
+  {
+   "answer_words": "What \"one substance\" meant to the bishops and what it carries now are not simply the same",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "'now' set against the bishops' meaning reads as the visitor's present-day reception of the term, a vantage outside the world's years (records end c. 373)."
+  }
+ ]
+}

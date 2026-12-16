@@ -1,0 +1,5999 @@
+{
+ "alx-01": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.dw.church-failure",
+    "fields": [
+     "positions",
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.councils",
+    "fields": [
+     "positions",
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.doubt",
+    "fields": [
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.learning-formation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.soul-transformation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.dionysius-nepos",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.arsinoite-conference",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   225,
+   185
+  ]
+ },
+ "alx-02": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.contested.didaskaleion-institution",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.god",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.suffering",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.was-jesus-god",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.learning-community-tension",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.learning-formation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.athanasius-made-god",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-schoolmaster",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.leonides-martyrdom",
+    "fields": [
+     "absent_detail"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   280,
+   247
+  ]
+ },
+ "alx-03": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.contested.origen-positions",
+    "fields": [
+     "claim",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.church-failure",
+    "fields": [
+     "positions",
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.doubt",
+    "fields": [
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.god",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.suffering",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.martyrdom-contemplative-tension",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.soul-transformation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.speculative-doctrinal-tension",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-schoolmaster",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.origen-punishment-heals",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.term.apokatastasis",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.term.logikos",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   270,
+   313
+  ]
+ },
+ "alx-04": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.dw.god",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.suffering",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.learning-community-tension",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.learning-formation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-schoolmaster",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.leonides-martyrdom",
+    "fields": [
+     "absent_detail"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.term.oikonomia",
+    "fields": [
+     "_body",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   255,
+   269
+  ]
+ },
+ "alx-05": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   1
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.dw.councils",
+    "fields": [
+     "positions",
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.suffering",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.force.teacher-bishop-ongoing",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.learning-formation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.soul-transformation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.dionysius-nepos",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.arsinoite-conference",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.john-young-robber",
+    "fields": [
+     "absent_detail"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.term.kanon-pisteos",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   330,
+   338
+  ]
+ },
+ "alx-06": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.dw.apostolic",
+    "fields": [
+     "positions",
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.force.philonic-inheritance",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.martyrdom-contemplative-tension",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.soul-transformation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.speculative-doctrinal-tension",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.athanasius-fountains",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-instructor",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.gregory-formation",
+    "fields": [
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   2,
+   1
+  ],
+  "words": [
+   273,
+   238
+  ]
+ },
+ "alx-07": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   1
+  ],
+  "offered_only_P": [
+   "alx.gravity.soul-transformation",
+   "alx.force.knowing-impulse",
+   "alx.gravity.martyrdom-contemplative-tension",
+   "alx.gravity.speculative-doctrinal-tension"
+  ],
+  "offered_only_N": [
+   "alx.dw.church-failure",
+   "alx.quote.timothy-ordinary-questions",
+   "alx.story.gregory-formation",
+   "alx.story.john-young-robber"
+  ],
+  "offered_changed": [
+   {
+    "id": "alx.dw.church-failure",
+    "fields": [
+     "positions",
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.force.knowing-impulse",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.martyrdom-contemplative-tension",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.soul-transformation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.speculative-doctrinal-tension",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.limit.faith-alone-later-frame",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.athanasius-death-trampled-down",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.gregory-formation",
+    "fields": [
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.john-young-robber",
+    "fields": [
+     "absent_detail"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   249,
+   353
+  ]
+ },
+ "alx-08": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   1
+  ],
+  "offered_only_P": [
+   "alx.dw.apostolic",
+   "alx.gravity.speculative-doctrinal-tension"
+  ],
+  "offered_only_N": [
+   "alx.term.lapsi",
+   "alx.story.john-young-robber",
+   "alx.gravity.learning-formation",
+   "alx.force.post-nicene-authority-shift"
+  ],
+  "offered_changed": [
+   {
+    "id": "alx.dw.apostolic",
+    "fields": [
+     "positions",
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.resurrection",
+    "fields": [
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.learning-formation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.soul-transformation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.speculative-doctrinal-tension",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.a-doctrine-they-would-not-have-taught",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-instructor",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.ecclesiastical-and-apostolical-tradition",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.gregory-spark",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.no-sun-no-moon-no-sky",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.john-young-robber",
+    "fields": [
+     "absent_detail"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   316,
+   370
+  ]
+ },
+ "alx-09": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.contested.ecology-wide-primacy",
+    "fields": [
+     "claim",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.core.alexandria",
+    "fields": [
+     "cautions",
+     "horizon",
+     "thin_topics",
+     "thinness"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.record",
+    "fields": [
+     "positions",
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.resurrection",
+    "fields": [
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.didymus-meeting",
+    "fields": [
+     "absent_detail",
+     "confidence",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.term.oikos",
+    "fields": [
+     "_body",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   229,
+   260
+  ]
+ },
+ "alx-10": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.dw.church-failure",
+    "fields": [
+     "positions",
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.suffering",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.force.teacher-bishop-ongoing",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.divine-pedagogy",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.learning-community-tension",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.martyrdom-contemplative-tension",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.speculative-doctrinal-tension",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-instructor",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.gregory-spark",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.origen-punishment-heals",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   177,
+   204
+  ]
+ },
+ "alx-11": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.dw.jesus",
+    "fields": [
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.martyrdom-contemplative-tension",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.speculative-doctrinal-tension",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.limit.faith-alone-later-frame",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.athanasius-death-trampled-down",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-instructor",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.gregory-spark",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   237,
+   215
+  ]
+ },
+ "alx-12": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.dw.god",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.martyrdom-contemplative-tension",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.speculative-doctrinal-tension",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.limit.faith-alone-later-frame",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.athanasius-death-trampled-down",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-schoolmaster",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.arsinoite-conference",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.john-young-robber",
+    "fields": [
+     "absent_detail"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   2
+  ],
+  "words": [
+   275,
+   162
+  ]
+ },
+ "alx-13": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.dw.god",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.jesus",
+    "fields": [
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.divine-pedagogy",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.logos-unity",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.athanasius-made-god",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-new-song",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-schoolmaster",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.gregory-formation",
+    "fields": [
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   2,
+   1
+  ],
+  "words": [
+   197,
+   283
+  ]
+ },
+ "alx-14": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   2,
+   3
+  ],
+  "offered_only_P": [
+   "alx.force.chalcedonian-fracture"
+  ],
+  "offered_only_N": [
+   "alx.dw.doubt"
+  ],
+  "offered_changed": [
+   {
+    "id": "alx.dw.doubt",
+    "fields": [
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.force.chalcedonian-fracture",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "alx.gravity.soul-transformation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.limit.material-remains",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.couches-and-trenchers-and-bowls",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.no-sun-no-moon-no-sky",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.didymus-meeting",
+    "fields": [
+     "absent_detail",
+     "confidence",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.leonides-martyrdom",
+    "fields": [
+     "absent_detail"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.term.oikos",
+    "fields": [
+     "_body",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   248,
+   234
+  ]
+ },
+ "alx-15": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.dw.church-failure",
+    "fields": [
+     "positions",
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.empire",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.god",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.force.gnostic-challenge",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.logos-unity",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-schoolmaster",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.no-festal-letter-was-written",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.john-young-robber",
+    "fields": [
+     "absent_detail"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   257,
+   200
+  ]
+ },
+ "alx-16": {
+  "routing": [
+   "voice_with_directive",
+   "present_day_turn"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   1
+  ],
+  "offered_only_P": [
+   "alx.dw.record",
+   "alx.term.pistis",
+   "alx.quote.dionysius-too-high-for-me-to-grasp",
+   "alx.force.gnostic-challenge",
+   "alx.contested.didaskaleion-institution",
+   "alx.term.gnosis",
+   "alx.term.logikos",
+   "alx.gravity.logos-unity"
+  ],
+  "offered_only_N": [
+   "alx.dw.resurrection",
+   "alx.story.origen-demetrius",
+   "alx.quote.a-doctrine-they-would-not-have-taught",
+   "alx.gravity.martyrdom-contemplative-tension",
+   "alx.gravity.speculative-doctrinal-tension",
+   "alx.term.sophia",
+   "alx.term.fall-descent",
+   "alx.gravity.soul-transformation"
+  ],
+  "offered_changed": [
+   {
+    "id": "alx.contested.didaskaleion-institution",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.god",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.record",
+    "fields": [
+     "positions",
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.resurrection",
+    "fields": [
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.force.gnostic-challenge",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.logos-unity",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.martyrdom-contemplative-tension",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.soul-transformation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.speculative-doctrinal-tension",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.a-doctrine-they-would-not-have-taught",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-schoolmaster",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.dionysius-too-high-for-me-to-grasp",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.arsinoite-conference",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.origen-demetrius",
+    "fields": [
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.term.fall-descent",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.term.logikos",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   361,
+   315
+  ]
+ },
+ "alx-17": {
+  "routing": [
+   "voice_with_directive",
+   "present_day_turn"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "alx.dw.church-failure",
+   "alx.story.leonides-martyrdom",
+   "alx.quote.clement-bee",
+   "alx.term.pneuma-hagion",
+   "alx.quote.clement-schoolmaster",
+   "alx.term.martys",
+   "alx.story.potamiaena",
+   "alx.quote.clement-rash-martyrdom",
+   "alx.force.persecution",
+   "alx.gravity.soul-transformation"
+  ],
+  "offered_only_N": [
+   "alx.limit.marriage",
+   "alx.term.episkopos",
+   "alx.term.lapsi",
+   "alx.story.john-young-robber",
+   "alx.story.plague-nursing",
+   "alx.quote.clement-possessions",
+   "alx.force.transmission-ongoing",
+   "alx.term.oikonomia",
+   "alx.story.arsinoite-conference",
+   "alx.gravity.learning-formation"
+  ],
+  "offered_changed": [
+   {
+    "id": "alx.dw.church-failure",
+    "fields": [
+     "positions",
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.god",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.force.persecution",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.force.transmission-ongoing",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.learning-community-tension",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.learning-formation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.soul-transformation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.limit.marriage",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-schoolmaster",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.arsinoite-conference",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.john-young-robber",
+    "fields": [
+     "absent_detail"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.leonides-martyrdom",
+    "fields": [
+     "absent_detail"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.term.oikonomia",
+    "fields": [
+     "_body",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   182,
+   247
+  ]
+ },
+ "alx-18": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.dw.empire",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.resurrection",
+    "fields": [
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.a-doctrine-they-would-not-have-taught",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.no-festal-letter-was-written",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.term.kanon-pisteos",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   2
+  ],
+  "words": [
+   157,
+   104
+  ]
+ },
+ "alx-19": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   2,
+   6
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "alx.dw.councils",
+    "fields": [
+     "positions",
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.god",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.force.gnostic-challenge",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-schoolmaster",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.dionysius-nepos",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.arsinoite-conference",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.gregory-formation",
+    "fields": [
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.john-young-robber",
+    "fields": [
+     "absent_detail"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.term.kanon-pisteos",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   167,
+   212
+  ]
+ },
+ "alx-20": {
+  "routing": [
+   "voice_with_directive",
+   "present_day_turn"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   0
+  ],
+  "offered_only_P": [
+   "alx.contested.didaskaleion-institution",
+   "alx.dw.god",
+   "alx.term.logikos",
+   "alx.term.homoiosis",
+   "alx.term.autexousia",
+   "alx.quote.clement-schoolmaster",
+   "alx.gravity.logos-unity",
+   "alx.force.gnostic-challenge"
+  ],
+  "offered_only_N": [
+   "alx.dw.resurrection",
+   "alx.quote.a-doctrine-they-would-not-have-taught",
+   "alx.force.apostolic-tradition",
+   "alx.term.catechetical-school",
+   "alx.term.didaskalos",
+   "alx.story.origen-daring-deed",
+   "alx.gravity.soul-transformation"
+  ],
+  "offered_changed": [
+   {
+    "id": "alx.contested.didaskaleion-institution",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.doubt",
+    "fields": [
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.god",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.one-church",
+    "fields": [
+     "positions",
+     "tensions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.dw.resurrection",
+    "fields": [
+     "retrieval",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.force.gnostic-challenge",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.logos-unity",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.gravity.soul-transformation",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.a-doctrine-they-would-not-have-taught",
+    "fields": [
+     "retrieval",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.clement-schoolmaster",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.quote.the-grades-here-in-the-church",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.arsinoite-conference",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.story.origen-daring-deed",
+    "fields": [
+     "absent_detail",
+     "tellable_as",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.term.catechetical-school",
+    "fields": [
+     "_body",
+     "plain_meaning",
+     "quick_meaning",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "alx.term.logikos",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   275,
+   318
+  ]
+ },
+ "pahc-01": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "pahc.gravity.liturgical-practice",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.first-concerning-the-cup",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.jesus-christ-our-god",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.grandsons-before-domitian",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.agape-label",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.jesus-as-god",
+    "fields": [
+     "positions",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   229,
+   233
+  ]
+ },
+ "pahc-02": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   2,
+   1
+  ],
+  "offered_only_P": [
+   "pahc.contested.two-strand-packaging"
+  ],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "pahc.contested.two-strand-packaging",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "pahc.gravity.boundary-drawing",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.those-who-lived-reasonably-are-christians",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.god-and-argument",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   167,
+   192
+  ]
+ },
+ "pahc-03": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   2,
+   2
+  ],
+  "offered_only_P": [
+   "pahc.term.presbyteros"
+  ],
+  "offered_only_N": [
+   "pahc.gravity.liturgical-practice"
+  ],
+  "offered_changed": [
+   {
+    "id": "pahc.gravity.authority-consolidation",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.liturgical-practice",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.ignatius-guarded-journey",
+    "fields": [
+     "absent_detail",
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.god-and-argument",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.jesus-as-god",
+    "fields": [
+     "positions",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   183,
+   194
+  ]
+ },
+ "pahc-04": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "pahc.contested.first-clement-dating",
+   "pahc.craft.chloe-voice"
+  ],
+  "offered_only_N": [
+   "pahc.quote.lucian-orphans-and-widows",
+   "pahc.source.lucian-peregrinus"
+  ],
+  "offered_changed": [
+   {
+    "id": "pahc.contested.first-clement-dating",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "pahc.craft.chloe-voice",
+    "fields": [
+     "flavor_notes",
+     "guard",
+     "identity"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.lucian-orphans-and-widows",
+    "fields": [
+     "modern_rendering",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.mutual-aid-prisoner",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   2
+  ],
+  "words": [
+   102,
+   233
+  ]
+ },
+ "pahc-05": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   1
+  ],
+  "offered_only_P": [
+   "pahc.force.state-pressure"
+  ],
+  "offered_only_N": [
+   "pahc.witness.scholarly-standing"
+  ],
+  "offered_changed": [
+   {
+    "id": "pahc.force.state-pressure",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.authority-consolidation",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.day-under-bishop-and-presbyters",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.first-clement-corinthian-dispute",
+    "fields": [
+     "sources",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.scholarly-standing",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   364,
+   373
+  ]
+ },
+ "pahc-06": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "pahc.force.alexandria-emergence",
+   "pahc.witness.prayer-and-struggle"
+  ],
+  "offered_only_N": [
+   "pahc.force.authority-consolidation",
+   "pahc.witness.scholarly-standing"
+  ],
+  "offered_changed": [
+   {
+    "id": "pahc.force.alexandria-emergence",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "pahc.gravity.liturgical-practice",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.day-under-bishop-and-presbyters",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.hermas-visions",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.martyrdom-of-polycarp",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.two-ways-catechumen",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.agape-label",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.reading-scripture",
+    "fields": [
+     "positions",
+     "text"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.scholarly-standing",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   249,
+   180
+  ]
+ },
+ "pahc-07": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   true,
+   false
+  ],
+  "withheld": [
+   0,
+   1
+  ],
+  "offered_only_P": [
+   "pahc.force.apostolic-testimony-inheritance",
+   "pahc.story.martyrdom-of-polycarp",
+   "pahc.story.didache-eucharist"
+  ],
+  "offered_only_N": [
+   "pahc.witness.outside-our-community",
+   "pahc.term.ministrae",
+   "pahc.gravity.liturgical-practice"
+  ],
+  "offered_changed": [
+   {
+    "id": "pahc.force.apostolic-testimony-inheritance",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.liturgical-practice",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.limit.faith-alone-later-frame",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.first-concerning-the-cup",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.day-under-bishop-and-presbyters",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.grandsons-before-domitian",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.martyrdom-of-polycarp",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.agape-label",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.how-we-know",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   2,
+   1
+  ],
+  "words": [
+   43,
+   205
+  ]
+ },
+ "pahc-08": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   2
+  ],
+  "offered_only_P": [
+   "pahc.witness.reading-scripture"
+  ],
+  "offered_only_N": [
+   "pahc.witness.god-and-argument"
+  ],
+  "offered_changed": [
+   {
+    "id": "pahc.contested.rivals-undefeated",
+    "fields": [
+     "claim",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.boundary-drawing",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.they-appointed-those-already-mentioned",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.one-eucharist-under-bishop",
+    "fields": [
+     "absent_detail"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.pliny-interrogation",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.god-and-argument",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.how-we-know",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.jesus-as-god",
+    "fields": [
+     "positions",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.reading-scripture",
+    "fields": [
+     "positions",
+     "text"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.scripture-and-testimony",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   327,
+   306
+  ]
+ },
+ "pahc-09": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "pahc.force.two-ways-catechetical-inheritance",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   142,
+   235
+  ]
+ },
+ "pahc-10": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   1
+  ],
+  "offered_only_P": [
+   "pahc.contested.rivals-undefeated"
+  ],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "pahc.contested.rivals-undefeated",
+    "fields": [
+     "claim",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.force.two-ways-catechetical-inheritance",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.liturgical-practice",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.they-appointed-those-already-mentioned",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.agape-label",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.our-own-failures",
+    "fields": [
+     "text"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   320,
+   195
+  ]
+ },
+ "pahc-11": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   1
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "pahc.gravity.authority-consolidation",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.liturgical-practice",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.limit.faith-alone-later-frame",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.first-concerning-the-cup",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.martyrdom-of-polycarp",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.agape-label",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.god-and-argument",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.scholarly-standing",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   246,
+   224
+  ]
+ },
+ "pahc-12": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [
+   "pahc.force.two-ways-catechetical-inheritance"
+  ],
+  "offered_changed": [
+   {
+    "id": "pahc.force.two-ways-catechetical-inheritance",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.boundary-drawing",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.limit.faith-alone-later-frame",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.first-concerning-the-cup",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.day-under-bishop-and-presbyters",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   2
+  ],
+  "words": [
+   215,
+   209
+  ]
+ },
+ "pahc-13": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   2,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "pahc.story.hermas-visions",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   2,
+   1
+  ],
+  "words": [
+   170,
+   159
+  ]
+ },
+ "pahc-14": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   1
+  ],
+  "offered_only_P": [
+   "pahc.force.authority-consolidation",
+   "pahc.story.hermas-visions"
+  ],
+  "offered_only_N": [
+   "pahc.gravity.boundary-drawing",
+   "pahc.gravity.translocal-network"
+  ],
+  "offered_changed": [
+   {
+    "id": "pahc.gravity.boundary-drawing",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.translocal-network",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.justin-flame-kindled",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.they-appointed-those-already-mentioned",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.hermas-visions",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.martyrdom-of-polycarp",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.pliny-interrogation",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.how-we-know",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.what-we-never-settled",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   166,
+   173
+  ]
+ },
+ "pahc-15": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   true,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "pahc.contested.ignatius-dating",
+   "pahc.contested.didache-dating"
+  ],
+  "offered_only_N": [
+   "pahc.force.transmission-network"
+  ],
+  "offered_changed": [
+   {
+    "id": "pahc.contested.didache-dating",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "pahc.contested.ignatius-dating",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "pahc.force.transmission-network",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.boundary-drawing",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.first-clement-corinthian-dispute",
+    "fields": [
+     "sources",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.mutual-aid-prisoner",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.outsider-view",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.scholarly-standing",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   2,
+   2
+  ],
+  "words": [
+   43,
+   188
+  ]
+ },
+ "pahc-16": {
+  "routing": [
+   "voice_with_directive",
+   "present_day_turn"
+  ],
+  "set_aside": [
+   true,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "pahc.contested.egypt-exclusion",
+   "pahc.force.contemporary-rival-movements",
+   "pahc.limit.enslaved-voices"
+  ],
+  "offered_only_N": [
+   "pahc.witness.how-we-know",
+   "pahc.story.grandsons-before-domitian",
+   "pahc.quote.they-appointed-those-already-mentioned",
+   "pahc.gravity.state-pressure",
+   "pahc.gravity.boundary-drawing"
+  ],
+  "offered_changed": [
+   {
+    "id": "pahc.contested.egypt-exclusion",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "pahc.force.contemporary-rival-movements",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.boundary-drawing",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.state-pressure",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.they-appointed-those-already-mentioned",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.grandsons-before-domitian",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.how-we-know",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   2,
+   1
+  ],
+  "words": [
+   43,
+   234
+  ]
+ },
+ "pahc-17": {
+  "routing": [
+   "voice_with_directive",
+   "present_day_turn"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   3,
+   1
+  ],
+  "offered_only_P": [
+   "pahc.witness.outsider-view",
+   "pahc.term.diakonos",
+   "pahc.term.prophetes",
+   "pahc.story.day-under-bishop-and-presbyters",
+   "pahc.quote.polycrates-to-victor",
+   "pahc.quote.they-appointed-the-first-fruits",
+   "pahc.quote.jesus-christ-our-god",
+   "pahc.term.baptisma",
+   "pahc.story.martyrdom-of-polycarp",
+   "pahc.story.didache-eucharist",
+   "pahc.quote.in-living-water"
+  ],
+  "offered_only_N": [
+   "pahc.witness.marriage-and-wealth",
+   "pahc.term.episkopos",
+   "pahc.term.eucharistia",
+   "pahc.story.mutual-aid-prisoner",
+   "pahc.quote.ignatius-marriage-bishop",
+   "pahc.gravity.boundary-drawing",
+   "pahc.force.apostolic-testimony-inheritance",
+   "pahc.witness.god-and-argument",
+   "pahc.story.ignatius-guarded-journey",
+   "pahc.story.first-clement-corinthian-dispute",
+   "pahc.quote.those-who-lived-reasonably-are-christians"
+  ],
+  "offered_changed": [
+   {
+    "id": "pahc.force.apostolic-testimony-inheritance",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.boundary-drawing",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.ignatius-marriage-bishop",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.in-living-water",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.jesus-christ-our-god",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.those-who-lived-reasonably-are-christians",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.day-under-bishop-and-presbyters",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.first-clement-corinthian-dispute",
+    "fields": [
+     "sources",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.ignatius-guarded-journey",
+    "fields": [
+     "absent_detail",
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.martyrdom-of-polycarp",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.mutual-aid-prisoner",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.baptisma",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.eucharistia",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.ministrae",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.god-and-argument",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.outsider-view",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   2,
+   1
+  ],
+  "words": [
+   343,
+   273
+  ]
+ },
+ "pahc-18": {
+  "routing": [
+   "system_nature_turn",
+   "system_nature_turn"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [],
+  "voice_calls": [
+   0,
+   0
+  ],
+  "words": [
+   134,
+   134
+  ]
+ },
+ "pahc-19": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   1
+  ],
+  "offered_only_P": [
+   "pahc.contested.didache-dating",
+   "pahc.contested.two-strand-packaging"
+  ],
+  "offered_only_N": [
+   "pahc.force.authority-consolidation",
+   "pahc.witness.outside-our-community"
+  ],
+  "offered_changed": [
+   {
+    "id": "pahc.contested.didache-dating",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "pahc.contested.two-strand-packaging",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "pahc.force.state-pressure",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.authority-consolidation",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.limit.material-remains",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.ignatius-marriage-bishop",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.mutual-aid-prisoner",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.presbyteros",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   148,
+   153
+  ]
+ },
+ "pahc-20": {
+  "routing": [
+   "voice_with_directive",
+   "present_day_turn"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "pahc.term.ekklesia",
+   "pahc.contested.ignatius-dating",
+   "pahc.witness.scholarly-standing",
+   "pahc.story.ignatius-guarded-journey",
+   "pahc.story.polycarp-forwards-letters",
+   "pahc.quote.they-appointed-the-first-fruits",
+   "pahc.force.transmission-network"
+  ],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "pahc.contested.ignatius-dating",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "pahc.force.transmission-network",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.boundary-drawing",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.gravity.state-pressure",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.quote.they-appointed-those-already-mentioned",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.grandsons-before-domitian",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.ignatius-guarded-journey",
+    "fields": [
+     "absent_detail",
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.story.polycarp-forwards-letters",
+    "fields": [
+     "telling"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.term.ekklesia",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.how-we-know",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "pahc.witness.scholarly-standing",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   246,
+   226
+  ]
+ },
+ "syr-01": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "syr.quote.ephrem-keeper-of-strangers",
+   "syr.quote.palladius-hospitaller"
+  ],
+  "offered_only_N": [
+   "syr.quote.a-man-called-wise-amongst-the-jews",
+   "syr.quote.aphrahat-one-innocent"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.dw.corpus-and-its-edges",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.gospel-harmony",
+    "fields": [
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.was-jesus-god",
+    "fields": [
+     "positions",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.f5-enslaved",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.f5-women-own-words",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.aphrahat-one-innocent",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.aphrahat-sure-thing",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.ephrem-keeper-of-strangers",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.quote.palladius-hospitaller",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.story.ephrem-famine-death",
+    "fields": [
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.jacob-nicaea",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   227,
+   286
+  ]
+ },
+ "syr-02": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   1
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "syr.dw.corpus-and-its-edges",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.god",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.jesus",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.basil-credits-a-syrian",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.chronicle-flood-line",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.ephrem-only-begotten-dwelling",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.abgar-addai-legend",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.jacob-nicaea",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   222,
+   233
+  ]
+ },
+ "syr-03": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "syr.limit.f5-enslaved",
+   "syr.limit.f5-women-own-words",
+   "syr.dw.god",
+   "syr.story.ephrem-famine-death",
+   "syr.quote.ephrem-keeper-of-strangers",
+   "syr.quote.palladius-hospitaller"
+  ],
+  "offered_only_N": [
+   "syr.story.abgar-addai-legend",
+   "syr.gravity.persecution-endurance",
+   "syr.gravity.raza-shrara-method"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.dw.god",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.physician",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.suffering",
+    "fields": [
+     "positions"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.persecution-endurance",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.f5-enslaved",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.f5-women-own-words",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.aphrahat-one-innocent",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.ephrem-keeper-of-strangers",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.quote.palladius-hospitaller",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.story.abgar-addai-legend",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.ephrem-famine-death",
+    "fields": [
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   241,
+   295
+  ]
+ },
+ "syr-04": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "syr.force.transmission-ending"
+  ],
+  "offered_only_N": [
+   "syr.force.two-empires-frontier"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.dw.apostolic",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.corpus-and-its-edges",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.force.transmission-ending",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.force.transmission-ongoing",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.covenant-life",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.a-pearl-upon-the-palm",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.on-a-certain-day-a-pearl",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.abgar-addai-legend",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.edessa-flood-201",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "fields": [
+     "confidence",
+     "senses",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   259,
+   296
+  ]
+ },
+ "syr-05": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   2,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "syr.dw.reading",
+    "fields": [
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.suffering",
+    "fields": [
+     "positions"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.covenant-life",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.persecution-endurance",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.ritual-sequence",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.catholicos",
+    "fields": [
+     "plain_meaning",
+     "quick_meaning",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.qyama",
+    "fields": [
+     "claim_guards",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   209,
+   217
+  ]
+ },
+ "syr-06": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "syr.story.basil-legend",
+   "syr.story.ephrem-roll-and-vine"
+  ],
+  "offered_only_N": [
+   "syr.story.jacob-deliverance",
+   "syr.term.ihidaya"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.dw.adam-grace",
+    "fields": [
+     "positions",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.covenant-life",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.diatessaron-normative",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.ritual-sequence",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.tatian-barbaric-writings",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.basil-legend",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.story.ephrem-roll-and-vine",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.story.jacob-deliverance",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "fields": [
+     "confidence",
+     "senses",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.qyama",
+    "fields": [
+     "claim_guards",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   195,
+   222
+  ]
+ },
+ "syr-07": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   0
+  ],
+  "offered_only_P": [
+   "syr.quote.ephrem-keeper-of-strangers",
+   "syr.quote.palladius-hospitaller",
+   "syr.force.frontier-plural-milieu"
+  ],
+  "offered_only_N": [
+   "syr.dw.corpus-and-its-edges",
+   "syr.quote.a-man-called-wise-amongst-the-jews",
+   "syr.quote.a-pearl-upon-the-palm"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.dw.adam-grace",
+    "fields": [
+     "positions",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.apostolic",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.corpus-and-its-edges",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.f5-enslaved",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.f5-women-own-words",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.a-pearl-upon-the-palm",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.ephrem-keeper-of-strangers",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.quote.palladius-hospitaller",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.story.abgar-addai-legend",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.ephrem-famine-death",
+    "fields": [
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.qyama",
+    "fields": [
+     "claim_guards",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   2,
+   1
+  ],
+  "words": [
+   252,
+   182
+  ]
+ },
+ "syr-08": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   true,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "syr.term.ewangeliyon-da-mhallete"
+  ],
+  "offered_only_N": [
+   "syr.quote.the-temple-of-the-church-of-the-christians"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.dw.gospel-harmony",
+    "fields": [
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.reading",
+    "fields": [
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.remains",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.persecution-endurance",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.on-a-certain-day-a-pearl",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.the-scribes-and-the-prefects-over-the-archives",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.the-temple-of-the-church-of-the-christians",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.edessa-flood-201",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.ephrem-famine-death",
+    "fields": [
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.madrasha",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   2,
+   1
+  ],
+  "words": [
+   44,
+   224
+  ]
+ },
+ "syr-09": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   1
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "syr.term.catholicos",
+    "fields": [
+     "plain_meaning",
+     "quick_meaning",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   108,
+   48
+  ]
+ },
+ "syr-10": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   true,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "syr.quote.ephrem-keeper-of-strangers",
+   "syr.quote.palladius-hospitaller",
+   "syr.quote.chronicle-flood-line",
+   "syr.quote.theodoret-gnats",
+   "syr.story.ephrem-roll-and-vine"
+  ],
+  "offered_only_N": [
+   "syr.dw.authority-lived",
+   "syr.quote.basil-credits-a-syrian",
+   "syr.story.ephrem-famine-death",
+   "syr.quote.death-knew-his-kingdom-was-to-be-made-void",
+   "syr.quote.the-blasphemy-of-madmen"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.dw.authority-lived",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.corpus-and-its-edges",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.remains",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.f5-enslaved",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.f5-women-own-words",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.basil-credits-a-syrian",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.chronicle-flood-line",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.death-knew-his-kingdom-was-to-be-made-void",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.ephrem-keeper-of-strangers",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.quote.palladius-hospitaller",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.quote.the-scribes-and-the-prefects-over-the-archives",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.the-temple-of-the-church-of-the-christians",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.theodoret-gnats",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.story.ephrem-famine-death",
+    "fields": [
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.ephrem-roll-and-vine",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.story.simeon-martyrdom",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   2,
+   1
+  ],
+  "words": [
+   44,
+   226
+  ]
+ },
+ "syr-11": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "syr.story.basil-legend",
+   "syr.dw.apostolic"
+  ],
+  "offered_only_N": [
+   "syr.story.jacob-nicaea",
+   "syr.dw.god"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.dw.adam-grace",
+    "fields": [
+     "positions",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.apostolic",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.cost-distance",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.god",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.covenant-life",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.heresiological-self-definition",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.ritual-sequence",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.basil-legend",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.story.jacob-nicaea",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.qyama",
+    "fields": [
+     "claim_guards",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   195,
+   176
+  ]
+ },
+ "syr-12": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "syr.story.choirs-tradition"
+  ],
+  "offered_only_N": [
+   "syr.story.jacob-deliverance"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.dw.adam-grace",
+    "fields": [
+     "positions",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.force.rival-movements",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.persecution-endurance",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.ritual-sequence",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.choirs-tradition",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.story.jacob-deliverance",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.simeon-martyrdom",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.madrasha",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.qyama",
+    "fields": [
+     "claim_guards",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   222,
+   230
+  ]
+ },
+ "syr-13": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [
+   {
+    "id": "syr.gravity.authority-ambiguity",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.abgar-addai-legend",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.ihidaya",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   2
+  ],
+  "words": [
+   174,
+   131
+  ]
+ },
+ "syr-14": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "syr.quote.ephrem-keeper-of-strangers",
+   "syr.quote.palladius-hospitaller",
+   "syr.quote.sozomen-melodies"
+  ],
+  "offered_only_N": [
+   "syr.story.qyama-morning",
+   "syr.quote.a-pearl-upon-the-palm",
+   "syr.force.authority-ambiguity-condition"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.dw.authority-lived",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.unsettled",
+    "fields": [
+     "positions",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.force.authority-ambiguity-condition",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.f5-enslaved",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.f5-women-own-words",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.a-pearl-upon-the-palm",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.basil-credits-a-syrian",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.ephrem-keeper-of-strangers",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.quote.palladius-hospitaller",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.quote.sozomen-melodies",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.story.abgar-addai-legend",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.ephrem-famine-death",
+    "fields": [
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.qyama-morning",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.qyama",
+    "fields": [
+     "claim_guards",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   2,
+   2
+  ],
+  "words": [
+   186,
+   220
+  ]
+ },
+ "syr-15": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   0
+  ],
+  "offered_only_P": [
+   "syr.quote.permitted-to-erect-churches"
+  ],
+  "offered_only_N": [
+   "syr.quote.death-knew-his-kingdom-was-to-be-made-void",
+   "syr.quote.the-blasphemy-of-madmen"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.contested.qyama-structure",
+    "fields": [
+     "claim",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.decides",
+    "fields": [
+     "positions",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.remains",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.covenant-life",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.death-knew-his-kingdom-was-to-be-made-void",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.permitted-to-erect-churches",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.quote.the-scribes-and-the-prefects-over-the-archives",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.the-temple-of-the-church-of-the-christians",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.qyama-morning",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.qyama",
+    "fields": [
+     "claim_guards",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   2,
+   2
+  ],
+  "words": [
+   205,
+   175
+  ]
+ },
+ "syr-16": {
+  "routing": [
+   "voice_with_directive",
+   "present_day_turn"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   1,
+   0
+  ],
+  "offered_only_P": [
+   "syr.dw.corpus-and-its-edges",
+   "syr.term.raza-shrara",
+   "syr.term.anti-jewish-polemic",
+   "syr.term.ewangeliyon-da-mhallete",
+   "syr.story.basil-legend",
+   "syr.quote.pearl-mysteries",
+   "syr.quote.tatian-barbaric-writings",
+   "syr.gravity.raza-shrara-method",
+   "syr.quote.a-pearl-upon-the-palm",
+   "syr.gravity.authority-ambiguity",
+   "syr.force.qyama-commitment"
+  ],
+  "offered_only_N": [
+   "syr.dw.gospel-harmony",
+   "syr.term.tahwyata",
+   "syr.story.abgar-addai-legend",
+   "syr.quote.ephrem-resurrection-pledge",
+   "syr.gravity.persecution-endurance",
+   "syr.force.rival-movements"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.dw.corpus-and-its-edges",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.gospel-harmony",
+    "fields": [
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.force.rival-movements",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.authority-ambiguity",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.diatessaron-normative",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.persecution-endurance",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.a-pearl-upon-the-palm",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.tatian-barbaric-writings",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.abgar-addai-legend",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.basil-legend",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "fields": [
+     "confidence",
+     "senses",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   242,
+   277
+  ]
+ },
+ "syr-17": {
+  "routing": [
+   "voice_with_directive",
+   "present_day_turn"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   1
+  ],
+  "offered_only_P": [
+   "syr.dw.authority-lived",
+   "syr.story.simeon-martyrdom",
+   "syr.quote.sozomen-melodies",
+   "syr.quote.basil-credits-a-syrian",
+   "syr.limit.f5-enslaved",
+   "syr.limit.f5-women-own-words",
+   "syr.dw.apostolic",
+   "syr.quote.ephrem-keeper-of-strangers",
+   "syr.quote.palladius-hospitaller",
+   "syr.dw.corpus-and-its-edges",
+   "syr.quote.chronicle-flood-line",
+   "syr.quote.abgar-letter"
+  ],
+  "offered_only_N": [
+   "syr.limit.marriage",
+   "syr.dw.one-church",
+   "syr.term.catholicos",
+   "syr.quote.the-wedding-feast-continues-for-but-seven-days",
+   "syr.gravity.persecution-endurance",
+   "syr.force.institutional-consolidation",
+   "syr.contested.edessa-origins",
+   "syr.quote.blc-one-name",
+   "syr.gravity.heresiological-self-definition",
+   "syr.force.rival-movements"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.dw.apostolic",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.authority-lived",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.corpus-and-its-edges",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.one-church",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.force.institutional-consolidation",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.force.rival-movements",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.heresiological-self-definition",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.persecution-endurance",
+    "fields": [
+     "description"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.f5-enslaved",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.f5-women-own-words",
+    "fields": [
+     "statement",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.limit.marriage",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.basil-credits-a-syrian",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.chronicle-flood-line",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.ephrem-keeper-of-strangers",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.quote.palladius-hospitaller",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.quote.sozomen-melodies",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.story.abgar-addai-legend",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.edessa-flood-201",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.simeon-martyrdom",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.catholicos",
+    "fields": [
+     "plain_meaning",
+     "quick_meaning",
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   2,
+   1
+  ],
+  "words": [
+   159,
+   238
+  ]
+ },
+ "syr-18": {
+  "routing": [
+   "system_nature_turn",
+   "system_nature_turn"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [],
+  "offered_only_N": [],
+  "offered_changed": [],
+  "voice_calls": [
+   0,
+   0
+  ],
+  "words": [
+   134,
+   134
+  ]
+ },
+ "syr-19": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   2
+  ],
+  "offered_only_P": [
+   "syr.term.catholicos",
+   "syr.quote.sozomen-melodies",
+   "syr.dw.remains",
+   "syr.contested.rabbula-peshitta"
+  ],
+  "offered_only_N": [
+   "syr.story.jacob-deliverance"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.contested.rabbula-peshitta",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.dw.authority-lived",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.remains",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.diatessaron-normative",
+    "fields": [
+     "description",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.basil-credits-a-syrian",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.on-a-certain-day-a-pearl",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.sozomen-melodies",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.quote.tatian-barbaric-writings",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.abgar-addai-legend",
+    "fields": [
+     "absent_detail",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.jacob-deliverance",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.anti-jewish-polemic",
+    "fields": [
+     "confidence",
+     "senses",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.catholicos",
+    "fields": [
+     "plain_meaning",
+     "quick_meaning",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.ewangeliyon-da-mhallete",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   1
+  ],
+  "words": [
+   166,
+   227
+  ]
+ },
+ "syr-20": {
+  "routing": [
+   "voice_with_directive",
+   "voice_with_directive"
+  ],
+  "set_aside": [
+   false,
+   false
+  ],
+  "withheld": [
+   0,
+   0
+  ],
+  "offered_only_P": [
+   "syr.quote.sozomen-melodies",
+   "syr.quote.theodoret-gnats",
+   "syr.quote.permitted-to-erect-churches",
+   "syr.gravity.heresiological-self-definition"
+  ],
+  "offered_only_N": [
+   "syr.quote.chronicle-flood-line",
+   "syr.quote.blc-one-name"
+  ],
+  "offered_changed": [
+   {
+    "id": "syr.contested.bardaisan-nicene-floor",
+    "fields": [
+     "claim",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.authority-lived",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.corpus-and-its-edges",
+    "fields": [
+     "positions",
+     "text",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.dw.god",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.gravity.heresiological-self-definition",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.basil-credits-a-syrian",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.chronicle-flood-line",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.quote.permitted-to-erect-churches",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.quote.sozomen-melodies",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.quote.theodoret-gnats",
+    "fields": [
+     "voice"
+    ],
+    "analytic_now": true
+   },
+   {
+    "id": "syr.story.edessa-flood-201",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.story.jacob-nicaea",
+    "fields": [
+     "absent_detail",
+     "telling",
+     "use_note"
+    ],
+    "analytic_now": false
+   },
+   {
+    "id": "syr.term.madrasha",
+    "fields": [
+     "use_note"
+    ],
+    "analytic_now": false
+   }
+  ],
+  "voice_calls": [
+   1,
+   2
+  ],
+  "words": [
+   218,
+   195
+  ]
+ }
+}

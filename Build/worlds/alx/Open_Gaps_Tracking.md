@@ -978,3 +978,44 @@ Status: CLOSED. Owner: this world's build thread.
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `alx.dw.church-failure` (text, positions[0] and [2], use_note.means). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/alx.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-54. Rigor comparison findings for this world's answers, 2026-12-16.
+
+The blind three-way rigor comparison of 2026-12-16 (old Representatives L, engine before the horizon guard P, engine now N) read 20 questions in this world. Fleet-wide, the present-day route sends the voice a fixed in-window subject instead of the visitor's question and gives it no turn ground; on the rerouted questions N fell below P on answering the question, source accuracy and honest uncertainty. The code-placed quote lead-in "In today's English" still breaches the horizon. Whether record-talk ("our record", "reaches us") is a breach is unsettled. Findings and options: `Build/Ministry/Features/Rigor-Comparison/Report.md`.
+
+Status: Open. Owner: the engine thread, on Mark's ruling.
+
+### OG-55. The present-day fix leaves a false premise uncorrected, 2026-12-16.
+
+The present-day fix (pull request #1999), merged on 2026-12-16 on Mark's ruling that the Facilitator translates a present-day question for the Representative, was tested as arm N2 of the rigor comparison on the 15 present-day questions. It lifts those answers over N: rigor +0.19, and on the rerouted questions answering +0.44 and honest uncertainty +0.31. It leaves three things open, fleet-wide. The Facilitator's template still does not correct a false premise: it says only that scholars "still disagree on many points". Its line "those years ended long before any church now living" is still there. Two of the 8 rerouted questions, one in pahc and one in syr, still fall back to the fixed subject. Findings: `Build/Ministry/Features/Rigor-Comparison/Report.md`, section "The present-day fix (N2)".
+
+Status: Open. Owner: the engine thread, on Mark's ruling.
+
+### OG-56. The present-day line and the false-premise flag, 2026-12-16.
+
+The change order of 2026-12-16 to horizon guard B ("A and b"; System Hub Decision Log, "Change order to B: the present-day line and the false premise") answers the entry "The present-day fix leaves a false premise uncorrected, 2026-12-16". The Facilitator's present-day lines no longer say "those years ended long before any church now living" or that scholars "still disagree on many points". The reader now flags a false premise and must cite one of this world's own voiced contested claims, honest limits or doctrinal witnesses; code drops the flag when the record is not in the world, and the voice is told not to grant the premise and is handed that record to cite. The two fallbacks had one cause in this path: the reader kept the "what came after you" part of a question about churches today, and the horizon check rightly refused it. The reader is now told to drop that part and ask what the voice held and how it handed it on.
+
+Still open: the flag is the reader's judgement, checked by code only for a real record id, not for a real contradiction. Nothing is re-measured yet; a re-run of the 15 present-day questions is the test.
+
+**Re-run, 2026-12-16 (arm N3, engine 277ce3ca).** The 15 present-day questions were re-run and read blind. Both readers caught all 18 seeded errors. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The present-day line and false-premise flag (N3)".
+
+- Met in every world: neither old line appears, and no question fell back. pahc-17 and syr-17 were translated.
+- Met: no flag was wrong or ungrounded. Two questions were flagged, alx-20 and pahc-20. Both cite a record code found in the world, and none of the other 13 was flagged.
+- Not met: the Ignatius premise (pahc-20) is still not corrected. The flag cited `pahc.witness.scholarly-standing`, whose gist is that the letters are uncertain. The record that would correct "generally agree" is `pahc.contested.ignatius-dating`, but it is `voice: analytic`, and the catalogue holds voiced records only. So the voice said "We cannot tell you for certain either way", and both readers held the premise left standing.
+- New: in syr, readers upheld "the years of Syriac Christianity" 3 times as misleading. It suggests the tradition ended, when the world's window is one period of a tradition that continues. The same template wording appears in every world.
+- Rigor on the 15 did not rise (1.31, against 1.51 for N2). The drop is not traced to the engine: it is as large on questions whose input did not change, and most of it is record-talk, which is not yet ruled on.
+
+In alx the flag was right: `alx.contested.didaskaleion-institution` grounded alx-20, and Theon held the formal school open without denying the visitor's scholar.
+
+Status: Open. The alx results meet the test, but the open limit above (code checks the record id, not that the record contradicts the premise) is shown live by pahc-20, on the same path. The catalogue's analytic gap and the "years of {tradition}" wording are reported to the PM session, not fixed here. Owner: the rigor-comparison session.
+
+**Change order, 2026-12-16 ("Facilitator corrects it"; System Hub Decision Log, "Change order to B: the Facilitator corrects an analytic premise").** The engine and record change answers the two N3 defects above. A blind re-run has not been done yet.
+
+- The premise catalogue now also lists analytic contested claims and honest limits, from the package's frozen record copy, each only when its correction can be spoken. When the flag cites one, the Facilitator states the correction before any voice speaks, in the interview and at the table. The correction frames the record's own `use_note.means`, and the voice never sees or cites the analytic record. A flag citing a voiced record behaves as before.
+- The 10 analytic records' `use_note.means` were rewritten to meet the reading bar on their own and to drop build-talk (Opus authored; Opus review R1 and R2 DOES NOT CLEAR, R3 PASS). pahc, syr and lpc packages were rebuilt.
+- "The years of {tradition}" is gone. The present-day lines now name the voice's own years from the world's window: "... speaks only from inside the years AD 200 to 410, and cannot see past them", and "Scholars came long after the year 410, ...".
+- In-plan stand-in check, no metered spend: pahc-20 was flagged on `pahc.contested.ignatius-dating`, and the Facilitator said "The view we start from here is this: On the usual view, Ignatius wrote the seven letters in their shorter form while under guard on his way to Rome, about 107 to 117. Some scholars see it another way." The voice did not grant the premise. Controls pahc-18 and syr-20 were not flagged. A voiced premise in pahc was flagged and corrected by the voice. alx-20 was not flagged this time.
+
+In alx no record is analytic, so the catalogue is unchanged here. The present-day lines now read "the years AD 150 to 400" and "the year 400".
+
+Status: Open. Nothing closes until a blind re-run. Owner: the rigor-comparison session.

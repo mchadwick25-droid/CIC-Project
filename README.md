@@ -20,8 +20,8 @@ Every top-level entry belongs to one of four kinds. Nothing else sits at the roo
 ## Live — what deploys, and what reads it
 
 "Render" below means the `cic-engine` production service, deploying from the protected
-`live` branch — `cic-engine-staging` (deploying `main`) reads the identical set, ahead
-of promotion. See "How things move" for the promotion path.
+`live` branch — `cic-engine-staging` (deploying `main`) reads the identical set; a new
+version of Church in Conversation is checked there before promotion. See "How things move" for the promotion path.
 
 | entry | module | read by |
 |---|---|---|
@@ -39,11 +39,16 @@ of promotion. See "How things move" for the promotion path.
 ## Build — everything that builds or governs the system, not itself part of what runs it
 
 Moved under one top-level `Build/` (2026-09-26, Live/Build split) so the root shows only
-the Live zone plus `Archive/` by default. `tools/` splits across this line: the 6 scripts
-GitHub workflows actually run (`check_paths.py`, `check_live_commentary.py`,
-`check_no_embedded_world_data.py`, `repin_stale_worlds.py`, `validate-census.mjs`, and
-`live_watch.py`, the scheduled check on the production engine) stay at
-root `tools/`; everything else in `tools/` — scripts nothing in CI invokes — moved to
+the Live zone plus `Archive/` by default. `tools/` splits across this line: the 16 scripts
+GitHub workflows run (`build_tree_site.mjs`, `check_brief_variety.py`, `check_card_containment.py`,
+`check_live_commentary.py`, `check_no_embedded_world_data.py`, `check_open_gaps_numbers.py`,
+`check_paths.py`, `check_spelling.py`, `check_standard_lock.py`, `check_tree_overlap.py`,
+`list_second_readings.py`, `list_story_status.py`, `live_watch.py` (the scheduled check on the
+production engine), `repin_stale_worlds.py`, `slim_map_data.mjs` and `validate-census.mjs`) stay at
+root `tools/`, with the tests for them in `tools/tests/`. A few hand-run scripts also remain there
+(`build_answers_sidecar.py`, `build_search_index.mjs`, `cft_usage_report.py`, `check_brief_craft.py`,
+`check_tree_domains.mjs`, `cut_source_excerpts.py`, `verify_world_source_citations.py`,
+`verify_world_source_docs.py`); every other script moved to
 `Build/tools/` with the rest below.
 
 | entry | what it is |
@@ -56,6 +61,10 @@ root `tools/`; everything else in `tools/` — scripts nothing in CI invokes —
 | `Build/reference/fleet-voice/` | the exemplar transcript every world's voice is held to |
 | `Build/Ministry/` | decisions, features, communication, scholarly review, audits. Organization and funding material is held privately, outside this repository (2026-10-07). `Build/Ministry/Operations/Standing/` holds the standing tracking documents, including the fleet-wide world registry's own decision history (`WORLDS_REGISTRY_LOG.md`, moved out of `records/` 2026-09-24 — CLAUDE.md's "Keep the live/canonical surfaces clean"); `Build/Ministry/Operations/Audits/` the dated one-off analyses and the move ledger; `Build/Ministry/Features/<name>/` each in-development feature |
 | `Build/tools/` | the building-tools subset of `tools/`: the reorganization/citation-rewrite tooling, the lexicon compliance checker, and the Church Family Tree (Atlas) page generators |
+
+## Checking everything
+
+`Build/tools/check_all.sh` runs every free check that CI runs, in one command from the repo root. It rebuilds the compiled packages first, unsets the model keys, and prints one line per check. `--quick` skips the frontend and the slowest engine suites.
 
 ## Sandbox — active next-version work
 
@@ -81,7 +90,8 @@ display names.
 
 - A world is installed by a reviewed registry commit pointing at its package.
 - Live changes by promotion from `main` to the protected `live` branch (phase 3,
-  2026-09-15), after verification on `cic-engine-staging` and Mark's own review.
+  2026-09-15), after Mark's own review. A new version of Church in Conversation is verified
+  on `cic-engine-staging` first; a smaller change goes with CI as the check.
   Nothing merges to `live` directly — procedure and one-time setup:
   `Build/Ministry/Operations/Standing/CiC_Promotion_Runbook.md`.
 - Hot trees (`Build/worlds/`, `records/`) move only inside a declared freeze window.

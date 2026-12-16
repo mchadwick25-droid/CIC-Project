@@ -112,10 +112,10 @@ describe('TableRoom', () => {
   it('shows the reason under a pause at a limit and keeps the table open', () => {
     const turns: ConversationTurn[] = [
       ...asked,
-      { speaker: 'facilitator', kind: 'limit', text: 'This sitting has reached its limit for now.', note: 'You do not have enough tokens left for a Table round. Add more to carry on.' },
+      { speaker: 'facilitator', kind: 'limit', text: 'This sitting has reached its limit for now.', note: 'You do not have enough tokens left for a Table round. Free tokens refill every 30 days.' },
     ];
     const { container } = render(<TableRoom {...baseProps} turns={turns} />);
-    expect(container.querySelector('.turn__note')?.textContent).toBe('You do not have enough tokens left for a Table round. Add more to carry on.');
+    expect(container.querySelector('.turn__note')?.textContent).toBe('You do not have enough tokens left for a Table round. Free tokens refill every 30 days.');
   });
 
   it('shows three small cards above one conversation area, with the box under it', () => {
@@ -258,5 +258,18 @@ describe('TableRoom - the more menu and feedback', () => {
     fireEvent.click(screen.getByRole('button', { name: 'More' }));
     fireEvent.click(screen.getByRole('menuitem', { name: 'Leave for now' }));
     expect(onEnd).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe('TableRoom - landmarks', () => {
+  it('has exactly one main and one h1, also with the About panel open', () => {
+    const { container } = render(<TableRoom {...baseProps} turns={asked} />);
+    expect(container.querySelectorAll('main')).toHaveLength(1);
+    expect(container.querySelectorAll('h1')).toHaveLength(1);
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('The Table');
+    fireEvent.click(screen.getByRole('button', { name: 'More' }));
+    fireEvent.click(screen.getByRole('menuitem', { name: 'About the table' }));
+    expect(container.querySelectorAll('main')).toHaveLength(1);
+    expect(container.querySelectorAll('h1')).toHaveLength(1);
   });
 });
