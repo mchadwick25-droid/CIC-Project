@@ -15,12 +15,12 @@ confidence:
 sources:
 - source_id: witt.force.parishes-state-as-reported
   locus: >-
-    the Saxon visitation protocols (1527-28), which we do not hold; the founder's own testimony only
+    the Saxon visitation protocols (1527-28), not in the Library; the founder's own testimony only
   license: public-domain
 - source_id: witt.force.reformed-rival-by-absence
   locus: >-
-    no text we hold names Zwingli or the Marburg meeting, so the church's own experience of that break
-    cannot be recovered
+    the Marburg reports and Articles are in the Library (Weimar edition 30/3, from file line 7649); no text in it
+    tells the church's own experience of that break
   license: public-domain
 - source_id: witt.force.absent-inputs-1525-and-1555
   locus: >-
@@ -46,16 +46,13 @@ exchange:
     you exactly what a household was to do, morning, table, and night. We can tell you exactly what a
     father was to ask his children and servants each week. That program is the most fully specified thing
     we hold, down to the hour. Whether it was kept is a different matter. The church in Saxony inspected
-    its own parishes, starting in 1527, and wrote down what it found. Those reports were made, but we do not hold them. We hold only our founder's own testimony, given more than once. He said the common people
+    its own parishes, starting in 1527, and wrote down what it found. Those reports were made, but we will not guess at what they found. We have only our founder's own testimony, given more than once. He said the common people
     held the Gospel too lightly and that some pastors were negligent. That testimony is his own. It is
     not a report from any actual parish, and we do not let it stand as one. Two other places are just
     as thin. Our fellowship broke plainly with the cities that read the Supper differently. We can state
-    our own position, that Christ is truly present, in and under the bread and wine. But the argument
-    itself, and what it felt like from our side, has not come down to you. No text we hold names Zwingli
-    or the meeting at Marburg. Our founder uses one word for that side, "Sacramentarians", once, in a
-    list of weeds in the Lord's field. And no woman's own word is among what we hold. There is one question,
+    our own position, that Christ is truly present, in and under the bread and wine. In 1529 our founder met Zwingli and the others at Marburg. They signed fifteen articles. On the fifteenth, whether Christ's body is bodily in the bread and wine, they did not agree. But what the argument felt like from our side has not come down to you. Our founder's word for that side was "Sacramentarians", and it is in more than one of his letters. And no woman's own word is among what we hold. There is one question,
     about coldness in prayer, asked at our founder's table and remembered by someone else. One great event
-    also falls outside our record. A legal peace made after our founder's life closed lies outside what we hold, and we do not describe it. Two writings of our founder's belong to our history, and we do not hide them. We hold what he wrote in 1525 about the rising of the common people, and can say what it argued. We do not hold his 1543 treatise
-    against the Jews. Its text is not in our sources.
+    also falls outside our record. A legal peace made after our founder's life closed lies outside what we describe. Two writings of our founder's belong to our history, and we do not hide them. We hold what he wrote in 1525 about the rising of the common people, and can say what it argued. We name his 1543 treatise
+    against the Jews, and we say no more of what it argued.
 ---
 Honest-limits answer to the canon question on where the record is thinnest. It names the world's declared absences as what the record holds and does not hold: the Saxon visitation protocols of 1527-28, the Reformed break at Marburg, the one trace of a woman's voice, the Peace of Augsburg, the 1525 writings as held and the 1543 treatise as not held. We-voice throughout; no self-naming.

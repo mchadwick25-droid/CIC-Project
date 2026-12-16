@@ -15,9 +15,8 @@ confidence:
   divergence_note: >-
     Documented that two named men, John and Henry, were burned at Brussels for refusing to
     recant (the song's editor dates it 1 July 1523; the song's own heading says 1522), attested within months by a near-contemporary author (witt.story.brussels-martyrs). Thin, and
-    named as thin, for what an outside observer made of our own worship: our library holds no independently
-    vendored outside account of it, only what our own Apology quotes and answers from the Roman Confutation,
-    at one remove.
+    named as thin, for what an outside observer made of our own worship: no outside account of it is among this
+    world's source records; the Roman Confutation answers our confession and does not describe our worship.
 sources:
 - source_id: witt.story.brussels-martyrs
   locus: >-
@@ -32,8 +31,8 @@ sources:
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: >-
-    the Apology's quotation of, and answer to, Rome's reply -- the only trace of an outside voice, since
-    the Confutation's own text is not independently held
+    the Apology's quotation of, and answer to, Rome's reply -- the only trace of an outside voice, and
+    the Confutation's own text is in the Library (Corpus Reformatorum 27) and answers the Confession
   license: public-domain
 retrieval:
   tier: 2
@@ -44,9 +43,7 @@ retrieval:
   - "participant wants the martyrs' own reported last words treated as verified reportage rather than a ballad's own commemorative voice"
   - "the participant asks about the event itself as told (retrieve witt.story.brussels-martyrs)"
 text: >-
-  We have no independent account of our worship by an outsider. What comes closest is Rome's reply to
-  our confession, and even that reaches us only at one remove, quoted and argued against inside our own
-  Apology. We never have it in its own words.
+  We will not give you an outsider's account of our worship. What comes closest is Rome's reply to our confession, the Confutation. It answers what we confessed. It does not describe our worship. Our own Apology quotes it and answers it.
 
   We do not have a whole cult of martyrdom. So we cannot answer broadly whether wanting to die as a martyr,
   and calling it faithfulness, is a death wish in religious language. We have exactly one case. On the first of July,
@@ -58,24 +55,24 @@ text: >-
   ballad cannot settle for a doubter whether that is faithfulness or something else. It tells us what
   it cost these two men, once.
 positions:
-- "we hold no independent outside account of our own worship -- only Rome's own reply reaching us at one remove, quoted and answered inside our own Apology"
+- "we will not give an outsider's account of our own worship -- the nearest text is Rome's reply, the Confutation, which answers our confession and does not describe our worship"
 - "John and Henry, two named men, were burned at Brussels for refusing to recant. In our record, no one else lost their life for the movement's teaching"
 - "the ballad our founder wrote of their deaths names its own point plainly: by that refusal, they became true priests of God's own making, no ordination needed"
 - "we would not call that faithfulness a death wish -- we would call it a promise held at its real cost, though we do not claim our one ballad can settle the question for someone who doubts it"
 tensions:
-- "the outside-account question is a genuine gap, not a thin answer we are stretching -- we have nothing independently vendored in our own library that lets an outsider's own eyes describe our worship"
+- "the outside-account question is a genuine gap, not a thin answer we are stretching -- no record of this world lets an outsider's own eyes describe our worship"
 - "the martyrdom itself is well documented (two names, one date, a near-contemporary author); the martyrs' own reported cheerfulness and exact words are the ballad's own commemorative voice, not an independent witness standing beside it, and we do not blur the two"
 relations: []
 use_note:
-  means: "This witness holds that we have no independent outside account of our worship, and that John and Henry were burned at Brussels, celebrated in our founder's ballad."
+  means: "This witness will not give an outsider's account of our worship, and holds that John and Henry were burned at Brussels, celebrated in our founder's ballad."
   not_for:
     - "the martyrs' reported words and cheerfulness as verified reportage rather than the ballad's commemorative voice"
     - "a claim that we held a broad cult or theology of martyrdom"
-    - "the Roman Confutation as an outside account we hold in its own words"
+    - "the Roman Confutation as an outside account of our worship, which it is not"
     - "the event itself as told"
   years: {from: 1523, to: 1531}
   status: reviewed
 ---
-Sources: witt.story.brussels-martyrs, witt.term.martyr, and witt.source.roman-confutation-of-the-augsburg-confession (available only at one remove, through our Apology). Cited term, story and force records were not re-read for this record.
+Sources: witt.story.brussels-martyrs, witt.term.martyr, and witt.source.roman-confutation-of-the-augsburg-confession (in the Library as Corpus Reformatorum 27). Cited term, story and force records were not re-read for this record.
 
 A related demonstration turn on the same cell is witt.demo.true-priests-by-no-ordination.

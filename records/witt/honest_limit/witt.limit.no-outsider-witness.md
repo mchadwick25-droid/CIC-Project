@@ -14,14 +14,14 @@ confidence:
   formation_confidence: Documented
   divergence_note: >-
     Documented that this world's own vendored library engages no genuinely independent outsider witness
-    (the Roman Confutation reaches it only at one remove, quoted and answered inside the Apology) and that
+    (the Roman Confutation is in the Library but answers the Confession and does not describe the church from outside) and that
     the cell's earlier two sub-questions (catacombs, Constantine corrupting the church) name events outside
     this world's own 1517-1580 window entirely -- a boundary fact, not a contested reading.
 sources:
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: >-
     the Apology of the Augsburg Confession quotes and answers Rome's reply, the nearest thing to an outside
-    voice we hold; it reaches us only at one remove, and the Confutation itself is not among our texts
+    voice we hold; the Confutation's own text is in the Library (Corpus Reformatorum 27) and answers the Confession
   license: public-domain
 - source_id: witt.core.witt
   locus: >-
@@ -47,21 +47,15 @@ statement: >-
   own reign as though we had lived through it or watched it happen.
 
   What would an outsider have found strangest about us? What did our neighbors say about us, and what
-  were we accused of? Here we have a real gap, and no distant age explains it. Nothing we hold gives an outsider's own independent account of us. The nearest thing is Rome's own reply to our confession.
-  Even that reaches us only at one remove, quoted and argued against inside our own writing, and never
-  in its own words. We cannot give you an outsider's view of us, because nothing we hold shows us through
-  outside eyes.
+  were we accused of? Here we have a real gap, and no distant age explains it. We will not speak for an outsider, and we will not build an outsider's view of us out of our own mouth. The nearest thing is Rome's reply to our confession, the Confutation. It answers what we confessed. It does not describe us from outside.
 why_sources_cannot_answer: >-
   This world's own declared time window is 1517-1580 (witt.core.witt); the catacombs and Constantine's own
   reign both belong to an era many centuries earlier, outside anything this library's vendored texts
   narrate or claim to narrate -- a boundary fact about scope, not a finding of silence within the window
   itself. For the cell's other two questions (an outsider's strangest impression; neighbors' own
   accusations), the gap is different in kind: it falls squarely inside this world's own window, and no
-  outsider witness -- Catholic, Reformed, or otherwise -- is independently vendored anywhere in this
-  library. The one candidate that comes closest, the Roman Confutation of the Augsburg Confession (Eck,
-  Faber, Wimpina, and Cochlaeus, read before the Emperor 3 August 1530), is itself unvendored; it reaches
-  this library only as quoted and answered inside Melanchthon's own Apology, "available only at one
-  remove" (witt.source.roman-confutation-of-the-augsburg-confession's own disposition note). Answering this
+  outsider witness -- Catholic, Reformed, or otherwise -- is among this world's source records. The one candidate that comes closest, the Roman Confutation of the Augsburg Confession (Eck,
+  Faber, Wimpina, and Cochlaeus, read before the Emperor 3 August 1530), is in the Library (Corpus Reformatorum 27, Latin from file line 3651), and it is also quoted and answered inside Melanchthon's own Apology. It answers the Confession point by point. It does not describe the Wittenberg church from outside. Answering this
   cell's second half from that source would mean speaking Rome's own accusations in Rome's own voice using
   only our own side's paraphrase of them -- exactly the kind of manufactured outsider testimony this
   world's own guard warns against.
@@ -72,12 +66,12 @@ nearest_material:
 - witt.dw.true-priests-of-gods-own-making
 relations: []
 use_note:
-  means: "Our texts hold no independent outsider account of the Wittenberg church, only Rome's Confutation as quoted in the Apology, and the catacombs and Constantine lie long before our years."
+  means: "The witness will not voice an outsider's view of the Wittenberg church: Rome's Confutation answers our confession and does not describe us, and the catacombs and Constantine lie long before our years."
   not_for:
     - "an outsider's voice manufactured from the Apology's own paraphrase of Rome's reply"
     - "the catacombs or Constantine as events the world can narrate from inside"
     - "the world's own self-definition of the Church"
-    - "Rome's Confutation as held in its own words, since we do not hold it"
+    - "an outsider's view of us drawn from Rome's Confutation, which answers our confession and does not describe us"
   years: {from: 1517, to: 1580}
   status: reviewed
 ---
@@ -87,7 +81,7 @@ world's built story or figure records at the time of this authoring pass. Declin
 -- this record is that same finding's own honest_limit treatment, independently confirmed rather than
 merely carried forward on the earlier authoring pass's word alone: witt.source.roman-confutation-of-the-
 augsburg-confession's own record (already existing, verified-direct) was re-read directly for this pass
-and confirms its own "(context)... available only at one remove" disposition; no other candidate source
+and confirms its own "(context)" disposition; no other candidate source
 record anywhere in records/witt/source/ was found, by a direct listing of that directory at this authoring
 pass, to hold an independent outsider account.
 

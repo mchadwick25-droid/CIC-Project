@@ -16,7 +16,7 @@ confidence:
   divergence_note: Documented for the doctrine itself, at every register; the organizing weight of the
     bodily presence as our own boundary against the Reformed churches is real (Doc_01 SS7) but is not
     shown by our own library's evidence and is left untagged rather than claimed -- the Marburg controversy
-    itself is not in our library beyond one word, and this entry states the doctrine as our catechism
+    itself is in the Library (Weimar 30/3), and this entry states the doctrine as our catechism
     states it, without narrating the Colloquy.
 sources:
 - source_id: witt.source.luther-treatise-concerning-the-blessed-sacrament

@@ -16,14 +16,14 @@ sources: []
 relations: []
 author: n/a -- no individual author named for this work in the Source Registry row
 work: Roman Confutation of the Augsburg Confession
-edition: (Eck, Faber, Wimpina, Cochlaeus; read before the Emperor 3 Aug. 1530) — as cited in R38; English
-  text in Kolb & Nestingen 2001 [R80]; not independently vendored, embedded within "melanchthon_apology-augsburg-confession_bente-dau1921.txt" (see rights_status)
+edition: Roman Confutation of the Augsburg Confession (Eck, Faber, Wimpina, Cochlaeus; read before the Emperor 3 Aug. 1530). Latin and German, in Corpus Reformatorum vol. 27 (Bindseil, 1859); vendored as cic/texts/corpus-reformatorum_v27-confutatio-et-apologia-confessionis-augustanae-lat-deu_bindseil1859.txt, Latin text from about file line 3651, German text from about file line 12883. English in Kolb and Nestingen 2001 is in copyright and not vendored.
 citation: Roman Confutation of the Augsburg Confession (Eck, Faber, Wimpina, Cochlaeus; read before the Emperor 3 Aug. 1530), English text in Kolb & Nestingen 2001
-kind: unvendored
-rights_status: "Not independently vendored; this work reaches the build only as quoted or embedded within a vendored text, marked (context)"
+kind: vendored
+shelf_row: corpus-reformatorum_v27-confutatio-et-apologia-confessionis-augustanae-lat-deu_bindseil1859--melanchthon-apologia-confessionis-augustanae-with-the-confutatio-it-answers-corpus-reformatorum-27
+rights_status: public-domain; 1859 imprint, as recorded in cic/texts/REGISTRY.yaml
 attribution_status: anonymous-or-institutional (no individual author named in the Source Registry row)
 discovery_channel: builder-direct-read; Source Registry row 39; Apology file; WebSearch; 2026-09-15
 external_ids:
   witt_source_registry_row: 39
 ---
-(context) The Roman Catholic contemporary response as the Apology represents it — Doc_01 §7's "check on the one-sided account," available only at one remove. (Source Registry row 39; Confidence A (as cited) / B (the work).)
+(context) The Roman Catholic contemporary response as the Apology represents it, and in the Confutation's own Latin and German — Doc_01 §7's "check on the one-sided account." (Source Registry row 39; Confidence A (as cited) / B (the work).)

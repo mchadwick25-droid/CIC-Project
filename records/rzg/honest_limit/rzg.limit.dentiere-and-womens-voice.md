@@ -15,30 +15,28 @@ confidence:
   divergence_note: null
 sources:
 - source_id: rzg.core.the-reformed-cities-zurich-and-geneva
-  locus: 'this world''s own thinness field: Marie Dentiere''s own works remain among five Native sources
-    outside the vendored corpus'
+  locus: 'her Epistre tres utile of 1539 in Herminjard''s shortened text (file lines 14943-15389 of the Herminjard volume for 1538-1539), and this world''s own thinness field'
   license: public-domain
 relations: []
 statement: Could a woman carry real authority among us, and what did it cost her? One woman among us stands
-  out. She is Marie Dentiere. In 1539 a work defending women's voice came out with no name on it. Our
-  sources link it to her. Geneva's authorities seized it, and its printer was prosecuted. What it cost
-  her herself, nothing we hold says. What she actually argued, in her own words and her own reasoning,
-  has not reached us. We can tell you she wrote. We cannot yet show you what she said.
-why_sources_cannot_answer: 'Doc_02_Source_Ecology.md SS6 states this world''s own gender finding directly:
-  Marie Dentiere wrote and was prosecuted for it, a real, consequential act of authority independently
-  attested, but ''her own argument is not reconstructed beyond the bare fact of her having written and
-  been prosecuted for it'' -- her own works are Source_Registry.md row 17, outside the vendored corpus. Doc_07 SS7
-  carries this forward as a standing, disclosed gap: a genuine Article 20 marginalized-voice case, not
-  merely an acquisition gap like an unvendored confession or catechism, since the person and the consequence
-  are attested even though her own words are not.'
+  out. She is Marie Dentiere. In 1539 a letter of hers came out in print, signed only M. D. It was written
+  to Marguerite of Navarre. In it she says that women may not preach in the public churches, but that
+  nothing forbids them to write and to warn one another in charity. Geneva's authorities seized the copies,
+  and the printer was prosecuted. What it cost her herself, we cannot say.
+why_sources_cannot_answer: 'Marie Dentiere wrote and was prosecuted for it, a real, consequential act of authority independently
+  attested. Her Epistre tres utile (1539), addressed to Marguerite of Navarre, is in the Library in the editor''s
+  shortened text (Herminjard, letter 785, file lines 14943-15389 of the 1538-1539 volume), with the Froment
+  manuscript note on the seizure of the copies and the printer''s jailing. The Library lacks the unabridged 1539
+  edition, and no source in it says what the writing cost her herself. Doc_07 SS7 carries the cost as a standing,
+  disclosed gap: a genuine Article 20 marginalized-voice case.'
 nearest_material:
 - rzg.core.the-reformed-cities-zurich-and-geneva
 - rzg.gravity.consistorial-church-discipline
 use_note:
-  means: Our sources link the anonymous 1539 work defending women's voice to Marie Dentiere and say Geneva's
-    authorities seized it and prosecuted its printer, but we do not hold what she argued.
+  means: Marie Dentiere's 1539 letter to Marguerite of Navarre says women may not preach but may write and warn one another, and Geneva's
+    authorities seized it and prosecuted its printer; what it cost her herself is not told.
   not_for:
-  - a claim that her arguments or reasoning can be reconstructed from what we hold
+  - a claim about what she argued beyond what her letter says, or about what it cost her herself
   years:
     from: 1519
     to: 1650

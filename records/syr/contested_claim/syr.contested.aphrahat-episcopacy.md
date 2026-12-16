@@ -35,7 +35,7 @@ concedes: 'Demonstration 14 is real: someone whose community received his teachi
   world''s records never resolve it - any statement of his office beyond ''unknown'' outruns the evidence.'
 divergence_partners: []
 use_note:
-  means: "The claim that Aphrahat was a bishop is contested, resting on an inference from Demonstration 14's synodal circular, and no writing of ours gives his office."
+  means: "The claim that Aphrahat was a bishop is contested, resting on an inference from Demonstration 14's synodal circular, and his own writings do not give his office."
   not_for:
     - "a claim that Aphrahat was certainly a bishop"
     - "a claim that he was certainly not a bishop"

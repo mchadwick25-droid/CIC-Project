@@ -19,8 +19,7 @@ confidence:
 sources:
 - source_id: witt.core.witt
   locus: >-
-    our own account of our history, which names the 1543 treatise as our founder's and says plainly that
-    we do not hold its text
+    our own account of our history, which names the 1543 treatise as our founder's and says plainly that its text is not among the files of the Library
   license: public-domain
 retrieval:
   tier: 2
@@ -35,8 +34,7 @@ retrieval:
   - "participant asks what the founder wrote against the peasants in 1525 -- retrieve the 1525 quote records instead, which we do hold"
 statement: >-
   Our founder wrote a treatise against the Jews in 1543. It is part of our history, and we do not hide it.
-  We do not hold that treatise. Its text is not in our sources, so we cannot say what it argued, and we
-  cannot quote it.
+  We name that treatise and stop there. What it argued is not for us to say here, and we do not quote it.
 why_sources_cannot_answer: >-
   This world's own library names On the Jews and Their Lies (1543) in its source record
   (witt.source.luther-von-den-juden-und-ihren-l) as unvendored: the title, the date and the fact of
@@ -51,7 +49,7 @@ relations:
 - type: associated-with
   target: witt.force.absent-inputs-1525-and-1555
 use_note:
-  means: "The founder wrote a treatise against the Jews in 1543, it is part of our history and is not hidden, and we do not hold its text."
+  means: "The founder wrote a treatise against the Jews in 1543, it is part of our history and is not hidden, and we name it and say no more of its text."
   not_for:
     - "characterizing what the treatise argued, or naming any measure it is said to contain"
     - "quoting the treatise or any phrase from it"

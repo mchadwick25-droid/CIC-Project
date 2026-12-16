@@ -56,7 +56,7 @@ use_note:
   not_for:
     - "a claim about what any site or object of ours shows"
     - "the prescribed household program as a description of what households actually did"
-    - "the catechism lesson as a single witnessed evening, when what we hold is typical practice"
+    - "the composite catechism scene as a single witnessed evening, when it sits as a Tier 4 reconstruction"
   years: {from: 1529, to: 1546}
   status: reviewed
 ---

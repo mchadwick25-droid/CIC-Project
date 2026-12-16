@@ -27,8 +27,7 @@ statement: 'When someone among us at Geneva wronged the community, how was it ha
   come back? We can tell you the doctrine plainly. Our Consistory, pastors and lay elders together, held
   the standing power of censure. Its harshest step was excommunication. That meant exclusion from the
   Supper and from the visible church. Readmission was held open to genuine repentance. What we cannot give
-  you is a single real case: a named person, a real hearing, what was said, what happened to them afterward.
-  That record exists, in Geneva''s consistory registers. It has not reached us.'
+  you is a single real case: a named person, a real hearing, what was said, what happened to them afterward. The Consistory kept its own registers, and the cases are written in them. We cannot tell them to you.'
 why_sources_cannot_answer: 'Doc_09_Story_Inventory.md SS7 item 4 states this as this world''s own single
   largest disclosed story-genre absence: ''Geneva''s consistory registers... remain unvendored (Registry
   row 13, Confidence D, confirmed copyrighted in the one identified edition)... the specific, individually-named
@@ -43,7 +42,7 @@ nearest_material:
 - rzg.term.excommunication
 use_note:
   means: Our texts give the Consistory's doctrine of censure and readmission to repentance, but no named
-    case, real hearing or recorded words, because the registers are not in our hands.
+    case, real hearing or recorded words, because the cases lie in the Consistory's own registers.
   not_for:
   - a claim that any individual Consistory hearing can be narrated
   years:

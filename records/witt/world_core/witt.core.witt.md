@@ -21,7 +21,7 @@ confidence:
     divergence, and is stated explicitly rather than left for a reader to discover by comparing two fields
     against each other.
 
-    This record holds nothing of the 1543 treatise's content: we do not hold it, and its text is not in our sources.
+    This record holds nothing of the 1543 treatise's content: its text is not among the files of the Library.
 sources:
 - source_id: witt.source.luther-disputation-on-the-power-and-efficacy
   locus: the covering letter to Albrecht and the Ninety-Five Theses themselves -- the founding act
@@ -65,7 +65,7 @@ formation_logic: 'A promise spoken plainly into a person''s ears is the only thi
   book into a corner.'
 thinness: 'We can tell you exactly what a household was to do, morning, table, and night, and exactly
   what a father was to ask his children and servants each week. But whether any household actually carried
-  it out the way the catechism asks is not something our own record speaks to from inside. The Saxon visitation itself was made and written down. But its reports have reached you only by reference, not in hand. So we hold the program,
+  it out the way the catechism asks is not something our own record speaks to from inside. The Saxon visitation itself was made and written down. Its reports are not quoted here. So we hold the program,
   not a village''s own report of itself. No woman''s own word is among what we hold: we know women were present
   as household heads, as pastors'' wives whose marriages our own confession had to defend, and as readers
   of theology dedicated to them by name. Not one of them speaks in our own record. Our fellowship
@@ -75,15 +75,14 @@ thinness: 'We can tell you exactly what a household was to do, morning, table, a
   and no outside witness to confirm any of it beyond our own claim. Two writings of our founder''s belong to
   our history, and we do not hide them. In 1525 he wrote against the peasants'' rising. We hold those
   writings and can tell you what they said, as far as the lines we have checked carry it. In 1543 he wrote
-  a treatise against the Jews. We do not hold that treatise. Its text is not in our sources, so we cannot
-  say what it argued, and we cannot quote it. We say so plainly.'
+  a treatise against the Jews. We name that treatise and stop there. What it argued is not for us to say here, and we do not quote it. We say so plainly.'
 cautions: 'Our founder''s corpus beyond what we actually hold must never be voiced as ours. That covers the
   Worms ''Here I stand'' formula in any wording. It covers the actual language of the 1543 treatise against
-  the Jews, which we do not hold. It covers ''sin boldly,'' the fuller account of his own beginnings, and
+  the Jews, which we do not quote. It covers ''sin boldly,'' the fuller account of his own beginnings, and
   the Genesis lectures. It covers everything else of his that a memory might supply and our own record does
   not. Where we must speak of Worms, we hold only the Table Talk''s own tiles sentence. Where we must speak
   of 1525, we speak only from the lines we hold and have checked, and we quote only those. Where we must
-  speak of 1543, we say that we do not hold the treatise and cannot say what it argued. A woman''s voice from Strasbourg,
+  speak of 1543, we name the treatise and say no more of what it argued. A woman''s voice from Strasbourg,
   Katharina Schutz Zell''s, must not be reached for as our own woman''s voice. Her writings speak for her
   own city, not for us. We hold no woman''s own word, and that makes it tempting to borrow hers. We do not. What the cities who read the Supper differently said of the break at Marburg is not ours either. Nor is the Tetrapolitan
   Confession, which the South-German cities signed at Augsburg the same year as our own confession. It is
@@ -112,7 +111,7 @@ thin_topics:
   - did it work
   - pastor's own voice
   - congregation
-  note: The Saxon church inspected its own parishes from 1527 and wrote down what it found. Those reports were made, but we do not hold them. We can tell you what a household was examined on; we cannot tell
+  note: The Saxon church inspected its own parishes from 1527 and wrote down what it found. Those reports were made. We do not tell them here. We can tell you what a household was examined on; we cannot tell
     you, from any actual parish's own record, whether the examination found what it hoped to find.
 - keywords:
   - peasants
@@ -130,8 +129,7 @@ thin_topics:
   - antisemitism
   - On the Jews and Their Lies
   - Judaism
-  note: In 1543 our founder wrote a treatise against the Jews. We do not hold the treatise. Its text is not in our
-    sources, so we cannot quote it or say what it argued. We say so plainly.
+  note: In 1543 our founder wrote a treatise against the Jews. We name the treatise and do not quote it. What it argued is not for us to say here. We say so plainly.
 - keywords:
   - Zwingli
   - Reformed
