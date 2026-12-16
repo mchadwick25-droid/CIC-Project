@@ -7662,3 +7662,30 @@ Across every registered world the two changed texts score FK 6.0 to 7.3 and FRE 
 **The escalation.** rzg's record-talk sweep took three rounds (R1 REVISE with 4 findings, R2 REVISE with 1, R3 REVISE with 1). The last finding was in two guard lines, `rzg.quote.zwinglis-last-words` and `rzg.witness.not-a-death-he-sought` (`use_note.not_for`). Round 3 had narrowed "independently witnessed direct speech" to "Myconius heard these words himself", and Myconius himself reports the words as hearsay.
 
 **What changes.** Both guards take the round-3 reviewer's wording: "a claim that we hold these words from someone who heard them spoken" (in the witness record, "his last words"). One review follows, ordered by Mark. It does not count toward the cap: `rzg_recordtalk_CapRuling_review.md`. If it clears, rzg ships in the record-talk pull request. If it does not, the finding goes to Mark and nothing is revised again.
+
+## 2026-12-16 - Cap ruling: don and hal record-talk sweep (project lead)
+
+**Mark's ruling (2026-12-16), in his word:** "A". This answers the build thread's cap escalation, sent through the project manager thread.
+
+**The escalation.** don and hal each reached round 3 of the record-talk sweep with findings still open: don 1 and hal 2. They were in `don.story.lucilla-consecration-dispute` (`absent_detail`), `hal.dw.record` (`not_for`) and `hal.story.translating-a-book` (`not_for`).
+
+**What changes.**
+1. The three lines take the round-3 reviewer's own wording.
+2. One review each, ordered by Mark, not counted toward the cap: `don_recordtalk_CapRuling_review.md` and `hal_recordtalk_CapRuling_review.md`. If either does not clear, the finding goes to Mark and nothing is revised again.
+3. The record-talk detector widens to "preserved" and "transmitted as", evidence-grading "confirm(ed)", the "survival" of a text, and "record" used as a verb. Exemptions keep in-world uses clear: "God preserved us", a bishop "confirmed in his see", the doctrine of sin "inherited by transmission". The residue is fixed across the fleet as a new cycle, under the 2026-09-29 cap ruling. Near-forms still missed go in an open fleet gap entry.
+
+## 2026-12-16 - Letter XXXVIII: the doubt moves to the scholars' side (project lead)
+
+Mark's ruling, relayed by the PM session on 2026-12-16, was option A: "Move the doubt to the scholars' side". The question was how the Cappadocian voice should speak of Letter XXXVIII (ousia and hypostasis), whose authorship is disputed between Basil and Gregory of Nyssa.
+
+What changed:
+- The voice's own fields call it Basil's letter to his brother Gregory, as the tradition knew it. These are `cappadocian.core.cappadocian` (the voiced passage and caution 4) and `cappadocian.quote.ousia-and-hypostasis` (`use_note.means`).
+- The doubt stays where scholars speak:
+  - in `why_sources_cannot_answer` of `cappadocian.limit.whose-voice-we-lack`;
+  - in the guard line "a claim that Basil's authorship of Letter XXXVIII is settled";
+  - in a new analytic record, `cappadocian.contested.letter-38-authorship`. It cites `cappadocian.source.basil-epistle-38-ousia-hypostasis` at npnf208 lines 25400-25406, the Benedictine note that the letter is "also included among the works of Gregory of Nyssa", and it meets the #2014 contested-claim rule.
+- The limit and the contested record are linked both ways.
+
+Reviews: Opus wrote and reviewed it.
+- `Build/Ministry/Features/Horizon-Guard/reviews/cappadocian_letter38_R1_review.md`: REVISE, for reciprocity, readability of `claim`, overreach in `means` and `held_against` ("copied", "handed down"), and the source locus.
+- `cappadocian_letter38_R2_recheck.md`: PASS. All four findings were fixed, `correction_problems` returned [], and `engine.m10.cli records cappadocian` passed.

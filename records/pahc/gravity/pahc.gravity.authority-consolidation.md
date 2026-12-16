@@ -80,8 +80,8 @@ description: "Who leads, and how leadership is secured once those who walked wit
 
   That leadership was debated and had to be organized is widely accepted. But the part that matters
   most here is the difference itself: one overseer in Antioch and Asia Minor, a council of elders in
-  Rome. That difference is exactly the disputed part. So it is an important pattern, but not a central one. The
-  pressure is confirmed in both regions: authority had to be actively organized. The answers differed.
+  Rome. That difference is exactly the disputed part. So it is an important pattern, but not a central one. Both
+  regions show the same pressure: authority had to be actively organized. The answers differed.
   Antioch and Asia Minor moved toward a single office. Rome moved toward a group of equal elders who
   could stand in for one another."
 manifestations:

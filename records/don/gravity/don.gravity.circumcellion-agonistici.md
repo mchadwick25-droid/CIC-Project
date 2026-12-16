@@ -79,7 +79,7 @@ use_note:
   not_for:
     - "a claim that the agonistici shaped our whole church, beyond Numidia"
     - "a claim that anyone but those who wrote against them tells the group's character and scale"
-    - "a claim that anyone but Augustine confirms the name agonistici"
+    - "a claim that anyone but Augustine gives the name agonistici"
     - "a claim about the Maximianist reception itself"
   years: {from: 311, to: 439}
   status: reviewed

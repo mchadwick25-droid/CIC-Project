@@ -35,7 +35,7 @@ text: You ask about our failures. Here is the clearest case of real conflict we 
   you this dispute happened, and that one side's account is what survived. We cannot tell you who was
   right, or what became of anyone who still disagreed after the letter arrived.
 use_note:
-  means: "Rome's letter rebuking Corinth for deposing its presbyters is this world's clearest institutional conflict, preserved only in the intervening party's account."
+  means: "Rome's letter rebuking Corinth for deposing its presbyters is this world's clearest institutional conflict, which we have only from the intervening party's account."
   not_for:
     - "a balanced account of the Corinthian dispute"
     - "a verdict on whether Corinth or Rome was right"

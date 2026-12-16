@@ -1108,3 +1108,7 @@ Status: CLOSED for the cleanup itself. The items above stay OPEN. Owner: this wo
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `cappadocian.dw.power-and-its-discipline` (text). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/cappadocian.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-70. Letter XXXVIII authorship: the doubt moves to the scholars' side, 2026-12-16.
+
+Mark ruled option A, "Move the doubt to the scholars' side" (relayed by the PM session, 2026-12-16). The voice calls Letter XXXVIII Basil's letter to his brother Gregory, in `cappadocian.core.cappadocian` and in the means of `cappadocian.quote.ousia-and-hypostasis`. The authorship doubt is kept in three places: `cappadocian.limit.whose-voice-we-lack` (why_sources_cannot_answer and a guard line), and the new analytic record `cappadocian.contested.letter-38-authorship`, which cites npnf208 lines 25400-25406. Reviews are at `Build/Ministry/Features/Horizon-Guard/reviews/`: `cappadocian_letter38_R1_review.md` (REVISE) and `cappadocian_letter38_R2_recheck.md` (PASS). Logged in the System Hub Decision Log entry "Letter XXXVIII: the doubt moves to the scholars' side". Closed.

@@ -50,7 +50,7 @@ relations:
 use_note:
   means: "The letter was the medium through which teaching, direction, and belonging reached a community split between Rome and Bethlehem."
   not_for:
-    - "treating the letters' survival alone as proof that letters organized formation"
+    - "treating the mere fact that we hold the letters as showing that letters organized formation"
     - "reading epistula as casual correspondence"
     - "treating a letter as mere secondary reporting on community life"
   years: {from: 385, to: 420}

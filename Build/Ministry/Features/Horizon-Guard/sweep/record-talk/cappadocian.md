@@ -262,3 +262,38 @@ None.
 
 ### Gate
 Lister TOTAL 0. `python -m engine.m10.cli records cappadocian`: PASS.
+
+## Letter XXXVIII ruling (Mark, 2026-12-16): move the doubt to the scholars' side
+
+The voice calls Letter XXXVIII Basil's letter, as its people did. The authorship doubt stays in unvoiced fields.
+
+| Record | Field | Before | After |
+|---|---|---|---|
+| cappadocian.limit.whose-voice-we-lack | statement | The letter most often used to show that our three teachers agreed about God may not be by the man whose name it carries. It goes as Basil's. It may be his brother Gregory's. If so, that agreement may be one man's work. | Even the letter most often used to show that our three teachers agreed about God comes from that same family. It is Basil's letter to his brother Gregory. |
+| cappadocian.limit.whose-voice-we-lack | why_sources_cannot_answer | (no authorship line) | added: The authorship of Letter XXXVIII, the flagship letter on ousia and hypostasis, is itself in doubt: it goes under Basil's name, but it has also been ascribed to Gregory of Nyssa, and modern scholars are divided. |
+| cappadocian.limit.whose-voice-we-lack | use_note.not_for | (three items) | added: a claim that Basil's authorship of Letter XXXVIII is settled |
+| cappadocian.dw.where-record-thinnest | text | Even our best-known letter on the words for God has no sure name on it. It goes as Basil's, and also stands among his brother Gregory's writings. So the passage most often quoted to show we agreed may be one man's work. That is where... | Even our best-known letter on the words for God comes from that same circle. It is Basil's letter to his brother Gregory. That is where... |
+| cappadocian.dw.where-record-thinnest | use_note.means | ...our best-known letter on the words for God goes under both Basil's and his brother Gregory's names. | ...our best-known letter on the words for God is Basil's, written to his brother Gregory. |
+| cappadocian.core.cappadocian | cautions 4 | 4) CONTESTED AUTHORSHIP: Canonical Epistle 38 ... It goes under Basil's name and also stands among Gregory of Nyssa's writings. Never cite it as settled-Basilian without this flag. | 4) FLAGSHIP LETTER: Letter XXXVIII is on ousia and hypostasis. It is our flagship citation for Trinitarian vocabulary. It is Basil's letter to his brother Gregory, as our people knew it. |
+
+Other Letter XXXVIII / Epistle 38 authorship lines left untouched, for the caller:
+- cappadocian.quote.ousia-and-hypostasis: `speaker_or_author` (line 33) and voiced `use_note.means` (line 57, "goes as Basil's and also stands among Gregory of Nyssa's writings").
+- cappadocian.term.ousia-hypostasis: use_note.not_for (line 90).
+- cappadocian.dw.was-jesus-god: use_note.not_for (line 81).
+- cappadocian.dw.where-record-thinnest: use_note.not_for (line 52), a guard.
+- cappadocian.contested.settlement-historiography: body (line 57) and use_note.not_for (line 86).
+- cappadocian.figure.basil: divergence_note (line 14).
+- cappadocian.limit.whose-voice-we-lack: body note (line 93, unvoiced).
+- cappadocian.source.basil-epistle-38-ousia-hypostasis, cavallin-hubner-zachhuber-epistle-38-reassignment, drecoll-basil-trinitarian-development: source records.
+
+Not created: the analytic contested-claim record (Opus writes that).
+
+Gate: lister TOTAL 0. `python -m engine.m10.cli records cappadocian`: PASS.
+
+## Letter XXXVIII: voiced use_note.means in quote.ousia-and-hypostasis (Mark, 'Move the doubt to the scholars' side', 2026-12-16)
+
+| record id | field | before | after |
+|---|---|---|---|
+| cappadocian.quote.ousia-and-hypostasis | use_note.means | Letter XXXVIII, which goes as Basil's and also stands among Gregory of Nyssa's writings, distinguishes hypostasis... | Letter XXXVIII, Basil's letter to his brother Gregory, distinguishes hypostasis... |
+
+Left as they were: speaker_or_author, the not_for guard, quote text, modern_rendering. Gate: rt_hits.py cappadocian TOTAL 0; `python -m engine.m10.cli records cappadocian` PASS.

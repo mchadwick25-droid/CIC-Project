@@ -164,6 +164,14 @@ record_talk:
     pattern: '\breach\s+us\b|\breaches\s+us\b'
   - label: "evidence-grading verbs"
     pattern: '\bcorroborat\w*|\bverif(?:y|ies|ied|iable|ication)\b|\b(?:no|nothing|none|neither|only)\b[^.;:!?]{0,30}\bconfirms?\b|\bindependent(?:ly)?\s+(?:establish\w*|verif\w*|check\w*|report\w*|proof)'
+  - label: "preserved, transmitted"
+    pattern: '\b(?:is|are|was|were|be|been)\s+(?:only\s+|not\s+)?preserved\b(?!\s+(?:from|safe|alive|unharmed)\b)|\bpreserved\s+(?:only\s+)?(?:in|by|through|among|as)\s+(?!(?:the\s+)?(?:faith|grace|peace|unity|God|Christ)\b)|\b(?:the|one|only|a)\s+(?:one\s+)?preserved\s+(?:instance|copy|text|letter|fragment|account|line)\b|\bpreserved\s+more\s+of\b|\btransmitted\s+(?:as|in|through|under|among)\b'
+  - label: "confirmed, as evidence"
+    pattern: '\b(?:is|are|was|were|be|been)\s+(?:not\s+|never\s+)?confirmed\b(?!\s+(?:in\s+(?:the\s+faith|his|her|their|office|the\s+see)|as\s+bishop|by\s+the\s+(?:council|synod|emperor|bishops?))\b)|\ba\s+confirmed\b|\bconfirm(?:s|ed)?\s+(?:it|this|that|them)?\s*(?:outside|elsewhere|independently|from\s+outside)\b|\b(?:no|nothing|none|neither|only|anyone|nobody)\b[^.;:!?]{0,40}\bconfirm(?:s|ed)?\b'
+  - label: "survival of a text"
+    pattern: '\bsurvival\s+of\s+(?:the|his|her|their|our|its)\s+(?:own\s+)?(?:texts?|letters?|writings?|works?|words|books?|sermons?|acts)\b|\b(?:letters?|texts?|writings?|works?|books?|sermons?)(?:''s|’s|'')?\s+survival\b|\bsurvival\s+alone\b'
+  - label: "a text records"
+    pattern: '\b(?:letter|letters|passage|text|texts|acts|transcript|account|accounts|chronicle|history|book|books|sermon|sermons|minutes|homily|homilies|life)\s+records?\s+(?:that|how|it|this|the|his|her|their|a|an|no)\b'
   - label: "what has reached you"
     pattern: '\b(?:has|have|had)\s+(?:not\s+|never\s+)?(?:reached|come\s+down\s+to|passed\s+down\s+to)\s+you\b|\b(?:what|all\s+that|everything\s+that|whatever)\s+(?:reaches|has\s+reached|comes\s+down\s+to)\s+you\b|\b(?:came|come)\s+down\s+to\s+you\b|\breach(?:es)?\s+you\s+(?:only|almost|mostly)\b'
   - label: "the surviving evidence"
@@ -221,6 +229,9 @@ planted:
     - {text: "The Donatist record is thin, and the hostile source is all we have.", families: [record_talk]}
     - {text: "The surviving sayings are few, and no other teller confirms them.", families: [record_talk]}
     - {text: "Their words reach us at two removes, never independently verified.", families: [record_talk]}
+    - {text: "The one preserved instance is in Optatus, and the letter is transmitted as Jerome's.", families: [record_talk]}
+    - {text: "The letters' survival alone says nothing, and the passage records that she wept.", families: [record_talk]}
+    - {text: "It is not confirmed in any account of ours, and anyone but Augustine confirms it.", families: [record_talk]}
     - {text: "Both women reach us only through men, and our own transmission names her.", families: [record_talk]}
     - {text: "Most of what has reached you of us is in Jerome's letters.", families: [record_talk]}
   clean:
@@ -253,6 +264,10 @@ planted:
     - "The court record of the hearing was read out again at Carthage."
     - "The cult of that martyr had come down from antiquity, the people said."
     - "The ascent ran through a Word who had come down."
+    - "God preserved us through the winter, and kept the faith whole in Carthage."
+    - "He was confirmed in his see by the council, and the bishops confirmed the creed."
+    - "The survival of the community under persecution was the bishop's first care."
+    - "Condemnation is inherited from Adam by transmission, before any act of our own."
     - "Faith is the evidence of election, and Christ is the source of grace."
     - "What we wrote to Corinth, we wrote as brothers."
     - "Faith itself is the evidence of election, and God gives it."

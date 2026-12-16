@@ -280,3 +280,34 @@ None.
 ### Gate
 
 Lister: TOTAL 0. `python -m engine.m10.cli records don`: PASS. `engine/m1/tests/test_selftest.py`: 1 passed. YAML front matter of every don record parses.
+
+## Cap ruling (Mark, 2026-12-16): A
+
+Mark ruled to apply the round-3 reviewer's exact wording.
+
+| Record | Field | Before | After |
+|---|---|---|---|
+| don.story.lucilla-consecration-dispute | absent_detail | no Donatist-authored account of these specific events can be shown to confirm or correct it. | no account of ours tells these events, to back it or to set it right. |
+
+Gate: lister TOTAL 0. `python -m engine.m10.cli records don`: PASS.
+
+## Detector widening, new cycle (Mark's ruling A, 2026-12-16)
+
+New cycle: cap counted from new material (Library Decision Log 2026-09-29). Detector now also flags "preserved"/"transmitted as", evidence-grading "confirm(ed)", "survival" of a text, and "record" as a verb. Drafter Sonnet.
+
+Hits before: 6. Hits after: 0 (rt_hits.py don TOTAL 0).
+
+| record id | field | before | after |
+|---|---|---|---|
+| don.contested.circumcellion-agonistici | use_note.not_for | anyone but Augustine confirms agonistici | anyone but Augustine gives agonistici |
+| don.dw.not-a-death-wish | use_note.not_for | the martyr texts record how Donatists actually behaved | the martyr texts tell how Donatists actually behaved |
+| don.dw.walking-to-one-font | positions | the one preserved instance of the door | the one case we hold of the door |
+| don.figure.augustine | bridge_line | He preserved more of our own arguments | He kept more of our own arguments |
+| don.gravity.circumcellion-agonistici | use_note.not_for | anyone but Augustine confirms the name agonistici | anyone but Augustine gives the name agonistici |
+| don.story.conference-of-carthage-411 | use_note.not_for | the transcript records the court's verdict | the transcript gives the court's verdict |
+
+False hits: none. In-world uses that could not be reworded: none.
+
+V7 facts: untouched.
+
+Gate: rt_hits.py don TOTAL 0; `python -m engine.m10.cli records don` PASS. Edited sentences re-read on disk.

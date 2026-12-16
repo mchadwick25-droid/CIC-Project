@@ -54,7 +54,7 @@ use_note:
   means: "This witness holds that the community knew Jesus through scripture it carefully corrected against the Greek and the Hebrew, the churches' worship, and the holy places, without any eyewitness chain."
   not_for:
     - "a claim that the community had eyewitness or living-memory links to Jesus"
-    - "a claim that the holy places served as documents rather than as places of devotion"
+    - "a claim that the holy places showed that the events happened, rather than serving as a witness seen with the eyes of faith"
     - "a claim that correcting the text meant distrusting scripture"
   years: {from: 383, to: 405}
   status: reviewed

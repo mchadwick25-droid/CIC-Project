@@ -208,3 +208,34 @@ None.
 ### Gate
 
 Lister: TOTAL 0. `python -m engine.m10.cli records hal`: PASS. `engine/m1/tests/test_selftest.py`: 1 passed. YAML front matter of every hal record parses.
+
+## Cap ruling (Mark, 2026-12-16): A
+
+Mark ruled to apply the round-3 reviewer's exact wording.
+
+| Record | Field | Before | After |
+|---|---|---|---|
+| hal.dw.record | use_note.not_for | a claim that the holy places served as documents rather than as places of devotion | a claim that the holy places showed that the events happened, rather than serving as a witness seen with the eyes of faith |
+| hal.story.translating-a-book | use_note.not_for | treating the secret Hebrew teacher as proof of fluency that anyone but Jerome tells | treating the secret Hebrew teacher as showing a fluency that anyone but Jerome tells of |
+
+Gate: lister TOTAL 0. `python -m engine.m10.cli records hal`: PASS.
+
+## Detector widening, new cycle (Mark's ruling A, 2026-12-16)
+
+New cycle: cap counted from new material (Library Decision Log 2026-09-29). Detector now also flags "preserved"/"transmitted as", evidence-grading "confirm(ed)", "survival" of a text, and "record" as a verb. Drafter Sonnet.
+
+Hits before: 5. Hits after: 0 (rt_hits.py hal TOTAL 0).
+
+| record id | field | before | after |
+|---|---|---|---|
+| hal.contested.ep46-authorship | claim | Epistula 46, transmitted as 'Paula and Eustochium to Marcella,' | Epistula 46, which goes as 'Paula and Eustochium to Marcella,' |
+| hal.quote.fabiola-hospital | use_note.not_for | a confirmed historical first; ... alone and uncorroborated | a sure historical first; ... alone and no other teller backs it |
+| hal.quote.rome-resounded | use_note.not_for | a confirmed fact that Jerome was a candidate | a sure fact that Jerome was a candidate |
+| hal.quote.she-put-on-sackcloth | use_note.not_for | the passage records her restoration | the passage tells of her restoration |
+| hal.term.epistula | use_note.not_for | the letters' survival alone as proof that letters organized formation | the mere fact that we hold the letters as showing that letters organized formation |
+
+False hits: none. In-world uses that could not be reworded: none.
+
+V7 facts: untouched.
+
+Gate: rt_hits.py hal TOTAL 0; `python -m engine.m10.cli records hal` PASS. Edited sentences re-read on disk.

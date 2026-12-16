@@ -46,7 +46,7 @@ relations:
 use_note:
   means: "We say our baptistery at Nisibis is dated by its own inscription, that Edessa's church is known only from a chronicler's line, and that our texts are what we can show."
   not_for:
-    - "a claim that the full Nisibis cathedral plan is a confirmed structure"
+    - "a claim that the full Nisibis cathedral plan is a sure structure"
     - "a claim that the Edessa church destroyed in the flood has been excavated"
   years: {from: 201, to: 373}
   status: reviewed

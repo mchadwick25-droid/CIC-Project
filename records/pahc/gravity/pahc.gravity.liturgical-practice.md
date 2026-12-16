@@ -70,8 +70,7 @@ description: "Giving thanks over bread and cup. It forms this world more than an
   that, it differs from leadership and state pressure. One soft spot is admitted. Reading Ignatius's
   bishop-led eucharist as a move to secure authority takes one small interpretive step. That step is
   real and stated. It does not change the conclusion, which rests on the broader fact that the practice
-  existed and varied. It is confirmed independently in Antioch and Asia Minor (Ignatius) and in Rome
-  (Justin). The Didache adds a separate witness from a single community."
+  existed and varied. Ignatius shows it for Antioch and Asia Minor, and Justin shows it separately for Rome. The Didache adds a separate witness from a single community."
 manifestations:
 - "the Didache's cup-before-bread thanksgiving, with no institution narrative at all ('We thank thee, our Father, for the holy vine of David Thy servant')"
 - "Ignatius's instruction that only the bishop-validated eucharist is proper (Smyrnaeans 8; Philadelphians 4's 'one eucharist')"

@@ -235,3 +235,19 @@ Drafter Sonnet. No recheck findings apply (world cleared review). Hits before 17
 
 False hits: none. Escalate: none.
 Gate: lister TOTAL 0; `python -m engine.m10.cli records ijc` PASS.
+
+## Detector widening, new cycle (Mark's ruling A, 2026-12-16)
+
+New cycle: cap counted from new material (Library Decision Log 2026-09-29). Detector now also flags "preserved"/"transmitted as", evidence-grading "confirm(ed)", "survival" of a text, and "record" as a verb. Drafter Sonnet.
+
+Hits before: 1. Hits after: 0 (rt_hits.py ijc TOTAL 0).
+
+| record id | field | before | after |
+|---|---|---|---|
+| ijc.story.letter-that-outranked-a-council | use_note.means | preserved by Athanasius and disputed by those it addressed | Athanasius kept it, and those it addressed disputed it |
+
+False hits: none. In-world uses that could not be reworded: none.
+
+V7 facts: untouched.
+
+Gate: rt_hits.py ijc TOTAL 0; `python -m engine.m10.cli records ijc` PASS. Edited sentences re-read on disk.

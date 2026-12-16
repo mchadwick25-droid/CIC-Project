@@ -167,3 +167,20 @@ Findings (R2 recheck, applied in the reviewer's wording):
 False hits: none.
 
 Gate: rt_hits.py syr TOTAL 0; `python -m engine.m10.cli records syr` PASS. Edited sentences re-read on disk.
+
+## Detector widening, new cycle (Mark's ruling A, 2026-12-16)
+
+New cycle: cap counted from new material (Library Decision Log 2026-09-29). Detector now also flags "preserved"/"transmitted as", evidence-grading "confirm(ed)", "survival" of a text, and "record" as a verb. Drafter Sonnet.
+
+Hits before: 2. Hits after: 0 (rt_hits.py syr TOTAL 0).
+
+| record id | field | before | after |
+|---|---|---|---|
+| syr.dw.remains | use_note.not_for | is a confirmed structure | is a sure structure |
+| syr.story.jacob-nicaea | use_note.not_for | attendance is confirmed by a fourth-century document | attendance is shown by a fourth-century document |
+
+False hits: none. In-world uses that could not be reworded: none.
+
+V7 facts: untouched.
+
+Gate: rt_hits.py syr TOTAL 0; `python -m engine.m10.cli records syr` PASS. Edited sentences re-read on disk.

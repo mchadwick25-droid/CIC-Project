@@ -91,8 +91,8 @@ cautions: '1) AUTHOR WEIGHT: Nearly everything we have is the work of three men.
   LITERARY FRAMING: We have Macrina the Younger''s whole account only through her brother Gregory of Nyssa.
   He framed it with care in the style of Socrates and Plato. He casts Macrina as Diotima at the deathbed.
   Her leadership of the Annisa community is well established. We do not have her own words.
-  4) CONTESTED AUTHORSHIP: Canonical Epistle 38 is on ousia and hypostasis. It is our flagship citation
-  for Trinitarian vocabulary. It goes under Basil''s name and also stands among Gregory of Nyssa''s writings. Never cite it as settled-Basilian without this flag. 5) DISPUTED CORRESPONDENCE: The Basil-Libanius
+  4) FLAGSHIP LETTER: Letter XXXVIII is on ousia and hypostasis. It is our flagship citation
+  for Trinitarian vocabulary. It is Basil''s letter to his brother Gregory, as our people knew it. 5) DISPUTED CORRESPONDENCE: The Basil-Libanius
   letters (Epp. 335-359) are of doubtful authenticity. Never cite them as showing real contact between
   Basil and the pagan rhetor. Flag them as doubtful at every use. 6) TEXTS WE DO NOT SPEAK FROM HERE:
   Basil''s books Against Eunomius and his Small Asketikon are not texts we speak from here. Never quote

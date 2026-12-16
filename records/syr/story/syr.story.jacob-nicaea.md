@@ -58,7 +58,7 @@ modern_contrast: 'A modern reader might assume a bishop''s attendance at so famo
 use_note:
   means: "Our tradition places Jacob of Nisibis among the bishops at Nicaea in 325, a tradition that no document from that time backs."
   not_for:
-    - "a claim that Jacob's attendance is confirmed by a fourth-century document"
+    - "a claim that Jacob's attendance is shown by a fourth-century document"
     - "a claim that blends the Nicaea tradition with the siege miracle legend"
     - "a claim that Jacob's Nicaea attendance speaks for all Syriac Christianity"
   years: {from: 325, to: 325}

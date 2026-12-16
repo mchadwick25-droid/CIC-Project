@@ -35,8 +35,7 @@ retrieval:
 text: >-
   What we left is thinnest beyond one family and one circle of friends. Almost everything we have comes from them: three men, one household, one circle of students who met at school
   together. We have no text composed by any woman of ours in her own words. We have the woman her brother called the Teacher entirely through his pen. The countryside beyond our great sees
-  appears only as people fed in famine and crowds at festivals, never speaking for itself. We have our defeated opponents, the men we argued against hardest, mostly inside our own side's case against them. Only a few left words of their own to check our account against. Even our best-known letter on the words for God has no sure name on it. It goes as Basil's, and also stands among his brother Gregory's writings. So the passage most often quoted to show we agreed
-  may be one man's work. That is where a serious reader should press hardest.
+  appears only as people fed in famine and crowds at festivals, never speaking for itself. We have our defeated opponents, the men we argued against hardest, mostly inside our own side's case against them. Only a few left words of their own to check our account against. Even our best-known letter on the words for God comes from that same circle. It is Basil's letter to his brother Gregory. That is where a serious reader should press hardest.
 positions:
 - nearly all that we have comes from one family and one circle of friends
 - outside our leading circle, we have no woman's words. We do not have the words of a defeated opponent either, save one in part
@@ -46,7 +45,7 @@ tensions:
 - naming these gaps does not close them; we state the thinness rather than claim a fuller record than
   we actually have
 use_note:
-  means: "Almost everything we have comes from one family circle, women's and countryside voices are missing, and our best-known letter on the words for God goes under both Basil's and his brother Gregory's names."
+  means: "Almost everything we have comes from one family circle, women's and countryside voices are missing, and our best-known letter on the words for God is Basil's, written to his brother Gregory."
   not_for:
     - "a claim that this account would pass unchallenged by every reader"
     - "the losing side's views as fairly reported, when only Eunomius left checkable words of his own"

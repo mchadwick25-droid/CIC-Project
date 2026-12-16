@@ -168,7 +168,7 @@ use_note:
   means: "In 411, 279 Donatist bishops faced 286 rivals before an imperial judge, refused his chairs, and argued three days that the court had prejudged the case."
   not_for:
     - "a claim that the conference was a meeting between equals who came to talk"
-    - "a claim that the transcript records the court's verdict"
+    - "a claim that the transcript gives the court's verdict"
     - "a claim that a full transcript settles what happened"
   years: {from: 411, to: 411}
   status: reviewed

@@ -58,7 +58,7 @@ modern_contrast: >-
   invoke a 'custom,' is itself evidence the claim was not yet settled, not proof that it already
   was.
 use_note:
-  means: "Julius's letter of 341 is the earliest voice we hold of Rome's primacy claim, preserved by Athanasius and disputed by those it addressed."
+  means: "Julius's letter of 341 is the earliest voice we hold of Rome's primacy claim. Athanasius kept it, and those it addressed disputed it."
   not_for:
     - "a claim that Rome already held a settled, universally recognized supreme authority in 341"
   years: {from: 341, to: 341}

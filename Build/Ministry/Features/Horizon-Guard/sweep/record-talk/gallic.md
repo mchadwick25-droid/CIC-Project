@@ -154,3 +154,20 @@ None. One detector adjustment requested: the "has come down" pattern should not 
 ### Gate
 
 rt_hits.py gallic: TOTAL 1 (the false hit above). `python -m engine.m10.cli records gallic`: PASS. `PYTHONPATH=. python3 -m pytest engine/m1/tests/test_selftest.py -q`: 1 passed (run once for both worlds).
+
+## Detector widening, new cycle (Mark's ruling A, 2026-12-16)
+
+New cycle: cap counted from new material (Library Decision Log 2026-09-29). Detector now also flags "preserved"/"transmitted as", evidence-grading "confirm(ed)", "survival" of a text, and "record" as a verb. Drafter Sonnet.
+
+Hits before: 2. Hits after: 0 (rt_hits.py gallic TOTAL 0).
+
+| record id | field | before | after |
+|---|---|---|---|
+| gallic.force.episcopal-recruitment | description | the houses' texts record the drain at Tours | the houses' own texts tell of the drain at Tours |
+| gallic.quote.vincent-tempests-of-secular-warfare | use_note.not_for | a confirmed residence at Lerins | a sure residence at Lerins |
+
+False hits: none. In-world uses that could not be reworded: none.
+
+V7 facts: untouched.
+
+Gate: rt_hits.py gallic TOTAL 0; `python -m engine.m10.cli records gallic` PASS. Edited sentences re-read on disk.

@@ -88,7 +88,7 @@ relations:
 use_note:
   means: "On the Donatist claim, the agonistici were their own contenders under a self-chosen name rather than lawless brigands, though only that they existed is told outside the books written against them: an imperial law names the Circumcellions and fines them."
   not_for:
-    - "a claim that anyone but Augustine confirms agonistici as their own name for themselves"
+    - "a claim that anyone but Augustine gives agonistici as their own name for themselves"
     - "a claim that the group's character, scale or conduct is known from anyone outside those who wrote against them"
     - "a claim that the hostile portrait is established fact"
   years: {from: 311, to: 439}

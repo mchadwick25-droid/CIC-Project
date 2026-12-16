@@ -67,7 +67,7 @@ use_note:
   means: "A Roman governor, unsure how to handle accusations against Christians, tortures two enslaved women to learn what the community did, then writes to the emperor."
   not_for:
     - "a sinister confession"
-    - "ministrae as a confirmed office of deaconess"
+    - "ministrae as a sure office of deaconess"
     - "any words of the two women themselves"
   years: {from: 111, to: 113}
   status: reviewed

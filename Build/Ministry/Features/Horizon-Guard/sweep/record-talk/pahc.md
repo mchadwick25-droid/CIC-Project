@@ -162,3 +162,23 @@ Findings (R2 recheck, applied in the reviewer's wording):
 False hits: none.
 
 Gate: rt_hits.py pahc TOTAL 0; `python -m engine.m10.cli records pahc` PASS. Edited sentences re-read on disk.
+
+## Detector widening, new cycle (Mark's ruling A, 2026-12-16)
+
+New cycle: cap counted from new material (Library Decision Log 2026-09-29). Detector now also flags "preserved"/"transmitted as", evidence-grading "confirm(ed)", "survival" of a text, and "record" as a verb. Drafter Sonnet.
+
+Hits before: 6. Hits after: 0 (rt_hits.py pahc TOTAL 0).
+
+| record id | field | before | after |
+|---|---|---|---|
+| pahc.gravity.authority-consolidation | description | The pressure is confirmed in both regions | Both regions show the same pressure |
+| pahc.gravity.liturgical-practice | description | It is confirmed independently in Antioch and Asia Minor (Ignatius) and in Rome (Justin) | Ignatius shows it for Antioch and Asia Minor, and Justin shows it separately for Rome |
+| pahc.gravity.state-pressure | description (x2) | The danger is confirmed on its own terms in Rome ... It is confirmed separately in Antioch | The danger shows on its own terms in Rome ... It shows separately in Antioch |
+| pahc.story.pliny-interrogation | use_note.not_for | ministrae as a confirmed office of deaconess | ministrae as a sure office of deaconess |
+| pahc.witness.our-own-failures | use_note.means | preserved only in the intervening party's account | which we have only from the intervening party's account |
+
+False hits: none. In-world uses that could not be reworded: none.
+
+V7 facts: untouched.
+
+Gate: rt_hits.py pahc TOTAL 0; `python -m engine.m10.cli records pahc` PASS. Edited sentences re-read on disk.
