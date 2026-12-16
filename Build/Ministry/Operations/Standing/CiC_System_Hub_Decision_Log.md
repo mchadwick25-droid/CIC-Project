@@ -7578,4 +7578,4 @@ Next: start the five reviews after the reset on Friday 2026-12-18.
 9. **Live watch** checks both Render's own address and the public domain.
 10. **The paging rule `should_page_operator`.** The deep health check gains a read-only count of degraded turns in the last hour, and Live watch pages on it.
 11. **The server image.** Packages are compiled in CI, and the image ships only the compiled packages, without the Library.
-12. **Old remote branches.** Branches whose pull request is merged or closed are deleted. Branches with an open pull request, or with commits that no pull request merged, are kept. The list of deleted names and their last commits goes in `Build/Ministry/Operations/Audits/`.
+12. **Old remote branches.** A branch is deleted when its pull request is merged or closed and the branch has no commits after that pull request. Branches with an open pull request, with no pull request, or with later commits are kept. The list of deleted names and their last commits goes in `Build/Ministry/Operations/Audits/`.
