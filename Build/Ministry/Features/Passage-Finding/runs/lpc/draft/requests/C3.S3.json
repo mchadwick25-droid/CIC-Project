@@ -1,0 +1,49 @@
+{
+ "item_id": "C3.S3",
+ "question_wordings": [
+  "Did you believe everyone gets saved in the end? Even the devil?",
+  "Did Origen really teach that everyone would be saved, and was he condemned for it?",
+  "What did Gregory of Nyssa say about the restoration of all things?"
+ ],
+ "question_label": "Did everyone get restored in the end, even the devil",
+ "gated_proposal": {
+  "quote": "In respect of this matter, Origen was even more indulgent; for he believed that even the devil himself and his angels, after suffering those more severe and prolonged pains which their sins deserved, should be delivered from their torments, and associated with the holy angels. But the Church, not without reason, condemned him for this and other errors, especially for his theory of the ceaseless alternation of happiness and misery, and the interminable transitions from the one state to the other at fixed periods of ages; for in this theory he lost even the credit of being merciful, by allotting to the saints real miseries for the expiation of their sins, and false happiness, which brought them no true and secure joy, that is, no fearless assurance of eternal blessedness.",
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine, the author, in his own voice",
+   "to_whom": "Readers of The City of God",
+   "occasion": "A chapter arguing with Christians who deny that anyone is punished eternally",
+   "answers": "Whether all, even the devil, are finally saved"
+  },
+  "claim": "The passage shows that Augustine reported Origen's belief that even the devil would be freed and said the Church condemned that view as error.",
+  "years": {
+   "from": 413,
+   "to": 426
+  },
+  "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+  "line_start": 43949,
+  "line_end": 43970,
+  "passage_id": "cic:npnf102_augustine-city-of-god-christian-doctrine.xml:iv.XXI.17#01"
+ },
+ "narrowed_at_gate": false,
+ "passage_in_context": {
+  "section_heading": "Of Those Who Fancy that No Men Shall Be Punished Eternally.",
+  "text_before": "more violent than it would otherwise have been, they subdue the soul to God, and thus give it its lawful authority over the flesh, and become victors. Whoever, therefore, desires to escape eternal punishment, let him not only be baptized, but also justified in Christ, and so let him in truth pass from the devil to Christ. And let him not fancy that there are any purgatorial pains except before that final and dreadful judgment. We must not, however deny that even the eternal fire will be proportioned to the deserts of the wicked, so that to some it will be more, and to others less painful, whether this result be accomplished by a variation in the temperature of the fire itself, graduated according to every one’s merit, or whether it be that the heat remains the same, but that all do not feel it with equal intensity of torment.",
+  "passage": "Chapter 17.—Of Those Who Fancy that No Men Shall Be Punished Eternally. I must now, I see, enter the lists of amicable controversy with those tender-hearted Christians who decline to believe that any, or that all of those whom the infallibly just Judge may pronounce worthy of the punishment of hell, shall suffer eternally, and who suppose that they shall be delivered after a fixed term of punishment, longer or shorter according to the amount of each man’s sin. In respect of this matter, Origen was even more indulgent; for he believed that even the devil himself and his angels, after suffering those more severe and prolonged pains which their sins deserved, should be delivered from their torments, and associated with the holy angels. But the Church, not without reason, condemned him for this and other errors, especially for his theory of the ceaseless alternation of happiness and misery, and the interminable transitions from the one state to the other at fixed periods of ages; for in this theory he lost even the credit of being merciful, by allotting to the saints real miseries for the expiation of their sins, and false happiness, which brought them no true and secure joy, that is, no fearless assurance of eternal blessedness.",
+  "text_after": "Very different, however, is the error we speak of, which is dictated by the tenderness of these Christians who suppose that the sufferings of those who are condemned in the judgment will be temporary, while the blessedness of all who are sooner or later set free will be eternal. Which opinion, if it is good and true because it is merciful, will be so much the better and truer in proportion as it becomes more merciful. Let, then, this fountain of mercy be extended, and flow forth even to the lost angels, and let them also be set free, at least after as many and long ages as seem fit! Why does this stream of mercy flow to all the human race, and dry up as soon as it reaches the angelic? And yet they dare not extend their pity further, and propose the deliverance of the devil himself. Or"
+ },
+ "corpus_map_row": {
+  "row_id": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god",
+  "work": "City of God",
+  "author": "augustine",
+  "date": {
+   "start": 413,
+   "end": 426,
+   "source": "npnf102_augustine-city-of-god-christian-doctrine.xml div1 4 Translator's Preface: begun 413, completed 426; P1 and Source_Registry row 24 agree",
+   "formation_confidence": "Widely Accepted"
+  },
+  "source_file": "npnf102_augustine-city-of-god-christian-doctrine.xml"
+ },
+ "source_record": "lpc.source.augustine-city-of-god",
+ "years_note": ""
+}
