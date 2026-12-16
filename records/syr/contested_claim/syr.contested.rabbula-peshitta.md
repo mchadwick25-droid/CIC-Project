@@ -34,7 +34,7 @@ concedes: 'The displacement itself is real and well-dated at the level that matt
   and Rabbula''s episcopate is when the shift becomes visible. Only the personal causal claim is contested.'
 divergence_partners: []
 use_note:
-  means: "Rabbula, bishop of Edessa in the early 400s, is said to have put the four gospels in place of the one gospel made from them. But the four-gospel version called the Peshitta may be older than him, so he may have spread it rather than made it."
+  means: "Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it."
   not_for:
     - "a claim that Rabbula certainly originated the Peshitta"
     - "a claim that the harmony displacement did not happen"
