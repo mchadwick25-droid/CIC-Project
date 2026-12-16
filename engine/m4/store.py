@@ -69,6 +69,11 @@ class Store:
         conn.execute("PRAGMA secure_delete=ON")
         return conn
 
+    def ping(self) -> None:
+        """Raises if the database cannot be opened and read. Used by the deep health probe."""
+        with self._connect() as conn:
+            conn.execute("SELECT 1 FROM session_events LIMIT 1").fetchall()
+
     def _init_schema(self) -> None:
         with self._connect() as conn:
             conn.executescript(DDL)

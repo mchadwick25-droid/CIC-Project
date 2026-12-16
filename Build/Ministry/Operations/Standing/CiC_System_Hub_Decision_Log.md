@@ -7563,6 +7563,23 @@ Next: start the five reviews after the reset on Friday 2026-12-18.
 
 **Built in** PR "Horizon guard B: the Facilitator translates the visitor's question". The rigor-comparison session reruns its 15 present-day questions on the fixed engine.
 
+## 2026-12-16 - Fix pass: the twelve open calls (project lead)
+
+**Mark's ruling (2026-12-16), in his words:** "approve all the recommendations". These are the twelve recommendations on the fix-pass open-calls page, from the December full-system review.
+
+1. **Buying tokens: option A.** Sales stay closed. The four pages that invite visitors to buy now say that tokens refill free every 30 days, and the buy lines are removed. Reopening sales is a separate decision, and the expiry, refund and lawyer items come first.
+2. **When the token check faults: option A.** The engine keeps granting the free allowance and pages Mark. The AWS budget block stays as the backstop.
+3. **The What's Next page** is retired to `Archive/`, with a redirect to the home page.
+4. **The older start screen** uses the site's words: "Talk", and "Hear two or three traditions answer together".
+5. **Pilot invitations** send invitees to the landing page.
+6. **Card faces** get one 480 px webp per portrait, made from the existing images. No new art and no paid service.
+7. **The 660 narrated texts over the reading limit: option A.** They are rewritten through the brief engine one era at a time, starting with eras 4, 7, 9 and 10. Each era is recorded once with the approved settings. Mark listens to the first era before the rest go ahead.
+8. **The suspended staging service.** Mark deletes it in the Render dashboard. Then it comes out of `render.yaml` and the README. CI builds the server image on every pull request into `live`, so a broken image is caught before promotion.
+9. **Live watch** checks both Render's own address and the public domain.
+10. **The paging rule `should_page_operator`.** The deep health check gains a read-only count of degraded turns in the last hour, and Live watch pages on it.
+11. **The server image.** Packages are compiled in CI, and the image ships only the compiled packages, without the Library.
+12. **Old remote branches.** A branch is deleted when its pull request is merged or closed and the branch has no commits after that pull request. Branches with an open pull request, with no pull request, or with later commits are kept. The list of deleted names and their last commits goes in `Build/Ministry/Operations/Audits/`.
+
 ## 2026-12-16 - Change order to B: the present-day line and the false premise
 
 **Mark's ruling (2026-12-16), in his words:** "A and b". It finishes option 1 of the rigor comparison (`Build/Ministry/Features/Rigor-Comparison/Report.md`, "The present-day fix (N2)"). This is the second change order to horizon guard B, after "Change order to B: the Facilitator translates the visitor's question" (#1999).
