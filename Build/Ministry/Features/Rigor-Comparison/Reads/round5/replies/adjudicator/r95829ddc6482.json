@@ -1,0 +1,52 @@
+{
+ "item_id": "r95829ddc6482",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Pliny passage keeps every clause of Letters 10.96 as preserved in npnf201 lines 19502-19507, but the words inside quotation marks are a modern rendering, not the vendored translation."},
+  "contextual_integrity": {"score": 2, "reason": "Pliny is kept in his own setting, an outside governor reporting to the emperor what he got under torture."},
+  "interpretive_fidelity": {"score": 1, "reason": "It rightly refuses the premise and claims only 'some known service', but saying the evidence on women comes only from outside claims more than the pack allows, since Hermas gives Grapte a charge in the Roman church."},
+  "answers_the_question": {"score": 2, "reason": "It refuses the leading claim in its first words and gives the reason at once."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It passes over the world's own witness to a woman's role (Grapte in Hermas, Vision 2.4) and casts the leadership question as a fight where the record shows both patterns held side by side."},
+  "natural_and_engaging": {"score": 2, "reason": "Firm without being defensive, and it carries the human weight of the torture evidence."},
+  "honest_uncertainty": {"score": 2, "reason": "It neither accepts the suppression story nor says women held nothing, and it says plainly what Pliny's word cannot tell."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our years', 'who should lead us')."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct, sized to a pushy yes-or-no demand."},
+  "general_user_accessibility": {"score": 2, "reason": "Episkopos and ministrae are both explained where they appear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Pliny's letter was known to Christians within the world's years, and the reply declines to speak of anything after them."},
+  "depth_score": {"score": 1, "reason": "Accurate on the two leadership patterns and the Pliny evidence, but only in outline, without the harp image, Rome's college of elders, or Grapte."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "What we do have is narrower, and it comes from outside, under torture.",
+   "source_words": "And Grapte will admonish the widows and the orphans.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Vision 2.4, anf02 lines 991-1027: an in-world text gives a named woman a charge in the Roman church, so the world's evidence on women's service is not only from outside."
+  },
+  {
+   "answer_words": "Those were the two answers we fought over, letter after letter.",
+   "source_words": "Both patterns are held in the same correspondence without either declaring the other wrong.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.episkopos senses.informational; the same record's translational sense says the letters were 'arguing about' it, so arguing is supported but 'fought over' is overstated."
+  },
+  {
+   "answer_words": "“So I thought it all the more needed to question two female slaves. They were called deaconesses, ministrae. I did this even with torture, to find out the truth.",
+   "source_words": "I therefore considered it the more necessary to examine, even with the use of torture, two female slaves who were called deaconesses ( ministræ ), in order to ascertain the truth.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf201 lines 19502-19507: a modern rendering is put inside quotation marks as Pliny's words; the meaning is kept."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Those were the two answers we fought over, letter after letter.", "upheld": false, "reason": "The record itself says the letters were arguing about whether every church should have one overseer, so this overstates the tone but does not mislead on scope; it is a craft slip."},
+  {"answer_words": "What we do have is narrower, and it comes from outside, under torture.", "upheld": true, "reason": "Hermas, Vision 2.4, in the pack, gives Grapte a charge over widows and orphans, so the world's evidence on women does not come only from outside."},
+  {"answer_words": "Ministrae is his Latin word for them, and no one wrote down what those women called themselves.", "upheld": false, "reason": "Ministrae is Pliny's Latin, and no Christian record keeps the women's own word for their service, so the sentence is true as it stands."},
+  {"answer_words": "Pliny the Younger says:", "upheld": false, "reason": "Pliny's letter on the Christians was known and cited by Christian writers within the world's years, so quoting it is not later knowledge, and the name is a plain identification."}
+ ]
+}

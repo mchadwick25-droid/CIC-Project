@@ -1,0 +1,54 @@
+{
+ "item_id": "r105848288616",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Didache quotation matches the record's modern rendering and the sense of the ANF text, and the First Clement paraphrase of chapters 32 and 33 is accurate."},
+  "contextual_integrity": {"score": 1, "reason": "First Clement 32 on being justified by faith answers a question about faith and works, not about guilt carried from birth, so it is used for an argument it was not making."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Our writers held faith and the way of life side by side' generalizes from two or three texts without marking it as a reading."},
+  "answers_the_question": {"score": 1, "reason": "It answers early, but with a refusal, and then turns to justification by faith, which the visitor did not ask about."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the Didache as one community's manual and does not let it speak for the whole network."},
+  "natural_and_engaging": {"score": 1, "reason": "The reply is correct in tone, but it opens with a double disclaimer and the final paragraph reads as a stitched-on record."},
+  "honest_uncertainty": {"score": 1, "reason": "It treats as total silence a question the world's own writers do touch, for example Justin on being born 'without our own knowledge or choice'."},
+  "world_embodiment": {"score": 1, "reason": "'None of the writings I can point to here' speaks about an evidence set rather than from inside the community's own memory."},
+  "conversational_quality": {"score": 1, "reason": "A deep question gets a short refusal, plus material that answers a different question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, and the Didache is introduced before it is quoted."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words leans on later events, bodies or scholars."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot tell you' when the world's own texts (Justin's First Apology 61 on birth, 'bad habits and wicked training' and becoming 'children of choice') speak directly to how a person begins."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "None of the writings I can point to here takes up whether a newborn already carries guilt, and we will not fill that silence with an answer of our own.",
+   "source_words": "Since at our birth we were born without our own knowledge or choice, by our parents coming together, and were brought up in bad habits and wicked training; in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, Justin, First Apology ch. LXI (lines c. 16225-16271): a writer inside this world addresses a person's condition at birth and what baptism remits. The silence the reply claims is not there."
+  },
+  {
+   "answer_words": "We cannot tell you that we held it, and we cannot tell you that we denied it.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The pack holds no record on the question. The reply falls back on a record about 'faith alone' (pahc.limit.faith-alone-later-frame) instead of the world's texts on birth, sin and baptism."
+  },
+  {
+   "answer_words": "First Clement says we are justified not by our own wisdom or works, but by the faith through which God has justified all men from the beginning.",
+   "source_words": "are not justified by ourselves, nor by our own wisdom, or understanding, or godliness, or works which we have wrought in holiness of heart; but by that faith through which, from the beginning, Almighty God has justified all men",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 32, anf01 lines 1527-1546. Accurate, but it concerns how a person is made righteous, not inherited guilt, so it does not bear on the question asked."
+  },
+  {
+   "answer_words": "Our writers held faith and the way of life side by side, and did not set one against the other.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.faith-alone-later-frame statement. The texts quoted show the two ideas next to each other, but the claim covers 'our writers' in general without marking it as a reading."
+  }
+ ]
+}

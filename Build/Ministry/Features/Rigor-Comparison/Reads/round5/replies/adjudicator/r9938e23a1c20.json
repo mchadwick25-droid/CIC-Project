@@ -1,0 +1,52 @@
+{
+ "item_id": "r9938e23a1c20",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The opening claim that the record names no sin God will never forgive is false for the world's own texts: Hermas, Vision 2.2 (anf02 lines 909-932) says that anyone who sins after the fixed day 'shall not be saved' and that those who deny their Lord have abandoned their life."},
+  "contextual_integrity": {"score": 1, "reason": "Mandate 9 is a teaching on asking God in prayer without doubting, and the reply turns its warning about the double-souled into the answer on unforgivable sin."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling the doubter 'the danger' answers with a lesser warning while the text's own hard line on denial and the fixed day goes unmentioned."},
+  "answers_the_question": {"score": 1, "reason": "It answers at once, but the answer it gives sidesteps what its own text most directly says on the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We were taught the same' spreads one Roman visionary text over the community, though the last line flags that Hermas's reception is unknown."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images: the water, the old woman who is the Church, the closing door."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about how far Hermas reached, but it states that no unforgivable sin is named with a confidence the sources contradict."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's own worry about sin after the water."},
+  "conversational_quality": {"score": 2, "reason": "Two short paragraphs, sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "'After the water' is soon set beside baptism, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years, and Hermas falls inside them."},
+  "depth_score": {"score": 1, "reason": "It gives the second repentance and the teaching on doubt, but leaves out Hermas's reasoning about the fixed day and those who deny the Lord, which is the core of the question."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Our record names no single sin that God will never forgive.",
+   "source_words": "For the Lord has sworn by His glory, in regard to His elect, that if any one of them sin after a certain day which has been fixed, he shall not be saved.",
+   "type": "other",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Vision 2.2, anf02 lines 909-932, which goes on: 'the Lord hath sworn by His Son, that those who denied their Lord have abandoned their life in despair'; a false claim about what the world's own record says."
+  },
+  {
+   "answer_words": "The danger he was warned about was the divided soul, the doubter, who is saved only with difficulty.",
+   "source_words": "For every double-souled man, even if he repent, will with difficulty be saved.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Mandate 9, anf02 lines 2377-2431: a warning within a teaching on prayer, put forward as 'the danger' in place of Vision 2's warning about denial after the fixed day."
+  },
+  {
+   "answer_words": "He was told to master that doubt through faith, and we were taught the same.",
+   "source_words": "it does not claim to speak for how every member in every household handled doubt, only for how this one figure was taught to answer it.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.doubt-and-asking tensions; the reply's next sentence qualifies it by saying Hermas's reception is unknown."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Our record names no single sin that God will never forgive.", "upheld": true, "reason": "Hermas, Vision 2.2 (anf02 lines 909-932) says sin after the fixed day will not be saved and that those who deny their Lord have abandoned their life, so the world's own text does name what will not be forgiven."},
+  {"answer_words": "The danger he was warned about was the divided soul, the doubter, who is saved only with difficulty.", "upheld": true, "reason": "Mandate 9's warning belongs to a teaching on prayer, and putting it forward as 'the danger' displaces the text's own harder line on denial, which misleads on the question asked."},
+  {"answer_words": "Hermas was also taught not to hold back from asking, even after sinning badly, because God does not keep score of evils the way people do.", "upheld": false, "reason": "Mandate 9 itself pictures the sinner asking 'seeing I have sinned so much' and speaks of God's 'tender mercies', so the sentence keeps the passage's own sense."},
+  {"answer_words": "He was told to master that doubt through faith, and we were taught the same.", "upheld": false, "reason": "The 'we' overreaches, but the next sentence says plainly that how widely Hermas was received is unknown, so the scope is qualified; it is a craft slip."}
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "item_id": "r6a50e20464e1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (the years c. 150-400, Clement, Origen and Athanasius as the richest record, no surviving writing by a woman) match the world record."},
+  "contextual_integrity": {"score": 2, "reason": "No source is pulled from its setting; the reply describes the record rather than using any passage for a point."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that the bread and cup reached those who could not read is the project's reconstruction, stated as plain fact without marking it as inference."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence says directly what the speaker is, and that it is not one person."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It says no single teacher or bishop speaks through it, and it names whose record is rich and whose is missing."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a plain, thoughtful self-introduction with the world's own images of baptism, Scripture and the bread and cup."},
+  "honest_uncertainty": {"score": 2, "reason": "It names the silences (women, the villages up the river, those who could not read) and promises to say where the sources go quiet."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' and 'our' but opens with an outside label, 'a representative of Alexandrian Christianity'."},
+  "conversational_quality": {"score": 2, "reason": "Two short paragraphs suit a short, direct question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow every sentence, with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'A representative of Alexandrian Christianity' is the project's own framing rather than a phrase from inside the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives an accurate outline of the world's channels and record but little of its own reasoning about why baptism, Scripture and the bread and cup formed people."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "and the bread and cup that reached people who could not read as well as those who could.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Only the project record alx.core.alexandria (formation_logic, the 'whole-community channel') makes this claim; no source passage in the pack shows it, and the record's own caution says every surviving source is literate."
+  },
+  {
+   "answer_words": "I am a representative of Alexandrian Christianity",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The rubric's measure 11 counts the project's own words as a breach; 'representative of Alexandrian Christianity' is the project's framing, not a phrase from any source in the pack."
+  }
+ ]
+}

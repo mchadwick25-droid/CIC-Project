@@ -1,0 +1,54 @@
+{
+ "item_id": "r249715efe054",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Sicilian-bee quotation is a faithful modern rendering of Stromateis I.1 (anf02 lines 27492-27495), and Clement indeed does not name the teacher there."},
+  "contextual_integrity": {"score": 2, "reason": "The bee passage is used for the teacher-student bond, not as evidence of how a school was organized, which keeps it within its own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The shift of formation toward the bishop's teaching after the Origen-Demetrius break and Nicaea is a reconstruction (rated Dominant Modern Reconstruction) stated as plain history."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator declines to sum up the scholarly debate, and Theon's answer to whether it 'undercuts' the self-understanding is only implied ('What we knew was the teacher') rather than said directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Eusebius's account of the succession distinct from Clement's own testimony, and it shows the change over time inside the world."},
+  "natural_and_engaging": {"score": 1, "reason": "Theon reads well and uses the bee image, but the Facilitator's opening is a run of procedural disclaimers."},
+  "honest_uncertainty": {"score": 2, "reason": "It holds the institutional question open on both sides, as the contested record requires, and it says why."},
+  "world_embodiment": {"score": 2, "reason": "Theon speaks from inside the world about 'our own record' and 'our own writings', with its own idea of the teacher."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a pointed question, and each paragraph moves the answer forward."},
+  "general_user_accessibility": {"score": 1, "reason": "Demetrius and Nicaea appear with no word on who or what they were, though 'didaskalos' is explained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The judgment that the unbroken line 'rests almost entirely on Eusebius' is a source-critic's assessment that leans on the later scholarly debate rather than on anything the world itself said."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own grounds for a teacher's authority, Clement's own words about his teacher, and how the teacher's place changed over the world's years."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 9, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "After the break between Origen and Demetrius, and as the bishop's authority grew after Nicaea, the weight of formation moved toward the bishop's teaching.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "This is drawn from the project record alx.gravity.learning-formation, rated 'Dominant Modern Reconstruction'; no source passage in the pack shows a shift of formation's weight, and the reply gives it without marking it as reconstruction."
+  },
+  {
+   "answer_words": "In the school tradition, study, inquiry and the bond between teacher and student were themselves the path of the soul's change.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "This is from alx.gravity.learning-formation (Dominant Modern Reconstruction), whose Gregory source is not among the resolved passages; Clement I.1 speaks of the word 'sown' in 'the soul of the learner' but does not state this as a general teaching."
+  },
+  {
+   "answer_words": "rests almost entirely on Eusebius",
+   "source_words": "the orderly succession derives almost entirely from Eusebius, whose Constantinian-apologetic project predisposes him toward tidy successions",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "alx.contested.didaskaleion-institution, held_against: this is the modern scholarly assessment of Eusebius; the term record says the question 'was not a question the community itself stopped to settle', yet the voice gives the critic's judgment as its own."
+  },
+  {
+   "answer_words": "Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled.",
+   "source_words": "Modern scholarship divides on whether any formal institution predates c. 215-230",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.contested.didaskaleion-institution, held_against: the record names the actual split (van den Broek and van den Hoek against Scholten), which the Facilitator could have stated from outside the world but did not."
+  }
+ ]
+}

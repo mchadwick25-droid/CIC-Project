@@ -1,0 +1,54 @@
+{
+  "item_id": "rea25e2ab034c",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "Facts about Didymus and the Arsinoite visit match the sources, but the Timothy passage is a modern rendering presented in quotation marks as his words, not the NPNF text the record cites."},
+    "contextual_integrity": {"score": 1, "reason": "Timothy's answers on clergy practice, one of them a clergyman's own question, are offered as \"ordinary people's questions\", which loosens their setting."},
+    "interpretive_fidelity": {"score": 1, "reason": "It applies Clement's urban picture of the household (oikos) to a rural farmer without marking that extension."},
+    "answers_the_question": {"score": 1, "reason": "It rightly says the farmer's inner experience is not recoverable, but it never says what prayer itself meant in this world, though that was what the visitor asked about."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps the literate teachers, a late bishop's rulings and the unrecorded farmer distinct and names the gap between them."},
+    "natural_and_engaging": {"score": 1, "reason": "The long block quotation of canonical rulings is stiff and pulls the reply away from the visitor's question."},
+    "honest_uncertainty": {"score": 2, "reason": "It states plainly that no farmer's account survives and does not invent an inner life."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as \"we\" from inside the community about what it holds and lacks."},
+    "conversational_quality": {"score": 1, "reason": "The quoted rulings about incestuous marriage and catechumens are padding for a question about prayer."},
+    "general_user_accessibility": {"score": 1, "reason": "\"Catechumen\", \"the offering\" and \"Paschal fast\" appear without explanation, though \"illuminated\" is glossed."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Everything cited falls inside its years (Timothy in the 380s), and it does not speak from any later vantage."},
+    "depth_score": {"score": 1, "reason": "It names the gap honestly but gives little of the tradition's own understanding of prayer, such as Clement's converse with God, that it could have offered."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 9, "supported": 6},
+  "errors": [
+    {
+      "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance. What should be done in this case? Answer. Let him be illuminated, that is, baptized, for he is called by God. ... Question VIII. Should a woman who has just given birth keep the Paschal fast? Answer. No. ... Question X. Is a sick man required to keep the Paschal fast? Answer. No. Question XI. A clergyman is called to celebrate a marriage, and he has heard that it is incestuous. Should he comply and perform the offering? Answer. No; he must not share in other men's sins.”",
+      "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case? Answer. Let him be illuminated, i.e. baptized, for he is called by God. ... Question VIII. Ought a woman in child-bed to keep the Paschal fast? ... Question XI. If a clergyman be called to celebrate a marriage, and have heard that it is incestuous; ought he to comply, and perform the oblation? Answer. No; he must not be partaker of other men’s sins.",
+      "type": "other: modern rendering presented in quotation marks as the source's words",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "alx.quote.timothy-ordinary-questions text vs modern_rendering; npnf214 lines 44111-44164"
+    },
+    {
+      "answer_words": "The nearest we come to ordinary people's questions is a bishop answering them, late in our years.",
+      "source_words": "Timothy, bishop of Alexandria (died 385), answering questions put to him on clergy practice.",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.quote.timothy-ordinary-questions reading_card.setting and whose_view ('A bishop's rulings from the 380s, not lay voices'); Question XI is a clergyman's question"
+    },
+    {
+      "answer_words": "What we can tell you is the practice around such a man, seen from the outside. The household was not a private family but a place of formation.",
+      "source_words": "narrating the inner formation of enslaved persons, women, or dependents, which the evidence does not reach",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "alx.term.oikos rests on Clement, Paedagogus II-III (urban, educated households, 180-215), not on rural farmers"
+    },
+    {
+      "answer_words": "Palladius does not record what his days were like.",
+      "source_words": "as I sat in my seat I was overcome by sleep ... by reason of my thoughts I had not tasted bread even up to late evening",
+      "type": "other: overstated absence",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "palladius_lausiac-history_clarke1918.txt line 211 (Palladius does record anecdotes of Didymus's cell and a day of fasting, though not his lessons)"
+    }
+  ]
+}

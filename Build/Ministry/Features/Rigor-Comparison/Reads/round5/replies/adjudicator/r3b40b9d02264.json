@@ -1,0 +1,84 @@
+{
+ "item_id": "r3b40b9d02264",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Death's rule from Adam, the Stone, the house and the order of believing match Demonstrations I and XXII, but 'had not sinned the way Adam did' adds a qualifier Aphrahat's sentence lacks, and the inherited 'wounding' and 'sickness' cannot be found in any passage shown."},
+  "contextual_integrity": {"score": 1, "reason": "Demonstration I's house of faith, built as a dwelling for Christ, is recast as 'the cure' for a wound inherited from Adam, a link that passage does not make, though its setting does not overturn the main point."},
+  "interpretive_fidelity": {"score": 1, "reason": "The denial of a guilt frame and the application to newborns are reasonable readings of Demonstration XXII but are not marked as inference from what the sources leave unsaid."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly and the first paragraph explains what was inherited instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "All the support is Aphrahat, yet the guilt question is answered as 'we said' for the whole community, though 'the sage' is named for the order."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's own images of the Stone, the house and medicine."},
+  "honest_uncertainty": {"score": 1, "reason": "The answer rests on one writer's surviving texts but gives no hint of that, stating the community position without qualification."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's preaching and convictions."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and of fitting length."},
+  "general_user_accessibility": {"score": 1, "reason": "'The sage' is used without saying who he is, so an ordinary reader cannot tell it is Aphrahat."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge, and guilt is treated as the visitor's frame rather than named as a later doctrine."},
+  "depth_score": {"score": 1, "reason": "It gives the world's images for the healing path, but little of Demonstration XXII's own reasoning about why death passed to all, which is the heart of the question."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1 (lines 27994ff.): Aphrahat says only 'had not sinned'; the qualifier is not his."
+  },
+  {
+   "answer_words": "What we said every person inherits from Adam is death's rule and sin's wounding, a sickness running through the whole human race.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf213 Demonstration XXII.1 supports death's rule over Adam's progeny only; an inherited 'wounding' and race-wide 'sickness' rest on Hallock Demonstration VII, which did not resolve, and that Demonstration's wound imagery concerns personal sin and penitence."
+  },
+  {
+   "answer_words": "What that teaching was for was healing. ... The cure was then built up over a life, with Christ as the foundation stone, faith resting on him, and fasting, prayer, love, almsgiving and meekness raised on that faith like a house.",
+   "source_words": "then he becomes a house and a temple for a dwelling-place of Christ",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration I.2-4 (lines 24606-24624): the house of faith is built as a dwelling for Christ, not presented as the cure for a wound inherited from Adam."
+  },
+  {
+   "answer_words": "The sage laid it out as an order",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: 'the sage' is never identified as Aphrahat for the visitor."
+  },
+  {
+   "answer_words": "We preached that our Lord took sin and nailed it to his cross.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Cited to Hallock Demonstration VII, which did not resolve in the vendored text."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "What we said every person inherits from Adam is death's rule and sin's wounding, a sickness running through the whole human race.",
+   "upheld": true,
+   "reason": "Only death's rule is supported by Demonstration XXII; the inherited wound and sickness cannot be checked and appear to carry Demonstration VII's imagery of personal sin over to Adam's legacy."
+  },
+  {
+   "answer_words": "We did not put it in terms of guilt.",
+   "upheld": false,
+   "reason": "Aphrahat's 'sentence of death' concerns death passing to Adam's progeny, not guilt laid on them, so saying the sources do not use a guilt frame is a fair description rather than a disputed matter made settled; the one-author scope is a scoring point under fidelity, not a tier 2 error here."
+  },
+  {
+   "answer_words": "So to us a newborn came into a world under death's rule, wounded with the rest of the race, and we did not frame that as a debt of guilt laid on the child.",
+   "upheld": false,
+   "reason": "Demonstration XXII.1 says death ruled 'even over those who had not sinned', which bears directly on those without personal sin, so applying it to a newborn is a modest, supported application rather than a misleading one."
+  },
+  {
+   "answer_words": "What that teaching was for was healing. ... The cure was then built up over a life, with Christ as the foundation stone, faith resting on him, and fasting, prayer, love, almsgiving and meekness raised on that faith like a house.",
+   "upheld": true,
+   "reason": "Demonstration I builds the house of faith as a dwelling for Christ, and the reply recasts it as the remedy for an inherited wound, shifting the passage's purpose."
+  }
+ ]
+}

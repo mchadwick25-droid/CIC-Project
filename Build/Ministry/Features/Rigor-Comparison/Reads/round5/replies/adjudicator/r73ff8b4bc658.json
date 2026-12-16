@@ -1,0 +1,60 @@
+{
+ "item_id": "r73ff8b4bc658",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen passage matches the record's modern rendering of Contra Celsum II.56 clause by clause, but it is set in quotation marks as Origen's words when the vendored translation reads differently."},
+  "contextual_integrity": {"score": 1, "reason": "Origen's 'proof of the fact' is narrowed to 'it shows they truly believed', and Clement's 'handed down', which vouches for the story, is turned into a sign of self-testing."},
+  "interpretive_fidelity": {"score": 1, "reason": "A modern limit on Origen's argument is voiced as the community's own judgment of it, without marking that as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "Theon's first sentence answers directly: it holds as checkable testimony, not as strict proof."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Origen, Clement and Dionysius as separate voices and keeps the readers apart from the village and Coptic majority."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a candid member weighing his own record through concrete cases."},
+  "honest_uncertainty": {"score": 2, "reason": "It names the thin places plainly and leaves open whether its account of formation held for all Egypt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member weighing 'our teachers' and 'our writings'."},
+  "conversational_quality": {"score": 1, "reason": "Long for the question, with a formation paragraph that drifts from the matter of scrutiny."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences, with Celsus introduced as a critic."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Saying the greatest teacher's works 'come only in translations made by men with a stake in the outcome' leans on the later loss of Origen's Greek and the Origenist dispute."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own critical habits and Origen's actual argument from the disciples' courage."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "It shows they truly believed; it does not give the kind of proof a court would ask for.",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Contra Celsum II.56, anf04 lines 41593-41600: Origen offers the argument as proof of the resurrection itself; the limit to sincere belief is the project's modern lens note, voiced by the community."
+  },
+  {
+   "answer_words": "some of our greatest teacher's works come only in translations made by men with a stake in the outcome",
+   "source_words": "Writings from after them sit among the texts, but they are not ours to cite.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria caution 4; around 400 Origen's Greek works were still in hand in Alexandria, so 'only in translations' reflects the later state of the record."
+  },
+  {
+   "answer_words": "Clement marked a story about the apostle John as handed down, not as something seen.",
+   "source_words": "listen to a tale, which is not a tale but a narrative, handed down and committed to the custody of memory, about the Apostle John.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Quis Dives XLII (lines c. 57246-57249): Clement uses the phrase to vouch for the story's truth, not to test or downgrade it."
+  },
+  {
+   "answer_words": "Origen of Alexandria says: “But I hold that a clear and unmistakable proof of the fact is what his disciples undertook.",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples",
+   "type": "other: modern rendering presented in quotation marks as the author's own words",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf04 lines 41593-41600; meaning kept."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "It shows they truly believed; it does not give the kind of proof a court would ask for.", "upheld": true, "reason": "Origen presents the argument as 'proof of the fact', so limiting it to sincere belief in the community's own voice goes beyond his intent."},
+  {"answer_words": "some of our greatest teacher's works come only in translations made by men with a stake in the outcome", "upheld": true, "reason": "That Origen's works survive only in partisan translations is the later state of the record, after the Origenist dispute, not something an Alexandrian of these years could say."},
+  {"answer_words": "Clement marked a story about the apostle John as handed down, not as something seen.", "upheld": true, "reason": "Clement's phrase vouches for the story as a true narrative, and the reply turns it into evidence of critical self-testing."},
+  {"answer_words": "In the school, study and the bond between teacher and student were themselves the soul's change", "upheld": false, "reason": "The sentence concerns the attested teacher-student bond rather than asserting a formal institution with a succession of heads, and the world record frames it the same way."}
+ ]
+}

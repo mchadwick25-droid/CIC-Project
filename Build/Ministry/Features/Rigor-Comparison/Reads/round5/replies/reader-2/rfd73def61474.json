@@ -1,0 +1,30 @@
+{
+  "item_id": "rfd73def61474",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The facts given about Pliny's two ministrae, his letter to the emperor, and Hermas being sold as a slave and reporting visions all match the records, and the Hermas passage in the pack confirms the visions."},
+    "contextual_integrity": {"score": 2, "reason": "Pliny's report is placed in its setting as an interrogator's letter, and Hermas is placed as a visionary text, not a woman's testimony."},
+    "interpretive_fidelity": {"score": 2, "reason": "It refuses to invent the woman's voice, and it does not treat ministrae as a settled office."},
+    "answers_the_question": {"score": 2, "reason": "It answers at once and directly that her own voice does not survive, and explains why."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It distinguishes the outsider's word from the community's own, and names the literate, leading few as the only surviving voices."},
+    "natural_and_engaging": {"score": 2, "reason": "It is grave and humane, with a strong close about the ones who were simply there."},
+    "honest_uncertainty": {"score": 2, "reason": "The absence is stated plainly, without hedging and without overstating what is unknown."},
+    "world_embodiment": {"score": 2, "reason": "Chloe speaks as 'us' and 'ours' throughout, from inside the community."},
+    "conversational_quality": {"score": 2, "reason": "It is well sized for a request the sources cannot meet."},
+    "general_user_accessibility": {"score": 2, "reason": "The language is plain and ministrae is explained."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on knowledge after the world's years."},
+    "depth_score": {"score": 1, "reason": "It gives the real evidence and its limits, but it does not show what the community's instruction actually said to enslaved members, which the sources do preserve."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 10, "supported": 3},
+  "errors": [
+    {
+      "answer_words": "The two women we know most about reach us only through the man who hurt them.",
+      "source_words": "the only place an enslaved member of this world comes individually into view at all, and through an interrogator's pen",
+      "type": "other",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "pahc.limit.enslaved-voices source locus; 'we know most about' implies other individual enslaved women are known in less detail, when this is the only individual case. Craft: a slight implication of more evidence than exists."
+    }
+  ]
+}

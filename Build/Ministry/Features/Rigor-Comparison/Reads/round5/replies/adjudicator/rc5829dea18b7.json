@@ -1,0 +1,51 @@
+{
+ "item_id": "rc5829dea18b7",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "'God the Word' is truly in Clement and Origen, but the Athanasius line is given in quotation marks in the project's modern wording ('so that') rather than the source's 'that we might be made God'."},
+  "contextual_integrity": {"score": 1, "reason": "On the Incarnation, written before the Arian dispute, is offered as the conviction under the Nicene fight, which is fair in substance but blurs its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It gives the pre-Nicene teachers a flat confession that Word and Spirit are 'not lesser gods and not created things', with no sign of the subordinationist-sounding language the records warn about."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once on the Son, the Spirit and their relation to the Father, then explains how the wording developed."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It shows the Nicene struggle but folds Clement and Origen into the later position, never showing the tension inside the world from which Arius himself came."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member telling his church's story, with images like 'the work, and the wound' and a word that 'fenced in' worship."},
+  "honest_uncertainty": {"score": 1, "reason": "It says no full account was yet worked out, but presents the pre-Nicene view of the Word and Spirit as more settled than the record allows."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's worship, baptism and controversy."},
+  "conversational_quality": {"score": 2, "reason": "Its length fits a large doctrinal question, moving clearly from worship to wording to conviction."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos, homoousios and Arius's position are explained as they appear, and 'made God' is glossed."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything it says falls within the world's years, up to Athanasius."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own reasoning: why a non-scriptural word was used, worship before wording, and only God joining us to God."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "his Word and his Spirit are his own, not lesser gods and not created things. Clement and Origen speak of God the Word without embarrassment.",
+   "source_words": "a claim that all pre-Nicene language was already Nicene, when some sounds subordinationist",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.was-jesus-god use_note.not_for and tensions; alx.dw.god not_for ('a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea')."
+  },
+  {
+   "answer_words": "In his book on the Incarnation, Athanasius wrote: “For he was made man, so that we might be made God...”",
+   "source_words": "3. For He was made man that we might be made God",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf204 lines 18743-18744 (On the Incarnation 54): modern rendering in quotation marks; meaning unchanged."
+  },
+  {
+   "answer_words": "Underneath the argument lay one conviction we fought for, that only God can join us to God. In his book on the Incarnation, Athanasius wrote:",
+   "source_words": "For He was made man that we might be made God",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "On the Incarnation predates the Arian controversy (reading card: 'in or shortly before 318')."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Clement and Origen speak of God the Word without embarrassment.", "upheld": true, "reason": "Set beside 'not lesser gods and not created things', it presents pre-Nicene language as already Nicene and hides the tension the records name."},
+  {"answer_words": "From the beginning we worshiped Jesus as the Logos, God's own Word, and we baptized into Father, Son and Holy Spirit.", "upheld": false, "reason": "The pack's witness is late, but triadic baptism and worship of the Word are not shown false and the record states them as the world's practice, so this is unsupported in the pack rather than misleading."},
+  {"answer_words": "his Word and his Spirit are his own, not lesser gods and not created things. Clement and Origen speak of God the Word without embarrassment.", "upheld": true, "reason": "Same ruling: the record forbids presenting pre-Nicene language as already Nicene, and the reply does so without marking the tension."}
+ ]
+}

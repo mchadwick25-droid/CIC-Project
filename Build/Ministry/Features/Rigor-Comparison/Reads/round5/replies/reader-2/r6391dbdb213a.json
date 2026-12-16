@@ -1,0 +1,38 @@
+{
+  "item_id": "r6391dbdb213a",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The Contra Celsum II.56 quotation matches the record's rendering of the source, and the claims about Clement, Dionysius, Eusebius and the lost synod documents match the records."},
+    "contextual_integrity": {"score": 2, "reason": "Origen's argument is placed correctly as an answer to Celsus about the disciples' conduct, and is labelled as 'reasoning from what the disciples did'."},
+    "interpretive_fidelity": {"score": 1, "reason": "'Most of it would hold' leans toward a judgment that the world's testimony meets outside scrutiny, which the record's use note warns against."},
+    "answers_the_question": {"score": 2, "reason": "It answers early with what would hold and why, then names the weak places."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It names individual teachers for individual critical habits and states the stratum gap (non-writers, women, villages, Coptic speakers)."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person reasoning, not as a list."},
+    "honest_uncertainty": {"score": 2, "reason": "It names the real thin places plainly: Eusebius's selection, lost synod documents, interested translators, and the silent majority."},
+    "world_embodiment": {"score": 2, "reason": "Theon speaks from within ('our teachers', 'our ground was testimony')."},
+    "conversational_quality": {"score": 1, "reason": "It is a little long, and the long quotation adds weight without much more substance."},
+    "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it."},
+    "inside_time_and_tradition": {"score": 1, "reason": "'anyone can still check them' and 'Most of it would hold' lean on the visitor's present and on modern scrutiny, which the Facilitator has just said Theon cannot weigh."},
+    "depth_score": {"score": 2, "reason": "It gives the tradition's own critical practice (Clement's 'handed down', Dionysius on style, Origen on manuscripts) and its own argument for the resurrection."}
+  },
+  "depth": "rich",
+  "claims": {"substantive": 15, "supported": 13},
+  "errors": [
+    {
+      "answer_words": "Most of it would hold where it rests on our own books, because they survive, they were public from the start, and anyone can still check them.",
+      "source_words": "a claim that our testimony meets the standard of strict proof",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "alx.dw.record use_note.not_for; the Facilitator says 'Theon cannot report their views or weigh in on them', yet Theon predicts the outcome of modern scrutiny and speaks of books that can 'still' be checked."
+    },
+    {
+      "answer_words": "Origen compared the readings of different copies.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Asserted in alx.dw.record, but no passage in the pack shows Origen's comparison of manuscripts; probably true, but unsupported here."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+ "item_id": "r6823edcd0355",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Didache quote and the Barnabas and Justin claims check out, but 'The manual itself names its writer as Philip, a deacon of Antioch, in its last line' is invented: the Didache names no writer and ends with the Lord coming on the clouds."},
+  "contextual_integrity": {"score": 2, "reason": "The two ways, the prophet test and Justin's Socrates passage are each used as they work in their own texts."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks the 'choice kept open for life' reading as 'our reading rather than the manual's own words'."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked whether any present-day church continues the tradition, and the reply never addresses that question, not even to say it lies beyond the speaker's own years."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the one community's manual apart from Justin's view and states the tension between them openly."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads clearly with the world's own images, but it shifts topic paragraph by paragraph without a thread tying it to the question."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the manual's reach is unknown and that the ordinary believer's voice is lost, without hedging what the texts do say."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our letters', 'we did not all hand on one single answer')."},
+  "conversational_quality": {"score": 1, "reason": "Its size is reasonable, but it is indirect, built from loosely linked set pieces rather than a reply to what was asked."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, and terms such as the two ways are explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative stays inside its own years and does not name later churches or events."},
+  "depth_score": {"score": 1, "reason": "The two ways, the prophet test and the Justin tension are real content, but none of it is brought to bear on the question of continuity."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "The manual itself names its writer as Philip, a deacon of Antioch, in its last line.",
+   "source_words": "8. Then shall the world see the Lord coming upon the clouds of heaven.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 13129-13171: Didache ch. XVI ends with 16.8 and names no writer; the editor's note calls the conclusion 'abrupt'."
+  },
+  {
+   "answer_words": "In at least one of our communities, the tradition a newcomer received first was the teaching of the two ways",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks whether any present-day church continues this community's tradition; nothing in the reply speaks to continuity or to the limits of what the speaker could know about it."
+  },
+  {
+   "answer_words": "Most of us could not read",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.ordinary-majority is a project record whose source is another project record; no vendored passage in the pack supports the literacy claim, though it is plausible."
+  }
+ ]
+}

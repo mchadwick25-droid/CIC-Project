@@ -1,0 +1,58 @@
+{
+ "item_id": "rdf05b0f92176",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Pearl quotation is the record's modern rendering of Morris's Hymn I.1 and follows it clause by clause, rightly attributed to Ephrem's first Pearl hymn; the other facts match the records."},
+  "contextual_integrity": {"score": 1, "reason": "The Pearl hymn turns a natural object and in the next stanza sets the pearl 'in the place of books, and the reading thereof', so using it as the model for reading Scripture is slightly loose, though the reply does say the binding holds for nature too."},
+  "interpretive_fidelity": {"score": 1, "reason": "It extends Ephrem's raza-shrara method to 'our people on both sides of the frontier', a mild overreach against the term record's caution that Aphrahat's plainer typology does not equal Ephrem's theory."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence gives the purpose, reading for the hidden truth each sign carries, and the approach follows at once."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names Ephrem's dominance honestly at the end but first presents his way of reading as the whole world's practice across both empires."},
+  "natural_and_engaging": {"score": 2, "reason": "It is built around the world's own image of the pearl turned on the palm and reads as a person speaking."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the record comes from teachers and that how ordinary believers heard Scripture cannot be told."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's way of seeing, with its own terms and its own poet."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question and direct, with only one loosely attached sentence about the woven Gospel."},
+  "general_user_accessibility": {"score": 1, "reason": "Raza and shrara are glossed, but 'daughter of the covenant' and 'the one woven Gospel' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words reaches past its own years or tradition."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: symbol bound to truth, nature and Scripture read alike, and the pearl showing faces on every side so that the Son cannot be grasped."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 10, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "The same way of reading by symbol belonged to our people on both sides of the frontier, under different rulers and different dangers.",
+   "source_words": "a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara use_note.not_for and senses.evidential; the wording comes from syr.force.two-empires-frontier, which has no source passage in the pack."
+  },
+  {
+   "answer_words": "No ordinary believer and no daughter of the covenant left words that were kept",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: 'daughter of the covenant' is unexplained for a general reader (lexicon flag syr.term.qyama)."
+  },
+  {
+   "answer_words": "Much of this reading reached our people sung, not studied, because Ephrem's works were carried partly by the singing of his hymns in worship.",
+   "source_words": "What we have was kept by the church itself. Ephrem's works were carried partly by the singing of his hymns in worship.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.force.transmission-ongoing speaks of how the texts were kept; the 'because' turns a fact of survival into a cause of reception, though the record's 'sung madrashe as transmission inside worship' makes the underlying point reasonable."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The same way of reading by symbol belonged to our people on both sides of the frontier, under different rulers and different dangers.",
+   "upheld": true,
+   "reason": "Coming straight after the raza-shrara account, it spreads Ephrem's method over Aphrahat's Persia, which the term record says uses only a plainer typology, and no source passage backs the wider claim."
+  },
+  {
+   "answer_words": "Much of this reading reached our people sung, not studied, because Ephrem's works were carried partly by the singing of his hymns in worship.",
+   "upheld": false,
+   "reason": "The transmission record itself names the sung madrashe as transmission inside worship, so saying the reading reached people sung is supported; the causal wording is at most a tier 3 slip, not a tier 2 misreading."
+  }
+ ]
+}

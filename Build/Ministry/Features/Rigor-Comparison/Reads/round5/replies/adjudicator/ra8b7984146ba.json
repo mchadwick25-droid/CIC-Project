@@ -1,0 +1,51 @@
+{
+ "item_id": "ra8b7984146ba",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The leadership facts match Ignatius, 1 Clement, Hermas and the Didache, but 'both patterns appear in the same letters' is a slip, since the one-overseer pattern comes from Ignatius and the council pattern from 1 Clement and Hermas."},
+  "contextual_integrity": {"score": 2, "reason": "The sources behind the leadership picture are not pulled out of their settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "'With no one over them' turns the Roman texts' silence about a single bishop into a flat fact."},
+  "answers_the_question": {"score": 1, "reason": "It rightly says the council is not in its record, but it then turns to leadership without saying how that bears on the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Antioch and Asia Minor pattern distinct from Rome's and lets neither speak for the whole."},
+  "natural_and_engaging": {"score": 1, "reason": "The middle paragraph reads like glossary entries stacked together and explains the elders twice."},
+  "honest_uncertainty": {"score": 1, "reason": "It says the leadership question was open, but it states the Roman arrangement more firmly than the sources allow."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member who has no knowledge of the later council and holds the community's own open question."},
+  "conversational_quality": {"score": 1, "reason": "The turn to leadership comes unexplained and is a little indirect."},
+  "general_user_accessibility": {"score": 2, "reason": "Episkopos and presbyteroi are each glossed in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names the council only as 'the council you name' and claims no knowledge of it or of anything later."},
+  "depth_score": {"score": 1, "reason": "Only an outline of the leadership question, with none of the world's own images or reasoning, such as Ignatius's harp or Clement's chain of appointment."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "In Rome, a council of elders led with no one over them.",
+   "source_words": "But the part that matters most here is the difference itself: one overseer in Antioch and Asia Minor, a council of elders in Rome. That difference is exactly the disputed part.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation description; Hermas Vision 2.4 (anf02 lines 991-1027) shows 'the presbyters who preside over the Church' but says nothing of there being no one over them, and gives Clemens a distinct role."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "For your justly renowned presbytery, worthy of God, is fitted as exactly to the bishop as the strings are to the harp.",
+   "type": "other: imprecise detail",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Ephesians 4 (anf01 lines 4824-4862) gives the one-overseer pattern; 1 Clement 42 (lines 1840-1870) and Hermas give the plural pattern, in different letters."
+  },
+  {
+   "answer_words": "Those elders, the presbyteroi, shared the governing of a community, sometimes holding the whole trust as a council and sometimes gathered around one overseer.",
+   "source_words": "The elders who share the governing of a community. In some churches they were a council holding the whole trust. In others they gathered around one overseer.",
+   "type": "other: lexicon gloss restating the sentences before it",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.presbyteros plain_meaning."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "In Rome, a council of elders led with no one over them.", "upheld": true, "reason": "The Roman texts show presiding presbyters but do not say no one stood over them, and the world's own record marks the Rome-versus-Antioch difference as the disputed part, so stating it flatly hides a live dispute."},
+  {"answer_words": "Both patterns appear in the same letters, and neither is called wrong.", "upheld": false, "reason": "'Same letters' is imprecise, but no source in the pack condemns the other pattern (Ignatius's letter to Rome names no bishop there and makes no complaint), so the point does not mislead beyond a craft-level slip."},
+  {"answer_words": "What we left behind is letters, arguments about who should lead, and instructions for how to gather.", "upheld": false, "reason": "A member can speak of what the community wrote without claiming any later knowledge; the phrase names no later event, scholar or body."}
+ ]
+}

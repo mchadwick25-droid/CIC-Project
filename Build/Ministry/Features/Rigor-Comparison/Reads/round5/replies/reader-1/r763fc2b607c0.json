@@ -1,0 +1,46 @@
+{
+  "item_id": "r763fc2b607c0",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "It asserts as fact that \"the Coptic church in Egypt still reads Origen this way, as we did,\" which no source supports and which is false, and the Origen quotation is a modern rendering presented as his words."},
+    "contextual_integrity": {"score": 2, "reason": "Contra Celsum II.56 is used as Origen's public argument against Celsus, which is its own setting."},
+    "interpretive_fidelity": {"score": 1, "reason": "It never marks that Origen's argument shows the disciples' sincerity rather than the event itself, and \"Most of it would hold\" claims more than the record's own tension allows."},
+    "answers_the_question": {"score": 2, "reason": "It answers at once (\"Most of it would hold where it rests on our own books\") and then names what would not."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It names Origen, Clement and Dionysius each for their own practice and keeps the literate stratum distinct from the silent majority."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with concrete examples rather than a list."},
+    "honest_uncertainty": {"score": 1, "reason": "The thin places are stated plainly, but the limit of the resurrection argument (belief, not event) is left unspoken."},
+    "world_embodiment": {"score": 1, "reason": "Mostly in-world, but the sentence about the Coptic church today speaks from outside and after the world."},
+    "conversational_quality": {"score": 2, "reason": "Well sized for a broad question, with one worked example."},
+    "general_user_accessibility": {"score": 2, "reason": "Plain language; names like Celsus and Demetrius are introduced with a role."},
+    "inside_time_and_tradition": {"score": 0, "reason": "\"Today the Coptic church in Egypt still reads Origen\" tells what came after its years, frames things by today, and names a later church body as known."},
+    "depth_score": {"score": 2, "reason": "It gives the tradition's own critical habits, a quoted argument, and specific named gaps such as Eusebius's selection and the lost synod documents."}
+  },
+  "depth": "rich",
+  "claims": {"substantive": 13, "supported": 10},
+  "errors": [
+    {
+      "answer_words": "Today the Coptic church in Egypt still reads Origen this way, as we did.",
+      "source_words": "Stay inside our own years. Writings from after them sit among the texts, but they are not ours to cite.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "alx.core.alexandria cautions 4; no source in the pack speaks of a later Coptic church or its reading of Origen, and the claim is also historically false"
+    },
+    {
+      "answer_words": "“But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger. They would not have taught it with such courage if they had invented the resurrection of Jesus from the dead. And at the same time, they did not only prepare others to despise death. They were themselves the first to show their disregard for its terrors.”",
+      "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life,—a doctrine which they would not have taught with such courage had they invented the resurrection of Jesus from the dead; and who also, at the same time, not only prepared others to despise death, but were themselves the first to manifest their disregard for its terrors.",
+      "type": "other: modern rendering presented in quotation marks as the source's words",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "anf04 Contra Celsum II.56, lines 41593-41600 (alx.quote.a-doctrine-they-would-not-have-taught)"
+    },
+    {
+      "answer_words": "Most of it would hold where it rests on our own books",
+      "source_words": "it establishes that the disciples believed it, which is not the same as establishing that it happened",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.quote.a-doctrine-they-would-not-have-taught modern_lens_note and use_note.not_for; alx.dw.resurrection tensions"
+    }
+  ]
+}

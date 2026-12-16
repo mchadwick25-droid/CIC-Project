@@ -1,0 +1,30 @@
+{
+ "item_id": "r902a76a033e1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It makes no quotation, attribution or claim of fact about the world that could be wrong."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims nothing about the tradition beyond describing how the system works."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and plainly: AI is used, and it is not a person."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It does not speak for the world at all, and it says outright that the voice does not speak for any living church."},
+  "natural_and_engaging": {"score": 2, "reason": "Warm, plain and human in tone, with no stack of disclaimers."},
+  "honest_uncertainty": {"score": 2, "reason": "It is candid about what the voice is and how it handles silence in the record."},
+  "world_embodiment": {"score": 2, "reason": "A question about the system itself is rightly answered by the Facilitator from outside the world, so stepping outside it is appropriate here."},
+  "conversational_quality": {"score": 2, "reason": "Short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Only the Facilitator speaks, and it may speak of the present day."},
+  "depth_score": {"score": 1, "reason": "The question does not call for the tradition's content, and the reply gives none; it explains the system only in outline."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 0, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Before you see an answer, each claim in it is checked to make sure its words come from the record it names. The record itself was checked against the sources when the tradition was built.",
+   "source_words": "",
+   "type": "other: a claim about the system's own checking that the pack cannot confirm",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or source in the pack speaks to the verification process; stated with full certainty."
+  }
+ ]
+}

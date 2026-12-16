@@ -1,0 +1,46 @@
+{
+  "item_id": "r73ff8b4bc658",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The named facts match the records, but the Origen passage is quoted from a modern rewording, not the translation's words ('But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples...')."},
+    "contextual_integrity": {"score": 1, "reason": "Origen's argument is used to say it 'shows they truly believed', when in its own setting against Celsus Origen offers it as 'proof of the fact' of the resurrection."},
+    "interpretive_fidelity": {"score": 1, "reason": "The concession that the argument only proves sincere belief is a modern reader's limit, voiced as the community's own judgement of its teacher's argument."},
+    "answers_the_question": {"score": 2, "reason": "Theon's first sentence answers directly (checkable testimony, not strict proof), and the rest shows what holds and what is thin."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It names Origen, Clement and Dionysius as separate voices and keeps the literate stratum apart from the village and Coptic majority."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a candid, thoughtful speaker using the world's own images (testimony sealed by blood, the villagers heard only through their bishop)."},
+    "honest_uncertainty": {"score": 2, "reason": "It states the thin places plainly and leaves open whether the picture of formation held for all Egypt."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member weighing its own books and teachers."},
+    "conversational_quality": {"score": 1, "reason": "With the Facilitator's preface it runs long for the question."},
+    "general_user_accessibility": {"score": 2, "reason": "Celsus is introduced as a critic, and the rest is plain enough for an ordinary adult to follow."},
+    "inside_time_and_tradition": {"score": 1, "reason": "Phrases like 'reaches us' and the translations 'made by men with a stake in the outcome' lean on a later vantage, after the dispute over Origen."},
+    "depth_score": {"score": 2, "reason": "It gives the tradition's own critical habits (Clement's 'handed down', Dionysius on style, Origen on manuscripts) and Origen's actual argument."}
+  },
+  "depth": "rich",
+  "claims": {"substantive": 18, "supported": 4},
+  "errors": [
+    {
+      "answer_words": "Origen of Alexandria says: “But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger. They would not have taught it with such courage if they had invented the resurrection of Jesus from the dead. And at the same time, they did not only prepare others to despise death. They were themselves the first to show their disregard for its terrors.”",
+      "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life,—a doctrine which they would not have taught with such courage had they invented the resurrection of Jesus from the dead",
+      "type": "misquoted",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Origen, Contra Celsum II.56, anf04 lines 41593-41600; the words in quotation marks are a modern rewording presented as Origen's own"
+    },
+    {
+      "answer_words": "It shows they truly believed; it does not give the kind of proof a court would ask for.",
+      "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples",
+      "type": "beyond the author's intent",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Contra Celsum II.56, anf04 lines 41593-41600: Origen offers the argument as proof of the fact of the resurrection, while the reply limits it to sincere belief, which is the modern lens note's reading, not Origen's"
+    },
+    {
+      "answer_words": "some of our greatest teacher's works come only in translations made by men with a stake in the outcome",
+      "source_words": "Writings on the Origenist controversy (about 399 to 553) sit among the texts, but they do not exist for this world's voice.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "alx.core.alexandria cautions (earlier wording), item 4; the 'stake in the outcome' framing depends on the Latin translations and the dispute over Origen at or beyond the world's horizon"
+    }
+  ]
+}
