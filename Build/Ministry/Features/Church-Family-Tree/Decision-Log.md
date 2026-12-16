@@ -9210,3 +9210,9 @@ Palladius comes out of the audio. The card carries the whole comparison: a later
 **Mark:** in reply to "Should the soldier's fate stay out of Potamiaena's opening?": "A" (2026-12-16, given in the PM thread and relayed by the production coordinator).
 
 The outside check's one stop (bar 11) is settled by keeping the opening as it is: "He would soon die for the same faith." is not added. The second naming of Eusebius, in the sentence that ties Basilides to Origen's pupils, stays as it is.
+
+## 2026-12-16 — Lyon and Vienne: the card's wording on Gregory's list (Mark)
+
+**Mark:** in reply to the production coordinator's note that the card will say Gregory of Tours heads his list as forty-eight martyrs but prints forty-five names: "a" (2026-12-16, relayed by the production coordinator).
+
+This confirms the card fix made after the card check (Gregory of Tours, MGH 40315). Mark's earlier ruling that the count stays on the card is unchanged.
