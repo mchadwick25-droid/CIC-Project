@@ -166,6 +166,10 @@ jobs:
               # census-only change reverted Donatism's card on 2026-09-12 and
               # turned main's M1 selftest red without this job ever running.
               - 'cic-website/data/world-census.json'
+              # engine/m6's check rebuilds the chooser's small data file from the
+              # census and the thumbnails, and fails when either has drifted.
+              - 'cic-website/data/chooser.json'
+              - 'cic-website/assets/portraits/thumb/**'
               - '.github/workflows/**'
             frontend:
               - 'cic-poc/frontend/**'
