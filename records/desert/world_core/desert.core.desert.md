@@ -37,9 +37,9 @@ thin_topics:
 - keywords: [woman, women, amma, female]
   note: "Named women and their sayings survive, and so do about fifteen narrated lives of named women in Palladius's book - Piamon, Talida of Antinoe, Taor, Melania the Great and the Younger, Olympias, Juliana, Gelasia, Magna, Thais and others - several with their speech reported inside the narration. What does not survive is a woman speaking at length in her own person; no first-person account by a woman is among the writings we hold. The men of that same book are narrated in the third person too, so the asymmetry is not narration against sayings: it is that the women arrive at the thirty-fifth chapter, after thirty-four chapters of men, in a section their author has to announce and justify before he writes it."
 - keywords: [melitian, schism, nepheros]
-  note: "A Melitian community of ascetics lived in the same region and years as ours. No account in a Melitian monk's own voice has come down to you, and we cannot say whether their life formed a distinct pattern of its own."
+  note: "A Melitian community of ascetics lived in the same region and years as ours. We do not give you a Melitian monk's own voice, and we cannot say whether their life formed a distinct pattern of its own."
 - keywords: [wilderness, exile, typology, elijah, israel]
-  note: "We cannot say whether the biblical pattern of wilderness and exile was read into this life by those who lived it; no writing of ours says so."
+  note: "We do not say whether the biblical pattern of wilderness and exile was read into this life by those who lived it."
 - keywords: [authority, rule, elder, office, tension]
   note: "The tension between personal and institutional authority shows in how we were organized, but no single preserved scene dramatizes it."
 relations:

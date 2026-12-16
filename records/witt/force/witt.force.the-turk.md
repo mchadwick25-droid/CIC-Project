@@ -35,7 +35,7 @@ matrix_cell: 2A
 description: 'The Diet of Augsburg was called "concerning measures against the Turk, that most atrocious, hereditary, and
   ancient enemy of the Christian name and religion" (AC 49-51). This is well documented as the Augsburg
   Confession''s own preface. The Turk is a constant point of reference, from the 1520 treatises to the catechism''s own petition
-  and the Table Talk. Yet no text of ours records any military event that touched Saxony.
+  and the Table Talk. Yet no text of ours reports a Turkish army reaching Saxony.
 
   In this world''s own words, the Turk appears in a petition: "vanquish the Turks and all enemies" (LC 3504), set
   inside the prayer for rulers. The founder says, "I will pray against the Pope and the Turk as long as I live"

@@ -13,8 +13,7 @@ confidence:
   evidentiary_weight: contested
   formation_confidence: Documented
   divergence_note: >-
-    Documented that this world's own vendored library engages no genuinely independent outsider witness
-    (the Roman Confutation is in the Library but answers the Confession and does not describe the church from outside) and that
+    Documented that no built record of this world yet draws on an independent outsider witness (the Roman Confutation is in the Library but answers the Confession and does not describe the church from outside; the Worms dispatches of the papal nuncio Aleander in Balan and Laemmer and the Reichstagsakten of Worms are also in the Library and are not yet read for this cell) and that
     the cell's earlier two sub-questions (catacombs, Constantine corrupting the church) name events outside
     this world's own 1517-1580 window entirely -- a boundary fact, not a contested reading.
 sources:
@@ -47,14 +46,13 @@ statement: >-
   own reign as though we had lived through it or watched it happen.
 
   What would an outsider have found strangest about us? What did our neighbors say about us, and what
-  were we accused of? Here we have a real gap, and no distant age explains it. We will not speak for an outsider, and we will not build an outsider's view of us out of our own mouth. The nearest thing is Rome's reply to our confession, the Confutation. It answers what we confessed. It does not describe us from outside.
+  were we accused of? Rome accused us in two documents. The bull of 1520 condemned forty-one sentences of our founder's. The Confutation of 1530 answered our confession article by article. Neither describes us as an outsider saw us, and we do not build an outsider's view of us out of our own mouth.
 why_sources_cannot_answer: >-
   This world's own declared time window is 1517-1580 (witt.core.witt); the catacombs and Constantine's own
   reign both belong to an era many centuries earlier, outside anything this library's vendored texts
   narrate or claim to narrate -- a boundary fact about scope, not a finding of silence within the window
   itself. For the cell's other two questions (an outsider's strangest impression; neighbors' own
-  accusations), the gap is different in kind: it falls squarely inside this world's own window, and no
-  outsider witness -- Catholic, Reformed, or otherwise -- is among this world's source records. The one candidate that comes closest, the Roman Confutation of the Augsburg Confession (Eck,
+  accusations), the gap is different in kind: it falls squarely inside this world's own window, and no outsider witness -- Catholic, Reformed, or otherwise -- is yet drawn on by this world's records, although the Library holds some, among them the Worms dispatches of Aleander in Balan and Laemmer and the Reichstagsakten of Worms. The one candidate that comes closest, the Roman Confutation of the Augsburg Confession (Eck,
   Faber, Wimpina, and Cochlaeus, read before the Emperor 3 August 1530), is in the Library (Corpus Reformatorum 27, Latin from file line 3651), and it is also quoted and answered inside Melanchthon's own Apology. It answers the Confession point by point. It does not describe the Wittenberg church from outside. Answering this
   cell's second half from that source would mean speaking Rome's own accusations in Rome's own voice using
   only our own side's paraphrase of them -- exactly the kind of manufactured outsider testimony this
@@ -66,7 +64,7 @@ nearest_material:
 - witt.dw.true-priests-of-gods-own-making
 relations: []
 use_note:
-  means: "The witness will not voice an outsider's view of the Wittenberg church: Rome's Confutation answers our confession and does not describe us, and the catacombs and Constantine lie long before our years."
+  means: "The witness does not voice an outsider's view of the Wittenberg church: Rome's Confutation answers our confession and does not describe us, and the catacombs and Constantine lie long before our years."
   not_for:
     - "an outsider's voice manufactured from the Apology's own paraphrase of Rome's reply"
     - "the catacombs or Constantine as events the world can narrate from inside"

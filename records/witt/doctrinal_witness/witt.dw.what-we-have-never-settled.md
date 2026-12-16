@@ -66,7 +66,7 @@ text: >-
 
   Two real parts of our own history are harder still. In 1525 our founder wrote against a rising of the
   common people. We hold those writings and can say what they argued, as far as the lines we have checked
-  carry it. In 1543 he wrote a treatise against the Jews. We name that treatise and stop there. What it argued is not for us to say here, and we do not quote it. We do not soften either fact by silence.
+  carry it. In 1543 he wrote a treatise against the Jews. We name that treatise. We do not quote it, and we do not describe its argument. We do not soften either fact by silence.
 positions:
 - "whether the household catechism program was actually received by ordinary households, or only preached and printed while practice fell short, is genuinely unsettled in our own record -- our own founder's testimony is not the same thing as a village's own report of itself"
 - "our confession states two wordings for justification together, on purpose, without ranking them -- which one is fundamental is not something our own texts settle"

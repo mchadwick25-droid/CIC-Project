@@ -43,7 +43,7 @@ retrieval:
   - "participant wants the martyrs' own reported last words treated as verified reportage rather than a ballad's own commemorative voice"
   - "the participant asks about the event itself as told (retrieve witt.story.brussels-martyrs)"
 text: >-
-  We will not give you an outsider's account of our worship. What comes closest is Rome's reply to our confession, the Confutation. It answers what we confessed. It does not describe our worship. Our own Apology quotes it and answers it.
+  We give you no outsider's account of our worship. What comes closest is Rome's reply to our confession, the Confutation. It answers what we confessed. It does not describe our worship. Our own Apology quotes it and answers it.
 
   We do not have a whole cult of martyrdom. So we cannot answer broadly whether wanting to die as a martyr,
   and calling it faithfulness, is a death wish in religious language. We have exactly one case. On the first of July,
@@ -55,16 +55,16 @@ text: >-
   ballad cannot settle for a doubter whether that is faithfulness or something else. It tells us what
   it cost these two men, once.
 positions:
-- "we will not give an outsider's account of our own worship -- the nearest text is Rome's reply, the Confutation, which answers our confession and does not describe our worship"
-- "John and Henry, two named men, were burned at Brussels for refusing to recant. In our record, no one else lost their life for the movement's teaching"
+- "we give no outsider's account of our own worship -- the nearest text is Rome's reply, the Confutation, which answers our confession and does not describe our worship"
+- "John and Henry, two named men, were burned at Brussels for refusing to recant. Luther's ballad is for these two; he later named others who died for the teaching, but this witness tells only this martyr story"
 - "the ballad our founder wrote of their deaths names its own point plainly: by that refusal, they became true priests of God's own making, no ordination needed"
 - "we would not call that faithfulness a death wish -- we would call it a promise held at its real cost, though we do not claim our one ballad can settle the question for someone who doubts it"
 tensions:
-- "the outside-account question is a genuine gap, not a thin answer we are stretching -- no record of this world lets an outsider's own eyes describe our worship"
+- "the outside-account question is not a thin answer we are stretching -- no record of this world yet lets an outsider's own eyes describe our worship"
 - "the martyrdom itself is well documented (two names, one date, a near-contemporary author); the martyrs' own reported cheerfulness and exact words are the ballad's own commemorative voice, not an independent witness standing beside it, and we do not blur the two"
 relations: []
 use_note:
-  means: "This witness will not give an outsider's account of our worship, and holds that John and Henry were burned at Brussels, celebrated in our founder's ballad."
+  means: "This witness gives no outsider's account of our worship, and holds that John and Henry were burned at Brussels, celebrated in our founder's ballad."
   not_for:
     - "the martyrs' reported words and cheerfulness as verified reportage rather than the ballad's commemorative voice"
     - "a claim that we held a broad cult or theology of martyrdom"

@@ -61,9 +61,7 @@ positions:
 - wrongdoing inside the community had a real path of graded penance and eventual return, not simple
   exclusion
 tensions:
-- we do not have a rich, specific record of what happened at the shared meal itself, distinct from
-  baptism and the ascetic day generally; that specific texture is thinner in our own record than the
-  rest of this answer
+- what happened at the shared meal itself, distinct from baptism and the ascetic day generally, is thinner in this answer than the rest of it
 relations:
 - type: associated-with
   target: cappadocian.quote.basil-on-common-life

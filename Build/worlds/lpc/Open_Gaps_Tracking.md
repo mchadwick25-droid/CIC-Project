@@ -2837,3 +2837,9 @@ Status: CLOSED. Owner: this world's build thread.
 Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), the one Library-gap statement that named a work (`lpc.quote.many-have-learned-to-offer-the-other-cheek`, the Latin of De sermone Domini in monte) left the voiced fields. The rest are generic silences, listed in `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+## OG-171. The absence statements after the independent review, 2026-12-16.
+
+`lpc.source.morin-sermones-post-maurinos-reperti` said "in copyright, never vendored" while the file's own line says published 1930, public domain; it is now vendored. `lpc.source.hartel-cyprian-opera-omnia-csel3-standing-reference` no longer says "vendored" for a row with no file. The silent-century limit and the two sesterces guards no longer claim that no source of ours supports a conversion (Audollent gives 25.000 francs). Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.

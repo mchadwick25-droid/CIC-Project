@@ -71,8 +71,7 @@ text: >-
   Before he left, he sent on what he had. On Easter Sunday, three days before he left Wittenberg for Worms,
   Luther sent his young prince three quires of the exposition. A quire is a gathering of printed pages.
   The letter of dedication went with them.
-absent_detail: We hold no colophon or other direct date on the Magnificat exposition itself - the composition history given here is worked out from Luther's dated letters, not a date stated by the work. We cannot say when, or whether, Luther finished the exposition after
-  Worms; only that three quires had been sent before he left.
+absent_detail: The dedication letter is dated 10 March 1521. The rest of the composition history is worked out from Luther's letters. Three printed quires went to the young prince before Luther left for Worms. By 10 June he had finished the remainder, at the Wartburg, and sent it to Spalatin.
 modern_contrast: A modern reader might expect a work written "under danger" to be about danger, or written
   in a register of crisis. What Luther actually produced, in these same weeks, was patient devotional
   teaching for a teenager - proof, in this library's own account, that the movement's habit of forming

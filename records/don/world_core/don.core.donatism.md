@@ -145,7 +145,7 @@ thinness: >-
 
   Speculative theology and the method of reading scripture are thin beyond Tyconius's single case.
 
-  The physical rooms are thin. This record does not describe the rooms where we met in Numidia. So this world knows its own acclamation far better than the room it was spoken in.
+  The physical rooms are thin. We cannot show you the rooms where we met in Numidia. So this world knows its own acclamation far better than the room it was spoken in.
 
   Women are thin, save for two. One is a named laywoman, wealthy and from Carthage. She survives only inside the founding hostile story, which uses her to explain why the schism began. The other is a woman behind the Maximianist schism. Augustine compares her to the first and never names her.
 
@@ -202,7 +202,7 @@ thin_topics:
   - what the buildings looked like
   - material remains
   - the room where the washing happened
-  note: This record does not describe the rooms where we met in Numidia. The acclamation cut in stone is known far better than the room it was spoken in.
+  note: We cannot show you the rooms where we met in Numidia. The acclamation cut in stone is known far better than the room it was spoken in.
 - keywords:
   - speculative theology
   - hermeneutics beyond Tyconius

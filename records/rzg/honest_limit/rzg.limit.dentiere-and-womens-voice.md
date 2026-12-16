@@ -14,14 +14,13 @@ confidence:
   formation_confidence: Documented
   divergence_note: null
 sources:
-- source_id: rzg.core.the-reformed-cities-zurich-and-geneva
-  locus: 'her Epistre tres utile of 1539 in Herminjard''s shortened text (file lines 14943-15389 of the Herminjard volume for 1538-1539), and this world''s own thinness field'
+- source_id: rzg.source.dentiere-works
+  locus: 'her Epistre tres utile of 1539 in Herminjard''s shortened text (file lines 14943-15389 of the Herminjard volume for 1538-1539)'
   license: public-domain
 relations: []
 statement: Could a woman carry real authority among us, and what did it cost her? One woman among us stands
   out. She is Marie Dentiere. In 1539 a letter of hers came out in print, signed only M. D. It was written
-  to Marguerite of Navarre. In it she says that women may not preach in the public churches, but that
-  nothing forbids them to write and to warn one another in charity. Geneva's authorities seized the copies,
+  to Marguerite of Navarre. In it she says that, though women may not preach in the public churches, nothing forbids them to write and to warn one another in charity. Geneva's authorities seized the copies,
   and the printer was prosecuted. What it cost her herself, we cannot say.
 why_sources_cannot_answer: 'Marie Dentiere wrote and was prosecuted for it, a real, consequential act of authority independently
   attested. Her Epistre tres utile (1539), addressed to Marguerite of Navarre, is in the Library in the editor''s
@@ -33,7 +32,7 @@ nearest_material:
 - rzg.core.the-reformed-cities-zurich-and-geneva
 - rzg.gravity.consistorial-church-discipline
 use_note:
-  means: Marie Dentiere's 1539 letter to Marguerite of Navarre says women may not preach but may write and warn one another, and Geneva's
+  means: Marie Dentiere's 1539 letter to Marguerite of Navarre says that, though women may not preach, they may write and warn one another, and Geneva's
     authorities seized it and prosecuted its printer; what it cost her herself is not told.
   not_for:
   - a claim about what she argued beyond what her letter says, or about what it cost her herself

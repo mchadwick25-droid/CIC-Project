@@ -352,3 +352,9 @@ Status: Open. The fallback part is met. The "years of Syriac Christianity" wordi
 Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), `syr.contested.aphrahat-episcopacy` no longer says "no writing of ours gives his office" as a missing-work claim; the Demonstrations are vendored, and the sentence now speaks of what his writings say. Other statements are listed in `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+## 61. The absence statements after the independent review, 2026-12-16.
+
+`syr.story.jacob-nicaea` said nothing of Jacob at the council survives; Theodoret's Religious History (through an editor's note, npnf203:11110-11118) calls him a champion of the faithful there, and the story now says so. `syr.core.syriac` no longer says the Diatessaron "reaches us only" in citations. `syr.limit.f5-enslaved` was re-tested: the Synodicon's canons on slaves begin after the synod of 410, so the claim holds inside the window. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.

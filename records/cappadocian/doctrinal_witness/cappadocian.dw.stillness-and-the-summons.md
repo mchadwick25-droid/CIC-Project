@@ -52,8 +52,7 @@ positions:
 - discipline (apatheia) meant ordering the passions toward love, never suppressing or erasing feeling
   itself
 tensions:
-- we do not have a source that addresses your specific complaint (a busy, unquietable mind) in its own
-  terms; we offer the nearest ground we actually have, which is about competing calls on a person's
+- this answer does not address your specific complaint (a busy, unquietable mind) in its own terms; it offers the nearest ground, which is about competing calls on a person's
   time and attention, not mental noise itself
 relations:
 - type: associated-with
@@ -62,7 +61,7 @@ use_note:
   means: "Our teachers longed for stillness, rarely kept it, and taught passions ordered toward love rather than erased."
   not_for:
     - "Basil's riverside letter as a defense of fleeing church office, which is Gregory of Nazianzus's Oration 2"
-    - "a method for quieting a busy mind, which the record says it lacks"
+    - "a method for quieting a busy mind, which this answer does not give"
     - "apatheia as feeling nothing"
     - "stillness as an ideal held by plateau congregations beyond the literate core"
   years: {from: 358, to: 381}

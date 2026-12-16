@@ -34,7 +34,7 @@ retrieval:
   - "participant asks what the founder wrote against the peasants in 1525 -- retrieve the 1525 quote records instead, which we do hold"
 statement: >-
   Our founder wrote a treatise against the Jews in 1543. It is part of our history, and we do not hide it.
-  We name that treatise and stop there. What it argued is not for us to say here, and we do not quote it.
+  We name that treatise. We do not quote it, and we do not describe its argument.
 why_sources_cannot_answer: >-
   This world's own library names On the Jews and Their Lies (1543) in its source record
   (witt.source.luther-von-den-juden-und-ihren-l) as unvendored: the title, the date and the fact of

@@ -1111,6 +1111,12 @@ Status: CLOSED. Owner: this world's build thread.
 
 ### OG-70. The absence statements of this world, 2026-12-16.
 
-Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), three source records were marked `unvendored` although the corpus map names a vendored file: Gregory of Nyssa's homilies on the Song of Songs, Ecclesiastes and the Beatitudes (Migne PG 44) and the Nicene subscription lists (Gelzer, Hilgenfeld, Cuntz). Both are now `kind: vendored` with a shelf row. `cappadocian.force.family-archive-transmission` no longer voices the Philocalia's compiler as a missing work. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), two source records were marked `unvendored` although the corpus map names a vendored file: Gregory of Nyssa's homilies on the Song of Songs, Ecclesiastes and the Beatitudes (Migne PG 44) and the Nicene subscription lists (Gelzer, Hilgenfeld, Cuntz). Both are now `kind: vendored` with a shelf row. `cappadocian.force.family-archive-transmission` no longer voices the Philocalia's compiler as a missing work. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-71. The absence statements after the independent review, 2026-12-16.
+
+The widened gate B found two more source records marked `unvendored` although the corpus map names a vendored file: `cappadocian.source.basil-martyr-homilies-forty-gordius-julitta-mamas` (Migne PG 31, the homilies on the Forty Martyrs, Julitta and Mamas; none on Gordius was found) and `cappadocian.source.imperial-communion-law-of-381` (Mommsen-Meyer, Codex Theodosianus 16.1.3). Both are now `kind: vendored`. OG-70 said "three" and named two; it now says two. Gate A found three voiced statements (`cappadocian.contested.homoian-nicene-reversal`, `cappadocian.story.forty-sebaste`, `cappadocian.story.valens-caesarea`) and they are reworded. `cappadocian.demo.where-was-god` said no teacher's word closes the question; Basil's homily that God is not the author of evil is in the Library, and the line now says so. The `m9:voicing-pair/cappadocian` waiver is 18 and `m9:emic-vendored-only/cappadocian` is 31 (together 57 to 49): four records now cite context-role rows with no voice_of that became vendored. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.

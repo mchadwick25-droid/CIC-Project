@@ -42,7 +42,7 @@ description: >-
   holiness. The bishops wrote their censures. Others built instead: houses of the common life, with
   a rule, obedience, and a door for guests. This force gave the ordered brotherhood its form. It
   made the household a border zone. It staffed the poorhouses with ascetic nurses. It may also have
-  begun the pattern of monks becoming bishops, though no writing of ours says so.
+  begun the pattern of monks becoming bishops, though we do not claim it.
 manifestations:
 - radical expressions - households dissolved, slaves encouraged to leave masters, fasts kept against feasts, separatist assemblies
 - the Gangra censures (c. 340s, date Contested)

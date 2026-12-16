@@ -1054,3 +1054,9 @@ Still open: the flag is the reader's judgement, checked by code only for a real 
 In pahc the fallback is fixed, and the premise correction is not.
 
 Status: Open. The fallback part is met; the premise correction is not. The catalogue's analytic gap is reported to the PM session, not fixed here. Owner: the rigor-comparison session.
+
+### OG-63. The absence statements after the independent review, 2026-12-16.
+
+The Epistle of Barnabas 18-20 carries the Two Ways and a line on confessing sins before prayer, so "we have no record that it reached beyond that community" and "no record of how far" were false (`pahc.witness.hard-texts`, `pahc.witness.prayer-and-struggle`); both are corrected and Barnabas is cited. Barnabas does not mention an assembly, and the statement says so. `pahc.story.two-ways-catechumen` was caught by gate A and reworded. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.

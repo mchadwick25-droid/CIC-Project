@@ -278,7 +278,10 @@ def test_the_replay_over_all_66_drafts():
     # written down as law" and syr Q6's uncited "women's own voices".
     # The horizon check withholds 3 more: hal Q4's "your modern sense", ijc
     # Q5's "when our window closed" and pahc Q6's "people who came after us".
-    assert counts["cuts"] == 53
+    # The cold-and-careless record now says "We cannot tell you whether he was
+    # right" and not "We do not have the records that would tell us", so witt
+    # Q6's recorded sentence, which says the old wording, is one more cut.
+    assert counts["cuts"] == 54
     assert counts["overcuts_still_cut"] == 6
     assert counts["placed_quotes"] == 12 and counts["placed_without_speaker_named"] == 0
     assert counts["stray_punctuation_sentences"] == 1

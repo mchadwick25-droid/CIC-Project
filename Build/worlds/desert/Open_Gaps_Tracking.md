@@ -1130,3 +1130,9 @@ Status: CLOSED. Owner: this world's build thread.
 Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), `desert.term.antirrhesis` no longer says in the voice that we have no text of Evagrius's Antirrhetikos. The Library holds only his Praktikos for this world. Other statements are generic silences, listed in `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-57. The absence statements after the independent review, 2026-12-16.
+
+Nine class J statements were re-tested. Corrected: the Anthony saying on why God allows suffering (Paradise, saying 218), the biblical wilderness pattern (the monks' own debate on the first monks, Paradise v1:485), and the unrepaired-wrong, scripture-detail, original-sin and Eucharist limits, which now say what we tell and not what we hold. `desert.term.antirrhesis` no longer calls its guard circular. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.

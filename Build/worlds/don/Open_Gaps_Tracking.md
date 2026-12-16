@@ -2226,3 +2226,9 @@ Status: CLOSED. Owner: this world's build thread.
 Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), every first-person absence statement in this world's records was classed (`Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`). The Contra Gaudentium disclosure in `don.limit.fate-of-those-who-end-their-own-lives` is restored to its wording before the horizon sweep (`use_note.means` and `not_for`); the safety routing of that record is unchanged. In `don.limit.the-room-we-cannot-show-you` and `don.core.donatism`, the claim that the four inscriptions are the whole of what survives, and the claim that nothing we hold describes the rooms, are reworded: the source row for Numidian basilica archaeology names no site report and no search was made. The record is still tagged Widely Accepted; whether to mark it Inferential-Thin is open.
 
 Status: OPEN for the tag. Owner: this world's build thread.
+
+### OG-66. The absence statements after the independent review, 2026-12-16.
+
+Re-test of the class J rows: Tyconius's two resurrections are in the Library (the Apocalypse row is reworded); Augustine's Letters CXI and LXXXVIII put the Circumcellions around Hippo (corrected). "This record does not describe the rooms" is project language in a voiced field; it is now "We cannot show you the rooms where we met in Numidia" in `don.core.donatism` and `don.limit.the-room-we-cannot-show-you`. The horizon gate missed it because its project-language patterns were case-sensitive; fixed, with a test. The tag of `don.limit.the-room-we-cannot-show-you` stays Mark's call. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: OPEN for the tag. Owner: this world's build thread.
