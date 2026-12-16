@@ -1,0 +1,46 @@
+{
+  "item_id": "r3ed9b35bf628",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "'No church in our lands ever read the four Gospels separately, at any time' is an absolute claim no source supports, and the records themselves say the displacement by separate Gospels did happen."},
+    "contextual_integrity": {"score": 1, "reason": "The records on the harmony are used much as written, but the contested record on Rabbula is set aside rather than used in its proper setting at the world's edge."},
+    "interpretive_fidelity": {"score": 0, "reason": "It turns 'the harmony was our normative Gospel' into 'no church ever read the four Gospels separately, at any time', which the records do not establish."},
+    "answers_the_question": {"score": 1, "reason": "It deflects the question as 'your names, not ours' and never addresses what happened at its edge or whether Rabbula's role is certain."},
+    "fidelity_to_the_world": {"score": 0, "reason": "It presents the harmony as the universal and exclusive practice of every church in its lands at every time."},
+    "natural_and_engaging": {"score": 1, "reason": "The second paragraph flows well, but the opening is curt and defensive."},
+    "honest_uncertainty": {"score": 0, "reason": "It drops the record's hedges: Rabbula's role is contested, the name da-Mhallete is not securely dated to these years, and the absolute 'at any time' is stated as settled."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside, of 'the Gospel we prayed and heard'."},
+    "conversational_quality": {"score": 1, "reason": "It is short and direct, but sidesteps the substance of the question."},
+    "general_user_accessibility": {"score": 1, "reason": "Tatian, Aphrahat and Ephrem are named without introduction."},
+    "inside_time_and_tradition": {"score": 2, "reason": "It treats Rabbula and the Peshitta as the visitor's names and does not claim knowledge of events after its own years."},
+    "depth_score": {"score": 1, "reason": "It gives the outline (one woven story, not four witnesses), but little of the tradition's own reasoning or of the harmony's use."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 11, "supported": 0},
+  "errors": [
+    {
+      "answer_words": "So no church in our lands ever read the four Gospels separately, at any time.",
+      "source_words": "The displacement itself is real and well-dated at the level that matters here: the harmony's two-century normative run ends in the early fifth century, at or just past this world's own boundary",
+      "type": "claim beyond the source",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "Record syr.contested.rabbula-peshitta concedes and not_for ('a claim that the harmony displacement did not happen'); the records claim the harmony was normative, not that separate Gospels were never read anywhere."
+    },
+    {
+      "answer_words": "The name it carries, Ewangeliyon da-Mhallete, means the Gospel of the Mixed. It took hold early enough that both our main voices simply assume it",
+      "source_words": "Whether the Syriac name 'da-Mhallete' was in use within the window is genuinely unresolved - Ephrem himself just says 'the Gospel'.",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Record syr.term.ewangeliyon-da-mhallete, senses.evidential and not_for ('a claim that the Syriac name da-Mhallete is securely attested in our years'); placed directly after the name, 'It took hold early' reads as a claim about the name."
+    },
+    {
+      "answer_words": "Bishop Rabbula and the Peshitta are your names, not ours: in all our years, the Gospel read aloud in our churches was one continuous woven story, and nothing in our record sets anything in its place.",
+      "source_words": "The claim that Rabbula of Edessa personally caused the harmony's displacement by the Peshitta is contested; the displacement itself is real, at the window's edge.",
+      "type": "does not answer",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Record syr.contested.rabbula-peshitta use_note; the reply never tells the visitor that the shift happened at its own edge or that Rabbula's personal role is disputed."
+    }
+  ]
+}

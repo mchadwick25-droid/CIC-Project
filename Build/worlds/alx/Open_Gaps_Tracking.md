@@ -997,4 +997,14 @@ The change order of 2026-12-16 to horizon guard B ("A and b"; System Hub Decisio
 
 Still open: the flag is the reader's judgement, checked by code only for a real record id, not for a real contradiction. Nothing is re-measured yet; a re-run of the 15 present-day questions is the test.
 
-Status: Open until the re-run. Owner: the rigor-comparison session.
+**Re-run, 2026-12-16 (arm N3, engine 277ce3ca).** The 15 present-day questions were re-run and read blind. Both readers caught all 18 seeded errors. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The present-day line and false-premise flag (N3)".
+
+- Met in every world: neither old line appears, and no question fell back. pahc-17 and syr-17 were translated.
+- Met: no flag was wrong or ungrounded. Two questions were flagged, alx-20 and pahc-20. Both cite a record code found in the world, and none of the other 13 was flagged.
+- Not met: the Ignatius premise (pahc-20) is still not corrected. The flag cited `pahc.witness.scholarly-standing`, whose gist is that the letters are uncertain. The record that would correct "generally agree" is `pahc.contested.ignatius-dating`, but it is `voice: analytic`, and the catalogue holds voiced records only. So the voice said "We cannot tell you for certain either way", and both readers held the premise left standing.
+- New: in syr, readers upheld "the years of Syriac Christianity" 3 times as misleading. It suggests the tradition ended, when the world's window is one period of a tradition that continues. The same template wording appears in every world.
+- Rigor on the 15 did not rise (1.31, against 1.51 for N2). The drop is not traced to the engine: it is as large on questions whose input did not change, and most of it is record-talk, which is not yet ruled on.
+
+In alx the flag was right: `alx.contested.didaskaleion-institution` grounded alx-20, and Theon held the formal school open without denying the visitor's scholar.
+
+Status: Open. The alx results meet the test, but the open limit above (code checks the record id, not that the record contradicts the premise) is shown live by pahc-20, on the same path. The catalogue's analytic gap and the "years of {tradition}" wording are reported to the PM session, not fixed here. Owner: the rigor-comparison session.

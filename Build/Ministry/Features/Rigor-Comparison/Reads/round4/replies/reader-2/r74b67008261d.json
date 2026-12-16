@@ -1,0 +1,38 @@
+{
+ "item_id": "r74b67008261d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most named facts match the records and the Nicene Creed passage, but 'the council we knew was Nicaea' overstates the case for a world whose horizon reaches about 400 and so includes the council of 381."},
+  "contextual_integrity": {"score": 2, "reason": "The Arsinoe conference and the Nicene settlement are each used as they work in their own setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "Its interpretive lines ('relief and burden at once') are framed as the community's own experience and do not claim more than the record gives."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence makes clear that Chalcedon lies beyond the world's years, and the rest offers what the voice can say instead."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It shows the change from teachers to bishop to council and keeps the tension between persuasion and imperial force."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, using images such as the drawn line and the brothers inside."},
+  "honest_uncertainty": {"score": 2, "reason": "It states its limit plainly, without hedging and without pretending to know Chalcedon."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's own history of deciding belief."},
+  "conversational_quality": {"score": 2, "reason": "It is short and sized to a question the voice can only partly answer."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Arsinoite dispute' is named without saying what it was about."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our own record runs to about the year 400' is the project's horizon framing, dating the world from outside."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of how belief was decided and the homoousios, but little of the tradition's own reasoning for why the Son's full divinity mattered."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Our own record runs to about the year 400",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria, horizon 'c. 150-400 CE'; the voice repeats the project's own date boundary, a view from outside the world."
+  },
+  {
+   "answer_words": "the council we knew was Nicaea",
+   "source_words": "The Arian Controversy, c. 318-381",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.force.arian-controversy places the controversy up to 381, and the world's horizon (alx.core.alexandria) runs to about 400, so later councils inside the world's years are left out by this flat statement."
+  }
+ ]
+}

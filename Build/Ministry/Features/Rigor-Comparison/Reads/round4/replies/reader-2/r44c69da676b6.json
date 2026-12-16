@@ -1,0 +1,54 @@
+{
+ "item_id": "r44c69da676b6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen quotation is faithful in sense to Contra Celsum II.56 but is a reworded rendering presented in quotation marks, and the claim that \"every Christian in Egypt\" gave Origen's answer has no source."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's argument is used as it works in Contra Celsum, as an answer to a hostile critic, and the Arsinoite account is rightly framed as Dionysius's own report."},
+  "interpretive_fidelity": {"score": 1, "reason": "It marks the Origen argument as inference rather than eyewitness proof, but it over-reaches in claiming unanimity (\"none of us argued otherwise\", \"no one among us objected\")."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly (testimony stands, proof of the strict kind was never claimed), and the rest weighs what would and would not survive."},
+  "fidelity_to_the_world": {"score": 0, "reason": "It makes one author speak for the whole world (\"Origen's answer to Celsus was the answer every Christian in Egypt gave\") and presents practice as universal (\"no one among us objected\"), against the world's own caution about the literate few."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with the world's own images (blood-sealed witness, the martyrs' contempt for death as Christ's signature)."},
+  "honest_uncertainty": {"score": 1, "reason": "It names real gaps plainly (no eyewitness account, the gap after the apostles, voices known only through Dionysius), but it overstates consensus inside the world."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within (\"our ground\", \"our word for martyr\", \"our rule of faith\"), weighing the world's own testimony on its own terms."},
+  "conversational_quality": {"score": 1, "reason": "Well aimed, but a little long, with six paragraphs and an extended quotation."},
+  "general_user_accessibility": {"score": 2, "reason": "Martys, Celsus and the rule of faith are each explained when introduced, and the sentences are plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It avoids naming modern scholarship and speaks of \"a hard tester\" rather than claiming later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own arguments (Origen's argument from the disciples' courage, Athanasius's present-power argument, the rule of faith as a check) and its own distinctions between testimony and proof."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Origen's answer to Celsus was the answer every Christian in Egypt gave; none of us argued otherwise.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only.",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No source supports this unanimity. The alx.core.alexandria cautions say the record holds only for the literate stratum, and Origen's own Contra Celsum I.9 (anf04 lines 36325-36595) distinguishes the few who study from the multitude who believe without examining reasons."
+  },
+  {
+   "answer_words": "Baptism, the bread and cup, and the scriptures read aloud were the tradition's general practice, and no one among us objected to them.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack shows the absence of any objection, and the sources are too narrow to bear a universal claim (alx.core.alexandria cautions)."
+  },
+  {
+   "answer_words": "“But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger. They would not have taught it with such courage if they had invented the resurrection of Jesus from the dead. And at the same time, they did not only prepare others to despise death. They were themselves the first to show their disregard for its terrors.”",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life,—a doctrine which they would not have taught with such courage had they invented the resurrection of Jesus from the dead; and who also, at the same time, not only prepared others to despise death, but were themselves the first to manifest their disregard for its terrors.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf04 lines 41593-41600 (Contra Celsum II.56). The reply gives a reworded modern rendering in quotation marks as Origen's words (\"what his disciples undertook\" for \"the undertaking of His disciples\"); the sense is kept."
+  },
+  {
+   "answer_words": "Our practice ran unbroken as far back as our own memory reached, we agreed with the churches we were in communion with, and our rule of faith matched the apostolic writings we read.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack speaks to these claims; they are plausible as the world's own self-understanding, but unsupported here."
+  }
+ ]
+}

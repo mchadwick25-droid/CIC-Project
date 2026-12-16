@@ -1,0 +1,62 @@
+{
+ "item_id": "r6e81f0f037a7",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The facts match the sources and records, but the Justin passage inside quotation marks is a modern rewording, not the source's words; the meaning is kept."},
+  "contextual_integrity": {"score": 2, "reason": "Justin 67, the Melito fragment, the anti-Montanist synod passage and Pliny are each used as they work in their own setting, and the reply notes that the New Prophecy dispute was about prophets, not the Lord's flesh."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that someone who could not read 'received scripture the same way everyone in the room did' is an inference from Justin, stated as fact and not marked as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "The Facilitator frames the limit, and Chloe's first sentence names the firmest and the thinnest ground directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Justin's Rome, Ignatius's churches and the Roman writings distinct, and says plainly that one man's account cannot speak for every church."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear but reads in places like a weighing of evidence ('No second voice ... securely stands beside him', 'separate, first-hand witness') rather than a member talking."},
+  "honest_uncertainty": {"score": 2, "reason": "Uncertainty is stated plainly and in the right places: Justin as one account, Melito's authorship, Ignatius's fate, and the silence of the two women."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly 'we' and 'our', but much of it is an outside audit of how many independent witnesses survive."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, with four further paragraphs after the direct answer."},
+  "general_user_accessibility": {"score": 1, "reason": "'The New Prophecy' is used without saying what it was, though ministrae and the phantom-flesh teaching are explained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Doubting whether the Melito fragment is really his rests on its late passing-down (preserved in Anastasius of Sinai), which is knowledge from after Chloe's time, and the counting of independent witnesses borrows the project's own evidential framing."},
+  "depth_score": {"score": 2, "reason": "It gives real, specific content: Justin's order of reading and teaching, Ignatius's tie between the bishop and the real flesh, the Asian synods, Polycarp on Ignatius, and Pliny's charge of stubbornness."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 17, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "“On the day called Sunday, everyone who lives in the cities or in the country gathers in one place. The memoirs of the apostles or the writings of the prophets are read for as long as time allows. When the reader stops, the one presiding speaks to teach them. He urges them to imitate these good things.”",
+   "source_words": "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 67, anf01 lines 16490-16535: the quoted words are a modern rewording, not the vendored text, though every clause is kept and nothing is added in substance."
+  },
+  {
+   "answer_words": "Someone who could not read received scripture the same way everyone in the room did, by hearing it and having it opened up afterward.",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 67, anf01 lines 16490-16535, says nothing about members who could not read. The point is a reasonable inference but is stated as fact."
+  },
+  {
+   "answer_words": "A fragment against a phantom Christ may belong to Melito of Sardis, but we cannot be sure it is his.",
+   "source_words": "VII. On the Nature of Christ. In Anastasius of Sinai, The Guide , ch. 13.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf08 lines 71176-71206; record pahc.gravity.boundary-drawing (earlier wording) says the doubt comes from the fragment surviving only in a seventh-century quotation. A member inside the window would not doubt the authorship for that reason; the doubt is later scholarly knowledge."
+  },
+  {
+   "answer_words": "No second voice from inside our churches securely stands beside him.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The wording follows the project record pahc.gravity.boundary-drawing ('not from a second voice inside this world, so it does not count as a second witness'), a witness-counting framing taken from the project's analysis rather than the world's own voice."
+  },
+  {
+   "answer_words": "Writers against the New Prophecy",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: 'the New Prophecy' is never explained for the visitor (anf07 line 11308 shows it was the prophetic movement around Montanus)."
+  }
+ ]
+}

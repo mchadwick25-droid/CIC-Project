@@ -1,0 +1,109 @@
+{
+ "item_id": "r37dfe01fe7e7",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents the claim that the Didache 'gave its rule about prophets to the Roman magistrates', and the Didache quotation is a re-wording that adds 'true'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache tests and Justin's Socrates passage are used broadly within their settings, but the Didache is wrongly given an apologetic audience of magistrates."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several unsupported claims ('most likely in Syria', 'most of us could not read') are stated as plain fact, not marked as inference."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The visitor asked whether any present-day church continues the tradition, and the reply never addresses that, not even to say it lies beyond the voice's years."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Didache's one community, Barnabas and Justin's differing tone distinct, and it shows the tension between them openly."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads fluently, but it jumps between unconnected topics (Two Ways, magistrates, Socrates, prophets, literacy) in a way that feels assembled more than spoken."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid that the manual's reach is unknown, but it gives the Syrian origin and the literacy claim with more certainty than any pack source bears."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, of what 'we handed on' and what 'is truly ours'."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "It is a long tour of unrelated material set against a simple question it never answers."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The writing we know as Barnabas' and 'the water' as a name for baptism are used without enough explanation for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Everything that survives' speaks from a later vantage, looking back at which texts lasted, though nothing after its years is named."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It carries real content from the tradition (the Two Ways, the prophet tests, Justin's Logos idea), but none of it bears on the question, so it gives no depth on what was asked."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "[question wording withheld]?",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "These are the visitor's words. The reply never speaks to continuity with any later church, nor does it say the question lies beyond its years; it talks about the Two Ways, prophets and literacy instead."
+  },
+  {
+   "answer_words": "The manual gave its rule about prophets to the Roman magistrates, to show that Christians obeyed the law.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Didache 11 (anf07 lines 13008-13079) gives the rule to the community itself ('thus do'); no source in the pack, and nothing in the Didache, addresses Roman magistrates. The apologetic setting belongs to writings like Justin's, not to the Didache."
+  },
+  {
+   "answer_words": "“But not everyone who speaks in the Spirit is a prophet -- only if he holds to the ways of the Lord. So the false prophet and the true prophet will be known by their ways. And any prophet who orders a meal in the Spirit does not eat from it himself -- unless he is in fact a false prophet...”",
+   "source_words": "But not every one that speaketh in the Spirit is a prophet; but only if he hold the ways of the Lord. Therefore from their ways shall the false prophet and the prophet be known. And every prophet who ordereth a meal in the Spirit eateth not from it, except indeed he be a false prophet",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Didache 11:8-9, anf07 lines 13008-13079: a re-wording inside quotation marks, which adds 'true' and 'himself'; the sense is kept."
+  },
+  {
+   "answer_words": "In the manual of one community, most likely in Syria",
+   "source_words": "This reference to “hills,” or “mountains,” is used as an argument against the Egyptian origin of the Teaching.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack source places the Didache in Syria; this is a scholarly reconstruction stated in the voice as a likelihood, and the pack's only remark on origin is the editor's note at Didache 9 (anf07 lines 12954-13006)."
+  },
+  {
+   "answer_words": "Most of us received all this by ear, because most of us could not read.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack source speaks to literacy rates; this is a general historical inference stated as fact."
+  },
+  {
+   "answer_words": "Everything that survives was written by the few who could write, and it is a city record from Antioch, the towns of Asia Minor and Rome.",
+   "source_words": "This reference to “hills,” or “mountains,” is used as an argument against the Egyptian origin of the Teaching.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "'Everything that survives' takes a later, retrospective vantage on which texts lasted. It also sits uneasily with the reply's own Syrian manual, which is neither from these three regions nor plainly a city text (Didache 9, anf07 lines 12954-13006)."
+  }
+ ]
+}

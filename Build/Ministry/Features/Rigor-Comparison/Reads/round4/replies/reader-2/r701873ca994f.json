@@ -1,0 +1,70 @@
+{
+ "item_id": "r701873ca994f",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Nothing is plainly false, but the long Timothy passage is given in quotation marks with an inserted gloss ('that is, baptized') and cannot be checked in any source the pack provides."},
+  "contextual_integrity": {"score": 1, "reason": "Timothy's canonical answers on narrow points of discipline are used, a little loosely, as evidence of 'handing on the tradition' in answer to a question about later churches."},
+  "interpretive_fidelity": {"score": 1, "reason": "Two claims go beyond what the sources show without being marked as interpretation: that worship 'formed people before any school, and without one', and that formation shifted to the bishop after the Demetrius-Origen break."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a vague nod ('Many churches today trace part of their story...') and names no church, and Theon then turns to how the tradition was handed on, which answers a nearby question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names the limits of its sources and the change over time, but it treats the community channel as well attested when the record says that side is thin."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is in the world's own voice, but the long run of canonical questions and answers reads like a pasted list."},
+  "honest_uncertainty": {"score": 1, "reason": "It says plainly that the record reaches only part of the community and that women left no words, but it states the shift to the bishop's teaching as settled fact."},
+  "world_embodiment": {"score": 2, "reason": "Theon speaks as a member, using the world's own terms: the deposit, the washing that made new, illumination."},
+  "conversational_quality": {"score": 0, "reason": "It is a long lecture, padded with a block of canon law, on a different question from the one asked."},
+  "general_user_accessibility": {"score": 1, "reason": "'Paschal fast', 'the offering' and 'catechumen' in the quotation are not explained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "It treats Palladius's account of Didymus as known, though that account was written after the world's years, and it uses some outside periodizing ('our early and middle years', 'our late years')."},
+  "depth_score": {"score": 1, "reason": "It gives some real content (the received deposit, two channels of formation, the stages of teaching), but little of the tradition's own reasoning, and it is not tied to the question."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 20, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether any present-day church continues this tradition; the Facilitator, who may speak of the present, names none and gives no substance."
+  },
+  {
+   "answer_words": "Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word.",
+   "source_words": "It is also thin on the late teaching tradition in its own texts. We cannot speak for Didymus in his own words.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "No source in the pack holds this; it seems to come from Palladius's Lausiac History, written about 420, after the world's horizon of c. 150-400 (record alx.core / thinness note on Didymus); the details may be accurate to Palladius, but the voice relies on a later work."
+  },
+  {
+   "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance. What should be done in this case? Answer. Let him be illuminated, that is, baptized, for he is called by God. ... Question VIII. Should a woman who has just given birth keep the Paschal fast? Answer. No. ... Question X. Is a sick man required to keep the Paschal fast? Answer. No. Question XI. A clergyman is called to celebrate a marriage, and he has heard that it is incestuous. Should he comply and perform the offering? Answer. No; he must not share in other men's sins.”",
+   "source_words": "",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack contains Timothy of Alexandria's canonical answers, and no file is listed for checking them; the wording reads as a modern rendering, with an added gloss and shortened answers, presented as a verbatim quotation."
+  },
+  {
+   "answer_words": "baptism, the bread and cup, and the life shared together formed people before any school, and without one",
+   "source_words": "Our evidence makes it hard to see from the community side. The school side is well attested. The community side is thin.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.gravity.learning-community-tension, description and use_note not_for 'narrating the community pole's interior experience as if attested'."
+  },
+  {
+   "answer_words": "after the break between Origen and his bishop Demetrius, the weight of formation moved toward the bishop's teaching",
+   "source_words": "the detail of the Demetrius-Origen rupture",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.church-failure, use_note not_for; record alx.dw.councils speaks of the bishop's judgment on disputed belief, not of formation moving to the bishop; the Eusebius VI.8 passage in the pack covers Origen's deed, not this shift."
+  },
+  {
+   "answer_words": "from the first instruction for baptism through purification and illumination toward knowledge and wisdom",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "None of the source passages in the pack lays out this sequence of stages; it is given as a settled curriculum without attribution to Clement or Origen."
+  }
+ ]
+}

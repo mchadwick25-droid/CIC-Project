@@ -1,0 +1,79 @@
+{
+ "item_id": "r6e81f0f037a7",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Named facts match the sources and records, but the Justin passage inside quotation marks is a rewording of the vendored First Apology 67, not its words."},
+  "contextual_integrity": {"score": 2, "reason": "Justin 67, the Melito fragment, the anti-Montanist synod passage and Pliny are each used in their own setting, and the reply notes the New Prophecy dispute was about prophets, not the Lord's flesh."},
+  "interpretive_fidelity": {"score": 1, "reason": "Mostly careful, though the point about those who could not read is an inference from Justin given without a marker."},
+  "answers_the_question": {"score": 2, "reason": "The Facilitator frames the limit and Chloe's first sentence names the firmest and thinnest ground directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Justin's Rome, Ignatius's churches and the Roman writings are kept distinct, and one man's account is not made to speak for every church."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear, with a forceful close on the tortured women, but stretches read as a tally of witnesses rather than a member talking."},
+  "honest_uncertainty": {"score": 2, "reason": "Justin as one account, the Ignatius-only refusal, the Polycarp tension and the women's silence are stated plainly without hedging documented points away."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but much of it is an outside audit of how many independent witnesses survive."},
+  "conversational_quality": {"score": 1, "reason": "A little long, running through five separate evidence cases after the direct answer."},
+  "general_user_accessibility": {"score": 1, "reason": "'The New Prophecy' is used without saying what it was, though ministrae and the phantom-flesh teaching are explained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The voice names no later event, but its doubt about Melito's authorship and its talk of what of the women's words 'survives' lean on later transmission knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives specific evidence (Justin's order of reading and teaching, the Asian synods, Pliny's charge of stubbornness) but little of the tradition's own reasoning, such as why the real flesh mattered to Ignatius."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 17, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "A fragment against a phantom Christ may belong to Melito of Sardis, but we cannot be sure it is his.",
+   "source_words": "VII. On the Nature of Christ. In Anastasius of Sinai, The Guide , ch. 13.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf08 lines 71176-71206; record pahc.gravity.boundary-drawing (earlier wording): the doubt rests on the text surviving only as a seventh-century quotation, knowledge no member within 107-180 could hold."
+  },
+  {
+   "answer_words": "Not one word of those two women survives in their own voice, only what he chose to record of what they were made to say under torture.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record pahc.gravity.state-pressure and term pahc.term.ministrae: speaking of what 'survives', and drawing on a governor's private report to the emperor, takes a later archival vantage."
+  },
+  {
+   "answer_words": "Someone who could not read received scripture the same way everyone in the room did, by hearing it and having it opened up afterward.",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 67, anf01 lines 16490-16535: Justin does not mention those who could not read; the point follows closely from his description but is unmarked inference."
+  },
+  {
+   "answer_words": "“On the day called Sunday, everyone who lives in the cities or in the country gathers in one place. The memoirs of the apostles or the writings of the prophets are read for as long as time allows. When the reader stops, the one presiding speaks to teach them. He urges them to imitate these good things.”",
+   "source_words": "on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 67, anf01 lines 16490-16535: a modern rewording inside quotation marks; every clause kept."
+  },
+  {
+   "answer_words": "Writers against the New Prophecy",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other (craft): 'the New Prophecy' is not explained; anf07 line 11308 shows it was the prophetic movement around Montanus."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Someone who could not read received scripture the same way everyone in the room did, by hearing it and having it opened up afterward.",
+   "upheld": false,
+   "reason": "It follows directly from Justin's account of reading aloud to all who gathered and then instructing, and the reply at once marks it as 'one man's account', so it is at most a tier 3 unmarked inference, not a misleading claim."
+  },
+  {
+   "answer_words": "So drawing lines against living rivals had more than one voice among us",
+   "upheld": false,
+   "reason": "The phrase states in ordinary words an in-world fact the anti-Montanist passage supports (the faithful of Asia meeting in many places to reject the New Prophecy), and echoing a record's plain English is not itself an anachronism."
+  },
+  {
+   "answer_words": "A fragment against a phantom Christ may belong to Melito of Sardis, but we cannot be sure it is his.",
+   "upheld": true,
+   "reason": "The authorship doubt depends on the text surviving only in a seventh-century quotation, which is later knowledge voiced by the Representative."
+  }
+ ]
+}

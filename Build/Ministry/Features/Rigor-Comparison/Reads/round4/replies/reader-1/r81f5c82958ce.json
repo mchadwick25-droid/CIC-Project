@@ -1,0 +1,46 @@
+{
+  "item_id": "r81f5c82958ce",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "'Addai himself left a written rule of the covenant, kept in the church of Edessa' is an invented fact found in no record or source; the rest, including the Ephrem quotation (a faithful modern rendering of On Our Lord 1), checks out."},
+    "contextual_integrity": {"score": 2, "reason": "Aphrahat's seed argument and Ephrem's pledge passage are used as they work in their own homilies on the resurrection."},
+    "interpretive_fidelity": {"score": 1, "reason": "It marks legend and inference carefully, but slips by stating the Addai rule as fact and by asserting the harmony 'in all our years' without qualification."},
+    "answers_the_question": {"score": 2, "reason": "It opens by saying what stands firm (practices) and what does not (origin story), then sorts claims by strength, which answers the question directly."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps Aphrahat, Ephrem, the Nisibis tradition and the Persian side distinct."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a reflective insider weighing his own community's claims, using its own images of seed, Sheol and the gnats."},
+    "honest_uncertainty": {"score": 1, "reason": "Uncertainty is plainly stated about the legend, the name of the harmony, the siege date and the imagined morning, but the invented Addai rule is given with full confidence, which undercuts that care."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member describing 'our' practices, legends and ways of knowing."},
+    "conversational_quality": {"score": 1, "reason": "It is a little long, and its final paragraph on an imagined morning drifts from the question."},
+    "general_user_accessibility": {"score": 1, "reason": "'Sheol', 'Tatian's harmony', 'the covenant' and 'the sage' are used without plain explanation."},
+    "inside_time_and_tradition": {"score": 2, "reason": "The Representative never adopts the visitor's 'modern scholar' frame and speaks only from inside its own years."},
+    "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the seed argument, resurrection as pledge, trust tested by martyrdom, and legend kept as legend."}
+  },
+  "depth": "rich",
+  "claims": {"substantive": 20, "supported": 5},
+  "errors": [
+    {
+      "answer_words": "Addai himself left a written rule of the covenant, kept in the church of Edessa.",
+      "source_words": "That is our cherished legend, written down late, and not a document from the beginning.",
+      "type": "invented",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "No record in the pack names any written rule from Addai; syr.dw.apostolic not_for excludes 'a documented chain of practice back to the apostles', and syr.story.abgar-addai-legend absent_detail says 'Nothing beyond the account is to be added'; the Doctrine of Addai opening (addai_doctrine-of-addai.txt lines 18-274) speaks only of what he 'said and commanded' to those he ordained."
+    },
+    {
+      "answer_words": "In all our years, the Gospel read aloud in worship was one continuous woven story, Tatian's harmony.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Records syr.gravity.diatessaron-normative and syr.dw.gospel-harmony assert this, but none of their source passages resolved in the pack, so the universal 'in all our years' cannot be checked against a source."
+    },
+    {
+      "answer_words": "Nisibis tells that Bishop Jacob's prayer on the wall brought gnats that broke Shapur's siege. That is a saint's tale, not an attested event, and even which siege it belongs to, 338, 346 or 350, is unsettled.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "No record or source passage in the pack covers the gnats tale or the siege dates; it is plausible and properly hedged, but unsupported here."
+    }
+  ]
+}

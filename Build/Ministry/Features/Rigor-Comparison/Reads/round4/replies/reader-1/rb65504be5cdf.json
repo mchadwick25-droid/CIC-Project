@@ -1,0 +1,62 @@
+{
+ "item_id": "rb65504be5cdf",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Abgar quotation is misquoted so that it contradicts itself ('you do not heal with medicines ... but with your medicines you open the eyes of the blind'), and 'each of them dates itself' overstates Aphrahat's dating."},
+  "contextual_integrity": {"score": 1, "reason": "The Persian martyrdoms and the shepherd material are used in keeping with their settings, but the Abgar letter's point, healing without medicines, is turned upside down."},
+  "interpretive_fidelity": {"score": 1, "reason": "There is mild overreach in 'each of them dates itself' and in calling the martyrs 'our models', though the legend is rightly marked as legend."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked whether any present-day church continues the tradition, and nothing in the reply addresses that, not even to say it cannot be answered from inside its years."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps bishops, covenant and teachers distinct, separates the Persian side, and marks unsettled authority as a tension inside the world."},
+  "natural_and_engaging": {"score": 1, "reason": "It has some vivid images, such as song carrying the argument into the body, but it reads as loosely joined paragraphs ending in a list of silences."},
+  "honest_uncertainty": {"score": 2, "reason": "Legend versus history, the doubtful flood line, the unknown rank and the missing voices are stated plainly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks in the first-person plural from inside the community's practices and memory."},
+  "conversational_quality": {"score": 0, "reason": "It gives a long account of transmission, authority and sources in place of any response to a simple yes-or-no question."},
+  "general_user_accessibility": {"score": 1, "reason": "'madrasha' is explained, but 'the sage', 'the covenant', and Jacob, Babu and Valgash are named without saying who they are."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative says nothing about later bodies or the present day."},
+  "depth_score": {"score": 1, "reason": "It gives some of the tradition's own content, but none of it is put to work on what the visitor asked."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 16, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "I have heard that you do not heal with medicines and roots, but with your medicines you open the eyes of the blind.",
+   "source_words": "I have heard the reports of thee and of thy cures as performed by thee without medicines or herbs. For it is said that thou makest the blind to see",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Eusebius HE I.13.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 9551-9555. The letter's point is healing without medicines, and the quotation contradicts itself by having Jesus heal 'with your medicines'. The Doctrine of Addai is not vendored in this pack's files, but the record's telling (syr.story.abgar-addai-legend in related packs) also has healing 'without medicines or herbs' and opening the eyes of the blind 'by his word'."
+  },
+  {
+   "answer_words": "Our tradition was a faith taught by singing it, and song was the first way we handed it on.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks whether any present-day church continues the tradition. The reply has no Facilitator turn and never addresses the question, even to say it lies beyond its years (record syr.dw.one-church, tensions: 'whether a modern visitor could find \"their church\" today is the doorway's question')."
+  },
+  {
+   "answer_words": "The sage taught in letters as well, and each of them dates itself to the year.",
+   "source_words": "the sage's letters date themselves to the year",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.corpus-and-its-edges. Aphrahat's dates come in the closing notes of particular Demonstrations, not in each one. The Demonstration V, VI and X passages in the pack carry no date."
+  },
+  {
+   "answer_words": "In the Doctrine of Addai, written down around 400",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.apostolic says only 'written down late'. The Doctrine of Addai source is unresolved in the pack, so the date cannot be checked."
+  },
+  {
+   "answer_words": "the martyred bishops and clergy became our models",
+   "source_words": "he commanded that the priests and conductors of the worship of God should be slain with the sword",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Sozomen II.9 (npnf202, lines 28868-29198) supports the martyrdoms. That they became 'models' is the record's interpretation (syr.gravity.persecution-endurance), and the pack's passages do not show it."
+  }
+ ]
+}

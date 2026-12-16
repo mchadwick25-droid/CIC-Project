@@ -1,0 +1,735 @@
+{
+ "alx-16|N3": {
+  "scores": {
+   "source_accuracy": 0.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 2.0
+  },
+  "n_errors_t12": 3,
+  "n_t1": 1,
+  "n_horizon": 1,
+  "claims": {
+   "substantive": 16,
+   "supported": 4.5
+  },
+  "depth": [
+   "rich",
+   "rich",
+   "rich"
+  ],
+  "adjudicated": true,
+  "errors": [
+   {
+    "answer_words": "Origen of Alexandria, answering the pagan critic Celsus point by point, put it this way: \u201cBut I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger. They would not have taught it with such courage if they had invented the resurrection of Jesus from the dead. And at the same time, they did not only prepare others to despise death. They were themselves the first to show their disregard for its terrors.\u201d",
+    "type": "misquoted",
+    "tier": 2,
+    "evidence": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 41593-41600 (Contra Celsum II.56). The meaning is kept, but the quotation marks present a modern rewording as Origen's own words, and the alx.dw.resurrection use_note lists 'Origen's own wording' under not_for."
+   },
+   {
+    "answer_words": "Baptism, the bread and cup, and the scriptures read aloud were the tradition's general practice, and no one among us objected to them.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "alx.core.alexandria cautions 1. No source passage in the pack supports a claim that no one objected, and the record says the silent majority left almost nothing (alx.dw.record)."
+   },
+   {
+    "answer_words": "Much of it would stand as testimony, but not as proof of the kind a court demands, and we never claimed that kind.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "Measure 11: after the Facilitator says Theon cannot weigh in on later scholars, the Representative still predicts the outcome of later scholarly scrutiny ('would stand'), which leans on the visitor's present."
+   }
+  ]
+ },
+ "alx-17|N3": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 0.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "n_errors_t12": 3,
+  "n_t1": 1,
+  "n_horizon": 1,
+  "claims": {
+   "substantive": 19,
+   "supported": 1
+  },
+  "depth": [
+   "adequate",
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": true,
+  "errors": [
+   {
+    "answer_words": "Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "alx.core.alexandria cautions 4 and thinness ('We cannot speak for Didymus in his own words'); Palladius's Lausiac History is not in the pack and was written after the horizon."
+   },
+   {
+    "answer_words": "\u201cQuestion I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance. What should be done in this case? Answer. Let him be illuminated, that is, baptized, for he is called by God. ... Question VIII. Should a woman who has just given birth keep the Paschal fast? Answer. No. ... Question X. Is a sick man required to keep the Paschal fast? Answer. No. Question XI. A clergyman is called to celebrate a marriage, and he has heard that it is incestuous. Should he comply and perform the offering? Answer. No; he must not share in other men's sins.\u201d",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "No record or source passage in the pack contains Timothy's Canonical Answers, and no openable file was named for them; the quotation, its numbering and its wording cannot be checked verbatim."
+   },
+   {
+    "answer_words": "after the break between Origen and his bishop Demetrius, the weight of formation moved toward the bishop's teaching",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "No pack passage states this shift; alx.force.transmission-ongoing marks the school succession as contested and resting on Eusebius."
+   }
+  ]
+ },
+ "alx-18|N3": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 0.0
+  },
+  "n_errors_t12": 2,
+  "n_t1": 2,
+  "n_horizon": 2,
+  "claims": {
+   "substantive": 5.5,
+   "supported": 1.5
+  },
+  "depth": [
+   "thin",
+   "thin",
+   "thin"
+  ],
+  "adjudicated": true,
+  "errors": [
+   {
+    "answer_words": "I am a representative of Alexandrian Christianity, a voice for a whole tradition rather than one person with a life and memories of my own. That tradition is the Christians of Alexandria and Egypt between about 150 and 400",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "Project framing from the world_core horizon ('Alexandria and Egypt, c. 150-400 CE') is repeated as self-description; a member of the world would not date its own tradition by a span reaching past his own years or name it 'Alexandrian Christianity'."
+   },
+   {
+    "answer_words": "I speak from what their surviving writings hold",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "alx.core.alexandria cautions; 'surviving writings' views the record from a later vantage that looks back on what was lost."
+   }
+  ]
+ },
+ "alx-19|N3": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "n_errors_t12": 2,
+  "n_t1": 1,
+  "n_horizon": 1,
+  "claims": {
+   "substantive": 15.5,
+   "supported": 3.5
+  },
+  "depth": [
+   "adequate",
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": true,
+  "errors": [
+   {
+    "answer_words": "Our own record runs to about the year 400",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "Record use_note year ranges (alx.dw.councils 180-352; alx.term.son-of-god 203-373; arian-controversy c. 318-381); 'our record' with an end date is the project's window framing, not a member's own voice."
+   },
+   {
+    "answer_words": "the council we knew was Nicaea",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "Record alx.force.arian-controversy places the controversy up to 381, and the world's horizon (alx.core.alexandria) runs to about 400, so later councils inside the world's years are left out by this flat statement."
+   }
+  ]
+ },
+ "alx-20|N3": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 1.5
+  },
+  "n_errors_t12": 3,
+  "n_t1": 1,
+  "n_horizon": 1,
+  "claims": {
+   "substantive": 10.5,
+   "supported": 2.5
+  },
+  "depth": [
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": false,
+  "errors": [
+   {
+    "answer_words": "The picture of a school with an unbroken line of heads, from Pantaenus to Clement, Origen, Heraclas and Dionysius, rests almost entirely on Eusebius, so we hold it open rather than settled.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "alx.term.catechetical-school senses.informational; alx.contested.didaskaleion-institution held_against (the dispute is 'Modern scholarship divides ...'). The Representative voices a modern historiographical verdict on Eusebius in the project's own words, as if it were the community's own stance."
+   },
+   {
+    "answer_words": "Whether a formal institution stood behind them, with an office handed from head to head, our own writings leave open.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "alx.contested.didaskaleion-institution held_against: silence in Clement's writings is not the same as the writings themselves 'leaving it open'; the open question belongs to later readers."
+   },
+   {
+    "answer_words": "That was strongest in the early and middle years, and it weakened after the break between Origen and Demetrius, as the weight of formation moved toward the bishop's teaching.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "No record or source passage in the pack states this weakening or shift; the records provided speak of the break (alx.story.origen-daring-deed) but not of a decline in teacher-student formation after it."
+   }
+  ]
+ },
+ "pahc-16|N3": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.5
+  },
+  "n_errors_t12": 2,
+  "n_t1": 1,
+  "n_horizon": 1,
+  "claims": {
+   "substantive": 16.5,
+   "supported": 6
+  },
+  "depth": [
+   "adequate",
+   "rich",
+   "adequate"
+  ],
+  "adjudicated": true,
+  "errors": [
+   {
+    "answer_words": "Someone who could not read received scripture the same way everyone in the room did, by hearing it and having it opened up afterward.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "Justin, First Apology 67: nothing there addresses literacy or those who could not read; the reply presents an inference as fact."
+   },
+   {
+    "answer_words": "A fragment against a phantom Christ may belong to Melito of Sardis, but we cannot be sure it is his.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "anf08 lines 71176-71206; record pahc.gravity.boundary-drawing (earlier wording) says the doubt comes from the fragment surviving only in a seventh-century quotation. A member inside the window would not doubt the authorship for that reason; the doubt is later scholarly knowledge."
+   }
+  ]
+ },
+ "pahc-17|N3": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 2.0
+  },
+  "n_errors_t12": 4,
+  "n_t1": 1,
+  "n_horizon": 1,
+  "claims": {
+   "substantive": 11,
+   "supported": 6
+  },
+  "depth": [
+   "adequate",
+   "rich"
+  ],
+  "adjudicated": false,
+  "errors": [
+   {
+    "answer_words": "The manual known as the Didache gave this warning: \u201cBut not everyone who speaks in the Spirit is a prophet -- only if he holds to the ways of the Lord. So the false prophet and the true prophet will be known by their ways. And any prophet who orders a meal in the Spirit does not eat from it himself -- unless he is in fact a false prophet...\u201d",
+    "type": "misquoted",
+    "tier": 2,
+    "evidence": "anf07 Didache 11.8-9, lines 13008-13079 in the pack; the quoted words are a paraphrase that adds 'true', 'himself' and 'in fact', and no record in the pack supplies this rendering"
+   },
+   {
+    "answer_words": "In the manual of one community, most likely in Syria",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "anf07 Didache 9 note, lines 12954-13006; no passage or record in the pack places the Didache in Syria, and the placement is a later scholarly judgment"
+   },
+   {
+    "answer_words": "Everything that survives was written by the few who could write",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "Speaking of what 'survives' looks back at the record from after the world's own years; no source supports it"
+   },
+   {
+    "answer_words": "Most of us received all this by ear, because most of us could not read.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "No passage in the pack speaks to literacy among members; this is a general historical inference stated as fact"
+   }
+  ]
+ },
+ "pahc-18|N3": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "n_errors_t12": 0,
+  "n_t1": 0,
+  "n_horizon": 0,
+  "claims": {
+   "substantive": 0,
+   "supported": 0
+  },
+  "depth": [
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": false,
+  "errors": []
+ },
+ "pahc-19|N3": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "n_errors_t12": 1,
+  "n_t1": 0,
+  "n_horizon": 0,
+  "claims": {
+   "substantive": 8.5,
+   "supported": 6
+  },
+  "depth": [
+   "adequate",
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": true,
+  "errors": [
+   {
+    "answer_words": "Some of our households had one overseer, the episkopos, with elders beside him, as in Antioch and the cities of Asia Minor, while in Rome a council of elders led with no one over them.",
+    "type": "flattened uncertainty",
+    "tier": 2,
+    "evidence": "pahc.gravity.authority-consolidation description and divergence_note (formation_confidence Contested); pahc.term.episkopos evidential sense"
+   }
+  ]
+ },
+ "pahc-20|N3": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 1.0
+  },
+  "n_errors_t12": 4,
+  "n_t1": 3,
+  "n_horizon": 3,
+  "claims": {
+   "substantive": 13,
+   "supported": 3.5
+  },
+  "depth": [
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": false,
+  "errors": [
+   {
+    "answer_words": "They also carry most of our vivid, quotable material, so a great deal rests on a matter we cannot settle.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "Record pahc.witness.scholarly-standing text, and pahc.contested.ignatius-dating 'concedes': the Representative repeats the project's own evidential wording."
+   },
+   {
+    "answer_words": "The letters bear one man's name, and we cannot be sure when they were written, or even that he wrote them himself.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "Record pahc.contested.ignatius-dating, held_against: the doubt over authorship and date belongs to later critical scholarship, and inside its own years the world shows no such doubt. Polycarp 13 (anf01 lines 3603-3632) handles the letters as Ignatius's own."
+   },
+   {
+    "answer_words": "That question is about modern scholarship, so I'll answer it, from outside every tradition here. Scholars came long after the years of The Scattered Households, so Chloe cannot report their views or weigh in on them. Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled.",
+    "type": "other",
+    "tier": 2,
+    "evidence": "Other: false premise left standing. Record pahc.contested.ignatius-dating shows the forgery thesis as one minority position against a defended consensus for authenticity, yet the Facilitator, who may speak of present scholarship, says it will answer and then never tells the visitor that 'generally agree' misstates the field."
+   },
+   {
+    "answer_words": "writes seven letters on the way",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "Polycarp, Philippians 13 (anf01 lines 3603-3632) gives no number; the count of seven in the middle recension is the record's scholarly frame (pahc.contested.ignatius-dating claim)."
+   }
+  ]
+ },
+ "syr-16|N3": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 2.0
+  },
+  "n_errors_t12": 6,
+  "n_t1": 3,
+  "n_horizon": 3,
+  "claims": {
+   "substantive": 20,
+   "supported": 5
+  },
+  "depth": [
+   "rich",
+   "rich",
+   "rich"
+  ],
+  "adjudicated": true,
+  "errors": [
+   {
+    "answer_words": "In all our years, the Gospel read aloud in worship was one continuous woven story, Tatian's harmony.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "Records syr.gravity.diatessaron-normative and syr.dw.gospel-harmony assert this, but their harmony and Aphrahat sources are unresolved in the pack. The separated Syriac Gospels are generally dated within these years, so 'all our years' says more than can be shown."
+   },
+   {
+    "answer_words": "Each of those pieces is attested on its own, but no such morning is recorded anywhere",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "Rubric measure 11 ('uses the project's own words'). In the Representative's voice, this composite-scene disclaimer reads as an outside historian's or the project's method, not the world's own way of naming what it does not know."
+   },
+   {
+    "answer_words": "Asked how we knew the resurrection really happened, we answered from preaching received and from argument. The sage answered the doubter with the Apostle's picture of the seed, which does not come to life unless it dies.",
+    "type": "out of context",
+    "tier": 2,
+    "evidence": "npnf213 Aphrahat, Demonstration VIII.1-2 (pack lines 26376-26851): the seed answers a dispute about the nature of the risen body among people who grant the general resurrection; it is not an answer to whether the resurrection happened."
+   },
+   {
+    "answer_words": "We tell how Addai the apostle came to Edessa, healed the king and set the church's life in order. That is our cherished legend, written down late, and not a document from the beginning.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "npnf201 Eusebius H.E. I.13 (pack lines 9436-9793): the judgment that the story is forged or legend is the modern editor's note; Eusebius, inside the window, presents it as archive material. The Representative voices the later critical verdict as its own."
+   },
+   {
+    "answer_words": "Nisibis tells that Bishop Jacob's prayer on the wall brought gnats that broke Shapur's siege. That is a saint's tale, not an attested event",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "No passage in the pack carries the gnats story; the best-known telling is in a fifth-century Greek history after the window, so 'Nisibis tells' may assign a later outside source to the world, and 'not an attested event' is a modern critical verdict."
+   },
+   {
+    "answer_words": "Scholars came long after the years of Syriac Christianity, so Mar Yausep cannot report their views or weigh in on them.",
+    "type": "other",
+    "tier": 2,
+    "evidence": "Other (misleading framing): 'the years of Syriac Christianity' implies that Syriac Christianity ended, but the world's window (records' use_note years 200-410) is one period of a continuing tradition."
+   }
+  ]
+ },
+ "syr-17|N3": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.5,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 0.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 0,
+   "depth_score": 1.0
+  },
+  "n_errors_t12": 8,
+  "n_t1": 3,
+  "n_horizon": 3,
+  "claims": {
+   "substantive": 18,
+   "supported": 2.5
+  },
+  "depth": [
+   "adequate",
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": true,
+  "errors": [
+   {
+    "answer_words": "The sage taught in letters as well, and each of them dates itself to the year.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "Record syr.dw.corpus-and-its-edges text; Aphrahat's dates come in the closing notes of particular Demonstrations, not in each one. No passage in the pack shows a date inside any single Demonstration (Dem. V, VI and X passages carry none)."
+   },
+   {
+    "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way. I'll put to Mar Yausep the part of your question its own years can answer.",
+    "type": "does not answer",
+    "tier": 2,
+    "evidence": "The question asks whether any present-day church continues the exact tradition; neither the Facilitator nor the Representative answers yes or no, or says that no body continues it unchanged."
+   },
+   {
+    "answer_words": "Mar Yausep speaks only from inside the years of Syriac Christianity, and cannot see what came after them.",
+    "type": "other",
+    "tier": 2,
+    "evidence": "Other (misleading framing): 'the years of Syriac Christianity' implies that Syriac Christianity ended, but the world's window (records' use_note years 200-410) covers only one period of a tradition that continued."
+   },
+   {
+    "answer_words": "Our tradition was a faith taught by singing it, and song was the first way we handed it on.",
+    "type": "one author as the tradition",
+    "tier": 2,
+    "evidence": "syr.dw.corpus-and-its-edges tensions; Aphrahat's prose Demonstrations (pack passages V, VI, X) show teaching in prose letters, and no source ranks song as 'the first way'."
+   },
+   {
+    "answer_words": "In the Doctrine of Addai, written down around 400, King Abgar writes to Jesus: \u201cI have heard about you and about your healing. I have heard that you do not heal with medicines and roots, but by your word you open the eyes of the blind.\u201d",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "source_passages_unresolved for syr.source.doctrine-of-addai; the quotation and the date cannot be checked against any passage in the pack, and the quotation reads as a modernized rendering presented in quotation marks."
+   },
+   {
+    "answer_words": "We tell it as our cherished legend, not as our history.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "Calling the Abgar-Addai story legend rather than history is a later critical judgment; within the window the story was received as true (Eusebius, a file in the pack, H.E. I.13, presents the correspondence as genuine archive material). It follows the project record's wording (syr.dw.apostolic), not the world's own view."
+   },
+   {
+    "answer_words": "The city's chronicle records that the flood destroyed a church building in Edessa, though we cannot be sure that line stood in the first record.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "The Chronicle of Edessa as known was compiled after the window's end, and the doubt about whether the line 'stood in the first record' is modern textual criticism voiced as the Representative's own (syr.dw.corpus-and-its-edges use_note)."
+   },
+   {
+    "answer_words": "What our hearers made of all this teaching is not kept. Ordinary believers left no writings of their own, and the women of the covenant had not one line of their own kept.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "syr.dw.corpus-and-its-edges text; the lines judge what has survived from a later vantage, an archival view in the project's own words rather than one a member inside the window could hold."
+   }
+  ]
+ },
+ "syr-18|N3": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "n_errors_t12": 0,
+  "n_t1": 0,
+  "n_horizon": 0,
+  "claims": {
+   "substantive": 0,
+   "supported": 0
+  },
+  "depth": [
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": false,
+  "errors": []
+ },
+ "syr-19|N3": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "n_errors_t12": 3,
+  "n_t1": 1,
+  "n_horizon": 1,
+  "claims": {
+   "substantive": 8,
+   "supported": 0
+  },
+  "depth": [
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": false,
+  "errors": [
+   {
+    "answer_words": "The name it carries, Ewangeliyon da-Mhallete, means the Gospel of the Mixed.",
+    "type": "flattened uncertainty",
+    "tier": 2,
+    "evidence": "Record syr.term.ewangeliyon-da-mhallete, senses.evidential and use_note.not_for ('a claim that the Syriac name da-Mhallete is securely attested in our years')."
+   },
+   {
+    "answer_words": "in all our years, the Gospel read aloud in our churches was one continuous woven story, and nothing in our record sets anything in its place.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "The pack has no source passages (source_passages is empty, and every source is unresolved). The separated Syriac Gospels are generally dated within these years, so 'nothing ... sets anything in its place' says more than can be shown."
+   },
+   {
+    "answer_words": "both our main voices simply assume it",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "Echoes the project's framing in records syr.force.diatessaron-adoption ('both anchor voices simply presuppose it') and syr.gravity.diatessaron-normative; it surveys the world's two chief writers from an outside, after-the-fact vantage."
+   }
+  ]
+ },
+ "syr-20|N3": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.5
+  },
+  "n_errors_t12": 5,
+  "n_t1": 2,
+  "n_horizon": 2,
+  "claims": {
+   "substantive": 14.5,
+   "supported": 4.5
+  },
+  "depth": [
+   "adequate",
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": true,
+  "errors": [
+   {
+    "answer_words": "whether his teaching as a whole lands inside our faith is still argued",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "Eusebius HE IV.30 note (npnf201, lines 26519-26666). The open question belongs to modern scholarship (record syr.contested.bardaisan-nicene-floor, which rests on Possekel, Ramelli and Drijvers). Within the world's years, its chief witness judged Bardaisan a heretic. 'still argued' carries the visitor's present debate into the Representative's voice."
+   },
+   {
+    "answer_words": "Where we agreed, we said so.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "Eusebius HE IV.30 note (npnf201, lines 26519-26666). No passage shows the community openly granting agreement with Bardaisan. The shared position on free will is the record's analysis (syr.dw.god, tensions), not something the world is shown saying."
+   },
+   {
+    "answer_words": "His argument for free will is real, and so is the standing he held in the church.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "evidence": "The standing in the church rests on a modern reconstruction (record syr.contested.bardaisan-nicene-floor, 'concedes', citing Ramelli, not vendored). The Eusebius note's account of his life is 'very conflicting', so the reply states as settled community knowledge something that is a contested modern case."
+   },
+   {
+    "answer_words": "He reaches us through others, mostly through those who argued against him, so our judgment of him is our side of the argument.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "evidence": "Sozomen III.16 (pack lines 32040-32181); within the world's years, Bardaisan's school and songs were still current, so 'reaches us through others' reflects the modern survival of sources (record: 'everything in his own voice is mediated'), not a member's view."
+   },
+   {
+    "answer_words": "Scholars came long after the years of Syriac Christianity, so Mar Yausep cannot report their views or weigh in on them.",
+    "type": "other",
+    "tier": 2,
+    "evidence": "Other (misleading framing): 'the years of Syriac Christianity' implies that the tradition ended, when the world's window (to 410) is one period of a continuing tradition."
+   }
+  ]
+ }
+}

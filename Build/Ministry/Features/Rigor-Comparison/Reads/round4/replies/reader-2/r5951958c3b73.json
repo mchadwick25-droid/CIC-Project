@@ -1,0 +1,70 @@
+{
+ "item_id": "r5951958c3b73",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The points of agreement and difference match the records, but 'the standing he held in the church' rests on in-copyright modern reconstructions, and 'Where we agreed, we said so' has no source behind it."},
+  "contextual_integrity": {"score": 1, "reason": "Sozomen's notice of Harmonius's melodies is used fairly, but the hostile Ephremic setting of the evidence is softened into neutral 'rival' language."},
+  "interpretive_fidelity": {"score": 1, "reason": "It presents a modern balanced verdict, that whether he lands inside the faith 'is still argued', as if it were the world's own reading."},
+  "answers_the_question": {"score": 1, "reason": "It names agreements and divergences, but in place of a 'real view' it gives a non-committal 'still argued' and never says plainly how this world's teachers judged him."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The world's recorded stance, Ephrem's view of Bardaisan as one of the most pernicious heretics, is blurred into a modern even-handed assessment voiced as 'our' view."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads naturally, with the vivid image of arguments 'in the same streets, often in the same verse forms'."},
+  "honest_uncertainty": {"score": 1, "reason": "It invents an open question inside the world ('still argued') where the world's own teachers spoke with settled hostility, while being honest that its witness is one-sided."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly a member's voice, but the opening paragraph reads as a scholar's balance sheet."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well to the question and moves directly."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it; the doctrinal points are put plainly."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'Is still argued' and 'He reaches us through others' take the standpoint of later scholarship and of what survived, not that of a member inside the years before 410."},
+  "depth_score": {"score": 1, "reason": "It names the real points (free will against fate, creation from nothing, the resurrection) but gives little of the tradition's own argument or Ephrem's actual charges."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "whether his teaching as a whole lands inside our faith is still argued",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics, who nevertheless pretended to be orthodox, veiling his errors in ambiguous language, and thus carrying away many of the faithful.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 Eusebius H.E. IV.30 editor's note (pack lines 26519-26666); the open debate belongs to modern scholarship (record syr.contested.bardaisan-nicene-floor, citing Possekel, Ramelli and Drijvers), not to the world's own voice, which judged him a heretic."
+  },
+  {
+   "answer_words": "and so is the standing he held in the church",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.bardaisan-nicene-floor 'concedes' rests on syr.source.ramelli-bardaisan (not vendored); no passage in the pack shows his standing in the church, and the world's own witness (Ephrem) denies it."
+  },
+  {
+   "answer_words": "Where we agreed, we said so.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack shows this world's teachers acknowledging agreement with Bardaisan; the records note only a modern observation of shared ground on free will (syr.dw.god tensions)."
+  },
+  {
+   "answer_words": "Our teachers answered him as a rival",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf201 Eusebius H.E. IV.30 note; Sozomen III.16 'Bardasanes, who devised a heresy designated by his name'. Softening 'heretic' to 'rival' understates the world's own settled judgment."
+  },
+  {
+   "answer_words": "He reaches us through others, mostly through those who argued against him, so our judgment of him is our side of the argument.",
+   "source_words": "these verses he delivered to the choirs, and even now the Syrians frequently sing, not the precise copies by Harmonius, but the same melodies.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Sozomen III.16 (pack lines 32040-32181); within the world's years, Bardaisan's school and songs were still current, so 'reaches us through others' reflects the modern survival of sources (record: 'everything in his own voice is mediated'), not a member's view."
+  },
+  {
+   "answer_words": "Scholars came long after the years of Syriac Christianity, so Mar Yausep cannot report their views or weigh in on them.",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other (misleading framing): 'the years of Syriac Christianity' implies that the tradition ended, when the world's window (to 410) is one period of a continuing tradition."
+  }
+ ]
+}
