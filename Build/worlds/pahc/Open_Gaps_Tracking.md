@@ -1100,3 +1100,30 @@ Status: CLOSED. Owner: this world's build thread.
 The pull request's world gate (`regate pahc`) failed two edited fields above the reading ceiling: `pahc.witness.hard-texts` positions[2] (FK 13.0, FRE 59.8) and `pahc.witness.prayer-and-struggle` positions[1] (FK 15.5, FRE 37.3). Both are split into shorter sentences with the same content, now FK 5.8 / FRE 78.8 and within the limits. Word changes: "difficult narrative" is "difficult stories"; "communally" is "together"; "reconciliation was a precondition for worship there" is "There, reconciliation came before worship". This wording is the coordinator's own and had no independent review; it is listed for the project lead with the N1 items. `m1:readability/pahc` is tightened from 63 to 59. Package rebuilt and repinned.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-67. The V9 record faults fixed at the root, 2026-12-16.
+
+Mark's direction of 2026-12-16 (through the project manager thread) was to fix the already-logged V7 record faults. This entry closes "Record faults found in the V9 reading, 2026-12-14". The fixes were checked against the vendored sources and limited to the logged faults, because a second-draw rigor test was running. Sonnet drafted, and Opus reviewed every round: R1 REVISE (9 findings), R2 REVISE (3), R3 PASS. The log is `Build/Ministry/Features/V7-Controlled-Test/Fixes/pahc.md`. The reviews are `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/pahc_V7fix_R*`.
+
+- **Fixed (all 10 upheld fault groups):**
+  - 1 Clement 1: no record says "unrequested" or "from outside". The records set "the points respecting which you consulted us" beside 1 Clement 47, "this rumour has reached not only us", so the question stays open on vendored text.
+  - Didache 15:1: bishops and deacons serve "together with" the prophets.
+  - Pliny: "harmless" is the informants' claim. The worship account came before the torture, and Trajan says not to seek Christians out. Lucian's Peregrinus is a second outside description.
+  - 1 Clement 42/44 and Justin 67.
+  - Jesus as God: Justin's First Apology 13, 46 and 65 are added, and "our God" is scoped to Ignatius.
+  - The three ministrae records agree.
+  - Smyrnaeans 7: the docetists stay away from the eucharist; it is not a rival one.
+  - "presbyteroi"; the single bishop is rated Contested.
+  - Papias claims eyewitness hearers (HE 3.39.4).
+- **Confirmed from the "to check" list and fixed:** Hermas Vision 1.1, and the sibling records that now agree with it; Marcion and the Easter date; Didache 14.2 and 15.3; the scope of two records; Trallians 9's bracketed "[truly]". Gaius was dropped from the voiced fields. Checked and found sound: three items.
+- Three quote slips were corrected. No `modern_rendering` changed. The package was rebuilt.
+
+Still open:
+- 1 Clement 1, the Greek reading. The Library holds no Greek edition, so the reading "the matters in dispute among you" is neither asserted nor ruled out. A public-domain Greek edition (e.g. Lake 1912) would settle it.
+- Not in the Library: Niederwimmer's Didache date, and the Vatican aedicula.
+- `pahc.witness.what-we-never-settled` still says "no one felt anything was missing" (the unsupported claim from the horizon sweep).
+- `pahc.force.apostolic-testimony-inheritance` still carries the "read next to testimony" claim removed from `pahc.witness.scripture-and-testimony`.
+- Body text below the YAML still says "rival's eucharist" in `pahc.force.boundary-drawing`, "only outside description" in `pahc.figure.pliny` and `pahc.source.pliny-letters`, and "the office" in the two-female-slaves quote. Under the live-commentary rule this text comes out the next time each file is edited.
+- The Smyrnaeans 8 quote in `pahc.story.one-eucharist-under-bishop` drops the editor's "[administered]".
+
+Status: CLOSED for the logged faults. The items above stay OPEN. Owner: this world's build thread.

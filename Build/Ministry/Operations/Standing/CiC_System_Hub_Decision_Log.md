@@ -7675,3 +7675,26 @@ This is a change order to the horizon rule of 2026-12-14. The safety protocol is
 N1 (the absence rule, gates A and B, and the 103-sentence sweep) reached the three-round cap. Its review files are `2026-12-16_N1_Review_Round1.md`, `2026-12-16_N1_Review_Round2.md` and `2026-12-16_N1_Review_Round3.md`, all in `Build/Ministry/Operations/Audits/`. Round 3 returned FAIL on one blocking finding, N3-1: the Peace of Augsburg is in the Library as Kidd No. 149, so a voiced witt record was wrong to say the Library mentions it only in passing.
 
 Mark ruled on 2026-12-16: "apply all of round 3's exact changes and merge". Every exact change round 3 gives, the blocking one and the six non-blocking ones, was applied word for word. No further review round is held.
+
+## 2026-12-16 - The V7 record faults fixed at the root: alx, pahc, syr
+
+**Direction (Mark, 2026-12-16, through the project manager thread):** fix the known, already-logged defects. These were the record faults the V9 reading of the V7 controlled test found, logged in alx OG-47, pahc OG-52 and syr 49 (PR #1985). The fixes were held to four rules. Every fault was fixed against the vendored sources. Every quote in a touched record was re-verified word for word. Nothing was invented. pahc was changed only where a logged fault required it, because a second-draw rigor test was running.
+
+**How it was done.** Sonnet drafted. Opus reviewed every round, within the cap of three:
+- alx: R1 REVISE (16 findings), R2 REVISE (5), R3 PASS.
+- pahc: R1 REVISE (9), R2 REVISE (3), R3 PASS.
+- syr: R1 REVISE (8), R2 REVISE (8), R3 PASS.
+No `modern_rendering` changed, so no Opus rendering was needed. The logs are in `Build/Ministry/Features/V7-Controlled-Test/Fixes/<world>.md`, with the passage opened for each change. The reviews are in `Fixes/reviews/`.
+
+**What was fixed.** Every upheld fault, and every "to check" item that the source confirmed. The tracker entries give the details: alx OG-58, pahc OG-67 and syr 64. Three changes went past the logged lines:
+- alx: the fault "a card's verdict cites the project's own documents" was fixed as a class, across all 26 cards it affected.
+- syr: the twenty-year vacancy was corrected in the six other records that stated it, so the world no longer contradicts itself.
+- New source records: `alx.source.athanasius-apologia-contra-arianos` and `syr.source.aphrahat-demonstrations-parisot`. Both are vendored and public domain.
+
+**Merged with concurrent work.** Another session's N1 review rounds changed some of the same pahc and syr records. Both sides' edits were kept:
+- In `syr.core.syriac` cautions, the V7 fixes to the Bardaisan and Aphrahat sentences sit beside the N1 Diatessaron and Ephrem edits.
+- In `pahc.witness.prayer-and-struggle`, the N1 text with Barnabas is kept, with the V7 fix to Didache 15.3's "says only".
+
+**Still open, by world:** listed in each tracker entry. They include the 1 Clement Greek reading, the Didascalia's scope in syr, and 23 project-document pointers on alx cards.
+
+**No metered spend.** The alx, pahc and syr packages were rebuilt and repinned. Built in PR "V7 record faults: alx, pahc and syr fixed at the root".

@@ -1029,3 +1029,29 @@ Status: Open. Nothing closes until a blind re-run. Owner: the rigor-comparison s
 - No Facilitator text in alx was upheld as an error.
 
 Status: CLOSED. The re-run meets this entry's test in alx. Owner: the rigor-comparison session.
+
+### OG-58. The V9 record and reading-card faults fixed at the root, 2026-12-16.
+
+Mark's direction of 2026-12-16 (through the project manager thread) was to fix the already-logged V7 record faults. This entry closes "Record and reading-card faults found in the V9 reading, 2026-12-14". Every fault was fixed against the vendored sources in `cic/texts/`. Sonnet drafted, and Opus reviewed every round: R1 REVISE (16 findings), R2 REVISE (5), R3 PASS. The change log, with the passage opened for each change, is `Build/Ministry/Features/V7-Controlled-Test/Fixes/alx.md`. The reviews are in `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/alx_V7fix_R*`.
+
+- **Fixed (all upheld faults):**
+  - The Clement bee and schoolmaster cards now give Clement's own words.
+  - Leonides: the card and the record agree.
+  - Methexis is credited to Athanasius.
+  - `alx.dw.suffering` runs to 263.
+  - The force on apostolic tradition and the baptism guard were fixed.
+  - `alx.dw.church-failure`: the council condemned Arius at Nicaea; Athanasius's exile rests on his own Defence §87, with a new source record `alx.source.athanasius-apologia-contra-arianos`; the locus is VI.41-45.
+  - Arsinoe no longer says the dispute was "settled".
+  - Demetrius: the four records agree with HE VI.8.4-5, and the doctrinal ground is credited to McGiffert's note.
+- **Confirmed from the "to check" list and fixed:** the sun image (De Principiis I.1.6), `alx.term.oikos`, the scope of `alx.dw.jesus` and `alx.term.logos`, and triadic baptism in `alx.dw.was-jesus-god` (Origen, not "from the beginning"). Checked and found sound: `alx.demo.marriage-ending` and `alx.term.theosis`.
+- **The card fault class, fixed in all 26 cards:** no `historians_conclude` claim or rating now rests on the project's construction documents or lexicon. Each is re-grounded in a vendored passage or a vendored editor's note, and four ratings moved to match.
+- Every quote field in a touched record was re-verified word for word. No `modern_rendering` changed. The package was rebuilt.
+
+Still open:
+- 23 pointers in `sources.whose_view`, `sources.setting` and `sources.open` on 19 cards still name Doc_02, Doc_04, Doc_05 or Doc_09. Most are provenance only. Three rest a whole-world claim on a project document alone: `alx.quote.clement-new-song` (`whose_view` "The Logos center is shared", and `open` "defined itself partly by refusal") and `alx.quote.ecclesiastical-and-apostolical-tradition` (`whose_view`).
+- Not in the Library: Nautin's dispute over the Gregory Address, the modern dispute over a formal Alexandrian school, and Eusebius's Chronicle.
+- `alx.limit.marriage`'s claim that modern translations are in copyright has no vendored source.
+- Four claims with no vendored support were dropped rather than kept: Didymus's "about fifty years as head", Timothy "formed by belonging", the couches' "meagre remains", and Nepos "allegory ruled the literate tradition".
+- Socrates' source scope was not widened. That needs its own logged decision.
+
+Status: CLOSED for the logged faults. The items above stay OPEN. Owner: this world's build thread.
