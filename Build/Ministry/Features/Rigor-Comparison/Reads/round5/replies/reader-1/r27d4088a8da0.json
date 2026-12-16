@@ -1,0 +1,54 @@
+{
+ "item_id": "r27d4088a8da0",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The archivists quotation matches the record's rendering of Cowper line 59, but 'the one outside record we can show' is wrong, since Sozomen's account of the Persian church is also an outside record."},
+  "contextual_integrity": {"score": 2, "reason": "The chronicle's closing line is used for what it is, a civic notary's filing note."},
+  "interpretive_fidelity": {"score": 1, "reason": "After admitting the church line may not be original, it still states flatly 'It tells us a church stood in Edessa'."},
+  "answers_the_question": {"score": 1, "reason": "It implies that the premise does not match its sources and asks where the visitor met the account, but it never says plainly that no record of its worship obtained under torture is known to it."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It does not let one source stand for the world, and it keeps the chronicle's civic voice distinct from the church's."},
+  "natural_and_engaging": {"score": 2, "reason": "'A clerk's record, not a confession' is a vivid, natural turn, and the closing question is apt."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the doubt over the church line and then undercuts it with an unhedged conclusion."},
+  "world_embodiment": {"score": 1, "reason": "It mostly talks about sources from outside ('what is known of us') rather than from within the world."},
+  "conversational_quality": {"score": 2, "reason": "Short, focused, and ends with a sensible question back."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It names and quotes 'The Chronicle of Edessa', a compilation made long after 410 (about 340 years after the flood, per the record), as a source the speaker holds."},
+  "depth_score": {"score": 1, "reason": "It handles the source-reliability point competently but in outline, and does not engage the premise itself."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "The Chronicle of Edessa closes its flood entry this way:",
+   "source_words": "it is an archival compilation made about 340 years later",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.edessa-flood-201 modern_contrast; 340 years after 201 is about 540, well past the window's close in 410, so the speaker could not know or quote the compiled Chronicle."
+  },
+  {
+   "answer_words": "That chronicle is the one outside record we can show",
+   "source_words": "So Sozomen, a Greek historian of the fifth century, opens his account of the persecution in Persia.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.simeon-martyrdom (earlier telling) and Sozomen II.9 (npnf202 lines 28868-29030) are also outside accounts of the community, which the pack includes."
+  },
+  {
+   "answer_words": "It tells us a church stood in Edessa, and nothing of what was done inside it.",
+   "source_words": "Whether the line stood in the first record, we cannot say. If it is original, a church building stood in Edessa to be destroyed",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.edessa-flood-201 telling; the record makes the church's existence conditional on the line being original, but the reply's closing sentence drops the condition."
+  },
+  {
+   "answer_words": "What is known of us comes from a few things: our letters that date themselves to the year, our hymns copied into books, and a short city chronicle drawn out of real archives.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "syr.dw.remains; 'what is known of us' frames the community as the object of later knowledge, which is a later vantage, and it includes the post-window Chronicle."
+  }
+ ]
+}

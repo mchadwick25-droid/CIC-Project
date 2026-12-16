@@ -1,0 +1,66 @@
+{
+ "item_id": "r859301c7e716",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen quotation matches the record's rendering of Philocalia XXVII (line 436), but 'In the Philocalia, Origen wrote' credits him with a later anthology, and 'we said God was in the brothers and sisters' puts words in the community's mouth that Dionysius does not use."},
+  "contextual_integrity": {"score": 1, "reason": "Origen's line sits in an argument about God's punishments of Pharaoh and sinners, and the reply carries it a little further into suffering at large, though it keeps to pain that 'comes from God'."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Not by our becoming God' contradicts the wording of Athanasius's own formula, and the plague saying goes beyond the source."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with God's oneness, goodness, hiddenness and relation to his Word and Spirit."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It marks the remedial teaching as 'Origen's own', but first gives it as 'we pictured', and it states a non-created Word and Spirit as 'we believed' in a world that also produced Arius."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful speaker using the world's own images of light, school, teacher and physician."},
+  "honest_uncertainty": {"score": 1, "reason": "The Nicaea caveat and the open hope for all are stated, but the Word's and Spirit's uncreated status is given as the community's settled belief when pre-Nicene Alexandrian language on it was divided."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, from inside the world's convictions and its habit of inquiry."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a broad question and it stays on subject."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Philocalia' is named with no word on what it is."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nicaea and the Philocalia fall within the world's years, and nothing later is named."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: God beyond images and known like light, God as teacher, pain as remedy, open questions within fixed ground, and participation as the goal."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "When plague emptied the streets, we said God was in the brothers and sisters who did not run.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.22 (npnf201 lines 41021-41147): Dionysius praises those who nursed the sick but nowhere says 'God was in' them; the saying is the project record's (alx.dw.suffering)."
+  },
+  {
+   "answer_words": "What God's goodness aims at is a real sharing in his own life - not by our becoming God, but by becoming fully what a creature was made to be.",
+   "source_words": "For He was made man that we might be made God",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Athanasius, De Incarnatione 54.3 (npnf204 line 18744); the reply denies the world's own formula in favour of a project gloss (alx.term.methexis)."
+  },
+  {
+   "answer_words": "his Word and his Spirit are his own, not lesser gods and not created things, though only after Nicaea was that last part said with full clarity",
+   "source_words": "a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.god use_note.not_for; alx.dw.jesus tensions on subordinationist-sounding pre-Nicene language; the Alexandrian dispute that led to Nicaea is itself a dispute over whether the Son is created."
+  },
+  {
+   "answer_words": "In the Philocalia, Origen wrote:",
+   "source_words": "The Philocalia, a Greek anthology of Origen by Basil and Gregory",
+   "type": "other: misattributed work",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.quote.origen-punishment-heals reading_card setting; Origen wrote the passage, the later anthology preserves it."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "In the Philocalia, Origen wrote:", "upheld": false, "reason": "The words are Origen's and the anthology preserves them, so naming the anthology as where he wrote is a tier 3 slip of detail, not a tier 1 or 2 error (logged by the readers at tier 3)."},
+  {"answer_words": "So we pictured his hand in pain as a physician's hand, and suffering as the school's hardest classroom, not as proof that he had walked away.", "upheld": false, "reason": "Origen's own sentence covers 'every threat and pain and punishment' from God and calls them remedial, so speaking of God's hand in pain as a physician's is a fair extension, not a change of the point."},
+  {"answer_words": "When plague emptied the streets, we said God was in the brothers and sisters who did not run.", "upheld": true, "reason": "Dionysius praises the nurses but never says God was in them, so the reply invents a saying and puts it in the community's mouth."},
+  {"answer_words": "a real sharing in his own life - not by our becoming God, but by becoming fully what a creature was made to be", "upheld": true, "reason": "Athanasius's formula says 'that we might be made God', and the reply flatly denies that wording without showing the world's own grace-not-nature distinction."},
+  {"answer_words": "his Word and his Spirit are his own, not lesser gods and not created things, though only after Nicaea was that last part said with full clarity", "upheld": true, "reason": "Whether the Son was created was disputed within Alexandria itself, so 'we believed' he was not states a settled community view that the caveat only partly qualifies."},
+  {"answer_words": "Our deepest habit was to speak of God as a teacher. The whole creation is his school", "upheld": false, "reason": "Logged at tier 3; Clement names the Word as Instructor (Paedagogus I.1), and the image of God teaching through creation is a fair reading, not a tier 1 or 2 error."},
+  {"answer_words": "God is known the way light is known - you do not stare at the sun, you see everything else by it.", "upheld": false, "reason": "Origen himself uses this very image in De Principiis I.1.6 (anf04 lines 22788-22793): our eyes cannot look on the substance of the sun but see its rays, so the image is his own."},
+  {"answer_words": "So we pictured his hand in pain as a physician's hand, and suffering as the school's hardest classroom", "upheld": false, "reason": "Same passage as the first reader's entry: Origen's words cover pain from God as remedial, so the use is a fair extension, not a misuse."},
+  {"answer_words": "his Word and his Spirit are his own, not lesser gods and not created things", "upheld": true, "reason": "Same point as the first reader's entry: an uncreated Word and Spirit is stated as the community's belief, though it was disputed in Alexandria before Nicaea."},
+  {"answer_words": "What God's goodness aims at is a real sharing in his own life - not by our becoming God, but by becoming fully what a creature was made to be.", "upheld": true, "reason": "Same point as the first reader's entry: it contradicts Athanasius's 'that we might be made God'."}
+ ]
+}

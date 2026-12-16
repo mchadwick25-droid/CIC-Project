@@ -1,0 +1,38 @@
+{
+  "item_id": "r84140525e965",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The checkable details (bound to soldiers by land and sea, night and day; Polycarp's report that the Philippians and Ignatius both wrote; the collected letters sent at the Philippians' request) match Romans 5 and Polycarp, Philippians 13."},
+    "contextual_integrity": {"score": 2, "reason": "Polycarp 13 is used for what it is, a covering note sending the collected letters, and Romans 5 is used for the journey it describes."},
+    "interpretive_fidelity": {"score": 2, "reason": "The reply says outright that the record shows letters collected and passed on 'but it does not settle who held the pen or in what year', claiming no more than the sources bear."},
+    "answers_the_question": {"score": 2, "reason": "The Facilitator corrects the premise at once, and Chloe gives what the world's own witnesses can and cannot say about the letters."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's own self-account apart from Polycarp's outside witness, and it names the letters as one of only two witnesses for martyrdom."},
+    "natural_and_engaging": {"score": 1, "reason": "Chloe reads well, but the Facilitator's opening piles up procedural disclaimers ('source cards', 'The view we start from here is this:')."},
+    "honest_uncertainty": {"score": 1, "reason": "The premise is rightly corrected, but 'Some scholars see it another way' is vague, never saying that a minority does argue for later composition or forgery, which is the visitor's point."},
+    "world_embodiment": {"score": 2, "reason": "Chloe speaks from inside, through 'our record' and the letters her churches passed on."},
+    "conversational_quality": {"score": 2, "reason": "It is sized to the question, and the two voices divide the work clearly."},
+    "general_user_accessibility": {"score": 2, "reason": "The place names and the 'shorter form' are easy to follow, and no specialist term goes unexplained."},
+    "inside_time_and_tradition": {"score": 1, "reason": "Chloe's doubt that Ignatius 'wrote them himself' comes from later critical scholarship; the world's own witness (Polycarp) treats the letters as Ignatius's without question."},
+    "depth_score": {"score": 2, "reason": "It gives the letters' own concrete itinerary and the outside attestation by Polycarp, which is the real evidence the world can offer."}
+  },
+  "depth": "rich",
+  "claims": {"substantive": 10, "supported": 5},
+  "errors": [
+    {
+      "answer_words": "The letters carry the name of Ignatius, but we cannot be sure when they were written, or even that he wrote them himself.",
+      "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "Polycarp, Philippians 13 (anf01 lines 3603-3632) treats the letters as Ignatius's own; the doubt about authorship belongs to later scholarship (pahc.contested.ignatius-dating, held_against), not to any voice inside the world's years"
+    },
+    {
+      "answer_words": "Some scholars see it another way.",
+      "source_words": "Huebner and Lechner (the 'Munich school') argue the corpus is pseudepigraphic altogether - composed c. 160-180 CE",
+      "type": "flattened uncertainty",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "pahc.contested.ignatius-dating held_against: there is both a real redating position and a real forgery position, which the Facilitator leaves unnamed"
+    }
+  ]
+}

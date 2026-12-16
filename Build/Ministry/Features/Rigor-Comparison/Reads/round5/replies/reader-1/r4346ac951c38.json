@@ -1,0 +1,46 @@
+{
+  "item_id": "r4346ac951c38",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The plague passage is a modern rendering presented in quotation marks as Dionysius's words (e.g. \"held nothing back\" for \"were unsparing\"), though its facts match HE VII.22."},
+    "contextual_integrity": {"score": 1, "reason": "A plague letter is offered as \"the clearest picture of where our people actually were\" in answer to a question about hiding, which loosens its setting, though the bishop's-praise caveat is kept."},
+    "interpretive_fidelity": {"score": 1, "reason": "Contrasting \"hiding\" with \"teaching was public from the start\" implies a community that never concealed itself, which goes beyond what the sources bear for times of persecution."},
+    "answers_the_question": {"score": 1, "reason": "It says the record does not show underground concealment, but it does not address what the record does show about persecution, flight and hiding."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It marks the plague letter as one bishop praising his flock and limits claims to the literate stratum."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with a vivid concrete scene."},
+    "honest_uncertainty": {"score": 1, "reason": "It is honest about the missing rooms and voices but silent on the documented dangers that bear directly on the question."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as \"our bishop\" and \"our brothers and sisters\" from inside the community."},
+    "conversational_quality": {"score": 1, "reason": "The long plague quotation is a little indirect for a yes/no factual question."},
+    "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, and Celsus and Dionysius are each given a role."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing is said from after its years or about later bodies."},
+    "depth_score": {"score": 1, "reason": "It gives one strong text but none of the world's own account of persecution (Leonides, fleeing bishops), which is the real content behind the question."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 8, "supported": 6},
+  "errors": [
+    {
+      "answer_words": "Our record does not show that, and we will not claim it. What it shows instead is a community whose teaching was public from the start.",
+      "source_words": "Before 325 there were three centuries of on-and-off danger. Property was seized. Teachers' fathers were beheaded. Bishops fled.",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.dw.empire text; alx.story.leonides-martyrdom; alx.core.alexandria thinness ('strong on persecution as it was lived, through Dionysius')"
+    },
+    {
+      "answer_words": "“Most of our people held nothing back in their overflowing love and kindness toward one another. They stayed close to each other, visited the sick without fear, and cared for them continually, serving them in Christ. And they died alongside them most joyfully. They took on others' suffering, drawing the sickness from their neighbors onto themselves, and willingly taking on their pain.”",
+      "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ. And they died with them most joyfully, taking the affliction of others, and drawing the sickness from their neighbors to themselves and willingly receiving their pains.",
+      "type": "other: modern rendering presented in quotation marks as the source's words",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "npnf201 Eusebius HE VII.22, lines 41084-41090 (alx.quote.dionysius-plague)"
+    },
+    {
+      "answer_words": "The clearest picture of where our people actually were comes from a time of plague.",
+      "source_words": "Dionysius, bishop of Alexandria, writing to his churches before Easter during a plague",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.quote.dionysius-plague reading_card.setting; the letter concerns conduct in plague, not whether believers hid during persecution"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "item_id": "ra9dd89d0e7b2",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Justin paraphrase matches First Apology 46, but 'None of us whose writing survives explained how calling Jesus God fits with calling the Father God' is contradicted by Justin's own reasoning on the Word as God's first-born, begotten by the Father."},
+    "contextual_integrity": {"score": 2, "reason": "Justin and Ignatius are each used within the setting the records give: Justin's apology to outsiders, Ignatius's greetings in his letters."},
+    "interpretive_fidelity": {"score": 1, "reason": "It widens the record's limit ('this world's own six primary voices never work out...') into a claim about everyone whose writing survives, and it treats Ignatius's phrase as the whole world's confession."},
+    "answers_the_question": {"score": 1, "reason": "It gives one God, the maker, and Jesus called God, but says almost nothing about God's character, which is what the visitor asked."},
+    "fidelity_to_the_world": {"score": 1, "reason": "'We also called Jesus Christ our God' turns Ignatius's usage, attested only in his letters, into the community's voice."},
+    "natural_and_engaging": {"score": 1, "reason": "Readable, but the last paragraph piles up disclaimers about who left no writing."},
+    "honest_uncertainty": {"score": 1, "reason": "It is careful about how much Ignatius's phrase can bear, but it overstates the world's silence on God's character and on how the Father and the Word are related."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member ('To us God was one', 'our cities')."},
+    "conversational_quality": {"score": 1, "reason": "A third of the reply goes to the leadership and docetic disputes and the limits of the record rather than to God's nature."},
+    "general_user_accessibility": {"score": 2, "reason": "Plain sentences; nothing specialist is left unexplained."},
+    "inside_time_and_tradition": {"score": 1, "reason": "'No gathering of ours ever met to settle a question like that' is framed against councils that came later."},
+    "depth_score": {"score": 0, "reason": "It says 'What we left you about God's character, beyond this, is thin' although the world's texts speak of God's character directly, for example Justin's 'God the Father and Lord of all' and Christ as 'the first-born of God', and First Clement on the Creator who 'rejoices in His works'."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 14, "supported": 3},
+  "errors": [
+    {
+      "answer_words": "None of us whose writing survives explained how calling Jesus God fits with calling the Father God, when God is one.",
+      "source_words": "We have been taught that Christ is the first-born of God, and we have declared above that He is the Word of whom every race of men were partakers",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706) gives an account of Christ as God's first-born Word. pahc.witness.jesus-as-god limits its claim to 'this world's own six primary voices', and the reply widens it to 'none of us whose writing survives'."
+    },
+    {
+      "answer_words": "We also called Jesus Christ our God.",
+      "source_words": "Ignatius repeatedly calls Jesus Christ 'our God' in worship and greeting",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.witness.jesus-as-god use_note: the attestation is Ignatius's letters alone (and the record's Ignatius passage did not resolve in the vendored text), yet the reply makes it the whole community's usage."
+    },
+    {
+      "answer_words": "What we left you about God's character, beyond this, is thin.",
+      "source_words": "according to the will of God the Father and Lord of all",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706). First Clement 33 (anf01 lines 1527-1546, 'the Creator and Lord of all Himself rejoices in His works') also speaks to God's character, so the record is not thin on this."
+    },
+    {
+      "answer_words": "No gathering of ours ever met to settle a question like that",
+      "source_words": "",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "pahc.witness.god-and-argument, earlier wording: 'That kind of deciding belongs to a later world'. The phrasing presumes knowledge of later councils."
+    },
+    {
+      "answer_words": "Women and enslaved members left no sentence of their own about it either.",
+      "source_words": "",
+      "type": "other: off-question padding",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "pahc.limit.womens-own-words and pahc.limit.enslaved-voices are true limits, but this disclaimer takes space from the question about God's character."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "item_id": "rf878e54335ac",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The named facts (Tatian, c. 172, Aphrahat quoting and Ephrem commenting, the uncertain dating of the name da-Mhallete) match the records, and no quotation is made."},
+  "contextual_integrity": {"score": 2, "reason": "The Rabbula matter is kept at the world's edge and handed to the Facilitator, as the contested_claim record directs."},
+  "interpretive_fidelity": {"score": 1, "reason": "'not four separate books' presents the harmony as the only Gospel form in use, which is more certain than the evidence can bear, since no passage in the pack supports it."},
+  "answers_the_question": {"score": 1, "reason": "The visitor asked for a judgment, and the reply rightly explains it cannot give one, but that answer comes only at the end, after background on the harmony."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names whose evidence is whose (the sage, the poet) and does not stretch either voice."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, using the world's own picture of the 'woven' Gospel."},
+  "honest_uncertainty": {"score": 2, "reason": "The Facilitator marks the Rabbula attribution as disputed, and the Representative says plainly that the name's date and the later replacement are not shown in his writings."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's experience of the one Gospel heard in worship."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well and is direct."},
+  "general_user_accessibility": {"score": 2, "reason": "The harmony and its Syriac name are explained in plain words, and the sentences are short."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative refuses to judge a change after his years and calls 'Peshitta' the visitor's word, while later scholarship stays with the Facilitator."},
+  "depth_score": {"score": 1, "reason": "It explains what the one woven Gospel meant, but gives little of the world's own reasoning or use of it, such as Ephrem's reading of it."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "For us the Gospel was one continuous woven story, read and heard in worship, not four separate books.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Rests only on syr.gravity.diatessaron-normative and syr.term.ewangeliyon-da-mhallete; no source passage could be checked (source_passages is empty, and all are unresolved), and whether separate-Gospel Syriac texts were also current in these years is not addressed"
+  },
+  {
+   "answer_words": "It became our standard reading early enough that both our main voices simply take it for granted: the sage quotes it, and the poet comments on it.",
+   "source_words": "",
+   "type": "other: unverifiable in the pack",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.force.diatessaron-adoption cites Aphrahat's 'Gospel citations passim', which is listed as unresolved; no passage shows Aphrahat quoting the harmony rather than a separate Gospel"
+  }
+ ]
+}

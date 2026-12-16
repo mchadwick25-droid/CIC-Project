@@ -1,0 +1,54 @@
+{
+ "item_id": "r774adad57a9d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Pearl quotation matches the record's modern rendering of Hymn I.1 clause by clause, and the death-from-Adam and Persian-martyr claims match Aphrahat XXII and Sozomen II.9."},
+  "contextual_integrity": {"score": 1, "reason": "The Pearl hymn and Aphrahat's faith-house image are used for a question about continuity they do not address, so they serve as display rather than as answers to the visitor's point."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying the faith was handed on 'above all by singing it' goes past what the sources show, since it is Ephrem's practice and Aphrahat taught in prose."},
+  "answers_the_question": {"score": 0, "reason": "The Facilitator gives only a vague line that many churches trace part of their story back, and the Representative never takes up the in-window part of the question (apostolic claim, one people under one name), turning instead to doctrine and hymns."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's madrasha method is presented as the community's main way of passing on the faith, which blurs one author's practice into the world's."},
+  "natural_and_engaging": {"score": 2, "reason": "It speaks in the world's own images (foundation stone, king's dwelling, pearl) and reads like a person talking."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the women's singing as told outside the community's own writings and says no line of theirs was kept."},
+  "world_embodiment": {"score": 2, "reason": "The Representative speaks as a member, using 'we', 'our teachers', 'the sage' and 'the poet'."},
+  "conversational_quality": {"score": 1, "reason": "The reply is a series of loosely joined paragraphs, ending on women's singing, that does not fit the question asked."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as madrasha are explained, and the sentences are plain."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'It is told' presents the women's singing as a report current in the speaker's day, but the record says it rests only on later men's accounts."},
+  "depth_score": {"score": 1, "reason": "It carries real content of the tradition, but none of it is the tradition's own reasoning about continuity or apostolic inheritance, which is what was asked."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 14, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way. I'll put to Mar Yausep the part of your question its own years can answer.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Question asks whether any present-day church continues the exact tradition; the Facilitator names no church and does not say whether any is an exact continuation, and the Representative's part then addresses doctrine and transmission, not continuity (cf. syr.dw.apostolic and syr.dw.one-church, which hold the in-window material on this)."
+  },
+  {
+   "answer_words": "We handed it on above all by singing it.",
+   "source_words": "The boundary is substantially Ephrem's own rhetorical achievement - built in the Prose Refutations, the heresy-hymns, and the very choice of the sung madrasha as the weapon",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.heresiological-self-definition description; syr.force.transmission-ongoing ('the Ephrem dominance effect: one voice at risk of standing in for a whole world'); Aphrahat's Demonstrations (prose) are the other main witness."
+  },
+  {
+   "answer_words": "It is told, though none of our own writings says so, that the daughters of the covenant sang our teaching in the churches",
+   "source_words": "Their singing in the churches is reported only by later men's accounts.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "syr.limit.f5-women-own-words why_sources_cannot_answer and divergence_note; the reports are later than the window, so 'it is told' leans on testimony from after the Representative's years."
+  },
+  {
+   "answer_words": "and that our Lord took sin and nailed it to his cross",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.adam-grace cites Hallock Demonstration VII for this, but source_passages_unresolved lists that passage as not located, so the pack cannot confirm it."
+  }
+ ]
+}

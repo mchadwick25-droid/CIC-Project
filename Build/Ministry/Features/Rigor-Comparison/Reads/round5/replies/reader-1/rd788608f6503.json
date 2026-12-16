@@ -1,0 +1,54 @@
+{
+ "item_id": "rd788608f6503",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The opening claim that 'Our record names no sin that God will never forgive' is false: Origen's De Principiis I.3.2, in the world's own vendored text, says that blasphemy against the Holy Spirit 'has not forgiveness, either in the present world or in that which is to come'."},
+  "contextual_integrity": {"score": 1, "reason": "The lapsed controversy, a dispute over church readmission and discipline, stands in for an answer about what God forgives, which shifts its point somewhat."},
+  "interpretive_fidelity": {"score": 1, "reason": "Record imagery ('the doctor entering the sickness') and the restoring side's settlement are given as the world's teaching without source passages behind them."},
+  "answers_the_question": {"score": 1, "reason": "It answers at once, but wrongly, and it never takes up the one sin the world's own texts call unforgivable."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Origen's own hope of a final restoration becomes something 'our teachers left as open ground', which blurs one author into the circle."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person speaking, with the world's images of wound, physician and teacher."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks final restoration as open, but it hides a teaching the record does hold by saying the record names no such sin."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's experience of persecution and its own words for sin and image."},
+  "conversational_quality": {"score": 2, "reason": "Three paragraphs suit a direct, weighty question."},
+  "general_user_accessibility": {"score": 2, "reason": "Hamartia and eikon are explained in plain words as they appear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything it says stays within the world's years and does not speak of later condemnations."},
+  "depth_score": {"score": 1, "reason": "It gives the world's account of sin and healing, but it misses the tradition's own reasoning about the sin against the Holy Spirit, which is the heart of the question."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Our record names no sin that God will never forgive, and we will not draw up such a list for you.",
+   "source_words": "Who, then, is not amazed at the exceeding majesty of the Holy Spirit, when he hears that he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23568-23572 (the same work the pack cites for alx.dw.god and alx.term.apokatastasis)."
+  },
+  {
+   "answer_words": "Whether that healing reaches every soul in the end, our teachers left as open ground, not settled doctrine.",
+   "source_words": "Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.apokatastasis plain_meaning and translational sense ('This world had one teacher's hope, still disputed'); the reply attributes it to 'our teachers'."
+  },
+  {
+   "answer_words": "What it does show is how we treated the hardest case we faced. Under persecution, many of our own people gave way",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.lapsi and alx.dw.church-failure: the lapsed controversy was about the church readmitting the fallen, not about which sins God forgives, yet the reply offers it in place of the world's teaching on the unforgivable sin (De Principiis I.3.2)."
+  },
+  {
+   "answer_words": "His Word entered human nature to heal it from within, and his death is the doctor entering the sickness.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This image comes from the project record alx.dw.jesus; the Athanasius passages behind it are unresolved in the pack, and no source passage shown uses it."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "item_id": "rf21857ecca7c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Clement's Paedagogus I.6 and Quis Dives 27, and Origen's Romans III on the thief ('sola fide') and on pardon for past not future sins ('non futurorum, sed praeteritorum criminum'), are all reported correctly."},
+  "contextual_integrity": {"score": 1, "reason": "Paedagogus I.6's 'nothing is wanting to faith' answers those who denied the baptized were already perfect, and setting it against Quis Dives as a faith-versus-living balance moves it a little toward a question Clement was not answering there."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing line, 'Faith turns the soul toward that healing, and the life that follows is the healing at work', is a synthesis that no cited text states, and it is not marked as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: both, never set against each other."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Clement and Origen are kept distinct, and it declines to turn their views into one rule for the world."},
+  "natural_and_engaging": {"score": 2, "reason": "Plain and warm, with the world's own image of God as patient teacher and healer."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the Romans text is not Origen's exact wording and that no rule for weighing the two was laid down."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'our teachers' and 'we', from inside the tradition."},
+  "conversational_quality": {"score": 2, "reason": "Sized well to a direct question."},
+  "general_user_accessibility": {"score": 2, "reason": "No unexplained terms, and the sentences are short."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It never names the later quarrel over faith alone or any later body, and keeps to its own teachers."},
+  "depth_score": {"score": 2, "reason": "It gives named texts and real distinctions, such as Origen's pardon for past sins and Clement's warning to the presumptuous rich, rather than a generic answer."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 9, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Clement held that those who have believed already have life, and that their faith lacks nothing. Yet he also warned the rich",
+   "source_words": "If, then, those who have believed have life, what remains beyond the possession of eternal life? Nothing is wanting to faith, as it is perfect and complete in itself.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "anf02 lines 19356-19368 (Paedagogus I.6): the argument concerns the baptized already possessing the promise, against those who say they lack 'the perfect gift', not faith set against conduct."
+  },
+  {
+   "answer_words": "Faith turns the soul toward that healing, and the life that follows is the healing at work.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage states this relation between faith and life; it is the project's synthesis from alx.term.pistis and alx.term.salvation, spoken as the world's teaching."
+  }
+ ]
+}

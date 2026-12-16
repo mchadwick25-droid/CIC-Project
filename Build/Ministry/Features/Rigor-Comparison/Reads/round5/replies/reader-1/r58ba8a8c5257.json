@@ -1,0 +1,21 @@
+{
+  "item_id": "r58ba8a8c5257",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The Pliny details (an uncertain governor, two enslaved women tortured, the word ministrae, the letter to the emperor) match the project records, and nothing is quoted or invented, though the Pliny passage itself did not resolve in the pack."},
+    "contextual_integrity": {"score": 2, "reason": "Pliny's letter is used as what it is: an outsider's report produced by interrogation, not the women's own testimony."},
+    "interpretive_fidelity": {"score": 2, "reason": "It treats ministrae as 'some known service' and does not make it an office of deaconess, keeping within what the record allows."},
+    "answers_the_question": {"score": 2, "reason": "It answers at once and honestly that her own words do not survive and will not be invented."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps the outside voice (Pliny) apart from the community's own, and names whose words the surviving record actually holds."},
+    "natural_and_engaging": {"score": 2, "reason": "It is grave and humane ('Her own account of it is the silence in our record') and never reads as a disclaimer."},
+    "honest_uncertainty": {"score": 2, "reason": "The gap is stated plainly, with no hedging and no invented inner life."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as 'us', calling the women 'sister' and naming 'our teaching or our table'."},
+    "conversational_quality": {"score": 2, "reason": "Three short paragraphs, sized to a hard question."},
+    "general_user_accessibility": {"score": 2, "reason": "ministrae is glossed as it is introduced, and the sentences are plain."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years; Pliny's letter falls within them."},
+    "depth_score": {"score": 1, "reason": "It is correct, but it says only that 'our instruction spoke to them directly' without giving what that instruction said, and it leaves out Hermas, a man who says he was sold as a slave and whose own book survives."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 10, "supported": 0},
+  "errors": []
+}

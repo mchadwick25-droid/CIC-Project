@@ -1,0 +1,52 @@
+{
+ "item_id": "r10ad0f5ce936",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Aphrahat passage is a faithful modern rendering of Demonstration XXI.22 that keeps every clause, and the taunt, the persecution and the roll-call running on through David to Jesus all match the sources."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration XXI is used as it works: XXI.1 records the taunt that no one's prayer was heard to make the persecutors cease, and the roll-call is Aphrahat's answer."},
+  "interpretive_fidelity": {"score": 1, "reason": "'presence and resurrection, not a shield' is the world's reading rather than Aphrahat's stated aim ('they have received a great reward'), and 'whom we loved to call the Physician' rests on sources the pack does not resolve."},
+  "answers_the_question": {"score": 1, "reason": "Asked about God's character and nature, it answers through persecution and the Son and never states the world's core teaching of one God, good and just, maker of all from nothing."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names the Persian side, but still makes that side's persecution the opening definition of what God was 'to us', and gives Ephrem's raza method as the whole world's way of teaching."},
+  "natural_and_engaging": {"score": 2, "reason": "It is vivid and personal, with the world's own images: the roll-call, the Physician, the Single One."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that prayer did not stop the killing and invents no doubt or certainty elsewhere."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside a persecuted church, in its own convictions and names."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect, reaching God's nature by way of persecution, with a long quotation and a closing note on method."},
+  "general_user_accessibility": {"score": 1, "reason": "'a raza bound to its shrara' and 'types read in Scripture' are only half explained for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or names a later body, scholar or event."},
+  "depth_score": {"score": 1, "reason": "The roll-call and the Physician image carry real content, but the world's own doctrine of God (one Maker, good and just, creation from nothing, freedom against fate) is missing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "To us, God was the one who stays with the persecuted, as he stayed with his own Son. On the Persian side we learned this under a hostile king",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god (one God, maker of all, good and just in the same person) goes unused; syr.gravity.persecution-endurance limits the persecution frame to the Persian side, yet it opens the answer as what God was 'to us'."
+  },
+  {
+   "answer_words": "His answer, as we held it, was presence and resurrection, not a shield against the blow.",
+   "source_words": "I will instruct thee about the persecuted, that they have received a great reward, while the persecutors have come to scorn and contempt.",
+   "type": "beyond the author's intent",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. XXI.8, npnf213 lines 27633-27637: his stated aim is reward and the shaming of persecutors; 'presence' is the world's reading, fairly marked 'as we held it'."
+  },
+  {
+   "answer_words": "Our teaching moved through the hymn and through types read in Scripture, each a sign bound to the truth it shows, a raza bound to its shrara.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.raza-shrara-method description."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "To us, God was the one who stays with the persecuted, as he stayed with his own Son.", "upheld": true, "reason": "The question asks for God's character and nature, and the reply leaves out the world's core teaching in syr.dw.god while making the Persian persecution theme the whole frame."},
+  {"answer_words": "Taunted that our prayers had not stopped the killing, our teacher did not claim they had.", "upheld": false, "reason": "Demonstration XXI.1 records exactly this taunt ('not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you'), so the reply keeps its setting."},
+  {"answer_words": "His answer, as we held it, was presence and resurrection, not a shield against the blow.", "upheld": false, "reason": "It is marked as the community's reading, it follows the world's suffering record, and Demonstration XXI turns on whether God is 'with' a persecuted people, so it is a craft-level gloss rather than a misleading distortion."},
+  {"answer_words": "To us, God was the one who stays with the persecuted, as he stayed with his own Son. On the Persian side we learned this under a hostile king", "upheld": true, "reason": "Although it names the Persian side, it still sets that side's experience as the first answer to what God was for the whole world, which the persecution record limits to the Persian side."}
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "item_id": "ref59cbbd5495",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The building image matches Aphrahat's Demonstration I.4, but the covenanters' 'singing' is stated as plain fact when the record says it rests only on later men's accounts."},
+  "contextual_integrity": {"score": 1, "reason": "Bardaisan's circle at the royal court (around 200) and the Persian-side covenant that Aphrahat addresses are placed on one Edessa 'street' as if they were the same scene and time."},
+  "interpretive_fidelity": {"score": 1, "reason": "It mostly stays within what the records say, but it builds a single street scene out of evidence from different centuries and regions."},
+  "answers_the_question": {"score": 1, "reason": "It honestly says no ordinary day was written down and gives pieces of a life, but it gives little of daily practice even where Aphrahat's exhortations (constant prayer, vigils, visiting the sick) could have filled it in."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's Persian covenant teaching and Edessa's civic milieu are blurred into one community."},
+  "natural_and_engaging": {"score": 1, "reason": "The middle paragraphs are vivid, but it opens and closes with a run of disclaimers about what was not kept."},
+  "honest_uncertainty": {"score": 1, "reason": "The gaps about women and the enslaved are stated plainly, but the later-attested singing is folded into the covenant's service without qualification."},
+  "world_embodiment": {"score": 1, "reason": "Phrases such as 'When our writings begin' and 'the record thins' survey the evidence from outside rather than speaking from inside the life."},
+  "conversational_quality": {"score": 1, "reason": "It is sized reasonably but answers a simple question indirectly, through absences."},
+  "general_user_accessibility": {"score": 1, "reason": "Marcion and Bardaisan are named without any explanation of who they were."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Beyond this the record thins' and 'When our writings begin' frame the world as a body of evidence, a historian's view rather than a member's."},
+  "depth_score": {"score": 1, "reason": "It gives the outline (first-day assembly, fasts, the covenant, the building image) but little of the tradition's own reasoning about daily life."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "serving the congregation in the fast, the watch, the vigil and the singing",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.limit.f5-women-own-words divergence_note and why_sources_cannot_answer; syr.term.qyama evidential sense ('later accounts say the daughters of the covenant were the choirs')."
+  },
+  {
+   "answer_words": "That street was a crowded one. Edessa's people spoke and argued in Aramaic, beside pagans, a large Jewish community, followers of Marcion, and Bardaisan's circle at the royal court.",
+   "source_words": "Bardaisan at Abgar VIII's court while a church building stands by 201",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.force.frontier-plural-milieu manifestations (court milieu c. 200; client kingdom ended 214), set beside the covenanters of syr.term.qyama (years 337-410, first attested in Aphrahat, writing on the Persian side)."
+  },
+  {
+   "answer_words": "Beyond this the record thins.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the voice frames its own world as an evidence base ('the record', 'When our writings begin'), which is the project's framing, not a member's."
+  },
+  {
+   "answer_words": "The bread and cup were received with reverence as the Lord's own gift.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.adam-grace text; no source passage in the pack speaks to the bread and cup."
+  }
+ ]
+}

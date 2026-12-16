@@ -1,0 +1,60 @@
+{
+ "item_id": "r02fa9ed50d7b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Origen passage is a faithful modern rendering of De Principiis preface 2 that keeps every clause, and it is rightly attributed; the other named facts match the records."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's preface is used as it works in its setting: a rule fixed before his inquiry, with preface 3 leaving room for inquiry on what the apostles left open."},
+  "interpretive_fidelity": {"score": 1, "reason": "It gives the project's reconstruction of how well each carrier held as 'We also know', and it claims the sources do not show who decided when the pack shows Dionysius and Nicaea doing so."},
+  "answers_the_question": {"score": 1, "reason": "It answers 'what' settled disputes, the measure, but turns aside from 'who' and leaves out the Arsinoe conference, the best evidence of the process actually working."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Origen is kept as one teacher whom the world held with love and unease, not as its single voice."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear but abstract ('the measure', 'each carrier', 'precise, and brittle'), with little of the world's concrete imagery."},
+  "honest_uncertainty": {"score": 0, "reason": "It says the sources do not show which person or gathering gave the final word, hedging into nothing a matter the pack documents through Dionysius at Arsinoe and the council at Nicaea."},
+  "world_embodiment": {"score": 1, "reason": "It speaks mostly as 'we', but the closing talk of 'the ground before us here' steps outside the world to the material in front of the voice."},
+  "conversational_quality": {"score": 1, "reason": "The paragraph on how the measure was carried drifts away from who settled disputes and on what evidence."},
+  "general_user_accessibility": {"score": 1, "reason": "'Rule of Faith' and 'the Creed' are used as key terms without a plain explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "One phrase, 'the ground before us here does not show', speaks of the evidence set before the voice rather than of anything inside the world."},
+  "depth_score": {"score": 1, "reason": "Origen's rule is given well, but the world's own worked account of teachers, then bishops, then council, and the Arsinoe example, is missing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Which person or gathering gave the final word in a given quarrel, the ground before us here does not show.",
+   "source_words": "It seems, from §6, below, that Dionysius had engaged in an oral discussion of the doctrines taught in the book of Nepos, which had prevailed for a long time in Arsinoë, where the disputation was held. The best spirit was exhibited by both parties in the discussion, and the result was a decided victory for Dionysius.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.24, npnf201 lines 41227-41382; records alx.dw.councils and alx.story.arsinoite-conference name the bishop and the council that settled disputes."
+  },
+  {
+   "answer_words": "the ground before us here does not show",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The phrase refers to the evidence set before the voice in this exchange, the project's own mechanism, not to the world's own writings."
+  },
+  {
+   "answer_words": "Baptism, the Eucharist and the calendar were sturdier, needed no teacher and reached everyone.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Rests only on alx.force.transmission-ongoing, whose sources are unresolved; alx.core.alexandria cautions against claims for all Egypt. Introduced as 'We also know'."
+  },
+  {
+   "answer_words": "Origen of Alexandria set it down at the start of his book On First Principles:",
+   "source_words": "Rufinus-mediated Latin, as alx.term.kanon-pisteos already records for this work.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: transmission not noted. Record alx.quote.ecclesiastical-and-apostolical-tradition divergence_note; the words reach us through Rufinus's Latin, which the reply does not say."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Which person or gathering gave the final word in a given quarrel, the ground before us here does not show.", "upheld": true, "reason": "Eusebius HE VII.24 and the councils record show Dionysius settling the Nepos dispute and Nicaea ruling, so the claimed gap is false and leaves out the best answer to the question."},
+  {"answer_words": "the ground before us here does not show", "upheld": true, "reason": "The phrase speaks of the evidence set before the voice, the project's framing, which measure 11 counts as a breach."},
+  {"answer_words": "We hold the freedom and the boundary together, with both love and unease toward Origen, and that is a fact about us rather than a verdict on him.", "upheld": false, "reason": "This is the world's own first-person stance on Origen as the record gives it, spoken as 'we', and it names nothing later or outside the world."},
+  {"answer_words": "Baptism, the Eucharist and the calendar were sturdier, needed no teacher and reached everyone.", "upheld": true, "reason": "It is a project reconstruction with no resolved source, stated as known fact despite the pack's caution that claims hold only for the literate stratum."}
+ ]
+}

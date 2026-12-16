@@ -1,0 +1,46 @@
+{
+ "item_id": "r68b959e77cde",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Dionysius quotation matches the record's rendering of HE VII.24.4 (dropping the translator's inserted 'I confess that'), and the Arsinoe details (presbyters and teachers, willing brethren, three days morning to evening, Coracion persuaded) match VII.24.6-9."},
+  "contextual_integrity": {"score": 1, "reason": "Demetrius's condemnation of an ordination is set under 'who settled a disputed belief', which slightly mixes a quarrel about discipline into the story of how doctrine was decided."},
+  "interpretive_fidelity": {"score": 1, "reason": "'with exile, letters and synods as his tools' implies the bishop of Alexandria himself exiled people, which goes beyond any passage in the pack; exile was the emperor's power, and is attested against Alexandrian bishops rather than by them."},
+  "answers_the_question": {"score": 1, "reason": "It answers how authority worked and shifted, but on how leaders were actually chosen or appointed it says only that its ground does not show it."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps two kinds of authority distinct and says plainly that Dionysius was the best case, not the only one, with a harder imperial face beside it."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member describing his own history, with the vivid three-day scene."},
+  "honest_uncertainty": {"score": 2, "reason": "It names the lost book of Nepos, the villagers' missing voices, and the limits of what it can say about episcopal election."},
+  "world_embodiment": {"score": 2, "reason": "It speaks in the first person plural as a member of the community, through its own sequence of events."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a broad question."},
+  "general_user_accessibility": {"score": 2, "reason": "The rule of faith is glossed when first used and the sentences are plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything named, through Nicaea and its aftermath, falls inside the years to 400, and no later frame is used."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinction between authority from wisdom and authority from office, a dated shift across three stages, and a source-grounded example."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "the bishop of Alexandria guarded the drawn confession across Egypt, with exile, letters and synods as his tools",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Only the project record alx.force.post-nicene-authority-shift supports this; no pack passage shows an Alexandrian bishop using exile, and the Athanasius sources it cites did not resolve in the pack."
+  },
+  {
+   "answer_words": "In the middle years the bishop's judgment grew, and Demetrius condemned Origen's ordination.",
+   "source_words": "a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils use_note.not_for; the sentence sits under 'Who settled a disputed belief', which lets the condemnation of an ordination read as a ruling on doctrine."
+  },
+  {
+   "answer_words": "How a bishop was chosen in the first place, our ground here does not show us.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked how leadership was established; the answer gives no account of how teachers or bishops came into their roles."
+  }
+ ]
+}

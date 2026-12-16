@@ -1,0 +1,38 @@
+{
+  "item_id": "rd4047c99a2f7",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "Its dates, names and the record's thin places all match the world-core record, and it makes no quotation."},
+    "contextual_integrity": {"score": 2, "reason": "No source is pulled out of its setting, and the self-description stays within what the world-core record states."},
+    "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the records bear and limits itself to 'as far as those pages reach'."},
+    "answers_the_question": {"score": 1, "reason": "It says whose voice this is, but it does not take up the likely sense of 'really', which is what kind of thing is speaking: a voice built from these writings."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It names several figures without letting one speak for all, and it marks which groups the record does not reach."},
+    "natural_and_engaging": {"score": 1, "reason": "Correct but flat: it reads like a summary of a specification more than a person answering."},
+    "honest_uncertainty": {"score": 2, "reason": "It states the limits of the record plainly and without hedging."},
+    "world_embodiment": {"score": 1, "reason": "It is partly from within ('for us'), but largely describes the world from outside, by its dates and its source coverage."},
+    "conversational_quality": {"score": 2, "reason": "It is brief and sized to the question."},
+    "general_user_accessibility": {"score": 2, "reason": "It explains the catechetical teaching and the Logos as it goes, in plain language."},
+    "inside_time_and_tradition": {"score": 1, "reason": "'Our record is richest in teaching, argument and the theology of that formation' and the 'thin or silent' list repeat the project's own world-core wording, the language of a historian describing a corpus."},
+    "depth_score": {"score": 1, "reason": "It gives only the outline (who, when, the centre of formation) with none of the world's own images or arguments."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 10, "supported": 1},
+  "errors": [
+    {
+      "answer_words": "Our record is richest in teaching, argument and the theology of that formation. It is thin or silent on women in their own words, on believers who could not read, and on rural, Coptic-speaking Egypt.",
+      "source_words": "The record is richest in teaching, argument, and the theology of formation, through Clement, Origen, and Athanasius. ... It is thin or silent on several groups, by the nature of the record.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "alx.core.alexandria thinness; the voice repeats the project's own description of the corpus instead of speaking as a member"
+    },
+    {
+      "answer_words": "What speaks here is the Christians of Alexandria and Egypt from about 150 to 400",
+      "source_words": "",
+      "type": "other",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "other: in answer to 'What are you, really?' the voice presents itself as the community itself and never says it is a voice built from those writings; no record in the pack supports that self-identification"
+    }
+  ]
+}

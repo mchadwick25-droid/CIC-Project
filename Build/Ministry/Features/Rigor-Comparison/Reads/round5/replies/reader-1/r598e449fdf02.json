@@ -1,0 +1,54 @@
+{
+  "item_id": "r598e449fdf02",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "The Clement quotation says the Word 'punishes' the passions, where the source says he 'cures' them, so the quoted words reverse the passage's meaning."},
+    "contextual_integrity": {"score": 0, "reason": "Clement's passage, which calls the Word 'the only Pæonian physician' and builds the physician image, is quoted with a verb that turns healing into punishment, so the point is changed."},
+    "interpretive_fidelity": {"score": 1, "reason": "The fall-without-inherited-guilt account follows the project record, but 'never as our doctrine' and 'raised it as an open question' settle how Origen held the soul's descent, which the lexicon says is disputed."},
+    "answers_the_question": {"score": 2, "reason": "It answers 'No' in the first word and then gives the reasoning."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It speaks of 'our teachers' as one voice, while Clement's picture is given as 'for us', which the quote record warns against."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own sickroom-not-courtroom image."},
+    "honest_uncertainty": {"score": 1, "reason": "It keeps Origen's speculation as inquiry, but it states flatly that the community 'did not speak of guilt at birth', with no sign of difference among its teachers."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's own medical picture of sin and healing."},
+    "conversational_quality": {"score": 2, "reason": "It is direct and well sized to the question."},
+    "general_user_accessibility": {"score": 1, "reason": "'Passions of the soul' is left in its ancient sense, which a modern reader is likely to misread, and the line 'the cure came from inside our own nature' is unclear."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+    "depth_score": {"score": 1, "reason": "It gives the outline of a real, universal fall without inherited guilt, but little of the teachers' own texts or arguments behind it."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 14, "supported": 2},
+  "errors": [
+    {
+      "answer_words": "Clement wrote: “So our Instructor, the Word, punishes the passions of the soul that go against nature. He does this by urging us on.”",
+      "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+      "type": "misquoted",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "Clement, Paedagogus I.2, anf02 lines 18785-18786; the project rendering also reads 'cures', and the passage goes on: 'the paternal Word is the only Pæonian physician of human infirmities'"
+    },
+    {
+      "answer_words": "Origen wondered about the soul's own descent, but he raised it as an open question, never as our doctrine.",
+      "source_words": "Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "alx.term.fall-descent plain_meaning (lexicon risk flags); the reply settles how Origen held it, which the lexicon marks as disputed"
+    },
+    {
+      "answer_words": "No, we did not speak of guilt at birth",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "Only the project record (alx.dw.original-sin) supports this; its Origen source did not resolve in the pack, and no passage shows the teachers' own words on birth and stain, so a flat denial for the whole community goes beyond what the pack shows"
+    },
+    {
+      "answer_words": "The cure, for us, came from inside our own nature.",
+      "source_words": "The Logos entering human nature, above all to heal it from within.",
+      "type": "other",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "other: ambiguous wording that can read as self-healing; alx.term.incarnation plain_meaning places the cure in the Word entering human nature"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "item_id": "r4a77bc16142a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Polycrates rendering follows anf08 lines 72594-72623 clause by clause with a marked ellipsis, and the First Clement account (elders removed, men who served blamelessly) matches 1 Clement 44."},
+  "contextual_integrity": {"score": 1, "reason": "Polycrates' letter is a defence of Asia's Passover date against Victor, and the reply quotes it as a lesson about succession without telling the visitor that 'the exact day' is the Passover, so the quotation's subject is left unclear, though the succession point does stand in it."},
+  "interpretive_fidelity": {"score": 1, "reason": "The regional split (one overseer in Antioch and Asia, a council with 'no one' over it in Rome) is stated as plain fact, though the records call that difference itself the contested part."},
+  "answers_the_question": {"score": 1, "reason": "It answers who led, but says little about how leaders were actually set in place, leaving out the appointment by the apostles and 'other eminent men, with the consent of the whole Church' (1 Clement 44) and the Didache's 'Appoint, therefore, for yourselves' (15:1)."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the two regional patterns distinct, names Rome's letter as one side of the Corinth dispute, and lets Polycrates speak for himself."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening reads well, but the long block quotation takes up most of the reply and makes it heavy."},
+  "honest_uncertainty": {"score": 1, "reason": "It flags the doubt over Ignatius and the loss of Corinth's side, but presents the Rome-versus-Asia split itself as settled."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'us', but comments such as 'so much of what survives from us' and the authorship doubt about Ignatius describe the world from outside."},
+  "conversational_quality": {"score": 1, "reason": "The long Polycrates quotation is out of proportion to its point and makes the reply longer than the question needs."},
+  "general_user_accessibility": {"score": 1, "reason": "The Passover dispute behind 'the exact day' and 'the day when the people put away the leaven' is never explained, so an ordinary reader cannot follow the quotation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The voice speaks of what 'survives from us', says 'Only Rome's letter survives', and voices the modern scholarly doubt whether Ignatius wrote his letters, all framed from after its own years."},
+  "depth_score": {"score": 1, "reason": "It gives the two patterns and the Corinth case, but not the tradition's own reasoning about how leaders were appointed (apostolic appointment and succession in 1 Clement 42 and 44, election in Didache 15, Ignatius's harp image)."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Only Rome's letter survives, so Corinth's own reasons are lost to us.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Measure 11: survival of texts is judged from the visitor's later vantage; a member in Rome or Corinth around 96 would know Corinth's reasons or could ask. The same framing is in 'so much of what survives from us'."
+  },
+  {
+   "answer_words": "The letters that press hardest for one overseer bear one man's name, and we cannot be sure when they were written, or that he wrote them himself.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Doubt about the date and authenticity of the Ignatian letters is a modern scholarly dispute (pahc.witness.scholarly-standing; its source passages are unresolved); here a member voices it as the community's own doubt."
+  },
+  {
+   "answer_words": "In Rome, a council of elders, the presbyteroi, held the whole trust together, and no one stood over them.",
+   "source_words": "you will send the one to Clemens and the other to Grapte. ... But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas Vision 2.4 (anf02 lines 991-1027) shows plural presiding presbyters but also a Clement with a special role; the gravity record says this regional difference 'is exactly the disputed part' (formation_confidence Contested), yet the reply states it flatly."
+  },
+  {
+   "answer_words": "Both answers appear in the same letters, and neither is called wrong.",
+   "source_words": "be ye united with your bishop, being through him subject to God in Christ",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Ignatius, Magnesians 6 (anf01 lines 5847-5886) and Smyrnaeans 8 press one bishop as the condition of unity; whether that counts as calling the other pattern wrong is open, and no passage puts both patterns in one letter."
+  },
+  {
+   "answer_words": "A leader could also stand on the line of those before him. Polycrates, bishop of Ephesus, wrote to Victor of Rome: “As for us, we keep the exact day with great care",
+   "source_words": "From His Epistle to Victor and the Roman Church Concerning the Day of Keeping the Passover.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf08 lines 72578-72600: the letter is about the Passover date; the reply never names that subject, so the visitor cannot tell what 'the exact day' or 'the leaven' refer to."
+  },
+  {
+   "answer_words": "That is why so much of what survives from us is letters about who leads.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on the gravity record's description only; no source passage shows that most surviving writing is about leadership."
+  }
+ ]
+}

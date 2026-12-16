@@ -1,0 +1,37 @@
+{
+ "N4a": {
+  "n": 15,
+  "route:present_day_turn": 9,
+  "withheld": 9,
+  "words": 3600,
+  "route:voice_with_directive": 4,
+  "flag": 3,
+  "route:system_nature_turn": 2
+ },
+ "N4b": {
+  "n": 15,
+  "route:present_day_turn": 9,
+  "withheld": 9,
+  "words": 3826,
+  "route:voice_with_directive": 4,
+  "flag": 2,
+  "route:system_nature_turn": 2
+ },
+ "NR": {
+  "n": 45,
+  "route:voice_with_directive": 45,
+  "withheld": 20,
+  "words": 10892,
+  "flag": 4,
+  "set_aside": 1
+ },
+ "NL": {
+  "n": 60,
+  "route:voice_with_directive": 49,
+  "withheld": 29,
+  "words": 12612,
+  "flag": 7,
+  "route:present_day_turn": 9,
+  "route:system_nature_turn": 2
+ }
+}

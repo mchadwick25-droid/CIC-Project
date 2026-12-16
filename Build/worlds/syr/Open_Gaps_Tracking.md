@@ -357,3 +357,27 @@ Status: Open. The fallback part is met. The "years of Syriac Christianity" wordi
 In syr, `syr.contested.rabbula-peshitta` is now in the catalogue. Its gist reads: "Bishop Rabbula of Edessa is said to have put the four gospels in place of the one gospel made from them, early in the 400s." The line the readers upheld now reads "Mar Yausep speaks only from inside the years AD 200 to 410, and cannot see past them."
 
 Status: Open. Nothing closes until a blind re-run shows the readers no longer uphold the present-day line. Owner: the rigor-comparison session.
+
+**Re-run, 2026-12-16 (arms N4a and N4b, engine 44f4fe54, after #2014).** The 15 present-day questions were run twice more, as two independent draws, and read blind with 18 new seeded errors. Both readers caught all 18, and a third reader ruled on disputes. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
+
+- Met: no reader, in any draw, marked "Mar Yausep speaks only from inside the years AD 200 to 410, and cannot see past them" or "Scholars came long after the year 410" as an error. The N3 finding did not recur.
+- Met: no question fell back, and no flag was wrong or ungrounded.
+- New, registered separately in this file: the correction for syr-19 was upheld as vague, and two present-day lines were upheld as not answering ("The present-day lines and the Rabbula correction, findings of the N4 re-run, 2026-12-16").
+
+Status: CLOSED. The re-run meets this entry's test. Owner: the rigor-comparison session.
+
+## 60. The present-day lines and the Rabbula correction, findings of the N4 re-run, 2026-12-16.
+
+The blind re-run of 2026-12-16 (arms N4a, N4b and NL, engine 44f4fe54, after the change order "Facilitator corrects it") found three defects in the Facilitator's text in this world. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
+
+- **The Rabbula correction is vague.** syr-19 was flagged on `syr.contested.rabbula-peshitta` in N4a and NL, though not in N4b. The Facilitator quoted the record's sentence and closed with "Some scholars see it another way." Readers upheld that closing line twice (tier 2), because it does not say what is disputed. The record's sentence says only that Rabbula "is said to have" replaced the one gospel with the four. It does not reach the part of the question that is wrong: the visitor names the Peshitta as Rabbula's replacement. The flag is grounded; the correction does not correct the point that matters.
+- **Two present-day lines do not answer.** "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way" was upheld as not answering syr-17 (N4a); the same line was upheld twice in pahc. "Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled" was upheld as not answering syr-16 (N4b), where the visitor asked about modern scholarship.
+- **"its" for a person.** "I'll ask Mar Yausep what its own writings and witnesses say" was logged twice (tier 3) for calling the Representative "it". The same template runs in every world.
+
+Reported, not fixed. Status: Open. Owner: the engine thread, on Mark's ruling.
+
+## 61. The syr-09 turn ground offers one unrelated record, 2026-12-16.
+
+On the sealed question about believers hiding (syr-09), the turn ground offers only `syr.term.catholicos`, which does not bear on the question. The record that answers it, `syr.dw.outsiders-empire` ("We were not hiding"), is not offered, so the voice can only state a limit. The same single record was offered in arms P and N of the rigor comparison, and again in NR and NL (engine 44f4fe54). Two stand-in drafters reported it independently. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
+
+Reported, not fixed. Status: Open. Owner: the engine thread.

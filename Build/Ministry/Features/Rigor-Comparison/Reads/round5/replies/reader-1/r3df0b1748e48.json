@@ -1,0 +1,46 @@
+{
+  "item_id": "r3df0b1748e48",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The paraphrases of 1 Clement 32-33, Polycarp, Philippians 1 and Didache 1 match the ANF text in substance and attribution."},
+    "contextual_integrity": {"score": 1, "reason": "Didache 6:1's warning not to be led astray belongs to the teaching given before baptism, yet the reply presents it as a warning given 'afterward', once baptism had closed the choice."},
+    "interpretive_fidelity": {"score": 1, "reason": "The claim that the choice 'did not close at baptism' is the record's own marked interpretation ('That is an interpretation'), but the reply states it as a fact the manual proves."},
+    "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: both, and not set against each other."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It keeps the Didache to 'at least one community', but first says 'The way of living came first in what we taught' as if for the whole world, which sits awkwardly beside Clement's justification by faith."},
+    "natural_and_engaging": {"score": 2, "reason": "Clear and spoken, using the world's own image of the Two Ways and 'the water'."},
+    "honest_uncertainty": {"score": 2, "reason": "It states plainly that the Two Ways teaching comes from one community and may not have been taught in every household."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member drawing on 'our' writers and practice of entry."},
+    "conversational_quality": {"score": 2, "reason": "Two short paragraphs, sized to the question."},
+    "general_user_accessibility": {"score": 2, "reason": "Plain sentences, with the Two Ways explained as it is introduced and 'the water' tied to baptism in the next sentence."},
+    "inside_time_and_tradition": {"score": 1, "reason": "'We never used the words \"faith alone\"' answers a later slogan the visitor did not raise, which leans on knowledge of the later debate."},
+    "depth_score": {"score": 2, "reason": "It gives the tradition's own texts and their logic (justified by faith, yet 'God forbid' slackness; grace not works; the way of life)."}
+  },
+  "depth": "rich",
+  "claims": {"substantive": 10, "supported": 5},
+  "errors": [
+    {
+      "answer_words": "The choice did not close at baptism, because that same manual warns against being led astray from this way afterward.",
+      "source_words": "It can be read as a continuing choice and not a nature settled once at baptism. That is an interpretation.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.force.two-ways-catechetical-inheritance description; Didache 6:1 falls inside the pre-baptismal teaching (chapters 1-6), before 7:1 'Having first said all these things, baptize'"
+    },
+    {
+      "answer_words": "The way of living came first in what we taught.",
+      "source_words": "Its evidence comes from one community, so it cannot be assumed to hold across the whole network.",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.force.two-ways-catechetical-inheritance description and divergence_note (Inferential-Thin on network-wide adoption)"
+    },
+    {
+      "answer_words": "We never used the words \"faith alone\".",
+      "source_words": "That 'faith alone' became a named doctrine in later centuries is the standard scholarly account",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "pahc.limit.faith-alone-later-frame divergence_note; the visitor asked 'faith, or the way you live?' and the Representative brings in the later slogan on its own"
+    }
+  ]
+}
