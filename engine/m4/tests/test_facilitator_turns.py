@@ -162,8 +162,8 @@ def test_present_day_short_text_is_exact_for_each_class():
         "As before, modern scholarship is outside what Vera can speak of. I'll ask it what its own sources say."
     )
     assert _present_day("voice_historicity", explained=True)[0]["text"] == (
-        "As before, Vera is a voice for the surviving sources of Church and Empire, not a person who lived. "
-        "I'll let it answer from those sources."
+        "As before, Vera is not a person who lived. It is a voice for this tradition's surviving sources, "
+        "and I'll let it answer from them."
     )
 
 
@@ -199,3 +199,36 @@ def test_present_day_turn_refuses_a_class_it_has_no_text_for():
 
     with pytest.raises(KeyError):
         _present_day("later_age")
+
+
+def test_every_present_day_text_meets_the_reading_bar_for_every_registered_world():
+    # The short voice_historicity line once named the tradition inside a
+    # long sentence, and failed the bar for worlds with long names (witt,
+    # aec). Every text is scored with each world's own name and years, as
+    # the engine fills them; a world with no Representative yet takes the
+    # longest name in the registry.
+    from engine.m7.turn_readability import score_turn
+
+    registry = load_registry()
+    names = [(e.get("representative") or {}).get("name") for e in registry.values()]
+    longest = max((n for n in names if n), key=len)
+    failures = []
+    for key, entry in registry.items():
+        name = (entry.get("representative") or {}).get("name") or longest
+        tradition = entry.get("card_name") or entry.get("display_name")
+        window = entry.get("time_window") or {"start": 1000, "end": 1999}
+        texts = [
+            facilitator_turns.present_day_turn(
+                cls, representative_name=name, tradition=tradition, time_window=window, explained=explained,
+            )[0]["text"]
+            for cls in facilitator_turns.PRESENT_DAY_TEXT for explained in (False, True)
+        ]
+        texts += [
+            facilitator_turns.table_present_day_turn(cls, representative_names=[name, longest], explained=explained)[0]["text"]
+            for cls in facilitator_turns.TABLE_PRESENT_DAY_TEXT for explained in (False, True)
+        ]
+        for text in texts:
+            score = score_turn(text)
+            if not score.passed:
+                failures.append((key, text, score.failures))
+    assert failures == []

@@ -212,8 +212,8 @@ PRESENT_DAY_TEXT = {
             "they run out. I'll let it tell you what it speaks from."
         ),
         "short": (
-            "As before, {representative_name} is a voice for the surviving sources of {tradition}, "
-            "not a person who lived. I'll let it answer from those sources."
+            "As before, {representative_name} is not a person who lived. It is a voice for this tradition's "
+            "surviving sources, and I'll let it answer from them."
         ),
     },
 }
