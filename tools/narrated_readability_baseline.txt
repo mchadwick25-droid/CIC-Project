@@ -13,8 +13,6 @@ docstory:american-orthodoxy-autocephaly-and-the-convert-wave/Turned Away at the 
 docstory:american-unitarianism-universalism-consolidations/A Bible and a Knife
 docstory:american-unitarianism-universalism-consolidations/The Divinity School Address
 docstory:anatolian-church-third-century/After the Raid: Gregory of Neocaesarea’s Case Book
-docstory:anglo-saxon-christianity/Leoba Asks to Be Remembered
-docstory:anglo-saxon-christianity/The Sparrow Through the Hall
 docstory:anomoean-eunomian-christianity/Aetius the Goldsmith, in Two Biographies
 docstory:anti-trinitarian-currents-servetus-polish-brethr/Ferenc Dávid Is Imprisoned by the Unitarians
 docstory:anti-trinitarian-currents-servetus-polish-brethr/Servetus at Champel, and Castellio’s Answer
@@ -37,7 +35,6 @@ docstory:armenian-cilicia-after-the-kingdom/Tovma Metsopetsi Brings the Catholic
 docstory:armenian-cilicia/Nerses Tells the Emperor What Armenians Will Not Do
 docstory:azusa-street-and-early-pentecostalism/Parham Comes to Azusa Street
 docstory:azusa-street-and-early-pentecostalism/The Split of 1911 and the Clause of 1915
-docstory:bagratid-armenian-christianity/The King Who Would Not Eat Without the Poor
 docstory:balkan-bogomil-continuation/Basil the Physician and the Two Pyres
 docstory:branch-davidians-and-apocalyptic-splinters/The Seals Left Unwritten
 docstory:british-welsh-christianity/Gildas Names the Dragon of the Island
@@ -48,8 +45,6 @@ docstory:byzantine-church-palaiologan/The Pope Asks Whether Mark Has Signed
 docstory:byzantine-church-palaiologan/‘Better the Turkish Turban Than the Latin Mitre’
 docstory:byzantine-imperial-church-justinianic/The Deacon Who Could Not Sing
 docstory:byzantine-imperial-church-justinianic/The Pope Clings to the Altar Columns
-docstory:byzantine-imperial-church-macedonian/A Hundred and Six Questions from Bulgaria
-docstory:byzantine-imperial-church-macedonian/The Emperor Turned Away at the Door on Christmas Day
 docstory:camisard-prophetism/Bunhill Fields, 25 May 1708
 docstory:camisard-prophetism/The Night at Pont-de-Montvert
 docstory:canons-regular-victorine-school/How Saint-Victor Began, According to the Man Who Humiliated Its Founder
@@ -90,19 +85,14 @@ docstory:churches-of-christ-twentieth-century/The Quarantine
 docstory:churches-of-christ-twentieth-century/The Tent Meetings of Marshall Keeble
 docstory:cistercian-monasticism/Bernard Rides to the Rhineland to Stop Radulf
 docstory:cistercian-monasticism/The Lay Brothers of Schönau Refuse to Work
-docstory:cluniac-reform-monasticism/The Count Who Fought with the Flat of His Sword
-docstory:cluniac-reform-monasticism/The Hermit Who Heard the Demons Complain
 docstory:colonial-latin-american-devotional-catholicism/The Extirpators and the Book They Left
 docstory:colonial-latin-american-devotional-catholicism/Úrsula de Jesús Falls Down a Well
 docstory:colonial-latin-american-devotional-catholicism/‘I, the Worst of All’
 docstory:confessional-lutheran-revival-emigrations/Christmas Eve at Hönigern
 docstory:confessional-lutheran-revival-emigrations/Stephan Rowed Across the River
 docstory:coptic-christianity-fatimid-to-mamluk/The Synod That Wrote Rules for Its Own Patriarch
-docstory:coptic-christianity-under-early-islam/The Lament Over the Lost Language
 docstory:coptic-revival-under-cyril-iv/The Burned Icons and the Sudden Death
 docstory:coptic-revival-under-cyril-iv/The Press Received Like a Patriarch
-docstory:cyrillo-methodian-slavic-christianity/Methodius in the Bavarian Prison
-docstory:cyrillo-methodian-slavic-christianity/The Argument in Venice About Three Languages
 docstory:czech-churches-last-century/The Bequest of the Dying Mother
 docstory:czech-churches-last-century/Twenty-Seven on the Old Town Square
 docstory:devotio-moderna-brethren-of-the-common-life/Geert Grote Gives His House Away
@@ -135,8 +125,6 @@ docstory:fundamentalism-1910-1970s/Bryan on the Lawn
 docstory:gallic-nicene-episcopate/The Bishops Who Would Not Eat the Emperor’s Bread
 docstory:georgian-christianity/Kyrion Answers the Armenians
 docstory:georgian-christianity/The Chaplain Watches the Queen Beaten
-docstory:georgian-revival-tao-klarjeti/Grigol and the Prince’s Mistress
-docstory:georgian-revival-tao-klarjeti/The Monk Who Went Back to War to Build a Monastery
 docstory:german-pietism-spener-francke-halle/Four Thalers Sixteen Groschen
 docstory:german-pietism-spener-francke-halle/The Missionary in the Commandant’s Prison
 docstory:global-south-pentecostal-christianity/Two Swedes Sail for Pará
@@ -149,8 +137,6 @@ docstory:hebrew-roots-and-torah-observance-movements/The Faith, 1937
 docstory:hesychasm-and-the-palamite-synthesis/Palamas Among the Turks
 docstory:homoian-arian-christianity/The Moses of the Goths
 docstory:homoian-arian-christianity/‘I, Ulfila, Bishop and Confessor, Have Always So Believed’
-docstory:iconophile-byzantine-monasticism/Stephen the Younger Dragged Through the Mese
-docstory:iconophile-byzantine-monasticism/Theodore Writes from the Prison at Bonita
 docstory:iglesia-ni-cristo-the-way-international-unificat/Two Thousand Couples and a Tax Trial
 docstory:indonesian-christianity-the-independent-century/The Night at Soe
 docstory:indonesian-christianity-the-independent-century/Two Million in Six Years
@@ -168,13 +154,9 @@ docstory:jerusalem-liturgical-pilgrimage-christianity/Why the Deacons Stand Guar
 docstory:joachimite-current/Salimbene Gives Up the Prophecy
 docstory:kievan-rus-christianity-1054-1240/Isaac and the Demons Who Made Him Dance
 docstory:kievan-rus-christianity-1054-1240/The Boy Who Wanted to Bake the Bread
-docstory:kievan-rus-christianity/Boris Sends His Retinue Away
-docstory:kievan-rus-christianity/Vladimir’s Carts
 docstory:korean-catholic-origins/Yun Ji-chung Burns the Tablets
 docstory:laestadianism-and-the-nordic-revivals/Kautokeino, 8 November 1852
 docstory:laestadianism-and-the-nordic-revivals/Raattamaa Finds the Keys
-docstory:late-anglo-saxon-christianity/Dunstan Drags the King Back to His Coronation Feast
-docstory:late-anglo-saxon-christianity/Ælfheah Will Not Be Ransomed
 docstory:late-medieval-lay-parish-piety/Alice Chester Pays for the Rood Loft
 docstory:latin-africa-under-byzantium/Victor of Tunnuna Records His Own Imprisonment
 docstory:latin-american-base-communities/The End of Solentiname
@@ -198,7 +180,6 @@ docstory:malagasy-christianity/The Kingdom Made to Pray
 docstory:manichaeism/Nine Years Waiting for Faustus
 docstory:marcion-marcionism/The Marcionites Who Died Beside the Catholics
 docstory:maronite-christianity/What Rome Asked of the Maronites
-docstory:melkite-arabic-christianity/Why the Christians of Edessa Stopped Bowing to the Icon
 docstory:melkite-greek-catholic-church/Patriarch Sylvester Comes to Aleppo
 docstory:merovingian-gallic-christianity/Caesarius Has the Doors Locked
 docstory:merovingian-gallic-christianity/Radegund Walks Out of the Palace
@@ -213,8 +194,6 @@ docstory:modern-ethiopian-and-eritrean-christianity/Debre Libanos
 docstory:modern-ethiopian-and-eritrean-christianity/Two Churchmen the Derg Killed
 docstory:montanism-the-new-prophecy/The Sister Who Saw Visions During the Service
 docstory:montanism-the-new-prophecy/Zoticus Tries to Silence Maximilla’s Spirit
-docstory:mozarabic-christianity/Flora and Maria in the Prison at Córdoba
-docstory:mozarabic-christianity/The Bishop Who Jailed the Priest, and the Girl in the Priest’s House
 docstory:muscovite-monastic-christianity/Nil Sorsky Stands Up at the Council of 1503
 docstory:muscovite-monastic-christianity/Stephen of Perm and the Shaman’s Ordeal
 docstory:new-calvinism-young-restless-reformed/The Sunday After
@@ -248,7 +227,6 @@ docstory:orthodoxy-under-the-ottomans-parish-millet-and-n/Jeremias II Asks the L
 docstory:palestinian-ascetic-monasticism-early/The Christian Charioteer of Gaza Asks the Monk for Help
 docstory:palestinian-church-pre-constantinian/Africanus Tells Origen the Susanna Story Is Not Genuine
 docstory:palestinian-church-pre-constantinian/Apphianus Seizes the Governor’s Hand
-docstory:paulicians/The Empress’s Commissioners in Armeniakon
 docstory:pelagianism/Three Letters to a Girl Taking the Veil
 docstory:persecuted-church-worlds-of-the-communist-era-in/The Council of Prisoners’ Relatives
 docstory:persecuted-church-worlds-of-the-communist-era-in/Trifa Buried Without His Vestments
@@ -301,8 +279,6 @@ docstory:ruthenian-greek-catholic-polotsk-to-galicia/The Almanac the Church Bann
 docstory:ruthenian-uniate-18th-century/The Bohohlasnyk at Pochaiv
 docstory:ruthenian-uniate-18th-century/The Ukase of 1794
 docstory:ruthenian-uniate-18th-century/Uman, June 1768
-docstory:scandinavian-conversion-christianity/Raud the Strong and the Snake
-docstory:scandinavian-conversion-christianity/The Assembly at Birka Casts Lots
 docstory:scandinavian-reformation-kingdoms/Skálholt, 7 November 1550
 docstory:scandinavian-reformation-kingdoms/The Bishop’s Speech to the Parish
 docstory:scandinavian-reformation-kingdoms/The King Condemns His Reformers
@@ -314,7 +290,6 @@ docstory:seventh-day-adventist-church-twentieth-century/Questions on Doctrine
 docstory:shakers/Dragged Out Feet First at Petersham
 docstory:shakers/Mother Ann in the Albany Jail
 docstory:st-thomas-christians-1300-1517/Four Bishops Write Home from Malabar
-docstory:st-thomas-christians-of-india/Who Signed the Kollam Plates
 docstory:st-thomas-christians-under-portuguese-pressure-d/Diamper: The Synod That Burned the Books
 docstory:st-thomas-christians-under-portuguese-pressure-d/The Bishop Who Never Arrived, and the Oath at the Bent Cross
 docstory:swedenborgian-new-church/Seventy-Seven Signatures at Great East Cheap
@@ -451,7 +426,6 @@ movement:aksumite-christianity-conversion-era
 movement:alaskan-mission-herman-veniaminov
 movement:ambrosian-milan-standalone
 movement:american-orthodoxy-autocephaly-and-the-convert-wave
-movement:anglo-saxon-christianity
 movement:anti-trinitarian-currents-servetus-polish-brethr
 movement:antiochene-exegetical-christianity-chrysostom-ce
 movement:armenian-christianity-conversion-era
@@ -461,10 +435,7 @@ movement:armenian-christianity-zartonk
 movement:balkan-bogomil-continuation
 movement:branch-davidians-and-apocalyptic-splinters
 movement:british-welsh-christianity
-movement:byzantine-imperial-church-heraclian-iconoclast
 movement:byzantine-imperial-church-justinianic
-movement:byzantine-imperial-church-macedonian
-movement:carolingian-reform-christianity
 movement:carthusian-life
 movement:catholic-apostolic-church-irvingites
 movement:catholic-church-ancien-regime
@@ -478,11 +449,8 @@ movement:church-of-the-east-schism-of-1552
 movement:church-of-the-east-under-the-mongols
 movement:church-of-utrecht
 movement:churches-of-christ-twentieth-century
-movement:cluniac-reform-monasticism
 movement:coptic-christianity-fatimid-to-mamluk
-movement:coptic-christianity-under-early-islam
 movement:coptic-revival-under-cyril-iv
-movement:cyrillo-methodian-slavic-christianity
 movement:czech-churches-last-century
 movement:desert-monasticism
 movement:disciples-of-christ-and-independent-christian-churches
@@ -503,7 +471,6 @@ movement:indonesian-christianity
 movement:indonesian-christianity-the-independent-century
 movement:japanese-christianity-after-1906
 movement:japanese-christianity-hidden-emergence-meiji
-movement:kievan-rus-christianity
 movement:kievan-rus-christianity-1054-1240
 movement:korean-catholic-origins
 movement:korean-protestantism-twentieth-century
@@ -512,13 +479,10 @@ movement:latin-american-base-communities
 movement:latter-day-saints-lds
 movement:lausanne-era-global-evangelicalism
 movement:lutheran-wittenberg-and-its-congregations
-movement:makurian-nubian-christianity
-movement:melkite-arabic-christianity
 movement:merovingian-gallic-christianity
 movement:messianic-judaism
 movement:mission-born-christianities-kirishitan-japan-kon
 movement:modern-ethiopian-and-eritrean-christianity
-movement:mozarabic-christianity
 movement:new-calvinism-young-restless-reformed
 movement:nineteenth-century-baptists
 movement:nineteenth-century-methodism
@@ -533,7 +497,6 @@ movement:philippine-catholicism
 movement:philippine-catholicism-era-8
 movement:plymouth-brethren-and-dispensational-formation
 movement:port-royal-jansenism
-movement:post-aksumite-ethiopian-christianity
 movement:progressive-christianity-a-broad-label-not-one-m
 movement:promise-keepers-and-the-christian-mens-movement
 movement:quietist-controversy-molinos-guyon
@@ -547,9 +510,7 @@ movement:schwenckfelders
 movement:seventh-day-adventist-church-twentieth-century
 movement:shakers
 movement:spiritualism-new-thought
-movement:st-thomas-christians-of-india
 movement:swedenborgian-new-church
-movement:syriac-orthodox-under-islam
 movement:syriac-renaissance
 movement:taiping-heavenly-kingdom
 movement:the-1904-07-revival-family-wales-mukti-india-pyo
@@ -557,7 +518,6 @@ movement:the-antonian-movement-in-kongo
 movement:the-black-church-in-the-twentieth-century
 movement:the-carmelites
 movement:the-catholic-church-pius-x-to-the-council
-movement:the-church-of-the-east-on-the-silk-road
 movement:the-confessing-church
 movement:the-coptic-monastic-and-sunday-school-revival
 movement:the-dominican-order
