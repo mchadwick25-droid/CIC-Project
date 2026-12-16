@@ -118,3 +118,15 @@ def test_the_gate_reads_voice_craft_and_exempts_guards_and_quote_wording():
     }
     findings = gates.gate_horizon(records, {}, registry)
     assert sorted(f.split(":")[0] for f in findings) == ["w.limit.a.statement", "w.voice.craft.identity"]
+
+
+def test_a_facilitator_text_may_name_a_modern_scholar():
+    line = "Peter Lampe, a scholar, holds that elders led the Christians of Rome."
+    assert {b["family"] for b in horizon_breaches(line, 200)} == {"modern_scholar"}
+    assert horizon_breaches(line, 200, speaker="facilitator") == []
+    assert horizon_breaches("Today scholars agree.", 200, speaker="facilitator") != []
+
+
+def test_an_unknown_speaker_is_refused():
+    with pytest.raises(ValueError):
+        horizon_breaches("We held it.", 200, speaker="narrator")

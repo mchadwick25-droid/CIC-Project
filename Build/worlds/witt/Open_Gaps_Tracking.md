@@ -2954,3 +2954,9 @@ Status: CLOSED for the cleanup itself. The item above stays OPEN. Owner: this wo
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. No field needed changing; the records already keep the facts and the rebukes made at the time. Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/witt.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+## OG-103. The short "are you real" Facilitator line was above the reading bar, 2026-12-16.
+
+The change order of 2026-12-16 to horizon guard B ("Change order to B: the Facilitator corrects an analytic premise", System Hub Decision Log) noted that the Facilitator's short voice_historicity text scored FK 8.8 and FRE 56.7 for this world. The cause was this world's long name inside one long sentence; aec and wsyr failed for the same reason. The short text now says the voice is not a person in one sentence and what it speaks for in another, without repeating the tradition's name, which the full text has already given. For this world it now scores FK 6.3 and FRE 72.3. A test scores every present-day text, interview and table, full and short, for every registered world, so a world whose name breaks the bar fails CI. Decision Log: "Engine fixes: the short voice_historicity line, and the scholars the worlds cite" (2026-12-16).
+
+Status: CLOSED. Owner: the engine thread.

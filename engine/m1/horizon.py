@@ -98,6 +98,10 @@ def post_window_mentions(text: str, window_end: int, terms: list[tuple[str, int,
 
 FAMILIES = ("gazetteer", "modern_term", "year", "century", "relative_time", "present_day",
             "modern_church", "modern_scholar", "project_language")
+# The Facilitator speaks from outside every tradition: it may name a modern
+# scholar (a premise correction gives one scholar's view as that scholar's).
+SPEAKERS = ("representative", "facilitator")
+_FACILITATOR_MAY = frozenset({"modern_scholar"})
 # Families a visitor's own later word may be echoed under.
 ECHOABLE = frozenset({"gazetteer", "modern_term", "modern_church"})
 
@@ -139,11 +143,16 @@ def _is_echo(text: str, start: int, end: int) -> bool:
     return bool(c["echo_after"].search(text[end: end + 40]))
 
 
-def horizon_breaches(text: str, window_end: int | None, terms: list[tuple[str, int, re.Pattern]] = ()) -> list[dict]:
+def horizon_breaches(
+    text: str, window_end: int | None, terms: list[tuple[str, int, re.Pattern]] = (), *, speaker: str = "representative",
+) -> list[dict]:
     """Every place `text` speaks from outside the world's own time, as
     {"family", "label", "match"}; empty when it stays inside. Project
     language and present-day framing count in every world; dated names
-    count only after `window_end` (None checks the undated families only)."""
+    count only after `window_end` (None checks the undated families only).
+    A Facilitator text may name a modern scholar."""
+    if speaker not in SPEAKERS:
+        raise ValueError(f"unknown speaker {speaker!r}; expected one of {SPEAKERS}")
     found: list[dict] = []
 
     def add(family: str, label: str, match: str) -> None:
@@ -176,4 +185,6 @@ def horizon_breaches(text: str, window_end: int | None, terms: list[tuple[str, i
     for family in ("modern_church", "modern_scholar"):
         for label, year, pattern in c[family]:
             dated(family, label, year, pattern)
+    if speaker == "facilitator":
+        found = [b for b in found if b["family"] not in _FACILITATOR_MAY]
     return found

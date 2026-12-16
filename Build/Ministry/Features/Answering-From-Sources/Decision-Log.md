@@ -1093,3 +1093,7 @@ What it sets:
 - What cards may and may not be used for is in `Reading-Card-Pilot/Card_Use.md`, with the error kinds from both rounds as the reason cards are not trusted as readings.
 - Scope is lpc only. The card command refuses any other world. Rolling cards out to other worlds is a separate decision for Mark.
 - The code is `Sandbox/answering-library/curation_cards/`, renamed from `reading_cards` so that it is not confused with V7's `reading_card` record field.
+
+## 88. Correction to entry 87: PR #1988 was merged (2026-12-16)
+
+Entry 87 says that #1988 "was held and never merged". That is wrong. Git shows #1988 merged into `main` on 2026-12-14 as merge commit `75ed090f` ("Curation cards for lpc: build-time search aid only, held in CI"). That merge is the change that added entry 87 itself, `Reading-Card-Pilot/Card_Use.md` and the CI step. Entry 87 is left as it stands, because the log is append-only. Its decision is unchanged: cards are for search only. A design session found the error and the project manager thread asked for it to be checked against git.
