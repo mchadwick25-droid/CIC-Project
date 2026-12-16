@@ -9184,3 +9184,9 @@ Every question on the five pages takes the recommended option. This matches the 
 - Q12 (a): contested_claim records are built when each item enters.
 
 **What follows.** The rulings are carried out as chunks E10S-1 to E10S-7 in `Build-Plan.md`. Era 10 is frozen, so each addition is a change order, drafted and reviewed under the three-round cap. Nothing is on the tree yet. The handover for the session that carries them out is `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/Handover.md`.
+
+## 2026-12-16 — One outside review of the re-planned Lyon and Vienne, and no more for the other four (Mark)
+
+**Mark:** "Review new Lyon once" (2026-12-16, relayed by the PM thread through the production coordinator).
+
+The re-planned Lyon and Vienne gets one outside review, and the other four stories (the grandsons of Jude, Pergamum's witnesses, the Scillitan martyrs, the Easter quarrel) get no further outside reviews. Whether Potamiaena and Basilides gets one is a separate question; the production coordinator asks Mark after Lyon.
