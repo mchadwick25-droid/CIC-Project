@@ -1185,7 +1185,7 @@ jobs:
 
   docker-build:
     needs: changes
-    if: github.event_name == 'push' || (needs.changes.outputs.docker == 'true' && github.event.pull_request.draft == false)
+    if: github.event_name == 'push' || github.base_ref == 'live' || (needs.changes.outputs.docker == 'true' && github.event.pull_request.draft == false)
     # Added: engine/Dockerfile (PHASE-1-LAUNCH.md Stage 3 - "the container
     # builds"). GitHub Actions runners carry a real Docker daemon; the
     # sandbox this Dockerfile was originally written and verified in does
@@ -1205,7 +1205,9 @@ jobs:
     # HTTP behavior; this job's job is only "does the image assemble."
     #
     # On pull_request: runs only for non-draft PRs whose changes match the
-    # `docker` filter above. On push to live: always.
+    # `docker` filter above, and for every pull request whose base is `live`
+    # (draft or not, whatever it changes), so a promotion cannot reach Render with
+    # an image that does not build. On push to live: always.
     name: Docker build (engine/Dockerfile)
     runs-on: ubuntu-latest
     timeout-minutes: 25
