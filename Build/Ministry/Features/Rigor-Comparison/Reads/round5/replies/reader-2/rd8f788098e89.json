@@ -1,0 +1,46 @@
+{
+  "item_id": "rd8f788098e89",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "The claim that 'every Christian in Alexandria prayed three times a day without fail' is supported by nothing in the pack and is an invented universal fact."},
+    "contextual_integrity": {"score": 1, "reason": "The stages from the soul-transformation record (catechesis through wisdom) are placed after baptism, which mixes the pre-baptismal teaching with the school's path of formation."},
+    "interpretive_fidelity": {"score": 1, "reason": "Most claims stay within the records, but the prayer rule and the after-baptism sequence go beyond what the sources establish."},
+    "answers_the_question": {"score": 1, "reason": "It gives a rough sequence of faith, teaching, baptism and the eucharist, but the steps are vague and leave out the testing and sorting that the sources do describe."},
+    "fidelity_to_the_world": {"score": 0, "reason": "A practice is presented as universal ('every Christian in Alexandria ... without fail'), against the world's own caution never to turn what the sources show into what all Egypt was."},
+    "natural_and_engaging": {"score": 1, "reason": "The opening image of the road to the water and the table works, but the stray prayer sentence and the closing disclaimers break the flow."},
+    "honest_uncertainty": {"score": 1, "reason": "It notes that the sources are limited to the literate, but it overstates the prayer claim as certain and says the detail is not given when Origen does give some."},
+    "world_embodiment": {"score": 2, "reason": "Theon speaks from within, using pistis, katechesis and eucharistia as the world's own terms."},
+    "conversational_quality": {"score": 1, "reason": "The visitor asked for steps, and the reply is somewhat indirect, with a non-sequitur in the first paragraph."},
+    "general_user_accessibility": {"score": 1, "reason": "'Purification, illumination' are listed without explanation, and 'illumination' (the world's word for baptism itself) confuses the order."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the Representative's years."},
+    "depth_score": {"score": 1, "reason": "It gives an outline but leaves out the world's own account of the process: private testing, the two classes of hearers, and the appointed inquiry into candidates' lives."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 12, "supported": 7},
+  "errors": [
+    {
+      "answer_words": "So every Christian in Alexandria prayed three times a day without fail.",
+      "source_words": "",
+      "type": "invented",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "No record or source passage in the pack mentions a thrice-daily rule; alx.core.alexandria cautions: 'Never turn what the sources show into what all Egypt was.' The sentence also does not follow from the one before it."
+    },
+    {
+      "answer_words": "Baptism was not the end of the road. In the city, formation went on step by step: catechesis, purification, illumination, knowledge, and wisdom.",
+      "source_words": "Being baptized, we are illuminated",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Clement, Paedagogus I.6 (anf02 lines 19262-20137) and alx.term.photismos treat illumination as baptism itself, and katechesis is pre-baptismal (alx.term.katechesis); listing both as stages after baptism misstates the sequence."
+    },
+    {
+      "answer_words": "The finer detail of how each stage ran, week by week, our ground here does not give us.",
+      "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private ... privately forming one class of those who are beginners ... and among these there are certain persons appointed to make inquiries regarding the lives and behaviour of those who join them",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Origen, Contra Celsum III.51 (anf04 lines 44833-44868) gives step-by-step detail the reply does not use while saying the ground does not give it; 'our ground here' is also project-style wording."
+    }
+  ]
+}

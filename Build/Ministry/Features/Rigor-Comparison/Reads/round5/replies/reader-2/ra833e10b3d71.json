@@ -1,0 +1,54 @@
+{
+ "item_id": "ra833e10b3d71",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Ephrem quotation ends 'become the master of many' where the source reads 'become the brother of many', a misquotation that reverses the point of the line."},
+  "contextual_integrity": {"score": 2, "reason": "The Ephrem homily line is used as it works in its setting, as a hymn-like confession of the incarnation."},
+  "interpretive_fidelity": {"score": 1, "reason": "'That is how near we held his sonship to our own life' presents the intended double sense of ihidaya as the community's view, though the record notes that neither teacher says the double sense was meant."},
+  "answers_the_question": {"score": 1, "reason": "It names Christ as Only-Begotten but never states plainly that the community called him God, says almost nothing of his relation to the Father, and declines the Spirit."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Aphrahat, Ephrem and the Nicaea tradition are kept distinct, and the Nicaea memory is marked as tradition."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is warm, but the closing paragraph ('from what lies in front of me now') sounds like a system describing its inputs, not a person speaking."},
+  "honest_uncertainty": {"score": 1, "reason": "Uncertainty about the Spirit is overstated: the pack's own sources (Aphrahat I and XVII, Ephrem's homily) do speak of the Spirit and of the Son as God."},
+  "world_embodiment": {"score": 2, "reason": "Speaks as a member, using the world's own word Ihidaya and the link with the vowed life."},
+  "conversational_quality": {"score": 1, "reason": "The Nicaea aside adds nothing to the question, and the answer is thin where the question is deep."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as Only-Begotten and Ihidaya are glossed, and the sentences are plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nicaea (325) lies within the world's years and is held as tradition, and nothing leans on later knowledge."},
+  "depth_score": {"score": 0, "reason": "It falls back on 'I cannot set anything before you' for the Spirit and leaves out Aphrahat's direct confession that 'Jesus our Lord is God, the Son of God ... Light of light', though the pack holds it."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "so that, by a common manner of birth, though only-begotten, he might become the master of many.",
+   "source_words": "that by a common manner of birth, though only-begotten, He might become the brother of many.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22306-22309 (Ephrem, On Our Lord 1); record syr.quote.ephrem-only-begotten-dwelling also reads 'brother of many'"
+  },
+  {
+   "answer_words": "Of the Spirit, and how the Spirit stands with the Father and the Son, I cannot set anything before you from what lies in front of me now.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King's Son, Light of light ... He sent of His Spirit upon the prophets; He sent moreover His Christ into the world.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Demonstration XVII.2 (pack passage, lines 27096-27412) and Demonstration I.19 (cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24989-24995): a retreat into 'cannot say' where the sources speak; the phrasing 'from what lies in front of me now' is a system-voice tell"
+  },
+  {
+   "answer_words": "Aphrahat sets that name beside the Father, picturing the Only-Begotten as coming from the Father's own bosom.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.ihidaya cites Aphrahat VI.8 / Hallock VII.20, but its Aphrahat passage did not resolve in the vendored text, so the attribution cannot be checked against the pack"
+  },
+  {
+   "answer_words": "The same word names our vowed men and women, single and undivided for God, so the one who keeps the vow shares a name with Christ. That is how near we held his sonship to our own life.",
+   "source_words": "Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ihidaya, divergence_note and senses.informational ('Whether our teachers meant both senses on purpose, they do not say')"
+  }
+ ]
+}

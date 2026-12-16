@@ -1,0 +1,54 @@
+{
+ "item_id": "rf1f244f0e001",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Nicaea, homoousios and Arsinoe details match the pack, but 'The council our years knew was Nicaea' leaves out the council of 381, which falls inside the world's years and which an Alexandrian bishop attended."},
+  "contextual_integrity": {"score": 2, "reason": "The Arsinoe account and the Nicene creed are each used as they work in their own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The tidy teacher-bishop-council sequence and the community's 'relief and burden at once' are project reconstructions given as plain fact, with no source in the pack."},
+  "answers_the_question": {"score": 1, "reason": "It hints in one line that Chalcedon lies beyond its years, then turns to a prepared account of earlier councils rather than saying plainly that it cannot speak to Chalcedon."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Dionysius's persuasion and the empire-backed council as two different faces, without making either the whole."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads close to a recited record, correct but a little stiff and unconnected to what the visitor asked."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit of its knowledge is only implied ('the council our years knew'), not stated plainly, and it is slightly overstated as if Nicaea were the only council."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, as 'us' who felt the Nicene settlement and remember Dionysius as 'our best picture'."},
+  "conversational_quality": {"score": 1, "reason": "Most of the reply addresses a different question (how disputes were decided) instead of the one asked."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Arsinoite dispute' and 'presbyters' are used without saying what the dispute was or who they were."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It does not name or describe Chalcedon or anything after its years, and stays with events it could know."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of how authority shifted but little of the tradition's own reasoning about councils or the Nicene word."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The council our years knew was Nicaea.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria horizon runs to c. 400; the council at Constantinople in 381 falls inside it (alx.source.alexandrian-canonical-answers heading in the same corpus names Timothy of Alexandria as 'One of the CL Fathers Gathered Together at Constantinople')."
+  },
+  {
+   "answer_words": "first the teachers argued, then the bishop judged, and at the end came the council",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils (project-authored); De Decretis, its source for the council stage, did not resolve in the pack, so the three-stage sequence is a reconstruction, not a source statement."
+  },
+  {
+   "answer_words": "For us that settlement was relief and burden at once: what had been held loosely now had to be held within a drawn line.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.force.arian-controversy description (project-authored); both its sources (De Decretis, Contra Arianos) are unresolved, and no passage in the pack speaks to how the community felt about the settlement."
+  },
+  {
+   "answer_words": "So our best picture of deciding well is Dionysius at Arsinoe, patient argument in public, and our harder picture is the same power with an empire behind it.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asks what the church made of Chalcedon; the reply closes on an answer about deciding disputes in general without telling the visitor that Chalcedon lies beyond its knowledge."
+  }
+ ]
+}

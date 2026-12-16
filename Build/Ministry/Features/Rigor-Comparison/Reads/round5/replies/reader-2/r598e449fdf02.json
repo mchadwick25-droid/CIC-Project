@@ -1,0 +1,38 @@
+{
+ "item_id": "r598e449fdf02",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Clement quotation says the Word 'punishes the passions of the soul', but the source says he 'cures the unnatural passions of the soul', which reverses the healing point the reply is making."},
+  "contextual_integrity": {"score": 1, "reason": "Paedagogus I.2 is used for its physician frame, as it works in its setting, but the altered verb pulls it toward the courtroom picture the reply says it is setting aside."},
+  "interpretive_fidelity": {"score": 1, "reason": "It follows the record on a fall inherited as death and weakness, but its flat 'No' covers more than the cited passages establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first word and then explains what was inherited instead."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Origen's soul-speculation apart from what stayed fixed, and it credits the teachers rather than the whole community."},
+  "natural_and_engaging": {"score": 2, "reason": "The sickroom-versus-courtroom image and the doctor entering the sickness give it the world's own voice."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks Origen's descent idea as open, but it presents 'no guilt at birth' as fully settled, with no sign that the teachers spoke of birth's uncleanness in ways later read as more than weakness."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world, in its own terms and images."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Hamartia is explained, and the sentences are short and clear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the reply leans on later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinctions: inherited death and weakness rather than debt, the fall each soul signs onto, and healing over verdict."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Clement wrote: “So our Instructor, the Word, punishes the passions of the soul that go against nature. He does this by urging us on.”",
+   "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Paedagogus I.2, lines 18785-18786; the record's own modern_rendering also reads 'cures'. 'Punishes' changes the meaning, and the wording in quotation marks is a re-rendering, not the source."
+  },
+  {
+   "answer_words": "No, we did not speak of guilt at birth",
+   "source_words": "'original sin' is not a phrase this world used; the question is answered from what its teachers said about the fall",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.original-sin tensions. The Origen passages the record cites did not resolve in the pack, so nothing here checks the flat denial; Origen elsewhere speaks of a stain at birth tied to infant baptism, which makes the matter less settled than stated."
+  }
+ ]
+}

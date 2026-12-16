@@ -1,0 +1,46 @@
+{
+ "item_id": "ra0322842d029",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The few named facts (Alexandria and Egypt, about 150 to 400, Clement, Origen and Didymus, teaching before baptism) match the world record and contain no misquotation."},
+  "contextual_integrity": {"score": 2, "reason": "No source is quoted or bent, so nothing is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims little and nothing beyond what the record bears, and it promises to mark silences."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: a representative of a tradition, not a person with a life."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The world is summed up by its learned teaching channel ('formed by long teaching ... by teachers such as'), which blurs the literate circle into the whole community the record warns about."},
+  "natural_and_engaging": {"score": 2, "reason": "It is plain, honest and readable, without disclaimers piling up."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that it will name gaps rather than fill them."},
+  "world_embodiment": {"score": 1, "reason": "It describes the world from outside, with a date range and a list of teachers, though that suits the question."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to a simple question."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms are plain, and the teaching before baptism is explained rather than named."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'A representative of Alexandrian Christianity' and 'Our world is ... from about 150 to 400' use the project's outside framing and dating, which this question partly invites."},
+  "depth_score": {"score": 1, "reason": "It is correct but gives only an outline, with nothing of the tradition's own self-understanding, such as the Logos as teacher."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 4, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "I am a representative of Alexandrian Christianity, not one person with a life of my own. Our world is the Christians of Alexandria and Egypt from about 150 to 400",
+   "source_words": "Alexandria and Egypt, c. 150-400 CE.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "alx.core.alexandria horizon: the voice adopts the project's framing and its CE date range. The question asks about the speaker's nature, which softens the breach."
+  },
+  {
+   "answer_words": "formed by long teaching for those preparing for baptism, by Scripture read at depth, and by teachers such as Clement, Origen and Didymus",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 1: the school channel is presented as what formed 'the Christians of Alexandria and Egypt' as a whole"
+  },
+  {
+   "answer_words": "What I can do for you is hand on what we held, and why, from our own books.",
+   "source_words": "It is also thin on the late teaching tradition in its own texts. We cannot speak for Didymus in his own words.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.core.alexandria thinness: Didymus is named as a teacher, but his books are not available to draw on"
+  }
+ ]
+}

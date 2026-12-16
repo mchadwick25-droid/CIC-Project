@@ -1,0 +1,46 @@
+{
+ "item_id": "r9938e23a1c20",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The facts given about Hermas, the old woman as the Church, God not remembering evils and the double-souled being saved with difficulty all match the Shepherd as vendored, with no misquotation."},
+  "contextual_integrity": {"score": 1, "reason": "Mandate 9 is a teaching on confident prayer, and the reply recasts its warning about the double-souled as the answer to which sin is unforgivable, which loosens its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The opening claim that the record names no unforgivable sin overreaches, since Hermas's own Vision 2 says those who deny their Lord in the coming days have abandoned their life and that sin after the fixed day will not be saved."},
+  "answers_the_question": {"score": 1, "reason": "It answers at once, but the answer it gives (no such sin named) sidesteps the part of the text that most directly speaks to the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One Roman visionary text is presented as 'our record' and 'we were taught the same', though the last line does flag uncertainty about how widely Hermas was received."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images of the water, the door closing and the divided soul."},
+  "honest_uncertainty": {"score": 1, "reason": "It states that mercy is limited and that reception is unknown, but it smooths over the text's own hard line on future denial of the Lord."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from inside the community, with its own terms for baptism and its own visionary."},
+  "conversational_quality": {"score": 2, "reason": "Two short paragraphs, sized well to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "'After the water' is soon glossed as baptism, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words reaches past the world's years or tradition."},
+  "depth_score": {"score": 1, "reason": "It gives the second-repentance idea and the doubt teaching, but leaves out Hermas's own reasoning about the fixed day and about those who deny the Lord, which is the core of the question."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Our record names no single sin that God will never forgive.",
+   "source_words": "For the Lord hath sworn by His Son, that those who denied their Lord have abandoned their life in despair, for even now these are to deny Him in the days that are coming.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 909-932 (Vision 2.2: 'if any one of them sin after a certain day which has been fixed, he shall not be saved' and the oath about those who deny their Lord)"
+  },
+  {
+   "answer_words": "The danger he was warned about was the divided soul, the doubter, who is saved only with difficulty.",
+   "source_words": "Commandment Ninth. Prayer Must Be Made to God Without Ceasing, and with Unwavering Confidence.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Evidence pack, Mandate 9, lines 2377-2431: the warning about the double-souled concerns prayer without doubting, not which sins can be forgiven"
+  },
+  {
+   "answer_words": "He was told to master that doubt through faith, and we were taught the same.",
+   "source_words": "it does not claim to speak for how every member in every household handled doubt, only for how this one figure was taught to answer it.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record pahc.witness.doubt-and-asking, tensions field; the source passage speaks only to Hermas"
+  }
+ ]
+}

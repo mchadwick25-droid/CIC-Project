@@ -1,0 +1,38 @@
+{
+ "item_id": "r505703374b8b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The paraphrase of Aphrahat's house built on the Stone, with its fasting, prayer, love, alms and meekness and the King who will not lodge in a bare house, matches Demonstration I.4, and nothing is misquoted."},
+  "contextual_integrity": {"score": 1, "reason": "Demonstration I's house image is Aphrahat's teaching on faith and its works for every believer, not an account of entry into the community, so using it as 'what joining meant' stretches it slightly, though the setting does not overturn the point."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only the attested pieces (font, sealing, the vow before the water) and refuses to build a sequence the sources do not give."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that no step-by-step order survives and then gives what is known, which is the honest direct answer."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the vow as 'for some', so the covenant is not presented as everyone's path."},
+  "natural_and_engaging": {"score": 2, "reason": "It speaks in the world's own images, the font as womb and the king's house, and it does not read as a disclaimer."},
+  "honest_uncertainty": {"score": 2, "reason": "The limit is stated plainly and kept to the sequence, while the attested elements are given as real."},
+  "world_embodiment": {"score": 2, "reason": "Mar Yausep speaks as a member handing over the community's own pieces."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized and ends with a natural offer to go further."},
+  "general_user_accessibility": {"score": 2, "reason": "The covenant and the sealing are each glossed in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the pieces and one teaching image, but says little of the tradition's own meaning for the font, the sealing or the call to the covenant before baptism."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "What joining meant, our teacher gave in a picture rather than a rite. Christ was the foundation stone, faith rested on him, and on faith the whole house went up",
+   "source_words": "So also let the man, who becomes a house, yea a dwelling-place, for Christ, take heed to what is needed for the service of Christ, Who lodges in him",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat, Demonstration I.4, lines 24640-24668: the image describes faith and its works in every believer, not an account of joining"
+  },
+  {
+   "answer_words": "No order of steps for joining us survives, so we cannot walk you through it one stage after another.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Narrative initiation scenes from the same region and era (for example the anointing-then-water sequences in the Acts of Thomas) may give more sequence than the reply allows; no pack passage settles it either way"
+  }
+ ]
+}

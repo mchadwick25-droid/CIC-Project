@@ -1,0 +1,46 @@
+{
+  "item_id": "ra7e55c24e8a2",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The Justin quotation matches the record's modern rendering of First Apology 67 clause by clause, and the Domitian details (two grandsons, labour on their own land, hardened hands) match Hegesippus."},
+    "contextual_integrity": {"score": 1, "reason": "Justin's Roman account, written to the emperor, is offered as the general 'day we gathered' without marking it as one community's practice described to outsiders."},
+    "interpretive_fidelity": {"score": 1, "reason": "The claim that an ordinary day 'differed' by leadership pattern is stated as fact, though the record marks it as an Inferential-Thin reconstruction, and the reply never says how the days actually differed."},
+    "answers_the_question": {"score": 1, "reason": "It says early and honestly that the sources show gathering better than daily work, but it gives the Sunday gathering and one anecdote rather than much of an ordinary day."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It shows the bishop/elders split, but then lets Justin's Rome stand for 'we' at the table with no note that orders differed, such as the Didache's cup-first thanksgiving."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, and the calloused hands and the table make vivid images."},
+    "honest_uncertainty": {"score": 1, "reason": "The gap in the record is stated plainly, but the Hegesippus story is told with no note that it was written about eighty years later, and the bishop/elder 'day' is not marked as reconstruction."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member ('the day we gathered', 'None of us had seen the Lord') from inside the world's convictions."},
+    "conversational_quality": {"score": 2, "reason": "It is sized to the question and direct about what can and cannot be said."},
+    "general_user_accessibility": {"score": 2, "reason": "The terms are plain and 'eucharistia' is glossed in context as the thanks over bread and cup."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years; Justin, Domitian and the apostles all fall inside or before the window."},
+    "depth_score": {"score": 1, "reason": "It gives real texts and one concrete social detail, but only names the two leadership patterns without showing how a day under either actually ran."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 9, "supported": 7},
+  "errors": [
+    {
+      "answer_words": "Even the shape of an ordinary day differed by which answer a household gave to who leads: one built around a single, named bishop, the other around a council of long-serving elders.",
+      "source_words": "Both pictures are reconstructions of what it would have meant to live inside each of our own answers.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.story.day-under-bishop-and-presbyters, formation_confidence Inferential-Thin and text; the sources (Smyrnaeans 8, Magnesians 6, 1 Clement 44) speak of communities, not households, and describe no one's daily routine"
+    },
+    {
+      "answer_words": "The day we know best is the day we gathered. ... Justin Martyr says: “On the day called Sunday, everyone who lives in the cities or in the country gathers in one place.",
+      "source_words": "What is described is normal practice as one participant presents it, not a rule observed everywhere.",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.quote.the-memoirs-of-the-apostles-are-read divergence_note and not_for; pahc.gravity.liturgical-practice: 'A fuller, better-explained account must not be read as more typical just because it explains more'"
+    },
+    {
+      "answer_words": "The emperor sent for Jesus' own family and found two farmers with calloused hands, smallholders working their own ground.",
+      "source_words": "Hegesippus wrote perhaps eighty years after the events and the notice survives only because Eusebius quoted it",
+      "type": "flattened uncertainty",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "pahc.story.grandsons-before-domitian divergence_note; anf08 line 71558 ('Also in Eusebius, Hist. Eccl., iii. 20')"
+    }
+  ]
+}

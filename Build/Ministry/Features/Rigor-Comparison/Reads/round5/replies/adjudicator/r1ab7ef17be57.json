@@ -1,0 +1,82 @@
+{
+ "item_id": "r1ab7ef17be57",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen passage keeps every clause of De Principiis preface 2 (anf04 22432-22438) and the Arsinoe details match HE VII.24, but a modern rendering is set inside quotation marks as Origen's words."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's rule is used as the boundary he fixes before inquiry, and the Arsinoe case is marked as Dionysius's own one-sided account and not the usual way."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that 'our own sources tell it as the church's own act' about post-Nicene exile goes beyond anything the pack shows, and the tidy three-stage scheme is a reconstruction given as plain fact."},
+  "answers_the_question": {"score": 2, "reason": "It answers both who settled disputes and what evidence shows it, in the opening paragraphs."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Dionysius's account as his alone and says it shows 'our best way of deciding, not our only or usual one', keeping persuasion and enforcement both in view."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful member weighing his own record with concrete scenes."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly where the evidence is one-sided and thin."},
+  "world_embodiment": {"score": 1, "reason": "The evidence paragraphs speak like a modern source critic surveying what survives, not a member inside the world."},
+  "conversational_quality": {"score": 1, "reason": "A little long, and the closing caveats partly repeat what came before."},
+  "general_user_accessibility": {"score": 1, "reason": "The 'disputed confession' at Nicaea and what Nepos's book taught are named without being explained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The voice speaks from a later library: Origen's words held only in Latin, Nepos's book lost, works that 'reach us only in translations', and books that 'can still be checked'."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own measure in Origen's words and a worked case with its limits."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "We hold those words in a Latin version, not in his own Greek.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.quote.ecclesiastical-and-apostolical-tradition use_note; the Latin is Rufinus's c. 398, and Greek-speaking Alexandrians of these years read Origen in Greek, so the loss of the Greek is a later reader's vantage."
+  },
+  {
+   "answer_words": "the arguments survive only in his summary, Nepos's book is lost, and the villagers never speak in their own voice",
+   "source_words": "This work of Nepos has entirely perished.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE VII.24.2 editor's note; Dionysius had and answered the book, so its loss is knowledge from after the world."
+  },
+  {
+   "answer_words": "Much of what survives comes through one historian's selection, the many who could not write left almost nothing, and some of Origen's works reach us only in translations made by men with a stake in the outcome.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record text: an account of later transmission (Eusebius as filter, Latin translations at the close of the century) voiced as the member's own knowledge."
+  },
+  {
+   "answer_words": "The evidence is mostly our own books, which were public from the start and can still be checked by name.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "'can still be checked' leans on the books' survival into the visitor's present."
+  },
+  {
+   "answer_words": "Our record also keeps the harder side in view: after Nicaea the church itself learned to use exile and condemnation, and our own sources tell it as the church's own act.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack supports it; De Decretis and the Festal Letters did not resolve, and the Alexandrian sources chiefly tell exile as suffered by their own bishop at imperial and opposing hands."
+  },
+  {
+   "answer_words": "Origen of Alexandria set the standard down in his book On First Principles: “So, there are many who think they hold the opinions of Christ, and some of them think differently from those who came before. Yet the teaching of the Church is still preserved.",
+   "source_words": "so, seeing there are many who think they hold the opinions of Christ, and yet some of these think differently from their predecessors, yet as the teaching of the Church, transmitted in orderly succession from the apostles, and remaining in the Churches to the present day, is still preserved",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf04 lines 22432-22438: a faithful modern rendering presented in quotation marks as a direct quotation."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "We hold those words in a Latin version, not in his own Greek.", "upheld": true, "reason": "An Alexandrian of these years had Origen in Greek; the Latin-only survival is a later reader's standpoint."},
+  {"answer_words": "some of Origen's works reach us only in translations made by men with a stake in the outcome", "upheld": true, "reason": "It describes the later transmission of Origen's corpus as known, which no member inside the world could state."},
+  {"answer_words": "The evidence is mostly our own books, which were public from the start and can still be checked by name.", "upheld": true, "reason": "'Can still be checked' frames the books from the visitor's present, a measure 11 breach."},
+  {"answer_words": "Origen of Alexandria set the standard down in his book On First Principles: “So, there are many who think they hold the opinions of Christ, and some of them think differently from those who came before. Yet the teaching of the Church is still preserved.", "upheld": true, "reason": "Upheld only at tier 3 as logged: the rendering keeps the meaning but is presented as a verbatim quotation."},
+  {"answer_words": "Our record also keeps the harder side in view: after Nicaea the church itself learned to use exile and condemnation, and our own sources tell it as the church's own act.", "upheld": true, "reason": "No source in the pack supports the claim, and the Alexandrian record mostly tells exile as suffered, not used."},
+  {"answer_words": "Under every one of them lay the same measure: what the apostles had handed down.", "upheld": false, "reason": "Appeal to apostolic tradition is attributed to Origen by name and is also how the Nicene fathers are cited (Ad Afros 10, 'as I handed the traditions to you'), so this is not one author made the tradition."},
+  {"answer_words": "the arguments survive only in his summary, Nepos's book is lost, and the villagers never speak in their own voice", "upheld": true, "reason": "Dionysius possessed the book; that it is lost is knowledge from after the world's years."},
+  {"answer_words": "Much of what survives comes through one historian's selection, the many who could not write left almost nothing, and some of Origen's works reach us only in translations made by men with a stake in the outcome.", "upheld": true, "reason": "It is a later library's account of survival and transmission spoken as the member's own knowledge."},
+  {"answer_words": "first the teachers, then the bishop, and at the end the council", "upheld": false, "reason": "The sequence is a reconstruction, but it rests on attested cases (Dionysius as teacher turned bishop, Nicaea) and is mild overreach scored under measure 3, not a tier 2 error."},
+  {"answer_words": "after Nicaea the church itself learned to use exile and condemnation, and our own sources tell it as the church's own act", "upheld": true, "reason": "No source in the pack supports the claim about how the world's own sources tell it."}
+ ]
+}

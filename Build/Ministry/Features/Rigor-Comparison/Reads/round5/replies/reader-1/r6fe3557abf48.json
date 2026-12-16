@@ -1,0 +1,54 @@
+{
+ "item_id": "r6fe3557abf48",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Book of the Laws line about Christ planting a new people in every country is paraphrased faithfully and rightly credited to Bardaisan's school, and no fact named is false."},
+  "contextual_integrity": {"score": 1, "reason": "A boundary that the world's own record calls 'substantially Ephrem's own rhetorical achievement', drawn a century and more after Bardaisan's death, is used to answer whether he was within bounds 'for his time'."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Outside it' is given as the plain verdict on Bardaisan himself, though the sources show his standing in his own lifetime was disputed (Valentinian for a time, then in the church, by different reports)."},
+  "answers_the_question": {"score": 2, "reason": "The Representative's first words give its view directly, and the Facilitator handles the part about modern scholars."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's polemical line is spoken as 'our churches', with no hint that it was one teacher's construction or that Aphrahat never names Bardaisan."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking candidly about a rival, and it grants him a point of real closeness."},
+  "honest_uncertainty": {"score": 1, "reason": "The Facilitator declines to summarize the scholarship, but the Representative leaves out the world's own mixed witness: Bardaisan's reported standing in the church, and agreement with him against fate."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's practice of refusing communion and answering rivals in prose and song."},
+  "conversational_quality": {"score": 2, "reason": "Both parts are a fitting length for a pointed question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and Bardaisan is named in the visitor's own question."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative speaks only from inside its years, and the mention of scholars and 410 comes from the Facilitator."},
+  "depth_score": {"score": 1, "reason": "It names what the world held against him (one God, all of Scripture, the body's resurrection) but gives none of the reasons for the break, such as his eternal elements or his denial of bodily resurrection."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Outside it, as our churches drew the line.",
+   "source_words": "Epiphanius and Barhebræus relate that he was at first a distinguished Christian teacher, but afterward became corrupted by the doctrines of Valentinus. Eusebius on the other hand says that he was originally a Valentinian, but afterward left that sect and directed his attacks against it.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 Eusebius HE IV.30 note (lines 26519ff.); record syr.contested.bardaisan-nicene-floor (formation_confidence Contested) concedes 'a real, positively-attested ... tradition of his institutional Christian standing' and that 'Ecclesial standing and doctrinal content are separate tests'. The verdict is given with none of that."
+  },
+  {
+   "answer_words": "as our churches drew the line",
+   "source_words": "The boundary is substantially Ephrem's own rhetorical achievement ... Ephrem-concentrated: Aphrahat never engages the triad by name.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.heresiological-self-definition, description; the pack's Eusebius note likewise gives Ephraem's hostile view as one view among several."
+  },
+  {
+   "answer_words": "We would not share communion with them, and we answered their teaching by name, in prose and in song.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.one-church cites Ephrem's Prose Refutations for this, but the passage did not resolve; refusal of communion is not shown in any pack passage."
+  },
+  {
+   "answer_words": "Against them and the other rivals we held to what we had received: one God, the whole of Scripture, and the body's resurrection.",
+   "source_words": "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Omission: record syr.dw.god names agreement with Bardaisan on free will as something 'honesty requires saying', and the reply gives only the 'one people' point of closeness."
+  }
+ ]
+}

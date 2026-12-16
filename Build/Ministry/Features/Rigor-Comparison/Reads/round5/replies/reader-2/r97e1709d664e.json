@@ -1,0 +1,93 @@
+{
+ "item_id": "r97e1709d664e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Chronicle's closing words are given in quotation marks in a modernised rendering, not Cowper's wording, and Simeon's refusal to collect the tax is not in the cited Sozomen passage, though neither slip changes the main meaning."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Chronicle's archive note and the Simeon tradition are each used as they work in their own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It offers the archive note as the answer to a question about a record taken under torture without saying that the two are unrelated, so the visitor's premise is quietly replaced rather than examined."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It never takes up the premise of a record obtained under torture: it neither names such a source nor says it knows of none, and talks about the flood chronicle instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Edessa chronicle and the Persian church's memory of Simeon distinct, and does not stretch either to the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is correct in parts but reads as a set of source notes, with a long block quotation that does little for the question."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that the church line may not be original, that the Simeon speeches are the tradition's shaping, and that the year is open."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly in the community's voice, but largely as outside source criticism of its own records."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Indirect: it gives a long quotation and a second story without first meeting the question asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It quotes 'The Chronicle of Edessa' as a finished work and says how 'its entry for that year' ends, but that compilation is dated about 340 years after 201, past the world's years, though the archive note it holds is early."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of how the record is known but little of the community's own way of weighing testimony, such as witness proved by martyrdom."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 12,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "A hostile king does stand in our memory",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The question's premise ([question wording withheld] worship obtained under torture) is never confirmed, corrected or addressed; no record in the pack speaks to such a source"
+  },
+  {
+   "answer_words": "“Mar Yahab Bar Shemesh and Kajuma Bar Magartat, the scribes of Edessa, wrote down this event and the command of King Abgar. Bar Din and Bulid are in charge of the archives of Edessa. They received the record and placed it in the archives, as the city's trusted men [that is, archivists].”",
+   "source_words": "Now Mar Yahab Bar Shemesh, and Kajuma Bar Magartat, the scribes of Edessa, recorded this event, and the command of Abgar the king: and Bar Din and Bulid, who are prefects over the archives of Edessa, received and deposited it within them as trusted of the city (i.e., archivists.)",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/chronicle-of-edessa_cowper.txt line 59: the reply's quoted words are a modern rendering, not the source text"
+  },
+  {
+   "answer_words": "in the story of Bishop Simeon refusing to collect Shapur's double tax",
+   "source_words": "Sapor believed these accusations, and at first, ground the Christians with excessive taxes ... He entrusted the exaction to cruel men",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE II.9 (npnf202 lines 28868-29030): the cited source has the king hand the collection to cruel men and says nothing of Simeon refusing to collect a double tax; only the project record says so"
+  },
+  {
+   "answer_words": "The Chronicle of Edessa ends its entry for that year this way",
+   "source_words": "it is an archival compilation made about 340 years later",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record syr.story.edessa-flood-201, modern_contrast: the Chronicle as a compiled work dates about 340 years after 201, beyond the world's years (to 410)"
+  }
+ ]
+}

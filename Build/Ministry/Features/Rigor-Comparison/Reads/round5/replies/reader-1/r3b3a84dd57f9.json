@@ -1,0 +1,54 @@
+{
+ "item_id": "r3b3a84dd57f9",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Clement's 'those who have believed have life' and 'nothing is wanting to faith' (Paed. I.6), his warning to the rich (QDS 27), and Origen's thief 'sola fide' with forgiveness 'non futurorum, sed praeteritorum' (Rom. III, Latin lines 13333-13338, 13410-13416) are all reported accurately."},
+  "contextual_integrity": {"score": 2, "reason": "Each passage is used in its own setting: the QDS line is placed as advice to the rich, and Origen's thief comes with his own warning against taking faith alone as leave to sin."},
+  "interpretive_fidelity": {"score": 2, "reason": "It qualifies its synthesis ('in what we can read of them') and flags that the Romans wording is not Origen's own."},
+  "answers_the_question": {"score": 2, "reason": "Its first sentence answers directly that the teachers held faith and life together and did not make the visitor choose."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Clement's and Origen's statements distinct and attributed, rather than merging them into one voice for the world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person speaking, with the world's own image of healing over verdict."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the transmission limit on Origen's text plainly and declines to guess beyond the record."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within ('our teachers', 'for us') and gives the world's own way of framing salvation."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a weighty question and it stays on point."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Logos' appears without being explained, and the reason Origen's wording is not exact (a later Latin translation) is left unsaid."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'a later quarrel they never had' leans on knowledge of a dispute after the Representative's time."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own texts and distinctions (faith lacking nothing, presumption not saving the rich, the thief, forgiveness of past sins, salvation as healing) rather than a generic both/and."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "How our teachers would have stood in a later quarrel they never had, our record does not say, and we will not guess.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The Representative refers to a 'later quarrel' over faith and works as something it knows came after its years; the record's divergence_note places that framing in later centuries, which the voice should not claim to know."
+  },
+  {
+   "answer_words": "held up the thief on the cross as justified by faith alone, without works",
+   "source_words": "Per fidem enim justificatus est hic latro, sine operibus legis",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Comm. Rom. III (Rufinus's Latin), lines 13333-13338: the argument is set against Jewish boasting in the works of the law ('sine operibus legis'). The reply's bare 'without works' drops that setting, though the sense is close."
+  },
+  {
+   "answer_words": "What we have of that commentary is not his exact wording.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The caution is right (record alx.limit.faith-alone-later-frame: Rufinus abridged the work into Latin), but the visitor is not told why the wording is not Origen's, so the caveat is hard to follow."
+  },
+  {
+   "answer_words": "The Logos entered human nature above all to heal it from within.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Athanasius sources behind alx.term.incarnation and alx.term.salvation are unresolved in the pack; the claim rests on project records, and 'Logos' is not explained."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "item_id": "ra0f4e99b0097",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Nothing is misquoted, and the named facts (Simeon bar Sabbae, Shapur's persecution from the 340s, the 337 date of Demonstration 6, the vacancy after Barba'shmin) match the records and Sozomen II.9."},
+  "contextual_integrity": {"score": 1, "reason": "The closing line takes the honest-limit record about the order of baptismal worship and applies it to how bishops were made, which that record does not address."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Because taking it meant near-certain death' gives a motive for the vacancy as fact, and 'our record never wrote down' how bishops were made stretches a limit beyond its stated scope."},
+  "answers_the_question": {"score": 1, "reason": "It explains how the covenant vow conferred standing, but on office it describes contest and persecution rather than how leaders were actually established, and it leaves out the world's own story of the succession from Addai to Palut."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The account of office is wholly Persian-side, with nothing on the Roman-side bishops of Nisibis and Edessa who belong to the same world, so one side's experience stands in for the whole."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with concrete detail of the covenant's service and the empty seat."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks the origin of the order and the title of the head as uncertain, but asserts as settled a silence about episcopal appointment that no record states."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, with the community's own vow, names and martyrs."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized and direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'The sage', Simeon bar Sabbae and Barba'shmin come with no word of who they were."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Raising 'Catholicos' unprompted and disowning it as the visitor's word leans on knowing the later title, even though the visitor never used it."},
+  "depth_score": {"score": 1, "reason": "It gives the covenant and the persecution, but little of the tradition's own reasoning about authority, such as the pastoral teaching of Demonstration 10 or the Antioch succession story."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "How a bishop was actually made among us, our record never wrote down, and no order of worship survives to show it.",
+   "source_words": "The statement's scope is the SEQUENCE only: the elements themselves (font, sealing, vow, second birth) are attested substance",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.ritual-sequence why_sources_cannot_answer: the limit concerns baptismal formation, not episcopal appointment"
+  },
+  {
+   "answer_words": "If you call that head Catholicos, that is your word, not ours.",
+   "source_words": "The later title of the head of the Church of the East, retroactively applied to this world's Persian bishops - anachronistic before the fifth century.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the visitor never used the term, so the voice brings in a later title on its own; syr.term.catholicos senses.informational"
+  },
+  {
+   "answer_words": "After Barba'shmin the chief seat stood empty for some twenty years, because taking it meant near-certain death.",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.force.shapur-persecution description; no pack passage states the cause of the vacancy, so the 'because' clause is an inference given as fact"
+  },
+  {
+   "answer_words": "Office was real too, but unsettled. The Persian church had bishops, more than one and often contested",
+   "source_words": "",
+   "type": "other: one side presented for the whole world (Roman-side episcopal office at Nisibis and Edessa is omitted)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.persecution-endurance: 'This holds for the Persian side only... We never blur the two sides.'"
+  }
+ ]
+}

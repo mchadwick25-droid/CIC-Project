@@ -1,0 +1,62 @@
+{
+ "item_id": "r97730b7c80dd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'As Aphrahat taught, so every church of our tongue taught; no one among us held otherwise' is an invented claim with no source, and the Ephrem quotation is a modern rendering presented as his words."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's seed argument answers people who already granted the dead would rise and disputed only with what body, yet the reply uses it to answer how they knew the resurrection happened."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most claims stay within the records, but the uniformity claim and the use of the seed passage as proof of the resurrection go beyond what the sources establish."},
+  "answers_the_question": {"score": 2, "reason": "Its first sentence answers directly, saying practice stands on firmer ground than the origin story, and then sorts what holds from what does not."},
+  "fidelity_to_the_world": {"score": 0, "reason": "It makes one author speak for the whole world ('so every church of our tongue taught'), against records that stress rival voices and Ephrem's dominance."},
+  "natural_and_engaging": {"score": 1, "reason": "Mostly a thoughtful voice, but long and somewhat list-like as it moves through topic after topic."},
+  "honest_uncertainty": {"score": 1, "reason": "It names many real uncertainties well (the legend, the name of the harmony, Aphrahat's rank, Papa), but it flattens real internal disagreement into 'no one among us held otherwise'."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member weighing the community's own claims from inside its convictions."},
+  "conversational_quality": {"score": 1, "reason": "A little long for the question, with seven paragraphs covering origins, Gospel, resurrection and church order."},
+  "general_user_accessibility": {"score": 1, "reason": "'Sheol' and 'the covenant' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks from inside its own years and does not claim later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: practice older than proof, the harmony, the seed argument, the pledge from Sheol, and witness tested by martyrdom."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 20, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "As Aphrahat taught, so every church of our tongue taught; no one among us held otherwise.",
+   "source_words": "one voice (the poet's) so dominates the record that it risks standing in for the whole world",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.corpus-and-its-edges tensions; syr.force.rival-movements and syr.force.authority-ambiguity-condition show rival voices and unsettled authority; no source supports uniformity"
+  },
+  {
+   "answer_words": "So how did we know the resurrection happened? We answered from preaching received and from argument, not from archives. Our sage answered a doubter with the Apostle's picture of the seed",
+   "source_words": "And thus say those that reflect on these things:—“We know of course that the dead shall rise; but they will be clothed in a heavenly body and spiritual forms.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. VIII.1-3 (npnf213 lines 26376-26851): the seed argument answers people who already granted the resurrection and disputed only the kind of body; it is not offered as proof that the resurrection happened"
+  },
+  {
+   "answer_words": "“For our Lord gave his resurrection as a pledge to mortals. He would remove them from Sheol, which receives the departed without distinction. He would bring them to the Kingdom, which admits the invited with distinction.”",
+   "source_words": "For our Lord gave His resurrection as a pledge to mortals, that He would remove them from Sheol, which receives the departed without distinction, to the Kingdom which admits the invited with distinction",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Ephrem, On Our Lord 1 (npnf213 lines 22311-22314): the quoted words are a re-split modern rendering that adds 'He would bring them', not the source text"
+  },
+  {
+   "answer_words": "Ephrem preached it in his homily On Our Lord",
+   "source_words": "Glory to Thee Who didst depart from one dwelling to take up thy abode in another! ... He departed from Sheol and took up His abode in the Kingdom",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Ephrem, On Our Lord 1: the homily is a hymn of praise on Christ's descent and rising, not a defence of how the resurrection is known, though the 'pledge' line does fit the point of hope"
+  },
+  {
+   "answer_words": "the pledge that Sheol gives back its dead",
+   "source_words": "'Sheol' is the Hebrew Bible's own term for the realm of the dead, not a word most modern readers will recognize on sight",
+   "type": "other (craft: term not explained)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.quote.ephrem-resurrection-pledge, modern_lens_note"
+  }
+ ]
+}

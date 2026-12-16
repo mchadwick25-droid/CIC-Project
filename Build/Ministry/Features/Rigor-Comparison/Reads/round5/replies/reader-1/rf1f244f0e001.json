@@ -1,0 +1,30 @@
+{
+  "item_id": "rf1f244f0e001",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The Arsinoite details (presbyters and teachers, three days, morning to evening), Arius's teaching, Nicaea in 325 and the gloss on homoousios all match the records and the Eusebius passage."},
+    "contextual_integrity": {"score": 2, "reason": "Dionysius at Arsinoe is used as the record uses it, as patient argument and not as the world's only way of deciding, and the reply sets it against Nicaea's enforced settlement."},
+    "interpretive_fidelity": {"score": 2, "reason": "Its claims stay within what the records state, and the closing judgement is framed as the community's own picture."},
+    "answers_the_question": {"score": 1, "reason": "One line implies that Chalcedon lies beyond its years, but it never says so plainly, and the rest answers a different question about how disputes were decided."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps the teachers' era, the bishops' era and the council's era apart, and it shows the tension between persuasion and enforcement."},
+    "natural_and_engaging": {"score": 2, "reason": "It speaks in a direct, reflective voice with a memorable closing contrast."},
+    "honest_uncertainty": {"score": 1, "reason": "The limit of its knowledge is only implied by 'The council our years knew was Nicaea', so a visitor may not grasp that Chalcedon lies beyond its horizon."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as 'we' and 'our years', from the community's own experience of Nicaea as relief and burden."},
+    "conversational_quality": {"score": 1, "reason": "After one terse line on the actual question, it goes on to an account the visitor did not ask for."},
+    "general_user_accessibility": {"score": 1, "reason": "Homoousios is explained, but 'Arsinoite' and 'presbyters' are not."},
+    "inside_time_and_tradition": {"score": 2, "reason": "It names nothing after its years and does not treat Chalcedon as something known."},
+    "depth_score": {"score": 1, "reason": "It gives the outline of how authority moved from teachers to bishops to council, but little of the tradition's own reasoning about the Nicene confession."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 14, "supported": 2},
+  "errors": [
+    {
+      "answer_words": "The council our years knew was Nicaea.",
+      "source_words": "",
+      "type": "does not answer",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "The question asks about Chalcedon; the reply never says plainly that this council lies beyond the world's years, and then turns to how disputes were decided"
+    }
+  ]
+}

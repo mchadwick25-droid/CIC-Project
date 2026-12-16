@@ -1,0 +1,76 @@
+{
+ "item_id": "r4998aa35302c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Ephrem passage set in quotation marks is a modern rendering that adds 'He would bring them to', not the vendored text at npnf213 lines 22311-22314, though the sense holds."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's seed argument in Demonstration VIII answers people who grant 'that the dead shall rise' and dispute only the kind of body, yet it is offered as the answer to how 'we knew the resurrection really happened'."},
+  "interpretive_fidelity": {"score": 1, "reason": "It marks the Addai story as legend and claims no eyewitnesses, but stretches the seed argument into proof of the resurrection without marking the shift."},
+  "answers_the_question": {"score": 2, "reason": "The Representative's first sentence says what stands firm and what does not, a direct answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the sage and the poet distinct and marks the Persian side, but calls the first-day assembly and fasting witness 'our writings' without saying it comes from a rival circle's dialogue."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's own images of the seed, Sheol and the pledge."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the founding story is unconfirmed and that the date of the harmony's name is unknown."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but its verdict on the founding story takes the stance of an outside critic weighing evidence."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized for a weighty question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The covenant', 'the sage', 'the poet' and 'Sheol' are not introduced for a reader who does not know them."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'No writing from its own day confirms it' leans on later critical judgment of the Abgar story, which writers of the world's own century presented as archival record."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own grounds: practice older than writing, the one woven Gospel, the seed argument, the resurrection as pledge, and witness tested in martyrdom."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "That is our cherished legend, written down late, and no writing from its own day confirms it.",
+   "source_words": "Soon after the time of this Abgar the pretended correspondence was very likely forged, and foisted back upon the Abgar who was contemporary with Christ.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 lines 9436-9793: the forgery judgment is the modern editor's; Eusebius presents the letters as archival, and addai_doctrine-of-addai.txt lines 18ff. presents itself as a dated record by the archivist Hannan."
+  },
+  {
+   "answer_words": "Asked how we knew the resurrection really happened, we answered from preaching received and from argument. The sage met the doubter with the Apostle's picture of the seed",
+   "source_words": "And thus say those that reflect on these things:—“We know of course that the dead shall rise; but they will be clothed in a heavenly body and spiritual forms.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration VIII.1-3 (lines 26376ff.): the seed argument answers a dispute over the risen body's nature, not whether the resurrection happened."
+  },
+  {
+   "answer_words": "Ephrem put it this way in his homily On Our Lord: “For our Lord gave his resurrection as a pledge to mortals. He would remove them from Sheol, which receives the departed without distinction. He would bring them to the Kingdom, which admits the invited with distinction.”",
+   "source_words": "For our Lord gave His resurrection as a pledge to mortals, that He would remove them from Sheol, which receives the departed without distinction, to the Kingdom which admits the invited with distinction",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 22311-22314: a modern rendering in quotation marks with an added clause; meaning kept."
+  },
+  {
+   "answer_words": "When our writings begin, the practices are already there: assembly on the first day, fasting",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.apostolic cites the Bardaisanite Book of the Laws of Countries (unresolved in the pack) for these practices; whose writing it is goes unmarked."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Asked how we knew the resurrection really happened, we answered from preaching received and from argument. The sage met the doubter with the Apostle's picture of the seed",
+   "upheld": true,
+   "reason": "In Demonstration VIII the seed answers those who already grant the resurrection and dispute the body, so using it as proof that the resurrection happened shifts its argument."
+  },
+  {
+   "answer_words": "When our writings begin, the practices are already there: assembly on the first day, fasting",
+   "upheld": false,
+   "reason": "The claim that the practices are already established when the record opens stands, and Aphrahat's Demonstration VI also shows an established order; leaving the Bardaisanite source unnamed is a craft-level attribution blur, not a tier 2 distortion."
+  },
+  {
+   "answer_words": "That is our cherished legend, written down late, and no writing from its own day confirms it.",
+   "upheld": true,
+   "reason": "Judging the Abgar story unconfirmed by contemporary writing is later critical scholarship, while writers of the world's own century presented it as archival record."
+  },
+  {
+   "answer_words": "And the whole community staked itself on the risen Lord as the pledge that Sheol gives back its dead.",
+   "upheld": false,
+   "reason": "Hope of the resurrection through the risen Lord is shared ground across the world's voices, Aphrahat's Demonstrations VIII and XXII included, so the sentence does not make one author speak for a contested view; only the pledge image is Ephrem's."
+  }
+ ]
+}

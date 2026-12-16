@@ -1,0 +1,38 @@
+{
+ "item_id": "rf878e54335ac",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every fact given (Tatian's harmony c. 172, Aphrahat quoting and Ephrem commenting on it, the uncertain date of the name da-Mhallete) matches the project records, and no quotation is offered."},
+  "contextual_integrity": {"score": 2, "reason": "The harmony is described as it functioned, the Gospel read in worship, and nothing is pulled from its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that both voices 'simply take it for granted' and that Aphrahat 'quotes it' is presented as settled, though no Aphrahat citation is shown and the records' own sources did not resolve."},
+  "answers_the_question": {"score": 1, "reason": "The Representative fairly declines to judge an event after its years, but the Facilitator only half answers: it does not say which point is disputed (who started the change, not whether it happened)."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of the world's one-story Gospel without claiming knowledge of the later change."},
+  "natural_and_engaging": {"score": 2, "reason": "Clear and warm, with the world's own image of the 'one continuous woven story'."},
+  "honest_uncertainty": {"score": 1, "reason": "The Facilitator's 'Some scholars see it another way' is vague, and it does not make clear that the replacement itself is accepted and only Rabbula's personal role is contested."},
+  "world_embodiment": {"score": 2, "reason": "Speaks as a member for whom 'the Gospel' simply meant the woven story heard in worship."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct, sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "The harmony and the name Ewangeliyon da-Mhallete are explained in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative marks 'Peshitta' as the visitor's word and declines to speak of Rabbula, who comes after its years."},
+  "depth_score": {"score": 1, "reason": "It explains what the one-story Gospel meant, but gives little of why the community valued it, such as Ephrem reading it as one typological whole."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Some scholars see it another way.",
+   "source_words": "the displacement itself is real and well-dated at the level that matters here ... Only the personal causal claim is contested.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.rabbula-peshitta, 'concedes' and 'held_against' (Voobus: the Peshitta predates Rabbula): the Facilitator never says that the dispute is over Rabbula's personal role, so the visitor may think the replacement itself is in doubt"
+  },
+  {
+   "answer_words": "It became our standard reading early enough that both our main voices simply take it for granted: the sage quotes it, and the poet comments on it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Aphrahat 'Gospel citations passim' locus in syr.force.diatessaron-adoption and syr.gravity.diatessaron-normative did not resolve in the vendored text; the pack has no source passages to check the claim against"
+  }
+ ]
+}

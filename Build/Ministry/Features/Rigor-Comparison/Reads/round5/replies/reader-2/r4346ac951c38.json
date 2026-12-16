@@ -1,0 +1,54 @@
+{
+  "item_id": "r4346ac951c38",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Dionysius passage matches HE VII.22.7 in meaning, but it is given in quotation marks in a modernized rendering rather than the source's wording."},
+    "contextual_integrity": {"score": 1, "reason": "The plague letter is used as a picture of 'where our people actually were', while the same letter's account of being driven out and keeping festival in desert, ship and prison is left out."},
+    "interpretive_fidelity": {"score": 1, "reason": "'A community whose teaching was public from the start' goes beyond the passages and leans the answer toward openness."},
+    "answers_the_question": {"score": 1, "reason": "It answers 'no' at once, but it does not address the persecution, flight and hiding that the sources do record, which is the real substance behind the question."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It marks Dionysius as a bishop praising his own flock, notes his 'most, not all', and notes the literate bias of the sources."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking plainly, and the plague scene is vivid."},
+    "honest_uncertainty": {"score": 1, "reason": "It is honest about the meeting rooms, but it flattens the record by leaving out the persecutions in which believers fled and were hunted (Severus c. 202, and Dionysius's 'they drove us away')."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'our bishop' and 'our people'."},
+    "conversational_quality": {"score": 2, "reason": "It is short and direct."},
+    "general_user_accessibility": {"score": 2, "reason": "It is easy to follow and uses no unexplained terms."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it relies on knowledge from after its time."},
+    "depth_score": {"score": 1, "reason": "It gives the outline of an answer but leaves out the tradition's own material on persecution and flight, which bears directly on the question."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 9, "supported": 5},
+  "errors": [
+    {
+      "answer_words": "What it shows instead is a community whose teaching was public from the start.",
+      "source_words": "For first they drove us away; and though we were quite alone, and pursued by all, and in the way of being slain, we kept our festival, even at such a time.",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Dionysius, Epistle XII (anf06 lines 11396-11545) and HE VII.22.4 (npnf201 line 41084: 'field, desert, ship, inn, prison'); HE VI.1 (npnf201 lines 32388ff.) on the Severan persecution. The sources show times of flight and persecution, which the reply leaves out in favour of a picture of open life."
+    },
+    {
+      "answer_words": "The clearest picture of where our people actually were comes from a time of plague.",
+      "source_words": "And every place of affliction was to us a place of festival: field, desert, ship, inn, prison",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "HE VII.22.4, npnf201 lines 41084-41090: the same letter states where believers gathered under persecution, and the reply uses only the nursing passage."
+    },
+    {
+      "answer_words": "“Most of our people held nothing back in their overflowing love and kindness toward one another. They stayed close to each other, visited the sick without fear",
+      "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly",
+      "type": "other",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "HE VII.22.7, npnf201 lines 41084-41090: a modernized rendering is given in quotation marks as Dionysius's words; the meaning is kept."
+    },
+    {
+      "answer_words": "The scriptures were read aloud to anyone who came",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "No source passage in the pack supports open reading to 'anyone'; the claim rests on the project record alx.dw.record, and Contra Celsum III.51 elsewhere describes private testing before admission to the assembly."
+    }
+  ]
+}

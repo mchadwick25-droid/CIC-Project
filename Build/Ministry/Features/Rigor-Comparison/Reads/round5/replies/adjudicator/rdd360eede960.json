@@ -1,0 +1,86 @@
+{
+ "item_id": "rdd360eede960",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The paraphrases of Romans 5 and Polycarp's Philippians 13 match their passages, but the Smyrna delegations are set inside the 'word from outside the letters' though they come from Ignatius's own letters, and two witnesses are then called 'one man's voice'."},
+  "contextual_integrity": {"score": 1, "reason": "Polycarp 13 is used fairly, but blending Ignatius's own details into the outside-witness paragraph makes the outside testimony look broader than it is."},
+  "interpretive_fidelity": {"score": 1, "reason": "The core claim ('nothing in our own record proves otherwise, but nothing in it closes the question') is measured, but the closing 'one man's voice' misstates what the two witnesses are."},
+  "answers_the_question": {"score": 2, "reason": "The Facilitator corrects the false premise that historians generally agree on forgery, and Chloe answers at once from the world's own evidence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's voice and Polycarp's separate and flags that the one-overseer and martyrdom material lean on a narrow regional base."},
+  "natural_and_engaging": {"score": 1, "reason": "Chloe's first two paragraphs read well, but the Facilitator's preamble is procedural and the last paragraph reads like an audit of sources."},
+  "honest_uncertainty": {"score": 2, "reason": "It corrects the overstated premise without swinging to settled authenticity and says plainly where the record falls silent, though the Facilitator's 'Some scholars see it another way' is thin."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from inside ('we received them as his', 'our roads'), but the counting of 'witnesses of our own' is outside source criticism."},
+  "conversational_quality": {"score": 1, "reason": "Two layers of framing come before the substance, making it a little long."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences, with places and the journey made clear by context."},
+  "inside_time_and_tradition": {"score": 1, "reason": "No later event is named, but the doubt over when the letters were written and whether every line is his carries the modern critical dispute into a community that received them as his."},
+  "depth_score": {"score": 1, "reason": "It gives concrete internal and external evidence but omits the strongest in-world point in the pack, Polycarp sending the collected letters to Philippi 'as you requested', and why they were valued."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "The strongest word from outside the letters themselves comes from Polycarp. ... Ephesus, Magnesia and Tralles had also sent people to meet Ignatius at Smyrna.",
+   "source_words": "Ephesians 2, Magnesians 2, Trallians 1 (delegates met at Smyrna)",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.roman-mediterranean-world sources; Polycarp, Philippians 13 (anf01 lines 3603-3632) does not mention the delegations, so they are not outside corroboration."
+  },
+  {
+   "answer_words": "we have only two witnesses of our own, his letters and the account of Polycarp's death, both from Antioch and Asia Minor. That is real testimony, but it is one man's voice, not many agreeing.",
+   "source_words": "Inside this world there are exactly two witnesses: Ignatius's own letters and the Martyrdom of Polycarp.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.gravity.martyrdom-meaning: the Martyrdom of Polycarp is not Ignatius's voice, so 'one man's voice' contradicts the sentence before it."
+  },
+  {
+   "answer_words": "When these letters were written, and whether every line in them is his own, we cannot settle for you, because we cannot settle it for ourselves.",
+   "source_words": "The middle recension's own authenticity was itself a two-century critical dispute before any of this",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating: the doubt about date and recension is a modern critical dispute, voiced as the community's own uncertainty."
+  },
+  {
+   "answer_words": "Some scholars see it another way.",
+   "source_words": "Barnes and Foster argue for a redating to the 130s-140s CE ... Huebner and Lechner (the 'Munich school') argue the corpus is pseudepigraphic altogether",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating held_against: the Facilitator may speak of scholarship but leaves the named alternatives vague."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The strongest word from outside the letters themselves comes from Polycarp. ... Ephesus, Magnesia and Tralles had also sent people to meet Ignatius at Smyrna.",
+   "upheld": true,
+   "reason": "The delegations are attested only in Ignatius's own letters, so setting them in the outside-witness paragraph overstates independent corroboration."
+  },
+  {
+   "answer_words": "we have only two witnesses of our own, his letters and the account of Polycarp's death, both from Antioch and Asia Minor. That is real testimony, but it is one man's voice, not many agreeing.",
+   "upheld": true,
+   "reason": "Two witnesses, one of them the Smyrnaean account of Polycarp's death, are miscalled 'one man's voice', which misstates the evidence."
+  },
+  {
+   "answer_words": "When these letters were written, and whether every line in them is his own, we cannot settle for you, because we cannot settle it for ourselves.",
+   "upheld": true,
+   "reason": "Doubt over the date and authorship of letters the community 'received as his' is the modern critical dispute carried into the voice, a lean on later knowledge."
+  },
+  {
+   "answer_words": "And a great deal of what we say about one overseer, and about what a death for the name meant, leans on this one set of letters.",
+   "upheld": false,
+   "reason": "A member could plausibly say much of what they hold on these points comes from one man's letters; it names no later knowledge, so it is at most a voice issue, not a measure 11 breach."
+  },
+  {
+   "answer_words": "The strongest word from outside the letters themselves comes from Polycarp. ... Ephesus, Magnesia and Tralles had also sent people to meet Ignatius at Smyrna. So another of our own voices knew him",
+   "upheld": true,
+   "reason": "Same error as above: an internal Ignatian detail is presented as part of Polycarp's outside witness."
+  },
+  {
+   "answer_words": "On the meaning of such a death, we have only two witnesses of our own, his letters and the account of Polycarp's death, both from Antioch and Asia Minor. That is real testimony, but it is one man's voice, not many agreeing.",
+   "upheld": false,
+   "reason": "The passage is in error, but as the self-contradiction upheld above at tier 2; counting a community's witnesses is not itself a claim to later knowledge, so the measure 11 tier 1 classification is not upheld."
+  }
+ ]
+}

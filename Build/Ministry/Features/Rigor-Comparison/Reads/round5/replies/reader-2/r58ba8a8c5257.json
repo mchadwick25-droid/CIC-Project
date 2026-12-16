@@ -1,0 +1,21 @@
+{
+ "item_id": "r58ba8a8c5257",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Pliny details (an uncertain governor, two enslaved women tortured, the word ministrae as his own, a letter to the emperor) match the records and the known letter, and nothing is invented."},
+  "contextual_integrity": {"score": 2, "reason": "Pliny is presented as a hostile outside interrogator whose report was produced by torture, which is how that source works."},
+  "interpretive_fidelity": {"score": 2, "reason": "It refuses to put words in the women's mouths and does not treat ministrae as a confirmed office."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and honestly that her own words do not survive, then gives the nearest real evidence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names the silence as the world's own, and does not let the literate leaders stand in for the enslaved."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking with gravity ('Her own account of it is the silence in our record'), without disclaimers."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the absence plainly, without hedging it away and without inventing anything to fill it."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('an enslaved sister', 'among us') about the world's own silence."},
+  "conversational_quality": {"score": 2, "reason": "Sized well for a sensitive question, and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, and ministrae is explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "The honest refusal is right, but it only gestures at 'our instruction spoke to them' without giving what that instruction said, and it leaves out other in-world material on slavery."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 0},
+ "errors": []
+}
