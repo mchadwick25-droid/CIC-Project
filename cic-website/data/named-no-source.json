@@ -547,6 +547,468 @@
     "cic/texts/grundtvig_udvalgte-skrifter-bd9-den-christelige-bornelaerdom-dan_begtrup1909.txt",
     "cic/texts/danish-evangelical-lutheran-synods-in-america_hymnal-for-church-and-home_blair1927.txt"
    ]
+  },
+  {
+   "id": "palestinian-christians",
+   "name": "Palestinian Christians",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "the Kairos Palestine document (2009) and Ateek's work of 1989"
+  },
+  {
+   "id": "the-caribbean-churches",
+   "name": "The Caribbean churches",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a text by a West Indian church from after 1906, and a study from after 1962"
+  },
+  {
+   "id": "the-church-in-haiti",
+   "name": "The church in Haiti",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "church texts and studies from the twentieth century"
+  },
+  {
+   "id": "protestants-of-malaysia-and-singapore",
+   "name": "Protestants of Malaysia and Singapore",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a dated statement from the Sidang Injil Borneo church, and a source in Malay"
+  },
+  {
+   "id": "the-churches-of-australia-and-aotearoa-new-zealand",
+   "name": "The churches of Australia and Aotearoa New Zealand",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "texts from the churches of both countries, and studies of them"
+  },
+  {
+   "id": "christianity-in-sri-lanka",
+   "name": "Christianity in Sri Lanka",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "church texts and studies from after 1930"
+  },
+  {
+   "id": "the-nepali-church",
+   "name": "The Nepali church",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a statement of faith, and a study of the church"
+  },
+  {
+   "id": "christianity-in-cambodia-and-laos",
+   "name": "Christianity in Cambodia and Laos",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "any source on the churches of Cambodia and Laos"
+  },
+  {
+   "id": "christianity-in-mongolia",
+   "name": "Christianity in Mongolia",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "any source on the churches of Mongolia"
+  },
+  {
+   "id": "the-curaray-killings",
+   "name": "The Curaray killings",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "an account by the Summer Institute of Linguistics, a study by Stoll, and a study of the Andean and Amazonian churches as one subject"
+  },
+  {
+   "id": "two-events-in-the-netherlands-the-dutch-churches",
+   "name": "Two events in the Netherlands: the Dutch churches' protest, and the arrest of the Catholic Jews",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "the texts of the protest, and of the arrests"
+  },
+  {
+   "id": "the-kreisau-circle",
+   "name": "The Kreisau Circle",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a text by a member of the circle, and a study of it"
+  },
+  {
+   "id": "the-churches-in-northern-ireland-during-the-troubles",
+   "name": "The churches in Northern Ireland during the Troubles",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a church's own statement from the Troubles, and a study"
+  },
+  {
+   "id": "the-dutch-catechism-and-the-pastoral-council",
+   "name": "The Dutch Catechism and the Pastoral Council",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "the catechism itself or its English edition"
+  },
+  {
+   "id": "the-british-free-churches",
+   "name": "The British Free Churches",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "texts by the Free Churches themselves from after 1924"
+  },
+  {
+   "id": "the-newer-catholic-movements-schoenstatt-the-legion-of",
+   "name": "The newer Catholic movements: Schoenstatt, the Legion of Mary, Opus Dei, Cursillo, Communion and Liberation, the Neocatechumenal Way, Sant'Egidio, the Legionaries of Christ and the Sodalitium",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "any text of the movements themselves, or a study of them"
+  },
+  {
+   "id": "black-majority-churches-in-britain-before-the-african",
+   "name": "Black-majority churches in Britain before the African diaspora churches",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "one congregation's own record, and a study"
+  },
+  {
+   "id": "the-romani-gypsy-pentecostal-revival",
+   "name": "The Romani (Gypsy) Pentecostal revival",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "studies of the revival"
+  },
+  {
+   "id": "orthodox-and-oriental-churches-in-western-europe-beyond",
+   "name": "Orthodox and Oriental churches in Western Europe beyond Paris, and the Syriac diaspora",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "church texts and studies from after 1930"
+  },
+  {
+   "id": "the-oxford-group-and-moral-re-armament",
+   "name": "The Oxford Group and Moral Re-Armament",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a dated statement of the movement"
+  },
+  {
+   "id": "the-evangelical-student-movement-the-inter-varsity-fellowship",
+   "name": "The evangelical student movement: the Inter-Varsity Fellowship",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a study of the whole movement"
+  },
+  {
+   "id": "labri",
+   "name": "L'Abri",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "any text by L'Abri, or a study of it"
+  },
+  {
+   "id": "the-british-house-churches-and-the-alpha-course",
+   "name": "The British house churches and the Alpha course",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "texts by the house churches or the Alpha course, or a study"
+  },
+  {
+   "id": "seven-church-families-in-western-europe-the-anglo",
+   "name": "Seven church families in Western Europe: the Anglo-Catholics, the Salvation Army, the Brethren, the Moravians, the Waldensians, the confessional Lutheran free churches and the Christadelphians",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a text by each church family from after 1906, or a study of it"
+  },
+  {
+   "id": "the-protestant-church-families-in-the-united-states",
+   "name": "The Protestant church families in the United States and Canada: Baptists, Methodists, Lutherans, Presbyterians and Episcopalians",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "each church family's own texts of the period"
+  },
+  {
+   "id": "latino-christians-in-the-united-states",
+   "name": "Latino Christians in the United States",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "any Latino church's own text"
+  },
+  {
+   "id": "asian-american-churches",
+   "name": "Asian American churches",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "texts by Asian American churches"
+  },
+  {
+   "id": "women-ordained-in-the-protestant-churches",
+   "name": "Women ordained in the Protestant churches",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "the church acts that ordained them"
+  },
+  {
+   "id": "oriental-orthodox-and-syriac-immigrant-churches-in-north",
+   "name": "Oriental Orthodox and Syriac immigrant churches in North America",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "church texts and studies"
+  },
+  {
+   "id": "the-polish-national-catholic-church",
+   "name": "The Polish National Catholic Church",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "the church's own texts, or a study of it"
+  },
+  {
+   "id": "the-churches-and-prohibition",
+   "name": "The churches and Prohibition",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "church statements from the time, or a study"
+  },
+  {
+   "id": "the-friends-quakers-in-the-united-states-and",
+   "name": "The Friends (Quakers) in the United States and Canada",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "the Friends' own texts from after 1906, or a study"
+  },
+  {
+   "id": "father-divines-peace-mission-unity-and-new-thought",
+   "name": "Father Divine's Peace Mission; Unity and New Thought; the Unitarian Universalist Association",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "each body's own texts, or a study"
+  },
+  {
+   "id": "greenlands-lutheran-church-inuit-and-alaska-native-churches",
+   "name": "Greenland's Lutheran church; Inuit and Alaska Native churches",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "church texts and studies"
+  },
+  {
+   "id": "the-second-vatican-council-in-america-and-the",
+   "name": "The Second Vatican Council in America, and the abuse crisis",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "Catholic texts and studies on each"
+  },
+  {
+   "id": "japanese-american-churches-in-the-camps",
+   "name": "Japanese American churches in the camps",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "texts from the churches in the camps, or a study"
+  },
+  {
+   "id": "the-african-charismatic-movement-in-nigeria-and-ghana",
+   "name": "The African charismatic movement in Nigeria and Ghana",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a dated founding text of the movement (such as a church's founding document, a campus fellowship's constitution or a first magazine issue), and four studies of it"
+  },
+  {
+   "id": "the-apostolic-faith-mission-of-south-africa",
+   "name": "The Apostolic Faith Mission of South Africa",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "the church's own prints (its paper, a constitution or a statement of faith), and the studies by Burger and Anderson"
+  },
+  {
+   "id": "the-mission-founded-protestant-churches-of-africa-as",
+   "name": "The mission-founded Protestant churches of Africa as they became self-governing",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a standard study of these churches, and their own documents on self-government"
+  },
+  {
+   "id": "episodes-and-people-of-catholic-africa-bakanja-bakhita",
+   "name": "Episodes and people of Catholic Africa: Bakanja, Bakhita, Tansi, Anuarite, the Malawi bishops' letter, the Mozambique peace and Kibeho",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "the Vatican texts that declared the saints and blessed, the Malawi bishops' letter 'Living Our Faith', and an account of the Rome peace talks"
+  },
+  {
+   "id": "the-patriarchate-of-alexandria",
+   "name": "The Patriarchate of Alexandria",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a study of the Patriarchate in recent times, or its own texts in Greek or Arabic"
+  },
+  {
+   "id": "the-churches-airlift-into-biafra",
+   "name": "The churches' airlift into Biafra",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "an account by a participant, or a study of the airlift"
+  },
+  {
+   "id": "the-eastern-catholic-churches-of-the-nile-and",
+   "name": "The Eastern Catholic churches of the Nile and the Horn",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a history or official text of either church"
+  },
+  {
+   "id": "the-namibian-churches-open-letter",
+   "name": "The Namibian churches' Open Letter",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "the letter's text, and a study"
+  },
+  {
+   "id": "the-kikuyu-circumcision-crisis-and-the-independent-churches",
+   "name": "The Kikuyu circumcision crisis and the independent churches",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "the Church of Scotland Mission's memorandum of 1931, and a study"
+  },
+  {
+   "id": "the-monks-of-tibhirine",
+   "name": "The monks of Tibhirine",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "any source on the monks of Tibhirine"
+  },
+  {
+   "id": "the-churches-under-the-military-governments-of-latin",
+   "name": "The churches under the military governments of Latin America, including the Vicaría de la Solidaridad",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "each body's own dated report, and one study per country"
+  },
+  {
+   "id": "teologia-india-indigenous-theology",
+   "name": "Teología india (Indigenous theology)",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "the proceedings of the meetings, and a study"
+  },
+  {
+   "id": "eastern-churches-in-latin-america",
+   "name": "Eastern churches in Latin America",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a text by one of these churches, and a study"
+  },
+  {
+   "id": "the-mita-movement-the-israelites-of-the-new",
+   "name": "The Mita movement; the Israelites of the New Universal Covenant; the Brazilian Catholic Apostolic Church (ICAB); Padre Cícero",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "each body's own texts, and a study of each"
+  },
+  {
+   "id": "the-seven-melanesian-brothers",
+   "name": "The seven Melanesian Brothers",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a study by Carter (2006), and the Brotherhood's own notices"
+  },
+  {
+   "id": "catholics-of-malaysia-and-singapore",
+   "name": "Catholics of Malaysia and Singapore",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a study of them, or any Catholic text"
+  },
+  {
+   "id": "the-singapore-charismatic-renewal",
+   "name": "The Singapore charismatic renewal",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "one source on it"
+  },
+  {
+   "id": "graham-staines-and-his-sons",
+   "name": "Graham Staines and his sons",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "one source on their story"
+  },
+  {
+   "id": "peter-to-rot-and-the-catechists-of-the",
+   "name": "Peter To Rot and the catechists of the war years",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "one source"
+  },
+  {
+   "id": "east-timors-church-under-occupation",
+   "name": "East Timor's church under occupation",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "one source on it"
+  },
+  {
+   "id": "christianity-in-afghanistan-brunei-bhutan-and-the-maldives",
+   "name": "Christianity in Afghanistan, Brunei, Bhutan and the Maldives",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "any source on the churches of these four countries"
+  },
+  {
+   "id": "the-armenian-evangelical-churches-of-the-near-east",
+   "name": "The Armenian Evangelical churches of the Near East",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "the constitution of the Armenian Evangelical union, Tootikian's work, and any Armenian text"
+  },
+  {
+   "id": "the-gulfs-migrant-churches",
+   "name": "The Gulf's migrant churches",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "anything on the migrant congregations"
+  },
+  {
+   "id": "kolbe-popieluszko-and-faustina",
+   "name": "Kolbe, Popiełuszko and Faustina",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "one source on each, such as the magazine Rycerz Niepokalanej before 1931"
+  },
+  {
+   "id": "medjugorje",
+   "name": "Medjugorje",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "any source"
+  },
+  {
+   "id": "protestants-under-communism-outside-the-soviet-union",
+   "name": "Protestants under communism outside the Soviet Union",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "Hromádka's and Wurmbrand's own texts, and a study"
+  },
+  {
+   "id": "the-chaldean-church",
+   "name": "The Chaldean Church",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a history of the Chaldean church"
+  },
+  {
+   "id": "four-stories-gorazd-and-the-paratroopers-the-bulgarian",
+   "name": "Four stories: Gorazd and the paratroopers; the Bulgarian Synod and the Jews; Brother Daniel; Tőkés at Timișoara",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "one source for each story"
+  },
+  {
+   "id": "individual-christians-people-of-the-struggle-against-apartheid",
+   "name": "Individual Christians: people of the struggle against apartheid (Tutu, Naudé, Luthuli); African theologians (Mbiti, Idowu, Kato); Mother Teresa; church leaders under communism (Mindszenty, Stepinac); and writers and theologians (Lewis, Stein, Chesterton, Rahner, Merton, Sheen)",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "each person's own texts, or a life of each"
+  },
+  {
+   "id": "native-american-and-first-nations-christians",
+   "name": "Native American and First Nations Christians",
+   "loggedIn": "era 10",
+   "sourceHeld": false,
+   "wanted": "a Native Christian's own text from this period"
   }
  ]
 }

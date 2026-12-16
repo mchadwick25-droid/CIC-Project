@@ -1204,7 +1204,7 @@ if (treeDir) {
     try { nf = JSON.parse(readFileSync(listPath, "utf8")); } catch (e) { errs.push(`named-no-source.json: ${e.message}`); }
     const rows = Array.isArray(nf) ? nf : nf?.rows;
     if (nf && !Array.isArray(rows)) errs.push("named-no-source.json: holds no list of rows");
-    const windows = new Set(["era 7", "eras 8 and 9"]);
+    const windows = new Set(["era 7", "eras 8 and 9", "era 10"]);
     const allowed = new Set(["id", "name", "loggedIn", "sourceHeld", "heldFiles", "wanted"]);
     const seen = new Set();
     (rows ?? []).forEach((r, i) => {
