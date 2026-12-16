@@ -1,6 +1,7 @@
 """HTTP-shape tests for engine.api.app - TestClient against create_app()
 with fakes, never the real env-driven `app` instance (which stays None
 unless CIC_API_REGION is set - see app.py's own module docstring)."""
+import sqlite3
 import pytest
 from fastapi.testclient import TestClient
 
@@ -60,6 +61,43 @@ def test_health_stays_ok_when_the_backup_did_not_upload(store, usage_store, worl
     resp = http.get("/health")
     assert resp.status_code == 200
     assert resp.json()["backup"] == {"uploaded": False, "last_run_at": None}
+
+
+def test_deep_health_loads_every_pinned_world_and_reads_both_databases(store, usage_store, world_loader, registry):
+    http = _client(store=store, usage_store=usage_store, world_loader=world_loader, registry=registry)
+    resp = http.get("/health/deep")
+    assert resp.status_code == 200
+    body = resp.json()
+    assert body["status"] == "ok"
+    assert body["databases"] == {"events": True, "usage": True}
+    assert body["worlds_checked"] >= 1
+    assert body["worlds_failed"] == []
+
+
+def test_deep_health_fails_when_a_world_package_does_not_load(store, usage_store, world_loader, registry):
+    class BrokenLoader:
+        def load(self, world_key, **kwargs):
+            raise RuntimeError("manifest hash mismatch: secret detail")
+
+    http = _client(store=store, usage_store=usage_store, world_loader=BrokenLoader(), registry=registry)
+    resp = http.get("/health/deep")
+    assert resp.status_code == 503
+    body = resp.json()
+    assert body["status"] == "failing"
+    assert body["worlds_failed"] and body["worlds_checked"] == len(body["worlds_failed"])
+    assert "secret detail" not in resp.text
+    assert http.get("/health").status_code == 200
+
+
+def test_deep_health_fails_when_a_database_does_not_answer(store, usage_store, world_loader, registry):
+    class DeadStore:
+        def ping(self):
+            raise sqlite3.OperationalError("unable to open database file")
+
+    http = _client(store=store, usage_store=DeadStore(), world_loader=world_loader, registry=registry)
+    resp = http.get("/health/deep")
+    assert resp.status_code == 503
+    assert resp.json()["databases"] == {"events": True, "usage": False}
 
 
 def test_list_worlds(store, usage_store, world_loader, registry):
