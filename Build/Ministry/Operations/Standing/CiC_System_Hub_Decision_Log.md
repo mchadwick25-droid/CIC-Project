@@ -7543,3 +7543,18 @@ Mark set the shape of the next full-system review in conversation on 2026-12-15 
    Whether the token check refuses or grants when it faults stays Mark's call.
 
 Next: start the five reviews after the reset on Friday 2026-12-18.
+
+## 2026-12-16 - Fleet method: a gap in the Library is never voiced as the tradition's own absence (project lead)
+
+The December full-system review found that Representatives deny, in their own voice, documents their tradition had, some of them vendored and mapped to that world (`Build/Ministry/Operations/Audits/2026-12-16_full-system-review_scholarly-content.md`, finding N1). The independent re-check partly confirmed it and kept it blocking (`Build/Ministry/Operations/Audits/2026-12-16_full-system-review_N1_Independent-Recheck.md`). In its sample of 24 first-person absence statements, 12 are false against files mapped to the world. Three of those date from October and are live; nine came with the horizon sweep of 2026-12-14/15.
+
+Root cause: the horizon definition bans the Library's own words in voiced and guard fields (`engine/m1/data/horizon_definition.yaml`, `project_language`), which leaves "we do not hold" as the only way to say "the Library lacks it". Nothing re-tests absence claims when the Library grows (929 files in October, 3,382 now).
+
+Mark ruled on 2026-12-16, choosing option A over correcting only the 12 (a fix on the symptom) and over removing every absence statement from the voice: "yes, fix the horizon rule and correct the statements".
+
+1. **The rule.** A work that is truly lost may be voiced, in the tradition's own terms ("has not come down to you"). A gap in our Library is never voiced as the tradition's own absence. It stays in an unvoiced field, or the Facilitator says it. The horizon definition and the Horizon Guard change order carry the distinction.
+2. **Two gates.** One fails a voiced or guard field that states a first-person absence of a work the world's corpus map lists as vendored. The other fails a source record marked unvendored when its corpus map names a vendored file.
+3. **The records.** The horizon sweep's absence rewrites are undone to their library form, every first-person absence statement in `records/` is re-tested against `cic/texts/` and the corpus maps, and each false one is corrected. The Tier 4 wording in pahc and the Contra Gaudentium disclosure in don are restored. Affected packages are rebuilt and repinned, and the site pages recompiled.
+4. **Review.** Sonnet drafts; an independent Opus review checks every changed statement against its source before merge, within the three-round cap.
+
+This is a change order to the horizon rule of 2026-12-14. The safety protocol is not touched.
