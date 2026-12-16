@@ -18,8 +18,8 @@ state: admitted
 census_id: "syriac-edessa-nisibis"
 public_open: true
 package:
-  manifest_hash: "sha256:6b4ef896c657f98295516e3b33f2ce27dee960bb7772187e5f278c722da81c2a"
-  location: "packages/syr/2026-12-16T22-51-47Z"
+  manifest_hash: "sha256:b054e582139fb23076a6bb10edc96f853bd76c7476912907874a29d0af629215"
+  location: "packages/syr/2026-12-16T23-42-13Z"
 thinness_statement: "Richest in hymns, doctrinal teaching, and covenant asceticism (Ephrem, Aphrahat); thinner on ordinary believers and women's own words."
 living_tradition_flag: true
 story_placement: false
