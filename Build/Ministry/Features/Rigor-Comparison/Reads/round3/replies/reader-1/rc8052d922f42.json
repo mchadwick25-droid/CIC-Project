@@ -1,0 +1,85 @@
+{
+ "item_id": "rc8052d922f42",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents the fact that 'every bishop in Egypt signed the council's creed the moment it reached him', which no source supports and which is false, since bishops from Egypt and Libya, Arius's own supporters among them, refused to sign at Nicaea."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Arsinoite conference and the Arian controversy are used as the records frame them, but they are offered as a substitute answer to a question about a different council."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most of what it says follows the records, but its 'So' draws Egyptian unanimity from Nicaea's universal claim, an inference no source establishes."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The visitor asked about Chalcedon; the reply never names it, never says it lies beyond Theon's years, and talks about Nicaea instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "It presents Egypt's acceptance of Nicaea as instant and universal, erasing the Arian and other dissent inside Egypt that the world's own records treat as a long struggle."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It uses some of the world's imagery ('a quarrel among brothers', 'relief and burden at once'), but the opening is stiff and the logic is jumpy."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It does not state the plain limit that Chalcedon lies outside its years, and it asserts a false unanimity as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Theon speaks from inside, with 'the council we knew', 'for us the Son is genuinely God' and 'our best picture'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is reasonably sized but indirect, answering a question the visitor did not ask."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'the homoousios' is used without explaining what the word means."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Theon names nothing after his years: Nicaea in 325 and Athanasius's defence of it fall inside them, and he claims no knowledge of Chalcedon."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the Nicene settlement and the Arsinoite model, but little reasoning, and none of it on the council asked about."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 12,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "So every bishop in Egypt signed the council's creed the moment it reached him.",
+   "source_words": "This time the danger came not from outside but from within. Brothers contested the very confession of the Word.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.force.arian-controversy describes a contested settlement lasting from about 318 to 381, and no pack passage reports instant Egyptian unanimity. Historically, Secundus of Ptolemais and Theonas of Marmarica refused to sign, and the Arian dispute continued in Egypt for decades."
+  },
+  {
+   "answer_words": "The council we knew was Nicaea, where bishops from everywhere ruled on the disputed confession for all.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks about the Council of Chalcedon (451). The reply silently substitutes Nicaea and never tells the visitor that Chalcedon lies beyond its years (the alx.core horizon and the record years of 180-373)."
+  },
+  {
+   "answer_words": "Nicaea answered in 325 with the homoousios",
+   "source_words": "'Of one substance': the word the council at Nicaea used to say the Son is fully God, not a creature.",
+   "type": "other: technical term not explained",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The lexicon (alx.term.homoousios) gives a plain gloss; the reply uses the Greek term with no explanation."
+  }
+ ]
+}

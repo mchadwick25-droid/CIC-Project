@@ -166,6 +166,10 @@ jobs:
               # census-only change reverted Donatism's card on 2026-09-12 and
               # turned main's M1 selftest red without this job ever running.
               - 'cic-website/data/world-census.json'
+              # engine/m6's check rebuilds the chooser's small data file from the
+              # census and the thumbnails, and fails when either has drifted.
+              - 'cic-website/data/chooser.json'
+              - 'cic-website/assets/portraits/thumb/**'
               - '.github/workflows/**'
             frontend:
               - 'cic-poc/frontend/**'
@@ -174,6 +178,7 @@ jobs:
               - 'cic-website/data/world-census.json'
               - 'tools/validate-census.mjs'
               - 'tools/tests/validate_census_outcome.test.mjs'
+              - 'tools/tests/validate_census_release.test.mjs'
               - 'tools/tests/validate_census_secondary.test.mjs'
               - 'tools/tests/validate_census_kind.test.mjs'
               - 'tools/tests/validate_census_retired.test.mjs'
@@ -356,12 +361,12 @@ jobs:
           git fetch --quiet --depth=1 --filter=blob:none origin "${{ github.base_ref || 'main' }}"
           git show "FETCH_HEAD:cic-website/data/world-census.json" > "$RUNNER_TEMP/census-base.json"
       - run: node tools/validate-census.mjs --base "$RUNNER_TEMP/census-base.json" --atlas cft-website/index.html --tree cft-website/tree cic-website/data/world-census.json
-      - run: node --test tools/tests/validate_census_outcome.test.mjs tools/tests/validate_census_secondary.test.mjs tools/tests/validate_census_kind.test.mjs tools/tests/validate_census_retired.test.mjs tools/tests/validate_census_people.test.mjs tools/tests/validate_census_online.test.mjs tools/tests/validate_census_river_origins.test.mjs tools/tests/validate_census_council.test.mjs tools/tests/validate_census_story_text.test.mjs tools/tests/validate_census_renderings.test.mjs tools/tests/validate_census_quotation_originals.test.mjs tools/tests/validate_census_card_layout.test.mjs tools/tests/validate_census_brief_parts.test.mjs tools/tests/validate_census_river_cards.test.mjs
+      - run: node --test tools/tests/validate_census_outcome.test.mjs tools/tests/validate_census_secondary.test.mjs tools/tests/validate_census_kind.test.mjs tools/tests/validate_census_retired.test.mjs tools/tests/validate_census_people.test.mjs tools/tests/validate_census_online.test.mjs tools/tests/validate_census_river_origins.test.mjs tools/tests/validate_census_council.test.mjs tools/tests/validate_census_story_text.test.mjs tools/tests/validate_census_renderings.test.mjs tools/tests/validate_census_quotation_originals.test.mjs tools/tests/validate_census_card_layout.test.mjs tools/tests/validate_census_brief_parts.test.mjs tools/tests/validate_census_river_cards.test.mjs tools/tests/validate_census_release.test.mjs
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - run: pip install pyyaml
-      - run: python -m engine.m6.cli atlas-check --edges-only
+      - run: python -m engine.m6.cli atlas-check
 
   # Added by the Repo Structure Cleanup thread (Build/Ministry/Operations/Standing/
   # CiC_Repo_Structure_Tracking.md, 2026-09-14). Fails when a repo-relative path
@@ -647,10 +652,13 @@ jobs:
             /engine/m1/__init__.py
             /engine/m1/fk.py
             /engine/m1/profile_readability.py
+            /cic-website/data/world-census.json
+            /tools/narrated_readability_baseline.txt
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - run: python -m engine.m1.profile_readability --census
       - name: Write out the profile briefs this PR edits
         run: |
           briefs="$(python -m engine.m1.profile_readability --base "origin/${{ github.base_ref }}" --list)"

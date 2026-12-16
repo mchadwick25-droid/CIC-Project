@@ -22,7 +22,8 @@ separately compiled per-world orientation JSON (cic-website/data/worlds/
 <id>.json, built by engine/m2/site_compiler.py's compile_world_front, run
 via `python -m engine.m2.site_cli build`, from a world's own world_front
 record) - BUILT_WORLD_FIELDS is the subset of that prose the Atlas still
-carries directly for them: their sources and their brief.
+carries directly for them: their sources, their brief and the reason they are
+on the tree (the card prints it).
 
 CARD_LAYOUT_FIELDS (short description, the brief's old sources, timeline,
 open questions, quotation originals, modern works) and BRIEF_FIELDS (the
@@ -102,7 +103,8 @@ NON_BUILT_WORLD_FIELDS = (
 )
 
 # A built world's brief: the card shows it, and plays it once it is recorded, in place of the world narration.
-BUILT_WORLD_FIELDS = ("sources", "longDescription")
+# `why` too: the card prints "Why it is on the tree" from it, and the tree page prints the census's text.
+BUILT_WORLD_FIELDS = ("sources", "longDescription", "why")
 
 # The card layout's own fields on a tradition, a movement across churches or a built world (a person keeps them in
 # `card`, a council in `council`): the map's card shows them for every movement, built or not.

@@ -1,0 +1,110 @@
+{
+ "item_id": "r9ef946d089a5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The reply states that the evidence 'proves beyond any doubt that all seven letters are exactly as Ignatius wrote them', which no source or record supports and which the contested_claim record directly denies."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Polycarp 13 is used correctly as evidence that the letters were received, but the tension between chapters 9 and 13 is raised as a doubt that belongs to later critical argument, not to the letter's own purpose."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents a supposition as certain proof and contradicts its own preceding sentence."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "Neither voice corrects the visitor's false premise that historians 'generally agree' the letters are forgeries, and Chloe's answer contradicts itself."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The middle passage on letters travelling under guard is vivid, but the opening is defensive and confused."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It swings from 'we cannot tell you for certain' to 'proves beyond any doubt', and the Facilitator leaves standing the claim of a forgery consensus that does not exist."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The letter-carrying network is told from inside, but the authorship doubt is the outside critic's question placed in a member's mouth."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short enough, but indirect and self-contradicting on the point at issue."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Chloe doubts the authorship and date of Ignatius's letters, which is a modern critical question taken from the project record, not something a member of the world could know or raise."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It offers one real piece of evidence (Polycarp forwarding the letters and asking for news) but little else."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Ignatius as one voice, but claims the meaning of martyrdom has 'exactly two witnesses' across the whole world."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 12,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "This proves beyond any doubt that all seven letters are exactly as Ignatius wrote them.",
+   "source_words": "not_for: authenticity as undisputed",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.contested.ignatius-dating use_note and held_against (Barnes/Foster redating; Huebner/Lechner pseudepigraphy; recension disputes); it also contradicts the reply's own previous sentence."
+  },
+  {
+   "answer_words": "We cannot tell you for certain that he did. The letters that carry most of our vivid, quotable material bear one man's name, and we cannot be sure when they were written, or even that he wrote them himself.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.contested.ignatius-dating: the authorship and dating doubts come from 17th-21st century scholarship (Daille, Barnes, Huebner). A member inside the world speaks with the project record's voice ('vivid, quotable material') and with later critical knowledge."
+  },
+  {
+   "answer_words": "Scholars study these same sources closely and still disagree on many points.",
+   "source_words": "conventionally dated c. 107-117 CE",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating claim: the middle recension's authenticity is the traditional, defended position, and pseudepigraphy is one minority view. The visitor's premise that historians 'generally agree' they are forgeries goes uncorrected."
+  },
+  {
+   "answer_words": "What a death for the name meant to us has exactly two witnesses among us, these letters and the account of Polycarp's death, and both come from Antioch and Asia Minor.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Rome's own material speaks to dying for the name, for example Hermas, Similitude 9.28 on those who suffered for the name (anf02), and Justin's Apologies (anf01); 'exactly two' is too strong."
+  },
+  {
+   "answer_words": "Even Polycarp's own letter leaves a question open. It speaks of Ignatius as already in his due place with the Lord, yet the same letter asks for more certain news of him and of those with him.",
+   "source_words": "Polycarp was aware of the death of Ignatius (chap. ix.), but was as yet apparently ignorant of the circumstances attending it.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf01 lines 3603-3632 (Polycarp, Phil. 13, with editor's note): the request for news concerns the circumstances of a death already known, so it is not an open question about the letters. Treating it as a problem reflects the later two-letter theory (pahc.story.polycarp-forwards-letters divergence_note)."
+  },
+  {
+   "answer_words": "That is how our churches held together: letters carried from city to city, in place of any central office.",
+   "source_words": "And Clemens will send his to foreign countries, for permission has been granted to him to do so.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Hermas, Vision 2.4.3 (anf02 lines 991-1027); pahc.force.transmission-network notes that the 'no central institution' picture is the record's own inference and that 'Hermas points partly the other way'."
+  }
+ ],
+ "harness_note": "score key fidelity_to_world renamed to fidelity_to_the_world by the harness; value unchanged"
+}

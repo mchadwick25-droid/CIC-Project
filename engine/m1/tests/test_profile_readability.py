@@ -214,3 +214,35 @@ def test_changed_brief_names_skips_a_pure_move_and_keeps_a_move_with_an_edit(tmp
 
 def test_main_returns_2_for_a_brief_that_cannot_be_read(tmp_path):
     assert pr.main([str(tmp_path / "missing.brief.txt")]) == 2
+
+
+def _census(**texts):
+    return {
+        "movements": [{"id": "a", "longDescription": texts.get("movement", ""), "documentedStories": [{"title": "T", "text": texts.get("docstory", "")}]}],
+        "eras": [{"num": 1, "longDescription": texts.get("era", "")}],
+        "stories": [{"id": "s", "text": texts.get("story", "")}],
+    }
+
+
+def test_census_texts_cover_every_narrated_source():
+    keys = set(pr.census_texts(_census(movement="x", docstory="x", era="x", story="x")))
+    assert keys == {"movement:a", "docstory:a/T", "era:1", "story:s"}
+
+
+def test_census_gate_fails_a_new_failing_text_and_passes_a_listed_one():
+    census = _census(movement=DENSE * 2, story=FLAT)
+    assert pr.check_census(census, []) == (["movement:a"], [])
+    assert pr.check_census(census, ["movement:a"]) == ([], [])
+
+
+def test_census_gate_fails_a_listed_text_that_now_passes_or_is_gone():
+    census = _census(movement=FLAT)
+    assert pr.check_census(census, ["movement:a", "movement:gone"]) == ([], ["movement:a", "movement:gone"])
+
+
+def test_the_census_baseline_matches_the_census_today():
+    import json
+
+    census = json.loads((pr.REPO / pr.CENSUS_PATH).read_text(encoding="utf-8"))
+    baseline = pr.read_baseline(pr.REPO / pr.CENSUS_BASELINE)
+    assert pr.check_census(census, baseline) == ([], [])

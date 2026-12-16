@@ -52,7 +52,7 @@ export function ArrivingLockup() {
         Church <em>in</em> Conversation
       </h1>
       <p className="arriving-lockup__sentence">
-        The mark is a table; the opening is the way in — and it never closes.
+        Choose one voice to talk with, or seat two or three at a table.
       </p>
     </div>
   );

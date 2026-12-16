@@ -48,7 +48,7 @@ def _atlas_movements():
             "status": "Pre-Survey Candidate",
             "chip": "psc",
             "living": False,
-            "why": "Built-world why - Atlas doesn't carry this field, must stay untouched.",
+            "why": "Stale built-world why text.",
             "sources": [{"work": "Stale Built World Source", "type": "primary"}],
         },
         {
@@ -66,13 +66,12 @@ def test_non_built_world_mirrors_every_field():
     assert m["documentedStories"] == [{"title": "A Story"}]
 
 
-def test_built_world_only_mirrors_sources_not_why_or_floornote():
+def test_built_world_mirrors_sources_and_why_but_not_floornote():
     new_movements, changes = sync_atlas(_census(), _atlas_movements())
     m = next(m for m in new_movements if m["id"] == "built-a")
     assert m["sources"] == [{"work": "Built World Source", "type": "primary"}]
-    # why is a NON_BUILT_WORLD_FIELDS-only field - a built world's Atlas
-    # entry never gets it touched, even though census.json carries one
-    assert m["why"] == "Built-world why - Atlas doesn't carry this field, must stay untouched."
+    # the card prints why for a built world too, so it mirrors the census
+    assert m["why"] == "Census's built-world why text."
     # floorNote isn't even present on this atlas movement - must not be inserted
     assert "floorNote" not in m
 
@@ -133,8 +132,7 @@ def test_structural_fields_sync_for_a_built_world_too():
     assert m["entry"] == {"representativeName": "Census's Representative"}
     # sources (an actual BUILT_WORLD_FIELDS field) still syncs as before
     assert m["sources"] == [{"work": "Built World Source", "type": "primary"}]
-    # why (a NON_BUILT_WORLD_FIELDS-only field) still stays untouched
-    assert m["why"] == "Built-world why - Atlas doesn't carry this field, must stay untouched."
+    assert m["why"] == "Census's built-world why text."
 
 
 def test_kind_is_a_structural_field():
@@ -160,7 +158,7 @@ def test_an_added_row_leaves_out_census_only_fields():
 
 
 def test_an_added_built_world_leaves_out_the_prose_it_fetches():
-    census = {"movements": [{"id": "b", "status": LIVE_STATUS, "why": "Why.", "sources": ["S"], "entry": {"x": 1}}]}
+    census = {"movements": [{"id": "b", "status": LIVE_STATUS, "legacy": "Legacy.", "sources": ["S"], "entry": {"x": 1}}]}
     new_movements, _, _ = sync_roster(census, [])
     assert new_movements == [{"id": "b", "status": LIVE_STATUS, "sources": ["S"], "entry": {"x": 1}}]
 
@@ -218,10 +216,10 @@ def test_council_is_a_people_field():
 
 
 def test_a_built_world_carries_its_brief():
-    census = {"movements": [{"id": "b", "status": LIVE_STATUS, "longDescription": "The brief.", "why": "Not carried."}]}
+    census = {"movements": [{"id": "b", "status": LIVE_STATUS, "longDescription": "The brief.", "legacy": "Not carried."}]}
     new_movements, _ = sync_atlas(census, [{"id": "b", "status": LIVE_STATUS}])
     assert new_movements[0]["longDescription"] == "The brief."
-    assert "why" not in new_movements[0]
+    assert "legacy" not in new_movements[0]
 
 
 def test_card_layout_fields_sync_for_every_movement_and_leave_when_gone():
