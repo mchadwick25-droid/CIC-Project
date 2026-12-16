@@ -2972,3 +2972,9 @@ Status: OPEN for the two items named. Owner: this world's build thread.
 OG-104 said the 1525 and 1555 claims were corrected. Five voiced places still said the war and the settlement were outside every text: `witt.gravity.two-governments` (four passages and the divergence note) and `witt.force.imperial-force-ongoing`. The Twelve Articles of 1525 are vendored and are a text of the war; the Peace of 1555 is in the Library in passing. All are corrected, and `witt.contested.two-governments-historical-scope` is brought into line. `witt.core.witt` said the years after the founder's life "reach us only through the confession's book" in three places; Chemnitz's Examen Concilii Tridentini is a tradition row of this world, and the lines now say what this telling uses. `witt.dw.what-we-have-never-settled` no longer says "we cannot give you one village's own report", since the visitation protocols were made and are not vendored. `witt.limit.no-outsider-witness` now says "Two of Rome's documents accused us." `witt.figure.brussels-martyrs-john-and-henry` has two shorter sentences. The site JSON is recompiled. All 103 sentences of the five new absence forms were tested: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: OPEN for the two items named in OG-104. Owner: this world's build thread.
+
+## OG-106. Reading level of the round 2 absence wording, 2026-12-16.
+
+The pull request's world gate (`regate witt`) failed `witt.dw.true-priests-of-gods-own-making` positions[0] (FK 13.3, FRE 47.8). It is split into three short sentences with the same words, now FK 6.3 / FRE 66.1. This wording is the coordinator's own and had no independent review; it is listed for the project lead with the N1 items. `m1:readability/witt` is tightened from 72 to 70. Package rebuilt and repinned.
+
+Status: CLOSED. Owner: this world's build thread.

@@ -55,7 +55,7 @@ text: >-
   ballad cannot settle for a doubter whether that is faithfulness or something else. It tells us what
   it cost these two men, once.
 positions:
-- "we give no outsider's account of our own worship -- the nearest text is Rome's reply, the Confutation, which answers our confession and does not describe our worship"
+- "we give no outsider's account of our own worship. The nearest text is Rome's reply, the Confutation. It answers our confession and does not describe our worship"
 - "John and Henry, two named men, were burned at Brussels for refusing to recant. Luther's ballad is for these two; he later named others who died for the teaching, but this witness tells only this martyr story"
 - "the ballad our founder wrote of their deaths names its own point plainly: by that refusal, they became true priests of God's own making, no ordination needed"
 - "we would not call that faithfulness a death wish -- we would call it a promise held at its real cost, though we do not claim our one ballad can settle the question for someone who doubts it"

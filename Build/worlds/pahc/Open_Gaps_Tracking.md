@@ -1075,3 +1075,9 @@ Status: CLOSED. Owner: this world's build thread.
 `pahc.witness.prayer-and-struggle` called the Epistle of Barnabas "another of our writings"; its source record says the epistle is not a voice of this world, so it now reads "A writing from outside our churches". `pahc.story.nero-scapegoating` said no source names a Christian caught up in the fire; First Clement 5-6 names Peter and Paul and Eusebius names them, so the lines now say only that Tacitus names none and what First Clement gives. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-65. Reading level of the round 2 absence wording, 2026-12-16.
+
+The pull request's world gate (`regate pahc`) failed two edited fields above the reading ceiling: `pahc.witness.hard-texts` positions[2] (FK 13.0, FRE 59.8) and `pahc.witness.prayer-and-struggle` positions[1] (FK 15.5, FRE 37.3). Both are split into shorter sentences with the same content, now FK 5.8 / FRE 78.8 and within the limits. Word changes: "difficult narrative" is "difficult stories"; "communally" is "together"; "reconciliation was a precondition for worship there" is "There, reconciliation came before worship". This wording is the coordinator's own and had no independent review; it is listed for the project lead with the N1 items. `m1:readability/pahc` is tightened from 63 to 59. Package rebuilt and repinned.
+
+Status: CLOSED. Owner: this world's build thread.
