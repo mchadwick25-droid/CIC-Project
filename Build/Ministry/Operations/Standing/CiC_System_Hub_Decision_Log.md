@@ -7525,3 +7525,21 @@ What changed:
 - The `died` note in `ijc.figure.leo`.
 
 The ijc package is rebuilt and repinned. Records whose own content ends at 451 keep their `years`. "c. 312-451" in descriptive text is approximate and stays. On the public site, `cic-website/traditions/imperial-juridical-christianity.html` repeats the old Leo note ("a decade past this world's own 451 close"). That line is flagged to the site's owner in ijc's `Open_Gaps_Tracking.md`, not edited here.
+
+## 2026-12-16 - Full-system review of December: scope, timing, and a robustness question (project lead)
+
+Mark set the shape of the next full-system review in conversation on 2026-12-15 and 2026-12-16, one choice at a time.
+
+1. **Scope: both products.** The Church Family Tree gets its own angle, since the October review never covered it.
+2. **Angles: October's four plus a fifth for the Family Tree.** The four are engineering, safety and operations; scholarly rigor and content; participant experience and accessibility; market and sale-readiness.
+3. **Branches: review `main` and `live` as they stand.** Nothing is promoted first. Each report notes where `live` differs.
+4. **Timing: the close-out sweep this week, the five reviews early in the week after the Friday reset.** The sweep is done: `Build/Ministry/Operations/Audits/2026-12-15_october-review-close-out.md` (PR #1995, #1996).
+5. **Dashboard checks: confirmed by Mark,** in his words "We are good on all 4": AWS, Stripe, Render, and Cloudflare with branch protection and backups.
+6. **The goal is a system that is clean and robust, and that an outsider can see is so.** Mark, 2026-12-16: "It's about strength of the system, if everything is clean and someone would be able to see its robust and hearty." There is no plan to sell. Mark chose option A:
+   - every reviewer also answers "Would an outside engineer see this as robust, and what would change their mind?";
+   - a fix pass follows the reviews. It covers what they find, plus the known items: clean-up, a deeper health check with alerts, the config keys, page weight, a tested restore, and one check command that rebuilds packages first;
+   - a two-page system overview is written last, describing the cleaned-up system.
+
+   Whether the token check refuses or grants when it faults stays Mark's call.
+
+Next: start the five reviews after the reset on Friday 2026-12-18.
