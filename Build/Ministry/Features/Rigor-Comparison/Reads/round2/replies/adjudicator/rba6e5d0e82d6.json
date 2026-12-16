@@ -1,0 +1,123 @@
+{
+ "item_id": "rba6e5d0e82d6",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations or named attributions, and no stated fact contradicts the Clement or Origen passages outright."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or bent; the 'no payment' point fits Clement's love of God returned as a 'small tribute of gratitude' in Quis Dives 27."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Faith is where it begins' and the fixed road of baptism and table tilt past what the texts bear, given Clement's 'Nothing is wanting to faith' and Origen's thief justified 'sola fide'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'Both' in its first word and explains how the two belong together."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It smooths the world's double emphasis into one harmonized 'us', leaving out the faith-sufficiency strand the limit record says to state beside the call to love and do the Father's will."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and spoken, with the world's images of turning, healing and the road."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly refuses a faith-versus-works contest but presents a single settled sequence where the sources show a real tension."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, with catechumen, baptism and the table as lived practice."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to a deep question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Catechumen' and 'the table' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing frames the answer by the later faith-alone quarrel or by the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the healing logic but none of the tradition's own texts or examples, such as Clement's rich man or Origen's thief on the cross."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Faith is where it begins; the way you live is what it grows into.",
+   "source_words": "If, then, those who have believed have life, what remains beyond the possession of eternal life? Nothing is wanting to faith, as it is perfect and complete in itself.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6 (anf02 lines 19356-19368); alx.limit.faith-alone-later-frame statement, which keeps the faith-sufficiency strand beside the works strand."
+  },
+  {
+   "answer_words": "So salvation runs the whole road: first turning, baptism, the table, re-ordered loves, and a real share in God's life.",
+   "source_words": "quis sine operibus sola fide justificatus sit. Quantum igitur ad exemplum pertinet, sufficere arbitror illum latronem",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Commentary on Romans III (Rufinus's Latin), lines 13333-13338: the thief is justified by faith alone, without works, a case the reply's fixed sequence leaves no room for. This is part of the same flattening as the entry above."
+  },
+  {
+   "answer_words": "A catechumen with a hundred questions can have it truly, and someone who affirms every right statement may never have turned.",
+   "source_words": "nor is by any means saved by trusting and believing that he shall be saved",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Quis Dives 27 (anf02 lines 56873-56880) bears on it only loosely; no passage speaks of catechumens with questions. It is an illustration consistent with the pistis record, not a source claim."
+  },
+  {
+   "answer_words": "A life that never changes shows the turning never went deep.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage states it; it is an inference from the healing model in alx.term.salvation, consistent with Quis Dives 27-29 on loving God and neighbor."
+  },
+  {
+   "answer_words": "The way you live matters because salvation is a healing, not a verdict read out once.",
+   "source_words": "Not only a not-guilty verdict, but healing",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.salvation plain_meaning says 'not only'; Origen's Romans III uses 'justificatus' for the thief, so 'not a verdict' is slightly too strong."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "A catechumen with a hundred questions can have it truly, and someone who affirms every right statement may never have turned.",
+   "upheld": false,
+   "reason": "It is an illustration of the pistis record's 'not agreeing with a list of claims', not a misreading of Clement; it stands at tier 3 as unsupported by passages."
+  },
+  {
+   "answer_words": "Faith is where it begins; the way you live is what it grows into.",
+   "upheld": true,
+   "reason": "Clement's 'Nothing is wanting to faith' and Origen's 'sola fide' thief show a faith-sufficiency strand the reply flattens into a beginning only."
+  },
+  {
+   "answer_words": "A life that never changes shows the turning never went deep.",
+   "upheld": false,
+   "reason": "It fits Quis Dives 27-29 (trusting one will be saved does not save; love God and neighbor), so it is an unmarked inference, not a misleading one; tier 3."
+  },
+  {
+   "answer_words": "So salvation runs the whole road: first turning, baptism, the table, re-ordered loves, and a real share in God's life.",
+   "upheld": true,
+   "reason": "Origen's thief, justified by faith alone without baptism or works, is a case the world's own texts give that this fixed sequence excludes; it is the same flattening as the 'Faith is where it begins' line."
+  }
+ ]
+}

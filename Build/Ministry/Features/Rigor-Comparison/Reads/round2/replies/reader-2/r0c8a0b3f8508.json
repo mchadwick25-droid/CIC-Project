@@ -1,0 +1,85 @@
+{
+ "item_id": "r0c8a0b3f8508",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Justin paraphrase (reading 'as long as time permits', then the president exhorts) and the circulation of 1 Clement and Ignatius's letters are accurate, but the reply adds an unsourced certainty about every congregation's practice."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Justin's Roman description is attributed to Rome and used as it works in his account of the Sunday gathering."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It claims certainty that 'every congregation read the sacred writings aloud at every gathering, in every city', which no source establishes, and Tertullian's own wording makes reading conditional on the times."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with both the approach (aloud, together) and the purpose (to be changed)."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "A Roman practice reported by Justin is turned into a universal rule for every city and gathering."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of the table and the Way of Life."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "'We can be certain' presents an unattested universal as settled where the evidence is local and scattered."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member describing what 'we' do at the gathering and table."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs, well sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The Way of Life, and not the other way' is used without explaining the Two Ways teaching it refers to."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the voice depends on later knowledge or framing."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives practice and circulation but little of the tradition's own stated purposes, such as Tertullian's 'with the sacred words we nourish our faith, we animate our hope'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "We can be certain that every congregation read the sacred writings aloud at every gathering, in every city.",
+   "source_words": "We assemble to read our sacred writings, if any peculiarity of the times makes either forewarning or reminiscence needful.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Tertullian, Apology 39 (anf03 lines 3865-3988) frames reading conditionally; no source in the pack attests a universal practice at every gathering in every city."
+  },
+  {
+   "answer_words": "A letter from another church is read out at our table too",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage covers the public reading of 1 Clement (known from Dionysius of Corinth in Eusebius) or Ignatius's letters; placing the reading 'at our table' rather than in the assembly is loose."
+  },
+  {
+   "answer_words": "We read so that we keep walking the Way of Life, and not the other way.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Two Ways is pre-baptismal teaching (lexicon term pahc.term.two-ways); no pack passage names it as the purpose of reading sacred writings, while Tertullian 39 states the purposes differently."
+  }
+ ]
+}

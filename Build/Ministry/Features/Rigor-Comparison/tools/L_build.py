@@ -27,7 +27,13 @@ WORLD = {
     "pahc": ("post-apostolic-house-church", "pahc_world", "Build/worlds/pahc/CiC_W1_Representative_Permanent_Prompt_Chloe.txt", "pahc_World_Capsule_Core.md"),
 }
 wid, ddir, prompt_path, capsule = WORLD[world]
-permanent = (REPO / prompt_path).read_text(encoding="utf-8")
+REV = os.environ.get("L_PROMPT_REVISION", "app")
+from app.world_manifest import get_manifest_entry
+_e = get_manifest_entry(wid)
+permanent_path = (BACKEND / "data" / _e.data_dir_name / _e.permanent_prompt_filename) if REV == "app" else (REPO / prompt_path)
+permanent = permanent_path.read_text(encoding="utf-8")
+import hashlib as _h
+print(world, "prompt", permanent_path, _h.sha256(permanent.encode()).hexdigest())
 capsule_text = (BACKEND / "data" / ddir / capsule).read_text(encoding="utf-8")
 post_history_guard = ""
 if wid in repair_classifier._migrated_world_ids():

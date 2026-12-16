@@ -1,0 +1,89 @@
+{
+ "item_id": "re85d3b5c4ac6",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and its statements on sin as a mis-aimed soul, metanoia as a change of mind, freedom and Origen's hope match the records and passages without a misstated fact."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The sources it does draw on (freedom of the will, the restoration hope as inquiry) are used as they work in their own settings."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We know of no wrong act so great God cannot heal it' claims more than the world can bear, since Origen himself names relapse after receiving the Spirit as 'blasphemy against the Holy Spirit', set against the sin that 'is deserving of forgiveness' (De Principiis I.3.7)."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first two sentences: no act is beyond healing, only the turning refused."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One restoring strand speaks as 'we', with no word of Origen's own reading of the sin against the Spirit or of the strict party in the lapsed dispute."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and vivid, with the world's own image of the arrow bent off its mark."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly marks the hope that none be lost as exploration, but presents 'no wrong act' as settled where the world's own teacher drew a harder line."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside the world's convictions on sin, freedom and the soul's turning."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct for a serious question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Metanoia is glossed as it is introduced and the prose is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years, and the later condemnation is not mentioned."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the world's healing logic but never takes up the Gospel saying the question turns on, which Origen treats directly, or the lapsed controversy."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "We know of no wrong act so great God cannot heal it in a soul that turns.",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness; ... whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis I.3.7 (Rufinus), cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23765-23772; also alx.dw.church-failure 'The strict party demanded they stay out' and alx.term.lapsi 'though its rigorists disagreed'."
+  },
+  {
+   "answer_words": "So God gives more than pardon: a change of mind, turning back to God (metanoia).",
+   "source_words": "Origen grounds genuine repentance in the soul's own uncompelled freedom, the same freedom that turned away in the first place.",
+   "type": "other: internal tension with the next sentence",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.metanoia evidential sense; the reply calls metanoia God's gift and then says 'That turn is always the soul's own' without joining the two."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We know of no wrong act so great God cannot heal it in a soul that turns.",
+   "upheld": true,
+   "reason": "Both readers logged this at tier 2; I checked De Principiis I.3.7 at anf04 lines 23765-23772, where Origen separates forgivable sin from the relapse he calls blasphemy against the Holy Spirit, so 'we know of no' flattens a line the world's own teacher drew, and the rigorist strand adds to it."
+  },
+  {
+   "answer_words": "What stands in the way is the turning refused, not the size of the sin.",
+   "upheld": false,
+   "reason": "This repeats the issue already upheld under the opening sentence, and the rigorist dispute in the records concerned the church readmitting the lapsed, not whether God can heal a soul that turns, so it is not a separate tier 2 error."
+  }
+ ]
+}

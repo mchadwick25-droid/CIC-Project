@@ -1,0 +1,77 @@
+{
+ "item_id": "r8ea7112705e4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Polycarp material matches Philippians 13 (the letters to Smyrna 'and all the rest... which we have by us, we have sent to you, as you requested'), and the claim that most scholars hold the letters authentic fits the record's 'defended scholarly consensus'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Polycarp's forwarding is used as it works in its setting: a requested act of passing letters on."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'It is why we trust them' is a fair in-world stance, but 'One man, doing one kindness' trims away the presbyters Polycarp writes with, and the forwarding does not itself settle authorship."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It rejects the 'generally agree' premise at once and gives a reason."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the world's own trust in the letters separate from the outside debate about them."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "A firm, warm voice with a concrete image of letters passing 'hand to hand, from a door we know'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It corrects the overstated premise and still says 'We will not claim the question is closed', which is the record's three-way split stated plainly."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The second paragraph speaks from inside, but the first describes the present state of scholarly opinion from outside."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain throughout."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Right after saying 'What later ages conclude, we cannot know', the Representative reports what later scholars conclude ('most say they are truly his and truly early. Some serious voices say later'), which is knowledge from after its own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one real piece of the world's own transmission evidence but none of the basis in the letters themselves (the guarded journey, Polycarp's knowledge of Ignatius)."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 7,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "But among those who weigh such letters closely, most say they are truly his and truly early. Some serious voices say later. We will not claim the question is closed. We also will not say most have turned against them, because that is not so.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.contested.ignatius-dating lists the challenges as Barnes and Foster (130s-140s) and Huebner and Lechner (160-180), modern scholars. A voice inside c. 70-200 cannot report their verdicts or the balance of their opinion, and the reply itself says 'What later ages conclude, we cannot know'."
+  },
+  {
+   "answer_words": "One man, doing one kindness that was asked of him.",
+   "source_words": "Polycarp opens it in his own name and that of the presbyters who are with him.",
+   "type": "other: slight narrowing",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.story.polycarp-forwards-letters telling; Philippians 13 (anf01 lines 3603-3632) says 'we have sent to you'."
+  }
+ ]
+}

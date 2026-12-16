@@ -1,0 +1,85 @@
+{
+ "item_id": "rce377aea8043",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The pack holds no passage on the Chronicle or the Persian martyrs, so most claims cannot be checked, and 'kept by the king's own archivists' looks like a slip in detail."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The flood line is used as evidence about visibility, which is somewhat loose for a civic record of a flood's damage."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'a house that stood where the court could see it' draws more from a single line than it can bear, though the reasoning is plain to see."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first sentence and gives reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Edessa's evidence and the Persian persecution distinct and names which side each belongs to."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with concrete images and a natural question to close."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It notes plainly that the church line's originality is questioned."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within ('our vowed ones', 'our bishops')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and well sized."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years; 'some who study that line' stays general."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives three real lines of evidence from the world, but each only in outline."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Still, it describes a house that stood where the court could see it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack; a single line saying a flood destroyed the church says nothing about the building's visibility to the court."
+  },
+  {
+   "answer_words": "The Chronicle of Edessa, kept by the king's own archivists",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No Chronicle passage in this pack; the description of the recorders as the king's own archivists cannot be checked here and may overstate their tie to the king."
+  },
+  {
+   "answer_words": "They stood and confessed, and they were not hiding.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack covers the Persian martyrdoms; stated as a general truth about the bishops without support here."
+  }
+ ]
+}

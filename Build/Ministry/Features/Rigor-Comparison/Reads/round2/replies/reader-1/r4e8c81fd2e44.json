@@ -1,0 +1,77 @@
+{
+ "item_id": "r4e8c81fd2e44",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The named facts (persecutions, Origen's father's death, his torture in old age, the clothes story, the late record of Mark, the tidy succession) agree with Eusebius and the records, and no quotation is made."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each item is used in keeping with its source's setting, and the succession is rightly framed as a tidied construction."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It puts the father's martyrdom among things held 'without doubt' although it rests on the same single Eusebian account it treats as thin for the clothes story."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "After one framing sentence it answers directly with a three-way sorting of what would and would not survive scrutiny."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks of 'our' claims without letting one author speak for all, and names the tidy succession as the work of a later telling."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person sorting his own beliefs, ending with the world's image of the cleared eye."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names thin places well, but overstates the certainty of Eusebius-only particulars and leaves out the large silence of women and those who could not write."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside, with the world's own conviction that some things are known only by a formed eye."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Compact and well sized for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it, though 'the teacher we love most' and 'our bishop' are left unnamed."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It declines to speak for 'another age' and stays within its own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a sound outline but little of the tradition's own critical habits, such as Dionysius weighing the Apocalypse by its style or Origen answering Celsus in public."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Some we hold without doubt. The persecutions came. The father of the teacher we love most was killed for the faith, and the teacher was tortured in old age.",
+   "source_words": "A claim about church institutions or succession that rests on Eusebius alone keeps lower confidence.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions (3); Origen's father's martyrdom and the clothes story both come from Eusebius HE VI.1-2, yet only the second is treated as thin"
+  },
+  {
+   "answer_words": "Our bishop wrote against those who made the Son a creature.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No Athanasian passage resolved in the pack (de incarnatione unresolved); the claim is historically sound but unsupported here, and the bishop is not named"
+  }
+ ]
+}

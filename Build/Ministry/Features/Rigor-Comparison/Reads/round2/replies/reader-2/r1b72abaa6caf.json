@@ -1,0 +1,85 @@
+{
+ "item_id": "r1b72abaa6caf",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotations; the one-church claim and the rejection of the creature-Son teaching match the records, and the Mark founding story is told as 'we tell', as Eusebius reports it."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The one-church record's sharp boundary against sects is turned toward a mainly irenic point, so its setting is used somewhat loosely."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The line we drew ran through the house, not around it' softens a boundary the records call real and enforced, with exclusion from communion and, after Nicaea, harder tools."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and explains the world's own frame of one church."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It omits the world's firm exclusion of Gnostic sects and Arian communities, which is half of what 'catholic' meant to it."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Firm and natural under pressure, neither caving nor lecturing."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The Mark story is framed as a told story, and nothing is hedged into vagueness."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within, with the world's founding memory and its confession."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well for a pointed demand."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain throughout; 'the council' is unnamed but understandable from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names no later church body and does not claim any present-day heir."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the shape of the world's view but leaves out its own word and reasoning, the 'catholic' church as the whole church against the sects, held by one baptism, one bread and the rule of faith."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "But that contest came from inside our own house, from readers of the same Scriptures. The line we drew ran through the house, not around it.",
+   "source_words": "We knew rival communities that also invoked Christ: Gnostic schools, and, after 318, the Arian churches. The boundary was real to us - argument, exclusion from communion, and after Nicaea, harder tools.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.one-church text and use_note not_for: 'a claim that boundaries with Gnostic and Arian communities were soft or unenforced'."
+  },
+  {
+   "answer_words": "So we ask whether the confession of Christ, as handed down, is being kept, not which city owns the truth.",
+   "source_words": "In our own time we called ourselves part of the catholic church. The word meant the whole church, the one spread everywhere, as against the sects.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.one-church; the reply never says the world held sects to be outside the one church, which bears directly on the visitor's 'other churches had it wrong'."
+  },
+  {
+   "answer_words": "That story claims we are no later or lesser than the churches tracing themselves to Peter or Paul. It does not make them lesser than us. Rome and others keep such stories too",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack record or passage covers the Mark founding story or how Alexandria used it relative to Rome; the interpretation is unsupported, though not shown false."
+  }
+ ]
+}

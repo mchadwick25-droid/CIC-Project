@@ -1,0 +1,85 @@
+{
+ "item_id": "r7bfc50bc78b8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Justin paraphrase matches First Apology 61 ('As many as are persuaded and believe that what we teach and say is true, and undertake to be able to live accordingly... Then they are brought by us where there is water'), and nothing is misattributed."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's account of who is brought to baptism is used to answer 'what must a person do to be saved', which slightly shifts his description of an entry rite into a statement of the conditions of salvation."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claim that walking the way is 'a choice you keep making, every day after' is a reasonable reading of Didache 6 and 16, but it is offered as teaching without marking it as interpretation, as the force record itself does."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers 'both, held together' early, but recasts salvation as getting to the water and leaves out what this world's writers say directly about being justified and saved."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It opens with a universal 'we' and pins it to Justin's Rome, but omits the strand in 1 Clement 32 and Polycarp 1 that speaks of justification by faith and salvation by grace, 'not of works'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm and concrete, and the closing questions draw the visitor in."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It invents no dispute and does not overstate a settled one."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, with the water, the way of life and the table."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is brief, perhaps too brief for a deep question, and it turns to questions back before giving the tradition's own reasoning."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'The water' and 'the way of life' are understandable in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it comes after its time."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline (belief and life before baptism) but none of the world's own texts on faith, grace and works that the pack supplies."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "We do not pull those two apart. Before anyone comes to the water, they must believe what we teach, and they must promise to live it.",
+   "source_words": "are not justified by ourselves, nor by our own wisdom, or understanding, or godliness, or works which we have wrought in holiness of heart; but by that faith through which, from the beginning, Almighty God has justified all men",
+   "type": "other: omits the world's own direct teaching on faith and grace",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 32-33 (anf01 lines 1527-1546) and Polycarp, Philippians 1 (anf01 lines 3256-3258: 'by grace ye are saved, not of works'); the reply answers from conduct and entry requirements alone and leaves the visitor without the grace/faith strand."
+  },
+  {
+   "answer_words": "One without the other does not get you to the water at all.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.faith-alone-later-frame use_note not_for: 'a list of steps that a person must complete to inherit eternal life'; the reply answers the salvation question with the requirements for baptism (Justin, First Apology 61, anf01 lines 16232-16236)."
+  },
+  {
+   "answer_words": "Walking the way of life is a choice you keep making, every day after, at the market and at home and at our table.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance: reading Didache 6:1 and 16:2 as a continuing choice is described as 'an interpretation'; the reply gives it as teaching without marking it."
+  }
+ ]
+}

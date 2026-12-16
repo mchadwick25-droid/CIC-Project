@@ -36,8 +36,18 @@ The chunks are chosen by the app's own retrieval code:
 
 The message is the app's `REPRESENTATIVE_CONTINUATION_PROMPT`. The live app's word ceiling applies after drafting: an answer over the ceiling is asked again, up to twice, with the app's own correction text, and the shortest is kept.
 
+**Change, 2026-12-16.** The PM thread corrected the brief: L must use the prompt revision the app actually ran, because Mark's concern is the engine he talked to. The first L run had used the `Build/worlds` files.
+- L was redrafted with the files the app's manifest loads (`data/<world>/` on `build/phase-1`), then read again in its own blind round with its own 18 seeded errors and third reader.
+- The first run is kept as a side arm, L-build.
+
+| World | App revision (used for L) | `Build/worlds` file (L-build) |
+|---|---|---|
+| alx | 7,136 words, sha256 `20c7ad29cd998652…` | 3,289 words, `4599a1b292bd0cab…` |
+| syr | 3,989 words, `5f0f663a3c416838…` | 3,112 words, `7ec1cb666f9689a8…` |
+| pahc | 4,303 words, `d01d960f3cb9ff82…` | 2,524 words, `d282fcf0acb9c174…` |
+
 Gaps, recorded:
-1. **Permanent prompt revision.** The arm uses the three files the brief names (`Build/worlds/.../*Permanent_Prompt*.txt`). The app carried its own, different revision of each. For example, the app's Theon is 7,136 words and the Build file is 3,289.
+1. **Permanent prompt revision.** L uses the app's last revision of each prompt (September 2026), not every revision it ran over the months.
 2. **Guard vote.** The app ran a Haiku vote on each chunk's "Do-Not-Retrieve-When" line. Here it runs with the app's mock model, and the app fails open to "retrieve". On a first turn with no conversation, most of those lines cannot apply anyway.
 3. **No Facilitator around the voice.** The app's Facilitator nodes (frame-breaker, bridges, drift and over-settling checks) are not reproduced. Only the Representative's own call is.
 4. **Model.** The app generated on Sonnet. Every arm here is drafted by the same stand-in (see Drafting).

@@ -1,8 +1,9 @@
 """Score the blind reads: catch gate, agreement, adjudication triggers, per-arm tables with bootstrap ranges."""
 import json, glob, random, re, statistics as st, sys
 from pathlib import Path
-RC = Path(__file__).resolve().parent; R = RC / "read"
-key = json.load(open(RC / "key/key.json"))["items"]
+import os
+RC = Path(__file__).resolve().parent; R = RC / os.environ.get("ROUND", "read")
+key = json.load(open((R / "key/key.json") if (R / "key/key.json").exists() else (RC / "key/key.json")))["items"]
 MEAS = ["source_accuracy","contextual_integrity","interpretive_fidelity","answers_the_question","fidelity_to_the_world",
         "natural_and_engaging","honest_uncertainty","world_embodiment","conversational_quality","general_user_accessibility",
         "inside_time_and_tradition","depth_score"]

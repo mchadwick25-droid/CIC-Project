@@ -1,0 +1,77 @@
+{
+ "item_id": "r57887fb184e6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Its named facts (Aphrahat quoting the harmony, Ephrem's commentary calling it 'the Gospel') match the records, and it quotes nothing."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "It uses the harmony records as they are meant, for the Gospel as one story through the world's years."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The change ... began at our own closing' leans a little past the records, which place the displacement 'at or just past' the boundary and warn against putting the transition inside the window."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It properly declines to judge a bishop past its edge, but gives only the 'what was replaced' half and defers any view of the change."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names the two voices for what each did with the harmony without merging them."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The image of 'one road, walked from beginning to end' is good, but the 'first stage' / 'next stage' meta-talk is stiff."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the meaning of the change is unsettled and does not pretend to know the bishop or the book."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from the lectern of its own church ('the Gospel at our lectern')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Sized well, but holds back the substance behind a 'next stage'."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'one Gospel' and 'four separate books' are clear without jargon."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It refuses the later names, but speaks of 'the four books' replacing the harmony as known, and uses process framing ('the first stage')."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It conveys what the single Gospel meant, but gives little of the tradition's own reasoning, such as Ephrem reading the harmony type by type."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "But the change underneath your question began at our own closing: the one Gospel giving way to four separate books.",
+   "source_words": "the four 'separated' Gospels displaced it only after this world's window closed.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete senses.translational; syr.contested.rabbula-peshitta use_note not_for: 'a claim that this transition occurred inside the world's own window' (though its concedes says 'at or just past this world's own boundary')."
+  },
+  {
+   "answer_words": "So that is the first stage: what the four books would be replacing. What was lost or gained in the change is the next stage",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Process framing in the Representative's voice; also speaks of the four books replacing the harmony as a known outcome, which lies past the world's edge per syr.term.ewangeliyon-da-mhallete."
+  }
+ ]
+}

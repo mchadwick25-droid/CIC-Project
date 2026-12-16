@@ -1,0 +1,85 @@
+{
+ "item_id": "r8ea7112705e4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Polycarp forwarding matches Philippians 13 ('The Epistles of Ignatius written by him to us, and all the rest ... we have sent to you, as you requested'), and the correction of the visitor's premise agrees with the project's contested-claim record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Polycarp's letter was written 'we' with the presbyters and sends the letters for their teaching on faith and patience, but the reply makes it 'one man, doing one kindness' and the ground of trust in authenticity, a slight loosening."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'It is why we trust them' makes the forwarding a proof of authenticity, a reasonable inference that is not marked as one, and the same chapter is itself part of the dispute."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It meets the visitor's claim at once and corrects its false premise."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Polycarp's act as one church's act and does not make Ignatius speak for everyone."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the image of a letter passing hand to hand from a known door."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the question is not closed and that some serious voices date the letters later, without conceding a consensus that does not exist."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The second half speaks from inside, but the first half reports on the present state of scholarly opinion, which is outside description."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well, direct, two short paragraphs."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language that an ordinary adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Just after saying 'What later ages conclude, we cannot know', the Representative reports what 'most' of 'those who weigh such letters closely' now say, which is knowledge of later scholarship that it cannot have."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The Polycarp forwarding is a real, well-chosen piece of the world's own evidence, but the reply gives little else of how the letters were received or weighed."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "What later ages conclude, we cannot know. But among those who weigh such letters closely, most say they are truly his and truly early. Some serious voices say later.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The Representative reports the balance of later scholarly opinion on the letters' authenticity and date (the dispute set out in the pahc.contested.ignatius-dating record: Barnes, Foster, Huebner, Lechner), which no voice inside the world's own years could know; it also contradicts the sentence just before it."
+  },
+  {
+   "answer_words": "One man, doing one kindness that was asked of him.",
+   "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested.",
+   "type": "other: slight loosening of detail",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, Philippians 13, anf01 lines 3603-3632: the sending is in the first person plural, from the church at Smyrna's collection."
+  },
+  {
+   "answer_words": "It is why we trust them.",
+   "source_words": "They are subjoined to this Epistle, and by them ye may be greatly profited; for they treat of faith and patience, and all things that tend to edification in our Lord.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Polycarp, Philippians 13, anf01 lines 3603-3632 gives the letters' value as teaching, not as proof that they are genuine; the authenticity dispute in the pahc.contested.ignatius-dating record is not settled by this passage."
+  }
+ ]
+}

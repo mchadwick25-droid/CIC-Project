@@ -1,0 +1,77 @@
+{
+ "item_id": "rd4f86e04e431",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the stated facts ('through whom all things were made', 'of one substance with the Father') match the Nicene Creed passage and Athanasius's opening section."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Nicaea's 'of one substance' wording is given as the community's confession with no setting, although the records limit that phrase to after 325 and keep it from earlier voices."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Unmarked claims stand as the community's teaching, such as the psalms read as Christ's voice and receiving his life at the table."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers who Jesus was in the first sentence and stays on the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks for the whole community in Nicene terms and does not show the world's own tension, recorded in alx.dw.jesus, between earlier subordinationist-sounding language and later precision."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, and the move from 'who he was' to 'who he is' is vivid and fits the world."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the Nicene confession as plainly settled for 'us' and leaves out the century of working it out that the record calls a held tension."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's practices: the psalms, the table, the slow teaching before baptism."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to a broad question and speaks directly."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Of one substance with the Father' is used without being explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing after the world's years appears, and the Nicene wording is inside the horizon, which runs to 400."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the shape of the world's Christology, but none of its own texts or images, such as Clement's New Song or Athanasius's 'made man that we might be made God', and no named teacher."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "We confess him of one substance with the Father, and that matters plainly.",
+   "source_words": "the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out - the world's own century of clarification, held honestly",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus tensions and use_note.not_for; alx.term.logos use_note.not_for ('using the post-325 phrase of one substance for earlier voices'); Nicene Creed, npnf214 line 2412"
+  },
+  {
+   "answer_words": "In a hard line of the psalms, his is the voice we listen for. At the table, his own life is what we receive.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack covers psalm reading or the Eucharist. The claims fit alx.core.alexandria formation_logic but are stated as everyone's practice."
+  }
+ ]
+}

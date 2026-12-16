@@ -1,5 +1,6 @@
 import json, random, statistics as st, collections
 from score import *
+import os
 RIGOR = ["source_accuracy","contextual_integrity","interpretive_fidelity","honest_uncertainty","inside_time_and_tradition","depth_score"]
 def adj(iid):
     p = R/"replies"/"adjudicator"/f"{iid}.json"
@@ -66,4 +67,15 @@ def main():
     for arm in "LPN":
         r = out["per_arm"][arm]; print(arm, {m: r[m]["mean"] for m in ["rigor_mean"] + RIGOR + ["errors_t12", "errors_t1", "horizon_errors", "claims_substantive", "claims_supported"]}, r["by_mix"], r["by_world"])
     for p, d in out["paired"].items(): print(p, {m: (d[m]["mean_diff"], d[m]["ci95"]) for m in ["rigor_mean", "depth_score", "source_accuracy", "inside_time_and_tradition", "errors_t12"]})
-if __name__ == "__main__": main()
+def finals_only():
+    items = {k["key"]: dict(iid=iid, **k) for iid, k in key.items() if k["arm"] != "seed"}
+    out = {}
+    for key_, v in items.items():
+        f = final(v["iid"]); out[key_] = {"scores": f["scores"], "n_errors_t12": len(f["errors"]), "n_t1": sum(e["tier"] == 1 for e in f["errors"]),
+            "n_horizon": sum(e["type"] == "outside its time or tradition" for e in f["errors"]), "claims": f["claims"], "depth": f["depth"], "adjudicated": f["adjudicated"],
+            "errors": [{k2: e.get(k2) for k2 in ("answer_words","type","tier","evidence")} for e in f["errors"]]}
+    return out
+if __name__ == "__main__":
+    import sys
+    if len(sys.argv) > 1 and sys.argv[1] == "finals": json.dump(finals_only(), open(RC / f"per_item_{os.environ.get('ROUND','read')}.json", "w"), indent=1)
+    else: main()

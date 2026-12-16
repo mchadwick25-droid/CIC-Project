@@ -1,0 +1,93 @@
+{
+ "item_id": "raf787ba4778d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Leonides details match Eusebius VI.2, but the claim that the church of Egypt counted its years from a persecution is unsupported by any passage, and as stated it is false: the Egyptian era counted from Diocletian's accession, and naming it after the martyrs came later."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Leonides' death is used as Eusebius frames it, but saying persecution 'fell hardest on teachers' stretches a passage that describes athletes brought in from all Egypt and the Thebais."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It states as fact that 'we met in houses and at the table', when the world's own limit record says the sources cannot describe meeting places."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and explains the pattern of persecution instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A persecution that 'reached everyone' and an all-Egypt church calendar go beyond the literate Alexandrian stratum the record covers."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's image of waves of persecution and a soul that would not turn away."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It does not say that the record is thin on where and how believers met, and it states meeting in houses as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's memory of its martyrs and teachers."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and fits a simple question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain; leaving the 'teacher' unnamed is the only slight obscurity."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The claim that Egypt's church 'began to count its years from it' leans on the later 'Era of the Martyrs' reckoning, which lies outside the world's own sources and years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of intermittent persecution and one family's story, with little of the tradition's own reasoning about martyrdom or about flight."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Late in our life a persecution reached everyone, so widely that the church of Egypt began to count its years from it.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage supports this. The Egyptian era counted from Diocletian's accession in 284, not from the persecution of 303, and calling it the 'Era of the Martyrs' is a later development. The claim also overstates 'reached everyone'."
+  },
+  {
+   "answer_words": "We met in houses and at the table",
+   "source_words": "Our own writings describe souls and books far more than rooms and walls.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.material-remains statement and its not_for line 'describing buildings or meeting rooms as if attested'"
+  },
+  {
+   "answer_words": "Early on it fell hardest on teachers and their households.",
+   "source_words": "athletes of God were brought from Egypt and all Thebais according to their merit, and won crowns from God",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VI.1, npnf201 lines 32388-32663: the persecution is described broadly, not as aimed mainly at teachers. McGiffert's note says the edict targeted new converts."
+  },
+  {
+   "answer_words": "Decades later that teacher, old by then, was bound, tortured and held a long time, and did not yield.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack does not cover Origen's sufferings under Decius (Eusebius HE VI.39). The claim is likely accurate but unsupported by the passages given."
+  }
+ ]
+}

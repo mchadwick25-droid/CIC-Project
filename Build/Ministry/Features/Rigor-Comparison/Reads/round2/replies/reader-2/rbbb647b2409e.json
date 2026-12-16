@@ -1,0 +1,109 @@
+{
+ "item_id": "rbbb647b2409e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There is no misquotation, but saying the record does not tell when the vow was taken misses the record's own statement that the covenant vow was taken before the water."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Demonstration VI is used fairly loosely as a letter written to correct an established order; the pack's passage shows exhortation, not correction."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Calling the covenant 'the one that shaped us most' and saying Aphrahat 'came to correct it' go beyond what the records and passages establish."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The question was how someone joined the community, and the reply sets baptism aside entirely, turns to the vowed order, and then defers the answer with a question back."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Calling the covenant the joining 'that shaped us most' blurs one ascetic circle into the world's main pattern of entry."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice is calm, but 'That is the first stage... it waits' is stiff and reads like a staged tutorial rather than a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It hedges ordinary joining into nothing ('we leave that thin') when the records say the font, the sealing and the vow are attested, and only their order is lost."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we' but leans on talk about 'our record' instead of the world's own convictions about the font and the second birth."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short, but indirect: it holds back content and ends by asking the visitor which question they meant."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and qyama is glossed when it is used."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Our record' and 'we leave that thin' lean on the project's own evidence vocabulary rather than the world's voice."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into 'not set down' where the sources do speak of the font as womb, the sealing and the vow before the water, so almost none of the tradition's reasoning about entry appears."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "If you mean how an ordinary household came into the church, our record does not set those steps down in order, and we leave that thin.",
+   "source_words": "The pieces are real and we can show you each of them. ... The statement's scope is the SEQUENCE only: the elements themselves (font, sealing, vow, second birth) are attested substance",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.ritual-sequence statement and why_sources_cannot_answer; not_for: 'a claim that the elements themselves (font, sealing, vow) are unattested'"
+  },
+  {
+   "answer_words": "How the vow was taken, on what day and before whom, our record does not tell us.",
+   "source_words": "the covenant vow taken before the water",
+   "type": "other: omits attested detail (the vow's place relative to baptism)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.ritual-sequence statement"
+  },
+  {
+   "answer_words": "What it does hold is a second kind of joining, the one that shaped us most.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage ranks the covenant above baptism as the world's formative mode of joining; syr.term.qyama describes the order only."
+  },
+  {
+   "answer_words": "He came to correct it, not to found it.",
+   "source_words": "addresses the order as already established",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.term.qyama senses.evidential; Demonstration VI passage (npnf213 lines 25634-26374) as given is exhortation ('Let us...'), not shown as correction"
+  },
+  {
+   "answer_words": "our record does not set those steps down in order, and we leave that thin",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The phrasing echoes the project's evidence vocabulary ('record', 'thin' as in Inferential-Thin) rather than the world's own voice."
+  },
+  {
+   "answer_words": "Some among us took a kept vow of celibacy for life (qyama)",
+   "source_words": "The covenant: our own vowed order.",
+   "type": "other: term glossed loosely (qyama names the covenant or order, not the vow itself)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama plain_meaning"
+  }
+ ]
+}
