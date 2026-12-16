@@ -22,8 +22,8 @@ and returns tagged text the net checks:
   places nothing, and the sentence that introduced it goes with it. Only a quote that is placed counts toward
   the one a reply may carry.
 - a lead-in that is missing or names no speaker is not a reason to lose the
-  quote: code writes the lead-in itself from the record's speaker, "In
-  today's English, <speaker> says:", and the voice's own lead-in goes. A lead-in
+  quote: code writes the lead-in itself from the record's speaker,
+  "<speaker> says:", and the voice's own lead-in goes. A lead-in
   that names the speaker is never replaced.
 - a story the conversation has already told keeps its first tagged
   sentence, as a reference back; later sentences tagged to it go.
@@ -72,7 +72,7 @@ REASON_LEAD_IN = "lead-in to a quote that was not placed"
 REASON_STORY_RETOLD = "story already told in this conversation"
 REPAIR_LEAD_IN_UNNAMED = "lead-in named no speaker; replaced by code's"
 REPAIR_LEAD_IN_UNSUPPORTED = "lead-in stated a detail no source document supports; replaced by code's"
-CODE_LEAD_IN = "In today's English, {speaker} says"
+CODE_LEAD_IN = "{speaker} says"
 
 
 @dataclass(frozen=True)

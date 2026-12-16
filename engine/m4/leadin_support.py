@@ -92,7 +92,6 @@ def extract_details(lead: str, speaker_words: frozenset[str]) -> list[dict]:
     roles, occasions, kinds of text and times. Each is {"kind", "text",
     "needs": the words any one of which supports it}."""
     plain = strip_tags(lead)
-    plain = re.sub(r"^\s*In today[’']s English,?\s*", "", plain)
     details: list[dict] = []
     for match in _WORD.finditer(plain):
         word = re.sub(r"['’]s$", "", match.group(0))

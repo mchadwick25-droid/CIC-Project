@@ -7562,3 +7562,18 @@ Next: start the five reviews after the reset on Friday 2026-12-18.
 **What stays open.** The translation's own check is list-based. A modern scholar the horizon definition does not name could survive inside a translation, if the reader echoed the name. The reader is told to drop such names, and the blocking reply check (C) reads the same list. Adding names to `horizon_definition.yaml` is the place to close this further.
 
 **Built in** PR "Horizon guard B: the Facilitator translates the visitor's question". The rigor-comparison session reruns its 15 present-day questions on the fixed engine.
+
+## 2026-12-16 - Rigor comparison, option 2: the quote lead-in drops "In today's English" (project lead)
+
+**Mark's ruling (2026-12-16):** "Option 2", from the rigor comparison report (`Build/Ministry/Features/Rigor-Comparison/Report.md`, PR #2000). Options 1, 3, 4 and 5 are not part of this ruling.
+
+**The defect.** When the voice's own lead-in to a quote names no speaker, or states a detail no source supports, code writes the lead-in itself. It wrote "In today's English, <speaker> says:". The report's readers scored that phrase as a breach of the world's time in both engines. A voice speaking from inside its own years does not talk about "today's English".
+
+**What changes.**
+- Code's lead-in is now "<speaker> says:" (`CODE_LEAD_IN` in `engine/m4/quote_placement.py`). It still names the speaker, so the net's placed-quote check passes it as before.
+- `leadin_support.extract_details` no longer strips a leading "In today's English". That strip existed only for code's own lead-in. The voice's prompt never asks for the phrase, so the strip had no other use.
+- The tests that pinned the old wording now pin the new one, as exact strings.
+
+**What stays.** The participant still sees that a quote is our rendering. Each placed quote's card shows the rendering under the label "In today's English" (`QUOTE_LAYER_RENDERING` in `cic-poc/frontend/src/lib/markCopy.ts`), beside the edition and the original. That label speaks from outside the world, as the app, so it is not a breach. It is unchanged. Most placed quotes never carried code's lead-in anyway, since a voice lead-in that names its speaker is kept.
+
+**Built in** PR "Rigor option 2: code's quote lead-in drops 'In today's English'".
