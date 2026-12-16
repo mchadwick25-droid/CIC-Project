@@ -7615,3 +7615,14 @@ Every present-day text scores FK 3.2 to 7.6 and FRE 70 to 92 on the engine's tur
 **In-plan check.** A voice-drafter stood in for the reader on 9 messages. pahc-17, syr-17 and alx-17 all translated with no fallback. The Ignatius question was flagged and grounded in `pahc.witness.scholarly-standing`. Controls with no false premise got no flag.
 
 **What stays open.** Code checks that the flag cites a real record, not that the record really contradicts the premise; that is the reader's judgement. Nothing is re-measured until the 15 present-day questions are re-run. Gap entries: alx, pahc and syr, "The present-day line and the false-premise flag, 2026-12-16".
+
+## 2026-12-16 - Change order to item 8: staging is kept (project lead)
+
+**Mark's ruling (2026-12-16), in his words:** "we suspended it because we are working on church family tree, but we will still stage before going live with a new version of church in conversation".
+
+**What changes.** Item 8 of "Fix pass: the twelve open calls" (2026-12-16) recommended deleting the suspended staging service. That is withdrawn.
+- `cic-engine-staging` stays in `render.yaml` and in Render, suspended.
+- Staging is the release step for a new version of Church in Conversation. Mark resumes it in the Render dashboard before that release, and the version is checked there before promotion to `live`.
+- While work centres on the Church Family Tree, changes go from `main` to `live` with CI as the check, as the promotion runbook already says.
+- CI still builds the server image on every pull request into `live`.
+- The README and the promotion runbook are corrected to say this.
