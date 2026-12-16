@@ -55,10 +55,14 @@ function setMarker() {
   }
 }
 
+/** True once the address named a pilot fragment, whatever it held; read once, by the screen that decides how to draw. */
+export let pilotNamedByAddress = false;
+
 /** The link and role a fragment named, or null. Any pilot fragment is cleared whatever it holds. */
 export function takePilotFromAddress(): PilotLink | null {
   if (typeof window === 'undefined' || !window.location.hash.startsWith('#cic-pilot=')) return null;
   const match = FRAGMENT.exec(window.location.hash);
+  pilotNamedByAddress = match !== null;
   window.history.replaceState(null, '', window.location.pathname + window.location.search);
   return match ? { link: match[1], role: match[2] } : null;
 }
