@@ -51,7 +51,7 @@ run "no embedded world data"                 python tools/check_no_embedded_worl
 run "Family Tree rulings"                    python Build/Ministry/Features/Church-Family-Tree/Engine/checks/check_rulings.py
 
 run "census valid"                           node tools/validate-census.mjs --atlas cft-website/index.html --tree cft-website/tree cic-website/data/world-census.json
-run "atlas edges"                            python -m engine.m6.cli atlas-check --edges-only
+run "atlas (full)"                           python -m engine.m6.cli atlas-check
 run "tree site tests"                        node --test cic-worker/worker.test.mjs Build/tools/generate_tree_pages.test.mjs tools/tests/slim_map_data.test.mjs
 tree_pages_match() {
   node Build/tools/generate_tree_pages.mjs >/dev/null &&
