@@ -1,10 +1,12 @@
-# Remote branch clean-up, 2026-12-16
+# Remote branch clean-up, 2026-12-16: branches that qualify for deletion
 
 Fix-pass item 12, approved by Mark on 2026-12-16 (System Hub Decision Log, "2026-12-16 - Fix pass: the twelve open calls").
 
-A branch was deleted when its pull request was merged or closed and the branch had no commits after it. Branches with an open pull request, with no pull request, or with later commits were kept, and so were `main` and `live`.
+A branch qualifies when its pull request was merged or closed and the branch has no commits after it. Branches with an open pull request, with no pull request, or with later commits are kept, and so are `main` and `live`.
 
-Before: 1,557 branches. Deleted: 1392 (1339 merged, 53 closed without merging). Kept: 165.
+Inventory taken 2026-12-16: 1,557 branches. Qualify: 1392 (1339 merged, 53 closed without merging). Kept: 165.
+
+Status: not yet deleted. The session's git access refuses deleting other branches. Each deletion must check that the branch still points at the commit listed here.
 
 Any branch can be restored from its last commit: `git push origin <sha>:refs/heads/<name>`.
 
