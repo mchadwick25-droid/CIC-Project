@@ -7765,3 +7765,22 @@ The cap of three review rounds counts review files on a document. A gate check, 
 Under Mark's adoption of the passage-finding design ("1", 2026-12-16).
 
 After each passage-finding run, every question the strict reader answered "none", and every passage the gate or the re-check dropped, is logged in that world's `Open_Gaps_Tracking.md` as one numbered entry per run, so thin areas stay visible.
+
+## 2026-12-16 - Rigor comparison, option 5: an in-world voice-and-stance section for every world (project lead)
+
+**Mark's ruling (2026-12-16), in his word:** "A", on option 5 of the rigor comparison (`Build/Ministry/Features/Rigor-Comparison/Report.md`, PR #2019, c45c13eb). Today's engine adopts an in-world voice-and-stance section for every world. Relayed to the build thread by the PM session.
+
+**The evidence.** Arm NL was today's compiled prompt plus the old app's voice-and-stance passages, word for word. Against NR, on the same 45 questions in the same reading round: inside its own time +0.32 (+0.12 to +0.52); embodiment +0.13 (+0.01 to +0.28); tier 1 errors per answer −0.38, 16 against 33; claim support level, 44% against 43%; context −0.16 (−0.27 to −0.04).
+
+**What changes.**
+1. **Engine.** The section is a compiled part of the prompt, not a load-time patch. It is the `voice_craft` field `voice_and_stance`, compiled by `engine/m2/builders.py` as the last standing section above the ground line ("Our own voice and stance"), with no record id and with NL's preface: what is written above it governs where the two differ. The horizon, absence, readability and build-attribution gates read it; it has its own 3,000-word ceiling; `deployed` checks that a pinned prompt holds it verbatim. A world without the field compiles exactly as before, so no pinned package goes stale.
+2. **Its home.** Each passage's text is kept in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and word for word in the record. Reviews sit in the world's `Review-Artifacts/`.
+3. **The six worlds with old prompts: alx, syr, pahc, desert, hal, ijc.** The old app's passages (the `build/phase-1` files `world_manifest.py` loads), with NL's bounds, cleaned to the horizon rule and to the record-talk ruling (2026-12-16, option 3). Nothing else changes. Sonnet cleans; Opus reviews.
+4. **The six worlds with a decided Representative and no old prompt: cappadocian, don, gallic, lpc, rzg, witt.** Fable drafts a matching passage from the world's approved construction material only. Opus reviews within the three-round cap. Representative identity does not change.
+5. **The test.** A world goes live only after an in-plan blind test shows the gain, against the same world without the section, by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md` before any run. A world that does not show it stays without the section and goes to the PM session with its numbers.
+
+**Present-day disclaimers leave the voice passage.** The old desert, hal and ijc passages each said, in the voice, that it is no claim about any church or group today. That speaks from the present, so the horizon rule bars it from the voice. The Opus cleaning reviews required the cut to be flagged rather than dropped. The PM session ruled (2026-12-16): the cut stands, because horizon guard B already gives the present-day part to the Facilitator, whose present_church and voice_historicity lines carry it. Where it fits the world, a wholly in-world line such as "We speak only for our own years" stays.
+
+Worlds with no decided Representative (aec, hus, jes, latap, meth, obel, rcg, wsyr) get no passage; the fixture world is out of scope. The PM session corrected the build thread's first scope the same day: desert, hal and ijc also had old prompts, so they are cleaned, not drafted by Fable.
+
+No metered spend. Nothing is promoted to live. Work and results: `Build/Ministry/Features/Voice-and-Stance/`.

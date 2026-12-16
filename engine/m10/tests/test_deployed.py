@@ -523,3 +523,23 @@ def test_the_hardening_rules_ask_for_a_plain_answer_to_why_we_and_no_longer_ban_
     labels = [label for label, _ in SELF_REFERENCE_STEMS]
     assert "asked why it says 'we', the voice answers plainly" in labels
     assert not any("kind of thing is speaking" in label for label in labels)
+
+
+STANCE = "We speak of our life the way a people speaks of itself."
+
+
+def _stance_records():
+    records = _records()
+    records["w.voice_craft.craft"]["voice_and_stance"] = STANCE
+    return records
+
+
+def test_the_voice_and_stance_passage_in_records_and_prompt_passes():
+    prompt = _prompt() + f"## Our own voice and stance\n\nThe passage below is how we speak.\n\n{STANCE}\n"
+    assert check_prompt_content("w", prompt, _stance_records(), {}, "p")[0] == []
+
+
+def test_the_voice_and_stance_passage_missing_from_the_prompt_fails():
+    findings, _ = check_prompt_content("w", _prompt(), _stance_records(), {}, "p")
+    assert _ids(findings) == ["k:voice-and-stance"]
+    assert repin_command("w") in findings[0].reason
