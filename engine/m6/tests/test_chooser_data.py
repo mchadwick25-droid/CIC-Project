@@ -1,6 +1,6 @@
 import json
 
-from engine.m6.chooser_data import build_chooser, serialize, thumb_path
+from engine.m6.chooser_data import build_chooser, card_path, serialize, thumb_path
 
 CENSUS = {
     "eras": [{"no": "I", "num": 1, "title": "The Early Church Era", "dates": "70-312 CE", "chooserTint": "#C9973A", "timeline": ["big"]}],
@@ -41,3 +41,11 @@ def test_serialization_is_deterministic_compact_json():
     out = build_chooser(CENSUS, lambda p: True)
     assert serialize(out) == serialize(json.loads(serialize(out)))
     assert b"\n" not in serialize(out).rstrip(b"\n")
+
+
+def test_card_file_is_named_only_when_it_exists_and_follows_the_portrait():
+    assert build_chooser(CENSUS, lambda p: True)["movements"][0]["entry"]["card"] == "assets/portraits/card/a.webp"
+    only_thumb = build_chooser(CENSUS, lambda p: "/thumb/" in p)["movements"][0]["entry"]
+    assert "card" not in only_thumb and "thumb" in only_thumb
+    assert card_path({"portrait": "assets/portraits/x.jpg"}) == "assets/portraits/card/x.webp"
+    assert card_path({"icon": "assets/world-icons/z.svg"}) == ""

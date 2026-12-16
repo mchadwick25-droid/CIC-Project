@@ -79,6 +79,15 @@ head of `live` and that head is more than 30 minutes old (a deploy that
 crashed on start-up while Render kept the old build serving); or when the
 last database backup did not upload or is more than 26 hours old. `/health`
 reports the commit from Render's `RENDER_GIT_COMMIT`. Staging is not watched.
+
+**Added (2026-12-16, fix pass):** the same check now also reads
+`https://app.churchinconversation.com/health`, the address participants use;
+it fails, naming that address, when it does not answer or serves a different
+commit from `cic-engine.onrender.com`. It also reads `/health/deep` and fails
+when a session has two gate turns in a row degraded in the last hour
+(`should_page_operator`), or when the grant check faulted and the free
+allowance was granted in the last hour (log marker `ADMISSION_FAULT_FREE_GRANT`;
+the count is held in the engine process, so a restart clears it).
 Scheduled workflows run only from the default branch (`main`), may start a
 few minutes late, and GitHub pauses them after 60 days without repository
 activity.

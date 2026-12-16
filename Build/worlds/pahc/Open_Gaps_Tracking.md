@@ -1055,6 +1055,15 @@ In pahc the fallback is fixed, and the premise correction is not.
 
 Status: Open. The fallback part is met; the premise correction is not. The catalogue's analytic gap is reported to the PM session, not fixed here. Owner: the rigor-comparison session.
 
+**Change order, 2026-12-16 ("Facilitator corrects it"; System Hub Decision Log, "Change order to B: the Facilitator corrects an analytic premise").** The engine and record change answers the two N3 defects above. A blind re-run has not been done yet.
+
+- The premise catalogue now also lists analytic contested claims and honest limits, from the package's frozen record copy, each only when its correction can be spoken. When the flag cites one, the Facilitator states the correction before any voice speaks, in the interview and at the table. The correction frames the record's own `use_note.means`, and the voice never sees or cites the analytic record. A flag citing a voiced record behaves as before.
+- The 10 analytic records' `use_note.means` were rewritten to meet the reading bar on their own and to drop build-talk (Opus authored; Opus review R1 and R2 DOES NOT CLEAR, R3 PASS). pahc, syr and lpc packages were rebuilt.
+- "The years of {tradition}" is gone. The present-day lines now name the voice's own years from the world's window: "... speaks only from inside the years AD 200 to 410, and cannot see past them", and "Scholars came long after the year 410, ...".
+- In-plan stand-in check, no metered spend: pahc-20 was flagged on `pahc.contested.ignatius-dating`, and the Facilitator said "The view we start from here is this: On the usual view, Ignatius wrote the seven letters in their shorter form while under guard on his way to Rome, about 107 to 117. Some scholars see it another way." The voice did not grant the premise. Controls pahc-18 and syr-20 were not flagged. A voiced premise in pahc was flagged and corrected by the voice. alx-20 was not flagged this time.
+
+Status: Open. Both N3 defects are addressed in code and records. Nothing closes until a blind re-run of the present-day questions shows the Ignatius premise corrected. Owner: the rigor-comparison session.
+
 ### OG-63. The absence statements after the independent review, 2026-12-16.
 
 The Epistle of Barnabas 18-20 carries the Two Ways and a line on confessing sins before prayer, so "we have no record that it reached beyond that community" and "no record of how far" were false (`pahc.witness.hard-texts`, `pahc.witness.prayer-and-struggle`); both are corrected and Barnabas is cited. Barnabas does not mention an assembly, and the statement says so. `pahc.story.two-ways-catechumen` was caught by gate A and reworded. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.

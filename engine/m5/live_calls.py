@@ -291,7 +291,8 @@ False premise. Some questions take something for granted. The statements below a
 each after its id. When the participant's question takes for granted a claim that one of these \
 statements contradicts, fill false_premise. Its premise is that claim, written as one plain sentence \
 about this world's own people, writings or events: no present-day name, date or framing, and not who \
-says it. Its record is the id of the statement that contradicts it, copied exactly. A statement that \
+says it. Its record is the id of the statement that contradicts it, copied exactly. When several do, \
+choose the one that speaks to the claim most directly. A statement that \
 something is uncertain or disputed contradicts a question that takes it as settled either way. Fill it \
 only when a listed statement contradicts the claim. A claim the statements do not mention is not false \
 here, and a question that only asks whether something is so takes nothing for granted. Otherwise leave \

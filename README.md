@@ -20,8 +20,8 @@ Every top-level entry belongs to one of four kinds. Nothing else sits at the roo
 ## Live — what deploys, and what reads it
 
 "Render" below means the `cic-engine` production service, deploying from the protected
-`live` branch — `cic-engine-staging` (deploying `main`) reads the identical set, ahead
-of promotion. See "How things move" for the promotion path.
+`live` branch — `cic-engine-staging` (deploying `main`) reads the identical set; a new
+version of Church in Conversation is checked there before promotion. See "How things move" for the promotion path.
 
 | entry | module | read by |
 |---|---|---|
@@ -90,7 +90,8 @@ display names.
 
 - A world is installed by a reviewed registry commit pointing at its package.
 - Live changes by promotion from `main` to the protected `live` branch (phase 3,
-  2026-09-15), after verification on `cic-engine-staging` and Mark's own review.
+  2026-09-15), after Mark's own review. A new version of Church in Conversation is verified
+  on `cic-engine-staging` first; a smaller change goes with CI as the check.
   Nothing merges to `live` directly — procedure and one-time setup:
   `Build/Ministry/Operations/Standing/CiC_Promotion_Runbook.md`.
 - Hot trees (`Build/worlds/`, `records/`) move only inside a declared freeze window.

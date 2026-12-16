@@ -1067,3 +1067,15 @@ Mark's to change.
 **Action.** The root `README.md` map changed first: a bullet under the rules names `tools/check_card_containment.py`. Then the script, its tests in `tools/tests/`, and a CI job that runs it on every push and pull request.
 
 **Noted, not touched.** The map's sentence on root `tools/` counts "the 6 scripts GitHub workflows actually run" and names six. CI also runs `check_spelling.py` and others not named there, so the count was already stale before this change. Flagged for whoever owns the map.
+
+## 2026-12-16 — Stray root files leave the root
+
+**Context.** The December full-system review found files at the root that the map does not allow (market and sale-readiness review, N8). Mark approved the fix pass, which includes this clean-up (System Hub Decision Log, "Full-system review of December", 2026-12-16).
+
+**Action.** `shot-desktop.png`, `shot-ipad.png` and `shot-phone.png`, test screenshots from PR #1063, moved to `Archive/Root-Strays-2026-12-16/`. `node_modules/.mf/cf.json`, a cache that Cloudflare's local tools write, is no longer tracked, and `.gitignore` now ignores `node_modules/`. The root `README.md` map is unchanged: it already lists only what should sit at the root.
+
+## 2026-12-16 — Unused, unrecorded site images leave the served site
+
+**Context.** The December full-system review found thirteen photographs in `cic-website/assets/` that no page uses and that have no source or licence record (market and sale-readiness review, N1 "Also seen"). Mark approved the fix pass (System Hub Decision Log, "Full-system review of December", 2026-12-16).
+
+**Action.** Searched `cic-website/`, `cft-website/`, `cic-poc/frontend/`, `engine/`, `tools/` and `Build/tools/` for each filename and folder: no reference. `cic-website/assets/history-era-spanning/` (eleven photos), `cic-website/assets/history/desert.jpg` and `cic-website/assets/table-portrait.jpg` moved with `git mv` to `Archive/Unrecorded-Site-Images-2026-12-16/`, keeping their paths under it. The folder's README says they return only with a source and licence recorded. The root `README.md` map is unchanged.

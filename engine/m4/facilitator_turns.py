@@ -33,22 +33,17 @@ every other participant-facing surface actually uses), and the Facilitator's
 own words should align with the text the world uses everywhere else. See
 door_turn's own docstring for the fallback rule.
 
-One thing below is NOT yet finished, flagged rather than hidden:
+bridge_turn speaks the modern term's own `modern_sense` to the participant
+and hands the voice its own `underlying_subject`, both straight out of the
+fleet's modern_term record (Artifact-4 SS3 rule 4, Program-Spec SS77).
 
-- bridge_turn's frame now deliberately speaks the term's own
-  `underlying_subject` to the participant, not only to the voice - a
-  considered visibility change, not an oversight of the general "the Facilitator does not
-  narrate its own mechanics" rule.
-
-What is NOT placeholder, and must not be rewritten as though it were: the
-bridge turn speaks the modern term's own `modern_sense` and hands the voice
-its own `underlying_subject`, both straight out of the fleet's modern_term
-record. That is authored fleet data doing exactly the job it was authored
-for (Artifact-4 SS3 rule 4, Program-Spec SS77), not this module's prose.
+PREMISE_CORRECTION_TEXT frames a sentence taken whole from an analytic
+record (engine.m4.premise.correction_statement); the frame is fixed here
+and the sentence is the record's own.
 """
 from dataclasses import dataclass
 
-from engine.m4 import citation_cards
+from engine.m4 import citation_cards, premise
 
 
 @dataclass(frozen=True)
@@ -186,10 +181,10 @@ PRESENT_DAY_TEXT = {
     "present_church": {
         "full": (
             "That question is about churches in our own day, so I'll answer it, from outside every tradition here. "
-            "{representative_name} speaks only from inside the years of {tradition}, and cannot see what came after "
-            "them. Many churches today trace part of their story back to traditions like this one, and each tells "
-            "that story in its own way. {living_traditions}I'll put to {representative_name} the part of your question "
-            "its own years can answer."
+            "{representative_name} speaks only from inside the years {span}, and cannot see past them. Many churches "
+            "today trace part of their story back to traditions like this one, and each tells that story in its own "
+            "way. {living_traditions}I'll put to {representative_name} the part of your question its own years can "
+            "answer."
         ),
         "short": (
             "As before, churches today are outside what {representative_name} can speak of. "
@@ -199,8 +194,8 @@ PRESENT_DAY_TEXT = {
     "modern_scholarship": {
         "full": (
             "That question is about modern scholarship, so I'll answer it, from outside every tradition here. "
-            "Scholars came long after the years of {tradition}, so {representative_name} cannot report their views or "
-            "weigh in on them. Their work is too varied to sum up in a line, so I won't treat any short summary of "
+            "Scholars came long after the year {end}, so {representative_name} cannot report their views or weigh in "
+            "on them. Their work is too varied to sum up in a line, so I won't treat any short summary of "
             "it as settled. The source cards beside each answer show where the material comes from. I'll ask "
             "{representative_name} what its own writings and witnesses say, and where they fall silent."
         ),
@@ -236,7 +231,7 @@ TABLE_PRESENT_DAY_TEXT = {
     "present_church": {
         "full": (
             "That question is about churches in our own day, so I'll answer it, from outside every tradition here. "
-            "{representative_names} speak only from inside their own years, and cannot see what came after them. "
+            "{representative_names} each speak only from inside their own span of years, and cannot see past it. "
             "Many churches today trace part of their story back to traditions like these, and each tells that story "
             "in its own way. I'll put to each of them the part of your question their own years can answer."
         ),
@@ -248,7 +243,7 @@ TABLE_PRESENT_DAY_TEXT = {
     "modern_scholarship": {
         "full": (
             "That question is about modern scholarship, so I'll answer it, from outside every tradition here. "
-            "Scholars came long after the years of every tradition at this table, so none of them can report "
+            "Scholars came long after the years each voice here speaks from, so none of them can report "
             "their views or weigh in on them. Their work is too varied to sum up in a line, so I won't treat any "
             "short summary of it as settled. The source cards beside each answer show where the material comes "
             "from. I'll ask each of them what their own writings and witnesses say, and where they fall silent."
@@ -271,6 +266,53 @@ TABLE_PRESENT_DAY_TEXT = {
         ),
     },
 }
+
+
+# A false premise grounded in an analytic record: the voice may not cite
+# that record, so the Facilitator states the correction, from outside every
+# tradition, before any voice speaks. The same text serves the interview
+# and the table. {statement} is the record's own sentence. The opening is
+# the "alone" one when the correction is the turn's only Facilitator text,
+# and the "after" one when it closes a present-day or bridge text.
+PREMISE_CORRECTION_OPENING = {
+    "alone": "One thing first, from outside every tradition here. ",
+    "after": "One more thing first. ",
+}
+PREMISE_CORRECTION_TEXT = {
+    "contested_claim": (
+        "{opening}Your question treats one point as settled, and it is not: scholars still argue about it. "
+        "The view we start from here is this: {statement} Some scholars see it another way."
+    ),
+    "honest_limit": (
+        "{opening}Your question treats one point as known, and the surviving evidence does not show it. {statement}"
+    ),
+}
+
+
+def premise_correction_turn(record: dict) -> dict:
+    """The Facilitator's correction of a premise grounded in an analytic
+    record, as a turn of its own. Composes nothing beyond the fixed text
+    and the record's own sentence."""
+    return {"kind": "threshold", "text": _premise_correction_text(record, "alone"), "premise_record": record["id"]}
+
+
+def with_premise_correction(facilitator_events: list[dict], record: dict | None) -> list[dict]:
+    """The turn's Facilitator events with the correction for an analytic
+    premise record added: as the only event, or closing the last one, so a
+    turn still carries one Facilitator text before the voice."""
+    if record is None:
+        return facilitator_events
+    if not facilitator_events:
+        return [premise_correction_turn(record)]
+    last = facilitator_events[-1]
+    merged = {**last, "text": f"{last['text']} {_premise_correction_text(record, 'after')}", "premise_record": record["id"]}
+    return [*facilitator_events[:-1], merged]
+
+
+def _premise_correction_text(record: dict, opening: str) -> str:
+    return PREMISE_CORRECTION_TEXT[record["record_type"]].format(
+        opening=PREMISE_CORRECTION_OPENING[opening], statement=premise.correction_statement(record),
+    )
 
 
 def tradition_name(registry_entry: dict, frame: dict) -> str | None:
@@ -299,15 +341,25 @@ def table_present_day_turn(out_of_scope_class: str, *, representative_names: lis
     return {"kind": "threshold", "text": text, "present_day_class": out_of_scope_class}, PRESENT_DAY_SUBJECTS[out_of_scope_class]
 
 
+def year_span(start: int, end: int) -> str:
+    """A world's window as the Facilitator says it: "AD 70 to 200",
+    "1517 to 1580". The era is named only for years under 1000."""
+    era = "AD " if start < 1000 else ""
+    return f"{era}{start}" if start == end else f"{era}{start} to {end}"
+
+
 def present_day_turn(
-    out_of_scope_class: str, *, representative_name: str, tradition: str, living_traditions: str | None = None, explained: bool = False,
+    out_of_scope_class: str, *, representative_name: str, tradition: str, time_window: dict,
+    living_traditions: str | None = None, explained: bool = False,
 ) -> tuple[dict, str]:
     """Returns (facilitator_event, in_window_subject). `explained` is whether
     this class has already had its full text in the session; the short text
     is used from then on. `living_traditions` is the world's compiled
     living_traditions_facilitator text, spoken only by the present_church
-    full text. Every slot is passed in; nothing is composed here beyond the
-    fixed text."""
+    full text. `time_window` is the world's {start, end}: the texts name the
+    voice's years, never the tradition's, since no text may say whether a
+    tradition ended or continues. Every slot is passed in; nothing is
+    composed here beyond the fixed text."""
     if out_of_scope_class not in PRESENT_DAY_TEXT:
         raise KeyError(
             f"no present-day text for out_of_scope class {out_of_scope_class!r} - "
@@ -315,7 +367,11 @@ def present_day_turn(
         )
     template = PRESENT_DAY_TEXT[out_of_scope_class]["short" if explained else "full"]
     living = f"{living_traditions.strip()} " if out_of_scope_class == "present_church" and isinstance(living_traditions, str) and living_traditions.strip() else ""
-    text = template.format(representative_name=representative_name, tradition=tradition, living_traditions=living)
+    start, end = time_window["start"], time_window["end"]
+    text = template.format(
+        representative_name=representative_name, tradition=tradition, living_traditions=living,
+        span=year_span(start, end), end=end,
+    )
     return {"kind": "threshold", "text": text, "present_day_class": out_of_scope_class}, PRESENT_DAY_SUBJECTS[out_of_scope_class]
 
 

@@ -2832,13 +2832,19 @@ Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", questi
 
 Status: CLOSED. Owner: this world's build thread.
 
-## OG-170. The absence statements of this world, 2026-12-16.
+## OG-170. The analytic contested claim's gist, 2026-12-16.
+
+Under the change order of 2026-12-16 to horizon guard B ("Facilitator corrects it", then "A"; System Hub Decision Log, "Change order to B: the Facilitator corrects an analytic premise"), the Facilitator may now speak an analytic record's `use_note.means` to correct a false premise. This world's one analytic contested claim, `lpc.contested.de-unitate-recensions`, had a gist that did not meet the reading bar on its own. Its `use_note.means` now reads: "Two chapters of Cyprian's book on the unity of the church survive in two forms, and whether he wrote both is still open." Opus authored it. Opus reviewed it (`Build/Ministry/Features/Horizon-Guard/reviews/premise-means_R1_review.md`, PASS with one advisory, which was taken; `premise-means_R2_review.md`, PASS). The package was rebuilt and repinned.
+
+Status: CLOSED for the rewrite. Owner: the rigor-comparison session.
+
+## OG-171. The absence statements of this world, 2026-12-16.
 
 Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), the one Library-gap statement that named a work (`lpc.quote.many-have-learned-to-offer-the-other-cheek`, the Latin of De sermone Domini in monte) left the voiced fields. The rest are generic silences, listed in `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.
 
-## OG-171. The absence statements after the independent review, 2026-12-16.
+## OG-172. The absence statements after the independent review, 2026-12-16.
 
 `lpc.source.morin-sermones-post-maurinos-reperti` said "in copyright, never vendored" while the file's own line says published 1930, public domain; it is now vendored. `lpc.source.hartel-cyprian-opera-omnia-csel3-standing-reference` no longer says "vendored" for a row with no file. The silent-century limit and the two sesterces guards no longer claim that no source of ours supports a conversion (Audollent gives 25.000 francs). Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 

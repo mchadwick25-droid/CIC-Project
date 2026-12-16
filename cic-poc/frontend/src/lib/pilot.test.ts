@@ -110,4 +110,11 @@ describe('the pilot join', () => {
     expect(pilot.pilotSnapshot().status).toBeNull();
     expect(window.location.hash).toBe('');
   });
+
+  it('says a well-formed pilot link was in the address, so a framed app draws the panel alone', async () => {
+    answer(200, {});
+    expect((await load(true, '#cic-pilot=general&role=academic')).pilot.pilotNamedByAddress).toBe(true);
+    expect((await load(true, '#cic-pilot=bad key&role=academic')).pilot.pilotNamedByAddress).toBe(false);
+    expect((await load(true, '')).pilot.pilotNamedByAddress).toBe(false);
+  });
 });

@@ -53,6 +53,7 @@ function init(mount, census) {
         place: m.region || "",
         img: en.portrait || en.icon || "",
         thumb: en.thumb || "",
+        card: en.card || "",
         tag: en.intro || en.subtitle || "",
         shaped: Array.isArray(en.shaped) ? en.shaped.join(", ") : (en.shaped || ""),
         shapedList: Array.isArray(en.shaped) ? en.shaped : [],
@@ -177,7 +178,7 @@ function init(mount, census) {
     var bandText = (e.no ? e.no + ". " : "") + e.name;
     var front = el("button", { type: "button", class: "cfront", "data-act": "front",
       "aria-label": w.rep + ", " + w.world + ", " + e.name + ". " + w.dates + ". Press to bring the card forward, then again to turn it over." });
-    var img = el("img", { src: w.thumb || w.img, alt: "", loading: "lazy", decoding: "async" });
+    var img = el("img", { src: w.card || w.thumb || w.img, alt: "", loading: "lazy", decoding: "async" });
     var talk = el("a", { class: "sidebtn left", "data-act": "talk", "aria-label": "Talk with " + w.rep }, [icon(ICON_TALK), el("span", { class: "lbl", text: "Talk" })]);
     var seat = el("button", { type: "button", class: "sidebtn right", "data-act": "seat", "aria-pressed": "false", "aria-label": "Add " + w.rep + " to the table" }, [icon(ICON_SEAT), el("span", { class: "lbl", text: "Table" })]);
     (mode === "table" ? seat : talk).classList.add("primary");

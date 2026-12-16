@@ -21,10 +21,12 @@ until that data exists.
 """
 import json
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
+from engine.m1.loader import parse_record_text
 from engine.m2.loader_stub import PackageRefused, verify_package_dict
+from engine.m4.premise import ANALYTIC_PREMISE_TYPES, is_analytic_premise
 from engine.m10.deployed import assert_compiled_target
 
 __all__ = ["LoadedWorld", "LoadTiming", "LazyWorldLoader", "PackageRefused"]
@@ -41,6 +43,7 @@ class LoadedWorld:
     figures: dict
     coverage: dict
     frame: dict
+    analytic_premise_records: dict = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -48,6 +51,22 @@ class LoadTiming:
     world_key: str
     cache_hit: bool
     seconds: float
+
+
+def analytic_premise_records(package: dict[str, bytes]) -> dict[str, dict]:
+    """The analytic contested claims and honest limits in the package's
+    frozen record copy, by id. The compiled files carry voiced records
+    only; the Facilitator corrects a premise from these
+    (engine.m4.premise)."""
+    records = {}
+    for path, data in package.items():
+        parts = path.split("/")
+        if len(parts) != 3 or parts[0] != "records" or parts[1] not in ANALYTIC_PREMISE_TYPES or not path.endswith(".md"):
+            continue
+        record = parse_record_text(data.decode("utf-8"), path)
+        if is_analytic_premise(record):
+            records[record["id"]] = record
+    return records
 
 
 class LazyWorldLoader:
@@ -134,6 +153,7 @@ class LazyWorldLoader:
             figures=json.loads(package["compiled/figures.json"]),
             coverage=json.loads(package["compiled/coverage.json"]),
             frame=json.loads(package["compiled/frame.json"]),
+            analytic_premise_records=analytic_premise_records(package),
         )
         self._resident[cache_key] = world
         self._last_accessed[cache_key] = time.monotonic()
