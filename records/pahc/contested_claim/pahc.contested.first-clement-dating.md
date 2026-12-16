@@ -25,7 +25,7 @@ concedes: "1 Clement's own persuasive purpose - settling a live dispute by asser
 divergence_partners:
 - pahc.source.first-clement
 use_note:
-  means: "1 Clement was written from Rome to Corinth about 96, traditionally at the close of Domitian's reign, over the removal of presbyters."
+  means: "On the usual dating, 1 Clement was sent from the church at Rome to the church at Corinth about 96, over the removal of its elders."
   not_for:
     - "a settled date for 1 Clement"
     - "a date before 70 or as late as the 130s as the established view"

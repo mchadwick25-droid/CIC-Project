@@ -25,7 +25,7 @@ concedes: "The traditional single-date position itself only holds if the Murator
 divergence_partners:
 - pahc.source.shepherd-hermas
 use_note:
-  means: "The Shepherd of Hermas was composed at Rome across roughly 90 to 150, in several stages, by a man who is both narrator and recipient."
+  means: "The Shepherd of Hermas was probably written at Rome in stages, from about 90 to 150, by a man who tells of his visions."
   not_for:
     - "a single settled mid-second-century date"
     - "firm stage boundaries within the text"

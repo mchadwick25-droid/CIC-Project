@@ -25,7 +25,7 @@ concedes: "If Bagnall's own reading is wrong, or if Egyptian Christian communiti
 divergence_partners:
 - pahc.force.alexandria-emergence
 use_note:
-  means: "Egypt and Alexandria sit outside this world's scope, mainly because one papyrological survey finds Egyptian Christian evidence essentially silent before Bishop Demetrius."
+  means: "We leave Egypt out of the picture, mostly because one scholar finds almost no trace of Christians in its old writings before 189."
   not_for:
     - "documentary silence as proof that Egyptian Christianity did not exist"
     - "a view resting on more than one scholar's survey"

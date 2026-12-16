@@ -2831,3 +2831,9 @@ Status: CLOSED for the cleanup itself. The item above stays OPEN. Owner: this wo
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. No field needed changing; the records already keep the facts and the rebukes made at the time. Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/lpc.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+## OG-170. The analytic contested claim's gist, 2026-12-16.
+
+Under the change order of 2026-12-16 to horizon guard B ("Facilitator corrects it", then "A"; System Hub Decision Log, "Change order to B: the Facilitator corrects an analytic premise"), the Facilitator may now speak an analytic record's `use_note.means` to correct a false premise. This world's one analytic contested claim, `lpc.contested.de-unitate-recensions`, had a gist that did not meet the reading bar on its own. Its `use_note.means` now reads: "Two chapters of Cyprian's book on the unity of the church survive in two forms, and whether he wrote both is still open." Opus authored it. Opus reviewed it (`Build/Ministry/Features/Horizon-Guard/reviews/premise-means_R1_review.md`, PASS with one advisory, which was taken; `premise-means_R2_review.md`, PASS). The package was rebuilt and repinned.
+
+Status: CLOSED for the rewrite. Owner: the rigor-comparison session.
