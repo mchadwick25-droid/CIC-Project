@@ -1160,7 +1160,7 @@ if (treeDir) {
     try { nf = JSON.parse(readFileSync(namesPath, "utf8")); } catch (e) { errs.push(`search-names.json: ${e.message}`); }
     const rows = Array.isArray(nf) ? nf : nf?.rows;
     if (nf && !Array.isArray(rows)) errs.push("search-names.json: holds no list of rows");
-    const kinds = new Set(["other name", "older name", "spelling", "name given by opponents"]);
+    const kinds = new Set(["other name", "older name", "spelling", "name given by opponents", "told here"]);
     const countries = new Set((d.movements ?? []).flatMap(m => (m.modernCountries ?? []).map(c => c.country)));
     const regions = new Set((d.movements ?? []).flatMap(m => m.regions ?? []));
     const squash = s => String(s).replace(/\s+/g, "");

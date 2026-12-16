@@ -9226,3 +9226,22 @@ The release number said only that links had changed. Between releases 60 (2026-1
 - Era 4's 25 changed documented stories are not recorded now. Their players stay hidden until their new scripts exist; each is then recorded once, in Alice. Option A was set aside.
 
 **Done.** `Brief-Kit/Recording_Settings.md`, "A person", says so, with the older voice's settings in one line. `Build/tools/generate_docstory_narration.mjs` takes `--voice-settings` and refuses a paid run without it, the voice id, the model and the output format; it prints all four before the first request. Open-Gaps 545 is closed (Open-Gaps 546); the 25 waiting players are Open-Gaps 547. Census release 63.
+
+## 2026-12-16 — Search names a row tells are labelled "told in this entry" (Mark, 2026-12-16)
+
+**Decided (Mark, 2026-12-16, relayed by the CFT/CiC project manager session): "Add the told here label".** Search shows each sourced name's kind to the visitor. The four kinds were all names for the entry itself. Most era 10 names are people, events or bodies a row tells, such as Dorothy Day or Waco. Shown as "another name", they would say something false. A fifth kind, "told here", is shown as "told in this entry". A name keeps "other name" only where it names the whole entry. Cane Ridge (2026-12-05) moves to "told here".
+
+**Done.** `tools/validate-census.mjs`, `tools/build_search_index.mjs` and `cft-website/search-core.js` take the kind, with tests.
+
+## 2026-12-16 — Era 10 search names and items named with no source, E10S-3 and E10S-4 (coordinator, under Mark's rulings of 2026-12-14)
+
+**Mark's rulings carried out.** "Era 10 gate questions all recommended" (2026-12-14): Q9 (a), E-100 (a) and Q10 (b).
+
+**Outcome.** E10S-3: 94 search names, 92 "told here" and 2 "other name", each on a word-for-word line of its row; 38 held. E10S-4: the 66 group F items in `named-no-source.json`, none with a source held, listed under era 10 on the method page. The page paragraph now counts both checks: "A check of eras 7 to 9 named 48 such items, and a check of era 10 named 66 more. The project's library now holds texts for 47 of them." Census release 64. Drafted on Sonnet; Opus reviewed in three rounds, the cap. Files: `Build/Ministry/Operations/Audits/2026-12-16_era10-names-and-unsourced/`.
+
+**Coordinator calls under settled rules (not Mark's words; Mark may overrule).**
+- No era 10 name carries a date, so the approved sentence "A name on this list has no date, no place and no claim" stays true. The era heading gives the span.
+- E-137 is named "The monks of Tibhirine", as its ruling words it. The Bazin lives serve Foucauld's Who entry.
+- E-117 is named "Latino Christians in the United States". The Chávez story has a held source and goes to E10S-5.
+- E-157 stays without a source held: Bryce and the Meriam report are outside witnesses for the schools story (E-24).
+- Search names point only to entries. Names told only in a gap story are held (Open-Gaps 550).

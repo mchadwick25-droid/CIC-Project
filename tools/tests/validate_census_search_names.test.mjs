@@ -48,6 +48,10 @@ test("a row with no kind or a wrong kind fails", () => {
   assert.equal(validate([{ ...good, kind: "nickname" }]).length, 1);
 });
 
+test("a name the entry tells, kind told here, passes", () => {
+  assert.deepEqual(validate([{ ...good, name: "Phrygian churches", kind: "told here" }]), []);
+});
+
 test("a row with no basis fails", () => {
   const { basis: _, ...bare } = good;
   assert.equal(validate([bare]).length, 1);
