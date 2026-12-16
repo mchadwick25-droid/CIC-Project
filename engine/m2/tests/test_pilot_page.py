@@ -114,20 +114,23 @@ def test_the_link_comes_from_the_query_and_only_a_well_formed_one_goes_into_the_
         console.log(JSON.stringify([
           p.linkOf(''), p.linkOf('?for=pastors-link-key-0123456789'), p.linkOf('?for='), p.linkOf('?for=a%20b'),
           p.linkOf('?for=historians-key-0123456789&fbclid=1'), p.linkOf('?for=../x'), p.linkOf('?utm=1'), p.linkOf('?for=' + 'x'.repeat(65)),
-          p.joinUrl('https://app.example/', 'pastors-link-key-0123456789', 'pastor'),
-          p.joinUrl('https://app.example', 'general', 'prefer_not_to_say')
+          p.joinUrl('pastors-link-key-0123456789', 'pastor'),
+          p.joinUrl('general', 'prefer_not_to_say'), p.joinUrl('general', 'Bad Role')
         ]))"""
     )
     assert out == [
         "general", "pastors-link-key-0123456789", None, None, "historians-key-0123456789", None, "general", None,
-        "https://app.example/#cic-pilot=pastors-link-key-0123456789&role=pastor",
-        "https://app.example/#cic-pilot=general&role=prefer_not_to_say",
+        "index.html#cic-pilot=pastors-link-key-0123456789&role=pastor",
+        "index.html#cic-pilot=general&role=prefer_not_to_say",
+        None,
     ]
 
 
-def test_the_link_travels_in_the_fragment_never_the_query_to_the_app():
+def test_the_link_travels_in_the_fragment_never_the_query_to_the_landing_page():
     text = SCRIPT.read_text()
-    assert "#cic-pilot=" in text
+    assert "#cic-pilot=" in text and "config.app" not in text
+    drawer = (SITE / "assets" / "more-conversations.js").read_text()
+    assert "#cic-pilot=" in drawer and drawer.index("replaceState") < drawer.index("var cfg")
     assert not re.search(r"""\?cic-pilot|[?&]for=["']\s*\+""", text)
 
 
