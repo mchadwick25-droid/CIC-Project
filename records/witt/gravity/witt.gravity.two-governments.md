@@ -13,9 +13,8 @@ confidence:
   formation_confidence: Documented
   divergence_note: 'Documented for the doctrine and court-level institutions; Widely Accepted for editorially
     reported events (Doc_04 §3 G6). A COVERAGE divergence, not a confidence one, is recorded: the organizing
-    strength this gravity likely had across the whole window cannot be shown from a library whose texts of the
-    Peasants'' War are the Twelve Articles and the founder''s own writings, and which names the settlement of 1555
-    only in passing.'
+    strength this gravity likely had across the whole window cannot be shown from the texts drawn on here: the
+    founder''s own writings for 1525, and nothing for 1555, though the Library holds the Twelve Articles and the Peace''s own text (Kidd No. 149).'
 sources:
 - source_id: witt.source.luther-secular-authority-to-what-extent-it
   locus: 'v3 12130-12199: the two kingdoms; who needs the sword and who does not'
@@ -114,8 +113,7 @@ description: 'The temporal sword is ordained by God and is to be obeyed "save on
   It shapes the institutional side of this world everywhere, but its own texts derive it from justified by faith
   alone and the Word. Real Christians "need no secular sword" because of justified by faith alone. The sword holds
   the power to enforce because, as the teaching on the Word holds, the Word holds only the right to be preached.
-  And what is told here runs thin exactly where the world''s own political history was decided: the war of 1525,
-  told here through the founder''s own writings, and the settlement of 1555.
+  What is told here runs thin exactly where this world''s political history was decided. That is the war of 1525, told here through the founder''s own writings, and the settlement of 1555.
 
   It grew inside an empire of semi-autonomous princes, the only setting in which "obtain the aid of the authorities"
   means a territorial ruler. Under the territorial princes it changed direction three times: in 1520 the princes

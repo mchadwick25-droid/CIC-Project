@@ -96,6 +96,11 @@ def test_in_his_own_words_and_things_he_said_in_narration_are_not_attributions(w
     assert _shown(world, q, sentence)
 
 
+def test_ijc_q6_is_shown_and_not_cut_by_the_attribution_check():
+    removed = _replayed("ijc", 6)["first_net"]["reply_shape"]["removed"]
+    assert not [r for r in removed if r["sentence"].startswith("What an ordinary believer would have said to you")]
+
+
 def test_narration_after_an_attribution_that_held_its_own_words_stays():
     # desert Q5: Moses' words are still cut, because the voice reworded the
     # saying ("the errors of another man"; the story says "faults that are
@@ -279,11 +284,8 @@ def test_the_replay_over_all_66_drafts():
     # The cold-and-careless record now says "We cannot tell you whether he was
     # right" and not "We do not have the records that would tell us", so witt
     # Q6's recorded sentence, which says the old wording, is one more cut.
-    # The someone-like-me record now says "our record keeps no such words", so
-    # ijc Q6's recorded "no such words were saved" is one more cut.
-    assert counts["cuts"] == 55
-    # ijc Q6, listed as an overcut, is the sentence the someone-like-me record no longer words that way.
-    assert counts["overcuts_still_cut"] == 7
+    assert counts["cuts"] == 54
+    assert counts["overcuts_still_cut"] == 6
     assert counts["placed_quotes"] == 12 and counts["placed_without_speaker_named"] == 0
     assert counts["stray_punctuation_sentences"] == 1
 

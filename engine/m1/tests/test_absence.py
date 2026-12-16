@@ -155,7 +155,7 @@ def test_the_definitions_own_examples_are_found_as_absence_statements():
     assert absence.absence_sentences(rule["lost_work"][0])
 
 
-# The recall the review of 2026-12-16 asked for: each sentence below was missed before.
+# Each sentence below is an absence form the rule catches.
 @pytest.mark.parametrize("sentence", [
     "We do not hold the Confutation.",  # one distinctive title word
     "The Marburg Articles have not come down to you.",  # a common word ("Articles") beside a rare one

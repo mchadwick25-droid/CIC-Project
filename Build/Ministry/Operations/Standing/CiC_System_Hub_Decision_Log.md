@@ -7669,3 +7669,9 @@ Mark ruled on 2026-12-16, choosing option A over correcting only the 12 (a fix o
 4. **Review.** Sonnet drafts; an independent Opus review checks every changed statement against its source before merge, within the three-round cap.
 
 This is a change order to the horizon rule of 2026-12-14. The safety protocol is not touched.
+
+## 2026-12-16 - Cap ruling: N1 absence rule
+
+N1 (the absence rule, gates A and B, and the 103-sentence sweep) reached the three-round cap. Its review files are `2026-12-16_N1_Review_Round1.md`, `2026-12-16_N1_Review_Round2.md` and `2026-12-16_N1_Review_Round3.md`, all in `Build/Ministry/Operations/Audits/`. Round 3 returned FAIL on one blocking finding, N3-1: the Peace of Augsburg is in the Library as Kidd No. 149, so a voiced witt record was wrong to say the Library mentions it only in passing.
+
+Mark ruled on 2026-12-16: "apply all of round 3's exact changes and merge". Every exact change round 3 gives, the blocking one and the six non-blocking ones, was applied word for word. No further review round is held.

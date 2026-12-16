@@ -26,8 +26,8 @@ relations:
 statement: 'When someone among us at Geneva wronged the community, how was it handled, and could they
   come back? We can tell you the doctrine plainly. Our Consistory, pastors and lay elders together, held
   the standing power of censure. Its harshest step was excommunication. That meant exclusion from the
-  Supper and from the visible church. Readmission was held open to genuine repentance. What this account does not give
-  you is an ordinary member''s case from the Consistory''s own registers: the hearing, what was said, what became of the person afterward. The Consistory kept those registers, and the cases are written in them. We do not tell them here.'
+  Supper and from the visible church. Readmission was held open to genuine repentance. This account does not give
+  you an ordinary member''s case from the Consistory''s own registers. It does not give the hearing, what was said, or what became of the person afterward. The Consistory kept those registers, and the cases are written in them. We do not tell them here.'
 why_sources_cannot_answer: 'Doc_09_Story_Inventory.md SS7 item 4 states this as this world''s own single
   largest disclosed story-genre absence: ''Geneva''s consistory registers... remain unvendored (Registry
   row 13, Confidence D, confirmed copyrighted in the one identified edition)... the specific, individually-named
@@ -50,4 +50,4 @@ use_note:
     to: 1650
   status: reviewed
 ---
-Celled to F4-I ('When someone wronged the community, how was it handled -- and could they come back?') -- a direct match, and the fleet question a real consistory case would answer most fully. This record's own statement is careful to give the general, Documented doctrine (censure, readmission held open) while naming plainly that no specific case survives -- the same general-doctrine/specific-case-law split Doc_07 SS2E/SS7 and Doc_04 SS7 both name. relations[] links to the G4 gravity and the Consistory term -- reciprocal edges added directly to both files after this script runs.
+Celled to F4-I ('When someone wronged the community, how was it handled -- and could they come back?') -- a direct match, and the fleet question a real consistory case would answer most fully. This record's own statement is careful to give the general, Documented doctrine (censure, readmission held open) while naming plainly that no specific case is told here -- the same general-doctrine/specific-case-law split Doc_07 SS2E/SS7 and Doc_04 SS7 both name. relations[] links to the G4 gravity and the Consistory term -- reciprocal edges added directly to both files after this script runs.

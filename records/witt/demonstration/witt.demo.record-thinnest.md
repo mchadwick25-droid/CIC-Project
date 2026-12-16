@@ -24,8 +24,7 @@ sources:
   license: public-domain
 - source_id: witt.force.absent-inputs-1525-and-1555
   locus: >-
-    the Peace of Augsburg (1555), one of the most consequential moments, appears in none of the texts we
-    hold
+    the Peace of Augsburg (1555), one of the most consequential moments, is in Kidd No. 149 and is not drawn on here
   license: public-domain
 - source_id: witt.figure.katharina-von-bora
   locus: her one recorded question, the only trace of a woman's own voice in our record

@@ -55,8 +55,8 @@ text: >-
   he ever held the office.
 telling: "The harvest failed. Drought had struck Caesarea and the country around it in the years before Basil became bishop, and grain grew scarce and dear.\n\nThose with full storehouses held their grain back, waiting for the price to climb higher before they would sell.\n\nBasil, a priest then, preached against them and did not soften the charge. To hoard a neighbor's bread while that neighbor starves is theft, he taught, whatever the law calls it. He pointed to the man in the Gospel parable who tore down his barns to build bigger ones. That man learned the lesson too late.\n\nBasil preached against lending at interest for the same reason. To profit from another person's desperate need was the same kind of wrong.\n\nThen the granaries opened. Relief was organized for the hungry, paid for and handed out for as long as the crisis lasted."
 absent_detail: No phrase from the homilies is quoted here.
-  No account survives from any one household actually fed during the famine - only the homilies themselves
-  and the funeral oration for the preacher.
+  No account survives from any one household actually fed during the famine - only the homilies themselves,
+  the funeral oration for the preacher and a line in his brother's books against Eunomius.
 modern_contrast: >-
   A modern reader might picture organized disaster relief - a charity with a
   name, a budget, and volunteers. This world's own record is narrower: one

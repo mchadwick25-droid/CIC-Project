@@ -20,8 +20,8 @@ state: admitted
 census_id: "imperial-juridical-christianity"
 public_open: true
 package:
-  manifest_hash: sha256:99c0cd42099f0ec53e942d78a2f7da1a74f3358e5887d284e5cc0dc838ad29df
-  location: packages/ijc/2026-12-16T17-43-31Z
+  manifest_hash: sha256:db068e32545375ebbe66288f8a4ee3de5c14c7c570b1a5988a203c73e54da552
+  location: packages/ijc/2026-12-16T19-58-40Z
 thinness_statement: "Richest in councils, canons, letters, and the contest over who holds final authority in the church; thinner on ordinary believers' daily lives, women's own words, and the defeated Homoian side's own voice."
 living_tradition_flag: true
 story_placement: false

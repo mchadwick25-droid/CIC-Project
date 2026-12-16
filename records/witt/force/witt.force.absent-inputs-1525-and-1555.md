@@ -13,7 +13,7 @@ confidence:
   evidentiary_weight: load-bearing
   formation_confidence: Contested
   divergence_note: Widely Accepted / Dominant Modern Reconstruction for the 1525 war's course, timing and frame (a modern frame, not Documented); Documented for what the 1525 writings say, in
-    their quote records; no confidence level is given for 1555, which the library mentions only in passing (Doc_08 Cell 3A, Force 3A-2). Layer 1 only by design -- Layers 2 and 3 are not recoverable and are not supplied.
+    their quote records; no confidence level is given for 1555, whose own text (Kidd No. 149, kidd_...1911.txt:20568-20640) this record does not draw on (Doc_08 Cell 3A, Force 3A-2). Layer 1 only by design -- Layers 2 and 3 are not recoverable and are not supplied.
 sources:
 - source_id: witt.source.luther-large-catechism
   locus: 'LC 3190-3196: the only Layer-2 trace this library carries of 1525, unnamed. The Library holds the war''s own documents, among them the peasants'' Twelve Articles and the founder''s 1525 letters and writings; this record''s Layer 1 characterization of its course and timing draws on a modern frame (Widely Accepted), not on them, and says so rather than citing it as a source. The 1525 writings are vendored in Philadelphia Edition vol. IV and quoted in the 1525 quote records'
@@ -35,7 +35,7 @@ relations:
   target: witt.quote.the-time-of-the-sword
 - type: associated-with
   target: witt.quote.neither-court-nor-mercy
-name: '1525 and 1555: the two external events at which this world''s boundaries were decided -- the founder''s own 1525 writings are held, the war''s own documents are in the Library but not drawn on here, and 1555 appears only in passing -- Layer 1 only
+name: '1525 and 1555: the two external events at which this world''s boundaries were decided -- the founder''s own 1525 writings are held, the war''s own documents are in the Library but not drawn on here, and the 1555 settlement is not described here -- Layer 1 only
   [3A - ending-transforming/external]'
 kind: ending
 matrix_cell: 3A
@@ -47,9 +47,9 @@ description: 'This record gives only the historical events. This library cannot 
   nothing beyond them.
 
   The second event is 1555: the Peace of Augsburg, named as "a real marker of a different kind -- political-legal
-  rather than doctrinal-confessional." The library mentions it only in passing, and this record gives it no confidence level.
+  rather than doctrinal-confessional." This record does not describe it and gives it no confidence level.
 
-  The historical events stand alone here for a reason. It is not that these two events mattered too little to describe further. The war''s own documents are not yet drawn on here, and 1555 is in the library only in passing, but their impact was far from small. They are this world''s
+  The historical events stand alone here for a reason. It is not that these two events mattered too little to describe further. The war''s own documents are not yet drawn on here, and 1555 is not described here, but their impact was far from small. They are this world''s
   "two most consequential moments."
 
   In time, 1525 falls inside the period this world''s sources cover, where it marks a high point of the

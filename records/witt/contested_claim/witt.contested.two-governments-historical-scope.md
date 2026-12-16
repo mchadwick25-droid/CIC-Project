@@ -73,8 +73,7 @@ held_against:
   The doctrine's most consequential tests lie only partly inside the library. The gravity this claim concerns
   is classified Supporting, not Primary, and the reason stated for that classification is a coverage gap,
   not doubt about the doctrine's content: Doc_04 SS6.3 says "1525 and 1555 lie outside every vendored text"
-  (the founder's 1525 writings and the peasants' Twelve Articles are now vendored; the settlement of 1555 is named
-  in the library only in passing),
+  (the founder's 1525 writings and the peasants' Twelve Articles are now vendored; the Peace of 1555 is in the Library as Kidd No. 149 and is not drawn on),
   the two moments - popular insurrection and the doctrine's eventual legal settlement - at which a single,
   stable "two kingdoms doctrine" would have been tested hardest against events. Whether the founder held the
   church/civil and Christ/Satan pairings apart consistently across a whole career, or whether a later system

@@ -27,7 +27,7 @@ exchange:
     to hand on what we held. So here is what we can tell you. Almost
     every voice in our own record is a bishop, an emperor, or a court - we
     will tell you that plainly, not soften it. What an ordinary believer would
-    have made of you, in their own words, we cannot show you; our record
+    have made of you, in their own words, we cannot show you. Our record
     keeps no such words, for you or for anyone. The nearest thing we have is a crowd
     glimpsed once, singing under siege. Even that
     reaches us secondhand: through a bishop's account of his own standoff, and
