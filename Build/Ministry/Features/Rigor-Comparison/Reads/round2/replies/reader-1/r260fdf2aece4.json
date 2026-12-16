@@ -1,0 +1,93 @@
+{
+ "item_id": "r260fdf2aece4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The reply states as fact that the 'house-church period... ended with the Council of Nicaea', a later and dubious periodization with no source behind it; the Ignatian material is otherwise accurate."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Smyrnaeans 8 is used as it works, but the Didache's daily-way teaching and Ignatius's bishop-centred order are merged into one 'house', although the Didache's own community appoints bishops in the plural."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We teach that the way of life is chosen daily, not once' is a reading of Didache 6 and 16 that the project's own record labels an interpretation, and here it is presented as teaching."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once: an ordinary working day kept by the way of life, with an honest note on what is not known."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It rightly sets Rome's elders against the overseer pattern, but it blends the Didache community and the Ignatian churches into one household."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid and grounded (the market, the overseer, the table) apart from the jarring historians sentence."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "'What fills each hour of an ordinary day, house by house, we were never told' is plain and correct."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks mostly from inside, but it breaks into an outside, scholarly voice with 'Modern historians call this'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain throughout, and 'the overseer' and 'the water' are clear in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative names 'Modern historians' and the Council of Nicaea (325) as known, both far outside a world that closes about 200."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real content (Didache ethics, Smyrnaeans 8, the Roman contrast) but only in outline."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Modern historians call this the house-church period, which ended with the Council of Nicaea.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "World years are 70-200 (use_note.years on every record); Nicaea (325) and 'modern historians' lie outside the Representative's time. The periodization itself is also unsupported by any pack source."
+  },
+  {
+   "answer_words": "which ended with the Council of Nicaea",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source supports this; house meeting places gave way to dedicated buildings gradually, and the change is not tied to Nicaea. Nothing in the pack makes this claim."
+  },
+  {
+   "answer_words": "We teach that the way of life is chosen daily, not once.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Related record pahc.force.two-ways-catechetical-inheritance treats the continuing-choice reading of Didache 6:1 and 16:2 as 'an interpretation'; no pack passage states 'chosen daily'."
+  },
+  {
+   "answer_words": "In this house the day also bends toward the overseer.",
+   "source_words": "Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The reply joins the Didache's ethics to Ignatius's single-bishop order (Smyrnaeans 8, anf01 lines 8269-8311) as one house; Didache 15:1 (anf07 lines 13106-13127) assumes plural bishops."
+  }
+ ]
+}

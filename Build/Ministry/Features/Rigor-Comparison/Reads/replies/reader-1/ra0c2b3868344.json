@@ -1,0 +1,93 @@
+{
+ "item_id": "ra0c2b3868344",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says the world's teachers keep no ruling on a sin beyond pardon, but Origen's De Principiis I.3.2, in a file the pack names, cites blasphemy against the Holy Spirit as having 'not forgiveness, either in the present world or in that which is to come'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The lapsed controversy and Origen's hope are used in line with the records' own framing, and no passage is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Turning 'the lapsed were restored' into 'no sin that God will never forgive' stretches a church-discipline outcome into a claim about God's forgiveness."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers directly, but the answer it gives (no such sin is named) is wrong for this world, which knew and discussed the unforgivable blasphemy against the Spirit."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It shows the strict party and Origen's hope as distinct, but it hides the world's own teaching on the sin against the Spirit and the tension that creates with the restoring position."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the image of the doctor entering the sickness and a vivid account of the lapsed."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It invents a gap ('what we have does not keep one') where the sources plainly speak, hedging a documented teaching into silence."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but 'the record we can give you' and 'what we have does not keep one' step outside into talk about the surviving documents."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length is sized to a serious question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Hamartia and metanoia are explained as they are introduced."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Framing the answer by 'the record we can give you' and what 'we have' leans on the project's view of the surviving sources rather than a member's own knowledge."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "On the central question it retreats into 'we cannot give you a ruling' where Origen's De Principiis directly discusses the unforgiven blasphemy against the Holy Spirit."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 12,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Nor can we give you a ruling from our teachers on any single saying about a sin beyond pardon; what we have does not keep one.",
+   "source_words": "Who, then, is not amazed at the exceeding majesty of the Holy Spirit, when he hears that he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23568-23572 (Matt. xii. 32). The same chapter goes on to discuss the saying further."
+  },
+  {
+   "answer_words": "The record we can give you names no sin that God will never forgive",
+   "source_words": "he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, anf04 lines 23570-23572. The world's own teacher names exactly such a sin, from the Gospel saying."
+  },
+  {
+   "answer_words": "our hardest test case went the other way",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The lapsed controversy (alx.dw.church-failure, alx.term.lapsi) concerned readmission to communion under church discipline, not whether God could forgive a given sin. Using it to answer the question about God's forgiveness shifts its point."
+  },
+  {
+   "answer_words": "and Bishop Dionysius defended doing so",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Plausible from the Dionysius letters in Eusebius, but the Dionysius passages in the pack are unresolved, so the claim rests on the records alone."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "item_id": "r45882281f3a2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is misquoted and the Basil and Abgar points match Sozomen III.16 and the Eusebius I.13 note, but several named facts (the chronicle's flood line, the self-dating letters, Aphrahat's use of the harmony) cannot be checked in the pack and one is stated more firmly than the record allows."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Sozomen is used only for Basil's admiration and Demonstration XVII only for the one-sided argument, both as they work in their own settings."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It sets Aphrahat's use of the woven Gospel on the 'same firm ground' as the self-dated letters, which is more than the pack's passages show, though elsewhere it marks uncertainty well."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a direct verdict ('The core would hold...') and then sorts claims into solid, uncertain, legendary and missing."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names the poet's and sage's separate witness, the contested Persian leadership, and the one-sidedness of the record without letting one voice stand for the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person sorting his own record, in plain, steady sentences."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Uncertainty about the flood line, Aphrahat's rank and Papa's standing is stated plainly, and legend is named as legend."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'our', but much of it is a historiographical audit of the record from outside rather than the world's own way of seeing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a broad question and it stays direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The sage', 'the poet', 'the synod' and 'diaconate' are used without being explained, so an ordinary reader may not know who or what is meant."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative cites a later Life of Ephrem and a city chronicle that were written after the world's years, judges the Basil story by a later scholarly identification, and speaks of hymns that 'survive in ancient copies' from a vantage after its time."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a correct outline of what is solid and what is not, but little of the tradition's own reasoning, texts or images."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 18,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "the poet's hymns survive in ancient copies",
+   "source_words": "the poet's hymns were copied and kept among us",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.corpus-and-its-edges, current text; the reply uses the earlier wording, which speaks of 'ancient' surviving copies from a vantage after the world's years (to 410)."
+  },
+  {
+   "answer_words": "A later Life says Basil ordained our poet a deacon, but that rests on mistaken identity",
+   "source_words": "Basil, who was subsequently bishop of the metropolis of Cappadocia, was a great admirer of Ephraim, and was astonished at his erudition.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.basil-legend; the Life of Ephrem is a text later than the world's years, and the 'mistaken identity' judgment (the Syrian possibly Eusebius of Emesa) is later scholarship; Sozomen III.16 (npnf202, lines 32040-32181) supports only the admiration."
+  },
+  {
+   "answer_words": "A short city chronicle drawn from real archives records that the flood destroyed a church building in Edessa. That is our oldest dated word",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.corpus-and-its-edges cites syr.source.chronicle-of-edessa; passage not located in the pack, and the chronicle as a compiled work appears to postdate the world's window; the 'real archives' and possible-interpolation judgments are later critical scholarship."
+  },
+  {
+   "answer_words": "That our Gospel was one woven story, which both the sage and the poet knew and used, rests on that same firm ground.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Records syr.gravity.diatessaron-normative and syr.dw.gospel-harmony; their Diatessaron and Aphrahat citation sources did not resolve in the pack, so equating this with the self-dated letters as 'firm ground' is not shown."
+  },
+  {
+   "answer_words": "The story of the king who wrote to Jesus is our legend, written down generations later",
+   "source_words": "Soon after the time of this Abgar the pretended correspondence was very likely forged, and foisted back upon the Abgar who was contemporary with Christ.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE I.13 editor's note (npnf201, lines 9436-9793): the dating of the legend's composition is modern critical judgment; the current record softens it to 'long after the king's day'."
+  }
+ ]
+}

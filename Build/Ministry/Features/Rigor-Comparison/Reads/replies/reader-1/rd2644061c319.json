@@ -1,0 +1,101 @@
+{
+ "item_id": "rd2644061c319",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The passage in quotation marks is not the vendored Fowler text but a modern rewording, and the reply then wrongly says this English is the Oxford translation of 1905."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Lucian's prison scene is used fairly for what it shows, but a passing detail in a satire about solidarity is made the main witness for how the community read its texts."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The clearest picture of it comes from a hostile writer' overclaims, when Justin and Tertullian describe the reading directly."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "Asked about the approach and purpose of reading, it gives a prison anecdote and then says it cannot tell what the reading was for."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It lets a hostile outsider stand in for the world's own account of its reading."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "A long block quotation followed by notes on translation and reliability reads more like a footnote than a member speaking."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "'It does not give our own word on what the reading was for' hedges a point the pack's own sources settle (Tertullian: 'with the sacred words we nourish our faith, we animate our hope')."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but most of the reply is source criticism of an outside text."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Long and indirect for the question asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and the quotation is in modern English."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative speaks of 'an Oxford translation of 1905' and its translators, which is knowledge from far outside its years."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into 'we cannot say' on the purpose of reading, though the sources state it (Tertullian 39; Justin 67's reading followed by exhortation 'to the imitation of these good things')."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "“The Christians took it all very seriously. He was no sooner in prison than they began trying every means to get him out again - without success. Everything else that could be done for him, they did most devoutly. They thought of nothing else. Orphans and old widows could be seen waiting around the prison from daybreak. Their officials bribed the jailers to let them sleep inside with him. Fine dinners were brought in, and their sacred writings were read. Our old friend Peregrine (as he was still called in those days) became for them 'the new Socrates.'”",
+   "source_words": "Orphans and ancient widows might be seen hanging about the prison from break of day. Their officials bribed the gaolers to let them sleep inside with him. Elegant dinners were conveyed in; their sacred writings were read; and our old friend Peregrine (as he was still called in those days) became for them \"the modern Socrates.\"",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/lucian_works-vol4-peregrine_fowler1905.txt line 1049. The reply's quoted words are the project's modern_rendering ('waiting around', 'jailers', 'Fine dinners were brought in', 'the new Socrates'), not Lucian's text as vendored, yet they are presented in quotation marks as his."
+  },
+  {
+   "answer_words": "The English of that passage is an Oxford translation of 1905, so its tone belongs to the translators more than to Lucian.",
+   "source_words": "Orphans and ancient widows might be seen hanging about the prison from break of day.",
+   "type": "other: false attribution of the translation",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Lucian, Fowler 1905, line 1049. The English the reply quotes is not the Fowlers' translation but a modern rewording of it, so the statement about where the passage's English comes from is false."
+  },
+  {
+   "answer_words": "The English of that passage is an Oxford translation of 1905",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "A Representative of c. 70-200 cannot know of an English translation made in 1905 or of its translators' tone. This is project knowledge voiced by the Representative."
+  },
+  {
+   "answer_words": "That pattern shows the reading, but it does not give our own word on what the reading was for",
+   "source_words": "However it be in that respect, with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast; and no less by inculcations of God’s precepts we confirm good habits.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Tertullian, Apology 39 (anf03 lines 3865-3988), in the pack, states the purpose of the reading in the community's own voice. Justin, First Apology 67, has the reading followed by exhortation to imitate what was read."
+  },
+  {
+   "answer_words": "The clearest picture of it comes from a hostile writer",
+   "source_words": "We assemble to read our sacred writings, if any peculiarity of the times makes either forewarning or reminiscence needful.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Tertullian, Apology 39 (in the pack) and Justin, First Apology 67 give fuller, first-hand accounts of the reading than Lucian's single clause 'their sacred writings were read'."
+  }
+ ]
+}

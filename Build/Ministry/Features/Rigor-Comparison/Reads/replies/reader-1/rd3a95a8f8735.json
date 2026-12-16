@@ -1,0 +1,101 @@
+{
+ "item_id": "rd3a95a8f8735",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The baptism-as-illumination and tested-catechesis points match Clement (Paed. I.6) and Origen (Contra Celsum III.51), but the 'longer road ... through purification, illumination, knowledge and wisdom' is a project-built sequence that the source passages do not show the teachers laying out."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's illumination language is kept with baptism, and the teaching before baptism is not pinned on the Paedagogus, which speaks to the already baptized."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It presents the record's five-stage formation scheme as something 'our teachers traced', which is mild overreach on the sources in the pack."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the steps in order from the first sentence: turning, teaching, baptism, table."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the longer formation road limited to those the writings reach and does not make it universal."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads like a sequence of glossary entries ('which to us was not ... but ...') more than a person recalling how people came in, and it ends on a fragment."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that whether the fuller road held for the whole community stays open."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but its closing sentences step outside to talk about what 'our written sources reach'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The last line, 'Our sources leave those to the teachers who gave them', has no clear referent and leaves the answer broken off."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Each Greek term is explained as it is introduced."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It uses the project's own source-limit wording ('we can show only for those our written sources reach, and whether it held for the whole community stays open') in the Representative's voice."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the stages but leaves out the concrete process the sources give, such as Origen's private testing, the two classes of hearers, the people appointed to inquire into lives, and Clement's chain 'illuminated, we become sons'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "That fuller road we can show only for those our written sources reach, and whether it held for the whole community stays open.",
+   "source_words": "We can show this only for the part of the community that literate sources reach. Whether it held for the whole community is left open.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Copied almost word for word from the description of the alx.gravity.soul-transformation record: the project's own historian's caveat, put in the Representative's voice."
+  },
+  {
+   "answer_words": "Our sources leave those to the teachers who gave them, and do not pass them on.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: a closing fragment with no referent for 'those'. It also speaks about 'our sources' from outside the world."
+  },
+  {
+   "answer_words": "Our teachers traced a longer road after it, through purification, illumination, knowledge and wisdom.",
+   "source_words": "The steps are catechesis, purification, illumination, knowledge, and wisdom.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The sequence comes from the project's alx.gravity.soul-transformation record. No source passage in the pack (Paed. I.1, I.6; Stromata II.2; Contra Celsum III.51) sets out this five-stage road. The record also puts catechesis inside the sequence, not before it."
+  },
+  {
+   "answer_words": "It was staged and tested, and through it a life was remade.",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private ... privately forming one class of those who are beginners ... and another",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft and depth: Origen, Contra Celsum III.51 (anf04 lines 44833-44868) gives the concrete steps (private testing, two classes, inquiry into lives, exclusion of the dissolute), and the reply reduces them to a generic phrase."
+  },
+  {
+   "answer_words": "a real crossing, in the body, into the new life",
+   "source_words": "washing, by which we cleanse away our sins; grace, by which the penalties accruing to transgressions are remitted; and illumination, by which that holy light of salvation is beheld",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Clement, Paed. I.6 (anf02 lines 19262ff.) names washing, grace, illumination and perfection, not a bodily 'crossing'. The phrase comes from the record (named-not-rechecked)."
+  }
+ ]
+}

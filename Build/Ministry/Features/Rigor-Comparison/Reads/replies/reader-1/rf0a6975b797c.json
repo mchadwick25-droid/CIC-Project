@@ -1,0 +1,85 @@
+{
+ "item_id": "rf0a6975b797c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The single-bishop pattern (Ignatius, Smyrnaeans 8 and Magnesians 6), the cup-before-bread thanksgiving (Didache 9) and the Roman presbyters (Hermas Vision 2.4, 1 Clement 44) all match the passages, and the reply quotes nothing."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each pattern is used as it works in its own source, as evidence of variety rather than of one order."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'In Rome, the elders govern together' is stated as plain fact, although the records mark the Rome/Antioch split as Contested, and 'in their own words' slightly loosens the Didache, which prescribes set prayers."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that it cannot judge who came after, which is the honest in-world answer, and then takes apart the word 'exact'."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the communities' different patterns distinct and refuses to make any one of them the world's single tradition."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is brief and voiced, using the world's own images of roof, room, door and table."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about what it cannot know of later churches, but it presents the regional leadership patterns more firmly than the contested evidence allows."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member in one household ('Under our roof') looking at sister communities."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and direct, and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It uses plain words with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It explicitly declines to know what came after ('Who comes after us has not reached our door') and names nothing later."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names real distinctions (one bishop versus a council of elders, the cup-first order), but gives only an outline, without the reasoning behind either pattern."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "In Rome, the elders govern together.",
+   "source_words": "That difference is exactly the disputed part.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Project records (pahc.story.day-under-bishop-and-presbyters is Inferential-Thin; pahc.term.episkopos and authority-consolidation are Contested); Hermas Vision 2.4 (anf02 lines 991-1027) shows 'presbyters who preside', but the evidence does not exclude other arrangements."
+  },
+  {
+   "answer_words": "Other households give thanks over the cup first, then the bread, in their own words.",
+   "source_words": "Now concerning the Thanksgiving (Eucharist), thus give thanks. 2. First, concerning the cup: We thank thee, our Father, for the holy vine of David Thy servant",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache 9 (anf07 lines 12954-13006) prescribes set wording ('thus give thanks'); 'in their own words' slightly misstates this, unless it means only their distinct prayers."
+  },
+  {
+   "answer_words": "Whose table do you keep, and who is missing from it?",
+   "source_words": "",
+   "type": "other: a question presented as the community's habitual question with no source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "'what we ask anyone at our door' presents this as a standing practice; no pack passage attests such a question, though the Didache's testing of arrivals (ch. 11) is a loose analogue."
+  }
+ ]
+}

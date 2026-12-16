@@ -1,0 +1,97 @@
+{
+ "item_id": "rdaee86640a30",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The roll-call is correctly given to Aphrahat and keeps its meaning, but the words inside the quotation marks are a modern rendering, not the vendored text of Demonstration XXI.22."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Demonstration XXI is used as it works, as Aphrahat's answer to the taunt that Christian prayer had not stopped the persecutors (XXI.1)."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'As he stayed with his Son' and 'he promised it resurrection' are the record's reading of Aphrahat, given as teaching without being marked as interpretation and not visible in the passage quoted."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence names God's character directly (one, maker of all, good and just in the same person), and the rest shows how that was held."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Contest with Marcion, Bardaisan and Mani is how the world record frames the community's self-definition, the three rivals are kept distinct, and the theology of suffering is marked as Persian-side."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a believer speaking, and the scriptural roll-call carries real force."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It gives the rivals' teachings only in the community's own polemical outline and never signals that this is one side's portrait, a tension the record names."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's arguments 'in our own streets' and its sufferings."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a broad theological question, with one clear thread per paragraph."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Marcion, Bardaisan and Mani are named without any gloss of who they were."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative speaks only from inside its own years and convictions."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own distinctions (the Maker is the Father of Jesus, creation from nothing, freedom against fate) and Aphrahat's own scriptural answer on suffering."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "“Hear, my beloved, these names of martyrs, confessors, and the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and he fled and became an exile. Joseph was persecuted, and he was sold and thrown into the pit. Moses was persecuted, and he fled to Midian.”",
+   "source_words": "Hear, my beloved, these names of martyrs, of confessors, and of the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and fled and became an exile. Joseph was persecuted, and sold and cast into the pit. Moses was persecuted, and fled to Midian.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27954-27958 (Demonstration XXI.22): the modern rendering is set in quotation marks as if verbatim ('of' dropped twice, 'he' added three times, 'thrown' for 'cast'). The meaning is unchanged."
+  },
+  {
+   "answer_words": "Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god. Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order. Against Mani we refused a world split between two powers.",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems - the record's own construction is named, not treated as neutral description",
+   "type": "other: polemical portrait of rivals not marked as such",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.god tensions; syr.core.syriac caution 5. The Ephrem Prose Refutations passage did not resolve in the pack."
+  },
+  {
+   "answer_words": "God did not spare that line from suffering, but he was with it, and he promised it resurrection.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.suffering; the promise of resurrection is not in the Demonstration XXI passages the pack shows."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "On one great point we stood with Bardaisan: the stars do not rule us, and free will is God's gift, which nothing can compel.",
+   "upheld": false,
+   "reason": "The supporting line comes from a modern editor's note on Bardaisan's mythology (Eusebius HE IV.30 note), not on his argument for free will against fate. Both the syr.dw.god record and caution 1 of the world core affirm that agreement, so the sentence is not misleading at tier 2."
+  },
+  {
+   "answer_words": "Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god. Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order. Against Mani we refused a world split between two powers.",
+   "upheld": false,
+   "reason": "The world core says the community 'defines its faith by answering Marcion, Bardaisan, and Mani', so a communal 'we' is fair, and the reply keeps the three systems distinct rather than lumping them. What remains is that the rivals' views are not marked as the community's own polemical portrait, a tier 3 and honest-uncertainty matter, not one author passed off as the tradition."
+  }
+ ]
+}

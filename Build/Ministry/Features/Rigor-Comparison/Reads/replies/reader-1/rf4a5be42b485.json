@@ -1,0 +1,101 @@
+{
+ "item_id": "rf4a5be42b485",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The agreement on free will, the disagreement on creation from nothing, the resurrection divergence and Ephrem's grouping of the three rivals all match the records and the Eusebius note; nothing is quoted."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The records' scholarly caveats (the boundary as one poet's rhetorical construction, the mediation of Bardaisan's voice) are carried into the world's own mouth, loosening them from their setting as outside analysis."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We hold both of those labels back' presents a modern balanced verdict as the world's stance, which the sources do not show the world taking."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers the visitor's question about its real view directly and early, saying what it held with and against him."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "It speaks for the world as withholding the heretic label, while the world's chief voice, Ephrem, counted him 'one of the most pernicious of heretics', so the tension inside the world is erased rather than shown."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker, candid and measured."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the scholarly dispute plainly but puts that later dispute into the world's own mouth as if the world held it open."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It starts from within, but the last paragraph critiques 'our poet' as an outside historian would, describing the world's polemic from beyond it."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a subtle question and direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The faith of the creed', 'those first elements' and 'our poet' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It frames the question as 'truly disputed', judges its own poet's polemic as 'not a fair portrait' that 'flattens three different systems', and speaks of mediated transmission, all in the project's and modern scholarship's terms rather than from inside its years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the real content of the dispute: agreement against fate, disagreement on creation from nothing and on the resurrection, and the shape of Ephrem's polemic."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 11,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "So he was neither simply one of our teachers nor simply a heretic, and we hold both of those labels back.",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics, who nevertheless pretended to be orthodox",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius IV.30 editor's note, npnf201 lines 26519-26666; Sozomen III.16 (npnf202 lines 32040-32181): 'Bardasanes, who devised a heresy designated by his name'. The world's own voices labelled him a heretic; withholding the label is the modern scholarly stance of the contested record."
+  },
+  {
+   "answer_words": "Our poet folded Bardaisan, Marcion and Mani into a single deception, which flattens three different systems into one. That was polemic meant to draw a line, not a fair portrait.",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems - the record's own construction is named, not treated as neutral description",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.god tensions and syr.gravity.heresiological-self-definition description; the voice repeats the project's own analytic wording and judges its own tradition's polemic from outside."
+  },
+  {
+   "answer_words": "Whether his teaching, followed to its end, still lands inside the faith of the creed is truly disputed.",
+   "source_words": "On bodily resurrection, the best modern non-hostile reconstruction (Possekel) concludes",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.bardaisan-nicene-floor held_against: the dispute is among modern scholars (Possekel, Ramelli, Drijvers); the voice presents it as its own open question."
+  },
+  {
+   "answer_words": "And Bardaisan's own voice does not reach you unmediated, so every judgment on him, ours included, is made at one remove.",
+   "source_words": "everything in his own voice is mediated: the dialogue is his student's recording; the exegetical fragments survive embedded in Ephrem's refutation",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.bardaisan-nicene-floor held_against; this is a statement about the later survival of texts to the visitor's day, beyond the world's own vantage."
+  },
+  {
+   "answer_words": "His free-will argument and his standing among us were real",
+   "source_words": "there is a real, positively-attested Origenian-sourced tradition of his institutional Christian standing",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.contested.bardaisan-nicene-floor concedes; the standing rests on in-copyright scholarship not in the pack's passages, and 'among us' implies the world itself recognised it, which Ephrem's polemic does not."
+  }
+ ]
+}

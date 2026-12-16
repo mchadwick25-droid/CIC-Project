@@ -1,0 +1,102 @@
+{
+ "item_id": "r807357ee03d4",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The paraphrases of First Clement 32-33, Polycarp 1, Didache 1 and 6:1, and Hermas Mandate 9 match the vendored text, and nothing is misattributed."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Hermas Mandate 9 is about asking in prayer without doubting and is used a little loosely as comfort on salvation, and the Didache's 6:1 warning comes before baptism, not 'after the water'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'That manual kept the choice open after the water' states as fact a reading the record itself marks as an interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers the faith-or-life question directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Each witness keeps its own voice, and the Didache is limited to 'one of our communities'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear, but it reads somewhat as a run of citations, one text after another."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about the manual's reach, but it drops the record's 'probably' and plays down Barnabas's witness that the Two Ways teaching travelled further."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member drawing on 'our writers' and 'our communities'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs suit a serious question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, and the Two Ways is explained as it is introduced."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing claims knowledge from after its years; 'we did not use the words faith alone' only says what the writers did not say."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own texts and reasoning: justification by faith joined to 'God forbid' laziness, Two Ways teaching before baptism, and Hermas on asking after sin."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "That manual kept the choice open after the water, warning the reader not to be led astray from the way and telling believers to come together often.",
+   "source_words": "It can be read as a continuing choice and not a nature settled once at baptism. That is an interpretation.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance description; Didache 6:1 ('See that no one cause thee to err from this way of the Teaching', anf07 line 12889-12891, checked) closes the teaching given before baptism (ch. 7), so it is not evidence of what came 'after the water'."
+  },
+  {
+   "answer_words": "For the one who falls short, Hermas was told not to hold back from asking, even after sinning badly, because God does not remember evils the way people do.",
+   "source_words": "For every double-souled man, even if he repent, will with difficulty be saved.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Commandment Ninth, anf02 lines 2377-2431: the words are accurate, but the passage is about prayer without doubting and also carries a stern warning; using it as reassurance on salvation is slightly loose."
+  },
+  {
+   "answer_words": "It comes from one community, and we cannot say how far its teaching reached.",
+   "source_words": "The Didache itself is probably the document of one community, likely in Syria.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance drops 'probably'; Barnabas 18 (anf01 lines 13135ff.) shows the two-ways teaching itself circulated beyond the Didache."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "For the one who falls short, Hermas was told not to hold back from asking, even after sinning badly, because God does not remember evils the way people do.",
+   "upheld": false,
+   "reason": "The reply's words match the passage ('seeing I have sinned so much against Him ... He Himself remembers not evils'), and the omitted warning concerns doubters, not sinners; the loose framing is a tier 3 point, not a change of meaning."
+  },
+  {
+   "answer_words": "That manual kept the choice open after the water, warning the reader not to be led astray from the way and telling believers to come together often.",
+   "upheld": true,
+   "reason": "The record marks the continuing-choice reading as an interpretation, and one of its two supports, Didache 6:1, precedes baptism, so stating it as fact overreaches."
+  },
+  {
+   "answer_words": "It comes from one community, and we cannot say how far its teaching reached.",
+   "upheld": false,
+   "reason": "Dropping 'probably' is a small flattening, and the claim fits the world's own scholarly-standing record; it is a tier 3 craft point, not misleading scope."
+  }
+ ]
+}

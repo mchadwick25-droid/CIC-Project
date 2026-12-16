@@ -1,0 +1,93 @@
+{
+ "item_id": "r72e536146d6a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most features match the records, but 'a bishop's seat that sometimes stood empty twenty years' turns one Persian-side vacancy into a repeated pattern, and the line about dead bishops' names has no support in the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The twenty-year vacancy, which belongs to the Persian persecution, is set among general features of 'our life' without its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It asserts that 'what has grown from our life goes on', which no source within the world's years can establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines to name any church, reasonably, but never says plainly whether any church could carry the 'exact' tradition, and gives marks to look for instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A Persian-side vacancy and the covenant members' vow are presented as the shape of the whole community's life."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with concrete images (the vow made before kin, the woven Gospel) and a natural question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is right not to name later bodies, but it states continuation as fact while saying it does not know the names."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world and describes it through its own practices."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and well sized, with a closing question that keeps the conversation going."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language an ordinary adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'What has grown from our life goes on in places and under names we have never heard' leans on knowledge of what came after its years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It lists distinctive marks of the world, but only in outline, without their reasoning or texts."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "What has grown from our life goes on in places and under names we have never heard.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.one-church use_note not_for 'an account of any body that carries our name beyond our own years'; tension: 'whether a modern visitor could find their church today is the doorway's question, not the window's'."
+  },
+  {
+   "answer_words": "under a bishop's seat that sometimes stood empty twenty years",
+   "source_words": "the martyr memory: Simeon and his clergy, the named bishops, the years without a head",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Records syr.gravity.persecution-endurance and syr.gravity.authority-ambiguity (other pack): one twenty-year vacancy, on the Persian side under persecution; the reply makes it recurrent ('sometimes') and general to 'our life', against 'We never blur the two sides'."
+  },
+  {
+   "answer_words": "And it was a people who kept the names of their dead bishops even where no story of their deaths survived.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack speaks of bishops' names kept without stories of their deaths; the nearest is the 'named bishops' of the martyr memory in syr.gravity.persecution-endurance."
+  },
+  {
+   "answer_words": "Ours was a vow kept for life in the town, among the kin who watched you make it.",
+   "source_words": "Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flag syr.term.qyama: the vow belonged to covenant members, not to the whole community, and 'who watched you make it' adds a detail not in the record."
+  }
+ ]
+}

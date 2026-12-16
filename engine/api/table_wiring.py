@@ -46,7 +46,7 @@ from engine.api.wiring import (
     replay_transcript,
 )
 from engine.m1.loader import load_fleet_records
-from engine.m4 import events, facilitator_turns, session_code
+from engine.m4 import events, facilitator_turns, premise, session_code
 from engine.m4 import evidence as ev
 from engine.m4 import round as round_module
 from engine.m4.entrance import open_session
@@ -238,6 +238,16 @@ def _labels(worlds: dict[str, LoadedWorld]) -> dict[str, str]:
     labels["participant"] = PARTICIPANT_LABEL
     labels["facilitator"] = FACILITATOR_LABEL
     return labels
+
+
+def _round_premise_catalogue(worlds: dict, world_keys: list[str]) -> dict[str, str]:
+    """Every seated world's premise catalogue in one: one gate call serves
+    the round, and record ids carry their world, so each seat's voice turn
+    keeps a premise only when its record is that seat's own."""
+    entries: dict[str, str] = {}
+    for key in world_keys:
+        entries.update(premise.catalogue_entries(ev.repository_records_by_id(worlds[key].repository)))
+    return entries
 
 
 def _round_anachronistic_term_ids(worlds: dict[str, LoadedWorld]) -> set:
@@ -1206,6 +1216,7 @@ def _handle_table_message_unlocked(
         track_b_accumulator=state.safety.track_b_accumulator,
         world_key=None,
         check_ins_shown=state.safety.check_ins_shown,
+        premise_catalogue=_round_premise_catalogue(worlds, state.world_keys),
     )
     grant = resolve_grant(
         grant_for, completed=state.turn_count, free_cap=round_module.TABLE_SESSION_ROUND_CAP

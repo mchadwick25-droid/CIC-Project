@@ -1,0 +1,85 @@
+{
+ "item_id": "rf98e90f58893",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Didymus details (met four times over ten years, blind from four, never learned to read, interpreted both Testaments word by word) match Palladius, Lausiac History IV, line 211."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "It says plainly that Didymus was a famous city teacher and not a farmer, and that Palladius says nothing of his inner life, so the source is not stretched."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Clement's account of prayer is given as what 'our teachers' said, and the Paschal-fast gloss rests on no passage in the pack."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and honestly that no such inner record exists, then gives what can be said."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One teacher's description of prayer (Clement's, which the record says rests on Clement alone) is widened to 'our teachers'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It refuses to invent without becoming defensive, and stays in a member's voice."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the absence of unlettered voices plainly and marks the teachers' words as not necessarily the farmer's."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside: 'our teachers', 'what reached him'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the request and turns a question that cannot be answered into useful substance."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain and easy to follow, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It cites Palladius's Lausiac History, written about 419-420, after the world's years end at c. 400."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It leaves out the most relevant passage in its own pack, Clement's 'we cultivate our fields, praising; we sail the sea, hymning', which speaks directly to prayer woven into a working day."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "Palladius met Didymus four times over ten years, a man blind from the age of four who never learned to read, yet who interpreted Scripture word by word.",
+   "source_words": "I met him four times in all, visiting him at intervals during a period of ten years.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Palladius, Lausiac History IV (palladius_lausiac-history_clarke1918.txt line 211); the record's reading card dates the work to about 419-420, after the world's horizon of c. 400, and alx.core.alexandria cautions 4 says writings from after our years 'are not ours to cite'. The voice also calls this outsider's book 'our record'."
+  },
+  {
+   "answer_words": "Our teachers described prayer as converse with God, spoken or silent, the soul turned toward him without distraction.",
+   "source_words": "so this claim rests on Clement alone",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.prayer senses.evidential and use_note (not to be attributed to Origen); Clement, Stromateis VII.7, anf02 lines 50695ff."
+  },
+  {
+   "answer_words": "Fasting trained the soul's wanting through the body's hunger, and the Paschal fast readied the whole community for the feast.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The cited Clement passage (Paedagogus II.1, anf02 lines 21205ff.) is about plain eating, not fasting, and the Festal Letters source for the Paschal fast is unresolved in the pack; the wording is the project's gloss in alx.term.fasting."
+  }
+ ]
+}

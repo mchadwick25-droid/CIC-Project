@@ -1,0 +1,115 @@
+{
+ "item_id": "rb518a3fe05e3",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The first words of the Way of Life are rendered faithfully, but 'the widow' is attached to the Way of Life's giving commands, which do not name her, a slip that does not change the meaning."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Hermas's one repentance after baptism is softened into a general 'not shut out', leaving out the once-only limit that gives the teaching its shape."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Reading God's character from what he asks is marked as the community's way of knowing him, but 'merciful past what we expected' is interpretation spoken as the world's settled view."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once: God as maker, giver and merciful Father, known by walking his way."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It rightly places Hermas in Rome and says households differ on him, but gives the Didache's catechesis as what 'we' all teach before the water."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and concrete, in the world's own idiom of the water, the Way and the open hand."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the reach of mercy after baptism was argued over, a dispute Hermas himself records, without inventing doubt elsewhere."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "God is described from inside the community's practice of teaching newcomers, giving and prayer."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs sized well to a broad question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'the water' and the Way of Life are clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "No later body, event or frame appears."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the Way of Life and Hermas's mercy but leaves out the pack's own material on one maker of all, Justin's Word present in every race, and Ignatius calling Jesus Christ 'our God'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "In Rome, Hermas wrote of a vision. It showed him that even one who failed after the water was not shut out.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Hermas is not in the pack and anf02 is not listed for this item. In the Shepherd (Vision 2.2; Mandate 4.3) repentance after baptism is granted once only; 'not shut out' leaves out that limit, though the reply goes on to say the reach of that mercy was argued."
+  },
+  {
+   "answer_words": "with the widow and the one who cannot pay back",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache 1:5 and 4:7-8 (anf07, not listed for this item) command giving to all who ask without grumbling and without asking it back; the widow is not named there, though widows appear elsewhere in the world's sources (Justin 67; Hermas Vision 2.4)."
+  },
+  {
+   "answer_words": "Before anyone comes to the water, we teach them the first words of the Way of Life",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Didache is one community's manual (lexicon flag pahc.term.baptisma warns against a uniform rite); teaching before baptism is also in Justin 61, but not the Way of Life in particular."
+  },
+  {
+   "answer_words": "And he is merciful past what we expected.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack record or passage gives this as the world's characterisation of God."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "He wants his gifts shared without grudging, with the widow and the one who cannot pay back.",
+   "upheld": false,
+   "reason": "Downgraded to tier 3: 'without grudging' and not asking back match the Didache's giving commands; only 'the widow' is attached loosely, and widows are a real object of the world's giving elsewhere (Justin 67), so the sense is not misleading."
+  },
+  {
+   "answer_words": "In Rome, Hermas wrote of a vision. It showed him that even one who failed after the water was not shut out.",
+   "upheld": false,
+   "reason": "Downgraded to tier 3: the Shepherd as a whole is a revelation and Vision 2.2 itself grants forgiveness to the elect who repent after a fixed day, so 'a vision' is not wrong; leaving out the once-only limit is a softening, partly offset by the reply's own note that the reach of that mercy was argued."
+  },
+  {
+   "answer_words": "Not every household reads him the same way, and we still argue how far that mercy runs.",
+   "upheld": false,
+   "reason": "Not invented: Hermas himself (Mandate 4.3) reports teachers who said there is no repentance beyond the one at baptism, an in-window dispute over exactly how far mercy runs, and Hermas was read differently across churches before Tertullian's later attack."
+  },
+  {
+   "answer_words": "Before anyone comes to the water, we teach them the first words of the Way of Life",
+   "upheld": false,
+   "reason": "Downgraded to tier 3: the Didache is single-community evidence, but the world's own lexicon gives the Two Ways as the teaching before the water and Justin 61 attests teaching before baptism in Rome, so the blurring is a craft issue rather than misleading scope."
+  }
+ ]
+}

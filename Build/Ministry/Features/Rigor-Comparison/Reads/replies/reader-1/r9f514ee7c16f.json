@@ -1,0 +1,93 @@
+{
+ "item_id": "r9f514ee7c16f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Timothy's rulings are rendered faithfully in meaning, but the words in quotation marks are the project's modern rendering, not the edition's text ('If a lad of seven years old, or a man, being a catechumen...')."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's account of the advanced gnostic's 'uninterrupted converse with God' is given as what prayer was 'to us' in an ordinary day."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'no member of our community left an account of their own day' overstates the silence: the Paedagogus and Stromateis VII describe daily eating, work and prayer, though not as a first-person diary."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines the day itself at the start and gives a frame of practices, never the daily texture the visitor asked for."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Rulings from the 380s and Clement's c. 200 teaching are joined into one 'shape' with only 'Late in our years' to mark two centuries between them."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The long block quotation of canonical questions makes the reply stiff and list-like for a question about daily life."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limits on women and the unlettered are stated plainly, but the opening refusal overstates what the sources cannot say."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but 'Our record is stronger on teaching for daily life in the city' is the voice of a curator describing an archive."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long and indirect, dominated by a block quotation."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'catechumen', 'the offering' and 'illuminated' come in the quotation without being explained first."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Our record is stronger on teaching for daily life in the city, through the second and third books of Clement's Paedagogus' repeats the project's own thinness note almost word for word."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It names the Paedagogus as rich on daily life and then gives none of it (meals, sleep, dress, work 'praising' in the fields), retreating into 'we cannot' where the sources do speak."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 15,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "We cannot hand you one ordinary person's day, hour by hour, because no member of our community left an account of their own day.",
+   "source_words": "we must now compendiously describe what the man who is called a Christian ought to be during the whole of his life",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus II.1, anf02 lines 21205ff., and Stromateis VII.7, anf02 lines 50695ff. ('we cultivate our fields, praising; we sail the sea, hymning') give daily conduct the reply then leaves out."
+  },
+  {
+   "answer_words": "Within that frame came prayer, which to us was converse with God, spoken or silent, the soul turned toward him without distraction.",
+   "source_words": "with much more reason does not he who always holds uninterrupted converse with God by knowledge, life, and thanksgiving",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Stromateis VII.7, anf02 lines 50695-51139: Clement describes the advanced 'Gnostic', not the ordinary believer whose day was asked about; alx.term.prayer says the claim 'rests on Clement alone'."
+  },
+  {
+   "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance.",
+   "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case?",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf214 lines 44111-44129; the whole quoted block is the project's modern_rendering, presented in quotation marks as Timothy's ruling."
+  },
+  {
+   "answer_words": "Our record is stronger on teaching for daily life in the city, through the second and third books of Clement's Paedagogus.",
+   "source_words": "It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria, thinness field: the Representative repeats the project's own description of its evidence base."
+  }
+ ]
+}

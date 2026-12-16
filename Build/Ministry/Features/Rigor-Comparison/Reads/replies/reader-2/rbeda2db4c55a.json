@@ -1,0 +1,101 @@
+{
+ "item_id": "rbeda2db4c55a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Polycarp saying is given in quotation marks but does not match the vendored text ('Eighty and six years have I served Him, and He never did me any injury'), though the meaning is the same; the sail and the dove details are accurate."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Martyrdom gives the sail-shaped fire as a miracle its writers say they saw, and the reply recasts it as a chosen way of honoring Polycarp, which shifts how the text works."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It states as fact that the fire was how 'his people chose to honor' him and that the answer 'is what he said', and neither the source nor any record establishes either."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never says directly how much would survive scrutiny; it offers one example of telling sorts of account apart and leaves the visitor to infer the rest."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks of 'we' weighing our telling as if the whole world held a critical view of its own martyr stories, while the Smyrnaean letter itself presents the fire as a witnessed miracle."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the vivid sail and dove images from the world's own text."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags the dove as uncertain, but treats Polycarp's words as plainly what he said, although the letter's date and interpolations are themselves disputed."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Sorting the miracle from the saying as 'another kind of telling' is a modern critic's stance put in a member's mouth, not that world's way of seeing."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is indirect: one extended example stands in for an answer to a broad question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain and needs no specialist knowledge, though 'proconsul' is not explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Some copies add a dove, and not every copy keeps it' rests on later textual knowledge (the dove is missing from Eusebius's fourth-century text), which no one inside the world could have."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one real text and one distinction, but none of the world's own grounds for its knowing, such as the chain handed on from the apostles or the memoirs read aloud at gatherings."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "\"Eighty-six years I have served him, and he has done me no wrong.\"",
+   "source_words": "Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Martyrdom of Polycarp 9, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3990-3992. The wording in quotation marks is not the vendored text, though the meaning is kept."
+  },
+  {
+   "answer_words": "is another kind of telling. That is how his people chose to honor what his life had become.",
+   "source_words": "we, to whom it was given to witness it, beheld a great miracle, and have been preserved that we might report to others what then took place. For the fire, shaping itself into the form of an arch, like the sail of a ship when filled with the wind, encompassed as by a circle the body of the martyr.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Martyrdom of Polycarp 15, anf01 lines 4136-4149. The writers present the sail-shaped fire as a miracle they saw, not as a chosen act of honor; the reply puts a modern critical reading in the world's mouth."
+  },
+  {
+   "answer_words": "One is what he said, the other what his death meant to those who gathered his bones.",
+   "source_words": "Not a few, however, deem it interpolated in several passages, and some refer it to a much later date than the middle of the second century",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Introductory notice to the Martyrdom, anf01 lines 3706-3713. Polycarp's words reach us through the same disputed narrative as the miracle, so 'what he said' is more certain than the text can bear."
+  },
+  {
+   "answer_words": "Some copies add a dove, and not every copy keeps it.",
+   "source_words": "Eusebius omits all mention of the dove, and many have thought the text to be here corrupt.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf01 lines 4160-4164. The evidence that copies differ on the dove is Eusebius's text (Hist. Eccl. iv.15) and later manuscript study, both after the world's years."
+  },
+  {
+   "answer_words": "We do not know what another age will make of us, but we weigh our own telling ourselves.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks how much would survive scrutiny. The reply gives one example and no overall answer, and leaves out the pack's grounds for the world's knowing (pahc.witness.how-we-know: the chain from the apostles, the memoirs read aloud)."
+  }
+ ]
+}

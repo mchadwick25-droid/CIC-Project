@@ -2,7 +2,7 @@
  * The first screen a load shows before the world list arrives: a deep link
  * holds on the quiet arriving state, never the launch screen's world cards.
  */
-import { render, screen, waitFor } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import App from './App';
 
@@ -87,5 +87,61 @@ describe('first screen', () => {
   it('opens on the launch screen when there is no deep link and nothing to resume', () => {
     const { container } = render(<App />);
     expect(container.querySelector('.launch')).not.toBeNull();
+  });
+});
+
+describe('when the session cannot start', () => {
+  afterEach(cleanup);
+
+  it('shows the failure on the launch screen with a Try again that starts the same conversation', async () => {
+    let sessionCalls = 0;
+    vi.stubGlobal(
+      'fetch',
+      vi.fn((url: string) => {
+        if (url.endsWith('/api/worlds')) return json({ worlds: [worldSummary] });
+        if (url.endsWith('/api/session')) {
+          sessionCalls += 1;
+          return Promise.resolve(new Response(JSON.stringify({ detail: 'busy' }), { status: 503, headers: { 'Content-Type': 'application/json' } }));
+        }
+        return json({});
+      }),
+    );
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Begin the Interview/ }));
+    const alert = await screen.findByRole('alert');
+    expect(alert).toHaveTextContent('try again in a moment');
+    fireEvent.click(screen.getByRole('button', { name: 'Try again' }));
+    await waitFor(() => expect(sessionCalls).toBe(2));
+  });
+
+  it('offers Try again when the world list cannot be loaded, and loads it again', async () => {
+    let listCalls = 0;
+    vi.stubGlobal(
+      'fetch',
+      vi.fn((url: string) => {
+        if (url.endsWith('/api/worlds')) {
+          listCalls += 1;
+          return listCalls === 1 ? Promise.resolve(new Response('{}', { status: 503 })) : json({ worlds: [worldSummary] });
+        }
+        return json({});
+      }),
+    );
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: 'Try again' }));
+    expect(await screen.findByRole('button', { name: /Begin the Interview/ })).toBeTruthy();
+  });
+
+  it('offers Try again after a network failure at session start', async () => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn((url: string) => {
+        if (url.endsWith('/api/worlds')) return json({ worlds: [worldSummary] });
+        if (url.endsWith('/api/session')) return Promise.reject(new TypeError('Failed to fetch'));
+        return json({});
+      }),
+    );
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Begin the Interview/ }));
+    expect(await screen.findByRole('button', { name: 'Try again' })).toBeTruthy();
   });
 });

@@ -1,0 +1,109 @@
+{
+ "item_id": "re172436d72ad",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Pearl hymn is rightly attributed and its content is kept, but the quotation marks enclose a modern rendering, not the words of the vendored translation."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Pearl hymn is about a thing in nature that shows the Son, and Ephrem even says the pearl fills him 'in the place of books, and the reading thereof', so using it as the model for reading Scripture is slightly loose."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The gloss on the pearl is fair, but 'Much of this reading reached our people as song' stretches a record about how Ephrem's own works were transmitted into a claim about how Scripture reading reached people."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence states the purpose of reading directly: to find the hidden truth a thing shows."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It credits the practice to 'our poet', but frames Ephrem's method as simply how 'we' read, with no note that Aphrahat's reading is plainer and that one voice dominates what was kept."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The pearl turned in the hand is vivid and in the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly what it cannot show about the order of worship, without hedging the rest."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but 'Ephrem the Syrian' and 'when our sources begin' describe the world from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The last paragraph on first-day assembly, fasting and the order of worship drifts from the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Raza and shrara are explained before use and the sentences are clear."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Our record does not show' and 'when our sources begin' lean on the project's view of its evidence rather than the world's own voice."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own method and a real text that performs it, with the image doing the reasoning."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "“One day, my brothers, I picked up a pearl. In it I saw mysteries of the Kingdom, likenesses and symbols of the Majesty. It became a fountain, and from it I drank mysteries of the Son. I set it, my brothers, on the palm of my hand so I could examine it. I went to look at it from one side, and it showed faces on every side. I discovered that the Son cannot be grasped, since he is wholly Light.”",
+   "source_words": "On a certain day a pearl did I take up, my brethren; I saw in it mysteries pertaining to the Kingdom; semblances and types of the Majesty; it became a fountain, and I drank out of it mysteries of the Son. I put it, my brethren, upon the palm of my hand, that I might examine it: I went to look at it on one side, and it proved faces on all sides. I found out that the Son was incomprehensible, since He is wholly Light.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 Ephrem, The Pearl, Hymn I.1, lines 21794-21801: the quoted words are a project modern rendering, not the source text; the meaning is kept."
+  },
+  {
+   "answer_words": "Our poet shows the practice better than any rule.",
+   "source_words": "so does this pearl fill me in the place of books, and the reading thereof, and the explanations thereof.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Ephrem, The Pearl, Hymn I.2: the hymn contemplates a natural object and sets it in place of books and their reading; it is not a scene of reading Scripture."
+  },
+  {
+   "answer_words": "Much of this reading reached our people as song, since Ephrem's works were carried partly by the singing of his hymns in worship.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Project record syr.force.transmission-ongoing describes how Ephrem's works were transmitted, not how Scripture reading reached the people; no source passage in the pack supports the extension."
+  },
+  {
+   "answer_words": "We read to find the hidden truth that a thing in Scripture or in nature shows.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Project record syr.term.raza-shrara: the pair is 'at the center of Ephrem's method'; 'Aphrahat uses the same typological move more plainly'; the reply presents Ephrem's method as the whole community's purpose."
+  },
+  {
+   "answer_words": "How a reading was set within a morning's worship, step by step, our record does not show.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "'Our record' and, earlier, 'when our sources begin' use the project's framing of its evidence base rather than the world's own voice."
+  },
+  {
+   "answer_words": "Ephrem the Syrian sang it",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other (outsider epithet): 'the Syrian' is how outsiders name Ephrem; a member of his own community would not need it."
+  }
+ ]
+}

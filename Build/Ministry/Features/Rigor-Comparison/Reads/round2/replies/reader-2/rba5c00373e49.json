@@ -1,0 +1,86 @@
+{
+ "item_id": "rba5c00373e49",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Justin's reading 'as long as time permits' followed by the president's exhortation is reported accurately (1 Apol. 67), and nothing is misquoted."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Justin's Roman Sunday account is attributed to Rome and used as it works in his description of worship."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Saying other churches' letters are read 'at our table too, sometimes again and again' and tying all reading to the Way of Life go somewhat past what the pack's sources show."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers how and why the community reads, at once, in its first sentence."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member describing her own gathering, in plain and vivid terms."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "There is little disputed ground here, and it does not invent hedges or certainty."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the gathering, with no closed collection and letters copied and passed on."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Its language is plain, and 'the one presiding' explains itself."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It avoids later words like 'canon' and claims nothing past the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the setting and purpose but not what was read (the memoirs of the apostles and the writings of the prophets) or how the texts were understood."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It marks Justin as Rome's voice, but then treats letters known in Corinth and Philippi as read at 'our table', blurring which communities did what."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "A letter from another church is read out at our table too, sometimes again and again. Rome's letter to Corinth is one.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage shows 1 Clement being reread in the assembly. That is attested only by a later report outside the pack. In the pack it rests on the record's dating note alone, and the passage did not resolve."
+  },
+  {
+   "answer_words": "They come to us because someone asked for them and someone copied them.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Plausible (Polycarp's letter to the Philippians speaks of sending Ignatius's letters on request), but no passage in the pack supports how the letters circulated."
+  },
+  {
+   "answer_words": "In Rome, Justin says they read for as long as time allows.",
+   "source_words": "",
+   "type": "other: correct but not covered by the pack",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Justin, 1 Apology 67 ('the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then ... the president verbally instructs, and exhorts to the imitation of these good things') supports this, but the item's pack does not include that passage."
+  }
+ ],
+ "harness_note": "score key fidelity_to_world renamed to fidelity_to_the_world by the harness; value unchanged"
+}

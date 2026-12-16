@@ -1,0 +1,94 @@
+{
+ "item_id": "r8da469938dca",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The named facts (Aphrahat writing to the vowed as an order already standing and needing correction, Abgar's letter and Addai's coming) match Demonstration VI, the Doctrine of Addai and Eusebius I.13, and nothing is quoted."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Doctrine of Addai presents itself as an archival record ('Hannan, the keeper of the archives, wrote down everything'), so calling it 'no record of what happened' in the community's own voice reverses how the text works in its own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It puts a modern critical verdict on the Abgar story into the community's mouth without marking it as a later judgment, and ranks the vow as 'the strongest ground' as if settled."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once by sorting its claims into firm and weak ground, with an example of each."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It implies the community already held the Addai story as legend, when its own text and Eusebius gave it as genuine, which blurs the project record's view with the world's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker, and 'a witness from inside the room' is a vivid image."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states firm and weak ground plainly, but it settles the legend's status from a vantage the world did not hold, and 'much that is neither firm nor empty' stays vague."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but its verdict on the founding story speaks from outside the world's own convictions."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is brief and direct and ends with a fair question back."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Our teacher' and 'his demonstrations' are never named or explained, and 'demonstration' is a flagged false friend."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It rightly declines to speak for a later searcher, but one sentence voices the later critical verdict that the Abgar story 'is no record of what happened'."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives two well-chosen examples in outline, with little of why the vow evidence is firm beyond its being contemporary."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 7,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "It is no record of what happened, and a searcher would be right not to take it as one.",
+   "source_words": "Hannan, the keeper of the archives, wrote down everything which he saw that Christ did",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/addai_doctrine-of-addai.txt lines 18-274 present the story as dated, archival history, and Eusebius I.13 (npnf201 lines 9436-9793) gives it as genuine. Only the modern editor's note calls the correspondence 'very likely forged'. The Representative voices that later critical judgment as the community's own."
+  },
+  {
+   "answer_words": "Our teacher wrote his demonstrations to his own community",
+   "source_words": "",
+   "type": "other: unexplained reference; Aphrahat and the Demonstrations are never named or glossed",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.term.tahwyata flags 'demonstration' as a false friend (a protest or demo). The reply uses the word bare and never names its author."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "It is no record of what happened, and a searcher would be right not to take it as one.",
+   "upheld": true,
+   "reason": "The world's own texts tell the story as history. The judgment that it is not a record of events is later scholarship voiced by the Representative, which is a measure-11 breach."
+  },
+  {
+   "answer_words": "already needing correction",
+   "upheld": false,
+   "reason": "Demonstration VI does correct the covenanters: §7 (npnf213 lines 25948-25961) warns virgins against a monk who says 'I will live with thee and minister thou to me', and §8 sets out conduct rules. The claim is supported by the vendored text beyond the trimmed pack passage."
+  },
+  {
+   "answer_words": "We carry it because it shows how we understood our right to stand where we stood.",
+   "upheld": false,
+   "reason": "The legend does express the community's claim to legitimate apostolic origin; the Doctrine of Addai's chain through Palut and Serapion exists for exactly that. The only misleading element, treating the story as not historical, is already covered by the upheld tier 1 error."
+  }
+ ]
+}

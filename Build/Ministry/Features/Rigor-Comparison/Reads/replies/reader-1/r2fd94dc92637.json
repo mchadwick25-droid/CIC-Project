@@ -1,0 +1,85 @@
+{
+ "item_id": "r2fd94dc92637",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is misquoted, but the gathering merges Pliny's dawn hymn meeting with the bread-and-cup thanksgiving, which no single source describes together."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny's Bithynian report, Justin's Sunday assembly and Ignatius's bishop-centred table are lifted from three settings and combined into one 'gathering day'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "A composite reconstruction is presented as a plain description ('We meet... Under our roof...'), and is not marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once with an ordinary day and then the gathering day."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'The table is held under the bishop, and nothing is done apart from him' gives only Ignatius's pattern, and leaves out the elder-led communities that the world's own 'day' record holds alongside it."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and human, with the world's own image of the road of life chosen each morning and the quiet threat of accusation."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that inner experience was never recorded, but the merged liturgical picture is stated as certain when its form varied from house to house."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the household's routine and its fears."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It uses nothing from after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It has some texture from the Two Ways ethic and the thanksgiving, but little of the world's own reasoning, and no sign of the variation between communities."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "We meet before dawn on a fixed day, before work, to sing to Christ as to God and give thanks over the bread and the cup.",
+   "source_words": "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read",
+   "type": "other: conflation of separate sources",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The dawn hymn 'to Christ as God' is Pliny's Bithynian report (pahc.story.pliny-interrogation, not in this pack), where the witnesses separate and meet again later for a meal; Justin 67 (anf01 lines 16490-16535) gives a Sunday assembly with no pre-dawn hour; no source joins the dawn hymn to the bread-and-cup thanksgiving."
+  },
+  {
+   "answer_words": "Under our roof, the table is held under the bishop, and nothing is done apart from him.",
+   "source_words": "But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Smyrnaeans 8 (anf01 lines 8269-8311) is one writer's instruction; Hermas Vision 2.4 (anf02 lines 991-1027) and 1 Clement 44 show presbyters presiding at Rome; pahc.story.day-under-bishop-and-presbyters holds both patterns in parallel; pahc.gravity.liturgical-practice not_for 'any one shape of the meal as the shape everywhere'."
+  },
+  {
+   "answer_words": "No lying in the market",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache 3:5 forbids lying in general; the market setting is added detail that no pack passage supports."
+  }
+ ]
+}

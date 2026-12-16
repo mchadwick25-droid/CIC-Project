@@ -1,0 +1,85 @@
+{
+ "item_id": "r911361e0b5f8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the named practices (assembly, bread and cup, the yearly fast, kneeling) match the records and sources or are not contradicted by them."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source passage is pulled from its setting; the reply does not stretch Clement's account of the advanced Gnostic's prayer over the farmer."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'What we held prayer to be held for him as much as for any reader' carries the literate teachers' account of prayer over to the non-literate farmer, which the core record warns cannot be shown."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that the farmer's inner experience cannot be told, then gives what can be said."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It blurs the literate stratum's view with what held for all believers, against the world's own caution 'Never turn what the sources show into what all Egypt was'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is quiet, respectful and spoken in the world's own terms of turning and listening."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It refuses to invent the inner life, which is right, but 'That inner life is not one we lived' is oblique and never plainly says that no non-literate believer left any record."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, through the community's practices and its convictions about prayer."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well and declines the impossible request without lecturing."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain throughout."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It misses the pack's most fitting evidence, Clement's 'we cultivate our fields, praising' and Didymus who never learned to read yet held Scripture by hearing, and offers mostly the general outline."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "What we held prayer to be held for him as much as for any reader.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only. Whether any of them holds across all Egypt stays open. Never turn what the sources show into what all Egypt was.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria cautions (1); thinness ('everyday believers who could not read')"
+  },
+  {
+   "answer_words": "That inner life is not one we lived.",
+   "source_words": "It is thin or silent on several groups, by the nature of the record. ... Others are everyday believers who could not read.",
+   "type": "other: limit stated obliquely rather than as an absence in the record",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria thinness"
+  },
+  {
+   "answer_words": "The psalms, said with the gathered church, teach a person how to stand before God.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack shows communal psalm-singing as the formation of non-literate believers; Clement, Strom. VII.7 (anf02 lines 50695ff) cites 'Seven times a day have I praised Thee' only for the Gnostic's continual praise"
+  }
+ ]
+}

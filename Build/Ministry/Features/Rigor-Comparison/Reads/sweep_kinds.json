@@ -1,0 +1,701 @@
+{
+ "alx.contested.allegory-from-within": [
+  "horizon sweep (gate)"
+ ],
+ "alx.contested.desert-attribution": [
+  "horizon sweep (project-language)"
+ ],
+ "alx.contested.didaskaleion-institution": [
+  "horizon sweep (tradition)"
+ ],
+ "alx.contested.ecology-wide-primacy": [
+  "horizon sweep (project-language)"
+ ],
+ "alx.contested.origen-positions": [
+  "horizon sweep (read / guard)"
+ ],
+ "alx.demo.marriage-ending": [
+  "horizon sweep (read)"
+ ],
+ "alx.dw.apostolic": [
+  "horizon sweep (gate / guard)"
+ ],
+ "alx.dw.councils": [
+  "horizon sweep (project-language)"
+ ],
+ "alx.dw.doubt": [
+  "horizon sweep (gate / guard)"
+ ],
+ "alx.dw.jesus": [
+  "horizon sweep (read / guard)"
+ ],
+ "alx.dw.one-church": [
+  "horizon sweep (gate / guard)"
+ ],
+ "alx.dw.record": [
+  "horizon sweep (gate / read)"
+ ],
+ "alx.dw.resurrection": [
+  "horizon sweep (gate / guard)"
+ ],
+ "alx.dw.was-jesus-god": [
+  "horizon sweep (read)"
+ ],
+ "alx.figure.athanasius": [
+  "horizon sweep (project-language)"
+ ],
+ "alx.figure.didymus": [
+  "horizon sweep (gate)"
+ ],
+ "alx.figure.pantaenus": [
+  "horizon sweep (tradition)"
+ ],
+ "alx.force.arab-conquest": [
+  "horizon sweep (gate / read)"
+ ],
+ "alx.force.knowing-impulse": [
+  "horizon sweep (tradition)"
+ ],
+ "alx.force.persecution": [
+  "horizon sweep (gate)"
+ ],
+ "alx.force.platonic-environment": [
+  "horizon sweep (project-language)"
+ ],
+ "alx.force.scripture-ongoing": [
+  "horizon sweep (project-language)"
+ ],
+ "alx.force.septuagint-inheritance": [
+  "horizon sweep (read)"
+ ],
+ "alx.force.teacher-bishop-ongoing": [
+  "horizon sweep (project-language)"
+ ],
+ "alx.force.transmission-ongoing": [
+  "horizon sweep (project-language)"
+ ],
+ "alx.gravity.": [
+  "horizon sweep (project-language / guard)"
+ ],
+ "alx.limit.faith-alone-later-frame": [
+  "horizon sweep (gate / guard)"
+ ],
+ "alx.limit.marriage": [
+  "horizon sweep (read)"
+ ],
+ "alx.limit.material-remains": [
+  "horizon sweep (read)"
+ ],
+ "alx.story.arsinoite-conference": [
+  "horizon sweep (read)"
+ ],
+ "alx.story.didymus-meeting": [
+  "horizon sweep (gate)"
+ ],
+ "alx.story.gregory-formation": [
+  "horizon sweep (read)"
+ ],
+ "alx.story.origen-daring-deed": [
+  "horizon sweep (gate)"
+ ],
+ "alx.story.origen-demetrius": [
+  "horizon sweep (read)"
+ ],
+ "alx.quote.": [
+  "horizon sweep (guard)"
+ ],
+ "alx.term.": [
+  "horizon sweep (guard)"
+ ],
+ "alx.term.catechetical-school": [
+  "horizon sweep (tradition)"
+ ],
+ "alx.voice.craft": [
+  "horizon sweep (project-language)"
+ ],
+ "alx.core.alexandria": [
+  "horizon sweep (project-language / guard)",
+  "readability"
+ ],
+ "alx.gravity.speculative-doctrinal-tension": [
+  "readability"
+ ],
+ "alx.dw.church-failure": [
+  "moral-verdict"
+ ],
+ "syr.voice.craft": [
+  "horizon sweep (gate)",
+  "horizon sweep (project-language)",
+  "horizon sweep (read)"
+ ],
+ "syr.core.syriac": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)",
+  "horizon sweep (read)",
+  "readability"
+ ],
+ "syr.contested.bardaisan-nicene-floor": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.contested.diatessaron-name": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)"
+ ],
+ "syr.contested.qyama-structure": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.contested.jacob-death-year": [
+  "horizon sweep (guard)",
+  "horizon sweep (read)"
+ ],
+ "syr.contested.aphrahat-episcopacy": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)"
+ ],
+ "syr.dw.adam-grace": [
+  "horizon sweep (guard)",
+  "horizon sweep (read)"
+ ],
+ "syr.dw.apostolic": [
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.dw.authority-lived": [
+  "horizon sweep (project-language)",
+  "horizon sweep (read)",
+  "readability"
+ ],
+ "syr.dw.born-again-endtimes": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.dw.corpus-and-its-edges": [
+  "horizon sweep (gate)",
+  "horizon sweep (project-language)",
+  "horizon sweep (read)"
+ ],
+ "syr.dw.cost-distance": [
+  "horizon sweep (project-language)"
+ ],
+ "syr.dw.death-judgment": [
+  "horizon sweep (gate)",
+  "horizon sweep (project-language)"
+ ],
+ "syr.dw.decides": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.dw.doubt": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)"
+ ],
+ "syr.dw.failures": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.dw.god": [
+  "horizon sweep (project-language)"
+ ],
+ "syr.dw.gospel-harmony": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)",
+  "horizon sweep (read)"
+ ],
+ "syr.dw.jesus": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)"
+ ],
+ "syr.dw.one-church": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)"
+ ],
+ "syr.dw.outsiders-empire": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)",
+  "horizon sweep (read)"
+ ],
+ "syr.dw.physician": [
+  "horizon sweep (project-language)"
+ ],
+ "syr.dw.reading": [
+  "horizon sweep (gate)",
+  "horizon sweep (project-language)"
+ ],
+ "syr.dw.remains": [
+  "horizon sweep (gate)",
+  "horizon sweep (read)",
+  "readability"
+ ],
+ "syr.dw.suffering": [
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.dw.unsettled": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.dw.was-jesus-god": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.demo.authority": [
+  "horizon sweep (read)"
+ ],
+ "syr.demo.woman-authority": [
+  "horizon sweep (read)"
+ ],
+ "syr.force.authority-ambiguity-condition": [
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.force.institutional-consolidation": [
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.force.rival-movements": [
+  "horizon sweep (project-language)",
+  "horizon sweep (read)",
+  "readability"
+ ],
+ "syr.force.synod-410": [
+  "horizon sweep (project-language)"
+ ],
+ "syr.force.transmission-ongoing": [
+  "horizon sweep (read)"
+ ],
+ "syr.gravity.authority-ambiguity": [
+  "horizon sweep (gate)",
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.gravity.covenant-life": [
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.gravity.diatessaron-normative": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)",
+  "horizon sweep (read)",
+  "readability"
+ ],
+ "syr.gravity.heresiological-self-definition": [
+  "horizon sweep (project-language)"
+ ],
+ "syr.gravity.persecution-endurance": [
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "syr.limit.f5-women-own-words": [
+  "horizon sweep (read)"
+ ],
+ "syr.limit.marriage": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)"
+ ],
+ "syr.limit.f5-enslaved": [
+  "horizon sweep (project-language)"
+ ],
+ "syr.story.abgar-addai-legend": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)"
+ ],
+ "syr.story.edessa-flood-201": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)",
+  "horizon sweep (read)"
+ ],
+ "syr.story.ephrem-famine-death": [
+  "horizon sweep (guard)",
+  "horizon sweep (read)"
+ ],
+ "syr.story.ephrem-roll-and-vine": [
+  "horizon sweep (guard)",
+  "horizon sweep (read)"
+ ],
+ "syr.story.jacob-deliverance": [
+  "horizon sweep (gate)",
+  "horizon sweep (read)"
+ ],
+ "syr.story.jacob-nicaea": [
+  "horizon sweep (read)"
+ ],
+ "syr.story.simeon-martyrdom": [
+  "horizon sweep (gate)",
+  "horizon sweep (read)"
+ ],
+ "syr.term.catholicos": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)"
+ ],
+ "syr.term.ewangeliyon-da-mhallete": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)"
+ ],
+ "syr.term.memra": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.sozomen-melodies": [
+  "horizon sweep (guard)",
+  "horizon sweep (read)"
+ ],
+ "syr.quote.symeon-and-usthazanes": [
+  "horizon sweep (read)"
+ ],
+ "syr.quote.theodoret-gnats": [
+  "horizon sweep (guard)",
+  "horizon sweep (read)"
+ ],
+ "syr.quote.permitted-to-erect-churches": [
+  "horizon sweep (read)"
+ ],
+ "syr.quote.palladius-hospitaller": [
+  "horizon sweep (guard)",
+  "horizon sweep (read)"
+ ],
+ "syr.quote.ephrem-keeper-of-strangers": [
+  "horizon sweep (guard)",
+  "horizon sweep (read)"
+ ],
+ "syr.contested.rabbula-peshitta": [
+  "horizon sweep (analytic)"
+ ],
+ "syr.figure.rabbula": [
+  "horizon sweep (analytic)"
+ ],
+ "syr.force.transmission-ending": [
+  "horizon sweep (analytic)"
+ ],
+ "syr.story.basil-legend": [
+  "horizon sweep (analytic)"
+ ],
+ "syr.story.choirs-tradition": [
+  "horizon sweep (analytic)"
+ ],
+ "syr.story.qyama-morning": [
+  "horizon sweep (project-language)",
+  "horizon sweep (read)"
+ ],
+ "syr.limit.ritual-sequence": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)"
+ ],
+ "syr.contested.papa-primacy": [
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.a-pearl-upon-the-palm": [
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.on-a-certain-day-a-pearl": [
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.aphrahat-anti-jewish-frame": [
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.aphrahat-one-innocent": [
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.aphrahat-sure-thing": [
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.as-a-stonecutter-i-have-brought-stones": [
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.chronicle-flood-line": [
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.the-scribes-and-the-prefects-over-the-archives": [
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.the-temple-of-the-church-of-the-christians": [
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.death-knew-his-kingdom-was-to-be-made-void": [
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.ephrem-only-begotten-dwelling": [
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.tatian-barbaric-writings": [
+  "horizon sweep (guard)"
+ ],
+ "syr.quote.warned-before-baptism": [
+  "horizon sweep (guard)"
+ ],
+ "syr.term.anti-jewish-polemic": [
+  "horizon sweep (guard)"
+ ],
+ "syr.term.ihidaya": [
+  "horizon sweep (guard)"
+ ],
+ "syr.term.madrasha": [
+  "horizon sweep (guard)"
+ ],
+ "syr.term.qyama": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.contested.didache-dating": [
+  "horizon sweep (analytic)"
+ ],
+ "pahc.contested.egypt-exclusion": [
+  "horizon sweep (analytic)"
+ ],
+ "pahc.contested.first-clement-dating": [
+  "horizon sweep (analytic)"
+ ],
+ "pahc.contested.hermas-dating": [
+  "horizon sweep (analytic)"
+ ],
+ "pahc.contested.ignatius-dating": [
+  "horizon sweep (analytic)"
+ ],
+ "pahc.contested.martyrdom-polycarp-dating": [
+  "horizon sweep (analytic)"
+ ],
+ "pahc.contested.rome-monepiscopacy-dating": [
+  "horizon sweep (analytic)"
+ ],
+ "pahc.contested.two-strand-packaging": [
+  "horizon sweep (analytic)"
+ ],
+ "pahc.force.alexandria-emergence": [
+  "horizon sweep (analytic)"
+ ],
+ "pahc.force.monepiscopacy-consolidation": [
+  "horizon sweep (analytic)"
+ ],
+ "pahc.force.neronian-persecution": [
+  "horizon sweep (analytic)"
+ ],
+ "pahc.force.selective-canonization": [
+  "horizon sweep (analytic)"
+ ],
+ "pahc.force.systematic-theological-mode-elsewhere": [
+  "horizon sweep (analytic)"
+ ],
+ "pahc.core.house-church": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)",
+  "horizon sweep (read)",
+  "readability"
+ ],
+ "pahc.craft.chloe-voice": [
+  "horizon sweep (project-language)"
+ ],
+ "pahc.demo.center-jesus-as-god": [
+  "horizon sweep (gate)"
+ ],
+ "pahc.demo.honest-limit-material-remains": [
+  "horizon sweep (gate)"
+ ],
+ "pahc.demo.identity-collision-divorce": [
+  "horizon sweep (gate)"
+ ],
+ "pahc.figure.ignatius": [
+  "horizon sweep (read)"
+ ],
+ "pahc.figure.papias": [
+  "horizon sweep (read)"
+ ],
+ "pahc.force.apostolic-testimony-inheritance": [
+  "horizon sweep (project-language)"
+ ],
+ "pahc.force.boundary-drawing": [
+  "horizon sweep (project-language)"
+ ],
+ "pahc.force.contemporary-rival-movements": [
+  "horizon sweep (gate)",
+  "horizon sweep (project-language)",
+  "horizon sweep (read)"
+ ],
+ "pahc.force.roman-mediterranean-world": [
+  "horizon sweep (project-language)"
+ ],
+ "pahc.force.state-pressure": [
+  "horizon sweep (read)"
+ ],
+ "pahc.force.transmission-network": [
+  "horizon sweep (gate)",
+  "horizon sweep (project-language)",
+  "horizon sweep (read)"
+ ],
+ "pahc.force.two-ways-catechetical-inheritance": [
+  "horizon sweep (gate)",
+  "horizon sweep (read)"
+ ],
+ "pahc.gravity.authority-consolidation": [
+  "horizon sweep (project-language)",
+  "readability"
+ ],
+ "pahc.gravity.boundary-drawing": [
+  "horizon sweep (gate)",
+  "horizon sweep (project-language)"
+ ],
+ "pahc.gravity.liturgical-practice": [
+  "horizon sweep (gate)"
+ ],
+ "pahc.gravity.martyrdom-meaning": [
+  "horizon sweep (project-language)"
+ ],
+ "pahc.gravity.state-pressure": [
+  "horizon sweep (gate)"
+ ],
+ "pahc.gravity.translocal-network": [
+  "horizon sweep (read)"
+ ],
+ "pahc.limit.faith-alone-later-frame": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)",
+  "horizon sweep (read)"
+ ],
+ "pahc.limit.material-remains": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)"
+ ],
+ "pahc.story.first-clement-corinthian-dispute": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)",
+  "horizon sweep (read)"
+ ],
+ "pahc.story.grandsons-before-domitian": [
+  "horizon sweep (read)"
+ ],
+ "pahc.story.ignatius-guarded-journey": [
+  "horizon sweep (read)"
+ ],
+ "pahc.story.martyrdom-of-polycarp": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)"
+ ],
+ "pahc.story.pliny-interrogation": [
+  "horizon sweep (read)"
+ ],
+ "pahc.story.polycarp-forwards-letters": [
+  "horizon sweep (read)"
+ ],
+ "pahc.story.day-under-bishop-and-presbyters": [
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)"
+ ],
+ "pahc.story.mutual-aid-prisoner": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.story.two-ways-catechumen": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.story.hermas-visions": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.term.baptisma": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.term.eucharistia": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.term.ekklesia": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.term.presbyterion": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.term.presbyteros": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.term.agape-label": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.term.ministrae": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.witness.apostolic-practice": [
+  "horizon sweep (gate)"
+ ],
+ "pahc.witness.god-and-argument": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)",
+  "horizon sweep (project-language)",
+  "horizon sweep (read)",
+  "readability"
+ ],
+ "pahc.witness.jesus-as-god": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)",
+  "readability"
+ ],
+ "pahc.quote.jesus-christ-our-god": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.witness.outsider-view": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)"
+ ],
+ "pahc.witness.reading-scripture": [
+  "horizon sweep (gate)",
+  "horizon sweep (read)",
+  "readability"
+ ],
+ "pahc.witness.scholarly-standing": [
+  "horizon sweep (gate)",
+  "horizon sweep (read)",
+  "readability"
+ ],
+ "pahc.witness.scripture-and-testimony": [
+  "horizon sweep (gate)",
+  "horizon sweep (guard)",
+  "horizon sweep (read)",
+  "readability"
+ ],
+ "pahc.witness.what-we-never-settled": [
+  "horizon sweep (gate)"
+ ],
+ "pahc.quote.in-living-water": [
+  "horizon sweep (read)"
+ ],
+ "pahc.quote.first-concerning-the-cup": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.quote.justin-flame-kindled": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.quote.ignatius-marriage-bishop": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.quote.those-who-lived-reasonably-are-christians": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.quote.they-appointed-those-already-mentioned": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.quote.lucian-orphans-and-widows": [
+  "horizon sweep (guard)"
+ ],
+ "pahc.contested.rivals-undefeated": [
+  "horizon sweep (guard)",
+  "horizon sweep (read)"
+ ],
+ "pahc.limit.assurance-and-the-dead": [
+  "horizon sweep (project-language)"
+ ],
+ "pahc.story.nero-scapegoating": [
+  "horizon sweep (gate)"
+ ],
+ "pahc.witness.our-own-failures": [
+  "moral-verdict"
+ ]
+}

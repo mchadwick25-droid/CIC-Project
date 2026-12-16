@@ -1,0 +1,93 @@
+{
+ "item_id": "r9f514ee7c16f",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Timothy rulings are right in substance, but the reply quotes a reworded modern rendering as though it were Timothy's own words."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Timothy's answers are rulings for bishops and clergy from the 380s, and the reply uses them a little loosely as a window on everyday lay life."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"They formed people before any school did, and without one\" is a project reading given as fact, though the rest stays within what the records bear."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines the day itself and gives only the frame around it, without the concrete daily detail that Clement's Paedagogus, which it names, actually supplies."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks Timothy as late, notes that the literate record does not reach women or those who could not read, and does not pass off one author as everyone."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening is natural, but the long block of legal questions and answers makes it stiff and list-like."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly what the record cannot show about ordinary people's days and inner lives."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It slips into describing \"our record\" and its strengths from outside, like a historian of the sources."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Somewhat long, and the long Timothy quotation adds little to a question about daily life."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "\"Catechumen\", \"the offering\" and \"Pascha\" go unexplained for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "\"Our record is stronger on teaching for daily life in the city, through the second and third books of Clement's Paedagogus\" repeats the project's own source assessment rather than a member's view."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the frame (sacraments, prayer, fasting, household) but almost none of the daily detail the sources do give, such as Clement on plain eating or prayer while working."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance. What should be done in this case?",
+   "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case?",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf214 lines 44111-44129 (Timothy, Canonical Answers I, VIII, X, XI): the reply's quotation marks hold the project's modern rendering, not the translation's words; the meaning is kept."
+  },
+  {
+   "answer_words": "Our record is stronger on teaching for daily life in the city, through the second and third books of Clement's Paedagogus.",
+   "source_words": "It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria thinness field: the Representative repeats the project's own assessment of the surviving record rather than speaking as a member."
+  },
+  {
+   "answer_words": "We cannot hand you one ordinary person's day, hour by hour",
+   "source_words": "Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: falls back on 'we cannot say' where the sources do say. anf02 Stromata VII.7 (lines 50695ff.) and Paedagogus II.1 (lines 21205ff.) give real daily-life material (prayer while working, plain eating) that the reply names but does not use."
+  },
+  {
+   "answer_words": "They formed people before any school did, and without one.",
+   "source_words": "Sacraments and shared life form people. They do so before any school, and without one.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "This rests on project record alx.force.apostolic-tradition; the cited Paedagogus I.1 passage (anf02 lines 18661-18731) does not state it."
+  }
+ ]
+}

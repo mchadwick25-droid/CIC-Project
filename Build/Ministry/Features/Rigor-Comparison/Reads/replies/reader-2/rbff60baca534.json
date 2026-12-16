@@ -1,0 +1,85 @@
+{
+ "item_id": "rbff60baca534",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The old woman as the Church and the single post-baptismal repentance match Hermas and the record, but 'a freed man' is stated as fact where the record says only that he says he was once sold as a slave."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Hermas's one repentance is kept as a Roman visionary's pastoral message, not turned into a scheme of penance."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The closing 'Whether that one mercy is the last, we have not settled among us' sets up a communal uncertainty that no source in the pack shows, and Hermas himself warns that repeated falling after that one repentance is of no avail."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It turns the question into post-baptismal relapse and never says directly whether any sin is unforgivable."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks Hermas as the Roman household's own word and says 'That is how Hermas tells it', keeping one author distinct from the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and vivid, with the world's own image of the water and the door closing."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It invents an open question ('we have not settled among us') where the source gives a firm warning, and frames the visions with suitable care."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside the community's fear and hope after baptism."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct in tone, and sized to a personal question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'The water' is clear from context as baptism, and there are no hard terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years or into the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives Hermas's one repentance but none of the world's own material on what cannot be forgiven, and leaves unused the pack's Hermas teaching that God 'remembers not evils' toward those who ask."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Hermas, a freed man there",
+   "source_words": "Hermas, a man in Rome who says he was once sold as a slave",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.hermas-visions text and use_note: the record says he was once sold as a slave and does not establish that he was freed."
+  },
+  {
+   "answer_words": "Whether that one mercy is the last, we have not settled among us.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage or record in the pack shows the community debating this; the record presents Hermas's message as one chance 'before that door closes for good'."
+  },
+  {
+   "answer_words": "That is the fear we carry most quietly. Sins before the water are washed away. The fear is for a member who falls badly after it.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether any sin is never forgiven; the reply answers a different question (relapse after baptism) and never says yes or no, nor uses the pack's Mandate 9 passage that God 'remembers not evils done against them'."
+  }
+ ]
+}

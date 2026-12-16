@@ -1,12 +1,12 @@
-# engine/api — minimal test backend
+# engine/api — the production API
 
-A thin FastAPI wrapper around `engine/m4`'s turn loop, built to let a real
-HTTP client exercise the real pipeline (world load, gate routing, voice
-generation, event log, usage log) against a real Bedrock credential. This is
-**not** the participant-facing production system. Deliberately out of
-scope: SSE streaming, Postgres, rate limiting, deletion workflow, auth
-hardening beyond a session-code header, and the full `Artifact-5`/`Artifact-6`
-production topology.
+A FastAPI wrapper around `engine/m4`'s turn loop. This is the service Render
+runs as `cic-engine` (`render.yaml`, `engine/Dockerfile`): world load, gate
+routing, voice generation, the event log and the usage log, behind a
+session-code header, with per-IP rate limiting (`ratelimit.py`), optional SSE
+streaming (see Streaming below), a deletion workflow, daily database backups
+and the Go Deeper and accounts modules. It also serves the built front end
+(`cic-poc/frontend`) from the same origin.
 
 ## Running it
 
@@ -33,6 +33,10 @@ doors-open switch (`"1"` = only admitted/open worlds are listed or seated;
 `"0"` = today's declared deferral, see render.yaml's own comment). This is
 the config surface for the running service; it lives here so it stays
 documented.
+
+To run the app locally with no model calls and no spend, use the no-spend dev server instead:
+`uvicorn engine.api.dev_server:build_dev_app --factory --port 8000` (`engine/api/dev_server.py`). It stands a
+fixed fake in for both model roles and serves a real compiled world package.
 
 The real app's model client is built unguarded only on Render (where
 `RENDER` is set). Started anywhere else, `engine.api.app` needs
@@ -112,8 +116,12 @@ curl -s localhost:8000/api/session/<session_id>/transcript \
 curl -s localhost:8000/api/session/<session_id>/round-close-reasons \
   -H "Authorization: Session <session_code>"
 
-# Liveness check (no downstream calls)
+# Liveness check (no downstream calls); Render's health check uses this one
 curl -s localhost:8000/health
+
+# Deeper read-only check: both databases answer and every pinned world package
+# loads. No model call. 503 if anything fails. tools/live_watch.py reads it.
+curl -s localhost:8000/health/deep
 ```
 
 ## Feedback

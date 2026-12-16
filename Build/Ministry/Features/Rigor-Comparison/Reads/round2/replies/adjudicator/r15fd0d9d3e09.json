@@ -1,0 +1,110 @@
+{
+ "item_id": "r15fd0d9d3e09",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The handling of the school question matches the records, but two images credited to Gregory cannot be checked against any available passage, and 'No one appointed it' runs against Eusebius's report that Demetrius entrusted the catechetical school to Origen."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The remembered line and the disputed succession are used as the records frame them, with the tidy succession assigned to its later teller."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Mostly well marked, but 'No one appointed it' and 'passed on only by reading beside someone' overstate what the sources bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and explains why a loose circle leaves the world's self-understanding intact."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It anchors on the teaching tradition rather than the institution and keeps the remembered line, its later teller and the teacher's authority distinct."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member talking, with the world's own image of seeing passed from teacher to student."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that whether a formal school with an unbroken line existed 'we cannot tell you'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the teaching tradition and its idea of authority as visible wisdom."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to a pointed challenge."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and each name is set in enough context to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It does not name the modern scholar or modern scholarship as known, and Eusebius and Didymus fall within the world's years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning about authority resting on visible wisdom and illustrates it with a student's witness."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "No one appointed it.",
+   "source_words": "the catechetical school had been entrusted to him alone by Demetrius, who presided over the church",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VI.3.8, npnf201 lines 32796-32798; the didaskalos record's 'not on appointment' describes the ground of authority, but the flat denial is contradicted for Origen himself."
+  },
+  {
+   "answer_words": "Gregory, Origen's student, called him a guide a little further up the same road, near enough for the student to see what he saw.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Gregory's Address to Origen is unresolved in the pack and not among files_you_may_open; the specific image cannot be verified as his."
+  },
+  {
+   "answer_words": "Parting from him, Gregory grieved as a soul grieves losing its own sun.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage contains this image and the Gregory source is listed as passage not located; the 'sun' simile is attributed without verification."
+  },
+  {
+   "answer_words": "The seeing passed on only by reading beside someone until their own eye opened.",
+   "source_words": "Two channels: the school channel (teacher-student depth formation, the literate minority) and the whole-community channel (baptism, Eucharist, the Paschal calendar - reaching the non-literate majority without literacy).",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria formation_logic; alx.force.apostolic-tradition description."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Gregory, Origen's student, called him a guide a little further up the same road, near enough for the student to see what he saw.",
+   "upheld": true,
+   "reason": "Both readers logged it; a specific image is credited to a named author whose text is unavailable to check, so it stands as tier 2 at 'unsure'."
+  },
+  {
+   "answer_words": "Parting from him, Gregory grieved as a soul grieves losing its own sun.",
+   "upheld": true,
+   "reason": "Same ground: a specific simile is attributed to Gregory with no checkable passage; upheld at 'unsure'."
+  },
+  {
+   "answer_words": "No one appointed it.",
+   "upheld": true,
+   "reason": "Eusebius HE VI.3.8 (npnf201 lines 32796-32798) says the catechetical school was entrusted to Origen by Demetrius, so the flat denial overclaims."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "r5ce5c7de96b9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is misgiven, but the archery picture of an arrow 'not on trial' is offered as the world's own image when no source in the pack uses it; it comes from the project's term record."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The healing-over-verdict frame matches the setting of Clement's Instructor I.1-2, where the Word is the physician who cures the passions."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Guilt as a debt to a judge was never our way of speaking' and 'a verdict can only be passed' overreach: Clement's own passage speaks of 'righteous judgment' and 'Thy sins be forgiven thee', so the juridical language is subordinate, not absent."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers the question, and the third paragraph states what a person is born into instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks for the whole world in one smooth voice and leaves out the inherited death and weakness, and the soul's own ratification of the fall, that the record names, so the world's own picture is narrowed."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid and conversational, with one clear governing image and a closing question to the visitor."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states as settled 'never our way of speaking', where the record frames the matter as the doctor's imagery outweighing the courtroom's, not replacing it."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about sin as a wound and salvation as a turning."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and ends by engaging the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Hamartia is glossed at once and the sentences are short and plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the shape of the teaching but none of the tradition's own texts: no Clement physician image, no Adam, no inherited mortality."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Guilt as a debt to a judge was never our way of speaking.",
+   "source_words": "the sin that had been committed before is held up to reprobation by the succeeding expression “therefore,” according to which the righteous judgment follows.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2, anf02 lines 18785-18786; record alx.dw.original-sin says only 'We did not speak of guilt at birth' and 'The doctor's imagery outweighed the courtroom's', not that juridical language was never used."
+  },
+  {
+   "answer_words": "The picture is from archery: an arrow that misses is not on trial; it has not landed where it was sent.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source passage in the pack uses an archery image; it appears only in the project-authored alx.term.hamartia informational sense, and Clement's governing image in the cited passages is the physician (Paedagogus I.1-2, anf02 lines 18661-18786)."
+  },
+  {
+   "answer_words": "A wound can be healed; a verdict can only be passed.",
+   "source_words": "He heals the soul itself by precepts and gifts—by precepts indeed, in course of time, but being liberal in His gifts, He says to us sinners, “Thy sins be forgiven thee.”",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2, anf02 lines 18785-18786: Clement joins forgiveness to healing rather than setting them against each other; record alx.term.hamartia says 'not only forgiven'."
+  },
+  {
+   "answer_words": "A person is born where the aim is already bent, a real wound.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: incomplete. Record alx.dw.original-sin specifies inherited death and weakness from Adam's fall, ratified by each soul; the reply omits both the inherited mortality and the soul's own consent, the record's two named positions."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "item_id": "r64773c638f0d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The sequence matches the Didache (Two Ways, fasting, threefold name, the fallback for water, the table only after baptism), but 'still water if not' glosses the Didache's 'other water' and drops its cold/warm step."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's instructions are used accurately, but they are lifted out of their status as one community's manual and presented as the process itself."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The way takes time to learn before it is walked' is an unmarked inference; the Didache says only 'Having first said all these things, baptize'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the steps in order, directly and from the first word."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "One community's manual is presented as 'the' way a person joined, with no note that Justin's Rome describes a different shape (prayer and fasting, the washing, then being brought to the assembled brethren for common prayer and the kiss)."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear, but close to a list, and the parenthetical label '(Two Ways)' reads stiffly."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states no uncertainty about how far this practice reached, which the records mark as a single community's practice and Inferential-Thin as a composite."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member doing the practice ('we give them', 'eat and drink with us')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a step-by-step question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The water' and 'the table' are left as images without saying they mean baptism and the thanksgiving meal."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it comes from after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the real content of the Didache's catechesis and rite, but not the tradition's reasons (Justin's 'children of choice and knowledge') or any variation between communities."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "First comes teaching. Before the water, we give them the teaching that lays the two paths of life and death before you (Two Ways).",
+   "source_words": "the specific procedural detail (water-type fallback sequence, threefold pouring) is not claimed beyond the Didache's own single, likely Syrian, community",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.two-ways-catechumen divergence_note; pahc.witness.scholarly-standing ('Our teaching manual comes from one community alone'); Justin 1 Apol. 61, 65 (anf01) gives a different Roman sequence."
+  },
+  {
+   "answer_words": "Running water if we have it, still water if not, and if neither, water poured three times over the head.",
+   "source_words": "in living water. Probably running water. 2. But if thou have not living water, baptize into other water; and if thou canst not in cold, in warm. 3. But if thou have not either, pour out water thrice upon the head",
+   "type": "other: loose paraphrase (slip of detail)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 7 (anf07 lines 12906-12927): 'other water', not 'still water', and the cold/warm step is left out."
+  },
+  {
+   "answer_words": "The way takes time to learn before it is walked.",
+   "source_words": "Having first said all these things, baptize into the name of the Father, and of the Son, and of the Holy Spirit",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache 7.1 (anf07 lines 12906-12927) requires that the teaching be given first but says nothing of how long."
+  }
+ ]
+}

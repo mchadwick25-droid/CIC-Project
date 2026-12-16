@@ -1,0 +1,85 @@
+{
+ "item_id": "ra7f6636eceb8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Didache rendering, the First Clement 32-33 paraphrase and the Polycarp 1 paraphrase all match anf01 lines 1527-1546, anf01 lines 3256-3258 and anf07 lines 12704-12706, apart from 'ye' becoming 'we'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Passages on justification by faith and on good works are brought in to answer a question about inherited guilt, which those passages do not address."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The sweeping 'Nothing our writers left says...' rests on no search in the pack, and the world's wider corpus (for example Irenaeus on Adam's disobedience) does touch the matter, so the denial overreaches."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a direct answer in its first sentence, but most of the reply then turns to faith and works, which is a different question."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Didache to one community and names First Clement and Polycarp as separate voices."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The 'person standing at a fork' image is good, but the reply reads as a set of citations stitched to a pivot."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says plainly that it cannot claim the view, but the categorical 'Nothing our writers left says' is more certain than any search in the pack supports."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside ('our teaching started somewhere else') and uses the world's own catechetical frame."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is sized acceptably, but the faith-and-works paragraph is a detour the visitor did not ask for."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain and readable, and the Didache is introduced as a manual before it is quoted."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It speaks only from inside its years and names the visitor's framing as the visitor's own."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "On the actual question it retreats into 'I cannot tell you' and offers nothing of what the world's writers said about Adam, death and the human condition, filling the space with material on another topic."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "Nothing our writers left says that a person comes into [question wording withheld], and I cannot tell you we held it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record in the pack searched this question (pahc.limit.faith-alone-later-frame searched only 'faith alone'); writers this world counts among its sources, such as Irenaeus in anf01 (Against Heresies on offending God 'in the first Adam'), speak of humanity's share in Adam's disobedience, so the flat denial is more certain than the evidence supports (passage not line-checked)."
+  },
+  {
+   "answer_words": "Where our writers speak of how God puts a person right, they hold faith and good works side by side.",
+   "source_words": "And we, too, being called by His will in Christ Jesus, are not justified by ourselves",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "anf01 lines 1527-1546 and pahc.limit.faith-alone-later-frame concern faith against works, not whether a person is born guilty; the paragraph answers a question the visitor did not ask."
+  },
+  {
+   "answer_words": "Polycarp, taking up Paul's words, wrote that we are saved by grace",
+   "source_words": "knowing that “by grace ye are saved, not of works,”",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf01 lines 3256-3258: Polycarp addresses the Philippians as 'ye'; the reply shifts it to 'we', a small change of address."
+  }
+ ]
+}

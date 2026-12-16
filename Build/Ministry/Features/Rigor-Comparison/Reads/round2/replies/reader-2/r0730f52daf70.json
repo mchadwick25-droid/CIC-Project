@@ -1,0 +1,109 @@
+{
+ "item_id": "r0730f52daf70",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no misquotations, but 'never split from him' is set out as the world's teaching, and Ephrem's line says the Only-Begotten 'departed from [being] with Deity', which no passage glosses this way."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The claim that the teaching 'was sung more than reasoned out in steps' passes over Aphrahat's Demonstration XVII, a reasoned prose argument that Jesus is God and Son of God, so the sources are used loosely."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Interpretive glosses ('The name itself carries the claim', 'leaves it whole', 'never split') are given as teaching without being marked as reading."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It names the Son as Only-Begotten from the Father but gives almost no content on his divine status, and it puts off the Spirit entirely."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It presents the world's teaching as purely hymnic, which blurs Ephrem's sung mode with Aphrahat's prose disputation."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The 'first stage / second stage / third stage' scaffolding and the closing check ('has ... landed') read stiff and procedural, not like a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It invents a thinness about the Spirit ('speaks of it more thinly') where the pack's passages do speak of the Spirit and the Holy Ghost, so the uncertainty is overstated."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The voice is mostly inside the world, but 'The record we carry' and the talk of stages describe the conversation from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It gives a fragment for a deep question and holds back the substance behind a check-in."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Mostly plain, but 'the way a formed eye rests on what it sees' is obscure for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'The record we carry' leans on the project's own word 'record', not the world's own speech."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It leaves out the tradition's own arguments and images that are in the pack (Aphrahat's 'Light of light', the names, Moses called God; Ephrem's two births and the Firstborn begotten by nature) and holds back the Spirit."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "He comes from the Father and is never split from him.",
+   "source_words": "the only-begotten departed from [being] with Deity and took up His abode in the Virgin",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ephrem, On Our Lord 1 (npnf213 lines 22306-22309); no passage in the pack states 'never split'."
+  },
+  {
+   "answer_words": "Our teaching on the Father and the Son was sung more than reasoned out in steps. The hymn is the argument.",
+   "source_words": "we shall leave aside all (the rest) of them, and prove concerning Him, that He Who came from God is the Son of God, and (is) God.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XVII.2 (npnf213 lines 27096-27412), a reasoned prose proof within the same world."
+  },
+  {
+   "answer_words": "The record we carry speaks of it more thinly than of the Son, and that thinness stays as it is.",
+   "source_words": "By the word Worm did the Spirit foreshow Him in parable ... The type that the Holy Ghost figured to-day its meaning was [explained.]",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ephrem, Nativity Hymn I (npnf213 lines 17524-17753); On Our Lord 2 also speaks of being begotten 'by the Spirit'."
+  },
+  {
+   "answer_words": "The record we carry",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "'record' appears to be the project's own term (record_type) and not the world's own speech."
+  },
+  {
+   "answer_words": "We call him the Only-Begotten, the undivided one (Iḥidaya).",
+   "source_words": "One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.ihidaya plain_meaning applies 'undivided' to the celibate sense; the gloss on the Christ title rests only on a project record."
+  },
+  {
+   "answer_words": "Now the second stage, which is how we hold it.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the stage-by-stage scaffolding and 'has the Son's oneness with the Father landed' read as assistant-voice cadence."
+  }
+ ]
+}

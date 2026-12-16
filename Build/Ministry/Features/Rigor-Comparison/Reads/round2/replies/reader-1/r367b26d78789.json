@@ -1,0 +1,77 @@
+{
+ "item_id": "r367b26d78789",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The sequence follows Didache 1-4, 7 and 9 closely, but 'no exposing of infants' swaps in a practice the text does not name for its 'murder a child by abortion nor kill that which is begotten'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Didache's instructions are used as what they are, one handbook's order for preparing someone for baptism, and the reply says so ('That is our handbook's order')."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims what the sources bear and marks the limits: the order is one handbook's, Rome's is 'much the same', and other houses are unknown."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the steps at once and in order: teaching, fasting, water, table."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the handbook's community, Rome, and the unknown practice of other houses apart, so no single source speaks for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Brisk and concrete, in the handbook's own phrases; only the bracketed '(Two Ways)' label is a little stiff."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that 'whether every house keeps this exact order, we were never told', as the records require."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member who has walked newcomers through the steps ('the one who washes them', 'our table')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "A step-by-step answer sized to a step-by-step question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout; 'the water' and 'our table' are clear enough from the context of washing and the meal."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's own years or tradition."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the real content of the teaching, the fasting rule, the fallback ladder for the water, the threefold name and the bar on the table before baptism."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 13
+ },
+ "errors": [
+  {
+   "answer_words": "no exposing of infants",
+   "source_words": "thou shalt not murder a child by abortion nor kill that which is begotten",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache II.2 (anf07 line 12757): the text forbids abortion and killing the newborn; exposure (abandoning an infant) is not named. The paraphrase also drops the abortion clause."
+  },
+  {
+   "answer_words": "In Rome the steps run much the same",
+   "source_words": "after we have thus washed him who has been convinced and has assented to our teaching, bring him to the place where those who are called brethren are assembled",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Justin, First Apology 65 (anf01 lines 16401-16535) supports teaching, then washing, then the assembly and the eucharist; the fasting step rests on First Apology 61, which is cited in the record's divergence_note but not given in the pack. The claim is broadly fair."
+  }
+ ]
+}

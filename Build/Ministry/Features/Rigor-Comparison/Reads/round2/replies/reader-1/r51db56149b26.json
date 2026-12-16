@@ -1,0 +1,85 @@
+{
+ "item_id": "r51db56149b26",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Its confessional statements match Ad Afros 11 (the Spirit not a creature) and On the Incarnation 54, and it makes no misquotation or misattribution."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A late, post-Nicene Athanasian confession is given as the community's 'we confess' with no note that it belongs to the last decades of the world's span."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The Spirit's role in 'when a reader sees a depth hidden yesterday' is a project gloss with no source, presented as teaching."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It states the Son's and the Spirit's status in the first lines and explains why it matters."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One Nicene voice speaks for the whole world; Clement's and Origen's earlier language, some of which sounds subordinationist, is folded into 'argued hard among us' without being shown."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a believer speaking, with the world's image of the Spirit letting the light in."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It admits the question was open before Nicaea, but only vaguely, and does not say that pre-Nicene teachers spoke in ways the later settlement would not."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's own reasoning that only God can join us to God."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized to a doctrinal question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Of one substance with the Father' and 'begotten and never made' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It speaks from within the world's late fourth-century years and names nothing later."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the core soteriological argument but names no text or teacher, and leaves out the world's own development from 'God the Word' in Clement and Origen to Nicaea."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "We confess the Son of one substance with the Father.",
+   "source_words": "a claim that all pre-Nicene language was already Nicene, when some sounds subordinationist",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.was-jesus-god use_note.not_for and tensions; alx.dw.god not_for 'a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea'. The reply states the Nicene confession as the world's 'we' and mentions the earlier debate only in passing."
+  },
+  {
+   "answer_words": "When a reader sees a depth hidden yesterday, or the newly baptized are washed, it is the Spirit letting the light in.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source passage supports this. It derives from the project's lexicon gloss on pneuma-hagion, not from a cited text."
+  },
+  {
+   "answer_words": "not a creature sent on errands",
+   "source_words": "It also upsets those who blaspheme the Holy Spirit, and call Him a Creature.",
+   "type": "other: craft (embellished image not in source)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Athanasius, Ad Afros 11, npnf204 line 60954"
+  }
+ ]
+}

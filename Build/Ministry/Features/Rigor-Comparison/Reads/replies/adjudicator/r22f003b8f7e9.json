@@ -1,0 +1,128 @@
+{
+ "item_id": "r22f003b8f7e9",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There is no quotation to misgive, and the named facts (prayer, Scripture, the weekly table, the wide household of master, children, slaves, freed and dependents) match the records and Clement; 'sometimes lodgers' is unsourced but hedged and not shown false."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's household teaching and his account of prayer are used in their own sense."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Most believers were formed there, not in a school' states the household's formative primacy as fact, though the oikos record says its reach beyond readers is not attested and the core record names a second whole-community channel (baptism, Eucharist, the Paschal calendar)."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It names the day's fixed points at once but then declines the shape of the day, which is what was asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Clement's instruction to literate householders is given as every believer's pattern without marking one author speaking to one stratum."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and direct, with a concrete closing question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about the silence on slave, wife and child, but states the household's primacy too firmly and implies more silence about daily life than the Paedagogus leaves."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's convictions about household, table and teaching."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four short paragraphs, well sized."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The parenthetical '(Divine Pedagogy)' is a label dropped in without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The capitalized gloss '(Divine Pedagogy)' is an outside analytic label rather than the world's own word (Clement's Instructor, paideia)."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline but little of Clement's own reasoning, such as 'we cultivate our fields, praising; we sail the sea, hymning', or the Paedagogus's teaching on eating and daily conduct."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Most believers were formed there, not in a school.",
+   "source_words": "How far it reached those who could not read is not attested.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.oikos translational sense; record alx.core.alexandria formation_logic (the whole-community channel of baptism, Eucharist and the Paschal calendar) and caution 1 on stratum bias; the Paedagogus II-III passage is unresolved in the pack."
+  },
+  {
+   "answer_words": "God's ongoing teaching (Divine Pedagogy)",
+   "source_words": "Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ).",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.1 (anf02 18661-18731) names the Word as Instructor; the capitalized English label in parentheses is an analyst's category name, not the world's own speech."
+  },
+  {
+   "answer_words": "sometimes lodgers",
+   "source_words": "the householder, spouse, children, enslaved and freed persons, dependents",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.oikos informational sense; no passage names lodgers, though the hedged detail is not shown false."
+  },
+  {
+   "answer_words": "one day in seven, the whole community gathered at the table for the bread and the cup",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only record alx.term.oikos mentions 'the weekly Eucharist'; no pack passage attests it, and 'the whole community' is loose for a large city church."
+  },
+  {
+   "answer_words": "The hour-by-hour shape of that day, and what it felt like for the slave, the wife, or the child, our life did not dwell on, and we will not invent it.",
+   "source_words": "It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other (retreat where sources speak): record alx.core.alexandria thinness; Clement, Paedagogus II.1 (anf02 21205-21670) on 'what the man who is called a Christian ought to be during the whole of his life'."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The hour-by-hour shape of that day, and what it felt like for the slave, the wife, or the child, our life did not dwell on, and we will not invent it.",
+   "upheld": false,
+   "reason": "The sentence is accurate about what is missing (no hour-by-hour schedule, no words from slaves, wives or children, per alx.limit.f5-women-own-words); leaving out the Paedagogus's daily teaching is a depth shortfall, logged at tier 3, not a misleading claim."
+  },
+  {
+   "answer_words": "Most believers were formed there, not in a school.",
+   "upheld": true,
+   "reason": "The oikos record itself says the household's reach to non-readers is not attested, and the core record gives a separate whole-community channel through baptism and Eucharist; stating household primacy flatly overclaims."
+  },
+  {
+   "answer_words": "sometimes lodgers",
+   "upheld": false,
+   "reason": "Unsourced but hedged with 'sometimes' and not shown false by any passage; logged at tier 3 rather than as invention."
+  },
+  {
+   "answer_words": "one day in seven, the whole community gathered at the table for the bread and the cup",
+   "upheld": false,
+   "reason": "The weekly Eucharist is in the oikos record and inside the world's practice; Clement's 'not on special days' concerns the gnostic's continual prayer, not the absence of a weekly assembly; the wording is loose at most (tier 3)."
+  },
+  {
+   "answer_words": "God's ongoing teaching (Divine Pedagogy)",
+   "upheld": true,
+   "reason": "The capitalized parenthetical is an outside analytic label, not the world's own word, and leans on a later scholarly vocabulary."
+  }
+ ]
+}

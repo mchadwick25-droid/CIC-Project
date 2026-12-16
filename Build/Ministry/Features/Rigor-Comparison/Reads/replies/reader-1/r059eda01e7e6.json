@@ -1,0 +1,85 @@
+{
+ "item_id": "r059eda01e7e6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The named facts (Demonstration 6 from 337, Simeon and his clergy, the persecution from the 340s, the vacancy after Barba'shmin) match the records and Sozomen's account, and no quotation is misgiven."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The persecution material is kept to the Persian side, as the records require, and Aphrahat VI is used for what it shows."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It is mostly well marked, but it gives the vacancy's cause ('because taking it meant near-certain death') as fact and lists singing among the covenant's service without noting that this rests on later report."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It names the footings of authority and honestly says how bishops were made is not shown, but a third of the reply turns to persecution and it leaves out the path of trusted teachers."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Persian-side experience distinct ('on the Persian side') and shows the contested precedence among bishops."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person speaking, with the image of 'footings'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly what the record does not show: how bishops were chosen, how early the covenant began, and what the vacancy felt like."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, as 'we' and 'among us'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to a broad question and stays direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms such as the covenant are explained when introduced, and the sentences are clear."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It uses no later title such as Catholicos and does not reach past its own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a correct outline of the bishops, the vow and the persecution, but little of the world's own reasoning about pastoral authority, such as Aphrahat's teaching on pastors."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "There they served the congregation in the fast, the watch, the vigil and the singing.",
+   "source_words": "later accounts say the daughters of the covenant were the choirs that performed Ephrem's hymns",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama senses.evidential: the singing rests on later accounts, while the reply lists it beside the attested vow without marking it."
+  },
+  {
+   "answer_words": "After Barba'shmin the chief seat stood empty for some twenty years, because taking it meant near-certain death.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only the project record syr.force.shapur-persecution states the vacancy and its cause; no source passage in the pack attests the twenty years or its reason."
+  },
+  {
+   "answer_words": "Authority among us ran along two footings at once: the bishops in their office, and the covenant in its vow.",
+   "source_words": "",
+   "type": "other: incomplete account of authority",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The world's records elsewhere name a third path (teachers found trustworthy over time, such as Aphrahat writing in a synod's name); it is not in this pack, so this is logged as unsure."
+  }
+ ]
+}

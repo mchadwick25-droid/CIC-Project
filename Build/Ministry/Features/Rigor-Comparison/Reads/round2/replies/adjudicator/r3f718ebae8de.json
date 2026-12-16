@@ -1,0 +1,115 @@
+{
+ "item_id": "r3f718ebae8de",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Polycarp details are right, but his answer is set in quotation marks as 'Eighty-six years I have served him, and he has done me no wrong' where the vendored text reads 'Eighty and six years have I served Him, and He never did me any injury'; the meaning holds but the wording is not the source's."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The Smyrnaean letter gives the arching fire as eyewitness report ('we, to whom it was given to witness it, beheld a great miracle'), and the reply recasts it as love's telling 'not as what an onlooker saw', which changes what the source claims."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents a separation of meaning from event, and a habit of flagging 'grief or vision', as the community's own practice when no source shows it and the Martyrdom claims the opposite."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It turns the question into how the community weighs its own words and answers through a single example, without a direct account of which claims are firm and which are thin."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It credits the whole world with a self-critical habit that the Smyrnaean letter itself does not show, blurring the letter's view with the speaker's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid and spoken, with the sail image and the old man's answer."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It does mark strong and thin ground, but the doubt it places on the fire story belongs to the speaker, not the source, which presents it as witnessed."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The voice is a member's, but sorting the miracle from a firmer core is an outsider's critical method put in a member's mouth."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and well sized, with one worked example."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it, and it uses no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names no later age, scholar or event and sets aside what 'a later age' would think; the critical framing is a fault of interpretation, scored there, not a claim to later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "One good example and a short list of firm ground, with little of the world's own reasoning about how it knows, such as the chain handed on from the apostles and the memoirs read aloud."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "That is how love tells a death, and we keep it as what his dying meant to them, not as what an onlooker saw.",
+   "source_words": "we, to whom it was given to witness it, beheld a great miracle, and have been preserved that we might report to others what then took place.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Martyrdom of Polycarp 15, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 4140-4146: the senders present the fire as something they saw."
+  },
+  {
+   "answer_words": "Where we tell a thing in grief or in vision, we try to say so.",
+   "source_words": "we, to whom it was given to witness it, beheld a great miracle",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage shows such a practice, and the Martyrdom of Polycarp (anf01 lines 4140-4146) reports its miracle as witnessed event, which is the opposite."
+  },
+  {
+   "answer_words": "\"Eighty-six years I have served him, and he has done me no wrong.\"",
+   "source_words": "Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Martyrdom of Polycarp 9, anf01 lines 3990-3992: a paraphrase is set in quotation marks; the sense is kept."
+  },
+  {
+   "answer_words": "the fire curved around him like a sail filled with wind and would not touch him",
+   "source_words": "encompassed as by a circle the body of the martyr. And he appeared within not like flesh which is burnt",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: slight compression. Martyrdom of Polycarp 15-16, anf01 lines 4143-4159: the fire surrounds him and his body 'could not be consumed'; 'would not touch him' is loose but not misleading."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "\"Eighty-six years I have served him, and he has done me no wrong.\"",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: the words in quotation marks are not verbatim against anf01 lines 3990-3992, but the meaning is unchanged and nothing about scope or context misleads, so I log it as a tier 3 misquotation."
+  },
+  {
+   "answer_words": "That is how love tells a death, and we keep it as what his dying meant to them, not as what an onlooker saw.",
+   "upheld": true,
+   "reason": "Martyrdom of Polycarp 15 (anf01 4140-4142) explicitly claims eyewitness ('we, to whom it was given to witness it, beheld'), so recasting the fire as love's telling rather than something seen reverses the source's own claim."
+  },
+  {
+   "answer_words": "Where we tell a thing in grief or in vision, we try to say so.",
+   "upheld": true,
+   "reason": "No source in the pack or the openable files shows the community marking its accounts this way, and the Martyrdom reports its miracle as witnessed fact, so this self-description has no support."
+  },
+  {
+   "answer_words": "What we hold harder is plainer",
+   "upheld": false,
+   "reason": "This is the same faulty sorting of miracle from a firmer core that is already upheld under 'That is how love tells a death...'. Logging it separately would count one fault twice. Taken alone, ranking the confession above the fire is a mild framing, not a distinct misstatement."
+  }
+ ]
+}

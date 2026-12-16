@@ -1,0 +1,85 @@
+{
+ "item_id": "raa13938ba927",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Each claim matches its source: Paedagogus I.6 ('those who have believed have life... Nothing is wanting to faith'), Quis Dives 27 ('nor is by any means saved by trusting and believing that he shall be saved'), and Origen on Romans III ('sola fide justificatus', 'indulgentia namque non futurorum, sed praeteritorum criminum datur')."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Paedagogus I.6 argues against those who rank the baptized below an elite of knowers, so 'faith lacks nothing' there answers faith against knowledge, not faith against works; using it in a faith-and-works answer is slightly loose, though it does not overturn the point."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It limits its conclusion to 'what we can read of them' and does not make the teachers take a side in a later quarrel."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: both together."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It credits each view to Clement or Origen by name rather than speaking for the whole community."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is accurate but somewhat flat and report-like, with little of the world's own imagery until the last sentence."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It notes that the Romans commentary is not Origen's exact wording, and limits its conclusion to what can be read."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'our teachers' but mostly reports texts from outside, like a summary of sources."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is concise and well sized for a direct doctrinal question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; the Logos is glossed as God's own Word."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'What we have of that commentary is not his own exact wording' relies on Rufinus's Latin abridgment, made after the world's years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own texts and distinctions (faith lacking nothing, trust that does not save, forgiveness for past sins only) and grounds them in the Incarnation as healing."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "What we have of that commentary is not his own exact wording.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.limit.faith-alone-later-frame: the commentary survives in Rufinus's Latin, which abridges it; that translation dates from after the world's horizon, so the voice relies on later knowledge of how the text survived"
+  },
+  {
+   "answer_words": "Clement held that those who have believed already have life, and that faith lacks nothing.",
+   "source_words": "If, then, those who have believed have life, what remains beyond the possession of eternal life? Nothing is wanting to faith, as it is perfect and complete in itself.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "anf02 Paedagogus I.6, lines 19356-19368: the argument concerns the baptized as already illuminated and not inferior to the gnostic, not faith set beside works"
+  },
+  {
+   "answer_words": "Behind both stood one picture of what saving means: the Logos, God's own Word, entered human nature to heal it from within.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Taken from project records alx.term.incarnation and alx.term.salvation; their Athanasius passages were not located, and the link to Clement's and Origen's faith-and-works passages is the reply's own synthesis"
+  }
+ ]
+}

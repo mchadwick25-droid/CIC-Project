@@ -1,0 +1,77 @@
+{
+ "item_id": "re488bfa06475",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The order of believing, loving, hoping, being justified and being perfected, the Stone passage, the works raised on faith and the XXII.18 judgment lines all match the npnf213 text, and the quoted rendering keeps the sense of the translation."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Demonstration I's building image and XXII.18's rebuke-then-inheritance are used as they work in Aphrahat's own argument."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The claim that works rise on faith and are not its rival is what I.2-4 actually teaches, and the reply holds back from naming a single saving act."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with 'Both, held together, and in an order' and then explains it."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Almost everything is credited to Aphrahat, but the opening 'Both' and the closing 'and so do we' quietly turn one author's order into the world's answer."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a teacher talking, built around Aphrahat's own house-and-king imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that no single securing act is named and leaves the reckoning to the judge, without hedging what the sources do say."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, with the Persian sage as its own teacher and the believer as Christ's dwelling."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its size suits a deep question, and it is direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it, and 'Demonstrations' is clear enough from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own sequence, image and judgment teaching, not a generic faith-and-works line."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 11,
+  "supported": 10
+ },
+ "errors": [
+  {
+   "answer_words": "For the one who falls, Aphrahat named penitence as the medicine for the wound.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Hallock Demonstration VII.2 passage cited for this did not resolve in the vendored text (source_passages_unresolved), so the claim could not be checked against a source."
+  },
+  {
+   "answer_words": "Aphrahat leaves the final reckoning to the judge, and so do we.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.limit.what-must-one-do not_for: 'a claim that Aphrahat's order was the whole network's teaching'; 'so do we' extends Aphrahat's view to the world as a whole."
+  }
+ ]
+}

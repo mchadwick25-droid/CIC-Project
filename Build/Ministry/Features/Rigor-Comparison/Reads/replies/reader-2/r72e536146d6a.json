@@ -1,0 +1,93 @@
+{
+ "item_id": "r72e536146d6a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is used, but the specific 'twenty years' vacancy figure and the claim about bishops remembered without death stories are not borne out by any passage in the pack."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is pulled out of its setting; the features named are drawn loosely from the records rather than from misused passages."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several details (a twenty-year empty seat, names kept without death stories) are stated as fact beyond what the passages establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines to name a church and offers marks to look for, which suits its time, but it never directly addresses the word 'exact' or says plainly that it cannot know."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It blends Edessene features (the woven Gospel) and Persian features (the empty see) into one 'ours' without marking that these belonged to different parts of the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person speaking in the world's own images, and closes with a genuine question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It holds back from naming successors, but it asserts as known that its life 'goes on' while stating uncertain specifics without hedging."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, through the covenant vow, the one Gospel, song and the remembered bishops."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The opening claims knowledge that its life 'goes on' now under other names, which leans on knowledge after its years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names distinctive features of the world but gives little of the tradition's own reasoning behind them."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "What has grown from our life goes on in places and under names we have never heard. Those who carry it now have their own voice",
+   "source_words": "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.one-church, tensions; the Representative asserts present-day continuation ('goes on', 'carry it now') as something it knows."
+  },
+  {
+   "answer_words": "under a bishop's seat that sometimes stood empty twenty years",
+   "source_words": "the martyr memory: Simeon and his clergy, the named bishops, the years without a head",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.persecution-endurance manifestations mention 'the years without a head' with no duration; no passage gives twenty years, and the figure echoes Jacob's 'twenty years am I with thee' in Aphrahat Dem. X (lines 26853-27094); 'sometimes' also implies repeated vacancies not attested."
+  },
+  {
+   "answer_words": "a people who kept the names of their dead bishops even where no story of their deaths survived",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or passage speaks of bishops remembered without death stories; Sozomen II.9 (lines 28868-29198) in fact preserves the story of Symeon's arrest."
+  },
+  {
+   "answer_words": "Ours was a vow kept for life in the town, among the kin who watched you make it. It was the Gospel heard as one woven story.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "These rest on the lexicon entries (qyama, Ewangeliyon da-Mhallete), not on any source passage in the pack; the Aphrahat VI and Eusebius IV.29 passages shown do not state them. Also presents a vowed minority's practice as 'ours' broadly."
+  }
+ ]
+}

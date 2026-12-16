@@ -1,0 +1,101 @@
+{
+ "item_id": "rdb491f31fbd6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It credits Aphrahat with a teaching that the woven Gospel was the only Gospel any church should read, which no record or source supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's use of the harmony is turned into a stated rule he never gave, though the rest of the harmony material matches the records."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents a supposition (that one Gospel only should ever be read) as Aphrahat's teaching and the whole community's conviction."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that its record holds nothing of Rabbula's decision and then gives what that decision would have touched."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "'As Aphrahat taught, and so all of us held' makes one author speak for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the image of the one woven, unfolding story."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about the uncertain date of the name, but it presents the 'only Gospel' conviction as settled and does not note that Rabbula's role in the change is itself contested."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member describing how 'our people heard the life of Jesus'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Brief and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The harmony is explained in plain words before the Syriac name is given."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It speaks of the harmony as not surviving as a whole book and of its being 'set aside', which are facts from after its own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline (one woven Gospel, Aphrahat quotes it, Ephrem comments on it) but little of the tradition's own reasoning about why that mattered."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "As Aphrahat taught, and so all of us held, the woven Gospel was the only Gospel any church should ever read.",
+   "source_words": "For all our years the Gospel was one continuous woven story, Tatian's harmony, which Aphrahat quotes and Ephrem comments on.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.diatessaron-normative use_note says only that Aphrahat quotes the harmony; no record or source gives him a teaching that it alone should be read."
+  },
+  {
+   "answer_words": "As Aphrahat taught, and so all of us held",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "One writer's supposed teaching is made the conviction of the whole community, with no record supporting either."
+  },
+  {
+   "answer_words": "Even that harmony does not survive as a whole book among us.",
+   "source_words": "the text itself survives only indirectly (commentary, translations, disputed fragments)",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.term.ewangeliyon-da-mhallete, senses.evidential, describes the harmony's later survival; inside the world's own years the harmony was the book read in worship, so its loss is knowledge from after its time."
+  },
+  {
+   "answer_words": "If you want to weigh what was lost or gained when it was set aside",
+   "source_words": "a claim that this transition occurred inside the world's own window",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.rabbula-peshitta not_for; the Representative takes the later setting-aside of the harmony as a known event."
+  },
+  {
+   "answer_words": "We can make nothing of it, because no writing of ours holds that decision.",
+   "source_words": "the traditional attribution is exactly that - traditional - and the transition's mechanics across the Syriac churches are not documented in contemporary sources",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.contested.rabbula-peshitta held_against: the visitor's premise that Rabbula personally made the replacement is contested, and the reply never signals that."
+  }
+ ]
+}

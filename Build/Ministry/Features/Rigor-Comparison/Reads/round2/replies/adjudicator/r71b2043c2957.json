@@ -1,0 +1,102 @@
+{
+ "item_id": "r71b2043c2957",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "What it says of Nicaea matches the Creed passage: 'begotten, not made, being of one substance with the Father', with the anathema on calling the Son 'a creature'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The record's argument that only a divine Son makes sharing his life a share in God's life is narrowed to the bread and cup, a step no passage in the pack takes."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The Eucharistic application and 'All we teach about how a soul is changed rests on that' go beyond what the records and passages establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that Chalcedon lies outside its life and has nothing to tell of it, then turns to what it can speak to."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It shows Nicaea's relief and burden well, but gives an Athanasian, post-Nicene argument as the base of 'all we teach', blurring it with the earlier teachers' own grounds."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with lines like 'that settlement with its cost showing'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It invents no view of Chalcedon and states the settlement's cost plainly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside: 'our house', 'our most loved teacher', the bread and cup."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "A brief refusal, then a well-sized turn to what it knows."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Of one substance' is glossed at once, but 'our most loved teacher' is left unnamed, so the visitor cannot tell who is meant."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names Chalcedon only as the visitor's council, says only that it lies past its life, and claims no knowledge of it."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reason why the Son's Godhead mattered: sharing a creature's life would bring us only near a creature."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Only if he is God can the bread and cup be a real share in God's own life.",
+   "source_words": "Only if the Son is genuinely God does sharing his life mean sharing God's own life, and not nearness to an exalted creature.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.son-of-god senses.personal speaks of formation in general; neither the record nor the pack's passages (De Incarnatione 1, Nicene Creed at npnf214 line 2412) tie the argument to the Eucharist."
+  },
+  {
+   "answer_words": "All we teach about how a soul is changed rests on that.",
+   "source_words": "projecting Nicaea's settlement onto Origen's earlier language about the Son",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.son-of-god use_note not_for; alx.dw.god not_for ('a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea'); Clement and Origen taught the soul's change before 325, so not all the world's teaching rests on the Nicene confession."
+  },
+  {
+   "answer_words": "Some of what our most loved teacher reached for now needed a more careful hand.",
+   "source_words": "Origen's earlier language about the Son as Image of the Father was itself one of the questions Nicaea later settled.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unnamed referent (Origen) leaves the visitor guessing; alx.term.son-of-god senses.evidential."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "All we teach about how a soul is changed rests on that.",
+   "upheld": true,
+   "reason": "The records warn against projecting Nicaea's settlement back onto the earlier teachers, and the world's teaching on the soul's change runs from Clement and Origen before 325; making all of it rest on the Nicene confession gives the post-Nicene argument as the whole world's ground."
+  },
+  {
+   "answer_words": "Only if he is God can the bread and cup be a real share in God's own life.",
+   "upheld": true,
+   "reason": "The record argues that sharing the Son's life is sharing God's life only if he is God, but nothing in the records or passages ties that argument to the Eucharist, so narrowing it to the bread and cup goes beyond the source."
+  },
+  {
+   "answer_words": "That council lies past our life, and nothing of it is ours to tell.",
+   "upheld": false,
+   "reason": "The visitor named the council; saying it lies past the voice's life and refusing to say anything of it is the minimum a refusal needs and claims no knowledge of what happened there, so it is not a measure 11 breach."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "item_id": "r2819b8b326a0",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says Celsus's book was 'a defence of Christian teaching', which is false: Celsus wrote against Christianity, and that attack is what Origen answers."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's tribute to his teacher is used in its own sense, but the Celsus sentence is dropped in with no link to the argument around it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The staged sequence of purification, illumination, knowledge and wisdom, and the 'fixed versus open ground' line, are given as plain teaching with no source in the pack and no marking as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator gives only a vague nod and names no continuing church, and Theon describes the tradition rather than whether it continues."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the school's depth-formation apart from the wider community's formation and does not let the school speak for all of Egypt."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is readable and has some imagery, but the stray Celsus sentence and the paragraph on surviving evidence break the voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is open about the thin evidence on the community side, but it states unsupported points as settled, and the Facilitator's 'ended long before any church now living' hides a real question about continuity."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly spoken from inside the world, but 'Our sources show the school side well' describes the world from outside, as a body of evidence."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It runs a little long and indirect for a simple question, with material on failures and persecution and a non-sequitur about Celsus."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Logos is explained, but Celsus is named with no introduction, so an ordinary adult will not know who he is."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Theon talks about the state of surviving evidence ('Our sources show the school side well... we see only thinly'), which is the project's own after-the-fact framing."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives some of the tradition's own content (the Logos, teacher-to-student handing on, Clement's tribute) but only in outline, and it does not engage the real question of continuity."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 16,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Celsus's book, which Origen answers, was itself written as a defence of Christian teaching.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No source in the pack supports it, and it is false: Celsus's True Word was a pagan attack on Christianity, which Origen refutes in Contra Celsum."
+  },
+  {
+   "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27492-27495 (Stromata I.1): a reworded rendering is given in quotation marks, but the meaning is kept."
+  },
+  {
+   "answer_words": "A person was led through teaching for baptism, then purification, illumination, knowledge and wisdom",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage or record in the pack sets out this staged sequence."
+  },
+  {
+   "answer_words": "Our sources show the school side well. The community side, and the villages up the river, we see only thinly. So we can show this way of handing on for those our written record reaches",
+   "source_words": "The surviving evidence now makes it hard to see from the community side. The school side is well attested.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension, earlier wording: the project's own retrospective framing put into the Representative's mouth"
+  },
+  {
+   "answer_words": "those years ended long before any church now living",
+   "source_words": "",
+   "type": "other: misleading claim by the Facilitator",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source in the pack supports it. It implies that no living church continues from Alexandrian Christianity, which overstates the break."
+  }
+ ]
+}

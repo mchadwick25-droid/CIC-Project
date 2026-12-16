@@ -1,0 +1,85 @@
+{
+ "item_id": "rb8ab6a08792d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Justin 46 paraphrase is accurate, but the claim that no surviving writer explained how Jesus could be God beside the Father overlooks Justin's own First Apology 13, which sets the Son 'in the second place' and promises to prove it."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Justin 46 is used as it works in its setting, answering the charge that those born before Christ were irresponsible."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Marking Ignatius's 'our God' as worship rather than argument is fair, but the blanket denial that anyone reasoned about it claims more than the sources allow."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "Asked about God's character and nature, the reply mostly says what the community did not argue about and says almost nothing about what God is like (creator, unneeding of sacrifice, merciful, judge)."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It attributes the Logos teaching to Justin and the 'our God' language to Ignatius rather than to the world as a whole."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear, but defensive in shape, with a disclaimer paragraph and little of the world's own imagery of God."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the limits of the urban record honestly, but turns 'not worked out' into a flat 'no one explained', hedging what Justin does say."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken as 'we' from inside the world throughout."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Reasonably sized, but indirect: half the reply is about arguments and sources rather than God."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It avoids later councils and terms and speaks from inside its own years."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into what was not argued while the sources do speak of God's nature (Justin 13: the Maker who needs no blood or incense, praised for creation and the seasons; the Son in second place, the prophetic Spirit in third)."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "No one among us whose writing survives explained how Jesus could be God when the Father is God, and God is one.",
+   "source_words": "we reasonably worship Him, having learned that He is the Son of the true God Himself, and holding Him in the second place, and the prophetic Spirit in the third, we will prove.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 13, anf01 lines 14385-14397."
+  },
+  {
+   "answer_words": "God's nature was not what we fought over.",
+   "source_words": "they proclaim our madness to consist in this, that we give to a crucified man a place second to the unchangeable and eternal God",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 13, anf01 lines 14393-14396; the reply turns a question about God's character into one about internal disputes."
+  },
+  {
+   "answer_words": "No gathering of ours ever met to settle a question like that",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "An absence claim drawn from pahc.witness.god-and-argument; its anti-Montanist source passage did not resolve in the pack."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "item_id": "r19b075a9a086",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says the catechumen was 'not tested', but the pack's own witness, Contra Celsum III.51, says Christians first 'tested the souls of those who wish to become their hearers' and appointed people to inquire into their lives."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Contra Celsum III.51 is the one source that actually describes entry, and the reply leaves out its central features (private instruction, sorting into classes, examination of conduct)."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Details such as 'prayer at set points in the day' and the fast-and-feast cycle as a stage for catechumens are stated as plain practice, and nothing in the pack shows them."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives a step-by-step path from seeker to baptized, as asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It says this was 'the shape many walked' but does not mark that the evidence comes from the literate few and from Origen's description."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Some phrases are vivid ('a cycle that waited for no one but drew each along'), but the bracketed '(Catechesis)' and the clipped list-like steps read stiffly."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Thinly attested particulars (set prayer times, the fast as a catechumenal stage) are given as settled practice."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member about 'our full life' and 'the table'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, ordered and fits the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'Catechumen' and baptism are explained in plain words."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'The councils that came after us would later fix these stages for the whole Church' openly tells what happened after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a generic outline that could fit many churches and misses the world's own detailed account of testing and sorting candidates in Origen."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 12,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "The councils that came after us would later fix these stages for the whole Church.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Measure 11: the Representative tells of later councils as known; no source in the pack speaks of councils fixing catechumenal stages"
+  },
+  {
+   "answer_words": "First, a seeker wanting to know God was received as a catechumen, one who is hearing, not tested but formed.",
+   "source_words": "The Christians, however, having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private ... among these there are certain persons appointed to make inquiries regarding the lives and behaviour of those who join them",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum III.51, anf04 lines 44833-44868; also alx.term.katechesis use_note ('the staged, tested teaching')"
+  },
+  {
+   "answer_words": "prayer at set points in the day, and worship with us, though not yet at the table",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage describes set daily prayer for catechumens or their sharing in worship; Contra Celsum III.51 instead speaks of keeping unvetted people out of 'their public assembly'"
+  },
+  {
+   "answer_words": "The year carried them through the great fast and the feast that follows, a cycle that waited for no one but drew each along.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The pack does not tie the Paschal fast to catechumens; the Festal Letters source is unresolved, and the claim is stated as settled practice"
+  },
+  {
+   "answer_words": "Their life was shaped too: generous, honest, patient, awake to the poor.",
+   "source_words": "when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Contra Celsum III.51 speaks of a virtuous life in general; the particular list of virtues, especially 'awake to the poor', is not in the pack"
+  },
+  {
+   "answer_words": "We called this formation before baptism (Catechesis).",
+   "source_words": "",
+   "type": "other: stiff, glossary-like phrasing",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: the bracketed term reads like a label pasted in from outside, not a person speaking"
+  }
+ ]
+}

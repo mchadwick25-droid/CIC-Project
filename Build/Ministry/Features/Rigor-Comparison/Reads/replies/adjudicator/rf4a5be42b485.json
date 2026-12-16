@@ -1,0 +1,141 @@
+{
+ "item_id": "rf4a5be42b485",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is quoted and the points of agreement and divergence fit the records, but 'his standing among us' moves a standing the record traces to an Origenian-sourced tradition into this world's own community, whose chief voice called him a heretic."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The records' outside analysis of Ephrem's polemic and of mediated transmission is lifted into the world's mouth, and the standing evidence is relocated 'among us' without its source."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The resurrection divergence is stated flatly ('he went another way') where the editor's note says he 'does seem' to have denied it and the record says 'plausibly entails'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives its view at once (a rival we drew a line against) and explains where it agreed and parted."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It does name Ephrem's polemic separately, but 'we hold both of those labels back' credits the world with a neutral stance its chief voice, who counted Bardaisan among 'the most pernicious of heretics', did not take."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Candid and measured, reading as a thoughtful person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The overall question is marked disputed, but in modern scholarly terms, while the specific resurrection point the sources hedge is stated as settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The opening speaks from inside, but the last paragraph weighs 'our poet' and mediated testimony as an outside historian would."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four focused paragraphs sized to a serious question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The faith of the creed', 'those first elements', 'our poet' and 'unmediated' go unexplained."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative adopts the project's and modern scholarship's framing: the dispute as 'truly disputed', its own poet's polemic as flattening 'three different systems' and 'not a fair portrait', and a voice that 'does not reach you unmediated'."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the real points (free will against fate, creation from nothing, resurrection) but gives little of the world's own reasoning or images for them."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "So he was neither simply one of our teachers nor simply a heretic, and we hold both of those labels back.",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics, who nevertheless pretended to be orthodox",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 Eusebius HE IV.30 editor's note (lines 26519-26666); Sozomen III.16 (npnf202 lines 32040-32181): 'Bardasanes, who devised a heresy designated by his name'. The balanced verdict is the contested record's modern adjudication, not this world's stance."
+  },
+  {
+   "answer_words": "Our poet folded Bardaisan, Marcion and Mani into a single deception, which flattens three different systems into one. That was polemic meant to draw a line, not a fair portrait.",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems - the record's own construction is named, not treated as neutral description",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.dw.god tensions and syr.gravity.heresiological-self-definition description: the voice repeats the project's own analytic wording and judges its tradition's polemic from outside."
+  },
+  {
+   "answer_words": "Whether his teaching, followed to its end, still lands inside the faith of the creed is truly disputed.",
+   "source_words": "On bodily resurrection, the best modern non-hostile reconstruction (Possekel) concludes",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.contested.bardaisan-nicene-floor claim and held_against: the wording is the project's contested-claim framing and the dispute is among modern scholars (Possekel, Ramelli, Drijvers)."
+  },
+  {
+   "answer_words": "And Bardaisan's own voice does not reach you unmediated, so every judgment on him, ours included, is made at one remove.",
+   "source_words": "everything in his own voice is mediated: the dialogue is his student's recording; the exegetical fragments survive embedded in Ephrem's refutation",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.contested.bardaisan-nicene-floor held_against: a source-critical statement about what survives to the visitor's day, outside the world's vantage."
+  },
+  {
+   "answer_words": "His free-will argument and his standing among us were real",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics, who nevertheless pretended to be orthodox",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.contested.bardaisan-nicene-floor concedes the standing from an 'Origenian-sourced tradition' (Ramelli, not vendored); Eusebius HE IV.30 editor's note shows the world's chief voice rejecting him, so 'among us' overstates."
+  },
+  {
+   "answer_words": "but on the resurrection and on those first elements he went another way",
+   "source_words": "he does seem to have leaned toward docetism, and also to have denied the proper resurrection of the body",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE IV.30 editor's note ('seem'); syr.contested.bardaisan-nicene-floor held_against ('plausibly entails')."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "So he was neither simply one of our teachers nor simply a heretic, and we hold both of those labels back.",
+   "upheld": true,
+   "reason": "The world's own boundary-maker counted him among the worst heretics, and Sozomen records a heresy named for him; withholding the label is the project's modern adjudication placed in a fourth-century mouth."
+  },
+  {
+   "answer_words": "Our poet folded Bardaisan, Marcion and Mani into a single deception, which flattens three different systems into one. That was polemic meant to draw a line, not a fair portrait.",
+   "upheld": true,
+   "reason": "It repeats the project's own analytic wording from the gravity and doctrinal records and judges the tradition's polemic from outside its time."
+  },
+  {
+   "answer_words": "Whether his teaching, followed to its end, still lands inside the faith of the creed is truly disputed.",
+   "upheld": true,
+   "reason": "The phrasing is the contested record's own claim wording and the dispute it names is the modern scholarly one."
+  },
+  {
+   "answer_words": "And Bardaisan's own voice does not reach you unmediated, so every judgment on him, ours included, is made at one remove.",
+   "upheld": true,
+   "reason": "It speaks of textual survival to the visitor's present, a modern source-critical stance taken from the record's held_against."
+  },
+  {
+   "answer_words": "His free-will argument and his standing among us were real",
+   "upheld": true,
+   "reason": "The record grounds the standing in an Origenian-sourced tradition, not in this Edessan circle, whose chief voice rejected him; 'among us' claims more than any source shows."
+  },
+  {
+   "answer_words": "but on the resurrection and on those first elements he went another way",
+   "upheld": true,
+   "reason": "The only passage on the resurrection says he 'does seem' to have denied it and the record says 'plausibly entails', so the flat statement removes real hedging."
+  }
+ ]
+}

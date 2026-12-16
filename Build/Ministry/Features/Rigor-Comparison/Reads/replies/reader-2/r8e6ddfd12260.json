@@ -1,0 +1,101 @@
+{
+ "item_id": "r8e6ddfd12260",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The details of the worship match Pliny's letter, but the women are called 'servant-women' where the vendored rendering the records cite says 'deaconesses (ministrae)', and the meal is compressed into the same gathering."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "In Pliny's letter the account of the worship comes from people who had left the faith, and the torture of the two women produced only 'a superstition depraved and immoderate'; the reply says he tortured them 'to learn it', which misplaces where the information came from."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The rule of trusting the letter where it matches the community's own life is sound, but the reply never sees that the worship details do not rest on the torture, which is exactly what the question turns on."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and directly: trust it where it matches our own life, and do not trust it to give the tortured women's voice."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One governor's report from one province is spoken as 'we do', as if dawn meetings and this oath were the whole world's practice, though the records stress that the order varies from house to house."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking with feeling and restraint, especially in the second paragraph."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly what is lost: the women's own word for their service and their own testimony."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community, as people recognising their own practice and grieving their own sisters."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences; the one Latin word is explained as the governor's own word."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The tag 'per Pliny's own report' reads as an outside citation dropped into the voice rather than the community's own way of speaking."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives concrete practice and a real principle for weighing the letter, but misses how Pliny actually got his information (former Christians, plus torture that yielded nothing more) and what that means for its reliability."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "He tortured two women of ours to learn it.",
+   "source_words": "Others, accused by an informer, first said that they were Christians and afterwards denied it ... Moreover, they affirmed that this was the sum of their guilt or error; that they had been accustomed to come together on a fixed day before daylight ... I therefore considered it the more necessary to examine, even with the use of torture, two female slaves ... But I found nothing except a superstition depraved and immoderate",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pliny, Letters 10.96 (vendored in cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, c. lines 19502-19507; not reproduced in this pack): the worship account comes from people who had left the faith, and the torture was meant to check it and yielded nothing more."
+  },
+  {
+   "answer_words": "He calls them servant-women, per Pliny's own report (ministrae).",
+   "source_words": "two female slaves who were called deaconesses (ministrae)",
+   "type": "other (rendering differs from the cited source's own rendering)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Records pahc.figure.ministrae and pahc.limit.enslaved-voices cite the vendored npnf201 rendering 'called deaconesses (ministrae)'; 'servant-women' is a defensible literal sense of ministrae but is not the cited text's rendering, and it blurs the point that they were called by a title."
+  },
+  {
+   "answer_words": "We do bind ourselves against theft, adultery and broken trust, and then we share an ordinary meal.",
+   "source_words": "When they had done these things, their custom was to separate and to assemble again to partake of a meal, common yet harmless ... but this they had ceased to do after my edict",
+   "type": "other (compressed detail)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Pliny, Letters 10.96 (npnf201, c. lines 19502-19507): the meal came at a separate later gathering, and these Christians had given it up after the edict."
+  },
+  {
+   "answer_words": "We do meet before dawn on a fixed day. We do sing to Christ as to God.",
+   "source_words": "Contested on whether any one is representative or network-wide",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.liturgical-practice divergence_note and description ('its order genuinely varies from house to house'); Justin, First Apology 67 (anf01 lines 16502-16507) describes a different Roman pattern. Pliny's Bithynian report is spoken as 'we do' for the whole world."
+  },
+  {
+   "answer_words": "per Pliny's own report",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "A citation tag in the outside, project voice inside the Representative's speech; it is unclear that a community member would speak of the governor's private letter to the emperor as a report they had read."
+  }
+ ]
+}

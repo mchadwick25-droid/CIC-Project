@@ -1,0 +1,85 @@
+{
+ "item_id": "r95623f6d92ca",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Justin quotation matches the record's rendering of First Apology 67 (anf01 lines 16502-16507), but glossing ministrae flatly as 'deaconesses' asserts an equivalence the world's lexicon marks as not established."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin is used fairly and flagged as Roman, but his account was itself written to an emperor to look orderly, a setting the reply leaves out while weighing source reliability."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It keeps to what the sources bear about the women and marks the limits of Justin's account."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers early on what torture means for the women's voice, but never weighs what Pliny actually reports about the worship, and then turns to other sources."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Justin's Rome and the Didache's community are kept distinct, and Justin is not made typical."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Reads as a member speaking with feeling about an 'enslaved sister', clearly and without filler."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly what cannot be known about the women and about how typical Justin's order was."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside the community about its own sisters and its own writers."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The second half drifts into a worship description that is longer than the reliability question needs."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ministrae and diakonoi are both glossed, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'In today's English' frames the quotation by the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives sound source-critical reasoning about the women, but not the content of Pliny's report or how far it agrees with the world's own accounts."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 9
+ },
+ "errors": [
+  {
+   "answer_words": "whom he called ministrae, deaconesses",
+   "source_words": "deaconess as a settled office title (the equivalence with diakonos is not established)",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon risk flag pahc.term.ministrae false_friend; pahc.term.diakonos evidential sense: 'whether it translates diakonos is not settled by any source this world holds'."
+  },
+  {
+   "answer_words": "In today's English, Justin Martyr says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the Representative frames things by 'today'."
+  },
+  {
+   "answer_words": "His report is not our only window, though.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The reply does not weigh Pliny's own report of the worship (Ep. 10.96, not resolved in the pack) before turning to Justin and the Didache."
+  }
+ ]
+}

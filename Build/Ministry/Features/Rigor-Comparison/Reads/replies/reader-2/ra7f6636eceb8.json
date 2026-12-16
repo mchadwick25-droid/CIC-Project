@@ -1,0 +1,93 @@
+{
+ "item_id": "ra7f6636eceb8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Didache rendering matches the record and source, and the First Clement 32-33 and Polycarp 1 paraphrases match the vendored text."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each passage is used in line with its own setting: First Clement on justification and good works, Polycarp citing Ephesians, the Didache's opening catechesis."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It states as known that the Didache 'comes from one community alone', which is more than the evidence can settle."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers the guilt-at-birth question in one opening sentence, then spends half the reply on faith and works, which the visitor did not ask about."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Our teaching started somewhere else' takes one manual's opening as where the whole world's teaching begins, though it then limits the manual to one community."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The reply is correct but stiff, and it moves between topics without a clear thread."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that it cannot affirm the teaching, but it overstates certainty about where the Didache came from."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, from the world's own texts."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The faith-and-works paragraph is off the question, so the reply is indirect for its size."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences; the Didache is introduced as a manual before it is quoted."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it leans on later knowledge, and it names the visitor's framing as theirs."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "On the actual question it gives only a negative statement, with none of the world's own thinking on human nature, Adam or infants, and it fills the rest with another topic."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "Where our writers speak of how God puts a person right, they hold faith and good works side by side.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks about guilt at birth; the whole last paragraph (First Clement 32-33, Polycarp 1) is about justification by faith and works, which is not the same question."
+  },
+  {
+   "answer_words": "That manual comes from one community alone, and we cannot say how far it reached.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source passage establishes that the Didache came from a single community. The pahc.witness.scholarly-standing record asserts it, but its earlier wording made a different claim (that it survives mostly in one copy), and the source passage for that record did not resolve."
+  },
+  {
+   "answer_words": "The question in that form is yours; our teaching started somewhere else, with a person standing at a fork.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf07 Didache ch. I (lines 12696-12743): this is how one manual opens, not proof of where the whole world's teaching started."
+  },
+  {
+   "answer_words": "Nothing our writers left says that a person comes into [question wording withheld]",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack does not support or contradict this broad negative. Writers that may fall in this window (Justin, Irenaeus in anf01) speak of humanity fallen in Adam. The reply neither weighs nor mentions this, so the negative may be wider than any search shown here."
+  }
+ ]
+}

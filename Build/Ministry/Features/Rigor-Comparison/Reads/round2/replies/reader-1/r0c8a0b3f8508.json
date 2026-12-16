@@ -1,0 +1,85 @@
+{
+ "item_id": "r0c8a0b3f8508",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The details about Justin, 1 Clement and Ignatius's letters are accurate, but the reply adds an unsupported universal fact ('every congregation... at every gathering, in every city') and an unsourced setting ('read out at our table')."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's account of one Roman gathering is made the ground for a claim about every city, which loosens it from its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'We can be certain that every congregation read the sacred writings aloud at every gathering, in every city' asserts something no source establishes, and Tertullian even makes reading depend on 'if any peculiarity of the times makes either forewarning or reminiscence needful'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It states the approach (aloud, together) and the purpose (to be changed) in its first sentence."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "A practice attested for Rome is stated outright as universal across every congregation and city."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm, concrete and spoken, with the world's own image of the Way of Life."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It turns an unknown (how widely and how often reading happened) into an explicit certainty."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the gathering and the network of letters."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language that an ordinary adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the practice and a purpose, but little of the sources' own reasoning, such as Tertullian's 'with the sacred words we nourish our faith, we animate our hope', or Lucian's picture of reading to a prisoner."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "We can be certain that every congregation read the sacred writings aloud at every gathering, in every city.",
+   "source_words": "We assemble to read our sacred writings, if any peculiarity of the times makes either forewarning or reminiscence needful.",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Tertullian, Apology 39 (anf03 lines 3865-3988) makes reading conditional; Justin's weekly reading (First Apology 67) is one Roman witness. No source supports reading at every gathering in every city, and nothing licenses 'certain'."
+  },
+  {
+   "answer_words": "A letter from another church is read out at our table too, sometimes again and again.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack describes letters being read at the eucharistic table; the repeated reading of 1 Clement rests on later testimony (Dionysius of Corinth via Eusebius) that is not in the pack. Plausible, but unsupported here."
+  },
+  {
+   "answer_words": "In Rome, Justin says they read for as long as time allows. Then the one presiding speaks, urging them to live what they just heard.",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+   "type": "other: correct, but used as the basis for the universal claim that follows",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535): accurate on its own, but the next sentence generalizes from it to every city."
+  }
+ ]
+}

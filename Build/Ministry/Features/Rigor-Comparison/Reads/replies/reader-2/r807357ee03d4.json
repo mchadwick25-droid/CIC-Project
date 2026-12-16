@@ -1,0 +1,85 @@
+{
+ "item_id": "r807357ee03d4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The First Clement 32-33, Polycarp 1, Didache 1 and Hermas Mandate 9 paraphrases all match the vendored text."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Hermas Mandate 9 is about praying without doubt, but it is offered as reassurance 'for the one who falls short', and the same passage's warning about the double-souled is left out."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'That manual kept the choice open after the water' states as fact a reading that the record itself marks as 'an interpretation'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: faith and the way you live were held side by side."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps First Clement, Polycarp, the Didache and Hermas as separate voices and limits the Didache to 'one of our communities'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear, but it reads somewhat like a run of citations, one text after another."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about the Didache's reach, but it drops the record's 'probably' and states flatly that it 'comes from one community'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member drawing on 'our writers' and 'our communities'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs fit a serious question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Justified' and the name 'First Clement' are used without any explanation for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it claims knowledge from after its own time."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the world's own texts and reasoning: justification by faith joined to 'God forbid' laziness, Two Ways catechesis before baptism, and Hermas on asking after sin."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "That manual kept the choice open after the water, warning the reader not to be led astray from the way and telling believers to come together often.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance says of this reading: 'It can be read as a continuing choice and not a nature settled once at baptism. That is an interpretation.' The reply states it as fact, and Didache 6:1 and 16:2 are not in the pack's trimmed passage."
+  },
+  {
+   "answer_words": "It comes from one community, and we cannot say how far its teaching reached.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance: 'The Didache itself is probably the document of one community, likely in Syria.' The reply drops 'probably'."
+  },
+  {
+   "answer_words": "For the one who falls short, Hermas was told not to hold back from asking, even after sinning badly, because God does not remember evils the way people do.",
+   "source_words": "For every double-souled man, even if he repent, will with difficulty be saved.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 2377-2431 (Hermas, Commandment 9): the passage is about prayer without doubting, and it warns that the doubting man is saved only 'with difficulty'. As reassurance about salvation for the one who falls short, it is used more loosely than its setting allows."
+  }
+ ]
+}

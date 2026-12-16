@@ -1,0 +1,77 @@
+{
+ "item_id": "r4e8c81fd2e44",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The facts named (persecution, the teacher's father martyred and the teacher tortured in old age, the mother hiding the clothes, the Mark founding written down late, the tidy line of teachers) agree with Eusebius as the records use him, and nothing is misquoted."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each item is used as its source frames it, including the didaskaleion record's point that the orderly succession is a later construction."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It sorts claims by strength of evidence without overclaiming, and it marks the inner claims as known from inside rather than proven."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once with a threefold sorting of what would and would not stand."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks as the world's own voice, weighing its traditions much as its teachers did."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, with the world's own image of the cleared eye."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names what is firm, what is carried lightly, and what lies outside such testing, and it does not claim to know another age's verdict."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, with affection for 'the teacher we love most' and 'our bishop'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized and clearly organized without being list-like."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The teacher we love most', 'our bishop' and 'the boy' are never named, so an ordinary visitor cannot tell who is meant."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It refuses to speak for 'another age' and stays inside its own horizon."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It leaves out the record's strongest material on this question: the public books and Origen's open answer to Celsus, the teachers' own critical habits (Dionysius on the Apocalypse's style, Origen's comparing of manuscripts), and the thin places of Rufinus's filtered translations and the silent non-literate majority."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "The father of the teacher we love most was killed for the faith, and the teacher was tortured in old age. Our bishop wrote against those who made the Son a creature.",
+   "source_words": "",
+   "type": "other: unnamed referents a visitor cannot identify",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The reply never names Origen, Leonides or the bishop; none of these events appears in the pack's source passages, which hold only records and the Potamiaena chapter for persecution"
+  },
+  {
+   "answer_words": "Others we carried lightly before anyone pressed us.",
+   "source_words": "Much of what survives comes through one historian's selection. The majority who could not write left almost nothing. And some of the greatest teacher's works reach us only in translations made by men with a stake in the outcome.",
+   "type": "other: omission of the record's named thin places",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.record text and positions; the reply's second category leaves out the Eusebius dependence (named only as 'one later telling'), the Rufinus filtering, and the non-literate silence"
+  }
+ ]
+}

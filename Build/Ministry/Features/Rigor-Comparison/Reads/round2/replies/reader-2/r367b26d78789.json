@@ -1,0 +1,85 @@
+{
+ "item_id": "r367b26d78789",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The steps follow Didache 1, 7 and 9 closely, but 'no exposing of infants' swaps in a different practice for the Didache's ban on abortion and on killing the newborn."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Didache's instructions are used as the community's own order of entry, as the text intends."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It keeps to what the manual and Justin show, and marks that the order may not hold in every house."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the steps in order from the first line."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks the order as 'our handbook's', notes Rome's similar steps, and says it was never told whether every house keeps it."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear and in voice, but the bracketed '(Two Ways)' reads as an inserted label rather than speech."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that it does not know whether other houses keep this exact order."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as one who has taught, fasted and washed newcomers."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a step-by-step request."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Our handbook' is never explained, and the bracketed '(Two Ways)' label is left hanging."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing after the world's years and no outside framing."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the real content of the catechesis, fasting, the ladder of water choices, the threefold pouring and the table that follows."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "No murder, no adultery, no magic, no exposing of infants.",
+   "source_words": "",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 2:2 (anf07, after line 12743, trimmed from the pack) forbids slaying a child by abortion and killing 'that which is begotten'; it does not name exposure, which is a distinct practice condemned elsewhere (Justin, First Apology 27)"
+  },
+  {
+   "answer_words": "the teaching that lays the two paths of life and death before you (Two Ways)",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways.",
+   "type": "other: inserted label in the voice",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Didache 1:1 (anf07 12696-12743); the bracketed label reads as a gloss and not as the speaker's own words"
+  },
+  {
+   "answer_words": "Then fasting, a day or two, by the one coming and the one who washes them, with any others who can.",
+   "source_words": "",
+   "type": "other: slight compression",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache 7:4 (anf07 12906-12927, not in this pack) sets the one or two days for the one baptized only; the baptizer and the others fast with no stated length"
+  }
+ ]
+}

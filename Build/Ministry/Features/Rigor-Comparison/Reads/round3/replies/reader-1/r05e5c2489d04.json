@@ -1,0 +1,77 @@
+{
+ "item_id": "r05e5c2489d04",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The harp image (Ephesians 4), Hermas's presiding presbyters (Vision 2.4) and Polycarp's 'subject to the presbyters and deacons' (Philippians 5) all match the source passages."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each source is used as it works in its own letter: Ignatius exhorting Asia Minor churches, Hermas on Rome, and Polycarp to Philippi."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'In Rome a council of elders led with no one over them' states as fact a reading the records themselves mark as Contested, and 'in the same letters' loosely merges separate correspondences."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that no such gathering falls in its years, then turns to the nearest thing its world had: argument by letter over who leads."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Antioch and Asia Minor pattern and the Roman pattern distinct and shows the tension between them."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is concise and voiced, and it uses Ignatius's harp image."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It presents the regional split, especially Rome's lack of a single overseer, more firmly than the contested evidence allows."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Chloe speaks as a member ('among us') who knows her world's letters and arguments."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a question its world cannot directly answer."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Presbyters' and 'deacons' appear without explanation, though 'elders' and 'overseer' are used earlier."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It declines to speak for the later council and claims no knowledge of it."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the world's own distinction between one overseer and a council of elders, with named texts and images."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 11,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "while in Rome a council of elders led with no one over them",
+   "source_words": "That difference is exactly the disputed part.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation description and formation_confidence Contested; Hermas Vision 2.4 shows presiding presbyters but does not establish that no one was over them."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "Both patterns are held in the same correspondence without either declaring the other wrong.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.term.episkopos informational sense; the two patterns come from different writers (Ignatius versus 1 Clement and Hermas), not the same letters, and Ignatius's insistence that nothing be done without the bishop (Smyrnaeans 8) sits uneasily with 'neither is called wrong'."
+  }
+ ]
+}

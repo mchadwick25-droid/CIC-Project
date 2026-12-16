@@ -139,3 +139,4 @@
 .chooser.is-plain .chooser-nav .pos,.chooser.is-plain .chooser-nav .quiet:not(.viewbtn),.chooser.is-plain .chooser-deckrow{display:none}
 .chooser.is-plain .chooser-hand{grid-template-columns:minmax(0,26rem);justify-content:center}
 .chooser.is-plain .chooser-hand .card{--lw:min(26rem,100cqw)}
+.chooser-loading{font-family:var(--sans);font-size:1.05rem;color:var(--muted);text-align:center;margin:2.5rem auto}
