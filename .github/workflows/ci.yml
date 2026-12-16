@@ -56,7 +56,7 @@ name: CI
 #    Validate census) while still draft. `engine-tests`, `docker-build`,
 #    and `frontend-tests` - the three genuinely expensive jobs - gain
 #    `&& (github.event_name != 'pull_request' || github.event.pull_request.
-#    draft == false)`: still unconditional on every push (main/live have
+#    draft == false)`: still unconditional on every push to live (a push has
 #    no `draft` field to check), gated to non-draft only on pull_request
 #    events. `ready_for_review` is added to this workflow's own
 #    `pull_request:` types so marking a PR ready actually fires the full
@@ -80,7 +80,7 @@ on:
 # minutes-exhaustion root cause: without this, a PR pushed to twice in quick
 # succession runs both CI attempts to completion and pays for both, even
 # though only the second push's result ever matters for merge. Scoped to
-# workflow+ref so pushes to main (which don't share a PR) still each get
+# workflow+ref so pushes to live (which do not share a PR) still each get
 # their own group and never cancel a sibling branch's run.
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -289,7 +289,7 @@ jobs:
             # docker-build on pull_request runs only for changes that can
             # break image assembly (the Dockerfile itself, the pinned
             # requirement files it installs, the frontend it builds, the M2
-            # restore it runs). Every push to main/live still builds.
+            # restore it runs). Every push to live still builds.
             docker:
               - 'engine/Dockerfile'
               - '.dockerignore'
@@ -1189,7 +1189,7 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install pytest pyyaml
-      - run: python -m pytest tools/tests/test_check_live_commentary.py tools/tests/test_check_live_commentary_scope.py tools/tests/test_check_paths.py tools/tests/test_live_watch.py tools/tests/test_check_spelling.py tools/tests/test_check_card_containment.py -q
+      - run: python -m pytest tools/tests/test_check_live_commentary.py tools/tests/test_check_live_commentary_scope.py tools/tests/test_check_paths.py tools/tests/test_live_watch.py tools/tests/test_check_spelling.py tools/tests/test_check_card_containment.py tools/tests/test_check_brief_craft.py tools/tests/test_check_live_commentary_gates.py tools/tests/test_check_live_commentary_library_sites.py tools/tests/test_check_open_gaps_numbers.py tools/tests/test_orientation_question_links.py tools/tests/test_repin_stale_worlds.py tools/tests/test_talk_page_conversation_bars.py tools/tests/test_talk_page_ours_param.py -q
 
   docker-build:
     needs: changes
@@ -1213,7 +1213,7 @@ jobs:
     # HTTP behavior; this job's job is only "does the image assemble."
     #
     # On pull_request: runs only for non-draft PRs whose changes match the
-    # `docker` filter above. On push (main/live): always.
+    # `docker` filter above. On push to live: always.
     name: Docker build (engine/Dockerfile)
     runs-on: ubuntu-latest
     timeout-minutes: 25
