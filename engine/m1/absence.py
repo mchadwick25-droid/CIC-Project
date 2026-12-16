@@ -155,23 +155,36 @@ def census_id_for(records: dict, registry: dict) -> str | None:
 _GENERIC = frozenset("again epist letter works catech homili sermon histor commen treat transl volume ancien greek latin engli edition select princi".split())
 # A source record for modern in-copyright scholarship or a modern translation
 # is a different work from any older edition the map lists under the same name.
-_MODERN = re.compile(r"in-copyright modern scholarship or translation", re.IGNORECASE)
+_MODERN_RIGHTS = re.compile(r"in-copyright modern", re.IGNORECASE)
+_MODERN_EDITION = re.compile(r"in[- ]copyright|copyrighted|modern scholarship", re.IGNORECASE)
+
+
+def _author_words(census_id: str) -> set[str]:
+    """Word stems of the map's author names: a title that shares only a
+    person's name with a row names that person's subject, not the work."""
+    words = set()
+    for row in map_rows(census_id):
+        words |= {_stem(w) for w in re.findall(r"[a-z]{4,}", norm(str(row.get("author") or "").replace("-", " ")))}
+    return words
 
 
 def unvendored_matches(census_id: str, source: dict) -> list[tuple[dict, list[str]]]:
     """Rows of the world's map whose title carries the title words of a
-    source record marked unvendored: at least two, and at least three fifths
-    of the record's own, once its author's name and generic words are set
-    aside."""
-    if _MODERN.search(str(source.get("rights_status") or "")):
+    source record marked unvendored: at least two, and at least half of the
+    record's own, once its author's name, the map's author names and generic
+    words are set aside. A record for modern in-copyright scholarship is
+    left alone."""
+    if _MODERN_RIGHTS.search(str(source.get("rights_status") or "")) or _MODERN_EDITION.search(str(source.get("edition") or "")):
         return []
-    words = stems(str(source.get("work") or "")) - stems(str(source.get("author") or "")) - _GENERIC
+    skip = stems(str(source.get("author") or "")) | _GENERIC | _author_words(census_id)
+    words = stems(str(source.get("work") or "")) - skip
     hits = []
     for row in map_rows(census_id):
-        shared = sorted(words & (_row_words(row) - _GENERIC))
-        if len(shared) >= 2 and len(shared) >= 0.6 * len(words):
+        shared = sorted(words & (_row_words(row) - skip))
+        if len(shared) >= 2 and len(shared) >= 0.5 * len(words):
             hits.append((row, shared))
-    return hits
+    df = _document_frequency(census_id)
+    return sorted(hits, key=lambda h: -sum(1 / max(1, df.get(w, 1)) for w in h[1]))
 
 
 # "No text we hold names Zwingli": a claim about what the texts say, which the

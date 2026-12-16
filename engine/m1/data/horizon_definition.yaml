@@ -132,7 +132,7 @@ project_language:
   - label: "a composite voice"
     pattern: '\bcomposite\s+(?:voice|figure|persona|person)\b|\bno\s+such\s+person\s+(?:existed|exists)\b'
 
-# Two kinds of absence, and only one belongs in a voice (Mark, 2026-12-16).
+# Two kinds of absence, and only one belongs in a voice.
 #   lost work    the tradition itself lost it, or never had it: "has not come
 #                down to you". It may be voiced, in the tradition's own terms.
 #   library gap  our Library lacks it, though the tradition had it. It is a
