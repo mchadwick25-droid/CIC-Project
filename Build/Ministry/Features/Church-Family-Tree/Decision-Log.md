@@ -9268,7 +9268,7 @@ The release number said only that links had changed. Between releases 60 (2026-1
 
 **Mark's rulings carried out.** "Era 10 gate questions all recommended" (2026-12-14): Q9 (a), E-100 (a) and Q10 (b).
 
-**Outcome.** E10S-3: 94 search names, 92 "told here" and 2 "other name", each on a word-for-word line of its row; 38 held. E10S-4: the 66 group F items in `named-no-source.json`, none with a source held, listed under era 10 on the method page. The page paragraph now counts both checks: "A check of eras 7 to 9 named 48 such items, and a check of era 10 named 66 more. The project's library now holds texts for 47 of them." Census release 64. Drafted on Sonnet; Opus reviewed in three rounds, the cap. Files: `Build/Ministry/Operations/Audits/2026-12-16_era10-names-and-unsourced/`.
+**Outcome.** E10S-3: 94 search names, 92 "told here" and 2 "other name", each on a word-for-word line of its row; 38 held. E10S-4: the 66 group F items in `named-no-source.json`, none with a source held, listed under era 10 on the method page. The page paragraph now counts both checks: "A check of eras 7 to 9 named 48 such items, and a check of era 10 named 66 more. The project's library now holds texts for 47 of them." Census release 65. Drafted on Sonnet; Opus reviewed in three rounds, the cap. Files: `Build/Ministry/Operations/Audits/2026-12-16_era10-names-and-unsourced/`.
 
 **Coordinator calls under settled rules (not Mark's words; Mark may overrule).**
 - No era 10 name carries a date, so the approved sentence "A name on this list has no date, no place and no claim" stays true. The era heading gives the span.

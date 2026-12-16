@@ -2,7 +2,7 @@
 
 Rulings: Mark, 2026-12-14, "Era 10 gate questions all recommended": Q9 (a), one batch of era 10 search names, each resting on its row's own words; E-100 (a); Q10 (b), the 66 group F items in a per-era list on the method page. Mark, 2026-12-16, "Add the told here label" (the kind shown in search). No metered model spend.
 
-## E10S-3: search names (data release 64)
+## E10S-3: search names (data release 65)
 
 - 94 rows added to `cic-website/data/search-names.json` (now 134). Draft: `E10S-3_Draft_Table.md` and `E10S-3_rows.json` (Sonnet). Every basis is a word-for-word line of the target entry, checked by `tools/validate-census.mjs`.
 - Kinds: 92 rows are "told here", shown in search as "told in this entry": a person, event, body or place the entry tells. Two are "other name": Religious Right and Underground church (Ukraine), which name the whole entry. Cane Ridge, added on 2026-12-05, moves to "told here".
