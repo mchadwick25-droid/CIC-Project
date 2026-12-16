@@ -17,11 +17,11 @@ relations: []
 author: Gregory of Nyssa
 work: Gregory of Nyssa, homilies on the Song of Songs, Ecclesiastes (incl. the fourth homily's anti-slaveholding
   argument), the Beatitudes, and the Lord's Prayer
-edition: Confirmed absent from the vendored npnf205 per row 41's own note (the G1 manifest audit specifically
-  flagged these homilies as excluded) -- a named, currently unlocated acquisition gap
+edition: Gregory of Nyssa, Opera omnia, Patrologia Graeca vol. 44 (Migne, 1858), Greek with Latin; vendored as cic/texts/gregory-nyssa_opera-omnia-pg44-grc-lat_migne1858.txt. The homilies on Ecclesiastes, the Song of Songs and the Beatitudes are in this file. The anti-slaveholding argument is in the fourth Ecclesiastes homily.
 citation: Gregory of Nyssa, homilies on the Song of Songs, Ecclesiastes, the Beatitudes, and the Lord's Prayer
-kind: unvendored
-rights_status: "not independently verified; not yet acquired as an open text - named for completeness (every source a claim rests on gets a row, acquired or not)"
+kind: vendored
+shelf_row: gregory-nyssa_opera-omnia-pg44-grc-lat_migne1858--homilies-ecclesiastes-song-of-songs-life-of-moses-pg-44-greek
+rights_status: public-domain; 1858 imprint, as recorded in cic/texts/REGISTRY.yaml
 attribution_status: attributed
 discovery_channel: builder-prior-knowledge; Source Registry row 52; a specific named source (author, translator,
   edition, or witness) that this session did not independently check against primary content -- either
@@ -30,4 +30,4 @@ discovery_channel: builder-prior-knowledge; Source Registry row 52; a specific n
 external_ids:
   cappadocian_source_registry_row: 52
 ---
-SS6.3's central anti-slavery evidence -- 'antiquity's sharpest surviving protest against slavery itself' (row 52). The 'who can buy the image of God?' line is Doc_02's own flagged paraphrase of the argument's thrust, not a verified direct quotation of the (unacquired) Greek -- carry that caution forward at every use until a checked translation is in hand.
+SS6.3's central anti-slavery evidence -- 'antiquity's sharpest surviving protest against slavery itself' (row 52). The 'who can buy the image of God?' line is Doc_02's own flagged paraphrase of the argument's thrust, not a verified direct quotation of the Greek in the vendored Migne volume -- carry that caution forward at every use until a checked translation is in hand.

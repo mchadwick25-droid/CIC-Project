@@ -69,7 +69,7 @@ use_note:
   means: "Whether our summary of Eunomius' agennetos argument is fair is open, because most of his position reaches you only through his refuters."
   not_for:
     - "Eunomius' own words as given by this world's summary of him, which is hostile paraphrase"
-    - "Basil's Against Eunomius as a checked primary text, when only a scholarly summary and one short letter are held"
+    - "Basil's Against Eunomius as a checked primary text: its Greek is in PG 29, and no record has checked it"
     - "the meaning and use of the word itself"
     - "the defeated Homoian court church's silence"
   years: {from: 335, to: 394}

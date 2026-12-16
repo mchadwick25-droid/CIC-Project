@@ -99,7 +99,7 @@ def test_a_dated_name_counts_only_after_the_window():
 
 
 def test_project_language_counts_in_every_world_and_without_a_window():
-    assert [b["family"] for b in horizon_breaches("This build allows one fabrication.", None)] == ["project_language"]
+    assert {b["family"] for b in horizon_breaches("This build allows one fabrication.", None)} == {"project_language"}
 
 
 def test_an_echo_names_the_visitors_word_as_theirs():
@@ -118,3 +118,17 @@ def test_the_gate_reads_voice_craft_and_exempts_guards_and_quote_wording():
     }
     findings = gates.gate_horizon(records, {}, registry)
     assert sorted(f.split(":")[0] for f in findings) == ["w.limit.a.statement", "w.voice.craft.identity"]
+
+
+@pytest.mark.parametrize("text", [
+    "This record does not describe the rooms where we met in Numidia.",
+    "This record describes no Numidian church of ours.",
+    "The build gives no account of it.",
+    "Registry rows name it.",
+])
+def test_project_language_is_caught_at_the_start_of_a_sentence(text):
+    assert {b["family"] for b in horizon_breaches(text, None)} == {"project_language"}
+
+
+def test_a_place_called_ai_is_not_the_machine():
+    assert horizon_breaches("The men of Ai went out against Israel.", None) == []

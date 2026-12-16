@@ -1,21 +1,21 @@
 # The last check: the witnesses of Vienne and Lyon, about 177
 
-Read: part 1, paragraph 6, sentence 1, with paragraph 5's last sentence and paragraph 6 sentence 2, and rows R14 and R15.
+Read: part 1, paragraph 18, sentence 1, with paragraph 17's last sentence and paragraph 18 sentence 2, and row R39 (with R41, cited on the same sentence), against S1, `npnf201_eusebius-church-history-life-of-constantine.xml` 27455-27477.
 
-## Paragraph 6, sentence 1
+## Paragraph 18, sentence 1
 
-**Now:** "They all trembled for Blandina, a slave, and her mistress, a prisoner herself, feared she was too weak in body to confess boldly."
+**Now:** "For six days the remains lay in the open under guard, and the Christians tried by night, with money and with pleading, but could not bury them."
 
-**Proposed:** "They all trembled for Blandina, a slave. Her mistress, a prisoner herself, feared she was too weak in body to confess boldly."
+**Proposed:** "For six days the remains lay in the open under guard, and the Christians tried by night to bury them, with money and with pleading, but could not."
 
-**Truth.** Held. R15 gives "we all trembled" and "her earthly mistress, who was herself also one of the witnesses, feared that on account of the weakness of her body, she would be unable to make bold confession." "A slave" stands on "her earthly mistress" (Evidence, 6.1). "A prisoner herself" stands on "herself also one of the witnesses." The split adds nothing and changes no claim.
+**Truth.** Held. R39 gives "we could not bury the bodies. For neither did night avail us for this purpose, nor did money persuade, nor entreaty move to compassion; but they kept watch in every way." Night, money and pleading are the letter's three failed means; "tried … to bury them … but could not" says the same and adds nothing. "With money and pleading" keeps both means; dropping the second "with" changes no claim.
 
-**Fit.** The full stop ends the garden path. It opens a second one. Right after "a prisoner herself", "feared she was too weak" can be heard as the mistress fearing for her own body. That is false: R15 says the fear was for Blandina. The next sentence's "her" then wavers too. Naming Blandina settles both, as R15's own rendering does ("feared Blandina was too weak in body"). The second "Blandina" is heard as clarity, as "Attalus" is in 12.1.
+**Fit.** The proposal ends the garden path only after "to": "the Christians tried by night" still sits right after a run of trials, and is still first heard as a trial held at night. Putting "by night" before the subject removes it: "the Christians tried to bury them" can only mean an attempt. The proposal also adds one word ("to") to a brief at its 1,250 ceiling. Dropping the second "with" offsets it, so the sentence stays at 16 words after "and" and the brief stays at 1,250. "By night" is used nowhere else in the brief. Paragraph 17 ends on Blandina's death and sentence 2 opens "Then the bodies were burned", which reads on unchanged.
 
 **Settled by:**
 
-> They all trembled for Blandina, a slave. Her mistress, a prisoner herself, feared Blandina was too weak in body to confess boldly.
+> For six days the remains lay in the open under guard, and by night the Christians tried to bury them, with money and pleading, but could not.
 
-Rows: R14, R15. Same words as the proposal but one: "she" becomes "Blandina". Sentence 2 ("But the men who tortured her…") then reads with Blandina as the last woman named, so it stands unchanged.
+Rows: R39 (R41 for "six days", unchanged). Brief length unchanged: 1,250 words.
 
 No stop for Mark.

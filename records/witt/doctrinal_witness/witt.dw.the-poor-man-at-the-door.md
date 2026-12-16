@@ -37,8 +37,7 @@ text: >-
   and, we said, the noblest one too -- before which even the clergy and
   the civil rulers had to humble themselves. It was ordained by God at
   creation, not invented by any vow or any church law. What we cannot tell
-  you is what an actual wedding day looked like among us. No source of ours describes the rite, the celebration, or a single wedding as
-  it was kept.
+  you is what an actual wedding day looked like among us. Luther's Order of Marriage gives the rite as he proposed it. No source of ours describes a single wedding as it was kept.
 
   On money and poverty, our own catechism does not name any of us by
   wealth. What it does, at real length, is warn the household against
@@ -53,7 +52,7 @@ positions:
 - "we do not name any of us as rich, but we hold a real, sharply worded warning against harshness toward the poor, aimed at the household's own conscience"
 - "a poor man turned away with contempt, when he was owed help for nothing, is answered, in our own words, 'beware... as of the devil himself'"
 tensions:
-- "we hold no description of an actual wedding among us -- the rite itself, the celebration, what a wedding day looked like, is a real gap our doctrinal material on marriage as an estate does not fill"
+- "Luther's Order of Marriage of 1529 gives the rite as he proposed it; no source describes a single wedding as it was kept, or what a wedding day looked like"
 - "our library was searched, by this authoring pass, at only one locus for money and poverty -- one commandment's own explanation, not a fuller survey of every register we speak in"
 relations:
 - type: associated-with

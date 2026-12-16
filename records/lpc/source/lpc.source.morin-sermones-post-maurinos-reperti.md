@@ -11,23 +11,17 @@ confidence:
   verification_state: named-not-rechecked
   evidentiary_weight: illustrative
   formation_confidence: Widely Accepted
-  divergence_note: A direct check confirmed Sermon 299/D (row 171's own candidate) is not present in this
-    world's vendored NPNF corpus or the corpus map; this row names where the primary text would have to
-    come from if this world's construction ever needs it.
+  divergence_note: A direct check confirmed Sermon 299/D (row 171's own candidate) is not present in this world's vendored NPNF corpus. Morin's volume itself is vendored and mapped to this world; this record does not yet read it for 299/D.
 sources: []
 relations: []
 author: Germain Morin (editor); Augustine of Hippo (author)
 work: 'Sancti Augustini sermones post Maurinos reperti, in Miscellanea Agostiniana, vol. 1 (Rome: Tipografia
   Poliglotta Vaticana, 1930)'
-edition: Tipografia Poliglotta Vaticana, 1930 -- in copyright, never vendored (Source_Acquisition_Manifest.md
-  SS3); not a vendoring candidate
+edition: Tipografia Poliglotta Vaticana, 1930; vendored as cic/texts/augustine_sermones-post-maurinos-reperti-lat_morin1930.txt, published 1930 (pd-us-by-date)
 citation: 'Augustine of Hippo, Sancti Augustini sermones post Maurinos reperti, in Miscellanea Agostiniana, vol. 1, ed. Germain Morin (Rome: Tipografia Poliglotta Vaticana, 1930)'
-kind: unvendored
-rights_status: in-copyright; never vendored, consultation-only, per Source_Acquisition_Manifest.md SS3's
-  own stated membership rule -- 'every Native, Confidence-C-or-below Registry row whose Verification Note
-  says "in copyright" and "consultation-only" or "not a vendoring candidate" is in this category' -- spanning
-  primary editions and secondary scholarship alike, per that same rule. Cited and consulted by this build,
-  never quoted as licensed vendored material.
+kind: vendored
+shelf_row: augustine_sermones-post-maurinos-reperti-lat_morin1930--augustine-s-sermones-post-maurinos-reperti-morin-miscellanea
+rights_status: public-domain; published 1930 (pd-us-by-date), as the vendored file's own rights line records
 attribution_status: attributed to Morin as editor, Augustine as author
 discovery_channel: WebSearch.
 external_ids:

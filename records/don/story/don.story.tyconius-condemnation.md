@@ -86,7 +86,7 @@ text: >-
   communion. He was never received back. He did not go over to the other
   side either.
 telling: "Tyconius argued at length, with strong support from Scripture, that the Christians of Africa belonged to a church spread across the whole earth. Anyone who followed the case could see where it led. If he was right, the African churches still in communion with the rest had lost nothing by staying. Those who had left that communion, his own party among them, had broken away from something real.\n\nParmenian, our bishop at Carthage, saw where the argument pointed, and he did not follow it. Augustine, writing against us some twenty years later, tells what came next. Parmenian wrote to Tyconius and rebuked him for preaching that the church spread across the whole earth. He warned him never to dare do it again.\n\nTyconius did not take it back, and he did not leave. He went on arguing from inside the party that had told him to stop. It is reported, Augustine says, that a council of his own communion then condemned him. He never went over to the other side."
-absent_detail: Parmenian's letter itself does not survive; what survives is Augustine's report of it. No
+absent_detail: Parmenian's letter does not survive on its own; it is known from the lines Augustine quotes in his answer. No
   act of any council condemning Tyconius survives, which is why the report of one carries a hedge. Nothing
   survives of Tyconius's own answer to the rebuke, of who if anyone stood with him.
 modern_contrast: >-

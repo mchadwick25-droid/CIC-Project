@@ -959,3 +959,9 @@ Status: CLOSED for the sweep itself. The items above stay OPEN. Owner: this worl
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `hal.dw.church-failure` (text, use_note.means). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/hal.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+## OG-38. The absence statements after review round 2, 2026-12-16.
+
+`hal.story.attack-416` said the community never said "what was lost"; Jerome's Ep. 139 says his house was completely destroyed, so the line now says the community never said who struck the blow or how many died. `hal.story.rufinus-rupture` now says Rufinus's letters from the years of friendship are lost; his Apology against Jerome is in the Library. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.

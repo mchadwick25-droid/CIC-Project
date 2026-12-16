@@ -27,8 +27,7 @@ exchange:
   text: 'Ministers of both cities put their names to one agreed text in 1549. What is in that text is
     a real agreement. It rules out any repeating of Christ''s sacrifice at the Supper. It rules out confining
     his body to bread that can be broken, chewed, and stored away. Both cities meant that, and both held
-    it afterward as their own. What we don''t claim to know is how far down that agreement goes, because
-    nothing we hold says how far it goes. Zurich came to that table with Zwingli''s earlier word behind
+    it afterward as their own. What we don''t claim to know is how far down that agreement goes. Zurich came to that table with Zwingli''s earlier word behind
     it: the Supper is a remembrance of Christ''s one sacrifice. Zurich had largely refused to speak of
     his body as present at all beyond the sign itself. Geneva came insisting that the sign truly conveys
     the thing signified. The text holds both convictions in one form of words, and it has held since.

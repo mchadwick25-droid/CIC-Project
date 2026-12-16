@@ -53,14 +53,14 @@ text: >-
   the ground, and to this day, Athanasius writes, no one knows where - except those two men
   alone.
 telling: "Athanasius writes that Antony visited the monks of the outer mountain and told them it was his last visit. He said he would be surprised if they met again in this life, and that he was near a hundred and five years old.\n\nThe monks begged him to stay and die among them. He would not, and above all for one reason. The Egyptians wrapped the bodies of good men in linen and kept them on couches in their houses. Antony had often urged the bishops to command the people against this, and he had taught that it was neither lawful nor holy.\n\nHe went back to the inner mountain, where he was used to living, and a few months later he fell sick. Two men had stayed with him there for fifteen years, serving him because of his age. He called them and told them to let no one take his body into Egypt. \"Bury my body and hide it underground yourselves,\" he said. \"Keep my words, so that no one may know the place but you alone.\"\n\nHe told them to divide his garments. One sheepskin and the garment he lay on were for the bishop Athanasius. The other sheepskin was for the bishop Serapion, and the two men were to keep the hair garment. Then he said farewell, and died.\n\nThey buried him as he had commanded. Athanasius writes that no one knows where he lies, except those two."
-absent_detail: "The two attendants are never named, and no account survives in their own words of how they experienced carrying out this instruction, or of the years afterward when they alone knew where the desert's most famous monk was buried."
+absent_detail: "Athanasius does not name the two attendants. Jerome names Amathas and Macarius as Antony's disciples and says Amathas laid him in the grave. No account survives in their own words of how they experienced carrying out this instruction, or of the years afterward when they alone knew where the desert's most famous monk was buried."
 modern_contrast: "A modern reader is used to founders and famous figures being remembered through monuments, gravesites, or preserved remains open to visitors. In the Vita, Antony does the opposite with his body. He orders the two attendants to bury it underground and hide it, so that no one else knows the place. He also refuses the Egyptian custom of keeping the bodies of holy men in houses, which he had often urged people to give up. The Vita gives that custom as his stated reason. It also shows his sheepskins and garment being given away, and those who received them guarding them as a treasure (SS92), so it does not say that no memory of him was kept."
 use_note:
   means: "Athanasius reports that, near death, Antony ordered two attendants to bury him secretly, refusing the custom of keeping a holy man's body in the house."
   not_for:
     - "Presenting incident-level details as verified history, since their reliability is contested"
     - "Linking it to any claim about where the body was found or moved"
-    - "Naming the attendants or narrating their experience, which no source gives"
+    - "Narrating what the attendants felt or thought, which no source gives"
   years: {from: 355, to: 356}
   status: reviewed
 ---

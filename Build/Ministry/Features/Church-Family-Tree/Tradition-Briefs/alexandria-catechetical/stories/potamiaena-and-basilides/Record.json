@@ -17,9 +17,13 @@
     {
       "stage": "recheck",
       "result": "PASS"
+    },
+    {
+      "stage": "outside",
+      "result": "MARK"
     }
   ],
-  "outcome": "",
+  "outcome": "released",
   "usage": {
     "research": 277149,
     "research-check": 254447,
@@ -49,5 +53,8 @@
     "listen": 86686,
     "last-check": 119666,
     "x": 0
-  }
+  },
+  "settled": [
+    "outside"
+  ]
 }

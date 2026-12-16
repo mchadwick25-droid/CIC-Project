@@ -9185,6 +9185,37 @@ Every question on the five pages takes the recommended option. This matches the 
 
 **What follows.** The rulings are carried out as chunks E10S-1 to E10S-7 in `Build-Plan.md`. Era 10 is frozen, so each addition is a change order, drafted and reviewed under the three-round cap. Nothing is on the tree yet. The handover for the session that carries them out is `Build/Ministry/Operations/Audits/2026-12-10_era10-sweep/Handover.md`.
 
+## 2026-12-16 — One outside review of the re-planned Lyon and Vienne, and no more for the other four (Mark)
+
+**Mark:** "Review new Lyon once" (2026-12-16, relayed by the PM thread through the production coordinator).
+
+The re-planned Lyon and Vienne gets one outside review, and the other four stories (the grandsons of Jude, Pergamum's witnesses, the Scillitan martyrs, the Easter quarrel) get no further outside reviews. Whether Potamiaena and Basilides gets one is a separate question; the production coordinator asks Mark after Lyon.
+
+**Mark:** in reply to "Should Potamiaena get one outside review too?": "a" (2026-12-16, relayed by the production coordinator). Potamiaena and Basilides gets one outside review as well.
+
+## 2026-12-16 — Lyon and Vienne: the writers' judgment on those who never came back goes in (Mark)
+
+**Mark:** in reply to "Should Lyon's story include the writers' harsh judgment on those who never came back?": "Add the judgment" (2026-12-16, relayed by the production coordinator).
+
+One sentence is added at the festival, after those who kept to their denial. It is told as the writers' own judgment and worded from the Greek of row R34. The outside reviewer's wording ("never truly shared their faith") is used only where it matches the Greek. The brief stays inside its length ceiling.
+
+## 2026-12-16 — Potamiaena: Palladius's version moves to the card (Mark)
+
+**Mark:** in reply to "Should Palladius's version move out of the story to the card?": "a" (2026-12-16, relayed by the production coordinator).
+
+Palladius comes out of the audio. The card carries the whole comparison: a later century, another emperor, no Marcella or Basilides, and no ancient source saying it is the same woman. The story goes straight from her death to Basilides.
+
+## 2026-12-16 — Potamiaena: the soldier's fate stays out of the opening (Mark)
+
+**Mark:** in reply to "Should the soldier's fate stay out of Potamiaena's opening?": "A" (2026-12-16, given in the PM thread and relayed by the production coordinator).
+
+The outside check's one stop (bar 11) is settled by keeping the opening as it is: "He would soon die for the same faith." is not added. The second naming of Eusebius, in the sentence that ties Basilides to Origen's pupils, stays as it is.
+
+## 2026-12-16 — Lyon and Vienne: the card's wording on Gregory's list (Mark)
+
+**Mark:** in reply to the production coordinator's note that the card will say Gregory of Tours heads his list as forty-eight martyrs but prints forty-five names: "a" (2026-12-16, relayed by the production coordinator).
+
+This confirms the card fix made after the card check (Gregory of Tours, MGH 40315). Mark's earlier ruling that the count stays on the card is unchanged.
 ## 2026-12-16 — The era 10 Who-scan supplement, E10S-2 (coordinator, under Mark's rulings of 2026-12-14)
 
 **Mark's rulings carried out.** "Era 10 gate questions all recommended" (2026-12-14): Q1 (a), one supplement that re-scores the 27 people scored WANTED for lack of a file now held (E-89) and scores the people with held words the 2026-11-12 scan did not see (E-90 to E-98, with each candidate's ruled option). "Yes you can do step 10" (2026-12-15) started the chunk.

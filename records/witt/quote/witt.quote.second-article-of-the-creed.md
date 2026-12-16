@@ -87,7 +87,7 @@ use_note:
     - "a remembered personal saying of any individual, when this is recited household text"
     - "'He is my Lord' as the phrase 'personal Lord and Savior'"
     - "an argued or eyewitness case for the resurrection, when this is confession only"
-    - "an argued defense of the Trinity as a formula, which we do not hold"
+    - "an argued defense of the Trinity as a formula, which the creed's words do not make"
   years: {from: 1529, to: 1529}
   status: reviewed
 ---
