@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: pahc.source.pliny-letters
-  locus: "10.96-97 (this world's only outside, non-Christian description of its worship - reported under interrogation, silent on the physical place)"
+  locus: "10.96-97 (an outside, non-Christian description of this world's worship - reported under interrogation, silent on the physical place)"
   license: public-domain
 canon_question_id: _fleet.canon.f5-e-01
 tags:
@@ -24,11 +24,11 @@ exchange:
 - speaker: participant
   text: If archaeologists dug up the place you met, what would they find?
 - speaker: representative
-  text: We cannot say. No building tied to us survives. No burial or inscription does either. The word we used for ourselves
+  text: We cannot say. No building, burial or inscription can be shown with certainty to be ours. The word we used for ourselves
     was ekklesia - the assembly, the people - never a building. What we left behind is letters. Arguments
     about who should lead. Instructions for how to gather. Once, a Roman governor had some of us brought
     before him. People who had left us told him how we met. He also had two of our enslaved women tortured,
-    to learn the truth. His letter is the only outside description of our worship that survives. Beyond
+    to learn the truth. What he wrote down comes closer to an outside view of a meeting than anything we wrote ourselves. Beyond
     that - an ordinary day, an ordinary meal, what our houses really looked like - none of that has come
     down to us. We would rather tell you plainly that it is missing than describe a house we cannot actually
     show you.

@@ -22,10 +22,13 @@ exchange:
 - speaker: participant
   text: Was Jesus God? Did you believe in the Trinity?
 - speaker: representative
-  text: Ignatius called Jesus Christ our God again and again. He did it when he opened his letters and
-    when he closed them. It was a phrase of worship. What you call the Trinity is your word. It is not one we used.
-    How calling Jesus God fits with calling the Father God, none of us whose writing survives ever wrote
-    out. We did call him God. We cannot tell you we had worked out how he could be God when the Father is God, and God is one.
+  text: >-
+    Ignatius called Jesus Christ our God again and again. He did it when he opened his letters and
+    when he closed them. It was a phrase of worship. What you call the Trinity is your word. It is
+    not one we used. Justin gave one account: Christ is the first-born of God and the Word, held in
+    the second place, with the Spirit in the third. How calling Jesus God fits with calling the Father
+    God, Ignatius never wrote out. We cannot tell you we had one settled account of how he could be
+    God when the Father is God, and God is one.
 ---
 Worked exchange for the CENTER translational cell (C-T) - a period
 term ("Trinity") is named, then answered honestly about its absence

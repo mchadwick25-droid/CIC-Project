@@ -56,9 +56,8 @@ reading_card:
   source_says: Jesus died in public, so he could not slip away like legendary heroes. The disciples' dangerous
     preaching shows they did not invent the rising.
   historians_conclude:
-    text: The construction record reads Contra Celsum as the clearest witness to pressure from educated
-      pagans.
-    confidence: Widely Accepted
+    text: "Origen wrote Against Celsus at Ambrose's request, as a reply to Celsus's book A True Discourse. Here he answers one charge by pointing to what the disciples did."
+    confidence: Documented
   contributes: It shows the resurrection defended by public reasoning against an outsider.
   whose_view: Origen's own case, made outside Alexandria. His writings dominate the record, so it is not
     automatically the community's.
@@ -69,8 +68,7 @@ reading_card:
     setting: alx.source.origen-contra-celsum, record body (written in Caesarea, c. 248); Contra Celsum
       II.55-56, anf04 lines 41560-41593
     source_says: alx.source.origen-contra-celsum, Contra Celsum II.56, anf04 lines 41560-41600
-    historians_conclude: Build/worlds/alx/Doc_02_Source_Ecology.md §7 (Ongoing external forces); Doc_05_Ecological_Reconstruction.md
-      §5 (Forces)
+    historians_conclude: "anf04 Against Celsus, Preface 1 (line 35886: Ambrose wished Origen to reply to the charges of Celsus); II.1 (line 39095: 'the treatise of Celsus, entitled A True Discourse'); II.56 (lines 41593-41600)"
     contributes: alx.term.anastasis; Doc_05_Ecological_Reconstruction.md §5 (Forces)
     whose_view: 'Build/worlds/alx/Doc_02_Source_Ecology.md §3.1 (Origen: systemic author-gravity risk;
       later work in Caesarea)'

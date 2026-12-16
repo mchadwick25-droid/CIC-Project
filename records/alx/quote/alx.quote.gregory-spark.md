@@ -56,9 +56,8 @@ reading_card:
   source_says: Origen held there is no true piety without philosophy, and won him by argument and friendship.
     Gregory gave up law, homeland and friends.
   historians_conclude:
-    text: The construction record reads the Address as the best witness to the teacher-student bond; its
-      praise idealizes but does not invent.
-    confidence: Widely Accepted
+    text: "The editors say the Address 'abounds with faults', yet is sincere and full of thanks. Gregory himself says some of it may be 'puerile or bordering on flattery'."
+    confidence: Documented
   contributes: It shows love of the Word kindled through love of a teacher.
   whose_view: One gifted pupil's praise, at Caesarea, not the ordinary student's experience.
   open: Nautin disputed its authorship and date. This formation weakened after Origen's rupture.
@@ -67,7 +66,7 @@ reading_card:
   sources:
     setting: alx.source.gregory-address-to-origen, work field; anf06 editor's introduction, lines 631-632
     source_says: alx.source.gregory-address-to-origen, Address VI, anf06 lines 2985-3025
-    historians_conclude: Build/worlds/alx/Doc_02_Source_Ecology.md §3.6 (Gregory) and §5 item 1
+    historians_conclude: "anf06 editor's introduction (lines 763-772); Gregory's own words in the Address (lines 4208-4212)"
     contributes: alx.gravity.learning-formation; alx.term.didaskalos
     whose_view: Build/worlds/alx/Doc_02_Source_Ecology.md §3.6 (one gifted pupil); alx.quote.gregory-spark,
       use_note.not_for

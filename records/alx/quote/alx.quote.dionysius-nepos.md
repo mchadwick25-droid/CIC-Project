@@ -58,9 +58,8 @@ reading_card:
   source_says: Nepos taught an earthly reign of Christ. Dionysius praises the dead bishop, then says unsound
     writing must be examined and corrected.
   historians_conclude:
-    text: The construction record holds that allegory ruled the literate Alexandrian tradition but was
-      disputed inside Egypt.
-    confidence: Contested
+    text: "Nepos was a bishop in Egypt. His book was aimed at Origen's way of reading Scripture, says the editor. Dionysius answered it."
+    confidence: Documented
   contributes: 'It shows disagreement handled inside the household: love the man, argue the teaching.'
   whose_view: The refuting bishop speaks; Nepos's book is lost and known only through him.
   open: His words are filtered twice, by himself and by Eusebius. 'I confess that' is the translator's.
@@ -71,8 +70,7 @@ reading_card:
   sources:
     setting: alx.source.eusebius-historia-ecclesiastica, HE VII.24.1-3, npnf201 lines 41285-41300
     source_says: alx.source.eusebius-historia-ecclesiastica, HE VII.24.1-5, npnf201 lines 41285-41330
-    historians_conclude: alx.contested.allegory-from-within, concedes; Build/worlds/alx/Doc_05_Ecological_Reconstruction.md
-      §6.4 construction note
+    historians_conclude: "npnf201 HE VII.24.1-3 (lines 41283-41300) and the editor's notes there (lines 41225-41262, 41295)"
     contributes: alx.term.allegoria; alx.gravity.scripture-formative
     whose_view: npnf201 editor's note at line ~41297 ('This work of Nepos has entirely perished'); alx.story.arsinoite-conference,
       absent_detail

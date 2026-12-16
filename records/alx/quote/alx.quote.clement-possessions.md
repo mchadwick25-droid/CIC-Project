@@ -64,9 +64,8 @@ reading_card:
   source_says: Selling all means casting out the soul's passions, not wealth. Wealth is a tool, good or
     bad by the user's choice.
   historians_conclude:
-    text: The construction record finds care for widows, orphans and the poor attested here, as the giver
-      reordered toward God.
-    confidence: Widely Accepted
+    text: "Clement says a rich man should hold his goods as God's gifts, 'more for the sake of the brethren than his own'. He adds that wealth is a tool, good or bad by how it is used."
+    confidence: Documented
   contributes: It shows money held as a gift for others, part of the soul's change.
   whose_view: One teacher addressing the wealthy, not a record of ordinary Christians' money.
   open: He also warns the rich that trusting they are saved does not save them.
@@ -78,8 +77,7 @@ reading_card:
   sources:
     setting: alx.source.clement-quis-dives, work field; Quis Dives Salvetur 14-16, anf02 lines 56500-56520
     source_says: alx.source.clement-quis-dives, Quis Dives Salvetur 14-15, anf02 lines 56500-56535
-    historians_conclude: Build/worlds/alx/Doc_05_Ecological_Reconstruction.md §5 (Care as ministry) and
-      its construction note
+    historians_conclude: "anf02 Quis Dives Salvetur 14-16 (lines 56500-56558)"
     contributes: alx.gravity.soul-transformation; alx.term.agape
     whose_view: alx.quote.clement-possessions, use_note.not_for; Build/worlds/alx/Doc_02_Source_Ecology.md
       §3.2

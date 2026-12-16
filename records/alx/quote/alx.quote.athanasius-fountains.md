@@ -51,9 +51,8 @@ reading_card:
   source_says: He lists the Old and New Testament books, ending with Revelation. These alone proclaim
     godliness; nothing may be added or removed.
   historians_conclude:
-    text: The construction record warns that Athanasius's later, episcopal voice must not describe the
-      period before Nicaea.
-    confidence: Widely Accepted
+    text: "The edition heads this letter 'For 367'. Athanasius calls the books he lists 'fountains of salvation'. He names other books that the Fathers appointed for newcomers."
+    confidence: Documented
   contributes: It shows Scripture as the deep text by which this world formed people.
   whose_view: A bishop drawing the line for all Egypt. It is no evidence for Clement's or Origen's day.
   open: He adds books read to newcomers, so 'these alone' has a middle shelf beside it.
@@ -65,8 +64,7 @@ reading_card:
   sources:
     setting: alx.source.athanasius-festal-letters; Letter XXXIX heading (For 367), npnf204 lines 68711-68716
     source_says: alx.source.athanasius-festal-letters, Letter XXXIX §§4-6, npnf204 lines 68780-68815
-    historians_conclude: Build/worlds/alx/Doc_02_Source_Ecology.md §3.3; Doc_05_Ecological_Reconstruction.md
-      §7 construction note
+    historians_conclude: "npnf204 Festal Letter XXXIX heading '(For 367.)' (lines 68711-68718); sections 6-7 (lines 68808-68823)"
     contributes: alx.gravity.scripture-formative; alx.force.scripture-ongoing
     whose_view: alx.force.post-nicene-authority-shift; alx.quote.athanasius-fountains, use_note.not_for
     open: alx.source.athanasius-festal-letters, Letter XXXIX §7, npnf204 lines 68816-68822

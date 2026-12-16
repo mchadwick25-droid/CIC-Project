@@ -60,9 +60,8 @@ reading_card:
   source_says: A child catechumen who ate the offering is baptized; new mothers and the sick skip the
     Easter fast; no cleric blesses an incestuous marriage.
   historians_conclude:
-    text: 'The construction record holds most believers formed by belonging: baptism, the shared table,
-      the fast. What they felt is lost.'
-    confidence: Dominant Modern Reconstruction
+    text: "The heading says these are answers from Timothy, bishop of Alexandria. They reply to questions about bishops and clergy. So they give a bishop's rulings, not the voices of lay people."
+    confidence: Documented
   contributes: It shows a bishop settling everyday questions of baptism and fasting.
   whose_view: A bishop's rulings from the 380s, not lay voices.
   open: The quote skips rulings on women's bodies; women's own words on them do not survive.
@@ -75,7 +74,7 @@ reading_card:
       lines 44104-44109
     source_says: alx.source.alexandrian-canonical-answers, Timothy, Questions I, VIII, X, XI, npnf214
       from line 44104
-    historians_conclude: Build/worlds/alx/Doc_05_Ecological_Reconstruction.md §2 construction note
+    historians_conclude: "npnf214 Canonical Answers of Timothy, heading (lines 44104-44109)"
     contributes: alx.gravity.learning-community-tension; alx.term.photismos; alx.term.fasting
     whose_view: alx.quote.timothy-ordinary-questions, use_note.not_for; alx.source.alexandrian-canonical-answers,
       body

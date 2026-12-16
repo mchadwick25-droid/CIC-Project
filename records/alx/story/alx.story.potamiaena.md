@@ -68,9 +68,8 @@ reading_card:
   source_says: 'In his own voice Eusebius says she died by fire with her mother Marcella. ''They say''
     the rest: the judge''s threats, the pitch, and Basilides.'
   historians_conclude:
-    text: The construction record treats martyr accounts as evidence of what the community believed, not
-      of each event.
-    confidence: Dominant Modern Reconstruction
+    text: "In his own voice Eusebius says only that she died by fire with her mother Marcella. The rest he gives as 'they say'. Palladius tells her story differently, and the editor says he cannot judge which details are true."
+    confidence: Documented
   contributes: It shows witness that moved the soldier who led her to death.
   whose_view: Remembered by others, not in her words; one of few named women here.
   open: 'Palladius tells another version: a slave betrayed by her master. Rufinus made her Origen''s pupil;
@@ -82,8 +81,7 @@ reading_card:
   sources:
     setting: alx.source.eusebius-historia-ecclesiastica, HE VI.5.1, npnf201 lines 32950-32958
     source_says: alx.source.eusebius-historia-ecclesiastica, HE VI.5.1-6, npnf201 lines 32950-32990
-    historians_conclude: Build/worlds/alx/Doc_05_Ecological_Reconstruction.md §6.5 construction note;
-      Doc_09_Story_Inventory.md §1 (Tier 3 cross-walk)
+    historians_conclude: "npnf201 HE VI.5, editor's note and sections 1-6 (lines 32925-32995); Palladius, Lausiac History III (palladius_lausiac-history_clarke1918.txt, lines 205-207)"
     contributes: alx.term.martys; alx.gravity.martyrdom-contemplative-tension
     whose_view: alx.limit.f5-women-own-words, why_sources_cannot_answer; alx.story.potamiaena, absent_detail
     open: alx.source.palladius-lausiac-history, Lausiac History III, file lines 205-207; McGiffert's note

@@ -67,9 +67,8 @@ reading_card:
   source_says: Origen tested him like soil, then taught logic, natural science, ethics and at last theology.
     Love kindled for the Word and for Origen.
   historians_conclude:
-    text: The construction record reads the Address as first-person testimony whose praise idealizes but
-      does not invent.
-    confidence: Widely Accepted
+    text: "The editors say the Address 'abounds with faults', yet is sincere and full of thanks. Gregory himself says some of it may be 'puerile or bordering on flattery'."
+    confidence: Documented
   contributes: 'It shows learning as formation: a staged path carried by a relationship.'
   whose_view: One gifted pupil at Caesarea, not the ordinary Alexandrian catechumen.
   open: Nautin disputed its authorship and date. Fees, rooms and fellow students go unmentioned.
@@ -80,8 +79,7 @@ reading_card:
       body (five years, Pontus)
     source_says: alx.source.gregory-address-to-origen, Address VI-IX, XIII, anf06 from line 2288; alx.gravity.learning-formation,
       sources
-    historians_conclude: Build/worlds/alx/Doc_09_Story_Inventory.md §2 (alexstory001); Doc_02_Source_Ecology.md
-      §3.6
+    historians_conclude: "anf06 editor's introduction (lines 763-772: 'abounds with faults'; 'evident sincerity and heartfelt gratitude'); Gregory's own words in the Address (lines 4208-4212: 'puerile or bordering on flattery')"
     contributes: alx.gravity.learning-formation; alx.term.didaskalos
     whose_view: alx.story.gregory-formation, absent_detail; Build/worlds/alx/Doc_02_Source_Ecology.md
       §3.6

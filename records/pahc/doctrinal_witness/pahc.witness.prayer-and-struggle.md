@@ -39,9 +39,9 @@ text: 'One of us was told plainly: if your prayer is slow to be answered, that i
   worked out alone in your own head. Before they made their offering together, they confessed their wrongs
   before the assembly, and made peace with anyone they were at odds with first. We do not know how far
   this specific practice reached beyond that community. We should say plainly, too: we have nothing written
-  for you about forgiving someone who will not be reconciled. Our manual says only that no one should
-  speak to a person who wronged another, until that person repents. This practice assumed the other person
-  was still there, in the room, able to be made right with.'
+  for you about forgiving someone who will not be reconciled. Our manual tells us to reprove one another
+  in peace, and that no one should speak to a person who wronged another until that person repents. This
+  practice assumed the other person was still there, in the room, able to be made right with.'
 use_note:
   means: "Hermas teaches that a slow answer to prayer is not refusal, and one community made confession and reconciliation a precondition of shared worship."
   not_for:

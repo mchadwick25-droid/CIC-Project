@@ -81,10 +81,10 @@ reading_card:
   source_says: Nepos's teaching had split churches there. Dionysius spent three days with elders and teachers
     over the book, until its leader Coracion gave it up.
   historians_conclude:
-    text: The construction record holds that allegory ruled the literate tradition but was disputed inside
-      Egypt, as here.
+    text: "McGiffert, the NPNF editor, calls it 'a decided victory for Dionysius'. Yet belief in the thousand years held on in far parts of Egypt for generations."
     confidence: Contested
-  contributes: It shows disputed belief settled by patient argument, not decree.
+  contributes: It shows disputed belief met by patient argument, not decree, though the argument did not end
+    the belief everywhere.
   whose_view: Only Dionysius's side survives; Nepos's book is lost.
   open: He says the teaching caused 'schisms and apostasies of entire churches'; the harmony was won from
     a real split.
@@ -95,8 +95,7 @@ reading_card:
   sources:
     setting: alx.source.eusebius-historia-ecclesiastica, HE VII.24.3, 6, npnf201 lines 41300-41345
     source_says: alx.source.eusebius-historia-ecclesiastica, HE VII.24.6-9, npnf201 lines 41335-41382
-    historians_conclude: alx.contested.allegory-from-within, concedes; Build/worlds/alx/Doc_05_Ecological_Reconstruction.md
-      §6.4 construction note
+    historians_conclude: McGiffert's NPNF notes to HE VII.24, npnf201 lines 41225-41262 and 41292-41296
     contributes: alx.term.allegoria (evidential sense); alx.gravity.scripture-formative
     whose_view: alx.story.arsinoite-conference, absent_detail
     open: alx.source.eusebius-historia-ecclesiastica, HE VII.24.6, npnf201 lines 41336-41345

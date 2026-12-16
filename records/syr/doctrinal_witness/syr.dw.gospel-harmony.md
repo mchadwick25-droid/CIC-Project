@@ -18,7 +18,7 @@ sources:
   locus: the harmony (what 'the Gospel' was)
   license: public-domain
 - source_id: syr.source.aphrahat-select-demonstrations
-  locus: VIII (the seed argument); I (the foundation)
+  locus: VIII.1-3 (the seed, put to readers who already hold that the dead will rise); I (the foundation)
   license: public-domain
 - source_id: syr.source.ephrem-three-homilies
   locus: On Our Lord (the resurrection as pledge)
@@ -32,23 +32,25 @@ text: >-
   eyewitnesses. A century and more stood between us and the events, and our
   own story of an apostle sent to our king is our cherished legend, not our
   evidence. Asked how we knew the resurrection really happened, we answered
-  from preaching received and from argument. The sage answers the doubter with
-  the Apostle's picture of the seed: what you sow does not come to life unless
-  it dies. And the whole community staked itself on the risen Lord as the
+  from the preaching we had received. The sage's picture of the seed answers a
+  different question. His readers already held that the dead will rise. They
+  asked with what body. He gave them the Apostle's picture: what you sow does
+  not come to life unless it dies. And the whole community staked itself on the risen Lord as the
   pledge that Sheol gives back its dead. Our kind of knowing was trust in a
   received witness, tested in how people lived and, on the Persian side, in
   how they died.
 positions:
 - the Gospel came as one continuous narrative, received through the church's worship
 - no living memory-chain is claimed; the Abgar story is the community's own legend of origin
-- the resurrection is defended by argument from Scripture and creation (the seed), and held by trust
+- the resurrection is held on received preaching and trust
+- the seed argument tells how the dead rise, for readers who already believe they will
 - martyrdom under Persia is the community's own costliest testimony to what it believed
 tensions:
 - the distance between the events and this world's window is real and stated - its certainty is faith's,
   not an archive's
 - the one document-chain it did claim (the Abgar correspondence) is judged a later composition
 use_note:
-  means: "We say our Gospel was the harmony read in worship, that we claimed no living eyewitnesses, and that we held the resurrection by argument and trust."
+  means: "We say our Gospel was the harmony read in worship, that we claimed no living eyewitnesses, and that we held the resurrection on received preaching and trust."
   not_for:
     - "a claim that the Abgar correspondence gives documentary eyewitness evidence"
     - "a claim that the resurrection was argued from archives or living memory"

@@ -27,14 +27,20 @@ sources:
   license: public-domain
 - source_id: alx.source.clement-paidagogos
   locus: >-
-    I (the Clement half of "God the Word"; Paed. I reads "it has also called Him - God the
-    Word - who became man for our sakes, and who wished in all points to be made like to us"
+    I (the Clement half of "God the Word"; Paed. I reads "it has also called Him—God the
+    Word—who became man for our sakes, and who wished in all points to be made like to us"
     (anf02 line 19255))
+  license: public-domain
+- source_id: alx.source.origen-de-principiis
+  locus: >-
+    Preface 4 (the apostles related that the Holy Spirit was associated in honour and dignity with
+    the Father and the Son, anf04 lines 22481-22483) and I.3.2 (saving baptism was not complete
+    except by naming Father, Son and Holy Spirit, anf04 lines 23563-23567); Rufinus-mediated
   license: public-domain
 - source_id: alx.source.athanasius-ad-afros
   locus: >-
     11 (the triadic baptismal confession; the passage falls under Ad Afros's own heading
-    "11. Godhead of the Spirit also involved in the Nicene Creed," npnf204 line 60954)
+    "11. Godhead of the Spirit also involved in the Nicene Creed.", npnf204 line 60954)
   license: public-domain
 retrieval:
   tier: 1
@@ -43,9 +49,11 @@ relations:
 - type: associated-with
   target: alx.term.homoousios
 text: >-
-  From the beginning we worshiped Jesus as the Logos, God's own Word,
-  and we baptized into Father, Son, and Holy Spirit. Clement and
-  Origen say 'God the Word' without embarrassment. But the precise
+  Our teachers called Jesus the Logos, God's own Word. Clement and
+  Origen said 'God the Word' without embarrassment. Origen said the
+  apostles handed down that the Holy Spirit was honored with the Father
+  and the Son. He said baptism was not complete without naming all
+  three. But the precise
   wording was the work, and the wound, of our last years. When Arius
   taught that the Son was the first and highest creature, the council
   at Nicaea answered with homoousios: of one substance with the
@@ -55,16 +63,16 @@ text: >-
   the worship, the baptismal formula, and the fought-for conviction
   that only God can join us to God.
 positions:
-- Jesus was worshiped as God's own Word from the tradition's beginning
+- The teachers called Jesus God's own Word. Clement and Origen said 'God the Word' freely.
 - Nicaea's word homoousios put a fence around worship already in use. It did not create a new object of worship.
-- The baptismal faith names the Spirit from the start. Clearer teaching about the Spirit only begins late in our years.
+- Origen held that the apostles handed down the Spirit's honor with the Father and the Son, and that baptism was not complete without naming all three. Clearer teaching about the Spirit only begins late in our years.
 tensions:
 - pre-Nicene subordinationist-sounding language vs the Nicene settlement - the world's own development,
   told as development
 - 'the translational gap: ''Trinity'' as a modern participant means post-Nicene systematization this window
   only begins'
 use_note:
-  means: "This witness says Jesus was worshiped as God's Word from the start, and Nicaea's homoousios fenced that worship rather than voting in a new God."
+  means: "This witness says the teachers called Jesus God's Word, and Nicaea's homoousios fenced the worship already given to him rather than voting in a new God."
   not_for:
     - "a claim that the council invented Jesus' divinity"
     - "a claim that this world held a fully worked-out account of the Trinity"

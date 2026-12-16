@@ -44,14 +44,13 @@ absent_detail: Nothing survives from Leonides himself but the fact of his death 
   Eusebius reports it; the mother is unnamed - present, decisive, and anonymous, the whole problem of our sources in one figure. The prison letter's text beyond the one quoted line
   is lost.
 modern_contrast: >
-  A modern reader may hear the teenage Origen's desire to die alongside his
-  father as an alarming death-wish, closer to what a modern reader would flag
-  as a crisis. This world's own record presents it as PREVENTED, not admired:
-  his mother's intervention is the point, and the tradition elsewhere
-  explicitly censures rushing on death as a failure of true martyrdom, not its
-  highest form (see alx.quote.clement-rash-martyrdom, alx.term.martys) - the
-  story shows both the wound of persecution and the community's own check
-  against zeal outrunning itself.
+  A modern reader may hear the teenage Origen's wish to die beside his father
+  as an alarming death-wish, a crisis. Eusebius admires the boy's zeal and his
+  love of piety. He also credits Providence, working through the mother, with
+  stopping him. Clement elsewhere censures rushing on death as a failure of
+  true martyrdom, not its highest form (see alx.quote.clement-rash-martyrdom,
+  alx.term.martys). The story shows both the wound of persecution and a check
+  on zeal outrunning itself.
 use_note:
   means: "Eusebius reports that in about 202 Leonides was beheaded while Origen's mother kept her teenage son from joining him, evidencing persecution's cost and a check on zeal."
   not_for:
@@ -65,12 +64,12 @@ reading_card:
   source_says: Leonides was jailed under Severus. Origen's mother hid his clothes to stop him seeking
     death, so he wrote urging his father not to waver.
   historians_conclude:
-    text: The persecutions are documented, but Leonides's particulars rest on Eusebius alone and are carried
-      lightly.
-    confidence: Contested
+    text: "Eusebius puts the death of Leonides in the tenth year of Severus. McGiffert, the NPNF editor, reads that as 201 to 202. He says Eusebius's own Chronicle agrees. Only Eusebius tells the household details."
+    confidence: Widely Accepted
   contributes: It shows persecution costing a family its father and property.
   whose_view: Eusebius's narrative, from letters and people who knew Origen; not first-person testimony.
-  open: Eusebius praises the boy's zeal and credits Providence for stopping him. The mother is unnamed.
+  open: Eusebius credits Providence with stopping the boy, through his mother, and calls his letter the
+    first sign of his wisdom. The mother is unnamed.
   reads_differently_today: A teenager's wish to die may sound like a crisis. Here his mother stops it,
     and the tradition elsewhere condemns rushing on death.
   complicated_by:
@@ -80,8 +79,7 @@ reading_card:
     setting: alx.story.leonides-martyrdom, narrative_tier_justification; Build/worlds/alx/Doc_02_Source_Ecology.md
       §3.6
     source_says: alx.source.eusebius-historia-ecclesiastica, HE VI.2.2-6, npnf201 lines 32520-32565
-    historians_conclude: Build/worlds/alx/Doc_09_Story_Inventory.md §2 (alexstory003); Doc_08_Forces_Document.md
-      2A-3
+    historians_conclude: "npnf201 HE VI.2.2 ('the tenth year of the reign of Severus', line 32523); McGiffert's note on HE VI.1 (lines 32433-32459: 'the tenth year of Severus (201–202 a.d.), which is stated also by the Chron.')"
     contributes: alx.force.persecution; alx.gravity.martyrdom-contemplative-tension
     whose_view: alx.source.eusebius-historia-ecclesiastica, HE VI.2.1, npnf201 lines 32514-32518
     open: alx.source.eusebius-historia-ecclesiastica, HE VI.2.4-6 and McGiffert's note, npnf201 lines

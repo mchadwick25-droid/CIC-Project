@@ -57,7 +57,7 @@ use_note:
     - "a claim that particular griefs are explained or deserved"
     - "a claim that the remedial frame is the first word owed a mourner, when what we hold puts witness before answer"
     - "settled universalism drawn from Origen's remedial-punishment line, which stays contested"
-  years: {from: 203, to: 260}
+  years: {from: 203, to: 263}
   status: reviewed
 ---
 The suffering cell's answer-ground; companion quote origen-punishment-

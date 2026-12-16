@@ -24,7 +24,7 @@ retrieval:
   - how this world remembers the persecution's martyrs; what refusing the state cost
   - the martyrdom-death-wish question (the record shows refusal under arrest, not death-seeking)
   prefer_instead:
-  - requests for the twenty-year vacancy's inside story (none survives - honest limit)
+  - requests for the long vacancy's inside story (none survives - honest limit)
   - improvised scenes for the other named martyrs
 relations:
 - type: illustrates

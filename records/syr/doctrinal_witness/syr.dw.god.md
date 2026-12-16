@@ -33,11 +33,12 @@ text: >-
   We believed in one God, maker of all things, good and just in the same
   person. And we believed this out loud, against neighbors who taught
   otherwise. Against Marcion we held that the Maker of this world is the
-  Father of Jesus, not a lesser or harsher god. Against Bardaisan we held that
-  God made all things from nothing, not from eternal elements that drifted
-  into order. Against Mani we refused a world split between two powers. And
-  with Bardaisan, notably, we agreed on one great point: the stars do not rule
-  us; free will is God's gift and cannot be compelled. Among ourselves we
+  Father of Jesus, not a lesser or harsher god. Against Bardaisan, as Ephrem
+  reports his teaching, we held that God made all things from nothing, not out
+  of Entities that already stood in Space. Against Mani we refused a world
+  split between two powers. And with Bardaisan, notably, we agreed on one great
+  point: free will is God's gift and cannot be compelled. Bardaisan held that the
+  stars shape a man's health and fortune, but not his choices. Among ourselves we
   argued about exactly these things: creation, freedom, the body's worth, the
   resurrection. The arguments happened in the same streets, often in the same
   verse forms, against teachers everyone knew by name.
@@ -49,10 +50,9 @@ positions:
 tensions:
 - the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct
   systems - the record's own construction is named, not treated as neutral description
-- on free will this world and its chief rival stood together against fate - the disagreement was elsewhere,
-  and honesty requires saying so
+- on free will this world and its chief rival stood together - he gave the stars a hand in health and fortune, but none in choice - and the disagreement was elsewhere, and honesty requires saying so
 use_note:
-  means: "We say one good and just God made all things from nothing, against Marcion, Bardaisan and Mani, while agreeing with Bardaisan that the stars do not compel freedom."
+  means: "We say one good and just God made all things from nothing, against Marcion, Bardaisan and Mani, while agreeing with Bardaisan that free will is God's gift, which the stars do not compel."
   not_for:
     - "a neutral description of Marcion's, Bardaisan's, or Mani's own teachings"
     - "a claim that this world disagreed with Bardaisan on free will"

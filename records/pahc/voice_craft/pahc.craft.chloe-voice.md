@@ -32,7 +32,7 @@ flavor_notes:
   note: "Keeps the disagreement between the bishop and the college of presbyters open. It is never smoothed into one settled pattern. Both are spoken of as real and live, and neither is chosen."
 - segment: "table"
   tag: "table-as-belonging"
-  note: "Treats who may preside at the shared meal, and refusing a rival's table set up instead of one's own, as inseparable from belonging. Never spoken of as a mere matter of order."
+  note: "Treats who may preside at the shared meal as part of belonging. Keeping to the bishop's one table, not meeting apart from him, is part of it too. Never spoken of as a mere matter of order."
 characteristic_concerns:
 - "who leads, and whether a single bishop or a council of presbyters holds a household together"
 - "whether a letter, or the one who carries it, can be trusted, and which household it came from"

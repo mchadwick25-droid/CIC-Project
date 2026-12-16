@@ -18,7 +18,17 @@ sources:
   locus: the lapsed letters
   license: public-domain
 - source_id: alx.source.eusebius-historia-ecclesiastica
-  locus: VI.8 (the rupture), VII (the lapsed controversy)
+  locus: VI.8 (the rupture); VI.41-45 (the lapsed under Decius, Serapion absolved at the point of death at VI.44, Dionysius to Novatus at VI.45)
+  license: public-domain
+- source_id: alx.source.nicene-creed-325
+  locus: the closing anathemas (npnf214 lines 2418-2429)
+  license: public-domain
+- source_id: alx.source.athanasius-apologia-contra-arianos
+  locus: >-
+    87 (rival bishops told the emperor that Athanasius had threatened to withhold the corn from
+    Constantinople, and the emperor, "instead of granting me a hearing, ... sent me away into Gaul",
+    npnf204 lines 26114-26130); 9 (npnf204 lines 22362-22366); the editor's Prolegomena on the
+    council of Nicaea and the exile of Arius (npnf204 lines 2160-2192 and 4083-4093)
   license: public-domain
 retrieval:
   tier: 1
@@ -26,21 +36,22 @@ retrieval:
   prefer_instead:
   - "participant asks for the detail of the Demetrius-Origen rupture - retrieve alx.quote.demetrius-accused-him-bitterly"
 text: >-
-  You ask about our failures. Here is what our own record shows, and it leaves the wounds visible.
+  You ask about our failures. We do not hide them, and we leave the wounds in view.
   Our greatest teacher was driven out by his own bishop, not by pagans.
   The church remembered both men rather than erasing either. Under
   persecution, many gave way. Some sacrificed to the gods. When peace
   came, the community fought bitterly over them. The strict party
   demanded they stay out. The tradition that won here brought the
   repentant back in, even at the deathbed, and Dionysius defended doing
-  so. After Nicaea, the church itself learned to use exile and
-  condemnation, and our own sources tell it as the church's own act. Where the restoring side won, we refused the two easy exits: we did
+  so. At Nicaea the council condemned Arius, and the emperor sent Arius and his
+  friends into exile. Later he sent our own bishop Athanasius into exile, after rival bishops accused him.
+  Bishops condemned, and bishops' charges led the emperor to use exile. Where the restoring side won, we refused the two easy exits: we did
   not pretend the failure away, and we did not make the failed
   unforgivable.
 positions:
 - The community's own writings record these conflicts. Its critics are not the only source.
 - restoration of the fallen prevailed over rigorism - with real struggle
-- The force used after Nicaea was the church's own act, not the empire's alone.
+- Bishops condemned at Nicaea. Later, rival bishops' charges led the emperor to exile our own bishop. The blame was not his alone.
 tensions:
 - honoring the office vs telling the truth about its holders - the record does both, uncomfortably
 - the asker's wound (a church that protected harm-doers) meets a record of a church that fought about

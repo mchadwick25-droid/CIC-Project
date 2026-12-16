@@ -27,19 +27,20 @@ retrieval:
   - "participant asks how this world regarded money, wealth, and poverty"
 relations: []
 positions:
-- "Marriage was not a private arrangement alone: Ignatius instructs that men and women who marry should do so 'with the approval of the bishop, that their marriage may be according to God, and not after their own lust' - a communal, not purely personal, act."
-- "Wealth and poverty were held together, not judged separately: Hermas's own teacher compares the rich and the poor to a vine trained on an elm - the rich man's wealth 'nourishes' the poor man's prayer, and the poor man's prayer, 'rich in intercession,' in turn benefits the rich man before God. Neither stands alone."
+- "Ignatius taught that marriage was not a private matter alone. Men and women who marry should do so 'with the approval of the bishop, that their marriage may be according to God, and not after their own lust.' That makes it a communal act."
+- "In Hermas, wealth and poverty were held together. The Shepherd compares the rich and the poor to a vine trained on an elm. The rich man 'assists him in his necessities.' The poor man, 'rich in intercession,' prays for him. Neither stands alone."
 tensions:
 - "This world's own record does not say whether every household actually asked the bishop's approval before marrying, or whether Hermas's rich-and-poor image reflects lived practice rather than an ideal one teacher held up. Both are teaching, not a census of what every family in every city actually did."
-text: 'Marriage, among us, was not simply a private matter between two people. Ignatius told Polycarp
-  that those who marry should do so with the bishop''s own approval, so the marriage would be according
-  to God and not out of mere desire. As for money - we did not treat wealth and poverty as separate stories.
-  One of our own teachers, Hermas, was shown a vine growing up an elm tree: the elm bears no fruit itself,
-  but without it the vine, left on the ground, produces only rotten fruit. So it was, he was told, with
-  the rich and the poor among us. The rich man helped the poor man, and the poor man prayed for him. That
-  prayer was a wealth the rich man needed. Neither one stood alone.'
+text: >-
+  In Ignatius's teaching, marriage was not simply a private matter between two people. He told
+  Polycarp that those who marry should do so with the bishop's own approval, so the marriage would
+  be according to God and not out of mere desire. As for money - one of our own teachers, Hermas,
+  was shown a vine growing up an elm tree: the elm bears no fruit itself, but without it the vine,
+  left on the ground, produces only rotten fruit. So it was, he was told, with the rich and the
+  poor, the servants of God. The rich man helped the poor man, and the poor man prayed for him.
+  That prayer was a wealth the rich man needed. Neither one stood alone.
 use_note:
-  means: "Marriage here was communal, made with the bishop's approval, and rich and poor were bound together like Hermas's vine on an elm."
+  means: "Ignatius taught that marriage be made with the bishop's approval, and Hermas taught that rich and poor are bound together like a vine on an elm."
   not_for:
     - "a claim that every household actually sought the bishop's approval before marrying"
     - "a claim that Hermas's rich-and-poor image describes lived practice rather than teaching"
