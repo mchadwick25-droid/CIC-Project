@@ -87,7 +87,7 @@ export function Launch({
                     style={{ background: world.accentColor }}
                     onClick={() => onBeginInterview(world.worldKey)}
                   >
-                    Begin the Interview<span className="visually-hidden"> with {world.representativeName}</span>
+                    Talk<span className="visually-hidden"> with {world.representativeName}</span>
                   </button>
                   <button
                     type="button"
@@ -110,9 +110,8 @@ export function Launch({
         <div className={`table-field${tableFocus ? ' table-field--focus' : ''}`} id="table-field">
           <h2 className="table-field__title">Convene a Table</h2>
           <p className="table-field__intro">
-            A Table seats two or three of these voices in one conversation. Each question you bring is answered around
-            the table in turn — genuinely different ways of thinking, side by side — for a bounded sitting of several
-            rounds. It asks a little more of you than an interview, and gives back more than one world at a time.
+            Hear two or three traditions answer together. Each question you bring is answered around the table in
+            turn, for a bounded sitting of several rounds.
           </p>
 
           {suggestions.length > 0 && (

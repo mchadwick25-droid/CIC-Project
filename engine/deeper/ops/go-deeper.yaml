@@ -64,10 +64,10 @@ pilot:
 words:
   limit: "This is the Facilitator. This sitting has reached its limit for now. Nothing in it is lost."
   notes:
-    no_code: "To carry on in this conversation, add tokens or enter a code."
+    no_code: "To carry on in this conversation, enter a code."
     code_not_accepted: "That code was not accepted. Check it and try again."
-    spent: "Your tokens have run out. Add more to carry on."
-    too_few: "You do not have enough tokens left for a Table round. Add more to carry on."
+    spent: "Your tokens have run out. Free tokens refill every 30 days."
+    too_few: "You do not have enough tokens left for a Table round. Free tokens refill every 30 days."
     daily_ceiling: "Your code has reached its limit for today. It works again tomorrow."
     paused: "Codes are paused for now. Your code is safe."
     in_use: "Your tokens are in use by another conversation. Try again in a moment."

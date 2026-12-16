@@ -16,7 +16,7 @@ bars: 6, 7, 15, 18, 20, 22, 29
 | 1.3.1 | At Smyrna, where Polycarp was bishop, the bishops of | Held | | | |
 | 1.3.2 | Ignatius came to love Polycarp, and wrote back to | Held | | | |
 | 1.3.3 | He would not give orders as Peter and Paul | Not held | 7 | anf01 7036-7053, 7048-7049 (Romans 4); 6347-6361 (Trallians 3) | "He told them" means Ephesus, Magnesia and Tralles. The Peter and Paul line is only in the letter to Rome. To Tralles he asks only whether a condemned man should give orders as if he were an apostle. |
-| 1.4.1 | On 23 August he wrote ahead to Rome that | Held | | | |
+| 1.4.1 | On 24 August he wrote ahead to Rome that | Held | | | |
 | 1.4.2 | He feared the love of the Christians there. | Held | | | |
 | 1.4.3 | If they kept silent about him, he would become | Held | | | |
 | 1.4.4 | "I am God's wheat," he wrote | Held | | | |

@@ -124,7 +124,7 @@ def test_present_day_full_text_is_exact_for_each_class():
     assert event["present_day_class"] == "present_church"
     assert event["text"] == (
         "That question is about churches in our own day, so I'll answer it, from outside every tradition here. "
-        "Vera speaks only from inside the years of Church and Empire, and those years ended long before any church now living. "
+        "Vera speaks only from inside the years of Church and Empire, and cannot see what came after them. "
         "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way. "
         "The Roman and Eastern churches each keep part of it. "
         "I'll put to Vera the part of your question its own years can answer."
@@ -135,7 +135,7 @@ def test_present_day_full_text_is_exact_for_each_class():
     assert event["text"] == (
         "That question is about modern scholarship, so I'll answer it, from outside every tradition here. "
         "Scholars came long after the years of Church and Empire, so Vera cannot report their views or weigh in on them. "
-        "Scholars study these same sources closely and still disagree on many points. "
+        "Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled. "
         "The source cards beside each answer show where the material comes from. "
         "I'll ask Vera what its own writings and witnesses say, and where they fall silent."
     )

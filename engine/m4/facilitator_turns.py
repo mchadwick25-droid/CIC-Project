@@ -186,10 +186,10 @@ PRESENT_DAY_TEXT = {
     "present_church": {
         "full": (
             "That question is about churches in our own day, so I'll answer it, from outside every tradition here. "
-            "{representative_name} speaks only from inside the years of {tradition}, and those years ended long before "
-            "any church now living. Many churches today trace part of their story back to traditions like this one, "
-            "and each tells that story in its own way. {living_traditions}I'll put to {representative_name} the part "
-            "of your question its own years can answer."
+            "{representative_name} speaks only from inside the years of {tradition}, and cannot see what came after "
+            "them. Many churches today trace part of their story back to traditions like this one, and each tells "
+            "that story in its own way. {living_traditions}I'll put to {representative_name} the part of your question "
+            "its own years can answer."
         ),
         "short": (
             "As before, churches today are outside what {representative_name} can speak of. "
@@ -200,9 +200,9 @@ PRESENT_DAY_TEXT = {
         "full": (
             "That question is about modern scholarship, so I'll answer it, from outside every tradition here. "
             "Scholars came long after the years of {tradition}, so {representative_name} cannot report their views or "
-            "weigh in on them. Scholars study these same sources closely and still disagree on many points. The "
-            "source cards beside each answer show where the material comes from. I'll ask {representative_name} what "
-            "its own writings and witnesses say, and where they fall silent."
+            "weigh in on them. Their work is too varied to sum up in a line, so I won't treat any short summary of "
+            "it as settled. The source cards beside each answer show where the material comes from. I'll ask "
+            "{representative_name} what its own writings and witnesses say, and where they fall silent."
         ),
         "short": (
             "As before, modern scholarship is outside what {representative_name} can speak of. "
@@ -236,10 +236,9 @@ TABLE_PRESENT_DAY_TEXT = {
     "present_church": {
         "full": (
             "That question is about churches in our own day, so I'll answer it, from outside every tradition here. "
-            "{representative_names} speak only from inside their own years, and those years ended long before any "
-            "church now living. Many churches today trace part of their story back to traditions like these, and "
-            "each tells that story in its own way. I'll put to each of them the part of your question their own "
-            "years can answer."
+            "{representative_names} speak only from inside their own years, and cannot see what came after them. "
+            "Many churches today trace part of their story back to traditions like these, and each tells that story "
+            "in its own way. I'll put to each of them the part of your question their own years can answer."
         ),
         "short": (
             "As before, churches today are outside what anyone at this table can speak of. I'll put to each of "
@@ -250,9 +249,9 @@ TABLE_PRESENT_DAY_TEXT = {
         "full": (
             "That question is about modern scholarship, so I'll answer it, from outside every tradition here. "
             "Scholars came long after the years of every tradition at this table, so none of them can report "
-            "their views or weigh in on them. Scholars study these same sources closely and still disagree on "
-            "many points. The source cards beside each answer show where the material comes from. I'll ask each "
-            "of them what their own writings and witnesses say, and where they fall silent."
+            "their views or weigh in on them. Their work is too varied to sum up in a line, so I won't treat any "
+            "short summary of it as settled. The source cards beside each answer show where the material comes "
+            "from. I'll ask each of them what their own writings and witnesses say, and where they fall silent."
         ),
         "short": (
             "As before, modern scholarship is outside what anyone at this table can speak of. I'll ask each of "

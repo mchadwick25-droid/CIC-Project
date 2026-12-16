@@ -69,6 +69,28 @@ class Store:
         conn.execute("PRAGMA secure_delete=ON")
         return conn
 
+    def ping(self) -> None:
+        """Raises if the database cannot be opened and read. Used by the deep health probe."""
+        with self._connect() as conn:
+            conn.execute("SELECT 1 FROM session_events LIMIT 1").fetchall()
+
+    def gate_degraded_flags_since(self, since: str) -> dict[str, list[bool]]:
+        """Each session's gate_decision degraded flags in turn order, for gate decisions
+        created at or after `since` (an ISO-8601 time). Read only. Walks the newest rows
+        back and stops at the first one older than `since`, so it reads one window, not
+        the whole log."""
+        flags: dict[str, list[bool]] = {}
+        with self._connect() as conn:
+            rows = conn.execute(
+                "SELECT session_id, payload, created_at FROM session_events "
+                "WHERE event_type = 'gate_decision' ORDER BY rowid DESC"
+            )
+            for session_id, payload, created_at in rows:
+                if created_at < since:
+                    break
+                flags.setdefault(session_id, []).append(bool(json.loads(payload).get("degraded")))
+        return {sid: found[::-1] for sid, found in flags.items()}
+
     def _init_schema(self) -> None:
         with self._connect() as conn:
             conn.executescript(DDL)

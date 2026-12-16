@@ -1,25 +1,11 @@
 # Render Blueprint for Church in Conversation.
 #
-# ONE service: cic-engine (engine/api on Bedrock), which also builds and
-# serves cic-poc/frontend same-origin (engine/Dockerfile's frontend
+# Two services, cic-engine (production) and cic-engine-staging. Each runs engine/api on
+# Bedrock and also builds and serves cic-poc/frontend same-origin (engine/Dockerfile's frontend
 # stage, engine/api/app.py's static mount) - so no separate static site
 # and no CORS_ORIGINS.
 #
-# THE OLD cic-poc SERVICE IS RETIRED. Its entry was removed 2026-08-28 on
-# Mark's decision ("yes we can retire the old systems"), completing
-# PHASE-1-LAUNCH.md Stage 6: churchinconversation.com's links moved to
-# cic-engine 2026-08-25 (PR #54) and the service was suspended in the
-# dashboard the same day. Removing the entry here lets the next Blueprint
-# sync flag the suspended service for deletion - Render asks for a
-# dashboard confirmation before deleting; that confirmation is Mark's
-# account action, and the last one open: the Anthropic keys were disabled
-# by Mark 2026-08-28 (the account's remaining credit goes to another,
-# non-CiC project), so ALL CiC model spend now flows through AWS Bedrock
-# alone - one channel, which is exactly what the spec-principle-13
-# invoice reconciliation wants. The old pilot's transcripts live in Supabase, a
-# separate service this touches not at all. The whole retired entry -
-# including its Haiku-switch history and the Supabase-durability
-# rationale - is in git history at this file's prior revisions.
+# ALL CiC model spend flows through AWS Bedrock alone.
 #
 # This service is Blueprint-managed, so this file - not a manual
 # dashboard edit - is the actual source of truth for what runs. A
@@ -39,22 +25,15 @@
 # the voice to the one the standing-measure baseline was measured on, the
 # safety model to the one the safety battery was last tallied against.
 #
-# TWO SERVICES, one blueprint, D3's promotion model (Repo Structure
-# Cleanup phase 3, 2026-09-15 - Build/Ministry/Operations/Standing/
-# CiC_Repo_Structure_Tracking.md). `main` is the integration sandbox;
-# `live` is the protected branch production actually deploys from,
-# advanced only by a deliberate, logged promotion (a reviewed PR from
-# `main` into `live`) after tests and Mark's own verification - never a
-# direct push. `cic-engine` (prod) pins `branch: live`; `cic-engine-
-# staging` pins `branch: main`, so both exist in the same Render
-# account without either silently deploying the other's content. This
-# supersedes the older single-branch convention this comment used to
-# describe - each service's own `branch:` key below is now the source
-# of truth for what it deploys, not a dashboard-only setting. Render
-# still requires a one-time dashboard step to connect a NEW service
-# from this blueprint (Settings -> Blueprints -> sync) and to set its
-# own sync: false secrets afterward - that part stays a dashboard
-# action, same as it always was for AWS credentials.
+# Production deploys from `live`, the protected branch, advanced only by a
+# deliberate, logged promotion (a reviewed PR from `main` into `live`, see
+# Build/Ministry/Operations/Standing/CiC_Promotion_Runbook.md) - never a
+# direct push. `cic-engine` pins `branch: live`. The second service below,
+# `cic-engine-staging`, deploys `main`: a new version of Church in Conversation
+# is checked there before promotion to `live`. Each service's own `branch:` key
+# is the source of truth for what it deploys, not a dashboard-only setting.
+# Connecting a NEW service from this blueprint (Settings -> Blueprints -> sync)
+# and setting its own sync: false secrets stay dashboard actions.
 #
 # Object storage for compiled world packages (WO-1, 2026-09-16 -
 # engine/m4/object_storage.py, engine/m4/package_fetch.py). Cloudflare R2,
@@ -87,11 +66,9 @@
 # deletion_requested writer (audit move 6) - persistence without
 # retention converts data LOSS into unbounded GROWTH.
 #
-# Backups (Tech-Readiness Package 2, 2026-09-21 -
-# Build/Ministry/Operations/Standing/CiC_Backup_Restore_Runbook.md). The disk
-# above is the only copy of events.db/usage.db until this is set up - a
-# 1GB Render Disk is not itself a backup target (it IS the primary; a
-# backup that lives beside what it backs up protects against nothing).
+# Backups (Build/Ministry/Operations/Standing/CiC_Backup_Restore_Runbook.md).
+# The disk above is the primary copy of the databases; it is not itself a
+# backup target.
 # engine/api/db_backup.py runs a daily in-process online backup (same
 # in-process-daily-thread pattern as engine/m7/scheduler.py and
 # engine/m4/idle_close.py, for the same reason: a Render Cron Job or
@@ -100,11 +77,9 @@
 # above - these backups carry real participant transcripts and usage
 # records, a different sensitivity class from compiled world packages,
 # so they get their own credential rather than widening the package
-# bucket's own blast radius. sync: false, unset until Mark completes the
-# runbook's one-time bucket setup; until then the daily thread backs up
-# locally, verifies, and discards without uploading (logged, not fatal -
-# same deferred-until-configured pattern CIC_API_PACKAGE_BUCKET already
-# uses above).
+# bucket's own blast radius. The credentials are sync: false, set in the
+# Render dashboard. tools/live_watch.py fails when the last backup did not
+# reach the bucket.
 services:
   - type: web
     name: cic-engine
@@ -196,8 +171,7 @@ services:
       - key: CIC_API_PACKAGE_BUCKET_SECRET_ACCESS_KEY
         sync: false
       # DB backups (see this file's top-of-file note) - own bucket, own
-      # credential, never CIC_API_PACKAGE_BUCKET*'s. Unset until Mark
-      # completes CiC_Backup_Restore_Runbook.md's one-time setup.
+      # credential, never CIC_API_PACKAGE_BUCKET*'s.
       - key: CIC_API_BACKUP_BUCKET
         sync: false
       - key: CIC_API_BACKUP_BUCKET_ENDPOINT
@@ -221,17 +195,11 @@ services:
       - key: VITE_DEEPER_SITE_ORIGIN
         value: https://churchinconversation.com
 
-  # STAGING (D3, phase 3, 2026-09-15). Deploys every push to `main` -
-  # the integration sandbox - so a change is running here before it is
-  # ever proposed for promotion into `live`. Same image, same
-  # Dockerfile, deliberately smaller plan and its own disk: staging
-  # traffic is verification, not participants, and the two services
-  # must never share a disk (SQLite, one writer). `CIC_ENFORCE_ADMISSION`
-  # is "0" here on purpose, not a staging oversight - Artifact-6 SS3's
-  # own original environments split ("staging: fixture world + candidate
-  # packages") wants exactly this: a built-but-not-yet-admitted world is
-  # testable here before Mark admits it, the same way it never could be
-  # if staging enforced the live gate too.
+  # STAGING: deploys `main` with the same image and Dockerfile, a smaller plan
+  # and its own disk. The two services must never share a disk (SQLite, one
+  # writer). It may be suspended in the dashboard between releases.
+  # `CIC_ENFORCE_ADMISSION` is "0" here on purpose: a built-but-not-yet-
+  # admitted world is testable on staging before Mark admits it.
   - type: web
     name: cic-engine-staging
     branch: main

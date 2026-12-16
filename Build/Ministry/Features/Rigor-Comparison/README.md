@@ -12,5 +12,5 @@ It covers alx, syr and pahc, 20 questions each. No metered model spend.
 - [Rubric.md](Rubric.md): the V7 rubric, plus "inside its own time" and depth as scored measures.
 - [Report.md](Report.md): scores, causes, options and the recommendation. The page version is https://claude.ai/artifact/McNzW6sDcFX3GirNn6xMtH.
 - `Reads/`: answers, reader replies, key, tables and attribution data. `Reads/round2/` holds the L re-read.
-- Present-day questions on the fixed engine (N2) will be added when that fix lands.
+- `Reads/round3/` and `Reads/round4/` hold the present-day re-runs: N2 (after #1999) and N3 (after #2008).
 - `tools/`: the harness scripts. They run from a scratch working set outside the repository.

@@ -305,6 +305,8 @@ def _directive_payload(directive: Directive | None) -> dict | None:
         "suspend_register_statement_1": directive.suspend_register_statement_1,
         "ambiguity_options": list(directive.ambiguity_options),
         "kind": directive.kind,
+        "premise": directive.premise,
+        "premise_record": directive.premise_record,
     }
 
 
@@ -320,6 +322,8 @@ def directive_from_payload(payload: dict | None) -> Directive | None:
         suspend_register_statement_1=bool(payload.get("suspend_register_statement_1")),
         ambiguity_options=list(payload.get("ambiguity_options") or []),
         kind=payload.get("kind") if payload.get("kind") in QUESTION_KINDS else "other",
+        premise=payload.get("premise"),
+        premise_record=payload.get("premise_record"),
     )
 
 

@@ -40,3 +40,14 @@ def test_sessions_are_independent(tmp_path):
     a, b = str(uuid.uuid4()), str(uuid.uuid4())
     store.append(session_id=a, event_uuid=str(uuid.uuid4()), event_type="participant_message", payload={"text": "a", "client_msg_id": "1"})
     assert store.read_events(b) == []
+
+
+def test_gate_degraded_flags_since_returns_each_sessions_flags_in_order(tmp_path):
+    from engine.m4.store import Store
+
+    store = Store(tmp_path / "e.db")
+    for sid, n, flag in (("a", 1, False), ("b", 1, True), ("a", 2, True), ("a", 3, True)):
+        store.append(session_id=sid, event_uuid=f"{sid}{n}", event_type="gate_decision", payload={"degraded": flag})
+    store.append(session_id="a", event_uuid="a-other", event_type="turn_selected", payload={"degraded": True})
+    assert store.gate_degraded_flags_since("1970-01-01T00:00:00") == {"a": [False, True, True], "b": [True]}
+    assert store.gate_degraded_flags_since("2999-01-01T00:00:00") == {}

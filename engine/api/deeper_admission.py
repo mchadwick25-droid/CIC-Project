@@ -30,6 +30,7 @@ from engine.api.account_admission import AccountContext, account_context
 from engine.api.deeper_routes import DeeperRuntime
 from engine.api.ratelimit import bound_network_of, client_ip, network_of
 from engine.deeper import codes, tokens
+from engine.m4 import admission_faults
 from engine.m4.grants import TurnGrant, free_grant
 
 logger = logging.getLogger("cic.deeper")
@@ -52,6 +53,7 @@ def _status(runtime: DeeperRuntime, request: Request):
     try:
         info = runtime.meter.status(code_from(request))
     except Exception:  # noqa: BLE001 - admission must not break the free path
+        admission_faults.record("admission.code_status")
         info = None
     request.state.deeper_status = info
     return info
@@ -189,7 +191,7 @@ class Admission:
         try:
             return self._decide(completed)
         except Exception:  # noqa: BLE001 - a fault leaves the free grant
-            logger.exception("deeper admission faulted; the free grant stands")
+            admission_faults.record("admission.provider")
             return free_grant(self._free_cap)
 
     def _holds_codes(self) -> bool:

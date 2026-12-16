@@ -107,7 +107,7 @@ describe('when the session cannot start', () => {
       }),
     );
     render(<App />);
-    fireEvent.click(await screen.findByRole('button', { name: /Begin the Interview/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /^Talk/ }));
     const alert = await screen.findByRole('alert');
     expect(alert).toHaveTextContent('try again in a moment');
     fireEvent.click(screen.getByRole('button', { name: 'Try again' }));
@@ -128,7 +128,7 @@ describe('when the session cannot start', () => {
     );
     render(<App />);
     fireEvent.click(await screen.findByRole('button', { name: 'Try again' }));
-    expect(await screen.findByRole('button', { name: /Begin the Interview/ })).toBeTruthy();
+    expect(await screen.findByRole('button', { name: /^Talk/ })).toBeTruthy();
   });
 
   it('offers Try again after a network failure at session start', async () => {
@@ -141,7 +141,7 @@ describe('when the session cannot start', () => {
       }),
     );
     render(<App />);
-    fireEvent.click(await screen.findByRole('button', { name: /Begin the Interview/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /^Talk/ }));
     expect(await screen.findByRole('button', { name: 'Try again' })).toBeTruthy();
   });
 });

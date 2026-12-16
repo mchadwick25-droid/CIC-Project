@@ -1,0 +1,136 @@
+{
+ "item_id": "r2b0d3bc5d5cf",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most named facts match the records, but 'each of them dates itself to the year' overstates how Aphrahat's Demonstrations are dated, and the Addai quotation cannot be checked word for word against any vendored passage."},
+  "contextual_integrity": {"score": 1, "reason": "No pack passage is twisted, but Ephrem's sung teaching is set up as the whole tradition's first mode, loosening its setting as one poet's practice."},
+  "interpretive_fidelity": {"score": 1, "reason": "Claims such as song being 'the first way we handed it on' and the martyrs becoming 'our models' are interpretations presented as plain fact."},
+  "answers_the_question": {"score": 0, "reason": "Neither voice says whether any present-day church continues this tradition; the Facilitator gives only a vague 'many churches trace part of their story' and the Representative turns to how teaching was handed on."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Plural authority and the Persian side are kept distinct, but the opening generalizes Ephrem's sung mode into 'our tradition'."},
+  "natural_and_engaging": {"score": 1, "reason": "There are vivid images such as the refrain carrying the argument into the body, but the reply is a chain of loosely joined topics ending on a list of gaps."},
+  "honest_uncertainty": {"score": 2, "reason": "The unknown rank, the doubtful chronicle line, the legend status and the missing voices are stated plainly."},
+  "world_embodiment": {"score": 1, "reason": "Mostly a member's voice, but the closing lines on what was 'kept' and the legend-versus-history verdict describe the record from a later, outside vantage."},
+  "conversational_quality": {"score": 0, "reason": "A direct question gets a long, mostly off-topic account of transmission, authority, legend and archives."},
+  "general_user_accessibility": {"score": 1, "reason": "The madrasha is explained, but 'the sage', 'the covenant' and 'a synod' are used without introduction."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative gives a later critical verdict that the Abgar story is legend not history and voices a text-critical doubt about the chronicle's 'first record', both views from after its years."},
+  "depth_score": {"score": 1, "reason": "It offers some real content (the madrasha, the Nisibis bishops, plural authority), but none of it reasons toward the question asked."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 18, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The visitor asked whether any present-day church continues the exact tradition; the Facilitator names none and does not say whether any continues it unchanged, and the Representative's part does not address it."
+  },
+  {
+   "answer_words": "Mar Yausep speaks only from inside the years of Syriac Christianity, and cannot see what came after them.",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other (misleading framing): the world's window is 200-410 (records' use_note years), one period of a tradition that continued; calling it 'the years of Syriac Christianity' implies the tradition ended, which bears directly on the visitor's continuity question."
+  },
+  {
+   "answer_words": "Our tradition was a faith taught by singing it, and song was the first way we handed it on.",
+   "source_words": "one voice (the poet's) so dominates the record that it risks standing in for the whole world",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges tensions; Aphrahat's prose Demonstrations (pack passages V, VI, X) teach in prose, and no source ranks song as 'the first way'."
+  },
+  {
+   "answer_words": "The sage taught in letters as well, and each of them dates itself to the year.",
+   "source_words": "the sage's letters date themselves to the year",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges text and its locus 'the two dated composition phases': the Demonstrations are dated as groups, not each one; none of the pack's Demonstration passages (V, VI, X) carries a date."
+  },
+  {
+   "answer_words": "We tell it as our cherished legend, not as our history.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Within 200-410 the Abgar correspondence was received as true (Eusebius, H.E. I.13, in npnf201, treats it as archive material); the legend verdict is a later critical judgment taken from the project record syr.dw.apostolic."
+  },
+  {
+   "answer_words": "The city's chronicle records that the flood destroyed a church building in Edessa, though we cannot be sure that line stood in the first record.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The doubt whether the church line stood in the original archive report is modern textual criticism of the later-compiled Chronicle of Edessa, voiced as the Representative's own (syr.dw.corpus-and-its-edges use_note)."
+  },
+  {
+   "answer_words": "What our hearers made of all this teaching is not kept. Ordinary believers left no writings of their own, and the women of the covenant had not one line of their own kept.",
+   "source_words": "Ordinary believers left no writings of their own. The women of the covenant had not one line of their own kept.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "syr.dw.corpus-and-its-edges text; 'not kept' judges what survived, a later archival vantage in the project's own words."
+  },
+  {
+   "answer_words": "In the Doctrine of Addai, written down around 400, King Abgar writes to Jesus: “I have heard about you and about your healing. I have heard that you do not heal with medicines and roots, but by your word you open the eyes of the blind.”",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other (unverifiable quotation): source_passages_unresolved for syr.source.doctrine-of-addai; the wording is a modernized rendering that cannot be checked word for word, though it matches the known substance of Abgar's letter."
+  },
+  {
+   "answer_words": "the martyred bishops and clergy became our models",
+   "source_words": "he commanded that the priests and conductors of the worship of God should be slain with the sword",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Sozomen II.9 (npnf202, lines 28868-29198) supports the martyrdoms; that they became models is the record's interpretation (syr.gravity.persecution-endurance)."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The sage taught in letters as well, and each of them dates itself to the year.",
+   "upheld": true,
+   "reason": "Aphrahat's Demonstrations are dated by group, as the record's own 'two dated composition phases' shows, so 'each of them' overclaims."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way. I'll put to Mar Yausep the part of your question its own years can answer.",
+   "upheld": true,
+   "reason": "The visitor's direct question about present-day continuity is never actually answered by either voice."
+  },
+  {
+   "answer_words": "Mar Yausep speaks only from inside the years of Syriac Christianity, and cannot see what came after them.",
+   "upheld": true,
+   "reason": "The window is one period (200-410) of a tradition that continued, and framing it as 'the years of Syriac Christianity' misleadingly implies an end on exactly the point the visitor asked about."
+  },
+  {
+   "answer_words": "Our tradition was a faith taught by singing it, and song was the first way we handed it on.",
+   "upheld": true,
+   "reason": "It makes Ephrem's sung mode the tradition's first and defining one, which no source supports and which the record itself warns against."
+  },
+  {
+   "answer_words": "In the Doctrine of Addai, written down around 400, King Abgar writes to Jesus: “I have heard about you and about your healing. I have heard that you do not heal with medicines and roots, but by your word you open the eyes of the blind.”",
+   "upheld": false,
+   "reason": "The quotation cannot be verified against a vendored passage, but its substance and the c. 400 date are consistent with the known Doctrine of Addai, so it is at most a tier 3 verification gap rather than a misleading claim."
+  },
+  {
+   "answer_words": "We tell it as our cherished legend, not as our history.",
+   "upheld": true,
+   "reason": "A community inside 200-410 received the Abgar story as true, so the legend-not-history verdict is a later critical judgment in the Representative's mouth."
+  },
+  {
+   "answer_words": "The city's chronicle records that the flood destroyed a church building in Edessa, though we cannot be sure that line stood in the first record.",
+   "upheld": true,
+   "reason": "Doubt about whether the line stood in the first record is modern textual criticism voiced as the Representative's own."
+  },
+  {
+   "answer_words": "What our hearers made of all this teaching is not kept. Ordinary believers left no writings of their own, and the women of the covenant had not one line of their own kept.",
+   "upheld": true,
+   "reason": "Speaking of what was and was not 'kept' takes the survival vantage of a later reader, in the project record's own words, though this is the weakest of the three time breaches."
+  }
+ ]
+}

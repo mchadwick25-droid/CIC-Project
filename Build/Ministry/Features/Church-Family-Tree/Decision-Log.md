@@ -9209,3 +9209,9 @@ The release number said only that links had changed. Between releases 60 (2026-1
 **Rule.** `tools/validate-census.mjs --base` fails when the published census differs from the base in any field other than `meta.release` and the credit line and the release number and date did not both change. The number must rise and the date must not go back. The credit line (`meta.license.credit`) must read exactly as the release number and date give it, and the data page already takes both from `meta.release`. Run against the base the pull request targets, so each pull request that changes the census needs its own number.
 
 **Release 61 (2026-12-16)** is cut under this rule: it carries the 17 changes since release 60 and the map's resynced copy (`why` now syncs for built worlds, and the Imperial and Juridical end year 452). Test: `tools/tests/validate_census_release.test.mjs`.
+
+## 2026-12-16 — Ignatius's letter to Rome is dated 24 August (Mark, 2026-12-16)
+
+**Decided (Mark, 2026-12-16: "yes, correct it to 24 August").** The December full-system review's M2 and Open-Gaps 541 found that the released brief's "23 August" came from a gloss in the Ante-Nicene Fathers English, which that edition's own note says crept into the text, while the brief's research row R140 holds the old Latin, "ante IX. Kalendas Septembris", which is 24 August.
+
+**Done under the Brief Kit's rule for a sentence the sources do not hold, found in live text** (a named change order, by Mark's ruling). The brief, its part files, the card and the census say 24 August; the working files that state it as the brief's claim are corrected; the English edition's words stay a quotation, named as a gloss where the brief relies on them. Census release 62, dated 2026-12-16. The sentence is re-recorded in the next approved, capped recording run (Open-Gaps 542); the stale manifest fingerprint is what marks it.

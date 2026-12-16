@@ -8,6 +8,8 @@ grant is larger or smaller than the default.
 from dataclasses import dataclass
 from typing import Callable
 
+from engine.m4 import admission_faults
+
 
 @dataclass(frozen=True)
 class TurnGrant:
@@ -34,4 +36,5 @@ def resolve(provider: GrantProvider | None, *, completed: int, free_cap: int) ->
     try:
         return provider(completed)
     except Exception:  # noqa: BLE001 - a fault in admission must not stop a conversation
+        admission_faults.record("grants.resolve")
         return free_grant(free_cap)
