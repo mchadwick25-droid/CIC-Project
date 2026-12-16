@@ -23,7 +23,7 @@ export function Arrival({ world }: ArrivalProps) {
       {!world.displayName.startsWith(world.cardName) && (
         <div className="arrival__scholarly sans">studied as {world.displayName}</div>
       )}
-      <h1 className="arrival__name">{world.representativeName}</h1>
+      <h2 className="arrival__name">{world.representativeName}</h2>
       <p className="arrival__role">
         <span className="sans">{world.place}</span>
       </p>

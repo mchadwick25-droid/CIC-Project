@@ -3,8 +3,9 @@
 **Hold lifted, 2026-09-16.** Pulled from live use 2026-07-24 pending a rights
 question (see history below); Mark reviewed the reasoning and cleared these for
 use, with attribution displayed on any page they appear on. First live use:
-a homepage filmstrip on `cic-website/index.html`, cropped copies at
-`cic-website/assets/history/`.
+a homepage filmstrip on `cic-website/index.html`, from cropped copies. The
+filmstrip later left the homepage. The one crop still served, unused, moved on
+2026-12-16 to `Archive/Unrecorded-Site-Images-2026-12-16/cic-website/assets/history/`.
 
 **How it was resolved, stated plainly rather than overclaimed:** this thread's
 own license research found all 5 non-public-domain files verified CC BY-SA via
