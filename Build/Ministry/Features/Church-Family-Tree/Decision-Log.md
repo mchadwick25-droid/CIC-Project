@@ -9192,3 +9192,9 @@ Every question on the five pages takes the recommended option. This matches the 
 The re-planned Lyon and Vienne gets one outside review, and the other four stories (the grandsons of Jude, Pergamum's witnesses, the Scillitan martyrs, the Easter quarrel) get no further outside reviews. Whether Potamiaena and Basilides gets one is a separate question; the production coordinator asks Mark after Lyon.
 
 **Mark:** in reply to "Should Potamiaena get one outside review too?": "a" (2026-12-16, relayed by the production coordinator). Potamiaena and Basilides gets one outside review as well.
+
+## 2026-12-16 — Lyon and Vienne: the writers' judgment on those who never came back goes in (Mark)
+
+**Mark:** in reply to "Should Lyon's story include the writers' harsh judgment on those who never came back?": "Add the judgment" (2026-12-16, relayed by the production coordinator).
+
+One sentence is added at the festival, after those who kept to their denial. It is told as the writers' own judgment and worded from the Greek of row R34. The outside reviewer's wording ("never truly shared their faith") is used only where it matches the Greek. The brief stays inside its length ceiling.
