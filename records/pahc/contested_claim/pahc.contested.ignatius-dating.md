@@ -30,7 +30,7 @@ relations:
 - type: associated-with
   target: pahc.witness.scholarly-standing
 use_note:
-  means: "Ignatius's seven letters in the shorter recension are authentic, written under armed guard on the way to Rome, conventionally about 107 to 117."
+  means: "On the usual view, Ignatius wrote the seven letters in their shorter form while under guard on his way to Rome, about 107 to 117."
   not_for:
     - "a settled Trajanic date"
     - "authenticity as undisputed"

@@ -31,7 +31,7 @@ divergence_partners:
 - pahc.source.first-clement
 - pahc.source.shepherd-hermas
 use_note:
-  means: "On Peter Lampe's contested reading, Rome's communities held a plural college of presbyters for most or all of the window, shifting to a single bishop late, perhaps not before Victor I."
+  means: "Peter Lampe, a scholar, holds that elders led the Christians of Rome until late in the 100s, and that one bishop took charge perhaps not before 189."
   not_for:
     - "a primary text documenting Rome from about 150 to 200"
     - "a settled date for Rome's first monarchical bishop"

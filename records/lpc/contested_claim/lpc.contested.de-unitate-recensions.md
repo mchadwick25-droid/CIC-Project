@@ -9,7 +9,7 @@ voice: analytic
 canon_cells:
 - F2-E
 use_note:
-  means: "One form of two chapters of De Unitate may be a later hand's insertion or Cyprian's own rewrite, and that stays open."
+  means: "Two chapters of Cyprian's book on the unity of the church survive in two forms, and whether he wrote both is still open."
   not_for:
     - "a claim that the interpolation thesis is settled"
     - "a claim that Cyprian wrote both recensions"

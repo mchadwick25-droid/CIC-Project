@@ -46,7 +46,7 @@ from engine.api.wiring import (
     replay_transcript,
 )
 from engine.m1.loader import load_fleet_records
-from engine.m4 import events, facilitator_turns, premise, session_code
+from engine.m4 import events, facilitator_turns, session_code
 from engine.m4 import evidence as ev
 from engine.m4 import round as round_module
 from engine.m4.entrance import open_session
@@ -63,7 +63,7 @@ from engine.m4.round import (
 from engine.m4.table_governance import detect_direct_address, governance_summary
 from engine.m4.store import Store
 from engine.m5.failure import SAFETY_FAILED
-from engine.m4.turn import SAFETY_ROUTES, UnhandledRoutingAction, _maybe_record_usage, run_gate, run_voice_turn_for_world
+from engine.m4.turn import SAFETY_ROUTES, UnhandledRoutingAction, _maybe_record_usage, run_gate, run_voice_turn_for_world, world_premise_catalogue
 from engine.m4.turn_selector import Selection, select_speaker
 from engine.m4.uncited_claims import (
     build_uncited_claims_event,
@@ -246,7 +246,7 @@ def _round_premise_catalogue(worlds: dict, world_keys: list[str]) -> dict[str, s
     keeps a premise only when its record is that seat's own."""
     entries: dict[str, str] = {}
     for key in world_keys:
-        entries.update(premise.catalogue_entries(ev.repository_records_by_id(worlds[key].repository)))
+        entries.update(world_premise_catalogue(worlds[key]))
     return entries
 
 
@@ -1231,6 +1231,7 @@ def _handle_table_message_unlocked(
         limit_text=grant.limit_text,
         present_day_explained=state.present_day_explained,
         window_ends=[(worlds[k].frame.get("time_window") or {}).get("end") for k in state.world_keys],
+        analytic_premise_records={rid: r for k in state.world_keys for rid, r in worlds[k].analytic_premise_records.items()},
     )
 
     # The gate payload is written AFTER open_table_round - the bridge branch

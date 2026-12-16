@@ -267,6 +267,24 @@ def _directive_payload(directive: Directive | None) -> dict | None:
     }
 
 
+def world_premise_catalogue(world: LoadedWorld) -> dict[str, str]:
+    """The world's premise catalogue (engine.m4.premise): its voiced
+    statements and the analytic ones whose correction can be spoken."""
+    return premise.catalogue_entries(
+        evidence.repository_records_by_id(world.repository), world.analytic_premise_records,
+        (world.frame.get("time_window") or {}).get("end"),
+    )
+
+
+def analytic_premise_record(gate: dict, analytic_premise_records: dict[str, dict]) -> dict | None:
+    """The analytic record the kept false-premise flag cites, if it cites
+    one: the Facilitator then corrects the premise before any voice
+    speaks (engine.m4.facilitator_turns.with_premise_correction). Read
+    from the gate before a present-day turn drops the premise from the
+    voice's directive, since the correction rests on the record alone."""
+    return analytic_premise_records.get((gate.get("false_premise") or {}).get("record"))
+
+
 def record_present_day_input(gate: dict, voice_input: PresentDayInput, out_of_scope_class: str) -> None:
     """Writes what the voice is handed on a present-day turn into the gate
     payload, so history and a table continue re-derive it from the log, and
@@ -1320,9 +1338,10 @@ def run_turn(
     comes from engine.m4.grants and defaults to the free allowance. A sitting
     held to it still gives a safety route its Facilitator turn.
 
-    on_sentence is passed to the two plain voice routes only. The bridge
-    route is left out on purpose: its Facilitator turn is read before the
-    voice, so a voice sentence shown first would arrive out of order."""
+    on_sentence is passed to the two plain voice routes only, and not when
+    the Facilitator corrects a premise first. The bridge route is left out
+    on purpose: its Facilitator turn is read before the voice, so a voice
+    sentence shown first would arrive out of order."""
     # The gate pass, extracted whole to run_gate (Artifact-7 - a table
     # round gates once per message, then runs several voice turns
     # against the same decision). The locals below keep their old names so
@@ -1338,7 +1357,7 @@ def run_turn(
         world_key=world.world_key,
         check_ins_shown=check_ins_shown,
         sub_question_catalogue=world.frame.get("subquestion_catalogue") if world.frame.get("subquestion_routing") else None,
-        premise_catalogue=premise.catalogue_entries(evidence.repository_records_by_id(world.repository)),
+        premise_catalogue=world_premise_catalogue(world),
     )
     usage_records = list(gate_run.usage_records)
     safety_outcome = gate_run.safety_outcome
@@ -1347,6 +1366,7 @@ def run_turn(
     action = gate_result.routing.action
     gate = gate_run.gate
     safety_states = gate_run.safety_state_events
+    correction_record = analytic_premise_record(gate, world.analytic_premise_records)
 
     # THE CAP OVERRIDES EVERYTHING EXCEPT A REAL CRISIS. Checked once, here,
     # after routing but before any branch spends a voice call - so a capped
@@ -1408,6 +1428,7 @@ def run_turn(
             out_of_scope_class,
             representative_name=world.frame["representative"]["name"],
             tradition=tradition_name or world.frame["display_name"],
+            time_window=world.frame["time_window"],
             living_traditions=world.frame.get("living_traditions_facilitator"),
             explained=out_of_scope_class in present_day_explained,
         )
@@ -1429,7 +1450,8 @@ def run_turn(
         return TurnResult(
             routing_action=action, routing_reason=gate_result.routing.reason,
             gate=gate, safety_state_events=safety_states,
-            facilitator_events=[facilitator_event], voice_event=voice_event,
+            facilitator_events=facilitator_turns.with_premise_correction([facilitator_event], correction_record),
+            voice_event=voice_event,
             degraded=gate_result.degraded, usage_records=usage_records + voice_usage_records,
         )
 
@@ -1479,7 +1501,8 @@ def run_turn(
         return TurnResult(
             routing_action=action, routing_reason=gate_result.routing.reason,
             gate=gate, safety_state_events=safety_states,
-            facilitator_events=[facilitator_event], voice_event=voice_event,
+            facilitator_events=facilitator_turns.with_premise_correction([facilitator_event], correction_record),
+            voice_event=voice_event,
             degraded=gate_result.degraded, usage_records=usage_records + voice_usage_records,
         )
 
@@ -1503,7 +1526,7 @@ def run_turn(
             other_tradition_revealed=other_tradition_revealed,
             r27_enforce=r27_enforce, known_tradition_names=known_tradition_names,
             self_revision_enabled=self_revision_enabled,
-            on_sentence=on_sentence,
+            on_sentence=None if correction_record is not None else on_sentence,
             citation_attach_model_id=safety_model_id if citation_attach_enabled else None,
             usage_world_key=world.world_key,
         )
@@ -1511,6 +1534,7 @@ def run_turn(
             routing_action=action,
             gate=gate, safety_state_events=safety_states,
             routing_reason=gate_result.routing.reason,
+            facilitator_events=facilitator_turns.with_premise_correction([], correction_record),
             voice_event=voice_event,
             degraded=gate_result.degraded,
             usage_records=usage_records + voice_usage_records,

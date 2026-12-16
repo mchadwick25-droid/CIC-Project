@@ -313,7 +313,7 @@ def test_a_present_day_round_has_the_facilitator_speak_once_then_every_voice_ans
     assert opening.voices_speak
     [event] = opening.facilitator_events
     assert event["kind"] == "threshold" and event["present_day_class"] == "present_church"
-    assert "Clement and Papnoute speak only from inside their own years" in event["text"]
+    assert "Clement and Papnoute each speak only from inside their own span of years" in event["text"]
     assert gate_run.gate["directive"] is None
     assert gate_run.gate["in_window_fallback"] == "absent"
     message, _ = voice_message_for_round(gate_run.gate, "Is there a church today that's yours?", set())

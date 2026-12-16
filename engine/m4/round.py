@@ -166,11 +166,19 @@ def open_table_round(
     limit_text: str | None = None,
     present_day_explained: frozenset[str] | set[str] = frozenset(),
     window_ends: list[int | None] | None = None,
+    analytic_premise_records: dict[str, dict] | None = None,
 ) -> RoundOpening:
     """Resolve one gated participant message into the round it opens.
     Mirrors engine.m4.turn.run_turn's branches with the table's own
     round-level semantics (Artifact-7 SS2); the branch ORDER matters the
-    same way it does there - the cap yields only to a real crisis."""
+    same way it does there - the cap yields only to a real crisis.
+
+    analytic_premise_records holds every seated world's analytic premise
+    records. When the kept false-premise flag cites one, the Facilitator
+    corrects the premise at the round's opening, before any seat speaks."""
+    from engine.m4.turn import analytic_premise_record
+
+    correction_record = analytic_premise_record(gate_run.gate, analytic_premise_records or {})
     gate_result = gate_run.gate_result
     action = gate_result.routing.action
     safety_outcome = gate_run.safety_outcome
@@ -254,7 +262,10 @@ def open_table_round(
         barred = [term for record in fired for term in (record.get("display_terms") or [])]
         bridge_directive = directive_without_terms(gate_run.reader_outcome.value, barred)
         gate_run.gate["directive"] = _directive_payload(bridge_directive)
-        return RoundOpening(routing_action=action, **common, facilitator_events=[facilitator_event], voices_speak=True)
+        return RoundOpening(
+            routing_action=action, **common,
+            facilitator_events=facilitator_turns.with_premise_correction([facilitator_event], correction_record), voices_speak=True,
+        )
 
     if action == "present_day_turn":
         from engine.m4.turn import record_present_day_input
@@ -266,10 +277,16 @@ def open_table_round(
         ends = [e for e in (window_ends or []) if e is not None]
         voice_input = present_day_input(gate_run.reader_outcome.value, min(ends) if ends else None, subject)
         record_present_day_input(gate_run.gate, voice_input, out_of_scope_class)
-        return RoundOpening(routing_action=action, **common, facilitator_events=[facilitator_event], voices_speak=True)
+        return RoundOpening(
+            routing_action=action, **common,
+            facilitator_events=facilitator_turns.with_premise_correction([facilitator_event], correction_record), voices_speak=True,
+        )
 
     if action in ("voice_with_directive", "voice_pass_through"):
-        return RoundOpening(routing_action=action, **common, facilitator_events=[], voices_speak=True)
+        return RoundOpening(
+            routing_action=action, **common,
+            facilitator_events=facilitator_turns.with_premise_correction([], correction_record), voices_speak=True,
+        )
 
     from engine.m4.turn import UnhandledRoutingAction
 

@@ -40,7 +40,7 @@ relations:
 - type: associated-with
   target: pahc.witness.what-we-never-settled
 use_note:
-  means: "This build's provisional frame reads these communities as two regional strands, Antioch and Asia Minor moving toward one bishop and Rome keeping a plural college of presbyters."
+  means: "One working view splits these churches in two: Antioch and Asia Minor moving to one bishop, and Rome keeping a group of elders."
   not_for:
     - "a network-wide regional consensus on either side"
     - "a clean sorting of the Didache's instruction into either strand"
