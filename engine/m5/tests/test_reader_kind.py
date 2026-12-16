@@ -58,3 +58,15 @@ def test_the_reader_prompt_names_each_present_day_class_and_tells_historicity_fr
         assert f'"{cls}"' in prompt
     assert "did you exist" in prompt and "what would a historian say about you" in prompt
     assert "are you an AI" in prompt and "how were you built" in prompt
+
+
+def test_the_reader_returns_an_in_window_translation_for_present_day_questions_only():
+    schema = live_calls._READER_TOOL["input_schema"]
+    assert schema["properties"]["in_window_question"] == {"type": "string"}
+    assert "in_window_question" not in schema["required"]
+    section = live_calls.READER_SYSTEM_PROMPT.split("- in_window_question:")[1].split("- modern_terms:")[0]
+    for cls in PRESENT_DAY_CLASSES:
+        assert f'"{cls}"' in section
+    assert "leave it out for every other class" in section
+    _, tool = live_calls.reader_with_sub_questions("C1.S1 example")
+    assert "in_window_question" in tool["input_schema"]["properties"]

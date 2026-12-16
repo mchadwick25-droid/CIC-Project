@@ -159,28 +159,44 @@ def directive_without_terms(reader: dict, display_terms: list[str]) -> Directive
     return replace(directive, asks=asks, ambiguity_options=options)
 
 
-def directive_within_horizon(reader: dict, window_end: int | None) -> Directive | None:
-    """The directive for a present-day turn: everything assemble_directive
-    builds, minus every ask and ambiguity reading that itself speaks past the
-    horizon. An ask goes when it carries any undated horizon breach
-    (present-day framing, relative time, project language) or names a modern
-    church after the world's window. Returns None when nothing survives, so
-    the voice gets the class's in-window subject alone."""
+IN_WINDOW_QUESTION_MAX = 400
+
+
+def vetted_in_window_question(reader: dict, window_end: int | None) -> tuple[str | None, str | None]:
+    """The reader's in-window translation of a present-day question, checked
+    against the horizon: (question, None) when it holds, else (None, why)."""
+    raw = reader.get("in_window_question")
+    if raw is None:
+        return None, "absent"
+    if not isinstance(raw, str) or len(raw) > IN_WINDOW_QUESTION_MAX:
+        return None, "malformed"
+    question = " ".join(raw.split())
+    if not question:
+        return None, "empty"
     from engine.m1.horizon import horizon_breaches
 
-    def inside(text: str) -> bool:
-        if horizon_breaches(text, None):
-            return False
-        if window_end is None:
-            return True
-        return not any(b["family"] == "modern_church" for b in horizon_breaches(text, window_end))
+    if breaches := horizon_breaches(question, window_end):
+        return None, "horizon breach: " + ", ".join(sorted({b["label"] for b in breaches}))
+    return question, None
 
-    directive = assemble_directive(reader)
-    asks = [a for a in directive.asks if inside(a.get("text") or "")]
-    options = [o for o in directive.ambiguity_options if inside(o)]
-    if not asks and not options:
-        return None
-    return replace(directive, asks=asks, ambiguity_options=options)
+
+@dataclass(frozen=True)
+class PresentDayInput:
+    question: str
+    directive: Directive | None
+    fallback: str | None
+
+
+def present_day_input(reader: dict, window_end: int | None, class_subject: str) -> PresentDayInput:
+    """What the voice is handed on a present-day turn: the reader's vetted
+    translation in place of every ask, or failing that the class's fixed
+    subject alone. The participant's own asks never reach the voice, since
+    no pattern list can name every present-day name they might carry."""
+    question, fallback = vetted_in_window_question(reader, window_end)
+    if question is None:
+        return PresentDayInput(question=class_subject, directive=None, fallback=fallback)
+    directive = replace(assemble_directive(reader), asks=[{"order": 1, "text": question}], ambiguity_options=[])
+    return PresentDayInput(question=question, directive=directive, fallback=None)
 
 
 def route(

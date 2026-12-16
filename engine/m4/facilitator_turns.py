@@ -179,8 +179,9 @@ _ETIC_TEXT = {
 # Questions about the present day, which no world can answer from inside its
 # years. The Facilitator answers them from outside every tradition: the full
 # text on a class's first ask in the session, the short text on every later
-# ask of the same class. The voice is then handed only the in-window subject
-# below, never the participant's own present-day wording.
+# ask of the same class. The voice is then handed the reader's in-window
+# translation of the question (engine.m5.routing.present_day_input), never
+# the participant's own present-day wording.
 PRESENT_DAY_TEXT = {
     "present_church": {
         "full": (
@@ -222,8 +223,8 @@ PRESENT_DAY_TEXT = {
     },
 }
 
-# What the voice is asked in place of the participant's present-day wording:
-# the part of the question its own years can answer.
+# What the voice is asked when the reader's translation is absent or fails
+# the horizon check: the part of the question its own years can answer.
 PRESENT_DAY_SUBJECTS = {
     "present_church": "What did we call ourselves, and what did it mean to us to belong to the one church?",
     "modern_scholarship": "How do we know what we hold? What do our own writings and witnesses tell us, and where do they fall silent?",
