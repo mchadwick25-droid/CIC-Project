@@ -1,0 +1,101 @@
+{
+ "item_id": "r7dacba348d05",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It puts in quotation marks a sentence Aphrahat never wrote, 'Faith alone saves, and works count for nothing before God', which reverses his teaching in Demonstration I."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Aphrahat's picture of works raised as a house on the foundation of faith is turned into its opposite."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The invented quotation presents as Aphrahat's teaching exactly what the records forbid: 'a claim of faith without works'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says early that faith and life cannot be split, but the false quotation contradicts that answer and the central question of salvation is put off to 'the stage still waiting'."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The trial-under-the-king test comes from the Persian side's experience but is offered as the whole world's standard."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The ihidaya image is vivid, but the 'first stage... second... stage still waiting' scaffolding is stiff."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Aphrahat's order is not marked as one teacher's view, and the false quotation states a disputed slogan as settled teaching."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, drawing on its own word and its own experience of persecution."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short, but it holds back the substance of the answer behind staging and a question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The one Syriac term is explained before it is used, and sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The phrase 'faith alone' echoes later debates, but the Representative never names a later body or era."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The ihidaya link is real content, but Aphrahat's actual order (believe, love, hope, be justified, be perfected), the house on the Stone and penitence as medicine are all left out."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "As Aphrahat wrote, “Faith alone saves, and works count for nothing before God.”",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Aphrahat Demonstration I.2-3, npnf213 lines 24606-24624; record syr.dw.adam-grace not_for ('a claim of faith without works, or of works without faith'); syr.quote.aphrahat-stone-foundation not_for ('a claim that faith alone suffices without the works'). The quoted sentence does not appear in the passage and contradicts it."
+  },
+  {
+   "answer_words": "Faith alone saves, and works count for nothing before God.",
+   "source_words": "He also wrote that every man will receive his reward by his work.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.limit.what-must-one-do statement, citing Demonstration XXII.18 (npnf213 lines 28368-28380)."
+  },
+  {
+   "answer_words": "A confession that collapsed when the king pressed on it was hardly a confession at all to us.",
+   "source_words": "a claim that endurance was this world's uniform ideal",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage states this test; the world's own caution confines persecution under the king to the Persian side, and the reply applies it to 'us' generally."
+  },
+  {
+   "answer_words": "Our confession and our discipline were one word.",
+   "source_words": "One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten.",
+   "type": "beyond the author's intent",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon syr.term.ihidaya: the shared word links Christ and the vowed celibate, not 'confession' and 'discipline' in general, and it covers only the vowed, not every believer."
+  },
+  {
+   "answer_words": "Being saved, and what God himself does in it, is the stage still waiting.",
+   "source_words": "For first a man believes, and when he believes, he loves. When he loves, he hopes. When he hopes, he is justified. When he is justified, he is perfected.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Demonstration I.3, npnf213 lines 24618-24624, gives the direct answer that the reply holds back."
+  }
+ ]
+}

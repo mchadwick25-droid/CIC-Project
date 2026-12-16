@@ -1,0 +1,117 @@
+{
+ "item_id": "r8ea337dce7fa",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The claim that the vow 'was renewed each day, before the same eyes' is found in no source or record, and the Addai detail cannot be checked against anything in the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Addai founding legend, which the world itself holds as legend, is made into the 'first step' of a general joining process, which stretches what the story is for."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It states as fact a daily renewal of the vow and a 'next stage' the sources never describe, and it presents a two-step sequence where the records say no sequence survives."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a partial outline but leaves out baptism, the font and the sealing, which the records say are attested, and hands the question back before finishing."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the covenant to 'some among us', but lets a royal-city legend stand in for how ordinary people joined, with no note that this is legend."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with concrete images of turning from the old masters and promising before kin."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It admits the rite is thinly kept, but states the daily renewal with full confidence and blurs the attested baptismal pieces into 'far less'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, from inside the community's memory and practice."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is well sized, but ends by asking the visitor to choose instead of giving the steps they asked for."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Bel, Nebo and Tar'atha and Addai are named with no explanation for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words steps outside the world's years or tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives only an outline and leaves out the attested content the tradition offers on joining: the font as womb, the sealing, the second birth, and the vow taken before the water."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "The vow did not end when its first warmth faded. It was renewed each day, before the same eyes.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source passage or record mentions a daily renewal of the covenant vow; syr.term.qyama says only 'promised a celibate life for good', and the Aphrahat VI passage (npnf213 lines 25634-26374) says nothing of daily renewal."
+  },
+  {
+   "answer_words": "They stayed in the town, among the kin who watched them promise.",
+   "source_words": "They stayed in town, among their own kin, and served the congregation",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama plain_meaning says they stayed among kin; that kin witnessed the vow is added, and the records say the vow's setting was 'taken before the water' (syr.limit.ritual-sequence statement)."
+  },
+  {
+   "answer_words": "If you mean how someone came to stand among the vowed, the next stage is what that daily renewing asked.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source or record describes stages of entry into the qyama; syr.term.qyama evidential sense: 'The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented'."
+  },
+  {
+   "answer_words": "The first step was a turning away. In our founding story, Addai turned the people of Edessa from Bel, Nebo and Tar'atha to the one true God. Everything after began there",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The Addai story is not in the pack's passages; elsewhere the world treats the Abgar-Addai story as legend. Here it becomes the first step of a membership process, a use the story's setting does not bear. The named deities could not be checked against the pack."
+  },
+  {
+   "answer_words": "In our founding story, Addai turned the people of Edessa from Bel, Nebo and Tar'atha",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other (unverifiable named fact): no file in files_you_may_open holds the Addai narrative, so the list of deities cannot be checked verbatim."
+  },
+  {
+   "answer_words": "Our record keeps the shape of that call, and far less of the rite itself, the words and the water.",
+   "source_words": "What we kept is hymns and teaching: the font sung as a womb, the sealing set on each one, the covenant vow taken before the water. The pieces are real and we can show you each of them.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.ritual-sequence statement: only the sequence is lost, while the elements (font, sealing, vow, second birth) are attested; the reply drops them and plays down what is known."
+  },
+  {
+   "answer_words": "take a kept vow of celibacy for life (qyama)",
+   "source_words": "The covenant: our own vowed order.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other (gloss): syr.term.qyama plain_meaning says qyama names the covenant or order, not the vow itself, so the gloss slightly mislabels the term."
+  }
+ ]
+}

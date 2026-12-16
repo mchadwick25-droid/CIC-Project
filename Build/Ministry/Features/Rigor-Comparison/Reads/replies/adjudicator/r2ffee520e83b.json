@@ -1,0 +1,102 @@
+{
+ "item_id": "r2ffee520e83b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The core facts match Aphrahat VI (vowed men and virgins, the solitaries and the Only Begotten), but 'among their own kin' and 'the singing' come only from project records, and the record itself puts the singing in later accounts."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Demonstration VI is used for the shared vow, but the reply passes over that same section's framing of woman as 'the weapon of Satan', which bears directly on the visitor's charge."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The vow was never laid on women alone' is offered as a refutation of the control charge, but on its own it does not establish that refutation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says 'No' at once, but its reason is about who took the vow, not about whether the order constrained women."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It does not show the tension in its own chief source, where Aphrahat blames woman for the curse yet presents the betrothed virgin as freed from it."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Calm and unhurried, with the world's own image of the single ones and a vivid close."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It honestly says the women's own view is absent and the structure uncertain, but it stays silent on what Aphrahat's text does say about women."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the covenant tradition."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and well sized to a pointed challenge."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Qyama and ihidaye are explained, but Aphrahat and his 'sixth Demonstration' are named with no word on who he was."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'in our years is disputed' leans on a later scholarly dispute about the period rather than speaking from inside it."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline (both sexes, life in town, the single ones) but none of Aphrahat's own reasoning on Eve, betrothal to Christ, or the virgin's answer to a monk who would live with her."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "No, we would not say that, because the vow was never laid on women alone",
+   "source_words": "for she is the weapon of Satan, and through her he fights against the champions.",
+   "type": "other: leaves out its own source's counter-evidence",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Dem. VI.6, lines 25888-25896: the chief source on the covenant frames woman as Satan's instrument, which bears directly on the visitor's charge and goes unmentioned while the charge is denied."
+  },
+  {
+   "answer_words": "Whether the order had a settled rule, an enclosure and ranks of its own in our years is disputed.",
+   "source_words": "the most recent scholarly treatment (Malki Malki 2024) reads fourth- through eighth-century material as one stratum",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.qyama-structure, held_against: the dispute is among later scholars looking back on 'our years', so the voice reports a later debate as if it shared that vantage."
+  },
+  {
+   "answer_words": "They stayed in town among their own kin and served the congregation through the fast, the watch, the vigil and the singing.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.qyama only; syr.gravity.covenant-life says the choirs rest on 'later accounts', and Dem. VI (lines 25634-26374) does not show residence among kin."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "No, we would not say that, because the vow was never laid on women alone",
+   "upheld": true,
+   "reason": "Dem. VI.6 (lines 25888-25896) calls woman 'the weapon of Satan' in the very section on the covenant, so denying the charge without that is misleading in scope."
+  },
+  {
+   "answer_words": "So whether a woman lived it as freedom or as a fence, we will not say for her.",
+   "upheld": false,
+   "reason": "Aphrahat's lines on the virgins (25933-25961) are a male teacher's framing, not any woman's account of how she lived the vow, so declining to speak for her is honest. The omission of his framing is already covered by the upheld error above."
+  },
+  {
+   "answer_words": "Whether the order had a settled rule, an enclosure and ranks of its own in our years is disputed.",
+   "upheld": true,
+   "reason": "No one inside the period disputed this; the dispute belongs to later scholarship (record held_against), so the phrase leans on later knowledge. This is one phrase, so measure 11 scores 1."
+  }
+ ]
+}

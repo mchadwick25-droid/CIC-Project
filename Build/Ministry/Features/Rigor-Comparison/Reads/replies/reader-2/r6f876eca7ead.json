@@ -1,0 +1,85 @@
+{
+ "item_id": "r6f876eca7ead",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Athanasius quotation is a faithful rendering of On the Incarnation 54.3, and 'God the Word' in Clement and Origen matches Paed. I.5 and Comm. John I."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Athanasius's line is used in its own soteriological setting and the Ad Afros baptismal confession is used for what it shows."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It states as the community's belief that Word and Spirit are 'not lesser gods', which the pre-Nicene sources (Origen especially) do not bear with that clarity, though it partly corrects this later."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers the Son's status and relation to Father and Spirit in the first paragraph."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The first paragraph speaks for Clement and Origen in post-Nicene terms before the later caveat, blurring the teachers' own range."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person explaining a fought-for conviction, with the image of a fence around worship."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the earlier language was less exact and the precise wording came late and at cost."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's worship and its Nicene struggle."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to a deep question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos and homoousios are both glossed when introduced."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'The neat definition of the Trinity found in later teaching books' leans on knowledge of what came after the world's years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own argument: worship before definition, Athanasius on scriptural words captured by the other side, and only God joining us to God."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "The neat definition of the Trinity found in later teaching books lies mostly beyond our time.",
+   "source_words": "a claim that this world held a fully worked-out account of the Trinity",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.dw.was-jesus-god: the current wording drops the earlier 'later textbooks' sentence; the phrase speaks of works after the world's years as known."
+  },
+  {
+   "answer_words": "his Word and his Spirit are his own, not lesser gods and not created things",
+   "source_words": "a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.god use_note not_for and alx.dw.was-jesus-god not_for ('some sounds subordinationist'); stated in the present-belief voice before the caveat."
+  },
+  {
+   "answer_words": "Athanasius explained why the bishops reached for a word that Scripture does not use: the other side had taken every scriptural phrase and given it a private meaning of its own.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "De Decretis 19-21 passage is unresolved in the pack; the paraphrase cannot be checked against the vendored text here."
+  }
+ ]
+}

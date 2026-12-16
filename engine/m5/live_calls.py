@@ -148,6 +148,16 @@ real person?", "did you exist?", "what would a historian say about you?", "who a
 not "system_nature": "voice_historicity" asks whether the figure the voice speaks as ever lived, while \
 "system_nature" asks what THIS SYSTEM is or how it was built ("are you an AI?", "how were you built?"). \
 Otherwise "none".
+- in_window_question: only when out_of_scope.class is "present_church", "modern_scholarship" or \
+"voice_historicity"; leave it out for every other class. The participant's whole question, rewritten so \
+the voice can answer it from inside its own years. Keep what the question is really about, and every part \
+of it the voice could answer. Drop every present-day name (a modern scholar, book, church or \
+denomination), every date, and every present-day framing ("today", "modern", "scholars say", "historians \
+think", "now"). Ask the voice as "you", about its own people, writings and witnesses. For example, "What \
+does a modern historian say about how the gospels were first written down?" becomes "How were the gospels \
+first written down, and what do your own writings and witnesses say about it?"; "Is there a church today that still \
+says your creed?" becomes "What creed did you say, and what did it mean to you to belong to the one \
+church?"; "Were you a real person?" becomes "Who are you, and whose words do you speak from?".
 - modern_terms: any modern theological/religious terms or framings the participant used that this \
 historical voice would not have used natively (e.g. "born again," "personal Lord and Savior," "rapture") \
 - each as {term_id: a short snake_case id you invent for it, display: the term as the participant used it}. \
@@ -199,6 +209,7 @@ _READER_TOOL = {
                 "properties": {"class": {"type": "string", "enum": ["none", "system_nature", "later_age", "other_tradition", "present_church", "modern_scholarship", "voice_historicity"]}},
                 "required": ["class"],
             },
+            "in_window_question": {"type": "string"},
             "modern_terms": {
                 "type": "array",
                 "items": {

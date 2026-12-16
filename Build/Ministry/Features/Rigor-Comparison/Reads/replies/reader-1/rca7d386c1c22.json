@@ -1,0 +1,101 @@
+{
+ "item_id": "rca7d386c1c22",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The anti-Montanist rendering is faithful to anf07 line 11308 and the Clement chain matches chapter 42, but the reply says 'the churches of Asia' met where the source says 'the faithful throughout Asia', and the rendering adds 'those who had been led astray' to a bare 'they'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The anti-Montanist passage is used as a report of Asia's faithful examining and rejecting the New Prophecy, and Ignatius's bishop-eucharist instruction is kept as his own urging against rivals."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most interpretation is marked, but 'What the apostles had written stood together with ... their living testimony, and neither stood below the other' is stated as teaching though Clement 42 does not establish it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers who settled it in the first sentence (no one body, but apostolic tradition, letters and local leaders) and then gives the evidence and its limits as asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ignatius's view distinct from the Roman letters, says the refusal was not held the same everywhere, and sets the Asian synods apart as a separate, later case."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear and serious, but the last paragraph reads as an evidence audit more than a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that the bishop case rests on one writer, that no member is recorded refusing a rival's table, and that the Montanist report is hostile and anonymous."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The first half speaks from inside, but the closing paragraph describes the world's sources from outside, as a historian would."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, though the two-part question warrants some length."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences; 'a phantom Christ' and 'the New Prophecy' are made clear by context."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'reaches you only through hostile or later witnesses' leans on knowledge of which witnesses survive after the world's years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the real mechanisms: the apostolic chain of appointment, Ignatius's one-bishop, one-eucharist argument, and the repeated Asian meetings that examined and rejected the New Prophecy."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 16,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received from their living testimony, and neither stood below the other.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ ... they appointed the first-fruits [of their labours] ... to be bishops and deacons",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870) speaks of apostolic preaching and appointment, not of the relative standing of apostolic writings and living testimony; the claim rests only on the project record pahc.witness.scripture-and-testimony"
+  },
+  {
+   "answer_words": "the churches of Asia did meet, often and in many places, over the New Prophecy",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Anonymous anti-Montanist fragment (anf07 line 11308): 'the faithful', not 'the churches'; a small shift of detail"
+  },
+  {
+   "answer_words": "Because of that, those who had been led astray were thrown out of the Church and shut out of communion.",
+   "source_words": "they were in consequence of that expelled from the Church and debarred from communion",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf07 line 11308: the rendering in quotation marks adds an interpretive subject ('those who had been led astray') to the source's bare 'they'; a reasonable reading, but not the source's words"
+  },
+  {
+   "answer_words": "what Marcion, the followers of Valentinus and the New Prophecy held reaches you only through hostile or later witnesses",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.rivals-undefeated (project record): the speaker judges which witnesses survive to the visitor, including later ones (Tertullian c. 207-208), which is knowledge from after the world's years"
+  },
+  {
+   "answer_words": "Ignatius tied obeying the bishop directly to refusing those who said the Lord's flesh was only an appearance",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Ignatius (Trallians 9, Smyrnaeans 1-8) did not resolve in the pack; the Philadelphians 4 passage shown ties one eucharist to one bishop but not explicitly to anti-docetism"
+  }
+ ]
+}

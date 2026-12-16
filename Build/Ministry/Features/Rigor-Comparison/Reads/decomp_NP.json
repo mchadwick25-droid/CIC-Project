@@ -1,0 +1,114 @@
+{
+ "P set aside (old retry rule ran out)": {
+  "n": 5,
+  "rigor": -0.383,
+  "rigor_ci": [
+   -0.6,
+   -0.17
+  ],
+  "source_acc": -0.7,
+  "depth": 0.8,
+  "errors": 2.8,
+  "qs": [
+   "pahc-07",
+   "pahc-15",
+   "pahc-16",
+   "syr-08",
+   "syr-10"
+  ]
+ },
+ "N present-day route (B)": {
+  "n": 7,
+  "rigor": -0.119,
+  "rigor_ci": [
+   -0.33,
+   0.12
+  ],
+  "source_acc": -0.286,
+  "depth": -0.143,
+  "errors": 1.86,
+  "qs": [
+   "alx-16",
+   "alx-17",
+   "alx-20",
+   "pahc-17",
+   "pahc-20",
+   "syr-16",
+   "syr-17"
+  ]
+ },
+ "same route, offer changed": {
+  "n": 24,
+  "rigor": -0.038,
+  "rigor_ci": [
+   -0.13,
+   0.05
+  ],
+  "source_acc": -0.271,
+  "depth": -0.167,
+  "errors": -0.04,
+  "qs": [
+   "alx-07",
+   "alx-08",
+   "alx-14",
+   "pahc-02",
+   "pahc-03",
+   "pahc-04",
+   "pahc-05",
+   "pahc-06",
+   "pahc-08",
+   "pahc-10",
+   "pahc-12",
+   "pahc-14",
+   "pahc-19",
+   "syr-01",
+   "syr-03",
+   "syr-04",
+   "syr-06",
+   "syr-07",
+   "syr-11",
+   "syr-12",
+   "syr-14",
+   "syr-15",
+   "syr-19",
+   "syr-20"
+  ]
+ },
+ "same route, same offer": {
+  "n": 24,
+  "rigor": 0.0,
+  "rigor_ci": [
+   -0.12,
+   0.12
+  ],
+  "source_acc": -0.146,
+  "depth": -0.062,
+  "errors": 0.04,
+  "qs": [
+   "alx-01",
+   "alx-02",
+   "alx-03",
+   "alx-04",
+   "alx-05",
+   "alx-06",
+   "alx-09",
+   "alx-10",
+   "alx-11",
+   "alx-12",
+   "alx-13",
+   "alx-15",
+   "alx-18",
+   "alx-19",
+   "pahc-01",
+   "pahc-09",
+   "pahc-11",
+   "pahc-13",
+   "pahc-18",
+   "syr-02",
+   "syr-05",
+   "syr-09",
+   "syr-13",
+   "syr-18"
+  ]
+ }
+}

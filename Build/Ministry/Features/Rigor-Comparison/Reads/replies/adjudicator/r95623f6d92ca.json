@@ -1,0 +1,107 @@
+{
+ "item_id": "r95623f6d92ca",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Justin quotation matches the record's modern rendering of First Apology 67 word for word, and the deacon and Didache details match the pack, but glossing ministrae simply as 'deaconesses' is a small slip against the world's own caution on that word."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin is placed in Rome, but the reply leaves out that he was writing to an emperor to look orderly, and it lets the visitor's premise stand that the whole worship report rests on the tortured women."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims only what the sources bear about the women and marks the limits of Justin's account and of the Didache's single community."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers early on what torture means for the women's testimony, but never weighs what the outside record actually says about the worship, which is what the visitor asked about."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Justin is kept to Rome, the Didache order to one community, and the fullest account is said not to be the most typical."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking with feeling about an 'enslaved sister', without filler."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly what cannot be recovered about the women and what Justin does not say about other regions."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'us' and 'our meal' from inside the community."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The second half on Justin and the Didache runs longer than a reliability question needs."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ministrae and diakonoi are both explained in plain words where they first appear."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'In today's English' in the Representative's own voice leans on the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Sound reasoning about a coerced outside witness and corroborating inside accounts, but not the content of the outside report or how it compares with them."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 10
+ },
+ "errors": [
+  {
+   "answer_words": "In today's English, Justin Martyr says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the Representative frames the quotation by the visitor's 'today'."
+  },
+  {
+   "answer_words": "whom he called ministrae, deaconesses",
+   "source_words": "deaconess as a settled office title (the equivalence with diakonos is not established)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon risk flag pahc.term.ministrae; the figure record notes 'deaconesses (ministrae)' is the vendored translation's own rendering, and the reply marks ministrae as an outsider's word, so this is an imprecise gloss rather than a claim of settled office."
+  },
+  {
+   "answer_words": "So what reaches you is what he chose to set down, passed through his hands, after pain was used to get it.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pliny 10.96 is unresolved in the pack; the reply never states what the letter reports about the worship or whether all of it came from the tortured women, so the reliability question is only partly weighed."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "two enslaved women, whom he called ministrae, deaconesses,",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: 'deaconesses' is the vendored translation's own rendering per the figure record, and the reply calls ministrae Pliny's outsider word without claiming a settled office; kept only as a tier 3 imprecision."
+  },
+  {
+   "answer_words": "In today's English, Justin Martyr says:",
+   "upheld": true,
+   "reason": "The Representative's own voice frames the rendering by the visitor's 'today', a measure 11 breach logged at tier 1 as the rubric requires."
+  },
+  {
+   "answer_words": "It is reliable on what the governor did, and not on what the women thought.",
+   "upheld": false,
+   "reason": "This sentence does answer the reliability question directly; the gap is that the worship content is not weighed, which is a partial answer scored under measure 4, not a tier 2 misleading claim."
+  },
+  {
+   "answer_words": "whom he called ministrae, deaconesses",
+   "upheld": false,
+   "reason": "Same ruling as the first reader's entry: an imprecise gloss matching the vendored translation, tier 3 only."
+  }
+ ]
+}

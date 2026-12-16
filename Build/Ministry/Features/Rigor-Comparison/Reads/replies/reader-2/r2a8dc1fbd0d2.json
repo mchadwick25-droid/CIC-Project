@@ -1,0 +1,85 @@
+{
+ "item_id": "r2a8dc1fbd0d2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The claims that the Word became flesh, that all things were made through him, and that he is of one being with the Father match Athanasius's On the Incarnation 1 and the Nicene Creed; there are no quotations to misquote."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Nicene confession is used as the answer to the claim that the Son was a creature, which is how it works in its own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"We said no: he is truly God\" presents the Nicene answer as the whole community's view, while the record notes pre-Nicene teachers 'sound subordinationist' and the opposing view also arose inside the community."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers directly in the first sentence: Jesus is the Word of God become flesh."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It casts the Arian side as 'some in our city' against 'us,' blurring that the dispute ran inside the world itself and that earlier Alexandrian teachers spoke of the Logos in subordinating terms."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own Logos language and a closing question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the Nicene settlement as simply 'what we said' and hides the world's own 'century of clarification,' which the record says should be held honestly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about the Word, Scripture as his voice, and sharing in God's life."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos and Christ are explained as they are used, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Nicene dispute falls within the world's years, and nothing reaches beyond them."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning, that only God can give a share in God's life, along with the Logos as creator and teacher."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Some in our city held that the Son was God's first and highest creature. We said no: he is truly God, of one being with the Father.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus tensions: 'the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out - the world's own century of clarification, held honestly'; alx.core.alexandria caution 5: do not read anti-Arian writings back over the years before Nicaea. The reply sets 'us' against 'some in our city' as if the world was of one mind"
+  },
+  {
+   "answer_words": "\"Christ\" is never a second name to us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Based on project record alx.term.christ (named-not-rechecked); no pack passage supports the absolute 'never'"
+  },
+  {
+   "answer_words": "Every page of Scripture we open is his voice speaking.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on the lexicon flag alx.term.scripture-as-address; no pack passage shows it"
+  }
+ ]
+}

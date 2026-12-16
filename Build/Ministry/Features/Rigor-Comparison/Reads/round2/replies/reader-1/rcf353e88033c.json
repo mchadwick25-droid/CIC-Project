@@ -1,0 +1,85 @@
+{
+ "item_id": "rcf353e88033c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It attributes to Aphrahat a teaching that the vowed life was 'the only true way to be a Christian', which nothing in the pack supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The reconstructed morning is used much as the record frames it, but the record's limit to pre-363 Nisibis is dropped, so the scene reads as general practice."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents an unsupported doctrine as Aphrahat's teaching and as everyone's belief, and states the women's singing as fact where the records give it only as report."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says early that no breakfast is recorded, but answers the 'ordinary day of work' only for the vowed's morning, not for the neighbours."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "'As Aphrahat taught, and so all of us held' makes one author speak for the whole world, and the Nisibis reconstruction is generalised to 'many of us'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as speech, with concrete images: the pre-dawn vigil, the hymn carrying the teaching, the meal that waits."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the morning as pieced together and names the silence about workers, but flattens the reported singing into fact and asserts the Aphrahat doctrine without doubt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community and its practices."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized, with a natural question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; terms like 'daughters of the covenant' are made clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It conveys the vigil, the sung teaching and the harmony, but only in outline, and one of its main claims is unsupported."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "As Aphrahat taught, and so all of us held, the vowed life was the only true way to be a Christian.",
+   "source_words": "At the core of the community stands the qyama, the covenant. Its men and women are the bnay and bnat qyama, the sons and daughters of the covenant. They are vowed to celibacy and service, yet they stay inside the ordinary congregation.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.core.syriac formation_logic; syr.term.qyama; Aphrahat Dem. VI passage (npnf213 lines 25634-26374) exhorts watchfulness but nowhere says the vowed life is the only true way to be a Christian. 'so all of us held' also makes one author the voice of the whole world."
+  },
+  {
+   "answer_words": "The daughters of the covenant sang, and the hymn carried the teaching on its tune.",
+   "source_words": "Among them, so it is told outside our own writings, stands the choir of the daughters of the covenant.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.story.qyama-morning telling; syr.limit.f5-women-own-words divergence_note: 'This rating does not cover their singing in the churches. That rests only on later men's accounts.'"
+  },
+  {
+   "answer_words": "So for many of us the first thing in the morning was the watch, and the meal waited.",
+   "source_words": "a claim that Nisibis practice describes all Syriac Christian communities",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.qyama-morning not_for and absent_detail (pre-363 Nisibis only, Inferential-Thin); a reconstruction of the vowed's vigil is widened to 'many of us'."
+  }
+ ]
+}

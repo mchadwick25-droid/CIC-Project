@@ -1,0 +1,107 @@
+{
+ "item_id": "r930f6df559c8",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is offered, and the facts it names (a governor, two women, torture, some recognised service) match Pliny's letter in the Eusebius volume."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny's torture of two female slaves 'to ascertain the truth' is recast as a sign he judged them important, dropping the slave status that explains the torture."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Important enough to torture' presents an inference about the women's standing as Pliny's own judgement, which his letter does not state."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It refuses the loaded premise in its first word and gives its reasons at once."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One Bithynian outside report carries the whole case for 'among us', and the world's own Grapte and its split between one overseer and a council of elders go unshown."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "A firm, personal refusal in a human voice that holds its ground without disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the women's own words were not kept and that later ages are beyond it, and it claims 'service', not a settled office."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member refusing to tell 'a story our people never told'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Brief and direct, sized to a pushy yes-or-no demand."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout, and 'overseer' is clear in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It declines knowledge of what later ages did and names nothing after its window."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one real piece of evidence and the refusal's reason, but none of the world's own material such as Grapte admonishing widows and orphans in Hermas."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "He thought two of our women important enough to torture.",
+   "source_words": "I therefore considered it the more necessary to examine, even with the use of torture, two female slaves who were called deaconesses ( ministræ ), in order to ascertain the truth.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pliny, Ep. 10.96, npnf201 lines 19502-19507: his stated reason is 'to ascertain the truth', and the women were slaves; the reply makes the torture a mark of their importance and leaves out their slave status."
+  },
+  {
+   "answer_words": "a governor who hated us",
+   "source_words": "But I found nothing except a superstition depraved and immoderate",
+   "type": "other: overstated characterization",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pliny, Ep. 10.96, npnf201 lines 19502-19507: contemptuous and procedural, and he calls the meal 'common yet harmless'; 'hated' is a persecuted member's fair but strong gloss."
+  },
+  {
+   "answer_words": "What our women would say of their own work, we were never told in their own words.",
+   "source_words": "",
+   "type": "other: record's archival gap voiced as a member's experience",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record pahc.term.ministrae (evidential sense) speaks of the surviving record keeping no words of theirs; a member would more naturally know her own church's women."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "even a governor who hated us saw it",
+   "upheld": false,
+   "reason": "Pliny's contempt ('a superstition depraved and immoderate') and his use of torture make 'hated' a fair in-world gloss, at most a tier 3 overstatement, not a tier 2 misreading."
+  },
+  {
+   "answer_words": "He thought two of our women important enough to torture.",
+   "upheld": true,
+   "reason": "The letter gives 'to ascertain the truth' as the reason and names them 'female slaves'; turning the torture into a judgement of their importance changes the point of the passage."
+  },
+  {
+   "answer_words": "But the overseer of this house did not take his place from anyone",
+   "upheld": false,
+   "reason": "It speaks of one house, not the whole world, which the episkopos record allows ('where there is one'), and no source tells of any theft, so it is not a tier 2 flattening; the missing overseer-versus-elders tension is scored under fidelity."
+  },
+  {
+   "answer_words": "Women hold recognised service among us. That much is true, and even a governor who hated us saw it.",
+   "upheld": false,
+   "reason": "The ministrae record reads Pliny as showing women 'in some recognized service', and Hermas's Grapte, set to admonish widows and orphans (anf02 lines 991-1027), shows women's service within the world; 'service', not office, stays within what the sources bear."
+  }
+ ]
+}

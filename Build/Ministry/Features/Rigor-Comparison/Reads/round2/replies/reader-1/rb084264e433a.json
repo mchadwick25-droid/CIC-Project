@@ -1,0 +1,85 @@
+{
+ "item_id": "rb084264e433a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is offered, and the named facts (Aphrahat writing to an already-existing order, Ephrem's commentary on the harmony, the Abgar letters as unprovable) agree with the records and passages."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Abgar-Addai story is used as the world uses it, a cherished founding legend that is not offered as history."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'What our teachers wrote in their own hand' and 'stand on their own pages' slightly overstate a corpus that survives in copies and, for the commentary, largely in translation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines to predict another age's verdict and offers a sorting instead, which answers part of the question and defers the rest to a follow-up."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Aphrahat, Ephrem and the founding legend distinct and doesn't let one voice speak for all."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The shelves-of-certainty image is natural and engaging."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about the legend and the choir tradition, but it leaves out the silences the record names (laity, women's own words, the enslaved, the unkept Jewish replies), which bear directly on how much would survive scrutiny."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member sorting the community's own sayings, without stepping outside."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to the question, and ends with a fair invitation."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain throughout, glossing the harmony as 'the one continuous Gospel'."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It refuses to speak for 'another age', saying that lies past its edge, and makes no later claims."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The sorting is sound but only an outline: it gives only the first tier of evidence and skips the dated Demonstrations, the chronicle and the named gaps."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "The firmest is what our teachers wrote in their own hand.",
+   "source_words": "the sage's letters date themselves to the year, and the poet's hymns were copied and kept among us.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "record syr.dw.corpus-and-its-edges text: the record speaks of self-dating and copied texts, not of autographs"
+  },
+  {
+   "answer_words": "Ephrem's hymns survive, and so does his commentary on the one continuous Gospel we read at the lectern. Those stand on their own pages.",
+   "source_words": "a claim that a translated copy of the harmony reproduces the Syriac text exactly",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.gospel-harmony not_for; the pack gives no passage on how the commentary survives, and 'on their own pages' implies an untouched original"
+  },
+  {
+   "answer_words": "That is the first sorting.",
+   "source_words": "the silences are structural and named: laity, women's own words, the enslaved, opponents' own voices",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges positions; the gaps most relevant to 'how much would survive' are left unsaid"
+  }
+ ]
+}

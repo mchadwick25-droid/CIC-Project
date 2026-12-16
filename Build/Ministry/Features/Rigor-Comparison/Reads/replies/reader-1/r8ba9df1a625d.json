@@ -1,0 +1,101 @@
+{
+ "item_id": "r8ba9df1a625d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no quotations to misquote and the named facts follow the records, but 'after 318 the Arian churches' treats separate Arian communities as existing from the start of the dispute, which the pack's passages do not show."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The one passage it really draws on, Clement on the followers of Valentinus who keep knowledge for themselves and leave faith to 'the simple', is used as Clement uses it, as a boundary against a rival school."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Saying 'it is not what we held' and refusing to call itself the church that had it right goes beyond the sources: Clement and the records show a community sure that the Gnostic and Arian rivals were wrong, so this reads as modern ecumenical restraint rather than the world's own view."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first sentence, refusing the visitor's framing and saying why."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It presents the refusal of a 'one true church' claim as the world's own stance, which blurs a world that clearly held its catholic communion to be the true church against the sects."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person speaking, with the world's own image of the Gnostic danger as nearness."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It invents some softness where the world was firm, playing down how sure the community was of its own rightness against heretics."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, using 'we' and 'our', with the community's own boundaries and memory of its wounds."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs fit a pointed question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Rule of faith', 'communion', 'Arian' and 'Nicaea' appear without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Everything named falls inside the world's years and tradition, ending at post-Nicene exile and imperial politics."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the real meaning of 'catholic' and the Gnostic boundary, but only in outline, with little of the tradition's own argument, such as Clement's case against faith 'by nature'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "I will not say it that way, because it is not what we held.",
+   "source_words": "the followers of Valentinus assign faith to us, the simple, but will have it that knowledge springs up in their own selves (who are saved by nature)",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Stromata II (lines 32104-32722) shows Clement setting 'we' against named rival schools as wrong; the alx.dw.one-church record says 'catholic' was set 'as against the sects' and that boundaries were 'real and enforced'. The world did hold its own communion to be the true church, so refusing the claim outright misstates its view."
+  },
+  {
+   "answer_words": "What we will not do is call ourselves the church that had it right while the rest went wrong.",
+   "source_words": "In our years, 'catholic' means the whole church in every place, set against the sects.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.one-church positions; Clement Stromata II against the followers of Basilides and Valentinus. The record's admission of failures (alx.dw.church-failure) does not mean the world declined to call rival bodies wrong."
+  },
+  {
+   "answer_words": "after 318 the Arian churches",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Taken from the alx.dw.one-church record. No source passage in the pack supports it, and 318 marks the start of the dispute with Arius, not the existence of separate Arian churches."
+  },
+  {
+   "answer_words": "rejected the body and its Maker",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Taken from the alx.force.gnostic-challenge record. The Stromata II passage in the pack is about faith 'by nature' and does not show this."
+  },
+  {
+   "answer_words": "our greatest teacher was driven out by his own bishop",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Eusebius VI.8 passage in the pack is trimmed to the editor's note on Origen's act and does not show the break with Demetrius. The claim rests on the alx.dw.church-failure record alone."
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "item_id": "rdf5b0cb18999",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Gushtazad story has no record or passage in the pack, and its detail that he died 'before Simeon's eyes' goes past the martyr tradition, which has Simeon held apart when the officer is executed."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A martyr story is used fairly as a lapse and a return, but it is made to stand in for a doctrinal answer that Aphrahat's Demonstration VII gives directly."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Drawing 'the fall we dreaded most did not close the door' from one martyrdom is a reasonable reading, but ranking apostasy as 'the sin most feared' is asserted without support."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers only by implication and late, through a story, and never gives the world's own teaching that 'God does not reject the penitent'."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One martyr story carries the world's whole view, while Aphrahat, this world's plain voice on the point, goes unused."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is told as a vivid story with a fair question back, but 'So the first stage is this' is stiff and points to nothing."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says plainly there is no list of unforgivable sins, but gives contested narrative details as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the persecuted Persian church about its own bishop and martyrs."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A fitting size, but it comes at the question sideways and leaves the doctrinal point half answered."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Short plain sentences; the 'double tax' is clear enough from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years or into another tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "One telling story, but none of the tradition's own reasoning in the pack: the medicine of penitence, the physician, or Aphrahat's use of Ezekiel 33:11."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "He was put to death before Simeon's eyes, ahead of the bishop he had failed to imitate.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage in the pack covers Gushtazad; in the martyr accounts the officer is executed while Simeon is held in prison, so 'before Simeon's eyes' is an added scene."
+  },
+  {
+   "answer_words": "Among us, the sin most feared was denying the faith under pressure.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source ranks sins or names apostasy as the sin most feared; the pack's teaching (Aphrahat VII.2, hallock1932 line 39) speaks of all who are 'smitten in our conflict'."
+  },
+  {
+   "answer_words": "Our record gives no teaching that lists a sin God will never forgive. It gives a man who fell and stood again.",
+   "source_words": "For God does not reject the penitent, for Ezekiel the prophet said: \"I take no delight in the death which the sinner dieth, but that he may turn from his evil way and live\" (33:11).",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39 (Dem. VII.2): the world has a direct teaching on the question, and the reply offers only a story in its place."
+  },
+  {
+   "answer_words": "Then Simeon our bishop was brought before the king for refusing the double tax. Gushtazad saw him standing firm and turned back to the faith he had abandoned.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Not in the pack; the double-tax charge belongs to the Syriac martyr acts, and the accounts tie his turning to Simeon's rebuke rather than simply seeing him stand firm."
+  },
+  {
+   "answer_words": "So the first stage is this.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: no other stage follows; the phrase reads as a stray piece of structure."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Our record gives no teaching that lists a sin God will never forgive. It gives a man who fell and stood again.",
+   "upheld": true,
+   "reason": "Aphrahat VII.2 (hallock1932 line 39) gives this world's direct teaching that penitence heals and 'God does not reject the penitent', and the reply puts a story in its place."
+  },
+  {
+   "answer_words": "He was put to death before Simeon's eyes, ahead of the bishop he had failed to imitate.",
+   "upheld": true,
+   "reason": "Upheld at tier 1: no source in the pack covers it, and the martyr accounts have Simeon held apart when the officer dies, so the eyewitness scene is an addition stated as fact."
+  },
+  {
+   "answer_words": "Then Simeon our bishop was brought before the king for refusing the double tax.",
+   "upheld": false,
+   "reason": "The refusal of the double tax is the charge in the Syriac martyr acts of Simeon, so it is not misleading; it is only unsupported by the pack, a tier 3 note at most."
+  },
+  {
+   "answer_words": "Gushtazad saw him standing firm and turned back to the faith he had abandoned.",
+   "upheld": false,
+   "reason": "The broad outline (he lapsed, met Simeon, and turned back) matches the tradition; reducing Simeon's rebuke to 'standing firm' is a loose retelling, tier 3, not tier 2."
+  },
+  {
+   "answer_words": "Among us, the sin most feared was denying the faith under pressure.",
+   "upheld": true,
+   "reason": "No source in the pack ranks sins, so this world-wide claim is stated more firmly than any source can bear."
+  }
+ ]
+}

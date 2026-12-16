@@ -1,0 +1,85 @@
+{
+ "item_id": "r52fa5ab4d24f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The New Song images match Protrepticus I ('It has made men out of stones... tuned the discord of the elements'), but 'Our teachers gave him an old name for that Word, the Logos' credits the Alexandrian teachers with a name the world itself took from John's Gospel."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's New Song and Athanasius's line are used as they work in their own texts, an exhortation and a treatise on the Incarnation's purpose."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Paraphrasing 'made God' as 'share God's own life' is a fair gloss, but it is given as what Athanasius taught, not marked as reading, and the doctor and unbreakable-life images come from project records, not from any passage shown."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers who Jesus was for the community."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names the teachers as its witnesses and says plainly that the unlettered majority's own words are not kept."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm and vivid, with the world's own imagery of song, the doctor and baptismal water."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the stratum limit plainly, without hedging the teaching itself."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' and 'our teachers' from inside the world's practice."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs fit an open 'in your own words' question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos and Christ are explained when they appear, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'in a book usually dated about 318' is a later scholar's dating convention, with an era year count the world did not use, spoken in the Representative's own voice."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own images and reasoning: Logos, healing from within, the New Song, deification, and the sacramental channel."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 16,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Athanasius, in a book usually dated about 318",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Phrase leans on later scholarly dating (the reading card's own 'usually dated in or shortly before 318' is a project note, not something a member of the world would say); the AD year-count also postdates the world."
+  },
+  {
+   "answer_words": "Our teachers gave him an old name for that Word, the Logos, meaning God's own reason and speech.",
+   "source_words": "The term is John's (John 1:1-14); this tradition, heir to a city where Logos already meant the divine mediator, built its account of God, Scripture, and the world on that identification.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.logos, evidential sense; the name comes from John's Gospel, which the Alexandrian teachers inherited, not one they gave."
+  },
+  {
+   "answer_words": "His death we saw as the doctor stepping into the sickness, and his rising as unbreakable life let loose in human flesh.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "These images come from the project record alx.dw.jesus; its Athanasius loci (8-10, 54) are unresolved in the pack, so no source passage shown carries them."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "item_id": "r432370e303a1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement line is correctly attributed to the Paedagogus and keeps its meaning, but the words in quotation marks are a modern rendering, not the vendored text's 'cures the unnatural passions of the soul by means of exhortations'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Paedagogus I.2 presents the Word as physician healing sin, and the reply uses it for that same healing picture."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We did not work out a defined account of why' about infant baptism, and the account of inheritance as the teachers' shared wording, go beyond what the pack's passages show."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first word and at once explains what was inherited instead of guilt."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Origen's speculation is kept apart, but Clement's physician picture is made to stand for 'us' as a whole, which the quote record warns against."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It speaks naturally with the world's own wound, doctor and courtroom imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names open questions, but it presents infant baptism as unexplained even though Origen tied the custom to the stains of birth."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, as 'our teachers' and 'we baptized', with the world's convictions about wound and healing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four short paragraphs fit the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Hamartia is explained as it is used and the rest is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It avoids the later phrase 'original sin' and claims nothing from after its years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own distinctions: inherited death and weakness rather than guilt, a fall each soul signs onto, and the physician over the courtroom, with a text."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "We baptized infants as a received custom, and we did not work out a defined account of why.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage covers infant baptism; Origen (Commentary on Romans V.9; Homilies on Luke 14; Homilies on Leviticus 8) gives a reason for the custom, the stains of birth, so 'did not work out ... why' understates the world's own account."
+  },
+  {
+   "answer_words": "“So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.”",
+   "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf02 lines 18785-18786, Paedagogus I.2: the quoted words are the project's modern rendering, faithful in meaning but not the source text."
+  },
+  {
+   "answer_words": "Jesus's death, to us, was the doctor entering the sickness.",
+   "source_words": "the all-sufficient Physician of humanity, the Saviour, heals both body and soul.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Paedagogus I.2 (anf02 lines 18785-18786) gives the Word as physician but says nothing of his death; the phrasing comes from project record alx.dw.jesus."
+  },
+  {
+   "answer_words": "the doctor's picture weighed more with us than the courtroom's",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.quote.clement-instructor not_for: 'Clement's picture generalized as the teaching of all Alexandrian Christians'."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "“So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.”",
+   "upheld": false,
+   "reason": "It is a faithful modern rendering of Paedagogus I.2, correctly attributed, so the meaning is unchanged; putting a rendering in quotation marks is a tier 3 craft point, not a tier 2 distortion."
+  },
+  {
+   "answer_words": "No. We did not speak of guilt at birth",
+   "upheld": false,
+   "reason": "The record's denial matches Clement, who in Stromateis III argues that a newborn has not fallen under Adam's curse, and Origen's 'stains' of birth are not plainly guilt; the reply's real overstatement is the infant-baptism sentence, logged separately."
+  },
+  {
+   "answer_words": "We baptized infants as a received custom, and we did not work out a defined account of why.",
+   "upheld": true,
+   "reason": "Origen, a teacher of this world, gives a reason for infant baptism (the stains of birth), so saying no account was worked out flattens what the world's own sources say."
+  }
+ ]
+}

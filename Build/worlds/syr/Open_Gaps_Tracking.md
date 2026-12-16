@@ -316,3 +316,15 @@ Status: Open. Owner: this world's build thread.
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `syr.dw.failures` (text, positions[3]). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/syr.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+## 57. Rigor comparison findings for this world's answers, 2026-12-16.
+
+The blind three-way rigor comparison of 2026-12-16 (old Representatives L, engine before the horizon guard P, engine now N) read 20 questions in this world. Fleet-wide, the present-day route sends the voice a fixed in-window subject instead of the visitor's question and gives it no turn ground; on the rerouted questions N fell below P on answering the question, source accuracy and honest uncertainty. The code-placed quote lead-in "In today's English" still breaches the horizon. Whether record-talk ("our record", "reaches us") is a breach is unsettled. Findings and options: `Build/Ministry/Features/Rigor-Comparison/Report.md`.
+
+Status: Open. Owner: the engine thread, on Mark's ruling.
+
+## 58. The present-day fix leaves a false premise uncorrected, 2026-12-16.
+
+The present-day fix (pull request #1999), merged on 2026-12-16 on Mark's ruling that the Facilitator translates a present-day question for the Representative, was tested as arm N2 of the rigor comparison on the 15 present-day questions. It lifts those answers over N: rigor +0.19, and on the rerouted questions answering +0.44 and honest uncertainty +0.31. It leaves three things open, fleet-wide. The Facilitator's template still does not correct a false premise: it says only that scholars "still disagree on many points". Its line "those years ended long before any church now living" is still there. Two of the 8 rerouted questions, one in pahc and one in syr, still fall back to the fixed subject. Findings: `Build/Ministry/Features/Rigor-Comparison/Report.md`, section "The present-day fix (N2)".
+
+Status: Open. Owner: the engine thread, on Mark's ruling.

@@ -1,0 +1,101 @@
+{
+ "item_id": "r66dc4bdb540c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "'The weekly table and the great fast gathered everyone' conflicts with the pack's Timothy answers, which keep catechumens and non-communicants from the oblation and excuse new mothers and the sick from the Paschal fast."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Daily Scripture, prayer at set times and the household forming 'most of us' are stated as general fact, though the sources are literate and the oikos record says how far this reached non-readers is not attested."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives an outline of the day, then partly backs off with 'The hour-by-hour round of such a house is not where our life dwelt', so the typical day is only half answered."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It treats practices attested for the literate stratum (Scripture taken up daily, set hours of prayer) as everyone's, against the world's own caution on stratum bias."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with a concrete picture of the mixed household."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly says it cannot tell how the days felt for the slave or the daughter, but it overstates universals elsewhere and words the main limit confusingly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, with the world's conviction that the household tested what was professed."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized reasonably for the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The weekly table' and 'the great fast' are not explained for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the household outline but none of Clement's rich daily-life teaching (plain eating, 'we cultivate our fields, praising'), which the core record names as the record's strength."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "The weekly table and the great fast gathered everyone.",
+   "source_words": "the deacon, after the kiss, makes a proclamation, “Let all that are not Communicants walk off;” ... Question VIII. Ought a woman in child-bed to keep the Paschal fast? Answer . No. ... Question X. Is a sick man obliged to keep the Paschal fast? Answer . No.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Timothy of Alexandria, Canonical Answers I, VIII, IX, X (npnf214 lines 44111-44129)"
+  },
+  {
+   "answer_words": "The day was held by prayer at set times, and by Scripture returned to again and again.",
+   "source_words": "not in a specified place, or selected temple, or at certain festivals and on appointed days, but during his whole life, the Gnostic in every place ... honours God",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis VII.7 (anf02 lines 50695ff), which speaks of the Gnostic, not the ordinary believer; record alx.core.alexandria cautions (1): 'Each claim made here holds for that group only'"
+  },
+  {
+   "answer_words": "That mixed house formed most of us.",
+   "source_words": "How far it reached those who could not read is not attested.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.oikos senses.translational; the Clement Paedagogus II-III passage behind the oikos record did not resolve in the pack"
+  },
+  {
+   "answer_words": "The hour-by-hour round of such a house is not where our life dwelt.",
+   "source_words": "For most believers, this was where formation actually happened",
+   "type": "other: confused limit statement that contradicts the reply's own earlier line",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.oikos senses.informational; the reply's own 'Most of it was lived in the household'"
+  },
+  {
+   "answer_words": "The same Scriptures were taken up daily, never used up.",
+   "source_words": "Every surviving source is literate, Greek and educated. ... Never turn what the sources show into what all Egypt was.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria cautions (1) and thinness (everyday believers who could not read)"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "item_id": "r60afae7210fd",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The few practices named are broadly right for the world, but 'carried bread to widows' merges two separate things in Justin: deacons carry a portion to the absent, and the presider helps widows from the collection."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or bent out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Saying the voice 'is a people' presents a constructed composite as if the community itself were speaking, which is more than anything in the pack can bear."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says no single person stands behind the words, but it never plainly tells the visitor whether a real person or a constructed voice is answering, and it turns the question back to them."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'A people who met before dawn' presents one reported pattern as the whole world's practice, though the world's own records stress variation between houses."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm and natural and uses the world's images of households, letters and one table."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It neither confirms nor denies plainly, and the answer about what is real is left vague where a plain statement was owed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the communal 'we' of the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and direct, and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain and needs no specialist knowledge."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the project's own words."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gestures at real practices (washing, letters, the table) but gives no reasoning from the tradition."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 5,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Nor is it nothing. It is a people who met before dawn, who washed newcomers in water, who carried bread to widows and read each other's letters aloud.",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack record supports the voice being the community itself. Answering 'are you real' by asserting that a historical people is the speaker misleads about what the visitor is talking to (other: misleading self-description)."
+  },
+  {
+   "answer_words": "who carried bread to widows",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The pack is empty. In Justin, First Apology 65 and 67, deacons carry a portion to 'those who are absent', and the president 'succours the orphans and widows' from the collection. The reply merges the two."
+  },
+  {
+   "answer_words": "It is a people who met before dawn",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pre-dawn meeting is Pliny's Bithynian report, and Justin's Rome describes a Sunday gathering without that detail. Presented as the whole people's habit (other: one practice presented as universal)."
+  }
+ ]
+}

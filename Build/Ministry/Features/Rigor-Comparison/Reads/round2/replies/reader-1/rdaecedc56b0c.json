@@ -1,0 +1,85 @@
+{
+ "item_id": "rdaecedc56b0c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims match the records, but 'At our closing that began to give way to the four separate books' is not supported by any passage or record in the pack."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The records on the harmony, the unsettled authority and the 410 synod are used as they are framed, without stretching their setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The synod 'set the Persian church in order from outside' is given as plain fact, though the record carrying it is rated Dominant Modern Reconstruction, and the four-Gospel shift is asserted without support."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says early and directly that it cannot name a later church, then gives a real reason why 'exact' continuity is a problem even within its own years."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Persian church's situation distinct and shows change inside the world rather than one fixed tradition."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly natural, but 'That is the first stage of an answer' is stiff and the close leans on a list of options for the visitor."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about what lies past its edge, but states the synod's outside ordering and the four-Gospel shift with more certainty than the pack supports."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside: 'our lectern', 'our leaders', 'the vow kept in the town'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to the question, with a fitting question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'the synod' is used without explanation but its role is made clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It properly refuses to name later churches, but 'That is the first stage of an answer' reads as the system's staging vocabulary rather than the speaker's own words."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives two real changes inside the world (the harmony and the authority question), but only in outline, with little of the tradition's own reasoning."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 7,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "At our closing that began to give way to the four separate books.",
+   "source_words": "For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flag syr.term.ewangeliyon-da-mhallete; no record or passage in the pack dates the move to the separate Gospels to the world's closing years."
+  },
+  {
+   "answer_words": "And the synod, at the very end of our years, set the Persian church in order from outside.",
+   "source_words": "They are brought under one, if at all, only by the structure brokered from outside in 410.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.force.institutional-consolidation (formation_confidence: Dominant Modern Reconstruction; 'if at all'). The reply drops the hedge."
+  },
+  {
+   "answer_words": "That is the first stage of an answer.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "No source; the phrase reads as the system's staging vocabulary rather than the Representative's speech."
+  }
+ ]
+}

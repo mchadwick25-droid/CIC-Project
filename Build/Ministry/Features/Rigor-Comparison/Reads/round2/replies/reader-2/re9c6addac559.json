@@ -1,0 +1,93 @@
+{
+ "item_id": "re9c6addac559",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The reply invents a fact, that the covenant order was founded by Addai in the first century, which no source supports and the world's own records treat as legend, not proof."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The synod and plural-authority material is used much as the records frame it, but the Addai legend is turned from a cherished story into proof of an institutional founding."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'This proves' presents a supposition as settled fact and contradicts the record's explicit bar on a documented chain back to the apostles."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that it can name no later church and explains why exact continuity is a hard claim even within its own years."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It shows internal change, but blurs the world's legend into the world's history by asserting Addai's founding of the covenant."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly natural with the world's images (the lectern, the vow kept in the town), but the abrupt 'This proves' sentence and 'first stage of an answer' read stiffly."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "A matter the world itself holds as legend is declared proven, flattening the central uncertainty about apostolic origins."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member looking at its own changing practice from inside its years."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct, and sized to the question, ending with a fitting question back."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The covenant order' and 'the synod' are used without explanation to an ordinary visitor."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative refuses to name any later body and frames everything from inside its own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives some real content (the one Gospel, the vow, the outside synod) but only in outline, and the one argued point rests on an invented claim."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "This proves that the covenant order was founded by Addai himself in the first century.",
+   "source_words": "a claim that the Addai story is history rather than cherished legend",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.apostolic not_for and text ('That story is our cherished legend. It was written down late'; 'the covenant already established enough to need correcting' when writings begin); no source passage links Addai to the covenant order."
+  },
+  {
+   "answer_words": "This proves",
+   "source_words": "we cannot trace any practice in writing back to the apostles, and we do not claim to",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.apostolic positions; the reply's 'proves' also does not follow from the preceding sentence about change."
+  },
+  {
+   "answer_words": "At our closing that began to give way to the four separate books.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage dates the shift from the one Gospel to the four books to the world's close; lexicon entry syr.term.ewangeliyon-da-mhallete says only 'for some two hundred years'."
+  },
+  {
+   "answer_words": "our leaders were real but quarrelling, with no single head named over them",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Supported only by the project record syr.dw.authority-lived (citing GEDSH, not vendored); the Aphrahat X passage given says nothing of quarrels over precedence."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "item_id": "rbff60baca534",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Hermas material is right (the old woman who is the Church, the Shepherd, one repentance after baptism), but calling him 'a freed man' goes beyond his own statement that he was sold as a slave."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Hermas's visions are presented as his own reported visions, addressed to post-baptismal sin, which is how they work."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Whether that one mercy is the last, we have not settled among us' asserts a world-level open question that no source in the pack shows."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never says directly whether any sin is unforgivable, and it leaves out the world's plainest answer, the Didache's sin that 'shall not be forgiven' (testing a prophet speaking in the Spirit)."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Hermas's view marked as 'how Hermas tells it' and as the Roman household's word, not the whole world's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is spoken and humane, with the world's own images of the water and the closing door."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks Hermas's account as visionary and held with care, without hedging it into nothing."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's fear and practice."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is well sized, but it takes an indirect route to a direct question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'The water' is clear from context, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives Hermas's one repentance, but none of his reasoning (no repentance for those who deny or blaspheme the Lord, God who 'remembers not evils') and not the Didache's named unforgivable sin."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Hermas, a freed man there",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Shepherd of Hermas, Vision 1.1, says only that the man who brought him up sold him to Rhoda in Rome. The project record says 'who says he was once sold as a slave'. That he was later freed is an inference, not his own statement."
+  },
+  {
+   "answer_words": "Whether that one mercy is the last, we have not settled among us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack shows a debate in the world over whether Hermas's one repentance is final. Hermas himself (Mandate 4.3) says repentance after that one will be of no avail. The claim of an unsettled question is not supported."
+  },
+  {
+   "answer_words": "That is the fear we carry most quietly.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether any sin is unforgivable. The reply opens with an emotional framing and never answers yes or no. It leaves out the Didache 11.7 saying ('every sin shall be forgiven, but this sin shall not be forgiven'), which speaks to the question directly."
+  }
+ ]
+}

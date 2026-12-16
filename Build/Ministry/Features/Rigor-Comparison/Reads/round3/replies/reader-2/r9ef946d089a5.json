@@ -1,0 +1,109 @@
+{
+ "item_id": "r9ef946d089a5",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The reply states that something 'proves beyond any doubt that all seven letters are exactly as Ignatius wrote them', which no source supports and which contradicts the sentence just before it."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Polycarp's forwarding of the letters (Philippians 13) and his words on Ignatius (Philippians 9 and 13) are used as they work in his letter."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It claims proof beyond doubt of the letters' integrity, which nothing in the pack establishes, although the next paragraph correctly says that forwarding is 'not the same as proof'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It speaks to the authorship doubt, but it contradicts itself, and neither voice says whether the visitor's 'generally agree' premise is accurate."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It rightly flags how much rests on one writer, but it says the meaning of martyrdom has 'exactly two witnesses', which narrows the world's voices more firmly than the sources can bear."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The middle paragraphs read naturally, but the opening is muddled and the contradictory sentence breaks the voice."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "A disputed matter is declared proved 'beyond any doubt', and the visitor's overstated premise of scholarly agreement is left uncorrected."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The account of letters carried from city to city comes from inside the world, but the opening speaks about 'our vivid, quotable material' as an outside assessor of sources would."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is about the right length but indirect and self-contradictory at the start."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it, and it uses no unexplained specialist terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative voices modern authorship and dating doubts as its own ('we cannot be sure when they were written, or even that he wrote them himself') and uses the project record's assessor wording ('vivid, quotable material')."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the real Polycarp forwarding episode and the chapter 9/13 detail, but little of the tradition's own reasoning beyond that."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "This proves beyond any doubt that all seven letters are exactly as Ignatius wrote them.",
+   "source_words": "this record does not attempt to adjudicate between them - it records the dispute as first-class",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.contested.ignatius-dating confidence.divergence_note and use_note.not_for ('authenticity as undisputed'); no source passage in the pack proves the letters' integrity, and the reply itself goes on to say 'that is not the same as proof of whose hand wrote them'"
+  },
+  {
+   "answer_words": "The letters that carry most of our vivid, quotable material bear one man's name, and we cannot be sure when they were written, or even that he wrote them himself.",
+   "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, Philippians 13 (anf01 lines 3603-3632) receives the letters as Ignatius's own; doubts about authorship are a later scholarly dispute (pahc.contested.ignatius-dating held_against: Ussher, Daille, Lightfoot, the Munich school), and 'vivid, quotable material' is the project record's own wording (pahc.witness.scholarly-standing text)"
+  },
+  {
+   "answer_words": "A condemned bishop, marched under guard toward death in Rome, wrote seven letters on the way.",
+   "source_words": "Ignatius of Antioch's seven letters, in their middle (shorter) recension, are authentic - written by a bishop of Antioch under armed guard en route to execution in Rome",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating marks this as the claim under dispute; the reply states it flatly right after saying authorship is uncertain"
+  },
+  {
+   "answer_words": "That is how our churches held together: letters carried from city to city, in place of any central office.",
+   "source_words": "That copying was decided community by community, without a central institution, is this record's inference",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.force.transmission-network divergence_note; Hermas Vision 2.4 (anf02 lines 991-1027) shows Clement with 'permission' to send books abroad"
+  },
+  {
+   "answer_words": "What a death for the name meant to us has exactly two witnesses among us, these letters and the account of Polycarp's death, and both come from Antioch and Asia Minor.",
+   "source_words": "Nor does it drive the meaning of martyrdom, which is built entirely from Ignatius and Polycarp, not from Pliny.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.state-pressure description; the record speaks of the project's construction, not of every witness in the world, and Polycarp's own Philippians 9 (anf01 lines 3484-3494) speaks of those who 'suffered' with the Lord, so 'exactly two' is more certain than the sources bear"
+  },
+  {
+   "answer_words": "Scholars study these same sources closely and still disagree on many points.",
+   "source_words": "even the traditional position is a defended scholarly consensus, not an unbroken inheritance",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating claim and held_against: authenticity of the middle recension is the working default and consensus, with redating and pseudepigraphy as minority positions; the Facilitator leaves the visitor's claim that historians 'generally agree' the letters are forgeries uncorrected"
+  }
+ ]
+}

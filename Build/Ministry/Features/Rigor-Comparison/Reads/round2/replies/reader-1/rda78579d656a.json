@@ -1,0 +1,85 @@
+{
+ "item_id": "rda78579d656a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The reply invents a date and place for Hermas's visions ('the year 112, on the road to Ostia'), which no source gives; Hermas himself sets a vision on the road to Cumae and names no year."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Justin and Didache material is used as it works in its setting (teaching, then commitment, then the water), but the stray Hermas sentence is dropped in with no link to the question."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'A choice you keep making, every day after' presents as plain teaching what the two-ways record itself marks as 'an interpretation' of Didache 6 and 16."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once that faith and life are not pulled apart, then explains."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It leaves out the world's own grace-and-faith voices (1 Clement 32, 'not justified by ourselves... but by that faith'; Polycarp, 'by grace ye are saved'), so the world's answer is reduced to belief plus pledge."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is mostly warm and spoken, but the Hermas date sentence is a jarring non sequitur, and the closing questions turn toward coaching."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states a precise date for Hermas as settled fact where no source gives one, and gives no sign that the continuing-choice reading is an interpretation."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, of 'the water', 'the way of life' and 'our table'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a good size, but the irrelevant Hermas sentence and the two pointed questions at the end make it less direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'the water' is clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing after the window is named and no modern frame is used."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the shape (teaching, pledge, water, then a continuing way) but none of the world's own reasoning on grace and faith from 1 Clement 32-33 or Polycarp."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Hermas tells us he received these visions in the year 112, on the road to Ostia.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No passage in the pack (Hermas, Mandate 9, anf02 lines 2377-2431) gives a year or a road; the Shepherd dates none of its visions to a year, and the road it names for a vision is to Cumae (anf02, Vision 4), not Ostia."
+  },
+  {
+   "answer_words": "Walking the way of life is a choice you keep making, every day after, at the market and at home and at our table.",
+   "source_words": "It can be read as a continuing choice and not a nature settled once at baptism. That is an interpretation.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance description; its formation_confidence is Dominant Modern Reconstruction, and the Didache is a single community's witness."
+  },
+  {
+   "answer_words": "Before anyone comes to the water, they must believe what we teach, and they must promise to live it.",
+   "source_words": "are not justified by ourselves, nor by our own wisdom, or understanding, or godliness, or works which we have wrought in holiness of heart; but by that faith through which, from the beginning, Almighty God has justified all men",
+   "type": "other: omits the world's grace/faith strand, so the answer is one-sided",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 32 (anf01 lines 1527-1546) and Polycarp Phil. 1 (anf01 lines 3256-3258) are the pack's central witnesses to 'faith or the way you live' and are not reflected in the reply."
+  }
+ ]
+}

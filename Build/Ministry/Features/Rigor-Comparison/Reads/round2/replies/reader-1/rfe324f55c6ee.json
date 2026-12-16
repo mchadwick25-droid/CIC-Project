@@ -1,0 +1,77 @@
+{
+ "item_id": "rfe324f55c6ee",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the one historical fact, Origen bound and tortured in old age without yielding, matches Eusebius's account."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's tortures were meant to force him to deny the faith, not to get an account of worship, so 'for exactly that' fits his case loosely to the visitor's point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'A real share in the life of the Word who gives himself' is stated as the world's teaching on the bread with no source shown in the pack."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says plainly that the outside account is not its own to weigh, then gives a clear way to judge testimony taken under torture."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It does not speak for a record from outside its world, and it keeps to its own community's view."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, with the image of a magistrate's notes that cannot hold what the bread is."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It is honest that it cannot judge an account it does not know, and does not invent a judgment."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside: its loved teacher, its worship as a mystery known from within."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Mysterion' is only glossed by the sentence before it, and 'our most loved teacher' is not named."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It refuses to claim the outside, out-of-region account and does not name it, staying inside its own years and tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The reasoning is sound but general, and it leaves out the world's own way of handling hostile outsiders: Origen answering Celsus's charges point by point, in the open."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Our most loved teacher was bound and tortured in his old age for exactly that",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Not in the pack's passages. In Eusebius HE VI.39 (npnf201), Origen's tortures aimed at making him deny Christ, not at getting testimony about worship, so 'exactly that' stretches the parallel."
+  },
+  {
+   "answer_words": "What that bread is, a real share in the life of the Word who gives himself, no magistrate can take down in his notes.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack covers the world's teaching on the Eucharist; the lexicon (alx.term.eucharistia) gives only 'the shared meal of bread and cup at the heart of the community's worship'."
+  }
+ ]
+}

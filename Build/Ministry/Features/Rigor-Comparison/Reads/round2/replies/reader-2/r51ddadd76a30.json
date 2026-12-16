@@ -1,0 +1,93 @@
+{
+ "item_id": "r51ddadd76a30",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but the claim that Rome's letter had 'no power to make Corinth obey' is more than any passage in the pack shows."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Corinth letter and the overseer's guarding of the table are used in their own settings."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The letters are the settling' turns one route of settling into the whole answer, and that goes beyond the sources, which also show Asia's faithful meeting together, examining and expelling."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says early who settled disputes (no single judge; letters and local overseers) and then gives its evidence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the overseer's authority local, but it leaves out the world's other known way of settling, the meetings in Asia over the New Prophecy, so one pattern stands for the whole."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with concrete images of letters read at the table."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid that Corinth's response is unknown, yet it states as settled that 'no one settled it' like a judge, even though the pack shows meetings that declared a teaching false and expelled its followers."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside a household with an overseer and a table."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout, and 'overseer' is clear from its setting."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names nothing after the world's years and keeps to its own frame."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the letter-network outline and the Corinth case, but not the world's own reasoning about authority (apostolic appointment in 1 Clement 42-44, Ignatius's one bishop and one eucharist) or the Asian meetings."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "No one settled it the way a judge settles a case. We wrote to each other.",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject, and subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical, they were in consequence of that expelled from the Church and debarred from communion.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf07 line 11308 (anti-Montanist Anonymous): in the world's own years, meetings across Asia examined the New Prophecy, rejected it and expelled its followers; the reply reduces all settling to letters"
+  },
+  {
+   "answer_words": "How do we know it went that way? Because the letters are the settling.",
+   "source_words": "subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf07 line 11308; record pahc.witness.god-and-argument also notes the Asian meetings, which the reply leaves out"
+  },
+  {
+   "answer_words": "It sent a long letter, pleading, with no power to make Corinth obey.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "1 Clement chapters 44 and 59-63 are not in the pack passages; 1 Clement also speaks with claimed authority and sends envoys, so 'no power' is the reply's own reading"
+  },
+  {
+   "answer_words": "A letter came, it was read aloud at the table, and the household weighed it.",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Justin, First Apology 67 (anf01 16490-16535) speaks of memoirs and prophets read at the Sunday gathering, not of letters or a household weighing them"
+  }
+ ]
+}

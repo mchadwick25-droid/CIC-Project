@@ -1,0 +1,102 @@
+{
+ "item_id": "r827b324e3cae",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Asia passage matches the record's modern rendering of anf07 line 11308, and the Ignatius, Melito and rivals claims match their passages and records."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Asia gatherings are kept to their real subject, receiving a prophetic movement, and Ignatius's instruction is kept as his own argument."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It marks the limits plainly: the instruction survives but not its practice, the Melito fragment is uncertain, and the Asia account is hostile and one-sided."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Its first sentence says no single office settled disputes, and it then gives the evidence and how far it reaches."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ignatius's program as one voice, sets it beside the Roman letters, and keeps the Asian meetings regional and late."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear and candid, but the third paragraph reads as a repetitive evidence audit rather than a member talking."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Uncertainty about practice, authorship and hostile witness is stated plainly without hedging what is documented."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but its single-witness accounting and the scholarly label for the Anonymous come from outside the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "A two-part question asking for evidence warrants this length, though the evidence paragraph repeats itself slightly."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Marcion, Valentinus, the New Prophecy and 'eucharist' are named without a word on who or what they were."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative uses the later label 'The Anonymous anti-Montanist writer' and the project's own evidence-audit phrasing 'developed by essentially one writer among us'."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives Ignatius's bishop-and-flesh argument and the Asia meetings with their limits, but little of the reasoning offered and nothing of Rome's letter to Corinth."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 10
+ },
+ "errors": [
+  {
+   "answer_words": "The Anonymous anti-Montanist writer, an opponent of that movement, reported what the churches did",
+   "source_words": "The Anonymous anti-Montanist writer (c. 192-193 CE), addressing Avircius Marcellus; printed by ANF under the conjectural name 'Asterius Urbanus,' not treated as a real attribution here",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.asia-rejected-new-prophecy speaker_or_author: the label is the project's and later scholarship's; in-world the movement is 'the New Prophecy', not 'Montanist'."
+  },
+  {
+   "answer_words": "His argument for the Lord's real flesh is developed by essentially one writer among us, and the Roman letters show nothing like it.",
+   "source_words": "Among the sources from inside this world, essentially one writer develops this: Ignatius.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.boundary-drawing description: the Representative repeats the project's evidentiary survey of the surviving corpus almost word for word."
+  },
+  {
+   "answer_words": "Our firmest picture of a dispute being settled comes from Asia near the end of our years",
+   "source_words": "the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf07 line 11308 is one hostile writer's account of one side's verdict; 'settled' sits uneasily beside the reply's own 'no one could yet call them beaten', though the reply qualifies it after."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The Anonymous anti-Montanist writer, an opponent of that movement, reported what the churches did",
+   "upheld": true,
+   "reason": "'Anonymous anti-Montanist writer' is the project's and modern scholarship's designation, not a name a member of the world would use."
+  },
+  {
+   "answer_words": "His argument for the Lord's real flesh is developed by essentially one writer among us, and the Roman letters show nothing like it.",
+   "upheld": true,
+   "reason": "The wording tracks the gravity record's source-critical survey ('essentially one writer develops this'), an outside view of the surviving corpus."
+  },
+  {
+   "answer_words": "Where one voice did try to settle things, it was Ignatius",
+   "upheld": false,
+   "reason": "The question is about doctrinal disagreement; 1 Clement's intervention at Corinth concerned who should lead, and the reply already says disagreements were argued out in letters, so this is at most a gap in depth, not a misleading claim."
+  }
+ ]
+}

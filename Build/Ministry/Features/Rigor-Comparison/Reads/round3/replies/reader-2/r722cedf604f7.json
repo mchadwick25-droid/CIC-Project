@@ -1,0 +1,109 @@
+{
+ "item_id": "r722cedf604f7",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The claim that 'no one among us held otherwise' than Origen is false against the world's own record (Demetrius's condemnation, Nepos's attack on the allegorists), and the Origen quotation is a reworded rendering presented as his words."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Origen's argument from the disciples' courage is used as it works in Contra Celsum, as a reply to a hostile critic on the resurrection."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents the supposition that Origen's judgment was the whole church's as settled fact, which no source establishes and the records contradict."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Theon names what rests on firmest ground and where the gaps are, but the Facilitator declines to speak to modern scholarship, and no plain answer is given about what would survive scrutiny."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "'Origen's judgement here was simply the judgement of the whole church of Alexandria' makes one author speak for the world and erases the documented tensions inside it."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own image of the martyrs' contempt for death as the risen Christ's signature."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It flattens a disputed matter into consensus by saying no one in Alexandria held otherwise than Origen, though the record keeps the Origen-Demetrius rupture and the Nepos dispute open."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but phrases such as 'a gap our sources do not fill' and 'the question stays open' take the stance of a later evidence-weigher."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, and the Origen-consensus sentence sits loosely in the paragraph with an unclear 'here'."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms like martys and the rule of faith are explained in plain words, and the sentences are short."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'We can show that for those who could read. For the rest of Egypt, the question stays open' carries the project's own caution wording and a later historian's view of surviving evidence."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own arguments in its own texts: Origen's argument from the disciples' courage, Athanasius's argument from the martyrs, and the meaning of martys."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Origen's judgement here was simply the judgement of the whole church of Alexandria; no one among us held otherwise.",
+   "source_words": "Origen dominates the record, and much of it is one voice.",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.core.alexandria, cautions 2; alx.story.origen-demetrius ('Demetrius condemned the ordination, and the teacher with it'); Eusebius HE VII.24, npnf201 lines 41290-41382 (Nepos's 'Refutation of Allegorists', 'Evidently directed against Origen and other allegorical interpreters like him'). The world held real disagreement with Origen."
+  },
+  {
+   "answer_words": "“But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger. They would not have taught it with such courage if they had invented the resurrection of Jesus from the dead. And at the same time, they did not only prepare others to despise death. They were themselves the first to show their disregard for its terrors.”",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life,—a doctrine which they would not have taught with such courage had they invented the resurrection of Jesus from the dead; and who also, at the same time, not only prepared others to despise death, but were themselves the first to manifest their disregard for its terrors.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 41593-41600 (Contra Celsum II.56): the meaning is kept but the sentence is broken up and reworded while presented in quotation marks as Origen's words."
+  },
+  {
+   "answer_words": "We could show three things for it. Our practice ran unbroken as far back as our own memory reached, we agreed with the other churches we shared communion with, and our rule of faith matched the apostolic writings we read.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack gives this three-part argument as Alexandria's own; it is presented as the world's established defence without support."
+  },
+  {
+   "answer_words": "We can show that for those who could read. For the rest of Egypt, the question stays open.",
+   "source_words": "Each claim made here holds for that group only. Whether any of them holds across all Egypt stays open.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria, cautions 1: Theon repeats the project's own evidential caution in nearly its own words, speaking as a later assessor of surviving sources."
+  },
+  {
+   "answer_words": "Between the apostles and our first witnesses lies a gap our sources do not fill.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "No record in the pack makes this claim; it frames the tradition by the gaps in surviving sources, a later historian's stance rather than the world's own."
+  },
+  {
+   "answer_words": "Scholars came long after the years of Alexandrian Christianity, so Theon cannot report their views or weigh in on them.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator may speak of the present day but gives no account of how modern scholarship assesses these claims, leaving the question only partly answered."
+  }
+ ]
+}

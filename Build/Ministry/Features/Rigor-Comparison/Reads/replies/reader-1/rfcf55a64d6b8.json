@@ -1,0 +1,85 @@
+{
+ "item_id": "rfcf55a64d6b8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Clement 'Sicilian bee' rendering is faithful to Stromateis I.1, but the claim that Origen's judgement was that of the whole Alexandrian church, with 'no one among us' disagreeing, is invented and contradicted by the record of Demetrius's break with him."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's argument from the disciples' courage, made about the resurrection against Celsus, is brought in loosely as evidence about how the community knew itself, but this does not overturn its point."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It asserts a unanimity behind Origen that no source establishes and that the world's own records deny."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The admission that a formal school 'rests almost entirely on Eusebius' and the point that formation came 'before any school' do answer the challenge, but only late and by implication."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "'Origen's judgement here was simply the judgement of the whole church of Alexandria' makes one author speak for the world, against the record's own warning that Origen dominates the record and was held with unease."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads more like a survey of evidence types and silences than a reply to a pointed challenge, though the bee image gives it some life."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is plain about the school resting on Eusebius and about the deed story, but the false unanimity flattens a real tension inside the world."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we' but often in the register of an outside historian sorting witnesses and rating Eusebius."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is long and indirect for a pointed question, taking up resurrection testimony and Nepos's book, which are beside the point."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is clear and an ordinary adult can follow it, though the Sicilian bee image is left unexplained."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Judging that a formal school 'rests almost entirely on Eusebius' takes up a modern historian's source-critical verdict that a member within the world's years would hardly frame this way."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the teacher-student bond and Clement's tribute, but does not work out the world's own answer that it rests on a teaching tradition, not an institution."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 16,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "Origen's judgement here was simply the judgement of the whole church of Alexandria; no one among us held otherwise.",
+   "source_words": "Origen dominates the record, and much of it is one voice.",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria cautions 2; alx.story.origen-daring-deed and Eusebius HE VI.8 (npnf201 lines 33134ff.) on Demetrius turning against Origen; the reading card for alx.quote.ecclesiastical-and-apostolical-tradition says the world 'held Origen as inheritance and as unease at once'. The sentence also has no clear referent for 'here'."
+  },
+  {
+   "answer_words": "Our sources show the teachers and their students well, but that they formed a formal school rests almost entirely on Eusebius.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This is a modern historian's verdict on Eusebius's succession scaffold (alx.contested.didaskaleion-institution, held_against: van den Broek 1995 and others), voiced as the Representative's own critical judgement."
+  },
+  {
+   "answer_words": "Origen answered the critic Celsus point by point, and pointed to the disciples, who ran at the arrest and then taught at the risk of their lives.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The project record alx.dw.resurrection places this argument in Contra Celsum II as a defence of the resurrection; it says nothing about the school question the visitor raised."
+  }
+ ]
+}

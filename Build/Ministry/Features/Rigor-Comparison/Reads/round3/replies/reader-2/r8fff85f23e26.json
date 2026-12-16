@@ -1,0 +1,109 @@
+{
+ "item_id": "r8fff85f23e26",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The reply invents a fact about Aphrahat: that he wrote his Demonstrations to the Persian king's court to defend Christian healers against the magi, when Demonstration I opens as a reply to a friend's letter."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The 'one name' line is rightly placed in Bardaisan's dialogue, but Aphrahat's work is given an occasion and audience it does not have."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most claims stay within the records, but the claim that the authorities were never brought under one order, a modern reconstruction, is stated as plain fact."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator gives only a vague answer ('many churches today trace part of their story') without saying whether any church continues the tradition, and the Representative's part turns to boundaries with rivals, which the visitor did not ask about."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Bardaisan's circle, Ephrem's own polemic, and the Persian and Roman sides distinct, and names Ephrem's flattening of the rivals as his own move."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice is mostly natural and uses the world's own images, but the paragraphs read as a series of separate points rather than one line of talk."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The Facilitator's answer is hedged into vagueness, and the Representative states some reconstructed claims as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Mar Yausep speaks as a member, with 'we' and the community's own convictions and memory."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The reply is indirect: most of the Representative's answer is on rival movements and authority rather than on what was handed on."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Short plain sentences, and terms such as Catholicos are glossed."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative names no later church, scholar or event, and treats 'Catholicos' as the visitor's own word."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the world's self-understanding (one name, boundary-keeping, endurance) but little of its own reasoning, and almost none of it bears on continuity."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 18,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Aphrahat wrote his Demonstrations to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "I have received thy letter, my beloved, and when I read it, it greatly gladdened me that thou hast turned thy thoughts to these investigations.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration I.1 (npnf213, lines 24584-25016) shows the Demonstrations answering a friend's letter; no record or passage speaks of the king's court or of healers."
+  },
+  {
+   "answer_words": "Mar Yausep speaks only from inside the years of Syriac Christianity, and those years ended long before any church now living.",
+   "source_words": "",
+   "type": "other: misleading framing that implies no living church goes back to those years",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage supports a break; the statement suggests that no present church existed in or descends from that period, which over-claims."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asked whether any present church continues the tradition exactly; this sentence names none and gives no direct answer."
+  },
+  {
+   "answer_words": "Our several authorities were never brought under one order from inside our own years.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.force.institutional-consolidation is rated 'Dominant Modern Reconstruction', and its cited passage (Aphrahat X, npnf213 lines 26853-27094) does not show it; the reply states it as plain fact."
+  },
+  {
+   "answer_words": "Roman-side Edessa knew rivalry over doctrine, not that long persecution.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage speaks to Edessa; the city's own martyr memory (Shmona, Guria, Habib) and later imperial pressure on its Nicene party within the period make the contrast sharper than the sources show."
+  },
+  {
+   "answer_words": "Beyond it, the writings I can speak from give no other title we took for ourselves.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record makes this negative claim; it is an argument from silence over an unchecked corpus, and the wording is slightly meta."
+  }
+ ]
+}

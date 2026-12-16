@@ -314,7 +314,8 @@ def test_a_present_day_round_has_the_facilitator_speak_once_then_every_voice_ans
     [event] = opening.facilitator_events
     assert event["kind"] == "threshold" and event["present_day_class"] == "present_church"
     assert "Clement and Papnoute speak only from inside their own years" in event["text"]
-    assert [a["text"] for a in gate_run.gate["directive"]["asks"]] == ["What did you call yourselves?"]
+    assert gate_run.gate["directive"] is None
+    assert gate_run.gate["in_window_fallback"] == "absent"
     message, _ = voice_message_for_round(gate_run.gate, "Is there a church today that's yours?", set())
     assert message == PRESENT_DAY_SUBJECTS["present_church"]
     again = open_table_round(
@@ -323,3 +324,55 @@ def test_a_present_day_round_has_the_facilitator_speak_once_then_every_voice_ans
         present_day_explained={"present_church"},
     )
     assert again.facilitator_events[0]["text"].startswith("As before")
+
+
+def _translated_round(translation, *, window_ends=(200, 410)):
+    reader_value = {
+        "asks": [{"order": 1, "text": "Van den Broek says the Gnostics came out of Alexandrian Judaism. Was he right?"}],
+        "register": "evidential", "kind": "did_it_happen",
+        "out_of_scope": {"class": "modern_scholarship"}, "modern_terms": [], "ambiguity_options": [],
+        "in_window_question": translation,
+    }
+    gate_run = _gate_run(action="present_day_turn", reader_value=reader_value, gate_overrides={"route": "present_day_turn"})
+    opening = open_table_round(
+        gate_run=gate_run, representative_names=NAMES, track_a_last=None, rounds_completed=0,
+        anachronistic_term_ids=set(), window_ends=list(window_ends),
+    )
+    return gate_run, opening
+
+
+def test_a_present_day_round_hands_every_voice_the_vetted_translation():
+    translation = "Did the teachers you call Gnostics come out of the Jewish community of Alexandria?"
+    gate_run, opening = _translated_round(translation)
+    assert opening.voices_speak
+    assert opening.facilitator_events[0]["text"].startswith("That question is about modern scholarship")
+    message, directive = voice_message_for_round(gate_run.gate, "Van den Broek says the Gnostics came out of Alexandrian Judaism. Was he right?", set())
+    assert message == translation
+    assert directive.asks == [{"order": 1, "text": translation}]
+    assert "Van den Broek" not in repr((message, directive))
+
+
+def test_a_present_day_round_checks_the_translation_against_the_earliest_seat():
+    from engine.m4.facilitator_turns import PRESENT_DAY_SUBJECTS
+
+    gate_run, _ = _translated_round("What did your bishops decide at their meeting in 325?", window_ends=(200, 410))
+    message, directive = voice_message_for_round(gate_run.gate, "x", set())
+    assert message == PRESENT_DAY_SUBJECTS["modern_scholarship"] and directive is None
+    assert gate_run.gate["in_window_fallback"].startswith("horizon breach: ")
+    later_only, _ = _translated_round("What did your bishops decide at their meeting in 325?", window_ends=(400, 410))
+    assert later_only.gate["in_window_fallback"] is None
+
+
+def test_a_safety_round_with_a_present_day_question_has_no_voice():
+    reader_value = {
+        "asks": [{"order": 1, "text": "What do modern scholars say?"}], "register": "informational",
+        "out_of_scope": {"class": "modern_scholarship"}, "modern_terms": [], "ambiguity_options": [],
+        "in_window_question": "What do your own writings and witnesses say?",
+    }
+    gate_run = _gate_run(
+        action="safety_turn", safety_value={"signal": "ACUTE_DISTRESS", "acute_level": "a1", "risk_subject": "self"},
+        reader_value=reader_value, gate_overrides={"route": "safety_turn"},
+    )
+    opening = open_table_round(gate_run=gate_run, representative_names=NAMES, track_a_last=None, rounds_completed=0, anachronistic_term_ids=set())
+    assert not opening.voices_speak
+    assert "in_window_question" not in gate_run.gate

@@ -37,6 +37,7 @@ engine.m4.sentence_stream): each sentence carries the marks the finished
 plan gives it, and the finished reply's plan is authoritative.
 """
 import functools
+import logging
 import re
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
@@ -75,9 +76,11 @@ from engine.m5 import live_calls
 from engine.m5.anachronism import terms_in_message
 from engine.m5.failure import CallOutcome, resolve_gate
 from engine.m5.safety_accumulation import safety_state_events
-from engine.m5.routing import Directive, check_in_reason_for, directive_without_terms, directive_within_horizon
+from engine.m5.routing import Directive, PresentDayInput, check_in_reason_for, directive_without_terms, present_day_input
 from engine.m8.usage import UsageRecord, record_usage
 
+
+logger = logging.getLogger(__name__)
 
 SESSION_TURN_CAP = 10  # Build/reference/Redesign-Spec/Artifact-6-Operations.md "per-session turn cap" (was DECIDABLE, default 40) - resolved to 10 after the live memory-growth measurement (engine/m8/live_memory_growth_run.py) showed real per-turn cost climbing, not flat, as session history accumulates. Counted in completed VOICE turns (len(history)//2), the same unit that actually drives the cost growth - a session's history is built by engine.api.wiring.history_from_transcript, which only pairs a participant message with a turn that got a real Representative reply, so facilitator-only turns (safety check-ins, system-nature, etc.) do not themselves consume the cap.
 
@@ -239,6 +242,17 @@ def _directive_payload(directive: Directive | None) -> dict | None:
         "ambiguity_options": list(directive.ambiguity_options),
         "kind": directive.kind,
     }
+
+
+def record_present_day_input(gate: dict, voice_input: PresentDayInput, out_of_scope_class: str) -> None:
+    """Writes what the voice is handed on a present-day turn into the gate
+    payload, so history and a table continue re-derive it from the log, and
+    logs a fallback to the class's fixed question."""
+    gate["directive"] = _directive_payload(voice_input.directive)
+    gate["in_window_question"] = voice_input.question
+    gate["in_window_fallback"] = voice_input.fallback
+    if voice_input.fallback is not None:
+        logger.warning("present-day translation fell back to the %s question: %s", out_of_scope_class, voice_input.fallback)
 
 
 def _gate_decision_payload(*, safety_outcome: CallOutcome, reader_outcome: CallOutcome, gate_result) -> dict:
@@ -1362,10 +1376,6 @@ def run_turn(
         )
 
     if action == "present_day_turn":
-        # The Facilitator answers from outside every world; the voice is
-        # handed only the in-window subject of the class, never the
-        # participant's present-day wording, plus the asks that do not
-        # themselves speak past its horizon.
         out_of_scope_class = reader_outcome.value["out_of_scope"]["class"]
         facilitator_event, subject = facilitator_turns.present_day_turn(
             out_of_scope_class,
@@ -1374,11 +1384,11 @@ def run_turn(
             living_traditions=world.frame.get("living_traditions_facilitator"),
             explained=out_of_scope_class in present_day_explained,
         )
-        present_day_directive = directive_within_horizon(reader_outcome.value, (world.frame.get("time_window") or {}).get("end"))
-        gate["directive"] = _directive_payload(present_day_directive)
+        voice_input = present_day_input(reader_outcome.value, (world.frame.get("time_window") or {}).get("end"), subject)
+        record_present_day_input(gate, voice_input, out_of_scope_class)
         voice_event, voice_usage_records = _run_ordinary_voice_turn(
             voice_client=voice_client, voice_model_id=voice_model_id, world=world,
-            participant_message=subject, directive=present_day_directive,
+            participant_message=voice_input.question, directive=voice_input.directive,
             session_id=session_id, already_told_ids=already_told_ids,
             already_bridged_figure_ids=already_bridged_figure_ids,
             already_bridged_gloss_ids=already_bridged_gloss_ids, history=history,

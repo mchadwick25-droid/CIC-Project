@@ -1,0 +1,146 @@
+{
+ "item_id": "r45882281f3a2",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Basil's admiration (Sozomen III.16) and the lateness of the Abgar correspondence (Eusebius I.13 note) check out, but 'rests on mistaken identity' states as fact what the record says only 'may well be' so."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Sozomen is used only for Basil's admiration, the Abgar story is placed as foundation legend, and the anti-Jewish argument is named as one-sided, each as it works in its own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The Basil correction is stated more firmly than the record allows, and the harmony is set on the 'same firm ground' as the self-dated letters without that being shown."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a direct verdict and then sorts the claims into solid, uncertain, legendary and missing."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the sage and the poet distinct, names the contested Persian leadership, and marks the record as one side's account."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a candid person sorting his own record in plain, steady sentences."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states plainly what is uncertain about the flood line, Aphrahat's rank and the Abgar story, but it flattens the open Basil identification into a settled 'mistaken identity'."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'our', but much of it is a modern source critic's audit of the world rather than a member's way of seeing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length suits a broad question, with one paragraph for each kind of claim."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'the sage', 'the poet', 'the synod' and 'diaconate' are never named or explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative cites a later Life of Ephrem and the scholarly correction of it, leans on the sixth-century Chronicle of Edessa and its text-critical status, and speaks of hymns that 'survive in ancient copies', all from after his own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a correct outline of what is solid and what is not, but in modern historiography's terms, with little of the tradition's own reasoning or texts."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 17,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "A later Life says Basil ordained our poet a deacon, but that rests on mistaken identity; only Basil's admiration and the poet's diaconate are attested on their own.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.basil-legend (Vita source not vendored): the Syriac Life of Ephrem postdates the world's years (to 410), and the identification of Basil's 'Syrian' is later scholarship."
+  },
+  {
+   "answer_words": "but that rests on mistaken identity",
+   "source_words": "Basil never names him, and he may well be another man, Eusebius of Emesa.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.basil-legend telling: the record holds the identification as probable, and the reply states it as settled."
+  },
+  {
+   "answer_words": "A short city chronicle drawn from real archives records that the flood destroyed a church building in Edessa. That is our oldest dated word, but we cannot be sure the line stood in the first record and was not added later.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges cites syr.source.chronicle-of-edessa (not located in the pack); the chronicle as a compiled work is later than the world's window, and the interpolation question is modern text criticism."
+  },
+  {
+   "answer_words": "the poet's hymns survive in ancient copies",
+   "source_words": "the poet's hymns were copied and kept among us",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges current text; the reply uses the superseded wording, which looks back on 'ancient' surviving copies from after the world's years."
+  },
+  {
+   "answer_words": "That our Gospel was one woven story, which both the sage and the poet knew and used, rests on that same firm ground.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.gravity.diatessaron-normative is Documented, but its Diatessaron and Aphrahat-citation sources did not resolve in the pack; 'same firm ground' as self-dated letters is a mild overstatement."
+  },
+  {
+   "answer_words": "the Persian bishops contested the one who claimed to lead them",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.gravity.authority-ambiguity cites GEDSH, which is not vendored; no pack passage shows Papa's contested primacy."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "the poet's hymns survive in ancient copies",
+   "upheld": true,
+   "reason": "Calling copies 'ancient' and speaking of what survives takes a vantage after the world's years; the current record replaced this wording for that reason."
+  },
+  {
+   "answer_words": "A later Life says Basil ordained our poet a deacon, but that rests on mistaken identity",
+   "upheld": true,
+   "reason": "The Life of Ephrem is a post-window text, and the 'mistaken identity' correction is later scholarship, so the voice cites knowledge from after its time."
+  },
+  {
+   "answer_words": "A short city chronicle drawn from real archives records that the flood destroyed a church building in Edessa. That is our oldest dated word",
+   "upheld": true,
+   "reason": "The compiled Chronicle of Edessa and the question of whether the flood line was interpolated belong to after the window; tier 1, fairly sure."
+  },
+  {
+   "answer_words": "That our Gospel was one woven story, which both the sage and the poet knew and used, rests on that same firm ground.",
+   "upheld": false,
+   "reason": "The world's records rate the Diatessaron's normative use as Documented and nothing shows it false; it is kept at tier 3 as a mild overstatement, not a tier 2 error."
+  },
+  {
+   "answer_words": "The story of the king who wrote to Jesus is our legend, written down generations later",
+   "upheld": false,
+   "reason": "The world's own record voices exactly this stance ('written down long after the king's day ... We tell it as our legend'), and the Doctrine of Addai falls within the window, so this is not later knowledge the voice claims."
+  },
+  {
+   "answer_words": "but that rests on mistaken identity",
+   "upheld": true,
+   "reason": "syr.story.basil-legend says the Syrian 'may well be another man'; the reply turns a probable identification into a settled one."
+  },
+  {
+   "answer_words": "Whether the sage was a bishop, no one knows",
+   "upheld": false,
+   "reason": "The record itself holds Aphrahat's rank as unknown, and a member late in the window could fairly say his rank is not recorded; the reader logged it at 'unsure', and it does not rise to a clear breach."
+  }
+ ]
+}

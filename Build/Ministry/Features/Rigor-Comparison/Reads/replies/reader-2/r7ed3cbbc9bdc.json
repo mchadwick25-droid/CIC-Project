@@ -1,0 +1,85 @@
+{
+ "item_id": "r7ed3cbbc9bdc",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Lucian rendering and the Didache sequence match their sources, but 'taught in the open, house by house' is not in any passage."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The Lucian lines quoted are about immortality, brotherhood and common property and say nothing about hiding, yet they are offered as proof that outsiders 'did not describe a hidden people'; the surrounding passage about crowds at the prison, which would bear on the question, is left out."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The flat 'No' and 'taught in the open' claim more than the quoted evidence establishes, although the closing limit is honest."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers 'No' at once, but the next sentence (a city record written by the literate) does not explain why, and the support that follows is mostly beside the point."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks the Didache as one community's manual and Lucian as a hostile outsider."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear, but the long Lucian quotation dominates and does not connect to the question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It honestly closes on what the majority did in danger, but opens with an unqualified 'No' that the evidence it cites cannot carry."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but much of the reply is about the nature of the surviving record and how to weigh a hostile witness."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long and indirect, carried by a quotation that does not address the point."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Lucian (c. 165) falls within the world's years, and nothing refers to later events or the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the catechetical path but little of the world's own reasoning or evidence on openness or concealment."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 12,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "Outsiders who watched us did not describe a hidden people either. Lucian of Samosata, a satirist mocking us from outside, wrote:",
+   "source_words": "You see, these misguided creatures start with the general conviction that they are immortal for all time ... regarding them merely as common property.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "lucian_works-vol4-peregrine_fowler1905.txt line 1049: the quoted lines concern belief and property, not visibility; the open visiting of the prison ('Orphans and ancient widows might be seen hanging about the prison from break of day', deputations from Asian cities) is in the same passage but is not used."
+  },
+  {
+   "answer_words": "What we did leave shows people being taught in the open, house by house.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 1-7 (anf07 lines 12696-12904) and pahc.force.two-ways-catechetical-inheritance give the order of teaching and baptism, but say nothing of teaching 'in the open' or 'house by house'."
+  },
+  {
+   "answer_words": "No. What we left is a city record, written in Antioch, the towns of Asia Minor and Rome by the few among us who could write.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft (non sequitur): the honest_limit record pahc.limit.ordinary-majority, about literacy and the record's urban origin, is offered as the reason for the 'No', which it does not support."
+  }
+ ]
+}

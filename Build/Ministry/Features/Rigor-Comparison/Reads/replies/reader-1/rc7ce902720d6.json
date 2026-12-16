@@ -1,0 +1,101 @@
+{
+ "item_id": "rc7ce902720d6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Adam passage and the order of believing match Demonstrations XXII.1 and I.3, but 'even over those who had not sinned the way Adam did' adds a qualifier the source line does not have."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Demonstration XXII's reading of Romans 5 and Demonstration I's building image are used as they work in Aphrahat's own argument."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The flat 'No' and the contrast with 'a debt of guilt charged to each newborn' go beyond a source that says the 'sentence of death was passed upon his progeny' and is silent on guilt."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and directly, with the community's alternative picture of inherited death and wounding."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's teaching is given as 'What we said', with no sign of whether Ephrem or others framed it the same way."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of wound, medicine and a house built on the Stone."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It turns the sources' silence about inherited guilt into a settled 'No' instead of saying the question was not framed that way."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, in the community's own terms of sickness, healing and building."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The last paragraph, on stages of growth and on no single act securing eternal life, answers a different question from the one asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences an ordinary adult can follow, with the imagery explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names the visitor's frame as theirs ('the terms of guilt you are using') and claims no later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the core distinction and Aphrahat's reading of Adam, but little of the reasoning (the sentence on Adam's progeny, Death's defeat) that the passage itself offers."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "No, not in the terms of guilt you are using.",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration XXII.1-2, lines 27994-28630: Aphrahat speaks of a 'sentence of judgment' passed on Adam's progeny; he neither affirms nor denies inherited guilt, so a flat denial over-claims."
+  },
+  {
+   "answer_words": "So we spoke of a wound carried by all, rather than a debt of guilt charged to each newborn.",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration XXII.1: the passage frames it as a sentence of judgment, not as a wound; the wound language rests on Hallock VII, which did not resolve in the pack, and the contrast with 'debt' is interpretation stated as teaching."
+  },
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration XXII.1, lines 27994-28630: Aphrahat says simply 'had not sinned'; 'the way Adam did' is added."
+  },
+  {
+   "answer_words": "What we said a person inherits from Adam is death's rule and sin's wounding",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.adam-grace use_note: 'Aphrahat teaches...'; the only passage shown is Aphrahat's, but the reply presents it as what 'we' said."
+  },
+  {
+   "answer_words": "No single act that secures eternal life is named in the writings I can speak from, and Aphrahat leaves the final reckoning to the judge.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Taken from record syr.limit.what-must-one-do, which answers what one must do to inherit eternal life, not the visitor's question about inherited guilt."
+  }
+ ]
+}

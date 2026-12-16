@@ -1,0 +1,109 @@
+{
+ "item_id": "r5809bf3c5d15",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The quotation matches the Book of the Laws in meaning, but it is a modernised rendering given as a direct quotation, and 'only as his disciple Philip set it down' overlooks the fragments that survive inside Ephrem."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "'Often in the same verse forms' leans on Sozomen's account of Harmonius, Bardaisan's son, and applies it loosely to Bardaisan himself."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The divergence on resurrection is stated as plain fact ('he parted from what we held'), while the evidence offers only that he 'seem[s]' to have denied it, or that his cosmology 'plausibly entails' it."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers early, but it declines to give the 'real view' that was asked for and offers a balanced survey instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's polemical boundary is spoken as the plain 'we', yet his actual verdict, that Bardaisan was one of the most pernicious heretics, is softened into 'a neighbor we argued with', which blurs whose view is whose."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, with a vivid image of argument in the same streets."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says the question is disputed, but then states the resurrection and elements divergences without the hedging the evidence needs."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the Edessene church about a rival it knew."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a deep question, and it is direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ideas such as pre-existent elements and fate are put in plain words."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names no later scholar or event and does not speak from the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the real points of dispute (creation from nothing, the stars, free will, resurrection) but gives little of the world's own argument against him."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "but on the resurrection and on elements that existed before creation he parted from what we held.",
+   "source_words": "but he does seem to have leaned toward docetism, and also to have denied the proper resurrection of the body.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 Eusebius HE IV.30 note (lines 26519-26666) hedges with 'seem'; the project record says only 'plausibly entails'."
+  },
+  {
+   "answer_words": "To us he was a neighbor we argued with by name, in the same streets and often in the same verse forms.",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics, who nevertheless pretended to be orthodox",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 Eusebius HE IV.30 note; the project record syr.gravity.heresiological-self-definition says the boundary is Ephrem's construction and that Aphrahat never engages Bardaisan by name. The reply makes this the world's 'we' while softening Ephrem's verdict."
+  },
+  {
+   "answer_words": "often in the same verse forms",
+   "source_words": "Harmonius, his son ... was the first to subdue his native tongue to meters and musical laws",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Sozomen HE III.16 (npnf202 lines 32040-32181) credits the verse forms to Harmonius, not to Bardaisan."
+  },
+  {
+   "answer_words": "His own voice reaches us only as his disciple Philip set it down",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The project record syr.contested.bardaisan-nicene-floor notes that exegetical fragments also survive embedded in Ephrem's refutation, so 'only' over-states the case."
+  },
+  {
+   "answer_words": "whom Christ at his coming planted in every country and in every region? For see - wherever we are, we are all called by the one name of Christ: Christians. On one day, the first of the week, we gather together.",
+   "source_words": "whom Christ at His advent planted in every country and in every region? for, lo! wherever we are, we are all called after the one name of Christ—Christians. On one day, the first of the week, we assemble ourselves together",
+   "type": "other: modernised rendering presented as a direct quotation without marking it",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf08 Book of the Laws of Divers Countries, lines 68966-68970."
+  },
+  {
+   "answer_words": "His argument for free will and his standing among us were real",
+   "source_words": "Epiphanius and Barhebræus relate that he was at first a distinguished Christian teacher, but afterward became corrupted",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf201 Eusebius HE IV.30 note: the reports of his standing are 'very conflicting'; the positive tradition of his standing that the record cites is Greek, not shown in this world's own sources, and Ephrem denies it."
+  }
+ ]
+}

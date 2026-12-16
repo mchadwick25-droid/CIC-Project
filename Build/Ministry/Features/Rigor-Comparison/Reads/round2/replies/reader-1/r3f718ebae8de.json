@@ -1,0 +1,93 @@
+{
+ "item_id": "r3f718ebae8de",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Polycarp's answer is put in quotation marks but reworded ('Eighty-six years I have served him, and he has done me no wrong' against the source's 'Eighty and six years have I served Him, and He never did me any injury'); the sense is kept but the wording is not."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The Smyrnaean letter presents the arching fire as something its writers saw ('we, to whom it was given to witness it, beheld a great miracle'), and the reply recasts it as 'how love tells a death... not as what an onlooker saw', which changes what the source claims."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents a critical separation of meaning from event as the community's own practice ('we keep it as... not as what an onlooker saw'; 'where we tell a thing in grief or in vision, we try to say so'), and no source supports that."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It turns the question toward how the community weighs its own words, which partly answers it, but by way of one example rather than a direct account of what is firm and what is thin."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It gives the world a single shared habit of epistemic caution that the Martyrdom of Polycarp itself contradicts."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid and spoken, with the sail image and the old man's answer."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It does mark degrees of certainty, but it does so by projecting doubt onto a text that claims eyewitness, so the uncertainty it states is not the source's own."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The voice is a member's, but the reasoning (sorting the miraculous from the historically firm) is an outside historian's method put in a member's mouth."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized, with one worked example."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It avoids naming later scholars, but its critical sorting of miracle accounts leans on a later historian's sensibility rather than the world's own."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "One good example and a list of the firm ground ('the table, the water, the letters'), with little of the tradition's own reasoning about witness and testimony."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 7,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "\"Eighty-six years I have served him, and he has done me no wrong.\"",
+   "source_words": "“Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?”",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Martyrdom of Polycarp 9, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3990-3992; the words in quotation marks are a paraphrase, not the source text."
+  },
+  {
+   "answer_words": "That is how love tells a death, and we keep it as what his dying meant to them, not as what an onlooker saw.",
+   "source_words": "we, to whom it was given to witness it, beheld a great miracle, and have been preserved that we might report to others what then took place.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Martyrdom of Polycarp 15, anf01 lines 4139-4146: the senders present the arching fire as an eyewitness report, not as a loving interpretation."
+  },
+  {
+   "answer_words": "Where we tell a thing in grief or in vision, we try to say so.",
+   "source_words": "",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage shows the community marking its own accounts as grief or vision rather than event; the Martyrdom of Polycarp (anf01 lines 4139-4170) does the opposite and states that 'every word that went out of his mouth either has been or shall yet be accomplished'."
+  },
+  {
+   "answer_words": "saying the fire curved around him like a sail filled with wind and would not touch him",
+   "source_words": "the fire, shaping itself into the form of an arch, like the sail of a ship when filled with the wind, encompassed as by a circle the body of the martyr. And he appeared within not like flesh which is burnt, but as bread that is baked",
+   "type": "other: slight compression",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Martyrdom of Polycarp 15-16, anf01 lines 4143-4159: the fire encircles him and his body 'could not be consumed'; 'would not touch him' is a loose but not misleading summary."
+  }
+ ]
+}

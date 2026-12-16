@@ -1,0 +1,85 @@
+{
+ "item_id": "r996267b73402",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is misgiven and the named facts (Harmonius's songs, Persian martyr bishops, Bardaisan's denial of bodily resurrection) match the sources and records; one 'no other title' claim is only uncertain."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The 'one name' line is correctly placed in Bardaisan's school, and the persecution material is kept to its Persian setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The judgement on Ephrem's 'deception' triad is marked as a judgement and matches what the record says of the flattening."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator's answer is vague ('many churches today trace part of their story') and never says plainly whether any church continues the tradition exactly, while the Representative speaks only to self-understanding."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It separates Ephrem's own construction, the rival circles, and the Persian and Roman sides, and does not let one voice stand for all."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with images like rival songs in our streets and a fighter's blow."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that the church had no single head or settled title and that its self-name comes from a rival's dialogue."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member drawing its own boundary against neighbours it knew."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Somewhat long and indirect for the question asked, which the Representative can answer only in part."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Terms like 'communion', 'Catholicos' and the rival figures Marcion and Mani are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The Representative brings up the later title 'Catholicos' unprompted, which leans on knowledge of how the office would later be named."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning about belonging: the shared name, refused communion, answers in prose and song, and what was held against the rivals."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 15,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "if you say Catholicos, that word is yours, not ours.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The visitor never used the word; the Representative introduces a later title for the Persian church's head unprompted, implying knowledge of later usage (lexicon flag syr.term.catholicos gives it as the visitor's word only)."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether [question wording withheld]; the Facilitator, who may speak of the present, gives no direct yes or no and names no church."
+  },
+  {
+   "answer_words": "Beyond it, the writings I can speak from give no other title we took for ourselves.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage establishes the absence of any other self-designation; the pack's records rest the claim on unresolved sources."
+  }
+ ]
+}

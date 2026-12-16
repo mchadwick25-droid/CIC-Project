@@ -1,0 +1,102 @@
+{
+ "item_id": "r0585a217c40f",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The pieces named (font, sealing, covenant vow, Aphrahat's house of faith on Christ the Stone with fasting, prayer, love, alms and meekness, the king's dwelling) match the records and Aphrahat's Demonstration I, and nothing is misquoted."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Aphrahat's house image is used as he uses it, for the life of faith built up on the foundation; 'After the water' frames the life that follows rather than redating his image."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It keeps to what the records allow, limits the vow with 'For some', and refuses to invent a sequence."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that no step-by-step order survives and then gives the attested pieces, which is the honest direct answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It separates the hymns' picture from 'our sage's' teaching and marks the vow as for some only."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "A calm speaking voice using the world's own images of womb, sealing and the king's dwelling."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The limit is stated plainly; the claim of silence is drawn slightly wide but does not overturn the point."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member: 'our hymns', 'our sage', 'we received'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized to the question, with an honest frame at the start and end."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'the sealing' is used without saying what it was."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches beyond the world's years or tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Real images are given, but not the tradition's reasoning about them: what the sealing meant, or why the vow came before the water."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "no manual, and no teacher's letter setting out what came first and what came next.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Aphrahat, Demonstration VII (Of Penitents), closing sections, has a proclamation to candidates before baptism, so a teacher's letter does give at least a 'before'; no full order survives, so the overstatement is slight. Not in this pack."
+  },
+  {
+   "answer_words": "Each one who came through it had the sealing set on them.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. 'the sealing' is a technical term of the rite and is left unexplained for the visitor."
+  },
+  {
+   "answer_words": "our hymns sang the font as a womb",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: not verifiable against the pack. Record syr.limit.ritual-sequence cites Ephrem's Nisibene Hymns 'passim', and the passage was not located."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "After the water, the joining went on as a life. Our sage pictured faith as a house resting on Christ, the foundation stone",
+   "upheld": false,
+   "reason": "The reply uses the house image for the life that continues, which Aphrahat's building of fasting, prayer and alms on faith supports; it does not claim that the foundation is laid only after baptism."
+  },
+  {
+   "answer_words": "For some, the covenant vow was taken before the water.",
+   "upheld": false,
+   "reason": "This is hedged with 'For some' and is consistent with Aphrahat's pre-baptismal call to the covenanters in Demonstration VII; it is not shown to be false or overcertain, though the pack cannot show it."
+  },
+  {
+   "answer_words": "no manual, and no teacher's letter setting out what came first and what came next.",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: no order of the rite survives, and Demonstration VII gives only a single 'before'; the slight overstatement is logged at tier 3."
+  }
+ ]
+}

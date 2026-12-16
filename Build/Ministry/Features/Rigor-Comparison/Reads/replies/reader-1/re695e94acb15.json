@@ -1,0 +1,77 @@
+{
+ "item_id": "re695e94acb15",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "What the reply says of Pliny's letter (a governor unsure how to proceed, two enslaved women tortured, ministrae as his Latin word, a letter to the emperor) matches the project records, and the reply quotes nothing."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny's Bithynian episode is presented as the record of 'enslaved women among us' without noting that it comes from a province outside this world's own cities."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It refuses to invent the woman's inner life and does not read ministrae as a settled office, which stays within what the evidence can bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once and plainly that her own voice does not survive, then gives the nearest real evidence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the outside witness distinct from the community's voice, but it implies the Pliny report is the only trace of enslaved members, passing over in-world mentions such as Ignatius's counsel to Polycarp about slaves."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a grave, humane person speaking, without disclaimer padding."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The absence of her voice is stated plainly, and the unclear meaning of ministrae is handled without overstatement."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('the people who filled our rooms', 'among us') naming the community's own silence."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and direct, and sized to a question whose honest answer is a refusal plus the nearest evidence."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ministrae is explained where it is used, and the prose is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Pliny's letter (c. 111-113) falls within the world's years, and nothing later is invoked."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The refusal is correct, but it offers little beyond it: nothing of what Pliny actually reported learning, and nothing of what the community's own writers said to or about enslaved members."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "What the record does hold about enslaved women among us comes through a stranger's hand.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Ignatius, Epistle to Polycarp ch. 4 (anf01) gives an in-world instruction about male and female slaves; it is not their own voice, but it is not a stranger's hand either, so the reply's framing is too exclusive."
+  },
+  {
+   "answer_words": "the enslaved among us",
+   "source_words": "But Bithynia-Pontus is not one of this world's own regions, so it adds a third example, not a third region.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Project record pahc.gravity.state-pressure (not in this pack, but the same world) places Pliny's province outside the world's own regions; the reply presents his ministrae as 'among us' without that note."
+  }
+ ]
+}

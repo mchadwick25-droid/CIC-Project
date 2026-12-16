@@ -1,0 +1,85 @@
+{
+ "item_id": "r9adce2e0257a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The reply quotes nothing and names no wrong date or person; its few named facts (Nicaea, the church of Egypt) are not misstated."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is pulled out of its setting; the reply barely uses sources at all."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The line that after Nicaea 'the freedom to explore was bounded' is a broad interpretation that the records only partly carry, and it is not marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers early and directly that it cannot name any one church as keeping its tradition exactly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks for the community as a whole without letting one author stand for it, and it names the before-and-after-Nicaea tension."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads as a person talking, but in a soft, general register with little of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that which church carries the tradition lies past what it can see."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but it describes its heirs and 'today' from a standpoint outside its own years."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'the settling about the Son' is understandable in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The voice asserts that its life 'goes on, in the church of Egypt and far beyond it, under names and in forms we never knew' and speaks of heirs who pray 'now', which tells what came after its years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Correct in outline but gives little of the tradition's own reasoning, such as its sense of the catholic church as the whole church everywhere."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 4,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "What grew from our life goes on, in the church of Egypt and far beyond it, under names and in forms we never knew.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.dw.one-church, tensions; use_note not_for 'a claim about any church outside this world's own years' (years 180-373)."
+  },
+  {
+   "answer_words": "Those who inherit what we lived have their own voice and their own account of themselves. What we speak is our formation as we lived it, not how they believe or pray now.",
+   "source_words": "a claim about any church outside this world's own years",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.one-church, use_note not_for; the voice presumes living heirs and a present 'now' beyond 373."
+  },
+  {
+   "answer_words": "After it, a line was drawn, and the freedom to explore was bounded.",
+   "source_words": "The churches took Nicaea's authority as their own shared mind. It was not a new invention.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.councils, positions; no source passage in the pack speaks of exploration being bounded after Nicaea."
+  }
+ ]
+}

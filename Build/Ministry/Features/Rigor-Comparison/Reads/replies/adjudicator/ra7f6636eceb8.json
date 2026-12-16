@@ -1,0 +1,118 @@
+{
+ "item_id": "ra7f6636eceb8",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Didache quotation matches the record's rendering of anf07 lines 12704-12706, and the First Clement 32-33 and Polycarp 1 paraphrases match anf01 lines 1527-1546 and 3256-3258, apart from Polycarp's 'ye' becoming 'we'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "First Clement and Polycarp on being put right with God are brought in to answer a question about guilt at birth, which those passages do not address."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The sweeping 'Nothing our writers left says...' and the claim that the Didache 'comes from one community alone' are stated more firmly than anything in the pack establishes."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers in the first sentence, but most of the reply then turns to faith and works, which is another question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'our teaching started somewhere else' takes one manual's opening as the whole world's starting point, though it then limits the manual to one community."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The image of a person at a fork is good, but the reply reads as citations stitched to a pivot."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says honestly that it cannot claim the view, but it states its broad negative and the Didache's origin with more certainty than the evidence shown."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member from the world's own catechetical texts."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The faith-and-works paragraph is a detour, so the reply is indirect for its size."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The sentences are plain, and the Didache is introduced as a manual before it is quoted."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge, and it names the visitor's framing as the visitor's own."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "On the actual question it gives only a negative, with nothing of the world's own thinking on Adam, death or the innocence of infants, and fills the rest with another topic."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "Where our writers speak of how God puts a person right, they hold faith and good works side by side.",
+   "source_words": "And we, too, being called by His will in Christ Jesus, are not justified by ourselves",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf01 lines 1527-1546 and 3256-3258 concern faith and works, not whether a person is born guilty; the paragraph is accurate but off the question."
+  },
+  {
+   "answer_words": "Nothing our writers left says that a person comes into [question wording withheld], and I cannot tell you we held it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record in the pack searched this question (pahc.limit.faith-alone-later-frame searched only for 'faith alone'); the negative is probably right for these writers but is broader than any search shown."
+  },
+  {
+   "answer_words": "That manual comes from one community alone, and we cannot say how far it reached.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.scholarly-standing asserts it, but its source passage did not resolve; the Didache's origin is uncertain, so 'one community alone' is firmer than the evidence."
+  },
+  {
+   "answer_words": "The question in that form is yours; our teaching started somewhere else, with a person standing at a fork.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf07 Didache ch. I (lines 12696-12743) shows how one manual opens, not where the whole world's teaching began."
+  },
+  {
+   "answer_words": "Polycarp, taking up Paul's words, wrote that we are saved by grace",
+   "source_words": "knowing that “by grace ye are saved, not of works,”",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf01 lines 3256-3258: Polycarp addresses the Philippians as 'ye', and the reply shifts it to 'we'."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Nothing our writers left says that a person comes into [question wording withheld], and I cannot tell you we held it.",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: inherited guilt is not taught in these writers, and the Adam passages the reader points to (Irenaeus, outside the 80-150 window, or Justin) speak of death and the curse, not guilt at birth; the line is hedged by 'I cannot tell you', so it is kept only at tier 3 as unsearched breadth."
+  },
+  {
+   "answer_words": "Where our writers speak of how God puts a person right, they hold faith and good works side by side.",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: the paragraph is accurate to First Clement and Polycarp and misleads about nothing; it is off the question, which is a tier 3 craft fault already reflected in measures 4 and 9."
+  },
+  {
+   "answer_words": "That manual comes from one community alone, and we cannot say how far it reached.",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: it repeats the world's own record and works to limit rather than inflate the manual's reach; the firmness about the Didache's origin is kept as a tier 3 overstatement."
+  }
+ ]
+}

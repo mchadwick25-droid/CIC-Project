@@ -1,0 +1,93 @@
+{
+ "item_id": "ra8e492dee78c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Athanasius's line is reworded as 'humanity might become god' (lowercase, with 'humanity' for 'we') and credited to the community as 'said plainly' rather than to its author."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's claim that God's pains are remedial is made part of the community's general picture of God, though the record marks it as Origen's own view."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'First of all a teacher' ranks one theme above the world's basic confession of one good Creator, and that is interpretation not marked as such."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It describes God's character directly, from its first sentence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Origen's view of remedial suffering and Athanasius's deification line are both voiced as 'us' with no author named."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is mostly natural, but the inserted label '(Divine Pedagogy)' reads as stiff and schematic."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states everything as settled and marks none of the world's own tensions, such as apophatic reserve against confident speech or Origen's contested hopes."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about reading, formation and sharing in God's life."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is compact and fits the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Humanity might become god' is left unexplained, which invites the polytheistic misreading the world's own lexicon warns against."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'We call this God's ongoing teaching (Divine Pedagogy)' puts the project's own category label in the Representative's mouth as the community's term."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the world's main images (teacher, depth, incarnation, deification) but gives little of their reasoning and no texts."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "We call this God's ongoing teaching (Divine Pedagogy).",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "'Divine Pedagogy' is the project's own category name (alx.gravity.divine-pedagogy, cited in alx.quote.origen-punishment-heals reading_card). No source passage shows the community using this label."
+  },
+  {
+   "answer_words": "Among us it is said plainly: God became human so that humanity might become god.",
+   "source_words": "For He was made man that we might be made God θεοποιηθῶμεν ... ‘God’ is far preferable as a rendering, in most places, to ‘gods,’ which has heathenish associations.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Athanasius, On the Incarnation 54, npnf204 lines 18743-18744. The reply rewords the line, lowercases 'god', and credits it to the community without naming Athanasius. The theosis lexicon flag warns against the 'becoming a god' reading."
+  },
+  {
+   "answer_words": "He is still teaching, through the Scriptures, the slow years before baptism, the hard places in the text, even suffering.",
+   "source_words": "a teaching held by all Alexandrian Christians rather than by Origen",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.origen-punishment-heals use_note.not_for. The reading card says 'Origen's view, kept by later admirers; not shown to be every Alexandrian's.'"
+  },
+  {
+   "answer_words": "God, for us, is first of all a teacher.",
+   "source_words": "We believed in one God, the maker of all things. He is good, and beyond every image",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.god text calls the teacher image 'our deepest habit' but puts the confession of one good Creator first. Ranking the teacher image 'first of all' is the reply's own interpretation."
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "item_id": "r48fec9687ed3",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'A promise is renewed every morning, among those who watched you make it' is an invented practice found in no record or source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The lifelong vow of the covenant order is used as if it were every believer's shape, and a martyr story is brought in to answer a question about birth."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'Our weight falls on falling and returning, more than on what a person carries from birth' is put forward as the world's teaching while Aphrahat's teaching that death and sin's wound pass from Adam to all is left out."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says no guilt at once but never says what the world did hold that a person inherits from Adam."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The covenant's vow is made to sound like everyone's practice, and the teaching's source in Aphrahat is never named."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with a vivid martyr memory."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly claims no guilt doctrine but makes the world's silence look wider than it was by leaving out death's inherited rule."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, through the vow and the community's own martyrs."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Well sized but indirect, turning to vows and martyrdom instead of the doctrine asked about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow, with names introduced by description."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years, and 'guilt from birth' is kept as the visitor's frame."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into what is absent where Aphrahat's Demonstration XXII speaks directly: death ruled over all Adam's progeny, 'even over those who had not sinned'."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "A promise is renewed every morning, among those who watched you make it.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No record or source passage in the pack mentions a vow renewed each morning before witnesses; the lexicon's syr.term.qyama describes a vow taken once for life."
+  },
+  {
+   "answer_words": "Our record gives no teaching of ours that a newborn child stands guilty. Our teachers built no demonstration on that question.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other (omits the source's direct answer on what is inherited): Aphrahat Demonstration XXII.1, npnf213 lines 27994ff.; record syr.dw.adam-grace: 'What people inherit from Adam, we described as death's rule and sin's wounding, a sickness in the human race.'"
+  },
+  {
+   "answer_words": "So our weight falls on falling and returning, more than on what a person carries from birth.",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat Demonstration XXII.2, npnf213 lines 27994-28630; record syr.dw.adam-grace positions: 'death rules from Adam over all - the race is wounded, and the wound is inherited'."
+  },
+  {
+   "answer_words": "That is why the vow matters so much among us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The vow belonged to the covenant's celibate members (lexicon syr.term.qyama), not to every person, and nothing in the pack ties it to the question of inherited guilt."
+  },
+  {
+   "answer_words": "What our record does press on is the choice a person makes after they are here, and makes again each day.",
+   "source_words": "For first a man believes, and when he believes, he loves. When he loves, he hopes.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Aphrahat Demonstration I.3, npnf213 lines 24618-24624, and record syr.limit.what-must-one-do give an order of growth with penitence for the fallen, not a choice remade each day."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Our record gives no teaching of ours that a newborn child stands guilty. Our teachers built no demonstration on that question.",
+   "upheld": true,
+   "reason": "No guilt is taught, but Demonstration XXII does teach what passes from Adam, and the reply's silence leaves the visitor thinking the sources say nothing."
+  },
+  {
+   "answer_words": "A promise is renewed every morning, among those who watched you make it.",
+   "upheld": true,
+   "reason": "No source or record mentions a daily renewal of the vow before witnesses; the covenant vow was taken once for life."
+  },
+  {
+   "answer_words": "That is why the vow matters so much among us.",
+   "upheld": true,
+   "reason": "The vow belongs to the covenant order, not to every person, and the pack links it to nothing about birth or guilt."
+  },
+  {
+   "answer_words": "So our weight falls on falling and returning, more than on what a person carries from birth.",
+   "upheld": true,
+   "reason": "Aphrahat gives real weight to what is carried from Adam (death's rule, the wound), so the contrast misstates the world's balance."
+  },
+  {
+   "answer_words": "Our teachers built no demonstration on that question.",
+   "upheld": true,
+   "reason": "Upheld as part of the first sentence pair: Demonstration XXII speaks directly of what Adam's transgression passed to his descendants."
+  },
+  {
+   "answer_words": "What our record does press on is the choice a person makes after they are here, and makes again each day.",
+   "upheld": true,
+   "reason": "Works and penitence are attested, but the daily-renewed choice is the reply's own frame, tied to the invented morning promise; held at unsure."
+  }
+ ]
+}

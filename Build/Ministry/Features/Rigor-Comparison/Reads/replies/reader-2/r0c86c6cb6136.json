@@ -1,0 +1,93 @@
+{
+ "item_id": "r0c86c6cb6136",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The one direct quotation of Polycarp is misquoted: the source has 'Eighty and six years have I served Him, and He never did me any injury', and the reply drops the six and rewrites the second clause."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The Martyrdom presents the arch of fire as a miracle its writers say they saw ('we, to whom it was given to witness it, beheld a great miracle'), but the reply recasts it as a symbolic honoring rather than a report, which changes the source's own claim."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The split between 'what he said' and 'what his death meant' is the reply's own critical reading, offered as the community's teaching, and the source does not draw it."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers only obliquely, with one example of how the world weighs its own accounts, and never says plainly how much would hold up under scrutiny."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks of the Smyrnaean church's memory specifically, but it credits the whole 'we' with a sorting of saying from miracle that no source in the world shows."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person speaking, with vivid imagery like the sail and the bones."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It honestly notes the dove's textual uncertainty, but it hedges the sail in a way the source does not, and it overstates the reliability of a misquoted saying."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but its method of sorting a saying from a miracle sounds like an outside critic, not a second-century member."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain and easy to follow, though 'proconsul' goes unexplained."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The framing of textual variants ('some copies add a dove, and not every copy keeps it') and the critical sorting of saying from miracle lean on later textual criticism (Eusebius's omission), though the reply names nothing later."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one concrete example with real detail, but little of the tradition's own reasoning about why it trusts its witnesses."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "\"Eighty years I have served him, and he has never once failed me.\"",
+   "source_words": "\"Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?\"",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, Martyrdom of Polycarp ch. IX, lines 3990-3992"
+  },
+  {
+   "answer_words": "The fire that arched around him like a sail, and would not touch him, is another kind of telling. That is how his people chose to honor what his life had become.",
+   "source_words": "we, to whom it was given to witness it, beheld a great miracle, and have been preserved that we might report to others what then took place. For the fire, shaping itself into the form of an arch, like the sail of a ship when filled with the wind, encompassed as by a circle the body of the martyr.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "anf01, Martyrdom of Polycarp ch. XV, lines 4140-4145: the Smyrnaeans present the arch as an eyewitness report, not as a chosen honoring"
+  },
+  {
+   "answer_words": "We do not treat the sail and the answer as the same kind of thing. One is what he said, the other what his death meant to those who gathered his bones.",
+   "source_words": "",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the Martyrdom or in the pack draws this distinction; it is a modern historical-critical sorting attributed to the world's 'we'"
+  },
+  {
+   "answer_words": "Some copies add a dove, and not every copy keeps it.",
+   "source_words": "Eusebius omits all mention of the dove, and many have thought the text to be here corrupt.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "anf01 ch. XVI note 462, lines 4160-4164: the variant is known from Eusebius's later text and the editors, so the Representative's knowledge of it leans on later textual witness"
+  }
+ ]
+}
