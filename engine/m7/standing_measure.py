@@ -66,6 +66,25 @@ LOWER_IS_BETTER = frozenset({
 _TAG = re.compile(r"\[\[([a-z0-9_.-]+)\]\]")
 _WORD = re.compile(r"[a-z0-9']+")
 _ROUND = 6
+_MOVED_PATHS = Path(__file__).resolve().parents[2] / "tools" / "moved_paths.txt"
+
+
+def _renamed_record_ids(world: str) -> dict[str, str]:
+    """Old record id -> current id, for one world's renamed record files in
+    tools/moved_paths.txt. A stored run that cites a record by its old id
+    cited a real record, not an invented one."""
+    renamed: dict[str, str] = {}
+    if not _MOVED_PATHS.is_file():
+        return renamed
+    prefix = f"records/{world}/"
+    for line in _MOVED_PATHS.read_text(encoding="utf-8").splitlines():
+        parts = line.split()
+        if len(parts) != 2 or line.lstrip().startswith("#"):
+            continue
+        old, new = parts
+        if old.startswith(prefix) and new.startswith(prefix) and old.endswith(".md") and new.endswith(".md"):
+            renamed[Path(old).stem] = Path(new).stem
+    return renamed
 
 
 def _only_world(report: dict) -> tuple[str, list[dict]]:
@@ -104,6 +123,7 @@ def _usd(usage: dict) -> float:
 def score_run(report: dict) -> dict:
     world, probes = _only_world(report)
     record_ids = set(load_world_records(world))
+    renamed = _renamed_record_ids(world)
     invented = 0
     sentence_count = 0
     withheld_rates: list[float] = []
@@ -119,12 +139,12 @@ def score_run(report: dict) -> dict:
         transcript = probe["transcript"]
         answer = transcript.get("answer_text") or ""
         final_draft = (transcript.get("drafts") or [transcript])[-1]
-        tags = _TAG.findall(final_draft.get("raw_text") or "")
+        tags = [renamed.get(tag, tag) for tag in _TAG.findall(final_draft.get("raw_text") or "")]
         invented += sum(1 for tag in tags if tag not in record_ids)
         sentence_count += len(quote_aware_sentences(answer))
         resolvable = {tag for tag in tags if tag in record_ids}
         if resolvable:
-            kept = set(transcript.get("citations") or [])
+            kept = {renamed.get(cid, cid) for cid in transcript.get("citations") or []}
             withheld_rates.append(len(resolvable - kept) / len(resolvable))
         if final_draft.get("stop_reason") == "max_tokens":
             cutoffs += 1

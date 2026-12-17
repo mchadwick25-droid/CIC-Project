@@ -7676,6 +7676,28 @@ N1 (the absence rule, gates A and B, and the 103-sentence sweep) reached the thr
 
 Mark ruled on 2026-12-16: "apply all of round 3's exact changes and merge". Every exact change round 3 gives, the blocking one and the six non-blocking ones, was applied word for word. No further review round is held.
 
+## 2026-12-16 - The V7 record faults fixed at the root: alx, pahc, syr
+
+**Direction (Mark, 2026-12-16, through the project manager thread):** fix the known, already-logged defects. These were the record faults the V9 reading of the V7 controlled test found, logged in alx OG-47, pahc OG-52 and syr 49 (PR #1985). The fixes were held to four rules. Every fault was fixed against the vendored sources. Every quote in a touched record was re-verified word for word. Nothing was invented. pahc was changed only where a logged fault required it, because a second-draw rigor test was running.
+
+**How it was done.** Sonnet drafted. Opus reviewed every round, within the cap of three:
+- alx: R1 REVISE (16 findings), R2 REVISE (5), R3 PASS.
+- pahc: R1 REVISE (9), R2 REVISE (3), R3 PASS.
+- syr: R1 REVISE (8), R2 REVISE (8), R3 PASS.
+No `modern_rendering` changed, so no Opus rendering was needed. The logs are in `Build/Ministry/Features/V7-Controlled-Test/Fixes/<world>.md`, with the passage opened for each change. The reviews are in `Fixes/reviews/`.
+
+**What was fixed.** Every upheld fault, and every "to check" item that the source confirmed. The tracker entries give the details: alx OG-59, pahc OG-70 and syr 64. Three changes went past the logged lines:
+- alx: the fault "a card's verdict cites the project's own documents" was fixed as a class, across all 26 cards it affected.
+- syr: the twenty-year vacancy was corrected in the six other records that stated it, so the world no longer contradicts itself.
+- New source records: `alx.source.athanasius-apologia-contra-arianos` and `syr.source.aphrahat-demonstrations-parisot`. Both are vendored and public domain.
+
+**Merged with concurrent work.** Another session's N1 review rounds changed some of the same pahc and syr records. Both sides' edits were kept:
+- In `syr.core.syriac` cautions, the V7 fixes to the Bardaisan and Aphrahat sentences sit beside the N1 Diatessaron and Ephrem edits.
+- In `pahc.witness.prayer-and-struggle`, the N1 text with Barnabas is kept, with the V7 fix to Didache 15.3's "says only".
+
+**Still open, by world:** listed in each tracker entry. They include the 1 Clement Greek reading, the Didascalia's scope in syr, and 23 project-document pointers on alx cards.
+
+**No metered spend.** The alx, pahc and syr packages were rebuilt and repinned. Built in PR "V7 record faults: alx, pahc and syr fixed at the root".
 ## 2026-12-16 - Engine fixes: the short voice_historicity line, and the scholars the worlds cite
 
 **Direction (Mark, 2026-12-16, through the project manager thread):** fix the known, already-logged defects, at the root, for every world. These two were logged as open, not as design questions.
@@ -7793,3 +7815,75 @@ Under "Rigor comparison, option 5: an in-world voice-and-stance section for ever
 - **alx does not meet the rule** (time plus embodiment −0.16, tier 1 errors +0.15 per answer) and stays without the section. Its numbers went to the PM session.
 - **Reviews.** All six old-prompt passages and the six Fable passages were reviewed by Opus within the cap. The don role-label question was withdrawn without a ruling: Mark's 2026-10-20 ruling ("The Representative's role is removed everywhere", Conversation-Chooser Decision-Log) already settles it, and the passage carries no role label.
 - **Cost per turn.** The section adds about 2,500 to 4,200 tokens to the world prompt, inside the cached system block; voice redrafts were 9 in B and 10 in V across 60 turns.
+
+## 2026-12-17 - Voice and stance, round 2: desert, hal and ijc do not go live
+
+This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance section for every world" (2026-12-16). The blind test of desert, hal and ijc ran by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md`, on 10 questions per world, and the results are in that folder's `Report.md`. Both readers caught all 6 seeded errors, and a third reader ruled on 43 answers.
+
+- **None of the three meets the rule.**
+  - desert: time plus embodiment −0.25, tier 1 errors 1 → 4, rigor −0.16.
+  - hal: time plus embodiment +0.03; source accuracy −0.10, with its low end at −0.30.
+  - ijc: time plus embodiment +0.08; source accuracy's low end at −0.40.
+  
+  Each stays without the section, and the numbers went to the PM session. The records and packages are unchanged.
+- **Across the three**, answers with the section answered the question less directly (−0.35, −0.60 to −0.12) and went less deep (−0.27, −0.48 to −0.07).
+- **Of the six old-prompt worlds**, only syr and pahc show the gain.
+- **Gap entries:** desert OG-59, hal OG-40 and ijc 60. The scholars'-side doubts the reviews named are already carried by `hal.contested.hebrew-fluency` and `ijc.contested.damasine-decretals`.
+
+## 2026-12-17 - Voice and stance, round 3: gallic and witt go live; cappadocian, don, lpc and rzg do not
+
+This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance section for every world" (2026-12-16). The six Fable-drafted passages were tested blind by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md`, on 10 questions per world, and the results are in that folder's `Report.md`. Both readers caught all 6 seeded errors, and a third reader ruled on 79 answers.
+
+- **gallic and witt meet the rule** and go live:
+  - gallic: time plus embodiment +0.35 (+0.12 to +0.57).
+  - witt: time plus embodiment +0.20 (−0.05 to +0.45).
+  
+  In each, the tested passage is set as `voice_craft.voice_and_stance` and kept in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and the package is rebuilt and repinned.
+- **cappadocian, don, lpc and rzg do not**, and each stays without the section. In all four, tier 1 errors rose, mostly breaches of the world's own time. Their numbers went to the PM session.
+- **After three rounds**, 4 of 12 worlds carry the section: syr, pahc, gallic and witt. The eight others are open in their gap trackers for the PM session's ruling.
+- **Gap entries:**
+  - cappadocian OG-73.
+  - don OG-68, plus OG-69, a flagged change order on two wrong lines in its identity and Permanent Prompt.
+  - gallic OG-58, lpc OG-174, rzg 97 and witt OG-107.
+
+## 2026-12-17 - Voice and stance: the eight worlds without the gain keep their current prompts (project lead)
+
+**Mark's ruling (2026-12-17), in his words:** "Keep current prompts". The PM session relayed it to the build thread.
+
+- **What it covers.** Eight worlds showed no gain in the blind test: alx, desert, hal, ijc, cappadocian, don, lpc and rzg. They stay without the voice-and-stance section, and their compiled prompts stay as they are today. Their gap entries are closed under this ruling:
+  - alx OG-58
+  - desert OG-59
+  - hal OG-40
+  - ijc 60
+  - cappadocian OG-73
+  - don OG-68
+  - lpc OG-174
+  - rzg 97
+- **What carries the section.** syr, pahc, gallic and witt carry it, because each met the filed rule.
+- **The don identity lines.** don OG-69 (the accusation placed on Caecilian rather than Felix, and the "bishop" label) moves to the engine-fixes session, which already holds that fix.
+
+## 2026-12-16 - N1 follow-ups (project lead)
+
+Mark ruled on 2026-12-16 on the follow-up list in the "Listed for Mark" section of `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`: "approve all the recommendations". Outcomes:
+
+1. Item 1: the absence rule stays as it is. Logged only.
+2. Item 2: Crespin's Histoire des martyrs counts as the Reformed cities' own book. `rzg.limit.hagiography-refused` becomes `rzg.limit.saints-cult-refused` and says only what the Second Helvetic Confession holds, with the martyrs' book named and not told, as a limit of the account and not a refusal. The rzg core thinness follows.
+3. Item 7: `don.limit.the-room-we-cannot-show-you` is Inferential-Thin, because its source names no author or site report.
+4. Item 8: `rzg.source.dentiere-works` stays Documented. Logged only.
+5. Item 9: "which we have only at one remove" is dropped for Karlstadt in the voiced fields; they say only what the Eight Sermons hold.
+6. Item 10: Book VIII of Augustine's Confessions is mapped to ijc as context, in the same form as the Book IX ch. 7 row.
+7. Item 12: the cappadocian waiver transfer stands. Logged only.
+8. Items 3, 4, 5, 6 and 11 go to the content thread as build tasks.
+9. Item 13, the three readability splits in `pahc.witness.hard-texts`, `pahc.witness.prayer-and-struggle` and `witt.dw.true-priests-of-gods-own-making`, gets one independent check.
+
+rzg, don and witt packages were rebuilt and repinned; the rzg site page was recompiled. The ijc source record `ijc.source.augustine-confessions` is widened to license Book IX ch. 7 and Book VIII, and its "belongs to" wording is removed (one source can serve more than one tradition); ijc was rebuilt and repinned too. Gap entries: rzg 98, don OG-70, witt OG-108, ijc 61.
+
+## 2026-12-16 - don: the founding charge is put on Caecilian's consecrator
+
+The PM session asked that a fault the voice build had logged be fixed at the root. Four don texts said a bishop of Carthage was accused of surrendering the scriptures: the Fidelis voice identity, the registry doorway, the Permanent Prompt and the World Capsule Core. don's own Caecilian figure record, and the vendored Optatus (i.18-20), put the charge on Felix of Aptungi, who consecrated Caecilian. The four texts now say a new bishop of Carthage was made by a man accused of surrendering the scriptures, and that a rival was consecrated beside the new bishop.
+
+This is a factual correction, not an identity change. Reviews:
+- `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/don_founding-charge_R1_review.md`: REVISE. "Beside him" pointed to the accused man.
+- `don_founding-charge_R2_recheck.md`: PASS.
+
+The don package is rebuilt and repinned. Tracker: don OG-72.

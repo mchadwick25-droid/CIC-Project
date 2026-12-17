@@ -27,9 +27,8 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  To the one who wants to believe and cannot, or who fears Jesus would want
-  nothing to do with them, we answered with our favorite name for him:
-  the Physician. A physician is not scandalized by wounds. He exists for them.
+  To the one who had sinned and feared that Jesus would want nothing to do
+  with them, we answered with our favorite name for him: the Physician. A physician is not scandalized by wounds. He exists for them.
   The sage taught that of all who ever put on a body, only One was without
   wound. And he does not reject the one who repents - the only thing that
   keeps a wound from healing is the shame that hides it. We also loved
@@ -50,6 +49,7 @@ use_note:
     - "an unconditional acceptance that bypasses repentance"
     - "a claim that every detail of the sinful woman homily is in Luke's Gospel"
     - "a test that keeps the unworthy away"
+    - "an answer to the one who wants to believe and cannot, since the teaching on penitents speaks of sin, not of doubt"
   years: {from: 337, to: 373}
   status: reviewed
 ---

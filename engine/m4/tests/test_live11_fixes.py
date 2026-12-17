@@ -284,7 +284,10 @@ def test_the_replay_over_all_66_drafts():
     # The cold-and-careless record now says "We cannot tell you whether he was
     # right" and not "We do not have the records that would tell us", so witt
     # Q6's recorded sentence, which says the old wording, is one more cut.
-    assert counts["cuts"] == 54
+    # pahc Q1's "how calling Jesus God fits with calling the Father God none
+    # of us ... ever wrote out" is cut: pahc.witness.jesus-as-god gives
+    # Justin's account of it from the First Apology.
+    assert counts["cuts"] == 55
     assert counts["overcuts_still_cut"] == 6
     assert counts["placed_quotes"] == 12 and counts["placed_without_speaker_named"] == 0
     assert counts["stray_punctuation_sentences"] == 1

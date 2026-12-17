@@ -36,14 +36,14 @@ narrative_tier_justification: 'Tier 1 (documented historical narrative): a conte
   festal letter, quoted verbatim by Eusebius (HE VII.22) - first-person community testimony from within
   the events, Eusebius''s strong mode (document quotation, not construction).'
 tellable_as: A true account from Bishop Dionysius's own letter. He wrote it while the plague was still raging.
-text: 'When the great sickness came to Alexandria, about the year 260, every house had its dead. Dionysius,
+text: 'By about the Easter of 263 a great sickness had come to Alexandria, and every house had its dead. Dionysius,
   the bishop, wrote to the churches at festival time. He
   wrote that most of the brothers and sisters had not run: they visited the sick without fear, tended
   them day after day, and served them in Christ. Many caught the sickness from those they nursed and died
   of it - and he wrote that they died most joyfully, as if drawing their neighbors'' pain onto themselves.
   The pagans, he said in the same letter, thrust away their own sick at the first sign of illness and
   fled even from their dearest. The church buried its dead with open hands.'
-telling: "A great sickness came to Alexandria about the year 260, and every house had its dead. Our bishop Dionysius wrote to the churches at festival time, while the plague still raged.\n\nMost of the brothers and sisters did not run, he wrote. They visited the sick without fear, tended them day after day and served them in Christ.\n\nMany caught the sickness from those they nursed, and they died of it. He wrote that they died most joyfully, as if drawing their neighbors' pain onto themselves. Our church buried its dead with open hands.\n\nIn the same letter, he said the pagans thrust away their own sick at the first sign of illness, and fled even from their dearest."
+telling: "By about the Easter of 263 a great sickness had come to Alexandria, and every house had its dead. Our bishop Dionysius wrote to the churches at festival time, while the plague still raged.\n\nMost of the brothers and sisters did not run, he wrote. They visited the sick without fear, tended them day after day and served them in Christ.\n\nMany caught the sickness from those they nursed, and they died of it. He wrote that they died most joyfully, as if drawing their neighbors' pain onto themselves. Our church buried its dead with open hands.\n\nIn the same letter, he said the pagans thrust away their own sick at the first sign of illness, and fled even from their dearest."
 absent_detail: Dionysius names no individuals among the dead; how many died, and the disease's identity,
   are not recoverable. His letter contrasts the community's conduct with 'the heathen' - a bishop's rhetorical
   frame written for his own churches, which a telling should not sharpen further.
@@ -67,7 +67,7 @@ reading_card:
   source_says: Most Christians nursed the sick, and carried, washed and dressed the dead, while the heathen
     cast out their own.
   historians_conclude:
-    text: The construction record rates Eusebius's word-for-word quotations above his own narration.
+    text: "Eusebius quotes the letter in the bishop's own words. The editor dates it just before Easter of 263. He says it seems not to be a regular festal letter."
     confidence: Documented
   contributes: It shows care as witness, a death 'lacking nothing of martyrdom'.
   whose_view: A bishop praising his own flock; the pagan contrast is his frame.
@@ -77,9 +77,7 @@ reading_card:
   sources:
     setting: alx.source.eusebius-historia-ecclesiastica, HE VII.22.1, npnf201 lines 41017-41030
     source_says: alx.source.eusebius-historia-ecclesiastica, HE VII.22.4-10, npnf201 lines 41047-41110
-    historians_conclude: 'Build/worlds/alx/Doc_02_Source_Ecology.md §3.6 (Eusebius: lower risk for verbatim
-      quotation of documents); level from alx.story.plague-nursing confidence.formation_confidence (Documented)
-      and Build/worlds/alx/Doc_09_Story_Inventory.md §1 (Tier 1 cross-walk)'
+    historians_conclude: "npnf201 HE VII.22, editor's note (lines 41020-41036); letter, sections 2-10 (lines 41040-41127)"
     contributes: alx.term.martys; alx.term.agape
     whose_view: alx.story.plague-nursing, absent_detail
     open: McGiffert's note to HE VII.22.1, npnf201 lines 41020-41030; alx.story.plague-nursing, absent_detail

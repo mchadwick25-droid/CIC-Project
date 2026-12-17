@@ -57,22 +57,19 @@ reading_card:
   source_says: Demetrius first praised Origen's youthful act. When Origen grew famous, he denounced it
     to bishops everywhere and accused those who ordained him.
   historians_conclude:
-    text: McGiffert says Eusebius and Jerome blame jealousy, perhaps too harshly; the synod's grounds
-      were irregular ordination and alleged heterodoxy.
+    text: "Eusebius says Demetrius, 'overcome by human weakness', charged only the boyhood deed. McGiffert thinks the blame for jealousy may be too harsh. Later writers, he says, add a charge of false teaching."
     confidence: Contested
   contributes: It shows the teacher-bishop tension as a rupture inside the church.
   whose_view: 'Eusebius admired Origen and disliked Demetrius''s memory: an outsider''s partisan account.'
-  open: Demetrius's side and the synod documents are lost; 'human weakness' is Eusebius's reading.
-  reads_differently_today: 'The failure is inside the church: its head turning on the teacher he promoted.
-    ''This deed of his boyhood'' is Origen''s self-castration, which Demetrius first praised.'
+  open: "Demetrius's side and the synod documents are lost."
+  reads_differently_today: "The failure is inside the church: its head turning on the teacher he promoted. 'This deed of his boyhood' is Origen's self-castration."
   complicated_by:
   - alx.story.origen-demetrius
   sources:
     setting: 'alx.source.eusebius-historia-ecclesiastica; Build/worlds/alx/Doc_02_Source_Ecology.md §3.6
       (Eusebius: writes decades after Origen)'
     source_says: alx.source.eusebius-historia-ecclesiastica, HE VI.8.3-5, npnf201 lines 33210-33233
-    historians_conclude: McGiffert, NPNF2 vol. 1, Note 16 'Origen and Demetrius', npnf201 lines 51969-52090;
-      Build/worlds/alx/Doc_05_Ecological_Reconstruction.md §4 construction note
+    historians_conclude: "npnf201 HE VI.8.4-5 (lines 33217-33233); McGiffert, note 'Origen and Demetrius' (lines 51969-52090)"
     contributes: alx.gravity.teacher-bishop-tension; alx.force.origen-demetrius-conflict
     whose_view: alx.story.origen-demetrius, absent_detail; Build/worlds/alx/Doc_02_Source_Ecology.md §3.6
     open: alx.story.origen-demetrius, absent_detail; alx.quote.demetrius-accused-him-bitterly, use_note.not_for

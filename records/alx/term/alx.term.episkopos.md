@@ -52,7 +52,7 @@ senses:
     formation rhythm; his De Decretis shows the same office guarding the Nicene confession against the
     Arian alternative; Clement treats the bishop as a human participant in the community's divine
     governance.
-  personal: "Clement said of presbyters that one is \"not regarded righteous because a presbyter, but enrolled in the presbyterate because righteous.\" The office came after a good life. It did not make one."
+  personal: "Clement spoke of the perfected believer, the one who lives the Gospel fully. Such a one, he said, is in truth a presbyter of the Church, \"not as being ordained by men, nor regarded righteous because a presbyter, but enrolled in the presbyterate because righteous.\" He was not telling how the church chose its presbyters."
   translational: "Isn't a bishop just a church administrator, the head of a diocese? This world saw the office differently. The bishop guided how the community was formed. He was not the manager of an institution."
 quick_meaning: Not an administrator. The bishop governs formation, not budgets.
 distortion_risk: high
@@ -65,14 +65,10 @@ use_note:
   years: {from: 180, to: 373}
   status: reviewed
 ---
-Imported from the old system's richer lexicon (alexlex030, "Bishop / Episkopos") at Mark's direction,
-as a draft, not a final version. The old record's citation of Ignatius of Antioch's Letters is omitted
-here since no corresponding source record exists yet in the new registry.
-
 The personal sense matches what Stromateis VI.13 argues: "Such an one is
 in reality a presbyter of the Church... not as being ordained by men, nor
 regarded righteous because a presbyter, but enrolled in the presbyterate
-because righteous" (anf02, Book VI ch. XIII, lines 47856-47867) - the
-office is grounded IN the person's own righteousness, not in something
-that outlasts it. The associated evidential claim about "the grades here
+because righteous" (anf02, Book VI ch. XIII, lines 47856-47867) - said of
+those who "lived perfectly and gnostically according to the Gospel"
+(lines 47854-47855), and not of how church offices were filled. The associated evidential claim about "the grades here
 in the Church" matches alx.quote.the-grades-here-in-the-church.

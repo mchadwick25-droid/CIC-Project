@@ -2855,3 +2855,10 @@ Status: CLOSED. Owner: this world's build thread.
 `lpc.limit.the-silent-century` no longer says "we cannot give you a pastor's words"; Optatus's sermons are in the Library, and the line now says what this account gives. `lpc.term.compel-them-to-come-in` said Augustine's earlier opinion against coercion reaches us only through his later account; his Letter XXXIV to Eusebius (`npnf101_augustine-confessions-letters.xml:26184`) says it before the Donatist laws, and the guard now says so. The audit of the Audollent file name is corrected in the ledger. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+
+## OG-174. The voice-and-stance section does not show the gain in this world, 2026-12-17.
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world had no old prompt, so Fable drafted its passage from the world's approved construction material only (`Build/Ministry/Features/Voice-and-Stance/passages/lpc.txt`; grounding table in that folder's `provenance/lpc_grounding.md`). Opus review R1 not approved (3 blocking), R2 approved (`Review-Artifacts/lpc_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`). The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 3) did not meet the filed rule here on 10 questions: inside its own time plus embodiment +0.05 (−0.33 to +0.40); tier 1 errors 0 → 3; source accuracy 0.00 (−0.35 to +0.35); rigor −0.16 (−0.41 to +0.08). So the section is not in this world's records or package. The numbers went to the PM session.
+
+Status: CLOSED under Mark's ruling of 2026-12-17, "Keep current prompts", relayed by the PM session: this world stays without the section (System Hub Decision Log, "Voice and stance: the eight worlds without the gain keep their current prompts"). Owner: the voice-and-stance build thread.

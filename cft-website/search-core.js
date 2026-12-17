@@ -88,6 +88,9 @@
     x: 'a name its opponents gave it', t: 'told in this entry',
   };
 
+  // The same, for a name that points at a story rather than an entry.
+  const STORY_NOTE = { t: 'told in this story' };
+
   // Dates: "1054", "c. 1054", "1054 AD", "1000-1100", "1000 to 1100", "11th century".
   function parseDate(query) {
     const q = String(query || '').toLowerCase().replace(/[–—]/g, '-').replace(/\ba\.?d\.?|\bc\.?e\.?\b/g, ' ')
@@ -158,8 +161,10 @@
 
   // info[i] describes entry i of the names index: { id, name, short, kind, start, end, living, era, countries, place }.
   function createSearcher(index, info, wordMap) {
-    const stemmed = index.names.map(([n, i, k]) => ({ n, s: words(n).join(' '), w: words(n), i, k }));
-    const placeRows = (index.places || []).map(([n, t, v, k]) => ({ s: words(n).join(' '), w: words(n), t, v, k }));
+    const stemmed = index.names.map(([n, i, k, d]) => ({ n, s: words(n).join(' '), w: words(n), i, k, d }));
+    const storyList = index.stories || [];
+    const storyRows = (index.storyNames || []).map(([n, s, k, d]) => ({ n, s: words(n).join(' '), w: words(n), at: s, k, d }));
+    const placeRows = (index.places || []).map(([n, t, v, k, d]) => ({ s: words(n).join(' '), w: words(n), t, v, k, d }));
     const byCountry = new Map();
     info.forEach((e, i) => {
       if (!e) return;
@@ -192,7 +197,7 @@
         const rank = rankText(r.s, r.w, qs, qt);
         if (rank > 3) continue;
         const cur = best.get(r.i);
-        if (!cur || rank < cur.rank) best.set(r.i, { i: r.i, rank, via: r.k, matched: r.n });
+        if (!cur || rank < cur.rank) best.set(r.i, { i: r.i, rank, via: r.k, matched: r.n, shown: r.d });
       }
       return best;
     }
@@ -216,7 +221,7 @@
     }
 
     function search(query) {
-      const out = { query, entries: [], places: [], parts: [], date: null, nearest: null, strong: false };
+      const out = { query, entries: [], places: [], stories: [], parts: [], date: null, nearest: null, strong: false };
       const date = parseDate(query);
       if (date) {
         const ids = inYears(date.a, date.b);
@@ -235,7 +240,7 @@
         for (const w of spoken) {
           if (QUERY_STOP.has(w) || w.length < 4) continue;
           const t = stem(w), named = new Map();
-          for (const r of stemmed) if (r.w.includes(t) && !named.has(r.i)) named.set(r.i, { i: r.i, rank: 2, via: r.k, matched: r.n });
+          for (const r of stemmed) if (r.w.includes(t) && !named.has(r.i)) named.set(r.i, { i: r.i, rank: 2, via: r.k, matched: r.n, shown: r.d });
           if (named.size <= 5) for (const hit of named.values()) if (!best.has(hit.i)) best.set(hit.i, hit);
         }
       }
@@ -254,9 +259,17 @@
         if (seen.has(key)) continue;
         seen.add(key);
         const ids = r.t === 'c' ? inCountry(r.v) : inRegion(normalize(r.v));
-        out.places.push({ type: r.t === 'c' ? 'country' : 'region', label, alias: r.s, note: NAME_NOTE[r.k], ids, rank });
+        out.places.push({ type: r.t === 'c' ? 'country' : 'region', label, alias: r.s, shown: r.d, note: NAME_NOTE[r.k], ids, rank });
       }
       out.places.sort((a, b) => a.rank - b.rank);
+      const storyBest = new Map();
+      for (const r of storyRows) {
+        const rank = rankText(r.s, r.w, qs, qt);
+        if (rank > 3) continue;
+        const cur = storyBest.get(r.at);
+        if (!cur || rank < cur.rank) storyBest.set(r.at, { id: storyList[r.at][0], title: storyList[r.at][1], year: storyList[r.at][2], rank, via: r.k, matched: r.n, shown: r.d, note: STORY_NOTE[r.k] || NAME_NOTE[r.k], at: r.at });
+      }
+      out.stories = [...storyBest.values()].sort((a, b) => a.rank - b.rank || (a.year || 0) - (b.year || 0) || a.at - b.at);
       for (const e of eraRows) {
         const rank = Math.min(...e.parts.map((p) => rankText(p.join(' '), p, qs, qt)));
         if (rank <= 3) out.parts.push({ type: 'era', at: e.at, label: e.label, rank });
@@ -266,8 +279,8 @@
         if (rank <= 3) out.parts.push({ type: 'river', k: r.k, label: r.label, common: r.common, rank });
       }
       out.parts.sort((a, b) => a.rank - b.rank);
-      out.strong = out.entries.some((e) => e.rank <= 2) || out.places.some((p) => p.rank <= 2) || out.parts.some((p) => p.rank <= 2);
-      if (!out.entries.length && !out.places.length && !out.parts.length && qs.length >= 3) out.nearest = nearest(qs);
+      out.strong = out.entries.some((e) => e.rank <= 2) || out.stories.some((s) => s.rank <= 2) || out.places.some((p) => p.rank <= 2) || out.parts.some((p) => p.rank <= 2);
+      if (!out.entries.length && !out.places.length && !out.stories.length && !out.parts.length && qs.length >= 3) out.nearest = nearest(qs);
       return out;
     }
 
@@ -289,7 +302,7 @@
   }
 
   root.CFTSearch = Object.assign(root.CFTSearch || {}, {
-    normalize, stem, words, withinOneTypo, TEXT_PATHS, visibleText, NAME_NOTE, parseDate, eraYears, QUERY_STOP,
+    normalize, stem, words, withinOneTypo, TEXT_PATHS, visibleText, NAME_NOTE, STORY_NOTE, parseDate, eraYears, QUERY_STOP,
     decodeWordList, searchWords, bestSentence, createSearcher,
   });
   if (typeof module !== 'undefined' && module.exports) module.exports = root.CFTSearch;

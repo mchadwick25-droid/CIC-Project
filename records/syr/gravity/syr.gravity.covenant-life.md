@@ -21,6 +21,9 @@ sources:
 - source_id: syr.source.aphrahat-demonstrations-hallock
   locus: VII.20 (ihidaya)
   license: public-domain
+- source_id: syr.source.ephrem-hymns-on-faith-pearl
+  locus: Hymn II (the pearl as type exact of the Only-Begotten)
+  license: public-domain
 relations:
 - type: associated-with
   target: syr.gravity.raza-shrara-method
@@ -39,10 +42,10 @@ relations:
 - type: illustrated-by
   target: syr.story.ephrem-famine-death
 name: Covenanted Ascetic Life (qyama / ihidaya) [PRIMARY - C2]
-description: 'The community''s ascetic core is the covenant. Its members are men and women vowed to lifelong celibacy and service, who stay inside the town congregation. They are the bnay and bnat qyama, also called ihidaye, ''single ones''. The name ties their undivided life to Christ the Only-Begotten. We rest this on what both authors'' own texts say. Aphrahat gives it in Demonstration 6. Both of them give it in the ihidaya material.'
+description: 'The community''s ascetic core is the covenant. Its members are men and women vowed to lifelong celibacy and service, who stay inside the town congregation. They are the bnay and bnat qyama, also called ihidaye, ''single ones''. The same word is also a name of Christ, the Only-Begotten. In the Pearl hymns Ephrem calls the lone pearl, a "solitary one", the "type exact of the Only-Begotten". But neither Aphrahat nor Ephrem says in his writings that the vowed share Christ''s singleness. We rest this on what both authors'' own texts say. Aphrahat gives it in Demonstration 6. Both of them give it in the ihidaya material.'
 manifestations:
 - 'Aphrahat''s Demonstration 6: practical instruction to an order already established'
-- 'the ihidaya double sense heard in both voices: the single life joined to the Single One'
+- 'the one word ihidaya heard in both voices, for the single life and for the Only-Begotten, with no text saying that the vowed share Christ''s singleness'
 - choirs of the daughters of the covenant performing the madrashe (later accounts report the performance;
   Ephrem's personal leadership of it rests on later memory alone)
 classification: primary

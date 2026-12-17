@@ -18,7 +18,7 @@ sources:
   locus: "Trallians 9 (the 'truly born...truly raised' chain)"
   license: public-domain
 - source_id: pahc.source.didache
-  locus: "9 (thanksgiving 'made known to us through Jesus Thy Servant')"
+  locus: "9 (thanksgiving: 'which Thou madest known to us through Jesus Thy Servant')"
   license: public-domain
 - source_id: pahc.source.first-clement
   locus: "49 ('Jesus Christ our Lord gave His blood for us')"
@@ -32,12 +32,12 @@ retrieval:
   - "a modern systematic Christology question with no connection to this period"
 relations: []
 positions:
-- "He was truly born, of Mary, descended from David; he truly ate and drank; he was truly persecuted under Pontius Pilate, truly crucified, and truly died - and was truly raised."
-- "He is the one through whom thanks is given at the table, 'made known to us through Jesus Thy Servant.'"
+- "He was truly born, of Mary, descended from David. He ate and drank. He was truly persecuted under Pontius Pilate and truly crucified, and he died. He was truly raised."
+- "He is the one through whom thanks is given at the table: for the holy vine of David 'which Thou madest known to us through Jesus Thy Servant.'"
 tensions:
 - "Ignatius states this with unusual, repeated emphasis on 'truly' because he is arguing directly against a rival teaching that denied it; 1 Clement and the Didache affirm the same substance without that same insistence, since they are not writing against that same pressure."
 text: One of us, Ignatius, put it with great force. Jesus was truly born, of Mary, from the line of David.
-  He truly ate and drank. He was truly persecuted under Pilate, truly crucified, and truly died. Some
+  He ate and drank. He was truly persecuted under Pilate, truly crucified, and died. Some
   among our neighbors said he only seemed to suffer. Ignatius answered that he was truly raised, and that
   the same Father will raise us in the same way. Others among us said the same thing more quietly. When
   we gave thanks over the cup, the eucharistia, we thanked the Father for the holy vine of David, his

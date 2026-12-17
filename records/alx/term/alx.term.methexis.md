@@ -33,8 +33,7 @@ retrieval:
   - participation meant in an ordinary social or organizational sense
   - theosis, the horizon this reaches toward, is the more precise term already surfaced
 relations: []
-plain_meaning: Real sharing in God's own life. Not by becoming God - by becoming fully what a creature
-  was made to be, because the Logos entered human nature.
+plain_meaning: "Real sharing in God's own life. Athanasius wrote that the Logos became man that we might be made God. He drew the line this way: the Son has God's life by nature, and we share it by grace."
 world_word: methexis (participation)
 false_friend:
 - mere nearness to or approach toward God
@@ -45,15 +44,16 @@ senses:
     to share.
   evidential: 'Athanasius''s formula, verbatim: "For He was made man that we might be made God" (De
     Incarnatione 54) ties participation directly to the Logos''s full divinity; without it, to
-    participate in Christ would be to participate in a mere creature. The "grace and participation, not
-    by nature" qualifier comes not from De Inc. 54 itself but from Contra Arianos I.37-38, where sonship
-    "by participation" and "by grace" is contrasted with being a son "by nature."'
+    participate in Christ would be to participate in a mere creature. The qualifier that we share by grace
+    and not by nature comes not from De Inc. 54 itself but from Contra Arianos I.37-38, where those called
+    sons "from virtue and grace" are said to have "received the Spirit by participation" and not to be
+    "sons by nature".'
   personal: "Never alone: the soul shared in Christ with the whole community."
   translational: "'Isn't that just closeness to God?' - no; this world meant real sharing in God's life, not mere nearness to it."
 quick_meaning: Real sharing in God's own life, not mere nearness to it.
 distortion_risk: high
 use_note:
-  means: "Methexis meant real sharing in God's own life, not by becoming God but by becoming fully a creature, because the Logos entered human nature."
+  means: "Methexis meant real sharing in God's own life, which Athanasius said we share by grace and not by nature, because the Logos entered human nature."
   not_for:
     - "describing it as mere nearness to God"
     - "saying the creature dissolves into the divine"
@@ -61,5 +61,3 @@ use_note:
   years: {from: 180, to: 373}
   status: reviewed
 ---
-Imported from the old system's richer lexicon (alexlex007, "Participation") at Mark's direction, as a
-draft, not a final version.

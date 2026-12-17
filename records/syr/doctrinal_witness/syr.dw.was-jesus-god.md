@@ -37,7 +37,7 @@ text: >-
   Spirit over the baptized. Our teachers held that in baptism's second
   birth the believer received the Holy Spirit. Then we guarded the mystery. Our
   teachers warned against prying scrutiny into the Godhead, because they held
-  that what God is, is better sung than dissected. We stood with the great council's faith. Our tradition remembers that our own bishop of Nisibis sat at Nicaea. But our native tongue for that faith was praise.
+  that what God is, is better sung than dissected. On the Roman side of the frontier, we stood with the great council's faith. Our tradition remembers that our own bishop of Nisibis sat at Nicaea. But our native tongue for that faith was praise.
 positions:
 - Jesus is confessed as God and Son of God, in Scripture's names
 - Father, Son and Spirit are named together over baptism. Baptism's second birth gives the Holy Spirit. So our faith in Father, Son and Spirit was lived in practice

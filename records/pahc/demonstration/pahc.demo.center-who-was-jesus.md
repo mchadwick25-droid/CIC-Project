@@ -18,7 +18,7 @@ sources:
   locus: "Trallians 9 (the 'truly born...truly raised' chain)"
   license: public-domain
 - source_id: pahc.source.didache
-  locus: "9 (thanksgiving 'made known to us through Jesus Thy Servant')"
+  locus: "9 (thanksgiving: 'which Thou madest known to us through Jesus Thy Servant')"
   license: public-domain
 canon_question_id: _fleet.canon.c-i-01
 exchange:
@@ -27,7 +27,7 @@ exchange:
 - speaker: representative
   text: He was a real man, not an idea. Ignatius wrote against people who said Jesus only seemed to be
     a man, and he put it as hard as it can be put. Jesus was truly born, of Mary, from the line of David.
-    He truly ate and drank. He was truly persecuted under Pilate, truly crucified, and truly died. And
+    He ate and drank. He was truly persecuted under Pilate, truly crucified, and died. And
     Ignatius said he was truly raised, the same way we ourselves will be raised, by the same Father. When
     we gave thanks over the cup - the eucharistia, our own word for that thanksgiving - we thanked the
     Father for the holy vine of David his servant, made known to us through Jesus.

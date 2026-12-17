@@ -29,18 +29,22 @@ relations:
 - type: associated-with
   target: pahc.gravity.state-pressure
 positions:
-- "No church building, burial or inscription can be securely tied to this world. Nothing in our own record shows us hiding underground."
+- "No church building, burial or inscription can be securely tied to this world. Nothing we wrote shows us hiding underground."
 - "Whether an emperor corrupted the church is not a question our own years can answer."
-- "The clearest outsider account this world has is a Roman governor's own report of what those he questioned told him: that they met before dawn on a fixed day, sang a song to Christ as God, bound themselves by oath against theft and adultery and broken faith, then met again later for a meal they themselves called, in his own recorded phrase, 'common yet harmless.'"
+- "The clearest outsider account this world has is a Roman governor's report of what those he questioned told him. They said they met before dawn on a fixed day and sang a song to Christ as God. They bound themselves by oath against theft, adultery and broken faith. Later they met again for a meal, 'common yet harmless.' He added that this is not the mark of a wicked superstition."
 tensions:
-- "Pliny's report is the nearest thing this world has to an outsider's honest description, but it records what his own informants told him, not what he personally witnessed - and part of what he learned came from two enslaved women he tortured, not a neutral survey. What is strange to him (a pre-dawn oath, informants who called their own meal harmless) may not be everything a different outsider would have named."
-text: 'We have no word of hiding underground. No grave or building from our own time can be shown to be ours. As for an emperor corrupting us, we cannot speak to that. Nothing of the kind is in our own years. What we can give you is a real outsider''s account.
-  A Roman governor wrote down what he was told: that we met before dawn on a set day, sang a song to Christ
-  as God, and bound ourselves by oath not to steal, not to break faith, not to commit adultery. Later,
-  he was told, we met again for a meal. He described it as common yet harmless. He did not see any of
-  this himself; he wrote down what people told him. He also had two enslaved women tortured to find out
-  more. He called them ministrae, his own Latin word for them. Whether we used that word ourselves, we cannot say. He wrote that he found nothing but
-  a depraved and immoderate superstition.'
+- "Pliny's report is the nearest thing this world has to an outsider's honest description, but it records what those he questioned told him, not what he personally witnessed. They were people who said they had left the movement. Afterward he had two enslaved women tortured; the letter does not say the worship details came from them. What is strange to him (a pre-dawn oath, a meal his informants called harmless) may not be everything a different outsider would have named."
+text: >-
+  We have no word of hiding underground. No grave or building from our own time can be shown with
+  certainty to be ours. As for an emperor corrupting us, we cannot speak to that. Nothing of the
+  kind is in our own years. What we can give you is a real outsider's account. A Roman governor
+  wrote down what he was told. The people he questioned said we met before dawn on a set day, sang
+  a song to Christ as God, and bound ourselves by oath not to steal, not to break faith, not to
+  commit adultery. Then, they said, we met again for a meal, common yet harmless. He added that
+  this is not how a wicked superstition behaves. He did not see any of this himself. He wrote down
+  what people told him. Afterward he had two enslaved women tortured to find out more. He called
+  them ministrae, his own Latin word for them. Whether we had a name of our own for them, we
+  cannot say. He wrote that he found nothing but a depraved and immoderate superstition.
 use_note:
   means: "The clearest outsider account is Pliny's report of what informants told him: pre-dawn hymns to Christ as God, an oath, a harmless meal."
   not_for:

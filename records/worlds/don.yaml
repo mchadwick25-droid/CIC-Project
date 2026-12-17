@@ -5,9 +5,9 @@ time_window: {start: 311, end: 439}
 place: "Roman North Africa - Carthage, Numidia, Africa Proconsularis, Byzacena, Mauretania"
 doorway_place: "Carthage and the towns of Numidia"
 doorway_description: >-
-  In 311 or 312, a bishop of Carthage was accused of handing over the scriptures
-  under persecution. He was consecrated anyway. A rival was consecrated beside
-  him because of this, not in his place. From that day the same see held two
+  In 311 or 312, a new bishop of Carthage was consecrated by a man accused of
+  handing over the scriptures under persecution. Because of this, a rival was
+  consecrated beside the new bishop, not in his place. From that day the same see held two
   bishops at once. Two parallel hierarchies contested town after town across
   Roman North Africa. Each held its own basilicas and its own unbroken line of
   ordination. This is the rigorist alternative communion that grew from that
@@ -28,8 +28,8 @@ thinness_statement: "Richest in the purity doctrine and its rebaptism consequenc
 living_tradition_flag: false
 state: admitted
 package:
-  manifest_hash: sha256:1d61843d0bd86d87d60cb4ded4dc109f4b5b5f305c44a53d240c68bf113c71c6
-  location: packages/don/2026-12-16T17-43-01Z
+  manifest_hash: "sha256:d5a9de4b9033b4d45ae9ba0fa191b133eb22015243d14f2a08e68c930598c44b"
+  location: "packages/don/2026-12-17T02-29-46Z"
 story_placement: false
 card:
   portrait: "assets/portraits/donatism.png"
