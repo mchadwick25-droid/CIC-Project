@@ -76,7 +76,7 @@ def seat_reports(folder: Path, stage: str, sub: str = "seats") -> dict[str, Path
 def seat_faults(reports: dict[str, Path], needs_match: bool = True) -> tuple[list[str], set[int]]:
     """Return (one line for each blocking answer or shared point, the bar numbers cited).
 
-    One seat blocks on a list, on talking down, or on a retelling that does not match.
+    One seat blocks on a list, on talking down, on hearing something twice or a jump back, or on a retelling that does not match.
     A list heard by fewer than SEVERAL seats is mended in the brief; by SEVERAL, it goes to Mark.
     The writers' story, a broken witness and an episode for part one block when SEVERAL seats give them.
     The rows a seat lists are notes for the author and do not block.
@@ -89,6 +89,7 @@ def seat_faults(reports: dict[str, Path], needs_match: bool = True) -> tuple[lis
         alone = [
             (head.get("story_or_list") == "list", 14, "hears a list"),
             (head.get("talks_down") == "yes", 23, "hears a brief that talks down"),
+            (head.get("once_in_order") == "no", 13, "hears something twice or a jump back in time"),
             (needs_match and head.get("match") != "yes", 10, f"match is {head.get('match') or 'not given'}"),
         ]
         for hit, bar, what in alone:

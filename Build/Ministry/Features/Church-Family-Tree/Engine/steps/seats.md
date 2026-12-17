@@ -33,6 +33,7 @@ part_one: <whole|episode|one part>
 talks_down: <yes|no>
 witness: <kept|broken>
 match: <yes|partly|no>
+once_in_order: <yes|no>
 ```
 
 1. **Retell it:** who or what this was, what happened, what it was about, and why the connection matters.
@@ -41,10 +42,11 @@ match: <yes|partly|no>
 4. **Did it talk down?** `Bar.md` line 23 defines it.
 5. **Did the narrator stay a witness?** See `Bar.md` line 24.
 6. **Only now open `Center.txt`.** Does your retelling match it?
+7. **Did you hear anything twice, or go back in time?** See `Bar.md` line 13.
 
 Then one row for each line you stumbled on, under the heading `| Bar | Sentence | What you heard |`. Listen for bar lines 11 to 13, 16, 17 and 19 to 21 (`Bar.md`). The rows are notes for the author and do not block.
 
-A "list" is bar 14, "yes" to talking down bar 23, and "partly" or "no" bar 10: one seat's answer blocks. "Writers" is bar 26, "broken" bar 24 and "episode" bar 10. These three block only when three seats or more give the same answer.
+A "list" is bar 14, "no" to once in order bar 13, "yes" to talking down bar 23, and "partly" or "no" bar 10: one seat's answer blocks. "Writers" is bar 26, "broken" bar 24 and "episode" bar 10. These three block only when three seats or more give the same answer.
 
 ## The batch, heard in a row
 

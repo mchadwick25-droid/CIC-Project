@@ -7,7 +7,7 @@ The plan is the brief told short, in 1,200 words at most. It names rows by numbe
 1. **The center.** One line: what their own record dwells on, as they would say it. Take it from the research's weights, not fame.
 2. **The weights.** What their own record spends its words on, heaviest first, with the share the brief gives each. Say once where it is lopsided.
 3. **Whose record this is,** and where the brief says so.
-4. **The parts.** How many the weighted story needs, and what each later part goes deeper into (`standard/telling.md`, Parts). More than the kind's top goes to Mark.
+4. **The parts.** How many the weighted story needs, and the stretch of years each later part covers, in order (`standard/telling.md`, Parts). Each happening and each person is listed under the one part where it is told. More than the kind's top goes to Mark.
 5. **Tell each part short,** in about 110 words (a story, 145), the people as the subject, as you would tell it aloud. List no sources or scenes.
 6. **The fit.** A tradition's part past 110 will not fit: send the lightest pieces home or add a part inside the top, never squeezing the telling. Other kinds: past it, each piece earns its place; none is cut to fit.
 7. **Under each part, the rows** it stands on, by number, and its quotes, each with its job. Each row listed under a part is told in that part.
