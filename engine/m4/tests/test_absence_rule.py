@@ -70,16 +70,16 @@ def _ship(draft, records):
 
 def test_net_removes_the_widened_sentence_and_keeps_the_scoped_one(records):
     draft = (
-        f"Women reach us in men's words [[{LIMIT}]]. "
-        f"No text a woman wrote survives from our two cities [[{LIMIT}]]."
+        f"Women come to us in men's words [[{LIMIT}]]. "
+        f"We hold no text a woman wrote from our two cities [[{LIMIT}]]."
     )
     text, _citations, net = _ship(draft, records)
-    assert "survives" not in text and "Women reach us" in text
+    assert "no text a woman wrote" not in text and "Women come to us" in text
     assert any(s["why"] == REASON_ABSENCE_SCOPE for s in net["reply_shape"]["removed"])
     kept = _ship(
-        f"In all our years, no text a woman wrote survives from our two cities [[{LIMIT}]].", records,
+        f"In all our years, we hold no text a woman wrote from our two cities [[{LIMIT}]].", records,
     )[0]
-    assert "survives" in kept
+    assert "no text a woman wrote" in kept
 
 
 @pytest.mark.parametrize("sentence", [

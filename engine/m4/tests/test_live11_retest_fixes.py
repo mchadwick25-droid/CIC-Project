@@ -51,13 +51,19 @@ def _shown(world, q, sentence):
     # a list after "taught," is not someone's words
     ("hal", 2, "The gospels we spent our lives translating and correcting told what he did: he taught, healed, "
                "called disciples, and went to the cross."),
-    # its own records' telling, no one's words
-    ("syr", 5, "What the record shows from his own years is that covenant daughters performed the madrashe he wrote, "
-               "carrying theological argument in verse to the whole congregation."),
 ])
 def test_wording_the_sentences_own_records_hold_is_shown(world, q, sentence):
     assert sentence not in [s for _why, s in _removed(world, q)]
     assert _shown(world, q, sentence)
+
+
+@pytest.mark.parametrize("world, q, sentence", [
+    # its own records' telling, no one's words, but told as an archivist reads a record
+    ("syr", 5, "What the record shows from his own years is that covenant daughters performed the madrashe he wrote, "
+               "carrying theological argument in verse to the whole congregation."),
+])
+def test_a_records_telling_that_speaks_as_an_archivist_is_cut_for_the_horizon(world, q, sentence):
+    assert [why for why, s in _removed(world, q) if s == sentence] == ["speaks from outside the world's own time"]
 
 
 @pytest.mark.parametrize("world, q, sentence", [
@@ -314,9 +320,12 @@ def test_the_replay_over_all_42_retest_drafts():
     # in fragments, which no voiced record states. pahc Q1's claim that no one
     # ever wrote out how the Son and the Father are both God is cut too:
     # pahc.witness.jesus-as-god gives Justin's account.
-    assert counts["cuts"] == 24
+    # The record-talk check withholds 12 sentences in these drafts that speak of
+    # the world's evidence as an archivist would ("our sources", "what survives").
+    assert counts["cuts"] == 33
     # still cut: ijc Q2's creed clauses, ijc Q3's homoios phrases and desert
     # Q5's reworded saying, which the records they cite do not hold as theirs
-    assert counts["overcuts_still_cut"] == 3
+    # one more listed overcut, syr Q5, is cut now for record-talk, not as an attribution
+    assert counts["overcuts_still_cut"] == 4
     assert counts["placed_quotes"] == 9 and counts["placed_without_speaker_named"] == 0
     assert counts["degraded_sent"] == 0 and counts["stray_punctuation_sentences"] == 0
