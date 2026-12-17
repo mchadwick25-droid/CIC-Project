@@ -9258,6 +9258,17 @@ The release number said only that links had changed. Between releases 60 (2026-1
 
 **Done.** `Brief-Kit/Recording_Settings.md`, "A person", says so, with the older voice's settings in one line. `Build/tools/generate_docstory_narration.mjs` takes `--voice-settings` and refuses a paid run without it, the voice id, the model and the output format; it prints all four before the first request. Open-Gaps 545 is closed (Open-Gaps 546); the 25 waiting players are Open-Gaps 547. Census release 63.
 
+## 2026-12-17 — Engine change order M35, one timeline; Scattered Households is redone first (Mark)
+
+**Mark (2026-12-17, relayed by the production coordinator).** On engine change order M35, one timeline (merged, PR #2027): "A", "A", "Approve M35", "Raise the limits", "It should be able to complete a story and come back a little to start the next, story if the overlap", "Yes", "Yes".
+
+- Part one is the whole picture and names happenings without telling them.
+- The later parts tell the story once, forward in time.
+- Where stories overlap, a part steps back to its own start, said aloud.
+- Each person is introduced once.
+- There is a whole hearing before release, and seat question 7 (once_in_order).
+
+**On the Scattered Households brief.** Mark: "B redo Households first". It is re-planned and rewritten under M35 and becomes the tradition model once Mark approves it. It is done after Friday's allowance reset (18 December, 2 pm Central), as a full engine run under the current pages, starting from the existing research. Mark hears it before anything is recorded. The recording fix for the live audio waits for that text (Open-Gaps 535 and 549). Until then nothing is done on it. The six-story recording tool question stays open with Mark.
 ## 2026-12-16 — Search names a row tells are labelled "told in this entry" (Mark, 2026-12-16)
 
 **Decided (Mark, 2026-12-16, relayed by the CFT/CiC project manager session): "Add the told here label".** Search shows each sourced name's kind to the visitor. The four kinds were all names for the entry itself. Most era 10 names are people, events or bodies a row tells, such as Dorothy Day or Waco. Shown as "another name", they would say something false. A fifth kind, "told here", is shown as "told in this entry". A name keeps "other name" only where it names the whole entry. Cane Ridge (2026-12-05) moves to "told here".
@@ -9326,7 +9337,7 @@ The release number said only that links had changed. Between releases 60 (2026-1
 - Dates no source settles are the era's own bounds, under the 2026-12-04 date rule.
 - The three new map stories are listed in `STORIES_WITHOUT_RECORDING`, so they show no player.
 
-Drafted on Sonnet; Opus reviewed. Every line was checked against its page. Census release 67. Open-Gaps 557.
+Drafted on Sonnet; Opus reviewed. Every line was checked against its page. Census release 68. Open-Gaps 559.
 ## 2026-12-17 — The era 7–9 writing standard, and the tradition model after M35 (Mark)
 
 **Ruling one.** On Open-Gaps 495 (a), which standard the era 7–9 entries are written under, Mark ruled "Follow your recommendations" (2026-12-17, relayed by the PM thread). The 25 traditions follow the 2026-12-08 tradition models (Syriac, Scattered Households, Antioch); the people follow the eight early-church bar briefs (2026-11-15); the stories follow the story kind, written by Fable (M32). Each goes in as a change order to the frozen eras, with the three-round cap.
@@ -9336,3 +9347,9 @@ Drafted on Sonnet; Opus reviewed. Every line was checked against its page. Censu
 **Ruling two.** Mark: "B redo Households first" (2026-12-17).
 
 **What follows.** People and stories go ahead under ruling one after the weekly allowance resets on 2026-12-18. The traditions wait for the re-planned Scattered Households and Mark's approval of it. Open-Gaps 556 updates 495 (a). `Build-Plan.md`: E79-5 is unblocked, and E79-6 waits.
+
+## 2026-12-17 — No recording of the six documented stories, and no change to the story recording tool (Mark)
+
+**Mark:** asked whether to make (A) a named change order so `Build/tools/generate_docstory_narration.mjs` records the Documented Stories of entries that have compiled worlds, or (B) no recording: "b" (2026-12-17, relayed by the production coordinator).
+
+The tool is not changed and no recording run is made for the grandsons of Jude, Pergamum's witnesses, Vienne and Lyon, the Scillitan martyrs, the Easter quarrel and Potamiaena and Basilides. The six stories stay live as text. The Scattered Households re-plan after Friday's allowance reset stands.
