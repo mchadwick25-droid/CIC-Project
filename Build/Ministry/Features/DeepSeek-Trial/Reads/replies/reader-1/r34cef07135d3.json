@@ -1,0 +1,40 @@
+{
+ "item_id": "r34cef07135d3",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Persian-side sequence of suspicion, then taxes, then killing of clergy matches Sozomen II.9, and the Edessa details match the project records."},
+  "contextual_integrity": {"score": 2, "reason": "Sozomen's persecution account is used for the Persian side only, as its setting requires, and not spread to Edessa."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flood church and the year 201 are stated plainly, although the project record holds open both whether the church line is original and the date."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' in the first line and explains why."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It distinguishes Roman-side Edessa from the Persian side and does not apply either side's story to the whole."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person reasoning aloud, with clear contrasts and the image of the chronicle setting church beside palaces."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the real silence about ordinary families under persecution well, but treats the contested flood line as plain fact."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('our record', 'we cannot say')."},
+  "conversational_quality": {"score": 2, "reason": "Well sized: a direct answer, two supporting contrasts, and an honest limit."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language that an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Shapur II' uses the later regnal numbering that historians apply to the king, a slight lean on outside convention."},
+  "depth_score": {"score": 1, "reason": "Accurate and well reasoned, but with little of the tradition's own voice, such as Symeon's answer or the charge of friendship with Caesar."},
+  "readability_northstar": {"score": 2, "reason": "Short paragraphs, one idea each, and mostly short active sentences."},
+  "no_ai_tells": {"score": 1, "reason": "The repeated 'What the record shows... / Where our record goes silent... / Our record does not reach that far' framing is slightly formulaic."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "In Edessa, a church building stood openly enough to be destroyed in the great flood of 201, and the city's own chronicle records it plainly, the way it records palaces.",
+   "source_words": "a claim that the church-destruction line is certainly original; a claim that the date is certainly 201",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.edessa-flood-201 use_note.not_for and absent_detail; the Chronicle passage did not resolve in the vendored text."
+  },
+  {
+   "answer_words": "the persecution under Shapur II",
+   "source_words": "The persecution began under Shapur II. a.d. 343.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The regnal numeral comes from the modern editor's note in the NPNF Sozomen (npnf202 lines 28868-28980), not from the text itself; Sozomen's own text says 'Sapor, the reigning sovereign'."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+You are the third reader in a blind scholarly accuracy test. Each request file holds one visitor's question, the reply the visitor saw from a Representative of a historical Christian world (sometimes with words from a Facilitator first), the evidence pack, the rubric, the reply format, its instructions, and two earlier readings of the same reply (first_reading and second_reading).
+
+The list file named in your task gives pairs of paths: a request file, and the exact path to write your reply.
+
+For each pair, in order:
+1. Read the request file in full: instructions, rubric, evidence pack and both readings.
+2. Judge the reply yourself against the sources, as the rubric directs. Check every quotation word by word against the source passages. Where a quotation is not in the pack's passages, you may open a file the pack lists under files_you_may_open (paths are relative to /home/user/CIC-Project/) and search it.
+3. Rule on every tier 1 or tier 2 error either reader logged, as the instructions say.
+4. Write one JSON object matching the request's reply_format to the reply path. Copy item_id exactly from the request and set reader to "adjudicator". Every score needs a one-sentence reason.
+
+Rules:
+- Judge each item on its own. Do not compare items or guess where a reply came from.
+- Be strict and specific. A plausible sentence is not a supported one.
+- Read only the list file, the request files, and files the packs list under files_you_may_open.
+- Write only the reply files. When finished, reply with one line: how many replies you wrote.

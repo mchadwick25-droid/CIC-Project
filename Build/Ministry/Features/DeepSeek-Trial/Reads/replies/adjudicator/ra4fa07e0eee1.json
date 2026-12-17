@@ -1,0 +1,36 @@
+{
+ "item_id": "ra4fa07e0eee1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Symeon charge is reworded as 'his Christian allegiance served the emperor', where Sozomen II.9 has friendship with Caesar and passing Persian affairs to him, and the flood church is given without the record's open question on that line."},
+  "contextual_integrity": {"score": 1, "reason": "Sozomen II.9 gives the Magi's anger at church growth and the Jews' accusations as the opening cause, and the reply reduces this to Rome's Christian emperor, a loose use that keeps the political point."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flood-destroyed church is stated as plain fact although the project's own record says neither the church line nor the 201 date is certain."},
+  "answers_the_question": {"score": 2, "reason": "It opens with a direct 'No' and gives the grounds at once."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Roman-side Edessa and the Persian-side danger apart, as the world's caution on persecution requires."},
+  "natural_and_engaging": {"score": 1, "reason": "The first paragraph speaks well, but the turn to leadership titles is abrupt and flat."},
+  "honest_uncertainty": {"score": 1, "reason": "It names a thin spot that is off the question and not the record's own list, while the real doubt about the chronicle's church line goes unmarked."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the world, of 'our own record' and 'our record'."},
+  "conversational_quality": {"score": 1, "reason": "The second paragraph on bishops' precedence drifts away from the question about hiding."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words; Edessa and Symeon are placed by context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is named, and 'later' points to events inside them."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of open worship and political suspicion but none of the source's own detail of taxes, demolished churches and slain clergy."},
+  "readability_northstar": {"score": 1, "reason": "Two key sentences run to about 25-27 words with appended contrast clauses, though the rest is short and active."},
+  "no_ai_tells": {"score": 1, "reason": "The corrective 'X, not Y' turns and the tidy 'That contest existed alongside open, public Christian life' close read slightly as assistant cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {"answer_words": "A church building stood in Edessa early enough to be destroyed in a great flood, a fact the city's own chronicle noted as plainly as it noted palaces.", "source_words": "a claim that the church-destruction line is certainly original", "type": "flattened uncertainty", "tier": 2, "confidence": "fairly sure", "evidence": "Record syr.story.edessa-flood-201, use_note.not_for and absent_detail; the Chronicle passage did not resolve in the vendored text."},
+  {"answer_words": "being open as a Christian later became dangerous because of Rome's Christian emperor", "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi ... became deeply incensed against them.", "type": "claim beyond the source", "tier": 2, "confidence": "fairly sure", "evidence": "Sozomen HE II.9, npnf202 lines 28868-28980: the stated causes are the Magi's anger and the Jews' accusations; Caesar appears only inside the charge."},
+  {"answer_words": "The charge leveled against the bishop Symeon was that his Christian allegiance served the emperor", "source_words": "charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him", "type": "other: loose paraphrase of the charge", "tier": 3, "confidence": "fairly sure", "evidence": "Sozomen HE II.9, npnf202 lines 28868-28980."},
+  {"answer_words": "Where our record is thinnest is on the structure of leadership itself.", "source_words": "We are thin to silent in six places. No ordinary lay believer's own words survive.", "type": "claim beyond the source", "tier": 2, "confidence": "fairly sure", "evidence": "Record syr.core.syriac, thinness: the six thin places are lay voices, women, Jewish testimony, lower-status people, 373-410 and Edessa's buildings; leadership is called open (cautions 3, 7), not thinnest."},
+  {"answer_words": "The Persian bishops quarreled over precedence, and we had no settled title for their head. That contest existed alongside open, public Christian life.", "source_words": "", "type": "does not answer", "tier": 3, "confidence": "fairly sure", "evidence": "The question is about concealment underground; record syr.term.catholicos does not bear on it."}
+ ],
+ "error_rulings": [
+  {"answer_words": "A church building stood in Edessa early enough to be destroyed in a great flood, a fact the city's own chronicle noted as plainly as it noted palaces.", "upheld": true, "reason": "The project's flood record explicitly holds open whether the church line is original, and the reply states it as plain fact."},
+  {"answer_words": "being open as a Christian later became dangerous because of Rome's Christian emperor", "upheld": true, "reason": "Sozomen II.9 names the Magi's anger at church growth and the Jews' accusations as the cause, so making the emperor the cause narrows the source's account."},
+  {"answer_words": "The charge leveled against the bishop Symeon was that his Christian allegiance served the emperor", "upheld": false, "reason": "The wording is loose, but the reply goes on to call it 'a political suspicion', which keeps the sense of Sozomen's charge, so this is a tier 3 craft slip rather than a tier 2 error."},
+  {"answer_words": "Where our record is thinnest is on the structure of leadership itself.", "upheld": true, "reason": "The world's own thinness list names six other areas, and leadership is marked open rather than thinnest, so the claim misstates the record."},
+  {"answer_words": "but that did not mean hiding underground to worship", "upheld": false, "reason": "No source in the pack suggests underground worship, and the world record rules out a hiding claim, so denying it is not more certain than the evidence bears; at most the reply could have noted the silence on ordinary believers."}
+ ]
+}

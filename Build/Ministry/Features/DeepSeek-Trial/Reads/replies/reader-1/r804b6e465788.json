@@ -1,0 +1,64 @@
+{
+ "item_id": "r804b6e465788",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The account tracks the records closely, but 'These practices carried the faith through plagues and persecutions when the school could not' is a claim no source in the pack makes."},
+  "contextual_integrity": {"score": 2, "reason": "Gregory's account is used as testimony of formation by accompaniment, which is how it works in its own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It mostly marks the limits, but it asserts the sacraments' survival role 'when the school could not' as fact."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a vague gesture and names no church, and Theon describes how the tradition was handed on without ever touching 'exact' continuity, except by implication in the closing line."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school's few and the whole community distinct and says plainly that the three channels were unequal."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear and partly vivid ('walked the road to it'), but the numbered three-ways structure makes it read like an exposition."},
+  "honest_uncertainty": {"score": 2, "reason": "It flags that the teacher line is contested and that the giving could fail."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from within, but 'the sacramental one' and 'channel' and the Eusebius source judgement are an outsider's description."},
+  "conversational_quality": {"score": 1, "reason": "It is somewhat long for the question, with an opening doctrinal paragraph the visitor did not ask for."},
+  "general_user_accessibility": {"score": 1, "reason": "Logos and paideia are glossed, but Pantaenus, Eusebius and 'Paschal' are not."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'that memory rests almost entirely on Eusebius and is contested' is a modern source-critical verdict taken from the project records, and 'channel' is project vocabulary."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own account of how faith was passed on (accompaniment, sacrament, rule of faith) with reasons for their differing strength."},
+  "readability_northstar": {"score": 2, "reason": "Short paragraphs with one idea each and mostly short sentences; only the opening sentence runs long."},
+  "no_ai_tells": {"score": 1, "reason": "The 'three ways, and they were not equal' scaffold and the aphoristic closing summary read as an assistant-style structure."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "though that memory rests almost entirely on Eusebius and is contested",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "A modern historian's assessment, from project records alx.force.transmission-ongoing and alx.term.catechetical-school; a member of the community would not describe its own memory as resting on Eusebius and being 'contested'."
+  },
+  {
+   "answer_words": "The more robust channel was the sacramental one",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "'channel' is the project's construction vocabulary (alx.gravity.learning-community-tension, 'the two formation channels')."
+  },
+  {
+   "answer_words": "These practices carried the faith through plagues and persecutions when the school could not.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage in pack pab7e693453 says this; alx.force.transmission-ongoing says only that the sacraments 'were more robust. They needed no teacher, and they reached everyone.'"
+  },
+  {
+   "answer_words": "We remembered the line from Pantaenus to Clement to Origen ... One student, Gregory, left an account of what it was like to be formed by such a teacher",
+   "source_words": "Delivered by Gregory Thaumaturgus in the Palestinian Cæsareia",
+   "type": "other: setting omitted, so Gregory's formation reads as part of the Alexandrian line",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf06 line 2288; record alx.story.gregory-formation absent_detail: 'one gifted pupil's experience at Caesarea after the Alexandrian rupture'."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asks about present-day continuity of the exact tradition; the Facilitator names no church and does not address 'exact'."
+  }
+ ]
+}

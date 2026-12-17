@@ -1,0 +1,40 @@
+{
+ "item_id": "r252a8bf23d6a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Aphrahat quotation matches the verified modern rendering, and the Physician, Only-Begotten and presence claims follow the records."},
+  "contextual_integrity": {"score": 1, "reason": "The 'door standing open' image belongs in the record to the preaching on the sinful woman, but here it is set loosely after Aphrahat's innocence line."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We knew God above all as the one who does not abandon people in suffering' ranks one record above the world's basic confession of the one good and just Maker, without marking that as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with God's character."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Suffering under persecution is put at the center of the whole world's knowledge of God, though the records limit state persecution to the Persian side."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but dense and somewhat stiff."},
+  "honest_uncertainty": {"score": 2, "reason": "It invents no doubt, and it overstates nothing the sources dispute."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('our favourite name for him')."},
+  "conversational_quality": {"score": 2, "reason": "Its size suits the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage', 'Only-Begotten' and 'penitent' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives the world's names and images but little of the reasoning behind them."},
+  "readability_northstar": {"score": 1, "reason": "The first two sentences run to about 40 words each, with several clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The closing triad ('faithful presence, mercy toward the penitent, and life beyond death') is a tidy summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "We knew God above all as the one who does not abandon people in suffering",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "record syr.gravity.persecution-endurance description; record syr.dw.god gives the one good and just Maker as the world's basic confession about God"
+  },
+  {
+   "answer_words": "Yet his innocence did not make him turn from the wounded; in him we saw the door standing open to whoever came.",
+   "source_words": "We also loved to preach about the woman who came to Jesus in tears, past every watching eye. ... because in her we saw the door standing open.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "record syr.dw.physician text; the image is detached from the sinful-woman preaching it belongs to, and the repentance condition (not_for 'an unconditional acceptance that bypasses repentance') is weakened to 'whoever came'"
+  }
+ ]
+}

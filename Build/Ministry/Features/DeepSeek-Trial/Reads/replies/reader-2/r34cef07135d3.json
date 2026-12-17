@@ -1,0 +1,40 @@
+{
+ "item_id": "r34cef07135d3",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Persian-side sequence of suspicion, taxation and killing of clergy matches Sozomen II.9, but the Edessa flood is given as plainly 201 and the church line as plainly recorded, where the project record marks both the date and the line's originality as uncertain."},
+  "contextual_integrity": {"score": 2, "reason": "Sozomen's account is used as it stands, as a royal persecution of a known and organized church whose buildings were demolished."},
+  "interpretive_fidelity": {"score": 1, "reason": "A building destroyed in a flood shows that a church existed, not that it 'stood openly', so the step from the flood line to open worship is mild overreach."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' in its first line and then gives the grounds."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Roman-side Edessa and the Persian-side persecution apart and does not let one side's story stand for the whole world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with concrete images such as the chronicle recording the church the way it records palaces."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about the silence on ordinary families, but it flattens the open question about the flood date and the church line into plain fact."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, of 'our record' and of what persecution did on 'the Persian side'."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits the question: four short paragraphs, each doing one job."},
+  "general_user_accessibility": {"score": 2, "reason": "Edessa, Shapur II and the Persian side are clear from their context, and there is no jargon."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after its own years is invoked, and no 'today' framing is used."},
+  "depth_score": {"score": 1, "reason": "It gives the right distinctions but little of the tradition's own reasoning, and it leaves out the charge of sympathy for Rome that made Persian Christians suspect."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active, with one idea to each paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The repeated 'X, not Y' corrective cadence ('public worship, not concealment'; 'state violence against..., not a community...') and the summary close read slightly as assistant style."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "a church building stood openly enough to be destroyed in the great flood of 201, and the city's own chronicle records it plainly",
+   "source_words": "a claim that the church-destruction line is certainly original; a claim that the date is certainly 201",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.edessa-flood-201, use_note.not_for and absent_detail ('we cannot say whether the church-destruction line stood in the first record'); the Chronicle passage itself did not resolve in the pack."
+  },
+  {
+   "answer_words": "stood openly enough to be destroyed",
+   "source_words": "There was a church building standing in Edessa to be destroyed.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.story.edessa-flood-201 text: a flood destroying a building shows that the building existed, not how openly it was used."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "item_id": "r3cc3697290b5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its statements match the alx.dw.original-sin record and the physician frame in Clement, with no misquotation or wrong attribution."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's speculation is kept as open inquiry and infant baptism as custom, as the records frame them."},
+  "interpretive_fidelity": {"score": 1, "reason": "It says Origen was 'always marking them as open ground' and that the teachers 'discussed its reason', which go a little past what any passage in the pack shows."},
+  "answers_the_question": {"score": 1, "reason": "The direct answer comes only in the second paragraph, after a paragraph of background."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the common teaching, Origen's own speculation and the received custom of infant baptism distinct."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but stiff in places, with phrases like 'The direction of our teaching ran consistently there' lifted from the record."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly where doctrine was settled and where it stayed open, without hedging the core answer."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the world, of 'our teachers' and what 'we received'."},
+  "conversational_quality": {"score": 1, "reason": "Four paragraphs are a little long for a yes-or-no question, and the close repeats the answer."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it; no term needs specialist knowledge."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or names later bodies or scholars."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinctions: inherited death and weakness, each soul's own consent to the fall, the physician over the judge, and Origen's open inquiry."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active with one idea per paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "'One more thing you should hear plainly' and the 'So our answer is double' summary close are assistant-style touches."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "the questions the apostles left open, he walked through with care, always marking them as open ground",
+   "source_words": "Origen's speculative method in De Principiis (offered as inquiry, not dogma - his own prefatory discipline)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.speculative-doctrinal-tension manifestations; the De Principiis preface passage is unresolved in the pack, and 'always' claims more than a prefatory statement can show"
+  },
+  {
+   "answer_words": "our teachers discussed its reason rather than defining it",
+   "source_words": "a defined theology of infant baptism, which they received as custom",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.original-sin use_note.not_for; no passage in the pack shows the teachers discussing the reason for infant baptism"
+  },
+  {
+   "answer_words": "So our answer is double.",
+   "source_words": "",
+   "type": "other: tidy summary close (craft)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 14"
+  }
+ ]
+}

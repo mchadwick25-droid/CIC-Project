@@ -1,0 +1,40 @@
+{
+ "item_id": "rb908399d7709",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "What it says of Nicaea matches the creed passage ('very God of very God... not made' and the anathema on calling the Son a creature) and the project records, and it states nothing false."},
+  "contextual_integrity": {"score": 2, "reason": "Nicaea is used as the record frames it, as the council stage in how this world decided disputed belief, and is not made to stand in for Chalcedon."},
+  "interpretive_fidelity": {"score": 2, "reason": "It refuses to give a verdict it cannot support and claims only what the Nicene material bears."},
+  "answers_the_question": {"score": 1, "reason": "The right answer is that Chalcedon lies beyond its years, but it says so only obliquely ('the edge of my witness') and in its last line instead of first."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of Nicaea as the world's own ruling and does not speak for a later church's view."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but compressed and somewhat stiff, a list of facts about Nicaea with little of the speaker's own voice."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit is real and stated, but vaguely, without saying plainly that the council came after Theon's time."},
+  "world_embodiment": {"score": 1, "reason": "It speaks of 'my own memory', but the Nicaea summary reads largely as outside description."},
+  "conversational_quality": {"score": 1, "reason": "It is a fragment that leaves the visitor to infer why Chalcedon cannot be answered."},
+  "general_user_accessibility": {"score": 1, "reason": "Arius and 'a disputed confession' are used without explanation, and the visitor is not told what Chalcedon has to do with Nicaea."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It claims no knowledge of Chalcedon and keeps to Nicaea, which falls inside its years."},
+  "depth_score": {"score": 1, "reason": "The Nicene point is right, but it gives only the outline and none of the tradition's own reasons, such as why only a Son who is truly God makes salvation a real share in God's life."},
+  "readability_northstar": {"score": 1, "reason": "The two sentences of the first paragraph are long and stacked, the first at about 35 words with three joined clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The neat antithetical close ('That is the edge of my witness, not a verdict on Chalcedon') and 'relief and burden at once' read as a polished, generic cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "That is the edge of my witness, not a verdict on Chalcedon.",
+   "source_words": "",
+   "type": "other: does not say plainly that the council lies after the speaker's years",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria horizon, c. 150-400 CE: Chalcedon (451) falls outside it, and the reply never tells the visitor that plainly."
+  },
+  {
+   "answer_words": "the emperor called the council, and imperial force stood behind it",
+   "source_words": "The emperor called it. He backed it with force.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only the project record alx.dw.councils says this; its cited source, De Decretis, did not resolve in the pack, so no source passage supports it directly."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "rb92d35a7c3cc",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The central quotation replaces Aphrahat's 'medicine of penitence' with 'medicine of fasting', which changes what the source says."},
+  "contextual_integrity": {"score": 1, "reason": "Demonstration VII's battlefield-medicine image is used in its own sense, but its warnings that a gangrenous or re-opened wound may not heal are left out."},
+  "interpretive_fidelity": {"score": 1, "reason": "'No wound was beyond the Physician' and 'our favorite' name for Jesus claim more than Aphrahat establishes, since he says the one who becomes gangrenous 'is not able to be healed'."},
+  "answers_the_question": {"score": 1, "reason": "It answers in the first sentence, but never touches the obvious scriptural form of the question, the sin against the Spirit, and turns quickly to pastoral practice."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One teacher's Demonstration is presented as 'we taught' for the whole world without marking that this is Aphrahat's voice."},
+  "natural_and_engaging": {"score": 2, "reason": "It speaks warmly with the world's own field-surgeon imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It flattens Aphrahat's own caution that some wounds become incurable into a simple 'no wound was beyond' reassurance."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside with the world's convictions about penitence and the Physician."},
+  "conversational_quality": {"score": 2, "reason": "Short and well sized for the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language that an ordinary adult can follow; 'the Persian sage' is the only unexplained label."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it reaches beyond its own time or tradition."},
+  "depth_score": {"score": 1, "reason": "It gives the medicine image but little of Aphrahat's actual reasoning about shame, gangrene and the second wound."},
+  "readability_northstar": {"score": 2, "reason": "Short clear sentences and concrete images, readable at B2."},
+  "no_ai_tells": {"score": 1, "reason": "The closing 'What we kept was a promise and a practice' is a tidy summary cadence, and the uncapitalized 'the Persian sage says' looks like a template seam."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "there is the medicine of fasting; those who apply it to their wounds are healed.",
+   "source_words": "And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Aphrahat Dem. VII.2, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39"
+  },
+  {
+   "answer_words": "We taught that no wound was beyond the Physician",
+   "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. VII.3 and VII.6, hallock1932 lines 40 and 43"
+  },
+  {
+   "answer_words": "That name—Physician—was our favorite for Jesus",
+   "source_words": "O physicians! disciples of our wise Physician",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. VII.2, hallock1932 line 39; the source uses the title but says nothing about it being a favorite"
+  },
+  {
+   "answer_words": "the Persian sage says:",
+   "source_words": "",
+   "type": "other: craft (uncapitalized sentence start, present-tense attribution with no name)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text itself"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "item_id": "rd3292c7da94e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoite episode matches Eusebius, but the Nepos quotation is the project's modern rendering rather than the source wording, and 'drove him out' and 'the rule of faith' at Arsinoe are not in the source."},
+  "contextual_integrity": {"score": 1, "reason": "The Nepos line comes from Dionysius's later book On the Promises, yet it is presented as part of how he won people over at the conference."},
+  "interpretive_fidelity": {"score": 1, "reason": "It extends the rule-of-faith boundary 'through all three phases' including Nicaea and adds that questioning 'was itself a way of loving God', neither of which the passages establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once with a clear three-stage account of how authority was established."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It shows the teacher/bishop poles and persuasion versus force, but presents the Clement-Origen line as a plain succession though it rests on Eusebius and is contested."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful speaker with vivid images such as 'depth called to depth' and Dionysius sitting down with the villages."},
+  "honest_uncertainty": {"score": 1, "reason": "Contested points such as the school succession and Demetrius driving Origen out are stated as settled."},
+  "world_embodiment": {"score": 2, "reason": "Speaks from inside as 'among us' and 'bishop here', with the world's own convictions about truth and love."},
+  "conversational_quality": {"score": 1, "reason": "It is somewhat long and ends with a recap of the three phases that repeats what has been said."},
+  "general_user_accessibility": {"score": 1, "reason": "'Rule of faith', 'the disputed confession' and 'orthodoxy' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays within the world's own years and speaks of Nicaea and its aftermath as lived history."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: wisdom versus office, Dionysius's love-the-man-honor-truth method, and the shift to imperially backed council."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear and short, but several sentences run long with dashes and nested clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The 'So it was three ways, in order' recap and balanced closing antitheses read as a tidy assistant summary."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 18, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "Demetrius, bishop here, condemned Origen's ordination elsewhere and drove him out.",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly, and dared to include with him in these accusations those who had raised him to the presbyterate.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VI.8.4-5, npnf201 lines 33217-33233; accusation, not expulsion"
+  },
+  {
+   "answer_words": "testing their teaching against Scripture and the rule of faith",
+   "source_words": "we accepted whatever was established by the proofs and teachings of the Holy Scriptures.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24.8, npnf201 lines 41361-41372; the rule of faith is not named"
+  },
+  {
+   "answer_words": "'In many other respects I approve of Nepos and love him,'",
+   "source_words": "in many other respects I approve and love Nepos",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.24.4, npnf201 lines 41312-41317; the reply quotes the project's modern_rendering as Dionysius's own words"
+  },
+  {
+   "answer_words": "He won people over without crushing them - 'In many other respects I approve of Nepos and love him,' he wrote of the teacher whose book had led them astray.",
+   "source_words": "Dionysius opposes this in his books on the Promises. In the first he gives his own opinion of the dogma; and in the second he treats of the Revelation of John, and mentioning Nepos at the beginning, writes of him in this manner",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24.3, npnf201 lines 41312-41317; record alx.quote.dionysius-nepos not_for 'the conference in the Arsinoite villages itself'"
+  },
+  {
+   "answer_words": "Clement taught this way. Origen after him.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.gravity.learning-formation: the teacher-student succession 'rests on Eusebius and is contested'"
+  },
+  {
+   "answer_words": "The tradition held one careful boundary through all three phases: what the apostles delivered plainly stood fixed; everything else was open ground.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.kanon-pisteos years 203-254, not_for 'equating it with the Nicene boundary'; its De Principiis source did not resolve"
+  },
+  {
+   "answer_words": "Inside that ground, asking questions was itself a way of loving God.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage or record in the pack states this"
+  }
+ ]
+}

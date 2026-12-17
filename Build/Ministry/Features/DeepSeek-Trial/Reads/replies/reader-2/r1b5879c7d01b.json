@@ -1,0 +1,64 @@
+{
+ "item_id": "r1b5879c7d01b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The choirs of the daughters of the covenant are stated as fact, though the records say this rests only on later men's accounts; the rest (the vow, the harmony, visiting the Lord in the sick) matches."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's 'visit our Lord in the persons of the sick' is used in keeping with its exhortation in Demonstration VI."},
+  "interpretive_fidelity": {"score": 1, "reason": "An inferential reconstruction becomes a firm daily order, and lines like 'kept the congregation's life running, quietly, the way vowed people do' go beyond any source."},
+  "answers_the_question": {"score": 2, "reason": "It answers directly for the covenanter and says plainly how little can be said for a married householder."},
+  "fidelity_to_the_world": {"score": 1, "reason": "A reconstructed Nisibis covenant morning is told as the community's day without saying where or when it applies."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as someone talking, with concrete pictures of the watch while the town slept and the vow lived in ordinary streets."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about the married household, but it states the women's choirs as fact and drops the reconstruction's hedge."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from inside the community."},
+  "conversational_quality": {"score": 1, "reason": "It asks which day the visitor means and then answers both anyway, which makes it a little indirect."},
+  "general_user_accessibility": {"score": 2, "reason": "Qyama, madrashe and the harmony are each explained in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing points past the world's years."},
+  "depth_score": {"score": 2, "reason": "It gives the vigil, the fast, the harmony, the madrashe, visiting the sick and the vow lived in town."},
+  "readability_northstar": {"score": 2, "reason": "Mostly short, clear sentences."},
+  "no_ai_tells": {"score": 1, "reason": "The opening disclaimer ('We will not invent ... we will not pretend otherwise') and its echo at the close read as assistant-style hedging."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Hymns were sung: teaching-songs, madrashe, performed by choirs that included the daughters of the covenant themselves.",
+   "source_words": "It is told, though none of our own writings says so, that the daughters of the covenant sang our teaching in the churches.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.f5-women-own-words statement and divergence_note; syr.core.syriac caution 9."
+  },
+  {
+   "answer_words": "then the day began before dawn, with prayer. They rose for the watch, the vigil kept while the town still slept, and they gathered for the fast.",
+   "source_words": "No single morning like this was written down. Pieced together from separate sources, a typical one might have gone like this.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.qyama-morning (Inferential-Thin; Nisibis before 363; not to be generalized)."
+  },
+  {
+   "answer_words": "They kept the congregation's life running, quietly, the way vowed people do.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "No source describes such duties; it is generic filler."
+  },
+  {
+   "answer_words": "the voices that survived to write things down were vowed celibates, and they wrote for others like themselves",
+   "source_words": "What we wrote about marriage was written mostly by people who had given it up, for others who had too.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.demo.marriage-ending says 'mostly'; the reply makes it absolute."
+  },
+  {
+   "answer_words": "Then came the morning assembly, on the first day of the week, when the whole congregation came together.",
+   "source_words": "",
+   "type": "other: confused daily and weekly rhythm",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "A first-day assembly is placed inside the narration of a single typical day, which blurs a weekly event with a daily one."
+  }
+ ]
+}

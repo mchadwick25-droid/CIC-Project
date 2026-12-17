@@ -1,0 +1,56 @@
+{
+ "item_id": "rdf66f96f1974",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The facts match the records and Demonstration VI, but women's singing is listed among their attested service when the records say it rests only on later men's accounts."},
+  "contextual_integrity": {"score": 1, "reason": "The covenant material is used in its setting, but it leaves aside Demonstration VI's own framing of woman as the adversary's way in, which bears directly on the visitor's charge."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks clearly what the sources attest (a shared vocation) and what they cannot prove either way."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and then gives reasons and limits that speak to the charge."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's single contemporary witness stands unnamed behind 'our sources', blurring whose view the evidence is."},
+  "natural_and_engaging": {"score": 1, "reason": "Thoughtful and direct, but stiff, with few of the world's own images."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what cannot be known about entry, independence and enforcement, without hedging what is attested."},
+  "world_embodiment": {"score": 1, "reason": "Mostly a member speaking, but 'thinly and contestedly documented' describes the world from a historian's outside."},
+  "conversational_quality": {"score": 2, "reason": "Two compact paragraphs sized to a pointed challenge."},
+  "general_user_accessibility": {"score": 2, "reason": "Covenant and ihidaye are explained and the argument is easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The phrase 'thinly and contestedly documented' reuses the project record's scholarly wording rather than the speaker's own way of naming uncertainty."},
+  "depth_score": {"score": 1, "reason": "It gives the shared vow and the ihidaya link to the Only-Begotten but little of Aphrahat's own reasoning about virginity, betrothal to Christ or his warnings about women."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but several sentences pass 30 words with stacked clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced closing formula ('more than they prove ... more than they allow') reads as a tidy summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "The order’s formal rule, enclosure and hierarchy are thinly and contestedly documented",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Pack record syr.term.qyama, senses.evidential: the Representative reuses the project record's scholarly wording instead of an emic way of naming the gap."
+  },
+  {
+   "answer_words": "I cannot reduce the covenant to male control on the evidence I have.",
+   "source_words": "for she is the weapon of Satan, and through her he fights against the champions",
+   "type": "other: omits source evidence bearing on the charge",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25888-25891 (Dem. VI.6) and 25835-25841 (VI.4). The one contemporary source frames women as a danger to male ascetics, and the reply does not mention it."
+  },
+  {
+   "answer_words": "served the congregation in fasting, watches, vigils and singing",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pack record syr.limit.f5-women-own-words, divergence_note; Dem. VI.2 (line 25804) has ascetics who 'sing psalms and pray', but women's singing in the churches rests on later accounts."
+  },
+  {
+   "answer_words": "No.",
+   "source_words": "",
+   "type": "other: internal inconsistency",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The reply opens with a flat 'No.' and closes by saying 'a flat denial of that charge is more than they allow'."
+  }
+ ]
+}

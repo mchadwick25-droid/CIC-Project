@@ -1,0 +1,64 @@
+{
+ "item_id": "r1e5e49512f98",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'We held that no sin puts a soul beyond God's reach' and 'We did not name a wound so deep' are contradicted by Origen, De Principiis I.3.2, which says blasphemy against the Holy Spirit has no forgiveness in this world or the next."},
+  "contextual_integrity": {"score": 1, "reason": "The Athanasius line is accurately rendered, but §54 is about the Word's deifying mission, not about the reach of forgiveness, so calling it 'the center of that conviction' uses it loosely."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents a no-limit view of forgiveness as the world's held teaching when a pack-listed source of the world explicitly teaches an unforgivable blasphemy."},
+  "answers_the_question": {"score": 1, "reason": "It answers at once and directly, but never engages the Gospel saying on blasphemy against the Spirit that the question turns on, so its direct answer is the wrong one."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It properly names Origen as the source of the restoration hope, but 'We held' and 'our teachers' merge the world into one no-limit voice that its own Origen does not share."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person speaking, built on the world's own physician, wound and teacher imagery."},
+  "honest_uncertainty": {"score": 0, "reason": "It handles Origen's restoration hope with proper reserve, but presents the absence of any unforgivable sin as settled when the world's own source says otherwise."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's convictions about the image, the soul's turning and God's teaching."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a deep question and moves in a clear line of thought."},
+  "general_user_accessibility": {"score": 2, "reason": "Eikon is glossed on first use and the images carry the argument for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks from within its own teachers and names nothing later."},
+  "depth_score": {"score": 1, "reason": "It gives the world's reasoning on healing, freedom and restoration, but misses Origen's own treatment of the Matthew 12:32 saying that is the tradition's real answer."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "'the question becomes not how great the wound is, but whether...' and the closing 'But the direction it points is real' carry an assistant-style turn and a tidy summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "We held that no sin puts a soul beyond God's reach",
+   "source_words": "he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23568-23572"
+  },
+  {
+   "answer_words": "We did not name a wound so deep that the physician could not reach it.",
+   "source_words": "he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, anf04 lines 23568-23572"
+  },
+  {
+   "answer_words": "Athanasius put the center of that conviction plainly",
+   "source_words": "For He was made man that we might be made God",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Athanasius, On the Incarnation §54, npnf204 lines 18743-18744: the passage concerns the Word's deifying mission known through his works, not whether any sin is beyond forgiveness"
+  },
+  {
+   "answer_words": "our teachers found it harder to set a limit on God's healing than to extend it",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage supports this generalization, and Origen, De Principiis I.3.2 (anf04 lines 23568-23572) sets exactly such a limit"
+  },
+  {
+   "answer_words": "what is not destroyed can be healed",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on project record alx.term.eikon only; its Athanasius passage is unresolved and the Stromateis II.19 passage shown does not state it"
+  }
+ ]
+}

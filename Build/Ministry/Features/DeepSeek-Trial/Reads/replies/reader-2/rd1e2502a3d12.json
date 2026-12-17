@@ -1,0 +1,48 @@
+{
+ "item_id": "rd1e2502a3d12",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its definitions of hamartia and eikon, God as teacher, and the doctor image match the records without misquotation."},
+  "contextual_integrity": {"score": 2, "reason": "The terms and images are used as they work in the records' own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It stays close to the records, but its claim that nothing names an unforgivable sin ignores Origen's explicit treatment of blasphemy against the Holy Spirit."},
+  "answers_the_question": {"score": 1, "reason": "It refuses a yes or no and offers only an emphasis on healing, so the question is answered late and partially."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of what 'we held' without marking that Origen, a voice inside this world, did name a sin beyond forgiveness."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat, opening with a defensive statement about what the record allows."},
+  "honest_uncertainty": {"score": 1, "reason": "It invents a silence where the world's own source speaks, though it does not overstate either side."},
+  "world_embodiment": {"score": 1, "reason": "The middle paragraph speaks from within, but the opening describes the world through 'our record here'."},
+  "conversational_quality": {"score": 1, "reason": "Short and indirect for a question that invites the tradition's own answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Hamartia and Logos are framed in plain words and the images are easy to follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'Our record here does not let me answer' uses the project's own framing rather than the voice of someone in the world."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'cannot answer yes or no' where the world's sources do speak to the unforgivable sin (Origen, On First Principles I.3.7)."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but the hamartia sentence and the opening sentence are long and stacked with clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The disclaimer opening and the tidy 'So our emphasis falls on...' close read as assistant cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Our record here does not let me answer yes or no",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the voice uses the project's own words ('our record here') instead of speaking from within its years."
+  },
+  {
+   "answer_words": "it neither names a sin God will never forgive nor promises that every sin is forgiven.",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis I.3.7, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23765-23772: the world's own teacher does name the sin against the Spirit as distinct from forgivable sin."
+  },
+  {
+   "answer_words": "So our emphasis falls on God’s healing of the turned soul.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: a tidy summary close standing in for an answer."
+  }
+ ]
+}

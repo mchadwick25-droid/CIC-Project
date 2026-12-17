@@ -1,0 +1,72 @@
+{
+ "item_id": "rd2e138938777",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It ties the twenty-year vacancy to Simeon bar Sabbae's death, when the record places it after Barba'shmin, and it adds 'prayed on its walls' to the record's 'prayed for it'."},
+  "contextual_integrity": {"score": 1, "reason": "The Demonstration VI exhortation to visit the sick is pulled into an answer about authority, where it does little work and is turned into a report of the covenant's actual service."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Their authority came from their place in a line of succession' is an interpretation presented as fact, beyond what the remembered line of Nisibis bishops establishes."},
+  "answers_the_question": {"score": 2, "reason": "It answers directly by naming the paths to authority and how each was gained."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Roman and Persian sides distinct and shows authority as plural and unsettled."},
+  "natural_and_engaging": {"score": 1, "reason": "It is mostly natural, but the inserted quotation and its explanatory sentence feel stiff, and the 'two tracks' framing turns into three paths at the end."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the ranking of office, vow and teaching was never settled, and that Aphrahat's office is unknown."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, using the world's own terms (covenant, ihidaye, the sage)."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long and wanders into the quotation about the sick."},
+  "general_user_accessibility": {"score": 2, "reason": "Covenant, ihidaye and the vacancy are explained, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The voice brings in 'Catholicos', a later title the world's own record treats as the visitor's word, not its own."},
+  "depth_score": {"score": 2, "reason": "It gives real content: the remembered bishops, the covenant vow and its link to the Only-Begotten, the sage writing for a synod, and the unsettled ranking."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, with terms explained before use."},
+  "no_ai_tells": {"score": 1, "reason": "The lowercase, bolted-on 'the Persian sage says:' and the tidy closing summary read as assembled rather than spoken."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "After Simeon bar Sabbae was executed, his seat stood empty for twenty years because to take it meant near-certain death.",
+   "source_words": "after Barba'shmin a primatial seat that stands empty for some twenty years because taking it means near-certain death",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.force.shapur-persecution, description: the vacancy follows Barba'shmin, not Simeon bar Sabbae."
+  },
+  {
+   "answer_words": "the ones who prayed on its walls",
+   "source_words": "Nisibis sang of its own, Jacob and Babu and Valgash, as the city's fathers and the ones who prayed for it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.authority-lived text; 'on its walls' draws on siege legend that the record does not carry (cf. syr.story.jacob-nicaea not_for blending with the siege miracle legend)."
+  },
+  {
+   "answer_words": "Through that long vacancy, no single title like Catholicos was settled for the head of the Persian church.",
+   "source_words": "If you say 'Catholicos', that is your word, not ours.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.catholicos plain_meaning and senses.informational ('anachronistic before the fifth century'); also, the contest over primacy began c. 315, long before the vacancy, so 'Through that long vacancy' misplaces it."
+  },
+  {
+   "answer_words": "Their authority came from their place in a line of succession.",
+   "source_words": "Anyone came to have authority by being made a bishop, by taking the vow, or by being found trustworthy over time.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.authority-lived; no source passage in the pack grounds bishops' authority in succession."
+  },
+  {
+   "answer_words": "This work of mercy was the covenant's own service, commanded in our letters.",
+   "source_words": "Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Demonstration VI, npnf213 lines 25658-25659; record syr.quote.dem6-visit-the-sick not_for: 'a report of what members actually did rather than an exhortation to do it'; the quote bears on mercy, not on how authority was established."
+  },
+  {
+   "answer_words": "Leadership among us rested on two separate tracks that ran side by side",
+   "source_words": "Which of these finally outranked the others, we never settled in our own years.",
+   "type": "other: internal inconsistency (two tracks, then three paths)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The reply's own closing names three paths: 'office, vow, or trusted teaching'."
+  }
+ ]
+}

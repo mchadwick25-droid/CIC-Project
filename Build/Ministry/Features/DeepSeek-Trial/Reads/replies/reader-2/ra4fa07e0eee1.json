@@ -1,0 +1,64 @@
+{
+ "item_id": "ra4fa07e0eee1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Symeon charge broadly matches Sozomen II.9, but the reply calls it his 'Christian allegiance', where the source says friendship with Caesar and passing on Persian affairs, and it states the chronicle's church line without its open question."},
+  "contextual_integrity": {"score": 1, "reason": "Sozomen opens with the Magi's anger at the church's growth before the charge of Roman sympathy, and the reply reduces the cause to Rome's emperor alone."},
+  "interpretive_fidelity": {"score": 1, "reason": "It asserts that Persian persecution 'did not mean hiding underground to worship', which no source establishes for ordinary believers."},
+  "answers_the_question": {"score": 2, "reason": "It opens with 'No' and gives the grounds at once."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Roman-side Edessa and the Persian-side danger distinct."},
+  "natural_and_engaging": {"score": 1, "reason": "The first paragraph is engaging, but the turn to leadership quarrels is abrupt and flat."},
+  "honest_uncertainty": {"score": 1, "reason": "It names a thin spot, but the wrong one for this question, and it does not mark the real silence on what ordinary believers did under persecution."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, of 'our own record' and 'our record'."},
+  "conversational_quality": {"score": 1, "reason": "The second paragraph, on the contested leadership of the Persian bishops, drifts away from the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Symeon is introduced as 'the bishop', and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after its own years is invoked."},
+  "depth_score": {"score": 1, "reason": "It gives the political logic of the Persian suspicion but only the outline of what belonging cost."},
+  "readability_northstar": {"score": 1, "reason": "The sentences on the Persian side and on Symeon run to about 25-30 words, each with an appended contrast clause."},
+  "no_ai_tells": {"score": 1, "reason": "The repeated corrective 'X, not Y' pattern ('a political suspicion, not a discovery of a secret gathering') and the tidy closing line read slightly as assistant style."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "being open as a Christian later became dangerous because of Rome's Christian emperor",
+   "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi... became deeply incensed against them.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28868-28980: the Magi's hostility and the Jews' accusation come first, and the charge of friendship with Caesar is the accusation, not the sole cause."
+  },
+  {
+   "answer_words": "The charge leveled against the bishop Symeon was that his Christian allegiance served the emperor",
+   "source_words": "charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him",
+   "type": "other: loose paraphrase of the charge",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28868-28980."
+  },
+  {
+   "answer_words": "but that did not mean hiding underground to worship",
+   "source_words": "the inward texture of ordinary members' costs is thin in the record - what survives is the leaders' and the martyrs' price",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.cost-distance tensions and use_note.not_for; Sozomen II.9 reports churches demolished and clergy slain but says nothing about how ordinary believers then worshipped."
+  },
+  {
+   "answer_words": "Where our record is thinnest is on the structure of leadership itself.",
+   "source_words": "We are thin to silent in six places. No ordinary lay believer's own words survive.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.core.syriac thinness: the leadership question is listed as open (cautions 3), not as the thinnest area, and the listed thin areas are ordinary believers, women, Jewish testimony, lower-status people, 373-410 and Edessa's buildings."
+  },
+  {
+   "answer_words": "A church building stood in Edessa early enough to be destroyed in a great flood, a fact the city's own chronicle noted as plainly as it noted palaces.",
+   "source_words": "a claim that the church-destruction line is certainly original",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.edessa-flood-201, use_note.not_for and absent_detail."
+  }
+ ]
+}

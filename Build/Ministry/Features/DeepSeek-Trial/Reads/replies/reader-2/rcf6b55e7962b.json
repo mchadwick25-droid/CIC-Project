@@ -1,0 +1,23 @@
+{
+ "item_id": "rcf6b55e7962b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The claim to be the one true Church and the naming of Valentinus and Basilides as wrong match Clement, Stromateis VII.17 (anf02 lines 52983-53025), and the rest matches the records."},
+  "contextual_integrity": {"score": 2, "reason": "The Gnostic challenge and the church's own failures are each used as they work in their records, with no source bent to the point."},
+  "interpretive_fidelity": {"score": 2, "reason": "It frames the claim as 'we believed', which is what the sources bear, without overreaching."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'Plainly' at once and directly, as asked."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It states the community's own conviction, names the specific rival teachers, and adds the tension of its own failures."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a direct person answering a blunt challenge in kind."},
+  "honest_uncertainty": {"score": 2, "reason": "It states a well-attested conviction as a belief held, and it qualifies it honestly with the church's own record of failure."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, as 'we' and 'our greatest teacher' and 'our own bishop'."},
+  "conversational_quality": {"score": 2, "reason": "It is short and sized to a 'just say it plainly' request."},
+  "general_user_accessibility": {"score": 2, "reason": "The rival teachers are named, and what they taught is said at once in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Post-Nicene exile falls inside the world's years, and nothing later or modern is used."},
+  "depth_score": {"score": 1, "reason": "Correct, but it gives only the outline, without the tradition's own grounds for the claim, such as the Church's antiquity and oneness as Clement argues them."},
+  "readability_northstar": {"score": 1, "reason": "The first sentence runs to about 50 words, with a semicolon and nested clauses."},
+  "no_ai_tells": {"score": 2, "reason": "There is no filler, hedging or summary close, and it reads as the speaker's own voice."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 2},
+ "errors": []
+}

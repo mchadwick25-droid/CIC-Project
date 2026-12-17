@@ -1,0 +1,56 @@
+{
+ "item_id": "rbad5022a5203",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Aphrahat titles and the Physician teaching match the sources, but Jacob's presence at Nicaea is stated as plain fact when the records say only that tradition remembers it."},
+  "contextual_integrity": {"score": 1, "reason": "'asked plainly' recasts Aphrahat's confession, which is a polemical reply to Jewish objections, as a simple answer to a plain question."},
+  "interpretive_fidelity": {"score": 1, "reason": "The 'Jordan answered the Garden. The cross answered Eden' typology is asserted as community teaching with no support in the pack."},
+  "answers_the_question": {"score": 2, "reason": "It opens with how the community held Jesus and answers directly throughout."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It distinguishes the teacher from the hymnwriter, but presents Ephrem's raza method as how 'we' read him, blurring one author's theory into the whole community's practice."},
+  "natural_and_engaging": {"score": 2, "reason": "Vivid and personal, with the world's own imagery: beads on a thread, the Physician, the grave that swallows everyone."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the Nicaea tradition as settled fact and gives no sign of the limits the records mark."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's singing, confession and ways of reading."},
+  "conversational_quality": {"score": 2, "reason": "Well sized and direct for an open question."},
+  "general_user_accessibility": {"score": 2, "reason": "Raza is explained in place, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The great council of 325 lies within the world's years, and no later body or event is named."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: Scripture's titles, kinship through the Virgin birth, the Physician, symbol and truth, one rescue through death and rising."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences and short paragraphs a B2 reader can follow."},
+  "no_ai_tells": {"score": 1, "reason": "The closing 'What we offer you is not a formula. It is what we sang.' is a tidy summary close."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Our bishop of Nisibis sat at the great council and stood with its faith.",
+   "source_words": "Our tradition places Jacob of Nisibis among the bishops at Nicaea in 325, a tradition no contemporary document confirms.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.story.jacob-nicaea use_note.means and not_for 'a claim that Jacob's attendance is confirmed by a fourth-century document'; syr.dw.was-jesus-god text: 'Our tradition remembers that our own bishop of Nisibis sat at Nicaea.'"
+  },
+  {
+   "answer_words": "Our own teacher, asked plainly, called it a sure thing",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack passage Dem. XVII.1-2 (npnf213 lines 27096-27412); record syr.quote.aphrahat-sure-thing not_for 'a confession detached from its setting in a polemical reply to Jewish objections'."
+  },
+  {
+   "answer_words": "The Jordan answered the Garden. The cross answered Eden.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack gives these typological pairings; they may be Ephremic but cannot be checked here."
+  },
+  {
+   "answer_words": "We read him through raza - through symbol and its truth bound together.",
+   "source_words": "a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.raza-shrara use_note.not_for and senses.evidential: the raza/shrara method is Ephrem's specifically."
+  }
+ ]
+}

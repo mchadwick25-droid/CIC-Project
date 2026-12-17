@@ -1,0 +1,48 @@
+{
+ "item_id": "re7bed0479f5a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Athanasius quotation matches the verified modern rendering of On the Incarnation 29 word for word, and the doctrinal claims follow the records."},
+  "contextual_integrity": {"score": 1, "reason": "Athanasius 29 argues from the evidence that Christians now despise death, and here it is pressed into a guilt-versus-death contrast that his own treatise does not draw."},
+  "interpretive_fidelity": {"score": 1, "reason": "'If the problem were primarily guilt, the answer would be a verdict' sets up a dichotomy that Athanasius, who also speaks of condemnation, ransom and death 'as the due of others', does not hold."},
+  "answers_the_question": {"score": 2, "reason": "The first line answers the question directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Athanasius's framing (318) is said to have 'governed everything', which blurs one author's view into the whole world's."},
+  "natural_and_engaging": {"score": 1, "reason": "It is engaging in places, but the long block quotation and the explanatory turn make it feel like a lesson."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks Origen's speculation as open inquiry and does not present it as teaching."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's convictions and images."},
+  "conversational_quality": {"score": 1, "reason": "It is longer than a yes-or-no-shaped question needs, with a 100-word quotation."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos' and 'anastasis' are used with little or no gloss, and 'death itself undone, both kinds' is unclear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or a modern frame."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning, the Logos healing from within and death undone, with a primary text."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are short, but some phrasing is abstract ('death and disorder worked into human nature')."},
+  "no_ai_tells": {"score": 1, "reason": "'That framing governed everything' and 'We will not present it as more than that' read as assistant-style framing."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 11, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "If the problem were primarily guilt, the answer would be a verdict. Because the problem was death and disorder worked into human nature, the answer was the Logos entering human nature to remake it from within.",
+   "source_words": "we, the faithful in Christ, no longer die the death as before, agreeably to the warning of the law; for this condemnation has ceased",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf204 lines 17060-17062 (De Incarnatione 21) and line 17117 ('He came to receive death as the due of others'); Athanasius holds the legal and the medical frames together"
+  },
+  {
+   "answer_words": "That framing governed everything.",
+   "source_words": "the intellectual register of the surviving sources vs the whole-community faith the sacraments carried",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "record alx.dw.jesus tensions; record alx.quote.athanasius-death-trampled-down reading_card whose_view: 'Athanasius's own argument; his doctrinal voice may not show ordinary believers' formation'"
+  },
+  {
+   "answer_words": "The reversal - the anastasis - was not a soul escaping a ruined body, but death itself undone, both kinds.",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "'both kinds' depends on the lexicon gloss (alx.term.anastasis plain_meaning), which the visitor never sees"
+  }
+ ]
+}

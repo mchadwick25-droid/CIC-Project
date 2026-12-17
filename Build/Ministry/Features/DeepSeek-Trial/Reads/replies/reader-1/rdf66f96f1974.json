@@ -1,0 +1,48 @@
+{
+ "item_id": "rdf66f96f1974",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The facts match the records, but the women's singing is stated as plain fact when the records say only later men's accounts report it."},
+  "contextual_integrity": {"score": 2, "reason": "The covenant, ihidaye and authority records are used as they work in their own setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It separates what the sources attest (a shared vocation) from what they cannot settle (free entry, independence, enforcement)."},
+  "answers_the_question": {"score": 2, "reason": "It answers the charge at once and explains why."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It shows the unsettled relation between covenant standing and the bishop's office and keeps the women's absent voice in view."},
+  "natural_and_engaging": {"score": 1, "reason": "The second paragraph reads more like an evidence audit than a person talking."},
+  "honest_uncertainty": {"score": 1, "reason": "Uncertainty is stated plainly, but the opening flat 'No' sits awkwardly with its own close that a flat denial is more than the sources allow."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as a member but borrows outside phrasing such as 'thinly and contestedly documented'."},
+  "conversational_quality": {"score": 2, "reason": "Two paragraphs suit a loaded, serious question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Ihidaye' is glossed, but 'enclosure' and 'Only-Begotten' are left for the reader to work out."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing points past the world's years or names later scholars or bodies."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content: vowed town life, the ihidaye name tied to the Only-Begotten, and the covenant's standing beside the bishop."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences are long and semicolon-joined, such as the opening and the one on how authority ranked."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced closing formula ('is more than they prove, and a flat denial ... is more than they allow') has a tidy assistant-style cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "served the congregation in fasting, watches, vigils and singing",
+   "source_words": "Their singing in the churches is reported only by later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.f5-women-own-words why_sources_cannot_answer and divergence_note"
+  },
+  {
+   "answer_words": "No. The vow did govern women’s bodies",
+   "source_words": "",
+   "type": "other: internal inconsistency with its own close ('a flat denial of that charge is more than they allow')",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The reply's own final sentence; syr.limit.f5-women-own-words use_note.not_for ('a claim that the record shows how women felt about their lives')"
+  },
+  {
+   "answer_words": "The order’s formal rule, enclosure and hierarchy are thinly and contestedly documented",
+   "source_words": "the institution's formal organizational structure is thinly and contestedly documented",
+   "type": "other: project's own wording in the Representative's mouth",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.contested.qyama-structure held_against"
+  }
+ ]
+}

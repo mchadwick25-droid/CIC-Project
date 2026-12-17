@@ -1,0 +1,56 @@
+{
+ "item_id": "r297068763df2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Aphrahat quotation keeps the meaning ('only one who is innocent') but gives the project's modern rendering inside quotation marks instead of the source wording."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration VII is used as it works in its setting, as the ground for the teaching on penitence and the Physician."},
+  "interpretive_fidelity": {"score": 1, "reason": "'because of that, he does not turn away the wounded' draws a causal link from Christ's innocence to his welcome that the passage does not state."},
+  "answers_the_question": {"score": 2, "reason": "The first paragraph answers directly who Jesus was for the community."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names the Persian sage for the Physician teaching and does not make one author speak for every practice."},
+  "natural_and_engaging": {"score": 1, "reason": "The first paragraph is vivid, but the second turns into a citation-heavy, record-like sentence."},
+  "honest_uncertainty": {"score": 1, "reason": "It says no living witnesses were claimed, but gives the name Ewangeliyon da-Mhallete as the community's own without noting that its use in these years is unresolved."},
+  "world_embodiment": {"score": 1, "reason": "Mostly a member speaking, but 'Aphrahat states in Demonstration VII that...' is an outside, scholarly description."},
+  "conversational_quality": {"score": 1, "reason": "The second paragraph makes the same point twice, once in the voice and once as a citation."},
+  "general_user_accessibility": {"score": 2, "reason": "Sheol and the Gospel of the Mixed are explained in place."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It uses the project's own record wording and a modern citation form ('Aphrahat states in Demonstration VII ... grounding his teaching')."},
+  "depth_score": {"score": 2, "reason": "It gives the Only-Begotten made brother of many, prophecy fulfilled at Bethlehem, Sheol emptied, and the Physician."},
+  "readability_northstar": {"score": 1, "reason": "Several long, nested sentences, especially the second paragraph's sentence of over 60 words."},
+  "no_ai_tells": {"score": 1, "reason": "The pasted record-style sentence about Demonstration VII reads as generated summary rather than the speaker's voice."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Aphrahat states in Demonstration VII that of all born in a body only Jesus Christ is innocent, grounding his teaching that everyone else needs penitence",
+   "source_words": "Aphrahat states in Demonstration VII that of all born in a body only Jesus Christ is innocent, grounding his teaching that everyone else needs penitence.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.quote.aphrahat-one-innocent use_note.means, copied word for word: the Representative uses the project's own words and a modern citation form."
+  },
+  {
+   "answer_words": "“Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38; the quoted words are record syr.quote.aphrahat-one-innocent's modern_rendering, not the source text. The meaning is kept."
+  },
+  {
+   "answer_words": "only he was without wound - and because of that, he does not turn away the wounded",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Hallock Dem. VII.1-2 (line 38) sets Christ's innocence and the medicine of penitence side by side but does not make the first the cause of his welcome."
+  },
+  {
+   "answer_words": "the Ewangeliyon da-Mhallete - the Gospel of the Mixed",
+   "source_words": "Whether the Syriac name 'da-Mhallete' was in use within the window is genuinely unresolved - Ephrem himself just says 'the Gospel'.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ewangeliyon-da-mhallete senses.evidential and not_for."
+  }
+ ]
+}

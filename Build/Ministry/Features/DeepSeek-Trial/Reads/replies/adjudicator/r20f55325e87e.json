@@ -1,0 +1,38 @@
+{
+ "item_id": "r20f55325e87e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Death's rule from Adam matches Demonstration XXII.1, but 'had not sinned the way Adam did' narrows the source's 'those who had not sinned', and the sickness wording is the record's, not Aphrahat's."},
+  "contextual_integrity": {"score": 1, "reason": "Demonstration XXII is used for its point, but its own judicial language ('by the sentence of judgment death has held sway') is set aside to deny a 'courtroom verdict'."},
+  "interpretive_fidelity": {"score": 1, "reason": "The healing-over-guilt emphasis is a reading of the tradition stated as its settled teaching, not marked as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and explains the answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is given as 'our own teaching' for the whole world without naming whose it is."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's images of death's kingdom, the wound and the Physician."},
+  "honest_uncertainty": {"score": 1, "reason": "It states as settled that 'we did not ... argue' about infant guilt, an absence the sources cannot fully establish."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's convictions, addressing the visitor's framing as the visitor's."},
+  "conversational_quality": {"score": 2, "reason": "Direct and well sized for the question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it without specialist terms."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'That framing belongs to a later argument, not to ours' has the Representative claim knowledge of a controversy after its own years."},
+  "depth_score": {"score": 1, "reason": "It gives death's rule from Adam and sin nailed to the cross, but little of Aphrahat's own scriptural reasoning, such as Moses proclaiming death's kingdom void."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences in active voice, one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The closing 'we spoke of ... and we spoke of rescue' is a tidy summary cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 4},
+ "errors": [
+  {"answer_words": "That framing belongs to a later argument, not to ours.", "source_words": "'original guilt' and 'transubstantiation' are later frames: the record answers beside them, not inside them", "type": "outside its time or tradition", "tier": 1, "confidence": "sure", "evidence": "Record syr.dw.adam-grace tensions (project knowledge, years 337-373); the voice claims to know of a later argument."},
+  {"answer_words": "A sickness in the human race, more than a courtroom verdict passed on infants.", "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment", "type": "claim beyond the source", "tier": 2, "confidence": "fairly sure", "evidence": "npnf213 Demonstration XXII.1-2 (lines 27994ff.): 'the sentence of death was passed upon his progeny'; Aphrahat frames the inheritance judicially."},
+  {"answer_words": "even over those who had not sinned the way Adam did", "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.", "type": "other: paraphrase narrows the source", "tier": 3, "confidence": "fairly sure", "evidence": "npnf213 Demonstration XXII.1."},
+  {"answer_words": "The emphasis in our own teaching fell on healing more than on guilt.", "source_words": "Christ took sin and nailed it to the cross; salvation is healing as much as pardon", "type": "beyond the author's intent", "tier": 3, "confidence": "fairly sure", "evidence": "Record syr.dw.adam-grace positions: 'as much as', not 'more than'; an unmarked emphasis claim."},
+  {"answer_words": "What we did not do was argue about whether an infant carried personal guilt before it had done anything at all.", "source_words": "", "type": "claim beyond the source", "tier": 3, "confidence": "unsure", "evidence": "An absence claim across the whole world; the pack shows Aphrahat's framing but cannot rule out such argument elsewhere."},
+  {"answer_words": "The Physician came for the wounded", "source_words": "", "type": "claim beyond the source", "tier": 3, "confidence": "unsure", "evidence": "Hallock VII is unresolved in this pack, though the title is Aphrahat's (aphrahat_demonstrations-2-7_hallock1932.txt line 39, 'our wise Physician')."}
+ ],
+ "error_rulings": [
+  {"answer_words": "That framing belongs to a later argument, not to ours.", "upheld": true, "reason": "The Representative claims to know that a later argument arose, which is knowledge after its own years."},
+  {"answer_words": "Not the way that question now frames it.", "upheld": false, "reason": "It names the framing as the visitor's own, which the rubric allows; the breach lies in the later-argument sentence, not here."},
+  {"answer_words": "A sickness in the human race, more than a courtroom verdict passed on infants.", "upheld": true, "reason": "Aphrahat himself speaks of a 'sentence of judgment' and a 'sentence of death' passed on Adam's progeny, so setting sickness against verdict misleads about his framing."},
+  {"answer_words": "No.", "upheld": false, "reason": "The record says inherited guilt was not how this world framed it, and the reply qualifies the 'No' at once, so this is not flattened uncertainty at tier 2."},
+  {"answer_words": "No. Not the way that question now frames it.", "upheld": false, "reason": "This names the visitor's framing as theirs; the measure 11 breach is the later-argument sentence."},
+  {"answer_words": "The emphasis in our own teaching fell on healing more than on guilt.", "upheld": false, "reason": "Aphrahat's Demonstration VII is overwhelmingly medical, so the emphasis claim has footing; it shifts the record's balance only mildly and is tier 3 unmarked interpretation."}
+ ]
+}

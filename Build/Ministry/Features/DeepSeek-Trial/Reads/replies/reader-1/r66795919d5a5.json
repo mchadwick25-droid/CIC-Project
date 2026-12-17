@@ -1,0 +1,56 @@
+{
+ "item_id": "r66795919d5a5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that Origen's judgement was that of the whole church of Alexandria, with no one holding otherwise, is invented and runs against the records, and the Clement line is a modern rendering presented as his words."},
+  "contextual_integrity": {"score": 1, "reason": "Clement's line is about the Word curing disordered passions by exhortation, not about the state of a newborn, so it supports the physician frame only loosely."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents one teacher's view as the settled teaching of the whole church, and claims an inherited turning-away from God at birth that the pack's passages do not establish."},
+  "answers_the_question": {"score": 2, "reason": "It opens with a direct 'No' and explains it."},
+  "fidelity_to_the_world": {"score": 0, "reason": "'no one among us held otherwise' makes one author speak for the whole world, against the records' named tension over Origen."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the doctor-and-judge imagery."},
+  "honest_uncertainty": {"score": 0, "reason": "It declares unanimity where the records name an open tension between Origen's speculation and the rule of faith."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member in the first person plural, from inside the world's medical frame."},
+  "conversational_quality": {"score": 2, "reason": "It is short and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it; only 'passions' might mislead."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or later terms."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the physician-versus-judge contrast but little of the tradition's own reasoning, such as the soul's own consent to the fall."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences in two paragraphs."},
+  "no_ai_tells": {"score": 2, "reason": "It reads in the world's own voice without filler."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Origen's judgement here was simply the judgement of the whole church of Alexandria; no one among us held otherwise.",
+   "source_words": "Origen wondered about the soul's own descent, but as open inquiry, not doctrine.",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.dw.original-sin text, tensions ('Origen's soul-speculations ... vs the rule of faith's plain ground') and use_note.not_for ('Origen's speculation on the soul's descent as doctrine'); alx.gravity.speculative-doctrinal-tension ('We hold inheritance and unease together')"
+  },
+  {
+   "answer_words": "Clement wrote: “So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.”",
+   "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+   "type": "other: a modern rendering presented in quotation marks as Clement's own words",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02, Paedagogus I.2, lines 18785-18786; alx.quote.clement-instructor modern_rendering"
+  },
+  {
+   "answer_words": "each person receives a damaged nature, weak and turned away from God",
+   "source_words": "They also spoke of a fall that each soul signs onto in its own living.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.original-sin text and positions ('The fall is ratified, not just suffered'); no source passage in the pack supports an inherited turning-away at birth"
+  },
+  {
+   "answer_words": "they enter life ready to be healed—not already condemned",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack speaks of the condition of the newborn"
+  }
+ ]
+}

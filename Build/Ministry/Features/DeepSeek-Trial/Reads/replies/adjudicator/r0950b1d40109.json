@@ -1,0 +1,35 @@
+{
+ "item_id": "r0950b1d40109",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Aphrahat line is given in a modern rendering, not Hallock's wording ('Of all those who are begotten, who have put on a body, there is only One innocent'), and 'answered not with a reason' slightly misstates Demonstration XXI, where Aphrahat argues from Scripture before the roll-call."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's sole-innocence line, which in VII.1-2 grounds the call to penitence, is put to work as proof of a God who enters the wound, and a prose Demonstration is presented as what 'hymns and types disclosed'; the passage's own talk of Christ taking sin keeps this from overturning the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "Readings such as 'a God who takes the wound from the inside' and 'a long line God himself walked' are the speaker's own inferences, stated as teaching without being marked."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence gives the world's confession of one good and just Maker, and the rest stays on God's character."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The raza method, which the records say rests above all on Ephrem, is called the whole community's 'native tongue' without naming whose it was."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, in the world's own images of the Physician, the font and the roll-call."},
+  "honest_uncertainty": {"score": 2, "reason": "It does not claim prayer stopped the killing and keeps God's inner being as guarded mystery, without inventing doubt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's convictions and worship throughout."},
+  "conversational_quality": {"score": 1, "reason": "A little long, ending with a paragraph that restates the method."},
+  "general_user_accessibility": {"score": 1, "reason": "'Shrara', 'types', 'the font' and 'the Persian sage' are used without a plain explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or tradition."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own reasoning: one Maker against rivals, the Physician, presence rather than exemption, and mystery guarded in praise."},
+  "readability_northstar": {"score": 1, "reason": "Mostly short sentences, but several are long and abstract, such as the one on the raza and what was sung over the font and the dying."},
+  "no_ai_tells": {"score": 1, "reason": "Repeated 'not X but Y' turns and 'That was not evasion. It was...' give a generated cadence in places."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 6},
+ "errors": [
+  {"answer_words": "the Persian sage says: “Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”", "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ", "type": "misquoted", "tier": 3, "confidence": "sure", "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38 (VII.1); the reply quotes the project's modern_rendering as the sage's words; meaning kept."},
+  {"answer_words": "A God whose only innocent one enters the flesh as we enter it is a God who takes the wound from the inside.", "source_words": "there is no other of the sons of Adam who, descending into the contest, has not been smitten and beaten", "type": "beyond the author's intent", "tier": 3, "confidence": "fairly sure", "evidence": "Hallock line 38 (VII.1-2): the point is Christ's sole innocence and the medicine of penitence; 'taking sin ... nailing it on His cross' gives partial footing, but the reading is unmarked inference."},
+  {"answer_words": "What those hymns and types disclosed, above everything, was a God who does not stand away from the wound. the Persian sage says:", "source_words": "a claim that Aphrahat's plainer typology equals Ephrem's theory", "type": "other: a prose Demonstration presented as what the hymns disclosed", "tier": 3, "confidence": "fairly sure", "evidence": "syr.term.raza-shrara use_note.not_for; the quoted line is Aphrahat, Demonstration VII.1, not a hymn."},
+  {"answer_words": "Our native tongue was the raza, the symbol bound to the truth it carries", "source_words": "This rests above all on Ephrem.", "type": "one author as the tradition", "tier": 3, "confidence": "fairly sure", "evidence": "syr.gravity.raza-shrara-method description; the record itself makes the method the world's primary gravity, so this is a blurring of attribution rather than a false claim."},
+  {"answer_words": "in what we sang over the font and the dying", "source_words": "", "type": "claim beyond the source", "tier": 3, "confidence": "unsure", "evidence": "No pack record or passage speaks of hymns over the dying; hymns over the baptized are in syr.dw.was-jesus-god."},
+  {"answer_words": "They stood in a long line God himself walked.", "source_words": "They stood in a long line that ran through Scripture. God did not spare that line from suffering. He was with it", "type": "claim beyond the source", "tier": 3, "confidence": "fairly sure", "evidence": "syr.dw.suffering text; npnf213 lines 27954-27958 list the persecuted, with Jesus among them, but do not say God walked the line."},
+  {"answer_words": "our sage answered not with a reason but with a roll-call", "source_words": "Then I also questioned him on sayings from the Law and from the Prophets", "type": "other: simplification of Aphrahat's answer", "tier": 3, "confidence": "fairly sure", "evidence": "npnf213 Demonstration XXI.2, lines 27414-27992: Aphrahat argues from Scripture before the roll-call."}
+ ],
+ "error_rulings": [
+  {"answer_words": "Our native tongue was the raza, the symbol bound to the truth it carries", "upheld": false, "reason": "The world's own gravity record classes the raza method as its primary way of teaching, so this is a tier 3 blurring of Ephrem's anchoring, not misleading scope at tier 2."},
+  {"answer_words": "A God whose only innocent one enters the flesh as we enter it is a God who takes the wound from the inside.", "upheld": false, "reason": "The same passage has Christ 'taking sin' and nailing it on the cross and putting on a body, so the reading has footing; it is unmarked inference at tier 3, not a context break that changes the point."}
+ ]
+}

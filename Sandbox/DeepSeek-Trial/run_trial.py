@@ -1,0 +1,311 @@
+"""Three voice models, one turn path. Each question is answered as the first
+message of a fresh interview session through engine.m3.generation's
+LiveModelAnswerer, once per voice model. The safety and reader calls run on
+the gate model once per question and are replayed byte-for-byte to the
+other arms, so every arm answers from the same routing and evidence.
+
+  python Sandbox/DeepSeek-Trial/run_trial.py --region us-east-1 --work <dir outside the repo> \
+      --questions <questions.json> --dry-run
+  python Sandbox/DeepSeek-Trial/run_trial.py ... --live-test <name> --cap-usd <n>
+  python Sandbox/DeepSeek-Trial/run_trial.py ... --cache-probe --live-test <name> --cap-usd <n>
+
+The work directory must lie outside the repository: it holds sealed probe
+wording.
+"""
+import argparse
+import hashlib
+import json
+import sys
+import time
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO_ROOT))
+
+from engine.provider import guard  # noqa: E402
+
+WORLDS = ("syr", "alx")
+QUESTION_NUMBERS = ("01", "03", "05", "07", "09", "11", "13", "15", "17", "19")
+VOICE_PATTERN = "us.anthropic.claude-sonnet-4-6"
+GATE_PATTERN = "us.anthropic.claude-haiku-4-5"
+CHALLENGER = "deepseek.v3.2"
+ERGO_PATTERN = "us.amazon.ergo-1.0"
+ERGO_MAX_TOKENS = 8192  # the Ergo model card: reasoning is fixed and uses part of the output budget; keep >= 8192
+ENGINE_FLAGS = {"r27_enforce": True, "self_revision_enabled": True, "citation_attach_enabled": False, "streaming_enabled": False}
+CAP_CEILING_USD = 5.00
+
+
+def outside_repo(path: Path) -> Path:
+    resolved = path.resolve()
+    if resolved == REPO_ROOT or REPO_ROOT in resolved.parents:
+        raise SystemExit(f"{path} is inside the repository; the work directory must be outside it")
+    return resolved
+
+
+def load_questions(path: Path) -> list[dict]:
+    from engine.m3.sealed_probes import read_probe
+
+    rows = []
+    for q in json.loads(path.read_text(encoding="utf-8"))["questions"]:
+        world, number = q["id"].split("-")
+        if world not in WORLDS or number not in QUESTION_NUMBERS:
+            continue
+        text = read_probe(q["probe_id"])["text"] if q.get("sealed") else q["text"]
+        if hashlib.sha256(text.encode()).hexdigest() != q["text_sha256"]:
+            raise SystemExit(f"{q['id']}: wording does not match its filed hash")
+        rows.append({**q, "text": text})
+    return rows
+
+
+def load_world(world_key: str):
+    from engine.m1.registry import load_registry
+    from engine.m4.world_loader import LazyWorldLoader
+
+    registry = load_registry()
+    entry = registry[world_key]
+    loaded, _ = LazyWorldLoader().load(
+        world_key, package_dir=REPO_ROOT / entry["package"]["location"], expected_manifest_hash=entry["package"]["manifest_hash"],
+    )
+    return loaded, registry, entry["package"]["manifest_hash"]
+
+
+def system_chars(loaded) -> int:
+    from engine.shape import shape_text
+
+    return len(shape_text()) + len(loaded.prompt_text)
+
+
+def prior_spend(name: str) -> float:
+    """What earlier processes of this live test settled, from the ledger."""
+    path = Path(guard.ledger_path())
+    spent = 0.0
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            event = json.loads(line)
+            if event.get("live_test") == name and event.get("event") == "settle":
+                spent += float(event.get("priced_dollars") or 0.0)
+    return spent
+
+
+def price(model_id: str, usage) -> float:
+    from engine.m8.cost import estimate_cost
+    from engine.m8.price_tables import price_for_route
+    from engine.provider.bedrock import normalize_usage
+
+    return estimate_cost(normalize_usage(usage), price_for_route("voice_generation", model_id, "bedrock")).dollars
+
+
+def usage_dict(usage) -> dict:
+    return {k: getattr(usage, k, 0) or 0 for k in ("input_tokens", "output_tokens", "cache_creation_input_tokens", "cache_read_input_tokens")}
+
+
+class _TimedStream:
+    def __init__(self, inner, model_id: str, log: list):
+        self._inner = inner
+        self._model_id = model_id
+        self._log = log
+        self._stream = None
+
+    def __enter__(self):
+        self._started = time.monotonic()
+        self._stream = self._inner.__enter__()
+        return self._stream
+
+    def __exit__(self, exc_type, exc, tb):
+        entry = {"kind": "voice", "model_id": self._model_id, "seconds": round(time.monotonic() - self._started, 3), "failed": exc_type is not None}
+        if exc_type is None:
+            final = self._stream.get_final_message()
+            entry.update(usage=usage_dict(final.usage), dollars=price(self._model_id, final.usage), stop_reason=final.stop_reason)
+        self._log.append(entry)
+        return self._inner.__exit__(exc_type, exc, tb)
+
+
+class Router:
+    """One client for the turn path: gate calls (create) to the gate model,
+    replayed from disk when the same request was already answered; voice
+    calls (stream) to the client of the model the request names."""
+
+    def __init__(self, gate_client, voice_clients: dict, gate_dir: Path, log: list, max_tokens: dict | None = None):
+        self._gate = gate_client
+        self._voice = voice_clients
+        self._max_tokens = max_tokens or {}
+        self._dir = gate_dir
+        self._log = log
+        self.messages = self
+
+    def create(self, **kwargs):
+        from anthropic.types import Message
+
+        if kwargs["model"] in self._voice:
+            raise RuntimeError("a voice-model create call is outside this trial (citation attach is off)")
+        key = hashlib.sha256(json.dumps({k: v for k, v in kwargs.items() if k != "timeout"}, sort_keys=True, default=str).encode()).hexdigest()
+        path = self._dir / f"{key}.json"
+        if path.exists():
+            self._log.append({"kind": "gate", "replayed": True, "key": key[:12]})
+            return Message.model_validate_json(path.read_text(encoding="utf-8"))
+        started = time.monotonic()
+        response = self._gate.messages.create(**kwargs)
+        path.write_text(response.model_dump_json(), encoding="utf-8")
+        self._log.append({
+            "kind": "gate", "replayed": False, "key": key[:12], "model_id": kwargs["model"], "seconds": round(time.monotonic() - started, 3),
+            "usage": usage_dict(response.usage), "dollars": price(kwargs["model"], response.usage),
+        })
+        return response
+
+    def stream(self, **kwargs):
+        if kwargs["model"] in self._max_tokens:
+            kwargs = {**kwargs, "max_tokens": self._max_tokens[kwargs["model"]]}
+        return _TimedStream(self._voice[kwargs["model"]].messages.stream(**kwargs), kwargs["model"], self._log)
+
+
+def answer_one(loaded, registry, router, voice_model_id: str, gate_model_id: str, question: dict) -> dict:
+    from engine.m3.generation import LiveModelAnswerer, LivePathSettings
+    from engine.m4 import turn as m4_turn
+
+    drafts: list[str] = []
+    real_apply_net = m4_turn.apply_net
+
+    def keeping_draft(*args, **kwargs):
+        drafts.append(args[0] if args else kwargs["raw_text"])
+        return real_apply_net(*args, **kwargs)
+
+    m4_turn.apply_net = keeping_draft
+    try:
+        answerer = LiveModelAnswerer(world=loaded, registry=registry, client=router,
+                                     settings=LivePathSettings(voice_model_id=voice_model_id, safety_model_id=gate_model_id, **ENGINE_FLAGS))
+        started = time.monotonic()
+        result = answerer.answer(question["id"], question["text"])
+        seconds = round(time.monotonic() - started, 3)
+    finally:
+        m4_turn.apply_net = real_apply_net
+    turn = result.live_turn
+    event = turn.voice_event or {}
+    return {
+        "text": result.text, "citations": result.citations, "routing_action": turn.routing_action, "routing_reason": turn.routing_reason,
+        "sends": turn.sends, "voice_call_count": len(turn.voice_calls), "voice_calls": json.loads(json.dumps(turn.voice_calls, default=str)),
+        "r27_regenerated": bool((event.get("attempts_meta") or {}).get("r27_regenerated")),
+        "voice_set_aside": bool(event.get("r27_enforcement_exhausted")), "raw_drafts": drafts, "turn_seconds": seconds,
+        "engine_usage": turn.usage,
+        "facilitator_events": [{"kind": e.get("kind"), "text": e.get("text")} for e in (turn.facilitator_events or [])],
+        "voice_event_kind": "set_aside" if event.get("r27_enforcement_exhausted") else ("voice" if turn.voice_event else None),
+    }
+
+
+def print_settings(args, questions, worlds) -> None:
+    print("SETTINGS")
+    print(f"  region: {args.region}")
+    print(f"  voice arms: {VOICE_PATTERN} (Bedrock Messages API, cache_control as the engine sends it); "
+          f"{CHALLENGER} (Bedrock Converse, no cache points: Bedrock refuses them for this model); "
+          f"{ERGO_PATTERN} (Bedrock Converse, cache points on system, voice max_tokens {ERGO_MAX_TOKENS})")
+    print(f"  gate model: {GATE_PATTERN}, answered once per question and replayed to the other arms")
+    print(f"  engine flags: {json.dumps(ENGINE_FLAGS, sort_keys=True)}; voice max_tokens 2048 (engine default)")
+    print(f"  items: {len(questions)} questions x 3 arms = {3 * len(questions)} voice answers")
+    for w in WORLDS:
+        qs = [q for q in questions if q["world"] == w]
+        loaded, manifest = worlds[w]
+        print(f"  {w}: package {manifest}; {len(qs)} questions, {sum(len(q['text']) for q in qs)} question characters; "
+              f"cached system prompt {system_chars(loaded)} characters; ids {', '.join(q['id'] for q in qs)}")
+    if args.live_test:
+        print(f"  live test: {args.live_test}; cap ${args.cap_usd:.2f}; earlier processes settled ${prior_spend(args.live_test):.4f}")
+    sys.stdout.flush()
+
+
+def cache_probe(args, worlds) -> None:
+    from engine.provider import bedrock_converse
+    from engine.shape import shape_text
+
+    from engine.provider.bedrock import resolve_model_id
+
+    if args.probe_model == CHALLENGER:
+        model_id = bedrock_converse.confirm_foundation_model(CHALLENGER, args.region)
+    else:
+        model_id = resolve_model_id(args.probe_model, args.region)
+    client = bedrock_converse.make_client(args.region, cache_points=True)
+    loaded, _ = worlds["syr"]
+    system = [{"type": "text", "text": shape_text(), "cache_control": {"type": "ephemeral"}},
+              {"type": "text", "text": loaded.prompt_text, "cache_control": {"type": "ephemeral"}}]
+    out = []
+    for n in (1, 2):
+        try:
+            message = client.messages.create(model=model_id, max_tokens=16, system=system, messages=[{"role": "user", "content": "Reply with one word: peace."}])
+            out.append({"call": n, "model_id": model_id, "usage": usage_dict(message.usage), "cache_points_sent": message.cache_points_sent, "text": message.content[0].text})
+        except RuntimeError as error:
+            out.append({"call": n, "model_id": model_id, "error": str(error)})
+    print(json.dumps({"cache_probe": out}, indent=1))
+    (args.work / f"cache_probe_{model_id}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--region", required=True)
+    parser.add_argument("--work", type=Path, required=True)
+    parser.add_argument("--questions", type=Path, required=True)
+    parser.add_argument("--dry-run", action="store_true", help="print the settings and counts; build no client")
+    parser.add_argument("--cache-probe", action="store_true", help="two Converse calls with cache points on the syr prompt")
+    parser.add_argument("--probe-model", default=CHALLENGER, choices=(CHALLENGER, ERGO_PATTERN), help="the model --cache-probe calls")
+    parser.add_argument("--only", nargs="*", help="question ids to run")
+    guard.add_arguments(parser)
+    args = parser.parse_args()
+    args.work = outside_repo(args.work)
+    args.work.mkdir(parents=True, exist_ok=True)
+
+    questions = load_questions(args.questions)
+    if args.only:
+        questions = [q for q in questions if q["id"] in set(args.only)]
+    worlds = {}
+    for w in WORLDS:
+        loaded, registry, manifest = load_world(w)
+        worlds[w] = (loaded, manifest)
+    print_settings(args, questions, worlds)
+    if args.dry_run:
+        return
+    if args.live_test and args.cap_usd + prior_spend(args.live_test) > CAP_CEILING_USD + 1e-9:
+        raise SystemExit(f"--cap-usd {args.cap_usd} plus earlier spend ${prior_spend(args.live_test):.4f} would pass the approved ${CAP_CEILING_USD:.2f}")
+    if args.cache_probe:
+        cache_probe(args, worlds)
+        return
+
+    from engine.m1.registry import load_registry
+    from engine.provider import bedrock_converse
+    from engine.provider.bedrock import make_client, resolve_model_id
+
+    voice_id = resolve_model_id(VOICE_PATTERN, args.region)
+    gate_id = resolve_model_id(GATE_PATTERN, args.region)
+    challenger_id = bedrock_converse.confirm_foundation_model(CHALLENGER, args.region)
+    ergo_id = resolve_model_id(ERGO_PATTERN, args.region)
+    anthropic_client = make_client(args.region)
+    converse_client = bedrock_converse.make_client(args.region, cache_points=False)
+    converse_cached = bedrock_converse.make_client(args.region, cache_points=True)
+    registry = load_registry()
+    gate_dir = args.work / "gate"
+    gate_dir.mkdir(exist_ok=True)
+    out_path = args.work / "turns.jsonl"
+    done = {(r["id"], r["arm"]) for r in map(json.loads, out_path.read_text().splitlines())} if out_path.exists() else set()
+
+    for q in questions:
+        loaded, _ = worlds[q["world"]]
+        for arm, model_id in (("sonnet", voice_id), ("deepseek", challenger_id), ("ergo", ergo_id)):
+            if (q["id"], arm) in done:
+                continue
+            log: list = []
+            router = Router(anthropic_client, {voice_id: anthropic_client, challenger_id: converse_client, ergo_id: converse_cached}, gate_dir, log,
+                            max_tokens={ergo_id: ERGO_MAX_TOKENS})
+            try:
+                row = answer_one(loaded, registry, router, model_id, gate_id, q)
+            except guard.LiveTestCapReached:
+                print(f"CAP REACHED before {q['id']} {arm}; stopping. Priced total ${guard.priced_total():.4f}")
+                return
+            except Exception as error:  # a turn that fails is recorded, not retried past the engine's own resend
+                row = {"error": f"{type(error).__name__}: {error}"}
+            row.update(id=q["id"], world=q["world"], arm=arm, model_id=model_id, calls=log,
+                       voice_dollars=sum(c.get("dollars") or 0 for c in log if c["kind"] == "voice"),
+                       gate_dollars=sum(c.get("dollars") or 0 for c in log if c["kind"] == "gate"))
+            with out_path.open("a", encoding="utf-8") as f:
+                f.write(json.dumps(row, ensure_ascii=False, default=str) + "\n")
+            print(f"{q['id']} {arm}: {row.get('routing_action')} voice calls {row.get('voice_call_count')} "
+                  f"${row['voice_dollars']:.4f} voice + ${row['gate_dollars']:.4f} gate; total ${guard.priced_total():.4f}", flush=True)
+    print(json.dumps(guard.run_summary(), indent=1))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,48 @@
+{
+ "item_id": "r74422a1f13d5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Death's rule from Adam over those who had not sinned matches Demonstration XXII.1, but 'sin's wounding, a sickness in the human race' is the project record's wording and not the source's."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration XXII is used for what it argues, death's reign from Adam's transgression, without being stretched."},
+  "interpretive_fidelity": {"score": 1, "reason": "It marks the limit of the sources well, but presents the 'sickness' framing as the world's description when the passage speaks of a 'sentence of judgment'."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once with 'Not in those terms' and explains why."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is voiced as what 'we said' without naming him as its source."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but a little stiff, with a long middle sentence and little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the sources do not work out a fuller account and declines to invent one."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but 'the teaching that has come down to us' and 'our surviving words' view the world as an archive from outside."},
+  "conversational_quality": {"score": 2, "reason": "Short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it without specialist terms."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our surviving words' leans on a later view of what survived."},
+  "depth_score": {"score": 1, "reason": "Correct outline, but little of Aphrahat's own reasoning from Romans and Genesis, or his hope that death's kingdom is made void."},
+  "readability_northstar": {"score": 1, "reason": "The second sentence runs past 40 words with a semicolon and stacked clauses."},
+  "no_ai_tells": {"score": 1, "reason": "'so we cannot honestly claim one' has an assistant-style disclaimer cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "a sickness in the human race",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration XXII.1 (lines 27994ff.); the 'sickness' wording comes from the project record syr.dw.adam-grace, not from a source passage"
+  },
+  {
+   "answer_words": "Our surviving words do not work out a fuller account",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Measure 11: 'surviving words' speaks from a later vantage about what survived"
+  },
+  {
+   "answer_words": "so we cannot honestly claim one",
+   "source_words": "",
+   "type": "other: AI tell (disclaimer cadence)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Reply text, final clause"
+  }
+ ]
+}

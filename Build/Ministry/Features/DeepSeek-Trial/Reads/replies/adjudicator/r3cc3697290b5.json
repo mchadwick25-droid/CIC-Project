@@ -1,0 +1,73 @@
+{
+ "item_id": "r3cc3697290b5",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It quotes nothing and names no wrong date or author, and its statements follow the original-sin record and Clement's physician frame in Instructor I.2."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's physician image is used as it works in the Instructor, and infant baptism is kept to a received custom, as the record frames it."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying that Origen was 'always marking them as open ground', and that guilt at birth is flatly absent from 'our teachers' words', goes further than the pack's passages, which do not show either."},
+  "answers_the_question": {"score": 1, "reason": "The first paragraph gives background, and the plain 'we did not make' that claim only comes at the start of the second."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the shared teaching, Origen's own speculation and the custom of infant baptism apart."},
+  "natural_and_engaging": {"score": 1, "reason": "It is thoughtful but stiff in places, with record phrasing such as 'The direction of our teaching ran consistently there'."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks infant baptism's reason and Origen's descent as open, but it states the absence of birth-guilt and Origen's caution more firmly than the evidence allows."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, of 'our teachers' and what 'we received'."},
+  "conversational_quality": {"score": 1, "reason": "Four paragraphs are a little long, and the close restates the answer already given."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words and no unexplained terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge, and the record notes that 'original sin' was not their phrase, which the reply avoids."},
+  "depth_score": {"score": 1, "reason": "It names real distinctions, such as inherited effects against inherited guilt, each soul's consent and the doctor over the courtroom, but gives none of the teachers' own words or arguments."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "'One more thing you should hear plainly' and the tidy 'So our answer is double' close are assistant-style framing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "That was his characteristic freedom - the questions the apostles left open, he walked through with care, always marking them as open ground.",
+   "source_words": "Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon alx.term.fall-descent and alx.term.logikos; the De Principiis preface is unresolved in the pack, and 'always' claims more than one prefatory statement can show."
+  },
+  {
+   "answer_words": "Guilt assigned before the first breath - that we do not find in our teachers' words.",
+   "source_words": "'original sin' is not a phrase this world used; the question is answered from what its teachers said about the fall",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.original-sin tensions and use_note; no pack passage establishes the negative, and Origen's homilies (not in the pack) tie infant baptism to stains of birth, so the flat denial may overreach."
+  },
+  {
+   "answer_words": "our teachers discussed its reason rather than defining it",
+   "source_words": "a defined theology of infant baptism, which they received as custom",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.original-sin use_note.not_for; no pack passage shows the discussion."
+  },
+  {
+   "answer_words": "So our answer is double.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 14: a tidy summary close."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "the questions the apostles left open, he walked through with care, always marking them as open ground",
+   "upheld": true,
+   "reason": "The lexicon says it is disputed whether Origen held the pre-cosmic fall as his own view, so 'always marking them as open' flattens a contested matter, and nothing in the pack shows it."
+  },
+  {
+   "answer_words": "That was his characteristic freedom - the questions the apostles left open, he walked through with care, always marking them as open ground.",
+   "upheld": true,
+   "reason": "This is the same overstatement of Origen's caution, and the lexicon marks it as disputed."
+  },
+  {
+   "answer_words": "Guilt assigned before the first breath - that we do not find in our teachers' words.",
+   "upheld": true,
+   "reason": "The record only bars saying the world taught inherited guilt; it does not establish the flat negative, and the reply asserts that negative with more certainty than any pack source bears."
+  }
+ ]
+}

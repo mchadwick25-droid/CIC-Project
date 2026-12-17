@@ -1,0 +1,48 @@
+{
+ "item_id": "r5e9c5f93e324",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents 'testimony' that believers 'tried to stay quiet out of prudence during persecution', which no record or passage contains."},
+  "contextual_integrity": {"score": 1, "reason": "Dionysius's plague letter is bent to show nursing 'at street level', when in the letter the streets are where the heathen cast out their sick."},
+  "interpretive_fidelity": {"score": 1, "reason": "It claims that bishops 'could not hide even when we wanted to', while the record says plainly that 'Bishops fled'."},
+  "answers_the_question": {"score": 1, "reason": "The answer, that they did not hide as a rule, comes only in the second sentence, after an indirect opening, and it never gives a plain no."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks for the whole community with no note that the record reflects an educated minority."},
+  "natural_and_engaging": {"score": 1, "reason": "It is compact but abstract ('ordinary standing'), and it closes on a disclaimer."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the gap but also asserts invented testimony with confidence."},
+  "world_embodiment": {"score": 1, "reason": "It speaks of 'our books' and 'our record' more than from inside the community's life."},
+  "conversational_quality": {"score": 1, "reason": "It is short and indirect, and it starts mid-thought without answering the yes-or-no question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Ordinary standing' is an opaque phrase for a general reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks from within the world's years and claims nothing later."},
+  "depth_score": {"score": 0, "reason": "It is thin: it names no person or text, and it gives none of the tradition's own reasoning about persecution or witness."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and plain."},
+  "no_ai_tells": {"score": 1, "reason": "'We will not fill that gap from our imaginations' is a stock disclaimer close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "The same testimony says we tried to stay quiet out of prudence during persecution, not that we hid as a rule.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No record or source passage in the pack speaks of keeping quiet out of prudence; record alx.dw.record speaks of public, checkable books and open argument."
+  },
+  {
+   "answer_words": "And sometimes we could not hide even when we wanted to: our bishops were hunted and exiled in plain sight.",
+   "source_words": "Before 325 there were three centuries of on-and-off danger. Property was seized. Teachers' fathers were beheaded. Bishops fled.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.empire text: bishops fled, and Athanasius was exiled; nothing says they were exiled 'in plain sight' or could not hide."
+  },
+  {
+   "answer_words": "people nursed plague victims at street level",
+   "source_words": "They held fast to each other and visited the sick fearlessly ... But with the heathen ... they cast them out into the streets when they were half dead",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.22.7-10, npnf201 lines 41084-41127."
+  }
+ ]
+}

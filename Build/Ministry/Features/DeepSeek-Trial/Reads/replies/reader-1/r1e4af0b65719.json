@@ -1,0 +1,80 @@
+{
+ "item_id": "r1e4af0b65719",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "Concrete details of the day (village prayer gatherings, morning and afternoon study, one student under a guide) are invented, and the Dionysius quotation is a modern rendering given as his words."},
+  "contextual_integrity": {"score": 0, "reason": "Gregory's account of Origen's teaching at Caesarea is set inside an Alexandrian day, and the Arsinoe conference's presbyters and brethren appear to be turned into a routine of village prayers."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents a supposition as teaching: that ordinary days 'held this readiness, because the bread and the water were held to make a real crossing'."},
+  "answers_the_question": {"score": 1, "reason": "It begins at once with a day, but the day itself is sketched thinly and the reply soon turns to plague and doctrine."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the literate teaching circle distinct from the non-literate majority and keeps Dionysius's 'most' rather than 'all'."},
+  "natural_and_engaging": {"score": 1, "reason": "It has vivid images (the spark, the same bread and cup) but the long block quotation makes it stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It admits there is no 'itinerary of chores' but states invented routine details with full confidence."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, with the world's own images of the road to baptism, the shared bread and the whole person."},
+  "conversational_quality": {"score": 1, "reason": "The long quotation and the closing doctrinal turn make it longer and less direct than a description of a day needs."},
+  "general_user_accessibility": {"score": 1, "reason": "Psyche is explained, but Gregory, Dionysius and 'presbyters' are introduced without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on knowledge after the world's years or on the present."},
+  "depth_score": {"score": 1, "reason": "It touches real material (Gregory, the plague letter, baptism as crossing) but gives little of the tradition's own reasoning about daily life."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 30 words, such as the opening sentence and the closing sentence with its dash-inserted gloss."},
+  "no_ai_tells": {"score": 1, "reason": "The tidy closing summary ('Our teachers left no itinerary of chores, but they showed us the stakes...') has an assistant-like cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "the river villages, where presbyters and the whole church gathered for prayers",
+   "source_words": "I called together the presbyters and teachers of the brethren in the villages,—such brethren as wished being also present,—and I exhorted them to make a public examination of this question.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No pack source describes a daily village prayer gathering; the only village gathering of presbyters and brethren is Dionysius's one-time Arsinoe conference (Eusebius HE VII.24.6, npnf201 lines 41343-41354)."
+  },
+  {
+   "answer_words": "Among the teachers, the day was morning and afternoon study, often with one student under a seasoned guide",
+   "source_words": "He was obliged to teach both men and women, and both day and night",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No pack source gives a morning-and-afternoon timetable or one-to-one teaching; McGiffert's note on Eusebius HE VI.8 (npnf201 lines 33134-33321) speaks of Origen teaching many, day and night."
+  },
+  {
+   "answer_words": "Gregory wrote that his master stirred his soul as a spark lights a fire.",
+   "source_words": "And thus, like some spark lighting upon our inmost soul, love was kindled and burst into flame within us,—a love at once to the Holy Word, the most lovely object of all, who attracts all irresistibly toward Himself by His unutterable beauty, and to this man, His friend and advocate.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Gregory Thaumaturgus, Address to Origen VI (anf06 lines 3017-3021): the spark kindles love for the Word and for Origen; Gregory studied with Origen at Caesarea, not Alexandria, so it is not evidence for a day among Alexandria's teachers."
+  },
+  {
+   "answer_words": "“Most of our people held nothing back in their overflowing love and kindness toward one another. They stayed close to each other, visited the sick without fear, and cared for them continually, serving them in Christ. And they died alongside them most joyfully. They took on others' suffering, drawing the sickness from their neighbors onto themselves, and willingly taking on their pain.”",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ. And they died with them most joyfully, taking the affliction of others, and drawing the sickness from their neighbors to themselves and willingly receiving their pains.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.22.7, npnf201 lines 41084-41090; the reply gives the project's modern rendering in quotation marks as Dionysius's own words, which differs word by word from the source though the sense is kept."
+  },
+  {
+   "answer_words": "Dionysius wrote of plague years",
+   "source_words": "this pestilence assailed us",
+   "type": "other: detail slip",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VII.22.6 (npnf201 lines 41084-41090) describes one pestilence in one letter, not several plague years."
+  },
+  {
+   "answer_words": "Even ordinary days held this readiness, because the bread and the water were held to make a real crossing, not a ceremony.",
+   "source_words": "Not a ceremony announcing a choice already made. A real crossing, in the body, into the new life.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.baptism applies 'real crossing' to baptism alone, not to the bread; no source links the sacraments to a daily readiness for plague or death."
+  },
+  {
+   "answer_words": "Our teachers left no itinerary of chores",
+   "source_words": "It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.core.alexandria thinness and alx.term.oikos evidential sense: Clement's Paedagogus instructs on daily household life (eating, relationships, possessions), which the reply passes over."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "item_id": "r316e93e771cd",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "No source passage is contradicted, but it states as fact that 'we called' the harmony the Gospel of the Mixed, a name the world's own contested record says is not securely attested in its years."},
+  "contextual_integrity": {"score": 2, "reason": "No source is quoted or pulled out of its setting; the claims about Aphrahat and Ephrem match how the records describe their use of the harmony."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The one Gospel we knew' stretches the record's 'standard lectionary Gospel' into a claim that no separated Gospels were known at all."},
+  "answers_the_question": {"score": 1, "reason": "It properly declines to judge Rabbula's later act, but it never addresses the visitor's word 'Peshitta' or how the separated Gospels stood in its own years, so it answers only part."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Aphrahat and Ephrem as the two witnesses and does not make one speak for a practice beyond what the records show."},
+  "natural_and_engaging": {"score": 1, "reason": "'The woven story' is a fine image, but 'Our own record for those later years is silent' sounds like an archivist, not a person."},
+  "honest_uncertainty": {"score": 1, "reason": "It is plain about not knowing Rabbula's intent, but it presents the contested name of the harmony as settled."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', yet frames itself through 'our record' and 'our writings', partly describing the world from outside as a body of evidence."},
+  "conversational_quality": {"score": 1, "reason": "It is a little curt for a question that invites some account of how the one Gospel shaped worship."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it; 'the woven story' explains the harmony without jargon."},
+  "inside_time_and_tradition": {"score": 1, "reason": "It rightly stays silent on Rabbula, but 'until our close' and 'our record for those later years' lean on the project's window framing."},
+  "depth_score": {"score": 1, "reason": "It gives only the outline (one woven Gospel, quoted by Aphrahat, commented on by Ephrem) with nothing on what hearing one story meant for the world."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear sentences in active voice that a B2 reader can follow."},
+  "no_ai_tells": {"score": 1, "reason": "The opening and closing disclaimers ('is silent', 'We cannot tell you') read a little like a stock limitation notice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "the one we called the Gospel of the Mixed",
+   "source_words": "Ephrem's own commentary never uses 'Mixed'/Diatessaron-type terminology at all - he says simply 'the Gospel'",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.contested.diatessaron-name (Contested; not_for 'a claim that the Syriac name was certainly in use in our years'); syr.term.ewangeliyon-da-mhallete not_for 'a claim that the Syriac name da-Mhallete is securely attested in our years'"
+  },
+  {
+   "answer_words": "until our close the one Gospel we knew and read in worship was the woven story",
+   "source_words": "Tatian's harmony becomes the standard lectionary Gospel of the Syriac-speaking churches",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.force.diatessaron-adoption speaks of the standard lectionary Gospel, not the only Gospel known; no source passage in the pack resolves either way"
+  },
+  {
+   "answer_words": "Our own record for those later years is silent.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Rubric measure 11: 'our record' and 'until our close' use the project's evidence-window framing rather than the Representative's own idiom"
+  }
+ ]
+}

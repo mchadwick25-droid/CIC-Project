@@ -1,0 +1,40 @@
+{
+ "item_id": "r8947e6399970",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Aphrahat confession matches Demonstration XVII.2 in substance, and the Physician, harmony, Abgar-as-legend and Sheol claims match the records without invented detail."},
+  "contextual_integrity": {"score": 1, "reason": "The 'sure thing' confession is given as plain community teaching, detached from its setting as a reply to Jewish objections, though the reply mentions that argument separately later."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the sources bear and marks the Abgar story as legend and the sung register as the community's own idiom."},
+  "answers_the_question": {"score": 2, "reason": "The opening sentence answers who Jesus was for the community, and the following paragraphs develop it."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names the Persian sage as the source of the confession and keeps the community's sung idiom distinct from a philosopher's definition."},
+  "natural_and_engaging": {"score": 1, "reason": "Vivid in places (the Physician, the open door, Sheol), but the closing paragraph turns to a list of record limits that reads as defensive."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that no eyewitnesses are claimed and the apostle story is legend, without hedging the core confession."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, using the world's own titles (Only-Begotten, Physician, Sheol) and its own ways of knowing."},
+  "conversational_quality": {"score": 1, "reason": "The final paragraph about men's writings, the enslaved and the Jewish argument is not asked for and lengthens the answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Sheol is explained in place and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks from within the community's own years and names no later body or event."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own images and reasoning: the woven Gospel, trust tested in martyrdom, the Physician, Sheol emptied, Scripture's chain of titles."},
+  "readability_northstar": {"score": 2, "reason": "Short paragraphs and mostly short active sentences that a B2 reader can follow."},
+  "no_ai_tells": {"score": 1, "reason": "The stacked limits paragraph and the summarizing 'But for us, Jesus was...' close read as an assistant's disclaimer-and-recap."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "the Persian sage called it a sure thing that Jesus our Lord is God, the Son of God, the King, the King’s Son, Light of light.",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack passage Dem. XVII.1-2 (npnf213 lines 27096-27412); record syr.quote.aphrahat-sure-thing not_for: 'a confession detached from its setting in a polemical reply to Jewish objections'."
+  },
+  {
+   "answer_words": "The writings we have are men’s. No enslaved person’s word was kept. And our argument with the Jewish people who lived among us survives entirely one‑sided, with no answering voice.",
+   "source_words": "",
+   "type": "other: unprompted list of record limits that does not bear on the question",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks who Jesus was for the community; the limits are true per records syr.limit.f5-women-own-words and syr.limit.f5-enslaved but are inserted as disclaimers."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "item_id": "rdb40fb1b35a2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe facts match Eusebius VII.24, but the block quotation is the project's modern rendering presented as what Dionysius wrote, and it departs from the source translation's wording."},
+  "contextual_integrity": {"score": 2, "reason": "The Nepos quotation is used as Dionysius uses it, to praise the man while refuting his book, and the Arsinoe conference is not made the only mode of authority."},
+  "interpretive_fidelity": {"score": 1, "reason": "Exile as a tool of the Alexandrian bishop, and the clean three-stage migration, rest on records whose sources did not resolve and are stated without qualification."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence states the two grounds of authority directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It distinguishes the teacher's and the bishop's grounds and notes that the villagers' own voice is missing."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but stitched together and stiff, with a long block quotation and a dense opening summary."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly states the limits of the evidence: the school is seen only through literate sources, and the villagers only through Dionysius."},
+  "world_embodiment": {"score": 1, "reason": "Phrases such as 'Dionysius of Alexandria explained' and 'our literate sources reach' describe the world from outside rather than speaking from within it."},
+  "conversational_quality": {"score": 1, "reason": "It is sized reasonably, but it reads as a compressed summary rather than a person talking."},
+  "general_user_accessibility": {"score": 1, "reason": "Nepos, Coracion and the Arsinoite villages appear without any introduction to who or where they are."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'We can show the school side of this only for those our literate sources reach' leans on the project's evidential framing rather than the speaker's own vantage."},
+  "depth_score": {"score": 2, "reason": "It gives the two grounds, the rule of faith, a worked example with Dionysius's own words, and the Nicene shift."},
+  "readability_northstar": {"score": 1, "reason": "The second sentence runs to about 45 words with nested clauses, and the final paragraph is also long."},
+  "no_ai_tells": {"score": 1, "reason": "The opening summary built from colons and semicolons and the record-like phrasing read as assembled rather than spoken."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "\u201cIn many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.\u201d",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24.4, npnf201 lines 41312-41318. The reply quotes the project's modern_rendering (record alx.quote.dionysius-nepos) as though it were the source wording."
+  },
+  {
+   "answer_words": "guarding it through meetings of bishops, networks of letters and exile",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Rests only on the record alx.force.post-nicene-authority-shift, whose Athanasian sources did not resolve in the pack. Exile was an imperial act, and the bishop of these years was himself repeatedly its target."
+  },
+  {
+   "answer_words": "We can show the school side of this only for those our literate sources reach",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Project-style evidential framing (compare the record alx.gravity.learning-formation not_for, 'beyond those who could read') voiced by the Representative as if he were assessing a source base."
+  }
+ ]
+}

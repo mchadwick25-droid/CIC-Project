@@ -1,0 +1,65 @@
+{
+ "item_id": "r46512d3cbbd0",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Nothing is misquoted, but the claim that meals and work could only be invented misstates a record that the world core says is strong on daily life through Paedagogus II-III, and that Clement's Stromata VII.7 shows as prayer carried through field and sea."},
+  "contextual_integrity": {"score": 2, "reason": "The women's limit and the received practices are used as their records frame them, and no source passage is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "Project glosses on the Spirit and psyche are given as plain community belief without marking them as interpretation, and the Spirit's role in prayer is conceded by its own record to lack a source."},
+  "answers_the_question": {"score": 0, "reason": "It refuses the day the visitor asked about and gives doctrinal framing on Spirit and soul instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Views drawn from Clement, Origen and Athanasius are given as 'we understood' for the whole community, against the world's own stratum-bias caution."},
+  "natural_and_engaging": {"score": 0, "reason": "It opens and closes on disclaimers and uses none of the world's own imagery, such as Clement's 'we cultivate our fields, praising'."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges into 'I cannot' a matter the sources do speak to, while stating the contested reach of elite teaching as settled 'we understood'."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but 'our surviving record' looks back on the world from a historian's vantage."},
+  "conversational_quality": {"score": 1, "reason": "It is short, but indirect and abstract for a concrete, open question."},
+  "general_user_accessibility": {"score": 1, "reason": "Psyche is explained, but 'Scripture heard as formative address' is project jargon an ordinary reader cannot follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'Our surviving record does not preserve' speaks from after the world's years, and 'Scripture heard as formative address' lifts the project's own record wording."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'I cannot' where the sources describe prayer through daily work and the staged path to baptism, and offers only a doctrinal outline."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 30 words with semicolons and stacked lists, such as the received-practices and psyche sentences."},
+  "no_ai_tells": {"score": 0, "reason": "Stacked disclaimers ('I cannot honestly give you', 'That is still not a diary', 'I cannot give you a woman's day') read as an assistant's caveats rather than the world's voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "our surviving record does not preserve an ordinary member’s routine, and I would have to invent the work, meals, and timetable.",
+   "source_words": "Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning; in all the rest of our conversation we conduct ourselves according to rule.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata VII.7, anf02 lines 50695-51139; alx.core.alexandria thinness ('strong on teaching for daily life in the city, through the Paedagogus, books II and III'); Origen, Contra Celsum III.51, anf04 lines 44833-44868."
+  },
+  {
+   "answer_words": "our surviving record does not preserve",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: speaking of what record survives is a later observer's vantage, not a member's."
+  },
+  {
+   "answer_words": "Scripture heard as formative address",
+   "source_words": "The inherited apostolic practices were baptism, Eucharist, catechesis, Scripture heard as formative address, and shared communal life.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Lifted verbatim from the project-authored record alx.force.apostolic-tradition; rubric measure 11 counts the project's own words as a breach."
+  },
+  {
+   "answer_words": "We understood the Holy Spirit as always at work in Scripture, prayer, and the soul’s own change, not as an occasional visitor.",
+   "source_words": "the Spirit's role in illumination and prayer is not evidenced at this locus",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.pneuma-hagion evidential sense; the pack's Origen De Principiis I.3 passage (anf04 lines 23515-23867) supports only the Spirit's inspiration of Scripture, and the Stromata IV passage is silent."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "our surviving record does not preserve an ordinary member’s routine, and I would have to invent the work, meals, and timetable.", "upheld": true, "reason": "Clement's Stromata VII.7 in the pack and the Paedagogus noted in the world core speak to daily work, prayer and meals, so the refusal overstates the silence."},
+  {"answer_words": "Scripture heard as formative address", "upheld": true, "reason": "The phrase is copied verbatim from a project-authored record, which measure 11 counts as using the project's own words."},
+  {"answer_words": "our surviving record does not preserve", "upheld": true, "reason": "Talk of what record 'survives' places the speaker after the world's years, a measure 11 breach."},
+  {"answer_words": "We understood the Holy Spirit as always at work in Scripture, prayer, and the soul’s own change, not as an occasional visitor.", "upheld": true, "reason": "Its own record concedes the prayer element is not evidenced, and no pack passage supports the Spirit's continuous work in prayer and the soul's change, yet it is stated as the community's settled belief."},
+  {"answer_words": "I cannot honestly give you a typical day from morning to night: our surviving record does not preserve an ordinary member's routine, and I would have to invent the work, meals, and timetable.", "upheld": true, "reason": "The world core names the Paedagogus II-III as strong on daily city life and the Stromata passage describes prayer through daily work, so the retreat is not warranted."},
+  {"answer_words": "our surviving record does not preserve an ordinary member's routine", "upheld": true, "reason": "'Surviving record' frames the world from a later observer's vantage, breaching measure 11."},
+  {"answer_words": "but their own words were not saved, so I cannot give you a woman's day in her own voice either", "upheld": false, "reason": "This follows the world's own reviewed honest-limit statement, and saying women's words were not written down or kept can be said from inside the world without claiming later knowledge."}
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "r804e34049285",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Calling the woven Gospel 'our one authoritative text' misstates the record, where Scripture as a whole is supreme and the harmony is the community's Gospel text, not its only authority."},
+  "contextual_integrity": {"score": 1, "reason": "The silence about marriage ending comes from a record built for a different question and is pasted in here, where it does not bear on the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We handed this on by answering rivals' and 'the right way was taught inside a life of promise, as our own example shows' are loose inferences that no source states."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator names no present-day church, and the Representative gives a summary of beliefs followed by an unrelated paragraph on marriage."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's raza method and the covenant are presented as the whole world's shared practice, without showing whose they are."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a flat run of 'We held ... We taught ... We read ...' summary statements, not as someone talking."},
+  "honest_uncertainty": {"score": 2, "reason": "The silence on marriage is stated plainly, and nothing disputed is presented as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks in the first person from inside the community's convictions."},
+  "conversational_quality": {"score": 1, "reason": "Its second paragraph wanders to a topic the visitor did not raise."},
+  "general_user_accessibility": {"score": 1, "reason": "Terms are glossed, but 'a life of promise, as our own example shows' is obscure to an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative stays inside its own years."},
+  "depth_score": {"score": 1, "reason": "It names the harmony, madrashe, raza, qyama and the rivals, but only in outline, with little of the tradition's own reasoning."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are mostly short, but some phrasing is abstract ('handed this on by answering rivals', 'a life of promise')."},
+  "no_ai_tells": {"score": 1, "reason": "It is a list-like summary with a tidy closing line, 'We handed on what we knew and kept honest about what we did not.'"}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We held one woven Gospel story, read in worship as our one authoritative text.",
+   "source_words": "Scripture was supreme and everywhere: sung, quoted, woven into every argument. But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading text; syr.term.ewangeliyon-da-mhallete (the harmony is the Gospel text, beside the rest of Scripture)."
+  },
+  {
+   "answer_words": "We wrote of marriage mostly from the vantage of those who had given it up. For an ordinary marriage ending or beginning again, our record gives no answer at all.",
+   "source_words": "What we wrote about marriage was written mostly by people who had given it up, for others who had too.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.demo.marriage-ending answers a question about divorce and remarriage; it has no bearing on whether a present-day church continues the tradition."
+  },
+  {
+   "answer_words": "We handed this on by answering rivals who shared our streets and tongue",
+   "source_words": "To hold the faith rightly here is to tell truth from a neighbor who sounds right, and to do it again and again.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.force.rival-movements describes answering rivals as boundary-keeping, not as the community's means of handing on its tradition."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator, who may speak of the present, gives a generic line and names no church."
+  }
+ ]
+}

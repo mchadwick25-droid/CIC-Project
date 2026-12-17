@@ -1,0 +1,88 @@
+{
+ "item_id": "r1e4af0b65719",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Dionysius quotation matches the record's modern rendering of Eusebius VII.22, but the village prayers, the early start with books and the 'morning and afternoon study' are invented details no source gives."},
+  "contextual_integrity": {"score": 0, "reason": "Gregory's account of Origen's teaching, given at Caesarea, is set in 'a day in Alexandria', and the baptism record's 'real crossing' is stretched to cover the bread as well."},
+  "interpretive_fidelity": {"score": 1, "reason": "It ties 'readiness' on ordinary days to the sacraments by a causal link the sources do not make, and it says the teachers 'left no itinerary', though Clement's Paedagogus II-III gives daily rules."},
+  "answers_the_question": {"score": 1, "reason": "It sketches two settings and the plague, but its picture of a typical day is thin, partly invented, and closes by saying no daily pattern was left."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It separates the literate school channel from the non-reading majority, but it presents the river-village and city routines as known patterns."},
+  "natural_and_engaging": {"score": 1, "reason": "It has vivid moments, but the long block quotation and the abstract closing line ('the whole person - psyche - alive through the body...') make it stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It admits the teachers left no itinerary, yet states invented daily routines with full confidence."},
+  "world_embodiment": {"score": 1, "reason": "It mostly speaks from within, but phrases like 'Among the broader community, who mostly could not read' describe the world from outside."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long and indirect for a 'typical day' question, and a large quotation dominates it."},
+  "general_user_accessibility": {"score": 1, "reason": "'Psyche' arrives in the last sentence without real explanation, and the last sentence is hard to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words leans on later knowledge or the present."},
+  "depth_score": {"score": 1, "reason": "It gives an outline of two channels and the plague, but little of the tradition's own daily teaching, though the Paedagogus supplies it."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences are long and nested, especially the opening and the final sentence."},
+  "no_ai_tells": {"score": 1, "reason": "The neat summarizing close ('ready for whatever disruption came') and 'not a ceremony' contrast read a little generic."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 11, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "the river villages, where presbyters and the whole church gathered for prayers",
+   "source_words": "He called together the elders and the teachers, with any of the people who wished to come, and sat with them for three days, morning to evening, examining the book argument by argument.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No pack source describes daily village prayer gatherings; the only village scene (alx.story.arsinoite-conference, Eusebius HE VII.24) is a one-time three-day debate over Nepos's book."
+  },
+  {
+   "answer_words": "the city, where teachers and students began early with their books",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source passage or record gives the timing of school study in Alexandria."
+  },
+  {
+   "answer_words": "the day was morning and afternoon study, often with one student under a seasoned guide",
+   "source_words": "sat with them for three days, morning to evening",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source gives a daily study schedule. The only 'morning to evening' in the pack is Dionysius's three-day conference (alx.story.arsinoite-conference), and the records warn that the school's form is contested (alx.term.catechetical-school)."
+  },
+  {
+   "answer_words": "Gregory wrote that his master stirred his soul as a spark lights a fire",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Gregory's Address to Origen (anf06) describes Origen's teaching at Caesarea, not Alexandria. Setting it inside 'a day in Alexandria' moves it out of its place. The image itself is close to Gregory's Argument VI but was not shown in the pack."
+  },
+  {
+   "answer_words": "Dionysius wrote of plague years when most Christians stayed and nursed the sick",
+   "source_words": "But after both we and they had enjoyed a very brief season of rest this pestilence assailed us",
+   "type": "other: slip of detail",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.22.6 (npnf201 lines 41084-41090) speaks of one pestilence, not 'plague years'; 'stayed' is not in the source."
+  },
+  {
+   "answer_words": "because the bread and the water were held to make a real crossing, not a ceremony",
+   "source_words": "Not a ceremony announcing a choice already made. A real crossing, in the body, into the new life.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The record alx.term.baptism applies 'real crossing' to baptism alone; the reply extends it to the bread, and links it causally to readiness in plague, which no source does."
+  },
+  {
+   "answer_words": "Our teachers left no itinerary of chores",
+   "source_words": "It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "other: retreats where the sources do speak",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria (thinness) and alx.term.oikos: Clement's Paedagogus II-III instructs on daily household life (eating, relationships, possessions)."
+  },
+  {
+   "answer_words": "restored toward a life that already stood ahead of it, and ready for whatever disruption came",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "It loosely blends the records alx.term.psyche and alx.term.elpis; 'ready for whatever disruption came' has no source behind it."
+  }
+ ]
+}

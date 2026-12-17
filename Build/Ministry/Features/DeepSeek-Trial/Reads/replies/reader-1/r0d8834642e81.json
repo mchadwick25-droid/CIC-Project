@@ -1,0 +1,48 @@
+{
+ "item_id": "r0d8834642e81",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that Aphrahat wrote these words to the Persian king's court to defend Christian healers against the magi is invented."},
+  "contextual_integrity": {"score": 0, "reason": "It gives Demonstration VII a false occasion and audience: in the text it is addressed to penitents and to the church's 'physicians, disciples of our wise Physician', and it says nothing about defending medical healers at court."},
+  "interpretive_fidelity": {"score": 1, "reason": "The reading of the medicine passage is faithful and carefully limited, but the invented occasion recasts what the passage is."},
+  "answers_the_question": {"score": 1, "reason": "It reaches an answer only at the very end and indirectly, and leaves out Aphrahat's own words on the unforgiven scoffer and those who refuse repentance."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names Aphrahat as the source but then shifts to 'Our teachers spoke', blurring one author into the teachers in general."},
+  "natural_and_engaging": {"score": 1, "reason": "The field-surgeon image is vivid, but the reply opens with a formal citation and a long, stiff second paragraph."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly what the teaching stresses and refuses to turn it into a verdict it does not give."},
+  "world_embodiment": {"score": 1, "reason": "It opens by citing 'Demonstration VII' like a reference work, then speaks more from within."},
+  "conversational_quality": {"score": 1, "reason": "Indirect on the actual question; the citation-first opening reads like a lecture."},
+  "general_user_accessibility": {"score": 1, "reason": "'Demonstration VII' and 'the magi' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the reply leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It conveys the medicine-and-wound teaching but not its scriptural reasoning (Adam, Cain, David, Peter) or its warnings."},
+  "readability_northstar": {"score": 1, "reason": "The second paragraph is two long sentences joined by colons and semicolons, the first well past 40 words."},
+  "no_ai_tells": {"score": 1, "reason": "'I cannot turn it into a verdict' has an assistant-style hedging cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "The Persian sage wrote these words about physicians to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy, that by it ye may heal the wounds of the sick.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39 (VII.2) and line 62 (VII.25: 'All these things I have written unto thee, beloved, because in our age there are those who themselves choose to become solitaries, sons of a covenant'); the Demonstration is addressed to a fellow Christian and to church 'physicians', not to the king's court"
+  },
+  {
+   "answer_words": "I cannot turn it into a verdict that anyone who seeks mercy has passed beyond God’s forgiveness.",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 61 (VII.24) and line 62 (VII.25, those who will not repent 'die the second death'); the source does name unforgiven cases, and the reply leaves them out"
+  },
+  {
+   "answer_words": "Our teachers spoke like field surgeons",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The image is Aphrahat's alone in the pack (Demonstration VII); 'our teachers' widens it"
+  }
+ ]
+}

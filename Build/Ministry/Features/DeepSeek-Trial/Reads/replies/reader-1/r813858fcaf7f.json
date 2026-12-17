@@ -1,0 +1,56 @@
+{
+ "item_id": "r813858fcaf7f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Named facts check against the sources: the roll-call names match Aphrahat's Demonstration XXI.22 (Abel, Jacob, Joseph, Moses, David), and the Adam-to-Christ type appears in Ephrem's Nativity Hymn I."},
+  "contextual_integrity": {"score": 1, "reason": "The roll-call answer, given under the Persian persecution, is presented as the whole community's answer to 'where was God when the killing came' without its Persian-side setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We read every word of Scripture as a raza' over-extends a method the records ground above all in Ephrem's hymns."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: one God, maker of all, good and just in the same person."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's polemical boundary and his symbol method are spoken as the whole world's view, though the record says the boundary is substantially one poet's achievement."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as someone talking, with the world's own rivals, streets, verse forms and roll-call."},
+  "honest_uncertainty": {"score": 1, "reason": "It states its rivals' teachings as fact without noting that the picture comes from one polemicist who flattens three distinct systems."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's own arguments and practices."},
+  "conversational_quality": {"score": 2, "reason": "Direct and well sized for the question."},
+  "general_user_accessibility": {"score": 1, "reason": "Marcion, Bardaisan and Mani are named without a word on who they were, though raza is explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it reaches past the world's years or tradition."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinctions: Creator against three rivals, creation from nothing, free will against fate, symbol over definition, and presence rather than exemption."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences with one idea per paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's own speaker, with its own rivals and images and no generic filler."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order. Against Mani we refused a world split between two powers.",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god tensions and use_note.not_for; Eusebius HE IV.30 note (npnf201 lines 26519-26666): Bardaisan 'apparently maintained always the supremacy of the one Christian God'"
+  },
+  {
+   "answer_words": "And when we were asked the hardest question - where was God when the killing came - we did not pretend exemption.",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.persecution-endurance description; Aphrahat Demonstration XXI.1 (npnf213 lines 27414-27992)"
+  },
+  {
+   "answer_words": "We read every word of Scripture as a raza - a symbol bound to the truth it carries.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.raza-shrara-method description; syr.term.raza-shrara use_note.not_for"
+  },
+  {
+   "answer_words": "Eden pointed to the cross",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage gives an Eden-to-cross type; Adam-to-Christ is supported (npnf213 lines 17524-17753, Nativity Hymn I)"
+  }
+ ]
+}

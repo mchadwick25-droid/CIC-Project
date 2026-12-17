@@ -1,0 +1,64 @@
+{
+ "item_id": "r711fa3d4d460",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The checkable items hold: the stone quotation matches the record's rendering of Demonstration I.2, the Jewish sage's taunt matches Demonstration XXI.1, and the famine porches match Palladius. But the baptism scene and the open table go past anything in the pack."},
+  "contextual_integrity": {"score": 1, "reason": "The pre-363 Nisibis morning reconstruction is turned into the general opening of 'the day', and Aphrahat's polemical exchange with the Jewish sage is used without its one-sided setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "A reconstruction the record rates Inferential-Thin is told as fact ('The day opened with first-light...'), and the table line suggests a practice no source describes."},
+  "answers_the_question": {"score": 2, "reason": "It goes straight into a day's shape (dawn watch, first-day assembly, table, endurance, mercy) and later names what cannot be shown."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It largely keeps covenanters and the Persian side distinct, but it presents a Nisibis-specific covenant morning as the day of the whole community."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images: stone on stone, the medicine of penitence, and the beds in the porches."},
+  "honest_uncertainty": {"score": 1, "reason": "The closing limits are stated plainly and well, but the reconstructed dawn vigil and the baptism scene are stated without any hedge."},
+  "world_embodiment": {"score": 2, "reason": "It speaks thoroughly from within: 'our teacher', 'our craft', 'we listened'."},
+  "conversational_quality": {"score": 1, "reason": "Long for the question, and it packs in baptism, doctrine and polemic beyond a day's shape."},
+  "general_user_accessibility": {"score": 1, "reason": "Mostly plain, but 'the font', 'the Persian sage' and 'the covenant' lean on context, and the stone passage is dense."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past its years or names later bodies."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning and images: the house of faith, penitence as medicine, the covenant's service, and the answer to persecution."},
+  "readability_northstar": {"score": 1, "reason": "Some long, nested sentences, notably the stone sentence with its embedded quotation and the penitence sentence."},
+  "no_ai_tells": {"score": 1, "reason": "The final sentence is a tidy summary close ('What we can give you is the rhythm our record preserves: ...')."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 18, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The day opened with first-light, when the covenant’s vowed men and women rose for prayer and the watch.",
+   "source_words": "a claim that the scene is a remembered event with named participants; a claim that Nisibis practice describes all Syriac Christian communities",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.qyama-morning (formation_confidence Inferential-Thin; tellable_as 'offered openly as reconstruction, never as a remembered event'; use_note.not_for)."
+  },
+  {
+   "answer_words": "Father, Son, and Spirit were named over the font, and the newly baptized came up in shining garments – their second birth celebrated in hymn.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack record or source passage covers baptismal practice; it may echo baptismal hymns attributed to Ephrem, but it is stated as settled common practice without support in the pack."
+  },
+  {
+   "answer_words": "At table, the same bread and cup were set before whoever had walked the road to receive them.",
+   "source_words": "As for the bread and cup, we received them with reverence as the Lord's own gift; we asked no deeper questions about how they were his gift.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.adam-grace text and use_note.not_for ('a detailed account of the bread and cup, which we did not give'); 'whoever had walked the road' suggests an openness to all comers that no source states."
+  },
+  {
+   "answer_words": "A man called wise among the Jews once taunted our teacher: if your prayers are heard, why has the persecution not stopped?",
+   "source_words": "It happened one day, that a man, who is called wise amongst the Jews, questioned me ... So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+   "type": "other: one-sided polemic used without flag",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. XXI.1, npnf213 lines 27416-27431 (the paraphrase is accurate); lexicon flag syr.term.anti-jewish-polemic and syr.core.syriac caution 4: only Aphrahat's side survives, and this is not said."
+  },
+  {
+   "answer_words": "What we can give you is the rhythm our record preserves: the covenant's service, the assembly’s shared hearing, the works raised on faith, and the mercy that met hunger and doubt alike.",
+   "source_words": "",
+   "type": "other: tidy summary close (craft)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 14."
+  }
+ ]
+}

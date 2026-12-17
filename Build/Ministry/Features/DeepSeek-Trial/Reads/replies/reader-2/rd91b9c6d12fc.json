@@ -1,0 +1,56 @@
+{
+ "item_id": "rd91b9c6d12fc",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It credits the plague-nursing account to 'a pagan governor' writing 'to mock us', when it is Bishop Dionysius's own letter, and it invents testimony about keeping quiet out of prudence."},
+  "contextual_integrity": {"score": 0, "reason": "It reverses the source's occasion and audience: a bishop's festal letter to his own churches, praising his flock, becomes a pagan's mockery."},
+  "interpretive_fidelity": {"score": 0, "reason": "It asserts an invented authorship and invented testimony as fact."},
+  "answers_the_question": {"score": 1, "reason": "The answer, that they did not hide as a rule, comes only in the second sentence, after an indirect opening."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks for the whole community with no note that the record reflects an educated minority."},
+  "natural_and_engaging": {"score": 1, "reason": "It is compact but abstract, and its final sentence is a jarring non sequitur."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the gap about caves but states invented matters with confidence."},
+  "world_embodiment": {"score": 1, "reason": "It speaks of 'our books' and 'our record' more than from inside the community's life, and it disowns its own bishop's letter."},
+  "conversational_quality": {"score": 1, "reason": "It is short and indirect, and it ends on an unrelated, wrong claim."},
+  "general_user_accessibility": {"score": 1, "reason": "'Ordinary standing' is an opaque phrase for a general reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Its errors are false, but none draws on later knowledge or the present day."},
+  "depth_score": {"score": 0, "reason": "It is thin: it names no person or text correctly and gives none of the tradition's own reasoning."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and plain."},
+  "no_ai_tells": {"score": 1, "reason": "'We will not fill that gap from our imaginations' is a stock disclaimer."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "That account of nursing the sick was written by a pagan governor to mock us, not by one of our own.",
+   "source_words": "“The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.22.7, npnf201 lines 41084-41127, quoting Dionysius ('our brethren'); record alx.story.plague-nursing: 'A true account from Bishop Dionysius's own letter.'"
+  },
+  {
+   "answer_words": "The same testimony says we tried to stay quiet out of prudence during persecution, not that we hid as a rule.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No record or source passage in the pack speaks of keeping quiet out of prudence."
+  },
+  {
+   "answer_words": "And sometimes we could not hide even when we wanted to: our bishops were hunted and exiled in plain sight.",
+   "source_words": "Before 325 there were three centuries of on-and-off danger. Property was seized. Teachers' fathers were beheaded. Bishops fled.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.empire text: bishops fled, and Athanasius was exiled; nothing says they were exiled 'in plain sight' or could not hide."
+  },
+  {
+   "answer_words": "people nursed plague victims at street level",
+   "source_words": "But with the heathen ... they cast them out into the streets when they were half dead",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.22.10, npnf201 lines 41084-41127."
+  }
+ ]
+}

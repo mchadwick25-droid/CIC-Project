@@ -1,0 +1,72 @@
+{
+ "item_id": "ra8db24261a4b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It gives Origen's age as seventeen against the record's sixteen, and it invents pagan critics who knew where to find Clement and Origen."},
+  "contextual_integrity": {"score": 1, "reason": "Dionysius's plague letter is used fairly, but the household as a place of formation is turned into meeting in houses."},
+  "interpretive_fidelity": {"score": 1, "reason": "Its main conclusion is sound, but it presents a school 'that drew students from across the world' as plain fact, when the record holds the school itself as contested."},
+  "answers_the_question": {"score": 2, "reason": "It says no at once and backs that with specific evidence."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of 'a visible community' as though for the whole church, with no word that the record covers the educated in Alexandria."},
+  "natural_and_engaging": {"score": 1, "reason": "It is vivid and specific, but its framing is combative ('we will not let it stand', 'it makes good theater')."},
+  "honest_uncertainty": {"score": 1, "reason": "It flattens the dispute over whether there was a formal school."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community ('our people', 'our teachers') with its own people and events."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized well, with concrete examples."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and the names come with enough context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays inside the world's years; 'before Constantine' and its other references fall within the window."},
+  "depth_score": {"score": 2, "reason": "It draws on the world's own events: the waves of persecution, Leonides, Dionysius's plague letter, Potamiaena and the public teachers."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active, with a clear idea to each paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "'Here is what our record actually shows' and the neat dismissive close read a little like a stock rebuttal."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "Origen's own father, Leonides, was beheaded when the boy was seventeen.",
+   "source_words": "Leonides, father of the sixteen-year-old Origen, was arrested and held for beheading ... Origen, not yet seventeen, was left the eldest of seven children",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.story.leonides-martyrdom text and telling (Eusebius HE VI.2, npnf201 lines 32520-32565)."
+  },
+  {
+   "answer_words": "Clement and Origen taught openly enough that pagan critics knew exactly where to find them and what to argue against.",
+   "source_words": "Origen answered Celsus by name, point by point, in the open.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.record and Contra Celsum praef. (anf04 lines 35870ff.): Origen answered an earlier pagan critic, and Celsus did not write against Clement or Origen. No pack source shows pagan critics locating or targeting these teachers."
+  },
+  {
+   "answer_words": "ran a school that drew students from across the world",
+   "source_words": "What is well attested is a remembered line of teachers and students in Alexandria, while that a formal school stood behind it rests almost entirely on Eusebius.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record alx.term.catechetical-school use_note and divergence_note (formation_confidence Contested); 'from across the world' has no source in the pack."
+  },
+  {
+   "answer_words": "We met in houses, yes - the ordinary homes where most formation happened.",
+   "source_words": "For most believers, this was where formation actually happened, far more than the school or even the weekly Eucharist.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.oikos senses.informational: the household is named as the place of daily formation, not as the place where the church assembled; it also warns against 'a small family in a private home'."
+  },
+  {
+   "answer_words": "our people stayed in the streets to nurse the sick while others ran",
+   "source_words": "They held fast to each other and visited the sick fearlessly ... But with the heathen ... they cast them out into the streets when they were half dead",
+   "type": "other: detail shifted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.22.7-10, npnf201 lines 41084-41127: in the letter the streets are where the heathen cast out their sick, not where Christians stayed."
+  },
+  {
+   "answer_words": "Teachers were arrested.",
+   "source_words": "Teachers' fathers were beheaded.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.empire text names teachers' fathers, not teachers, among the persecuted; no pack passage reports a teacher's arrest."
+  }
+ ]
+}

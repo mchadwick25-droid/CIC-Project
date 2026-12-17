@@ -1,0 +1,40 @@
+{
+ "item_id": "r8840dd16f58b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Clement quotation matches the record's verified modern rendering of Paedagogus I.2, and the claims follow the original-sin record."},
+  "contextual_integrity": {"score": 1, "reason": "The Clement line is about curing sins and passions contrary to reason, and it is attached loosely, without a link, as support on birth guilt."},
+  "interpretive_fidelity": {"score": 1, "reason": "'They enter life ready to be healed—not already condemned' goes slightly beyond the record, which only notes that birth guilt was not spoken of."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of 'our teachers' in general, and it does not make one author the voice of all."},
+  "natural_and_engaging": {"score": 1, "reason": "The prose is clear, but the quotation is appended without connection."},
+  "honest_uncertainty": {"score": 1, "reason": "It gives a firm 'No.' and leaves out the open Origen question and the unexplained custom of infant baptism."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Passions of the soul' is a false friend and is left unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives the core distinction but little of the teachers' reasoning."},
+  "readability_northstar": {"score": 1, "reason": "A few sentences run to about 30 words with contrast clauses inside them."},
+  "no_ai_tells": {"score": 1, "reason": "The bare 'Clement wrote:' citation added at the close is a stock move."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "they enter life ready to be healed—not already condemned",
+   "source_words": "We did not speak of guilt at birth",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "record alx.dw.original-sin text records an absence of the phrase, not a positive teaching; Origen's reasons for infant baptism are not in the pack"
+  },
+  {
+   "answer_words": "Clement wrote: “So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.”",
+   "source_words": "Wherefore the Word, the Instructor, has taken the charge of us, in order to the prevention of sin, which is contrary to reason.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 18785-18786 (Paedagogus I.2): the passage is about curing sins and disordered passions, not inherited guilt; 'passions' is left unexplained (record alx.quote.clement-instructor modern_lens_note)"
+  }
+ ]
+}
