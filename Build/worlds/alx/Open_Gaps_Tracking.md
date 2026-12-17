@@ -1044,6 +1044,8 @@ Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance sect
 
 The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 1) did not meet the filed rule here: inside its own time plus embodiment −0.16 (−0.39 to +0.06), tier 1 errors per answer +0.15 (−0.30 to +0.55), on 20 questions. So the section is not in this world's records or package. The cause is not traced. The numbers went to the PM session.
 
+Status: CLOSED under Mark's ruling of 2026-12-17, "Keep current prompts", relayed by the PM session: this world stays without the section (System Hub Decision Log, "Voice and stance: the eight worlds without the gain keep their current prompts"). Owner: the voice-and-stance build thread.
+
 Status: Open. Owner: the voice-and-stance build thread, then the PM session's ruling.
 ### OG-59. The V9 record and reading-card faults fixed at the root, 2026-12-16.
 

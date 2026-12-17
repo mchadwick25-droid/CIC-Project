@@ -2239,7 +2239,25 @@ Status: OPEN for the tag. Owner: this world's build thread.
 
 Status: OPEN for the tag. Owner: this world's build thread.
 
-### OG-68. The founding charge is put on Caecilian's consecrator, not on Caecilian, 2026-12-16.
+
+### OG-68. The voice-and-stance section does not show the gain in this world, 2026-12-17.
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world had no old prompt, so Fable drafted its passage from the world's approved construction material only (`Build/Ministry/Features/Voice-and-Stance/passages/don.txt`; grounding table in that folder's `provenance/don_grounding.md`). Opus review R1 and R2 not approved, R3 approved, the last round under the cap (`Review-Artifacts/don_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`, `..._Recheck_Round3.md`). The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 3) did not meet the filed rule here on 10 questions: inside its own time plus embodiment −0.10 (−0.38 to +0.17); tier 1 errors 2 → 8, most of them breaches of its own time (+0.60 per answer, 0.00 to +1.20). So the section is not in this world's records or package. The numbers went to the PM session.
+
+Status: CLOSED under Mark's ruling of 2026-12-17, "Keep current prompts", relayed by the PM session: this world stays without the section (System Hub Decision Log, "Voice and stance: the eight worlds without the gain keep their current prompts"). Owner: the voice-and-stance build thread.
+
+### OG-69. Change order flagged: two wrong lines in this world's voice_craft identity and Permanent Prompt, 2026-12-17.
+
+The voice-and-stance review found two lines that disagree with this world's own records and with a standing ruling. Both sit in `records/don/voice_craft/don.craft.fidelis-voice.md` (`identity`) and in `don_Representative_Permanent_Prompt_Fidelis.txt` (lines 1 and 17).
+
+1. **Who was accused.** Both texts say the world opens when "a bishop of Carthage was accused of surrendering the scriptures under persecution". This world's own record puts the traditio charge on Felix of Aptungi, who consecrated Caecilian, not on Caecilian (`don.contested.ministerial-purity`): Caecilian's ordination was void, on the Donatist claim, because Felix's hand was tainted.
+2. **The role label.** The identity says "His single office is a bishop of the Donatist communion", and the Permanent Prompt opens "You are a bishop of the Donatist communion". Mark ruled on 2026-10-20 that the Representative's role is removed everywhere (`Build/Ministry/Features/Conversation-Chooser/Decision-Log.md`, "The Representative's role is removed everywhere"). The identity's last sentence, "Every quote and claim behind the office belongs to our own surviving voices", also uses record-talk, which the 2026-12-16 ruling bars from the voice.
+
+The voice-and-stance passage for this world avoids all three. It was not tested live, because it did not show the gain (OG-68). These lines are content of this world's build thread, so the voice-and-stance thread flags them and does not edit them. Any change to the opening event is a change order on an approved document. The PM session reported on 2026-12-17 that the engine-fixes session already holds this fix.
+
+Status: Open. Owner: the engine-fixes session.
+
+### OG-70. The founding charge is put on Caecilian's consecrator, not on Caecilian, 2026-12-16.
 
 The voice build found and logged this fault, and the PM session asked for it to be fixed. Four texts said "a bishop of Carthage was accused of surrendering the scriptures": `don.craft.fidelis-voice` (identity), the registry `doorway_description` (`records/worlds/don.yaml`), the Permanent Prompt, and the World Capsule Core's horizon line. But don's own `don.figure.caecilian` puts the charge on Felix of Aptungi, who consecrated Caecilian. The vendored Optatus agrees (`cic/texts/optatus_against-the-donatists.txt`, line 5797, citing Opt. i.19: nothing could be invented against Caecilian, "but concerning his ordainer, that he was falsely called a traditor").
 

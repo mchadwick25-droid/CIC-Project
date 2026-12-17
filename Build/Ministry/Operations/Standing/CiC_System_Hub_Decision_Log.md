@@ -7815,6 +7815,53 @@ Under "Rigor comparison, option 5: an in-world voice-and-stance section for ever
 - **alx does not meet the rule** (time plus embodiment −0.16, tier 1 errors +0.15 per answer) and stays without the section. Its numbers went to the PM session.
 - **Reviews.** All six old-prompt passages and the six Fable passages were reviewed by Opus within the cap. The don role-label question was withdrawn without a ruling: Mark's 2026-10-20 ruling ("The Representative's role is removed everywhere", Conversation-Chooser Decision-Log) already settles it, and the passage carries no role label.
 - **Cost per turn.** The section adds about 2,500 to 4,200 tokens to the world prompt, inside the cached system block; voice redrafts were 9 in B and 10 in V across 60 turns.
+
+## 2026-12-17 - Voice and stance, round 2: desert, hal and ijc do not go live
+
+This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance section for every world" (2026-12-16). The blind test of desert, hal and ijc ran by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md`, on 10 questions per world, and the results are in that folder's `Report.md`. Both readers caught all 6 seeded errors, and a third reader ruled on 43 answers.
+
+- **None of the three meets the rule.**
+  - desert: time plus embodiment −0.25, tier 1 errors 1 → 4, rigor −0.16.
+  - hal: time plus embodiment +0.03; source accuracy −0.10, with its low end at −0.30.
+  - ijc: time plus embodiment +0.08; source accuracy's low end at −0.40.
+  
+  Each stays without the section, and the numbers went to the PM session. The records and packages are unchanged.
+- **Across the three**, answers with the section answered the question less directly (−0.35, −0.60 to −0.12) and went less deep (−0.27, −0.48 to −0.07).
+- **Of the six old-prompt worlds**, only syr and pahc show the gain.
+- **Gap entries:** desert OG-59, hal OG-40 and ijc 60. The scholars'-side doubts the reviews named are already carried by `hal.contested.hebrew-fluency` and `ijc.contested.damasine-decretals`.
+
+## 2026-12-17 - Voice and stance, round 3: gallic and witt go live; cappadocian, don, lpc and rzg do not
+
+This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance section for every world" (2026-12-16). The six Fable-drafted passages were tested blind by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md`, on 10 questions per world, and the results are in that folder's `Report.md`. Both readers caught all 6 seeded errors, and a third reader ruled on 79 answers.
+
+- **gallic and witt meet the rule** and go live:
+  - gallic: time plus embodiment +0.35 (+0.12 to +0.57).
+  - witt: time plus embodiment +0.20 (−0.05 to +0.45).
+  
+  In each, the tested passage is set as `voice_craft.voice_and_stance` and kept in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and the package is rebuilt and repinned.
+- **cappadocian, don, lpc and rzg do not**, and each stays without the section. In all four, tier 1 errors rose, mostly breaches of the world's own time. Their numbers went to the PM session.
+- **After three rounds**, 4 of 12 worlds carry the section: syr, pahc, gallic and witt. The eight others are open in their gap trackers for the PM session's ruling.
+- **Gap entries:**
+  - cappadocian OG-73.
+  - don OG-68, plus OG-69, a flagged change order on two wrong lines in its identity and Permanent Prompt.
+  - gallic OG-58, lpc OG-174, rzg 97 and witt OG-107.
+
+## 2026-12-17 - Voice and stance: the eight worlds without the gain keep their current prompts (project lead)
+
+**Mark's ruling (2026-12-17), in his words:** "Keep current prompts". The PM session relayed it to the build thread.
+
+- **What it covers.** Eight worlds showed no gain in the blind test: alx, desert, hal, ijc, cappadocian, don, lpc and rzg. They stay without the voice-and-stance section, and their compiled prompts stay as they are today. Their gap entries are closed under this ruling:
+  - alx OG-58
+  - desert OG-59
+  - hal OG-40
+  - ijc 60
+  - cappadocian OG-73
+  - don OG-68
+  - lpc OG-174
+  - rzg 97
+- **What carries the section.** syr, pahc, gallic and witt carry it, because each met the filed rule.
+- **The don identity lines.** don OG-69 (the accusation placed on Caecilian rather than Felix, and the "bishop" label) moves to the engine-fixes session, which already holds that fix.
+
 ## 2026-12-16 - don: the founding charge is put on Caecilian's consecrator
 
 The PM session asked that a fault the voice build had logged be fixed at the root. Four don texts said a bishop of Carthage was accused of surrendering the scriptures: the Fidelis voice identity, the registry doorway, the Permanent Prompt and the World Capsule Core. don's own Caecilian figure record, and the vendored Optatus (i.18-20), put the charge on Felix of Aptungi, who consecrated Caecilian. The four texts now say a new bishop of Carthage was made by a man accused of surrendering the scriptures, and that a rival was consecrated beside the new bishop.
@@ -7823,4 +7870,4 @@ This is a factual correction, not an identity change. Reviews:
 - `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/don_founding-charge_R1_review.md`: REVISE. "Beside him" pointed to the accused man.
 - `don_founding-charge_R2_recheck.md`: PASS.
 
-The don package is rebuilt and repinned. Tracker: don OG-68.
+The don package is rebuilt and repinned. Tracker: don OG-70.
