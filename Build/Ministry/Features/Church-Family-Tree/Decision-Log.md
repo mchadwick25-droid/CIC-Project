@@ -9283,6 +9283,10 @@ The release number said only that links had changed. Between releases 60 (2026-1
 
 **Outcome.** 53 packs: ENTER 40, LINK 7, WAIT 6. LINK is a new state for an item ruled "now" whose sources are cite-and-link only. 751 cited lines, each found word for word in its file by two scripts. Three of the five date differences S1 to S5 are settled from held prints. The Foucauld and Chávez items are packed. Drafted on Sonnet; Opus reviewed in three rounds, the cap. Files: `Build/Ministry/Operations/Audits/2026-12-16_era10-e10s5-evidence/`. Open-Gaps 551.
 
+## 2026-12-17 — Search names can point to a gap story (PM thread, under Mark's ruling of 2026-12-16 on "told here")
+
+**Done (the CFT/CiC project manager session, 2026-12-16: "make the search-names schema change yourself, the same way you did 'told here'").** A search name may target a census story. The validator checks the story and its basis, the index build carries the story names, and search shows a story hit as "told in this story", opening it on the map. The only new wording is "told in this story", which matches Mark's "told in this entry". Four names are added (Open-Gaps 552). Drafted on Sonnet; Opus reviewed.
+
 ## 2026-12-17 — Kimbangu's ministry began "in 1921" (Mark, 2026-12-17)
 
 **Decided (Mark, 2026-12-17, relayed by the CFT/CiC project manager session): "Fix both lines"** (option A). The census entry for the African-initiated churches dated the start of Kimbangu's ministry four ways (Open-Gaps 551 d). The two uncredited lines (`longDescription`, "18 March 1921"; `why`, "March 1921") stood as settled against the credited "April". The held prints support only "in 1921" (`Build/Ministry/Operations/Audits/2026-12-16_era10-e10s5-evidence/Dates_S1-S5.md`, S5).

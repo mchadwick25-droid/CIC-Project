@@ -97,7 +97,7 @@
       for (const p of r.places.filter((x) => x.rank <= 2)) {
         const ids = litIds(p.ids), n = ids.length;
         if (!n) continue;
-        const title = p.alias ? titleCase(p.alias) : p.label;
+        const title = p.alias ? (p.shown || titleCase(p.alias)) : p.label;
         out.push({ title, desc: `${p.note && p.alias ? `${p.note} for ${p.label}. ` : ''}Lights ${plural(n, 'tradition', 'traditions')} on the map`, run: () => hooks.lightSet(ids, `${plural(n, 'tradition', 'traditions')} in ${p.label}`) });
       }
       const rank0 = r.entries.filter((h) => h.rank === 0), rest = r.entries.filter((h) => h.rank > 0);
@@ -106,11 +106,26 @@
       const ordered = broad
         ? [...rank0, ...rest.filter((h) => isT(h) && searcher.rows[h.i].living), ...rest.filter((h) => isT(h) && !searcher.rows[h.i].living), ...rest.filter((h) => !isT(h))]
         : [...rank0, ...rest];
+      const base = out.length;
+      const ranks = [];
       for (const hit of ordered) {
         const e = searcher.rows[hit.i];
         let said = '';
-        if (hit.via !== 'n' && hit.via !== 's' && hit.via !== 'e' && hit.rank <= 3 && S.NAME_NOTE[hit.via] && hit.matched !== S.normalize(e.short || e.name)) said = `“${titleCase(hit.matched)}”, ${S.NAME_NOTE[hit.via]}`;
+        if (hit.via !== 'n' && hit.via !== 's' && hit.via !== 'e' && hit.rank <= 3 && S.NAME_NOTE[hit.via] && hit.matched !== S.normalize(e.short || e.name)) said = `“${hit.shown || titleCase(hit.matched)}”, ${S.NAME_NOTE[hit.via]}`;
         out.push({ title: e.short || e.name, desc: [said, plainDates(e)].filter(Boolean).join(' · '), run: () => hooks.openEntry(moveById.get(e.id)) });
+        ranks.push(hit.rank);
+      }
+      // Story hits join the entries by rank: after the exact entries, then ahead of the first entry of the same or a higher rank number.
+      if (hooks.openStory) {
+        let exact = 0;
+        for (const h of r.stories) {
+          const said = h.note ? `“${h.shown || titleCase(h.matched)}”, ${h.note}` : '';
+          const opt = { title: h.title, desc: [said, String(h.year)].filter(Boolean).join(' · '), run: () => hooks.openStory(h.id) };
+          if (h.rank === 0) { ranks.splice(rank0.length + exact, 0, 0); out.splice(base + rank0.length + exact++, 0, opt); continue; }
+          let at = ranks.findIndex((x, n) => n >= rank0.length + exact && x >= h.rank);
+          if (at < 0) at = ranks.length;
+          ranks.splice(at, 0, h.rank); out.splice(base + at, 0, opt);
+        }
       }
       return out;
     }
