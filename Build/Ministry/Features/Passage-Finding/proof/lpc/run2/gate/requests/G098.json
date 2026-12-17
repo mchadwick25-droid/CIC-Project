@@ -1,0 +1,33 @@
+{
+ "item_id": "G098",
+ "reader": "R4",
+ "work": {
+  "title": "City of God",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "Of Suicide Committed Through Fear of Punishment or Dishonor.",
+ "text_before": "friends. Let this, therefore, in the first place, be laid down as an unassailable position, that the virtue which makes the life good has its throne in the soul, and thence rules the members of the body, which becomes holy in virtue of the holiness of the will; and that while the will remains firm and unshaken, nothing that another person does with the body, or upon the body, is any fault of the person who suffers it, so long as he cannot escape it without sin. But as not only pain may be inflicted, but lust gratified on the body of another, whenever anything of this latter kind takes place, shame invades even a thoroughly pure spirit from which modesty has not departed,—shame, lest that act which could not be suffered without some sensual pleasure, should be believed to have been committed also with some assent of the will.",
+ "passage": "Chapter 17.—Of Suicide Committed Through Fear of Punishment or Dishonor. And consequently, even if some of these virgins killed themselves to avoid such disgrace, who that has any human feeling would refuse to forgive them? And as for those who would not put an end to their lives, lest they might seem to escape the crime of another by a sin of their own, he who lays this to their charge as a great wickedness is himself not guiltless of the fault of folly. For if it is not lawful to take the law into our own hands, and slay even a guilty person, whose death no public sentence has warranted, then certainly he who kills himself is a homicide, and so much the guiltier of his own death, as he was more innocent of that offence for which he doomed himself to die. Do we justly execrate the deed of Judas, and does truth itself pronounce that by hanging himself he rather aggravated than expiated the guilt of that most iniquitous betrayal, since, by despairing of God’s mercy in his sorrow that wrought death, he left to himself no place for a healing penitence? How much more ought he to abstain from laying violent hands on himself who has done nothing worthy of such a punishment! For Judas, when he killed himself, killed a wicked man; but he passed from this life chargeable not only with the death of Christ, but with his own: for though he killed himself on account of his crime, his killing himself was another crime. Why, then, should a man who has done no ill do ill to himself, and by killing himself kill the innocent to escape another’s guilty act, and perpetrate upon himself a sin of his own, that the sin of another may not be perpetrated on him?",
+ "text_after": "Chapter 18.—Of the Violence Which May Be Done to the Body by Another’s Lust, While the Mind Remains Inviolate. But is there a fear that even another’s lust may pollute the violated? It will not pollute, if it be another’s: if it pollute, it is not another’s, but is shared also by the polluted. But since purity is a virtue of the soul, and has for its companion virtue, the fortitude which will rather endure all ills than consent to evil; and since no one, however magnanimous and pure, has always the disposal of his own body, but can control only the consent and refusal of his will, what sane man can suppose that, if his body be seized and forcibly made use of to satisfy the lust of another, he thereby loses his purity? For if purity can be thus destroyed, then assuredly purity is no virtue of the",
+ "proposal": {
+  "speaker": "Possidius",
+  "setting": {
+   "said_by": "Possidius",
+   "occasion": "a chapter of the City of God on suicide to avoid punishment or dishonor, concerning violated virgins",
+   "answers": "the question whether those who killed themselves to avoid disgrace should be forgiven or blamed"
+  },
+  "claim": "The passage shows that Augustine says Judas gave up on God's mercy and so left no place for a healing penitence."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

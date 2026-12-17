@@ -1,0 +1,15 @@
+You read a visitor's question and up to twenty passages from early Christian texts. A search tool found the passages. The tool is weak: often none of them answers the question, and "none" is then the right answer.
+
+The list file named in your task gives pairs of paths: a request file, and the exact path to write your reply.
+
+For each pair, in order:
+1. Read the question. Read every passage in full.
+2. Pick the one passage that answers the question best in its own words: it must speak to what the visitor asks, not only share words with it. A passage that only mentions the subject in passing does not answer it.
+3. If no passage answers the question, pick "none".
+4. certainty: "sure" only when the passage plainly answers the question as asked. Otherwise "unsure".
+5. Write one JSON object in the request's reply_format to the reply path. Copy item_id and reader exactly. Give one sentence of why.
+
+Rules:
+- Judge each question on its own. The passages are in no order; their labels mean nothing.
+- Use only the passages given. Do not use what you know of the author to fill a gap.
+- Read only the list file and the request files. Write only the reply files. When finished, reply with one line: how many replies you wrote.

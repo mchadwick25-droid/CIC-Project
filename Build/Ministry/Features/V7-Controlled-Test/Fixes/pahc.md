@@ -169,3 +169,15 @@ None.
 | R2-3 pahc.quote.two-female-slaves-who-were-called-deaconesses, body | Removed the commentary paragraph containing "for the an outside description". Quote text and modern_rendering untouched. | none |
 
 Quotes re-verified: "sold me to one Rhode in Rome" appears only as the paraphrase "sold him to Rhode in Rome" (unchanged statement); the Vatican wording "sold a certain young woman" checked at B line 650. Gates: records pahc PASS; regate pahc --base origin/main PASS.
+
+## Fit-to-gate pass (cosmetic)
+
+Wording and length only; no claim, name, date, number, rating, source, quote or limit changed.
+
+| record id | field | words before | words after | what was cut |
+|---|---|---|---|---|
+| pahc.witness.god-and-argument | use_note.means | 48 | 48 | full stop replaced by a semicolon (two sentences to one) |
+
+## Changes outside the wording pass
+
+- The live11 replay tests count one more cut each, from pahc Q1. The record `pahc.witness.jesus-as-god` now gives Justin's account, so the absence rule withholds the recorded sentence saying no one wrote that account out. The details are in `alx.md` under the same heading.

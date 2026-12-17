@@ -9276,3 +9276,22 @@ The release number said only that links had changed. Between releases 60 (2026-1
 - E-117 is named "Latino Christians in the United States". The Chávez story has a held source and goes to E10S-5.
 - E-157 stays without a source held: Bryce and the Meriam report are outside witnesses for the schools story (E-24).
 - Search names point only to entries. Names told only in a gap story are held (Open-Gaps 550).
+
+## 2026-12-16 — E10S-5 carried out as evidence packs; the telling goes to the story engine (PM thread, under Mark's rulings)
+
+**Decided (the CFT/CiC project manager session, 2026-12-16, option A, under CLAUDE.md's model rules and Mark's ruling of 2026-12-14).** E10S-5 writes no story. This thread builds an evidence pack for each ruled era 10 story, gap story and person. The Brief Engine tells them, with Fable writing, in the story coordinator's queue. The question of which writing standard governs new entries in a frozen era (Open-Gaps 495 (a)) has gone to Mark, and the packs did not wait on it.
+
+**Outcome.** 53 packs: ENTER 40, LINK 7, WAIT 6. LINK is a new state for an item ruled "now" whose sources are cite-and-link only. 751 cited lines, each found word for word in its file by two scripts. Three of the five date differences S1 to S5 are settled from held prints. The Foucauld and Chávez items are packed. Drafted on Sonnet; Opus reviewed in three rounds, the cap. Files: `Build/Ministry/Operations/Audits/2026-12-16_era10-e10s5-evidence/`. Open-Gaps 551.
+
+## 2026-12-17 — Search names can point to a gap story (PM thread, under Mark's ruling of 2026-12-16 on "told here")
+
+**Done (the CFT/CiC project manager session, 2026-12-16: "make the search-names schema change yourself, the same way you did 'told here'").** A search name may target a census story. The validator checks the story and its basis, the index build carries the story names, and search shows a story hit as "told in this story", opening it on the map. The only new wording is "told in this story", which matches Mark's "told in this entry". Four names are added (Open-Gaps 552). Drafted on Sonnet; Opus reviewed.
+
+## 2026-12-17 — Kimbangu's ministry began "in 1921" (Mark, 2026-12-17)
+
+**Decided (Mark, 2026-12-17, relayed by the CFT/CiC project manager session): "Fix both lines"** (option A). The census entry for the African-initiated churches dated the start of Kimbangu's ministry four ways (Open-Gaps 551 d). The two uncredited lines (`longDescription`, "18 March 1921"; `why`, "March 1921") stood as settled against the credited "April". The held prints support only "in 1921" (`Build/Ministry/Operations/Audits/2026-12-16_era10-e10s5-evidence/Dates_S1-S5.md`, S5).
+
+**Done, as a named change order under the Brief Kit's rule for a sentence the sources do not hold, found in live text.** Both lines say "began in 1921". The credited lines stay. Census release 66. The recording is stale; its player is hidden until the next approved, capped recording run (Open-Gaps 553).
+## 2026-12-17 — E10S-6 carried out as evidence packs (PM thread, under Mark's rulings of 2026-12-14)
+
+**Done (the CFT/CiC project manager session, 2026-12-16 and 2026-12-17, option A as for E10S-5).** 35 tradition packs in six regional slices: ENTER 15, LINK 4, WAIT 16. Also the register rows (Q4 b), the successors (Q2 a and Q11 a, as a proposal for Mark), the WE H-5 pass and the contested claims each item will need (Q12 a). 165 cited lines, each found word for word in its file by two methods. Drafted on Sonnet; Opus reviewed in three rounds, the cap. The rows are written later through the Brief Engine. Files: `Build/Ministry/Operations/Audits/2026-12-17_era10-e10s6-evidence/`. Open-Gaps 554.

@@ -46,6 +46,22 @@ export function namesOf(m) {
   return out.filter(([n]) => (seen.has(n) ? false : seen.add(n)));
 }
 
+// A sourced name keeps its own spelling beside the normalized form, when the two differ, so the screen can quote it.
+function withShown(row, spelling, normalized) {
+  const shown = String(spelling).trim();
+  return shown === normalized ? row : [...row, shown];
+}
+
+// Only the stories a name points at go into the index; their positions are renumbered to match.
+function usedStories(stories, storyNames) {
+  return [...new Set(storyNames.map(([, i]) => i))].sort((a, b) => a - b).map((i) => stories[i]);
+}
+function remapStories(stories, storyNames) {
+  const used = [...new Set(storyNames.map(([, i]) => i))].sort((a, b) => a - b);
+  const at = new Map(used.map((old, k) => [old, k]));
+  return storyNames.map(([n, i, k, ...shown]) => [n, at.get(i), k, ...shown]).sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] - b[1]));
+}
+
 export function buildNamesIndex(data, families, namesFile = { rows: [] }) {
   const movements = data.movements;
   const index = new Map(movements.map((m, i) => [m.id, i]));
@@ -53,6 +69,9 @@ export function buildNamesIndex(data, families, namesFile = { rows: [] }) {
   const names = [];
   movements.forEach((m, i) => { for (const [n, k] of namesOf(m)) names.push([n, i, k]); });
   const places = [];
+  const stories = (data.stories || []).map((s) => [s.id, s.title, s.year]);
+  const storyIndex = new Map(stories.map(([id], i) => [id, i]));
+  const storyNames = [];
   const problems = [];
   for (const row of namesFile.rows) {
     const n = normalize(row.name);
@@ -60,10 +79,13 @@ export function buildNamesIndex(data, families, namesFile = { rows: [] }) {
     if (!n || !kind) { problems.push(`bad row: ${JSON.stringify(row).slice(0, 80)}`); continue; }
     if (row.entry != null) {
       if (!index.has(row.entry)) { problems.push(`no such entry: ${row.entry}`); continue; }
-      names.push([n, index.get(row.entry), kind]);
+      names.push(withShown([n, index.get(row.entry), kind], row.name, n));
+    } else if (row.story != null) {
+      if (!storyIndex.has(row.story)) { problems.push(`no such story: ${row.story}`); continue; }
+      storyNames.push(withShown([n, storyIndex.get(row.story), kind], row.name, n));
     } else if (row.country != null || row.region != null) {
-      places.push([n, row.country != null ? 'c' : 'r', row.country != null ? row.country : row.region, kind]);
-    } else problems.push(`row has no entry, country or region: ${row.name}`);
+      places.push(withShown([n, row.country != null ? 'c' : 'r', row.country != null ? row.country : row.region, kind], row.name, n));
+    } else problems.push(`row has no entry, country, region or story: ${row.name}`);
   }
   if (problems.length) throw new Error(`the names file has rows the index cannot place:\n${problems.join('\n')}`);
   names.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] - b[1]));
@@ -72,6 +94,7 @@ export function buildNamesIndex(data, families, namesFile = { rows: [] }) {
     eras: data.eras.map((e) => [e.num, e.title, e.academicName || '', e.dates]),
     rivers: families.map((f) => [f.k, f.name, f.common]),
     entries, living: movements.flatMap((m, i) => (m.living ? [i] : [])), names, places,
+    stories: storyNames.length ? usedStories(stories, storyNames) : [], storyNames: storyNames.length ? remapStories(stories, storyNames) : [],
   };
 }
 

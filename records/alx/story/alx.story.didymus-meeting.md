@@ -56,7 +56,7 @@ reading_card:
   source_says: He met him four times over ten years. Blind from four, Didymus never learned to read, yet
     interpreted both Testaments word by word.
   historians_conclude:
-    text: "Palladius says he met Didymus four times in ten years. Didymus was blind from age four and never learned to read. Theodoret's editor says Athanasius put him at the head of the catechetical school."
+    text: "Theodoret's editor says Athanasius put Didymus at the head of the catechetical school."
     confidence: Documented
   contributes: It shows Scripture held by hearing, and a teacher's authority resting on visible wisdom.
   whose_view: An outsider's late memory; what Palladius saw himself is firmest.

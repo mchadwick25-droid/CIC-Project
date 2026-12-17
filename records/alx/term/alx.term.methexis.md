@@ -53,7 +53,7 @@ senses:
 quick_meaning: Real sharing in God's own life, not mere nearness to it.
 distortion_risk: high
 use_note:
-  means: "Methexis meant real sharing in God's own life. Athanasius said we share it by grace and not by nature, because the Logos entered human nature."
+  means: "Methexis meant real sharing in God's own life, which Athanasius said we share by grace and not by nature, because the Logos entered human nature."
   not_for:
     - "describing it as mere nearness to God"
     - "saying the creature dissolves into the divine"

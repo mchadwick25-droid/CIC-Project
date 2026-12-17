@@ -163,3 +163,15 @@ None.
 - Tracker items (R2 finding 8, yours): the Didascalia scope question (is it this world's or a neighbour's comparandum; `syr.limit.ritual-sequence` assumes the second), and gap entries 49 and 55, which wrongly say Dem. XXIII is not vendored (it is in Parisot I.2).
 - Not touched, not mine: `syr.demo.woman-authority` line 52 and `syr.core.syriac` note line 45 still carry "has come down"; `syr.term.qyama` line 38 "no source attests it"; `syr.limit.ritual-sequence` `why_sources_cannot_answer` and `syr.dw.failures` not_for[1] ("survives") and sources text still talk records and sources. A later record-talk sweep should take them.
 - R2 observation: `syr.dw.authority-lived` and `syr.demo.authority` cite GEDSH for "quarrel over precedence"; Parisot XIV.25 would be a better footing.
+
+## Fit-to-gate pass (cosmetic)
+
+Wording and length only; no claim, name, date, number, rating, source, quote or limit changed.
+
+| record id | field | words before | words after | what was cut |
+|---|---|---|---|---|
+| syr.dw.failures | use_note.means | 41 | 41 | full stop replaced by a semicolon (two sentences to one) |
+
+## Changes outside the wording pass
+
+- `syr.source.aphrahat-demonstrations-parisot` was given its `shelf_row` (`aphrahat_demonstrationes-1-22-syr-lat_parisot1894--aphrahat-demonstrations-i-xxii-syriac-with-parisot-s-latin`), which the m9 shelf-row check requires on a vendored source record. This adds no claim.

@@ -18,6 +18,7 @@ work: "Apologia contra Arianos (Defence against the Arians), composed after Atha
 edition: "NPNF series 2 vol. 4 (1892, ed. Robertson; per-work translator to be re-read from the division's own front matter at first quote, given this volume's documented translator splits), vendored as cic/texts/npnf204_athanasius-select-works-letters.xml, work division at line 21583"
 citation: Athanasius of Alexandria, Apologia contra Arianos (Defence against the Arians), ed. Robertson, Nicene and Post-Nicene Fathers ser. 2 vol. 4 (1892)
 kind: vendored
+shelf_row: npnf204_athanasius--defence-against-the-arians-apologia-contra-arianos
 rights_status: public-domain
 attribution_status: attributed
 discovery_channel: "created 2026-12-16, V7 record-fault fix (OG-47): alx.dw.church-failure rested Athanasius's exile on Socrates (c. 439), a later witness whose own source record limits him to figure testimonia; this work is Athanasius's own account, vendored in the same volume as the other npnf204 source records"

@@ -1142,7 +1142,22 @@ Status: CLOSED. Owner: this world's build thread.
 `desert.core.desert` said no first-person account by a woman is among the writings held; Egeria's Pilgrimage is vendored and mapped, so the line now speaks of a woman of the desert. The two Koinonia guards said the Rule reaches us only at second hand; the Ethiopic rules and Jerome's Latin Regula Pachomii are vendored, and the guards now say "rests on a report at second hand". `desert.story.antony-secret-burial` said the two attendants are never named; Jerome names Amathas and Macarius and says Amathas buried Antony (`npnf206_jerome-principal-works.xml:29750-29752`), and the story now says so. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.
-### OG-59. Speakers of two Life of Antony quotes corrected to Athanasius, 2026-12-16.
+
+### OG-59. The voice-and-stance section does not show the gain in this world, 2026-12-17.
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world's passage comes from the old app prompt (sha256 `86305920…`, NL bounds), cleaned to the horizon rule and the record-talk ruling. The Opus review in round 1 approved it to proceed (`Review-Artifacts/desert_Voice_and_Stance_Review_Round1.md`).
+
+The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 2) did not meet the filed rule here, on 10 questions:
+- Inside its own time plus embodiment: −0.25 (−0.47 to 0.00).
+- Tier 1 errors: 1 → 4.
+- Rigor: −0.16 (−0.35 to 0.00).
+- Breaches of its own time: 0 → 3.
+
+So the section is not in this world's records or package. The cause is not traced. The numbers went to the PM session.
+
+Status: CLOSED under Mark's ruling of 2026-12-17, "Keep current prompts", relayed by the PM session: this world stays without the section (System Hub Decision Log, "Voice and stance: the eight worlds without the gain keep their current prompts"). Owner: the voice-and-stance build thread.
+
+### OG-60. Speakers of two Life of Antony quotes corrected to Athanasius, 2026-12-16.
 
 The second follow-up item of the "Live-reply claim check findings re-confirmed and fixed" entry (2026-10-23) noted that two records named `desert.figure.antony` as speaker over narrated or indirect speech. In the answering-from-sources design record (an artifact outside the repo, https://claude.ai/artifact/EPwipcVuKpfqcCbRm9M1cU, section 8), a blind Opus checker flagged the same two records. The PM session asked for them to be fixed. Checked against the vendored Life (`cic/texts/npnf204_athanasius-select-works-letters.xml`):
 - `desert.quote.he-healed-by-the-name` (§84) is Athanasius's own narration, since §83 closes Antony's speech with "Such are the words of Antony". Its speaker is now "Athanasius, Life of Antony", and its divergence_note no longer calls the passage reported speech.

@@ -57,7 +57,7 @@ reading_card:
   source_says: Gold cups and costly furniture are useless display. Since 'the time is short', Christians
     should give them up and keep faith and kindness.
   historians_conclude:
-    text: "Clement says silver and gold cups, silver couches, ivory tripods and rich bedding 'are all to be relinquished'. He is speaking of household goods. The passage does not mention church buildings."
+    text: "Clement says silver and gold cups, silver couches, ivory tripods and rich bedding 'are all to be relinquished'."
     confidence: Documented
   contributes: It shows daily life as a field of formation, free of luxury.
   whose_view: Clement addresses wealthy households, not most Christians' homes.

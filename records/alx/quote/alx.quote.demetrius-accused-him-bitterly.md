@@ -57,13 +57,12 @@ reading_card:
   source_says: Demetrius first praised Origen's youthful act. When Origen grew famous, he denounced it
     to bishops everywhere and accused those who ordained him.
   historians_conclude:
-    text: "Eusebius says Demetrius, 'overcome by human weakness', turned on Origen. His only charge was the boyhood deed. McGiffert thinks the blame for jealousy may be too harsh. Later writers, he says, add a charge of false teaching."
+    text: "Eusebius says Demetrius, 'overcome by human weakness', charged only the boyhood deed. McGiffert thinks the blame for jealousy may be too harsh. Later writers, he says, add a charge of false teaching."
     confidence: Contested
   contributes: It shows the teacher-bishop tension as a rupture inside the church.
   whose_view: 'Eusebius admired Origen and disliked Demetrius''s memory: an outsider''s partisan account.'
-  open: Demetrius's side and the synod documents are lost; 'human weakness' is Eusebius's reading.
-  reads_differently_today: 'The failure is inside the church: its head turning on the teacher he promoted.
-    ''This deed of his boyhood'' is Origen''s self-castration, which Demetrius first praised.'
+  open: "Demetrius's side and the synod documents are lost."
+  reads_differently_today: "The failure is inside the church: its head turning on the teacher he promoted. 'This deed of his boyhood' is Origen's self-castration."
   complicated_by:
   - alx.story.origen-demetrius
   sources:

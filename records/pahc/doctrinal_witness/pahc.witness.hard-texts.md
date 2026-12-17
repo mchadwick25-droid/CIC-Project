@@ -20,6 +20,9 @@ sources:
 - source_id: pahc.source.irenaeus-adversus-haereses
   locus: "Book I, ch. 27 (Marcion's rejection of the Jewish scriptures' God as harsh and self-contradictory, and his own mutilation of Luke's Gospel and Paul's letters, per this hostile witness)"
   license: public-domain
+- source_id: pahc.source.barnabas
+  locus: "18-20 (the Two Ways, the way of light and the way of darkness, in this epistle's own words)"
+  license: public-domain
 retrieval:
   tier: 3
   retrieve_when:

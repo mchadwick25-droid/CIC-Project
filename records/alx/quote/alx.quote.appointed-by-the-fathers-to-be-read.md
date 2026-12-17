@@ -55,13 +55,12 @@ reading_card:
   source_says: After listing the canon, he adds books the Fathers appointed for newcomers. Apocryphal
     books, he says, are heretics' inventions.
   historians_conclude:
-    text: "The edition heads this letter 'For 367'. Athanasius says the Fathers appointed these extra books for newcomers. He gives no time or place for that."
+    text: "The edition heads this letter 'For 367'. He gives no time or place for that appointment."
     confidence: Documented
   contributes: It shows Scripture as the formative text, with a middle shelf for teaching newcomers.
   whose_view: 'A bishop''s ruling for all Egypt: the line he drew, not what every congregation read.'
   open: He writes because some read apocryphal books, so practice varied. Only an extract survives here.
-  reads_differently_today: 'Three kinds of book: canon, books read to newcomers, and rejected books. Esther
-    sits in the middle. This is a line drawn in 367, not ancient Alexandrian practice.'
+  reads_differently_today: "Three kinds of book: canon, books for newcomers, and rejected books, with Esther in the middle. It is a line drawn in 367, not ancient Alexandrian practice."
   complicated_by:
   - alx.quote.dionysius-too-high-for-me-to-grasp
   sources:

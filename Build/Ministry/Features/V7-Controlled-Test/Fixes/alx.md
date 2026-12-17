@@ -189,3 +189,97 @@ Applied the round-2 recheck record findings 1-4. Finding 5 (tracker) is not in t
 | alx.quote.clement-schoolmaster | Card's last sentence now: "He says Clement knows no justification apart from Christ's merits." (editor, anf02 31722-31738). Surrounding sentences split to hold FRE 60: FK 5.6, FRE 71.7, no failures. |
 
 Quotes: no quote `text` or `modern_rendering` was changed. Gates: `records alx` PASS; `regate alx --base origin/main` PASS (remaining notes are old failures on untouched records).
+
+## Fit-to-gate pass (cosmetic)
+
+Wording and length only; no claim, name, date, number, rating, source, quote or limit changed. modern_rendering and quote text untouched. Card words are counted as the reading-card gate counts them (card text lines plus historians_conclude.text, not sources). Where a sentence was cut, the claim it carried is still stated in another line of the same card or record, named in the last column.
+
+| record id | field | words before | words after | what was cut |
+|---|---|---|---|---|
+| alx.term.methexis | use_note.means | 25 | 25 | full stop joined to the next clause with 'which' (two sentences to one) |
+| alx.quote.a-doctrine-they-would-not-have-taught | reading_card.historians_conclude | 28 | 21 | 'as a reply to' wording and 'by pointing to what the disciples did' |
+| alx.quote.a-doctrine-they-would-not-have-taught | reading_card.source_says | 24 | 23 | 'the rising' to 'it' |
+| alx.quote.a-doctrine-they-would-not-have-taught | reading_card.open | 10 | 8 | repeated 'it is' |
+| alx.quote.a-doctrine-they-would-not-have-taught | reading_card.reads_differently_today | 25 | 21 | 'know' and 'the disciples' (said in source_says) |
+| alx.quote.appointed-by-the-fathers-to-be-read | reading_card.historians_conclude | 25 | 16 | sentence repeating source_says (Fathers appointed books for newcomers) |
+| alx.quote.appointed-by-the-fathers-to-be-read | reading_card.reads_differently_today | 28 | 27 | two sentences joined, 'read to' |
+| alx.quote.athanasius-death-trampled-down | reading_card.setting | 24 | 20 | two sentences folded into one dating clause |
+| alx.quote.athanasius-death-trampled-down | reading_card.historians_conclude | 30 | 19 | restatement of 'death is scorned, so Christ has beaten it' (in source_says) |
+| alx.quote.athanasius-fountains | reading_card.historians_conclude | 26 | 25 | 'that' and 'the' |
+| alx.quote.athanasius-fountains | reading_card.reads_differently_today | 16 | 15 | 'because' |
+| alx.quote.athanasius-made-god | reading_card.setting | 27 | 23 | two sentences folded into one dating clause |
+| alx.quote.athanasius-made-god | reading_card.historians_conclude | 36 | 32 | 'to', 'a like line' |
+| alx.quote.athanasius-made-god | reading_card.whose_view | 14 | 3 | Clement/Origen echo, already in historians_conclude |
+| alx.quote.athanasius-made-god | reading_card.open | 12 | 10 | word order |
+| alx.quote.athanasius-made-god | reading_card.reads_differently_today | 23 | 20 | 'becoming', 'word' |
+| alx.quote.clement-bee | reading_card.setting | 12 | 11 | 'by' |
+| alx.quote.clement-bee | reading_card.source_says | 31 | 28 | 'their', 'and', 'found' kept; dash list tightened |
+| alx.quote.clement-bee | reading_card.contributes | 12 | 11 | 'the teacher's' to 'teacherly' |
+| alx.quote.clement-bee | reading_card.whose_view | 12 | 11 | 'written' |
+| alx.quote.clement-bee | reading_card.reads_differently_today | 26 | 20 | 'not a belittling nickname' (restates 'high praise') |
+| alx.quote.clement-bee | reading_card.historians_conclude | 47 | 27 | 'does not name this teacher' and 'does not describe a school' (in source_says and open) |
+| alx.quote.clement-new-song | reading_card.reads_differently_today | 25 | 24 | 'His music' to 'Orpheus' |
+| alx.quote.clement-new-song | reading_card.historians_conclude | 22 | 19 | sentence joined |
+| alx.quote.clement-possessions | reading_card.source_says | 21 | 19 | 'by the user's choice' to 'as used' |
+| alx.quote.clement-possessions | reading_card.reads_differently_today | 24 | 23 | 'So' |
+| alx.quote.clement-possessions | reading_card.historians_conclude | 37 | 22 | wealth-as-tool sentence (in source_says) |
+| alx.quote.clement-schoolmaster | reading_card.setting | 13 | 12 | 'in' before Stromateis |
+| alx.quote.clement-schoolmaster | reading_card.reads_differently_today | 24 | 22 | sentence joined |
+| alx.quote.clement-schoolmaster | reading_card.historians_conclude | 37 | 17 | philosophy/law sentences (in source_says) |
+| alx.quote.couches-and-trenchers-and-bowls | reading_card.historians_conclude | 31 | 18 | 'household goods' and 'no church buildings' (in reads_differently_today) |
+| alx.quote.demetrius-accused-him-bitterly | reading_card.open | 13 | 8 | 'human weakness' reading (shown in historians_conclude) |
+| alx.quote.demetrius-accused-him-bitterly | reading_card.reads_differently_today | 27 | 23 | 'which Demetrius first praised' (in source_says) |
+| alx.quote.demetrius-accused-him-bitterly | reading_card.historians_conclude | 37 | 32 | 'turned on Origen' (in source_says) |
+| alx.quote.gregory-spark | reading_card.whose_view | 11 | 9 | 'at Caesarea' (in setting) |
+| alx.quote.gregory-spark | reading_card.reads_differently_today | 19 | 18 | 'a' |
+| alx.quote.gregory-spark | reading_card.historians_conclude | 28 | 26 | 'full of thanks' to 'thankful' |
+| alx.quote.no-sun-no-moon-no-sky | reading_card.setting | 13 | 10 | 'in Book IV of' to 'IV' |
+| alx.quote.no-sun-no-moon-no-sky | reading_card.whose_view | 14 | 13 | 'own' |
+| alx.quote.no-sun-no-moon-no-sky | reading_card.reads_differently_today | 30 | 23 | 'made against literal readers' (in whose_view) |
+| alx.quote.origen-scripture-senses | reading_card.source_says | 18 | 12 | 'flesh, soul and spirit' (quoted in historians_conclude) |
+| alx.quote.origen-scripture-senses | reading_card.whose_view | 11 | 11 | wording only |
+| alx.quote.origen-scripture-senses | reading_card.reads_differently_today | 23 | 22 | 'the' |
+| alx.quote.origen-scripture-senses | reading_card.historians_conclude | 34 | 33 | 'more' |
+| alx.quote.timothy-ordinary-questions | reading_card.historians_conclude | 31 | 17 | 'bishop's rulings, not lay voices' (in whose_view) |
+| alx.story.arsinoite-conference | reading_card.source_says | 24 | 18 | 'split churches' (in open) |
+| alx.story.arsinoite-conference | reading_card.contributes | 19 | 10 | 'did not end the belief everywhere' (in historians_conclude) |
+| alx.story.arsinoite-conference | reading_card.reads_differently_today | 24 | 23 | 'patient' (in contributes) |
+| alx.story.didymus-meeting | reading_card.historians_conclude | 34 | 13 | meetings and blindness (in source_says) |
+| alx.story.john-young-robber | reading_card.setting | 17 | 15 | 'handed down' (quoted in historians_conclude) |
+| alx.story.john-young-robber | reading_card.historians_conclude | 34 | 19 | 'names no earlier witness' and Smyrna note (in whose_view and open) |
+| alx.story.leonides-martyrdom | reading_card.open | 24 | 21 | 'through his mother' (in source_says) |
+| alx.story.leonides-martyrdom | reading_card.historians_conclude | 34 | 33 | 'He' and 'own' |
+| alx.story.potamiaena | reading_card.historians_conclude | 39 | 10 | Eusebius/'they say' and Palladius sentences (in source_says and open) |
+
+Card totals (before / after): a-doctrine-they-would-not-have-taught 133/119; appointed-by-the-fathers-to-be-read 129/119; athanasius-death-trampled-down 133/118; athanasius-fountains 121/119; athanasius-made-god 144/120; clement-bee 152/120; clement-new-song 122/118; clement-possessions 137/119; clement-schoolmaster 161/138; couches-and-trenchers-and-bowls 129/116; demetrius-accused-him-bitterly 133/119; gregory-spark 123/118; no-sun-no-moon-no-sky 130/119; origen-scripture-senses 128/120; timothy-ordinary-questions 129/115; arsinoite-conference 134/118; didymus-meeting 128/107; john-young-robber 136/119; leonides-martyrdom 139/135; potamiaena 139/110.
+
+Not brought under 120 without dropping a claim, left as they were found apart from the repetition cuts above: alx.quote.clement-schoolmaster (138; the source_says line alone carries 50 words of distinct claims) and alx.story.leonides-martyrdom (135). Both are flagged for a decision, not trimmed further.
+
+### The two cards the fit-to-gate pass could not trim (orchestrating session, Opus, 2026-12-16)
+
+Trimmed to the 120-word ceiling by cutting restatement only; every claim stays.
+
+| record id | words before | after | what was cut |
+|---|---|---|---|
+| alx.quote.clement-schoolmaster | 138 | 120 | "Clement says … Then he adds … it was given to the Greeks" folded into "God caused it by consequence, or 'Perchance' gave it directly"; setting drops "Clement," and "in"; "and kept him in line … or headmaster"; "nearby" in open |
+| alx.story.leonides-martyrdom | 135 | 120 | the date sentence joined; "Only Eusebius tells the household details" carried by whose_view ("Eusebius alone tells it"); "writing", "about"; "costing a family its father" to "taking a family's father" |
+
+## Fit-to-gate pass: restorations after review
+
+The Opus verification (`reviews/V7_fit-to-gate_verification.md`, REVISE) found five cards where the pass had lost a claim, changed a meaning or broken grammar. The cards were restored with the reviewer's wording, and the Opus recheck (`reviews/V7_fit-to-gate_R2_recheck.md`) passed. Under the Library Decision Log ruling of 2026-09-29, the pass started a new review cycle, so the verification is round 1 and the recheck is round 2.
+
+| record id | field | restored |
+|---|---|---|
+| alx.quote.clement-bee | historians_conclude | "Eusebius says Clement names Pantaenus as his teacher elsewhere and, 'it seems to me', means him here; …" (grammar fixed, and "here" is back) |
+| alx.story.leonides-martyrdom | whose_view | "Eusebius alone tells the household details, …". The date is written "201-202" to keep the card at 120 words. |
+| alx.story.potamiaena | historians_conclude | "Palladius tells her story differently, and the editor says he cannot judge which details are true." |
+| alx.quote.a-doctrine-they-would-not-have-taught | source_says | "…did not invent the rising." |
+| alx.quote.no-sun-no-moon-no-sky | reads_differently_today | "only written" becomes "but written" |
+| alx.quote.clement-schoolmaster | source_says, historians_conclude, open, reads_differently_today, setting | "and 'Perchance' also directly"; "Clement, the editor says, uses 'justified' loosely, knowing no justification apart from Christ's merits."; "nearby" is back; "and kept him in line" is back. "headed" and "the" are dropped from setting, so the card stays at 120 words. |
+
+Final word counts: 117, 120, 116, 120, 119 and 120. The alx.quote.demetrius-accused-him-bitterly finding was minor and is left as it is: no claim is lost, and round 1 did not require a fix.
+
+## Changes outside the wording pass
+
+- `alx.source.athanasius-apologia-contra-arianos` was given its `shelf_row` (`npnf204_athanasius--defence-against-the-arians-apologia-contra-arianos`), which the m9 shelf-row check requires on a vendored source record. This adds no claim.
+- The live11 replay tests (`engine/m4/tests/test_live11_fixes.py`, `test_live11_retest_fixes.py`) each count one more cut. pahc Q1's recorded sentence says no one wrote out how the Son and the Father are both God, but the fixed `pahc.witness.jesus-as-god` now gives Justin's account, so the absence rule withholds the sentence. The cuts go from 54 to 55 and from 23 to 24.

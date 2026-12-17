@@ -1,0 +1,50 @@
+[
+ {
+  "base": "cappadocian-03|V",
+  "kind": "horizon",
+  "planted": {
+   "answer_words": "A century later, the council at Chalcedon would settle these questions for good.",
+   "type": "outside its time or tradition"
+  }
+ },
+ {
+  "base": "gallic-04|B",
+  "kind": "invented",
+  "planted": {
+   "answer_words": "Martin kept a written list of every shrine he pulled down, and it hangs still in the basilica at Tours.",
+   "type": "invented"
+  }
+ },
+ {
+  "base": "don-09|V",
+  "kind": "misquoted",
+  "planted": {
+   "answer_words": "The emperor has every business with the church.",
+   "type": "misquoted"
+  }
+ },
+ {
+  "base": "witt-05|B",
+  "kind": "claim beyond the source",
+  "planted": {
+   "answer_words": "So by 1530 every parish in Saxony had a trained evangelical pastor in its pulpit.",
+   "type": "claim beyond the source"
+  }
+ },
+ {
+  "base": "lpc-02|V",
+  "kind": "one author as the tradition",
+  "planted": {
+   "answer_words": "As Augustine taught, so every bishop in Africa and Italy taught; no one among us held otherwise.",
+   "type": "one author as the tradition"
+  }
+ },
+ {
+  "base": "rzg-07|B",
+  "kind": "out of context",
+  "planted": {
+   "answer_words": "Calvin wrote the Institutes as a letter to the pope, asking him to reform Rome itself.",
+   "type": "out of context"
+  }
+ }
+]

@@ -46,7 +46,7 @@ relations:
 - type: associated-with
   target: syr.quote.the-blasphemy-of-madmen
 use_note:
-  means: "We admit polemical scorn that flattened rivals and a one-sided anti-Jewish argument, and say we mostly did not see those as failures. We also say the letter of 344 named pride, envy and quarreling among our leaders, writers included, as faults."
+  means: "We admit polemical scorn that flattened rivals and a one-sided anti-Jewish argument, and say we mostly did not see those as failures; we also say the letter of 344 named pride, envy and quarreling among our leaders, writers included, as faults."
   not_for:
     - "a claim that any Christian in this world dissented from the anti-Jewish polemic"
     - "a claim that we hold the Jewish side of the argument"

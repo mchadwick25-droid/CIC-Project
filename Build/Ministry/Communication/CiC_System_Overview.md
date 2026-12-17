@@ -13,7 +13,7 @@ Two products share one repository, one source library and one set of quality rul
 
 | Part | What it does | Where |
 |---|---|---|
-| Library | 3,382 public-domain and openly licensed source texts, each with a checked rights line, and a map of which works belong to which tradition | `cic/` |
+| Library | 3,382 public-domain and openly licensed source texts, each with a checked rights line, and a map of which traditions use each work. One work can serve several traditions, each for its own passages | `cic/` |
 | Records | Each tradition's knowledge, written as small records. Each record names the source records it rests on, and each source record names its Library file | `records/` |
 | Packages | Each tradition compiled from its records into a versioned, hash-pinned package | `packages/`, `engine/m2` |
 | Engine | The conversation engine (Python): retrieval, the Representative's answer, checks on each answer, the Facilitator, safety | `engine/` |
@@ -70,7 +70,7 @@ A twelfth, the ordinary church of North Africa (Datus), is built and not yet ope
 
 **What a tradition is made of.** Each tradition is about 110 to 400 small records, about 2,600 in all. They come in kinds: the sources it draws on (731), quotations checked word for word (461), its own terms (380), what it taught on a question (208), the forces that shaped it (194), stories (138), figures (125), its central concerns (105), worked examples of how it answers (105), contested claims with their confidence level (73), and honest limits, where its sources run out (70). Each tradition also has one core record (its horizon, what it is thin on, its cautions) and one voice record. Every record names the source records it rests on, each source record names its Library file, and every quotation gives its file and lines.
 
-**The Library behind it.** 3,382 source texts, almost all public domain, with a few under open licences. A corpus map of about 3,370 entries says which works belong to which tradition, at which place in the text and in what role. A tradition may quote only works mapped to it.
+**The Library behind it.** 3,382 source texts, almost all public domain, with a few under open licences. A corpus map of about 3,370 entries says which traditions use each work, at which place in the text and in what role. One work can serve several traditions: the volume of Augustine's Confessions and letters is mapped to seven, each for its own passages. A tradition may quote only works mapped to it.
 
 **From records to a conversation.** Records compile into a package for each tradition, pinned by a hash, so a conversation always runs on a known version. A new package must pass an admission battery of sealed probes before it can be opened. On each turn the engine:
 1. classifies the message, including for distress (the safety protocol);

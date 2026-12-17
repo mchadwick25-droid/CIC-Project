@@ -42,7 +42,7 @@ relations:
 - type: associated-with
   target: rzg.witness.triple-refusal
 - type: associated-with
-  target: rzg.limit.hagiography-refused
+  target: rzg.limit.saints-cult-refused
 - type: associated-with
   target: rzg.witness.what-a-stranger-would-notice
 name: Spiritual Presence and the Rejection of Corporeal/Sacrificial Mediation

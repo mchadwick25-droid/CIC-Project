@@ -28,6 +28,7 @@ edition: 'Patrologia Syriaca, Pars prima, Tomus primus, ed. J. Parisot (Paris: F
   48258, XXI at 53396'
 citation: 'Aphrahat, Demonstrationes I-XXII, ed. and trans. Joannes Parisot, Patrologia Syriaca I.1 (Paris: Firmin-Didot, 1894)'
 kind: vendored
+shelf_row: aphrahat_demonstrationes-1-22-syr-lat_parisot1894--aphrahat-demonstrations-i-xxii-syriac-with-parisot-s-latin
 rights_status: public-domain
 attribution_status: attributed (same authorial-identity caveats as syr.source.aphrahat-select-demonstrations)
 discovery_channel: 'named in the approved legacy Doc_02 Source Ecology (SS2) as the critical edition; its Syriac text

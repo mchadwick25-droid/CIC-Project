@@ -33,7 +33,7 @@ package:
 story_placement: false
 card:
   portrait: "assets/portraits/datus.jpg"
-  intro: Datus is a representative voice for the ordinary church of North Africa (c. 246–430 CE). Each church had one bishop, who answered for his own people.
+  intro: Datus speaks for the ordinary church of North Africa (c. 246–430 CE). Each church had one bishop, who answered for his own people.
   shaped:
   - Cyprian
   - Augustine

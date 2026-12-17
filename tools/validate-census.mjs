@@ -1163,17 +1163,19 @@ if (treeDir) {
     const kinds = new Set(["other name", "older name", "spelling", "name given by opponents", "told here"]);
     const countries = new Set((d.movements ?? []).flatMap(m => (m.modernCountries ?? []).map(c => c.country)));
     const regions = new Set((d.movements ?? []).flatMap(m => m.regions ?? []));
+    const storyById = new Map((d.stories ?? []).map(s => [s.id, s]));
     const squash = s => String(s).replace(/\s+/g, "");
     const seen = new Set();
     (rows ?? []).forEach((r, i) => {
       const at = `search-names.json row ${i} (${r?.name ?? "no name"})`;
       if (!r || typeof r.name !== "string" || !r.name.trim()) { errs.push(`${at}: no name`); return; }
       if (!kinds.has(r.kind)) errs.push(`${at}: kind must be one of ${[...kinds].join(", ")}`);
-      const targets = ["entry", "country", "region"].filter(k => r[k] != null);
-      if (targets.length !== 1) errs.push(`${at}: needs exactly one of entry, country or region`);
+      const targets = ["entry", "country", "region", "story"].filter(k => r[k] != null);
+      if (targets.length !== 1) errs.push(`${at}: needs exactly one of entry, country, region or story`);
       else if (r.entry != null && !byId.has(r.entry)) errs.push(`${at}: no entry ${r.entry}`);
       else if (r.country != null && !countries.has(r.country)) errs.push(`${at}: the census holds no country ${r.country}`);
       else if (r.region != null && !regions.has(r.region)) errs.push(`${at}: the census holds no region ${r.region}`);
+      else if (r.story != null && !storyById.has(r.story)) errs.push(`${at}: no story ${r.story}`);
       const key = `${r.name.toLowerCase()}|${targets.map(k => r[k]).join()}`;
       if (seen.has(key)) errs.push(`${at}: the same name and target twice`); seen.add(key);
       const b = r.basis;
@@ -1184,6 +1186,12 @@ if (treeDir) {
         for (const part of String(b.field).split(".")) o = o == null ? undefined : o[part];
         if (typeof o !== "string") errs.push(`${at}: basis field ${b.field} is not text on ${b.entry}`);
         else if (!o.includes(b.text)) errs.push(`${at}: basis text is not word for word in ${b.entry} ${b.field}`);
+      } else if (b.source === "story") {
+        let o = storyById.get(b.story);
+        if (!o) { errs.push(`${at}: basis story ${b.story} does not exist`); return; }
+        for (const part of String(b.field).split(".")) o = o == null ? undefined : o[part];
+        if (typeof o !== "string") errs.push(`${at}: basis field ${b.field} is not text on story ${b.story}`);
+        else if (!o.includes(b.text)) errs.push(`${at}: basis text is not word for word in story ${b.story} ${b.field}`);
       } else if (b.source === "library") {
         const m = /^(\d+)-(\d+)$/.exec(String(b.lines));
         if (!m || typeof b.file !== "string" || !b.file.startsWith("cic/texts/")) { errs.push(`${at}: a library basis needs a cic/texts file and lines like 10-14`); return; }
@@ -1191,7 +1199,7 @@ if (treeDir) {
         if (!existsSync(b.file)) { errs.push(`${at}: basis file ${b.file} does not exist`); return; }
         const seg = readFileSync(b.file, "utf8").split("\n").slice(Number(m[1]) - 1, Number(m[2])).join("");
         if (!squash(seg).includes(squash(b.text))) errs.push(`${at}: basis words are not in ${b.file} lines ${b.lines}`);
-      } else errs.push(`${at}: basis source must be "tree" or "library"`);
+      } else errs.push(`${at}: basis source must be "tree", "story" or "library"`);
     });
   }
 }

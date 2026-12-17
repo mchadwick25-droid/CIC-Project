@@ -55,14 +55,13 @@ reading_card:
   source_says: Orpheus and the old singers lured people to idols. Christ, the new song, tames human beasts
     and tunes the universe.
   historians_conclude:
-    text: "The editor says this book aims to win pagans to the faith. It stresses 'the personal Christ, the living Word of God'."
+    text: "The editor says this book aims to win pagans and stresses 'the personal Christ, the living Word of God'."
     confidence: Documented
   contributes: It shows Christ as the Word who remakes people and orders creation.
   whose_view: Clement's rhetoric for outsiders. The Logos center is shared, but only the literate attest
     it.
   open: The attack on the old poets is polemic; this world defined itself partly by refusal.
-  reads_differently_today: '''Men out of stones, men out of beasts'' answers the Orpheus myth. His music
-    only charmed stones and beasts; Christ''s song changes what they are.'
+  reads_differently_today: "'Men out of stones, men out of beasts' answers the Orpheus myth. Orpheus only charmed stones and beasts; Christ's song changes what they are."
   sources:
     setting: alx.source.clement-protrepticus, work field (Exhortation to the Heathen)
     source_says: alx.source.clement-protrepticus, Protrepticus I, anf02 lines 15168-15220
