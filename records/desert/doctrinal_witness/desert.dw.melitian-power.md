@@ -32,7 +32,7 @@ text: >-
   each other.
 positions:
 - "we refused Melitian ascetics recognition as fellow participants in the same formation logic"
-- "the refusal shows chiefly as near-silence and named non-recognition in what we wrote down, not as active persecution in anything we wrote"
+- "the refusal shows chiefly as near-silence and named non-recognition in what we wrote down. It does not show as active persecution in anything we wrote"
 - "whether Melitian daily practice was like ours is still open. We cannot honestly call it settled"
 tensions:
 - "a claimed unity of the faith against a documented, unacknowledged parallel community practicing what looks like the same discipline - 'looks like' carrying real uncertainty, not confirmed resemblance"

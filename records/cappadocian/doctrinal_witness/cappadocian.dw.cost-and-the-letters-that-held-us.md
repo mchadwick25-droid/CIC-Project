@@ -49,8 +49,7 @@ text: >-
   psalm carried it elsewhere in our life. It was portable and personal. It could cross a closed
   mountain pass when a council or a bishop's own presence could not.
 positions:
-- belonging cost real friendships and family peace, told in specific, named cases, not only asserted
-  in general
+- "belonging cost real friendships and the peace of the family. We tell it in specific, named cases. We do not only assert it in general"
 - letters held us together across real distance. Our scattered flocks and leaders lived far apart. No
   single central church did that
 tensions:

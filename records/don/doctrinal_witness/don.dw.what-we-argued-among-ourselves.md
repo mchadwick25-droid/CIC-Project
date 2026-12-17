@@ -80,8 +80,7 @@ text: >-
   the recipient. So the conscience we were careful about was the
   minister's, not the believer's.
 positions:
-- our two internal quarrels that we can show were the Maximianist rival election, closed by the Bagai council,
-  and the silencing of Tyconius over the extent of the church
+- "we can show two internal quarrels of ours. One was the Maximianist rival election, closed by the Bagai council. The other was the silencing of Tyconius over the extent of the church."
 - at Bagai we condemned a breakaway party in the harshest terms we owned and then received two of its
   bishops back without repeating baptism or ordination, and left no explanation of the difference
 - 'we were not a teaching movement. One work of interpretation is known among us, by Tyconius, whom

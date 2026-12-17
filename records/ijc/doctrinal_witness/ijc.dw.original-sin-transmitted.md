@@ -31,8 +31,7 @@ positions:
   own act
 - the remedy is correspondingly total - the Word's assumption of the same nature that carried the
   transmitted guilt, argued from the same Adam/Christ typology Paul supplies
-- this is stated in passing, as the settled premise of an anti-Eutychian Christological argument, not as
-  a treatise on sin in its own right - our engagement with it is real but occasional
+- "this is stated in passing. It is the settled premise of an argument about Christ against Eutyches. It is not a treatise on sin in its own right. Our engagement with it is real but occasional"
 tensions:
 - 'the vocabulary is this world''s own ("transmission of original sin"), but the fully worked Augustinian
   system (inherited guilt distinct from inherited mortality, its relation to concupiscence and baptism)

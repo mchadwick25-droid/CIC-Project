@@ -88,10 +88,10 @@ text: >-
   hand. The inner life of any ordinary member. The words of any woman
   among us. The rooms we met in. Our own account of any of the councils that judged us.
 positions:
-- nearly everything written about us was written by our opponents, and we have our own writers mostly as quotation inside their own refutations
+- "almost all that was written about us came from our opponents. We have our own writers mostly as quotes inside their refutations."
 - exactly four texts speak as us, not about us. Each is short or written for one occasion. A conference
   transcript also keeps our bishops' words exactly as they spoke them
-- the one wholly unmediated witness is epigraphic - a two-word acclamation cut in stone - so what we shouted is better kept than anything we explained
+- "the one wholly unmediated witness is epigraphic, which means cut in stone. It is a two-word acclamation. So what we shouted is better kept than anything we explained."
 - our martyr accounts were written to be read at a graveside and should not be weighed as reporting, while
   our founding documents are court transcripts that do not flatter us and cannot be removed
 tensions:

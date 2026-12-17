@@ -89,9 +89,7 @@ text: >-
 positions:
 - scripture reached us first as a physical object a persecutor could demand, and the surrender of the
   codices is the founding fact of our division rather than a background detail
-- 'our reading, as far as we can show it, was combative and single-subject: we searched the text for a test of which of two
-  visible churches was true, and read the church as the party the world hates rather than the party it
-  favors'
+- "our reading, as far as we can show it, was combative and single-subject. We searched the text for a test of which of two visible churches was true. We read the church as the party the world hates, not the party it favors."
 - one systematic reader is known among us. His seven rules are in our hands. Leaders told him to stop
   preaching that the church spans the earth. No school of reading is known
 - for most of us the scriptures and the martyr accounts arrived aloud, at a graveside, on a fixed anniversary,

@@ -178,3 +178,9 @@ Gate: rt_hits.py gallic TOTAL 0; `python -m engine.m10.cli records gallic` PASS.
 |---|---|---|---|---|
 | gallic.voice.craft | flavor_notes (place note) | Never a modern place-name the ancient texts do not use | Never a place-name the ancient texts do not use | m1:horizon (present_day) |
 | gallic.term.mortification | claim_guards | self-flagellation, which no one here wrote of | a claim that self-flagellation was practiced here; we must not supply it | m1:retrieval-negatives-structured |
+
+## Reading bar for the fields the sweep touched (regate), 2026-12-17
+
+| record id | field | before (FK/FRE) | after (FK/FRE) | full new text |
+|---|---|---|---|---|
+| gallic.dw.laughed-at-and-reported | positions[2] | 12.6/57.9 | 7.2/71.0 | what struck others is told as laughter and derision. They laughed at a half cloak, at mean clothes and disgusting hair, at Egyptian dress in a Gallic climate, and at visions |

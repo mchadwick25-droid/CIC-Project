@@ -37,7 +37,7 @@ text: >-
   They said he was a friend of the emperor of the Romans and passed the affairs of the Persians to him.
   Being Christian began to sound like being the enemy's friend.
 positions:
-- 'worship was public and civic: buildings, assemblies, a place in the city''s own written accounts'
+- "worship was public and civic. It had buildings and assemblies. It had a place in the city's own written accounts"
 - Rome's christianization made Persian Christians politically suspect
 - 'an outsider would have found strangest, perhaps, the covenant: vowed celibates living at home among
   their kin'

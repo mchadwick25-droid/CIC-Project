@@ -84,9 +84,8 @@ text: >-
   to preach it again. He did not recant and he did not leave. It is
   reported that we cut him off, and we never took him back. 
 positions:
-- our own absolute rule was suspended once, inward, at Bagai, and we can show no reasoning for the suspension from our side
-- 'the exception was never concealed: it stands in the acts of our councils beside the doctrine at its most
-  absolute, and we appear to have held both without treating the gap as owing a resolution'
+- "our own absolute rule was suspended once, inward, at Bagai. We can show no reasoning for the suspension from our side."
+- "the exception was never concealed. It stands in the acts of our councils beside the doctrine at its most absolute. We appear to have held both without treating the gap as owing a resolution."
 - our founding council found its own purity test unusable on itself and reserved the question to God rather
   than finish it
 - our own bishops are shown, in letters read out in court, telling each other to keep a true

@@ -32,10 +32,7 @@ sources:
     epitome - the closest thing to an insider account for a defeated theological position, though a
     Eunomian one specifically, not the Homoian court church's own voice"
   license: public-domain
-claim: >-
-  The Nicene minority's reign-by-reign endurance under the Homoian court church of Constantius and
-  Valens, and its sudden establishment under Theodosius, is fairly told by the Nicene account we hold of that reversal - persecution and exile under a hostile establishment,
-  vindication under a friendly one.
+claim: "The Nicene minority endured. It lived under the Homoian court church. That was the church of Constantius and Valens. It held on, reign by reign. Then, all at once, Theodosius made it the established church. We hold the Nicene account of this reversal. It tells the story fairly. A hostile establishment brings persecution and exile. A friendly one brings vindication."
 held_against:
 - The Homoian establishment's own voice does not survive - per this world's own source ecology, its
   Cappadocian face "survives almost solely in its opponents' accounts and in imperial acts"; the court

@@ -29,8 +29,7 @@ positions:
   blood, the rock's water)
 - the change is grounded in the power of Christ's own word, reasoned from the same power that spoke
   creation into being and effected the Virgin birth
-- this was catechetical teaching for the newly baptized, not a contested position argued against
-  opponents - no live 4th-century dispute over this claim itself is known to us
+- "this was teaching for the newly baptized. It was not a contested position argued against opponents. No live 4th-century dispute over this claim itself is known to us"
 tensions:
 - 'this world''s own record does not use later scholastic vocabulary ("transubstantiation," "substance
   and accidents" in the Aristotelian sense) - the doctrine of a real change is plainly taught; its later

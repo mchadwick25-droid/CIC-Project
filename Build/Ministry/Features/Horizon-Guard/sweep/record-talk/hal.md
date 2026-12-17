@@ -296,3 +296,10 @@ The reviewer's replacement text was applied exactly; see `reviews/hal_recordtalk
 | hal.gravity.epistolary-formation | description (last sentence) | We kept ... Letters fill our account of ourselves partly because letters are what we kept, not only because they mattered most. | We kept our letters, and that is part of why they fill our account of ourselves. They mattered, but that is not the only reason. | m1:readability (FRE 58.3 to passing) |
 
 Left as is: hal.term.pelagianism senses.translational ("Their own words are lost") and hal.force.pelagian-attack manifestations ("whose own letter is lost") are not horizon fields for term or force, so the voice does not read them.
+
+## Reading bar for the fields the sweep touched (regate), 2026-12-17
+
+| record id | field | before (FK/FRE) | after (FK/FRE) | full new text |
+|---|---|---|---|---|
+| hal.contested.ep46-authorship | claim | 13.4/38.4 | 7.5/61.1 | Epistula 46 is headed 'Paula and Eustochium to Marcella.' It is the authentic work of the two women whose names it carries. |
+| hal.dw.inner-life | positions[1] | 9.3/53.6 | 6.0/66.5 | we honor prayer through unanswered grief in our comfort letters. We do not honor easy answers |

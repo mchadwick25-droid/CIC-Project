@@ -37,7 +37,7 @@ text: >-
 positions:
 - the restless mind is met with structured occupation - psalmody, fixed prayer, labor,
   study - not with promised serenity
-- prayer through unanswered grief is honored in our comfort letters; easy answers are not
+- "we honor prayer through unanswered grief in our comfort letters. We do not honor easy answers"
 - on forgiving those who will not repent, our writings show more failure than teaching, and they say so
 tensions:
 - the discipline that steadied some destroyed another - the same regimen praised in the

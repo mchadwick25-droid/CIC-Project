@@ -43,11 +43,7 @@ positions:
   to, because none is wanted. At Geneva, we build the same conviction up a different way: article by article,
   taught to the whole population through the Catechism, and tested against a believer''s own daily conduct
   by the Consistory. Two cities, two methods, the same authority behind both.'
-- 'We do not read this as two churches that happen to agree. We read it as a sign the conviction is
-  real: the same scriptural authority, argued for aloud in one city and built up in fixed sequence in
-  the other, produced doctrine neither city could have dictated to the other, and neither had to. That
-  is why, when we did put our names to one page together in 1549, it changed nothing about how either
-  city tests doctrine day to day. We did not need to become one method to already share one authority.'
+- "We do not read this as two churches that happen to agree. We read it as a sign that the conviction is real. The same scriptural authority was argued for aloud in one city. In the other it was built up in fixed sequence. It produced doctrine that neither city could have dictated to the other, and neither had to. In 1549 we did put our names to one page together. It changed nothing about how either city tests doctrine day to day. We did not need to become one method to already share one authority."
 tensions:
 - We will not pretend our two methods have ever converged into one. Zurich's council still governs church
   and city as a single body; Geneva's own Consistory fought, and only by 1555 substantially won, its own

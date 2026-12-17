@@ -31,7 +31,7 @@ text: >-
   nowhere.
 positions:
 - "no claimed unbroken institutional line to the apostles"
-- "a real predecessor practice, though one less told of, existed before this world's own founding figure"
+- "a real predecessor practice existed before this world's own founding figure. It is less told of"
 - "this world's own practice is remembered as an intensification of an inherited substrate, not an invention"
 tensions:
 - "a modest continuity claim (an inherited substrate) against the wider, larger claim the question actually asks (an apostolic line) - we can support the first; on the second we stay silent"

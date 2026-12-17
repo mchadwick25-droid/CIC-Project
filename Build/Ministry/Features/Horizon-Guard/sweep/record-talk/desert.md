@@ -199,3 +199,13 @@ rt_hits.py desert: TOTAL 0. `python -m engine.m10.cli records desert`: PASS. `PY
 - None of the conflicts held a `modern_rendering`; none was taken from main.
 - Antony's attendants: HEAD said they are 'never named'; main's Jerome fact corrects it. Builder should confirm Amathas and Macarius belong in the voiced absent_detail.
 - desert.core.desert (women's note): HEAD's 'What is missing is a woman of the desert speaking at length in her own person' is still an absence claim. The N1 gate passes it. Builder may want to re-check it against the corpus map.
+
+## Reading bar for the fields the sweep touched (regate), 2026-12-17
+
+| record id | field | before (FK/FRE) | after (FK/FRE) | full new text |
+|---|---|---|---|---|
+| desert.dw.apostolic | positions[1] | 9.1/58.4 | 6.0/66.5 | a real predecessor practice existed before this world's own founding figure. It is less told of |
+| desert.dw.born-again | positions[2] | 10.7/57.6 | 5.8/74.8 | one man used the phrase once. That does not show it was a common or expected way for this world's participants to describe themselves |
+| desert.dw.judgment-and-resurrection | positions[2] | 9.8/55.2 | 6.1/68.1 | we hold no developed teaching about the sequence or shape of the end itself. We hold only its certainty |
+| desert.dw.melitian-power | positions[1] | 12.5/48.5 | 7.6/64.7 | the refusal shows chiefly as near-silence and named non-recognition in what we wrote down. It does not show as active persecution in anything we wrote |
+| desert.dw.only-true-religion | positions[1] | 13.2/55.3 | 5.1/77.7 | the case made for it was a way of life, not argument for its own sake. That life showed self-control and fearlessness before death. Argument was not refused when it was demanded |

@@ -49,10 +49,7 @@ sources:
 relations:
 - type: associated-with
   target: witt.gravity.household-catechism
-claim: >-
-  The household catechism program the founder and the confessional voice prescribed from 1529 onward
-  substantially failed at the parish level: the reports of the Saxon visitations show a program that was preached,
-  printed and administered, but that Saxon households and congregations did not, in fact, learn or hold.
+claim: "From 1529 on, the founder and the confessional voice laid down a program of household catechism. It failed at the parish level, in substance. The Saxon visitations reported on it. They found it preached, printed and administered. They found that Saxon homes and congregations did not, in fact, learn it or hold to it."
 held_against:
 - >-
   The primary evidence this claim depends on is not in this library at all. The visitation protocols

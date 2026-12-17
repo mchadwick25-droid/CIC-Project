@@ -60,7 +60,7 @@ text: >-
   exact words are not certain.
 positions:
 - "our own founder testified, more than once and across a decade, that pastors were negligent and that ordinary people held the Gospel too lightly -- not a stranger's charge, but his own"
-- "that testimony is real, but it is testimony, not a report from any actual parish -- we do not let it stand as proof of what any specific congregation was actually like"
+- "that testimony is real, but it is only testimony. It is not a report from any actual parish. We do not let it stand as proof of what any specific congregation was actually like"
 - "the same coldness was named from inside our own household: a question, asked once at our founder's own table, about why prayer under the new teaching felt colder than it had under the old"
 tensions:
 - "we cannot tell you whether our founder's own complaint was accurate -- the records that could confirm or correct it, the parish visitations themselves, are not held in our library"

@@ -77,8 +77,7 @@ positions:
   the faith; the line ran through the middle of the church rather than around it
 - 'correct belief and a valid-looking rite were not enough on our terms: what settled the matter was whose
   hands had been used'
-- the language of ours we can show is about what a rite can and cannot confer, never about anyone's fate after death,
-  and the two are not treated as the same claim here
+- "the language of ours we can show is about what a rite can and cannot confer. It is never about anyone's fate after death. The two are not treated as the same claim here."
 tensions:
 - whether Christianity is one way among many is not a question our record engages, and no view of ours
   on it is supplied

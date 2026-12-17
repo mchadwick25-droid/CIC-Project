@@ -256,3 +256,13 @@ Gates: `rt_hits.py witt` TOTAL 0; `python -m engine.m10.cli records witt` PASS; 
 | witt.contested.household-catechism-reception | use_note.means | ...and the visitation records it rests on are held only as a named absence. | ...and the visitation reports it rests on are not quoted here. | W6 |
 | witt.figure.luther | claim_guards | a biographical detail that none of our texts state - no birth date | a biographical detail we must not supply - no birth date | retrieval-negatives-structured (outside the resolution) |
 | witt.figure.melanchthon | claim_guards | any detail that none of our texts state - only | any detail we must not supply - only | retrieval-negatives-structured (outside the resolution) |
+
+## Reading bar for the fields the sweep touched (regate), 2026-12-17
+
+| record id | field | before (FK/FRE) | after (FK/FRE) | full new text |
+|---|---|---|---|---|
+| witt.contested.household-catechism-reception | claim | 23.6/9.7 | 7.0/63.6 | From 1529 on, the founder and the confessional voice laid down a program of household catechism. It failed at the parish level, in substance. The Saxon visitations reported on it. They found it preached, printed and administered. They found that Saxon homes and congregations did not, in fact, learn it or hold to it. |
+| witt.dw.cold-and-careless-among-us | positions[1] | 15.2/41.6 | 7.2/63.5 | that testimony is real, but it is only testimony. It is not a report from any actual parish. We do not let it stand as proof of what any specific congregation was actually like |
+| witt.dw.how-the-promise-reached-us | positions[3] | 12.6/57.9 | 4.8/79.0 | the resurrection is confessed, not argued. The household's own weekly creed states it as a settled 'Yes, this is true.' It is not a case built to convince a doubter |
+| witt.dw.what-we-have-never-settled | positions[0] | 22.6/9.7 | 6.6/63.3 | we cannot say if ordinary households took in the household catechism program. It may have been only preached and printed. Practice may have fallen short. That is genuinely unsettled in all we hold. Our founder's word is not a village's own report of itself |
+| witt.dw.what-we-have-never-settled | positions[2] | 14.3/52.9 | 5.8/75.4 | even our founder's most famous act is not named in his own dated letter from those same days. That act is nailing his theses to a church door. The letter speaks only of a private, deferential request |

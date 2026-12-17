@@ -94,9 +94,7 @@ positions:
   or hiding
 - we rejected the Rome and Arles rulings on the ground that a court convened and enforced by a state that
   has already named the other side the church is not the church judging itself
-- we used imperial machinery three times ourselves - in 313, again for our confiscated basilicas, and
-  against our own breakaway party - and our own texts state this openly alongside the doctrine at its most
-  absolute
+- "we used the emperor's machinery three times ourselves. We did so in 313. We did so again for our confiscated basilicas. We did so against our own breakaway party. Our own texts say this openly, beside the doctrine at its most absolute."
 - 'what struck outsiders was the completeness of the duplication: two bishops and two altars per town with no
   doctrinal difference between them'
 tensions:

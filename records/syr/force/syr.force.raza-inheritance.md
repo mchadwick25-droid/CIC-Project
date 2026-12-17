@@ -27,10 +27,7 @@ relations:
   target: syr.force.rival-movements
 name: Inherited Symbolic-Typological Disposition (raza/shrara) [1B-1 - initiating/internal]
 kind: initiating
-description: 'From the earliest voices we hold, this world does theology in symbol and song rather than
-  Greek categorical argument: the raza bound to the shrara it discloses. The disposition precedes and
-  seeds the mature method - the world did not adopt poetry for lack of philosophy; it held that the world
-  itself is woven with real connections a formed eye can perceive.'
+description: "From the earliest voices we hold, this world does theology in symbol and song, not in Greek categorical argument. The raza, the hidden sign, is bound to the shrara, the truth it discloses. The disposition precedes and seeds the mature method. The world did not adopt poetry for lack of philosophy. It held that the world itself is woven with real connections that a formed eye can perceive."
 manifestations:
 - Ephrem's hymns as the native vehicle of doctrine
 - Aphrahat's plainer typology working the same underlying conviction

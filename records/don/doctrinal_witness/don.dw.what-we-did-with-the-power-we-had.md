@@ -110,14 +110,13 @@ text: >-
   where we were the church of everyone. We would be guessing, and you
   would not be able to tell.
 positions:
-- our founding generation is shown, in a court transcript, advising each other in writing to keep
-  an accusation quiet because it was true
+- "a court transcript shows our founding generation advising each other in writing. They said to keep an accusation quiet because it was true."
 - we used force and imperial law against fellow Christians who broke from us. Troops that came with a bishop enforced the Bagai reconciliation. Laws against heretics were used against our own dissidents. We can show no defense of this from our own side
 - 'none of this was concealed: it stands in the acts of our councils and in the same texts that state our
   doctrine at its most absolute'
 - a bread boycott ordered by a leader of ours reached an ordinary baker and, through him, a Catholic
   deacon's own household - the fight was not only fought by bishops and generals
-- we never held the kind of power the question about the temples assumes, and nothing tells of what we did about the old religion where we were locally dominant
+- "we never held the kind of power the question about the temples assumes. Nothing tells of what we did about the old religion where we were locally dominant."
 tensions:
 - the reasoning behind the Bagai decision and behind the appeal to anti-heretical law is a genuine blank,
   and we will not supply one

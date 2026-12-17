@@ -92,15 +92,14 @@ text: >-
   whole church was said to exist, and she does not get to speak once in
   her own defense.
 positions:
-- our own founding bishops are shown in their own letters arranging for a true accusation against one of them
-  to be kept out of court
+- "our own founding bishops are shown in their own letters. They arrange for a true accusation against one of them to be kept out of court."
 - 'we handled leaving inconsistently: a breakaway party was condemned, suppressed and partly received back,
   while one man who never left at all was cut off permanently'
 - 'our texts answer suffering by narration rather than by argument: what was done, and that the same may yet
   be asked of the reader, with no explanation of why it was permitted'
 - we produced no worked-out teaching about suffering at all, and the nearest thing to one is a pastoral
   letter written to people who expected to be next
-- the one woman whose power we can show is shown by an opponent who needed her power in order to blame her, so we have her agency only inside the narrative constructed against her
+- "the one woman whose power we can show is shown by an opponent. He needed her power in order to blame her. So we have her agency only inside the story told against her."
 tensions:
 - no woman among us left any text; what can be said about female authority has to be read out of hostile
   narrative, and what it cost her is unrecoverable

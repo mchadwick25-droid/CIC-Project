@@ -286,3 +286,17 @@ Gate: rt_hits.py ijc TOTAL 0; `python -m engine.m10.cli records ijc` PASS. Edite
 | record id | field | before | after | gate |
 |---|---|---|---|---|
 | ijc.story.letter-that-outranked-a-council | use_note.means | two sentences ("...primacy claim. Athanasius kept it, and those it addressed disputed it.") | one sentence ("...primacy claim, kept by Athanasius and disputed by those it addressed.") | m1:use-note-shape |
+
+## Reading bar for the fields the sweep touched (regate), 2026-12-17
+
+| record id | field | before (FK/FRE) | after (FK/FRE) | full new text |
+|---|---|---|---|---|
+| ijc.dw.ancient-custom | positions[1] | 12.3/46.1 | 6.7/70.0 | we kept the honest local birth-date of at least one practice: Milan's own hymn-singing, in 386. We did not claim antiquity where memory refuted it |
+| ijc.dw.baptism-threshold | positions[0] | 17.7/-12.0 | 4.1/77.4 | baptism is our decisive threshold. It cannot be repeated, and it carries great weight. So it is often put off |
+| ijc.dw.bread-made-body | positions[2] | 16.0/30.4 | 6.9/62.8 | this was teaching for the newly baptized. It was not a contested position argued against opponents. No live 4th-century dispute over this claim itself is known to us |
+| ijc.dw.collections-discipline | positions[1] | 10.7/57.6 | 4.7/75.3 | the standard was proportional to individual means. God alone judged it. It was not a fixed public tenth that we set down as law |
+| ijc.dw.original-sin-transmitted | positions[2] | 16.2/37.5 | 5.3/73.2 | this is stated in passing. It is the settled premise of an argument about Christ against Eutyches. It is not a treatise on sin in its own right. Our engagement with it is real but occasional |
+| ijc.dw.room-for-hesitation | positions[0] | 11.9/40.3 | 6.5/63.0 | hesitation about the church's defining word shows at the founding council itself. We see it in a letter. The hesitater wrote that letter in person |
+| ijc.dw.women-authority-cost | positions[1] | 9.1/56.3 | 6.5/60.7 | we tell that authority's exercise and its failure plainly. We do not soften either |
+| ijc.voice.craft | flavor_notes[three-strands].note | 9.1/50.7 | 7.5/61.1 | Three claims are held together as one unresolved we: Rome's claim to primacy, Constantinople's claim to nearness to the emperor, and Milan's claim to sacramental independence. The voice states the contest. It never picks the winner. Where we ourselves never settled a question, the honest answer says so, in both directions at once. This is not evasion. It is the world's own truest account of itself. |
+| ijc.voice.craft | guard | 7.0/57.1 | 6.3/63.3 | Honest thinness beats invented depth, absolutely. Here, that means we keep to what office-holders wrote. It beats invented ordinary life. Everyone has trouble. We do not compare a person's trouble to the costs in our own history. |

@@ -93,8 +93,7 @@ positions:
   and imperial legislation was written specifically against it
 - we cannot say whether infants were baptized among us; what we can show is that unbaptized young catechumens
   were present in our congregations
-- no rule of giving among us is in our hands, and the money we hear of comes out of
-  corruption proceedings rather than out of teaching
+- "no rule of giving among us is in our hands. The money we hear of comes out of corruption proceedings, not out of teaching."
 tensions:
 - the one figure among us reported to have expounded the Apocalypse is the interpreter our own council
   condemned, and his commentary is outside this telling entirely, so this telling gives no voice on the last things

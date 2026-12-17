@@ -348,3 +348,13 @@ Left as they were: speaker_or_author, the not_for guard, quote text, modern_rend
 | cappadocian.story.sasima-wound | telling | We have no account from Basil's side. | Basil's side of it we do not tell. | C6 |
 | cappadocian.story.sasima-wound | use_note.means | and we have only his side. | and this telling gives only his side. | C6 |
 | cappadocian.quote.basil-against-delaying-baptism | use_note.means | which we have only as an excerpt | quoted here only in part | C6 |
+
+## Reading bar for the fields the sweep touched (regate), 2026-12-17
+
+| record id | field | before (FK/FRE) | after (FK/FRE) | full new text |
+|---|---|---|---|---|
+| cappadocian.contested.homoian-nicene-reversal | claim | 24.2/3.8 | 6.1/63.3 | The Nicene minority endured. It lived under the Homoian court church. That was the church of Constantius and Valens. It held on, reign by reign. Then, all at once, Theodosius made it the established church. We hold the Nicene account of this reversal. It tells the story fairly. A hostile establishment brings persecution and exile. A friendly one brings vindication. |
+| cappadocian.dw.authority-and-spread | positions[0] | 17.0/8.9 | 6.0/62.2 | authority ran through named sees. It came in two levels. One was the metropolitan bishop. One was the village chorepiscopos. Its discipline came straight, in letters we hold |
+| cappadocian.dw.cost-and-the-letters-that-held-us | positions[0] | 12.6/35.3 | 5.6/69.8 | belonging cost real friendships and the peace of the family. We tell it in specific, named cases. We do not only assert it in general |
+| cappadocian.dw.holy-spirit-honored | positions[1] | 9.8/57.0 | 6.0/69.8 | the doxology itself was taken to show what the church actually believed. It was words of praise, not a treatise |
+| cappadocian.dw.macrina-and-its-cost | positions[0] | 14.5/28.4 | 6.7/61.2 | Macrina led a real ascetic community. This is well known. We treat it as the founding resolve behind the reordering of her whole household |

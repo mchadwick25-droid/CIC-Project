@@ -98,8 +98,7 @@ text: >-
   of it.
 positions:
 - our confession about Christ was never the matter in dispute. No one charged us with a different faith about the Trinity or about Christ
-- in the speech of ours we can show, the Christ we reach for is Christ standing condemned before lawful
-  authority, invoked by our own bishop to refuse a judge's offered chair
+- "in the speech of ours we can show, the Christ we reach for stands condemned before lawful authority. Our own bishop invoked him to refuse a judge's offered chair."
 - we read the church's own rejection by the world as a test a true church should expect to pass, and applied
   that test directly against a rival enjoying imperial favor
 - the meaning of his death worked out among us as completion rather than interruption - the martyr shown

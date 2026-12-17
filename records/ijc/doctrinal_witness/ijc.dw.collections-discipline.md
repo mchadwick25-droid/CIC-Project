@@ -23,7 +23,7 @@ retrieval:
 text: "We had a real giving discipline, but not a fixed tenth. It was preached at least twice in the sermons we have. It was tied to a yearly day Leo calls only 'the day of Apostolic institution.' That day, he says, the fathers had cleansed of wicked superstitions and given to deeds of mercy. The teaching behind the giving was this: what we possess is not our own. It is committed to our stewardship, and an account of it will be asked. The measure was a proportion each conscience owed. Only God, who knows what he has given to each, can judge how much a person can and cannot do. Leo said that rich men whose wealth ransomed no captive, comforted no stranger, and relieved no exile were 'needier than all the needy.' Giving was preached as required, matched to means, and part of ordinary faithfulness."
 positions:
 - "giving to the poor was preached as a binding discipline, not a counsel of perfection - a rich man who withholds it is condemned in the same breath as one who denies the faith outright"
-- "the standard was proportional to individual means and judged by God alone, not a fixed public tenth we set down as law"
+- "the standard was proportional to individual means. God alone judged it. It was not a fixed public tenth that we set down as law"
 - "the giving was tied to a yearly collection day. Leo calls it \"the day of Apostolic institution\" and does not date it. That gave the giving an institutional shape, not only a private one"
 tensions:
 - the record does not use the word "tithe" as a fixed obligatory fraction the way later church law

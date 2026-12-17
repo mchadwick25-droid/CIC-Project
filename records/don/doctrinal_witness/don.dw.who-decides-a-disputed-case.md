@@ -86,15 +86,12 @@ text: >-
 positions:
 - decision among us ran through councils of our own bishops, with real disciplinary force - deposition,
   condemnation and restoration
-- 'we know how it worked because the proceedings are in our hands: the Cirta acts, the Cebarsussi and Bagai sentences,
-  and the full 411 conference transcript'
-- our own procedural instinct, as the transcript shows, was to settle standing and warrant before merits - the day,
-  the mandate, the persons, then the cause
+- "we know how it worked because the proceedings are in our hands. They are the Cirta acts, the Cebarsussi and Bagai sentences, and the full 411 conference transcript."
+- "our own procedural instinct, as the transcript shows, was to settle standing and warrant before merits. The order was the day, the mandate, the persons, then the cause."
 - we rejected the Rome and Arles rulings not on the ground that councils cannot decide, but on the ground
   that a council convened and enforced by a state already favoring the rival is not the church judging
   itself
-- the councils our bishops sat in decided who the true church was, never who Christ was; the doctrinal
-  councils of that century do not appear in anything of ours at all
+- "the councils our bishops sat in decided who the true church was, never who Christ was. The doctrinal councils of that century do not appear in anything of ours at all."
 tensions:
 - every one of those documents reaches us either inside an opponent's own appended dossier or inside a
   quotation made against us, so what survives is the machinery our opponents found useful to display

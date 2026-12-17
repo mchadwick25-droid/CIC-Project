@@ -54,8 +54,7 @@ text: >-
   cannot now tell apart. Her own voice was never written down in her own
   hand.
 positions:
-- Macrina's leadership of a real ascetic community is well known and treated as the founding resolve
-  behind her whole household's reordering
+- "Macrina led a real ascetic community. This is well known. We treat it as the founding resolve behind the reordering of her whole household"
 - her authority ran entirely through household and community, never through the sees or pulpits her own
   brothers held
 - her own words are not recoverable independent of her brother's literary framing of her, and we say so

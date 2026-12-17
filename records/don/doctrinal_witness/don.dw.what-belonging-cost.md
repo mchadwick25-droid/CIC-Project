@@ -102,11 +102,9 @@ text: >-
   everyone they love, that was a date, and something that happened on it
   whether you were there or not.
 positions:
-- 'the institutional cost is told from the state''s own side: confiscated buildings, exiled clergy, an
-  edict of unity, and fines graded by rank, with our own country members assessed at ten pounds of silver'
+- "the institutional cost is told from the state's own side. It lists confiscated buildings, exiled clergy and an edict of unity. Fines were graded by rank. Our own country members were assessed at ten pounds of silver."
 - at times the cost was death. Our own bishop's letter about it ends by urging the readers to follow the two, who waited for them
-- our own commemorative sermon gives family-level grief directly - kin searching the dead for each
-  other after the Carthage massacre - though it names no one and gives no number
+- "our own commemorative sermon speaks of grief within families. Kin search the dead for each other after the Carthage massacre. It names no one. It gives no number."
 - what held us together across distance was ordinary and physical - large councils, working correspondence
   between bishops, and fixed commemorative dates observed simultaneously in towns with no other contact
 tensions:

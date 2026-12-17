@@ -35,8 +35,7 @@ retrieval:
 text: "'Ancient custom' was our strongest currency, so we kept asking whether our own practices truly went back to the apostles. Nicaea makes law with it: let the ancient customs prevail. Julius claims Rome's standing with it: the custom has been for word to be written first to us. Jerome says Damasus wrote verse. But we also kept the account of a custom being born, and admitted it. Augustine, an eyewitness of the 386 basilica siege, dates a new practice at Milan precisely. It was hymn-singing 'after the manner of the Eastern Church,' and it was not Milan's own before then. It was kept from then on, he says, and imitated by nearly all congregations afterward. He claims a real beginning at Milan and a wide later imitation, not the first Latin hymn ever written. Hilary of Poitiers had already tried, a generation earlier. We gave this honest account ourselves. Some of our practices genuinely came down from before anyone could remember otherwise. Some were new, and people knew they were new. The claim of apostolic age was also a tool, and it was used most where a practice was disputed."
 positions:
 - appeal to ancient custom is how we validated practice and office
-- we kept at least one practice's honest local birth-date (Milan's own hymn-singing, 386) -
-  antiquity was not claimed where memory refuted it
+- "we kept the honest local birth-date of at least one practice: Milan's own hymn-singing, in 386. We did not claim antiquity where memory refuted it"
 - custom-claims served live contests - their evidential value and their advocacy are inseparable
 tensions:
 - '"ancient" in this record sometimes means "older than the dispute at hand" rather than provably
