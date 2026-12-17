@@ -50,7 +50,8 @@
     "whole-hearing": 154768,
     "listen-outside": 198854,
     "hearing-mend": 292684,
-    "card": 348431
+    "card": 348431,
+    "card-check": 340437
   },
   "reported": {
     "author": 349407,
@@ -78,7 +79,8 @@
     "whole-hearing": 154768,
     "listen-outside": 198854,
     "hearing-mend": 292684,
-    "card": 348431
+    "card": 348431,
+    "card-check": 340437
   },
   "settled": [
     "outside",
