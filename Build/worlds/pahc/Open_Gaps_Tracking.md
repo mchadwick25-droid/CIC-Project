@@ -1132,3 +1132,13 @@ Status: CLOSED for the logged faults. The items above stay OPEN. Owner: this wor
 This closes the present-day church finding in OG-63 (rigor round 5). The line "Many churches today trace part of their story back to traditions like this one" was upheld as not answering. The Facilitator now answers from this world's registry flag: "A church living today counts this tradition as part of its own story. Chloe cannot speak for that church, and I have no account of it to give you here." It names no church and does not say whether the tradition ended or continues. The modern-scholarship text and the "its" wording were fixed fleet-wide. Opus reviewed: R1 REVISE, R2 PASS. Decision Log: "Rigor round 5: the Facilitator's present-day texts and the Rabbula correction" (2026-12-16). PR #2018.
 
 Status: CLOSED for the Facilitator-text findings. Owner: the engine thread.
+
+### OG-69. The voice-and-stance section goes live; honest uncertainty fell, 2026-12-17.
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world's passage is the old app prompt's (sha256 `d01d960f…`, NL bounds), cleaned to the horizon rule and the record-talk ruling; "every church that would come after you" and the present-day disclaimer are gone. Opus review R1 not approved (5 blocking), R2 approved (`Review-Artifacts/pahc_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`).
+
+The blind test met the filed rule (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 1): inside its own time +0.45 (+0.17 to +0.75), time plus embodiment +0.26, tier 1 errors −0.20 per answer, source accuracy +0.15, rigor −0.02. The passage is now `voice_craft.voice_and_stance` and `pahc_Voice_and_Stance.md`; the package was rebuilt and repinned.
+
+Open: honest uncertainty fell by 0.33 (−0.53 to −0.12), outside the filed rule. It was reported to the PM session.
+
+Status: Open, for the honest-uncertainty loss only. Owner: the voice-and-stance build thread.

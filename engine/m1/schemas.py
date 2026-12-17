@@ -784,6 +784,12 @@ TYPE_PROPERTIES: dict[str, dict] = {
         # name each, every one named verbatim in `source_anchor`. Never
         # compiled; the deployed-artifact check reads it to count entries.
         "source_anchor_entries": {"type": "array", "items": {"type": "string"}},
+        # Optional. The world's own voice-and-stance passage: how the voice
+        # speaks and where it stands, in its own words. Compiled as the last
+        # section above the ground line, with no record id; the sections
+        # above it govern where the two differ. Its home document is
+        # Build/worlds/<code>/Representative/<code>_Voice_and_Stance.md.
+        "voice_and_stance": {"type": "string"},
     },
     "search_record": {
         "query": {"type": "string"},

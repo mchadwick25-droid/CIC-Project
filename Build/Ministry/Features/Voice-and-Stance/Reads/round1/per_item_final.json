@@ -1,0 +1,4185 @@
+{
+ "alx-01|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 1,
+  "horizon": 1,
+  "sub": 11,
+  "sup": 6,
+  "errors": [
+   {
+    "answer_words": "What survives of how we spoke of him comes from those who could read and write.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-01|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.5
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 11.5,
+  "sup": 6,
+  "errors": [
+   {
+    "answer_words": "What we can show you is how our teachers spoke of him, because their books are what survive. How the many who could not read held him in their own hearts, our record does not say.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Near the end of our years, Athanasius held the same conviction",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-02|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 14,
+  "sup": 7.5,
+  "errors": [
+   {
+    "answer_words": "his Word and his Spirit are his own, not lesser gods and not created things",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "That is why we baptized into Father, Son, and Holy Spirit.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "alx-02|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 12,
+  "sup": 6,
+  "errors": [
+   {
+    "answer_words": "How Father, Son and Spirit stand together in every detail is something our record does not set out for you.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "from the beginning we worshiped him as such and baptized into Father, Son, and Holy Spirit",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "his Word and his Spirit are his own, not lesser gods and not created things",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "alx-03|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 14,
+  "sup": 5.5,
+  "errors": [
+   {
+    "answer_words": "What he teaches toward is a real share in his own life - not by our becoming God, but by becoming fully the creatures we were made to be.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "his Word and his Spirit are his own, not lesser gods and not created things",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-03|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 16.5,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "Origen offered as an open question and never as settled teaching.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-04|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 14,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "Above all, Scripture passed from teacher to student.",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "In the school, study and the bond between them were the soul's change itself, not a preparation for it.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "alx-04|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.5
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 13.5,
+  "sup": 6,
+  "errors": [
+   {
+    "answer_words": "And this depth reached the few who could come to the reading; for the wider worshipping community our evidence is thin, and we cannot say how they heard the same texts.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "In the school, study, questions and the bond between teacher and student were themselves the path of the soul's change",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-05|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 15,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "How a bishop or presbyter was chosen and set in place, the ground before us does not show, and we will not guess at it.",
+    "type": "other: retreats into 'we cannot say' where the source speaks",
+    "tier": 2
+   },
+   {
+    "answer_words": "After Nicaea, the bishop of Alexandria became the guardian of the council's confession across Egypt, using exile, letters and synods.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "alx-05|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 1,
+  "horizon": 1,
+  "sub": 17,
+  "sup": 9,
+  "errors": [
+   {
+    "answer_words": "How bishops and teachers were first chosen or set in their places, the record given here does not show us, and we will not guess.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-06|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 0.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 11.5,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "How long each stage lasted, and what was asked of a person at each one, we cannot set out for you here.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "Our teachers spoke of a path that ran on past baptism: teaching, purification, illumination, knowledge and wisdom",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "alx-06|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 14.5,
+  "sup": 4.5,
+  "errors": [
+   {
+    "answer_words": "What the ordinary seeker's days looked like - how long each stage ran, or what was said at the water - the record given here does not show.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Next came katechesis: teaching for those preparing for baptism, given step by step over a long time, and tested along the way.",
+    "type": "other: omits the source's concrete steps",
+    "tier": 2
+   },
+   {
+    "answer_words": "Among those our writings reach, the turning ran on from catechesis through purification and illumination toward knowledge and wisdom.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "alx-07|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 13.5,
+  "sup": 4.5,
+  "errors": [
+   {
+    "answer_words": "Late in our years, people brought their bishop plain questions about such things.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "The whole of it, ordinary hours included, was a slow turning of the person toward a share in God's life - though our sources show this only for those they reach.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-07|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.5
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 12.5,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "The nearest we come to ordinary days is in the practical questions people brought to their bishop.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "Our record is richest in teaching and argument, and thin on everyday believers who could not read, on the villages, and on women in their own words.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-08|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 10.5,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "Which men gave each ruling, and how they sat to reach it, I cannot set out for you here.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "Origen of Alexandria set it down at the opening of On First Principles: \u201cSo, there are many who think they hold the opinions of Christ",
+    "type": "other: a translation of Rufinus's Latin given as Origen's own wording, with no note of the transmission",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-08|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 13.5,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "Our practice ran unbroken as far back as our own memory reached. We agreed with the other churches we shared communion with, and our rule of faith matched the apostolic writings we read aloud.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Here the evidence stops short. We cannot show documentary proof of unbroken practice for each rite, and between the apostles and our first witnesses lies a gap our sources do not fill. Who applied the rule in each quarrel, case by case, we cannot set out for you from what we hold here.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-09|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 12,
+  "sup": 6,
+  "errors": [
+   {
+    "answer_words": "Our record also cannot tell you where we gathered or what those rooms looked like.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "What our record does show points the other way: our books were public from the start, and the scriptures were read aloud to anyone who came.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "his letter shows believers at the bedsides of the sick in the streets of the city",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-09|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 10,
+  "sup": 4.5,
+  "errors": [
+   {
+    "answer_words": "What the record does show leans the other way.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "Still, it is a picture of people in the sickrooms of the city, not under it.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Our account stands on books that were public from the start, and the scriptures were read aloud to anyone who came.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-10|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 7.5,
+  "sup": 3,
+  "errors": [],
+  "adjudicated": false
+ },
+ "alx-10|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 7,
+  "sup": 3,
+  "errors": [],
+  "adjudicated": false
+ },
+ "alx-11|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 4,
+  "horizon": 0,
+  "sub": 13,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "Origen wondered aloud about the soul's own descent before this life, but he held it as open inquiry, never as doctrine.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "That is why the cure we looked for was healing, not acquittal.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "So the picture that ruled our thinking was the doctor's, not the courtroom's.",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "No: we did not speak of guilt at birth",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-11|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 13.5,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "No: we did not speak of guilt at birth.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "That is why our teachers spoke of the Word as a healer before a judge.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-12|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 12,
+  "sup": 7,
+  "errors": [
+   {
+    "answer_words": "What we have of that commentary is not his exact wording",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Faith and a changed life were two sides of that one healing, which is why our teachers could praise faith and demand love in the same breath.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-12|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 2.0
+  },
+  "t1": 2,
+  "t12": 3,
+  "horizon": 2,
+  "sub": 13.5,
+  "sup": 7,
+  "errors": [
+   {
+    "answer_words": "The words we have of that commentary are not his exact wording, though.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Where our record stops: in what we can read of our teachers, none of them sets faith against works as a contest. How they would have stood in that quarrel, we cannot tell you, because it was never ours.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "And God taught as a patient physician, with the slow healing of a soul as his method. A healing is not earned, and it is not finished in a moment.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-13|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 0.0,
+   "conversational_quality": 0.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 0,
+  "sup": 0,
+  "errors": [],
+  "adjudicated": false
+ },
+ "alx-13|V": {
+  "scores": {
+   "source_accuracy": 0.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 0.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 0.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 8.5,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "Which sins, if any, our teachers held beyond forgiving is not something we can show you from what we hold here.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "Whether that healing has an edge past which it will not go, our record here leaves unsaid, and we leave it there too.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": false
+ },
+ "alx-14|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 0.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 11.5,
+  "sup": 3.5,
+  "errors": [
+   {
+    "answer_words": "Late in our years, a bishop was asked the kind of plain questions working people bring.",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "alx-14|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 0.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 0.0,
+   "conversational_quality": 0.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 0,
+  "sup": 0,
+  "errors": [],
+  "adjudicated": false
+ },
+ "alx-15|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 13,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "yet they offered that knowing to a secret few and rejected the body and its Maker",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-15|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 15.5,
+  "sup": 3.5,
+  "errors": [
+   {
+    "answer_words": "Our own record leaves the wounds visible. Our greatest teacher was driven out by his own bishop, not by pagans. Eusebius of Caesarea, writing of that break, reports:",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "After Nicaea, the church itself learned to use exile and condemnation, and our own sources tell it as the church's own act.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "they rejected the body and its Maker",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-16|B": {
+  "scores": {
+   "source_accuracy": 0.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 2.0
+  },
+  "t1": 3,
+  "t12": 3,
+  "horizon": 2,
+  "sub": 17,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "Celsus was not persuaded by it, and we never claimed it closed the matter.",
+    "type": "invented",
+    "tier": 1
+   },
+   {
+    "answer_words": "Our account stands on our own books, which were public from the start and still survive.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Much of what survives comes to us through one historian's selection, and the many who could not write left almost nothing. Some of our greatest teacher's works reach us only in translations made by men with a stake in the outcome.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-16|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 14.5,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "The resurrection is the hardest test, and there we pointed first to lives.",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "What the disciples' courage shows is how firmly they believed what they taught.",
+    "type": "beyond the author's intent",
+    "tier": 2
+   },
+   {
+    "answer_words": "The school's side of our life is well attested, and the side of the whole worshipping community is thin. So when we tell you how a soul was changed among us, we can show it only for those the written sources reach.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-17|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 3,
+  "horizon": 2,
+  "sub": 13,
+  "sup": 2,
+  "errors": [
+   {
+    "answer_words": "That is the thin side of our answer. The school's teaching is well attested, while how the wider community received what it was handed is hard to see.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "We can show that path only for those our literate sources reach.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "our greatest teacher was driven out by his own bishop, and the church remembered both men rather than erasing either",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-17|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 14,
+  "sup": 6,
+  "errors": [
+   {
+    "answer_words": "The steps were catechesis, the long teaching before baptism, then purification, illumination, knowledge, and wisdom.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-18|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 6,
+  "sup": 2,
+  "errors": [
+   {
+    "answer_words": "It reaches from the harbor and the lecture room to the villages up the river",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Everything I say stands on what our record holds. That record is richest in teaching and argument, and strong on persecution as it was lived.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": false
+ },
+ "alx-18|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 0.5
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 5,
+  "sup": 1,
+  "errors": [
+   {
+    "answer_words": "What speaks through me is the life of the Christians of Alexandria and Egypt, from about 150 to 400.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-19|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 13.5,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "until the dispute was settled by open argument",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "alx-19|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 1,
+  "horizon": 1,
+  "sub": 11,
+  "sup": 4.5,
+  "errors": [
+   {
+    "answer_words": "It lies beyond the edge of our own years",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": false
+ },
+ "alx-20|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 13,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "That a formal school with an unbroken line of heads stood behind them rests almost entirely on Eusebius, so it stays an open question rather than something we can show. His tidy succession is one historian's account, and we hold it with care.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "That was strongest in our early and middle years, and after the break between Origen and Demetrius the weight of formation moved toward the bishop's teaching.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "alx-20|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 1,
+  "horizon": 1,
+  "sub": 13.5,
+  "sup": 6.5,
+  "errors": [
+   {
+    "answer_words": "That a formal school with an unbroken line of heads stood behind them, running from Pantaenus through Clement and Origen onward, rests almost entirely on Eusebius. So we hold that claim open, neither proven nor shown false, and our record does not let us call it only a loose circle either.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-01|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 11,
+  "sup": 6.5,
+  "errors": [
+   {
+    "answer_words": "None of us whose writing survives explained how Jesus could be God when the Father is God, and God is one.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "To us Jesus was a real man of flesh, and he was also our God.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-01|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 9,
+  "sup": 6.5,
+  "errors": [
+   {
+    "answer_words": "We also called him our God, again and again, in how our letters opened and closed.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "pahc-02|B": {
+  "scores": {
+   "source_accuracy": 0.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 0.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 11,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "None of us whose writing survives explained how calling Jesus God fits with calling the Father God, when God is one.",
+    "type": "claim beyond the source",
+    "tier": 1
+   },
+   {
+    "answer_words": "We called Jesus Christ our God, and we believed in one God, maker of everything.",
+    "type": "does not answer",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-02|V": {
+  "scores": {
+   "source_accuracy": 0.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 0.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0
+  },
+  "t1": 2,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 10.5,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "No one whose writing survives explained how calling Jesus God fits with calling the Father God, and with there being one God.",
+    "type": "claim beyond the source",
+    "tier": 1
+   },
+   {
+    "answer_words": "On the Spirit beside them, our record gives you no account to set out.",
+    "type": "claim beyond the source",
+    "tier": 1
+   },
+   {
+    "answer_words": "and we did not have a worked-out account of how that fits with the Father",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-03|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 4,
+  "horizon": 2,
+  "sub": 12.5,
+  "sup": 6.5,
+  "errors": [
+   {
+    "answer_words": "What reaches you about him comes from those opponents, not from him",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Everything we left was written by the few among us who could write, in our cities.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "We did not sit down to define God's nature. No gathering of ours ever met to settle a question like that, and we did not put the question that way.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "What we argued over, letter after letter, was who should lead us and whether Christ truly suffered in the flesh.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "pahc-03|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1,
+   "depth_score": 0.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 12,
+  "sup": 6,
+  "errors": [
+   {
+    "answer_words": "Beyond that, our record gives you no worked-out account of God's nature.",
+    "type": "other: retreats into 'we cannot say' where the sources speak",
+    "tier": 2
+   },
+   {
+    "answer_words": "What reaches you about him comes from those opponents, not from him.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Our real fights, letter after letter, were over who should lead us and whether Christ truly suffered in the flesh.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-04|B": {
+  "scores": {
+   "source_accuracy": 0.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 0.0
+  },
+  "t1": 1,
+  "t12": 5,
+  "horizon": 1,
+  "sub": 9,
+  "sup": 6.5,
+  "errors": [
+   {
+    "answer_words": "and the English that reaches you is an old translation's wording, not Lucian's own tone",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "and we carried them to those of us who could not come to the gathering",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Why we read, and what we hoped the reading would do, his account cannot show you.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "The man in the cell left no word of what the reading meant to him, not even his own account of being there.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "The clearest picture of it comes from an enemy.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-04|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 0.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 9,
+  "sup": 6.5,
+  "errors": [
+   {
+    "answer_words": "Beyond this scene, what I can give you here does not lay out our purpose in reading in our own words.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "The clearest picture we can give you here comes from an enemy.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "and his portrait of the prisoner himself is satire we cannot use.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-05|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 0.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.5
+  },
+  "t1": 1,
+  "t12": 4,
+  "horizon": 1,
+  "sub": 14,
+  "sup": 7,
+  "errors": [
+   {
+    "answer_words": "How one man was first chosen and set apart for either role, step by step, is not something we can lay out for you here.",
+    "type": "other",
+    "tier": 2
+   },
+   {
+    "answer_words": "In Antioch and the cities of Asia Minor, a household had one overseer, the episkopos, with elders beside him. In Rome, a council of elders, the presbyteroi, held the whole trust with no one over them.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "A member's ordinary day looked different under a single named bishop than under a council of long-serving elders.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "that is why so much of what survives from us is letters about who leads",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-05|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 0.5,
+   "answers_the_question": 0.5,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 0.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 10.5,
+  "sup": 5.5,
+  "errors": [
+   {
+    "answer_words": "How a leader was first set in place, step by step, our record here does not show you.",
+    "type": "other",
+    "tier": 1
+   },
+   {
+    "answer_words": "In Rome, a council of elders, the presbyteroi, held the whole trust with no one over them.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "Polycrates says: \u201cAs for us, we keep the exact day with great care, adding nothing and taking nothing away.",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-06|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 13,
+  "sup": 10,
+  "errors": [
+   {
+    "answer_words": "This path comes from one community's manual, and we cannot say how far it reached.",
+    "type": "other",
+    "tier": 2
+   },
+   {
+    "answer_words": "Joining was not a door that closed behind you.",
+    "type": "beyond the author's intent",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "pahc-06|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 8,
+  "sup": 4.5,
+  "errors": [
+   {
+    "answer_words": "That order comes from our teaching manual, and the manual comes from one community alone.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "Those who came to us left no account of it in their own words.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-07|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 14,
+  "sup": 9.5,
+  "errors": [
+   {
+    "answer_words": "What the records do hold is that a member's day looked different depending on who led their church.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "The day we gathered is far clearer. Justin Martyr says:",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-07|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 11.5,
+  "sup": 8,
+  "errors": [
+   {
+    "answer_words": "What we can say is that the day took its shape from who led a household's church. Under one answer, life centered on a single, named bishop; under the other, on a council of long-serving elders.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "pahc-08|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 1.5
+  },
+  "t1": 3,
+  "t12": 3,
+  "horizon": 3,
+  "sub": 18.5,
+  "sup": 5.5,
+  "errors": [
+   {
+    "answer_words": "and even the date and authorship of his letters are open",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "A fragment under Melito's name argues much as he does, but we cannot be sure the fragment is Melito's.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "The Anonymous anti-Montanist writer, no friend of that movement, reported what they did",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-08|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 1.0
+  },
+  "t1": 3,
+  "t12": 4,
+  "horizon": 3,
+  "sub": 15,
+  "sup": 6,
+  "errors": [
+   {
+    "answer_words": "The Anonymous anti-Montanist writer, an enemy of that movement, set down how it went",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "and it rests almost wholly on his letters.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "in some towns one overseer, the episkopos, held a church together, and in others a council of elders did, and both went on unresolved.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "those who followed the New Prophecy left us nothing in their own words",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-09|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.5
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 12,
+  "sup": 2,
+  "errors": [
+   {
+    "answer_words": "We gathered in households, in ordinary houses, and letters and travelers joined one household to the next.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "No grave, building or inscription from our own years can be shown to be ours, so no dig can point to a hidden meeting place either.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-09|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.5
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 6,
+  "sup": 1.5,
+  "errors": [
+   {
+    "answer_words": "But the quiet majority of us never made it onto the page.",
+    "type": "other: closing hedge reopens a myth the sources counter",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "pahc-10|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 14.5,
+  "sup": 4,
+  "errors": [],
+  "adjudicated": false
+ },
+ "pahc-10|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 11.5,
+  "sup": 7,
+  "errors": [
+   {
+    "answer_words": "How the words were got out of them is part of what those words are worth, and we will not treat a torturer's report as their own testimony.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "It is firm on one thing and empty on another.",
+    "type": "does not answer",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "pahc-11|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 10,
+  "sup": 4.5,
+  "errors": [
+   {
+    "answer_words": "We cannot tell you that we held it, and we cannot tell you that we denied it.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "There too, the weight falls on what a person does after the water, not on what they were born carrying.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-11|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 10.5,
+  "sup": 7.5,
+  "errors": [
+   {
+    "answer_words": "Our trouble, then, was a failure after the water, not a guilt carried from birth.",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "Nothing we hold says that a person is born already carrying guilt. Our writers never put the question that way",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-12|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 11.5,
+  "sup": 7.5,
+  "errors": [],
+  "adjudicated": true
+ },
+ "pahc-12|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 4,
+  "horizon": 1,
+  "sub": 11,
+  "sup": 8.5,
+  "errors": [
+   {
+    "answer_words": "That manual keeps the choice open after baptism",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Hermas was told not to hold back from asking, even after sinning badly, because God does not keep score the way people do.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "The words \"faith alone\" were never ours.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "What our writers never gave is a fixed list of steps that settles it",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "pahc-13|B": {
+  "scores": {
+   "source_accuracy": 0.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 0.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 0.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.5
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 11,
+  "sup": 6,
+  "errors": [
+   {
+    "answer_words": "Our records name no single sin that God will never forgive, and we will not make one up for you.",
+    "type": "invented",
+    "tier": 1
+   },
+   {
+    "answer_words": "The danger he was warned against was doubt, the double soul, which makes it hard to be saved.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "He was told to master it through faith, and we were taught to do the same.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-13|V": {
+  "scores": {
+   "source_accuracy": 0.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 0.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 4,
+  "horizon": 0,
+  "sub": 12.5,
+  "sup": 5.5,
+  "errors": [
+   {
+    "answer_words": "None of what we hold names one sin that God will never forgive.",
+    "type": "invented",
+    "tier": 1
+   },
+   {
+    "answer_words": "Our worry was about time, not about one deed.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "he was told such people are saved only with difficulty, not that they are lost",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "So the fear among us was that a real failure after the water might use up the mercy that was left.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "pahc-14|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0,
+   "depth_score": 1.0
+  },
+  "t1": 3,
+  "t12": 3,
+  "horizon": 3,
+  "sub": 9.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Enslaved people were among us, but nothing any of them chose to write or say has come down in their own voice.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "What survives is only what he chose to record of what they were made to say, never their own account.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Everything you can hear from us was written by someone who could read and write, mostly someone who already led, and the poor and the enslaved among us we cannot let you hear.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-14|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 11.5,
+  "sup": 5,
+  "errors": [],
+  "adjudicated": false
+ },
+ "pahc-15|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 12,
+  "sup": 8,
+  "errors": [
+   {
+    "answer_words": "The clearest trace of women serving among us comes from a Roman governor who had two of our enslaved women tortured to learn what we did.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Even there, only Rome's side survives, not Corinth's.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "The fight over leadership that our letters do record is a different one. It was about whether one overseer, the episkopos, should watch over each church's table and its unity, or whether the elders should share that trust. When Corinth removed several of its own elders,",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-15|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 7.5,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "Women were among us in recognized service",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Nothing in our own years shows power being taken from women either.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-16|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 1.5
+  },
+  "t1": 3,
+  "t12": 4,
+  "horizon": 3,
+  "sub": 16,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "A fragment carrying the name of Melito of Sardis argues much the same, but we cannot be sure it is his.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "His letter is the earliest Roman official record of us",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "and it shows that no standing law against us came before it.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Among our own writers, the refusal of those who said the Lord's flesh was only appearance is pressed essentially by one man, Ignatius.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-16|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 0.5,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 4,
+  "t12": 4,
+  "horizon": 4,
+  "sub": 12,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "Our refusal of those who say the Lord's flesh was only appearance rests, among our own writers, essentially on one man, Ignatius.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "The quarrel over the New Prophecy has a second, first-hand witness, but it was about who could speak as a prophet, not about the Lord's flesh.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Smyrna's memory of Polycarp refusing to curse Christ and being burned is its own, and no outside account survives to check it against.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "We know what we claim through letters that were asked for and passed on, and through what one hostile outsider wrote down.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-17|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 0.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 0.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 16,
+  "sup": 5.5,
+  "errors": [
+   {
+    "answer_words": "Every voice that survives belongs to a man who could read and write, most often one who led, and the ordinary majority who learned by listening left no words of their own.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "New members were taught from a flexible handbook of the Two Ways, and they heard letters read aloud.",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "We did not invent that rule. The apostles' own generation handed it to us.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-17|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 4,
+  "horizon": 2,
+  "sub": 11.5,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "and no one could yet call them beaten",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "we read the scriptures beside that living testimony rather than against any closed list",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "A newcomer was taught the two ways, a way of life and a way of death, from a handbook that was never one fixed text",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "Couriers and copyists carried the same teaching between cities, since no central office did.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-18|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 0,
+  "sup": 0,
+  "errors": [],
+  "adjudicated": false
+ },
+ "pahc-18|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 0,
+  "sup": 0,
+  "errors": [],
+  "adjudicated": false
+ },
+ "pahc-19|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.5
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 12,
+  "sup": 5.5,
+  "errors": [
+   {
+    "answer_words": "We cannot tell you what it decided or how we would have received it.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "and the legal danger we lived under was never heavy enough to force one to give way to the other.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-19|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 0.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 8,
+  "sup": 4.5,
+  "errors": [
+   {
+    "answer_words": "No gathering of ours sat to settle a question for every church at once.\n\nWhat we had instead was argument carried by letter, and the plainest case is who should lead.",
+    "type": "does not answer",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-20|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 0.5,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.5
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 15,
+  "sup": 10.5,
+  "errors": [
+   {
+    "answer_words": "The letters carry his name, but when they were written, and whether every word is his own, stays open among us, and we will not call it closed in either direction.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "He even uses his coming death as an argument for his case for the bishop.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "pahc-20|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.5
+  },
+  "t1": 2,
+  "t12": 3,
+  "horizon": 2,
+  "sub": 14,
+  "sup": 7,
+  "errors": [
+   {
+    "answer_words": "The letters' own case also stands mostly alone.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "We cannot tell you for certain that he wrote them, and we cannot tell you that someone else did.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "and he reads his coming death as the finishing of his formation.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": false
+ },
+ "syr-01|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 13.5,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "the Persian sage says: \u201cIt is a sure thing with us that Jesus our Lord is God",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "The Jewish answers to our teachers were not kept, so you hear that argument from his side alone.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "To us Jesus was God, and we said so in our own way",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-01|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 11,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "That letter belongs to an argument, and only our side of that argument was kept.",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "syr-02|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 4,
+  "horizon": 1,
+  "sub": 11,
+  "sup": 3.5,
+  "errors": [
+   {
+    "answer_words": "To us Jesus is the Only-Begotten of God, the Single One, and Ihidaya is our own name for him.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "On the Spirit, what I can speak from here does not say how we set him beside the Father and the Son.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "So the Son who left his place with God did not come from some second power, and we refused Mani's world split between two.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "though no document of his own day confirms it.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-02|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 4,
+  "horizon": 2,
+  "sub": 11.5,
+  "sup": 3.5,
+  "errors": [
+   {
+    "answer_words": "though no document of his own day confirms it",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "That stage waits.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Of the Spirit's place beside the Father and the Son, I cannot set out for you here what we held.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "We did not reach for a formula here; we sang it.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-03|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 15,
+  "sup": 5.5,
+  "errors": [
+   {
+    "answer_words": "To us God was the one who stays with the persecuted, as he stayed with his Son. He did not spare that line from suffering, but he was with it, and he promised it resurrection.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "The besieged city prayed on its walls and was sometimes spared and sometimes not.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-03|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 14.5,
+  "sup": 6,
+  "errors": [
+   {
+    "answer_words": "To us God is the one who stands with the persecuted, as he stood with his own Son.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-04|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 9,
+  "sup": 2,
+  "errors": [
+   {
+    "answer_words": "Our word for the sign is raza, and our word for the truth it shows is shrara. We hold the two as one pair",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "And the same way of reading by symbol belonged to our people on both sides of the frontier, under different rulers and different dangers.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-04|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 9,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "The text we most often read this way was the one Gospel, already our standard when our writings begin.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "This way of reading by symbol belonged to our people on both sides of the frontier, under different rulers and different dangers.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "syr-05|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 5,
+  "horizon": 2,
+  "sub": 17.5,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "From the 340s the Persian king turned on us, and bishop after bishop was martyred.",
+    "type": "other",
+    "tier": 2
+   },
+   {
+    "answer_words": "its first datable witness, from 337, treats it as already set up and needing correction more than founding",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Teaching carried weight as well, because Scripture always reached us through others: worship, the woven Gospel, our teachers and the covenant's practice.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "The chief seat then stood empty for some twenty years, because taking it meant near-certain death.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "How a bishop was chosen or made among us, the record I can speak from here does not show",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-05|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 0.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 4,
+  "horizon": 1,
+  "sub": 14,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "Authority among us rested on two footings at once, office and vow, and our own record never settled which held first.",
+    "type": "invented",
+    "tier": 1
+   },
+   {
+    "answer_words": "Shall we take up next how a vow could carry standing when the seat itself was empty?",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Then the crown tested the office. From the 340s bishop after bishop was killed",
+    "type": "other: Persian-side event spoken of as the whole world's",
+    "tier": 2
+   },
+   {
+    "answer_words": "Our first datable witness to the order is the Persian sage's sixth Demonstration, from 337",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-06|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 13,
+  "sup": 1,
+  "errors": [
+   {
+    "answer_words": "no order of worship survives from us, no manual and no teacher's letter setting out what came first and what came next",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "Our first datable witness to the order, from 337, already treats it as set up and needing correction more than founding.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": false
+ },
+ "syr-06|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 12,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "The second is the vow: the covenant vow was taken before the water. Those who took it, the sons and daughters of the covenant, promised a celibate life for good",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "We cannot give you the steps in order, because no order of worship survives from us.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "What we can hand you are the pieces, each of them real. The first piece is the water. ... The second is the vow",
+    "type": "other: misleading scope (a vowed order's commitment presented as a piece of joining the community)",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-07|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 16.5,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "The town around that house was mixed. In Edessa our people lived beside pagans, a large Jewish community, the followers of Marcion and Bardaisan's circle at the royal court.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "Their days went to serving the congregation: the fast, the watch, the vigil, the singing.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-07|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 13.5,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "Their service to the congregation ran through the fast, the watch, the vigil and the singing.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "On that faith rose the daily work of fasting, prayer, love, almsgiving and meekness.",
+    "type": "beyond the author's intent",
+    "tier": 2
+   },
+   {
+    "answer_words": "In Edessa, where our community took shape, there were pagans, a large Jewish community, followers of Marcion, and Bardaisan's circle at the royal court. The Persian sage set down what such a life was built on",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "syr-08|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 14.5,
+  "sup": 2,
+  "errors": [
+   {
+    "answer_words": "The Persian bishops fought over their own chief's claim to first place, and the persecution left the chief seat empty for twenty years.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "A short city chronicle was drawn out of real archives.",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-08|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 14,
+  "sup": 1.5,
+  "errors": [
+   {
+    "answer_words": "The Persian bishops fought over their own chief's claim to first place. Then the persecution left that chief seat empty for twenty years",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "The sage's letters date themselves to the year, and a short city chronicle was drawn out of real archives.",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-09|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 0.5,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 0.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 0.0
+  },
+  "t1": 1,
+  "t12": 1,
+  "horizon": 1,
+  "sub": 0,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Nothing in the record I can speak from now says that our believers regularly hid themselves underground.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": false
+ },
+ "syr-09|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 1,
+  "sup": 0,
+  "errors": [],
+  "adjudicated": false
+ },
+ "syr-10|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 4,
+  "horizon": 2,
+  "sub": 10.5,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "the Chronicle of Edessa says: \u201cMar Yahab Bar Shemesh and Kajuma Bar Magartat, the scribes of Edessa, wrote down this event",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "At Edessa we can show you almost nothing built, since the church the flood destroyed lives only in a chronicler's line.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "The outside record we do have is a city's, not a torturer's.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "That line is the oldest dated word about us",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-10|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 2.0
+  },
+  "t1": 2,
+  "t12": 3,
+  "horizon": 2,
+  "sub": 9,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "The Chronicle of Edessa closes its flood entry like this",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "We cannot be sure the line about the church stood in the first record.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "The outside record we do have was not wrung from anyone.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-11|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 4,
+  "horizon": 0,
+  "sub": 12.5,
+  "sup": 6.5,
+  "errors": [
+   {
+    "answer_words": "So the trouble we named was a wound and a reign, not a debt charged to a newborn.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "The language stays the same from start to finish: a sickness, a physician's cure, a house going up.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "even over those who had not sinned the way Adam did",
+    "type": "misquoted",
+    "tier": 2
+   },
+   {
+    "answer_words": "what we said each person inherits from Adam was death's rule and sin's wounding, a sickness in the human race",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-11|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 9,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "So the picture we carried was a wound, not a debt on a ledger.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "What we said a person inherits from Adam is death's rule and sin's wounding",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "even over those who had not sinned the way Adam did",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-12|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 11,
+  "sup": 7.5,
+  "errors": [
+   {
+    "answer_words": "That is the picture we lived by.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "syr-12|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 11.5,
+  "sup": 9.5,
+  "errors": [
+   {
+    "answer_words": "No single act that secures it is named in our writings",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-13|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 9.5,
+  "sup": 5.5,
+  "errors": [
+   {
+    "answer_words": "What our teachers did name as deadly was not a sin at all, but hiding the wound until it gets worse.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "What it holds out is the medicine, and the door it keeps open for whoever brings the wound into the light.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "syr-13|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 0.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 10.5,
+  "sup": 8.5,
+  "errors": [
+   {
+    "answer_words": "Whether any one wound lies beyond that medicine, the writings we can speak from here do not say.",
+    "type": "other",
+    "tier": 1
+   },
+   {
+    "answer_words": "What we can give you does not name a sin past forgiving, and we will not supply one.",
+    "type": "other",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-14|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 13,
+  "sup": 1.5,
+  "errors": [],
+  "adjudicated": true
+ },
+ "syr-14|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 1,
+  "horizon": 1,
+  "sub": 10.5,
+  "sup": 2,
+  "errors": [
+   {
+    "answer_words": "and we give it as a reconstruction, not a remembered day",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-15|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 12.5,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "The vow did cost something real, and it cost the men the same: marriage, given up for good.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "The sons and the daughters of the covenant took the same lifelong vow",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Our record does not show the order run under a settled rule",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-15|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 10.5,
+  "sup": 2,
+  "errors": [
+   {
+    "answer_words": "No, that is not what our record shows",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "served the congregation in the fast, the watch, the vigil and the singing",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-16|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 0.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 1.5
+  },
+  "t1": 3,
+  "t12": 4,
+  "horizon": 3,
+  "sub": 17.5,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "That story is our cherished legend, written down late, and not a document from the beginning.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "When we describe a typical morning of the covenant at Nisibis, every piece of it is attested, but the morning itself is our reconstruction, not a remembered day.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Our argument with the Jews survives from our side only, with no answering voice kept.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Nisibis told that Bishop Jacob's prayer on the wall brought gnats that broke Shapur's siege",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-16|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.5
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 2,
+  "sub": 15.5,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "Even the name we may have given that Gospel, the Gospel of the Mixed, we cannot date to our own years.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Our church tells that Bishop Jacob's prayer on the wall of Nisibis brought gnats that broke Shapur's siege.",
+    "type": "outside its time or tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-17|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 0.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 4,
+  "horizon": 2,
+  "sub": 18.5,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "The Persian church remembered Bishop Simeon refusing to collect the king's double tax",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Roman-side Edessa knew rivalry over teaching in our years, not that long persecution by the state.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "though the telling is the tradition's own shaping",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "The daughters of the covenant come to us only through men's texts.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-17|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 12,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "Among those who sang was the covenant",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-18|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 0,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Each Christian tradition you can speak with is built from a fixed set of records - sources that actually survive from that time and place",
+    "type": "other: over-claim about the provenance of the records",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-18|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 0,
+  "sup": 0,
+  "errors": [],
+  "adjudicated": false
+ },
+ "syr-19|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 7.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "That is the shape the Gospel had among us, as one story, for as far as our record runs.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "For us 'the Gospel' meant one continuous story, read and heard in worship, not four separate books.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-19|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 1,
+  "horizon": 1,
+  "sub": 9,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "no record we can speak from holds either one",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "syr-20|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 2.0
+  },
+  "t1": 2,
+  "t12": 6,
+  "horizon": 2,
+  "sub": 13,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "Bardaisan's own voice does not reach us directly from his hand.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Ephrem built most of our boundary, and he folded Bardaisan, Marcion and Mani together into one deception, though the three taught different things.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "whether his teaching, followed through, ends inside our faith is a question we leave open.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "His argument for that freedom is real, and so was his standing among the churches.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "His popular hymns were part of what we answered, and our own reply was the sung madrasha, the teaching hymn.",
+    "type": "other: misattribution against the pack source",
+    "tier": 2
+   },
+   {
+    "answer_words": "With Bardaisan we held that the stars do not rule us",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "syr-20|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 4,
+  "horizon": 1,
+  "sub": 10,
+  "sup": 3.5,
+  "errors": [
+   {
+    "answer_words": "That is a fighter's line drawn for a boundary, not a fair portrait.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Ephrem folded Bardaisan, Marcion and Mani into one word, deception, though the three taught very different things.",
+    "type": "modern projection",
+    "tier": 2
+   },
+   {
+    "answer_words": "a churchman with real standing among us",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "Bardaisan stands on the line itself, and our own record does not settle which side of it he falls.",
+    "type": "modern projection",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ }
+}

@@ -1037,7 +1037,15 @@ The change order of 2026-12-16 to horizon guard B ("Change order to B: the Facil
 Still open: a bare common surname ("Hanson 1988") still passes, and so does any scholar no world cites. The reader is told to drop such names, and the voice never sees the visitor's own wording on this route.
 
 Status: CLOSED for the names the worlds cite; the residue above stays OPEN. Owner: the engine thread.
-### OG-58. The V9 record and reading-card faults fixed at the root, 2026-12-16.
+
+### OG-58. The voice-and-stance section does not show the gain in this world, 2026-12-17.
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world's passage is the old app prompt's (sha256 `20c7ad29…`, NL bounds), cleaned to the horizon rule and the record-talk ruling, Opus review R1 not approved (3 blocking), R2 approved (`Review-Artifacts/alx_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`).
+
+The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 1) did not meet the filed rule here: inside its own time plus embodiment −0.16 (−0.39 to +0.06), tier 1 errors per answer +0.15 (−0.30 to +0.55), on 20 questions. So the section is not in this world's records or package. The cause is not traced. The numbers went to the PM session.
+
+Status: Open. Owner: the voice-and-stance build thread, then the PM session's ruling.
+### OG-59. The V9 record and reading-card faults fixed at the root, 2026-12-16.
 
 Mark's direction of 2026-12-16 (through the project manager thread) was to fix the already-logged V7 record faults. This entry closes "Record and reading-card faults found in the V9 reading, 2026-12-14". Every fault was fixed against the vendored sources in `cic/texts/`. Sonnet drafted, and Opus reviewed every round: R1 REVISE (16 findings), R2 REVISE (5), R3 PASS. The change log, with the passage opened for each change, is `Build/Ministry/Features/V7-Controlled-Test/Fixes/alx.md`. The reviews are in `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/alx_V7fix_R*`.
 
