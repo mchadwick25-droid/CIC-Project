@@ -17,7 +17,7 @@ Scope: only what changed since Round 1 (`don_founding-charge_R1_review.md`), che
 - **Capsule Core line 81.** It reads "from the year a new bishop of Carthage was made by a man accused of surrendering the scriptures under persecution, and a rival was consecrated because of it". All three texts state the same fact: a new bishop was made or consecrated by an accused man, and a rival was consecrated because of it. The identity and the Permanent Prompt use the Capsule's exact words. The doorway's "consecrated" is the same fact, as R1 accepted.
 - **Sentence length.** Every changed participant-facing sentence is 21 words or fewer (19, 11, 21, 15).
 - **Engine.** `PYTHONPATH=. python3 -m engine.m10.cli records don` gave `records don: PASS` (exit 0).
-- **Package.** The repinned package `packages/don/2026-12-16T23-35-18Z` carries the new wording ("beside the new bishop") in its record, `compiled/prompt.txt` and `compiled/repository.json`. None of these files contains the old wording ("beside him for it").
+- **Package.** The don package repinned at 2026-12-16T23-35-18Z (since rebuilt on later merges) carried the new wording ("beside the new bishop") in its record, `compiled/prompt.txt` and `compiled/repository.json`. None of these files contains the old wording ("beside him for it").
 - **New problems.** None found.
 
 Verdict: PASS
