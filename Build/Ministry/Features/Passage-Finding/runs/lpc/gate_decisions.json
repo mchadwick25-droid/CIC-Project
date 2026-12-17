@@ -1,0 +1,648 @@
+{
+ "C10.S2": {
+  "proposal_id": "C10.S2",
+  "outcome": "pass",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf108_augustine-exposition-psalms--expositions-on-the-book-of-psalms-enarrationes-in-psalmos"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "the row carries no dated window; the world's window holds"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": true,
+   "who_speaks": "The preacher (Augustine, the catalogued author), in his own voice, expounding the Psalm.",
+   "note": "The preacher tells his hearers to cut off some part of their income, \"a tenth if thou choosest, though that is but little,\" and says a fixed sum keeps the hand from hesitating.",
+   "unsupported_part": ""
+  }
+ },
+ "C10.S5": {
+  "proposal_id": "C10.S5",
+  "outcome": "pass",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf108_augustine-exposition-psalms--expositions-on-the-book-of-psalms-enarrationes-in-psalmos"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "the row carries no dated window; the world's window holds"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": true,
+   "who_speaks": "Augustine, in the work's own voice, expounding a psalm passage about a lender",
+   "note": "The passage says plainly that whoever expects back more than he gave, in money or in wheat, wine, oil or anything else, is an usurer and deserves censure, not praise.",
+   "unsupported_part": ""
+  }
+ },
+ "C11.S1": {
+  "proposal_id": "C11.S1",
+  "outcome": "fail_claim",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "the row carries no dated window; the world's window holds"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": false,
+   "claim_supported": true,
+   "who_speaks": "Augustine, preaching in his own voice",
+   "note": "The passage presupposes the hearers' guilt and asks rhetorically who should despair of forgiveness, so it answers whether the guilt could be forgiven, but it does not take up whether the Jews were guilty as a question; the claim itself is stated in the passage.",
+   "unsupported_part": "Whether the Jews were guilty of Christ's death"
+  }
+ },
+ "C11.S5": {
+  "proposal_id": "C11.S5",
+  "outcome": "pass",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf101_augustine-confessions-letters--letters-of-st-augustin-the-general-correspondence"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 386-429"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": true,
+   "who_speaks": "Augustine, in his own voice as letter-writer",
+   "note": "Read with the text before, the passage grants that the desire of heaven is common to all religions but holds that only the way which actually brings a man there obtains it.",
+   "unsupported_part": ""
+  }
+ },
+ "C13.S5": {
+  "proposal_id": "C13.S5",
+  "outcome": "pass",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 400-400"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": true,
+   "who_speaks": "Augustine, the catalogued author, in his own voice.",
+   "note": "The passage says Christians honor the martyrs' memory to imitate them and gain the assistance of their prayers, but build altars and make the offering to God, never to Peter, Paul or Cyprian.",
+   "unsupported_part": ""
+  }
+ },
+ "C13.S7": {
+  "proposal_id": "C13.S7",
+  "outcome": "pass",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-care-to-be-had-for-the-dead"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 421-421"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": true,
+   "who_speaks": "Augustine, writing in his own voice",
+   "note": "Augustine argues that if the souls of the dead took part in the affairs of the living, his pious mother would visit him every night, and since she does not, the dead do not themselves come.",
+   "unsupported_part": ""
+  }
+ },
+ "C14.S1": {
+  "proposal_id": "C14.S1",
+  "outcome": "pass",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 413-426"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": true,
+   "who_speaks": "Augustine, the author, in his own voice (\"this seems to me\")",
+   "note": "Augustine gives as 'one principal reason' that the good, like the wicked though not equally, love this present life when they ought to hold it cheap.",
+   "unsupported_part": ""
+  }
+ },
+ "C2.S3": {
+  "proposal_id": "C2.S3",
+  "outcome": "pass",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf107_augustine-homilies-john-soliloquies--tractates-on-the-gospel-of-john-in-evangelium-ioannis"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 416-417"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": true,
+   "who_speaks": "Augustine, in the work's own voice, quoting and answering unbelievers",
+   "note": "The passage states that the Father, Son and Holy Spirit are each God and none is the other, yet the Trinity is one God.",
+   "unsupported_part": ""
+  }
+ },
+ "C2.S7": {
+  "proposal_id": "C2.S7",
+  "outcome": "fail_claim",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 418-420"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": false,
+   "claim_supported": true,
+   "who_speaks": "Augustine, the catalogued author, in his own voice, answering quoted arguments of an opponent.",
+   "note": "The claim is stated plainly (angel and man were good works of God before evil arose, so evil arose out of good), but the opponent is answered in the third person, not addressed, so the text does not show him as the one spoken to.",
+   "unsupported_part": "An opponent whose words he quotes and answers, who argues that if sin comes from nature, nature is evil."
+  }
+ },
+ "C3.S2": {
+  "proposal_id": "C3.S2",
+  "outcome": "pass",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 413-426"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": true,
+   "who_speaks": "Augustine, writing in his own voice",
+   "note": "The passage concludes that as the eternal life of the saints shall be endless, so the eternal punishment of the doomed shall have no end.",
+   "unsupported_part": ""
+  }
+ },
+ "C3.S3": {
+  "proposal_id": "C3.S3",
+  "outcome": "pass",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 413-426"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": true,
+   "who_speaks": "Augustine, the author, in his own voice",
+   "note": "Augustine reports that Origen believed even the devil and his angels would be delivered and says the Church, not without reason, condemned him for this and other errors.",
+   "unsupported_part": ""
+  }
+ },
+ "C4.S2": {
+  "proposal_id": "C4.S2",
+  "outcome": "fail_claim",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 418-420"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": false,
+   "claim_supported": true,
+   "who_speaks": "Augustine, in his own voice, quoting and answering an unnamed opponent",
+   "note": "The claim is stated in the passage, but the text never names the opponent as Julian or calls him a Pelagian.",
+   "unsupported_part": "Julian, whose words he quotes and answers; a Pelagian opponent"
+  }
+ },
+ "C4.S4": {
+  "proposal_id": "C4.S4",
+  "outcome": "pass",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf105_augustine-anti-pelagian-writings--on-the-gift-of-perseverance-de-dono-perseverantiae"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 428-429"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": true,
+   "who_speaks": "Augustine, the catalogued author, in his own voice.",
+   "note": "The passage states in the author's own voice that \"this gift of God... may be obtained by prayer, but when it has been given, it cannot be lost by contumacy.\"",
+   "unsupported_part": ""
+  }
+ },
+ "C4.S8": {
+  "proposal_id": "C4.S8",
+  "outcome": "pass",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "the row carries no dated window; the world's window holds"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": true,
+   "who_speaks": "Augustine, preaching in his own voice",
+   "note": "The passage says the sin of an impenitent heart against the Holy Ghost is never forgiven and that its bond hinders the remission of all other sins.",
+   "unsupported_part": ""
+  }
+ },
+ "C5.S1": {
+  "proposal_id": "C5.S1",
+  "outcome": "pass",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf102_augustine-city-of-god-christian-doctrine--on-christian-doctrine"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 397-426"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": true,
+   "who_speaks": "Augustine, the author, in his own voice",
+   "note": "The passage says the authority of the Old Testament is contained within these forty-four books and then lists the books within which the authority of the New Testament is contained.",
+   "unsupported_part": ""
+  }
+ },
+ "C5.S8": {
+  "proposal_id": "C5.S8",
+  "outcome": "fail_claim",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "the row carries no dated window; the world's window holds"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": false,
+   "who_speaks": "Augustine, preaching in his own voice and quoting John 1:1",
+   "note": "The passage says the lesson 'has been very lately read to you' without saying who read it, so Augustine reading it aloud is not shown, though he does call it 'O glorious preaching!'.",
+   "unsupported_part": "Augustine read the opening of John aloud to his hearers"
+  }
+ },
+ "C7.S6": {
+  "proposal_id": "C7.S6",
+  "outcome": "pass",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 400-400"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": true,
+   "claim_supported": true,
+   "who_speaks": "Augustine, the catalogued author, in his own voice.",
+   "note": "The passage says that on the Lord's day Christians worship not the sun but the Lord's resurrection, and that the fathers kept the Sabbath rest because it was a shadow of things to come.",
+   "unsupported_part": ""
+  }
+ },
+ "C9.S4": {
+  "proposal_id": "C9.S4",
+  "outcome": "fail_claim",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 400-400"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": false,
+   "claim_supported": true,
+   "who_speaks": "Augustine, writing in his own voice",
+   "note": "The claim matches the passage, which says a righteous man may fight by his sovereign's order and be innocent because his position makes obedience a duty, but the passage addresses no one directly and speaks of the Manichaeans in the third person, so Faustus as the addressee is not shown.",
+   "unsupported_part": "Faustus the Manichaean, whom he answers"
+  }
+ },
+ "C9.S5": {
+  "proposal_id": "C9.S5",
+  "outcome": "fail_claim",
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf104_augustine-anti-manichaean-anti-donatist--answer-to-the-letters-of-petilian-the-donatist"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 400-401"
+   }
+  ],
+  "verdict": {
+   "speaker_agrees": true,
+   "setting_agrees": false,
+   "claim_supported": true,
+   "who_speaks": "Augustine, replying in his own voice",
+   "note": "Augustine charges the Donatists with habitual violence, but the text does not show that his answer was occasioned by or came after a particular outbreak of it; the claim about ejecting the impious by lawful authority without breaking 'resist not evil' is argued in the passage.",
+   "unsupported_part": "after Donatist violence against Catholic churches"
+  }
+ }
+}

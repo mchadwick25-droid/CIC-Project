@@ -1,0 +1,510 @@
+{
+ "C1.S1": {
+  "pick": "cic:anf09_gospel-of-peter-diatessaron-origen-commentaries.xml:xiii.iv/line20474#01",
+  "reply": {
+   "item_id": "C1.S1",
+   "reader": "R1",
+   "pick": "P16",
+   "certainty": "sure",
+   "why": "P16 directly states who Jesus is for the Christians: the Messiah, Son of God Most High, born of a Hebrew virgin, who died, rose, and ascended, and from whom their religion begins."
+  },
+  "passage_id": "cic:anf09_gospel-of-peter-diatessaron-origen-commentaries.xml:xiii.iv/line20474#01",
+  "row_id": "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-passion-of-the-scillitan-martyrs"
+ },
+ "C1.S3": {
+  "pick": "cic:npnf107_augustine-homilies-john-soliloquies.xml:iii.iv/line1021#01",
+  "reply": {
+   "item_id": "C1.S3",
+   "reader": "R2",
+   "pick": "P13",
+   "certainty": "sure",
+   "why": "It says directly what the Lord's death means for the believer: he died without cause, out of mercy, so that his temporal death slew the believer's eternal death."
+  },
+  "passage_id": "cic:npnf107_augustine-homilies-john-soliloquies.xml:iii.iv/line1021#01",
+  "row_id": "npnf107_augustine-homilies-john-soliloquies--tractates-on-the-gospel-of-john-in-evangelium-ioannis"
+ },
+ "C1.S6": {
+  "pick": null,
+  "reply": {
+   "item_id": "C1.S6",
+   "reader": "R3",
+   "pick": "none",
+   "certainty": "unsure",
+   "why": "No passage describes Jesus' physical appearance; they recount his deeds, sayings and debates about the law without saying what he looked like."
+  }
+ },
+ "C1.S7": {
+  "pick": null,
+  "reply": {
+   "item_id": "C1.S7",
+   "reader": "R4",
+   "pick": "P07",
+   "certainty": "unsure",
+   "why": "P07 names the four Gospels received by tradition and traces how they came (Matthew the apostle, Mark from Peter's teaching, Luke commended by Paul), which speaks to writings and transmission, though it says little of memories beyond that."
+  }
+ },
+ "C1.S8": {
+  "pick": null,
+  "reply": {
+   "item_id": "C1.S8",
+   "reader": "R5",
+   "pick": "P01",
+   "certainty": "unsure",
+   "why": "P01 speaks to someone who cannot grasp who Jesus is, saying the Lord asked for belief rather than comprehension and that faith sets free the one who cannot comprehend, which is the nearest word to a struggling would-be believer though it does not address inability to believe as such."
+  }
+ },
+ "C10.S2": {
+  "pick": "cic:npnf108_augustine-exposition-psalms.xml:ii.CXLVII/line16973#01",
+  "reply": {
+   "item_id": "C10.S2",
+   "reader": "R6",
+   "pick": "P19",
+   "certainty": "sure",
+   "why": "P19 tells hearers to set aside a fixed part of their yearly or daily income, suited to their family's needs, and to give a tenth if they choose, though a tenth is little since the Pharisees gave as much."
+  },
+  "passage_id": "cic:npnf108_augustine-exposition-psalms.xml:ii.CXLVII/line16973#01",
+  "row_id": "npnf108_augustine-exposition-psalms--expositions-on-the-book-of-psalms-enarrationes-in-psalmos"
+ },
+ "C10.S3": {
+  "pick": null,
+  "reply": {
+   "item_id": "C10.S3",
+   "reader": "R7",
+   "pick": "P04",
+   "certainty": "unsure",
+   "why": "It recalls the Acts community selling lands and holding all things common, looks back on it as a time of greater virtue, and urges believers to share their goods with the brethren in imitation of God, though it does not say plainly whether the speaker's own church held all things in common or how it fared."
+  }
+ },
+ "C10.S5": {
+  "pick": "cic:npnf108_augustine-exposition-psalms.xml:ii.XXXVII.3/line3920#01",
+  "reply": {
+   "item_id": "C10.S5",
+   "reader": "R8",
+   "pick": "P13",
+   "certainty": "sure",
+   "why": "P13 says plainly in its own voice that its hearers must not be lenders of money on usury because God would not have it, calling the practice detestable and odious."
+  },
+  "passage_id": "cic:npnf108_augustine-exposition-psalms.xml:ii.XXXVII.3/line3920#01",
+  "row_id": "npnf108_augustine-exposition-psalms--expositions-on-the-book-of-psalms-enarrationes-in-psalmos"
+ },
+ "C10.S6": {
+  "pick": null,
+  "reply": {
+   "item_id": "C10.S6",
+   "reader": "R1",
+   "pick": "P20",
+   "certainty": "unsure",
+   "why": "P20 speaks of the ecclesiastical property a bishop holds and the church's revenues he lives on, which touches how bishops were supported but does not plainly say who funded the churches."
+  }
+ },
+ "C10.S7": {
+  "pick": null,
+  "reply": {
+   "item_id": "C10.S7",
+   "reader": "R2",
+   "pick": "none",
+   "certainty": "unsure",
+   "why": "The passages deal with riches, poverty, pride and almsgiving, but none describes what work people did or how faith changed their trade, and P19 on usury only uses lending as a figure for giving to the poor."
+  }
+ },
+ "C11.S1": {
+  "pick": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xxix/line8559#01",
+  "reply": {
+   "item_id": "C11.S1",
+   "reader": "R3",
+   "pick": "P20",
+   "certainty": "sure",
+   "why": "P20 says plainly that the Jews who heard Peter knew they were guilty of Christ's blood because they had crucified him, and that this crime was forgiven to those who repented and were baptized."
+  },
+  "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xxix/line8559#01",
+  "row_id": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad"
+ },
+ "C11.S3": {
+  "pick": null,
+  "reply": {
+   "item_id": "C11.S3",
+   "reader": "R4",
+   "pick": "P11",
+   "certainty": "unsure",
+   "why": "It says plainly which parts of Greek philosophy to take, as preparatory studies serving Christianity like the spoiling of the Egyptians, but it does not speak of anyone being worried by this."
+  }
+ },
+ "C11.S5": {
+  "pick": null,
+  "reply": {
+   "item_id": "C11.S5",
+   "reader": "R5",
+   "pick": "P02",
+   "certainty": "unsure",
+   "why": "P02 directly answers the claim that there are diverse ways to heaven, separating ways that only aspire heavenward from the one way that actually arrives, though it does not take up the charge of narrowness in so many words."
+  }
+ },
+ "C12.S1": {
+  "pick": null,
+  "reply": {
+   "item_id": "C12.S1",
+   "reader": "R6",
+   "pick": "none",
+   "certainty": "unsure",
+   "why": "No passage walks through an ordinary day from waking to sleeping; the passages touch only fragments such as fasting customs, meals, baths or theatre-going, never a daily round."
+  }
+ },
+ "C12.S4": {
+  "pick": null,
+  "reply": {
+   "item_id": "C12.S4",
+   "reader": "R7",
+   "pick": "P08",
+   "certainty": "unsure",
+   "why": "It tells how, when plague struck and others abandoned their sick and dying, Cyprian gathered the people and urged them to care for the sufferers, strangers and enemies included, though the passage ends before it describes the care itself."
+  }
+ },
+ "C12.S5": {
+  "pick": null,
+  "reply": {
+   "item_id": "C12.S5",
+   "reader": "R8",
+   "pick": "P12",
+   "certainty": "unsure",
+   "why": "P12 describes how one Christian household marked a death (no tearful wailing, the house singing a psalm together), but neither it nor any other passage says how the body was buried or where."
+  }
+ },
+ "C13.S3": {
+  "pick": null,
+  "reply": {
+   "item_id": "C13.S3",
+   "reader": "R1",
+   "pick": "P02",
+   "certainty": "unsure",
+   "why": "P02 says miracles are still wrought in Christ's name but are known only to a few where they happen and reach others only by report, which speaks to seeing versus hearing of miracles but never says what the speaker himself witnessed."
+  }
+ },
+ "C13.S5": {
+  "pick": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:iv.ix.xxii/line7195#01",
+  "reply": {
+   "item_id": "C13.S5",
+   "reader": "R2",
+   "pick": "P17",
+   "certainty": "sure",
+   "why": "P17 answers the charge directly, saying Christians honour the martyrs' memory and seek their prayers but build altars and make offerings only to the God of martyrs, not to Peter, Paul or Cyprian."
+  },
+  "passage_id": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:iv.ix.xxii/line7195#01",
+  "row_id": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum"
+ },
+ "C13.S6": {
+  "pick": null,
+  "reply": {
+   "item_id": "C13.S6",
+   "reader": "R3",
+   "pick": "P18",
+   "certainty": "unsure",
+   "why": "P18 answers the charms part directly, saying many who are called Christians bind sacrilegious charms on themselves and go to sorcerers and diviners, and that such works end in damnation, but it does not address curses or the evil eye."
+  }
+ },
+ "C13.S7": {
+  "pick": "cic:npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml:v.ix.xvii#01",
+  "reply": {
+   "item_id": "C13.S7",
+   "reader": "R4",
+   "pick": "P11",
+   "certainty": "sure",
+   "why": "It speaks directly to whether a dead parent stays near the living, using the speaker's own mother who never visits him at night, and concludes the dead are not mixed up in the cares of the living."
+  },
+  "passage_id": "cic:npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml:v.ix.xvii#01",
+  "row_id": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-care-to-be-had-for-the-dead"
+ },
+ "C14.S1": {
+  "pick": null,
+  "reply": {
+   "item_id": "C14.S1",
+   "reader": "R5",
+   "pick": "P18",
+   "certainty": "unsure",
+   "why": "P18 gives reasons why good people suffer along with the wicked when calamity falls on a whole community, including Job's case of testing, but it does not speak to where God was in the visitor's own people's suffering."
+  }
+ },
+ "C14.S2": {
+  "pick": null,
+  "reply": {
+   "item_id": "C14.S2",
+   "reader": "R6",
+   "pick": "P16",
+   "certainty": "unsure",
+   "why": "It tells how Paul prayed for the thorn in his flesh to be taken away and the Lord, loving him, did not grant it, which speaks to prayer that seems unanswered, though it does not dwell on the experience of silence itself."
+  }
+ },
+ "C14.S3": {
+  "pick": null,
+  "reply": {
+   "item_id": "C14.S3",
+   "reader": "R7",
+   "pick": "P07",
+   "certainty": "unsure",
+   "why": "P07 is the only passage that speaks to someone being indignant at God over calamities, and it rebukes that indignation, but it is addressed to a critic blaming God for plagues, not to a grieving believer, so it only partly answers whether anger at God was allowed."
+  }
+ },
+ "C2.S1": {
+  "pick": null,
+  "reply": {
+   "item_id": "C2.S1",
+   "reader": "R6",
+   "pick": "P11",
+   "certainty": "unsure",
+   "why": "P11 points from the visible world to its Maker as the reason to believe in God, which comes nearest to the question, though it speaks to believers and does not argue directly that God exists."
+  }
+ },
+ "C2.S3": {
+  "pick": "cic:npnf107_augustine-homilies-john-soliloquies.xml:iii.xl/line5612#01",
+  "reply": {
+   "item_id": "C2.S3",
+   "reader": "R7",
+   "pick": "P01",
+   "certainty": "sure",
+   "why": "It states the doctrine plainly: the Father is God, the Son is God, the Holy Spirit is God, each distinct from the others, and yet the Trinity is one God, not three."
+  },
+  "passage_id": "cic:npnf107_augustine-homilies-john-soliloquies.xml:iii.xl/line5612#01",
+  "row_id": "npnf107_augustine-homilies-john-soliloquies--tractates-on-the-gospel-of-john-in-evangelium-ioannis"
+ },
+ "C2.S7": {
+  "pick": "cic:npnf105_augustine-anti-pelagian-writings.xml:xvi.vi.xlix#01",
+  "reply": {
+   "item_id": "C2.S7",
+   "reader": "R8",
+   "pick": "P09",
+   "certainty": "sure",
+   "why": "It says plainly that evil arose from the corrupt will of angel and man, both good works of God, so evil came out of good and not from God making it."
+  },
+  "passage_id": "cic:npnf105_augustine-anti-pelagian-writings.xml:xvi.vi.xlix#01",
+  "row_id": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia"
+ },
+ "C3.S1": {
+  "pick": null,
+  "reply": {
+   "item_id": "C3.S1",
+   "reader": "R1",
+   "pick": "P10",
+   "certainty": "unsure",
+   "why": "P10 states plainly that the everlasting punishment of the damned in hell shall without fail come to pass, though it speaks less directly to whether hell is a place than to its reality."
+  }
+ },
+ "C3.S2": {
+  "pick": "cic:npnf102_augustine-city-of-god-christian-doctrine.xml:iv.XXI.23#02",
+  "reply": {
+   "item_id": "C3.S2",
+   "reader": "R2",
+   "pick": "P07",
+   "certainty": "sure",
+   "why": "P07 argues directly that, since eternal life is endless, the eternal punishment of the damned 'shall have no end', rejecting the idea that it is only long and then stops."
+  },
+  "passage_id": "cic:npnf102_augustine-city-of-god-christian-doctrine.xml:iv.XXI.23#02",
+  "row_id": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god"
+ },
+ "C3.S3": {
+  "pick": "cic:npnf102_augustine-city-of-god-christian-doctrine.xml:iv.XXI.17#01",
+  "reply": {
+   "item_id": "C3.S3",
+   "reader": "R3",
+   "pick": "P18",
+   "certainty": "sure",
+   "why": "P18 addresses those who think no one will be punished forever, names Origen's view that even the devil and his angels would be freed, and says the Church condemned it."
+  },
+  "passage_id": "cic:npnf102_augustine-city-of-god-christian-doctrine.xml:iv.XXI.17#01",
+  "row_id": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god"
+ },
+ "C3.S4": {
+  "pick": "cic:npnf102_augustine-city-of-god-christian-doctrine.xml:iv.XXI.24#04",
+  "reply": {
+   "item_id": "C3.S4",
+   "reader": "R4",
+   "pick": "P14",
+   "certainty": "sure",
+   "why": "P14 holds that the wicked are punished in eternal fire and 'tormented for ever and ever', and rejects those who treat these threats as empty, which answers that the wicked are tormented, not simply destroyed."
+  },
+  "passage_id": "cic:npnf102_augustine-city-of-god-christian-doctrine.xml:iv.XXI.24#04",
+  "row_id": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god"
+ },
+ "C3.S5": {
+  "pick": null,
+  "reply": {
+   "item_id": "C3.S5",
+   "reader": "R5",
+   "pick": "P05",
+   "certainty": "unsure",
+   "why": "It touches a state between death and final judgment, where some dead are helped by the Church's prayers and endure pains proper to the spirits of the dead, but it does not describe the moment of death or name a waiting place."
+  }
+ },
+ "C3.S6": {
+  "pick": null,
+  "reply": {
+   "item_id": "C3.S6",
+   "reader": "R6",
+   "pick": "none",
+   "certainty": "unsure",
+   "why": "Several passages discuss the resurrection body and seeing God, but none says what heaven is like for the blessed together or speaks of meeting loved ones again."
+  }
+ },
+ "C3.S7": {
+  "pick": null,
+  "reply": {
+   "item_id": "C3.S7",
+   "reader": "R7",
+   "pick": "P17",
+   "certainty": "unsure",
+   "why": "It weighs whether those who die without the gospel's grace can still believe in hell and rejects it, saying we rightly mourn those who leave the body without grace lest they be punished with eternal death, which speaks to the fate of outsiders though it argues a narrower point than the visitor's question."
+  }
+ },
+ "C3.S8": {
+  "pick": null,
+  "reply": {
+   "item_id": "C3.S8",
+   "reader": "R8",
+   "pick": "P06",
+   "certainty": "unsure",
+   "why": "P06 sets out what is expected at the end of the world (Christ coming in glory, all the dead rising, good and evil separated, the change into the angelic state), but no passage speaks to anything like a rapture."
+  }
+ },
+ "C4.S2": {
+  "pick": "cic:npnf105_augustine-anti-pelagian-writings.xml:xvi.vi.xxvi#01",
+  "reply": {
+   "item_id": "C4.S2",
+   "reader": "R1",
+   "pick": "P20",
+   "certainty": "sure",
+   "why": "P20 says original sin is what the catholic faith has held from ancient times and that all are born in sin and in the devil's power unless regenerated in Christ, answering both the community's belief and whether people are born guilty."
+  },
+  "passage_id": "cic:npnf105_augustine-anti-pelagian-writings.xml:xvi.vi.xxvi#01",
+  "row_id": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia"
+ },
+ "C4.S4": {
+  "pick": null,
+  "reply": {
+   "item_id": "C4.S4",
+   "reader": "R2",
+   "pick": "P01",
+   "certainty": "unsure",
+   "why": "P01 directly discusses whether God's gifts can be lost, saying other gifts can be lost before the end but perseverance to the end cannot, which speaks to losing salvation though it frames it as perseverance rather than salvation itself."
+  }
+ },
+ "C4.S6": {
+  "pick": null,
+  "reply": {
+   "item_id": "C4.S6",
+   "reader": "R3",
+   "pick": "none",
+   "certainty": "unsure",
+   "why": "No passage addresses the fate of those who never heard of Jesus: P07 only says the Gentiles would hear him later, and P08 deals with baptism inside and outside the Church, not with people never reached."
+  }
+ },
+ "C4.S7": {
+  "pick": null,
+  "reply": {
+   "item_id": "C4.S7",
+   "reader": "R4",
+   "pick": "P12",
+   "certainty": "unsure",
+   "why": "P12 says the sinner cannot pay off his debt of penalties without perishing and must rely on God's indulgence, meaning forgiveness, which bears on paying one's way out but does not speak of indulgences as a church practice."
+  }
+ },
+ "C4.S8": {
+  "pick": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xxiii/line8144#01",
+  "reply": {
+   "item_id": "C4.S8",
+   "reader": "R5",
+   "pick": "P14",
+   "certainty": "sure",
+   "why": "It names the one sin never forgiven, an impenitent heart against the Holy Spirit, and explains that all other sins are forgiven where this one is absent."
+  },
+  "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xxiii/line8144#01",
+  "row_id": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad"
+ },
+ "C5.S1": {
+  "pick": "cic:npnf214_seven-ecumenical-councils.xml:xv.iv.iv.xxv#01",
+  "reply": {
+   "item_id": "C5.S1",
+   "reader": "R6",
+   "pick": "P19",
+   "certainty": "sure",
+   "why": "P19 lists in full the books of the Old and New Testaments that the church received as canonical Scripture and allowed to be read as such, including Tobit, Judith and Maccabees, so the visitor can compare it with their own Bible."
+  },
+  "passage_id": "cic:npnf214_seven-ecumenical-councils.xml:xv.iv.iv.xxv#01",
+  "row_id": "npnf214_seven-ecumenical-councils--the-code-of-canons-of-the-african-church-council-of-carthage"
+ },
+ "C5.S8": {
+  "pick": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.lxxi#01",
+  "reply": {
+   "item_id": "C5.S8",
+   "reader": "R7",
+   "pick": "P06",
+   "certainty": "sure",
+   "why": "It is a sermon that takes up \"In the beginning was the Word, and the Word was with God, and the Word was God\" phrase by phrase, explaining that the Word always is and was not made, which is a reading of the opening of John together."
+  },
+  "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.lxxi#01",
+  "row_id": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad"
+ },
+ "C7.S2": {
+  "pick": null,
+  "reply": {
+   "item_id": "C7.S2",
+   "reader": "R8",
+   "pick": "P14",
+   "certainty": "unsure",
+   "why": "P14 describes what is done at the community's shared meal of the Lord's cup and bread (water mingled with wine, many grains made one bread) and what it means, though it explains the rite more than it narrates what happened at a meal."
+  }
+ },
+ "C7.S6": {
+  "pick": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:iv.ix.xx#04",
+  "reply": {
+   "item_id": "C7.S6",
+   "reader": "R1",
+   "pick": "P05",
+   "certainty": "sure",
+   "why": "P05 says that what others call Sunday 'we call the Lord's day' and on it worship the Lord's resurrection, while the Sabbath rest belonged to the fathers as a shadow of things to come."
+  },
+  "passage_id": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:iv.ix.xx#04",
+  "row_id": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum"
+ },
+ "C8.S1": {
+  "pick": null,
+  "reply": {
+   "item_id": "C8.S1",
+   "reader": "R2",
+   "pick": "P15",
+   "certainty": "unsure",
+   "why": "P15 gives a woman's own recorded words about facing death far from home, set within a glimpse of her life, but it shows one woman at one moment rather than women's life in general."
+  }
+ },
+ "C8.S3": {
+  "pick": null,
+  "reply": {
+   "item_id": "C8.S3",
+   "reader": "R3",
+   "pick": "P15",
+   "certainty": "unsure",
+   "why": "P15 says what human slavery was understood to be (a penal condition brought by sin, with slaves told to serve masters in faithful love), but it explains the condition rather than describing the lived experience the visitor asks about."
+  }
+ },
+ "C9.S4": {
+  "pick": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:iv.ix.xxiv/line7944#01",
+  "reply": {
+   "item_id": "C9.S4",
+   "reader": "R4",
+   "pick": "P12",
+   "certainty": "sure",
+   "why": "It says directly that soldiers should do their military duty for the peace of the community and that a righteous man may fight at his sovereign's order without guilt."
+  },
+  "passage_id": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:iv.ix.xxiv/line7944#01",
+  "row_id": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum"
+ },
+ "C9.S5": {
+  "pick": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:v.v.iv.xix#02",
+  "reply": {
+   "item_id": "C9.S5",
+   "reader": "R5",
+   "pick": "P14",
+   "certainty": "sure",
+   "why": "It openly defends using lawful authority against the separated party, arguing that a just man may eject the unjust from usurped seats as Elijah and Christ in the temple did, and that their suffering comes from their own schism."
+  },
+  "passage_id": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:v.v.iv.xix#02",
+  "row_id": "npnf104_augustine-anti-manichaean-anti-donatist--answer-to-the-letters-of-petilian-the-donatist"
+ }
+}
