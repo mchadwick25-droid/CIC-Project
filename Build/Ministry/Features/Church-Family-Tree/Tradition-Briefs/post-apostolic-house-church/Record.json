@@ -38,7 +38,9 @@
     "recheck-teacher": 156238,
     "recheck-skeptic": 153272,
     "listen": 166033,
-    "listen-apply": 180190
+    "listen-apply": 180190,
+    "last-check": 177837,
+    "ai-skeptic": 143197
   },
   "reported": {
     "author": 349407,
@@ -58,6 +60,8 @@
     "recheck-teacher": 156238,
     "recheck-skeptic": 153272,
     "listen": 166033,
-    "listen-apply": 180190
+    "listen-apply": 180190,
+    "last-check": 177837,
+    "ai-skeptic": 143197
   }
 }

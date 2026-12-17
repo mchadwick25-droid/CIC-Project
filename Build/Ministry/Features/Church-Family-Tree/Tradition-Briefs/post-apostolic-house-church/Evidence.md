@@ -42,7 +42,7 @@ One line for each sentence of the brief, in order.
 | 1 | 11 | 3 | Churches elsewhere ended it only on a | R121 | `npnf201_eusebius-church-history-life-of-constantine.xml` 31262-31265 (the Lord's day); R121: S21, `npnf201_eusebius-church-history-life-of-constantine.xml` 31136-31138; `npnf201_eusebius-church-history-life-of-constantine.xml` 31218-31222 | Asia and the other churches, in Victor's time | no |
 | 1 | 12 | 1 | Asia kept its day from an older tradition, | R121 | R121: S21, `npnf201_eusebius-church-history-life-of-constantine.xml` 31136-31138; `npnf201_eusebius-church-history-life-of-constantine.xml` 31218-31222 | Asia and the other churches, in Victor's time | Eusebius: wrote long after, said the first time he is named |
 | 1 | 12 | 2 | Victor tried to cut Asia's churches off | R122 | R122: S21, `npnf201_eusebius-church-history-life-of-constantine.xml` 31415-31434 | Rome and the churches, in Victor's time | in Eusebius's telling, credited in the sentence before |
-| 1 | 13 | 1 | One copyist after another passed on Smyrna's | R164 | R164: S5, `anf01_apostolic-fathers-justin-irenaeus.xml` 4314-4321 | the notes of later copyists at the letter's end | the copyists: later writers, for what they did with the text |
+| 1 | 13 | 1 | One copyist after another handed on Smyrna's | R164 | R164: S5, `anf01_apostolic-fathers-justin-irenaeus.xml` 4314-4321 | the notes of later copyists at the letter's end | the copyists: later writers, for what they did with the text |
 | 1 | 13 | 2 | In 367 Athanasius, bishop of Alexandria, named | R125 | R125: S23, `npnf204_athanasius-select-works-letters.xml` 68819-68823 | Alexandria, 367 | Athanasius: a later writer, for what he did with the texts |
 | 1 | 13 | 3 | The Teaching gives a prayer over the | R28 | R28: S2, `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 12960-12970 | unknown place and date | the Teaching's own prayer, quoted |
 | 2 | 1 | 1 | At Corinth in Greece, people of no | R6 | R6: S1, `anf01_apostolic-fathers-justin-irenaeus.xml` 608-615 | Corinth, the time of the letter | Rome's words, credited in the next sentence |
@@ -177,3 +177,9 @@ Each point of the review, and each finding the recheck left open.
 
 | Point, with the bar number it breaks, or "no bar" | Changed or disputed | Before | After, or why it is not a finding | Rows |
 |---|---|---|---|---|
+
+## Changed in the last check
+
+| Part | Paragraph | Sentence | Was | Now | Settles | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 13 | 1 | One copyist after another passed on Smyrna's account of Polycarp's death. | One copyist after another handed on Smyrna's account of Polycarp's death. | Last-Check.md, the one break (bar 20) | R164 |
