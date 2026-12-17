@@ -9353,3 +9353,9 @@ Drafted on Sonnet; Opus reviewed. Every line was checked against its page. Censu
 **Mark:** asked whether to make (A) a named change order so `Build/tools/generate_docstory_narration.mjs` records the Documented Stories of entries that have compiled worlds, or (B) no recording: "b" (2026-12-17, relayed by the production coordinator).
 
 The tool is not changed and no recording run is made for the grandsons of Jude, Pergamum's witnesses, Vienne and Lyon, the Scillitan martyrs, the Easter quarrel and Potamiaena and Basilides. The six stories stay live as text. The Scattered Households re-plan after Friday's allowance reset stands.
+
+## 2026-12-17 — The Scattered Households redo: part one stays long (Mark)
+
+**Mark (2026-12-17, relayed by the coordinator).** "Go ahead with scattered redo", then, for the redo: "if we are doing a full story brief then we do less in the tradition brief". The five happenings with their own story briefs, and the Ignatius and Polycarp lives, are named in the tradition brief and not retold.
+
+Asked whether part one of the redone brief, at 829 words (about 5:30) against about 525 for a part, stays as it is (1) or is planned again near 525 (2), Mark answered: "1". The checked text stands, and the outside review goes ahead on it (`Tradition-Briefs/post-apostolic-house-church/Open-Questions.md`). The earlier four-part version is kept in `Tradition-Briefs/post-apostolic-house-church-four-parts/`.

@@ -10,7 +10,7 @@ The choices:
 - A. Keep three parts, with part one at about 5:30. The checked text stands, and the outside review goes ahead on it (recommended: five of six seats heard part one as the whole picture and as a story, and nothing weighted is cut).
 - B. Part one is planned again near 525 words, sending its lightest pieces to their homes (the story briefs, the person briefs and the card), and the changed parts are checked again before the outside review.
 
-**Mark's answer:**
+**Mark's answer (2026-12-17):** "1" (A). Part one stays at 829 words, and the outside review goes ahead on the checked text.
 
 ## 2. The outside review
 
