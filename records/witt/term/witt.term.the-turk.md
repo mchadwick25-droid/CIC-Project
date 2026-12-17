@@ -29,7 +29,7 @@ sources:
   locus: the Augsburg Confession, the Diet's own 'most atrocious, hereditary, and ancient enemy'
   license: public-domain
 - source_id: witt.source.luther-letters-currie
-  locus: 'Currie 12820-12821 (1529), 21370-21374 (1539), 23370-23371 (1541), 23747-23748 (1542): prayer
+  locus: 'Currie 12820-12821 (1529), 21370-21375 (1539), 23369-23370 (1541), 23748-23749 (1542): prayer
     against the Turks, reports of his approach, a rumour, a share of the war''s cost'
   license: public-domain
 retrieval:
@@ -86,6 +86,4 @@ use_note:
     to: 1546
   status: reviewed
 ---
-Built from Doc_06 §5 entry 6.9 (the Turk, Tier 3, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.
+The Turk (Doc_06 §5 entry 6.9, Tier 3). Register emic. Doc_06 tags: [SC][RT]. Author Gravity: none. Relations follow Doc_06's Related Terms line for this entry, closed for reciprocity.

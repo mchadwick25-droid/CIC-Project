@@ -16,7 +16,7 @@ sources: []
 relations: []
 author: n/a -- issued in the Empire's name at Augsburg; Kidd No. 149 names no individual author
 work: The Peace of Augsburg, 25 September 1555
-edition: English extracts (sections 15-20, 23-24) in Kidd, Documents Illustrative of the Continental Reformation (1911), No. 149, file lines 20568-20640 of cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt
+edition: English extracts (sections 15-20, 23-24) in Kidd, Documents Illustrative of the Continental Reformation (1911), No. 149, file lines 20568-20638 of cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt. Kidd's headnote cites Brandi for the text and Emil Reich for a translation (Kidd 20555-20557); it does not say whose English it prints
 citation: The Peace of Augsburg (25 September 1555), sections 15-20 and 23-24, in B. J. Kidd, Documents Illustrative of the Continental Reformation (Oxford, Clarendon Press, 1911), No. 149
 kind: vendored
 shelf_row: kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911--kidd-documents-of-the-continental-reformation-worms-marburg-and-augsburg

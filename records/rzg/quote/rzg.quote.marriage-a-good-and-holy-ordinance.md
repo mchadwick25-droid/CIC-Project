@@ -25,16 +25,16 @@ text: It is a good and holy ordinance of God. And agriculture, architecture, sho
 speaker_or_author: John Calvin
 license: verbatim
 modern_lens_note: A modern reader may hear "not a sacrament" as a low view of marriage. Calvin means the
-  opposite. Marriage is good and holy, and God set it up. He denies only that God gave it a rite to seal
-  a promise of grace.
+  opposite. Marriage is good and holy, and God set it up. He denies that God gave it an outward rite to
+  confirm a promise.
 modern_rendering: It is a good and holy order that God has set up. Farming, building, shoemaking and shaving
   are also lawful orders that God has set up. But they are not sacraments.
 setting:
   said_by: John Calvin, in the Institutes of the Christian Religion, Book IV, chapter 19
   occasion: his answer to the teaching that there are seven sacraments, at the section on marriage
 use_note:
-  means: Calvin calls marriage a good and holy order set up by God, like other lawful callings, but not
-    a sacrament.
+  means: Calvin calls marriage a good and holy order set up by God, like other lawful orders such as
+    farming, but not a sacrament.
   not_for:
   - a claim that we held marriage in low regard
   - a claim that Calvin denied God instituted marriage

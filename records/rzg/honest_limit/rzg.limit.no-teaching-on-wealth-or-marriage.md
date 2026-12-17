@@ -18,7 +18,10 @@ sources:
   locus: this world's own thinness field
   license: public-domain
 - source_id: rzg.source.calvin-marriage-ordinance-1545
-  locus: the Consistory's part in marriage cases and quarrels (draft of 1545, and the 1541 rule as kept in 1561)
+  locus: the Consistory's part in marriage cases and quarrels, in the draft of 10 November 1545 (cic/texts/calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt, lines 3240-3246, 3262-3264, 3292-3295, 3353-3358)
+  license: public-domain
+- source_id: rzg.source.ecclesiastical-ordinances-1541
+  locus: the 1541 rule that marriage cases belong to the Council, with the Consistory hearing the parties, as kept in the Ordinances of 1561 (cic/texts/calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt, lines 7812-7818), with the editors' note on the 1541 articles (lines 2802-2807)
   license: public-domain
 relations:
 - type: associated-with

@@ -51,12 +51,12 @@ relations:
 - type: associated-with
   target: rzg.limit.no-teaching-on-wealth-or-marriage
 text: Marriage is a good and holy order that God set up. But we do not count it a sacrament, because God gave
-  it no rite to seal a promise of grace. Calvin set it beside farming and shoemaking, which are lawful
-  callings from God and are not sacraments either. At Zurich, Zwingli's articles of 1523 said that
+  it no outward ceremony to make a promise sure. Calvin set it beside farming, building, shoemaking and even
+  shaving. These too are lawful orders of God, and they are not sacraments either. At Zurich, Zwingli's articles of 1523 said that
   marriage is permitted to every human being, and that opened it to our pastors too. At Geneva, Calvin
-  drafted a marriage law for the Council in 1545. The Council held back for years, and the law entered our
-  church order only in 1561. Young people needed their father's consent to marry until they reached a set
-  age, but no father could force a child into a marriage against their will. A promise to marry had to be
+  drafted a marriage law for the Council in 1545. The Council was slow to act on it, and the law entered
+  our church order only in 1561. Young people below a set age needed their father's consent to marry. Even
+  so, no father could force a child into a marriage against their will. A promise to marry had to be
   made before at least two witnesses, and the banns were read in church on three Sundays. The couple came
   to church modestly, without drums or musicians, and were blessed before the sermon. An unpaid dowry
   could not stop a marriage, because money was only an extra. A husband who beat his wife was sent before
@@ -64,17 +64,17 @@ text: Marriage is a good and holy order that God set up. But we do not count it 
   husband.
 positions:
 - Marriage is not a sacrament among us, but that does not make it a lesser thing. Calvin calls it good and
-  holy, an order God set up, as he set up farming and every other lawful calling. What it lacks is a rite
+  holy, an order God set up, as he set up farming and shoemaking. What it lacks is a rite
   that God gave to seal a promise. So we bless a marriage in church, before the sermon, but we do not call
   that blessing a sacrament.
-- Our marriage law puts consent first. Until a child reaches a set age, the father must give his consent,
-  but he cannot force the child into a marriage. The child may refuse with respect, and may not be
+- Our marriage law puts consent first. Below a set age, a child needs the father's consent, and an older
+  child must still ask him first. But no father can force a child into a marriage. The child may refuse with respect, and may not be
   punished for refusing. A promise to marry must not be made in secret, or lightly over a raised glass. It
   must be made soberly, before at least two witnesses.
 - In divorce for adultery, our law gives the wife the same right as the husband, and it gives the reason
   plainly. The apostle makes the duty of the marriage bed mutual, so the wife is no more bound to the
-  husband than he is to her. Even so, the one wronged may be urged to forgive, and good counsel may
-  reconcile the two.
+  husband than he is to her. A wronged husband may be urged to forgive, but not pressed against his will.
+  For a wife, the law adds that good counsel may first try to reconcile them.
 tensions:
 - We say that marriage is no sacrament of the church, and our old rule left marriage cases to the Council.
   Yet our church still watched over marriage. The Consistory heard the parties in a marriage case and gave

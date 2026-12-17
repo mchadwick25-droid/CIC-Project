@@ -18,7 +18,7 @@ sources:
   locus: 'this world''s own thinness field: the Consistory''s weekly discipline, case by case'
   license: public-domain
 - source_id: rzg.source.calvin-letters-vol2
-  locus: letter CCCXXV, To Viret, Geneva, September 1553 (the Berthelier case)
+  locus: letter CCCXXV, To Viret, Geneva, September 1553, the Berthelier case (cic/texts/calvin_letters-vol2_bonnet1858.txt, lines 19719-19801)
   license: public-domain
 relations:
 - type: associated-with

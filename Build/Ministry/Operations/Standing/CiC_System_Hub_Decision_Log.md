@@ -8008,3 +8008,15 @@ In-world uses are exempt: a hearing's minutes "read into the record", "faith is 
 - ijc: one of Leo's letters in the Library is from Pulcheria, which needs checking against the voice's "Neither left us her own voice".
 
 **Cost of the blocking check (estimate, no spend).** Run offline over 390 recorded stand-in and live replies, the widened check would flag 54% of them. On the two most recent engine arms (L, Lb) it flags 23 to 25%. Every one of those replies was written before the voice was told to state its limits in-world, so the rate after this change should be lower. Measuring it would need a live test. Of 30 sampled hits, 29 are true record-talk.
+
+## 2026-12-17 - N1 follow-ups 3, 4, 5, 6 and 11 built
+
+Mark said on 2026-12-17 to start the five N1 follow-ups approved on 2026-12-16 ("start now in duete"). They were built, reviewed by independent Opus reviewers (round 1 FAIL with 10 blocking findings across the three worlds, all applied; round 2 targeted recheck PASS in all three), and the packages were rebuilt and repinned.
+
+1. Items 3 and 4 (rzg): Calvin's and Zwingli's teaching on marriage and goods, the 1545 draft marriage ordinance, and the Berthelier case from Calvin's Letters are carried by new records; `rzg.limit.no-teaching-on-wealth-or-marriage` and `rzg.limit.consistory-case-narrative` are narrowed to what is still missing. Five new quotes passed an Opus rendering review (`Rendering_Review_Log_7_2026-12-17.md`). Gap entries: rzg 101, 102.
+2. Items 5 and 6 (witt): `witt.force.the-turk` and the 1525 and 1555 records are rebuilt on the Library's own texts (Currie's letters, Kidd No. 149, the Twelve Articles, the founder's 1525 writings); Blickle's frame is dropped. The voiced fields keep the 1555 peace as a limit of the world's horizon, so `witt.voice.craft` stays true as written; the Peace's text is carried in analytic fields. Gap entries: witt OG-110, OG-111, OG-112.
+3. Item 11 (cappadocian): Basil's Against Eunomius is marked held (PG 29). Gate B in `engine/m1/absence.py` now reads only the first clause of `rights_status`, and counts a person's name only where the record and row share that author and the title is that one name; tests added. `m9:emic-vendored-only/cappadocian` 31 to 28. Gap entries: cappadocian OG-76, OG-77.
+
+Review files: `Build/worlds/{rzg,witt,cappadocian}/Review-Artifacts/N1_Followups_Review_Round{1,2}_2026-12-17.md`.
+
+Open for the project lead, logged in witt OG-111: whether Doc_04's G6 (two governments) stays Supporting now that the Library holds texts for 1525 and 1555.

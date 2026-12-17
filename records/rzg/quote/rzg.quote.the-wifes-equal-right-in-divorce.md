@@ -27,7 +27,7 @@ text: Combien que anciennement le droict de la femme n'ayt point esté esgal a c
   la cohabitation du lict, et qu'en cela la femme n'est point plus subiecte au mary que le mary a la femme,
   si ung homme est convaincu d'adultère et que la femme demande a estre séparée de luy, qu'il luy soit
   aussi bien octroyé, synon que par bonnes admonitions on les peult reconcilier ensemble.
-speaker_or_author: John Calvin, draft marriage ordinance for the Geneva Council (1545)
+speaker_or_author: John Calvin
 license: verbatim
 modern_lens_note: A modern reader may expect a sixteenth-century city to give a husband more rights than
   his wife. In divorce for adultery, this draft gives the wife the same right as the husband. It also says

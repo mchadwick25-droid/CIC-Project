@@ -37,10 +37,12 @@ edition: 'Held in Greek, not in English. Migne, Patrologia Graeca 29 (Greek with
 citation: Basil of Caesarea, Against Eunomius (books 1-3)
 kind: vendored
 shelf_row: basil_opera-omnia-pg29-grc-lat_migne1857--hexaemeron-psalm-homilies-against-eunomius-pg-29-greek
-rights_status: public-domain; 1857 imprint (pd-us-by-date), as the vendored file's own rights line records
+rights_status: public-domain (pd-us-by-date, a mid-nineteenth-century Migne printing), as the vendored file's own
+  rights line records; 1857 is archive.org's catalogue date
 attribution_status: attributed
 discovery_channel: 'Direct inspection of npnf208''s own div1 structure found no division for the three-book
-  treatise. The cappadocian corpus map lists it in PG 29 (row basil_opera-omnia-pg29-grc-lat_migne1857,
+  treatise. The cappadocian corpus map lists it in PG 29 (row
+  basil_opera-omnia-pg29-grc-lat_migne1857--hexaemeron-psalm-homilies-against-eunomius-pg-29-greek,
   Against Eunomius from OCR line 98130), and the three book headings were found in the vendored file.'
 external_ids:
   cappadocian_source_registry_row: 14

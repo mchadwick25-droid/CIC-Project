@@ -71,8 +71,7 @@ description: 'Some of this force is told in our own texts. The first item is An 
   households lived through 1525.
 
   This force strengthened the teaching of the two governments in 1521-22, and the high point of that strengthening
-  came in 1525. In that year''s open letter the founder answered from the same teaching: "There are two
-  kingdoms, one the kingdom of God, the other the kingdom of the world." The force also gave the
+  came in 1525. The force also gave the
   teaching on "must" and "free" a second object, turning the restraint built for the reform''s own haste on the
   peasants'' haste too.'
 manifestations:
@@ -85,4 +84,4 @@ manifestations:
   of 1525 in answer (v4); six passages of those writings sit in the 1525 quote records
 - '"There are two kingdoms, one the kingdom of God, the other the kingdom of the world" (v4 12778-12780)'
 ---
-The popular-insurrectionary force of the world's ongoing cell: the 1521-22 documented form and the founder's 1525 writings as held. Cross-cell and gravity links are in the relations above.
+The popular-insurrectionary force of the world's ongoing cell (2A): the 1521-22 form, and the rising of 1525 with the founder's answers. Cross-cell and gravity links are in the relations above.

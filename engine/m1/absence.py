@@ -209,15 +209,19 @@ def census_id_for(records: dict, registry: dict) -> str | None:
 _GENERIC = frozenset("again epist letter works catech homili sermon histor commen treat transl volume ancien greek latin engli edition select princi".split())
 # A source record for modern in-copyright scholarship or a modern translation
 # is a different work from any older edition the map lists under the same name.
-# Only the record's rights_status is read for this: it is the record's claim
-# about what it cites. Its edition text may discuss other editions (a modern
-# translation of an ancient work whose original the Library holds) and is not
-# read for rights. Even the rights_status is not trusted alone: a record is
+# Only the first clause of the record's rights_status is read for this, up to
+# its first semicolon, full stop or parenthesis: that clause is the record's
+# claim about what it cites. The rest of the field, like the edition text, may
+# discuss other editions (a modern translation of an ancient work whose
+# original the Library holds) and is not read. The clause must claim copyright
+# or modern scholarship outright: a clause that denies copyright or claims the public domain
+# makes no such claim. Even that claim is not trusted alone: a record is
 # credited with a modern, in-copyright edition only when its citation names no
 # imprint of 1930 or earlier, the cut at which the vendored files' own rights
 # lines read "pd-us-by-date" (a record that names a 1930 imprint and calls it
 # in copyright is wrong, and the vendored file shows it).
 _MODERN_RIGHTS = re.compile(r"in[- ]copyright|copyrighted|modern scholarship", re.IGNORECASE)
+_NOT_MODERN = re.compile(r"\bnot\s+(?:an?\s+)?(?:in[- ]copyright|copyrighted|modern)|public[- ]domain", re.IGNORECASE)
 _PD_BY_DATE_YEAR = 1930
 
 
@@ -240,8 +244,10 @@ def _same_author(record_author: str, row_author: str) -> bool:
 @lru_cache(maxsize=None)
 def _person_names(census_id: str) -> frozenset[str]:
     """Word stems, five letters or more, of the names the map gives as
-    authors (people, and some councils and collections). In a title not by
-    that author, such a name is the title's subject (Against Eunomius)."""
+    authors (people, and some councils and collections). A title that shares
+    only such a name with a row names that person's subject, not the row's
+    work, so these names count only in the same-author rule of
+    unvendored_matches (Basil's Against Eunomius)."""
     words = set()
     for row in map_rows(census_id):
         words |= {w for w in _person_words(str(row.get("author") or "")) if len(w) >= 5}
@@ -249,12 +255,14 @@ def _person_names(census_id: str) -> frozenset[str]:
 
 
 def _modern_edition(source: dict) -> bool:
-    """True when the record's own rights_status says that what it cites is
-    modern, in-copyright scholarship or a modern translation, and its
-    citation gives, in parentheses, no imprint that the vendored files' own
-    public-domain-by-date line covers. (The edition text may discuss other
-    editions and is not read.)"""
-    if not _MODERN_RIGHTS.search(str(source.get("rights_status") or "")):
+    """True when the first clause of the record's own rights_status says
+    that what it cites is modern, in-copyright scholarship or a modern
+    translation, and its citation gives, in parentheses, no imprint that the
+    vendored files' own public-domain-by-date line covers. (The rest of the
+    rights_status and the edition text may discuss other editions and are
+    not read.)"""
+    head = re.split(r"[;.(]", str(source.get("rights_status") or ""), maxsplit=1)[0]
+    if not _MODERN_RIGHTS.search(head) or _NOT_MODERN.search(head):
         return False
     imprints = re.findall(r"\([^()]*\)", str(source.get("citation") or ""))
     return not any(int(y) <= _PD_BY_DATE_YEAR for y in re.findall(r"\b1[0-9]{3}\b", " ".join(imprints)))
@@ -262,24 +270,27 @@ def _modern_edition(source: dict) -> bool:
 
 def unvendored_matches(census_id: str, source: dict) -> list[tuple[dict, list[str]]]:
     """Rows of the world's map whose title carries the title words of a
-    source record marked unvendored. A work is its author and its title. A
-    row's own author's name, the record's author's name and generic words
-    are set aside from the titles; any other name stays, since it is the
-    title's subject (Against Eunomius, a homily on Mamas). A row names the
-    record's work when the two share at least two title words and either at
-    least half of the record's own or two names that only one or two rows of
-    the map carry; or when the row is by the record's own author and the
-    record's whole title, its notes in parentheses aside, is the name of a
-    person the map knows as an author, which the row's title carries and no
-    more than one or two of that author's rows do: a work named for the
-    person it answers or addresses (Basil's Against Eunomius). A record for a
-    modern, in-copyright edition is left alone (see _modern_edition)."""
+    source record marked unvendored. A work is its author and its title.
+    The record's author's name, each row's own author's name and generic
+    words are set aside from the titles. A row names the record's work in
+    one of two ways. By the general rule, the two share at least two title
+    words, the names of the map's authors set aside as well (a title that
+    shares only a person's name with a row names that person's subject),
+    and either at least half of the record's own or two names that only one
+    or two rows of the map carry. By the same-author rule, the row is by the
+    record's own author, and the record's whole title, its notes in
+    parentheses aside, is one name of a person the map knows as an author,
+    which the row's title carries and no more than one or two of that
+    author's rows do: a work named for the person it answers or addresses
+    (Basil's Against Eunomius). A record for a modern, in-copyright edition
+    is left alone (see _modern_edition)."""
     if _modern_edition(source):
         return []
     author = str(source.get("author") or "")
     skip = stems(author) | _GENERIC
     work = str(source.get("work") or "")
     words = stems(work) - skip
+    words_general = words - _person_names(census_id)
     title = stems(re.sub(r"\([^()]*\)", " ", work)) - skip  # the title without the record's notes on it
     named = stems(" ".join(re.findall(r"\b[A-Z][a-z]{4,}|\b1\d{3}\b", work))) - skip  # written as names: Julitta, Mamas, Eunomius, 1539
     df = _document_frequency(census_id)
@@ -293,10 +304,12 @@ def unvendored_matches(census_id: str, source: dict) -> list[tuple[dict, list[st
     hits = []
     for row in rows:
         shared = sorted(words & (_row_words(row) - skip - _person_words(str(row.get("author") or ""))))
-        rare = [w for w in shared if w in named and df.get(w, 0) <= _RARE_DF]
-        own_name = (row in own_rows and title and title <= set(shared)
-                    and any(w in named and w in people and own_df.get(w, 0) <= _RARE_DF for w in title))
-        if (len(shared) >= 2 and (len(shared) >= 0.5 * len(words) or len(rare) >= 2)) or own_name:
+        shared_general = [w for w in shared if w in words_general]
+        rare = [w for w in shared_general if w in named and df.get(w, 0) <= _RARE_DF]
+        general = len(shared_general) >= 2 and (len(shared_general) >= 0.5 * len(words_general) or len(rare) >= 2)
+        own_name = (row in own_rows and len(title) == 1 and title <= set(shared)
+                    and all(w in named and w in people and own_df.get(w, 0) <= _RARE_DF for w in title))
+        if general or own_name:
             hits.append((row, shared))
     return sorted(hits, key=lambda h: -sum(1 / max(1, df.get(w, 1)) for w in h[1]))
 

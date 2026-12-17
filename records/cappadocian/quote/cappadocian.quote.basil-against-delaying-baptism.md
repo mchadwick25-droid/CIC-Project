@@ -26,10 +26,10 @@ confidence:
     quotation at all; here, real quoted, translated, section-numbered sermon prose is genuinely present -
     just as a curated excerpt rather than the homily's complete text. The text is checked directly against
     what the vendored file prints, but what the file prints is itself the NPNF editor's own selected
-    citation of Basil's homily, not the homily's own complete, independently-checkable text (which is not
-    vendored at all, per world_core's own caution and this world's established verification_state mapping:
-    A-grade direct primary-text access is verified-direct; content resting on a citing authority's own
-    selection/quotation is verified-via-authority). That is why this record's verification_state is
+    citation of Basil's homily, not the homily's own complete, independently-checkable text (its Greek is
+    vendored in Migne, PG 31, cic/texts/basil_opera-omnia-pg31-grc-lat_migne1857.txt, from file line 31840,
+    and is not checked here; under this world's verification_state mapping, content resting on a citing
+    authority's own selection is verified-via-authority). That is why this record's verification_state is
     verified-via-authority."
 sources:
 - source_id: cappadocian.source.basil-antiphonal-psalmody-baptismal-letters
@@ -107,10 +107,12 @@ makes, rather than splicing two separately-numbered sections into one
 field.
 
 Checked per the build brief's step 4: `ls cic/texts/ | grep -i basil`
-turns up `basil_address-to-young-men_padelford1902.txt`,
-`basil_ascetic-works-longer-shorter-rules_clarke1925.txt`, and
-`morison_st-basil-and-his-rule_1912.txt` alongside the NPNF volume; none
-of the three concerns baptismal delay (young-men is on classical
+turns up, for Basil, `basil_address-to-young-men_padelford1902.txt`,
+`basil_ascetic-works-longer-shorter-rules_clarke1925.txt`,
+`morison_st-basil-and-his-rule_1912.txt`, and Migne's Greek volumes
+`basil_opera-omnia-pg29-grc-lat_migne1857.txt` and
+`basil_opera-omnia-pg31-grc-lat_migne1857.txt`, alongside the NPNF
+volume. None of the first three concerns baptismal delay (young-men is on classical
 literature for students, the ascetic rules govern monastic life, and the
 Morison volume is a modern secondary study). A file-wide sweep for
 `viaticum|eleventh hour|delay.*baptism|postpon.*baptism|hour of death`
@@ -122,8 +124,10 @@ to a bishopric, not about deathbed baptism of ordinary believers; line
 the hour of death," a penance question, not a baptism one; line 26901
 ("the hour of death, the imminent sentence of God") is inside an
 unrelated letter of consolation to a fallen virgin meditating on her own
-mortality, not a baptism argument. No other Basil-on-delayed-baptism
-material exists in the vendored corpus.
+mortality, not a baptism argument. The whole homily is in Greek in PG 31
+(`cic/texts/basil_opera-omnia-pg31-grc-lat_migne1857.txt`, Homily XIII
+from file line 31840); it is not read here, and the English quoted above
+is the NPNF editors' excerpt.
 
 Normalization: the source hard-wraps prose and double-spaces after
 periods (e.g. "baptism.  Has thy prime"); normalized to single spaces

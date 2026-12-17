@@ -40,7 +40,7 @@ relations:
   target: rzg.quote.patient-in-want-moderate-in-plenty
 - type: associated-with
   target: rzg.limit.no-teaching-on-wealth-or-marriage
-text: We do not teach that the good things of this life are evil, and we do not teach that a believer may use
+text: We do not teach that the good things of this life are evil. Nor do we teach that a believer may use
   them without limit. God made food for our need, and also for our enjoyment. He made clothing for need,
   and also for beauty and honour. He gave flowers their colour and scent, and gold and silver their worth,
   so we may enjoy these gifts with a clear conscience. But this life is a pilgrimage toward God's kingdom.
@@ -54,8 +54,9 @@ positions:
 - Some good and holy men allowed a believer only what was strictly needed, close to bread and water.
   Calvin called that counsel pious but too strict, because it binds the conscience more tightly than God's
   word does. God made many things for delight as well as for need, and it is not wrong to enjoy them.
-- The danger runs the other way too. Feasting that leaves a person unfit for prayer, or fine clothes that
-  make us admire ourselves and look down on others, turn God's gifts against him. So we use the world as
+- The danger runs the other way too. Some feast until they are unfit to worship God or do the work of
+  their calling. Some wear fine clothes to admire themselves and look down on others. Both forget the God
+  who gave the gift. So we use the world as
   people passing through it, and we hold what we have as if we were about to sell it.
 - Poverty and plenty test us in the same way. A person who cannot bear want patiently is usually proud
   when plenty comes. So we learn both lessons together, to be content with little and to be modest with
@@ -63,15 +64,16 @@ positions:
 tensions:
 - We give no fixed line between enough and too much. Calvin said that here the conscience cannot and
   should not be bound by fixed laws. Scripture gives general rules, and each believer must keep within
-  them. That leaves room for judgment. Calvin knew that some people used this freedom as a cover for
-  excess. Even so, he would not bind the conscience with a rule of his own.
+  them. That leaves room for judgment. Some people said this freedom had no limit at all. Calvin would
+  not grant that. He set one law over it. A believer should indulge as little as possible, and cut off
+  all show of more than enough.
 use_note:
   means: Calvin taught that God's gifts may be enjoyed with a clear conscience but used as by pilgrims,
     with patience in want, moderation in plenty and an account owed to God; Zwingli condemned clergy who
     gathered wealth in Christ's name.
   not_for:
   - a claim that Calvin taught wealth is a sign of God's favour
-  - a claim that Calvin required believers to live on bare necessities
+  - a claim that Calvin required believers to live on bare necessities, or left the use of goods wholly to each person's own judgment
   - a claim about who among the cities' people was rich or poor
   - a claim about how ordinary households actually lived with money
   years:
