@@ -9359,3 +9359,9 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **Mark (2026-12-17, relayed by the coordinator).** "Go ahead with scattered redo", then, for the redo: "if we are doing a full story brief then we do less in the tradition brief". The five happenings with their own story briefs, and the Ignatius and Polycarp lives, are named in the tradition brief and not retold.
 
 Asked whether part one of the redone brief, at 829 words (about 5:30) against about 525 for a part, stays as it is (1) or is planned again near 525 (2), Mark answered: "1". The checked text stands, and the outside review goes ahead on it (`Tradition-Briefs/post-apostolic-house-church/Open-Questions.md`). The earlier four-part version is kept in `Tradition-Briefs/post-apostolic-house-church-four-parts/`.
+
+## 2026-12-17 — The Scattered Households redo: one file, as a trial on this brief only (Mark)
+
+**Mark (2026-12-17, relayed by the coordinator).** With the outside review: "maybe we should keep it as one file that tells the story and stop trying to make it parts". Asked whether to mend this brief alone as one continuous file, as a trial, with a change order for the part rule and the site's player to follow only if he likes how it sounds (1), or to keep three parts (2), Mark answered: "1, one-file trial".
+
+The outside mend tells the brief as one story in time order, in one file, with no part files and no part titles. `Length.md`, `standard/telling.md` and the site's player are not changed. The 15 era 10 tradition cards and the era 7–9 traditions keep the present part rule until Mark rules on a change order.
