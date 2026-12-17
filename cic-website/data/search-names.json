@@ -1473,6 +1473,50 @@
     "field": "longDescription",
     "text": "In 1946 he visited Alexandria and was made the patriarch's trustee, and from then his church was linked to the Greek Orthodox Patriarchate there."
    }
+  },
+  {
+   "name": "Lewis Revival",
+   "kind": "told here",
+   "story": "hebrides-revival-1949",
+   "basis": {
+    "source": "story",
+    "story": "hebrides-revival-1949",
+    "field": "caveat",
+    "text": "That a sustained revival happened on Lewis in 1949–52 is beyond doubt"
+   }
+  },
+  {
+   "name": "Le Chambon",
+   "kind": "told here",
+   "story": "le-chambon-sur-lignon",
+   "basis": {
+    "source": "story",
+    "story": "le-chambon-sur-lignon",
+    "field": "text",
+    "text": "The high plateau around Le Chambon-sur-Lignon had been Protestant since the Reformation"
+   }
+  },
+  {
+   "name": "André Trocmé",
+   "kind": "told here",
+   "story": "le-chambon-sur-lignon",
+   "basis": {
+    "source": "story",
+    "story": "le-chambon-sur-lignon",
+    "field": "text",
+    "text": "Its Reformed pastors, André Trocmé and Édouard Theis, both pacifists"
+   }
+  },
+  {
+   "name": "Karen Christians",
+   "kind": "told here",
+   "story": "ko-tha-byu-karen-apostle",
+   "basis": {
+    "source": "story",
+    "story": "ko-tha-byu-karen-apostle",
+    "field": "text",
+    "text": "the beginning of a Karen Baptist church that grew into one of the largest Christian communities in Burma (Myanmar), still overwhelmingly Baptist today"
+   }
   }
  ]
 }

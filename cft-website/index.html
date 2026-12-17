@@ -175214,6 +175214,7 @@ function openSearch(){
   const go=()=>window.CFTSearchUI.open({
     movements:DATA.movements.concat(personEntries,councilEntries), button:searchBtn, openEntry:searchOpenEntry, goEra:searchGoEra, goRiver:searchGoRiver,
     lightSet:showLit, ensureEntry:m=>ensureEntry(m), href:id=>'tree/'+id+'.html',
+    openStory:id=>{const s=(DATA.stories||[]).find(x=>x.id===id);if(s)openPanelStory(s);},
   });
   if(window.CFTSearchUI){go();return;}
   prepareSearch().then(go,()=>{searchLoad=null;announce('Search did not load. Check your connection, then try again.');});

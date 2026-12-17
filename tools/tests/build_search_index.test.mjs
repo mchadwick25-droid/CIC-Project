@@ -127,7 +127,7 @@ test('sourced names join the index with their kind, for an entry or for a place'
   assert.ok(idx.names.some(([n, i, k]) => n === 'nestorians' && i === 0 && k === 'x'));
   assert.ok(idx.names.some(([n, i, k]) => n === 'mar ephrem' && i === 1 && k === 'p'));
   assert.ok(idx.names.some(([n, i, k]) => n === 'nicene creed' && i === 2 && k === 't'));
-  assert.deepEqual(idx.places, [['persia', 'c', 'Iran', 'l'], ['asia minor', 'r', 'Asia Minor', 'l']]);
+  assert.deepEqual(idx.places, [['persia', 'c', 'Iran', 'l', 'Persia'], ['asia minor', 'r', 'Asia Minor', 'l', 'Asia Minor']]);
 });
 
 test('a sourced row that points nowhere or has no known kind stops the build', () => {
@@ -201,4 +201,29 @@ test('the real tree builds inside the budget, every entry is in the names index 
   assert.ok(names.living.length > 5, 'the census marks some entries as living');
   assert.equal(names.eras.length, DATA.eras.length);
   assert.ok(r.sizes.namesGzipBytes <= BUDGET.namesGzipBytes);
+});
+
+test('a name that targets a story joins the index with the story it points at', () => {
+  const withStories = { ...small, stories: [{ id: 's1', title: 'First story', year: 1900 }, { id: 's2', title: 'Second story', year: 1949 }] };
+  const rows = [
+    { name: 'Second Name', story: 's2', kind: 'told here', basis: {} },
+    { name: 'Another Name', story: 's2', kind: 'other name', basis: {} },
+  ];
+  const idx = buildNamesIndex(withStories, FAMILIES, { rows });
+  assert.deepEqual(idx.stories, [['s2', 'Second story', 1949]]);
+  assert.deepEqual(idx.storyNames, [['another name', 0, 'o', 'Another Name'], ['second name', 0, 't', 'Second Name']]);
+  assert.deepEqual(buildNamesIndex(small, FAMILIES).storyNames, []);
+  assert.throws(() => buildNamesIndex(withStories, FAMILIES, { rows: [{ name: 'X', story: 'nope', kind: 'told here' }] }), /no such story/);
+});
+
+test('a sourced name keeps its own spelling beside the normalized form, when the two differ', () => {
+  const withStories = { ...small, stories: [{ id: 's1', title: 'First story', year: 1900 }] };
+  const rows = [
+    { name: 'André Trocmé', story: 's1', kind: 'told here', basis: {} },
+    { name: 'plain', story: 's1', kind: 'told here', basis: {} },
+    { name: 'Mar Éphrem', entry: 'b', kind: 'spelling', basis: {} },
+  ];
+  const idx = buildNamesIndex(withStories, FAMILIES, { rows });
+  assert.deepEqual(idx.storyNames, [['andre trocme', 0, 't', 'André Trocmé'], ['plain', 0, 't']]);
+  assert.ok(idx.names.some((r) => r[0] === 'mar ephrem' && r[3] === 'Mar Éphrem'));
 });
