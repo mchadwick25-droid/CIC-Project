@@ -1029,3 +1029,11 @@ Status: Open. Nothing closes until a blind re-run. Owner: the rigor-comparison s
 - No Facilitator text in alx was upheld as an error.
 
 Status: CLOSED. The re-run meets this entry's test in alx. Owner: the rigor-comparison session.
+
+### OG-57. A modern scholar the horizon list did not name could survive a translation, 2026-12-16.
+
+The change order of 2026-12-16 to horizon guard B ("Change order to B: the Facilitator translates the visitor's question", #1999) left this open: the reader's in-window translation is checked against a list of names, and this world's Van den Broek question showed that a scholar the list did not name passes. `engine/m1/data/horizon_definition.yaml` now names 301 more modern scholars, editors and translators, drawn from those the worlds' own records, source records and source manifests cite (the M1 gate, the reply check and the translation check all read the one list). Distinctive surnames match bare; common surnames match only in full ("Benedicta Ward", "Peter Lampe"). No voiced record in any world names one of them. Tests: planted breaches (Van den Broek, Monceaux, Vööbus) and three translations that now fall back.
+
+Still open: a bare common surname ("Hanson 1988") still passes, and so does any scholar no world cites. The reader is told to drop such names, and the voice never sees the visitor's own wording on this route.
+
+Status: CLOSED for the names the worlds cite; the residue above stays OPEN. Owner: the engine thread.
