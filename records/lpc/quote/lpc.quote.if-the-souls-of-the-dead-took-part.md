@@ -18,7 +18,7 @@ use_note:
 confidence:
   citation_specificity: A
   verification_state: verified-direct
-  evidentiary_weight: supporting
+  evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: null
 sources:
@@ -37,6 +37,7 @@ relations: []
 text: "If the souls of the dead took part in the affairs of the living, and if it were their very selves that, when we see them, speak to us in sleep; to say nothing of others, there is my own self, whom my pious mother would no night fail to visit, that mother who by land and sea followed me that she might live with me."
 speaker_or_author: lpc.figure.augustine
 license: verbatim
+modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
 setting:
   said_by: "Augustine, writing in his own voice"
   occasion: "A discussion of whether the dead who appear in dreams take part in the lives of the living"

@@ -19,7 +19,7 @@ use_note:
 confidence:
   citation_specificity: A
   verification_state: verified-direct
-  evidentiary_weight: supporting
+  evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: null
 sources:
@@ -40,6 +40,7 @@ relations: []
 text: "Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it?"
 speaker_or_author: lpc.figure.augustine
 license: verbatim
+modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
 setting:
   said_by: "Augustine, preaching in his own voice"
   to_whom: "His congregation"

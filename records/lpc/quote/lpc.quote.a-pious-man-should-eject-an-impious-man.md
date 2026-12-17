@@ -18,7 +18,7 @@ use_note:
 confidence:
   citation_specificity: A
   verification_state: verified-direct
-  evidentiary_weight: supporting
+  evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: null
 sources:
@@ -37,6 +37,7 @@ relations: []
 text: "Or, allowing that it is possible that in some cases it should be right for violent men to be resisted by bodily force, and that it does not violate the precept which we receive from the Lord, \"But I say unto you, that ye resist not evil,\" why may it not also be that a pious man should eject an impious man, or a just man him that is unjust, in the exercise of duly and lawfully constituted authority, from seats which are unlawfully usurped, or retained to the despite of God?"
 speaker_or_author: lpc.figure.augustine
 license: verbatim
+modern_lens_note: 'A modern reader may read "to the despite of God" as "in spite of God". Here "despite" is a noun meaning contempt or defiance: the seats are held in defiance of God.'
 setting:
   said_by: "Augustine, replying in his own voice"
   to_whom: "Petilian the Donatist and his party"

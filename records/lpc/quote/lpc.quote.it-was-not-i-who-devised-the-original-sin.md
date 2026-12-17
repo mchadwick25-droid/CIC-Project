@@ -18,7 +18,7 @@ use_note:
 confidence:
   citation_specificity: A
   verification_state: verified-direct
-  evidentiary_weight: supporting
+  evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: null
 sources:

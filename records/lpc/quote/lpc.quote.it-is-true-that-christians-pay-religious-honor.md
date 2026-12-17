@@ -19,7 +19,7 @@ use_note:
 confidence:
   citation_specificity: A
   verification_state: verified-direct
-  evidentiary_weight: supporting
+  evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: null
 sources:
@@ -39,6 +39,7 @@ relations: []
 text: "It is true that Christians pay religious honor to the memory of the martyrs, both to excite us to imitate them and to obtain a share in their merits, and the assistance of their prayers. But we build altars not to any martyr, but to the God of martyrs, although it is to the memory of the martyrs. No one officiating at the altar in the saints’ burying-place ever says, We bring an offering to thee, O Peter! or O Paul! or O Cyprian! The offering is made to God, who gave the crown of martyrdom, while it is in memory of those thus crowned."
 speaker_or_author: lpc.figure.augustine
 license: verbatim
+modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
 setting:
   said_by: "Augustine, writing in his own voice."
   to_whom: "The Manichaean Faustus and his followers, addressed as \"you\"."

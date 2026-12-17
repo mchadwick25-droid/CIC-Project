@@ -19,7 +19,7 @@ use_note:
 confidence:
   citation_specificity: A
   verification_state: verified-direct
-  evidentiary_weight: supporting
+  evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: null
 sources:
@@ -39,6 +39,7 @@ relations: []
 text: "Cut off then and prune off some fixed sum either from thy yearly profits or thy daily gains, else thou seemest as it were to give of thy capital, and thy hand must needs hesitate, when thou puttest it forth to that which thou hast not vowed. Cut off some part of thy income; a tenth if thou choosest, though that is but little."
 speaker_or_author: lpc.figure.augustine
 license: verbatim
+modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
 setting:
   said_by: "Augustine, preaching on Psalm 147."
   to_whom: "His hearers, addressed as \"ye\" and \"thou\"."

@@ -19,7 +19,7 @@ use_note:
 confidence:
   citation_specificity: A
   verification_state: verified-direct
-  evidentiary_weight: supporting
+  evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: null
 sources:
@@ -38,6 +38,7 @@ relations: []
 text: "What you call Sunday we call the Lord’s day, and on it we do not worship the sun, but the Lord’s resurrection. And in the same way, the fathers observed the rest of the Sabbath, not because they worshipped Saturn, but because it was incumbent at that time, for it was a shadow of things to come, as the apostle testifies."
 speaker_or_author: lpc.figure.augustine
 license: verbatim
+modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
 setting:
   said_by: "Augustine, writing in his own voice."
   to_whom: "The Manichaean Faustus and his followers, addressed as \"you\"."

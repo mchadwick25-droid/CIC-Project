@@ -18,7 +18,7 @@ use_note:
 confidence:
   citation_specificity: A
   verification_state: verified-direct
-  evidentiary_weight: supporting
+  evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: null
 sources:
@@ -38,6 +38,7 @@ relations: []
 text: "If from an angel, what was the angel, but the good work of God? If from man, what was even he, but the good work of God? Nay, inasmuch as the corrupt will arose in the angel from an angel, and in man from man, what were both these, previous to the evil arising within them, but the good work of God, with a good and laudable nature? Behold, then, evil arises out of good; nor was there any other source, indeed, whence it could arise, but out of good."
 speaker_or_author: lpc.figure.augustine
 license: verbatim
+modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
 setting:
   said_by: "Augustine, writing in his own voice."
   occasion: "A written reply in a dispute over original sin, asking where the corrupt will itself came from."

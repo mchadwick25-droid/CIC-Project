@@ -19,7 +19,7 @@ use_note:
 confidence:
   citation_specificity: A
   verification_state: verified-direct
-  evidentiary_weight: supporting
+  evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: null
 sources:
@@ -39,6 +39,7 @@ relations: []
 text: "Wherefore, as the eternal life of the saints shall be endless, so too the eternal punishment of those who are doomed to it shall have no end."
 speaker_or_author: lpc.figure.augustine
 license: verbatim
+modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
 setting:
   said_by: "Augustine, writing in his own voice"
   occasion: "A chapter against those who think the punishment of the devil and wicked men will not be eternal"

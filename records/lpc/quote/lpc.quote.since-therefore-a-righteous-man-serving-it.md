@@ -18,7 +18,7 @@ use_note:
 confidence:
   citation_specificity: A
   verification_state: verified-direct
-  evidentiary_weight: supporting
+  evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: null
 sources:
@@ -38,6 +38,7 @@ relations: []
 text: "Since, therefore, a righteous man, serving it may be under an ungodly king, may do the duty belonging to his position in the State in fighting by the order of his sovereign,—for in some cases it is plainly the will of God that he should fight, and in others, where this is not so plain, it may be an unrighteous command on the part of the king, while the soldier is innocent, because his position makes obedience a duty,—how much more must the man be blameless who carries on war on the authority of God, of whom every one who serves Him knows that He can never require what is wrong?"
 speaker_or_author: lpc.figure.augustine
 license: verbatim
+modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
 setting:
   said_by: "Augustine, writing in his own voice"
   occasion: "A reply to Faustus's objections to the morality of the Old Testament wars"

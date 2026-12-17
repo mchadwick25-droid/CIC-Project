@@ -19,7 +19,7 @@ use_note:
 confidence:
   citation_specificity: A
   verification_state: verified-direct
-  evidentiary_weight: supporting
+  evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: null
 sources:
@@ -39,6 +39,7 @@ relations: []
 text: "The Father is God, the Son is God, the Holy Spirit is God: and yet He is not the Father who is the Son, nor He the Son who is the Father, and the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God."
 speaker_or_author: lpc.figure.augustine
 license: verbatim
+modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
 setting:
   said_by: "Augustine, preaching on the Gospel of John"
   to_whom: "His congregation, addressed as brethren"

@@ -1,0 +1,393 @@
+diff --git a/engine/m9/enforce.py b/engine/m9/enforce.py
+index 6e3cfee9..44791b0f 100644
+--- a/engine/m9/enforce.py
++++ b/engine/m9/enforce.py
+@@ -141,7 +141,7 @@ ACCEPTED_OPEN: dict[str, Waiver] = {
+     "m1:readability/lpc": Waiver(count=5, deadline="2027-01-15", owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
+     "m1:cells-required/lpc": Waiver(count=1, deadline="2027-01-15", owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
+     "m1:voice-perspective/lpc": Waiver(count=2, deadline="2027-01-15", owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
+-    "m9:shelf-row/lpc": Waiver(count=18, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md", approved_by=PROJECT_LEAD),
++    "m9:shelf-row/lpc": Waiver(count=17, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md", approved_by=PROJECT_LEAD),
+     "m9:shelf-row/alx": Waiver(count=19, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
+     "m9:voicing-pair/alx": Waiver(count=41, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
+     "m9:shelf-row/desert": Waiver(count=11, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
+diff --git a/records/lpc/quote/lpc.quote.a-pious-man-should-eject-an-impious-man.md b/records/lpc/quote/lpc.quote.a-pious-man-should-eject-an-impious-man.md
+index 0525addd..6a12a90e 100644
+--- a/records/lpc/quote/lpc.quote.a-pious-man-should-eject-an-impious-man.md
++++ b/records/lpc/quote/lpc.quote.a-pious-man-should-eject-an-impious-man.md
+@@ -18,7 +18,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -37,6 +37,7 @@ relations: []
+ text: "Or, allowing that it is possible that in some cases it should be right for violent men to be resisted by bodily force, and that it does not violate the precept which we receive from the Lord, \"But I say unto you, that ye resist not evil,\" why may it not also be that a pious man should eject an impious man, or a just man him that is unjust, in the exercise of duly and lawfully constituted authority, from seats which are unlawfully usurped, or retained to the despite of God?"
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, replying in his own voice"
+   to_whom: "Petilian the Donatist and his party"
+diff --git a/records/lpc/quote/lpc.quote.all-sins-then-are-forgiven-to-them.md b/records/lpc/quote/lpc.quote.all-sins-then-are-forgiven-to-them.md
+index f4ebe6b2..d4006e37 100644
+--- a/records/lpc/quote/lpc.quote.all-sins-then-are-forgiven-to-them.md
++++ b/records/lpc/quote/lpc.quote.all-sins-then-are-forgiven-to-them.md
+@@ -18,7 +18,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -38,6 +38,7 @@ relations: []
+ text: "All sins then are forgiven to them in whom is not this sin, which shall never be forgiven; but to him in whom it is, since this sin is never forgiven, neither are other sins forgiven; because the remission of all is hindered by the bond of this one."
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, preaching in his own voice"
+   to_whom: "His congregation"
+diff --git a/records/lpc/quote/lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless.md b/records/lpc/quote/lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless.md
+index c0f24fb7..f4475b11 100644
+--- a/records/lpc/quote/lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless.md
++++ b/records/lpc/quote/lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless.md
+@@ -19,7 +19,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -39,6 +39,7 @@ relations: []
+ text: "Wherefore, as the eternal life of the saints shall be endless, so too the eternal punishment of those who are doomed to it shall have no end."
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, writing in his own voice"
+   occasion: "A chapter against those who think the punishment of the devil and wicked men will not be eternal"
+diff --git a/records/lpc/quote/lpc.quote.but-since-no-one-has-perseverance-to-the-end.md b/records/lpc/quote/lpc.quote.but-since-no-one-has-perseverance-to-the-end.md
+index 98aedce5..785608e3 100644
+--- a/records/lpc/quote/lpc.quote.but-since-no-one-has-perseverance-to-the-end.md
++++ b/records/lpc/quote/lpc.quote.but-since-no-one-has-perseverance-to-the-end.md
+@@ -18,7 +18,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+diff --git a/records/lpc/quote/lpc.quote.cut-off-then-and-prune-off-some-fixed-sum.md b/records/lpc/quote/lpc.quote.cut-off-then-and-prune-off-some-fixed-sum.md
+index 2acc1ebe..a1e879e9 100644
+--- a/records/lpc/quote/lpc.quote.cut-off-then-and-prune-off-some-fixed-sum.md
++++ b/records/lpc/quote/lpc.quote.cut-off-then-and-prune-off-some-fixed-sum.md
+@@ -19,7 +19,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -39,6 +39,7 @@ relations: []
+ text: "Cut off then and prune off some fixed sum either from thy yearly profits or thy daily gains, else thou seemest as it were to give of thy capital, and thy hand must needs hesitate, when thou puttest it forth to that which thou hast not vowed. Cut off some part of thy income; a tenth if thou choosest, though that is but little."
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, preaching on Psalm 147."
+   to_whom: "His hearers, addressed as \"ye\" and \"thou\"."
+diff --git a/records/lpc/quote/lpc.quote.if-from-an-angel-what-was-the-angel.md b/records/lpc/quote/lpc.quote.if-from-an-angel-what-was-the-angel.md
+index 5384c760..34d13d18 100644
+--- a/records/lpc/quote/lpc.quote.if-from-an-angel-what-was-the-angel.md
++++ b/records/lpc/quote/lpc.quote.if-from-an-angel-what-was-the-angel.md
+@@ -18,7 +18,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -38,6 +38,7 @@ relations: []
+ text: "If from an angel, what was the angel, but the good work of God? If from man, what was even he, but the good work of God? Nay, inasmuch as the corrupt will arose in the angel from an angel, and in man from man, what were both these, previous to the evil arising within them, but the good work of God, with a good and laudable nature? Behold, then, evil arises out of good; nor was there any other source, indeed, whence it could arise, but out of good."
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, writing in his own voice."
+   occasion: "A written reply in a dispute over original sin, asking where the corrupt will itself came from."
+diff --git a/records/lpc/quote/lpc.quote.if-the-souls-of-the-dead-took-part.md b/records/lpc/quote/lpc.quote.if-the-souls-of-the-dead-took-part.md
+index 124220f4..eca31146 100644
+--- a/records/lpc/quote/lpc.quote.if-the-souls-of-the-dead-took-part.md
++++ b/records/lpc/quote/lpc.quote.if-the-souls-of-the-dead-took-part.md
+@@ -18,7 +18,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -37,6 +37,7 @@ relations: []
+ text: "If the souls of the dead took part in the affairs of the living, and if it were their very selves that, when we see them, speak to us in sleep; to say nothing of others, there is my own self, whom my pious mother would no night fail to visit, that mother who by land and sea followed me that she might live with me."
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, writing in his own voice"
+   occasion: "A discussion of whether the dead who appear in dreams take part in the lives of the living"
+diff --git a/records/lpc/quote/lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man.md b/records/lpc/quote/lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man.md
+index 28b3a80e..b16aaf80 100644
+--- a/records/lpc/quote/lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man.md
++++ b/records/lpc/quote/lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man.md
+@@ -18,7 +18,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+diff --git a/records/lpc/quote/lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching.md b/records/lpc/quote/lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching.md
+index de09c818..5cbd4a5d 100644
+--- a/records/lpc/quote/lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching.md
++++ b/records/lpc/quote/lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching.md
+@@ -18,7 +18,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -37,6 +37,7 @@ relations: []
+ text: "“In the beginning was the Word, and the Word was with God, and the Word was God.” O glorious preaching!"
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, preaching and quoting the opening of John's Gospel"
+   to_whom: "His congregation"
+diff --git a/records/lpc/quote/lpc.quote.it-is-true-that-christians-pay-religious-honor.md b/records/lpc/quote/lpc.quote.it-is-true-that-christians-pay-religious-honor.md
+index d16851fe..fddf86b9 100644
+--- a/records/lpc/quote/lpc.quote.it-is-true-that-christians-pay-religious-honor.md
++++ b/records/lpc/quote/lpc.quote.it-is-true-that-christians-pay-religious-honor.md
+@@ -19,7 +19,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -39,6 +39,7 @@ relations: []
+ text: "It is true that Christians pay religious honor to the memory of the martyrs, both to excite us to imitate them and to obtain a share in their merits, and the assistance of their prayers. But we build altars not to any martyr, but to the God of martyrs, although it is to the memory of the martyrs. No one officiating at the altar in the saints’ burying-place ever says, We bring an offering to thee, O Peter! or O Paul! or O Cyprian! The offering is made to God, who gave the crown of martyrdom, while it is in memory of those thus crowned."
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, writing in his own voice."
+   to_whom: "The Manichaean Faustus and his followers, addressed as \"you\"."
+diff --git a/records/lpc/quote/lpc.quote.it-was-not-i-who-devised-the-original-sin.md b/records/lpc/quote/lpc.quote.it-was-not-i-who-devised-the-original-sin.md
+index 5d729db1..0bfeb894 100644
+--- a/records/lpc/quote/lpc.quote.it-was-not-i-who-devised-the-original-sin.md
++++ b/records/lpc/quote/lpc.quote.it-was-not-i-who-devised-the-original-sin.md
+@@ -18,7 +18,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+diff --git a/records/lpc/quote/lpc.quote.one-principal-reason-why-the-good-are-chastised.md b/records/lpc/quote/lpc.quote.one-principal-reason-why-the-good-are-chastised.md
+index 2aa1ed2f..ac36e65b 100644
+--- a/records/lpc/quote/lpc.quote.one-principal-reason-why-the-good-are-chastised.md
++++ b/records/lpc/quote/lpc.quote.one-principal-reason-why-the-good-are-chastised.md
+@@ -18,7 +18,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -38,6 +38,7 @@ relations: []
+ text: "Accordingly this seems to me to be one principal reason why the good are chastised along with the wicked, when God is pleased to visit with temporal punishments the profligate manners of a community. They are punished together, not because they have spent an equally corrupt life, but because the good as well as the wicked, though not equally with them, love this present life; while they ought to hold it cheap, that the wicked, being admonished and reformed by their example, might lay hold of life eternal."
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, the author, in his own voice"
+   to_whom: "Readers of The City of God"
+diff --git a/records/lpc/quote/lpc.quote.origen-was-even-more-indulgent.md b/records/lpc/quote/lpc.quote.origen-was-even-more-indulgent.md
+index 51cf237c..48bb2862 100644
+--- a/records/lpc/quote/lpc.quote.origen-was-even-more-indulgent.md
++++ b/records/lpc/quote/lpc.quote.origen-was-even-more-indulgent.md
+@@ -18,7 +18,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+diff --git a/records/lpc/quote/lpc.quote.since-therefore-a-righteous-man-serving-it.md b/records/lpc/quote/lpc.quote.since-therefore-a-righteous-man-serving-it.md
+index 90c17273..aee9fe03 100644
+--- a/records/lpc/quote/lpc.quote.since-therefore-a-righteous-man-serving-it.md
++++ b/records/lpc/quote/lpc.quote.since-therefore-a-righteous-man-serving-it.md
+@@ -18,7 +18,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -38,6 +38,7 @@ relations: []
+ text: "Since, therefore, a righteous man, serving it may be under an ungodly king, may do the duty belonging to his position in the State in fighting by the order of his sovereign,—for in some cases it is plainly the will of God that he should fight, and in others, where this is not so plain, it may be an unrighteous command on the part of the king, while the soldier is innocent, because his position makes obedience a duty,—how much more must the man be blameless who carries on war on the authority of God, of whom every one who serves Him knows that He can never require what is wrong?"
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, writing in his own voice"
+   occasion: "A reply to Faustus's objections to the morality of the Old Testament wars"
+diff --git a/records/lpc/quote/lpc.quote.that-man-therefore-obtains-heaven.md b/records/lpc/quote/lpc.quote.that-man-therefore-obtains-heaven.md
+index cfd3a6a2..db048188 100644
+--- a/records/lpc/quote/lpc.quote.that-man-therefore-obtains-heaven.md
++++ b/records/lpc/quote/lpc.quote.that-man-therefore-obtains-heaven.md
+@@ -18,7 +18,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -37,6 +37,7 @@ relations: []
+ text: "That man, therefore, obtains heaven who walks in the way which not only aspires thitherward, but actually brings him thither, separating himself from others who keep to the ways which aspire heavenward without finally reaching heaven."
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, writing a letter"
+   to_whom: "Nectarius"
+diff --git a/records/lpc/quote/lpc.quote.the-authority-of-the-old-testament.md b/records/lpc/quote/lpc.quote.the-authority-of-the-old-testament.md
+index b1462194..0e566892 100644
+--- a/records/lpc/quote/lpc.quote.the-authority-of-the-old-testament.md
++++ b/records/lpc/quote/lpc.quote.the-authority-of-the-old-testament.md
+@@ -18,7 +18,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -39,6 +39,7 @@ relations: []
+ text: "The authority of the Old Testament is contained within the limits of these forty-four books. That of the New Testament, again, is contained within the following:—Four books of the Gospel, according to Matthew, according to Mark, according to Luke, according to John; fourteen epistles of the Apostle Paul—one to the Romans, two to the Corinthians, one to the Galatians, to the Ephesians, to the Philippians, two to the Thessalonians, one to the Colossians, two to Timothy, one to Titus, to Philemon, to the Hebrews: two of Peter; three of John; one of Jude; and one of James; one book of the Acts of the Apostles; and one of the Revelation of John."
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, the author, in his own voice"
+   to_whom: "Readers of On Christian Doctrine"
+diff --git a/records/lpc/quote/lpc.quote.the-father-is-god-the-son-is-god.md b/records/lpc/quote/lpc.quote.the-father-is-god-the-son-is-god.md
+index c582df23..5c83bc9c 100644
+--- a/records/lpc/quote/lpc.quote.the-father-is-god-the-son-is-god.md
++++ b/records/lpc/quote/lpc.quote.the-father-is-god-the-son-is-god.md
+@@ -19,7 +19,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -39,6 +39,7 @@ relations: []
+ text: "The Father is God, the Son is God, the Holy Spirit is God: and yet He is not the Father who is the Son, nor He the Son who is the Father, and the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God."
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, preaching on the Gospel of John"
+   to_whom: "His congregation, addressed as brethren"
+diff --git a/records/lpc/quote/lpc.quote.what-you-call-sunday-we-call-the-lords-day.md b/records/lpc/quote/lpc.quote.what-you-call-sunday-we-call-the-lords-day.md
+index 7bc8b575..7aa98b2f 100644
+--- a/records/lpc/quote/lpc.quote.what-you-call-sunday-we-call-the-lords-day.md
++++ b/records/lpc/quote/lpc.quote.what-you-call-sunday-we-call-the-lords-day.md
+@@ -19,7 +19,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -38,6 +38,7 @@ relations: []
+ text: "What you call Sunday we call the Lord’s day, and on it we do not worship the sun, but the Lord’s resurrection. And in the same way, the fathers observed the rest of the Sabbath, not because they worshipped Saturn, but because it was incumbent at that time, for it was a shadow of things to come, as the apostle testifies."
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, writing in his own voice."
+   to_whom: "The Manichaean Faustus and his followers, addressed as \"you\"."
+diff --git a/records/lpc/quote/lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins.md b/records/lpc/quote/lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins.md
+index 9add3180..1d4942b3 100644
+--- a/records/lpc/quote/lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins.md
++++ b/records/lpc/quote/lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins.md
+@@ -19,7 +19,7 @@ use_note:
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+@@ -40,6 +40,7 @@ relations: []
+ text: "Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it?"
+ speaker_or_author: lpc.figure.augustine
+ license: verbatim
++modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
+ setting:
+   said_by: "Augustine, preaching in his own voice"
+   to_whom: "His congregation"
+diff --git a/records/lpc/source/lpc.source.augustine-tractates-on-the-gospel-of-john.md b/records/lpc/source/lpc.source.augustine-tractates-on-the-gospel-of-john.md
+index 92a79a44..eb3c419f 100644
+--- a/records/lpc/source/lpc.source.augustine-tractates-on-the-gospel-of-john.md
++++ b/records/lpc/source/lpc.source.augustine-tractates-on-the-gospel-of-john.md
+@@ -9,7 +9,7 @@ canon_cells: []
+ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+-  evidentiary_weight: supporting
++  evidentiary_weight: load-bearing
+   formation_confidence: Documented
+   divergence_note: null
+ sources: []

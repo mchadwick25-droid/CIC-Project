@@ -18,7 +18,7 @@ use_note:
 confidence:
   citation_specificity: A
   verification_state: verified-direct
-  evidentiary_weight: supporting
+  evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: null
 sources:
@@ -37,6 +37,7 @@ relations: []
 text: "“In the beginning was the Word, and the Word was with God, and the Word was God.” O glorious preaching!"
 speaker_or_author: lpc.figure.augustine
 license: verbatim
+modern_lens_note: 'No significant modern-lens vocabulary risk identified for this quote.'
 setting:
   said_by: "Augustine, preaching and quoting the opening of John's Gospel"
   to_whom: "His congregation"

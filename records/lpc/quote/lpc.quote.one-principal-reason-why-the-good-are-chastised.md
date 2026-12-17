@@ -18,7 +18,7 @@ use_note:
 confidence:
   citation_specificity: A
   verification_state: verified-direct
-  evidentiary_weight: supporting
+  evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: null
 sources:
@@ -38,6 +38,7 @@ relations: []
 text: "Accordingly this seems to me to be one principal reason why the good are chastised along with the wicked, when God is pleased to visit with temporal punishments the profligate manners of a community. They are punished together, not because they have spent an equally corrupt life, but because the good as well as the wicked, though not equally with them, love this present life; while they ought to hold it cheap, that the wicked, being admonished and reformed by their example, might lay hold of life eternal."
 speaker_or_author: lpc.figure.augustine
 license: verbatim
+modern_lens_note: 'A modern reader may hear "manners" as politeness or etiquette. Here it means a community''s moral conduct, its ways of living.'
 setting:
   said_by: "Augustine, the author, in his own voice"
   to_whom: "Readers of The City of God"
