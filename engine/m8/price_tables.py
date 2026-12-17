@@ -62,7 +62,8 @@ DEEPSEEK_V3_2_PRICE_SOURCE = (
     "US East (N. Virginia), US East (Ohio) and US West (Oregon); fetched 2026-12-17): "
     "DeepSeek v3.2 $0.62 per 1M input, $1.85 per 1M output; no cache price is listed and "
     "Bedrock's prompt-caching model list does not include DeepSeek, so any cache token is "
-    "counted at the input rate"
+    "counted at the input rate; the AWS Price List bulk offer file AmazonBedrock for us-east-1 "
+    "(publication 2026-12-11T20:40:13Z) carries the same two figures"
 )
 DEEPSEEK_V3_2_PRICE_TABLE = PriceTable(
     input_per_token=0.62 / 1_000_000,
@@ -70,6 +71,26 @@ DEEPSEEK_V3_2_PRICE_TABLE = PriceTable(
     cache_write_per_token=0.62 / 1_000_000,
     cache_read_per_token=0.62 / 1_000_000,
     source=DEEPSEEK_V3_2_PRICE_SOURCE,
+)
+
+AWS_PRICE_LIST_SOURCE = (
+    "AWS Price List bulk offer files for us-east-1 (pricing.us-east-1.amazonaws.com/offers/v1.0/aws/"
+    "{offer}/current/us-east-1/index.json, publication {published}; fetched 2026-12-17), global "
+    "on-demand rows; the us. profile rows in the same file are these figures x1.10"
+)
+SONNET_4_6_PRICE_TABLE = PriceTable(
+    input_per_token=3.00 / 1_000_000,
+    output_per_token=15.00 / 1_000_000,
+    cache_write_per_token=3.75 / 1_000_000,  # 5-minute cache write
+    cache_read_per_token=0.30 / 1_000_000,
+    source=AWS_PRICE_LIST_SOURCE.format(offer="AmazonBedrockFoundationModels", published="2026-12-16T18:36:10Z"),
+)
+ERGO_1_0_PRICE_TABLE = PriceTable(
+    input_per_token=1.00 / 1_000_000,
+    output_per_token=3.00 / 1_000_000,
+    cache_write_per_token=1.25 / 1_000_000,  # 30-minute cache write, the only TTL Ergo offers
+    cache_read_per_token=0.03 / 1_000_000,
+    source=AWS_PRICE_LIST_SOURCE.format(offer="AmazonBedrock", published="2026-12-11T20:40:13Z"),
 )
 
 # Which model_id each call_kind is actually called with (grepped from the
@@ -105,6 +126,8 @@ _PRICE_BY_MODEL_FAMILY: dict[str, PriceTable] = {
     "claude-sonnet-5-5": SONNET_5_5_PRICE_TABLE,
     "claude-opus-5-5": OPUS_5_5_PRICE_TABLE,
     "deepseek.v3.2": DEEPSEEK_V3_2_PRICE_TABLE,
+    "claude-sonnet-4-6": SONNET_4_6_PRICE_TABLE,
+    "amazon.ergo-1.0": ERGO_1_0_PRICE_TABLE,
 }
 
 

@@ -1,8 +1,8 @@
-"""Two voice models, one turn path. Each question is answered as the first
+"""Three voice models, one turn path. Each question is answered as the first
 message of a fresh interview session through engine.m3.generation's
 LiveModelAnswerer, once per voice model. The safety and reader calls run on
 the gate model once per question and are replayed byte-for-byte to the
-second arm, so both arms answer from the same routing and evidence.
+other arms, so every arm answers from the same routing and evidence.
 
   python Sandbox/DeepSeek-Trial/run_trial.py --region us-east-1 --work <dir outside the repo> \
       --questions <questions.json> --dry-run
@@ -26,9 +26,10 @@ from engine.provider import guard  # noqa: E402
 
 WORLDS = ("syr", "alx")
 QUESTION_NUMBERS = ("01", "03", "05", "07", "09", "11", "13", "15", "17", "19")
-VOICE_PATTERN = "us.anthropic.claude-sonnet-5-5"
+VOICE_PATTERN = "us.anthropic.claude-sonnet-4-6"
 GATE_PATTERN = "us.anthropic.claude-haiku-4-5"
 CHALLENGER = "deepseek.v3.2"
+ERGO_PATTERN = "us.amazon.ergo-1.0"
 ENGINE_FLAGS = {"r27_enforce": True, "self_revision_enabled": True, "citation_attach_enabled": False, "streaming_enabled": False}
 CAP_CEILING_USD = 5.00
 
@@ -181,16 +182,20 @@ def answer_one(loaded, registry, router, voice_model_id: str, gate_model_id: str
         "r27_regenerated": bool((event.get("attempts_meta") or {}).get("r27_regenerated")),
         "voice_set_aside": bool(event.get("r27_enforcement_exhausted")), "raw_drafts": drafts, "turn_seconds": seconds,
         "engine_usage": turn.usage,
+        "facilitator_events": [{"kind": e.get("kind"), "text": e.get("text")} for e in (turn.facilitator_events or [])],
+        "voice_event_kind": "set_aside" if event.get("r27_enforcement_exhausted") else ("voice" if turn.voice_event else None),
     }
 
 
 def print_settings(args, questions, worlds) -> None:
     print("SETTINGS")
     print(f"  region: {args.region}")
-    print(f"  voice arms: {VOICE_PATTERN} (Bedrock Messages API), {CHALLENGER} (Bedrock Converse, cache points {'on' if args.cache_points else 'off'})")
-    print(f"  gate model: {GATE_PATTERN}, answered once per question and replayed to the second arm")
+    print(f"  voice arms: {VOICE_PATTERN} (Bedrock Messages API, cache_control as the engine sends it); "
+          f"{CHALLENGER} (Bedrock Converse, no cache points: Bedrock refuses them for this model); "
+          f"{ERGO_PATTERN} (Bedrock Converse, cache points on system)")
+    print(f"  gate model: {GATE_PATTERN}, answered once per question and replayed to the other arms")
     print(f"  engine flags: {json.dumps(ENGINE_FLAGS, sort_keys=True)}; voice max_tokens 2048 (engine default)")
-    print(f"  items: {len(questions)} questions x 2 arms = {2 * len(questions)} voice answers")
+    print(f"  items: {len(questions)} questions x 3 arms = {3 * len(questions)} voice answers")
     for w in WORLDS:
         qs = [q for q in questions if q["world"] == w]
         loaded, manifest = worlds[w]
@@ -205,7 +210,12 @@ def cache_probe(args, worlds) -> None:
     from engine.provider import bedrock_converse
     from engine.shape import shape_text
 
-    bedrock_converse.confirm_foundation_model(CHALLENGER, args.region)
+    from engine.provider.bedrock import resolve_model_id
+
+    if args.probe_model == CHALLENGER:
+        model_id = bedrock_converse.confirm_foundation_model(CHALLENGER, args.region)
+    else:
+        model_id = resolve_model_id(args.probe_model, args.region)
     client = bedrock_converse.make_client(args.region, cache_points=True)
     loaded, _ = worlds["syr"]
     system = [{"type": "text", "text": shape_text(), "cache_control": {"type": "ephemeral"}},
@@ -213,12 +223,12 @@ def cache_probe(args, worlds) -> None:
     out = []
     for n in (1, 2):
         try:
-            message = client.messages.create(model=CHALLENGER, max_tokens=16, system=system, messages=[{"role": "user", "content": "Reply with one word: peace."}])
-            out.append({"call": n, "usage": usage_dict(message.usage), "cache_points_sent": message.cache_points_sent, "text": message.content[0].text})
+            message = client.messages.create(model=model_id, max_tokens=16, system=system, messages=[{"role": "user", "content": "Reply with one word: peace."}])
+            out.append({"call": n, "model_id": model_id, "usage": usage_dict(message.usage), "cache_points_sent": message.cache_points_sent, "text": message.content[0].text})
         except RuntimeError as error:
-            out.append({"call": n, "error": str(error)})
+            out.append({"call": n, "model_id": model_id, "error": str(error)})
     print(json.dumps({"cache_probe": out}, indent=1))
-    (args.work / "cache_probe.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    (args.work / f"cache_probe_{model_id}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
 
 
 def main() -> None:
@@ -228,7 +238,7 @@ def main() -> None:
     parser.add_argument("--questions", type=Path, required=True)
     parser.add_argument("--dry-run", action="store_true", help="print the settings and counts; build no client")
     parser.add_argument("--cache-probe", action="store_true", help="two Converse calls with cache points on the syr prompt")
-    parser.add_argument("--cache-points", action="store_true", help="send cache points on the challenger's voice calls")
+    parser.add_argument("--probe-model", default=CHALLENGER, choices=(CHALLENGER, ERGO_PATTERN), help="the model --cache-probe calls")
     parser.add_argument("--only", nargs="*", help="question ids to run")
     guard.add_arguments(parser)
     args = parser.parse_args()
@@ -258,8 +268,10 @@ def main() -> None:
     voice_id = resolve_model_id(VOICE_PATTERN, args.region)
     gate_id = resolve_model_id(GATE_PATTERN, args.region)
     challenger_id = bedrock_converse.confirm_foundation_model(CHALLENGER, args.region)
+    ergo_id = resolve_model_id(ERGO_PATTERN, args.region)
     anthropic_client = make_client(args.region)
-    converse_client = bedrock_converse.make_client(args.region, cache_points=args.cache_points)
+    converse_client = bedrock_converse.make_client(args.region, cache_points=False)
+    converse_cached = bedrock_converse.make_client(args.region, cache_points=True)
     registry = load_registry()
     gate_dir = args.work / "gate"
     gate_dir.mkdir(exist_ok=True)
@@ -268,11 +280,11 @@ def main() -> None:
 
     for q in questions:
         loaded, _ = worlds[q["world"]]
-        for arm, model_id in (("sonnet", voice_id), ("deepseek", challenger_id)):
+        for arm, model_id in (("sonnet", voice_id), ("deepseek", challenger_id), ("ergo", ergo_id)):
             if (q["id"], arm) in done:
                 continue
             log: list = []
-            router = Router(anthropic_client, {voice_id: anthropic_client, challenger_id: converse_client}, gate_dir, log)
+            router = Router(anthropic_client, {voice_id: anthropic_client, challenger_id: converse_client, ergo_id: converse_cached}, gate_dir, log)
             try:
                 row = answer_one(loaded, registry, router, model_id, gate_id, q)
             except guard.LiveTestCapReached:
