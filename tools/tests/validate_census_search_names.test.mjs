@@ -48,6 +48,10 @@ test("a row with no kind or a wrong kind fails", () => {
   assert.equal(validate([{ ...good, kind: "nickname" }]).length, 1);
 });
 
+test("a name the entry tells, kind told here, passes", () => {
+  assert.deepEqual(validate([{ ...good, name: "Phrygian churches", kind: "told here" }]), []);
+});
+
 test("a row with no basis fails", () => {
   const { basis: _, ...bare } = good;
   assert.equal(validate([bare]).length, 1);
@@ -59,4 +63,30 @@ test("a tree basis that is not word for word in the entry fails", () => {
 
 test("a row needs exactly one of entry, country or region", () => {
   assert.equal(validate([{ ...good, country: "Iran" }]).length, 1);
+});
+
+const sid = "le-chambon-sur-lignon";
+const storyRow = {
+  name: "Le Chambon",
+  kind: "told here",
+  story: sid,
+  basis: { source: "story", story: sid, field: "text", text: "The high plateau around Le Chambon-sur-Lignon had been Protestant since the Reformation" },
+};
+
+test("a row that targets a story, with a basis word for word in that story, passes", () => {
+  assert.deepEqual(validate([storyRow]), []);
+});
+
+test("a story target needs a real story", () => {
+  assert.equal(validate([{ ...storyRow, story: "no-such-story" }]).length, 1);
+});
+
+test("a row cannot target a story and an entry", () => {
+  assert.equal(validate([{ ...storyRow, entry: "montanism-the-new-prophecy" }]).length, 1);
+});
+
+test("a story basis must name a real story, a text field and words that are in it", () => {
+  assert.equal(validate([{ ...storyRow, basis: { ...storyRow.basis, story: "no-such-story" } }]).length, 1);
+  assert.equal(validate([{ ...storyRow, basis: { ...storyRow.basis, field: "sources" } }]).length, 1);
+  assert.equal(validate([{ ...storyRow, basis: { ...storyRow.basis, text: "words the story never says" } }]).length, 1);
 });

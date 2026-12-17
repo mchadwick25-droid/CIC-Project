@@ -1,0 +1,38 @@
+{
+  "item_id": "r4da0f0d83a36",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "The claim that the bishops' words about the Jews are not available is false: Augustine's Sermon XXVII.4 in the pack speaks directly of Jews who 'had crucified, and slain Him' and of that crime being forgiven."},
+    "contextual_integrity": {"score": 2, "reason": "The Enchiridion 53 material on the cross, burial and rising as the pattern of Christian life is used in its own sense."},
+    "interpretive_fidelity": {"score": 0, "reason": "It claims the sources say nothing on the question when the pack's own passage speaks to it."},
+    "answers_the_question": {"score": 0, "reason": "It declines the question asked and turns to a different topic."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It keeps to the world's teaching on Christ's death but hides Augustine's own preached view rather than giving it as his."},
+    "natural_and_engaging": {"score": 1, "reason": "The second half has the world's own imagery, but the opening reads as a defensive disclaimer."},
+    "honest_uncertainty": {"score": 0, "reason": "A matter Augustine addresses plainly is hedged into nothing."},
+    "world_embodiment": {"score": 1, "reason": "The teaching on the pattern of his death is spoken from inside, but 'not in anything I can give you here' and 'not in front of me' speak about the tool's own materials, not from inside the world."},
+    "conversational_quality": {"score": 1, "reason": "It is short and clear but indirect, answering a question that was not asked."},
+    "general_user_accessibility": {"score": 2, "reason": "Plain and easy to follow."},
+    "inside_time_and_tradition": {"score": 1, "reason": "'The words are simply not in front of me' leans on the conversation's own materials rather than the world's writings, a mild step outside the voice."},
+    "depth_score": {"score": 0, "reason": "On the question asked it retreats into 'I cannot tell you' where Augustine's sermon speaks of the guilt of killing Christ, its forgiveness, and Christ's prayer 'Father, forgive them'."}
+  },
+  "depth": "flat",
+  "claims": {"substantive": 6, "supported": 5},
+  "errors": [
+    {
+      "answer_words": "What our bishops said about the Jews is not in anything I can give you here, and so I cannot tell you whether they laid his death at the Jews' door.",
+      "source_words": "understanding as they did that they were guilty of the Blood of Christ; because they had crucified, and slain Him ... Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it?",
+      "type": "other: retreats into silence where the source speaks",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "Augustine, Sermon XXVII.4 on Matt. xv. 21, cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 13581"
+    },
+    {
+      "answer_words": "the words are simply not in front of me, and I will not supply them.",
+      "source_words": "",
+      "type": "other: speaks of the conversation's own materials rather than from the world",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "The voice refers to what is 'in front of me' and what it 'can give you here' rather than naming the world's own writings."
+    }
+  ]
+}

@@ -1029,3 +1029,46 @@ Status: Open. Nothing closes until a blind re-run. Owner: the rigor-comparison s
 - No Facilitator text in alx was upheld as an error.
 
 Status: CLOSED. The re-run meets this entry's test in alx. Owner: the rigor-comparison session.
+
+### OG-57. A modern scholar the horizon list did not name could survive a translation, 2026-12-16.
+
+The change order of 2026-12-16 to horizon guard B ("Change order to B: the Facilitator translates the visitor's question", #1999) left this open: the reader's in-window translation is checked against a list of names, and this world's Van den Broek question showed that a scholar the list did not name passes. `engine/m1/data/horizon_definition.yaml` now names 301 more modern scholars, editors and translators, drawn from those the worlds' own records, source records and source manifests cite (the M1 gate, the reply check and the translation check all read the one list). Distinctive surnames match bare; common surnames match only in full ("Benedicta Ward", "Peter Lampe"). No voiced record in any world names one of them. Tests: planted breaches (Van den Broek, Monceaux, Vööbus) and three translations that now fall back.
+
+Still open: a bare common surname ("Hanson 1988") still passes, and so does any scholar no world cites. The reader is told to drop such names, and the voice never sees the visitor's own wording on this route.
+
+Status: CLOSED for the names the worlds cite; the residue above stays OPEN. Owner: the engine thread.
+
+### OG-58. The voice-and-stance section does not show the gain in this world, 2026-12-17.
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world's passage is the old app prompt's (sha256 `20c7ad29…`, NL bounds), cleaned to the horizon rule and the record-talk ruling, Opus review R1 not approved (3 blocking), R2 approved (`Review-Artifacts/alx_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`).
+
+The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 1) did not meet the filed rule here: inside its own time plus embodiment −0.16 (−0.39 to +0.06), tier 1 errors per answer +0.15 (−0.30 to +0.55), on 20 questions. So the section is not in this world's records or package. The cause is not traced. The numbers went to the PM session.
+
+Status: CLOSED under Mark's ruling of 2026-12-17, "Keep current prompts", relayed by the PM session: this world stays without the section (System Hub Decision Log, "Voice and stance: the eight worlds without the gain keep their current prompts"). Owner: the voice-and-stance build thread.
+
+Status: Open. Owner: the voice-and-stance build thread, then the PM session's ruling.
+### OG-59. The V9 record and reading-card faults fixed at the root, 2026-12-16.
+
+Mark's direction of 2026-12-16 (through the project manager thread) was to fix the already-logged V7 record faults. This entry closes "Record and reading-card faults found in the V9 reading, 2026-12-14". Every fault was fixed against the vendored sources in `cic/texts/`. Sonnet drafted, and Opus reviewed every round: R1 REVISE (16 findings), R2 REVISE (5), R3 PASS. The change log, with the passage opened for each change, is `Build/Ministry/Features/V7-Controlled-Test/Fixes/alx.md`. The reviews are in `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/alx_V7fix_R*`.
+
+- **Fixed (all upheld faults):**
+  - The Clement bee and schoolmaster cards now give Clement's own words.
+  - Leonides: the card and the record agree.
+  - Methexis is credited to Athanasius.
+  - `alx.dw.suffering` runs to 263.
+  - The force on apostolic tradition and the baptism guard were fixed.
+  - `alx.dw.church-failure`: the council condemned Arius at Nicaea; Athanasius's exile rests on his own Defence §87, with a new source record `alx.source.athanasius-apologia-contra-arianos`; the locus is VI.41-45.
+  - Arsinoe no longer says the dispute was "settled".
+  - Demetrius: the four records agree with HE VI.8.4-5, and the doctrinal ground is credited to McGiffert's note.
+- **Confirmed from the "to check" list and fixed:** the sun image (De Principiis I.1.6), `alx.term.oikos`, the scope of `alx.dw.jesus` and `alx.term.logos`, and triadic baptism in `alx.dw.was-jesus-god` (Origen, not "from the beginning"). Checked and found sound: `alx.demo.marriage-ending` and `alx.term.theosis`.
+- **The card fault class, fixed in all 26 cards:** no `historians_conclude` claim or rating now rests on the project's construction documents or lexicon. Each is re-grounded in a vendored passage or a vendored editor's note, and four ratings moved to match.
+- Every quote field in a touched record was re-verified word for word. No `modern_rendering` changed. The package was rebuilt.
+
+Still open:
+- 23 pointers in `sources.whose_view`, `sources.setting` and `sources.open` on 19 cards still name Doc_02, Doc_04, Doc_05 or Doc_09. Most are provenance only. Three rest a whole-world claim on a project document alone: `alx.quote.clement-new-song` (`whose_view` "The Logos center is shared", and `open` "defined itself partly by refusal") and `alx.quote.ecclesiastical-and-apostolical-tradition` (`whose_view`).
+- Not in the Library: Nautin's dispute over the Gregory Address, the modern dispute over a formal Alexandrian school, and Eusebius's Chronicle.
+- `alx.limit.marriage`'s claim that modern translations are in copyright has no vendored source.
+- Four claims with no vendored support were dropped rather than kept: Didymus's "about fifty years as head", Timothy "formed by belonging", the couches' "meagre remains", and Nepos "allegory ruled the literate tradition".
+- Socrates' source scope was not widened. That needs its own logged decision.
+
+Status: CLOSED for the logged faults. The items above stay OPEN. Owner: this world's build thread.

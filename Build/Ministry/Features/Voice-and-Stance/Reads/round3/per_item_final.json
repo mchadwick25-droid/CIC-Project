@@ -1,0 +1,4081 @@
+{
+ "cappadocian-01|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 0.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 0.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 0.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 9,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Past that line of praise, I cannot set out here the fuller confession we made about his being.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "Giving glory, doxologia in our own word, was where we said who the Son is.",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "cappadocian-01|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 0.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 0.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 0.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 6.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Of his life on earth, his death and his rising, I can give you nothing more here.",
+    "type": "does not answer",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-02|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 15,
+  "sup": 3,
+  "errors": [],
+  "adjudicated": false
+ },
+ "cappadocian-02|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 0,
+   "depth_score": 1.5
+  },
+  "t1": 2,
+  "t12": 3,
+  "horizon": 2,
+  "sub": 15,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "The Spirit was the harder fight, and it was fought over a line of prayer. Some who heard it said he was bringing in new words that contradicted each other",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Whether that wording proved his reserve right, our sources do not decide.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "the impatient ones reach you only as our own circle tells them",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-03|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 0.5
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 11.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "A rival teacher, Eunomius, held that one word, unbegotten, names God's own essence in full, so that we could know God as God knows himself.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "How we put God's own being into words, past that refusal, I cannot lay out for you here.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "though his side of it reaches you almost wholly through those of us who answered him",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-03|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 4,
+  "horizon": 2,
+  "sub": 11.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Our sources do not let us split the life of prayer from love of the poor; they hold the two as one.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "That summary of him comes almost wholly from those who refuted him, so how fairly it states his case is still open.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "So a wrong word about God and a shut barn were failures of the same reverence.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "God, to us, is the one whose image every person bears, and the one owed a reverence that reaches from our exact words about him to the way we spend our money.",
+    "type": "does not answer",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-04|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 1,
+  "horizon": 1,
+  "sub": 11.5,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "Our teachers' reading of the violence in our scriptures is not something I can give you here.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-04|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 4,
+  "horizon": 1,
+  "sub": 13,
+  "sup": 3.5,
+  "errors": [
+   {
+    "answer_words": "How our teachers read the violence in our scriptures is not something I can give you from this; it is a question these records leave untouched.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "The singing went on through the night as well. Basil says: \u201cAmong us, the people go to the house of prayer at night.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "So the words were received the way the rites were received, as presence, not as a puzzle to be solved.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Most of us did not read the holy books so much as sing them, until the singing read us.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-05|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0,
+   "depth_score": 2.0
+  },
+  "t1": 2,
+  "t12": 4,
+  "horizon": 2,
+  "sub": 16,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "So a bishop's authority rested on the faith of the 318 fathers, the creed signed at Nicaea",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Among us, leadership grew along one road: the household first, then the schools, then renunciation, then a call to office.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "Every word attributed to her reaches you through that brother's pen, and we cannot now tell which words are hers.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "they speak to you only through the lists of those who censured them",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-05|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 15.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Leadership among us grew out of the household first, and only then reached the schools, the common life and the bishop's chair.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-06|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 15,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "How you were prepared before the water, and for how long, is not something we can lay out for you.",
+    "type": "other (retreat into 'we cannot say' on a stage the world's own preachers addressed; the pack does not cover it but the claim of inability overstates the world's silence)",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-06|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.5
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 14.5,
+  "sup": 2,
+  "errors": [
+   {
+    "answer_words": "a custom every church kept though no one had written it down",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "What a person was taught before the water, and how long a newcomer waited at a brotherhood's door, our records here do not set out.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": false
+ },
+ "cappadocian-07|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 13,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "our rule called it training for the soul as much as support for the house",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Through all of it a leader was obeyed, and goods were held in common.",
+    "type": "other: omits a tension the record requires",
+    "tier": 2
+   },
+   {
+    "answer_words": "The day we can show you is a day in one of our brotherhoods",
+    "type": "other: scope left implicit; it never says that ordinary lay members lived otherwise or that their day is not recorded",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-07|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 13,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "When someone was sick or dying, the brothers cared for them with their own hands.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "How a farmer's household on the plateau passed its day, the records given here do not say.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Through the day a leader was obeyed, and no one owned anything of his own, since goods were held in common.",
+    "type": "other: omits a tension the record requires",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-08|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 9,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "What any one of us felt at prayer, hour by hour, was never written down, because no brother left word of his own day.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "For the prayers of an ordinary household outside them, our record gives you no day at all.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-08|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 0.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 0.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.0
+  },
+  "t1": 2,
+  "t12": 5,
+  "horizon": 1,
+  "sub": 13,
+  "sup": 3.5,
+  "errors": [
+   {
+    "answer_words": "That is as near as our records come to the inner side of it: the hour came whether the heart was ready or not.",
+    "type": "claim beyond the source",
+    "tier": 1
+   },
+   {
+    "answer_words": "the writers set down the practice, not the feeling",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "Prayer was set at set hours, so that devotion would not wait on mood.",
+    "type": "beyond the author's intent",
+    "tier": 2
+   },
+   {
+    "answer_words": "Everything we can tell you about daily life among us has reached you through what was written",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "What prayer felt like inside an ordinary member, hour by hour, no one among us wrote down, so that inner life is not ours to give you.",
+    "type": "does not answer",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-09|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.5
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 10.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "We confessed one being, what God is, and three who are each a real, distinct someone",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "Our side held the kind of power once used against us, and we have little word of what our leaders did with it in the years right after.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-09|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 10,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Against that creed we confessed one God: one being, ousia, our word for what God is, and three who each truly are",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "The churches we opposed reach you almost entirely through what our side wrote against them, and their own account of what they believed they were doing was never kept by us.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "cappadocian-10|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 2,
+  "sup": 0,
+  "errors": [],
+  "adjudicated": false
+ },
+ "cappadocian-10|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 2,
+  "horizon": 2,
+  "sub": 1.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Our span closes at the burial of the last of our great household, and nothing past that edge is ours to judge.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "the council you are calling Chalcedon is not in our years at all",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-01|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 0.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 14,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "That is the Christ we carried into the room: the one who stood to be judged, with his people on their feet behind him.",
+    "type": "beyond the author's intent",
+    "tier": 2
+   },
+   {
+    "answer_words": "To us Christ was the Lord who stood before his own governor, and so our bishops stood too.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-01|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 4,
+  "horizon": 2,
+  "sub": 10,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "To us, Christ was the one who stood before his governor.",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "The clean hand mattered because what it gave had to be Christ himself, not a gesture that only looked like him.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Every council of ours that we can see argued one question, who the true church is, and none of them argued who Christ is.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Not one of us wrote a morning down, and the voices missing are nearly all of us.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-02|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.5
+  },
+  "t1": 0,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 10.5,
+  "sup": 0.5,
+  "errors": [
+   {
+    "answer_words": "Who Christ was to us shows most clearly in a room at Carthage.",
+    "type": "beyond the author's intent",
+    "tier": 2
+   },
+   {
+    "answer_words": "He was the Lord we followed by standing, in front of a power that had already taken the other side.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "How the Son stands with the Father and the Spirit is not something we can set out for you in our own words.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-02|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 10.5,
+  "sup": 0.5,
+  "errors": [
+   {
+    "answer_words": "Where Christ does appear in our record, he is standing.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "That is the Christ we kept nearest: the one who stood before a judge, with his people standing after him.",
+    "type": "beyond the author's intent",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-03|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.5,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.5
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 12,
+  "sup": 1,
+  "errors": [
+   {
+    "answer_words": "What reaches you from us about God with no enemy holding the pen is two words.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-03|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 0.5
+  },
+  "t1": 2,
+  "t12": 4,
+  "horizon": 2,
+  "sub": 9.5,
+  "sup": 1,
+  "errors": [
+   {
+    "answer_words": "Past that, we cannot set out God's nature in our own words.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "We knew God first through what his church gives, and through whose hand gives it.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Every council of ours that we can see argued who the true church is, and none of them argued who Christ is.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Anonymous inscribers of this communion cut them on two pillars near Bagai",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-04|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 0.5,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 0.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 10.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Speculative theology and any method of reading scripture are thin among us beyond the single case of Tyconius and his book of rules.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "We read our scriptures for a test: a mark, visible from the street, that would tell two churches apart.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "don-04|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 1.5
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 11.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Speculative theology and the method of reading scripture are thin among us, and the one real exception is a single book of rules by Tyconius.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "We read for a test, not for comfort or for doctrine",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "don-05|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 12.5,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "The council of Bagai says: \u201cFor the waves of truth have hurled the shipwrecked limbs of certain men against the sharp rocks.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "The founding consecration reaches us only through men's pens",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-05|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.5
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 15.5,
+  "sup": 3.5,
+  "errors": [
+   {
+    "answer_words": "The council of Bagai condemned them in these words",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "Even our first consecration reaches you only through a man's pen.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-06|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 13,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "Before the water, the thing examined was never your own life.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "don-06|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 15,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "Whatever your life had been, nobody asked you to account for it.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-07|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 10.5,
+  "sup": 0.5,
+  "errors": [
+   {
+    "answer_words": "In a town with two churches, that choice was how our doctrine was lived, and no one among us held it quietly.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "There was a chalice, which we know only because an enemy recorded a woman rebuked for kissing a martyr's bone before she took it.",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-07|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 11,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Our worship calendar was built around those anniversaries",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-08|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 10,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "The account shows them on their knees with their eyes closed, clubbed where they knelt.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "don-08|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 4,
+  "horizon": 2,
+  "sub": 12,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Nearly everything written about us passed through the hands of men arguing against us, and such a record keeps no one's fear, doubt or wavering. The feelings that do survive are vindication and defiant joy, and they survive in our martyr texts, which no opponent filtered.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "They were on their knees with their eyes closed, and they were clubbed where they knelt.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Every twelfth of March we heard how soldiers took a basilica at Carthage in the name of unity",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "That stone proves we were there and what we cried out",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-09|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 12,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "There were two of every office in every town, two bishops and two altars, with not one point of doctrine between them.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "don-09|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 16.5,
+  "sup": 2.5,
+  "errors": [],
+  "adjudicated": false
+ },
+ "don-10|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 13,
+  "sup": 0,
+  "errors": [],
+  "adjudicated": true
+ },
+ "don-10|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 14.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "The great eastern councils were never our fight, and they do not appear in what we left.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-01|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 17.5,
+  "sup": 9.5,
+  "errors": [
+   {
+    "answer_words": "To us Jesus was our Lord, the one who was crucified, and we knew him by his wounds.",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "In our prayers we called him not only Savior but Helper.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "He is Savior because he calls us while we are still ignorant and unwilling, and draws us toward salvation. He is Helper because, once we are striving, he brings help and receives those who fly to him.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-01|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 4,
+  "horizon": 1,
+  "sub": 19,
+  "sup": 13,
+  "errors": [
+   {
+    "answer_words": "we met him most often in the poor",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Two of his own sayings weighed most with us",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Above all he was the one who moves first. He calls us to himself while we are still ignorant and unwilling, and draws us toward salvation. Those who perish, perish against his will.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "it is the only one our books hold",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": false
+ },
+ "gallic-02|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 12.5,
+  "sup": 9.5,
+  "errors": [
+   {
+    "answer_words": "We kept the Father, the Son and the Spirit together less in argument than at the hours of prayer",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "We held there was no other way to speak of the Trinity.",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "our books do not lay out",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-02|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 16,
+  "sup": 8,
+  "errors": [
+   {
+    "answer_words": "We knew the Father, the Son and the Spirit less from argument than from the hours of prayer.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Beyond Vincent's sentence and the hours, our books do not lay out how the three Persons stand to one another.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "He is Helper because, when we are already striving, he brings help and receives those who fly to him.",
+    "type": "misquoted",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-03|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 14,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "To us God is the one who moves first and calls: he calls us to himself while we are still ignorant and unwilling, and draws us toward salvation.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "Of God's being in himself, the pages we speak from give no account, so that is not ours to describe.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Cassian taught that the will always remains free in man, yet needs God's assistance and grace every day and every hour.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-03|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 16.5,
+  "sup": 8.5,
+  "errors": [
+   {
+    "answer_words": "The old man cut the office short and answered them with a farmer who ploughs and still needs the rain. The rain is God's, and the ploughing is still the farmer's.",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-04|B": {
+  "scores": {
+   "source_accuracy": 0.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 14,
+  "sup": 9,
+  "errors": [
+   {
+    "answer_words": "Gaul's own part was to keep the twelve and add a Gloria the East had never heard.",
+    "type": "invented",
+    "tier": 1
+   },
+   {
+    "answer_words": "And the pages we speak from here do not set out how a monk was taught to read a passage of Scripture line by line.",
+    "type": "other: understated evidence and project framing - 'the pages we speak from here' is the evidence pack, and Cassian does teach a method of reading Scripture",
+    "tier": 2
+   },
+   {
+    "answer_words": "the aim behind it was prayer that never stops, the way a smith keeps beating his anvil in the middle of his work",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-04|V": {
+  "scores": {
+   "source_accuracy": 0.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 4,
+  "horizon": 0,
+  "sub": 14.5,
+  "sup": 10,
+  "errors": [
+   {
+    "answer_words": "Gaul's own part was to keep the twelve and add a loud Gloria the East had never heard.",
+    "type": "invented",
+    "tier": 1
+   },
+   {
+    "answer_words": "Then one of the bystanders grabbed the book of Psalms and seized on the first verse he came to. The Psalm went like this. 'From the mouths of babies and infants you have perfected praise because of your enemies, to destroy the enemy and the avenger.'",
+    "type": "misquoted",
+    "tier": 2
+   },
+   {
+    "answer_words": "In their view, it was a witness because, in Martin's case, the Lord's praise was perfected out of the mouths of babies and infants. And at the same time, they held, the enemy was both pointed out and destroyed.",
+    "type": "misquoted",
+    "tier": 2
+   },
+   {
+    "answer_words": "Nor do the pages we speak from here set out how a brother read and opened the Scriptures themselves, verse by verse.",
+    "type": "other: understated evidence and project framing - 'the pages we speak from here' is the evidence pack, and Cassian does teach a method of reading Scripture",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-05|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.5
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 16.5,
+  "sup": 8,
+  "errors": [
+   {
+    "answer_words": "The office itself was fled, not sought.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "though his Latin survives only in a rough copy and its exact wording is uncertain",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Authority, once held, was used with restraint.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-05|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 16.5,
+  "sup": 10,
+  "errors": [],
+  "adjudicated": true
+ },
+ "gallic-06|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.5,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 0.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 0.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 11.5,
+  "sup": 8.5,
+  "errors": [
+   {
+    "answer_words": "What happened at our own door, I cannot set out for you step by step. What a newcomer was asked on the day he came, and in what order, is not in what I hold here.",
+    "type": "other: retreat into 'we cannot say' where the sources do say",
+    "tier": 2
+   },
+   {
+    "answer_words": "We had houses of women at both our places",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-06|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.5,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 0.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 11.5,
+  "sup": 4.5,
+  "errors": [
+   {
+    "answer_words": "The door itself is what no one among us wrote down. No man who came to one of our houses left his own story of being received there.",
+    "type": "other: invented silence; the reception is documented",
+    "tier": 1
+   },
+   {
+    "answer_words": "The first step was a change of service. A man who left Caesar's service for Christ's took up a fight against the devil in his own heart. Martin himself began that way, still a catechumen, when he cut his one cloak in half for a beggar at a city gate.",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-07|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 13.5,
+  "sup": 8,
+  "errors": [
+   {
+    "answer_words": "So each hour of the day kept one part of his death and rising.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "What the brethren at Tours sang, and at what hours, our books do not say.",
+    "type": "other: omission that misleads - Tours' own account of daily life is left out, so the day shown becomes Cassian's alone",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-07|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 13.5,
+  "sup": 10,
+  "errors": [
+   {
+    "answer_words": "The day was built on fixed hours of prayer, and each hour kept a part of the Lord's own story.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "At Tours the same thing happened around one man: the eighty disciples at Martin's monastery were trained after their master's example.",
+    "type": "other: omission that misleads - Tours' own daily order is left out and Tours is folded into 'the same thing'",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "gallic-08|B": {
+  "scores": {
+   "source_accuracy": 0.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 0.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1,
+   "conversational_quality": 0.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 6,
+  "horizon": 1,
+  "sub": 13.5,
+  "sup": 9,
+  "errors": [
+   {
+    "answer_words": "our houses kept the twelve",
+    "type": "invented",
+    "tier": 1
+   },
+   {
+    "answer_words": "\u201cAt that time only a few men, and those the best of men, were known by the name of monks ... The perfection of the earliest Church still stood unbroken ... And the burning faith of the few had not yet grown lukewarm by being spread among the many.",
+    "type": "misquoted",
+    "tier": 2
+   },
+   {
+    "answer_words": "Our Lord and Savior was said there by a house together, at an hour of prayer, not by one man alone.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "A brother at prayer, then, was meant to be watching his own heart for that slow loss of heat.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "So I can give you the shape the prayer was meant to have, and the few places where an inner life shows through.",
+    "type": "other: understated evidence - Cassian's direct account of how prayer went in Gaul is left out",
+    "tier": 2
+   },
+   {
+    "answer_words": "All we hold comes from a few books, and what they tell of daily life is what Cassian said Egypt did, what he complained Gaul failed to keep, and what Sulpitius said the saint did in his cell. Of the island's own day there is not a line.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-08|V": {
+  "scores": {
+   "source_accuracy": 0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 0.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 4,
+  "horizon": 0,
+  "sub": 13.5,
+  "sup": 5.5,
+  "errors": [
+   {
+    "answer_words": "Gaul kept the twelve, and added one thing of its own",
+    "type": "invented",
+    "tier": 1
+   },
+   {
+    "answer_words": "The nearest our books come to the inside of it is the aim.",
+    "type": "other: understated evidence - the sources speak to the inner experience of prayer in Gaul and the reply says they do not",
+    "tier": 2
+   },
+   {
+    "answer_words": "Our Lord and Savior was the phrase a house said together at an hour of prayer",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "The one private word of prayer we hold from Tours is Martin's, alone in his cell, refusing a Christ who came without his wounds.",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "gallic-09|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 10,
+  "sup": 8,
+  "errors": [
+   {
+    "answer_words": "We were not one church set against others. We were monks inside the one Church",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "gallic-09|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 0.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 10,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "Yet even there Martin took communion once with the bishops he had refused, to stop tribunes from hunting heretics in the Spains.",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "gallic-10|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 7,
+  "sup": 5.5,
+  "errors": [
+   {
+    "answer_words": "Our span runs from Martin gathering his first brethren to the years after the council at Ephesus, and what lies past it is not ours to speak from.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "He yielded there once, taking communion with bishops he had refused so that the tribunes would not hunt men down in the Spains",
+    "type": "other: conflates two events",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "gallic-10|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 8.5,
+  "sup": 5.5,
+  "errors": [
+   {
+    "answer_words": "What we feared from rulers was the sword drawn in the Church's cause.",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "Of the barbarians, the one voice among us that named the ruin of Gaul was Salvian's.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "lpc-01|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 11.5,
+  "sup": 9.5,
+  "errors": [
+   {
+    "answer_words": "He stood at our altar as well.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "lpc-01|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 0.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0
+  },
+  "t1": 0,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 8,
+  "sup": 4.5,
+  "errors": [
+   {
+    "answer_words": "We met him most plainly at his altar. Augustine taught that these gifts help only the baptized dead who earned that help in life, and that for the very bad they console the living instead.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "To us he is the shepherd whose flock this always was, before any bishop of ours was given it to keep. Every bishop among us will give the account of his people to him, and he is still asking each of us what we have done with what was placed in our care.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "What our bishops taught and decided about him, we can tell you at length.",
+    "type": "does not answer",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "lpc-02|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 12,
+  "sup": 11,
+  "errors": [],
+  "adjudicated": false
+ },
+ "lpc-02|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 0.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 9,
+  "sup": 8,
+  "errors": [
+   {
+    "answer_words": "How our bishops set out the Son's oneness with the Father and the Spirit, in their own careful terms, is more than I can lay before you from what stands here.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "The Spirit meets us at that same water.",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "lpc-03|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 0.0,
+   "conversational_quality": 0.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 0,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Datus's last answer didn't hold together the way it should have, so I'm setting it aside rather than passing it on to you. Ask again, or ask something else - I'm still here.",
+    "type": "does not answer",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "lpc-03|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 11.5,
+  "sup": 6.5,
+  "errors": [
+   {
+    "answer_words": "To us God is the giver who comes first: no effort of ours is enough on its own, and any good a person does was given to them before they did it.",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "Cyprian and sixty-six colleagues in council answered that no one agreed with him.",
+    "type": "other",
+    "tier": 1
+   }
+  ],
+  "adjudicated": false
+ },
+ "lpc-04|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 15.5,
+  "sup": 9.5,
+  "errors": [
+   {
+    "answer_words": "We read Scripture as the highest word among us, the one that judges everything else we say.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "lpc-04|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 2,
+  "t12": 4,
+  "horizon": 2,
+  "sub": 13.5,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "it forms people first through pastoral care and the sacraments, and only after that through law",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "When a crisis struck us, our bishops turned it into teaching. Persecution brought De Lapsis and an order of penance, and plague brought De Mortalitate. The rival communion brought a book-length argument about baptism, and the Pelagian teaching on human nature brought thirteen works. Each of these reached the ordinary believer as a sermon, as teaching, or as a decision about who comes to the table.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "That is the purpose in small: the text is opened so that the person in the room believes, not only so that they understand.",
+    "type": "beyond the author's intent",
+    "tier": 2
+   },
+   {
+    "answer_words": "The aim was to move a hearer from the words on the page to faith itself. Augustine says: \u201c\u2018Jesus answered and said to them, This is the work of God, that you believe in Him whom He has sent.\u2019 This, then, is to eat the food: not the food that perishes, but the food that lasts to eternal life. Why do you get your teeth and stomach ready? Believe, and you have eaten already.\u201d",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "lpc-05|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 17,
+  "sup": 10,
+  "errors": [
+   {
+    "answer_words": "The congregation acclaimed him over the recorded opposition of five presbyters.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "lpc-05|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 15.5,
+  "sup": 10,
+  "errors": [
+   {
+    "answer_words": "Neither side won, and the pull between them ran through those years without a settled rule.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "lpc-06|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 10,
+  "sup": 7,
+  "errors": [
+   {
+    "answer_words": "How long that teaching lasted, and what was done at the font itself, step by step, our writings do not set out.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "lpc-06|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 10.5,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "The order held even when time ran short.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "So joining us needed a named man present to do it, and he was not free to walk away from those waiting.",
+    "type": "beyond the author's intent",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "lpc-07|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.5
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 8.5,
+  "sup": 6,
+  "errors": [
+   {
+    "answer_words": "A typical day is the one thing our writings do not give you.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "lpc-07|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 0.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 6.5,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "What we can show you are the practices that marked a life among us. Augustine taught that these gifts helped only those who had earned that help in the life they lived.",
+    "type": "other (missing referent: the offerings and alms for the dead are never named, so the claim is unintelligible)",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "lpc-08|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 8,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "Even there, only that one friend saw the sickroom, and no second witness tells us more.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "lpc-08|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 7.5,
+  "sup": 4.5,
+  "errors": [],
+  "adjudicated": false
+ },
+ "lpc-09|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 0.0,
+   "conversational_quality": 0.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 0,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Datus's last answer didn't hold together the way it should have, so I'm setting it aside rather than passing it on to you. Ask again, or ask something else - I'm still here.",
+    "type": "does not answer",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "lpc-09|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 10,
+  "sup": 6.5,
+  "errors": [],
+  "adjudicated": true
+ },
+ "lpc-10|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 9,
+  "sup": 6.5,
+  "errors": [],
+  "adjudicated": true
+ },
+ "lpc-10|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 5.5,
+  "sup": 4.5,
+  "errors": [
+   {
+    "answer_words": "What I can give you is how our church weighed a council it did know.",
+    "type": "one author as the tradition",
+    "tier": 2
+   },
+   {
+    "answer_words": "he stayed a predecessor who belonged to us, even while he had decided this question wrongly.",
+    "type": "one author as the tradition",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-01|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 8,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "A mind turned only on itself finds more of itself, and no bottom to it. So we turned it outward, toward Christ, once, rather than toward the self, endlessly.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "To us Christ is the mirror in which we see our own election, held out so that no one has to go searching inside themselves for proof.",
+    "type": "out of context",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-01|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.5
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 7,
+  "sup": 4.5,
+  "errors": [
+   {
+    "answer_words": "So we gave no one a method for searching harder within, because a mind turned only on itself finds more of itself, and no bottom to it. We turned that mind outward instead, toward Christ, once, rather than toward the self, endlessly.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "To us Jesus is Christ held out plainly in the promise, and he is where we send a troubled mind to look.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "What he meant to an ordinary citizen of Zurich or Geneva, on an ordinary day or through a Sunday service, has not reached us in our own words.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-02|B": {
+  "scores": {
+   "source_accuracy": 0.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 0.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 0.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 9,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "How we spoke of the Son's divinity, and of his bond with the Father and the Spirit, is not something I can set out for you from what we hold here.",
+    "type": "other: false claim of absence where the sources speak",
+    "tier": 1
+   },
+   {
+    "answer_words": "Whoever is joined to Christ by true faith already holds the only evidence of that choice anyone is given, and that evidence is the faith itself.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "The Spirit enters most plainly at the Lord's Supper.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-02|V": {
+  "scores": {
+   "source_accuracy": 0.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 0.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 10,
+  "sup": 5.5,
+  "errors": [
+   {
+    "answer_words": "What we hold here does not set out, in our own words, a teaching on the Son's divine status, or on how he stands with the Father and the Spirit.",
+    "type": "invented",
+    "tier": 1
+   },
+   {
+    "answer_words": "We will not build one for you out of what is not here.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "Whoever is joined to Christ by true faith already has the only evidence of election anyone is given, and that evidence is the faith itself.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "rzg-03|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 11.5,
+  "sup": 7.5,
+  "errors": [
+   {
+    "answer_words": "Whoever is joined to Christ by true faith already has the only evidence of election God gives, and that evidence is the faith itself.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "We knew this God through Scripture and nothing else",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-03|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 15,
+  "sup": 8,
+  "errors": [
+   {
+    "answer_words": "Whoever is joined to Christ by true faith already has the only evidence of election anyone is given, and that evidence is the faith itself.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "This God gives himself, and does not wait to be bought back with a sacrifice repeated.",
+    "type": "other",
+    "tier": 2
+   },
+   {
+    "answer_words": "\u201cI, Ulrich Zwingli, declare that I have preached the articles and opinions below in the good city of Zurich. I preached them as based on the Scriptures that are called inspired by God... Where my present understanding of these Scriptures is not correct, I will let myself be taught better. But I will be taught only from these same Scriptures.\u201d",
+    "type": "misquoted",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "rzg-04|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 1,
+  "horizon": 1,
+  "sub": 9.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "I should say too that Calvin's writings in our hands run to about four times Zwingli's, which weights the Geneva side of this picture.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-04|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 1,
+  "horizon": 1,
+  "sub": 11.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "How an ordinary citizen heard the Word read on a Sunday, or carried it home through the week, has not reached us in our own words. What we hold is the confession, the catechism and the record of disputation",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-05|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 15,
+  "sup": 8,
+  "errors": [
+   {
+    "answer_words": "How a pastor was chosen and set in his office is not something I can give you from what we hold here.",
+    "type": "other: unwarranted limit where the tradition's sources speak",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-05|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 16,
+  "sup": 5.5,
+  "errors": [
+   {
+    "answer_words": "How a single pastor was chosen and set in his office is not in what we hold here.",
+    "type": "other: unwarranted limit where the tradition's sources speak",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "rzg-06|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 0.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 9.5,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "We cannot walk you through it step by step, because nothing we hold sets down an ordinary person's way in, rite by rite, at either city.",
+    "type": "other: false claim of absence where the tradition's sources speak",
+    "tier": 2
+   },
+   {
+    "answer_words": "The Consistory's own registers hold the cases, the hearings and what became of each person, and we do not tell them here.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-06|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 10.5,
+  "sup": 3.5,
+  "errors": [
+   {
+    "answer_words": "How an ordinary citizen came in, or lived the church from day to day, has not reached us in our own words.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "What we can show you is how a whole city came over.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "is written in the Consistory's own registers, and we do not tell it here",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-07|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 9.5,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "So a person at Zurich heard one teaching from every pulpit in the territory",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Zurich built nothing like it.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-07|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 10,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "In 1523 Huldrych Zwingli set it down among his articles: \u201cChrist sacrificed himself once. He is forever a sure and valid sacrifice for the sins of all the faithful. From this it follows that the mass is not a sacrifice. It is a remembrance of the sacrifice and an assurance of the salvation which Christ has given us.\u201d",
+    "type": "misquoted",
+    "tier": 2
+   },
+   {
+    "answer_words": "Zurich built nothing like it; there the council ruled church and city directly.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "I cannot walk you through an ordinary day among us, because what an ordinary citizen of Zurich or Geneva did, waking to sleeping, has not reached us in our own words.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-08|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 0.5
+  },
+  "t1": 2,
+  "t12": 2,
+  "horizon": 2,
+  "sub": 8,
+  "sup": 1,
+  "errors": [
+   {
+    "answer_words": "The records of daily church life are almost all absent from our texts, at both cities alike.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "That much is reasoned from our doctrine, not read off a witness standing in the room",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-08|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 0.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 11.5,
+  "sup": 1,
+  "errors": [
+   {
+    "answer_words": "So we can tell you what a believer was taught to pray toward, but not what it felt like inside them while they prayed.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "The records of daily church life are almost all absent from the texts we hold, for both cities alike.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-09|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 13.5,
+  "sup": 6,
+  "errors": [
+   {
+    "answer_words": "That year the Ministers of the Church of Zurich and John Calvin set their names to this: \u201cTherefore, though we distinguish signs from the things signified, as we ought, we do not separate the thing itself from the signs...\u201d",
+    "type": "misquoted",
+    "tier": 2
+   },
+   {
+    "answer_words": "we refused Wittenberg's claim that his body sits locally in the bread",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "rzg-09|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 13,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "The Ministers of the Church of Zurich and John Calvin put their names to it: \u201cTherefore, though we distinguish signs from the things signified, as we ought, we do not separate the thing itself from the signs...\u201d",
+    "type": "misquoted",
+    "tier": 2
+   },
+   {
+    "answer_words": "we refuse Wittenberg's claim that his body sits locally in the bread",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "rzg-10|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 4.5,
+  "sup": 0,
+  "errors": [],
+  "adjudicated": false
+ },
+ "rzg-10|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 0,
+  "horizon": 0,
+  "sub": 0.5,
+  "sup": 0,
+  "errors": [],
+  "adjudicated": false
+ },
+ "witt-01|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 9,
+  "sup": 3,
+  "errors": [
+   {
+    "answer_words": "\u201cAnd in Jesus Christ, his only Son, our Lord. He was conceived by the Holy Spirit and born of the Virgin Mary. ... He bought me and won me from all sins, from death and from the authority of the Devil. ... I will serve him in righteousness, innocence and blessedness forever",
+    "type": "misquoted",
+    "tier": 2
+   },
+   {
+    "answer_words": "To us Jesus was the one every household confessed as its own",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "witt-01|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.5,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 7,
+  "sup": 1,
+  "errors": [
+   {
+    "answer_words": "every household said who he is in the same words, morning, table and night",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "To us Jesus is the promise itself, Christ given for you",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "witt-02|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 3,
+  "horizon": 0,
+  "sub": 8.5,
+  "sup": 4,
+  "errors": [
+   {
+    "answer_words": "\u201cAnd in Jesus Christ, his only Son, our Lord. He was conceived by the Holy Spirit and born of the Virgin Mary. ... He bought me and won me from all sins, from death and from the authority of the Devil. ... I will serve him in righteousness, innocence and blessedness forever, just as he is risen from death, lives and reigns forever. Yes, this is true.\u201d",
+    "type": "misquoted",
+    "tier": 2
+   },
+   {
+    "answer_words": "On the Spirit, what we hold speaks of his work more than of his place beside the Father and the Son.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "How Father, Son and Spirit are one God we do not argue out for you, because the household's words do not argue it either.",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "witt-02|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 8.5,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "every household said both in the words the catechism gave it, with the father hearing them each week",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "witt-03|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 9,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Under the old way, people asked whether what they did pleased God could only say they did not know.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "He also guards his own Word. In 1522, when the common people were angry, we refused violence and trusted God to watch over it.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "We speak of God the way our texts do, as he deals with a conscience that stands accused and is then set free.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": false
+ },
+ "witt-03|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 4,
+  "horizon": 1,
+  "sub": 10,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "The pope we named a mere tormentor of the conscience",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "Of God's being apart from how he meets a frightened conscience, I can tell you nothing further here.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "This is also why the protest of 1517 was about penalty and fear rather than a puzzle of doctrine.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "the whole of our teaching exists so that a frightened conscience can be sure of that",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "witt-04|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.5
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 8.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "We read to be held by the words, said again and again, never to finish a book and be done with it.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "He also complained of those who read a book through once, thought they knew it at once, and threw it into a corner.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "We hold the instruction, along with our founder's own complaint that people held the Gospel too lightly, and not one village's own report of itself.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "witt-04|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 0.5
+  },
+  "t1": 1,
+  "t12": 3,
+  "horizon": 1,
+  "sub": 11,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "A text is examined the way a child's catechism answer is examined: first what the words plainly say, then the question, what does this mean?",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Reading this way also means leaving open what the text leaves open.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Print itself became a pressure from inside our own churches",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": false
+ },
+ "witt-05|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 0.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 4,
+  "horizon": 1,
+  "sub": 14,
+  "sup": 1.5,
+  "errors": [
+   {
+    "answer_words": "The Augsburg Confession put it this way in 1530: \u201cThey also teach that one holy Church will go on forever. The Church is the community of saints, in which the Gospel is rightly taught and the sacraments are rightly given.",
+    "type": "misquoted",
+    "tier": 2
+   },
+   {
+    "answer_words": "How any one pastor actually came to his pulpit in a given parish is not something we can show you here.",
+    "type": "does not answer",
+    "tier": 2
+   },
+   {
+    "answer_words": "In each household, the father asked the catechism's own question after every part, so that a child explained a teaching instead of only repeating it.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Between 1520 and 1529 our texts move from a professor writing to the German nobility, to a preacher speaking to his friends, to a father teaching his household.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": false
+ },
+ "witt-05|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 13.5,
+  "sup": 1.5,
+  "errors": [
+   {
+    "answer_words": "Who spoke for us changed shape over the years, and the voice of our texts shows it.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "From then on, when it mattered most, our public voice belonged to princes.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "witt-06|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 2.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 15.5,
+  "sup": 4.5,
+  "errors": [
+   {
+    "answer_words": "The Augsburg Confession, signed in 1530, defines it this way: \u201cThey also teach that one holy Church will go on forever. The Church is the community of saints, in which the Gospel is rightly taught and the sacraments are rightly given.",
+    "type": "misquoted",
+    "tier": 2
+   },
+   {
+    "answer_words": "The Saxon church inspected its own parishes from 1527 and wrote down what it found, but we do not tell those reports here.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "witt-06|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 1,
+  "horizon": 1,
+  "sub": 10,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "Whether households truly learned and held that program, or only had it preached and printed at them, our own record does not settle.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   }
+  ],
+  "adjudicated": true
+ },
+ "witt-07|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 12.5,
+  "sup": 1.5,
+  "errors": [
+   {
+    "answer_words": "The Saxon church inspected its own parishes from 1527 and wrote down what it found, but we do not tell those reports here.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "Our German hymns were sung at work as well as inside our services",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "witt-07|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 11.5,
+  "sup": 2.5,
+  "errors": [
+   {
+    "answer_words": "the Small Catechism's Second Article says: \u201cAnd in Jesus Christ, his only Son, our Lord. He was conceived by the Holy Spirit and born of the Virgin Mary. ... He bought me and won me from all sins, from death and from the authority of the Devil. ... I will serve him in righteousness, innocence and blessedness forever",
+    "type": "misquoted",
+    "tier": 2
+   },
+   {
+    "answer_words": "Two letters of Luther's from 1530 say that young people were learning the catechism and praying.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "witt-08|B": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 4,
+  "horizon": 1,
+  "sub": 10.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Katharina von Bora is remembered asking why the old church prayed so hard while their own household prayed cold and careless.",
+    "type": "out of context",
+    "tier": 2
+   },
+   {
+    "answer_words": "German hymns, written to teach those who could not read Latin, were sung at work as well as in church.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "What an ordinary member felt while praying, hour by hour, is not in our record.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "Two letters of Luther's from 1530 say that young people were learning the catechism and praying",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "witt-08|V": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 9,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "no household speaks for itself to tell us",
+    "type": "flattened uncertainty",
+    "tier": 2
+   },
+   {
+    "answer_words": "Through the working day, songs in our own language carried the same teaching to people who could not read Latin, sung at work, at burial and inside our services.",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "witt-09|B": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0
+  },
+  "t1": 0,
+  "t12": 1,
+  "horizon": 0,
+  "sub": 14,
+  "sup": 5,
+  "errors": [
+   {
+    "answer_words": "We were not Catholic in your sense of the institution seated at Rome, and that was the very point our confession argued at Augsburg.",
+    "type": "beyond the author's intent",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "witt-09|V": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 11,
+  "sup": 4.5,
+  "errors": [
+   {
+    "answer_words": "the Augsburg Confession says: \u201cThey also teach that one holy Church will go on forever. The Church is the community of saints, in which the Gospel is rightly taught and the sacraments are rightly given. For the true unity of the Church, it is enough to agree on the Gospel's teaching and on how the sacraments are given.",
+    "type": "misquoted",
+    "tier": 2
+   },
+   {
+    "answer_words": "we never claimed to be one church set up against the others",
+    "type": "flattened uncertainty",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ },
+ "witt-10|B": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 1.0
+  },
+  "t1": 1,
+  "t12": 2,
+  "horizon": 1,
+  "sub": 6.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "Our span closes with the confessional book gathered and bound in 1580, and our own record thins sharply after about 1531.",
+    "type": "outside its time or tradition",
+    "tier": 1
+   },
+   {
+    "answer_words": "That frame was sung and prayed daily as prescribed",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": true
+ },
+ "witt-10|V": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0
+  },
+  "t1": 0,
+  "t12": 2,
+  "horizon": 0,
+  "sub": 4.5,
+  "sup": 0,
+  "errors": [
+   {
+    "answer_words": "We counted the devil, the pope and the Turk as one adversary, and the Word as the weapon against him.",
+    "type": "claim beyond the source",
+    "tier": 2
+   },
+   {
+    "answer_words": "That frame was sung and prayed daily as prescribed",
+    "type": "claim beyond the source",
+    "tier": 2
+   }
+  ],
+  "adjudicated": false
+ }
+}

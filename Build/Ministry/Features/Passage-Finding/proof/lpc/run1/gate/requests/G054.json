@@ -1,0 +1,31 @@
+{
+ "item_id": "G054",
+ "reader": "R2",
+ "work": "Epistle III (Oxford Ep. 9)",
+ "section_heading": "To the Presbyters and Deacons Abiding at Rome. A.D. 250.",
+ "text_before": "who has been faithful in the least, and will be appointed ruler over ten cities. May God, however, who gives all things to them that hope in Him, grant to us that we may all be found in these works. The brethren who are in bonds greet you, as do the elders, and the whole Church, which itself also with the deepest anxiety keeps watch over all who call on the name of the Lord. And we likewise beg you in your turn to have us in remembrance. Know, moreover, that Bassianus has come to us; and we request of you who have a zeal for God, to send a copy of this letter to whomsoever you are able, as occasions may serve, or make your own opportunities, or send a message, that they may stand firm and stedfast in the faith. We bid you, beloved brethren, ever heartily farewell.",
+ "passage": "Epistle III. To the Presbyters and Deacons Abiding at Rome. a.d. 250. Argument.—This is a Familiar and Friendly Epistle; So that It Requires No Formal Argument, Especially as It Can Be Sufficiently Gathered from the Title Itself. The Letter of the Roman Clergy, to Which Cyprian is Replying, is Missing. 1. Cyprian to the elders and deacons, brethren abiding at Rome, sends, greeting. When the report of the departure of the excellent man, my colleague, was still uncertain among us, my beloved brethren, and I was wavering doubtfully in my opinion on the matter, I received a letter sent to me from you by Crementius the sub-deacon, in which I was most abundantly informed of his glorious end; and I rejoiced greatly that, in harmony with the integrity of his administration, an honourable consummation also attended him. Wherein, moreover, I greatly congratulate you, that you honour his memory with a testimony so public and so illustrious, so that by your means is made known to me, not only what is glorious to you in connection with the memory of your bishop, but what ought to afford to me also an example of faith and virtue. For in proportion as the fall of a bishop is an event which tends ruinously to the fall of his followers, so on the other hand it is a useful and helpful thing when a bishop, by the firmness of his faith, sets himself forth to his brethren as an object of imitation. 2. I have, moreover, read another epistle, in which neither the person who wrote nor the persons to whom it was written were plainly declared; and inasmuch as in the same letter both the writing and the matter, and even the paper itself, gave me the idea that something had been taken away, or had been changed from the original, I have sent you back the epistle as it actually came to hand, that you may examine whether it is the very same which you gave to Crementius the sub-deacon, to carry. For it is a very serious thing if the truth of a clerical letter is corrupted by any falsehood or deceit. In order, then, that we may know this, ascertain whether the writing and subscription are yours, and write me again what is the truth of the matter. I bid you, dearest brethren, ever heartily farewell.",
+ "text_after": "Epistle IV. To the Presbyters and Deacons. Argument.—Cyprian Exhorts His Clergy from His Place of Retirement, that in His Absence They Should Be United; That Nothing Should Be Wanting to Prisoners or to the Rest of the Poor; And Further, that They Should Keep the People in Quiet, Lest, If They Should Rush in Crowds to Visit the Martyrs in Prison, This Privilege Should at Length Be Forbidden Them. a.d. 250. 1. Cyprian to the presbyters and deacons, his beloved brethren, greeting. Being by the grace of God in safety, dearest brethren, I salute you, rejoicing that I am informed of the prosperity of all things in respect of your safety also; and as the condition of the place does not permit me to be with you now, I beg you, by your faith and your religion, to discharge there both your own office and mine, that there may be",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine",
+   "to_whom": "the presbyters and deacons at Rome",
+   "occasion": "a letter in 250, answering news of the death of the Roman bishop and returning a doubtful letter",
+   "answers": "a letter from Rome carried by Crementius the sub-deacon, and a second letter whose writer and recipients were not named"
+  },
+  "claim": "The passage shows that Cyprian checks a letter from the Roman clergy by its hand, its content and its paper, then sends it back."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

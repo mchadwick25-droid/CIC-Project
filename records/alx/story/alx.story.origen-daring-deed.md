@@ -70,8 +70,7 @@ reading_card:
   source_says: Origen took Christ's saying about eunuchs literally and acted on it, partly to avoid scandal
     teaching women. Demetrius admired it, later denounced it.
   historians_conclude:
-    text: McGiffert reports scholars who doubted the act, though he accepts it; the construction record
-      leaves it open.
+    text: "Some scholars said the tale grew from a figure of speech. McGiffert says no. He says the report has 'unimpeachable testimony'."
     confidence: Contested
   contributes: It shows one act read first as faith, later as grounds for attack.
   whose_view: Only Eusebius reports it, an admirer calling it both immature and faithful.
@@ -81,8 +80,7 @@ reading_card:
   sources:
     setting: alx.source.eusebius-historia-ecclesiastica, HE VI.8.1, npnf201 lines 33135-33142
     source_says: alx.source.eusebius-historia-ecclesiastica, HE VI.8.1-5, npnf201 lines 33195-33233
-    historians_conclude: McGiffert's note to HE VI.8.1, npnf201 lines 33142-33150; alx.story.origen-daring-deed,
-      confidence.divergence_note
+    historians_conclude: "npnf201 HE VI.8.1, editor's note (lines 33142-33150)"
     contributes: alx.gravity.teacher-bishop-tension; alx.force.origen-demetrius-conflict
     whose_view: alx.story.origen-daring-deed, absent_detail; HE VI.8.1, npnf201 lines 33139-33142
     open: alx.story.origen-daring-deed, absent_detail; McGiffert's note, npnf201 lines 33180-33190

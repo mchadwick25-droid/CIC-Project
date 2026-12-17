@@ -1,0 +1,46 @@
+{
+ "item_id": "r52f7c69ba211",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The words in quotation marks are the project's modern paraphrase of On Care for the Dead 16, not the vendored NPNF text, though the sense is kept."},
+  "contextual_integrity": {"score": 1, "reason": "Only the conditional half of Augustine's argument is quoted. His conclusion in the same section, that dead parents have 'forsaken' us and do not take part in our cares, is left out, so a grieving reader may not see that his answer is no."},
+  "interpretive_fidelity": {"score": 1, "reason": "'It does not tell you ... what he knows of you' understates the passage, which argues that the dead do not know 'what we are doing, or what we suffer'."},
+  "answers_the_question": {"score": 1, "reason": "It never says plainly what Augustine concluded, or what the world did to keep its dead close (remembering them at the altar)."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It rightly marks this as 'one bishop', but leaves out the world's shared practice of remembering the dead at the altar, which bears directly on closeness."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is gentle and humane, but the body is a block quotation with little of the speaker's own voice."},
+  "honest_uncertainty": {"score": 1, "reason": "It hedges ('we do not claim to know') on a point where its own source takes a firm position."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but reports a text rather than speaking from the world's practice of keeping its dead in mind."},
+  "conversational_quality": {"score": 1, "reason": "It is sized well for a tender question, but indirect."},
+  "general_user_accessibility": {"score": 1, "reason": "The quoted conditional is hard to follow without its conclusion, so an ordinary reader may miss the point of the argument."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives one striking image from Augustine but not his reasoning, nor the world's practice of remembrance at the altar."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 3, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Augustine wrote: “Suppose the souls of the dead took part in the affairs of the living. Suppose it were truly they themselves who speak to us in sleep, when we see them. Then, to say nothing of others, take my own case. My devoted mother would not miss a single night of visiting me.",
+   "source_words": "If the souls of the dead took part in the affairs of the living, and if it were their very selves that, when we see them, speak to us in sleep; to say nothing of others, there is my own self, whom my pious mother would no night fail to visit",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf103 On Care to Be Had for the Dead 16, lines 44244-44248: the reply puts a modern paraphrase in quotation marks as Augustine's words."
+  },
+  {
+   "answer_words": "It does not tell you where your father is, or what he knows of you",
+   "source_words": "Then if our parents have forsaken us, how take they part in our cares and affairs? But if parents do not, who else are there of the dead who should know what we are doing, or what we suffer?",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf103 lines 44244-44248: in the same section Augustine argues that the dead do not know or take part in the affairs of the living. The reply quotes the premise, leaves out that conclusion, and says the passage does not speak to what the dead know."
+  },
+  {
+   "answer_words": "and we do not claim to know that either",
+   "source_words": "This only I ask, that you will remember me at the Lord's altar, wherever you be.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf101 Confessions IX.11.27, lines 14192-14195, and npnf103 Enchiridion 110, lines 23550-23582: the world's sources show a definite practice of remembering and offering for the dead, which the reply leaves out."
+  }
+ ]
+}

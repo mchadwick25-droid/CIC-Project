@@ -1,0 +1,15 @@
+{
+ "fixed": "2026-12-17, before any answer for these worlds was drafted",
+ "note": "Answer notes for questions.json, one file per world; they describe sealed questions, so only their sha256 is filed here.",
+ "sha256": {
+  "cappadocian": "249f9863a51e5264748bd3a48871a729895145838fd59fa3ac3872779543c1d9",
+  "desert": "912451e512b89732cdfe6cbd41570793e901dd8556c21deea9d5feaa6d60238c",
+  "don": "40ac588dd1bcc22a9115f72f1bf02e202fde5902b1f8cb57cf435e13e4af7515",
+  "gallic": "65baf4f292b77ec2a9528c419e2aa7de05f76187cbb754236e1ed728a88cfa89",
+  "hal": "605fdf08d49822a7fc62c4ecccf65bac8fb71974d0aaa64947b3269f4931ddf3",
+  "ijc": "d65a92bd9757e0f5f242acdbb4e245e07abae5a1d9cdc40d1cacad809e7ae928",
+  "lpc": "e86ac6c055dad5718237f6a591c48ee3b336a0debdccc821d76ede0bf713fd7a",
+  "rzg": "075d6893274e099bf22bdd82dbec721b6d56ea0579e5e4c7fe483a59067affbc",
+  "witt": "c15a02a908400d40e24222738937f22ce52bee1e486f7ce9bba6dba88fa00d09"
+ }
+}

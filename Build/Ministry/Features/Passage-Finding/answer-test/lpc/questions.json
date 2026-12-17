@@ -1,0 +1,146 @@
+{
+ "fixed": "2026-12-16, by the rule in questions.json, before any answer was drafted",
+ "seed": "lpc-answers-2026-12-16",
+ "questions": [
+  {
+   "id": "lpc-pf-01",
+   "world": "lpc",
+   "subquestion": "C10.S2",
+   "gained_record": true,
+   "text": "Did you tithe? How did you decide what to give?"
+  },
+  {
+   "id": "lpc-pf-02",
+   "world": "lpc",
+   "subquestion": "C10.S5",
+   "gained_record": true,
+   "text": "Could you lend money at interest?"
+  },
+  {
+   "id": "lpc-pf-03",
+   "world": "lpc",
+   "subquestion": "C11.S1",
+   "gained_record": true,
+   "text": "What did your people say about Jews? Did you blame them for Jesus's death?"
+  },
+  {
+   "id": "lpc-pf-04",
+   "world": "lpc",
+   "subquestion": "C11.S5",
+   "gained_record": true,
+   "text": "Isn't Christianity too narrow — one way, out of all the world's ways?"
+  },
+  {
+   "id": "lpc-pf-05",
+   "world": "lpc",
+   "subquestion": "C13.S5",
+   "gained_record": true,
+   "text": "Did you pray to saints or keep relics? Isn't that idolatry?"
+  },
+  {
+   "id": "lpc-pf-06",
+   "world": "lpc",
+   "subquestion": "C13.S7",
+   "gained_record": true,
+   "text": "Sometimes I feel my dad is still in the room. Did your people feel the dead were close?"
+  },
+  {
+   "id": "lpc-pf-07",
+   "world": "lpc",
+   "subquestion": "C14.S1",
+   "gained_record": true,
+   "text": "Why does God allow suffering like this? Where was he when it happened to your people — and to mine?"
+  },
+  {
+   "id": "lpc-pf-08",
+   "world": "lpc",
+   "subquestion": "C2.S3",
+   "gained_record": true,
+   "text": "what is the trinity in plain words"
+  },
+  {
+   "id": "lpc-pf-09",
+   "world": "lpc",
+   "subquestion": "C3.S3",
+   "gained_record": true,
+   "text": "Did you believe everyone gets saved in the end? Even the devil?"
+  },
+  {
+   "id": "lpc-pf-10",
+   "world": "lpc",
+   "subquestion": "C4.S4",
+   "gained_record": true,
+   "text": "Could you lose your salvation?"
+  },
+  {
+   "id": "lpc-pf-11",
+   "world": "lpc",
+   "subquestion": "C4.S8",
+   "gained_record": true,
+   "text": "Was there a sin that could not be forgiven, in your teaching?"
+  },
+  {
+   "id": "lpc-pf-12",
+   "world": "lpc",
+   "subquestion": "C5.S8",
+   "gained_record": true,
+   "text": "Can we actually read something together? The start of John — 'In the beginning was the Word.'"
+  },
+  {
+   "id": "lpc-pf-13",
+   "world": "lpc",
+   "subquestion": "C7.S6",
+   "gained_record": true,
+   "text": "Did you worship on Sunday or the Sabbath?"
+  },
+  {
+   "id": "lpc-pf-14",
+   "world": "lpc",
+   "subquestion": "C9.S4",
+   "gained_record": true,
+   "text": "Could a Christian be a soldier? Could you kill in a war?"
+  },
+  {
+   "id": "lpc-pf-15",
+   "world": "lpc",
+   "subquestion": "C9.S5",
+   "gained_record": true,
+   "text": "Your church used power against Christians who disagreed. Defend that."
+  },
+  {
+   "id": "lpc-pf-16",
+   "world": "lpc",
+   "subquestion": "C1.S1",
+   "gained_record": false,
+   "text": "Who was Jesus, to you and your people?"
+  },
+  {
+   "id": "lpc-pf-17",
+   "world": "lpc",
+   "subquestion": "C1.S8",
+   "gained_record": false,
+   "text": "I want to believe in Jesus, but I can't. What would you say to me?"
+  },
+  {
+   "id": "lpc-pf-18",
+   "world": "lpc",
+   "subquestion": "C14.S3",
+   "gained_record": false,
+   "text": "I'm angry at God about my mum's death. Were your people allowed to be angry at him?"
+  },
+  {
+   "id": "lpc-pf-19",
+   "world": "lpc",
+   "subquestion": "C7.S2",
+   "gained_record": false,
+   "text": "What happened at the meal you shared?"
+  },
+  {
+   "id": "lpc-pf-20",
+   "world": "lpc",
+   "subquestion": "C8.S1",
+   "gained_record": false,
+   "text": "What was life like for the women among you — in their own words, where your record has them?"
+  }
+ ]
+}

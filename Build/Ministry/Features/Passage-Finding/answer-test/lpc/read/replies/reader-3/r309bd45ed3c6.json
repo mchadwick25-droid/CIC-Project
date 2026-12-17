@@ -1,0 +1,45 @@
+{
+ "item_id": "r309bd45ed3c6",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The quoted passage is a clause-by-clause modern English rendering of the same sentence in the Exposition of Psalm 37, Part 3, with nothing added or lost, and the Cyprian points match On Works and Alms."},
+  "contextual_integrity": {"score": 1, "reason": "Augustine's censure is cut before the sermon's own turn, to 'lend unto God' by giving to the poor, though that omission does not overturn the point quoted."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only that lending for gain was censured from the pulpit, which is the source's own word, and does not turn it into a church-wide law."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once that lending for gain was blamed, in the bishop's own words."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Augustine at Hippo and Cyprian at Carthage are each kept as one bishop's teaching, and the reply says it cannot speak for how lenders acted."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking and uses the world's own image of water putting out fire."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the writings do not show what lenders charged or how hearers took the sermon."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, of 'our bishop at Hippo' and of what money was for 'among us'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question: one ruling, one limit, one turn to the world's use of money."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, with 'lending for gain' explained inside the quotation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or tradition."},
+  "depth_score": {"score": 1, "reason": "It gives the ruling and Cyprian's teaching on alms, but leaves out Augustine's own reasoning from Psalm 15 and his 'lend unto the Lord' inversion that would join its two halves."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "In this you deserve not praise, but blame.”",
+   "source_words": "“What then,” you say, “am I to do, that I may ‘lend’ profitably?” ... “He that hath pity on the poor, lendeth unto the Lord.”",
+   "type": "other: argument cut short",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Exposition of Psalm XXXVII, Part 3, cic/texts/npnf108_augustine-exposition-psalms.xml lines 5102-5103: the censure sets up the call to lend to God through the poor, which the reply omits."
+  },
+  {
+   "answer_words": "Lending for gain was something our bishop at Hippo censured from the pulpit.",
+   "source_words": "I would not have you be lenders of money on usury; and I would not have you be such for this reason, because God would not have you.",
+   "type": "other: understates a direct prohibition grounded in Scripture",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Exposition of Psalm XXXVII, Part 3, cic/texts/npnf108_augustine-exposition-psalms.xml lines 5102-5103."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "“You may have lent your money to a man for gain. That is, you have lent your money to someone from whom you expect to get back more than you gave. It need not be money only, but anything: wheat, or wine, or oil, or whatever else you like. If you expect to get back more than you gave, you are lending for gain. In this you deserve not praise, but blame.”",
+   "upheld": false,
+   "reason": "Augustine preached in Latin and the 1888 English is itself a translation; this rendering keeps every clause and the meaning of the same sentence, so it is not a misquotation that misleads."
+  }
+ ]
+}

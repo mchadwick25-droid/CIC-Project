@@ -63,12 +63,11 @@ use_note:
   years: {from: 180, to: 215}
   status: reviewed
 reading_card:
-  setting: Clement ends his treatise on the rich man with a story handed down about the apostle John.
+  setting: "Clement ends his treatise on the rich man with a story about the apostle John."
   source_says: He tells it so the truly repentant may trust in hope of salvation.
   historians_conclude:
-    text: By the construction record's story tiers, collected tradition shows what the community remembered
-      and valued, not checked events.
-    confidence: Widely Accepted
+    text: "Clement says it is 'not a tale but a narrative', 'handed down and committed to the custody of memory'."
+    confidence: Documented
   contributes: It shows that one who fell could return, at real cost to those who restored him.
   whose_view: Clement vouches for a received tradition set near Ephesus; the earlier chain is lost.
   open: Clement names no city; the editor notes it is 'said to be Smyrna'. Whether it happened cannot
@@ -78,8 +77,7 @@ reading_card:
   sources:
     setting: alx.source.clement-quis-dives, Quis Dives Salvetur 42, anf02 lines 57244-57247
     source_says: alx.source.clement-quis-dives, Quis Dives Salvetur 41-42, anf02 lines 57225-57247
-    historians_conclude: Build/worlds/alx/Doc_09_Story_Inventory.md §1 (tier cross-walk) and §2 (Tier
-      2 definition)
+    historians_conclude: "anf02 Quis Dives Salvetur 42 (lines 57244-57250)"
     contributes: alx.term.lapsi; alx.term.metanoia
     whose_view: alx.story.john-young-robber, narrative_tier_justification
     open: alx.story.john-young-robber, absent_detail; anf02 footnote at line 57257

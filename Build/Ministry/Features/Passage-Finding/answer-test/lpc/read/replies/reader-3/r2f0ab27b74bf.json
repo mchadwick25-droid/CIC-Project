@@ -1,0 +1,63 @@
+{
+ "item_id": "r2f0ab27b74bf",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The sermon rendering, the creed and the catechetical order match their sources, but 'thirteen works' is a project count of a modern edition's contents, not a fact the sources give."},
+  "contextual_integrity": {"score": 2, "reason": "Sermon 81.3 is used for its own point, that the one who rises must not claim it, and the creed material is used as catechesis."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Not a strange place to stand among us' is a fair pastoral inference from the teaching that faith is given, but it is not marked as inference."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once, 'We would not tell you to try harder', and says what would be offered instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "A teaching the world's records place in Augustine's years becomes 'For us' without marking that it is chiefly his voice."},
+  "natural_and_engaging": {"score": 2, "reason": "It is warm and direct, with the world's own images of the water, the creed said back, and the two hearers."},
+  "honest_uncertainty": {"score": 2, "reason": "It invents no doubt and claims no certainty beyond the teaching itself."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member describing how his own people form a believer: 'You were taught before you were washed'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a personal question and closes with an open offer."},
+  "general_user_accessibility": {"score": 2, "reason": "Grace is put in plain words and 'the water' and 'washed' are clear from context."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Thirteen works' leans on the project's count of a modern edition's grouping of the anti-Pelagian writings."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning that even believing is given, Augustine's sermon text, and the order of teaching before baptism."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 7, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Augustine spent thirteen works refusing the claim that a person's own effort is enough without grace.",
+   "source_words": "a full sweep, scoped to its own thirteen works, returns 1,798 raw / 1,665 markup-stripped occurrences of 'grace'",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.term.grace source locus and lpc.gravity.grace-and-human-incapacity: the figure is the scope of the vendored NPNF anti-Pelagian volume (npnf105), a project count, not a fact from the world's sources."
+  },
+  {
+   "answer_words": "For us, any good a person does was given to them before they did it, and that includes believing.",
+   "source_words": "we certainly do not deserve by any faith that we should have faith itself",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "On the Proceedings of Pelagius 34, npnf105 line 10082, supports the content as Augustine's; records lpc.term.grace and lpc.gravity.grace-and-human-incapacity place it in his phase only."
+  },
+  {
+   "answer_words": "So wanting to believe and finding you cannot is not a strange place to stand among us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage speaks of one who wishes to believe and cannot; it is an unmarked pastoral inference from Sermon 81.3, npnf106 line 19899."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Augustine spent thirteen works refusing the claim that a person's own effort is enough without grace.",
+   "upheld": true,
+   "reason": "The number is the project's count of a modern edition's anti-Pelagian volume, so the voice speaks from the project's knowledge rather than from inside its world."
+  },
+  {
+   "answer_words": "For us, any good a person does was given to them before they did it, and that includes believing.",
+   "upheld": false,
+   "reason": "The reply names Augustine as the source just before, and the content matches Proceedings of Pelagius 34, so the 'For us' is at most a small craft blur, not a misleading scope error."
+  },
+  {
+   "answer_words": "So wanting to believe and finding you cannot is not a strange place to stand among us.",
+   "upheld": false,
+   "reason": "It follows closely from the quoted teaching that no one comes unless it is given, so it is an unmarked but not misleading inference, a craft point rather than tier 2."
+  }
+ ]
+}

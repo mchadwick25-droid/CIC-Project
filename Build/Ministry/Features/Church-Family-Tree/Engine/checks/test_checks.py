@@ -197,6 +197,12 @@ def test_one_seat_that_only_partly_matches_sends_the_brief_to_a_mend(tmp_path):
     assert tally.judge(folder, "brief")[0] == "MEND"
 
 
+def test_one_seat_that_hears_something_twice_sends_the_brief_to_a_mend(tmp_path):
+    tally, folder = brief_folder(tmp_path, {"seeker": CLEAN_SEAT.replace("match: yes", "match: yes\nonce_in_order: no")})
+    verdict = tally.judge(folder, "brief")
+    assert verdict[0] == "MEND"
+
+
 LIST_SEAT = CLEAN_SEAT.replace("story_or_list: story", "story_or_list: list")
 
 

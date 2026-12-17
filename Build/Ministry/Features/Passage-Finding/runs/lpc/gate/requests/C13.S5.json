@@ -1,0 +1,34 @@
+{
+ "item_id": "C13.S5",
+ "reader": "R1",
+ "work": {
+  "title": "Reply to Faustus the Manichaean (Contra Faustum)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "Faustus repels the charge of sun-worship, and maintains that while the Manichæans believe that God’s power dwells in the sun and his wisdom in the moon, they yet worship one deity, Father, Son, and Holy Spirit.  They are not a schism of the Gentiles, nor a sect.  Augustin emphasizes the charge of polytheism, and goes into an elaborate comparison of Manichæan and pagan mythology.",
+ "text_before": "received with thanksgiving of them which believe and know the truth. For every creature of God is good, and nothing to be refused, if it be received with thanksgiving.\" In return for the bounties of the Creator, you ungratefully insult Him with your impiety; and because in our love-feasts flesh is often given to the poor, you compare Christian charity to Pagan sacrifices. This indeed, is another point in which you resemble some Pagans. You consider it a crime to kill animals, because you think that the souls of men pass into them; which is an idea found in the writings of some Gentile philosophers, although their successors appear to have thought differently. But here again you are most in error: for they dreaded slaughtering a relative in the animal; but you dread the slaughter of your god, for you hold even the souls of animals to be his members.",
+ "passage": "21. As to our paying honor to the memory of the martyrs, and the accusation of Faustus, that we worship them instead of idols, I should not care to answer such a charge, were it not for the sake of showing how Faustus, in his desire to cast reproach on us, has overstepped the Manichæan inventions, and has fallen heedlessly into a popular notion found in Pagan poetry, although he is so anxious to be distinguished from the Pagans. For in saying that we have turned the idols into martyrs, he speaks of our worshipping them with similar rites, and appeasing the shades of the departed with wine and food. Do you, then, believe in shades? We never heard you speak of such things, nor have we read of them in your books. In fact, you generally oppose such ideas: for you tell us that the souls of the dead, if they are wicked, or not purified, are made to pass through various changes, or suffer punishment still more severe; while the good souls are placed in ships, and sail through heaven to that imaginary region of light which they died fighting for. According to you, then, no souls remain near the burying-place of the body; and how can there be any shades of the departed? What and where are they? Faustus’ love of evil-speaking has made him forget his own creed; or perhaps he spoke in his sleep about ghosts, and did not wake up even when he saw his words in writing. It is true that Christians pay religious honor to the memory of the martyrs, both to excite us to imitate them and to obtain a share in their merits, and the assistance of their prayers. But we build altars not to any martyr, but to the God of martyrs, although it is to the memory of the martyrs. No one officiating at the altar in the saints’ burying-place ever says, We bring an offering to thee, O Peter! or O Paul! or O Cyprian! The offering is made to God, who gave the crown of martyrdom, while it is in memory of those thus crowned. The emotion is increased by the associations of the place, and love is excited both towards those who are our examples, and towards Him by whose help we may follow such examples.",
+ "text_after": "We regard the martyrs with the same affectionate intimacy that we feel towards holy men of God in this life, when we know that their hearts are prepared to endure the same suffering for the truth of the gospel. There is more devotion in our feeling towards the martyrs, because we know that their conflict is over; and we can speak with greater confidence in praise of those already victors in heaven, than of those still combating here. What is properly divine worship, which the Greeks call latria, and for which there is no word in Latin, both in doctrine and in practice, we give only to God. To this worship belongs the offering of sacrifices; as we see in the word idolatry, which means the giving of this worship to idols. Accordingly we never offer, or require any one to offer, sacrifice to a martyr, or to a holy",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine, writing in his own voice.",
+   "to_whom": "The Manichaean Faustus and his followers, addressed as \"you\".",
+   "occasion": "A reply to Faustus, who charged that Christians had turned idols into martyrs and worshipped them.",
+   "answers": "The charge that honoring martyrs is worship of them in place of idols."
+  },
+  "claim": "The passage shows that Christians honor the martyrs' memory and look for their prayers, but offer at the altar to God alone, not to any martyr."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

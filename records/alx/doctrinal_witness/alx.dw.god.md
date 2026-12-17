@@ -16,10 +16,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.origen-de-principiis
-  locus: praef., I (Rufinus-mediated)
+  locus: praef., I.1 (Rufinus-mediated; the sun image at I.1.6, anf04 lines 22789-22799; Origen first denies at I.1.1, lines 22666-22671, that God is light like the sun's)
   license: public-domain
 - source_id: alx.source.clement-stromateis
   locus: V (the apophatic chapters)
+  license: public-domain
+- source_id: alx.source.origen-comm-john
+  locus: II (the Father is "the only true God", and the Son is God by sharing in the Father's divinity, anf09 lines 22535-22545)
   license: public-domain
 retrieval:
   tier: 1
@@ -29,10 +32,11 @@ retrieval:
 text: >-
   We believed in one God, the maker of all things. He is good, and
   beyond every image and every clever description. And he is never
-  alone: his Word and his Spirit are his own - not lesser gods, and not
-  created things. (Only after Nicaea was that last part said with full
-  clarity.) God is known the way light is known. You do not stare at the
-  sun; you see everything else by it. We argued about much: where the
+  alone: his Word and his Spirit are his own. Our teachers did not all
+  speak of this in one way. Origen called the Father the only true God,
+  and said the Son is God by sharing in the Father's divinity. We know
+  God as we know the sun. Our eyes cannot look at the
+  sun itself, but its rays show how great it is. The works of providence are rays of God's own nature. We argued about much: where the
   soul - the psyche - comes from, the shape of the end, how far
   philosophy could walk with faith. Our teachers drew one careful line.
   What the apostles delivered plainly stood fixed. Everything else was
@@ -42,7 +46,7 @@ text: >-
   soul is his patient method.
 positions:
 - There is one God, creator and good. The church refused the Gnostic split between a creator and a redeemer.
-- the Word and Spirit belong to God's own being
+- the Word and Spirit are God's own, though the teachers differed in speaking of it
 - The answer sets apart the fixed apostolic ground and the open questions. Inquiry is free inside the rule of faith.
 - 'God''s relation to the world is pedagogical: he teaches, through everything'
 tensions:
@@ -51,7 +55,7 @@ tensions:
 use_note:
   means: "This witness describes one good creator God beyond every image, whose Word and Spirit are his own, and who teaches through his whole creation."
   not_for:
-    - "a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea"
+    - "a claim that the Word's and Spirit's divinity was stated in one agreed form in these years"
     - "a claim that teachers' speculations on the soul's origin or the end were fixed doctrine"
     - "the dedicated answer on doubt"
   years: {from: 180, to: 254}

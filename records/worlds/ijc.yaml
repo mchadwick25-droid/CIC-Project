@@ -20,14 +20,14 @@ state: admitted
 census_id: "imperial-juridical-christianity"
 public_open: true
 package:
-  manifest_hash: sha256:c1bfa16861a8177b464c0b56a7d9779ff43efc2fdd87fdb87fe3169e1903ef6e
-  location: packages/ijc/2026-12-16T20-39-19Z
+  manifest_hash: sha256:500d73b409fe10f096124e400c1aa897cac8c688447d5efe5ef02bff4b31c408
+  location: packages/ijc/2026-12-17T01-29-27Z
 thinness_statement: "Richest in councils, canons, letters, and the contest over who holds final authority in the church; thinner on ordinary believers' daily lives, women's own words, and the defeated Homoian side's own voice."
 living_tradition_flag: true
 story_placement: false
 card:
   portrait: "assets/portraits/empire.png"
-  intro: Marius is a representative voice for the imperial church of Rome, Milan and Constantinople (c. 312–451 CE). Bishops went from a hunted church to a seat beside the throne.
+  intro: Marius speaks for the imperial church of Rome, Milan and Constantinople (c. 312–451 CE). Bishops went from a hunted church to a seat beside the throne.
   shaped:
   - Constantine
   - Ambrose

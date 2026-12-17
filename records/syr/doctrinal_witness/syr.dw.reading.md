@@ -27,17 +27,18 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  We did not read Genesis as a report on nature. That
-  was not because we doubted the text, but because we read for something else.
-  Scripture's words were each a raza: a symbol bound to the truth - the shrara
-  - it carries. So Eden was read toward the cross, Adam toward Christ, the ark
-  toward the church. A whole chapter's worth of meaning was found in a single
-  pearl. Asked whether the Bible was the only authority, we would have found
-  the question strange. Scripture was supreme and everywhere: sung, quoted,
-  woven into every argument. But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice. The book and the community that sang it were never
+  Our poet Ephrem looked in Scripture for more than its plain account. He asked
+  what each thing pointed to. A pearl held for him mysteries of the Kingdom and
+  likenesses of the Majesty. A thing in Scripture could be a raza: a symbol
+  bound to the truth - the shrara - it carries. So he read Eden toward the cross
+  and Adam toward Christ. A whole chapter's worth of meaning came out of a single
+  pearl. That was his way of reading. We do not say every teacher among us read
+  so. Asked whether the Bible was the only authority, we would have found the
+  question strange. Scripture was supreme and everywhere: sung, quoted, woven
+  into every argument. But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice. The book and the community that sang it were never
   rivals. The question assumes a separation we had not made.
 positions:
-- Scripture is read typologically - by symbol toward truth, not as a natural-science report
+- Ephrem read Scripture by symbol toward truth. We do not say every teacher read so
 - 'Scripture''s authority was supreme in practice: everything is argued from it'
 - it was received through worship, harmony, and teachers - never as a bare book alone
 tensions:
@@ -47,9 +48,9 @@ relations:
 - type: associated-with
   target: syr.quote.on-a-certain-day-a-pearl
 use_note:
-  means: "We say Scripture was read as symbols bound to the truth they carry, supreme in authority yet always received through worship, the harmony and teachers."
+  means: "We say Ephrem read Scripture as symbols bound to the truth they carry, and that Scripture was supreme in authority yet always received through worship, the harmony and teachers."
   not_for:
-    - "a claim that this world read Genesis as natural science or doubted its truth"
+    - "a claim that Ephrem's way of reading was every teacher's way, or that he set aside the plain account in Genesis"
     - "a claim that this world held Scripture alone apart from the church"
   years: {from: 200, to: 373}
   status: reviewed

@@ -1,0 +1,1484 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.term.the-flock"
+   ],
+   "sentence": "What I can give you is how we read Scripture at all: in the gathered church, with a bishop answerable for the people listening."
+  },
+  {
+   "record_ids": [
+    "lpc.term.the-flock",
+    "lpc.witness.answerability-as-ground"
+   ],
+   "sentence": "He preached and baptized among a particular people, and he would be asked what became of them."
+  }
+ ],
+ "citations": [
+  "lpc.term.the-flock",
+  "lpc.witness.answerability-as-ground"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Can we actually read something together? The start of John — 'In the beginning was the Word.'"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Can we actually read something together? The start of John — 'In the beginning was the Word.'"
+    }
+   ],
+   "kind": "what_means",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-12",
+ "net_sentences": [
+  {
+   "draft": "What our bishops taught about the Word at the start of John is not in what I can draw on here, and I will not put a reading in their mouths that I cannot place.",
+   "sentence": "What our bishops taught about the Word at the start of John is not in what I can draw on here, and I will not put a reading in their mouths that I cannot place.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (proper-noun:['john']) with no citation tag"
+  },
+  {
+   "draft": "What I can give you is how we read Scripture at all: in the gathered church, with a bishop answerable for the people listening [[lpc.term.the-flock]].",
+   "ratio": 0.56,
+   "sentence": "What I can give you is how we read Scripture at all: in the gathered church, with a bishop answerable for the people listening.",
+   "tags": [
+    "lpc.term.the-flock"
+   ],
+   "verdict": "ok",
+   "why": "grounded 56% in own tagged records"
+  },
+  {
+   "draft": "He preached and baptized among a particular people, and he would be asked what became of them [[lpc.term.the-flock]] [[lpc.witness.answerability-as-ground]].",
+   "sentence": "He preached and baptized among a particular people, and he would be asked what became of them.",
+   "tags": [
+    "lpc.term.the-flock",
+    "lpc.witness.answerability-as-ground"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "If you want to keep going, ask me about a passage or a question our bishops did take up, and I will read it with you from what they wrote.",
+   "sentence": "If you want to keep going, ask me about a passage or a question our bishops did take up, and I will read it with you from what they wrote.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  }
+ ],
+ "offered": [
+  "lpc.witness.answerability-as-ground",
+  "lpc.term.the-flock",
+  "lpc.term.suffrage",
+  "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock",
+  "lpc.quote.ye-belong-to-my-care",
+  "lpc.witness.confessor-claim-vs-regulated-peace",
+  "lpc.term.bishop-of-bishops",
+  "lpc.term.the-one-episcopate",
+  "lpc.story.the-psalms-on-the-wall",
+  "lpc.quote.believe-and-thou-hast-eaten-already",
+  "lpc.quote.bishop-of-bishops",
+  "lpc.gravity.conciliar-authority-theory"
+ ],
+ "raw_text": "We can read it together, but on these words I have nothing of our own to set beside them. What our bishops taught about the Word at the start of John is not in what I can draw on here, and I will not put a reading in their mouths that I cannot place.\n\nWhat I can give you is how we read Scripture at all: in the gathered church, with a bishop answerable for the people listening [[lpc.term.the-flock]]. He preached and baptized among a particular people, and he would be asked what became of them [[lpc.term.the-flock]] [[lpc.witness.answerability-as-ground]]. If you want to keep going, ask me about a passage or a question our bishops did take up, and I will read it with you from what they wrote.\n",
+ "reply_shape": {
+  "placed": [],
+  "removed": [
+   {
+    "draft": "We can read it together, but on these words I have nothing of our own to set beside them.",
+    "sentence": "We can read it together, but on these words I have nothing of our own to set beside them.",
+    "why": "states an absence that no record it cites states"
+   }
+  ],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "What our bishops taught about the Word at the start of John is not in what I can draw on here, and I will not put a reading in their mouths that I cannot place.\n\nWhat I can give you is how we read Scripture at all: in the gathered church, with a bishop answerable for the people listening. He preached and baptized among a particular people, and he would be asked what became of them. If you want to keep going, ask me about a passage or a question our bishops did take up, and I will read it with you from what they wrote.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.term.the-flock"
+    ],
+    "sentence": "What I can give you is how we read Scripture at all: in the gathered church, with a bishop answerable for the people listening.",
+    "sources": [
+     {
+      "label": "the flock",
+      "record_id": "lpc.term.the-flock",
+      "record_type": "term",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "De Lapsis 4 -- 'it is the shepherd that is chiefly wounded in the wound of his flock'",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-lapsis",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle LIV 14 -- a portion of the flock assigned to each pastor, who must give account of his doing to the Lord, and Epistle V, the relief provision for 'those who have stood with unshaken faith and have not forsaken Christ's flock'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 35009-35011; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10115-10117",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "35009-35011"
+         },
+         {
+          "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+          "label": "Latin",
+          "lines": "10115-10117"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "De Unitate's own citation of John 10:16, 'one flock and one shepherd'",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-unitate",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "further pastoral treatises carrying the same shepherd/flock/pastor image",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+         "year": 1887
+        },
+        "locus": "Sermon I's own cognate image of gathering 'into His fold'",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+         "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "Letter CXXVI -- 'the crowd having gathered in front of the steps, and persisting in the same determination with terrible and incessant clamour and shouting'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-general-correspondence",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. G. Cunningham, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+          "label": null,
+          "lines": "44486-44507"
+         }
+        ],
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.term.the-flock",
+     "lpc.witness.answerability-as-ground"
+    ],
+    "sentence": "He preached and baptized among a particular people, and he would be asked what became of them.",
+    "sources": [
+     {
+      "label": "the flock",
+      "record_id": "lpc.term.the-flock",
+      "record_type": "term",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "De Lapsis 4 -- 'it is the shepherd that is chiefly wounded in the wound of his flock'",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-lapsis",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle LIV 14 -- a portion of the flock assigned to each pastor, who must give account of his doing to the Lord, and Epistle V, the relief provision for 'those who have stood with unshaken faith and have not forsaken Christ's flock'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 35009-35011; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10115-10117",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "35009-35011"
+         },
+         {
+          "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+          "label": "Latin",
+          "lines": "10115-10117"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "De Unitate's own citation of John 10:16, 'one flock and one shepherd'",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-unitate",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "further pastoral treatises carrying the same shepherd/flock/pastor image",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+         "year": 1887
+        },
+        "locus": "Sermon I's own cognate image of gathering 'into His fold'",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+         "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "Letter CXXVI -- 'the crowd having gathered in front of the steps, and persisting in the same determination with terrible and incessant clamour and shouting'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-general-correspondence",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. G. Cunningham, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+          "label": null,
+          "lines": "44486-44507"
+         }
+        ],
+        "work": null
+       }
+      ]
+     },
+     {
+      "label": "As we understand ourselves, we are held together, first, by one plain fact: a particular…",
+      "record_id": "lpc.witness.answerability-as-ground",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On the Lapsed, S4, \"it is the shepherd that is chiefly wounded in the wound of his flock\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 43722-43727",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-lapsis",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle LXVI SS4, Ezekiel 34, \"I will require my flock at their hands,\" applied to the care bishops owe the lapsed -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 37340-37362",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle X, the certificate process, answerability enacted as the road back -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29834-29945",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "Book II, Chapter 7, SS9-10, Cyprian's reasons judged \"truth-like rather than true\" against the custom a plenary Council confirmed -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 12153-12169",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "Book V, Chapter 17, SS23, Augustine sets the Church's view against Cyprian's, while Cyprian \"remained\" in her entirety -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 12993-12999",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [],
+  "glosses": [
+   {
+    "confidence": {
+     "citation_specificity": "A",
+     "divergence_note": "In the vendored English edition of Cyprian the Latin plebs occurs exactly three times, all inside the 19th-century American editor's own introductory and elucidatory prose, none inside Cyprian's own letters. Cyprian's Latin does use it: Hartel's letters carry plebs in running text, 89 whole-word occurrences with notes excluded, and letter 43 is headed CYPRIANVS PLEBI VNIVERSAE S. 'The people' is the English volume's own recurring rendering for the congregation as an acting body. It is a working handle, and whether plebs becomes the world word is not settled.",
+     "evidentiary_weight": "corroborating",
+     "formation_confidence": "Documented",
+     "verification_state": "verified-direct"
+    },
+    "distortion_risk": "high",
+    "false_friend": [
+     "a passive congregation with no real leverage over its own clergy",
+     "a modern democratic electorate, with a formal ballot and a fixed voting procedure"
+    ],
+    "heard_today": "A modern listener may hear either a passive congregation or a modern democratic electorate with formal voting rights.",
+    "id": "lpc.term.the-people",
+    "matched_name": "the people",
+    "meant_here": "We mean a corporate body whose consent and demand genuinely constitute a call to office, and which can be exerted disruptively, but which holds no procedural mechanism and can still be refused.",
+    "plain_meaning": "We are not a silent audience. We put men into office, and we say so out loud. We can stand in front of a bishop's own seat and refuse to go home.",
+    "quick_meaning": "For us, 'the people' names the congregation when it acts. They consent, they demand, and they elect -- unlike the flock, which is the congregation being cared for.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Epistle XXXIX, addressed to the people concerning five schismatic presbyters",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+       "year": 1886
+      },
+      "locus": "Letter CXXVI 1, the Hippo crowd; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-general-correspondence",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. G. Cunningham, M.A.",
+       "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+        "label": null,
+        "lines": "44486-44507"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+       "year": 1886
+      },
+      "locus": "Letter XXXI 4, Augustine's own account of accepting the episcopate -- 'the love of Valerius and the importunity of the people'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 25850-25858",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-general-correspondence",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. G. Cunningham, M.A.",
+       "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+        "label": null,
+        "lines": "25850-25858"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "De Lapsis 4 -- 'it is the shepherd that is chiefly wounded in the wound of his flock'",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-de-lapsis",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Epistle LIV 14 -- a portion of the flock assigned to each pastor, who must give account of his doing to the Lord, and Epistle V, the relief provision for 'those who have stood with unshaken faith and have not forsaken Christ's flock'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 35009-35011; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10115-10117",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "35009-35011"
+       },
+       {
+        "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "10115-10117"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "De Unitate's own citation of John 10:16, 'one flock and one shepherd'",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-de-unitate",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "further pastoral treatises carrying the same shepherd/flock/pastor image",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+       "year": 1887
+      },
+      "locus": "Sermon I's own cognate image of gathering 'into His fold'",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+      },
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+       "year": 1886
+      },
+      "locus": "Letter CXXVI -- 'the crowd having gathered in front of the steps, and persisting in the same determination with terrible and incessant clamour and shouting'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-general-correspondence",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. G. Cunningham, M.A.",
+       "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+        "label": null,
+        "lines": "44486-44507"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 268,
+    "translational_sense": "A modern listener may hear either a passive congregation or a modern democratic electorate with formal voting rights. Neither is right. A corporate body whose consent and demand genuinely constitute a call to office, and which can be exerted disruptively, but which holds no procedural mechanism and can still be refused.",
+    "world_word": "the people"
+   }
+  ],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 1,
+     "wholly_uncited": true
+    },
+    {
+     "cited_record_ids": [
+      "lpc.term.the-flock",
+      "lpc.witness.answerability-as-ground"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "2": {
+       "sentence": "If you want to keep going, ask me about a passage or a question our bishops did take up, and I will read it with you from what they wrote.",
+       "tags": [
+        "lpc.term.the-flock",
+        "lpc.witness.answerability-as-ground"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "placed": [],
+    "removed": [
+     {
+      "draft": "We can read it together, but on these words I have nothing of our own to set beside them.",
+      "sentence": "We can read it together, but on these words I have nothing of our own to set beside them.",
+      "why": "states an absence that no record it cites states"
+     }
+    ],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "What our bishops taught about the Word at the start of John is not in what I can draw on here, and I will not put a reading in their mouths that I cannot place.",
+     "sentence": "What our bishops taught about the Word at the start of John is not in what I can draw on here, and I will not put a reading in their mouths that I cannot place.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (proper-noun:['john']) with no citation tag"
+    },
+    {
+     "draft": "What I can give you is how we read Scripture at all: in the gathered church, with a bishop answerable for the people listening [[lpc.term.the-flock]].",
+     "ratio": 0.56,
+     "sentence": "What I can give you is how we read Scripture at all: in the gathered church, with a bishop answerable for the people listening.",
+     "tags": [
+      "lpc.term.the-flock"
+     ],
+     "verdict": "ok",
+     "why": "grounded 56% in own tagged records"
+    },
+    {
+     "draft": "He preached and baptized among a particular people, and he would be asked what became of them [[lpc.term.the-flock]] [[lpc.witness.answerability-as-ground]].",
+     "sentence": "He preached and baptized among a particular people, and he would be asked what became of them.",
+     "tags": [
+      "lpc.term.the-flock",
+      "lpc.witness.answerability-as-ground"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "If you want to keep going, ask me about a passage or a question our bishops did take up, and I will read it with you from what they wrote.",
+     "sentence": "If you want to keep going, ask me about a passage or a question our bishops did take up, and I will read it with you from what they wrote.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_means",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.answerability-as-ground",
+    "lpc.witness.confessor-claim-vs-regulated-peace"
+   ],
+   "gravity": [
+    "lpc.gravity.conciliar-authority-theory"
+   ],
+   "quote": [
+    "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock",
+    "lpc.quote.ye-belong-to-my-care",
+    "lpc.quote.believe-and-thou-hast-eaten-already",
+    "lpc.quote.bishop-of-bishops"
+   ],
+   "story": [
+    "lpc.story.the-psalms-on-the-wall"
+   ],
+   "term": [
+    "lpc.term.the-flock",
+    "lpc.term.suffrage",
+    "lpc.term.bishop-of-bishops",
+    "lpc.term.the-one-episcopate"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "placed": [],
+   "removed": [
+    {
+     "draft": "We can read it together, but on these words I have nothing of our own to set beside them.",
+     "sentence": "We can read it together, but on these words I have nothing of our own to set beside them.",
+     "why": "states an absence that no record it cites states"
+    }
+   ],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "What our bishops taught about the Word at the start of John is not in what I can draw on here, and I will not put a reading in their mouths that I cannot place.\n\nWhat I can give you is how we read Scripture at all: in the gathered church, with a bishop answerable for the people listening. He preached and baptized among a particular people, and he would be asked what became of them. If you want to keep going, ask me about a passage or a question our bishops did take up, and I will read it with you from what they wrote.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 116,
+     "char_start": 106,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "In the vendored English edition of Cyprian the Latin plebs occurs exactly three times, all inside the 19th-century American editor's own introductory and elucidatory prose, none inside Cyprian's own letters. Cyprian's Latin does use it: Hartel's letters carry plebs in running text, 89 whole-word occurrences with notes excluded, and letter 43 is headed CYPRIANVS PLEBI VNIVERSAE S. 'The people' is the English volume's own recurring rendering for the congregation as an acting body. It is a working handle, and whether plebs becomes the world word is not settled.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.the-people",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "the people",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The dense verbal evidence for this term is Cyprian's own; Augustine's use of the same image is real but far less frequent. Our claim that this is a cross-phase pattern rests on both bishops' own conduct of the office, not on matching word-counts in each phase (Author-Gravity-Risk: Yes, Lexicon_Deployment_Index.md SS6).",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "the flock",
+     "record_id": "lpc.term.the-flock",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "De Lapsis 4 -- 'it is the shepherd that is chiefly wounded in the wound of his flock'",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-lapsis",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LIV 14 -- a portion of the flock assigned to each pastor, who must give account of his doing to the Lord, and Epistle V, the relief provision for 'those who have stood with unshaken faith and have not forsaken Christ's flock'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 35009-35011; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10115-10117",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "35009-35011"
+        },
+        {
+         "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+         "label": "Latin",
+         "lines": "10115-10117"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "De Unitate's own citation of John 10:16, 'one flock and one shepherd'",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-unitate",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "further pastoral treatises carrying the same shepherd/flock/pastor image",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+        "year": 1887
+       },
+       "locus": "Sermon I's own cognate image of gathering 'into His fold'",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "Letter CXXVI -- 'the crowd having gathered in front of the steps, and persisting in the same determination with terrible and incessant clamour and shouting'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-general-correspondence",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. G. Cunningham, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+         "label": null,
+         "lines": "44486-44507"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "This unity/convergence reading (Doc_07 §2I, §5-§6) is this build's own synthetic judgment about how the classified gravities relate to each other, not an independently-attested claim any single source states in those terms -- carried forward directly from lpc.core.latin-pastoral-congregational-christianity's own divergence_note, not presented here as more settled than that record allows.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Inferential-Thin",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "As we understand ourselves, we are held together, first, by one plain fact: a particular…",
+     "record_id": "lpc.witness.answerability-as-ground",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On the Lapsed, S4, \"it is the shepherd that is chiefly wounded in the wound of his flock\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 43722-43727",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-lapsis",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LXVI SS4, Ezekiel 34, \"I will require my flock at their hands,\" applied to the care bishops owe the lapsed -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 37340-37362",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle X, the certificate process, answerability enacted as the road back -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29834-29945",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "Book II, Chapter 7, SS9-10, Cyprian's reasons judged \"truth-like rather than true\" against the custom a plenary Council confirmed -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 12153-12169",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "Book V, Chapter 17, SS23, Augustine sets the Church's view against Cyprian's, while Cyprian \"remained\" in her entirety -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 12993-12999",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The dense verbal evidence for this term is Cyprian's own; Augustine's use of the same image is real but far less frequent. Our claim that this is a cross-phase pattern rests on both bishops' own conduct of the office, not on matching word-counts in each phase (Author-Gravity-Risk: Yes, Lexicon_Deployment_Index.md SS6).",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "the flock",
+     "record_id": "lpc.term.the-flock",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "De Lapsis 4 -- 'it is the shepherd that is chiefly wounded in the wound of his flock'",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-lapsis",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LIV 14 -- a portion of the flock assigned to each pastor, who must give account of his doing to the Lord, and Epistle V, the relief provision for 'those who have stood with unshaken faith and have not forsaken Christ's flock'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 35009-35011; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10115-10117",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "35009-35011"
+        },
+        {
+         "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+         "label": "Latin",
+         "lines": "10115-10117"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "De Unitate's own citation of John 10:16, 'one flock and one shepherd'",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-unitate",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "further pastoral treatises carrying the same shepherd/flock/pastor image",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+        "year": 1887
+       },
+       "locus": "Sermon I's own cognate image of gathering 'into His fold'",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "Letter CXXVI -- 'the crowd having gathered in front of the steps, and persisting in the same determination with terrible and incessant clamour and shouting'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-general-correspondence",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. G. Cunningham, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+         "label": null,
+         "lines": "44486-44507"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "This unity/convergence reading (Doc_07 §2I, §5-§6) is this build's own synthetic judgment about how the classified gravities relate to each other, not an independently-attested claim any single source states in those terms -- carried forward directly from lpc.core.latin-pastoral-congregational-christianity's own divergence_note, not presented here as more settled than that record allows.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Inferential-Thin",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "As we understand ourselves, we are held together, first, by one plain fact: a particular…",
+     "record_id": "lpc.witness.answerability-as-ground",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On the Lapsed, S4, \"it is the shepherd that is chiefly wounded in the wound of his flock\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 43722-43727",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-lapsis",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LXVI SS4, Ezekiel 34, \"I will require my flock at their hands,\" applied to the care bishops owe the lapsed -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 37340-37362",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle X, the certificate process, answerability enacted as the road back -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29834-29945",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "Book II, Chapter 7, SS9-10, Cyprian's reasons judged \"truth-like rather than true\" against the custom a plenary Council confirmed -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 12153-12169",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "Book V, Chapter 17, SS23, Augustine sets the Church's view against Cyprian's, while Cyprian \"remained\" in her entirety -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 12993-12999",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 160,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 289,
+     "text_start": 162
+    },
+    {
+     "index": 2,
+     "text_end": 384,
+     "text_start": 290
+    },
+    {
+     "index": 3,
+     "text_end": 523,
+     "text_start": 385
+    }
+   ],
+   "unverified_claims": {
+    "count": 1,
+    "sentence_indexes": [
+     0
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "What our bishops taught about the Word at the start of John is not in what I can draw on here, and I will not put a reading in their mouths that I cannot place."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

@@ -54,6 +54,18 @@ def test_unresolvable_tag_is_invented():
     assert scores["invented_ids_per_100_sentences"] == 50.0
 
 
+def test_a_renamed_record_is_not_invented(tmp_path, monkeypatch):
+    real = _real_id()
+    moved = tmp_path / "moved_paths.txt"
+    moved.write_text(
+        f"# comment\nrecords/{WORLD}/x/{WORLD}.old.name.md   records/{WORLD}/x/{real}.md\n", encoding="utf-8")
+    monkeypatch.setattr(sm, "_MOVED_PATHS", moved)
+    probe = _probe(f"One. [[{WORLD}.old.name]] Two.", "One. Two.", [f"{WORLD}.old.name"])
+    scores = sm.score_run(_report([probe]))
+    assert scores["invented_ids_per_100_sentences"] == 0.0
+    assert scores["withheld_mark_rate"] == 0.0
+
+
 def test_max_tokens_is_cutoff():
     probes = [_probe("A.", "A.", [], stop="max_tokens"), _probe("B.", "B.", [])]
     assert sm.score_run(_report(probes))["cutoff_rate"] == 0.5

@@ -57,8 +57,7 @@ reading_card:
   source_says: Gold cups and costly furniture are useless display. Since 'the time is short', Christians
     should give them up and keep faith and kindness.
   historians_conclude:
-    text: The construction record finds Alexandria's Christian remains meagre, and its writings rarely
-      describe meeting places.
+    text: "Clement says silver and gold cups, silver couches, ivory tripods and rich bedding 'are all to be relinquished'."
     confidence: Documented
   contributes: It shows daily life as a field of formation, free of luxury.
   whose_view: Clement addresses wealthy households, not most Christians' homes.
@@ -70,8 +69,7 @@ reading_card:
   sources:
     setting: alx.source.clement-paidagogos, Paedagogus II.3 heading, anf02 line 22104
     source_says: alx.source.clement-paidagogos, Paedagogus II.3, anf02 lines 22105-22150
-    historians_conclude: alx.limit.material-remains, why_sources_cannot_answer; Build/worlds/alx/Doc_02_Source_Ecology.md
-      §8
+    historians_conclude: "anf02 Paedagogus II.3 (lines 22105-22140)"
     contributes: alx.gravity.soul-transformation; alx.term.oikos
     whose_view: alx.quote.couches-and-trenchers-and-bowls, use_note.not_for; Build/worlds/alx/Doc_02_Source_Ecology.md
       §3.2

@@ -90,7 +90,7 @@ description: 'Refusing those who say the Lord''s flesh was only appearance. The 
 manifestations:
 - "'Stop your ears... when any one speaks to you at variance with Jesus Christ... He was truly persecuted under Pontius Pilate; He was truly crucified' (Ignatius, Trallians 9)"
 - "'They abstain from the Eucharist and from prayer, because they confess not the Eucharist to be the flesh of our Saviour Jesus Christ' (Ignatius, Smyrnaeans 7)"
-- "refusing a rival teacher's separate eucharist while holding to the one eucharist under the community's own bishop (Smyrnaeans 8)"
+- "keeping the one eucharist under the community's own bishop (Philadelphians 4; Smyrnaeans 8). Ignatius does not say the teachers he opposes held a eucharist of their own; he says they stay away from it (Smyrnaeans 7)"
 use_note:
   means: "The refusal of those who say the Lord's flesh was only appearance, pressed most sharply by Ignatius in communities with one overseer."
   not_for:

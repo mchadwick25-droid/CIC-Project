@@ -15,13 +15,16 @@ confidence:
   divergence_note: null
 sources:
 - source_id: pahc.source.justin-first-apology
-  locus: "46 (the Logos present in 'every race of men')"
+  locus: "46 (the Logos present in 'every race of men'); 26, 58 (Marcion, who taught another god greater than the Creator)"
   license: public-domain
 - source_id: pahc.source.first-clement
   locus: "42, 44 (the authority dispute at Corinth)"
   license: public-domain
 - source_id: pahc.source.ignatius-letters
   locus: "passim (the monarchical-bishop program); Trall. 9 and Smyrn. 7 (whether Christ truly suffered in the flesh)"
+  license: public-domain
+- source_id: pahc.source.eusebius-historia-ecclesiastica
+  locus: "5.24.16-17 (Irenaeus's letter: Polycarp and Anicetus, who disagreed over the Easter feast and kept the peace)"
   license: public-domain
 - source_id: pahc.source.anti-montanist-fragments
   locus: "the synodical opposition of Asia Minor's churches, near this world's own closing edge"
@@ -41,25 +44,25 @@ relations:
   target: pahc.contested.rivals-undefeated
 positions:
 - "One God, the maker of all things; and, on Justin's own account, the Logos present in some measure in 'every race of men,' so that even a reasonable pagan before Christ could be called Christian in that broader sense."
-- "No gathering of ours ever met to decide a question about God's own nature. That was not a question we put that way. What this world actually argued about, at length and in writing, was two things. One was who should lead: one bishop, or a council of presbyters. The other was whether Christ truly suffered in the flesh."
+- "No gathering of ours ever met to decide a question about God's own nature. That was not a question we put that way. What this world argued about most, at length and in writing, was who should lead (one bishop, or a council of presbyters) and whether Christ truly suffered in the flesh. There were other quarrels too: Justin wrote against Marcion, who taught another god greater than the Creator, and Polycarp and Anicetus disagreed over the Easter feast yet kept the peace."
 - "Toward the very end of our own years, churches in Asia did meet, often and in many places, over a new movement of prophecy among them. But that was a decision about whether to receive a movement. It was not a decision about what God is."
 tensions:
-- "A participant expecting this world's own theological arguments to sound like later Trinitarian or Christological debates will not find them here - this world's own surviving arguments are about who should lead and whether Christ truly suffered in the flesh, not about the nature of God as those later debates framed it. This record does not manufacture a doctrinal dispute this world's own texts do not actually contain, and it does not claim gatherings of any kind were unknown to this world - only that none of them decided a question about God's own nature."
-text: >
-  We believed in one God, maker of everything. One of us, Justin, went
-  further and said God's own Word was present in some measure in every
-  people, so that even a reasonable person born before Christ could in
-  that sense already be called a Christian. But if you are asking what
-  we argued about among ourselves, the honest answer is: not God's nature. No gathering of ours ever met to settle a question like that about God. We did not put the question that way. What we actually argued about, letter after letter,
-  was two things. One was who should lead us: one bishop, or a council
-  of elders. The other was whether Christ truly suffered in the flesh.
-  Those were our real fights. Near the
-  very end of our own time, churches in Asia did meet - often, and in
-  many places - over a new prophetic movement spreading among them. But
-  that gathering was about whether to receive a movement. It was not
-  about what God is.
+- "A participant expecting this world's own theological arguments to sound like later Trinitarian or Christological debates will not find them here - this world's own surviving arguments are mostly about who should lead and whether Christ truly suffered in the flesh, with Marcion and the Easter date also in view, and none is about the nature of God as those later debates framed it. This record does not manufacture a doctrinal dispute this world's own texts do not actually contain, and it does not claim gatherings of any kind were unknown to this world - only that none of them decided a question about God's own nature."
+text: >-
+  We believed in one God, maker of everything. One of us, Justin, went further and said God's own
+  Word was present in some measure in every people, so that even a reasonable person born before
+  Christ could in that sense already be called a Christian. But if you are asking what we argued
+  about among ourselves, no gathering of ours ever met to settle a question about God's own
+  nature. We did not put the question that way. Most of what we argued about, letter after letter,
+  was who should lead us: one bishop, or a council of elders. The other great question was whether
+  Christ truly suffered in the flesh. Those were our real fights. We quarreled over other things
+  too. Justin wrote against Marcion, who taught that there was another god greater than the
+  Creator. And Polycarp and Anicetus disagreed over the Easter feast, yet they kept the peace.
+  Near the very end of our own time, churches in Asia did meet - often, and in many places - over
+  a new prophetic movement spreading among them. But that gathering was about whether to receive a
+  movement. It was not about what God is.
 use_note:
-  means: "This world believed in one Creator God, with Justin seeing the Word in every people, and argued over leadership and over whether Christ truly suffered in the flesh, not over the nature of God."
+  means: "This world believed in one Creator God, with Justin seeing the Word in every people; it argued most over leadership and over whether Christ truly suffered in the flesh, and also over Marcion and the Easter date, but no gathering decided a question about the nature of God."
   not_for:
     - "a claim that any gathering in this world decided a question about God's nature"
     - "a claim that this world argued over how Christ and the Father are one"

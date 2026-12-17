@@ -57,3 +57,42 @@ def test_short_stock_phrases_do_not_count(tmp_path):
 
 def test_the_repository_holds_no_leak():
     assert ccc.check(ccc.REPO) == []
+
+
+SCHOLAR = ("Cyprian was elected by the voice of the whole people while still a neophyte and the older presbyters "
+           "resisted the choice for many months after it was made")
+
+
+def _scholar(root: Path, with_file: bool = True) -> Path:
+    registry = root / "cic/engine/passage_finding/signposts"
+    registry.mkdir(parents=True)
+    (registry / "scholars.py").write_text('Scholar("s", "S", "T", 1897,\n    "scholar_book_1897.txt", 2, 3, "arabic", False)\n',
+                                          encoding="utf-8")
+    if with_file:
+        (root / "cic/texts").mkdir(parents=True)
+        (root / "cic/texts/scholar_book_1897.txt").write_text(f"Title page\n{SCHOLAR}\nmore of the chapter\nIndex\n",
+                                                              encoding="utf-8")
+    return root
+
+
+def test_a_run_of_scholar_text_in_a_record_fails(tmp_path):
+    root = _scholar(_tree(tmp_path))
+    assert ccc.check(root) == []
+    (root / "records/lpc/quote/a.md").write_text(f"---\nid: a\n---\nsetting: {SCHOLAR.lower()}\n", encoding="utf-8")
+    hits = ccc.check(root)
+    assert len(hits) == 1 and hits[0].startswith("scholars: records/lpc/quote/a.md")
+
+
+def test_a_missing_scholar_file_fails_rather_than_skips(tmp_path):
+    hits = ccc.check(_scholar(_tree(tmp_path), with_file=False))
+    assert hits == ["scholars: scholar_book_1897.txt is not present, so its text cannot be checked"]
+
+
+def test_a_signpost_note_copied_into_a_record_fails(tmp_path):
+    root = _tree(tmp_path)
+    notes = root / "Build/Ministry/Features/Passage-Finding/signposts"
+    notes.mkdir(parents=True)
+    note = "The bishop wrote that the confessors must not grant peace to the lapsed before the persecution ends"
+    (notes / "lpc.jsonl").write_text(json.dumps({"passage_id": "cic:y.txt:3", "note": note}) + "\n", encoding="utf-8")
+    (root / "records/lpc/quote/a.md").write_text(f"---\nid: a\n---\nmeans: {note}\n", encoding="utf-8")
+    assert any(h.startswith("text: records/lpc/quote/a.md") for h in ccc.check(root))

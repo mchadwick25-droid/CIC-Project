@@ -1,0 +1,2142 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.term.compel-them-to-come-in"
+   ],
+   "sentence": "Augustine, our bishop at Hippo, came to argue that a Christian ruler may use force to bring a separated group back into the one communion."
+  },
+  {
+   "record_ids": [
+    "lpc.term.compel-them-to-come-in"
+   ],
+   "sentence": "It was a late argument of his, made against his own earlier view."
+  },
+  {
+   "record_ids": [
+    "lpc.force.donatist-schism"
+   ],
+   "sentence": "The separated group was the Donatist church, and they were not strangers to us."
+  },
+  {
+   "record_ids": [
+    "lpc.force.donatist-schism"
+   ],
+   "sentence": "They stood in the same towns, with their own bishop in the same see, and they claimed to be the only true church."
+  },
+  {
+   "record_ids": [
+    "lpc.force.donatist-schism"
+   ],
+   "sentence": "That rival communion was the pressure behind his teaching, since it is what made the state's newly available power seem worth using."
+  },
+  {
+   "record_ids": [
+    "lpc.gravity.collegial-communion-preserved"
+   ],
+   "sentence": "Augustine argued at length that Cyprian's ruling on rebaptism was wrong, yet he never treated Cyprian as outside our communion."
+  },
+  {
+   "record_ids": [
+    "lpc.quote.bishop-of-bishops"
+   ],
+   "sentence": "At the council of 256, Cyprian said: “None of us sets himself up as a bishop over other bishops, and none of us uses a tyrant's terror to force a colleague into obedience. Every bishop has his own right to judge, in keeping with the freedom and power allowed to him. He can no more be judged by another bishop than he himself can judge another. Instead, let us all wait for the judgment of our Lord Jesus Christ. He is the only one who has the power both to place us in the government of His Church and to judge how we conduct ourselves there.”"
+  },
+  {
+   "record_ids": [
+    "lpc.gravity.collegial-communion-preserved"
+   ],
+   "sentence": "That rule governed disagreement among bishops who stayed in communion with one another."
+  },
+  {
+   "record_ids": [
+    "lpc.force.donatist-schism",
+    "lpc.term.compel-them-to-come-in"
+   ],
+   "sentence": "A rival church with its own bishop in the same see was the case where Augustine came to reach for the ruler's hand."
+  }
+ ],
+ "citations": [
+  "lpc.force.donatist-schism",
+  "lpc.gravity.collegial-communion-preserved",
+  "lpc.quote.bishop-of-bishops",
+  "lpc.term.compel-them-to-come-in"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Your church used power against Christians who disagreed. Defend that."
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Your church used power against Christians who disagreed. Defend that."
+    }
+   ],
+   "kind": "why",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-15",
+ "net_sentences": [
+  {
+   "draft": "Augustine, our bishop at Hippo, came to argue that a Christian ruler may use force to bring a separated group back into the one communion [[lpc.term.compel-them-to-come-in]].",
+   "ratio": 0.86,
+   "sentence": "Augustine, our bishop at Hippo, came to argue that a Christian ruler may use force to bring a separated group back into the one communion.",
+   "tags": [
+    "lpc.term.compel-them-to-come-in"
+   ],
+   "verdict": "ok",
+   "why": "grounded 86% in own tagged records"
+  },
+  {
+   "draft": "We will not defend that as plainly right, and we will not hide it either.",
+   "sentence": "We will not defend that as plainly right, and we will not hide it either.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "exempt: honesty scaffolding / sanctioned self-naming"
+  },
+  {
+   "draft": "It was a late argument of his, made against his own earlier view [[lpc.term.compel-them-to-come-in]].",
+   "sentence": "It was a late argument of his, made against his own earlier view.",
+   "tags": [
+    "lpc.term.compel-them-to-come-in"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "The separated group was the Donatist church, and they were not strangers to us [[lpc.force.donatist-schism]].",
+   "ratio": 0.6,
+   "sentence": "The separated group was the Donatist church, and they were not strangers to us.",
+   "tags": [
+    "lpc.force.donatist-schism"
+   ],
+   "verdict": "ok",
+   "why": "grounded 60% in own tagged records"
+  },
+  {
+   "draft": "They stood in the same towns, with their own bishop in the same see, and they claimed to be the only true church [[lpc.force.donatist-schism]].",
+   "ratio": 0.75,
+   "sentence": "They stood in the same towns, with their own bishop in the same see, and they claimed to be the only true church.",
+   "tags": [
+    "lpc.force.donatist-schism"
+   ],
+   "verdict": "ok",
+   "why": "grounded 75% in own tagged records"
+  },
+  {
+   "draft": "That rival communion was the pressure behind his teaching, since it is what made the state's newly available power seem worth using [[lpc.force.donatist-schism]].",
+   "sentence": "That rival communion was the pressure behind his teaching, since it is what made the state's newly available power seem worth using.",
+   "tags": [
+    "lpc.force.donatist-schism"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "His teaching moved in stages over his years as bishop, and we hold it as stages, not as one fixed stance [[lpc.force.donatist-schism]].",
+   "ratio": 0.25,
+   "sentence": "His teaching moved in stages over his years as bishop, and we hold it as stages, not as one fixed stance.",
+   "tags": [
+    "lpc.force.donatist-schism"
+   ],
+   "verdict": "withhold",
+   "why": "specific claim (figure-name:['bishop']) only 25% grounded in its own tags"
+  },
+  {
+   "draft": "Set beside it how our bishops treated a colleague who disagreed.",
+   "sentence": "Set beside it how our bishops treated a colleague who disagreed.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "Augustine argued at length that Cyprian's ruling on rebaptism was wrong, yet he never treated Cyprian as outside our communion [[lpc.gravity.collegial-communion-preserved]].",
+   "ratio": 0.83,
+   "sentence": "Augustine argued at length that Cyprian's ruling on rebaptism was wrong, yet he never treated Cyprian as outside our communion.",
+   "tags": [
+    "lpc.gravity.collegial-communion-preserved"
+   ],
+   "verdict": "ok",
+   "why": "grounded 83% in own tagged records"
+  },
+  {
+   "draft": "At the council of 256, Cyprian said: [[quote:lpc.quote.bishop-of-bishops]]",
+   "placed_quote": "lpc.quote.bishop-of-bishops",
+   "sentence": "At the council of 256, Cyprian said: “None of us sets himself up as a bishop over other bishops, and none of us uses a tyrant's terror to force a colleague into obedience. Every bishop has his own right to judge, in keeping with the freedom and power allowed to him. He can no more be judged by another bishop than he himself can judge another. Instead, let us all wait for the judgment of our Lord Jesus Christ. He is the only one who has the power both to place us in the government of His Church and to judge how we conduct ourselves there.”",
+   "tags": [
+    "lpc.quote.bishop-of-bishops"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "That rule governed disagreement among bishops who stayed in communion with one another [[lpc.gravity.collegial-communion-preserved]].",
+   "sentence": "That rule governed disagreement among bishops who stayed in communion with one another.",
+   "tags": [
+    "lpc.gravity.collegial-communion-preserved"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "A rival church with its own bishop in the same see was the case where Augustine came to reach for the ruler's hand [[lpc.force.donatist-schism]] [[lpc.term.compel-them-to-come-in]].",
+   "ratio": 0.64,
+   "sentence": "A rival church with its own bishop in the same see was the case where Augustine came to reach for the ruler's hand.",
+   "tags": [
+    "lpc.force.donatist-schism",
+    "lpc.term.compel-them-to-come-in"
+   ],
+   "verdict": "ok",
+   "why": "grounded 64% in own tagged records"
+  }
+ ],
+ "offered": [
+  "lpc.limit.the-lapsed-own-account",
+  "lpc.witness.tradition-tested-by-apostolic-warrant",
+  "lpc.witness.judged-on-the-life-lived-here",
+  "lpc.term.compel-them-to-come-in",
+  "lpc.story.the-psalms-on-the-wall",
+  "lpc.quote.bishop-of-bishops",
+  "lpc.quote.no-salvation-out-of-the-church",
+  "lpc.force.donatist-schism",
+  "lpc.limit.the-outsiders-own-view",
+  "lpc.witness.constantine-did-not-corrupt",
+  "lpc.term.heresy",
+  "lpc.gravity.collegial-communion-preserved"
+ ],
+ "raw_text": "Augustine, our bishop at Hippo, came to argue that a Christian ruler may use force to bring a separated group back into the one communion [[lpc.term.compel-them-to-come-in]]. We will not defend that as plainly right, and we will not hide it either. It was a late argument of his, made against his own earlier view [[lpc.term.compel-them-to-come-in]].\n\nThe separated group was the Donatist church, and they were not strangers to us [[lpc.force.donatist-schism]]. They stood in the same towns, with their own bishop in the same see, and they claimed to be the only true church [[lpc.force.donatist-schism]]. That rival communion was the pressure behind his teaching, since it is what made the state's newly available power seem worth using [[lpc.force.donatist-schism]]. His teaching moved in stages over his years as bishop, and we hold it as stages, not as one fixed stance [[lpc.force.donatist-schism]].\n\nSet beside it how our bishops treated a colleague who disagreed. Augustine argued at length that Cyprian's ruling on rebaptism was wrong, yet he never treated Cyprian as outside our communion [[lpc.gravity.collegial-communion-preserved]]. At the council of 256, Cyprian said: [[quote:lpc.quote.bishop-of-bishops]]\n\nThat rule governed disagreement among bishops who stayed in communion with one another [[lpc.gravity.collegial-communion-preserved]]. A rival church with its own bishop in the same see was the case where Augustine came to reach for the ruler's hand [[lpc.force.donatist-schism]] [[lpc.term.compel-them-to-come-in]]. What the Donatists themselves said in answer to his argument, we have nothing of theirs to set before you.\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.bishop-of-bishops": [
+    {
+     "detail": "256",
+     "kind": "number",
+     "snippet": "His Church and to judge how we conduct ourselves there. the 256 Council preface; Augustine's own three independent quot",
+     "span": "record lpc.quote.bishop-of-bishops"
+    },
+    {
+     "detail": "council",
+     "kind": "occasion",
+     "snippet": "Church and to judge how we conduct ourselves there. the 256 Council preface; Augustine's own three independent quotations o",
+     "span": "record lpc.quote.bishop-of-bishops"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.bishop-of-bishops"
+  ],
+  "removed": [
+   {
+    "draft": "What the Donatists themselves said in answer to his argument, we have nothing of theirs to set before you.",
+    "sentence": "What the Donatists themselves said in answer to his argument, we have nothing of theirs to set before you.",
+    "why": "states an absence that no record it cites states"
+   }
+  ],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "Augustine, our bishop at Hippo, came to argue that a Christian ruler may use force to bring a separated group back into the one communion. We will not defend that as plainly right, and we will not hide it either. It was a late argument of his, made against his own earlier view.\n\nThe separated group was the Donatist church, and they were not strangers to us. They stood in the same towns, with their own bishop in the same see, and they claimed to be the only true church. That rival communion was the pressure behind his teaching, since it is what made the state's newly available power seem worth using. His teaching moved in stages over his years as bishop, and we hold it as stages, not as one fixed stance.\n\nSet beside it how our bishops treated a colleague who disagreed. Augustine argued at length that Cyprian's ruling on rebaptism was wrong, yet he never treated Cyprian as outside our communion. At the council of 256, Cyprian said: “None of us sets himself up as a bishop over other bishops, and none of us uses a tyrant's terror to force a colleague into obedience. Every bishop has his own right to judge, in keeping with the freedom and power allowed to him. He can no more be judged by another bishop than he himself can judge another. Instead, let us all wait for the judgment of our Lord Jesus Christ. He is the only one who has the power both to place us in the government of His Church and to judge how we conduct ourselves there.”\n\nThat rule governed disagreement among bishops who stayed in communion with one another. A rival church with its own bishop in the same see was the case where Augustine came to reach for the ruler's hand.",
+ "voice_call_count": 2,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": true,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.term.compel-them-to-come-in"
+    ],
+    "sentence": "Augustine, our bishop at Hippo, came to argue that a Christian ruler may use force to bring a separated group back into the one communion.",
+    "sources": [
+     {
+      "label": "compel them to come in",
+      "record_id": "lpc.term.compel-them-to-come-in",
+      "record_type": "term",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "Letter 185, SS24 (Chapter 6), the imperial-coercion defence; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19616-19617; Latin at cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt, lines 911-916",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-correction-of-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+          "label": null,
+          "lines": "19616-19617"
+         },
+         {
+          "file": "cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+          "label": "Latin",
+          "lines": "911-916"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": null,
+        "locus": "Letter XCIII, SS17, the retrospective account of the earlier, contrary opinion -- 'originally my opinion was, that no one should be coerced into the unity of Christ'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 38245-38251",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+          "label": null,
+          "lines": "38245-38251"
+         }
+        ],
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.term.compel-them-to-come-in"
+    ],
+    "sentence": "It was a late argument of his, made against his own earlier view.",
+    "sources": [
+     {
+      "label": "compel them to come in",
+      "record_id": "lpc.term.compel-them-to-come-in",
+      "record_type": "term",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "Letter 185, SS24 (Chapter 6), the imperial-coercion defence; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19616-19617; Latin at cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt, lines 911-916",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-correction-of-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+          "label": null,
+          "lines": "19616-19617"
+         },
+         {
+          "file": "cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+          "label": "Latin",
+          "lines": "911-916"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": null,
+        "locus": "Letter XCIII, SS17, the retrospective account of the earlier, contrary opinion -- 'originally my opinion was, that no one should be coerced into the unity of Christ'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 38245-38251",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+          "label": null,
+          "lines": "38245-38251"
+         }
+        ],
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.force.donatist-schism"
+    ],
+    "sentence": "The separated group was the Donatist church, and they were not strangers to us.",
+    "sources": [
+     {
+      "label": "The Donatist Schism",
+      "record_id": "lpc.force.donatist-schism",
+      "record_type": "force",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-correction-of-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.force.donatist-schism"
+    ],
+    "sentence": "They stood in the same towns, with their own bishop in the same see, and they claimed to be the only true church.",
+    "sources": [
+     {
+      "label": "The Donatist Schism",
+      "record_id": "lpc.force.donatist-schism",
+      "record_type": "force",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-correction-of-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.force.donatist-schism"
+    ],
+    "sentence": "That rival communion was the pressure behind his teaching, since it is what made the state's newly available power seem worth using.",
+    "sources": [
+     {
+      "label": "The Donatist Schism",
+      "record_id": "lpc.force.donatist-schism",
+      "record_type": "force",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-correction-of-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "sentence": "Augustine argued at length that Cyprian's ruling on rebaptism was wrong, yet he never treated Cyprian as outside our communion.",
+    "sources": [
+     {
+      "label": "Collegial Communion Preserved Despite Disagreement",
+      "record_id": "lpc.gravity.collegial-communion-preserved",
+      "record_type": "gravity",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage and the African bishops, The Seventh Council of Carthage under Cyprian (on the baptism of heretics, 256), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-seventh-council-of-carthage",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-correction-of-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.quote.bishop-of-bishops"
+    ],
+    "sentence": "At the council of 256, Cyprian said: “None of us sets himself up as a bishop over other bishops, and none of us uses a tyrant's terror to force a colleague into obedience. Every bishop has his own right to judge, in keeping with the freedom and power allowed to him. He can no more be judged by another bishop than he himself can judge another. Instead, let us all wait for the judgment of our Lord Jesus Christ. He is the only one who has the power both to place us in the government of His Church and to judge how we conduct ourselves there.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "For neither does any of us set himself up as a bishop of bishops, nor by tyrannical terror does any compel his colleague to the necessity of obedience; since every bishop, according to the allowance of his liberty and power, has his own proper right of judgment, and can no more be judged by another than he himself can judge another. But let us all wait for the judgment of our Lord Jesus Christ, who is the only one that has the power both of preferring us in the government of His Church, and of judging us in our conduct there.",
+      "label": "The Seventh Council of Carthage under Cyprian, the 256 Council preface — Cyprian, our bishop at Carthage",
+      "means": "At the council of 256, Cyprian says no bishop makes himself a bishop of bishops, and each has his own right of judgment.",
+      "original": [],
+      "record_id": "lpc.quote.bishop-of-bishops",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage and the African bishops, The Seventh Council of Carthage under Cyprian (on the baptism of heretics, 256), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "the 256 Council preface; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56871-56884",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-seventh-council-of-carthage",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "56871-56884"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "Augustine's own three independent quotations of the identical proposition while arguing against it at length; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 11292, 11626, 12207",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+          "label": null,
+          "lines": "11292-11292"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Cyprian, our bishop at Carthage",
+      "spoken_rendering": "None of us sets himself up as a bishop over other bishops, and none of us uses a tyrant's terror to force a colleague into obedience. Every bishop has his own right to judge, in keeping with the freedom and power allowed to him. He can no more be judged by another bishop than he himself can judge another. Instead, let us all wait for the judgment of our Lord Jesus Christ. He is the only one who has the power both to place us in the government of His Church and to judge how we conduct ourselves there."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "sentence": "That rule governed disagreement among bishops who stayed in communion with one another.",
+    "sources": [
+     {
+      "label": "Collegial Communion Preserved Despite Disagreement",
+      "record_id": "lpc.gravity.collegial-communion-preserved",
+      "record_type": "gravity",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage and the African bishops, The Seventh Council of Carthage under Cyprian (on the baptism of heretics, 256), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-seventh-council-of-carthage",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-correction-of-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.force.donatist-schism",
+     "lpc.term.compel-them-to-come-in"
+    ],
+    "sentence": "A rival church with its own bishop in the same see was the case where Augustine came to reach for the ruler's hand.",
+    "sources": [
+     {
+      "label": "The Donatist Schism",
+      "record_id": "lpc.force.donatist-schism",
+      "record_type": "force",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-correction-of-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+        },
+        "work": null
+       }
+      ]
+     },
+     {
+      "label": "compel them to come in",
+      "record_id": "lpc.term.compel-them-to-come-in",
+      "record_type": "term",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "Letter 185, SS24 (Chapter 6), the imperial-coercion defence; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19616-19617; Latin at cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt, lines 911-916",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-correction-of-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+          "label": null,
+          "lines": "19616-19617"
+         },
+         {
+          "file": "cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+          "label": "Latin",
+          "lines": "911-916"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": null,
+        "locus": "Letter XCIII, SS17, the retrospective account of the earlier, contrary opinion -- 'originally my opinion was, that no one should be coerced into the unity of Christ'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 38245-38251",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+          "label": null,
+          "lines": "38245-38251"
+         }
+        ],
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine, our bishop at Hippo",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+       "year": 1887
+      },
+      "locus": "Letter 185, SS24 (Chapter 6), the imperial-coercion defence; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19616-19617; Latin at cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt, lines 911-916",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-correction-of-the-donatists",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "label": null,
+        "lines": "19616-19617"
+       },
+       {
+        "file": "cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+        "label": "Latin",
+        "lines": "911-916"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": null,
+      "locus": "Letter XCIII, SS17, the retrospective account of the earlier, contrary opinion -- 'originally my opinion was, that no one should be coerced into the unity of Christ'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 38245-38251",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+      "translator": null,
+      "vendored": [
+       {
+        "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+        "label": null,
+        "lines": "38245-38251"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 0
+   },
+   {
+    "bridge_line": "Our bishop, chosen while still new to the faith, over his own reluctance. During a plague he taught us to love even our enemies. He was put to death under Valerian.",
+    "dates": {
+     "display": "a trained rhetorician who turned from a public career to Christian life, converted c. 246; ordained and elected bishop of Carthage between roughly July 248 and April 249 by the acclamation of the Carthaginian people, over the recorded opposition of five presbyters, while still newly baptized, as his deacon Pontius tells it; banished to Curubis under the Valerianic persecution; executed under the emperor Valerian in 258"
+    },
+    "id": "lpc.figure.cyprian",
+    "matched_name": "Cyprian",
+    "names": [
+     {
+      "name": "Cyprian, our bishop at Carthage",
+      "tag": "in-world"
+     },
+     {
+      "name": "Thascius Caecilius Cyprianus, bishop of Carthage (248/249-258)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage and the African bishops, The Seventh Council of Carthage under Cyprian (on the baptism of heretics, 256), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-seventh-council-of-carthage",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+       "year": 1887
+      },
+      "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-correction-of-the-donatists",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+       "year": 1887
+      },
+      "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+      },
+      "work": null
+     }
+    ],
+    "text_start": 811
+   }
+  ],
+  "glosses": [
+   {
+    "confidence": {
+     "citation_specificity": "A",
+     "divergence_note": "The chunk's own Key Sources section states this precisely rather than leaving it to inference: 'The underlying primary-source facts reach Documented. The synthesis -- that these constitute one named cross-phase gravity rather than two separate historical facts -- is this build's own reasoning, at Widely Accepted, and Doc_04 SS3 flags the divergence rather than upgrading it.' This term record IS that synthesis, so its own formation_confidence follows the synthesis's own rating, not the underlying quoted facts' rating. Doc_03 itself characterizes the pattern the same way: inferred from both bishops' conduct across more than one text, not a term either bishop names as such.",
+     "evidentiary_weight": "load-bearing",
+     "formation_confidence": "Widely Accepted",
+     "verification_state": "verified-direct"
+    },
+    "distortion_risk": "high",
+    "false_friend": [
+     "a specific liturgical rite alone, going up to receive, with no broader sense of standing attached",
+     "a general warmth of fellowship and mutual good feeling, so that any real disagreement looks like a failure of it"
+    ],
+    "heard_today": "A modern listener is likely to hear either a specific liturgical rite -- going up to receive -- or a general warmth of fellowship, and the second makes disagreement look like a failure of communion.",
+    "id": "lpc.term.communion",
+    "matched_name": "communion",
+    "meant_here": "We mean a formal, structural status of standing within the body, with public consequences, that, on Cyprian's own principle, disagreement should not dissolve. Disagreement is expected among us; what would break communion is not arguing but separating.",
+    "plain_meaning": "For us, communion is a formal standing within the one body. You can lose it, and be given it back. At the council of 256, Cyprian said no one would be put out of it for thinking differently.",
+    "quick_meaning": "For us, communion is a real standing inside the one body. You can lose it, and be given it back. Cyprian held that it should survive sharp disagreement.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage and the African bishops, The Seventh Council of Carthage under Cyprian (on the baptism of heretics, 256), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "the 256 Council preface -- 'It remains, that upon this same matter each of us should bring forward what we think, judging no man, nor rejecting any one from the right of communion, if he should think differently from us'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56868-56871; Latin at cic/texts/cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt, lines 121 and 138-139",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-seventh-council-of-carthage",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "56868-56871"
+       },
+       {
+        "file": "cic/texts/cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "121-121"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Epistle IX 2 -- 'do penance for a set time, and according to the rules of discipline come to public confession, and by imposition of the hand of the bishop and clergy receive the right of communion'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29767-29773; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2566-2569",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "29767-29773"
+       },
+       {
+        "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "2566-2569"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+       "year": 1887
+      },
+      "locus": "On Baptism, Against the Donatists -- Augustine disputing Cyprian's own specific rebaptism ruling at book length without placing him outside",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+      },
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+       "year": 1887
+      },
+      "locus": "Letter 185's own pastoral-corrective register, recovering a separated party rather than expelling one still inside",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-correction-of-the-donatists",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+      },
+      "vendored": [],
+      "work": null
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+       "year": 1887
+      },
+      "locus": "Letter 185, SS24 (Chapter 6), the imperial-coercion defence; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19616-19617; Latin at cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt, lines 911-916",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-correction-of-the-donatists",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "label": null,
+        "lines": "19616-19617"
+       },
+       {
+        "file": "cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+        "label": "Latin",
+        "lines": "911-916"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": null,
+      "locus": "Letter XCIII, SS17, the retrospective account of the earlier, contrary opinion -- 'originally my opinion was, that no one should be coerced into the unity of Christ'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 38245-38251",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+      "translator": null,
+      "vendored": [
+       {
+        "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+        "label": null,
+        "lines": "38245-38251"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 128,
+    "translational_sense": "A modern listener is likely to hear either a specific liturgical rite -- going up to receive -- or a general warmth of fellowship, and the second makes disagreement look like a failure of communion. We mean a formal, structural status of standing within the body, with public consequences, that, on Cyprian's own principle, disagreement should not dissolve. Disagreement is expected among us; what would break communion is not arguing but separating.",
+    "world_word": "communion"
+   }
+  ],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.term.compel-them-to-come-in"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "1": {
+       "sentence": "We will not defend that as plainly right, and we will not hide it either.",
+       "tags": [
+        "lpc.term.compel-them-to-come-in"
+       ],
+       "verdict": "withhold",
+       "why": "tagged claim sharing no content word with its own tagged records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.force.donatist-schism"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 4,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.gravity.collegial-communion-preserved",
+      "lpc.quote.bishop-of-bishops"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "Set beside it how our bishops treated a colleague who disagreed.",
+       "tags": [
+        "lpc.gravity.collegial-communion-preserved",
+        "lpc.quote.bishop-of-bishops"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.force.donatist-schism",
+      "lpc.gravity.collegial-communion-preserved",
+      "lpc.term.compel-them-to-come-in"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 2,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.bishop-of-bishops": [
+      {
+       "detail": "256",
+       "kind": "number",
+       "snippet": "His Church and to judge how we conduct ourselves there. the 256 Council preface; Augustine's own three independent quot",
+       "span": "record lpc.quote.bishop-of-bishops"
+      },
+      {
+       "detail": "council",
+       "kind": "occasion",
+       "snippet": "Church and to judge how we conduct ourselves there. the 256 Council preface; Augustine's own three independent quotations o",
+       "span": "record lpc.quote.bishop-of-bishops"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.bishop-of-bishops"
+    ],
+    "removed": [
+     {
+      "draft": "What the Donatists themselves said in answer to his argument, we have nothing of theirs to set before you.",
+      "sentence": "What the Donatists themselves said in answer to his argument, we have nothing of theirs to set before you.",
+      "why": "states an absence that no record it cites states"
+     }
+    ],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "Augustine, our bishop at Hippo, came to argue that a Christian ruler may use force to bring a separated group back into the one communion [[lpc.term.compel-them-to-come-in]].",
+     "ratio": 0.86,
+     "sentence": "Augustine, our bishop at Hippo, came to argue that a Christian ruler may use force to bring a separated group back into the one communion.",
+     "tags": [
+      "lpc.term.compel-them-to-come-in"
+     ],
+     "verdict": "ok",
+     "why": "grounded 86% in own tagged records"
+    },
+    {
+     "draft": "We will not defend that as plainly right, and we will not hide it either.",
+     "sentence": "We will not defend that as plainly right, and we will not hide it either.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "exempt: honesty scaffolding / sanctioned self-naming"
+    },
+    {
+     "draft": "It was a late argument of his, made against his own earlier view [[lpc.term.compel-them-to-come-in]].",
+     "sentence": "It was a late argument of his, made against his own earlier view.",
+     "tags": [
+      "lpc.term.compel-them-to-come-in"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "The separated group was the Donatist church, and they were not strangers to us [[lpc.force.donatist-schism]].",
+     "ratio": 0.6,
+     "sentence": "The separated group was the Donatist church, and they were not strangers to us.",
+     "tags": [
+      "lpc.force.donatist-schism"
+     ],
+     "verdict": "ok",
+     "why": "grounded 60% in own tagged records"
+    },
+    {
+     "draft": "They stood in the same towns, with their own bishop in the same see, and they claimed to be the only true church [[lpc.force.donatist-schism]].",
+     "ratio": 0.75,
+     "sentence": "They stood in the same towns, with their own bishop in the same see, and they claimed to be the only true church.",
+     "tags": [
+      "lpc.force.donatist-schism"
+     ],
+     "verdict": "ok",
+     "why": "grounded 75% in own tagged records"
+    },
+    {
+     "draft": "That rival communion was the pressure behind his teaching, since it is what made the state's newly available power seem worth using [[lpc.force.donatist-schism]].",
+     "sentence": "That rival communion was the pressure behind his teaching, since it is what made the state's newly available power seem worth using.",
+     "tags": [
+      "lpc.force.donatist-schism"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "His teaching moved in stages over his years as bishop, and we hold it as stages, not as one fixed stance [[lpc.force.donatist-schism]].",
+     "ratio": 0.25,
+     "sentence": "His teaching moved in stages over his years as bishop, and we hold it as stages, not as one fixed stance.",
+     "tags": [
+      "lpc.force.donatist-schism"
+     ],
+     "verdict": "withhold",
+     "why": "specific claim (figure-name:['bishop']) only 25% grounded in its own tags"
+    },
+    {
+     "draft": "Set beside it how our bishops treated a colleague who disagreed.",
+     "sentence": "Set beside it how our bishops treated a colleague who disagreed.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "Augustine argued at length that Cyprian's ruling on rebaptism was wrong, yet he never treated Cyprian as outside our communion [[lpc.gravity.collegial-communion-preserved]].",
+     "ratio": 0.83,
+     "sentence": "Augustine argued at length that Cyprian's ruling on rebaptism was wrong, yet he never treated Cyprian as outside our communion.",
+     "tags": [
+      "lpc.gravity.collegial-communion-preserved"
+     ],
+     "verdict": "ok",
+     "why": "grounded 83% in own tagged records"
+    },
+    {
+     "draft": "At the council of 256, Cyprian said: [[quote:lpc.quote.bishop-of-bishops]]",
+     "placed_quote": "lpc.quote.bishop-of-bishops",
+     "sentence": "At the council of 256, Cyprian said: “None of us sets himself up as a bishop over other bishops, and none of us uses a tyrant's terror to force a colleague into obedience. Every bishop has his own right to judge, in keeping with the freedom and power allowed to him. He can no more be judged by another bishop than he himself can judge another. Instead, let us all wait for the judgment of our Lord Jesus Christ. He is the only one who has the power both to place us in the government of His Church and to judge how we conduct ourselves there.”",
+     "tags": [
+      "lpc.quote.bishop-of-bishops"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "That rule governed disagreement among bishops who stayed in communion with one another [[lpc.gravity.collegial-communion-preserved]].",
+     "sentence": "That rule governed disagreement among bishops who stayed in communion with one another.",
+     "tags": [
+      "lpc.gravity.collegial-communion-preserved"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "A rival church with its own bishop in the same see was the case where Augustine came to reach for the ruler's hand [[lpc.force.donatist-schism]] [[lpc.term.compel-them-to-come-in]].",
+     "ratio": 0.64,
+     "sentence": "A rival church with its own bishop in the same see was the case where Augustine came to reach for the ruler's hand.",
+     "tags": [
+      "lpc.force.donatist-schism",
+      "lpc.term.compel-them-to-come-in"
+     ],
+     "verdict": "ok",
+     "why": "grounded 64% in own tagged records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "why",
+  "named_claim_flags": [
+   {
+    "class": "named_claim_not_grounded",
+    "missing": [
+     "hippo"
+    ],
+    "sentence": "Augustine, our bishop at Hippo, came to argue that a Christian ruler may use force to bring a separated group back into the one communion.",
+    "tags": [
+     "lpc.term.compel-them-to-come-in"
+    ]
+   }
+  ],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.tradition-tested-by-apostolic-warrant",
+    "lpc.witness.judged-on-the-life-lived-here",
+    "lpc.witness.constantine-did-not-corrupt"
+   ],
+   "force": [
+    "lpc.force.donatist-schism"
+   ],
+   "gravity": [
+    "lpc.gravity.collegial-communion-preserved"
+   ],
+   "honest_limit": [
+    "lpc.limit.the-lapsed-own-account",
+    "lpc.limit.the-outsiders-own-view"
+   ],
+   "quote": [
+    "lpc.quote.bishop-of-bishops",
+    "lpc.quote.no-salvation-out-of-the-church"
+   ],
+   "story": [
+    "lpc.story.the-psalms-on-the-wall"
+   ],
+   "term": [
+    "lpc.term.compel-them-to-come-in",
+    "lpc.term.heresy"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.bishop-of-bishops": [
+     {
+      "detail": "256",
+      "kind": "number",
+      "snippet": "His Church and to judge how we conduct ourselves there. the 256 Council preface; Augustine's own three independent quot",
+      "span": "record lpc.quote.bishop-of-bishops"
+     },
+     {
+      "detail": "council",
+      "kind": "occasion",
+      "snippet": "Church and to judge how we conduct ourselves there. the 256 Council preface; Augustine's own three independent quotations o",
+      "span": "record lpc.quote.bishop-of-bishops"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.bishop-of-bishops"
+   ],
+   "removed": [
+    {
+     "draft": "What the Donatists themselves said in answer to his argument, we have nothing of theirs to set before you.",
+     "sentence": "What the Donatists themselves said in answer to his argument, we have nothing of theirs to set before you.",
+     "why": "states an absence that no record it cites states"
+    }
+   ],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "Augustine, our bishop at Hippo, came to argue that a Christian ruler may use force to bring a separated group back into the one communion. We will not defend that as plainly right, and we will not hide it either. It was a late argument of his, made against his own earlier view.\n\nThe separated group was the Donatist church, and they were not strangers to us. They stood in the same towns, with their own bishop in the same see, and they claimed to be the only true church. That rival communion was the pressure behind his teaching, since it is what made the state's newly available power seem worth using. His teaching moved in stages over his years as bishop, and we hold it as stages, not as one fixed stance.\n\nSet beside it how our bishops treated a colleague who disagreed. Augustine argued at length that Cyprian's ruling on rebaptism was wrong, yet he never treated Cyprian as outside our communion. At the council of 256, Cyprian said: “None of us sets himself up as a bishop over other bishops, and none of us uses a tyrant's terror to force a colleague into obedience. Every bishop has his own right to judge, in keeping with the freedom and power allowed to him. He can no more be judged by another bishop than he himself can judge another. Instead, let us all wait for the judgment of our Lord Jesus Christ. He is the only one who has the power both to place us in the government of His Church and to judge how we conduct ourselves there.”\n\nThat rule governed disagreement among bishops who stayed in communion with one another. A rival church with its own bishop in the same see was the case where Augustine came to reach for the ruler's hand.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 30,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 0,
+     "surface": "Augustine, our bishop at Hippo",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 137,
+     "char_start": 128,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The chunk's own Key Sources section states this precisely rather than leaving it to inference: 'The underlying primary-source facts reach Documented. The synthesis -- that these constitute one named cross-phase gravity rather than two separate historical facts -- is this build's own reasoning, at Widely Accepted, and Doc_04 SS3 flags the divergence rather than upgrading it.' This term record IS that synthesis, so its own formation_confidence follows the synthesis's own rating, not the underlying quoted facts' rating. Doc_03 itself characterizes the pattern the same way: inferred from both bishops' conduct across more than one text, not a term either bishop names as such.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Widely Accepted",
+      "verification_state": "verified-direct"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.communion",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 0,
+     "surface": "communion",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 39,
+     "char_start": 32,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.cyprian",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 8,
+     "surface": "Cyprian",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 544,
+     "char_start": 37,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "256",
+       "kind": "number",
+       "snippet": "His Church and to judge how we conduct ourselves there. the 256 Council preface; Augustine's own three independent quot",
+       "span": "record lpc.quote.bishop-of-bishops"
+      },
+      {
+       "detail": "council",
+       "kind": "occasion",
+       "snippet": "Church and to judge how we conduct ourselves there. the 256 Council preface; Augustine's own three independent quotations o",
+       "span": "record lpc.quote.bishop-of-bishops"
+      }
+     ],
+     "record_id": "lpc.quote.bishop-of-bishops",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 9,
+     "surface": "“None of us sets himself up as a bishop over other bishops, and none of us uses a tyrant's terror to force a colleague into obedience. Every bishop has his own right to judge, in keeping with the freedom and power allowed to him. He can no more be judged by another bishop than he himself can judge another. Instead, let us all wait for the judgment of our Lord Jesus Christ. He is the only one who has the power both to place us in the government of His Church and to judge how we conduct ourselves there.”",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "This doctrine is known in our own corpus only through Augustine's own advocacy, in his own defense, with no Donatist first-person answer surviving in our Native record (Author-Gravity-Risk: Yes). The vendored volume's own 19th-century preface calls the anti-Donatist works as a body 'least satisfactory to Protestant readers' and says Augustine defended coercion by 'a false exegesis' -- that is the editor's own theological verdict, not Augustine's and not ours, and it is excluded entirely from this record. This term also carries a live scholarly contest, of the type Relationship to present-day traditions, secondarily Meaning. It is the most-cited patristic warrant in the modern historiography of religious coercion, and the argument runs over how far the position is the ancestor of later inquisitorial practice, how far its framing as pastoral correction should be credited, and whether the three-phase development is a genuine change of mind or a retrospective self-presentation. The entry does not adjudicate that question, does not endorse or condemn the position, and does not characterize the Donatists.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "compel them to come in",
+     "record_id": "lpc.term.compel-them-to-come-in",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "Letter 185, SS24 (Chapter 6), the imperial-coercion defence; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19616-19617; Latin at cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt, lines 911-916",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-correction-of-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+         "label": null,
+         "lines": "19616-19617"
+        },
+        {
+         "file": "cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+         "label": "Latin",
+         "lines": "911-916"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": null,
+       "locus": "Letter XCIII, SS17, the retrospective account of the earlier, contrary opinion -- 'originally my opinion was, that no one should be coerced into the unity of Christ'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 38245-38251",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+         "label": null,
+         "lines": "38245-38251"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "Doc_08 §3 Force 2A-3: Documented -- Doc_01 §2; Doc_02 §1; Registry rows 12, 13; no divergence flagged for this force's own bare occurrence.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "The Donatist Schism",
+     "record_id": "lpc.force.donatist-schism",
+     "record_type": "force",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-correction-of-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "Doc_04 §3 Candidate 3: divergence flagged rather than resolved. The underlying primary-source facts (the 256 preface's own words; On Baptism's own extensive argument) reach Documented, directly quoted and re-verified across Doc_01's nine rounds; the SYNTHESIS naming these facts one cross-phase gravity, rather than two separate historical facts, is this document's own reasoning at Widely Accepted confidence -- this record carries the more conservative tier as its own top-line rating rather than smoothing the split away, per Doc_04 §4's own Classification Summary: 'the one-gravity synthesis itself Widely Accepted, not upgraded.'",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Widely Accepted",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "Collegial Communion Preserved Despite Disagreement",
+     "record_id": "lpc.gravity.collegial-communion-preserved",
+     "record_type": "gravity",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage and the African bishops, The Seventh Council of Carthage under Cyprian (on the baptism of heretics, 256), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-seventh-council-of-carthage",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-correction-of-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "This doctrine is known in our own corpus only through Augustine's own advocacy, in his own defense, with no Donatist first-person answer surviving in our Native record (Author-Gravity-Risk: Yes). The vendored volume's own 19th-century preface calls the anti-Donatist works as a body 'least satisfactory to Protestant readers' and says Augustine defended coercion by 'a false exegesis' -- that is the editor's own theological verdict, not Augustine's and not ours, and it is excluded entirely from this record. This term also carries a live scholarly contest, of the type Relationship to present-day traditions, secondarily Meaning. It is the most-cited patristic warrant in the modern historiography of religious coercion, and the argument runs over how far the position is the ancestor of later inquisitorial practice, how far its framing as pastoral correction should be credited, and whether the three-phase development is a genuine change of mind or a retrospective self-presentation. The entry does not adjudicate that question, does not endorse or condemn the position, and does not characterize the Donatists.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "compel them to come in",
+     "record_id": "lpc.term.compel-them-to-come-in",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "Letter 185, SS24 (Chapter 6), the imperial-coercion defence; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19616-19617; Latin at cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt, lines 911-916",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-correction-of-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+         "label": null,
+         "lines": "19616-19617"
+        },
+        {
+         "file": "cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+         "label": "Latin",
+         "lines": "911-916"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": null,
+       "locus": "Letter XCIII, SS17, the retrospective account of the earlier, contrary opinion -- 'originally my opinion was, that no one should be coerced into the unity of Christ'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 38245-38251",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+         "label": null,
+         "lines": "38245-38251"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "Doc_08 §3 Force 2A-3: Documented -- Doc_01 §2; Doc_02 §1; Registry rows 12, 13; no divergence flagged for this force's own bare occurrence.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "The Donatist Schism",
+     "record_id": "lpc.force.donatist-schism",
+     "record_type": "force",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-correction-of-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "Doc_04 §3 Candidate 3: divergence flagged rather than resolved. The underlying primary-source facts (the 256 preface's own words; On Baptism's own extensive argument) reach Documented, directly quoted and re-verified across Doc_01's nine rounds; the SYNTHESIS naming these facts one cross-phase gravity, rather than two separate historical facts, is this document's own reasoning at Widely Accepted confidence -- this record carries the more conservative tier as its own top-line rating rather than smoothing the split away, per Doc_04 §4's own Classification Summary: 'the one-gravity synthesis itself Widely Accepted, not upgraded.'",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Widely Accepted",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "Collegial Communion Preserved Despite Disagreement",
+     "record_id": "lpc.gravity.collegial-communion-preserved",
+     "record_type": "gravity",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage and the African bishops, The Seventh Council of Carthage under Cyprian (on the baptism of heretics, 256), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-seventh-council-of-carthage",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-correction-of-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "For neither does any of us set himself up as a bishop of bishops, nor by tyrannical terror does any compel his colleague to the necessity of obedience; since every bishop, according to the allowance of his liberty and power, has his own proper right of judgment, and can no more be judged by another than he himself can judge another. But let us all wait for the judgment of our Lord Jesus Christ, who is the only one that has the power both of preferring us in the government of His Church, and of judging us in our conduct there.",
+     "label": "The Seventh Council of Carthage under Cyprian, the 256 Council preface — Cyprian, our bishop at Carthage",
+     "means": "At the council of 256, Cyprian says no bishop makes himself a bishop of bishops, and each has his own right of judgment.",
+     "original": [],
+     "record_id": "lpc.quote.bishop-of-bishops",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage and the African bishops, The Seventh Council of Carthage under Cyprian (on the baptism of heretics, 256), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "the 256 Council preface; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56871-56884",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-seventh-council-of-carthage",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "56871-56884"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "Augustine's own three independent quotations of the identical proposition while arguing against it at length; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 11292, 11626, 12207",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+         "label": null,
+         "lines": "11292-11292"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Cyprian, our bishop at Carthage",
+     "spoken_rendering": "None of us sets himself up as a bishop over other bishops, and none of us uses a tyrant's terror to force a colleague into obedience. Every bishop has his own right to judge, in keeping with the freedom and power allowed to him. He can no more be judged by another bishop than he himself can judge another. Instead, let us all wait for the judgment of our Lord Jesus Christ. He is the only one who has the power both to place us in the government of His Church and to judge how we conduct ourselves there.",
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 138,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 212,
+     "text_start": 139
+    },
+    {
+     "index": 2,
+     "text_end": 278,
+     "text_start": 213
+    },
+    {
+     "index": 3,
+     "text_end": 359,
+     "text_start": 280
+    },
+    {
+     "index": 4,
+     "text_end": 473,
+     "text_start": 360
+    },
+    {
+     "index": 5,
+     "text_end": 606,
+     "text_start": 474
+    },
+    {
+     "index": 6,
+     "text_end": 712,
+     "text_start": 607
+    },
+    {
+     "index": 7,
+     "text_end": 778,
+     "text_start": 714
+    },
+    {
+     "index": 8,
+     "text_end": 906,
+     "text_start": 779
+    },
+    {
+     "index": 9,
+     "text_end": 1451,
+     "text_start": 907
+    },
+    {
+     "index": 10,
+     "text_end": 1540,
+     "text_start": 1453
+    },
+    {
+     "index": 11,
+     "text_end": 1656,
+     "text_start": 1541
+    }
+   ],
+   "unverified_claims": {
+    "count": 1,
+    "sentence_indexes": [
+     6
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "His teaching moved in stages over his years as bishop, and we hold it as stages, not as one fixed stance."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "Set beside it how our bishops treated a colleague who disagreed."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

@@ -40,8 +40,8 @@ text: 'One of us was told plainly: if your prayer is slow to be answered, that i
   refused. Look first at what might be holding it back in yourself, and keep asking - do not decide too
   soon that the silence means no. On forgiving, in at least one of our own communities, it was not something
   worked out alone in your own head. Before they made their offering together, they confessed their wrongs
-  before the assembly, and made peace with anyone they were at odds with first. A writing from outside our churches, the Epistle of Barnabas, tells its reader to confess his sins and not to go to prayer with an evil conscience. It does not mention an assembly. How far this practice reached beyond that community, we cannot say. Our manual says nothing about forgiving someone who will not be reconciled. It says only that no one should
-  speak to a person who wronged another, until that person repents. This practice assumed the other person
+  before the assembly, and made peace with anyone they were at odds with first. A writing from outside our churches, the Epistle of Barnabas, tells its reader to confess his sins and not to go to prayer with an evil conscience. It does not mention an assembly. How far this practice reached beyond that community, we cannot say. Our manual says nothing about forgiving someone who will not be reconciled. It tells us to reprove one another in peace,
+  and that no one should speak to a person who wronged another, until that person repents. This practice assumed the other person
   was still there, in the room, able to be made right with.'
 use_note:
   means: "Hermas teaches that a slow answer to prayer is not refusal, and one community made confession and reconciliation a precondition of shared worship."

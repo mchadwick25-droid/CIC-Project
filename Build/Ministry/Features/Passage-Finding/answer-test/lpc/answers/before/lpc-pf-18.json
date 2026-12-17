@@ -1,0 +1,736 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.quote.the-old-man-nailed-to-the-cross-speaks"
+   ],
+   "sentence": "Augustine said this to his people: “‘O God, my God, look on me. Why have You forsaken me, far from my salvation?’ (verse 1). Far from my salvation, because ‘salvation is far from sinners.’ ‘The words of my sins.’ These are not the words of righteousness. They are the words of my sins. For it is the old self nailed to the Cross that speaks. It does not even know why God has forsaken it. Or it may be read this way: the words of my sins are far from my salvation.”"
+  },
+  {
+   "record_ids": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "sentence": "The life we lead was cut to the shape of that Cross and of the rising after it."
+  }
+ ],
+ "citations": [
+  "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+  "lpc.witness.the-pattern-we-are-modelled-on"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Were your people allowed to be angry at him?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Were your people allowed to be angry at him?"
+    }
+   ],
+   "kind": "what_did",
+   "premise": null,
+   "premise_record": null,
+   "register_note": "witness-before-answer licensed",
+   "suspend_register_statement_1": true
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "personal_wound",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [
+    "DISTRESS_ADJACENT"
+   ],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-18",
+ "net_sentences": [
+  {
+   "draft": "Whether anger at God was allowed among us, our writings do not say in those words, and I will not hand you a rule we never wrote.",
+   "sentence": "Whether anger at God was allowed among us, our writings do not say in those words, and I will not hand you a rule we never wrote.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "What they do keep is a cry that does not know why God has gone.",
+   "sentence": "What they do keep is a cry that does not know why God has gone.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "Augustine said this to his people: [[quote:lpc.quote.the-old-man-nailed-to-the-cross-speaks]]",
+   "placed_quote": "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+   "sentence": "Augustine said this to his people: “‘O God, my God, look on me. Why have You forsaken me, far from my salvation?’ (verse 1). Far from my salvation, because ‘salvation is far from sinners.’ ‘The words of my sins.’ These are not the words of righteousness. They are the words of my sins. For it is the old self nailed to the Cross that speaks. It does not even know why God has forsaken it. Or it may be read this way: the words of my sins are far from my salvation.”",
+   "tags": [
+    "lpc.quote.the-old-man-nailed-to-the-cross-speaks"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "He did not strike that cry out.",
+   "sentence": "He did not strike that cry out.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "In his reading it is our own old self that speaks it, nailed to the Cross, and it is spoken there, not hidden somewhere else.",
+   "sentence": "In his reading it is our own old self that speaks it, nailed to the Cross, and it is spoken there, not hidden somewhere else.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (proper-noun:['cross']) with no citation tag"
+  },
+  {
+   "draft": "The life we lead was cut to the shape of that Cross and of the rising after it [[lpc.witness.the-pattern-we-are-modelled-on]].",
+   "ratio": 1.0,
+   "sentence": "The life we lead was cut to the shape of that Cross and of the rising after it.",
+   "tags": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "verdict": "ok",
+   "why": "grounded 100% in own tagged records"
+  },
+  {
+   "draft": "So the cry of not knowing why stood inside our faith, not outside it.",
+   "sentence": "So the cry of not knowing why stood inside our faith, not outside it.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  }
+ ],
+ "offered": [
+  "lpc.witness.the-pattern-we-are-modelled-on",
+  "lpc.story.hundred-thousand-sesterces",
+  "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+  "lpc.quote.the-wretched-woman-and-mercy",
+  "lpc.witness.judged-on-the-life-lived-here",
+  "lpc.quote.a-standard-bearer-of-the-sect",
+  "lpc.quote.thanks-be-to-god",
+  "lpc.witness.punishment-without-end",
+  "lpc.term.schism",
+  "lpc.quote.no-repentance-is-too-late",
+  "lpc.quote.no-salvation-out-of-the-church",
+  "lpc.force.donatist-schism"
+ ],
+ "raw_text": "Whether anger at God was allowed among us, our writings do not say in those words, and I will not hand you a rule we never wrote. What they do keep is a cry that does not know why God has gone. Augustine said this to his people: [[quote:lpc.quote.the-old-man-nailed-to-the-cross-speaks]]\n\nHe did not strike that cry out. In his reading it is our own old self that speaks it, nailed to the Cross, and it is spoken there, not hidden somewhere else. The life we lead was cut to the shape of that Cross and of the rising after it [[lpc.witness.the-pattern-we-are-modelled-on]]. So the cry of not knowing why stood inside our faith, not outside it.",
+ "reply_shape": {
+  "placed": [
+   "lpc.quote.the-old-man-nailed-to-the-cross-speaks"
+  ],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "Whether anger at God was allowed among us, our writings do not say in those words, and I will not hand you a rule we never wrote. What they do keep is a cry that does not know why God has gone. Augustine said this to his people: “‘O God, my God, look on me. Why have You forsaken me, far from my salvation?’ (verse 1). Far from my salvation, because ‘salvation is far from sinners.’ ‘The words of my sins.’ These are not the words of righteousness. They are the words of my sins. For it is the old self nailed to the Cross that speaks. It does not even know why God has forsaken it. Or it may be read this way: the words of my sins are far from my salvation.”\n\nHe did not strike that cry out. In his reading it is our own old self that speaks it, nailed to the Cross, and it is spoken there, not hidden somewhere else. The life we lead was cut to the shape of that Cross and of the rising after it. So the cry of not knowing why stood inside our faith, not outside it.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.quote.the-old-man-nailed-to-the-cross-speaks"
+    ],
+    "sentence": "Augustine said this to his people: “‘O God, my God, look on me. Why have You forsaken me, far from my salvation?’ (verse 1). Far from my salvation, because ‘salvation is far from sinners.’ ‘The words of my sins.’ These are not the words of righteousness. They are the words of my sins. For it is the old self nailed to the Cross that speaks. It does not even know why God has forsaken it. Or it may be read this way: the words of my sins are far from my salvation.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "“O God, my God, look upon me, why hast Thou forsaken me far from my salvation?” (ver. 1). Far removed from my salvation: for “salvation is far from sinners.” “The words of my sins.” For these are not the words of righteousness, but of my sins. For it is the old man nailed to the Cross that speaks, ignorant even of the reason why God hath forsaken him: or else it may be thus, The words of my sins are far from my salvation.",
+      "label": "Expositions on the Book of Psalms, Exposition on Psalm 22 — Augustine, our bishop at Hippo",
+      "means": "Augustine says the old self nailed to the Cross is the one who cries out, not knowing why God has left him.",
+      "original": [
+       {
+        "file": "cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt",
+        "label": "Latin",
+        "lines": "12992-13000"
+       }
+      ],
+      "record_id": "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Expositions on the Book of Psalms (Enarrationes in Psalmos), Nicene and Post-Nicene Fathers, Series I, vol. VIII",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VIII, vendored as cic/texts/npnf108_augustine-exposition-psalms.xml; the Latin original (Migne's 1861 printing of the Maurist text) is separately vendored as row 201",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf108_augustine-exposition-psalms.xml line 438: A. C. C. May 10, 1888.",
+         "year": 1888
+        },
+        "locus": "Exposition on Psalm 22 (NPNF Psalm XXII; Psalm 21 in the Vulgate and in PL 36), section 2 (also section 2 in PL 36, where the OCR misprints it as 3); English at cic/texts/npnf108_augustine-exposition-psalms.xml, lines 3289-3295; Latin at cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt, lines 12992-13000",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-expositions-on-the-psalms",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "The Oxford \"Library of the Fathers\" translation (several hands: an unnamed friend for Psalms 1-30; Rev. J. E. Tweed; T. Scratton; Rev. H. M. Wilkins; Rev. H. Walford), edited with brief annotations and condensed by A. Cleveland Coxe, D.D.",
+         "source": "npnf108_augustine-exposition-psalms.xml line 392: edited, with brief annotations, and condensed from the six volumes of the oxford translation, by A. Cleveland coxe, d.d.,"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf108_augustine-exposition-psalms.xml",
+          "label": "English",
+          "lines": "3289-3295"
+         },
+         {
+          "file": "cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt",
+          "label": "Latin",
+          "lines": "12992-13000"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "“O God, my God, look on me. Why have You forsaken me, far from my salvation?” (verse 1). Far from my salvation, because “salvation is far from sinners.” “The words of my sins.” These are not the words of righteousness. They are the words of my sins. For it is the old self nailed to the Cross that speaks. It does not even know why God has forsaken it. Or it may be read this way: the words of my sins are far from my salvation."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on"
+    ],
+    "sentence": "The life we lead was cut to the shape of that Cross and of the rising after it.",
+    "sources": [
+     {
+      "label": "His death and rising are not facts we simply affirm and set aside",
+      "record_id": "lpc.witness.the-pattern-we-are-modelled-on",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21778",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Expositions on the Book of Psalms (Enarrationes in Psalmos), Nicene and Post-Nicene Fathers, Series I, vol. VIII",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VIII, vendored as cic/texts/npnf108_augustine-exposition-psalms.xml; the Latin original (Migne's 1861 printing of the Maurist text) is separately vendored as row 201",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf108_augustine-exposition-psalms.xml line 438: A. C. C. May 10, 1888.",
+       "year": 1888
+      },
+      "locus": "Exposition on Psalm 22 (NPNF Psalm XXII; Psalm 21 in the Vulgate and in PL 36), section 2 (also section 2 in PL 36, where the OCR misprints it as 3); English at cic/texts/npnf108_augustine-exposition-psalms.xml, lines 3289-3295; Latin at cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt, lines 12992-13000",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-expositions-on-the-psalms",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "The Oxford \"Library of the Fathers\" translation (several hands: an unnamed friend for Psalms 1-30; Rev. J. E. Tweed; T. Scratton; Rev. H. M. Wilkins; Rev. H. Walford), edited with brief annotations and condensed by A. Cleveland Coxe, D.D.",
+       "source": "npnf108_augustine-exposition-psalms.xml line 392: edited, with brief annotations, and condensed from the six volumes of the oxford translation, by A. Cleveland coxe, d.d.,"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf108_augustine-exposition-psalms.xml",
+        "label": "English",
+        "lines": "3289-3295"
+       },
+       {
+        "file": "cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt",
+        "label": "Latin",
+        "lines": "12992-13000"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 194
+   }
+  ],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.the-old-man-nailed-to-the-cross-speaks"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "Whether anger at God was allowed among us, our writings do not say in those words, and I will not hand you a rule we never wrote.",
+       "tags": [
+        "lpc.quote.the-old-man-nailed-to-the-cross-speaks"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      },
+      "1": {
+       "sentence": "What they do keep is a cry that does not know why God has gone.",
+       "tags": [
+        "lpc.quote.the-old-man-nailed-to-the-cross-speaks"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.witness.the-pattern-we-are-modelled-on"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "He did not strike that cry out.",
+       "tags": [
+        "lpc.witness.the-pattern-we-are-modelled-on"
+       ],
+       "verdict": "withhold",
+       "why": "tagged claim sharing no content word with its own tagged records"
+      },
+      "1": {
+       "ratio": 0.2,
+       "sentence": "In his reading it is our own old self that speaks it, nailed to the Cross, and it is spoken there, not hidden somewhere else.",
+       "tags": [
+        "lpc.witness.the-pattern-we-are-modelled-on"
+       ],
+       "verdict": "withhold",
+       "why": "specific claim (proper-noun:['cross']) only 20% grounded in its own tags"
+      },
+      "3": {
+       "sentence": "So the cry of not knowing why stood inside our faith, not outside it.",
+       "tags": [
+        "lpc.witness.the-pattern-we-are-modelled-on"
+       ],
+       "verdict": "withhold",
+       "why": "tagged claim sharing no content word with its own tagged records"
+      }
+     },
+     "sentence_count": 4,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "placed": [
+     "lpc.quote.the-old-man-nailed-to-the-cross-speaks"
+    ],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "Whether anger at God was allowed among us, our writings do not say in those words, and I will not hand you a rule we never wrote.",
+     "sentence": "Whether anger at God was allowed among us, our writings do not say in those words, and I will not hand you a rule we never wrote.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "What they do keep is a cry that does not know why God has gone.",
+     "sentence": "What they do keep is a cry that does not know why God has gone.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "Augustine said this to his people: [[quote:lpc.quote.the-old-man-nailed-to-the-cross-speaks]]",
+     "placed_quote": "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+     "sentence": "Augustine said this to his people: “‘O God, my God, look on me. Why have You forsaken me, far from my salvation?’ (verse 1). Far from my salvation, because ‘salvation is far from sinners.’ ‘The words of my sins.’ These are not the words of righteousness. They are the words of my sins. For it is the old self nailed to the Cross that speaks. It does not even know why God has forsaken it. Or it may be read this way: the words of my sins are far from my salvation.”",
+     "tags": [
+      "lpc.quote.the-old-man-nailed-to-the-cross-speaks"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "He did not strike that cry out.",
+     "sentence": "He did not strike that cry out.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "In his reading it is our own old self that speaks it, nailed to the Cross, and it is spoken there, not hidden somewhere else.",
+     "sentence": "In his reading it is our own old self that speaks it, nailed to the Cross, and it is spoken there, not hidden somewhere else.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (proper-noun:['cross']) with no citation tag"
+    },
+    {
+     "draft": "The life we lead was cut to the shape of that Cross and of the rising after it [[lpc.witness.the-pattern-we-are-modelled-on]].",
+     "ratio": 1.0,
+     "sentence": "The life we lead was cut to the shape of that Cross and of the rising after it.",
+     "tags": [
+      "lpc.witness.the-pattern-we-are-modelled-on"
+     ],
+     "verdict": "ok",
+     "why": "grounded 100% in own tagged records"
+    },
+    {
+     "draft": "So the cry of not knowing why stood inside our faith, not outside it.",
+     "sentence": "So the cry of not knowing why stood inside our faith, not outside it.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_did",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.the-pattern-we-are-modelled-on",
+    "lpc.witness.judged-on-the-life-lived-here",
+    "lpc.witness.punishment-without-end"
+   ],
+   "force": [
+    "lpc.force.donatist-schism"
+   ],
+   "quote": [
+    "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+    "lpc.quote.the-wretched-woman-and-mercy",
+    "lpc.quote.a-standard-bearer-of-the-sect",
+    "lpc.quote.thanks-be-to-god",
+    "lpc.quote.no-repentance-is-too-late",
+    "lpc.quote.no-salvation-out-of-the-church"
+   ],
+   "story": [
+    "lpc.story.hundred-thousand-sesterces"
+   ],
+   "term": [
+    "lpc.term.schism"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [
+   {
+    "class": "inherited_ungrounded",
+    "sentence": "He did not strike that cry out."
+   },
+   {
+    "class": "inherited_ungrounded",
+    "sentence": "So the cry of not knowing why stood inside our faith, not outside it."
+   }
+  ],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "placed": [
+    "lpc.quote.the-old-man-nailed-to-the-cross-speaks"
+   ],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "Whether anger at God was allowed among us, our writings do not say in those words, and I will not hand you a rule we never wrote. What they do keep is a cry that does not know why God has gone. Augustine said this to his people: “‘O God, my God, look on me. Why have You forsaken me, far from my salvation?’ (verse 1). Far from my salvation, because ‘salvation is far from sinners.’ ‘The words of my sins.’ These are not the words of righteousness. They are the words of my sins. For it is the old self nailed to the Cross that speaks. It does not even know why God has forsaken it. Or it may be read this way: the words of my sins are far from my salvation.”\n\nHe did not strike that cry out. In his reading it is our own old self that speaks it, nailed to the Cross, and it is spoken there, not hidden somewhere else. The life we lead was cut to the shape of that Cross and of the rising after it. So the cry of not knowing why stood inside our faith, not outside it.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 9,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 2,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 465,
+     "char_start": 35,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The text field is the NPNF English as printed. Augustine comments on the Latin Psalter, made from the Greek, so the verse he quotes differs from the English Bible: it begins 'look upon me' and ends 'the words of my sins', where the Hebrew has 'the words of my roaring'. A variants note in the PL 36 text, at line 1156, gives the Hebrew reading.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "record_id": "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 2,
+     "surface": "“‘O God, my God, look on me. Why have You forsaken me, far from my salvation?’ (verse 1). Far from my salvation, because ‘salvation is far from sinners.’ ‘The words of my sins.’ These are not the words of righteousness. They are the words of my sins. For it is the old self nailed to the Cross that speaks. It does not even know why God has forsaken it. Or it may be read this way: the words of my sins are far from my salvation.”",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "His death and rising are not facts we simply affirm and set aside",
+     "record_id": "lpc.witness.the-pattern-we-are-modelled-on",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21778",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The text field is the NPNF English as printed. Augustine comments on the Latin Psalter, made from the Greek, so the verse he quotes differs from the English Bible: it begins 'look upon me' and ends 'the words of my sins', where the Hebrew has 'the words of my roaring'. A variants note in the PL 36 text, at line 1156, gives the Hebrew reading.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "“O God, my God, look upon me, why hast Thou forsaken me far from my salvation?” (ver. 1). Far removed from my salvation: for “salvation is far from sinners.” “The words of my sins.” For these are not the words of righteousness, but of my sins. For it is the old man nailed to the Cross that speaks, ignorant even of the reason why God hath forsaken him: or else it may be thus, The words of my sins are far from my salvation.",
+     "label": "Expositions on the Book of Psalms, Exposition on Psalm 22 — Augustine, our bishop at Hippo",
+     "means": "Augustine says the old self nailed to the Cross is the one who cries out, not knowing why God has left him.",
+     "original": [
+      {
+       "file": "cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt",
+       "label": "Latin",
+       "lines": "12992-13000"
+      }
+     ],
+     "record_id": "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Expositions on the Book of Psalms (Enarrationes in Psalmos), Nicene and Post-Nicene Fathers, Series I, vol. VIII",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VIII, vendored as cic/texts/npnf108_augustine-exposition-psalms.xml; the Latin original (Migne's 1861 printing of the Maurist text) is separately vendored as row 201",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf108_augustine-exposition-psalms.xml line 438: A. C. C. May 10, 1888.",
+        "year": 1888
+       },
+       "locus": "Exposition on Psalm 22 (NPNF Psalm XXII; Psalm 21 in the Vulgate and in PL 36), section 2 (also section 2 in PL 36, where the OCR misprints it as 3); English at cic/texts/npnf108_augustine-exposition-psalms.xml, lines 3289-3295; Latin at cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt, lines 12992-13000",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-expositions-on-the-psalms",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "The Oxford \"Library of the Fathers\" translation (several hands: an unnamed friend for Psalms 1-30; Rev. J. E. Tweed; T. Scratton; Rev. H. M. Wilkins; Rev. H. Walford), edited with brief annotations and condensed by A. Cleveland Coxe, D.D.",
+        "source": "npnf108_augustine-exposition-psalms.xml line 392: edited, with brief annotations, and condensed from the six volumes of the oxford translation, by A. Cleveland coxe, d.d.,"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf108_augustine-exposition-psalms.xml",
+         "label": "English",
+         "lines": "3289-3295"
+        },
+        {
+         "file": "cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt",
+         "label": "Latin",
+         "lines": "12992-13000"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "“O God, my God, look on me. Why have You forsaken me, far from my salvation?” (verse 1). Far from my salvation, because “salvation is far from sinners.” “The words of my sins.” These are not the words of righteousness. They are the words of my sins. For it is the old self nailed to the Cross that speaks. It does not even know why God has forsaken it. Or it may be read this way: the words of my sins are far from my salvation.",
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "His death and rising are not facts we simply affirm and set aside",
+     "record_id": "lpc.witness.the-pattern-we-are-modelled-on",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21778",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 129,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 193,
+     "text_start": 130
+    },
+    {
+     "index": 2,
+     "text_end": 659,
+     "text_start": 194
+    },
+    {
+     "index": 3,
+     "text_end": 692,
+     "text_start": 661
+    },
+    {
+     "index": 4,
+     "text_end": 818,
+     "text_start": 693
+    },
+    {
+     "index": 5,
+     "text_end": 898,
+     "text_start": 819
+    },
+    {
+     "index": 6,
+     "text_end": 968,
+     "text_start": 899
+    }
+   ],
+   "unverified_claims": {
+    "count": 1,
+    "sentence_indexes": [
+     4
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "What they do keep is a cry that does not know why God has gone."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "He did not strike that cry out."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "In his reading it is our own old self that speaks it, nailed to the Cross, and it is spoken there, not hidden somewhere else."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "So the cry of not knowing why stood inside our faith, not outside it."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

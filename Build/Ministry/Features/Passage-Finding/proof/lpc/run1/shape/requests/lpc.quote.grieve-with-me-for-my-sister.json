@@ -1,0 +1,21 @@
+{
+ "item_id": "lpc.quote.grieve-with-me-for-my-sister",
+ "work": "Epistle XX (Oxford Ep. 21)",
+ "section_heading": "Celerinus to Lucian.",
+ "text_before": "brother, if I should be worthy to hear myself named Celerinus; yet, when I also was in such a purple confession, I remembered my oldest brethren, and I took notice of them in my letters, that their former love was still around me and mine. Yet I beseech, beloved of the Lord, that if, first of all, you are washed in that sacred blood, and have suffered for the name of our Lord Jesus Christ before my letters find you in this world, or should they now reach you, that you would answer them to me. So may He crown you whose name you have confessed. For I believe, that although in this world we do not see each other, yet in the future we shall embrace one another in the presence of Christ. Entreat that I may be worthy, even I, to be crowned along with your company. 2.",
+ "passage": "Know, nevertheless, that I am placed in the midst of a great tribulation; and, as if you were present with me, I remember your former love day and night, God only knows. And therefore I ask that you will grant my desire, and that you will grieve with me at the (spiritual) death of my sister, who in this time of devastation has fallen from Christ; for she has sacrificed and provoked our Lord, as seems manifest to us. And for her deeds I in this day of paschal rejoicing, weeping day and night, have spent the days in tears, in sackcloth, and ashes, and I am still spending them so to this day, until the aid of our Lord Jesus Christ, and affection manifested through you, or through those my lords who have been crowned, from whom you are about to ask it, shall come to the help of so terrible a shipwreck. For I remember your former love, that you will grieve with all the rest for our sisters whom you also knew well—that is, Numeria and Candida,—for whose sin, because they have us as brethren, we ought to keep watch. For I believe that Christ, according to their repentance and the works which they have done towards our banished colleagues who came from you—by whom themselves you will hear of their good works,—that Christ, I say, will have mercy upon them, when you, His martyrs, beseech Him. 3. For I have heard that you have received the ministry of the purpled ones. Oh, happy are you, even sleeping on the ground, to obtain your wishes which you have always desired! You have desired to be sent into prison for His name’s sake, which now has come to pass; as it is written, “The Lord grant thee according to thine own heart;” and now made a priest of God over them, and the same their minister has acknowledged it. I ask, therefore my lord, and I entreat by our Lord Jesus Christ, that you will refer the case to the rest of your colleagues, your brethren, my lords, and ask from them, that whichever of you is first crowned, should remit such a great sin to those our sisters, Numeria and Candida.",
+ "text_after": "For this latter I have always called Etecusa—God is my witness,—because she gave gifts for herself that she might not sacrifice; but she appears only to have ascended to the Tria Fata, and thence to have descended. I know, therefore, that she has not sacrificed. Their cause having been lately heard, the chief rulers commanded them in the meantime to remain as they are, until a bishop should be appointed. But, as far as possible, by your holy prayers and petitions, in which we trust, since you are friends as well as witnesses of Christ, (we pray) that you would be indulgent in all these matters. 4. I entreat, therefore, beloved lord Lucian, be mindful of me, and acquiesce in my petition; so may Christ grant you that sacred crown which he has given you not only in confession but also in holiness, in which you have always walked and",
+ "speaker": "Celerinus",
+ "use_allowed": "Celerinus asks Lucian to grieve for his sister, who made a sacrifice and is dead in spirit.",
+ "use_forbidden": "",
+ "reply_format": {
+  "item_id": "copy",
+  "sound_claim": "one sentence",
+  "forbidden_claim": "one sentence or empty",
+  "setting": {
+   "to_whom": "text or empty",
+   "occasion": "text or empty",
+   "answers": "text or empty"
+  }
+ }
+}

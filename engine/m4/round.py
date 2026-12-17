@@ -166,6 +166,7 @@ def open_table_round(
     limit_text: str | None = None,
     present_day_explained: frozenset[str] | set[str] = frozenset(),
     window_ends: list[int | None] | None = None,
+    living_traditions: list[bool] | None = None,
     analytic_premise_records: dict[str, dict] | None = None,
 ) -> RoundOpening:
     """Resolve one gated participant message into the round it opens.
@@ -273,6 +274,7 @@ def open_table_round(
         out_of_scope_class = gate_run.reader_outcome.value["out_of_scope"]["class"]
         facilitator_event, subject = facilitator_turns.table_present_day_turn(
             out_of_scope_class, representative_names=representative_names, explained=out_of_scope_class in present_day_explained,
+            living_traditions=living_traditions,
         )
         ends = [e for e in (window_ends or []) if e is not None]
         voice_input = present_day_input(gate_run.reader_outcome.value, min(ends) if ends else None, subject)

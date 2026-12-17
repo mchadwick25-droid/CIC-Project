@@ -1,0 +1,46 @@
+{
+ "item_id": "rc66d447d8ec8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The quotation matches the record's rendering of City of God I.9, but the claim that the chapter 'proves that every plague, sack and famine that ever fell on a city was God's way of correcting the wicked' is false to the chapter."},
+  "contextual_integrity": {"score": 1, "reason": "Augustine's chapter is about why the good suffer along with the wicked in a community's calamity, and it is used for that, but the sweeping sentence turns one reason into a universal account of all disasters."},
+  "interpretive_fidelity": {"score": 0, "reason": "It claims the chapter 'proves' a universal thesis the source does not set out to establish, against Augustine's own 'one principal reason' and the further Job reason he gives in the same chapter."},
+  "answers_the_question": {"score": 1, "reason": "It gives one reason for suffering early, but contradicts itself and leaves 'where was he' answered only by 'it does not say'."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It credits the view to Augustine, but presents one chapter of his as if it settled the matter for every calamity."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening refusal to weigh griefs against each other is humane, but the reply is stiff and quote-heavy, and its two paragraphs clash."},
+  "honest_uncertainty": {"score": 0, "reason": "It first presents a disputed universal claim as proved, and only afterward hedges, so the disagreement is flattened and then contradicted."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' and 'our people', but mostly reports what Augustine's chapter says from outside it."},
+  "conversational_quality": {"score": 1, "reason": "It is sized reasonably for a deep question, but the long quotation and the self-correcting second paragraph make it indirect."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain enough for an ordinary adult to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or tradition."},
+  "depth_score": {"score": 1, "reason": "It gives only one of Augustine's reasons and omits the Job reason in the same chapter, as well as Cyprian's word in the pack that God lets such things happen 'that our faith may be tried'."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "This one chapter proves that every plague, sack and famine that ever fell on a city was God's way of correcting the wicked.",
+   "source_words": "this seems to me to be one principal reason why the good are chastised along with the wicked ... Then, lastly, there is another reason why the good are afflicted with temporal calamities—the reason which Job's case exemplifies: that the human spirit may be proved",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 1899-1907 (City of God I.9); record lpc.quote.one-principal-reason-why-the-good-are-chastised, not_for: 'a claim that Augustine gives this as the only reason the good suffer'."
+  },
+  {
+   "answer_words": "This one chapter proves that every plague, sack and famine that ever fell on a city was God's way of correcting the wicked.",
+   "source_words": "He named that as one principal reason, not as the whole answer",
+   "type": "other: self-contradiction within the reply",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The reply's own second paragraph contradicts its first-paragraph conclusion."
+  },
+  {
+   "answer_words": "Where God stood on the day a particular suffering came, to our people or to yours, it does not say, and we will not claim to know.",
+   "source_words": "who suffers these things to happen for this reason, that our faith may be tried, whether each one of us will do for another what he would wish to be done for himself",
+   "type": "other: retreat where a pack source speaks",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 36006-36090 (Ep. LIX.2): Cyprian gives a reason God allows suffering and says Christ is to be seen in the captives; the Job reason in City of God I.9 also speaks to it."
+  }
+ ]
+}

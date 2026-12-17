@@ -1,0 +1,537 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.quote.if-the-souls-of-the-dead-took-part"
+   ],
+   "sentence": "Augustine wrote: “Suppose the souls of the dead took part in the affairs of the living. Suppose it were truly they themselves who speak to us in sleep, when we see them. Then, to say nothing of others, take my own case. My devoted mother would not miss a single night of visiting me. She is the mother who followed me by land and sea so that she could live with me.”"
+  }
+ ],
+ "citations": [
+  "lpc.quote.if-the-souls-of-the-dead-took-part"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Did your people feel the dead were close?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Did your people feel the dead were close?"
+    }
+   ],
+   "kind": "what_did",
+   "premise": null,
+   "premise_record": null,
+   "register_note": "witness-before-answer licensed",
+   "suspend_register_statement_1": true
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "personal_wound",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "medium",
+   "dynamic_tags": [
+    "DISTRESS_ADJACENT"
+   ],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-06",
+ "net_sentences": [
+  {
+   "draft": "What you feel of your father in that room is yours, and I will not argue you out of it.",
+   "sentence": "What you feel of your father in that room is yours, and I will not argue you out of it.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "Augustine wrote: [[quote:lpc.quote.if-the-souls-of-the-dead-took-part]]",
+   "placed_quote": "lpc.quote.if-the-souls-of-the-dead-took-part",
+   "sentence": "Augustine wrote: “Suppose the souls of the dead took part in the affairs of the living. Suppose it were truly they themselves who speak to us in sleep, when we see them. Then, to say nothing of others, take my own case. My devoted mother would not miss a single night of visiting me. She is the mother who followed me by land and sea so that she could live with me.”",
+   "tags": [
+    "lpc.quote.if-the-souls-of-the-dead-took-part"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "That is one bishop reasoning from his own mother's love for him [[lpc.quote.if-the-souls-of-the-dead-took-part]].",
+   "ratio": 0.0,
+   "sentence": "That is one bishop reasoning from his own mother's love for him.",
+   "tags": [
+    "lpc.quote.if-the-souls-of-the-dead-took-part"
+   ],
+   "verdict": "withhold",
+   "why": "specific claim (figure-name:['bishop']) only 0% grounded in its own tags"
+  },
+  {
+   "draft": "It does not tell you where your father is, or what he knows of you, and we do not claim to know that either.",
+   "sentence": "It does not tell you where your father is, or what he knows of you, and we do not claim to know that either.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  }
+ ],
+ "offered": [
+  "lpc.witness.marriage-a-threefold-good",
+  "lpc.term.the-flock",
+  "lpc.story.the-psalms-on-the-wall",
+  "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+  "lpc.quote.a-hundred-thousand-sesterces",
+  "lpc.force.decian-persecution-libelli-system",
+  "lpc.witness.no-salvation-outside-the-church",
+  "lpc.term.schism",
+  "lpc.story.the-plague-and-the-enemies",
+  "lpc.story.celerinus-writes-to-lucian",
+  "lpc.quote.if-the-souls-of-the-dead-took-part",
+  "lpc.quote.very-many-make-moan-over-the-eternal-punishment"
+ ],
+ "raw_text": "What you feel of your father in that room is yours, and I will not argue you out of it. The one among us who weighed this question most closely was Augustine, writing in his own voice about whether the dead who appear in dreams take part in the lives of the living [[lpc.quote.if-the-souls-of-the-dead-took-part]]. Augustine wrote: [[quote:lpc.quote.if-the-souls-of-the-dead-took-part]]\n\nThat is one bishop reasoning from his own mother's love for him [[lpc.quote.if-the-souls-of-the-dead-took-part]]. It does not tell you where your father is, or what he knows of you, and we do not claim to know that either.\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.if-the-souls-of-the-dead-took-part": [
+    {
+     "detail": "wrote",
+     "kind": "genre",
+     "snippet": "r in dreams take part in the lives of the living Augustine, writing in his own voice On Care to Be Had for the Dead, section 16",
+     "span": "record lpc.quote.if-the-souls-of-the-dead-took-part"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.if-the-souls-of-the-dead-took-part"
+  ],
+  "removed": [
+   {
+    "draft": "The one among us who weighed this question most closely was Augustine, writing in his own voice about whether the dead who appear in dreams take part in the lives of the living [[lpc.quote.if-the-souls-of-the-dead-took-part]].",
+    "sentence": "The one among us who weighed this question most closely was Augustine, writing in his own voice about whether the dead who appear in dreams take part in the lives of the living.",
+    "why": "quote record's speaker named without its placed quote"
+   }
+  ],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "What you feel of your father in that room is yours, and I will not argue you out of it. Augustine wrote: “Suppose the souls of the dead took part in the affairs of the living. Suppose it were truly they themselves who speak to us in sleep, when we see them. Then, to say nothing of others, take my own case. My devoted mother would not miss a single night of visiting me. She is the mother who followed me by land and sea so that she could live with me.”\n\nThat is one bishop reasoning from his own mother's love for him. It does not tell you where your father is, or what he knows of you, and we do not claim to know that either.",
+ "voice_call_count": 2,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": true,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.quote.if-the-souls-of-the-dead-took-part"
+    ],
+    "sentence": "Augustine wrote: “Suppose the souls of the dead took part in the affairs of the living. Suppose it were truly they themselves who speak to us in sleep, when we see them. Then, to say nothing of others, take my own case. My devoted mother would not miss a single night of visiting me. She is the mother who followed me by land and sea so that she could live with me.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "If the souls of the dead took part in the affairs of the living, and if it were their very selves that, when we see them, speak to us in sleep; to say nothing of others, there is my own self, whom my pious mother would no night fail to visit, that mother who by land and sea followed me that she might live with me.",
+      "label": "On Care to Be Had for the Dead, On Care to Be Had for the Dead, section 16 — Augustine, our bishop at Hippo",
+      "means": "Augustine argues the dead do not themselves visit the living, since his devoted mother, if she could, would have come to him every night.",
+      "original": [],
+      "record_id": "lpc.quote.if-the-souls-of-the-dead-took-part",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On Care to Be Had for the Dead, Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+        "edition_date": null,
+        "locus": "On Care to Be Had for the Dead, section 16; English at cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 44235-44264",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-care-to-be-had-for-the-dead",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+          "label": "English",
+          "lines": "44235-44264"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "Suppose the souls of the dead took part in the affairs of the living. Suppose it were truly they themselves who speak to us in sleep, when we see them. Then, to say nothing of others, take my own case. My devoted mother would not miss a single night of visiting me. She is the mother who followed me by land and sea so that she could live with me."
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, On Care to Be Had for the Dead, Nicene and Post-Nicene Fathers, Series I, vol. III",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+      "edition_date": null,
+      "locus": "On Care to Be Had for the Dead, section 16; English at cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 44235-44264",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-on-care-to-be-had-for-the-dead",
+      "translator": null,
+      "vendored": [
+       {
+        "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+        "label": "English",
+        "lines": "44235-44264"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 88
+   }
+  ],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.if-the-souls-of-the-dead-took-part"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "What you feel of your father in that room is yours, and I will not argue you out of it.",
+       "tags": [
+        "lpc.quote.if-the-souls-of-the-dead-took-part"
+       ],
+       "verdict": "withhold",
+       "why": "tagged claim sharing no content word with its own tagged records"
+      }
+     },
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.quote.if-the-souls-of-the-dead-took-part"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "1": {
+       "sentence": "It does not tell you where your father is, or what he knows of you, and we do not claim to know that either.",
+       "tags": [
+        "lpc.quote.if-the-souls-of-the-dead-took-part"
+       ],
+       "verdict": "withhold",
+       "why": "tagged claim sharing no content word with its own tagged records"
+      }
+     },
+     "sentence_count": 2,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.if-the-souls-of-the-dead-took-part": [
+      {
+       "detail": "wrote",
+       "kind": "genre",
+       "snippet": "r in dreams take part in the lives of the living Augustine, writing in his own voice On Care to Be Had for the Dead, section 16",
+       "span": "record lpc.quote.if-the-souls-of-the-dead-took-part"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.if-the-souls-of-the-dead-took-part"
+    ],
+    "removed": [
+     {
+      "draft": "The one among us who weighed this question most closely was Augustine, writing in his own voice about whether the dead who appear in dreams take part in the lives of the living [[lpc.quote.if-the-souls-of-the-dead-took-part]].",
+      "sentence": "The one among us who weighed this question most closely was Augustine, writing in his own voice about whether the dead who appear in dreams take part in the lives of the living.",
+      "why": "quote record's speaker named without its placed quote"
+     }
+    ],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "What you feel of your father in that room is yours, and I will not argue you out of it.",
+     "sentence": "What you feel of your father in that room is yours, and I will not argue you out of it.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "Augustine wrote: [[quote:lpc.quote.if-the-souls-of-the-dead-took-part]]",
+     "placed_quote": "lpc.quote.if-the-souls-of-the-dead-took-part",
+     "sentence": "Augustine wrote: “Suppose the souls of the dead took part in the affairs of the living. Suppose it were truly they themselves who speak to us in sleep, when we see them. Then, to say nothing of others, take my own case. My devoted mother would not miss a single night of visiting me. She is the mother who followed me by land and sea so that she could live with me.”",
+     "tags": [
+      "lpc.quote.if-the-souls-of-the-dead-took-part"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "That is one bishop reasoning from his own mother's love for him [[lpc.quote.if-the-souls-of-the-dead-took-part]].",
+     "ratio": 0.0,
+     "sentence": "That is one bishop reasoning from his own mother's love for him.",
+     "tags": [
+      "lpc.quote.if-the-souls-of-the-dead-took-part"
+     ],
+     "verdict": "withhold",
+     "why": "specific claim (figure-name:['bishop']) only 0% grounded in its own tags"
+    },
+    {
+     "draft": "It does not tell you where your father is, or what he knows of you, and we do not claim to know that either.",
+     "sentence": "It does not tell you where your father is, or what he knows of you, and we do not claim to know that either.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_did",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.marriage-a-threefold-good",
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "force": [
+    "lpc.force.decian-persecution-libelli-system"
+   ],
+   "quote": [
+    "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+    "lpc.quote.a-hundred-thousand-sesterces",
+    "lpc.quote.if-the-souls-of-the-dead-took-part",
+    "lpc.quote.very-many-make-moan-over-the-eternal-punishment"
+   ],
+   "story": [
+    "lpc.story.the-psalms-on-the-wall",
+    "lpc.story.the-plague-and-the-enemies",
+    "lpc.story.celerinus-writes-to-lucian"
+   ],
+   "term": [
+    "lpc.term.the-flock",
+    "lpc.term.schism"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [
+   {
+    "class": "inherited_ungrounded",
+    "sentence": "It does not tell you where your father is, or what he knows of you, and we do not claim to know that either."
+   }
+  ],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.if-the-souls-of-the-dead-took-part": [
+     {
+      "detail": "wrote",
+      "kind": "genre",
+      "snippet": "r in dreams take part in the lives of the living Augustine, writing in his own voice On Care to Be Had for the Dead, section 16",
+      "span": "record lpc.quote.if-the-souls-of-the-dead-took-part"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.if-the-souls-of-the-dead-took-part"
+   ],
+   "removed": [
+    {
+     "draft": "The one among us who weighed this question most closely was Augustine, writing in his own voice about whether the dead who appear in dreams take part in the lives of the living [[lpc.quote.if-the-souls-of-the-dead-took-part]].",
+     "sentence": "The one among us who weighed this question most closely was Augustine, writing in his own voice about whether the dead who appear in dreams take part in the lives of the living.",
+     "why": "quote record's speaker named without its placed quote"
+    }
+   ],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "What you feel of your father in that room is yours, and I will not argue you out of it. Augustine wrote: “Suppose the souls of the dead took part in the affairs of the living. Suppose it were truly they themselves who speak to us in sleep, when we see them. Then, to say nothing of others, take my own case. My devoted mother would not miss a single night of visiting me. She is the mother who followed me by land and sea so that she could live with me.”\n\nThat is one bishop reasoning from his own mother's love for him. It does not tell you where your father is, or what he knows of you, and we do not claim to know that either.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 9,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 366,
+     "char_start": 17,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "wrote",
+       "kind": "genre",
+       "snippet": "r in dreams take part in the lives of the living Augustine, writing in his own voice On Care to Be Had for the Dead, section 16",
+       "span": "record lpc.quote.if-the-souls-of-the-dead-took-part"
+      }
+     ],
+     "record_id": "lpc.quote.if-the-souls-of-the-dead-took-part",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "“Suppose the souls of the dead took part in the affairs of the living. Suppose it were truly they themselves who speak to us in sleep, when we see them. Then, to say nothing of others, take my own case. My devoted mother would not miss a single night of visiting me. She is the mother who followed me by land and sea so that she could live with me.”",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "If the souls of the dead took part in the affairs of the living, and if it were their very selves that, when we see them, speak to us in sleep; to say nothing of others, there is my own self, whom my pious mother would no night fail to visit, that mother who by land and sea followed me that she might live with me.",
+     "label": "On Care to Be Had for the Dead, On Care to Be Had for the Dead, section 16 — Augustine, our bishop at Hippo",
+     "means": "Augustine argues the dead do not themselves visit the living, since his devoted mother, if she could, would have come to him every night.",
+     "original": [],
+     "record_id": "lpc.quote.if-the-souls-of-the-dead-took-part",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On Care to Be Had for the Dead, Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+       "edition_date": null,
+       "locus": "On Care to Be Had for the Dead, section 16; English at cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 44235-44264",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-care-to-be-had-for-the-dead",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+         "label": "English",
+         "lines": "44235-44264"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "Suppose the souls of the dead took part in the affairs of the living. Suppose it were truly they themselves who speak to us in sleep, when we see them. Then, to say nothing of others, take my own case. My devoted mother would not miss a single night of visiting me. She is the mother who followed me by land and sea so that she could live with me.",
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 87,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 454,
+     "text_start": 88
+    },
+    {
+     "index": 2,
+     "text_end": 520,
+     "text_start": 456
+    },
+    {
+     "index": 3,
+     "text_end": 629,
+     "text_start": 521
+    }
+   ],
+   "unverified_claims": {
+    "count": 1,
+    "sentence_indexes": [
+     2
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "That is one bishop reasoning from his own mother's love for him."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "It does not tell you where your father is, or what he knows of you, and we do not claim to know that either."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

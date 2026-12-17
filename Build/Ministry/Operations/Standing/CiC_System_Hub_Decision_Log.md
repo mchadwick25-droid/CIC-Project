@@ -7675,3 +7675,220 @@ This is a change order to the horizon rule of 2026-12-14. The safety protocol is
 N1 (the absence rule, gates A and B, and the 103-sentence sweep) reached the three-round cap. Its review files are `2026-12-16_N1_Review_Round1.md`, `2026-12-16_N1_Review_Round2.md` and `2026-12-16_N1_Review_Round3.md`, all in `Build/Ministry/Operations/Audits/`. Round 3 returned FAIL on one blocking finding, N3-1: the Peace of Augsburg is in the Library as Kidd No. 149, so a voiced witt record was wrong to say the Library mentions it only in passing.
 
 Mark ruled on 2026-12-16: "apply all of round 3's exact changes and merge". Every exact change round 3 gives, the blocking one and the six non-blocking ones, was applied word for word. No further review round is held.
+
+## 2026-12-16 - The V7 record faults fixed at the root: alx, pahc, syr
+
+**Direction (Mark, 2026-12-16, through the project manager thread):** fix the known, already-logged defects. These were the record faults the V9 reading of the V7 controlled test found, logged in alx OG-47, pahc OG-52 and syr 49 (PR #1985). The fixes were held to four rules. Every fault was fixed against the vendored sources. Every quote in a touched record was re-verified word for word. Nothing was invented. pahc was changed only where a logged fault required it, because a second-draw rigor test was running.
+
+**How it was done.** Sonnet drafted. Opus reviewed every round, within the cap of three:
+- alx: R1 REVISE (16 findings), R2 REVISE (5), R3 PASS.
+- pahc: R1 REVISE (9), R2 REVISE (3), R3 PASS.
+- syr: R1 REVISE (8), R2 REVISE (8), R3 PASS.
+No `modern_rendering` changed, so no Opus rendering was needed. The logs are in `Build/Ministry/Features/V7-Controlled-Test/Fixes/<world>.md`, with the passage opened for each change. The reviews are in `Fixes/reviews/`.
+
+**What was fixed.** Every upheld fault, and every "to check" item that the source confirmed. The tracker entries give the details: alx OG-59, pahc OG-70 and syr 64. Three changes went past the logged lines:
+- alx: the fault "a card's verdict cites the project's own documents" was fixed as a class, across all 26 cards it affected.
+- syr: the twenty-year vacancy was corrected in the six other records that stated it, so the world no longer contradicts itself.
+- New source records: `alx.source.athanasius-apologia-contra-arianos` and `syr.source.aphrahat-demonstrations-parisot`. Both are vendored and public domain.
+
+**Merged with concurrent work.** Another session's N1 review rounds changed some of the same pahc and syr records. Both sides' edits were kept:
+- In `syr.core.syriac` cautions, the V7 fixes to the Bardaisan and Aphrahat sentences sit beside the N1 Diatessaron and Ephrem edits.
+- In `pahc.witness.prayer-and-struggle`, the N1 text with Barnabas is kept, with the V7 fix to Didache 15.3's "says only".
+
+**Still open, by world:** listed in each tracker entry. They include the 1 Clement Greek reading, the Didascalia's scope in syr, and 23 project-document pointers on alx cards.
+
+**No metered spend.** The alx, pahc and syr packages were rebuilt and repinned. Built in PR "V7 record faults: alx, pahc and syr fixed at the root".
+## 2026-12-16 - Engine fixes: the short voice_historicity line, and the scholars the worlds cite
+
+**Direction (Mark, 2026-12-16, through the project manager thread):** fix the known, already-logged defects, at the root, for every world. These two were logged as open, not as design questions.
+
+**1. The short voice_historicity line.** "Change order to B: the Facilitator corrects an analytic premise" noted that the short text ("As before, {Representative} is a voice for the surviving sources of {tradition}, not a person who lived.") scored above the bar for witt (FK 8.8, FRE 56.7) and aec. The cause was a world name of any length inside one long sentence; wsyr failed too. The short text now reads: "As before, {Representative} is not a person who lived. It is a voice for this tradition's surviving sources, and I'll let it answer from them." It drops the tradition's name, which the full text on the first ask has already given. witt now scores FK 6.3 and FRE 72.3. A new test fills every present-day text (interview and table, full and short, every class) with each registered world's own name and years, and fails if any text misses the bar. A world added later with a long name is caught in CI. "The surviving sources" stays: the Facilitator speaks from outside every tradition. Gap entry: witt, "The short 'are you real' Facilitator line was above the reading bar, 2026-12-16".
+
+**2. Modern scholars the worlds cite.** #1999's "What stays open" said that a modern scholar the horizon definition does not name could survive inside the reader's translation. `engine/m1/data/horizon_definition.yaml` now names 301 more modern scholars, editors and translators. A Sonnet hand drew them only from those that the worlds' own records, source records and source manifests cite (Van den Broek, Monceaux, Vööbus, Lampe, Radde-Gallwitz and others). Each pattern was searched against the Library's texts and the records. Common surnames match only in full ("Benedicta Ward", "Peter Lampe"); distinctive ones match bare. 56 of the years come from general knowledge rather than the records. Only the 16th-century worlds are sensitive to them, and every year that matters there is 1813 or later. No voiced record in any world names one of them. The M1 gate, the blocking reply check and the translation check all read the one list. Tests: three planted breaches, and three translations that now fall back.
+
+One consequence was handled at its root. With Lampe now named, `pahc.contested.rome-monepiscopacy-dating` dropped out of the premise catalogue, because its `use_note.means` ("Peter Lampe, a scholar, holds that ...") is checked against the horizon before the Facilitator may speak it. Its round 3 review (`premise-means_R3_review.md`) approved naming Lampe, and "Change order to B: the Facilitator corrects an analytic premise" says the Facilitator speaks from outside every tradition. So `horizon_breaches` now takes `speaker`. A Facilitator text may name a modern scholar, and every other family still binds it. The premise check passes `speaker="facilitator"`; every other caller keeps the Representative default. Still open: a bare common surname, or a scholar no world cites, still passes. Gap entry: alx, "A modern scholar the horizon list did not name could survive a translation, 2026-12-16".
+
+**No metered spend.** Built in PR "Engine: the short voice_historicity line, and the scholars the worlds cite".
+
+## 2026-12-16 - Rigor round 5: the Facilitator's present-day texts and the Rabbula correction
+
+**Under which ruling.** Mark's earlier rulings on the Facilitator's wording ("A and b", "Change order to B: the present-day line and the false premise"; "Facilitator corrects it", "Change order to B: the Facilitator corrects an analytic premise"). These fix defects that blind readers upheld in the rigor comparison's round 5 (PR #2019; `Build/Ministry/Features/Rigor-Comparison/Report.md`; gap entries syr "The present-day lines and the Rabbula correction" and pahc OG-63). The project manager thread routed them here on 2026-12-16.
+
+**What changes.**
+- **present_church.** The line "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way" was upheld 3 times as not answering. The Facilitator now answers from what each world holds, with nothing invented:
+  - If the world has its own reviewed `world_core.living_traditions` text (cappadocian, lpc, witt), that text is the answer.
+  - Otherwise, the registry's `living_tradition_flag` chooses one of two lines:
+    - true: "A church living today counts this tradition as part of its own story. {Representative} cannot speak for that church, and I have no account of it to give you here."
+    - false: "I have no church living today to name as this tradition's heir."
+  - At a table: "A church living today counts at least one tradition here as part of its own story. No voice here can speak for that church, and I have no account of it to give you here."
+  - None of these says whether a tradition ended or continues (the #2014 rule), and none names a church.
+- **modern_scholarship.** "Their work is too varied to sum up in a line …" was upheld as evasive. It now reads: "I can't report them to you either. This conversation is built to let the old writings speak, not to set out the scholars' debates. The source cards beside each answer show what it rests on."
+- **"its" for a person.** No present-day text calls the Representative "it". It is named instead, for example "I'll ask {Representative} what the old writings and witnesses say" and "{Representative} is meant to say only what those sources hold, and to say so when they run out".
+- **The Rabbula correction (syr-19).** "Some scholars see it another way" did not say what was disputed, because the record's sentence never reached the visitor's error: the Peshitta taken as Rabbula's replacement. Opus rewrote `syr.contested.rabbula-peshitta` `use_note.means` to: "Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it." It scores FK 9.7 and FRE 75.7. It follows the record's claim, what is held against it and what it concedes, and it states nothing the `not_for` bars. The syr package was rebuilt and repinned.
+
+**Review.** Opus reviewed these texts and the sentence. R1 was REVISE with 2 findings: "a church of the same name" was untrue for several flagged worlds, and "this conversation holds the old writings, not the scholars' studies" was untrue. Both were fixed in the reviewer's wording, and R2 passed (`Build/Ministry/Features/Horizon-Guard/reviews/facilitator-round5_R1_review.md`, `_R2_recheck.md`). CI's use-note-shape gate then required the Rabbula `means` to be one sentence. That rule was new material the reviews had not had, and joining the two sentences broke the reading bar. The R3 recheck found that the first one-sentence version dropped "spread rather than made" (REVISE). Its wording was applied, and R4 passed (`_R3_recheck.md`, `_R4_recheck.md`; R4 carries a cycle reset under the 2026-09-29 cap ruling). A test fills every present-day text for every registered world, with that world's living-traditions text and flag, and holds it to the reading bar. Every text scores FK 2.6 to 7.9 and FRE 62.7 to 95.5.
+
+**Not fixed here: syr-09's ground.** On the sealed question syr-09, the ground offers only `syr.term.catholicos` (cell F3-I). The record that answers, `syr.dw.outsiders-empire`, sits on F3-E, the probe's own cell. So the fault lies upstream of the records, in cell routing or the full-text fallback. Tracing it needs the sealed question text. A build thread must not read that text, and fitting retrieval to a sealed probe would spoil it. It is logged for the session that holds the sealed set (syr gap tracker).
+
+**No metered spend.** Built in PR #2018.
+
+## 2026-12-16 - The reader's prompt is sent as a cached block
+
+The PM asked that the reader call cache its static part, as the voice call does. `call_reader` (engine/m5/live_calls.py) now sends the reader prompt and the world's two catalogues (sub-questions, premises) as one system block marked `cache_control: ephemeral`. The participant's message stays in the uncached user turn. The safety call is unchanged.
+
+The reader runs on Haiku 4.5, whose minimum cacheable prefix is 4,096 tokens. Below that minimum the marker is silently ignored at no extra cost. Measured offline by character count (the tool schema, which comes before the system prompt, included), each world's prefix comes to about 3,000 to 5,900 tokens:
+- Clear of the minimum: don (about 5,200 to 5,900) and syr (about 4,100 to 4,700).
+- Near it, either side: cappadocian, desert, hal, ijc, lpc, pahc, rzg and witt (about 3,600 to 4,550).
+- Under it: alx, gallic and fix (about 2,600 to 4,000).
+
+Exact counts need the token-counting endpoint, which was not called (no spend). So the change caches for some worlds now and costs nothing where it doesn't. The safety prompt (about 1,600 tokens) is well under the minimum and is left uncached.
+
+Test: engine/m4/tests/test_turn_false_premise.py, `test_the_reader_prompt_and_catalogue_ride_in_one_cached_block_and_the_message_does_not`.
+## 2026-12-16 - Change order: a passage-finding step in the build (project lead)
+
+Mark adopted the passage-finding design on 2026-12-16. His answer was "1" to "Do we adopt this shape and start building it? 1. Adopt it and build in the order above, with the stop after step 2". The design and its tests are on the page "Answering from the whole tradition", sections 6 to 13.
+
+**Old.** Record builders find passages by hand and memory, from Source Ecology (Doc_02) onward. A quote record's `setting` is optional and empty in every world.
+
+**New.** A passage-finding step sits after Source Ecology (Doc_02) and before records are written. In order:
+1. A question list for the world, written and fixed before any finder runs.
+2. A wide net over the world's own shelf: word search and meaning search, merged, top twenty per question. Only tradition rows inside the world's window are searched. Signposts from scholarship come later (build order step 3).
+3. One strict blind Opus reader sees the question and the twenty passages shuffled, and picks one or says "none". Only a "sure" pick goes forward.
+4. The gate. A Sonnet writer proposes the quote, speaker, setting and claim. Code checks the quote word for word inside the passage's own lines, the passage, the work (the corpus-map row and its source record) and the dates. A fresh blind Opus reader must agree on speaker, setting and claim. A failure is dropped, never repaired.
+5. One narrowing pass for a claim or setting failure: it may only remove or weaken, and code holds it to that. A fresh blind reader re-checks. A second failure is final. A speaker failure is never narrowed.
+6. What passes becomes a draft record with its setting filled. It goes through the world's normal record review: Sonnet drafts, Opus reviews with the cap of three, and Opus authors any `modern_rendering`.
+
+**Standing guard.** Before the gate guards a world's records, its reader must catch at least 95% of a planted set of wrong speakers and out-of-context uses drawn from that world's own reviewed quote records. A proof counts only while the gate brief and the reader model are unchanged; the tool refuses to gate a world without a current proof.
+
+The code is `cic/engine/passage_finding/`. Unchanged: the scholarship rules, Decision 75 (no live retrieval), reading cards for search only, and Sonnet drafts with Opus reviews. Build order: the gate, then the plain net on lpc's thin questions, then a stop for a blind before-and-after test of answers. Signposts, the Desert world and other traditions wait on Mark's ruling on that test.
+
+## 2026-12-16 - Change order: the containment gate covers signpost notes and scholar text (project lead)
+
+Under Mark's adoption of the passage-finding design ("1", 2026-12-16).
+
+**Old.** `tools/check_card_containment.py` kept curation cards out of records, packages and the voice.
+
+**New.** It also keeps out signpost notes (`Build/Ministry/Features/Passage-Finding/signposts/`) and any run of fourteen words from a signposting scholar's treatment (the scholars listed in `cic/engine/passage_finding/signposts/scholars.py`). A record may hold only source text and our own reviewed words. The check fails, rather than skips, when a scholar's file is missing; the CI job adds the scholar files to its checkout.
+
+## 2026-12-16 - Change order: Sandbox search and lead-finder code move into the corpus tools (project lead)
+
+Under Mark's adoption of the passage-finding design ("1", 2026-12-16).
+
+The search (lens, word search, meaning search, fusion, the local models), the lead finder (citation reader, resolver, scholar registry) and the passage contract move from `Sandbox/answering-library/` to `cic/engine/passage_finding/`, held to live-surface discipline, with their tests in CI. The segmenter and the index builder that write the derived passage index stay in the Sandbox under their own change orders; the corpus tools read that index by path, as they read `cic/texts/INDEX.sqlite`. The Sandbox's card pipeline and bench tools now import the moved code from its new home.
+
+## 2026-12-16 - Change order: a gate check or narrowing pass is not a review round (project lead)
+
+Under Mark's adoption of the passage-finding design ("1", 2026-12-16).
+
+The cap of three review rounds counts review files on a document. A gate check, a narrowing pass and the re-check after it are steps of the passage-finding step, before a draft record exists. They are not review rounds and do not count toward the cap. The draft records that come out of the step start their own count at their first record review.
+
+## 2026-12-16 - Change order: dropped passages and "none" questions go in each world's Open Gaps (project lead)
+
+Under Mark's adoption of the passage-finding design ("1", 2026-12-16).
+
+After each passage-finding run, every question the strict reader answered "none", and every passage the gate or the re-check dropped, is logged in that world's `Open_Gaps_Tracking.md` as one numbered entry per run, so thin areas stay visible.
+
+## 2026-12-16 - Rigor comparison, option 5: an in-world voice-and-stance section for every world (project lead)
+
+**Mark's ruling (2026-12-16), in his word:** "A", on option 5 of the rigor comparison (`Build/Ministry/Features/Rigor-Comparison/Report.md`, PR #2019, c45c13eb). Today's engine adopts an in-world voice-and-stance section for every world. Relayed to the build thread by the PM session.
+
+**The evidence.** Arm NL was today's compiled prompt plus the old app's voice-and-stance passages, word for word. Against NR, on the same 45 questions in the same reading round: inside its own time +0.32 (+0.12 to +0.52); embodiment +0.13 (+0.01 to +0.28); tier 1 errors per answer −0.38, 16 against 33; claim support level, 44% against 43%; context −0.16 (−0.27 to −0.04).
+
+**What changes.**
+1. **Engine.** The section is a compiled part of the prompt, not a load-time patch. It is the `voice_craft` field `voice_and_stance`, compiled by `engine/m2/builders.py` as the last standing section above the ground line ("Our own voice and stance"), with no record id and with NL's preface: what is written above it governs where the two differ. The horizon, absence, readability and build-attribution gates read it; it has its own 3,000-word ceiling; `deployed` checks that a pinned prompt holds it verbatim. A world without the field compiles exactly as before, so no pinned package goes stale.
+2. **Its home.** Each passage's text is kept in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and word for word in the record. Reviews sit in the world's `Review-Artifacts/`.
+3. **The six worlds with old prompts: alx, syr, pahc, desert, hal, ijc.** The old app's passages (the `build/phase-1` files `world_manifest.py` loads), with NL's bounds, cleaned to the horizon rule and to the record-talk ruling (2026-12-16, option 3). Nothing else changes. Sonnet cleans; Opus reviews.
+4. **The six worlds with a decided Representative and no old prompt: cappadocian, don, gallic, lpc, rzg, witt.** Fable drafts a matching passage from the world's approved construction material only. Opus reviews within the three-round cap. Representative identity does not change.
+5. **The test.** A world goes live only after an in-plan blind test shows the gain, against the same world without the section, by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md` before any run. A world that does not show it stays without the section and goes to the PM session with its numbers.
+
+**Present-day disclaimers leave the voice passage.** The old desert, hal and ijc passages each said, in the voice, that it is no claim about any church or group today. That speaks from the present, so the horizon rule bars it from the voice. The Opus cleaning reviews required the cut to be flagged rather than dropped. The PM session ruled (2026-12-16): the cut stands, because horizon guard B already gives the present-day part to the Facilitator, whose present_church and voice_historicity lines carry it. Where it fits the world, a wholly in-world line such as "We speak only for our own years" stays.
+
+Worlds with no decided Representative (aec, hus, jes, latap, meth, obel, rcg, wsyr) get no passage; the fixture world is out of scope. The PM session corrected the build thread's first scope the same day: desert, hal and ijc also had old prompts, so they are cleaned, not drafted by Fable.
+
+No metered spend. Nothing is promoted to live. Work and results: `Build/Ministry/Features/Voice-and-Stance/`.
+
+## 2026-12-17 - Voice and stance, round 1: syr and pahc go live, alx does not
+
+Under "Rigor comparison, option 5: an in-world voice-and-stance section for every world" (2026-12-16). The blind test of alx, syr and pahc ran by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md`; results in that folder's `Report.md`. Both readers caught all 18 seeded errors; a third reader ruled on 82 answers.
+
+- **syr and pahc meet the rule** and go live: the reviewed passage is set as `voice_craft.voice_and_stance`, kept in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and both packages are rebuilt and repinned. pahc's honest uncertainty fell (−0.33, −0.53 to −0.12), outside the rule; reported to the PM session.
+- **alx does not meet the rule** (time plus embodiment −0.16, tier 1 errors +0.15 per answer) and stays without the section. Its numbers went to the PM session.
+- **Reviews.** All six old-prompt passages and the six Fable passages were reviewed by Opus within the cap. The don role-label question was withdrawn without a ruling: Mark's 2026-10-20 ruling ("The Representative's role is removed everywhere", Conversation-Chooser Decision-Log) already settles it, and the passage carries no role label.
+- **Cost per turn.** The section adds about 2,500 to 4,200 tokens to the world prompt, inside the cached system block; voice redrafts were 9 in B and 10 in V across 60 turns.
+
+## 2026-12-17 - Voice and stance, round 2: desert, hal and ijc do not go live
+
+This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance section for every world" (2026-12-16). The blind test of desert, hal and ijc ran by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md`, on 10 questions per world, and the results are in that folder's `Report.md`. Both readers caught all 6 seeded errors, and a third reader ruled on 43 answers.
+
+- **None of the three meets the rule.**
+  - desert: time plus embodiment −0.25, tier 1 errors 1 → 4, rigor −0.16.
+  - hal: time plus embodiment +0.03; source accuracy −0.10, with its low end at −0.30.
+  - ijc: time plus embodiment +0.08; source accuracy's low end at −0.40.
+  
+  Each stays without the section, and the numbers went to the PM session. The records and packages are unchanged.
+- **Across the three**, answers with the section answered the question less directly (−0.35, −0.60 to −0.12) and went less deep (−0.27, −0.48 to −0.07).
+- **Of the six old-prompt worlds**, only syr and pahc show the gain.
+- **Gap entries:** desert OG-59, hal OG-40 and ijc 60. The scholars'-side doubts the reviews named are already carried by `hal.contested.hebrew-fluency` and `ijc.contested.damasine-decretals`.
+
+## 2026-12-17 - Voice and stance, round 3: gallic and witt go live; cappadocian, don, lpc and rzg do not
+
+This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance section for every world" (2026-12-16). The six Fable-drafted passages were tested blind by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md`, on 10 questions per world, and the results are in that folder's `Report.md`. Both readers caught all 6 seeded errors, and a third reader ruled on 79 answers.
+
+- **gallic and witt meet the rule** and go live:
+  - gallic: time plus embodiment +0.35 (+0.12 to +0.57).
+  - witt: time plus embodiment +0.20 (−0.05 to +0.45).
+  
+  In each, the tested passage is set as `voice_craft.voice_and_stance` and kept in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and the package is rebuilt and repinned.
+- **cappadocian, don, lpc and rzg do not**, and each stays without the section. In all four, tier 1 errors rose, mostly breaches of the world's own time. Their numbers went to the PM session.
+- **After three rounds**, 4 of 12 worlds carry the section: syr, pahc, gallic and witt. The eight others are open in their gap trackers for the PM session's ruling.
+- **Gap entries:**
+  - cappadocian OG-73.
+  - don OG-68, plus OG-69, a flagged change order on two wrong lines in its identity and Permanent Prompt.
+  - gallic OG-58, lpc OG-174, rzg 97 and witt OG-107.
+
+## 2026-12-17 - Voice and stance: the eight worlds without the gain keep their current prompts (project lead)
+
+**Mark's ruling (2026-12-17), in his words:** "Keep current prompts". The PM session relayed it to the build thread.
+
+- **What it covers.** Eight worlds showed no gain in the blind test: alx, desert, hal, ijc, cappadocian, don, lpc and rzg. They stay without the voice-and-stance section, and their compiled prompts stay as they are today. Their gap entries are closed under this ruling:
+  - alx OG-58
+  - desert OG-59
+  - hal OG-40
+  - ijc 60
+  - cappadocian OG-73
+  - don OG-68
+  - lpc OG-174
+  - rzg 97
+- **What carries the section.** syr, pahc, gallic and witt carry it, because each met the filed rule.
+- **The don identity lines.** don OG-69 (the accusation placed on Caecilian rather than Felix, and the "bishop" label) moves to the engine-fixes session, which already holds that fix.
+
+## 2026-12-16 - N1 follow-ups (project lead)
+
+Mark ruled on 2026-12-16 on the follow-up list in the "Listed for Mark" section of `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`: "approve all the recommendations". Outcomes:
+
+1. Item 1: the absence rule stays as it is. Logged only.
+2. Item 2: Crespin's Histoire des martyrs counts as the Reformed cities' own book. `rzg.limit.hagiography-refused` becomes `rzg.limit.saints-cult-refused` and says only what the Second Helvetic Confession holds, with the martyrs' book named and not told, as a limit of the account and not a refusal. The rzg core thinness follows.
+3. Item 7: `don.limit.the-room-we-cannot-show-you` is Inferential-Thin, because its source names no author or site report.
+4. Item 8: `rzg.source.dentiere-works` stays Documented. Logged only.
+5. Item 9: "which we have only at one remove" is dropped for Karlstadt in the voiced fields; they say only what the Eight Sermons hold.
+6. Item 10: Book VIII of Augustine's Confessions is mapped to ijc as context, in the same form as the Book IX ch. 7 row.
+7. Item 12: the cappadocian waiver transfer stands. Logged only.
+8. Items 3, 4, 5, 6 and 11 go to the content thread as build tasks.
+9. Item 13, the three readability splits in `pahc.witness.hard-texts`, `pahc.witness.prayer-and-struggle` and `witt.dw.true-priests-of-gods-own-making`, gets one independent check.
+
+rzg, don and witt packages were rebuilt and repinned; the rzg site page was recompiled. The ijc source record `ijc.source.augustine-confessions` is widened to license Book IX ch. 7 and Book VIII, and its "belongs to" wording is removed (one source can serve more than one tradition); ijc was rebuilt and repinned too. Gap entries: rzg 98, don OG-70, witt OG-108, ijc 61.
+
+## 2026-12-16 - don: the founding charge is put on Caecilian's consecrator
+
+The PM session asked that a fault the voice build had logged be fixed at the root. Four don texts said a bishop of Carthage was accused of surrendering the scriptures: the Fidelis voice identity, the registry doorway, the Permanent Prompt and the World Capsule Core. don's own Caecilian figure record, and the vendored Optatus (i.18-20), put the charge on Felix of Aptungi, who consecrated Caecilian. The four texts now say a new bishop of Carthage was made by a man accused of surrendering the scriptures, and that a rival was consecrated beside the new bishop.
+
+This is a factual correction, not an identity change. Reviews:
+- `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/don_founding-charge_R1_review.md`: REVISE. "Beside him" pointed to the accused man.
+- `don_founding-charge_R2_recheck.md`: PASS.
+
+The don package is rebuilt and repinned. Tracker: don OG-72.
+## 2026-12-17 - Cap ruling: lpc's nineteen passage-finding records (project lead)
+
+The nineteen quote records from lpc's first passage-finding run (#2029) reached the three-round cap. Their review files are `PassageFinding_Records_Round1_Review.md`, `PassageFinding_Records_Round2_Review.md` and `PassageFinding_Records_Round3_Review.md`, all in `Build/worlds/lpc/Review-Artifacts/`. Round 1 did not clear, round 2 cleared, and the fleet gates then found two field errors (an `evidentiary_weight` value outside the vocabulary and a missing `modern_lens_note`). Round 3, a targeted recheck of those fixes, confirmed every weight and every rendering, and found the standing null lens note false on two records: "to the despite of God" (despite means contempt) and "profligate manners" (manners means moral conduct). It gave exact replacement text for both.
+
+Mark ruled on 2026-12-17, relayed by the project manager thread: "Follow your recommendations". That is option 1: apply round 3's exact replacement text for the two lens notes and merge. Both are applied word for word. No further review round is held.

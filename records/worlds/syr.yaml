@@ -18,14 +18,14 @@ state: admitted
 census_id: "syriac-edessa-nisibis"
 public_open: true
 package:
-  manifest_hash: sha256:c53e3be8103fdfc420c4029ab024fe2fbff496f2aca3672268d258fd578e651c
-  location: packages/syr/2026-12-16T16-08-56Z
+  manifest_hash: "sha256:e263f5cbd1e6cb81e22592d3797277973f9477ab19ae2d97359982c5fa0a15bf"
+  location: "packages/syr/2026-12-17T00-54-36Z"
 thinness_statement: "Richest in hymns, doctrinal teaching, and covenant asceticism (Ephrem, Aphrahat); thinner on ordinary believers and women's own words."
 living_tradition_flag: true
 story_placement: false
 card:
   portrait: "assets/portraits/syriac.png"
-  intro: Mar Yausep is a representative voice for the Christian tradition of Edessa and Nisibis (about 201 to about 410 CE). Doctrine was sung in hymns.
+  intro: Mar Yausep speaks for the Christian tradition of Edessa and Nisibis (about 201 to about 410 CE). Doctrine was sung in hymns.
   shaped:
   - Ephrem
   - Aphrahat

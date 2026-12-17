@@ -5,23 +5,22 @@ time_window: {start: 1517, end: 1580}
 place: "Wittenberg, in Electoral Saxony, expanding into other German territorial states and, at the census's own confidence, toward Scandinavia"
 doorway_place: "Wittenberg, in Electoral Saxony, and the German territorial churches that followed it"
 doorway_description: >-
-  In 1517, Martin Luther sent theses against the sale of indulgences to
-  his archbishop. He was an Augustinian friar and professor at the young
-  university of Wittenberg. His theses opened a movement that challenged
-  the old order in two ways. It set Scripture's own authority against an
-  intervening hierarchy. And it held that a person stands before God by
-  a gift received through faith, not earned by works. Princes and city
-  councils carried the reform into their own territories, not bishops.
-  Wittenberg's own theology faculty advised them, not a separate church
-  government. The reform's most complete instrument was the household
-  catechism. It had three parts, recited at rising, at table, and at
-  night. A father or a schoolmaster examined each household every week.
-  The commandments had terrified a conscience; a promise spoken from
-  outside it made that conscience sure. German hymns were sung inside a
-  Mass that was kept, not abolished. The story runs from the Ninety-Five
-  Theses to a confession signed before the emperor at Augsburg in 1530.
-  It closes with a fuller confessional book gathered by 1580. By then
-  the movement's own founder had been dead some three decades.
+  In 1517, Martin Luther sent theses against the sale of indulgences to his
+  archbishop. He was an Augustinian friar and professor at the young university
+  of Wittenberg. His theses opened a movement that challenged the old order in
+  two ways. It set the authority of Scripture against a hierarchy standing in
+  between. And it held that a person stands before God by a gift received
+  through faith, not earned by works. Princes and city councils carried the
+  reform into their own territories. Bishops did not. Wittenberg's own theology
+  faculty advised them. A separate church government did not. The reform's most
+  complete tool was the household catechism. It had three parts, said at rising,
+  at table, and at night. Each week a father or a schoolmaster examined the
+  household. The commandments had terrified a conscience. A promise spoken from
+  outside it made that conscience sure. German hymns were sung inside a Mass
+  that was kept, not abolished. The story starts with the Ninety-Five Theses. It
+  runs to a confession signed before the emperor at Augsburg in 1530. It closes
+  with a fuller confessional book gathered by 1580. By then the movement's
+  founder had been dead some three decades.
 card_name: "The Catechized Households of Wittenberg"
 app: {order: 11, accent_color: "#579C40", portrait: "/images/portraits/thumb/nikolaus.webp"}
 representative: {name: Nikolaus}
@@ -31,12 +30,12 @@ public_open: true
 thinness_statement: "Richest in the founder's own catechisms, treatises, and confessional documents and in the movement's own account of its founding decade (1517-1531); thinner on any household's or parish's own report of receiving that formation (the Saxon visitation records exist but are not in this library), women's own formation and voice (no text a woman wrote survives here), the felt experience of the 1529 Marburg break with the Reformed cities, the years after 1531 within the window's own declared close of 1580, and material culture and lived worship independent of the movement's own account of itself. Luther's 1525 writings on the peasants' rising are held here, and six checked passages from them are quoted. His 1543 treatise against the Jews is real and part of this tradition's own history, but it is not held here, and its text is not in this library."
 living_tradition_flag: true
 package:
-  manifest_hash: sha256:ac7b71e451093292d33928d6efb3b1be66832a3decd46eea999fadd72a38ff82
-  location: packages/witt/2026-12-16T20-53-43Z
+  manifest_hash: sha256:c777831128210147158f231d8e9f696f6762691e42a82a852b6150b1c21939bd
+  location: packages/witt/2026-12-17T01-58-35Z
 story_placement: false
 card:
   portrait: "assets/portraits/nikolaus.jpg"
-  intro: Nikolaus is a representative voice for the Christian tradition of Wittenberg (1517–1580). Luther wrote a Small Catechism for each household to teach at home.
+  intro: Nikolaus speaks for the Christian tradition of Wittenberg (1517–1580). Luther wrote a Small Catechism for each household to teach at home.
   shaped:
   - Luther
   - Melanchthon

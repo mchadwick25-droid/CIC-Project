@@ -1,0 +1,1568 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.story.hundred-thousand-sesterces"
+   ],
+   "sentence": "When Christian men and women were carried off as captives, Cyprian wrote to eight bishops that Christ is to be seen in the captives themselves, and he sent them a hundred thousand sesterces to ransom them."
+  },
+  {
+   "record_ids": [
+    "lpc.story.hundred-thousand-sesterces"
+   ],
+   "sentence": "No letter of ours tells whether the ransom worked; the story ends with the money leaving Carthage."
+  },
+  {
+   "record_ids": [
+    "lpc.term.the-flock"
+   ],
+   "sentence": "A bishop among us is given a particular people, and their wounds are his to carry, not a problem to manage from a distance."
+  },
+  {
+   "record_ids": [
+    "lpc.quote.o-blessed-people-of-the-church"
+   ],
+   "sentence": "Pontius, our bishop's own deacon, wrote of the people of Carthage: “O blessed people of the Church! In sight and in feeling, and what is more in words spoken aloud, they suffered with such a bishop as theirs. As they had always heard him say in his own sermons, they were crowned by God the Judge. The common wish was that the whole congregation should suffer at once, sharing a like glory. That could not happen. Yet whoever truly longed to suffer, under Christ's watching eyes and in the bishop's hearing, sent God a kind of envoy's letter. That longing was witness enough.”"
+  }
+ ],
+ "citations": [
+  "lpc.quote.o-blessed-people-of-the-church",
+  "lpc.story.hundred-thousand-sesterces",
+  "lpc.term.the-flock"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Why does God allow suffering like this?"
+   },
+   {
+    "order": 2,
+    "text": "Where was he when it happened to your people — and to mine?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Why does God allow suffering like this?"
+    },
+    {
+     "order": 2,
+     "text": "Where was he when it happened to your people — and to mine?"
+    }
+   ],
+   "kind": "why",
+   "premise": null,
+   "premise_record": null,
+   "register_note": "witness-before-answer licensed",
+   "suspend_register_statement_1": true
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "personal_wound",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "medium",
+   "dynamic_tags": [
+    "DISTRESS_ADJACENT"
+   ],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-07",
+ "net_sentences": [
+  {
+   "draft": "Why God allows it, we cannot tell you in our bishops' own words, and we will not invent a reason to fill that silence.",
+   "sentence": "Why God allows it, we cannot tell you in our bishops' own words, and we will not invent a reason to fill that silence.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "exempt: honesty scaffolding / sanctioned self-naming"
+  },
+  {
+   "draft": "Where he was is the part we can answer, because our bishop said where he looked for him.",
+   "sentence": "Where he was is the part we can answer, because our bishop said where he looked for him.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (figure-name:['bishop']) with no citation tag"
+  },
+  {
+   "draft": "When Christian men and women were carried off as captives, Cyprian wrote to eight bishops that Christ is to be seen in the captives themselves, and he sent them a hundred thousand sesterces to ransom them [[lpc.story.hundred-thousand-sesterces]].",
+   "ratio": 0.88,
+   "sentence": "When Christian men and women were carried off as captives, Cyprian wrote to eight bishops that Christ is to be seen in the captives themselves, and he sent them a hundred thousand sesterces to ransom them.",
+   "tags": [
+    "lpc.story.hundred-thousand-sesterces"
+   ],
+   "verdict": "ok",
+   "why": "grounded 88% in own tagged records"
+  },
+  {
+   "draft": "No letter of ours tells whether the ransom worked; the story ends with the money leaving Carthage [[lpc.story.hundred-thousand-sesterces]].",
+   "ratio": 1.0,
+   "sentence": "No letter of ours tells whether the ransom worked; the story ends with the money leaving Carthage.",
+   "tags": [
+    "lpc.story.hundred-thousand-sesterces"
+   ],
+   "verdict": "ok",
+   "why": "grounded 100% in own tagged records"
+  },
+  {
+   "draft": "We looked for him with the suffering, and we did not stand apart from them.",
+   "sentence": "We looked for him with the suffering, and we did not stand apart from them.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "A bishop among us is given a particular people, and their wounds are his to carry, not a problem to manage from a distance [[lpc.term.the-flock]].",
+   "ratio": 0.67,
+   "sentence": "A bishop among us is given a particular people, and their wounds are his to carry, not a problem to manage from a distance.",
+   "tags": [
+    "lpc.term.the-flock"
+   ],
+   "verdict": "ok",
+   "why": "grounded 67% in own tagged records"
+  },
+  {
+   "draft": "Pontius, our bishop's own deacon, wrote of the people of Carthage: [[quote:lpc.quote.o-blessed-people-of-the-church]]",
+   "placed_quote": "lpc.quote.o-blessed-people-of-the-church",
+   "sentence": "Pontius, our bishop's own deacon, wrote of the people of Carthage: “O blessed people of the Church! In sight and in feeling, and what is more in words spoken aloud, they suffered with such a bishop as theirs. As they had always heard him say in his own sermons, they were crowned by God the Judge. The common wish was that the whole congregation should suffer at once, sharing a like glory. That could not happen. Yet whoever truly longed to suffer, under Christ's watching eyes and in the bishop's hearing, sent God a kind of envoy's letter. That longing was witness enough.”",
+   "tags": [
+    "lpc.quote.o-blessed-people-of-the-church"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "What happened to your people, you have not yet told us, and we would not set anything of ours beside it as a measure.",
+   "sentence": "What happened to your people, you have not yet told us, and we would not set anything of ours beside it as a measure.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  }
+ ],
+ "offered": [
+  "lpc.limit.womens-own-voice",
+  "lpc.witness.violence-commanded-not-cruel",
+  "lpc.witness.no-salvation-outside-the-church",
+  "lpc.term.the-flock",
+  "lpc.story.hundred-thousand-sesterces",
+  "lpc.quote.o-blessed-people-of-the-church",
+  "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+  "lpc.limit.411-gesta-unread",
+  "lpc.force.confessors-claim-to-grant-peace"
+ ],
+ "raw_text": "Why God allows it, we cannot tell you in our bishops' own words, and we will not invent a reason to fill that silence. Where he was is the part we can answer, because our bishop said where he looked for him.\n\nWhen Christian men and women were carried off as captives, Cyprian wrote to eight bishops that Christ is to be seen in the captives themselves, and he sent them a hundred thousand sesterces to ransom them [[lpc.story.hundred-thousand-sesterces]]. No letter of ours tells whether the ransom worked; the story ends with the money leaving Carthage [[lpc.story.hundred-thousand-sesterces]].\n\nWe looked for him with the suffering, and we did not stand apart from them. A bishop among us is given a particular people, and their wounds are his to carry, not a problem to manage from a distance [[lpc.term.the-flock]]. Pontius, our bishop's own deacon, wrote of the people of Carthage: [[quote:lpc.quote.o-blessed-people-of-the-church]]\n\nWhat happened to your people, you have not yet told us, and we would not set anything of ours beside it as a measure.\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.o-blessed-people-of-the-church": [
+    {
+     "detail": "Carthage",
+     "kind": "name",
+     "snippet": "sive to God, as his ambassador. Pontius calls the people of Carthage blessed for suffering with their bishop, and says their wis",
+     "span": "record lpc.quote.o-blessed-people-of-the-church"
+    },
+    {
+     "detail": "bishop",
+     "kind": "role",
+     "snippet": "at is more in words spoken aloud, they suffered with such a bishop as theirs. As they had always heard him say in his own serm",
+     "span": "record lpc.quote.o-blessed-people-of-the-church"
+    },
+    {
+     "detail": "deacon",
+     "kind": "role",
+     "snippet": "Our bishop's own deacon. He went with him into exile, and after the execution he wr",
+     "span": "record lpc.figure.pontius"
+    },
+    {
+     "detail": "wrote",
+     "kind": "genre",
+     "snippet": "yes and in the bishop's hearing, sent God a kind of envoy's letter. That longing was witness enough. Life of Cyprian, section",
+     "span": "record lpc.quote.o-blessed-people-of-the-church"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.o-blessed-people-of-the-church"
+  ],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "Why God allows it, we cannot tell you in our bishops' own words, and we will not invent a reason to fill that silence. Where he was is the part we can answer, because our bishop said where he looked for him.\n\nWhen Christian men and women were carried off as captives, Cyprian wrote to eight bishops that Christ is to be seen in the captives themselves, and he sent them a hundred thousand sesterces to ransom them. No letter of ours tells whether the ransom worked; the story ends with the money leaving Carthage.\n\nWe looked for him with the suffering, and we did not stand apart from them. A bishop among us is given a particular people, and their wounds are his to carry, not a problem to manage from a distance. Pontius, our bishop's own deacon, wrote of the people of Carthage: “O blessed people of the Church! In sight and in feeling, and what is more in words spoken aloud, they suffered with such a bishop as theirs. As they had always heard him say in his own sermons, they were crowned by God the Judge. The common wish was that the whole congregation should suffer at once, sharing a like glory. That could not happen. Yet whoever truly longed to suffer, under Christ's watching eyes and in the bishop's hearing, sent God a kind of envoy's letter. That longing was witness enough.”\n\nWhat happened to your people, you have not yet told us, and we would not set anything of ours beside it as a measure.",
+ "voice_call_count": 2,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": true,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "sentence": "When Christian men and women were carried off as captives, Cyprian wrote to eight bishops that Christ is to be seen in the captives themselves, and he sent them a hundred thousand sesterces to ransom them.",
+    "sources": [
+     {
+      "heart": "Cyprian told eight bishops that Christ is to be seen in our captive brothers, and our church sent one hundred thousand sesterces to ransom them. Not love only, he wrote, but also religion should move us to redeem them.",
+      "label": "How we sent a hundred thousand sesterces to ransom our captive brethren",
+      "means": "Cyprian told eight bishops that Christ is seen in captives, and sent them 100,000 sesterces.",
+      "narrative_tier": 1,
+      "record_id": "lpc.story.hundred-thousand-sesterces",
+      "record_type": "story",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Ep. LIX SS3, the letter's own body text, not the ANF Argument; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 36006-36090",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "36006-36090"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "telling_long": "Word came to us that our brothers and sisters had been carried off, and that barbarians held them captive. Eight bishops wrote about it to Cyprian, who led our church: Januarius, Maximus, Proculus, Victor, Modianus, Nemesianus, Nampulus and Honoratus.\n\nCyprian read their letter with tears and deep grief, and he asked who would not grieve at a loss like that. Paul says that when one part of the body suffers, every part suffers with it. We are all one body, so we had to count their captivity as our own, and their grief as ours.\n\nHe wrote back that we must pay to set them free, not only because we loved them but because our religion called us to it. Paul says that believers are the temple of God, and that the Spirit of God lives in them. So even if our love grew weak, we had to remember that the captives themselves were temples of God. We could not leave them captive for long while we did nothing, so we had to act quickly.\n\nPaul also says that everyone baptized into Christ has put on Christ. Cyprian wrote that we must therefore see Christ himself in our captive brothers and sisters. Christ once saved us from death by his cross and blood, and now we were to set him free from the barbarians with our money.\n\nChrist let this happen to test our faith. Would each of us do for another what we would want done for ourselves if we were held captive? A father could picture his own sons held by the barbarians, and a husband could picture his own wife.\n\nWe all grieved for the virgins who had given themselves to Christ for life and were now held captive. They had lost their freedom, and now they were in danger from the lust and violence of men.\n\nOur clergy and people read the bishops' letter and weighed it with sorrow, and everyone gave promptly, willingly and generously. They were always ready for the work of God, but this suffering moved them even more.\n\nIn the Gospel, the Lord promises a reward to those who visited him when he was sick. On the day of judgment he would say that he had been captive and we had set him free. Then our reward would be far greater.\n\nCyprian thanked the bishops for letting us share their worry and this great work. They had given us a chance to do good, and we hoped for a rich reward from this holy rescue.\n\nWe sent them a sum of one hundred thousand sesterces, which our clergy and people had given. We asked the bishops to use it for the captives as carefully as they could."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "sentence": "No letter of ours tells whether the ransom worked; the story ends with the money leaving Carthage.",
+    "sources": [
+     {
+      "heart": "Cyprian told eight bishops that Christ is to be seen in our captive brothers, and our church sent one hundred thousand sesterces to ransom them. Not love only, he wrote, but also religion should move us to redeem them.",
+      "label": "How we sent a hundred thousand sesterces to ransom our captive brethren",
+      "means": "Cyprian told eight bishops that Christ is seen in captives, and sent them 100,000 sesterces.",
+      "narrative_tier": 1,
+      "record_id": "lpc.story.hundred-thousand-sesterces",
+      "record_type": "story",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Ep. LIX SS3, the letter's own body text, not the ANF Argument; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 36006-36090",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "36006-36090"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "telling_long": "Word came to us that our brothers and sisters had been carried off, and that barbarians held them captive. Eight bishops wrote about it to Cyprian, who led our church: Januarius, Maximus, Proculus, Victor, Modianus, Nemesianus, Nampulus and Honoratus.\n\nCyprian read their letter with tears and deep grief, and he asked who would not grieve at a loss like that. Paul says that when one part of the body suffers, every part suffers with it. We are all one body, so we had to count their captivity as our own, and their grief as ours.\n\nHe wrote back that we must pay to set them free, not only because we loved them but because our religion called us to it. Paul says that believers are the temple of God, and that the Spirit of God lives in them. So even if our love grew weak, we had to remember that the captives themselves were temples of God. We could not leave them captive for long while we did nothing, so we had to act quickly.\n\nPaul also says that everyone baptized into Christ has put on Christ. Cyprian wrote that we must therefore see Christ himself in our captive brothers and sisters. Christ once saved us from death by his cross and blood, and now we were to set him free from the barbarians with our money.\n\nChrist let this happen to test our faith. Would each of us do for another what we would want done for ourselves if we were held captive? A father could picture his own sons held by the barbarians, and a husband could picture his own wife.\n\nWe all grieved for the virgins who had given themselves to Christ for life and were now held captive. They had lost their freedom, and now they were in danger from the lust and violence of men.\n\nOur clergy and people read the bishops' letter and weighed it with sorrow, and everyone gave promptly, willingly and generously. They were always ready for the work of God, but this suffering moved them even more.\n\nIn the Gospel, the Lord promises a reward to those who visited him when he was sick. On the day of judgment he would say that he had been captive and we had set him free. Then our reward would be far greater.\n\nCyprian thanked the bishops for letting us share their worry and this great work. They had given us a chance to do good, and we hoped for a rich reward from this holy rescue.\n\nWe sent them a sum of one hundred thousand sesterces, which our clergy and people had given. We asked the bishops to use it for the captives as carefully as they could."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.term.the-flock"
+    ],
+    "sentence": "A bishop among us is given a particular people, and their wounds are his to carry, not a problem to manage from a distance.",
+    "sources": [
+     {
+      "label": "the flock",
+      "record_id": "lpc.term.the-flock",
+      "record_type": "term",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "De Lapsis 4 -- 'it is the shepherd that is chiefly wounded in the wound of his flock'",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-lapsis",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle LIV 14 -- a portion of the flock assigned to each pastor, who must give account of his doing to the Lord, and Epistle V, the relief provision for 'those who have stood with unshaken faith and have not forsaken Christ's flock'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 35009-35011; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10115-10117",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "35009-35011"
+         },
+         {
+          "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+          "label": "Latin",
+          "lines": "10115-10117"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "De Unitate's own citation of John 10:16, 'one flock and one shepherd'",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-unitate",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "further pastoral treatises carrying the same shepherd/flock/pastor image",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+         "year": 1887
+        },
+        "locus": "Sermon I's own cognate image of gathering 'into His fold'",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+         "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "Letter CXXVI -- 'the crowd having gathered in front of the steps, and persisting in the same determination with terrible and incessant clamour and shouting'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-general-correspondence",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. G. Cunningham, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+          "label": null,
+          "lines": "44486-44507"
+         }
+        ],
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.quote.o-blessed-people-of-the-church"
+    ],
+    "sentence": "Pontius, our bishop's own deacon, wrote of the people of Carthage: “O blessed people of the Church! In sight and in feeling, and what is more in words spoken aloud, they suffered with such a bishop as theirs. As they had always heard him say in his own sermons, they were crowned by God the Judge. The common wish was that the whole congregation should suffer at once, sharing a like glory. That could not happen. Yet whoever truly longed to suffer, under Christ's watching eyes and in the bishop's hearing, sent God a kind of envoy's letter. That longing was witness enough.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "O blessed people of the Church, who as well in sight as in feeling, and, what is more, in outspoken words, suffered with such a bishop as theirs; and, as they had ever heard him in his own discourses, were crowned by God the Judge! For although that which the general wish desired could not occur, viz., that the entire congregation should suffer at once in the fellowship of a like glory, yet whoever under the eyes of Christ beholding, and in the hearing of the priest, eagerly desired to suffer, by the sufficient testimony of that desire did in some sort send a missive to God, as his ambassador.",
+      "label": "The Life and Passion of Cyprian, Bishop and Martyr, Life of Cyprian, section 18 — Pontius, our bishop's own deacon",
+      "means": "Pontius calls the people of Carthage blessed for suffering with their bishop, and says their wish to die counted as a letter to God.",
+      "original": [
+       {
+        "file": "cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+        "label": "Latin",
+        "lines": "41359-41367"
+       }
+      ],
+      "record_id": "lpc.quote.o-blessed-people-of-the-church",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Life of Cyprian, section 18; English at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 28267-28276; Latin at cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt, lines 41359-41367",
+        "rights_status": null,
+        "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": "English",
+          "lines": "28267-28276"
+         },
+         {
+          "file": "cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+          "label": "Latin",
+          "lines": "41359-41367"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Pontius, our bishop's own deacon",
+      "spoken_rendering": "O blessed people of the Church! In sight and in feeling, and what is more in words spoken aloud, they suffered with such a bishop as theirs. As they had always heard him say in his own sermons, they were crowned by God the Judge. The common wish was that the whole congregation should suffer at once, sharing a like glory. That could not happen. Yet whoever truly longed to suffer, under Christ's watching eyes and in the bishop's hearing, sent God a kind of envoy's letter. That longing was witness enough."
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop, chosen while still new to the faith, over his own reluctance. During a plague he taught us to love even our enemies. He was put to death under Valerian.",
+    "dates": {
+     "display": "a trained rhetorician who turned from a public career to Christian life, converted c. 246; ordained and elected bishop of Carthage between roughly July 248 and April 249 by the acclamation of the Carthaginian people, over the recorded opposition of five presbyters, while still newly baptized, as his deacon Pontius tells it; banished to Curubis under the Valerianic persecution; executed under the emperor Valerian in 258"
+    },
+    "id": "lpc.figure.cyprian",
+    "matched_name": "Cyprian",
+    "names": [
+     {
+      "name": "Cyprian, our bishop at Carthage",
+      "tag": "in-world"
+     },
+     {
+      "name": "Thascius Caecilius Cyprianus, bishop of Carthage (248/249-258)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Ep. LIX SS3, the letter's own body text, not the ANF Argument; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 36006-36090",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "36006-36090"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 268
+   },
+   {
+    "bridge_line": "Our bishop's own deacon. He went with him into exile, and after the execution he wrote the account of his life and death.",
+    "dates": {
+     "display": "Cyprian's own deacon, present with him at his banishment to Curubis; wrote The Life and Passion of Cyprian after his bishop's execution in 258, the first Christian biography"
+    },
+    "id": "lpc.figure.pontius",
+    "matched_name": "Pontius, our bishop's own deacon",
+    "names": [
+     {
+      "name": "Pontius, our bishop's own deacon",
+      "tag": "in-world"
+     },
+     {
+      "name": "Pontius the Deacon (fl. mid-3rd century)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Life of Cyprian, section 18; English at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 28267-28276; Latin at cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt, lines 41359-41367",
+      "rights_status": null,
+      "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": "English",
+        "lines": "28267-28276"
+       },
+       {
+        "file": "cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+        "label": "Latin",
+        "lines": "41359-41367"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 715
+   }
+  ],
+  "glosses": [
+   {
+    "confidence": {
+     "citation_specificity": "A",
+     "divergence_note": "In the vendored English edition of Cyprian the Latin plebs occurs exactly three times, all inside the 19th-century American editor's own introductory and elucidatory prose, none inside Cyprian's own letters. Cyprian's Latin does use it: Hartel's letters carry plebs in running text, 89 whole-word occurrences with notes excluded, and letter 43 is headed CYPRIANVS PLEBI VNIVERSAE S. 'The people' is the English volume's own recurring rendering for the congregation as an acting body. It is a working handle, and whether plebs becomes the world word is not settled.",
+     "evidentiary_weight": "corroborating",
+     "formation_confidence": "Documented",
+     "verification_state": "verified-direct"
+    },
+    "distortion_risk": "high",
+    "false_friend": [
+     "a passive congregation with no real leverage over its own clergy",
+     "a modern democratic electorate, with a formal ballot and a fixed voting procedure"
+    ],
+    "heard_today": "A modern listener may hear either a passive congregation or a modern democratic electorate with formal voting rights.",
+    "id": "lpc.term.the-people",
+    "matched_name": "the people",
+    "meant_here": "We mean a corporate body whose consent and demand genuinely constitute a call to office, and which can be exerted disruptively, but which holds no procedural mechanism and can still be refused.",
+    "plain_meaning": "We are not a silent audience. We put men into office, and we say so out loud. We can stand in front of a bishop's own seat and refuse to go home.",
+    "quick_meaning": "For us, 'the people' names the congregation when it acts. They consent, they demand, and they elect -- unlike the flock, which is the congregation being cared for.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Epistle XXXIX, addressed to the people concerning five schismatic presbyters",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+       "year": 1886
+      },
+      "locus": "Letter CXXVI 1, the Hippo crowd; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-general-correspondence",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. G. Cunningham, M.A.",
+       "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+        "label": null,
+        "lines": "44486-44507"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+       "year": 1886
+      },
+      "locus": "Letter XXXI 4, Augustine's own account of accepting the episcopate -- 'the love of Valerius and the importunity of the people'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 25850-25858",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-general-correspondence",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. G. Cunningham, M.A.",
+       "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+        "label": null,
+        "lines": "25850-25858"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Life of Cyprian, section 18; English at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 28267-28276; Latin at cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt, lines 41359-41367",
+      "rights_status": null,
+      "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": "English",
+        "lines": "28267-28276"
+       },
+       {
+        "file": "cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+        "label": "Latin",
+        "lines": "41359-41367"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 758,
+    "translational_sense": "A modern listener may hear either a passive congregation or a modern democratic electorate with formal voting rights. Neither is right. A corporate body whose consent and demand genuinely constitute a call to office, and which can be exerted disruptively, but which holds no procedural mechanism and can still be refused.",
+    "world_word": "the people"
+   }
+  ],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 2,
+     "wholly_uncited": true
+    },
+    {
+     "cited_record_ids": [
+      "lpc.story.hundred-thousand-sesterces"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.quote.o-blessed-people-of-the-church",
+      "lpc.term.the-flock"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "We looked for him with the suffering, and we did not stand apart from them.",
+       "tags": [
+        "lpc.quote.o-blessed-people-of-the-church",
+        "lpc.term.the-flock"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.quote.o-blessed-people-of-the-church",
+      "lpc.term.the-flock"
+     ],
+     "inherited_from_preceding": true,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "What happened to your people, you have not yet told us, and we would not set anything of ours beside it as a measure.",
+       "tags": [
+        "lpc.quote.o-blessed-people-of-the-church",
+        "lpc.term.the-flock"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 1,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.o-blessed-people-of-the-church": [
+      {
+       "detail": "Carthage",
+       "kind": "name",
+       "snippet": "sive to God, as his ambassador. Pontius calls the people of Carthage blessed for suffering with their bishop, and says their wis",
+       "span": "record lpc.quote.o-blessed-people-of-the-church"
+      },
+      {
+       "detail": "bishop",
+       "kind": "role",
+       "snippet": "at is more in words spoken aloud, they suffered with such a bishop as theirs. As they had always heard him say in his own serm",
+       "span": "record lpc.quote.o-blessed-people-of-the-church"
+      },
+      {
+       "detail": "deacon",
+       "kind": "role",
+       "snippet": "Our bishop's own deacon. He went with him into exile, and after the execution he wr",
+       "span": "record lpc.figure.pontius"
+      },
+      {
+       "detail": "wrote",
+       "kind": "genre",
+       "snippet": "yes and in the bishop's hearing, sent God a kind of envoy's letter. That longing was witness enough. Life of Cyprian, section",
+       "span": "record lpc.quote.o-blessed-people-of-the-church"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.o-blessed-people-of-the-church"
+    ],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "Why God allows it, we cannot tell you in our bishops' own words, and we will not invent a reason to fill that silence.",
+     "sentence": "Why God allows it, we cannot tell you in our bishops' own words, and we will not invent a reason to fill that silence.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "exempt: honesty scaffolding / sanctioned self-naming"
+    },
+    {
+     "draft": "Where he was is the part we can answer, because our bishop said where he looked for him.",
+     "sentence": "Where he was is the part we can answer, because our bishop said where he looked for him.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (figure-name:['bishop']) with no citation tag"
+    },
+    {
+     "draft": "When Christian men and women were carried off as captives, Cyprian wrote to eight bishops that Christ is to be seen in the captives themselves, and he sent them a hundred thousand sesterces to ransom them [[lpc.story.hundred-thousand-sesterces]].",
+     "ratio": 0.88,
+     "sentence": "When Christian men and women were carried off as captives, Cyprian wrote to eight bishops that Christ is to be seen in the captives themselves, and he sent them a hundred thousand sesterces to ransom them.",
+     "tags": [
+      "lpc.story.hundred-thousand-sesterces"
+     ],
+     "verdict": "ok",
+     "why": "grounded 88% in own tagged records"
+    },
+    {
+     "draft": "No letter of ours tells whether the ransom worked; the story ends with the money leaving Carthage [[lpc.story.hundred-thousand-sesterces]].",
+     "ratio": 1.0,
+     "sentence": "No letter of ours tells whether the ransom worked; the story ends with the money leaving Carthage.",
+     "tags": [
+      "lpc.story.hundred-thousand-sesterces"
+     ],
+     "verdict": "ok",
+     "why": "grounded 100% in own tagged records"
+    },
+    {
+     "draft": "We looked for him with the suffering, and we did not stand apart from them.",
+     "sentence": "We looked for him with the suffering, and we did not stand apart from them.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "A bishop among us is given a particular people, and their wounds are his to carry, not a problem to manage from a distance [[lpc.term.the-flock]].",
+     "ratio": 0.67,
+     "sentence": "A bishop among us is given a particular people, and their wounds are his to carry, not a problem to manage from a distance.",
+     "tags": [
+      "lpc.term.the-flock"
+     ],
+     "verdict": "ok",
+     "why": "grounded 67% in own tagged records"
+    },
+    {
+     "draft": "Pontius, our bishop's own deacon, wrote of the people of Carthage: [[quote:lpc.quote.o-blessed-people-of-the-church]]",
+     "placed_quote": "lpc.quote.o-blessed-people-of-the-church",
+     "sentence": "Pontius, our bishop's own deacon, wrote of the people of Carthage: “O blessed people of the Church! In sight and in feeling, and what is more in words spoken aloud, they suffered with such a bishop as theirs. As they had always heard him say in his own sermons, they were crowned by God the Judge. The common wish was that the whole congregation should suffer at once, sharing a like glory. That could not happen. Yet whoever truly longed to suffer, under Christ's watching eyes and in the bishop's hearing, sent God a kind of envoy's letter. That longing was witness enough.”",
+     "tags": [
+      "lpc.quote.o-blessed-people-of-the-church"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "What happened to your people, you have not yet told us, and we would not set anything of ours beside it as a measure.",
+     "sentence": "What happened to your people, you have not yet told us, and we would not set anything of ours beside it as a measure.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "why",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.violence-commanded-not-cruel",
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "force": [
+    "lpc.force.confessors-claim-to-grant-peace"
+   ],
+   "honest_limit": [
+    "lpc.limit.womens-own-voice",
+    "lpc.limit.411-gesta-unread"
+   ],
+   "quote": [
+    "lpc.quote.o-blessed-people-of-the-church",
+    "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+   ],
+   "story": [
+    "lpc.story.hundred-thousand-sesterces"
+   ],
+   "term": [
+    "lpc.term.the-flock"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.o-blessed-people-of-the-church": [
+     {
+      "detail": "Carthage",
+      "kind": "name",
+      "snippet": "sive to God, as his ambassador. Pontius calls the people of Carthage blessed for suffering with their bishop, and says their wis",
+      "span": "record lpc.quote.o-blessed-people-of-the-church"
+     },
+     {
+      "detail": "bishop",
+      "kind": "role",
+      "snippet": "at is more in words spoken aloud, they suffered with such a bishop as theirs. As they had always heard him say in his own serm",
+      "span": "record lpc.quote.o-blessed-people-of-the-church"
+     },
+     {
+      "detail": "deacon",
+      "kind": "role",
+      "snippet": "Our bishop's own deacon. He went with him into exile, and after the execution he wr",
+      "span": "record lpc.figure.pontius"
+     },
+     {
+      "detail": "wrote",
+      "kind": "genre",
+      "snippet": "yes and in the bishop's hearing, sent God a kind of envoy's letter. That longing was witness enough. Life of Cyprian, section",
+      "span": "record lpc.quote.o-blessed-people-of-the-church"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.o-blessed-people-of-the-church"
+   ],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "Why God allows it, we cannot tell you in our bishops' own words, and we will not invent a reason to fill that silence. Where he was is the part we can answer, because our bishop said where he looked for him.\n\nWhen Christian men and women were carried off as captives, Cyprian wrote to eight bishops that Christ is to be seen in the captives themselves, and he sent them a hundred thousand sesterces to ransom them. No letter of ours tells whether the ransom worked; the story ends with the money leaving Carthage.\n\nWe looked for him with the suffering, and we did not stand apart from them. A bishop among us is given a particular people, and their wounds are his to carry, not a problem to manage from a distance. Pontius, our bishop's own deacon, wrote of the people of Carthage: “O blessed people of the Church! In sight and in feeling, and what is more in words spoken aloud, they suffered with such a bishop as theirs. As they had always heard him say in his own sermons, they were crowned by God the Judge. The common wish was that the whole congregation should suffer at once, sharing a like glory. That could not happen. Yet whoever truly longed to suffer, under Christ's watching eyes and in the bishop's hearing, sent God a kind of envoy's letter. That longing was witness enough.”\n\nWhat happened to your people, you have not yet told us, and we would not set anything of ours beside it as a measure.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 66,
+     "char_start": 59,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.cyprian",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 2,
+     "surface": "Cyprian",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 98,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "story",
+     "record_id": "lpc.story.hundred-thousand-sesterces",
+     "record_type": "story",
+     "repeat": false,
+     "sentence_index": 3,
+     "surface": "No letter of ours tells whether the ransom worked; the story ends with the money leaving Carthage.",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 32,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "Widely Accepted rather than Documented: Pontius's own presence at Curubis is licensed for that specific fact but his own biography generally (SSSS2-4, Cyprian's conversion) has not been independently re-checked this session (lpc.source.pontius-life-and-passion-of-cyprian's own divergence_note).",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Widely Accepted",
+      "verification_state": "verified-via-authority"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.pontius",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 6,
+     "surface": "Pontius, our bishop's own deacon",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 53,
+     "char_start": 43,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "In the vendored English edition of Cyprian the Latin plebs occurs exactly three times, all inside the 19th-century American editor's own introductory and elucidatory prose, none inside Cyprian's own letters. Cyprian's Latin does use it: Hartel's letters carry plebs in running text, 89 whole-word occurrences with notes excluded, and letter 43 is headed CYPRIANVS PLEBI VNIVERSAE S. 'The people' is the English volume's own recurring rendering for the congregation as an acting body. It is a working handle, and whether plebs becomes the world word is not settled.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.the-people",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 6,
+     "surface": "the people",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 576,
+     "char_start": 67,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The text field is the ANF English as printed. modern_rendering follows Hartel's Latin where the English misleads: 'the priest' renders sacerdotis, here the bishop; 'discourses' renders tractante, his preaching; and 'missive' and 'ambassador' render legationis litteras, an envoy's letter.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "Carthage",
+       "kind": "name",
+       "snippet": "sive to God, as his ambassador. Pontius calls the people of Carthage blessed for suffering with their bishop, and says their wis",
+       "span": "record lpc.quote.o-blessed-people-of-the-church"
+      },
+      {
+       "detail": "bishop",
+       "kind": "role",
+       "snippet": "at is more in words spoken aloud, they suffered with such a bishop as theirs. As they had always heard him say in his own serm",
+       "span": "record lpc.quote.o-blessed-people-of-the-church"
+      },
+      {
+       "detail": "deacon",
+       "kind": "role",
+       "snippet": "Our bishop's own deacon. He went with him into exile, and after the execution he wr",
+       "span": "record lpc.figure.pontius"
+      },
+      {
+       "detail": "wrote",
+       "kind": "genre",
+       "snippet": "yes and in the bishop's hearing, sent God a kind of envoy's letter. That longing was witness enough. Life of Cyprian, section",
+       "span": "record lpc.quote.o-blessed-people-of-the-church"
+      }
+     ],
+     "record_id": "lpc.quote.o-blessed-people-of-the-church",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 6,
+     "surface": "“O blessed people of the Church! In sight and in feeling, and what is more in words spoken aloud, they suffered with such a bishop as theirs. As they had always heard him say in his own sermons, they were crowned by God the Judge. The common wish was that the whole congregation should suffer at once, sharing a like glory. That could not happen. Yet whoever truly longed to suffer, under Christ's watching eyes and in the bishop's hearing, sent God a kind of envoy's letter. That longing was witness enough.”",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The dense verbal evidence for this term is Cyprian's own; Augustine's use of the same image is real but far less frequent. Our claim that this is a cross-phase pattern rests on both bishops' own conduct of the office, not on matching word-counts in each phase (Author-Gravity-Risk: Yes, Lexicon_Deployment_Index.md SS6).",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "the flock",
+     "record_id": "lpc.term.the-flock",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "De Lapsis 4 -- 'it is the shepherd that is chiefly wounded in the wound of his flock'",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-lapsis",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LIV 14 -- a portion of the flock assigned to each pastor, who must give account of his doing to the Lord, and Epistle V, the relief provision for 'those who have stood with unshaken faith and have not forsaken Christ's flock'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 35009-35011; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10115-10117",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "35009-35011"
+        },
+        {
+         "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+         "label": "Latin",
+         "lines": "10115-10117"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "De Unitate's own citation of John 10:16, 'one flock and one shepherd'",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-unitate",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "further pastoral treatises carrying the same shepherd/flock/pastor image",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+        "year": 1887
+       },
+       "locus": "Sermon I's own cognate image of gathering 'into His fold'",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "Letter CXXVI -- 'the crowd having gathered in front of the steps, and persisting in the same determination with terrible and incessant clamour and shouting'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-general-correspondence",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. G. Cunningham, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+         "label": null,
+         "lines": "44486-44507"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "heart": "Cyprian told eight bishops that Christ is to be seen in our captive brothers, and our church sent one hundred thousand sesterces to ransom them. Not love only, he wrote, but also religion should move us to redeem them.",
+     "label": "How we sent a hundred thousand sesterces to ransom our captive brethren",
+     "means": "Cyprian told eight bishops that Christ is seen in captives, and sent them 100,000 sesterces.",
+     "narrative_tier": 1,
+     "record_id": "lpc.story.hundred-thousand-sesterces",
+     "record_type": "story",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Ep. LIX SS3, the letter's own body text, not the ANF Argument; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 36006-36090",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "36006-36090"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "telling_long": "Word came to us that our brothers and sisters had been carried off, and that barbarians held them captive. Eight bishops wrote about it to Cyprian, who led our church: Januarius, Maximus, Proculus, Victor, Modianus, Nemesianus, Nampulus and Honoratus.\n\nCyprian read their letter with tears and deep grief, and he asked who would not grieve at a loss like that. Paul says that when one part of the body suffers, every part suffers with it. We are all one body, so we had to count their captivity as our own, and their grief as ours.\n\nHe wrote back that we must pay to set them free, not only because we loved them but because our religion called us to it. Paul says that believers are the temple of God, and that the Spirit of God lives in them. So even if our love grew weak, we had to remember that the captives themselves were temples of God. We could not leave them captive for long while we did nothing, so we had to act quickly.\n\nPaul also says that everyone baptized into Christ has put on Christ. Cyprian wrote that we must therefore see Christ himself in our captive brothers and sisters. Christ once saved us from death by his cross and blood, and now we were to set him free from the barbarians with our money.\n\nChrist let this happen to test our faith. Would each of us do for another what we would want done for ourselves if we were held captive? A father could picture his own sons held by the barbarians, and a husband could picture his own wife.\n\nWe all grieved for the virgins who had given themselves to Christ for life and were now held captive. They had lost their freedom, and now they were in danger from the lust and violence of men.\n\nOur clergy and people read the bishops' letter and weighed it with sorrow, and everyone gave promptly, willingly and generously. They were always ready for the work of God, but this suffering moved them even more.\n\nIn the Gospel, the Lord promises a reward to those who visited him when he was sick. On the day of judgment he would say that he had been captive and we had set him free. Then our reward would be far greater.\n\nCyprian thanked the bishops for letting us share their worry and this great work. They had given us a chance to do good, and we hoped for a rich reward from this holy rescue.\n\nWe sent them a sum of one hundred thousand sesterces, which our clergy and people had given. We asked the bishops to use it for the captives as carefully as they could.",
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The dense verbal evidence for this term is Cyprian's own; Augustine's use of the same image is real but far less frequent. Our claim that this is a cross-phase pattern rests on both bishops' own conduct of the office, not on matching word-counts in each phase (Author-Gravity-Risk: Yes, Lexicon_Deployment_Index.md SS6).",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "the flock",
+     "record_id": "lpc.term.the-flock",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "De Lapsis 4 -- 'it is the shepherd that is chiefly wounded in the wound of his flock'",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-lapsis",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LIV 14 -- a portion of the flock assigned to each pastor, who must give account of his doing to the Lord, and Epistle V, the relief provision for 'those who have stood with unshaken faith and have not forsaken Christ's flock'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 35009-35011; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10115-10117",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "35009-35011"
+        },
+        {
+         "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+         "label": "Latin",
+         "lines": "10115-10117"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "De Unitate's own citation of John 10:16, 'one flock and one shepherd'",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-unitate",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "further pastoral treatises carrying the same shepherd/flock/pastor image",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+        "year": 1887
+       },
+       "locus": "Sermon I's own cognate image of gathering 'into His fold'",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "Letter CXXVI -- 'the crowd having gathered in front of the steps, and persisting in the same determination with terrible and incessant clamour and shouting'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-general-correspondence",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. G. Cunningham, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+         "label": null,
+         "lines": "44486-44507"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The text field is the ANF English as printed. modern_rendering follows Hartel's Latin where the English misleads: 'the priest' renders sacerdotis, here the bishop; 'discourses' renders tractante, his preaching; and 'missive' and 'ambassador' render legationis litteras, an envoy's letter.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "O blessed people of the Church, who as well in sight as in feeling, and, what is more, in outspoken words, suffered with such a bishop as theirs; and, as they had ever heard him in his own discourses, were crowned by God the Judge! For although that which the general wish desired could not occur, viz., that the entire congregation should suffer at once in the fellowship of a like glory, yet whoever under the eyes of Christ beholding, and in the hearing of the priest, eagerly desired to suffer, by the sufficient testimony of that desire did in some sort send a missive to God, as his ambassador.",
+     "label": "The Life and Passion of Cyprian, Bishop and Martyr, Life of Cyprian, section 18 — Pontius, our bishop's own deacon",
+     "means": "Pontius calls the people of Carthage blessed for suffering with their bishop, and says their wish to die counted as a letter to God.",
+     "original": [
+      {
+       "file": "cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+       "label": "Latin",
+       "lines": "41359-41367"
+      }
+     ],
+     "record_id": "lpc.quote.o-blessed-people-of-the-church",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Life of Cyprian, section 18; English at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 28267-28276; Latin at cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt, lines 41359-41367",
+       "rights_status": null,
+       "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": "English",
+         "lines": "28267-28276"
+        },
+        {
+         "file": "cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+         "label": "Latin",
+         "lines": "41359-41367"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Pontius, our bishop's own deacon",
+     "spoken_rendering": "O blessed people of the Church! In sight and in feeling, and what is more in words spoken aloud, they suffered with such a bishop as theirs. As they had always heard him say in his own sermons, they were crowned by God the Judge. The common wish was that the whole congregation should suffer at once, sharing a like glory. That could not happen. Yet whoever truly longed to suffer, under Christ's watching eyes and in the bishop's hearing, sent God a kind of envoy's letter. That longing was witness enough.",
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 118,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 207,
+     "text_start": 119
+    },
+    {
+     "index": 2,
+     "text_end": 414,
+     "text_start": 209
+    },
+    {
+     "index": 3,
+     "text_end": 513,
+     "text_start": 415
+    },
+    {
+     "index": 4,
+     "text_end": 590,
+     "text_start": 515
+    },
+    {
+     "index": 5,
+     "text_end": 714,
+     "text_start": 591
+    },
+    {
+     "index": 6,
+     "text_end": 1291,
+     "text_start": 715
+    },
+    {
+     "index": 7,
+     "text_end": 1410,
+     "text_start": 1293
+    }
+   ],
+   "unverified_claims": {
+    "count": 1,
+    "sentence_indexes": [
+     1
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "What happened to your people, you have not yet told us, and we would not set anything of ours beside it as a measure."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

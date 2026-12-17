@@ -48,8 +48,8 @@ reading_card:
   source_says: No Gospel declares Christ's Godhead as plainly as John's. To grasp it one must lie on Jesus'
     breast and receive Mary as mother.
   historians_conclude:
-    text: The construction record puts the Commentary on John at the heart of this world's Logos theology.
-    confidence: Widely Accepted
+    text: "Origen says Matthew, Mark and Luke do not declare Christ's Godhead as plainly as John does. So he ranks John first among the Gospels."
+    confidence: Documented
   contributes: It shows John's Word theology ranked first in their reading.
   whose_view: One teacher's judgment of rank, not a church ruling on the canon.
   open: Only parts survive; books III and VII to IX are lost.
@@ -59,8 +59,7 @@ reading_card:
     setting: alx.source.origen-comm-john; Commentary on John I.4, anf09 lines 20455-20464; editor's note,
       anf09 line 24426
     source_says: alx.source.origen-comm-john, Commentary on John I.6, anf09 lines 20560-20582
-    historians_conclude: alx.gravity.logos-unity, manifestations; Build/worlds/alx/Doc_04_Gravity_Discovery.md
-      §4 table (C4)
+    historians_conclude: "anf09 Commentary on John I.4 (lines 20455-20464) and I.6 (lines 20556-20582)"
     contributes: alx.force.johannine-logos; alx.gravity.logos-unity
     whose_view: alx.quote.origen-gospel-firstfruits, use_note.not_for
     open: alx.source.origen-comm-john, work field

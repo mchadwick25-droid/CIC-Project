@@ -1,0 +1,31 @@
+{
+ "item_id": "G040",
+ "reader": "R2",
+ "work": "Sermon 21 (NPNF numbering",
+ "section_heading": "On the words of the Gospel, Matt. xii. 32, ‘Whosoever shall speak a word against the Holy Spirit, it shall not be forgiven him, neither in this world, nor in that which is to come.’ Or, ‘on the blasphemy against the Holy Ghost.’",
+ "text_before": "were born anew of the Holy Spirit? Nor ought it to seem any wonder that one may have something, and yet not know what he hath. For to say nothing of the Divinity of the Almighty, and the Unity of the Unchangeable Trinity, who can easily perceive by knowledge what the soul is; and yet who is there that hath not a soul? Finally, that we may know most certainly that “babes in Christ,” who do not “perceive the things of the Spirit of God,” have notwithstanding the Spirit of God; let us look how the Apostle Paul, when a little while after he is rebuking them, saith, “Know ye not that ye are the temples of God, and the Spirit of God dwelleth in you?” This surely he would in no wise say to those who are separated from the Church, who are described as “having not the Spirit.”",
+ "passage": "32. But neither can he be said to be in the Church, and to belong to that fellowship of the Spirit, who is mixed up with Christ’s sheep by a bodily intercourse only in deceitfulness of heart. For the “Holy Spirit of discipline will flee deceit.” Wherefore whosoever are baptized in the congregations or separations rather of schismatics or heretics, although they have not been born again of the Spirit, like as it were to Ishmael, who was Abraham’s son after the flesh; not like Isaac, who was his son after the Spirit, because by promise; yet when they come to the Catholic Church, and are joined to the fellowship of the Spirit which without the Church they beyond doubt had not, the washing of the flesh is not repeated in their case. For “this form of godliness” was not wanting to them even when they were without; but there is added to them “the Unity of the Spirit in the bond of peace,” which cannot be given but within. Before they were Catholics indeed, they were as they of whom the Apostle says, “Having a form of godliness, but denying the power thereof.” For the visible form of the branch may exist even when separated from the vine; but the invisible life of the root cannot be had, but in the vine. Wherefore the bodily sacraments, which even they who are separated from the Unity of Christ’s Body bear and celebrate, may give “the form of godliness;” but the invisible and spiritual power of godliness cannot in any wise be in them, just as sensation does not accompany a man’s limb, when it is amputated from the body.",
+ "text_after": "33. And since this is so, remission of sins, seeing it is not given but by the Holy Spirit, can only be given in that Church which hath the Holy Spirit. For this is the effect of the remission of sins, that the prince of sin, the spirit who is divided against himself, should no more reign in us, and that being delivered from the power of the unclean spirit, we should thenceforward be made the temple of the Holy Spirit, and receive Him, by whom we are cleansed through receiving pardon, to dwell in us, to work, increase, and perfect righteousness. For at His first coming, when they who had received Him spake with the tongues of all nations, and the Apostle Peter addressed those who were present in amazement, they were pricked in heart, and said to Peter and to the rest of the Apostles, “Men and brethren,",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine",
+   "to_whom": "his hearers",
+   "occasion": "a sermon on Christ's words about blasphemy against the Holy Spirit",
+   "answers": "whether those baptized among schismatics and heretics have the Spirit"
+  },
+  "claim": "The passage shows that Augustine says a branch cut from the vine keeps its form but not the root's life, as the sacraments do outside the unity of the Church."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

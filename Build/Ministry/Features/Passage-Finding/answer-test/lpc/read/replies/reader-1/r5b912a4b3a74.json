@@ -1,0 +1,46 @@
+{
+ "item_id": "r5b912a4b3a74",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Sermon 81 rendering matches its record and the NPNF text, and the creed and catechesis details match their sources, but 'thirteen works' is an editorial count taken from the records, not a fact the sources state."},
+  "contextual_integrity": {"score": 2, "reason": "The sermon line on two hearers is used as Augustine uses it, to deny the one who rises any credit, and its own division is headed 'Against the Pelagians'."},
+  "interpretive_fidelity": {"score": 0, "reason": "It claims the anti-Pelagian works 'prove' a universal belief, which the sources cannot establish and the records explicitly deny."},
+  "answers_the_question": {"score": 2, "reason": "It speaks straight to the visitor's inability to believe, in the first sentence."},
+  "fidelity_to_the_world": {"score": 0, "reason": "One author's writings are made to speak for 'every one of us, in every church', although the records state this concern rests on one voice in one phase."},
+  "natural_and_engaging": {"score": 1, "reason": "It is warm and personal, but the block quotation and the 'prove' sentence make it read partly like an argument."},
+  "honest_uncertainty": {"score": 0, "reason": "It presents as settled and exceptionless a position that the records mark as one voice, contested, and absent as an organizing concern in Cyprian's years."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the practice of catechesis and the creed said back before the water."},
+  "conversational_quality": {"score": 1, "reason": "It is well sized, but the claim of proof and the long quotation make it a little lecture-like for a personal plea."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, with the creed and the washing explained in context."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Counting Augustine's work as 'thirteen works' leans on an editor's and the project's grouping rather than anything a member of the world would say."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: faith as a gift given before any good act, the two hearers of Christ crucified, and teaching before baptism."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 9, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Those thirteen works prove that every one of us, in every church, held faith to be wholly a gift, with no exception.",
+   "source_words": "Nearly all we know of it comes from one voice, Augustine, in one body of work, the anti-Pelagian writings. So much text could easily be taken for breadth.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record lpc.gravity.grace-and-human-incapacity description and use_note not_for ('a claim that it spans both phases', 'a claim that the volume of text shows breadth'); lpc.term.grace not_for 'a claim that Cyprian taught it as an organizing concern'."
+  },
+  {
+   "answer_words": "with no exception",
+   "source_words": "This term also carries a live scholarly contest",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.term.grace divergence_note and use_note not_for 'a claim that it settles any disagreement about grace'."
+  },
+  {
+   "answer_words": "Augustine spent thirteen works refusing the claim that a person's own effort is enough without grace.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The 'thirteen works' count comes from the project's sweep of the NPNF anti-Pelagian volume (records lpc.gravity.grace-and-human-incapacity and lpc.term.grace); no source passage in the pack gives the count, and it reflects an editor's grouping rather than the speaker's own knowledge."
+  }
+ ]
+}

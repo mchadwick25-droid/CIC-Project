@@ -566,7 +566,7 @@ own founders and Zwingli's own successor and closest friend - the same
 "four is enough to anchor the world's full span without padding" judgment
 alx's own build made for Pantaenus.
 (b) `narrative.quiet` names `rzg.limit.consistory-case-narrative` rather
-than `rzg.limit.hagiography-refused` or `rzg.limit.ordinary-daily-practice`
+than `rzg.limit.saints-cult-refused` or `rzg.limit.ordinary-daily-practice`
 (this world's other strong candidates): chosen because it is the specific
 silence `sourcing` above makes loudest and most consequential, by
 directly correcting the site's own "RICH... best ordinary-life archives"

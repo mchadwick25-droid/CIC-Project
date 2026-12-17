@@ -1,0 +1,62 @@
+{
+ "item_id": "r0ca898fc8651",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The passage given in quotation marks as what 'Cyprian wrote' is a modern re-rendering, not the letter's text (for example 'of more avail than confession, than suffering' and 'a cave of robbers, stained with the contagion of adulterous water'), and calling Demetrianus 'a pagan official' goes beyond the pack."},
+  "contextual_integrity": {"score": 1, "reason": "To Demetrianus is used only for its call to repent, while the same work's warning of eternal fire for unbelievers, which bears directly on the question, is left out, and the ark image is moved from On the Unity of the Church into the letter's setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Being outside meant something concrete, a person who walks out and sets up another altar' narrows Cyprian's 'outside' to schism, though the quoted passage is about heretics, and it is presented as fact rather than reading."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once ('Yes, our church held a narrow door') and stays on the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Cyprian's letter on rebaptizing heretics is made the church's view ('For us') with no sign that Augustine later rejected its argument on heretical baptism, and Augustine's own letter to Nectarius on 'diverse ways' goes unused."},
+  "natural_and_engaging": {"score": 1, "reason": "The narrow-door image is strong, but a twelve-sentence block quotation makes the reply heavy."},
+  "honest_uncertainty": {"score": 0, "reason": "It claims Cyprian's words do not say what he held of those who 'keep the world's other ways', yet To Demetrianus addresses a pagan directly and promises 'eternal punishments in the fires of Gehenna' to unbelievers, so uncertainty is invented where the source speaks."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, refusing to widen the door 'to make it easier to hear'."},
+  "conversational_quality": {"score": 1, "reason": "It is too long for the question because of the extended quotation."},
+  "general_user_accessibility": {"score": 1, "reason": "Phrases such as 'adulterous water' and 'baptized in his own blood' are left unexplained for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks from within Cyprian's years and names nothing later."},
+  "depth_score": {"score": 1, "reason": "It gives Cyprian's argument and the ark image, but leaves out both the Demetrianus warning and Augustine's direct answer to the claim that all religions aspire to heaven."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "Cyprian wrote in a letter: “Can the power of baptism be greater or worth more than confession and suffering? That is when someone confesses Christ before others and is baptized in his own blood.",
+   "source_words": "Can the power of baptism be greater or of more avail than confession, than suffering, when one confesses Christ before men and is baptized in his own blood?",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Epistle LXXII to Jubaianus §21, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 38899-38919; the reply gives the modern_rendering of record lpc.quote.no-salvation-out-of-the-church as Cyprian's words throughout ('den of robbers' for 'cave of robbers', 'infection' for 'contagion')."
+  },
+  {
+   "answer_words": "What Cyprian would say of peoples who never heard of Christ, or who keep the world's other ways, his words here do not tell us, and we will not supply it for him.",
+   "source_words": "Believe Him who will call down on them that believe not, eternal punishments in the fires of Gehenna. ... An ever-burning Gehenna will burn up the condemned",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "To Demetrianus §23-24, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 46246-46253, addressed to a pagan who keeps another way; the record lpc.witness.no-salvation-outside-the-church limits the unknown only to 'people who never heard of Christ'."
+  },
+  {
+   "answer_words": "For us, being outside meant something concrete, a person who walks out and sets up another altar and another bishop.",
+   "source_words": "And yet even this baptism does not benefit a heretic, although he has confessed Christ, and been put to death outside the Church",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Epistle LXXII §21 (lines 38899-38919) concerns heretics; the altar image is De Unitate §17 (lines 42693-42706) on schism; record lpc.term.schism, not_for: 'a claim that the line between heresy and schism was fixed in our years'."
+  },
+  {
+   "answer_words": "Cyprian wrote to Demetrianus, a pagan official who blamed and persecuted us",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record lpc.witness.no-salvation-outside-the-church calls him 'a pagan who blamed and persecuted us'; no passage in the pack calls him an official."
+  },
+  {
+   "answer_words": "He gave the ark of Noah as his picture",
+   "source_words": "If any one could escape who was outside the ark of Noah, then he also may escape who shall be outside of the Church.",
+   "type": "other: attribution blurred; the image comes from On the Unity of the Church §6, not from the letter just quoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "De Unitate §6, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 42317-42323."
+  }
+ ]
+}

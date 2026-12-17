@@ -1,0 +1,52 @@
+{
+ "item_id": "C14.S1",
+ "question_wordings": [
+  "Why does God allow suffering like this? Where was he when it happened to your people — and to mine?",
+  "Did you ever feel God had abandoned you? Did your teachers admit to that?",
+  "My child is very sick. Did your people believe prayer could heal, and what if it didn't?",
+  "What did you say to someone whose prayer wasn't answered and whose child died anyway?",
+  "why does god let bad things happen",
+  "Isaiah 41:10, 'Do not fear, for I am with you.' Did your people hold on to that?"
+ ],
+ "question_label": "Why God allows suffering; a sick child; healing refused; 'do not fear'",
+ "gated_proposal": {
+  "quote": "Accordingly this seems to me to be one principal reason why the good are chastised along with the wicked, when God is pleased to visit with temporal punishments the profligate manners of a community. They are punished together, not because they have spent an equally corrupt life, but because the good as well as the wicked, though not equally with them, love this present life; while they ought to hold it cheap, that the wicked, being admonished and reformed by their example, might lay hold of life eternal.",
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine, the author, in his own voice",
+   "to_whom": "Readers of The City of God",
+   "occasion": "A chapter on why correction falls on the bad and the good together",
+   "answers": "Why the good suffer along with the wicked when God sends temporal punishments"
+  },
+  "claim": "The passage shows that Augustine gave one reason the good suffer with the wicked: they too love this present life too much.",
+  "years": {
+   "from": 413,
+   "to": 426
+  },
+  "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+  "line_start": 1888,
+  "line_end": 1926,
+  "passage_id": "cic:npnf102_augustine-city-of-god-christian-doctrine.xml:iv.ii.x#03"
+ },
+ "narrowed_at_gate": false,
+ "passage_in_context": {
+  "section_heading": "Of the Reasons for Administering Correction to Bad and Good Together.",
+  "text_before": "with their masters, and masters with their servants,—not only do these weaker brethren gladly obtain and grudgingly lose many earthly and temporal things on account of which they dare not offend men whose polluted and wicked life greatly displeases them; but those also who live at a higher level, who are not entangled in the meshes of married life, but use meagre food and raiment, do often take thought of their own safety and good name, and abstain from finding fault with the wicked, because they fear their wiles and violence. And although they do not fear them to such an extent as to be drawn to the commission of like iniquities, nay, not by any threats or violence soever; yet those very deeds which they refuse to share in the commission of, they often decline to find fault with (when possibly they might) by finding fault prevent their commission.",
+  "passage": "They abstain from interference, because they fear that, if it fail of good effect, their own safety or reputation may be damaged or destroyed; not because they see that their preservation and good name are needful, that they may be able to influence those who need their instruction, but rather because they weakly relish the flattery and respect of men, and fear the judgments of the people, and the pain or death of the body; that is to say, their non-intervention is the result of selfishness, and not of love. Accordingly this seems to me to be one principal reason why the good are chastised along with the wicked, when God is pleased to visit with temporal punishments the profligate manners of a community. They are punished together, not because they have spent an equally corrupt life, but because the good as well as the wicked, though not equally with them, love this present life; while they ought to hold it cheap, that the wicked, being admonished and reformed by their example, might lay hold of life eternal. And if they will not be the companions of the good in seeking life everlasting, they should be loved as enemies, and be dealt with patiently. For so long as they live, it remains uncertain whether they may not come to a better mind. These selfish persons have more cause to fear than those to whom it was said through the prophet, “He is taken away in his iniquity, but his blood will I require at the watchman’s hand.” For watchmen or overseers of the people are appointed in churches, that they may unsparingly rebuke sin. Nor is that man guiltless of the sin we speak of, who, though he be not a watchman, yet sees in the conduct of those with whom the relationships of this life bring him into contact, many things that should be blamed, and yet overlooks them, fearing to give offence, and lose such worldly blessings as may legitimately be desired, but which he too eagerly grasps. Then, lastly, there is another reason why the good are afflicted with temporal calamities—the reason which Job’s case exemplifies: that the human spirit may be proved, and that it may be manifested with what fortitude of pious trust, and with how unmercenary a love, it cleaves to God.",
+  "text_after": "Chapter 10.—That the Saints Lose Nothing in Losing Temporal Goods. These are the considerations which one must keep in view, that he may answer the question whether any evil happens to the faithful and godly which cannot be turned to profit. Or shall we say that the question is needless, and that the apostle is vaporing when he says, “We know that all things work together for good to them that love God?” They lost all they had. Their faith? Their godliness? The possessions of the hidden man of the heart, which in the sight of God are of great price? Did they lose these? For these are the wealth of Christians, to whom the wealthy apostle said, “Godliness with contentment is great gain. For we brought nothing into this world, and it is certain we can carry nothing out. And having food and raiment, let us be therewith content."
+ },
+ "corpus_map_row": {
+  "row_id": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god",
+  "work": "City of God",
+  "author": "augustine",
+  "date": {
+   "start": 413,
+   "end": 426,
+   "source": "npnf102_augustine-city-of-god-christian-doctrine.xml div1 4 Translator's Preface: begun 413, completed 426; P1 and Source_Registry row 24 agree",
+   "formation_confidence": "Widely Accepted"
+  },
+  "source_file": "npnf102_augustine-city-of-god-christian-doctrine.xml"
+ },
+ "source_record": "lpc.source.augustine-city-of-god",
+ "years_note": ""
+}

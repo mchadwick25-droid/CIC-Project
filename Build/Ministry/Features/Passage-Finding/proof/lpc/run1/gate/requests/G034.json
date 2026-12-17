@@ -1,0 +1,29 @@
+{
+ "item_id": "G034",
+ "reader": "R2",
+ "work": "Life of Augustine",
+ "section_heading": "",
+ "text_before": "sanctae ac catholicae ecclesiae C. Q om. catholicae nam vixit] ABCDEFGJQ bceghjklnopqr, nam ont. edd septuaginta sex] ABCDFJbegklmnopq, sex om. c, LXXVI EGhjr, septuaginta et sex edd 118, 10 Interea ....II quadraginta om. H 12 dicere] -J-autem edd 19 iugiter ac ubertim edd 21 quis BCDEFGHJ edd 22 iis edd 23 intrarent C edd. Q exhibet intrabant 24 ac factum edd LIFE OF SAINT AUGUSTINE 141 cause you have asked my advice, but I make no objection to a better opinion if you find one. Nevertheless we can find nothing better to do in these dangers than to pray to the Lord our God that He have mercy upon us. And some wise and holy men, with the help of God, have been enabled to will and to do this much, namely not to desert the churches, and in the face of detraction not to waver in maintaining their purpose.\"",
+ "passage": "CHAPTER XXXI Death and burial Now the holy man in his long life given of God for the bene- fit and happiness of the holy Church (for he lived seventy-six years, almost forty of which he spent as a priest or bishop), in private conversations frequently told us that even after baptism had been received exemplary Christians and priests ought not depart from this life without fitting and appropriate repentance. And this he himself did in his last illness of which he died. For he commanded that the shortest penitential Psalms of David should be copied for him, and during the days of his sickness as he lay in bed he would look at these sheets as they hung upon the wall and read them ; and he wept freely and constantly. And that his attention might not be interrupted by anyone, about ten days before he departed from the body he asked of us who were present that no one should come in to him, except only at the hours in which the physi- cians came to examine him or when nourishment was brought to him. This, accordingly, was observed and done, and he had all that time free for prayer. Up to the very moment of his last illness he preached the Word of God in the church incessantly, vigorously and powerfully, with a clear mind and sound judgment. With all the members of his body intact, 142 SANCTI AUGUSTINI VITA incolumis, integro aspectu atque auditu, et, ut scriptum est,4 nobis astantibus et videntibus et orantibus, dormivit cum patri- bus suis, enutritus in bona senectute: et nobis coram pro eius commendanda corporis depositione, sacrificium Deo oblatum 5 est, et sepultus est. Testamentum nullum fecit, quia unde faceret pauper Dei non habuit. Ecclesiae bibliothecam omnes- que codices diligenter posteris custodiendos semper iubebat. Si quid vero ecclesia vel in sumptibus, vel in ornamentis hab- uit, fidei presbyteri, qui sub eodem domus ecclesiae curam gere- 10 bat, dimisit. Nee suos consanguineos, vel in proposito vel extra constitutes, in sua vita et morte vulgi more tractavit. Quibus cum adhuc superesset, id si opus fuit quod et ceteris erogavit, non ut divitias haberent, sed ut aut non aut minus egerent.",
+ "text_after": "Clerum sufficientissimum, et monasteria virorum ac 15 feminarum continentibus cum suis praepositis plena Ecclesiae dimisit, una cum bibliotheca et libris tractatus vel suos vel aliorum sanctorum habentibus, in quibus dono Dei qualis quan- tusque in Ecclesia fuerit noscitur, et his semper vivere a fideli- bus invenitur. luxta quod etiam secularium [quidam] poeta 20 iubens quo sibi tumulum mortuo in aggere publico collocarent, programmate fixit, dicens, Vivere post obitum vates vis nosse viator? Quod legis ecce loquor, vox tua nempe mea est.5 Et in suis quidem scriptis ille Deo acceptus et carus sacerdos, 25 quantum lucente veritate videre conceditur, recte ac sane, fidei, spei et caritatis Catholicae Ecclesiae vixisse manifestatur, 2 et videntibus et orantibus om. EJhn cum eo pariter orantibus H edd. LMNOPbcdegjklmopqr om. cum eo pariter dormivit] -fin pace H, obdormivit CDF edd 3 et nutritus DFJ, enutritus om. N 5 sepultus est]+vixit autem annis LXXVI in clericatu vero",
+ "proposal": {
+  "speaker": "Possidius",
+  "setting": {
+   "said_by": "Possidius",
+   "occasion": "Possidius's chapter on Augustine's last illness, death and burial"
+  },
+  "claim": "The passage shows that Possidius says Augustine had psalms of penance copied and wept over them as he lay dying."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

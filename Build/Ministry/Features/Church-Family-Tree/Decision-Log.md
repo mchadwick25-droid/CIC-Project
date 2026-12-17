@@ -9269,3 +9269,59 @@ The release number said only that links had changed. Between releases 60 (2026-1
 - There is a whole hearing before release, and seat question 7 (once_in_order).
 
 **On the Scattered Households brief.** Mark: "B redo Households first". It is re-planned and rewritten under M35 and becomes the tradition model once Mark approves it. It is done after Friday's allowance reset (18 December, 2 pm Central), as a full engine run under the current pages, starting from the existing research. Mark hears it before anything is recorded. The recording fix for the live audio waits for that text (Open-Gaps 535 and 549). Until then nothing is done on it. The six-story recording tool question stays open with Mark.
+## 2026-12-16 — Search names a row tells are labelled "told in this entry" (Mark, 2026-12-16)
+
+**Decided (Mark, 2026-12-16, relayed by the CFT/CiC project manager session): "Add the told here label".** Search shows each sourced name's kind to the visitor. The four kinds were all names for the entry itself. Most era 10 names are people, events or bodies a row tells, such as Dorothy Day or Waco. Shown as "another name", they would say something false. A fifth kind, "told here", is shown as "told in this entry". A name keeps "other name" only where it names the whole entry. Cane Ridge (2026-12-05) moves to "told here".
+
+**Done.** `tools/validate-census.mjs`, `tools/build_search_index.mjs` and `cft-website/search-core.js` take the kind, with tests.
+
+## 2026-12-16 — Era 10 search names and items named with no source, E10S-3 and E10S-4 (coordinator, under Mark's rulings of 2026-12-14)
+
+**Mark's rulings carried out.** "Era 10 gate questions all recommended" (2026-12-14): Q9 (a), E-100 (a) and Q10 (b).
+
+**Outcome.** E10S-3: 94 search names, 92 "told here" and 2 "other name", each on a word-for-word line of its row; 38 held. E10S-4: the 66 group F items in `named-no-source.json`, none with a source held, listed under era 10 on the method page. The page paragraph now counts both checks: "A check of eras 7 to 9 named 48 such items, and a check of era 10 named 66 more. The project's library now holds texts for 47 of them." Census release 65. Drafted on Sonnet; Opus reviewed in three rounds, the cap. Files: `Build/Ministry/Operations/Audits/2026-12-16_era10-names-and-unsourced/`.
+
+**Coordinator calls under settled rules (not Mark's words; Mark may overrule).**
+- No era 10 name carries a date, so the approved sentence "A name on this list has no date, no place and no claim" stays true. The era heading gives the span.
+- E-137 is named "The monks of Tibhirine", as its ruling words it. The Bazin lives serve Foucauld's Who entry.
+- E-117 is named "Latino Christians in the United States". The Chávez story has a held source and goes to E10S-5.
+- E-157 stays without a source held: Bryce and the Meriam report are outside witnesses for the schools story (E-24).
+- Search names point only to entries. Names told only in a gap story are held (Open-Gaps 550).
+
+## 2026-12-16 — E10S-5 carried out as evidence packs; the telling goes to the story engine (PM thread, under Mark's rulings)
+
+**Decided (the CFT/CiC project manager session, 2026-12-16, option A, under CLAUDE.md's model rules and Mark's ruling of 2026-12-14).** E10S-5 writes no story. This thread builds an evidence pack for each ruled era 10 story, gap story and person. The Brief Engine tells them, with Fable writing, in the story coordinator's queue. The question of which writing standard governs new entries in a frozen era (Open-Gaps 495 (a)) has gone to Mark, and the packs did not wait on it.
+
+**Outcome.** 53 packs: ENTER 40, LINK 7, WAIT 6. LINK is a new state for an item ruled "now" whose sources are cite-and-link only. 751 cited lines, each found word for word in its file by two scripts. Three of the five date differences S1 to S5 are settled from held prints. The Foucauld and Chávez items are packed. Drafted on Sonnet; Opus reviewed in three rounds, the cap. Files: `Build/Ministry/Operations/Audits/2026-12-16_era10-e10s5-evidence/`. Open-Gaps 551.
+
+## 2026-12-17 — Brief engine change order M35: one timeline (Mark)
+
+**What Mark heard.** Mark, 2026-12-16, on the Scattered Households recording: "Your right, that was the video, but hold the fix, I have found the audio and video repeat a couple of stories and is not linier in a way that it distracting".
+
+**What the record showed.** The coordinator read the 22 briefs the current engine wrote, as the census holds them on 2026-12-16 (Mark: "A", check every brief before choosing a fix). 15 repeat happenings or people and jump back in time, 6 do so mildly, and 1 (Council of Arles) is clean. Briefs recorded after the whole-brief listen was added on 2026-12-08 have the same faults. The cause is the parts rule of 2026-12-05 (C39): each later part "goes deeper into something part one named" and is "never the next stretch of years", so each part runs through the years again. Bar 13 already blocked an event told twice, but the parts rule licensed it, and the listen heard only changed parts.
+
+**Options put.** A, one timeline; B, keep parts by theme with a spoken time cue on each. Mark: "A". Then, since A meets C39: 1, a short whole-picture part one, then one forward timeline; 2, no parts for a tradition; 3, parts as chapters in time. Mark: "A" (read as 1). Wording on a page; Mark: "Approve M35". Four pages ran past their limits; Mark: "Raise the limits". Before the merge Mark added: "It should be able to complete a story and come back a little to start the next, story if the overlap". Wording on a page (each later part tells one story to its end; the next steps back to its own start, said aloud; the parts go in order of where each starts); Mark: "Yes". The four pages ran past their limits again; Mark: "Yes" (raise them).
+
+**The change, named.** `Engine/standard/telling.md`, Parts: part one stays the whole picture and names the main happenings without telling them; the later parts tell the story once, in time order, with part two's spoken return to the start and, where stories overlap, a spoken step back to where the next one begins; a person is introduced once. `Engine/Bar.md`, bar 13: a person introduced twice, and any jump back in time but part two's, now block. `Engine/steps/plan.md`, item 4: each later part's stretch of years, each happening and person under its one part. `Engine/steps/listen.md`: the whole hearing before release. `Engine/steps/seats.md` and `checks/tally.py`: question 7, `once_in_order`; one seat's "no" blocks as bar 13. Limits in `checks/check_pages.py` and `README.md`: `standard/telling.md` 699, `Bar.md` 1,155, `steps/plan.md` 423, `steps/seats.md` 425. `Rulings.md` M35; `Lock.md` written under M35.
+
+**Not yet done.** The judged set has not been sat again on the new question 7; its texts are older versions than those read here. What to do with the 21 live briefs that carry these faults, and the Scattered Households recording fix (Open-Gaps 535), wait on Mark.
+## 2026-12-17 — Search names can point to a gap story (PM thread, under Mark's ruling of 2026-12-16 on "told here")
+
+**Done (the CFT/CiC project manager session, 2026-12-16: "make the search-names schema change yourself, the same way you did 'told here'").** A search name may target a census story. The validator checks the story and its basis, the index build carries the story names, and search shows a story hit as "told in this story", opening it on the map. The only new wording is "told in this story", which matches Mark's "told in this entry". Four names are added (Open-Gaps 552). Drafted on Sonnet; Opus reviewed.
+
+## 2026-12-17 — Kimbangu's ministry began "in 1921" (Mark, 2026-12-17)
+
+**Decided (Mark, 2026-12-17, relayed by the CFT/CiC project manager session): "Fix both lines"** (option A). The census entry for the African-initiated churches dated the start of Kimbangu's ministry four ways (Open-Gaps 551 d). The two uncredited lines (`longDescription`, "18 March 1921"; `why`, "March 1921") stood as settled against the credited "April". The held prints support only "in 1921" (`Build/Ministry/Operations/Audits/2026-12-16_era10-e10s5-evidence/Dates_S1-S5.md`, S5).
+
+**Done, as a named change order under the Brief Kit's rule for a sentence the sources do not hold, found in live text.** Both lines say "began in 1921". The credited lines stay. Census release 66. The recording is stale; its player is hidden until the next approved, capped recording run (Open-Gaps 553).
+## 2026-12-17 — E10S-6 carried out as evidence packs (PM thread, under Mark's rulings of 2026-12-14)
+
+**Done (the CFT/CiC project manager session, 2026-12-16 and 2026-12-17, option A as for E10S-5).** 35 tradition packs in six regional slices: ENTER 15, LINK 4, WAIT 16. Also the register rows (Q4 b), the successors (Q2 a and Q11 a, as a proposal for Mark), the WE H-5 pass and the contested claims each item will need (Q12 a). 165 cited lines, each found word for word in its file by two methods. Drafted on Sonnet; Opus reviewed in three rounds, the cap. The rows are written later through the Brief Engine. Files: `Build/Ministry/Operations/Audits/2026-12-17_era10-e10s6-evidence/`. Open-Gaps 554.
+
+## 2026-12-17 — Two era 9 successors ruled (Mark, 2026-12-17)
+
+**Decided (Mark, 2026-12-17, relayed by the CFT/CiC project manager session): "Follow your recommendations"** on Open-Gaps 554 (c).
+- VIII.4, the Holiness movement: its successor is a wider row, the Holiness churches after 1906, with the Church of the Nazarene as one named member among several, not the Nazarene alone. It waits until held texts are found. No other church is named on the record until a held source supports it.
+- VIII.24, the Sunday school and Bible institute movement: it ends at c. 1900 with no successor for now.
+
+**Done.** Both are wants on the Library's list (`Build/Ministry/Features/Source-Library/CFT-Wants.md`, "Later — queued"). The proactive download queue takes only editions verified against a host, and the wants register is generated from world records, so neither fits a want with no edition found yet. Open-Gaps 555 updates 554 (c).
