@@ -9257,3 +9257,15 @@ The release number said only that links had changed. Between releases 60 (2026-1
 - Era 4's 25 changed documented stories are not recorded now. Their players stay hidden until their new scripts exist; each is then recorded once, in Alice. Option A was set aside.
 
 **Done.** `Brief-Kit/Recording_Settings.md`, "A person", says so, with the older voice's settings in one line. `Build/tools/generate_docstory_narration.mjs` takes `--voice-settings` and refuses a paid run without it, the voice id, the model and the output format; it prints all four before the first request. Open-Gaps 545 is closed (Open-Gaps 546); the 25 waiting players are Open-Gaps 547. Census release 63.
+
+## 2026-12-17 — Engine change order M35, one timeline; Scattered Households is redone first (Mark)
+
+**Mark (2026-12-17, relayed by the production coordinator).** On engine change order M35, one timeline (merged, PR #2027): "A", "A", "Approve M35", "Raise the limits", "It should be able to complete a story and come back a little to start the next, story if the overlap", "Yes", "Yes".
+
+- Part one is the whole picture and names happenings without telling them.
+- The later parts tell the story once, forward in time.
+- Where stories overlap, a part steps back to its own start, said aloud.
+- Each person is introduced once.
+- There is a whole hearing before release, and seat question 7 (once_in_order).
+
+**On the Scattered Households brief.** Mark: "B redo Households first". It is re-planned and rewritten under M35 and becomes the tradition model once Mark approves it. It is done after Friday's allowance reset (18 December, 2 pm Central), as a full engine run under the current pages, starting from the existing research. Mark hears it before anything is recorded. The recording fix for the live audio waits for that text (Open-Gaps 535 and 549). Until then nothing is done on it. The six-story recording tool question stays open with Mark.
