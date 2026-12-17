@@ -13,8 +13,10 @@ confidence:
   formation_confidence: Documented
   divergence_note: 'Documented for the doctrine and court-level institutions; Widely Accepted for editorially
     reported events (Doc_04 §3 G6). A COVERAGE divergence, not a confidence one, is recorded: the organizing
-    strength this gravity likely had across the whole window cannot be shown from the texts drawn on here: the
-    founder''s own writings for 1525, and nothing for 1555, though the Library holds the Twelve Articles and the Peace''s own text (Kidd No. 149).'
+    strength this gravity likely had across the whole window cannot be shown from the texts drawn on here. For
+    1525 they are the peasants'' Twelve Articles, the founder''s three writings of that year and one letter of
+    May 1525; for 1555, the Peace''s own text in Kidd''s English extracts (Kidd No. 149). How parishes lived
+    through either event is not shown.'
 sources:
 - source_id: witt.source.luther-secular-authority-to-what-extent-it
   locus: 'v3 12130-12199: the two kingdoms; who needs the sword and who does not'
@@ -107,25 +109,28 @@ description: 'The temporal sword is ordained by God and is to be obeyed "save on
   also explains why the settlement is territorial rather than empire-wide.
 
   It is shown from 1520 to 1531 at the level of Empire and court, but not at parish level. Its two most important
-  moments are 1525 and 1555. For 1525 we give the founder''s own writings, not the war''s own documents. Of the settlement of 1555 we say
-  nothing here.
+  moments are 1525 and 1555. For 1525 we give the peasants'' twelve articles and our founder''s answers to them.
+  For 1555 we give the words of the peace itself, made after our founder''s life had closed.
 
   It shapes the institutional side of this world everywhere, but its own texts derive it from justified by faith
   alone and the Word. Real Christians "need no secular sword" because of justified by faith alone. The sword holds
   the power to enforce because, as the teaching on the Word holds, the Word holds only the right to be preached.
-  What is told here runs thin exactly where this world''s political history was decided. That is the war of 1525, told here through the founder''s own writings, and the settlement of 1555.
+  What is told here runs thin exactly where this world''s political history was decided. For 1525 and for 1555
+  we give the texts of each event, but not how our parishes lived through them.
 
   It grew inside an empire of semi-autonomous princes, the only setting in which "obtain the aid of the authorities"
   means a territorial ruler. Under the territorial princes it changed direction three times: in 1520 the princes
   were summoned as priests, in 1523 came the limit of obedience, and in 1530 the princes stood as confessors.
 
-  Popular uprising intensified it in 1521-22. Its climax, in 1525, is told here through the founder''s own writings.
+  Popular uprising intensified it in 1521-22. Its climax came in 1525, when the peasants set out twelve articles
+  and our founder answered them.
   In 1530 the movement''s own radicals reshaped it: Article XVI names the
   Anabaptists as the reason civil office must be affirmed.
 
   In the confessional and territorial change at the end of the period, its princes-as-confessors side is shown
-  at the Diet. We do not describe its legal settlement of 1555. Its hardest test, in 1525, is told here through
-  the founder''s own writings of that year.'
+  at the Diet. In 1555, after our founder''s life had closed, the peace made at Augsburg forbade harm to any
+  estate "on account of the Augsburg Confession," and let such estates keep their belief in peace. Its hardest test came in 1525, in our founder''s own writings
+  of that year.'
 manifestations:
 - '"these people need no secular sword or law. And if all the world were composed of real Christians...
   no prince, king, lord, sword, or law would be needed" (v3 12139-12191)'
@@ -142,7 +147,7 @@ use_note:
   not_for:
     - "the word 'kingdom' as one settled system across the founder's career, which is contested"
     - "the obedience limit as a general right of resistance"
-    - "the 1525 Peasants' War itself as told from a text of the war (we hold the founder's 1525 writings; we know the war only from a telling several steps removed)"
+    - "the course and battles of the 1525 war (we give the peasants' articles and the founder's writings of that year, not a telling of the fighting)"
     - "the term-level definition"
   years: {from: 1520, to: 1531}
   status: reviewed

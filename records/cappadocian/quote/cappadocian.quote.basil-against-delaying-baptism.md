@@ -20,8 +20,8 @@ confidence:
     (endnote 646, '§5.'), but it survives in this vendored file only as a quotation embedded inside the
     Prolegomena's own 'Works: Homiletical' survey (div1 Prolegomena > div2 Works > div3 Homiletical) - the
     homily itself has no standalone div anywhere in npnf208_basil-letters-select-works.xml, unlike the
-    Hexaemeron homilies or De Spiritu Sancto, which are fully vendored as their own divisions. This is a
-    different, more favorable gap than cappadocian.source.basil-against-eunomius documents for the
+    Hexaemeron homilies or De Spiritu Sancto, which are fully vendored as their own divisions. Within npnf208
+    this is a more favorable case than cappadocian.source.basil-against-eunomius documents for the
     three-book treatise: there, the Prolegomena only discusses the work in third-person summary with no
     quotation at all; here, real quoted, translated, section-numbered sermon prose is genuinely present -
     just as a curated excerpt rather than the homily's complete text. The text is checked directly against
@@ -83,9 +83,9 @@ baptism." A structural check (`grep -n 'div1'`) shows this file's only
 top-level divisions are Title Page, Preface, Genealogical/Chronological
 Tables, Prolegomena (id="vi"), De Spiritu Sancto, The Hexaemeron, The
 Letters, and Indexes - there is no "Homily XIII" or "On Holy Baptism"
-div anywhere, so, like cappadocian.source.basil-against-eunomius's
-three-book treatise, this homily's complete text was never vendored on
-its own.
+div anywhere, so this homily's complete text is not in that file. The
+three-book treatise of cappadocian.source.basil-against-eunomius is not
+in that file either; its Greek is in PG 29.
 
 Unlike that treatise, though, the Prolegomena does not just summarize
 Homily XIII in the third person - it quotes it. Lines 7017-7024 (para

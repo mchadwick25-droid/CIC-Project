@@ -12,8 +12,9 @@ confidence:
   evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: Documented as to the Diet and the Confession's own documents (Doc_08 Cell 2A, Force
-    2A-2); Widely Accepted for the Edict and Wartburg dates, editorial. The force's 1555 legal settlement
-    is Not Attested in this library, entered at 3A-2 as an absent input.
+    2A-2); Widely Accepted for the Edict and Wartburg dates, editorial. Documented for the force's 1555
+    legal settlement as the Peace of Augsburg's own words give it, in Kidd's English extracts (Kidd No.
+    149); the Peace is entered at 3A-2 (witt.force.absent-inputs-1525-and-1555).
 sources:
 - source_id: witt.source.luther-eight-wittenberg-sermons
   locus: 'v2 14727-14728, 14932-14935: the Edict felt as absence; Worms declined as ''a fool''s play'''
@@ -21,6 +22,10 @@ sources:
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: 'AC 50-58, 81-83, 116-161, 787-799: the Diet''s summons, the Confession''s own voice, the Mass
     retained'
+  license: public-domain
+- source_id: witt.source.peace-of-augsburg-1555
+  locus: 'Kidd No. 149, file lines 20573-20575: no violence or harm to any estate on account of the Augsburg
+    Confession'
   license: public-domain
 relations:
 - type: precondition-for
@@ -56,7 +61,9 @@ description: 'The Edict of Worms and the Council of Regency''s edict of January 
   free Christian Council" are told in our own texts (AC 116-161). The Diet of Augsburg met in 1530, where nine signatories
   submitted the Confession in German and Latin and the Confutation was read before the Emperor; our own texts tell these Augsburg events too.
 
-  One piece is not told here: this force''s legal settlement of 1555.
+  In 1555, after our founder''s life had closed, the peace made at Augsburg settled this force in law. It
+  forbade harm to any estate "on account of the Augsburg Confession," and let such estates keep their belief
+  in peace.
 
   In 1522 this world felt the Edict as the absence that let the reform run ahead: "I would not have gone so far as
   you have done, if I had been here. What you did was good, but you have gone too fast" (v2 14727-14728). Worms is

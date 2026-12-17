@@ -12,7 +12,8 @@ confidence:
   evidentiary_weight: corroborating
   formation_confidence: Widely Accepted
   divergence_note: Basil's own three-book Against Eunomius is this world's chief cited source for this
-    argument, but it has no vendored file -- the claim here rests on Gregory of Nyssa quoting Basil on
+    argument, but it is held in Migne's Greek (PG 29), which is not yet checked here -- the
+    claim here rests on Gregory of Nyssa quoting Basil on
     names arrived at "by Conception", on Basil's directly-vendored Letter CCXXXIV, and on Nyssa's Ad Ablabium,
     not on the treatise's own text.
 sources:
@@ -26,7 +27,7 @@ sources:
   locus: Letter CCXXXIV, "we know our God from His operations, but do not undertake to approach near to His essence"
   license: public-domain
 - source_id: cappadocian.source.basil-against-eunomius
-  locus: the anti-Eunomian epistemology generally (the treatise has no vendored file)
+  locus: the anti-Eunomian epistemology generally (the treatise's Greek, in PG 29, is not read here)
 retrieval:
   tier: 2
   retrieve_when:
@@ -55,8 +56,8 @@ senses:
     underneath the broader claim of divine incomprehensibility.'
   evidential: Documented as Basil's own argument, extended by Gregory of Nyssa -- most fully in Ad Ablabium's
     mature deployment, arguing the oneness of God from the undivided energeia of the Three. Basil's fullest
-    statement of the underlying argument is in his three-book Against Eunomius, which this project has
-    not acquired; the claim here leans on Nyssa's quotation of Basil, on his directly-vendored Letter CCXXXIV,
+    statement of the underlying argument is in his three-book Against Eunomius, held here in Migne's
+    Greek and not checked; the claim here leans on Nyssa's quotation of Basil, on his directly-vendored Letter CCXXXIV,
     and on Nyssen's continuation instead.
   personal: 'These were reverent instruments, not clever tricks: true reach toward God, with no claim
     ever to have seized his essence.'

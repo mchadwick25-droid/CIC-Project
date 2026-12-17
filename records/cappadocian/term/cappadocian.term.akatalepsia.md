@@ -14,7 +14,8 @@ confidence:
   divergence_note: Documented as the era's argued epistemology; kept at Widely Accepted rather than Documented
     because (a) the mystical 'endless entry into darkness' elaboration is Gregory of Nyssa's own individual
     development, not evidenced as the whole circle's shared teaching, and (b) Basil's own three-book Against
-    Eunomius has no vendored file -- the claim here rests on his directly-vendored Letter CCXXXIV,
+    Eunomius is held in Migne's Greek (PG 29), which is not yet checked here -- the claim here
+    rests on his directly-vendored Letter CCXXXIV,
     where he says we know God from his operations and do not approach his essence, and on the
     Gregories' own continuations.
 sources:
@@ -31,7 +32,7 @@ sources:
   locus: Letter CCXXXIV, "we know our God from His operations, but do not undertake to approach near to His essence"
   license: public-domain
 - source_id: cappadocian.source.basil-against-eunomius
-  locus: the anti-Eunomian argument generally (the treatise has no vendored file)
+  locus: the anti-Eunomian argument generally (the treatise's Greek, in PG 29, is not read here)
 retrieval:
   tier: 1
   retrieve_when:
