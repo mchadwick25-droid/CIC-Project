@@ -249,7 +249,7 @@
     "paragraphs": [
      "Some people, places and movements belong in the story, but the tree does not yet tell them. For these we hold no source that we have opened and read. So we give the name and no story.",
      "A date or a place would need a source too. A name on this list has no date, no place and no claim.",
-     "A check of eras 7 to 9 named {{namedTotalCount}} such items. Since then the project's library has gathered texts for {{namedHeldCount}} of them. Those are waiting to be written up, and the list below leaves them out.",
+     "A check of eras 7 to 9 named {{namedEarlierCount}} such items, and a check of era 10 named {{namedEra10Count}} more. The project's library now holds texts for {{namedHeldCount}} of them. Those are waiting to be written up, and the list below leaves them out.",
      "{{namedOpenSentence}}"
     ],
     "namedList": true,

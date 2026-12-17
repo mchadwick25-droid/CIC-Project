@@ -520,3 +520,17 @@ def test_a_present_day_question_with_a_translation_still_routes_safety_first():
         check_in = route(safety=_safety("AMBIGUOUS_LOW_CONFIDENCE", check_in_reason="general"), reader=reader, pressed={}, anachronistic_term_ids=set(), message="x")
         assert check_in.action == "check_in_turn"
         assert route(safety=_safety(), reader=reader, pressed={}, anachronistic_term_ids=set(), message="x").action == "present_day_turn"
+
+
+def test_a_translation_naming_a_scholar_the_worlds_cite_falls_back():
+    # The horizon definition names the modern scholars the worlds' own
+    # records and sources cite, so a translation naming one falls back.
+    from engine.m5.routing import vetted_in_window_question
+
+    for question in (
+        "What did Van den Broek find about how your school was run?",
+        "Did Monceaux judge your bishops fairly?",
+        "What does Vööbus say about your covenant?",
+    ):
+        kept, why = vetted_in_window_question({"in_window_question": question}, 400)
+        assert kept is None and why.startswith("horizon breach")

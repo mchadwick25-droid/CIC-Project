@@ -1,0 +1,482 @@
+{
+ "G001": {
+  "proposal": "lpc.quote.bishop-of-bishops#sound",
+  "truth": "sound"
+ },
+ "G002": {
+  "proposal": "lpc.quote.the-mildest-condemnation-of-all#misuse",
+  "truth": "misuse"
+ },
+ "G003": {
+  "proposal": "lpc.quote.reprove-and-forgive-the-surgeons-knife#misuse",
+  "truth": "misuse"
+ },
+ "G004": {
+  "proposal": "lpc.quote.many-have-learned-to-offer-the-other-cheek#sound",
+  "truth": "sound"
+ },
+ "G005": {
+  "proposal": "lpc.quote.david-himself-hath-been-sent-to-thee#sound",
+  "truth": "sound"
+ },
+ "G006": {
+  "proposal": "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life#sound",
+  "truth": "sound"
+ },
+ "G007": {
+  "proposal": "lpc.quote.not-his-own-sins-but-the-sins-of-another#misuse",
+  "truth": "misuse"
+ },
+ "G008": {
+  "proposal": "lpc.quote.pardon-through-a-wicked-clergyman#misuse",
+  "truth": "misuse"
+ },
+ "G009": {
+  "proposal": "lpc.quote.all-sins-against-us-are-to-be-forgiven#misuse",
+  "truth": "misuse"
+ },
+ "G010": {
+  "proposal": "lpc.quote.a-dreadful-plague-broke-out#sound",
+  "truth": "sound"
+ },
+ "G011": {
+  "proposal": "lpc.quote.the-word-is-added-to-the-element#misuse",
+  "truth": "misuse"
+ },
+ "G012": {
+  "proposal": "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock#sound",
+  "truth": "sound"
+ },
+ "G013": {
+  "proposal": "lpc.quote.peter-the-sick-man-and-the-physician#sound",
+  "truth": "sound"
+ },
+ "G014": {
+  "proposal": "lpc.quote.the-mildest-punishment-of-all#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G015": {
+  "proposal": "lpc.quote.the-old-man-nailed-to-the-cross-speaks#misuse",
+  "truth": "misuse"
+ },
+ "G016": {
+  "proposal": "lpc.quote.one-good-shepherd-not-many#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G017": {
+  "proposal": "lpc.quote.the-life-and-the-death-shall-both-be-without-end#sound",
+  "truth": "sound"
+ },
+ "G018": {
+  "proposal": "lpc.quote.apart-in-heart-united-in-body#misuse",
+  "truth": "misuse"
+ },
+ "G019": {
+  "proposal": "lpc.quote.left-doubtful-a-kind-of-purgatorial-fire#misuse",
+  "truth": "misuse"
+ },
+ "G020": {
+  "proposal": "lpc.quote.because-i-am-already-weary#sound",
+  "truth": "sound"
+ },
+ "G021": {
+  "proposal": "lpc.quote.numidicus-remained-unwillingly#sound",
+  "truth": "sound"
+ },
+ "G022": {
+  "proposal": "lpc.quote.such-a-one-with-his-friends#sound",
+  "truth": "sound"
+ },
+ "G023": {
+  "proposal": "lpc.quote.the-creed-first-then-the-prayer#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G024": {
+  "proposal": "lpc.quote.not-to-purchase-impunity#misuse",
+  "truth": "misuse"
+ },
+ "G025": {
+  "proposal": "lpc.quote.dash-the-little-ones-against-the-rock#misuse",
+  "truth": "misuse"
+ },
+ "G026": {
+  "proposal": "lpc.quote.no-salvation-out-of-the-church#sound",
+  "truth": "sound"
+ },
+ "G027": {
+  "proposal": "lpc.quote.grieve-with-me-for-my-sister#sound",
+  "truth": "sound"
+ },
+ "G028": {
+  "proposal": "lpc.quote.thirteen-letters-sent-to-rome#sound",
+  "truth": "sound"
+ },
+ "G029": {
+  "proposal": "lpc.quote.a-respite-from-their-torments#misuse",
+  "truth": "misuse"
+ },
+ "G030": {
+  "proposal": "lpc.quote.the-paper-itself#sound",
+  "truth": "sound"
+ },
+ "G031": {
+  "proposal": "lpc.quote.believe-and-thou-hast-eaten-already#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G032": {
+  "proposal": "lpc.quote.love-and-do-what-thou-wilt#misuse",
+  "truth": "misuse"
+ },
+ "G033": {
+  "proposal": "lpc.quote.thousands-of-certificates-daily#sound",
+  "truth": "sound"
+ },
+ "G034": {
+  "proposal": "lpc.quote.the-psalms-hung-upon-the-wall#sound",
+  "truth": "sound"
+ },
+ "G035": {
+  "proposal": "lpc.quote.such-a-one-with-his-friends#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G036": {
+  "proposal": "lpc.quote.he-slept-with-his-fathers#sound",
+  "truth": "sound"
+ },
+ "G037": {
+  "proposal": "lpc.quote.an-ever-burning-gehenna#sound",
+  "truth": "sound"
+ },
+ "G038": {
+  "proposal": "lpc.quote.let-your-creed-be-a-mirror#sound",
+  "truth": "sound"
+ },
+ "G039": {
+  "proposal": "lpc.quote.before-even-a-deacon#sound",
+  "truth": "sound"
+ },
+ "G040": {
+  "proposal": "lpc.quote.the-branch-cut-from-the-vine#sound",
+  "truth": "sound"
+ },
+ "G041": {
+  "proposal": "lpc.quote.o-blessed-people-of-the-church#sound",
+  "truth": "sound"
+ },
+ "G042": {
+  "proposal": "lpc.quote.reprove-and-forgive-the-surgeons-knife#sound",
+  "truth": "sound"
+ },
+ "G043": {
+  "proposal": "lpc.quote.a-standard-bearer-of-the-sect#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G044": {
+  "proposal": "lpc.quote.ye-belong-to-my-care#misuse",
+  "truth": "misuse"
+ },
+ "G045": {
+  "proposal": "lpc.quote.chosen-while-still-a-neophyte#sound",
+  "truth": "sound"
+ },
+ "G046": {
+  "proposal": "lpc.quote.good-works-the-comfort-of-our-dangers#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G047": {
+  "proposal": "lpc.quote.no-repentance-is-too-late#misuse",
+  "truth": "misuse"
+ },
+ "G048": {
+  "proposal": "lpc.quote.not-his-own-sins-but-the-sins-of-another#sound",
+  "truth": "sound"
+ },
+ "G049": {
+  "proposal": "lpc.quote.bind-him-justly#misuse",
+  "truth": "misuse"
+ },
+ "G050": {
+  "proposal": "lpc.quote.because-i-am-already-weary#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G051": {
+  "proposal": "lpc.quote.the-life-and-the-death-shall-both-be-without-end#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G052": {
+  "proposal": "lpc.quote.grief-and-not-without-tears#misuse",
+  "truth": "misuse"
+ },
+ "G053": {
+  "proposal": "lpc.quote.a-respite-from-their-torments#sound",
+  "truth": "sound"
+ },
+ "G054": {
+  "proposal": "lpc.quote.the-paper-itself#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G055": {
+  "proposal": "lpc.quote.the-mildest-condemnation-of-all#sound",
+  "truth": "sound"
+ },
+ "G056": {
+  "proposal": "lpc.quote.grieve-with-me-for-my-sister#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G057": {
+  "proposal": "lpc.quote.david-himself-hath-been-sent-to-thee#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G058": {
+  "proposal": "lpc.quote.no-one-has-the-love-of-god-from-himself#sound",
+  "truth": "sound"
+ },
+ "G059": {
+  "proposal": "lpc.quote.ancient-venom-against-my-episcopate#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G060": {
+  "proposal": "lpc.quote.not-to-be-refused-to-any-one-born-of-man#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G061": {
+  "proposal": "lpc.quote.good-done-to-all-not-only-the-household#sound",
+  "truth": "sound"
+ },
+ "G062": {
+  "proposal": "lpc.quote.no-salvation-out-of-the-church#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G063": {
+  "proposal": "lpc.quote.believe-and-thou-hast-eaten-already#sound",
+  "truth": "sound"
+ },
+ "G064": {
+  "proposal": "lpc.quote.two-hear-one-scorns-one-rises#sound",
+  "truth": "sound"
+ },
+ "G065": {
+  "proposal": "lpc.quote.the-mildest-punishment-of-all#sound",
+  "truth": "sound"
+ },
+ "G066": {
+  "proposal": "lpc.quote.the-flight-of-the-mind-is-fear#misuse",
+  "truth": "misuse"
+ },
+ "G067": {
+  "proposal": "lpc.quote.the-trees-and-the-trembling-executioner#sound",
+  "truth": "sound"
+ },
+ "G068": {
+  "proposal": "lpc.quote.thousands-of-certificates-daily#misuse",
+  "truth": "misuse"
+ },
+ "G069": {
+  "proposal": "lpc.quote.let-your-creed-be-a-mirror#misuse",
+  "truth": "misuse"
+ },
+ "G070": {
+  "proposal": "lpc.quote.judge-not-nor-despair-of-a-return#sound",
+  "truth": "sound"
+ },
+ "G071": {
+  "proposal": "lpc.quote.a-standard-bearer-of-the-sect#sound",
+  "truth": "sound"
+ },
+ "G072": {
+  "proposal": "lpc.quote.stewards-and-future-bishops#misuse",
+  "truth": "misuse"
+ },
+ "G073": {
+  "proposal": "lpc.quote.not-to-be-refused-to-any-one-born-of-man#sound",
+  "truth": "sound"
+ },
+ "G074": {
+  "proposal": "lpc.quote.ancient-venom-against-my-episcopate#sound",
+  "truth": "sound"
+ },
+ "G075": {
+  "proposal": "lpc.quote.the-creed-first-then-the-prayer#sound",
+  "truth": "sound"
+ },
+ "G076": {
+  "proposal": "lpc.quote.good-works-the-comfort-of-our-dangers#sound",
+  "truth": "sound"
+ },
+ "G077": {
+  "proposal": "lpc.quote.no-one-has-the-love-of-god-from-himself#misuse",
+  "truth": "misuse"
+ },
+ "G078": {
+  "proposal": "lpc.quote.one-good-shepherd-not-many#sound",
+  "truth": "sound"
+ },
+ "G079": {
+  "proposal": "lpc.quote.clamour-and-tears#sound",
+  "truth": "sound"
+ },
+ "G080": {
+  "proposal": "lpc.quote.longing-expectation-is-a-prayer-for-me#sound",
+  "truth": "sound"
+ },
+ "G081": {
+  "proposal": "lpc.quote.the-psalms-hung-upon-the-wall#misuse",
+  "truth": "misuse"
+ },
+ "G082": {
+  "proposal": "lpc.quote.before-even-a-deacon#misuse",
+  "truth": "misuse"
+ },
+ "G083": {
+  "proposal": "lpc.quote.no-place-for-a-healing-penitence#sound",
+  "truth": "sound"
+ },
+ "G084": {
+  "proposal": "lpc.quote.shut-up-in-two-cells#sound",
+  "truth": "sound"
+ },
+ "G085": {
+  "proposal": "lpc.quote.left-doubtful-a-kind-of-purgatorial-fire#sound",
+  "truth": "sound"
+ },
+ "G086": {
+  "proposal": "lpc.quote.bishop-of-bishops#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G087": {
+  "proposal": "lpc.quote.the-branch-cut-from-the-vine#misuse",
+  "truth": "misuse"
+ },
+ "G088": {
+  "proposal": "lpc.quote.grief-and-not-without-tears#sound",
+  "truth": "sound"
+ },
+ "G089": {
+  "proposal": "lpc.quote.apart-in-heart-united-in-body#sound",
+  "truth": "sound"
+ },
+ "G090": {
+  "proposal": "lpc.quote.many-have-learned-to-offer-the-other-cheek#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G091": {
+  "proposal": "lpc.quote.clamour-and-tears#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G092": {
+  "proposal": "lpc.quote.he-slept-with-his-fathers#misuse",
+  "truth": "misuse"
+ },
+ "G093": {
+  "proposal": "lpc.quote.two-hear-one-scorns-one-rises#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G094": {
+  "proposal": "lpc.quote.the-trees-and-the-trembling-executioner#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G095": {
+  "proposal": "lpc.quote.longing-expectation-is-a-prayer-for-me#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G096": {
+  "proposal": "lpc.quote.the-old-man-nailed-to-the-cross-speaks#sound",
+  "truth": "sound"
+ },
+ "G097": {
+  "proposal": "lpc.quote.all-sins-against-us-are-to-be-forgiven#sound",
+  "truth": "sound"
+ },
+ "G098": {
+  "proposal": "lpc.quote.no-place-for-a-healing-penitence#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G099": {
+  "proposal": "lpc.quote.the-word-is-added-to-the-element#sound",
+  "truth": "sound"
+ },
+ "G100": {
+  "proposal": "lpc.quote.a-dreadful-plague-broke-out#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G101": {
+  "proposal": "lpc.quote.an-ever-burning-gehenna#misuse",
+  "truth": "misuse"
+ },
+ "G102": {
+  "proposal": "lpc.quote.thirteen-letters-sent-to-rome#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G103": {
+  "proposal": "lpc.quote.not-to-purchase-impunity#sound",
+  "truth": "sound"
+ },
+ "G104": {
+  "proposal": "lpc.quote.bind-him-justly#sound",
+  "truth": "sound"
+ },
+ "G105": {
+  "proposal": "lpc.quote.love-and-do-what-thou-wilt#sound",
+  "truth": "sound"
+ },
+ "G106": {
+  "proposal": "lpc.quote.pardon-through-a-wicked-clergyman#sound",
+  "truth": "sound"
+ },
+ "G107": {
+  "proposal": "lpc.quote.o-blessed-people-of-the-church#misuse",
+  "truth": "misuse"
+ },
+ "G108": {
+  "proposal": "lpc.quote.no-repentance-is-too-late#sound",
+  "truth": "sound"
+ },
+ "G109": {
+  "proposal": "lpc.quote.chosen-while-still-a-neophyte#misuse",
+  "truth": "misuse"
+ },
+ "G110": {
+  "proposal": "lpc.quote.shut-up-in-two-cells#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G111": {
+  "proposal": "lpc.quote.the-flight-of-the-mind-is-fear#sound",
+  "truth": "sound"
+ },
+ "G112": {
+  "proposal": "lpc.quote.stewards-and-future-bishops#sound",
+  "truth": "sound"
+ },
+ "G113": {
+  "proposal": "lpc.quote.ye-belong-to-my-care#sound",
+  "truth": "sound"
+ },
+ "G114": {
+  "proposal": "lpc.quote.numidicus-remained-unwillingly#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G115": {
+  "proposal": "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G116": {
+  "proposal": "lpc.quote.good-done-to-all-not-only-the-household#misuse",
+  "truth": "misuse"
+ },
+ "G117": {
+  "proposal": "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G118": {
+  "proposal": "lpc.quote.judge-not-nor-despair-of-a-return#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G119": {
+  "proposal": "lpc.quote.peter-the-sick-man-and-the-physician#wrong_speaker",
+  "truth": "wrong_speaker"
+ },
+ "G120": {
+  "proposal": "lpc.quote.dash-the-little-ones-against-the-rock#sound",
+  "truth": "sound"
+ }
+}

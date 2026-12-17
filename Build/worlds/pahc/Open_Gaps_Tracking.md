@@ -1100,3 +1100,9 @@ Status: CLOSED. Owner: this world's build thread.
 The pull request's world gate (`regate pahc`) failed two edited fields above the reading ceiling: `pahc.witness.hard-texts` positions[2] (FK 13.0, FRE 59.8) and `pahc.witness.prayer-and-struggle` positions[1] (FK 15.5, FRE 37.3). Both are split into shorter sentences with the same content, now FK 5.8 / FRE 78.8 and within the limits. Word changes: "difficult narrative" is "difficult stories"; "communally" is "together"; "reconciliation was a precondition for worship there" is "There, reconciliation came before worship". This wording is the coordinator's own and had no independent review; it is listed for the project lead with the N1 items. `m1:readability/pahc` is tightened from 63 to 59. Package rebuilt and repinned.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-68. The present-day church line, fixed, 2026-12-16.
+
+This closes the present-day church finding in OG-63 (rigor round 5). The line "Many churches today trace part of their story back to traditions like this one" was upheld as not answering. The Facilitator now answers from this world's registry flag: "A church living today counts this tradition as part of its own story. Chloe cannot speak for that church, and I have no account of it to give you here." It names no church and does not say whether the tradition ended or continues. The modern-scholarship text and the "its" wording were fixed fleet-wide. Opus reviewed: R1 REVISE, R2 PASS. Decision Log: "Rigor round 5: the Facilitator's present-day texts and the Rabbula correction" (2026-12-16). PR #2018.
+
+Status: CLOSED for the Facilitator-text findings. Owner: the engine thread.

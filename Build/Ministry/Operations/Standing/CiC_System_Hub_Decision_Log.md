@@ -7675,3 +7675,93 @@ This is a change order to the horizon rule of 2026-12-14. The safety protocol is
 N1 (the absence rule, gates A and B, and the 103-sentence sweep) reached the three-round cap. Its review files are `2026-12-16_N1_Review_Round1.md`, `2026-12-16_N1_Review_Round2.md` and `2026-12-16_N1_Review_Round3.md`, all in `Build/Ministry/Operations/Audits/`. Round 3 returned FAIL on one blocking finding, N3-1: the Peace of Augsburg is in the Library as Kidd No. 149, so a voiced witt record was wrong to say the Library mentions it only in passing.
 
 Mark ruled on 2026-12-16: "apply all of round 3's exact changes and merge". Every exact change round 3 gives, the blocking one and the six non-blocking ones, was applied word for word. No further review round is held.
+
+## 2026-12-16 - Engine fixes: the short voice_historicity line, and the scholars the worlds cite
+
+**Direction (Mark, 2026-12-16, through the project manager thread):** fix the known, already-logged defects, at the root, for every world. These two were logged as open, not as design questions.
+
+**1. The short voice_historicity line.** "Change order to B: the Facilitator corrects an analytic premise" noted that the short text ("As before, {Representative} is a voice for the surviving sources of {tradition}, not a person who lived.") scored above the bar for witt (FK 8.8, FRE 56.7) and aec. The cause was a world name of any length inside one long sentence; wsyr failed too. The short text now reads: "As before, {Representative} is not a person who lived. It is a voice for this tradition's surviving sources, and I'll let it answer from them." It drops the tradition's name, which the full text on the first ask has already given. witt now scores FK 6.3 and FRE 72.3. A new test fills every present-day text (interview and table, full and short, every class) with each registered world's own name and years, and fails if any text misses the bar. A world added later with a long name is caught in CI. "The surviving sources" stays: the Facilitator speaks from outside every tradition. Gap entry: witt, "The short 'are you real' Facilitator line was above the reading bar, 2026-12-16".
+
+**2. Modern scholars the worlds cite.** #1999's "What stays open" said that a modern scholar the horizon definition does not name could survive inside the reader's translation. `engine/m1/data/horizon_definition.yaml` now names 301 more modern scholars, editors and translators. A Sonnet hand drew them only from those that the worlds' own records, source records and source manifests cite (Van den Broek, Monceaux, Vööbus, Lampe, Radde-Gallwitz and others). Each pattern was searched against the Library's texts and the records. Common surnames match only in full ("Benedicta Ward", "Peter Lampe"); distinctive ones match bare. 56 of the years come from general knowledge rather than the records. Only the 16th-century worlds are sensitive to them, and every year that matters there is 1813 or later. No voiced record in any world names one of them. The M1 gate, the blocking reply check and the translation check all read the one list. Tests: three planted breaches, and three translations that now fall back.
+
+One consequence was handled at its root. With Lampe now named, `pahc.contested.rome-monepiscopacy-dating` dropped out of the premise catalogue, because its `use_note.means` ("Peter Lampe, a scholar, holds that ...") is checked against the horizon before the Facilitator may speak it. Its round 3 review (`premise-means_R3_review.md`) approved naming Lampe, and "Change order to B: the Facilitator corrects an analytic premise" says the Facilitator speaks from outside every tradition. So `horizon_breaches` now takes `speaker`. A Facilitator text may name a modern scholar, and every other family still binds it. The premise check passes `speaker="facilitator"`; every other caller keeps the Representative default. Still open: a bare common surname, or a scholar no world cites, still passes. Gap entry: alx, "A modern scholar the horizon list did not name could survive a translation, 2026-12-16".
+
+**No metered spend.** Built in PR "Engine: the short voice_historicity line, and the scholars the worlds cite".
+
+## 2026-12-16 - Rigor round 5: the Facilitator's present-day texts and the Rabbula correction
+
+**Under which ruling.** Mark's earlier rulings on the Facilitator's wording ("A and b", "Change order to B: the present-day line and the false premise"; "Facilitator corrects it", "Change order to B: the Facilitator corrects an analytic premise"). These fix defects that blind readers upheld in the rigor comparison's round 5 (PR #2019; `Build/Ministry/Features/Rigor-Comparison/Report.md`; gap entries syr "The present-day lines and the Rabbula correction" and pahc OG-63). The project manager thread routed them here on 2026-12-16.
+
+**What changes.**
+- **present_church.** The line "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way" was upheld 3 times as not answering. The Facilitator now answers from what each world holds, with nothing invented:
+  - If the world has its own reviewed `world_core.living_traditions` text (cappadocian, lpc, witt), that text is the answer.
+  - Otherwise, the registry's `living_tradition_flag` chooses one of two lines:
+    - true: "A church living today counts this tradition as part of its own story. {Representative} cannot speak for that church, and I have no account of it to give you here."
+    - false: "I have no church living today to name as this tradition's heir."
+  - At a table: "A church living today counts at least one tradition here as part of its own story. No voice here can speak for that church, and I have no account of it to give you here."
+  - None of these says whether a tradition ended or continues (the #2014 rule), and none names a church.
+- **modern_scholarship.** "Their work is too varied to sum up in a line …" was upheld as evasive. It now reads: "I can't report them to you either. This conversation is built to let the old writings speak, not to set out the scholars' debates. The source cards beside each answer show what it rests on."
+- **"its" for a person.** No present-day text calls the Representative "it". It is named instead, for example "I'll ask {Representative} what the old writings and witnesses say" and "{Representative} is meant to say only what those sources hold, and to say so when they run out".
+- **The Rabbula correction (syr-19).** "Some scholars see it another way" did not say what was disputed, because the record's sentence never reached the visitor's error: the Peshitta taken as Rabbula's replacement. Opus rewrote `syr.contested.rabbula-peshitta` `use_note.means` to: "Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it." It scores FK 9.7 and FRE 75.7. It follows the record's claim, what is held against it and what it concedes, and it states nothing the `not_for` bars. The syr package was rebuilt and repinned.
+
+**Review.** Opus reviewed these texts and the sentence. R1 was REVISE with 2 findings: "a church of the same name" was untrue for several flagged worlds, and "this conversation holds the old writings, not the scholars' studies" was untrue. Both were fixed in the reviewer's wording, and R2 passed (`Build/Ministry/Features/Horizon-Guard/reviews/facilitator-round5_R1_review.md`, `_R2_recheck.md`). CI's use-note-shape gate then required the Rabbula `means` to be one sentence. That rule was new material the reviews had not had, and joining the two sentences broke the reading bar. The R3 recheck found that the first one-sentence version dropped "spread rather than made" (REVISE). Its wording was applied, and R4 passed (`_R3_recheck.md`, `_R4_recheck.md`; R4 carries a cycle reset under the 2026-09-29 cap ruling). A test fills every present-day text for every registered world, with that world's living-traditions text and flag, and holds it to the reading bar. Every text scores FK 2.6 to 7.9 and FRE 62.7 to 95.5.
+
+**Not fixed here: syr-09's ground.** On the sealed question syr-09, the ground offers only `syr.term.catholicos` (cell F3-I). The record that answers, `syr.dw.outsiders-empire`, sits on F3-E, the probe's own cell. So the fault lies upstream of the records, in cell routing or the full-text fallback. Tracing it needs the sealed question text. A build thread must not read that text, and fitting retrieval to a sealed probe would spoil it. It is logged for the session that holds the sealed set (syr gap tracker).
+
+**No metered spend.** Built in PR #2018.
+
+## 2026-12-16 - The reader's prompt is sent as a cached block
+
+The PM asked that the reader call cache its static part, as the voice call does. `call_reader` (engine/m5/live_calls.py) now sends the reader prompt and the world's two catalogues (sub-questions, premises) as one system block marked `cache_control: ephemeral`. The participant's message stays in the uncached user turn. The safety call is unchanged.
+
+The reader runs on Haiku 4.5, whose minimum cacheable prefix is 4,096 tokens. Below that minimum the marker is silently ignored at no extra cost. Measured offline by character count (the tool schema, which comes before the system prompt, included), each world's prefix comes to about 3,000 to 5,900 tokens:
+- Clear of the minimum: don (about 5,200 to 5,900) and syr (about 4,100 to 4,700).
+- Near it, either side: cappadocian, desert, hal, ijc, lpc, pahc, rzg and witt (about 3,600 to 4,550).
+- Under it: alx, gallic and fix (about 2,600 to 4,000).
+
+Exact counts need the token-counting endpoint, which was not called (no spend). So the change caches for some worlds now and costs nothing where it doesn't. The safety prompt (about 1,600 tokens) is well under the minimum and is left uncached.
+
+Test: engine/m4/tests/test_turn_false_premise.py, `test_the_reader_prompt_and_catalogue_ride_in_one_cached_block_and_the_message_does_not`.
+## 2026-12-16 - Change order: a passage-finding step in the build (project lead)
+
+Mark adopted the passage-finding design on 2026-12-16. His answer was "1" to "Do we adopt this shape and start building it? 1. Adopt it and build in the order above, with the stop after step 2". The design and its tests are on the page "Answering from the whole tradition", sections 6 to 13.
+
+**Old.** Record builders find passages by hand and memory, from Source Ecology (Doc_02) onward. A quote record's `setting` is optional and empty in every world.
+
+**New.** A passage-finding step sits after Source Ecology (Doc_02) and before records are written. In order:
+1. A question list for the world, written and fixed before any finder runs.
+2. A wide net over the world's own shelf: word search and meaning search, merged, top twenty per question. Only tradition rows inside the world's window are searched. Signposts from scholarship come later (build order step 3).
+3. One strict blind Opus reader sees the question and the twenty passages shuffled, and picks one or says "none". Only a "sure" pick goes forward.
+4. The gate. A Sonnet writer proposes the quote, speaker, setting and claim. Code checks the quote word for word inside the passage's own lines, the passage, the work (the corpus-map row and its source record) and the dates. A fresh blind Opus reader must agree on speaker, setting and claim. A failure is dropped, never repaired.
+5. One narrowing pass for a claim or setting failure: it may only remove or weaken, and code holds it to that. A fresh blind reader re-checks. A second failure is final. A speaker failure is never narrowed.
+6. What passes becomes a draft record with its setting filled. It goes through the world's normal record review: Sonnet drafts, Opus reviews with the cap of three, and Opus authors any `modern_rendering`.
+
+**Standing guard.** Before the gate guards a world's records, its reader must catch at least 95% of a planted set of wrong speakers and out-of-context uses drawn from that world's own reviewed quote records. A proof counts only while the gate brief and the reader model are unchanged; the tool refuses to gate a world without a current proof.
+
+The code is `cic/engine/passage_finding/`. Unchanged: the scholarship rules, Decision 75 (no live retrieval), reading cards for search only, and Sonnet drafts with Opus reviews. Build order: the gate, then the plain net on lpc's thin questions, then a stop for a blind before-and-after test of answers. Signposts, the Desert world and other traditions wait on Mark's ruling on that test.
+
+## 2026-12-16 - Change order: the containment gate covers signpost notes and scholar text (project lead)
+
+Under Mark's adoption of the passage-finding design ("1", 2026-12-16).
+
+**Old.** `tools/check_card_containment.py` kept curation cards out of records, packages and the voice.
+
+**New.** It also keeps out signpost notes (`Build/Ministry/Features/Passage-Finding/signposts/`) and any run of fourteen words from a signposting scholar's treatment (the scholars listed in `cic/engine/passage_finding/signposts/scholars.py`). A record may hold only source text and our own reviewed words. The check fails, rather than skips, when a scholar's file is missing; the CI job adds the scholar files to its checkout.
+
+## 2026-12-16 - Change order: Sandbox search and lead-finder code move into the corpus tools (project lead)
+
+Under Mark's adoption of the passage-finding design ("1", 2026-12-16).
+
+The search (lens, word search, meaning search, fusion, the local models), the lead finder (citation reader, resolver, scholar registry) and the passage contract move from `Sandbox/answering-library/` to `cic/engine/passage_finding/`, held to live-surface discipline, with their tests in CI. The segmenter and the index builder that write the derived passage index stay in the Sandbox under their own change orders; the corpus tools read that index by path, as they read `cic/texts/INDEX.sqlite`. The Sandbox's card pipeline and bench tools now import the moved code from its new home.
+
+## 2026-12-16 - Change order: a gate check or narrowing pass is not a review round (project lead)
+
+Under Mark's adoption of the passage-finding design ("1", 2026-12-16).
+
+The cap of three review rounds counts review files on a document. A gate check, a narrowing pass and the re-check after it are steps of the passage-finding step, before a draft record exists. They are not review rounds and do not count toward the cap. The draft records that come out of the step start their own count at their first record review.
+
+## 2026-12-16 - Change order: dropped passages and "none" questions go in each world's Open Gaps (project lead)
+
+Under Mark's adoption of the passage-finding design ("1", 2026-12-16).
+
+After each passage-finding run, every question the strict reader answered "none", and every passage the gate or the re-check dropped, is logged in that world's `Open_Gaps_Tracking.md` as one numbered entry per run, so thin areas stay visible.

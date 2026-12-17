@@ -13,8 +13,10 @@ from pathlib import Path
 
 from index import catalog
 
-from . import leads as leads_mod
-from . import resolve, scholars, topic
+from cic.engine.passage_finding.signposts import leads as leads_mod
+from cic.engine.passage_finding.signposts import resolve, scholars
+
+from . import topic
 
 
 def window_end(world: str) -> int:
