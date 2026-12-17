@@ -13,6 +13,10 @@
     {
       "stage": "brief",
       "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
     }
   ],
   "outcome": "",
@@ -29,7 +33,10 @@
     "seat-teacher": 158744,
     "seat-reassessing": 159886,
     "seat-seeker": 156264,
-    "seat-skeptic": 159228
+    "seat-skeptic": 159228,
+    "recheck": 270420,
+    "recheck-teacher": 156238,
+    "recheck-skeptic": 153272
   },
   "reported": {
     "author": 349407,
@@ -44,6 +51,9 @@
     "seat-teacher": 158744,
     "seat-reassessing": 159886,
     "seat-seeker": 156264,
-    "seat-skeptic": 159228
+    "seat-skeptic": 159228,
+    "recheck": 270420,
+    "recheck-teacher": 156238,
+    "recheck-skeptic": 153272
   }
 }
