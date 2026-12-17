@@ -28,4 +28,6 @@ None.
 
 1. "is told to us as" became "is told as". "To us" carried the record's point that we know this only from what others reported (the field sits under "laughed at and reported"). Restoring it costs nothing: "what struck others is told to us as laughter and derision. They laughed at a half cloak, at mean clothes and disgusting hair, at Egyptian dress in a Gallic climate, and at visions" scores FK 7.3, FRE 72.2.
 
+Round-2 note (Opus, 2026-12-17): the optional wording "told to us as" was applied word for word in commit 43794b66 and checked: no claim lost, no record-talk, FK 7.3, FRE 72.2; `regate gallic` and `records gallic` PASS.
+
 Verdict: PASS

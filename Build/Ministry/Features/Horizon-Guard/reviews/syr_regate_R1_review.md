@@ -30,4 +30,6 @@ None.
 
 1. `syr.force.yazdegerd-toleration`: the old "the hinge without which the synod of 410 could not have met" lost its image. Adding "That was the hinge." before "Without it ..." keeps it and scores FK 4.5, FRE 79.9.
 
+Round-2 note (Opus, 2026-12-17): the optional wording "That was the hinge." was applied word for word in commit 43794b66 and checked: no claim lost, no record-talk, FK 4.5, FRE 79.9; `regate syr` and `records syr` PASS.
+
 Verdict: PASS
