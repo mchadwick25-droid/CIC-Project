@@ -55,21 +55,18 @@ reading_card:
   source_says: After listing the canon, he adds books the Fathers appointed for newcomers. Apocryphal
     books, he says, are heretics' inventions.
   historians_conclude:
-    text: The construction record warns that Athanasius's later, episcopal voice must not describe the
-      period before Nicaea.
-    confidence: Widely Accepted
+    text: "The edition heads this letter 'For 367'. He gives no time or place for that appointment."
+    confidence: Documented
   contributes: It shows Scripture as the formative text, with a middle shelf for teaching newcomers.
   whose_view: 'A bishop''s ruling for all Egypt: the line he drew, not what every congregation read.'
   open: He writes because some read apocryphal books, so practice varied. Only an extract survives here.
-  reads_differently_today: 'Three kinds of book: canon, books read to newcomers, and rejected books. Esther
-    sits in the middle. This is a line drawn in 367, not ancient Alexandrian practice.'
+  reads_differently_today: "Three kinds of book: canon, books for newcomers, and rejected books, with Esther in the middle. It is a line drawn in 367, not ancient Alexandrian practice."
   complicated_by:
   - alx.quote.dionysius-too-high-for-me-to-grasp
   sources:
     setting: alx.source.athanasius-festal-letters; Letter XXXIX heading (For 367), npnf204 lines 68711-68716
     source_says: alx.source.athanasius-festal-letters, Letter XXXIX §§2-7, npnf204 lines 68745-68830
-    historians_conclude: 'Build/worlds/alx/Doc_02_Source_Ecology.md §3.3 (Athanasius: must not characterize
-      the pre-Nicene period); Doc_05_Ecological_Reconstruction.md §7 construction note'
+    historians_conclude: "npnf204 Festal Letter XXXIX heading '(For 367.)' (lines 68711-68718); section 7 (lines 68817-68823)"
     contributes: 'alx.gravity.scripture-formative (manifestation: Letter 39''s canon list); alx.term.katechesis'
     whose_view: Build/worlds/alx/Doc_02_Source_Ecology.md §3.3 (perspective episcopal, not the community
       describing itself); alx.force.post-nicene-authority-shift

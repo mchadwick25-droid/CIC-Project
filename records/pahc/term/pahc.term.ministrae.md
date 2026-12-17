@@ -14,10 +14,10 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: load-bearing
   formation_confidence: Documented
-  divergence_note: "Documented that the term and Pliny's report exist as a real, dateable primary source; Inferential-Thin for what it tells us about these women's actual role - whether ministrae corresponds to this world's own diakonos office, whether it names a recognized office at all, and whether their service matched what any other community would call by that name are not settled by this world's own evidence. register is emic-unavailable, not emic: the word is Pliny's Latin, not the community's own self-designation - no in-world vocabulary for this survives to report."
+  divergence_note: "Documented that the term and Pliny's report exist as a real, dateable primary source; Inferential-Thin for what it tells us about these women's actual role - whether ministrae corresponds to this world's own diakonos office, whether it names a recognized office at all, and whether their service matched what any other community would call by that name are not settled by this world's own evidence. register is emic-unavailable, not emic: the word is Pliny's Latin, and no in-world title for these women survives to report, so whether the community used this word or another is not known."
 sources:
 - source_id: pahc.source.pliny-letters
-  locus: "10.96 ('two female slaves who were called deaconesses (ministrae)' - the vendored npnf201 note's rendering)"
+  locus: "10.96 ('two female slaves who were called deaconesses (ministræ)' - the vendored npnf201 note's rendering)"
   license: public-domain
 retrieval:
   tier: 2
@@ -37,14 +37,15 @@ relations:
   target: pahc.term.pertinacia
 plain_meaning: The Latin word a Roman governor used for two enslaved women he had tortured. They were
   Christians in some known service. No one wrote down what the women called themselves.
-world_word: ministrae (Pliny's word, not the community's own)
+world_word: ministrae (Pliny's Latin word; whether the community had a title of its own for them is not known)
 distortion_risk: high
 false_friend:
 - deaconess as a settled office title (the equivalence with diakonos is not established)
 - evidence that the community was egalitarian in a modern sense - or that women held nothing (both overclaim)
 senses:
   informational: 'The word comes from outside: Pliny, governor of Bithynia, tortured two enslaved women
-    "who were called deaconesses (ministrae)" to find out what Christians actually did. The word is his.
+    "who were called deaconesses (ministræ)" to find out what Christians actually did. The Latin word
+    is his. Whether the community had a title of its own for these women, he does not say.
     What he names is real: women held service in that church important enough that its interrogator chose
     them as the ones who would know.'
   evidential: One sentence in one outside letter. Whether ministrae translates diakonos, whether it names

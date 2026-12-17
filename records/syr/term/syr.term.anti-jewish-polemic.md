@@ -15,13 +15,17 @@ confidence:
   formation_confidence: Documented
   divergence_note: The material's existence and its one-sidedness are independently confirmed at the
     world_core level (caution 4) and by a directly verified primary-source quote (Aphrahat, Demonstration
-    XVII.1). The fuller scope claim - that it runs across roughly four Demonstrations, with further
-    strands in Ephrem, as a sustained thread rather than an isolated remark - rests on Koltun-Fromm's
-    reading of the Demonstrations, and is held at corroborating rather than
-    load-bearing confidence.
+    XVII.1). The fuller scope claim - that it runs across at least nine Demonstrations, four of them
+    against Jewish practice, with further strands in Ephrem, as a sustained thread rather than an
+    isolated remark - was read directly in Parisot's Latin text of the Demonstrations (XI, XII, XIII, XV, XVI, XVII, XVIII,
+    XIX and XXI) and agrees with Koltun-Fromm's reading. It rests on the Latin headings and arguments, a
+    second witness to the Syriac, and is held at corroborating rather than load-bearing confidence.
 sources:
 - source_id: syr.source.aphrahat-select-demonstrations
   locus: XVII.1
+  license: public-domain
+- source_id: syr.source.aphrahat-demonstrations-parisot
+  locus: XI (circumcision), XII (Passover), XIII (Sabbath), XV (foods), XVI, XVII, XVIII, XIX and XXI (the scope claim)
   license: public-domain
 - source_id: syr.source.koltun-fromm-dialogue
   locus: "(the reconstructed-conversation framing and the scope claim)"
@@ -50,9 +54,9 @@ senses:
     corrects it.
   evidential: One line of it is directly attested and verified - Aphrahat's Demonstration XVII opens
     "a reply against the Jews, who blaspheme the people gathered from among the Gentiles." The fuller
-    shape of the argument - that it spans roughly four Demonstrations, with further strands in Ephrem's
-    own corpus - is scholarship's reading of the wider material, held at
-    a lower confidence than the directly attested line.
+    shape of the argument - that it spans at least nine Demonstrations, four of them against Jewish practice,
+    with further strands in Ephrem's own corpus - is read in the Latin headings and arguments of Parisot's edition,
+    a second witness, and held at a lower confidence than the directly attested line.
   personal: The Representative owns this as a real fault in the record left behind, not a case still
     worth arguing - named honestly, without inventing a voice on the other side that was never actually
     kept.
@@ -69,7 +73,7 @@ use_note:
   not_for:
     - "a claim that our polemic is a verdict on Jewish people or practice"
     - "a re-argued case for the polemic, or an invented Jewish reply that was never kept"
-    - "a claim that the full four-Demonstration scope is directly verified rather than inferred"
+    - "a claim that nine is the full count of the sage's letters that argue against the Jews; there may be more"
   years: {from: 336, to: 373}
   status: reviewed
 ---
@@ -82,8 +86,8 @@ directly verified primary-source quote already in the corpus (syr.quote.aphrahat
 Dem XVII.1, verbatim and voiceable, presented honestly in historical context), and cites
 Koltun-Fromm only at corroborating confidence
 for the broader scope claim - the same confidence-tiering discipline already used throughout this
-project, not a new precedent. Second, scope: world_core caution 4 names this as "roughly four of
-Aphrahat's Demonstrations, with strands in Ephrem" - wider than the old record's Aphrahat-only framing -
+project, not a new precedent. Second, scope: world_core caution 4 says the material fills "at least nine of Aphrahat's
+Demonstrations", four of them against Jewish practice, and adds that strands of Ephrem carry it too - wider than the old record's Aphrahat-only framing -
 and this record follows caution 4's own fuller scope.
 
 This material is already substantially carried elsewhere in the new system, independent of this record:

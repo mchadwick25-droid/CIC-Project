@@ -7676,6 +7676,28 @@ N1 (the absence rule, gates A and B, and the 103-sentence sweep) reached the thr
 
 Mark ruled on 2026-12-16: "apply all of round 3's exact changes and merge". Every exact change round 3 gives, the blocking one and the six non-blocking ones, was applied word for word. No further review round is held.
 
+## 2026-12-16 - The V7 record faults fixed at the root: alx, pahc, syr
+
+**Direction (Mark, 2026-12-16, through the project manager thread):** fix the known, already-logged defects. These were the record faults the V9 reading of the V7 controlled test found, logged in alx OG-47, pahc OG-52 and syr 49 (PR #1985). The fixes were held to four rules. Every fault was fixed against the vendored sources. Every quote in a touched record was re-verified word for word. Nothing was invented. pahc was changed only where a logged fault required it, because a second-draw rigor test was running.
+
+**How it was done.** Sonnet drafted. Opus reviewed every round, within the cap of three:
+- alx: R1 REVISE (16 findings), R2 REVISE (5), R3 PASS.
+- pahc: R1 REVISE (9), R2 REVISE (3), R3 PASS.
+- syr: R1 REVISE (8), R2 REVISE (8), R3 PASS.
+No `modern_rendering` changed, so no Opus rendering was needed. The logs are in `Build/Ministry/Features/V7-Controlled-Test/Fixes/<world>.md`, with the passage opened for each change. The reviews are in `Fixes/reviews/`.
+
+**What was fixed.** Every upheld fault, and every "to check" item that the source confirmed. The tracker entries give the details: alx OG-59, pahc OG-70 and syr 64. Three changes went past the logged lines:
+- alx: the fault "a card's verdict cites the project's own documents" was fixed as a class, across all 26 cards it affected.
+- syr: the twenty-year vacancy was corrected in the six other records that stated it, so the world no longer contradicts itself.
+- New source records: `alx.source.athanasius-apologia-contra-arianos` and `syr.source.aphrahat-demonstrations-parisot`. Both are vendored and public domain.
+
+**Merged with concurrent work.** Another session's N1 review rounds changed some of the same pahc and syr records. Both sides' edits were kept:
+- In `syr.core.syriac` cautions, the V7 fixes to the Bardaisan and Aphrahat sentences sit beside the N1 Diatessaron and Ephrem edits.
+- In `pahc.witness.prayer-and-struggle`, the N1 text with Barnabas is kept, with the V7 fix to Didache 15.3's "says only".
+
+**Still open, by world:** listed in each tracker entry. They include the 1 Clement Greek reading, the Didascalia's scope in syr, and 23 project-document pointers on alx cards.
+
+**No metered spend.** The alx, pahc and syr packages were rebuilt and repinned. Built in PR "V7 record faults: alx, pahc and syr fixed at the root".
 ## 2026-12-16 - Engine fixes: the short voice_historicity line, and the scholars the worlds cite
 
 **Direction (Mark, 2026-12-16, through the project manager thread):** fix the known, already-logged defects, at the root, for every world. These two were logged as open, not as design questions.
@@ -7855,3 +7877,13 @@ Mark ruled on 2026-12-16 on the follow-up list in the "Listed for Mark" section 
 9. Item 13, the three readability splits in `pahc.witness.hard-texts`, `pahc.witness.prayer-and-struggle` and `witt.dw.true-priests-of-gods-own-making`, gets one independent check.
 
 rzg, don and witt packages were rebuilt and repinned; the rzg site page was recompiled. The ijc source record `ijc.source.augustine-confessions` is widened to license Book IX ch. 7 and Book VIII, and its "belongs to" wording is removed (one source can serve more than one tradition); ijc was rebuilt and repinned too. Gap entries: rzg 98, don OG-70, witt OG-108, ijc 61.
+
+## 2026-12-16 - don: the founding charge is put on Caecilian's consecrator
+
+The PM session asked that a fault the voice build had logged be fixed at the root. Four don texts said a bishop of Carthage was accused of surrendering the scriptures: the Fidelis voice identity, the registry doorway, the Permanent Prompt and the World Capsule Core. don's own Caecilian figure record, and the vendored Optatus (i.18-20), put the charge on Felix of Aptungi, who consecrated Caecilian. The four texts now say a new bishop of Carthage was made by a man accused of surrendering the scriptures, and that a rival was consecrated beside the new bishop.
+
+This is a factual correction, not an identity change. Reviews:
+- `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/don_founding-charge_R1_review.md`: REVISE. "Beside him" pointed to the accused man.
+- `don_founding-charge_R2_recheck.md`: PASS.
+
+The don package is rebuilt and repinned. Tracker: don OG-72.

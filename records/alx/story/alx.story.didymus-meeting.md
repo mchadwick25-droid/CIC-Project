@@ -56,9 +56,8 @@ reading_card:
   source_says: He met him four times over ten years. Blind from four, Didymus never learned to read, yet
     interpreted both Testaments word by word.
   historians_conclude:
-    text: The construction record calls Didymus head of the teaching tradition for about fifty years;
-      his blindness made him particular, not typical.
-    confidence: Widely Accepted
+    text: "Theodoret's editor says Athanasius put Didymus at the head of the catechetical school."
+    confidence: Documented
   contributes: It shows Scripture held by hearing, and a teacher's authority resting on visible wisdom.
   whose_view: An outsider's late memory; what Palladius saw himself is firmest.
   open: His lessons go unrecorded and most books are lost; 'the seer' is later tradition.
@@ -67,7 +66,7 @@ reading_card:
   sources:
     setting: alx.source.palladius-lausiac-history, author field; Lausiac History IV, file line 211
     source_says: alx.source.palladius-lausiac-history, Lausiac History IV.1-2, file line 211
-    historians_conclude: Build/worlds/alx/Doc_02_Source_Ecology.md §3.4 (Representativeness / social location)
+    historians_conclude: "Palladius, Lausiac History IV.1-2 (palladius_lausiac-history_clarke1918.txt, line 211); npnf203 Theodoret HE IV.26, editor's note (lines 15045-15048)"
     contributes: alx.term.didaskalos; alx.gravity.teacher-bishop-tension
     whose_view: Build/worlds/alx/Doc_02_Source_Ecology.md §3.6 (Palladius) and §5 item 3
     open: alx.story.didymus-meeting, absent_detail

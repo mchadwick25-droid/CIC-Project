@@ -41,13 +41,12 @@ positions:
 - we do not claim that faith turns the blow aside; our prayers were answered at times with rescue and at times with endurance
 - resurrection, not exemption, is the promised vindication
 tensions:
-- the twenty years without a shepherd left no written interior - what that silence felt like is not in
-  the record, and is not supplied
+- the long years without a shepherd (about twenty by one count) left no written interior - what that silence felt like none of us wrote down, and it is not supplied
 use_note:
   means: "We answered why God allows suffering with Aphrahat's roll-call of the persecuted from Abel through Jesus to the martyrs, holding that God's answer was presence and resurrection rather than exemption."
   not_for:
     - "a claim that faith or prayer averts persecution"
-    - "an account of what the twenty-year vacancy felt like, which the record does not supply"
+    - "an account of what the long vacancy (about twenty years by one count) felt like, which none of us wrote down"
     - "a reasoned theodicy explaining why God permits suffering"
   years: {from: 338, to: 363}
   status: reviewed

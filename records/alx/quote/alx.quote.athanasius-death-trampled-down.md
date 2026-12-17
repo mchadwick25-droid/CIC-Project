@@ -53,23 +53,21 @@ use_note:
   years: {from: 296, to: 373}
   status: reviewed
 reading_card:
-  setting: Athanasius, in On the Incarnation of the Word, usually dated in or shortly before 318.
+  setting: "Athanasius, in On the Incarnation of the Word, dated by its editor in or shortly before 318, exact year uncertain."
   source_says: Martyrs and believers now scorn death. As daylight shows the sun has risen, this shows
     Christ has conquered death.
   historians_conclude:
-    text: The construction lexicon holds resurrection as reversal, not resuscitation, with the body sharing
-      in it.
-    confidence: Widely Accepted
+    text: "Athanasius argues from what can be seen. He ties this victory to the Cross and to Christ's bodily resurrection."
+    confidence: Documented
   contributes: It shows resurrection as death itself losing its strength.
   whose_view: Athanasius's own argument; his doctrinal voice may not show ordinary believers' formation.
   open: That Christians no longer feared death is his observation, not a checkable fact.
   reads_differently_today: 'This argues from evidence, not devotion: people no longer fear death, so something
     caused it. ''Trophies and triumphs'' is the language of a Roman victory parade.'
   sources:
-    setting: alx.source.athanasius-de-incarnatione, work field (composed in or shortly before 318, per
-      the NPNF editor)
+    setting: alx.source.athanasius-de-incarnatione, work field; the editor's date, npnf204 lines 12082-12092
     source_says: alx.source.athanasius-de-incarnatione, On the Incarnation §§28-29, npnf204 lines 17405-17460
-    historians_conclude: Build/worlds/alx/Lexicon-Chunks/alexlex019_resurrection.md, Key Sources note
+    historians_conclude: alx.source.athanasius-de-incarnatione, On the Incarnation §29, npnf204 lines 17442-17450
     contributes: alx.term.anastasis; alx.term.thanatos
     whose_view: Build/worlds/alx/Doc_02_Source_Ecology.md §3.3; Doc_05_Ecological_Reconstruction.md §7
       construction note

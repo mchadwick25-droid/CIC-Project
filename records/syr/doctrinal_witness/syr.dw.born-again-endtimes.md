@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.ephrem-epiphany-hymns
-  locus: the baptismal tradition's font imagery (the churches' own hymns; attribution disputed)
+  locus: the baptismal tradition's font imagery and Hymn III (the sealing with chrism) - the churches' own hymns; attribution disputed
   license: public-domain
 - source_id: syr.source.aphrahat-select-demonstrations
   locus: XXII (death's kingdom made void)
@@ -30,7 +30,7 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  We would recognize the words "born again" at once. Our churches sang of baptism as a womb. They sang of the shining garments of the newly baptized, and of the sealing, the sign set on each one who came up from the water. Our
+  We would recognize the words "born again" at once. Our churches sang of baptism as a womb. They sang of the shining garments of the newly baptized, and of the sealing with oil, the sign set on the newborn flock. Our
   teachers called baptism a second birth, in which the believer receives the
   Holy Spirit. For us, new birth was a public event in the church, celebrated in hymn. It was not a private moment of conversion. We did not believe in anything like the
   rapture. Our picture of the end was different and older. Death's kingdom,

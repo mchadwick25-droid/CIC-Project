@@ -57,7 +57,7 @@ use_note:
     - "a claim that every Christian stayed, when Dionysius says 'the most of our brethren'"
     - "a theodicy explaining why God allowed the plague"
     - "an outsider's report, when this is the bishop praising his own flock"
-  years: {from: 260, to: 260}
+  years: {from: 262, to: 263}
   status: reviewed
 reading_card:
   setting: Dionysius, bishop of Alexandria, writing to his churches before Easter during a plague; Eusebius
@@ -65,7 +65,7 @@ reading_card:
   source_says: For Christians the plague was a test. Most nursed the sick and died with them, a death
     'lacking nothing of martyrdom'.
   historians_conclude:
-    text: The construction record rates Eusebius's word-for-word quotations, as here, above his own narration.
+    text: "Eusebius quotes the letter in the bishop's own words. The editor dates it just before Easter 263."
     confidence: Documented
   contributes: It shows care for the dying as witness, close to martyrdom.
   whose_view: A bishop praising his own flock. He says 'most', not all, and frames the pagans sharply.
@@ -75,15 +75,13 @@ reading_card:
   sources:
     setting: alx.source.eusebius-historia-ecclesiastica, HE VII.22.1, npnf201 lines 41017-41030
     source_says: alx.source.eusebius-historia-ecclesiastica, HE VII.22.6-10, npnf201 lines 41058-41110
-    historians_conclude: 'Build/worlds/alx/Doc_02_Source_Ecology.md §3.6 (Eusebius: lower risk for verbatim
-      quotation of documents); alx.source.eusebius-historia-ecclesiastica, work field; level from alx.quote.dionysius-plague
-      confidence.formation_confidence (Documented)'
+    historians_conclude: "npnf201 HE VII.22, editor's note (lines 41020-41036); letter (lines 41084-41090)"
     contributes: alx.term.martys; alx.term.agape
     whose_view: alx.quote.dionysius-plague, use_note.not_for; alx.story.plague-nursing, absent_detail
     open: McGiffert's note to HE VII.22.1, npnf201 lines 41020-41030; alx.story.plague-nursing, absent_detail
     reads_differently_today: alx.quote.dionysius-plague, modern_lens_note
 ---
-Dionysius's own words on the plague of c. 260 - what the community DID
+Dionysius's own words on the plague described in his letter of about 263 - what the community DID
 when death filled the city. This is Eusebius's strong mode (verbatim
 document quotation), so the HIGH-risk institutional screen does not
 apply; the double transmission (his letter, Eusebius's quotation) is

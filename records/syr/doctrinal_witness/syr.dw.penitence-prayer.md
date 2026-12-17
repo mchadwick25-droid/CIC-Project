@@ -27,8 +27,7 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  For the one who cannot quiet their own head, who prays into silence, who
-  cannot forgive - our pastoral craft was the medicine of penitence.
+  For the one who had fallen into sin, we had the medicine of penitence.
   Our teachers talked like field surgeons. Everyone in this war gets wounded.
   The only fatal mistake is hiding the wound until it gets worse. Confess, to
   one who can help. The physician must not turn you away, or tell others what you show him. The fallen fighter, healed, goes back into the line. As

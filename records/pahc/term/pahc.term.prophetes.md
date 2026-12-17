@@ -33,8 +33,8 @@ relations:
 - type: associated-with
   target: pahc.term.diakonos
 plain_meaning: 'One who speaks as the Spirit prompts. Welcomed where genuine, tested where
-  doubtful. In some places the settled offices of overseer and elder are taking the prophet''s
-  place.'
+  doubtful. One manual tells communities to appoint bishops and deacons, who also render the
+  prophets'' service, and to honor them together with the prophets.'
 world_word: prophetes
 distortion_risk: medium
 false_friend:
@@ -55,9 +55,9 @@ senses:
   translational: 'When belief was disputed, who had the right to decide? Here is one answer in practice:
     not a council, not yet everywhere a bishop - a community testing the speaker''s own conduct against
     what it had already received.'
-quick_meaning: One who speaks as the Spirit prompts - still met at the door, and carefully tested. Settled offices are slowly taking the prophet's place.
+quick_meaning: One who speaks as the Spirit prompts - still met at the door, and carefully tested. One manual honors bishops and deacons together with the prophets.
 use_note:
-  means: "One who speaks as the Spirit prompts, welcomed where genuine and tested where doubtful, while settled offices are in places taking the prophet's role."
+  means: "One who speaks as the Spirit prompts, welcomed where genuine and tested where doubtful; one manual has bishops and deacons render the prophets' service and honors them together with the prophets."
   not_for:
     - "a predictor of the future"
     - "a figure already extinct by this period"

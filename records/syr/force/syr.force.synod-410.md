@@ -34,7 +34,7 @@ kind: ending
 description: 'The Persian state recognized the church in 410. Marutha, a bishop sent by Rome, helped broker the deal. The church was then set in order as one body, with provinces under Isaac, bishop of the royal city.'
 manifestations:
 - Marutha's embassies opening the royal door
-- metropolitan provinces and a recognized head where a seat once stood empty twenty years
+- metropolitan provinces and a recognized head where a seat once stood empty for about twenty years, some say longer
 - the later tradition that the church was organized along Roman metropolitan lines - a single-chronicle
   claim, held lightly
 matrix_cell: 3A

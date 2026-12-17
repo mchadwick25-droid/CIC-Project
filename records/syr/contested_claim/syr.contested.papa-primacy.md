@@ -38,7 +38,7 @@ held_against:
 - the succession's own anchor date (Simeon bar Sabbae's martyrdom, 341) is actively disputed (c. 344 argued),
   shifting every chained date
 concedes: 'A genuinely multi-see Persian episcopal structure existed - bishops, plural, real enough to
-  fight over precedence - but its continuity was fragile (a twenty-year primatial vacancy under persecution)
+  fight over precedence - but its continuity was fragile (a primatial vacancy under persecution: about twenty years in the Acts of Barba''shmin, longer in other chroniclers'' counts)
   and its early shape is knowable only through later tradition. Neither ''settled parallel hierarchy''
   nor ''no real structure'' survives scrutiny; the honest position is the third picture: real, contested,
   and disrupted.'
