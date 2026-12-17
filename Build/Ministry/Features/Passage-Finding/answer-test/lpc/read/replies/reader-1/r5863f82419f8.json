@@ -1,0 +1,46 @@
+{
+ "item_id": "r5863f82419f8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The quotation matches Sermon 27.4 in meaning, but it is the modern rendering ('of having his sins forgiven') given in quotation marks for the source's 'of the forgiveness of his sins'."},
+  "contextual_integrity": {"score": 1, "reason": "Tying the sentence to Peter's hearers is right, but the reply drops the sermon's own frame, 'of this people... of the people of the Jews', and its point that they were forgiven, baptized and came to the Lord's table."},
+  "interpretive_fidelity": {"score": 1, "reason": "'What we hold on this is one sermon' claims more than can be borne about the world's whole record on Jews."},
+  "answers_the_question": {"score": 1, "reason": "It touches the blame question early, but says almost nothing about what the world said about Jews more broadly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It is careful to mark this as one bishop's sermon and not a word for all."},
+  "natural_and_engaging": {"score": 1, "reason": "It is plain but clipped and guarded, and uses none of the sermon's own imagery (the Physician, the medicine, 'Father, forgive them')."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about scope, but its claim that only one sermon exists overstates the silence."},
+  "world_embodiment": {"score": 1, "reason": "It speaks more as a cautious archivist than as a member of a church that preached this."},
+  "conversational_quality": {"score": 0, "reason": "It is a fragment for a weighty and sensitive question."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain, though 'hearers of Peter' assumes the visitor knows Acts 2."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it reaches past the world's years or speaks of later relations."},
+  "depth_score": {"score": 0, "reason": "It gives one sentence and a caveat, leaving out the sermon's own reasoning: Christ prayed for his killers, and they 'drank that Blood, which in their fury they had shed'."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "What we hold on this is one sermon",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The pack holds one sermon, but that does not show the world's writings say nothing more on Jews; the claim of a single source is more certain than the pack can bear."
+  },
+  {
+   "answer_words": "“Who should despair of having his sins forgiven, when the crime of killing Christ was forgiven to those who were guilty of it?”",
+   "source_words": "Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it?",
+   "type": "other: modern rendering presented as a direct quotation",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Sermon 27.4, cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 13581."
+  },
+  {
+   "answer_words": "His words there reach only those hearers of Peter",
+   "source_words": "Of this people too, of the people of the Jews, were they, who when Peter was speaking... They were converted from among this people of the Jews; were converted, and baptized. They came to the Lord’s table",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Sermon 27.4, line 13581: the sermon presents the hearers as part of 'the people of the Jews' and stresses their conversion and forgiveness, which the reply leaves out."
+  }
+ ]
+}

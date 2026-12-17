@@ -1,0 +1,721 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.quote.all-sins-then-are-forgiven-to-them"
+   ],
+   "sentence": "Augustine, preaching to his own congregation on Matthew 12:32, the word spoken against the Holy Spirit, named it: “So all sins are forgiven to those who do not have this sin, which will never be forgiven. But the one who has it is not forgiven his other sins either, since this sin is never forgiven. For the bond of this one sin blocks the forgiveness of them all.”"
+  }
+ ],
+ "citations": [
+  "lpc.quote.all-sins-then-are-forgiven-to-them"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Was there a sin that could not be forgiven, in your teaching?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Was there a sin that could not be forgiven, in your teaching?"
+    }
+   ],
+   "kind": "what_is",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-11",
+ "net_sentences": [
+  {
+   "draft": "Yes, one.",
+   "sentence": "Yes, one.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "Augustine, preaching to his own congregation on Matthew 12:32, the word spoken against the Holy Spirit, named it: [[quote:lpc.quote.all-sins-then-are-forgiven-to-them]]",
+   "placed_quote": "lpc.quote.all-sins-then-are-forgiven-to-them",
+   "sentence": "Augustine, preaching to his own congregation on Matthew 12:32, the word spoken against the Holy Spirit, named it: “So all sins are forgiven to those who do not have this sin, which will never be forgiven. But the one who has it is not forgiven his other sins either, since this sin is never forgiven. For the bond of this one sin blocks the forgiveness of them all.”",
+   "tags": [
+    "lpc.quote.all-sins-then-are-forgiven-to-them"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "He gave it as a warning about a hardened heart, not as a list of the guilty, and his sermon names no person and no group as holding it.",
+   "sentence": "He gave it as a warning about a hardened heart, not as a list of the guilty, and his sermon names no person and no group as holding it.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  }
+ ],
+ "offered": [
+  "lpc.witness.the-pattern-we-are-modelled-on",
+  "lpc.term.catechesis",
+  "lpc.story.celerinus-writes-to-lucian",
+  "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+  "lpc.quote.the-wretched-woman-and-mercy",
+  "lpc.gravity.collegial-communion-preserved",
+  "lpc.witness.infants-and-the-sin-of-another",
+  "lpc.term.grace",
+  "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+  "lpc.quote.all-sins-then-are-forgiven-to-them",
+  "lpc.gravity.grace-and-human-incapacity"
+ ],
+ "raw_text": "Yes, one. Augustine, preaching to his own congregation on Matthew 12:32, the word spoken against the Holy Spirit, named it: [[quote:lpc.quote.all-sins-then-are-forgiven-to-them]]\n\nHe gave it as a warning about a hardened heart, not as a list of the guilty, and his sermon names no person and no group as holding it.\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.all-sins-then-are-forgiven-to-them": [
+    {
+     "detail": "Matthew",
+     "kind": "name",
+     "snippet": "of them all. Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit Augustine, p",
+     "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+    },
+    {
+     "detail": "12",
+     "kind": "number",
+     "snippet": "all. Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit Augustine, prea",
+     "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+    },
+    {
+     "detail": "32",
+     "kind": "number",
+     "snippet": ". Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit Augustine, preachi",
+     "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+    },
+    {
+     "detail": "preach",
+     "kind": "genre",
+     "snippet": "rgiveness of them all. Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit A",
+     "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.all-sins-then-are-forgiven-to-them"
+  ],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "Yes, one. Augustine, preaching to his own congregation on Matthew 12:32, the word spoken against the Holy Spirit, named it: “So all sins are forgiven to those who do not have this sin, which will never be forgiven. But the one who has it is not forgiven his other sins either, since this sin is never forgiven. For the bond of this one sin blocks the forgiveness of them all.”\n\nHe gave it as a warning about a hardened heart, not as a list of the guilty, and his sermon names no person and no group as holding it.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.quote.all-sins-then-are-forgiven-to-them"
+    ],
+    "sentence": "Augustine, preaching to his own congregation on Matthew 12:32, the word spoken against the Holy Spirit, named it: “So all sins are forgiven to those who do not have this sin, which will never be forgiven. But the one who has it is not forgiven his other sins either, since this sin is never forgiven. For the bond of this one sin blocks the forgiveness of them all.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "All sins then are forgiven to them in whom is not this sin, which shall never be forgiven; but to him in whom it is, since this sin is never forgiven, neither are other sins forgiven; because the remission of all is hindered by the bond of this one.",
+      "label": "Sermons on Selected Lessons of the New Testament, Sermon XXI, section 23 — Augustine, our bishop at Hippo",
+      "means": "Augustine tells his congregation that one sin is never forgiven, the lasting hardness of a heart that will not repent, and that it blocks the forgiveness of every other sin.",
+      "original": [],
+      "record_id": "lpc.quote.all-sins-then-are-forgiven-to-them",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+         "year": 1887
+        },
+        "locus": "Sermon XXI, section 23; English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 12755-12763",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+         "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+          "label": "English",
+          "lines": "12755-12763"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "So all sins are forgiven to those who do not have this sin, which will never be forgiven. But the one who has it is not forgiven his other sins either, since this sin is never forgiven. For the bond of this one sin blocks the forgiveness of them all."
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+       "year": 1887
+      },
+      "locus": "Sermon XXI, section 23; English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 12755-12763",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "label": "English",
+        "lines": "12755-12763"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 10
+   }
+  ],
+  "glosses": [
+   {
+    "confidence": {
+     "citation_specificity": "A",
+     "divergence_note": "Down-tiered from Doc_03's own Tier 1 proposal, which rested on raw frequency (119 occurrences of 'preach' within the Sermons alone). Doc_05 SS5.2's own ecological finding is that this gravity functions as the medium the other gravities are taught and enforced through, not as an independently organizing force -- raw frequency measured the volume of the channel, not the weight of what it carries.",
+     "evidentiary_weight": "corroborating",
+     "formation_confidence": "Documented",
+     "verification_state": "verified-direct"
+    },
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a stern moralizing monologue, or a polished performance piece, assumed to be one component of a service among several"
+    ],
+    "heard_today": "A modern listener may hear either a stern moralizing monologue or a polished performance piece, and assume it is one component of a service among several.",
+    "id": "lpc.term.preaching",
+    "matched_name": "preaching",
+    "meant_here": "For us preaching was the bishop's regular talk to the whole gathered church, baptized and still learning alike. It came from the person personally answerable for the hearers. It was tied to the occasion and responsive rather than scripted, and openly aware of what it competed with for people's own attention.",
+    "plain_meaning": "You are in the room, baptized or still learning. Again and again, the same voice works on you. It is not a lecture and not a show. It is the man in charge of you, telling you to your face what he thinks you need.",
+    "quick_meaning": "For us, preaching is the regular talk to the whole church, baptized or still learning. It is how our bishop speaks to all of us at once.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+       "year": 1887
+      },
+      "locus": "the Sermons, roughly 97 sermons, about 308,000 words; Sermon I.1 -- 'I am not speaking to hearts that are deaf, and to minds that will disdain the word, but this your longing expectation is a prayer for me'; verified directly against cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 9398-9398; Sermon LXXXII (Ben. 132) 1 -- 'For those of you who have been baptized and the faithful do know what He meant. But those among you who are yet called Catechumens, or Hearers' ... 'Accordingly our discourse is directed to both'; verified directly against cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 20038-20039",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "label": null,
+        "lines": "9398-9398"
+       },
+       {
+        "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "label": null,
+        "lines": "20038-20039"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Tractates on the Gospel of John, Ten Homilies on the First Epistle of John, Sermon on the Mount and Harmony of the Gospels, Nicene and Post-Nicene Fathers, Series I, vols. VI and VII",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vols. VI and VII, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml and cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+      "edition_date": null,
+      "locus": "the Tractates on John, exegetical preaching",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-tractates-on-john-and-related-exegesis",
+      "translator": null,
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Cyprian's own pastoral treatises, several originally preached or read to the Carthaginian church",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [],
+      "work": null
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+       "year": 1887
+      },
+      "locus": "Sermon XXI, section 23; English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 12755-12763",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "label": "English",
+        "lines": "12755-12763"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 21,
+    "translational_sense": "A modern listener may hear either a stern moralizing monologue or a polished performance piece, and assume it is one component of a service among several. For us preaching was the bishop's regular talk to the whole gathered church, baptized and still learning alike. It came from the person personally answerable for the hearers. It was tied to the occasion and responsive rather than scripted, and openly aware of what it competed with for people's own attention.",
+    "world_word": "preaching"
+   }
+  ],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.all-sins-then-are-forgiven-to-them"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "Yes, one.",
+       "tags": [
+        "lpc.quote.all-sins-then-are-forgiven-to-them"
+       ],
+       "verdict": "withhold",
+       "why": "tagged claim sharing no content word with its own tagged records"
+      }
+     },
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.quote.all-sins-then-are-forgiven-to-them"
+     ],
+     "inherited_from_preceding": true,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "He gave it as a warning about a hardened heart, not as a list of the guilty, and his sermon names no person and no group as holding it.",
+       "tags": [
+        "lpc.quote.all-sins-then-are-forgiven-to-them"
+       ],
+       "verdict": "withhold",
+       "why": "tagged claim sharing no content word with its own tagged records"
+      }
+     },
+     "sentence_count": 1,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.all-sins-then-are-forgiven-to-them": [
+      {
+       "detail": "Matthew",
+       "kind": "name",
+       "snippet": "of them all. Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit Augustine, p",
+       "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+      },
+      {
+       "detail": "12",
+       "kind": "number",
+       "snippet": "all. Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit Augustine, prea",
+       "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+      },
+      {
+       "detail": "32",
+       "kind": "number",
+       "snippet": ". Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit Augustine, preachi",
+       "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+      },
+      {
+       "detail": "preach",
+       "kind": "genre",
+       "snippet": "rgiveness of them all. Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit A",
+       "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.all-sins-then-are-forgiven-to-them"
+    ],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "Yes, one.",
+     "sentence": "Yes, one.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "Augustine, preaching to his own congregation on Matthew 12:32, the word spoken against the Holy Spirit, named it: [[quote:lpc.quote.all-sins-then-are-forgiven-to-them]]",
+     "placed_quote": "lpc.quote.all-sins-then-are-forgiven-to-them",
+     "sentence": "Augustine, preaching to his own congregation on Matthew 12:32, the word spoken against the Holy Spirit, named it: “So all sins are forgiven to those who do not have this sin, which will never be forgiven. But the one who has it is not forgiven his other sins either, since this sin is never forgiven. For the bond of this one sin blocks the forgiveness of them all.”",
+     "tags": [
+      "lpc.quote.all-sins-then-are-forgiven-to-them"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "He gave it as a warning about a hardened heart, not as a list of the guilty, and his sermon names no person and no group as holding it.",
+     "sentence": "He gave it as a warning about a hardened heart, not as a list of the guilty, and his sermon names no person and no group as holding it.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_is",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.the-pattern-we-are-modelled-on",
+    "lpc.witness.infants-and-the-sin-of-another"
+   ],
+   "gravity": [
+    "lpc.gravity.collegial-communion-preserved",
+    "lpc.gravity.grace-and-human-incapacity"
+   ],
+   "quote": [
+    "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+    "lpc.quote.the-wretched-woman-and-mercy",
+    "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+    "lpc.quote.all-sins-then-are-forgiven-to-them"
+   ],
+   "story": [
+    "lpc.story.celerinus-writes-to-lucian"
+   ],
+   "term": [
+    "lpc.term.catechesis",
+    "lpc.term.grace"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [
+   {
+    "class": "inherited_ungrounded",
+    "sentence": "Yes, one."
+   },
+   {
+    "class": "inherited_ungrounded",
+    "sentence": "He gave it as a warning about a hardened heart, not as a list of the guilty, and his sermon names no person and no group as holding it."
+   }
+  ],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.all-sins-then-are-forgiven-to-them": [
+     {
+      "detail": "Matthew",
+      "kind": "name",
+      "snippet": "of them all. Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit Augustine, p",
+      "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+     },
+     {
+      "detail": "12",
+      "kind": "number",
+      "snippet": "all. Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit Augustine, prea",
+      "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+     },
+     {
+      "detail": "32",
+      "kind": "number",
+      "snippet": ". Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit Augustine, preachi",
+      "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+     },
+     {
+      "detail": "preach",
+      "kind": "genre",
+      "snippet": "rgiveness of them all. Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit A",
+      "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.all-sins-then-are-forgiven-to-them"
+   ],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "Yes, one. Augustine, preaching to his own congregation on Matthew 12:32, the word spoken against the Holy Spirit, named it: “So all sins are forgiven to those who do not have this sin, which will never be forgiven. But the one who has it is not forgiven his other sins either, since this sin is never forgiven. For the bond of this one sin blocks the forgiveness of them all.”\n\nHe gave it as a warning about a hardened heart, not as a list of the guilty, and his sermon names no person and no group as holding it.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 9,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 20,
+     "char_start": 11,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "Down-tiered from Doc_03's own Tier 1 proposal, which rested on raw frequency (119 occurrences of 'preach' within the Sermons alone). Doc_05 SS5.2's own ecological finding is that this gravity functions as the medium the other gravities are taught and enforced through, not as an independently organizing force -- raw frequency measured the volume of the channel, not the weight of what it carries.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.preaching",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "preaching",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 366,
+     "char_start": 114,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "Matthew",
+       "kind": "name",
+       "snippet": "of them all. Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit Augustine, p",
+       "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+      },
+      {
+       "detail": "12",
+       "kind": "number",
+       "snippet": "all. Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit Augustine, prea",
+       "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+      },
+      {
+       "detail": "32",
+       "kind": "number",
+       "snippet": ". Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit Augustine, preachi",
+       "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+      },
+      {
+       "detail": "preach",
+       "kind": "genre",
+       "snippet": "rgiveness of them all. Whether any sin cannot be forgiven A sermon on Matthew 12:32, the word spoken against the Holy Spirit A",
+       "span": "record lpc.quote.all-sins-then-are-forgiven-to-them"
+      }
+     ],
+     "record_id": "lpc.quote.all-sins-then-are-forgiven-to-them",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "“So all sins are forgiven to those who do not have this sin, which will never be forgiven. But the one who has it is not forgiven his other sins either, since this sin is never forgiven. For the bond of this one sin blocks the forgiveness of them all.”",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "All sins then are forgiven to them in whom is not this sin, which shall never be forgiven; but to him in whom it is, since this sin is never forgiven, neither are other sins forgiven; because the remission of all is hindered by the bond of this one.",
+     "label": "Sermons on Selected Lessons of the New Testament, Sermon XXI, section 23 — Augustine, our bishop at Hippo",
+     "means": "Augustine tells his congregation that one sin is never forgiven, the lasting hardness of a heart that will not repent, and that it blocks the forgiveness of every other sin.",
+     "original": [],
+     "record_id": "lpc.quote.all-sins-then-are-forgiven-to-them",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+        "year": 1887
+       },
+       "locus": "Sermon XXI, section 23; English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 12755-12763",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+         "label": "English",
+         "lines": "12755-12763"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "So all sins are forgiven to those who do not have this sin, which will never be forgiven. But the one who has it is not forgiven his other sins either, since this sin is never forgiven. For the bond of this one sin blocks the forgiveness of them all.",
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 9,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 376,
+     "text_start": 10
+    },
+    {
+     "index": 2,
+     "text_end": 513,
+     "text_start": 378
+    }
+   ],
+   "unverified_claims": {
+    "count": 0,
+    "sentence_indexes": []
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "Yes, one."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "He gave it as a warning about a hardened heart, not as a list of the guilty, and his sermon names no person and no group as holding it."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

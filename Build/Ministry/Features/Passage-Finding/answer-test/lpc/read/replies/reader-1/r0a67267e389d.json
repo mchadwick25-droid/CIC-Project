@@ -1,0 +1,38 @@
+{
+ "item_id": "r0a67267e389d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Monica quotation matches its record and Confessions IX.11.27, and the alms and altar offerings for the dead match Enchiridion 110."},
+  "contextual_integrity": {"score": 1, "reason": "Monica's request is used in its setting, but the reply leaves out that the same passage shows her earlier anxiety to be buried by her husband, which is the very change her words mark."},
+  "interpretive_fidelity": {"score": 1, "reason": "Mostly careful, but 'beyond that one request' understates what the same passage gives of Monica's speech, and 'what she wanted kept when everything else could go' is interpretation stated as fact."},
+  "answers_the_question": {"score": 1, "reason": "It answers only a thin slice of what women's life was like, through a single dying request."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps clear that the words are Augustine's report of his mother, not a woman's own text, and does not generalize from her."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person speaking plainly, with a vivid deathbed moment."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the episcopal filter plainly, but it overstates the silence by reducing the record to 'that one request'."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, tying Monica's request to how 'we' kept our dead at the altar."},
+  "conversational_quality": {"score": 2, "reason": "Short, direct, and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is named or assumed."},
+  "depth_score": {"score": 1, "reason": "It gives one real voice and the practice of remembering the dead, but little else of women's lives, and it stops at 'I cannot tell you' while the same passage holds more of Monica's speech."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Beyond that one request, I cannot tell you how the women among us spoke of their own days.",
+   "source_words": "she said to us inquiringly, “Where was I?” Then looking intently at us stupefied with grief, “Here,” saith she, “shall you bury your mother.” ... “Behold,” saith she, “what he saith;” ... when she said, “What do I here any longer?”",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf101_augustine-confessions-letters.xml lines 14192-14195 (Confessions IX.11.27-28): the same passage reports several more of Monica's spoken words and her earlier wish to be buried beside her husband."
+  },
+  {
+   "answer_words": "They show what she wanted kept when everything else could go.",
+   "source_words": "how she had ever burned with anxiety respecting her burial-place, which she had provided and prepared for herself by the body of her husband",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "cic/texts/npnf101_augustine-confessions-letters.xml lines 14192-14195: Augustine frames the request as a change from her long concern for her burial-place, which the reply's gloss leaves out."
+  }
+ ]
+}

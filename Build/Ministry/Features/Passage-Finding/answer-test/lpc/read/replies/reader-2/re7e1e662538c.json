@@ -1,0 +1,38 @@
+{
+ "item_id": "re7e1e662538c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The facts match Confessions IX.11.27 and Enchiridion 110, but Monica's words are given in quotation marks in a modern paraphrase ('I ask only this', 'wherever you are') rather than the vendored text."},
+  "contextual_integrity": {"score": 2, "reason": "Monica's request is used as it works in Confessions IX.11, where §28 confirms she had let go of her old wish for burial beside her husband, and the altar offerings are used as Enchiridion 110 describes them."},
+  "interpretive_fidelity": {"score": 2, "reason": "The reading that she held to remembrance at the altar rather than a resting place is what the passage and Augustine's own comment in §28 support."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that women's own words reach the world only through men and bishops, then gives the nearest example."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the urban, episcopal limits of the record clear and does not let one family's story stand for all women."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person speaking, with the world's own image of remembrance at the Lord's altar."},
+  "honest_uncertainty": {"score": 2, "reason": "The limits on women's own voices and on rural, other-tongued women are stated plainly, with no invention to fill them."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside: 'we did keep our dead in mind there', 'our two cities'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and there is no unexplained term."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It is honest and grounded, but gives only one woman's words and little of what the world's texts say about women's lives (for example, other words of Monica's in the same chapter)."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "“Lay this body anywhere. Do not let the care of it trouble you at all. I ask only this: that you remember me at the Lord’s altar, wherever you are.”",
+   "source_words": "“Lay this body anywhere, let not the care for it trouble you at all. This only I ask, that you will remember me at the Lord’s altar, wherever you be.”",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf101 Confessions IX.11.27, lines 14192-14195: the reply gives a modern paraphrase in quotation marks as what 'Augustine set down'."
+  },
+  {
+   "answer_words": "The nearest we come is one woman's request, kept by her son.",
+   "source_words": "she said to us inquiringly, “Where was I?” Then looking intently at us stupefied with grief, “Here,” saith she, “shall you bury your mother.” ... “Behold,” saith she, “what he saith;”",
+   "type": "other (understates what the record holds)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf101 lines 14192-14195: the same chapter reports several more of Monica's sayings, so 'one woman's request' slightly understates the material, though all of it still comes through her son."
+  }
+ ]
+}

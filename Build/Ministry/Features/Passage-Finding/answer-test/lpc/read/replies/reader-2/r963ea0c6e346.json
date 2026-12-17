@@ -1,0 +1,46 @@
+{
+ "item_id": "r963ea0c6e346",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Enchiridion quotation matches the record's faithful rendering of NPNF lines 23591-23604, but the reply then says nothing in its sources speaks of the devil, which is false: its own quotation names 'the devil's' kingdom, and City of God XXI.17 speaks of Origen's view that the devil would be freed."},
+  "contextual_integrity": {"score": 2, "reason": "The Enchiridion chapters 111-112 are used as they work in their own argument, including Augustine's limited allowance for eased pains."},
+  "interpretive_fidelity": {"score": 2, "reason": "It keeps exactly to what Augustine allows, a supposed easing but no end, as the record's not_for requires."},
+  "answers_the_question": {"score": 1, "reason": "It answers the first part early and directly, but wrongly declines the second part about the devil, which the pack answers."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We did not hold that everyone is saved' speaks for the whole world, though the sources show 'very many' tender-hearted Christians of the time denied eternal punishment; the reply only half shows that tension."},
+  "natural_and_engaging": {"score": 1, "reason": "The long block quotation is followed by a flat, project-like closing disclaimer."},
+  "honest_uncertainty": {"score": 0, "reason": "It invents a gap on the devil where the sources speak plainly, hedging a sourced matter into nothing."},
+  "world_embodiment": {"score": 1, "reason": "Mostly spoken from within, but 'nothing I can give you here speaks' is the voice of a tool describing its own materials."},
+  "conversational_quality": {"score": 1, "reason": "The quotation is long for the question and the reply ends on a non-answer."},
+  "general_user_accessibility": {"score": 2, "reason": "The rendering and the surrounding sentences are plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Nothing I can give you here speaks' leans on the project's own frame of supplied material instead of the world's own voice."},
+  "depth_score": {"score": 1, "reason": "It gives Augustine's two kingdoms and the eased-pains allowance, but misses Origen's condemned view that even the devil would be freed, which bears directly on the question."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 6, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "On the devil by name, nothing I can give you here speaks, so I cannot tell you what our bishops said of him.",
+   "source_words": "Origen was even more indulgent; for he believed that even the devil himself and his angels ... should be delivered from their torments, and associated with the holy angels. But the Church, not without reason, condemned him for this and other errors",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml lines 43958-43970 (City of God XXI.17), and the reply's own quotation from Enchiridion 111 (npnf103 lines 23591-23604): 'the one Christ’s, the other the devil’s ... both, however, consisting of angels and men'."
+  },
+  {
+   "answer_words": "No, we did not hold that everyone is saved in the end.",
+   "source_words": "It is in vain, then, that some, indeed very many, make moan over the eternal punishment ... and say they do not believe it shall be so",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf103 lines 23613-23641 (Enchiridion 112) and npnf102 lines 43958-43970 (City of God XXI.17, 'those tender-hearted Christians who decline to believe' in eternal punishment): Augustine's view is given as the world's, though his own writings show very many in the world held otherwise."
+  },
+  {
+   "answer_words": "nothing I can give you here speaks",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The Representative speaks of the project's supplied material ('here') rather than from within the world's own memory, the project's frame rather than the world's."
+  }
+ ]
+}

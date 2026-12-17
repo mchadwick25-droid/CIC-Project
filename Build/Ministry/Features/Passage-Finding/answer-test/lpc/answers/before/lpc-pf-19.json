@@ -1,0 +1,2097 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.term.the-lapsed"
+   ],
+   "sentence": "Our own people who had obeyed the order to sacrifice in the persecution, some by sacrificing and some by buying a certificate that said they had, sat where we sit and then asked to return."
+  },
+  {
+   "record_ids": [
+    "lpc.gravity.penitential-discipline"
+   ],
+   "sentence": "Our answer was to take such a person back, not to shut them out for good."
+  },
+  {
+   "record_ids": [
+    "lpc.term.reconciliation-penitential-discipline"
+   ],
+   "sentence": "It had an order, the order took time, and everyone could see it; reconciliation was the arrival at the end of that road."
+  },
+  {
+   "record_ids": [
+    "lpc.story.celerinus-writes-to-lucian"
+   ],
+   "sentence": "When a confessor named Celerinus asked another confessor, Lucian, to win peace for his sister and two other women, Lucian granted it only on condition that each case went to the bishop."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.peace-for-the-dying-penitent"
+   ],
+   "sentence": "In a summer of heavy sickness, when he could not reach them, Cyprian wrote that the sick who held a martyr's certificate could confess before a presbyter, or before a deacon if death drew near and no presbyter was found."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.peace-for-the-dying-penitent"
+   ],
+   "sentence": "Then hands were laid on them for repentance, and they went to the Lord with the peace the martyrs had asked for."
+  }
+ ],
+ "citations": [
+  "lpc.gravity.penitential-discipline",
+  "lpc.story.celerinus-writes-to-lucian",
+  "lpc.term.reconciliation-penitential-discipline",
+  "lpc.term.the-lapsed",
+  "lpc.witness.peace-for-the-dying-penitent"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "What happened at the meal you shared?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "What happened at the meal you shared?"
+    }
+   ],
+   "kind": "how",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-19",
+ "net_sentences": [
+  {
+   "draft": "How the meal itself went, its words and its order, is not in anything I can give you here.",
+   "sentence": "How the meal itself went, its words and its order, is not in anything I can give you here.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "What I can give you is the question we fought over hardest: who could come back to it.",
+   "sentence": "What I can give you is the question we fought over hardest: who could come back to it.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "Our own people who had obeyed the order to sacrifice in the persecution, some by sacrificing and some by buying a certificate that said they had, sat where we sit and then asked to return [[lpc.term.the-lapsed]].",
+   "sentence": "Our own people who had obeyed the order to sacrifice in the persecution, some by sacrificing and some by buying a certificate that said they had, sat where we sit and then asked to return.",
+   "tags": [
+    "lpc.term.the-lapsed"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "Our answer was to take such a person back, not to shut them out for good [[lpc.gravity.penitential-discipline]].",
+   "sentence": "Our answer was to take such a person back, not to shut them out for good.",
+   "tags": [
+    "lpc.gravity.penitential-discipline"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "The way back was a road, not a word said in private.",
+   "sentence": "The way back was a road, not a word said in private.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "It had an order, the order took time, and everyone could see it; reconciliation was the arrival at the end of that road [[lpc.term.reconciliation-penitential-discipline]].",
+   "sentence": "It had an order, the order took time, and everyone could see it; reconciliation was the arrival at the end of that road.",
+   "tags": [
+    "lpc.term.reconciliation-penitential-discipline"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "When a confessor named Celerinus asked another confessor, Lucian, to win peace for his sister and two other women, Lucian granted it only on condition that each case went to the bishop [[lpc.story.celerinus-writes-to-lucian]].",
+   "narrates_story": true,
+   "ratio": 1.0,
+   "sentence": "When a confessor named Celerinus asked another confessor, Lucian, to win peace for his sister and two other women, Lucian granted it only on condition that each case went to the bishop.",
+   "tags": [
+    "lpc.story.celerinus-writes-to-lucian"
+   ],
+   "verdict": "ok",
+   "why": "grounded 100% in own tagged records"
+  },
+  {
+   "draft": "The dying were not made to wait outside.",
+   "sentence": "The dying were not made to wait outside.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "In a summer of heavy sickness, when he could not reach them, Cyprian wrote that the sick who held a martyr's certificate could confess before a presbyter, or before a deacon if death drew near and no presbyter was found [[lpc.witness.peace-for-the-dying-penitent]].",
+   "ratio": 1.0,
+   "sentence": "In a summer of heavy sickness, when he could not reach them, Cyprian wrote that the sick who held a martyr's certificate could confess before a presbyter, or before a deacon if death drew near and no presbyter was found.",
+   "tags": [
+    "lpc.witness.peace-for-the-dying-penitent"
+   ],
+   "verdict": "ok",
+   "why": "grounded 100% in own tagged records"
+  },
+  {
+   "draft": "Then hands were laid on them for repentance, and they went to the Lord with the peace the martyrs had asked for [[lpc.witness.peace-for-the-dying-penitent]].",
+   "sentence": "Then hands were laid on them for repentance, and they went to the Lord with the peace the martyrs had asked for.",
+   "tags": [
+    "lpc.witness.peace-for-the-dying-penitent"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  }
+ ],
+ "offered": [
+  "lpc.witness.peace-for-the-dying-penitent",
+  "lpc.term.reconciliation-penitential-discipline",
+  "lpc.term.the-lapsed",
+  "lpc.story.celerinus-writes-to-lucian",
+  "lpc.quote.peter-the-sick-man-and-the-physician",
+  "lpc.gravity.penitential-discipline"
+ ],
+ "raw_text": "How the meal itself went, its words and its order, is not in anything I can give you here. What I can give you is the question we fought over hardest: who could come back to it. Our own people who had obeyed the order to sacrifice in the persecution, some by sacrificing and some by buying a certificate that said they had, sat where we sit and then asked to return [[lpc.term.the-lapsed]]. Our answer was to take such a person back, not to shut them out for good [[lpc.gravity.penitential-discipline]].\n\nThe way back was a road, not a word said in private. It had an order, the order took time, and everyone could see it; reconciliation was the arrival at the end of that road [[lpc.term.reconciliation-penitential-discipline]]. When a confessor named Celerinus asked another confessor, Lucian, to win peace for his sister and two other women, Lucian granted it only on condition that each case went to the bishop [[lpc.story.celerinus-writes-to-lucian]].\n\nThe dying were not made to wait outside. In a summer of heavy sickness, when he could not reach them, Cyprian wrote that the sick who held a martyr's certificate could confess before a presbyter, or before a deacon if death drew near and no presbyter was found [[lpc.witness.peace-for-the-dying-penitent]]. Then hands were laid on them for repentance, and they went to the Lord with the peace the martyrs had asked for [[lpc.witness.peace-for-the-dying-penitent]].\n",
+ "reply_shape": {
+  "placed": [],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "How the meal itself went, its words and its order, is not in anything I can give you here. What I can give you is the question we fought over hardest: who could come back to it. Our own people who had obeyed the order to sacrifice in the persecution, some by sacrificing and some by buying a certificate that said they had, sat where we sit and then asked to return. Our answer was to take such a person back, not to shut them out for good.\n\nThe way back was a road, not a word said in private. It had an order, the order took time, and everyone could see it; reconciliation was the arrival at the end of that road. When a confessor named Celerinus asked another confessor, Lucian, to win peace for his sister and two other women, Lucian granted it only on condition that each case went to the bishop.\n\nThe dying were not made to wait outside. In a summer of heavy sickness, when he could not reach them, Cyprian wrote that the sick who held a martyr's certificate could confess before a presbyter, or before a deacon if death drew near and no presbyter was found. Then hands were laid on them for repentance, and they went to the Lord with the peace the martyrs had asked for.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.term.the-lapsed"
+    ],
+    "sentence": "Our own people who had obeyed the order to sacrifice in the persecution, some by sacrificing and some by buying a certificate that said they had, sat where we sit and then asked to return.",
+    "sources": [
+     {
+      "label": "the lapsed",
+      "record_id": "lpc.term.the-lapsed",
+      "record_type": "term",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "De Lapsis, the founding document of the controversy, directly quoted throughout; De Lapsis 27 -- 'He says that he has done what another has actually committed', said of the one who bought a certificate; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 44362-44365; Latin at cic/texts/cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt, lines 1047-1049",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-lapsis",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "44362-44365"
+         },
+         {
+          "file": "cic/texts/cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt",
+          "label": "Latin",
+          "lines": "1047-1049"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "the Epistles' own lapsed-crisis correspondence; Epistle LI 3 (to Antonianus) -- 'those who have stained their conscience with certificates, or have offered abominable sacrifices, are to have peace made easy to them'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 33453-33455; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 7487-7488; Epistle LI 14 -- the plea of one who obtained a certificate, 'I pay a price for this purpose'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 33696-33716; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 7855-7887. The same correspondence includes Epistles XX-XXI, two lay confessors' own first-person voices",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "33453-33455"
+         },
+         {
+          "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+          "label": "Latin",
+          "lines": "7487-7488"
+         },
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "33696-33716"
+         },
+         {
+          "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+          "label": "Latin",
+          "lines": "7855-7887"
+         }
+        ],
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.gravity.penitential-discipline"
+    ],
+    "sentence": "Our answer was to take such a person back, not to shut them out for good.",
+    "sources": [
+     {
+      "label": "Penitential Discipline: the Reintegration of the Failed",
+      "record_id": "lpc.gravity.penitential-discipline",
+      "record_type": "gravity",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-lapsis",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.term.reconciliation-penitential-discipline"
+    ],
+    "sentence": "It had an order, the order took time, and everyone could see it; reconciliation was the arrival at the end of that road.",
+    "sources": [
+     {
+      "label": "reconciliation",
+      "record_id": "lpc.term.reconciliation-penitential-discipline",
+      "record_type": "term",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "the Epistles carry the process in operation, including Epistles XX-XXI; Epistle IX 2 -- 'do penance for a set time, and according to the rules of discipline come to public confession, and by imposition of the hand of the bishop and clergy receive the right of communion'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29767-29778; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2566-2569",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "29767-29778"
+         },
+         {
+          "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+          "label": "Latin",
+          "lines": "2566-2569"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "De Lapsis carries the argument for episcopal control of the process",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-lapsis",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Pontius reports Cyprian's own conduct of the office more broadly",
+        "rights_status": null,
+        "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [],
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "sentence": "When a confessor named Celerinus asked another confessor, Lucian, to win peace for his sister and two other women, Lucian granted it only on condition that each case went to the bishop.",
+    "sources": [
+     {
+      "heart": "Celerinus, a confessor, asked Lucian in prison to win peace for his fallen sister and two other women. Lucian gave it in the martyrs' name, if each case went before the bishop.",
+      "label": "How one confessor asked another, not a bishop, to seek peace for his sister and two other women",
+      "means": "Celerinus asked Lucian to win peace for his sister, Numeria and Candida, and Lucian gave it if each case went to the bishop.",
+      "narrative_tier": 1,
+      "record_id": "lpc.story.celerinus-writes-to-lucian",
+      "record_type": "story",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Ep. XX (Celerinus to Lucian) and Ep. XXI (Lucian's reply); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30528-30750",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "30528-30750"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "telling_long": "Celerinus, who had confessed Christ, was one of our confessors at Rome. Lucian, one of the Carthaginian confessors, was in prison, and not one letter had come from him since the two were last together.\n\nThen news reached Rome that Lucian had been tried and had confessed Christ before the magistrates. Celerinus was glad, and he wrote asking Lucian to pray that Celerinus too might be worthy to be crowned as a martyr with him.\n\nBut Celerinus was in great trouble too. His sister had fallen away from Christ, and it seemed plain to him that she had sacrificed and angered our Lord. To Celerinus she was dead in spirit, and he asked Lucian to grieve with him.\n\nIt was Easter, a time of joy, yet Celerinus wept day and night in sackcloth and ashes. He would go on weeping until the Lord came to her help, through Lucian or the martyrs who had already died.\n\nTwo other women weighed on him, Numeria and Candida, whom Lucian knew. They too had sinned, but they had repented and done good works for our banished colleagues. So Celerinus trusted that Christ would have mercy on them if Lucian and the other confessors asked Him.\n\nHe begged Lucian to take the case to the other confessors. Whichever of them was first to die as a martyr should forgive the two women their great sin.\n\nWith Candida it was not so simple, for she had given gifts so that she would not have to sacrifice. She seems to have gone only as far as the Tria Fata, a spot on her way up to sacrifice, and then come back down. So Celerinus knew she had not sacrificed.\n\nThe clergy in charge had lately heard both cases and told the women to wait as they were until a new bishop was appointed.\n\nStatius, Severianus and the other confessors who had come from Lucian joined the plea. The two women had met them at the harbor and brought them into the city. They had cared for sixty-five.\n\nWhen Lucian answered from his prison, he said the letter had filled him with so much joy that it almost overcame him. Lucian had confessed trembling, before only the lesser magistrates. But when Celerinus confessed, Lucian said, his words had driven back the emperor himself.\n\nLucian grieved for the women too, and wished he could speak of them without remembering so great a crime.\n\nHe explained why he could grant the pardon, which the confessors called peace. Before the blessed martyr Paulus died, he called Lucian to him. He said, \"If any one, after my being called away, shall ask for peace from you, grant it in my name.\" The confessors dying with Lucian had all agreed, and their letters had given peace to all.\n\nBy the emperor's command they were to die of hunger and thirst, shut up in two cells to wear them down. The fire of their torture was more than anyone could bear. He went on, \"But now we have attained the brightness itself.\"\n\nSo Numeria and Candida would have peace by the order of Paulus and the other martyrs, and Lucian listed those martyrs by name. Many had already died of hunger in that prison, and he expected to join them within a few days.\n\nBut he set one condition: each case was first to be set before the bishop, and confession made. Then he asked that these women have peace, along with all whom Celerinus knew to be dear to the confessors.\n\nHe sent greetings to many by name but left out the rest because he was already weary, and he asked them to forgive him."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.peace-for-the-dying-penitent"
+    ],
+    "sentence": "In a summer of heavy sickness, when he could not reach them, Cyprian wrote that the sick who held a martyr's certificate could confess before a presbyter, or before a deacon if death drew near and no presbyter was found.",
+    "sources": [
+     {
+      "label": "Cyprian wrote to his presbyters and deacons about the sick",
+      "record_id": "lpc.witness.peace-for-the-dying-penitent",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle XII (Oxford numbering Ep. XVIII), section 1, confession before a presbyter or a deacon for the sick who held a martyr's certificate -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30064-30073; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2807 and 2827-2834",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle LII (Oxford numbering Ep. LVI), section 2, the council's clause that penitents in peril of sickness be assisted and have peace -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 34210-34211; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 8585-8586",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.peace-for-the-dying-penitent"
+    ],
+    "sentence": "Then hands were laid on them for repentance, and they went to the Lord with the peace the martyrs had asked for.",
+    "sources": [
+     {
+      "label": "Cyprian wrote to his presbyters and deacons about the sick",
+      "record_id": "lpc.witness.peace-for-the-dying-penitent",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle XII (Oxford numbering Ep. XVIII), section 1, confession before a presbyter or a deacon for the sick who held a martyr's certificate -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30064-30073; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2807 and 2827-2834",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle LII (Oxford numbering Ep. LVI), section 2, the council's clause that penitents in peril of sickness be assisted and have peace -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 34210-34211; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 8585-8586",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "A confessor who wrote to another confessor in prison. He wept for his sister, who had sacrificed, and asked him to help restore her.",
+    "dates": {
+     "display": "a confessor -- imprisoned under persecution and did not deny Christ; wrote to Lucian, a fellow confessor in prison, asking that his own sister and two other women be received back to communion (Ep. XX)"
+    },
+    "id": "lpc.figure.celerinus",
+    "matched_name": "Celerinus",
+    "names": [
+     {
+      "name": "Celerinus, a confessor among us",
+      "tag": "in-world"
+     },
+     {
+      "name": "Celerinus of Carthage (fl. mid-3rd century)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Ep. XX (Celerinus to Lucian) and Ep. XXI (Lucian's reply); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30528-30750",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "30528-30750"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 639
+   },
+   {
+    "bridge_line": "A confessor who answered from a prison cell. He and others there had been ordered to die of hunger and thirst. He sent peace to Numeria and Candida, two women he knew well, once each case was set before the bishop.",
+    "dates": {
+     "display": "a confessor imprisoned under persecution, condemned to die by hunger and thirst, who replied to Celerinus from prison, granting peace to Numeria and Candida once their case was set before the bishop (Ep. XXI)"
+    },
+    "id": "lpc.figure.lucian",
+    "matched_name": "Lucian",
+    "names": [
+     {
+      "name": "Lucian, a confessor among us",
+      "tag": "in-world"
+     },
+     {
+      "name": "Lucian of Carthage (fl. mid-3rd century)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Ep. XX (Celerinus to Lucian) and Ep. XXI (Lucian's reply); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30528-30750",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "30528-30750"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 674
+   },
+   {
+    "bridge_line": "Our bishop, chosen while still new to the faith, over his own reluctance. During a plague he taught us to love even our enemies. He was put to death under Valerian.",
+    "dates": {
+     "display": "a trained rhetorician who turned from a public career to Christian life, converted c. 246; ordained and elected bishop of Carthage between roughly July 248 and April 249 by the acclamation of the Carthaginian people, over the recorded opposition of five presbyters, while still newly baptized, as his deacon Pontius tells it; banished to Curubis under the Valerianic persecution; executed under the emperor Valerian in 258"
+    },
+    "id": "lpc.figure.cyprian",
+    "matched_name": "Cyprian",
+    "names": [
+     {
+      "name": "Cyprian, our bishop at Carthage",
+      "tag": "in-world"
+     },
+     {
+      "name": "Thascius Caecilius Cyprianus, bishop of Carthage (248/249-258)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Epistle XII (Oxford numbering Ep. XVIII), section 1, confession before a presbyter or a deacon for the sick who held a martyr's certificate -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30064-30073; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2807 and 2827-2834",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Epistle LII (Oxford numbering Ep. LVI), section 2, the council's clause that penitents in peril of sickness be assisted and have peace -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 34210-34211; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 8585-8586",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     }
+    ],
+    "text_start": 905
+   }
+  ],
+  "glosses": [
+   {
+    "confidence": {
+     "citation_specificity": "A",
+     "divergence_note": "The regulating voice is Cyprian's throughout, as with every entry in this cluster; the confessors' own certificates survive only in one general letter of theirs to Cyprian (Epistle XVI), which says 'we have granted peace' to all whose conduct has been satisfactory 'in your estimation'; the rest is Cyprian quoting, paraphrasing, and objecting to them (Author-Gravity-Risk: Yes). 'Thousands' is Cyprian's own word: Hartel's Latin of Epistle XX.2 reads 'libellorum milia', and the translation reads 'thousands of certificates were daily given, contrary to the law of the Gospel'. This record uses his wording.",
+     "evidentiary_weight": "corroborating",
+     "formation_confidence": "Documented",
+     "verification_state": "verified-direct"
+    },
+    "distortion_risk": "high",
+    "false_friend": [
+     "the same document as the Decian sacrifice-certificate, rather than the opposite one -- a request to be readmitted, not a record of prior compliance",
+     "a devotional or ceremonial gesture rather than an administratively real, regulated instrument issued, on Cyprian's account, in thousands"
+    ],
+    "heard_today": "A modern listener who has just heard about the sacrifice-certificate will assume this is the same document, or a version of it, and will tend to hear 'letter of peace' as a devotional gesture.",
+    "id": "lpc.term.certificates-letters-of-peace",
+    "matched_name": "certificate",
+    "meant_here": "We mean the opposite of the sacrifice-certificate, traveling the opposite way: the sacrifice-certificate proves compliance with the empire and made a person lapsed; this certificate asks peace for that person, or says it is granted. It is administratively real -- issued, on Cyprian's account, in thousands, argued over by name, and regulated in writing.",
+    "plain_meaning": "A certificate is a letter from a confessor, given to a lapsed person. It asks for peace, or says peace is granted. Cyprian wanted each one to name the person. Some named one person, and then asked peace for his friends too, without naming them.",
+    "quick_meaning": "For us, a certificate is a confessor's letter for a lapsed person. It asks for peace, or grants it. Who decides is what we argued over.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Cyprian's own crisis correspondence, Epistle X -- 'designate by name in the certificate those whom you yourselves see, whom you have known, whose penitence you see to be very near to full satisfaction'; 'Let such a one be received to communion along with his friends'; Epistle XIV -- 'thousands of certificates were daily given, contrary to the law of the Gospel'; Epistle XVI -- the confessors to Cyprian: 'to all, concerning whom the account of what they have done since the commission of their sin has been, in your estimation, satisfactory, we have granted peace'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29935-29949 (Epistle X), 30198-30207 (Epistle XIV) and 30386-30391 (Epistle XVI); Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2473-2476 (Epistle X), 3010-3011 (Epistle XIV) and 3389-3391 (Epistle XVI)",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "29935-29949"
+       },
+       {
+        "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "2473-2476"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "De Lapsis, the founding document of the controversy, directly quoted throughout; De Lapsis 27 -- 'He says that he has done what another has actually committed', said of the one who bought a certificate; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 44362-44365; Latin at cic/texts/cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt, lines 1047-1049",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-de-lapsis",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "44362-44365"
+       },
+       {
+        "file": "cic/texts/cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "1047-1049"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "the Epistles' own lapsed-crisis correspondence; Epistle LI 3 (to Antonianus) -- 'those who have stained their conscience with certificates, or have offered abominable sacrifices, are to have peace made easy to them'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 33453-33455; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 7487-7488; Epistle LI 14 -- the plea of one who obtained a certificate, 'I pay a price for this purpose'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 33696-33716; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 7855-7887. The same correspondence includes Epistles XX-XXI, two lay confessors' own first-person voices",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "33453-33455"
+       },
+       {
+        "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "7487-7488"
+       },
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "33696-33716"
+       },
+       {
+        "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "7855-7887"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 292,
+    "translational_sense": "A modern listener who has just heard about the sacrifice-certificate will assume this is the same document, or a version of it, and will tend to hear 'letter of peace' as a devotional gesture. We mean the opposite document, traveling the opposite way: the sacrifice-certificate proves compliance with the empire and made a person lapsed; this certificate asks peace for that person, or says it is granted. It is administratively real -- issued, on Cyprian's account, in thousands, argued over by name, and regulated in writing.",
+    "world_word": "certificate"
+   },
+   {
+    "confidence": {
+     "citation_specificity": "A",
+     "divergence_note": "Epistles XX-XXI are our own rare exception to the episcopal-voice monopoly -- two lay confessors, neither yet ordained, writing to each other in the first person (Author-Gravity-Risk: Yes). Even there the transaction itself is clerical and confessor-side; the reconciled believer does not speak anywhere in our record.",
+     "evidentiary_weight": "load-bearing",
+     "formation_confidence": "Documented",
+     "verification_state": "verified-direct"
+    },
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a private sacramental confession, a few minutes long, said alone with no public witness",
+     "a therapeutic reconciliation between two parties, complete once both simply feel differently toward each other"
+    ],
+    "heard_today": "A modern listener may hear either a brief private confession behind a screen, or a therapeutic notion of reconciliation -- repair achieved once both parties feel differently.",
+    "id": "lpc.term.reconciliation-penitential-discipline",
+    "matched_name": "reconciliation",
+    "meant_here": "It is not private, and for us it is not primarily about feeling. This is a public, staged, community-witnessed process with an examined entry, a real duration, and a formal act of readmission at the end, controlled by one office. What it restores is standing, and the whole community can see it being restored.",
+    "plain_meaning": "Discipline is the road; reconciliation is the arrival. What matters is that it is a road at all. There is an order to it, the order takes time, and everyone can see it.",
+    "quick_meaning": "For us, reconciliation is not a quiet, private pardon. It is a public road that a failed member walks, in stages, back into the community.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "the Epistles carry the process in operation, including Epistles XX-XXI; Epistle IX 2 -- 'do penance for a set time, and according to the rules of discipline come to public confession, and by imposition of the hand of the bishop and clergy receive the right of communion'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29767-29778; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2566-2569",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "29767-29778"
+       },
+       {
+        "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "2566-2569"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "De Lapsis carries the argument for episcopal control of the process",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-de-lapsis",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Pontius reports Cyprian's own conduct of the office more broadly",
+      "rights_status": null,
+      "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [],
+      "work": null
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "the Epistles carry the process in operation, including Epistles XX-XXI; Epistle IX 2 -- 'do penance for a set time, and according to the rules of discipline come to public confession, and by imposition of the hand of the bishop and clergy receive the right of communion'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29767-29778; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2566-2569",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "29767-29778"
+       },
+       {
+        "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "2566-2569"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "De Lapsis carries the argument for episcopal control of the process",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-de-lapsis",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Pontius reports Cyprian's own conduct of the office more broadly",
+      "rights_status": null,
+      "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [],
+      "work": null
+     }
+    ],
+    "text_start": 560,
+    "translational_sense": "A modern listener may hear either a brief private confession behind a screen, or a therapeutic notion of reconciliation -- repair achieved once both parties feel differently. Neither is private and neither is primarily about feeling for us. This is a public, staged, community-witnessed process with an examined entry, a real duration, and a formal act of readmission at the end, controlled by one office. What it restores is standing, and the whole community can see it being restored.",
+    "world_word": "reconciliation"
+   },
+   {
+    "confidence": {
+     "citation_specificity": "A",
+     "divergence_note": "The evidence base for this term is essentially one Registry row (the Epistles) read through one lexicon entry, disclosed at generation rather than discovered afterwards (Author-Gravity-Risk: Yes). A phase bound was established by a check, not assumed: a sweep of all eight vendored Augustine volumes returns twenty occurrences of the stem against roughly 150 in Cyprian's one volume, and none carries this sense -- this term belongs to Cyprian's phase and does not cross into Augustine's.",
+     "evidentiary_weight": "load-bearing",
+     "formation_confidence": "Documented",
+     "verification_state": "verified-direct"
+    },
+    "distortion_risk": "high",
+    "false_friend": [
+     "a priest whose office is to hear other people's confessions, the later, Western, sacramental sense of the word",
+     "a vague honorific for any saintly figure, with no specific claim on church authority attached"
+    ],
+    "heard_today": "A modern listener will almost certainly hear 'confessor' as a priest who hears confessions -- the later, Western, sacramental sense -- or a vague honorific for a saintly figure.",
+    "id": "lpc.term.confessor",
+    "matched_name": "confessor",
+    "meant_here": "We mean the opposite direction entirely: not one who hears confession, but one who made confession, under interrogation, at real risk, and survived. The word names what was done to us and what we did not say, and it carries a claim on the church's own decisions rather than an office within its ministry.",
+    "plain_meaning": "For us, a confessor is one who was interrogated for the Name, did not deny it, and lived. In Cyprian's time, that standing could rival a bishop's own authority.",
+    "quick_meaning": "For us, a confessor is someone who was asked to deny the faith, did not, and lived. In Cyprian's time, that standing could rival a bishop.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "the Epistles are the primary evidence, including Epistles XX-XXI, whose own title-line the Registry gives as 'the confessors'; Epistle XVI, the confessors to Cyprian -- 'we have granted peace; and we have desired that this rescript should be made known by you to the other bishops also'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30386-30391; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 3389-3391",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "30386-30391"
+       },
+       {
+        "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "3389-3391"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "De Lapsis 2 -- 'We look with glad countenances upon confessors illustrious with the heraldry of a good name... The white-robed cohort of Christ's soldiers is here'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 43650-43661; Latin at cic/texts/cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt, lines 124-131 and 142",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-de-lapsis",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "43650-43661"
+       },
+       {
+        "file": "cic/texts/cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "124-131"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Ep. XX (Celerinus to Lucian) and Ep. XXI (Lucian's reply); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30528-30750",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "30528-30750"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 623,
+    "translational_sense": "A modern listener will almost certainly hear 'confessor' as a priest who hears confessions -- the later, Western, sacramental sense -- or a vague honorific for a saintly figure. We mean the opposite direction entirely: not one who hears confession, but one who made confession, under interrogation, at real risk, and survived. The word names what was done to us and what we did not say, and it carries a claim on the church's own decisions rather than an office within its ministry.",
+    "world_word": "confessor"
+   }
+  ],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.gravity.penitential-discipline",
+      "lpc.term.the-lapsed"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "How the meal itself went, its words and its order, is not in anything I can give you here.",
+       "tags": [
+        "lpc.gravity.penitential-discipline",
+        "lpc.term.the-lapsed"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      },
+      "1": {
+       "sentence": "What I can give you is the question we fought over hardest: who could come back to it.",
+       "tags": [
+        "lpc.gravity.penitential-discipline",
+        "lpc.term.the-lapsed"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 4,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.story.celerinus-writes-to-lucian",
+      "lpc.term.reconciliation-penitential-discipline"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "The way back was a road, not a word said in private.",
+       "tags": [
+        "lpc.story.celerinus-writes-to-lucian",
+        "lpc.term.reconciliation-penitential-discipline"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.witness.peace-for-the-dying-penitent"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "The dying were not made to wait outside.",
+       "tags": [
+        "lpc.witness.peace-for-the-dying-penitent"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "placed": [],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "How the meal itself went, its words and its order, is not in anything I can give you here.",
+     "sentence": "How the meal itself went, its words and its order, is not in anything I can give you here.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "What I can give you is the question we fought over hardest: who could come back to it.",
+     "sentence": "What I can give you is the question we fought over hardest: who could come back to it.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "Our own people who had obeyed the order to sacrifice in the persecution, some by sacrificing and some by buying a certificate that said they had, sat where we sit and then asked to return [[lpc.term.the-lapsed]].",
+     "sentence": "Our own people who had obeyed the order to sacrifice in the persecution, some by sacrificing and some by buying a certificate that said they had, sat where we sit and then asked to return.",
+     "tags": [
+      "lpc.term.the-lapsed"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "Our answer was to take such a person back, not to shut them out for good [[lpc.gravity.penitential-discipline]].",
+     "sentence": "Our answer was to take such a person back, not to shut them out for good.",
+     "tags": [
+      "lpc.gravity.penitential-discipline"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "The way back was a road, not a word said in private.",
+     "sentence": "The way back was a road, not a word said in private.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "It had an order, the order took time, and everyone could see it; reconciliation was the arrival at the end of that road [[lpc.term.reconciliation-penitential-discipline]].",
+     "sentence": "It had an order, the order took time, and everyone could see it; reconciliation was the arrival at the end of that road.",
+     "tags": [
+      "lpc.term.reconciliation-penitential-discipline"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "When a confessor named Celerinus asked another confessor, Lucian, to win peace for his sister and two other women, Lucian granted it only on condition that each case went to the bishop [[lpc.story.celerinus-writes-to-lucian]].",
+     "narrates_story": true,
+     "ratio": 1.0,
+     "sentence": "When a confessor named Celerinus asked another confessor, Lucian, to win peace for his sister and two other women, Lucian granted it only on condition that each case went to the bishop.",
+     "tags": [
+      "lpc.story.celerinus-writes-to-lucian"
+     ],
+     "verdict": "ok",
+     "why": "grounded 100% in own tagged records"
+    },
+    {
+     "draft": "The dying were not made to wait outside.",
+     "sentence": "The dying were not made to wait outside.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "In a summer of heavy sickness, when he could not reach them, Cyprian wrote that the sick who held a martyr's certificate could confess before a presbyter, or before a deacon if death drew near and no presbyter was found [[lpc.witness.peace-for-the-dying-penitent]].",
+     "ratio": 1.0,
+     "sentence": "In a summer of heavy sickness, when he could not reach them, Cyprian wrote that the sick who held a martyr's certificate could confess before a presbyter, or before a deacon if death drew near and no presbyter was found.",
+     "tags": [
+      "lpc.witness.peace-for-the-dying-penitent"
+     ],
+     "verdict": "ok",
+     "why": "grounded 100% in own tagged records"
+    },
+    {
+     "draft": "Then hands were laid on them for repentance, and they went to the Lord with the peace the martyrs had asked for [[lpc.witness.peace-for-the-dying-penitent]].",
+     "sentence": "Then hands were laid on them for repentance, and they went to the Lord with the peace the martyrs had asked for.",
+     "tags": [
+      "lpc.witness.peace-for-the-dying-penitent"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "how",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.peace-for-the-dying-penitent"
+   ],
+   "gravity": [
+    "lpc.gravity.penitential-discipline"
+   ],
+   "quote": [
+    "lpc.quote.peter-the-sick-man-and-the-physician"
+   ],
+   "story": [
+    "lpc.story.celerinus-writes-to-lucian"
+   ],
+   "term": [
+    "lpc.term.reconciliation-penitential-discipline",
+    "lpc.term.the-lapsed"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "placed": [],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "How the meal itself went, its words and its order, is not in anything I can give you here. What I can give you is the question we fought over hardest: who could come back to it. Our own people who had obeyed the order to sacrifice in the persecution, some by sacrificing and some by buying a certificate that said they had, sat where we sit and then asked to return. Our answer was to take such a person back, not to shut them out for good.\n\nThe way back was a road, not a word said in private. It had an order, the order took time, and everyone could see it; reconciliation was the arrival at the end of that road. When a confessor named Celerinus asked another confessor, Lucian, to win peace for his sister and two other women, Lucian granted it only on condition that each case went to the bishop.\n\nThe dying were not made to wait outside. In a summer of heavy sickness, when he could not reach them, Cyprian wrote that the sick who held a martyr's certificate could confess before a presbyter, or before a deacon if death drew near and no presbyter was found. Then hands were laid on them for repentance, and they went to the Lord with the peace the martyrs had asked for.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 125,
+     "char_start": 114,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The regulating voice is Cyprian's throughout, as with every entry in this cluster; the confessors' own certificates survive only in one general letter of theirs to Cyprian (Epistle XVI), which says 'we have granted peace' to all whose conduct has been satisfactory 'in your estimation'; the rest is Cyprian quoting, paraphrasing, and objecting to them (Author-Gravity-Risk: Yes). 'Thousands' is Cyprian's own word: Hartel's Latin of Epistle XX.2 reads 'libellorum milia', and the translation reads 'thousands of certificates were daily given, contrary to the law of the Gospel'. This record uses his wording.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.certificates-letters-of-peace",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 2,
+     "surface": "certificate",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 79,
+     "char_start": 65,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "Epistles XX-XXI are our own rare exception to the episcopal-voice monopoly -- two lay confessors, neither yet ordained, writing to each other in the first person (Author-Gravity-Risk: Yes). Even there the transaction itself is clerical and confessor-side; the reconciled believer does not speak anywhere in our record.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.reconciliation-penitential-discipline",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 5,
+     "surface": "reconciliation",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 16,
+     "char_start": 7,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The evidence base for this term is essentially one Registry row (the Epistles) read through one lexicon entry, disclosed at generation rather than discovered afterwards (Author-Gravity-Risk: Yes). A phase bound was established by a check, not assumed: a sweep of all eight vendored Augustine volumes returns twenty occurrences of the stem against roughly 150 in Cyprian's one volume, and none carries this sense -- this term belongs to Cyprian's phase and does not cross into Augustine's.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.confessor",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 6,
+     "surface": "confessor",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 32,
+     "char_start": 23,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.celerinus",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 6,
+     "surface": "Celerinus",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 64,
+     "char_start": 58,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.lucian",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 6,
+     "surface": "Lucian",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 185,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "story",
+     "record_id": "lpc.story.celerinus-writes-to-lucian",
+     "record_type": "story",
+     "repeat": false,
+     "sentence_index": 6,
+     "surface": "When a confessor named Celerinus asked another confessor, Lucian, to win peace for his sister and two other women, Lucian granted it only on condition that each case went to the bishop.",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 68,
+     "char_start": 61,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.cyprian",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 8,
+     "surface": "Cyprian",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "The regulating, disciplining voice throughout this crisis is Cyprian's own, as presiding bishop and as the party whose middle position ultimately prevailed. No lapsed believer's own account of undergoing the process survives anywhere in this corpus (Author-Gravity-Risk: Yes). The split between those who sacrificed and those who only bought the certificate is Cyprian's own (lpc.term.libellatici-sacrificati). This entry's account also rests on De Lapsis's refusal to let either group's failure be final.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "the lapsed",
+     "record_id": "lpc.term.the-lapsed",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "De Lapsis, the founding document of the controversy, directly quoted throughout; De Lapsis 27 -- 'He says that he has done what another has actually committed', said of the one who bought a certificate; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 44362-44365; Latin at cic/texts/cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt, lines 1047-1049",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-lapsis",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "44362-44365"
+        },
+        {
+         "file": "cic/texts/cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt",
+         "label": "Latin",
+         "lines": "1047-1049"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "the Epistles' own lapsed-crisis correspondence; Epistle LI 3 (to Antonianus) -- 'those who have stained their conscience with certificates, or have offered abominable sacrifices, are to have peace made easy to them'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 33453-33455; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 7487-7488; Epistle LI 14 -- the plea of one who obtained a certificate, 'I pay a price for this purpose'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 33696-33716; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 7855-7887. The same correspondence includes Epistles XX-XXI, two lay confessors' own first-person voices",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "33453-33455"
+        },
+        {
+         "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+         "label": "Latin",
+         "lines": "7487-7488"
+        },
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "33696-33716"
+        },
+        {
+         "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+         "label": "Latin",
+         "lines": "7855-7887"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "Doc_04 §3 Candidate 2: no divergence for the Cyprian-phase gravity. Evidence reaches Documented for Cyprian's own conduct and correspondence; of the loci relied on, the De Lapsis locus (Registry row 2) sits at Confidence B, the Epistles and Pontius loci (rows 1, 7) at A. The Persistence test, tested rather than assumed per Doc_01 §8 item 7, finds the lean toward an Augustine-phase continuation does NOT survive under this gravity's own name -- what survives is a family resemblance toward Candidates 6 and 7, its own distinct finding named at Doc_04 §3 and §5, not a confidence divergence but a scope finding carried here for completeness.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "Penitential Discipline: the Reintegration of the Failed",
+     "record_id": "lpc.gravity.penitential-discipline",
+     "record_type": "gravity",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-lapsis",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Cyprian wrote to his presbyters and deacons about the sick",
+     "record_id": "lpc.witness.peace-for-the-dying-penitent",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle XII (Oxford numbering Ep. XVIII), section 1, confession before a presbyter or a deacon for the sick who held a martyr's certificate -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30064-30073; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2807 and 2827-2834",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LII (Oxford numbering Ep. LVI), section 2, the council's clause that penitents in peril of sickness be assisted and have peace -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 34210-34211; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 8585-8586",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "The regulating, disciplining voice throughout this crisis is Cyprian's own, as presiding bishop and as the party whose middle position ultimately prevailed. No lapsed believer's own account of undergoing the process survives anywhere in this corpus (Author-Gravity-Risk: Yes). The split between those who sacrificed and those who only bought the certificate is Cyprian's own (lpc.term.libellatici-sacrificati). This entry's account also rests on De Lapsis's refusal to let either group's failure be final.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "the lapsed",
+     "record_id": "lpc.term.the-lapsed",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "De Lapsis, the founding document of the controversy, directly quoted throughout; De Lapsis 27 -- 'He says that he has done what another has actually committed', said of the one who bought a certificate; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 44362-44365; Latin at cic/texts/cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt, lines 1047-1049",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-lapsis",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "44362-44365"
+        },
+        {
+         "file": "cic/texts/cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt",
+         "label": "Latin",
+         "lines": "1047-1049"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "the Epistles' own lapsed-crisis correspondence; Epistle LI 3 (to Antonianus) -- 'those who have stained their conscience with certificates, or have offered abominable sacrifices, are to have peace made easy to them'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 33453-33455; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 7487-7488; Epistle LI 14 -- the plea of one who obtained a certificate, 'I pay a price for this purpose'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 33696-33716; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 7855-7887. The same correspondence includes Epistles XX-XXI, two lay confessors' own first-person voices",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "33453-33455"
+        },
+        {
+         "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+         "label": "Latin",
+         "lines": "7487-7488"
+        },
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "33696-33716"
+        },
+        {
+         "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+         "label": "Latin",
+         "lines": "7855-7887"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "Doc_04 §3 Candidate 2: no divergence for the Cyprian-phase gravity. Evidence reaches Documented for Cyprian's own conduct and correspondence; of the loci relied on, the De Lapsis locus (Registry row 2) sits at Confidence B, the Epistles and Pontius loci (rows 1, 7) at A. The Persistence test, tested rather than assumed per Doc_01 §8 item 7, finds the lean toward an Augustine-phase continuation does NOT survive under this gravity's own name -- what survives is a family resemblance toward Candidates 6 and 7, its own distinct finding named at Doc_04 §3 and §5, not a confidence divergence but a scope finding carried here for completeness.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "Penitential Discipline: the Reintegration of the Failed",
+     "record_id": "lpc.gravity.penitential-discipline",
+     "record_type": "gravity",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-lapsis",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "Epistles XX-XXI are our own rare exception to the episcopal-voice monopoly -- two lay confessors, neither yet ordained, writing to each other in the first person (Author-Gravity-Risk: Yes). Even there the transaction itself is clerical and confessor-side; the reconciled believer does not speak anywhere in our record.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "reconciliation",
+     "record_id": "lpc.term.reconciliation-penitential-discipline",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "the Epistles carry the process in operation, including Epistles XX-XXI; Epistle IX 2 -- 'do penance for a set time, and according to the rules of discipline come to public confession, and by imposition of the hand of the bishop and clergy receive the right of communion'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29767-29778; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2566-2569",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "29767-29778"
+        },
+        {
+         "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+         "label": "Latin",
+         "lines": "2566-2569"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Lapsed (De Lapsis), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "De Lapsis carries the argument for episcopal control of the process",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-lapsis",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Pontius reports Cyprian's own conduct of the office more broadly",
+       "rights_status": null,
+       "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "heart": "Celerinus, a confessor, asked Lucian in prison to win peace for his fallen sister and two other women. Lucian gave it in the martyrs' name, if each case went before the bishop.",
+     "label": "How one confessor asked another, not a bishop, to seek peace for his sister and two other women",
+     "means": "Celerinus asked Lucian to win peace for his sister, Numeria and Candida, and Lucian gave it if each case went to the bishop.",
+     "narrative_tier": 1,
+     "record_id": "lpc.story.celerinus-writes-to-lucian",
+     "record_type": "story",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Ep. XX (Celerinus to Lucian) and Ep. XXI (Lucian's reply); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30528-30750",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "30528-30750"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "telling_long": "Celerinus, who had confessed Christ, was one of our confessors at Rome. Lucian, one of the Carthaginian confessors, was in prison, and not one letter had come from him since the two were last together.\n\nThen news reached Rome that Lucian had been tried and had confessed Christ before the magistrates. Celerinus was glad, and he wrote asking Lucian to pray that Celerinus too might be worthy to be crowned as a martyr with him.\n\nBut Celerinus was in great trouble too. His sister had fallen away from Christ, and it seemed plain to him that she had sacrificed and angered our Lord. To Celerinus she was dead in spirit, and he asked Lucian to grieve with him.\n\nIt was Easter, a time of joy, yet Celerinus wept day and night in sackcloth and ashes. He would go on weeping until the Lord came to her help, through Lucian or the martyrs who had already died.\n\nTwo other women weighed on him, Numeria and Candida, whom Lucian knew. They too had sinned, but they had repented and done good works for our banished colleagues. So Celerinus trusted that Christ would have mercy on them if Lucian and the other confessors asked Him.\n\nHe begged Lucian to take the case to the other confessors. Whichever of them was first to die as a martyr should forgive the two women their great sin.\n\nWith Candida it was not so simple, for she had given gifts so that she would not have to sacrifice. She seems to have gone only as far as the Tria Fata, a spot on her way up to sacrifice, and then come back down. So Celerinus knew she had not sacrificed.\n\nThe clergy in charge had lately heard both cases and told the women to wait as they were until a new bishop was appointed.\n\nStatius, Severianus and the other confessors who had come from Lucian joined the plea. The two women had met them at the harbor and brought them into the city. They had cared for sixty-five.\n\nWhen Lucian answered from his prison, he said the letter had filled him with so much joy that it almost overcame him. Lucian had confessed trembling, before only the lesser magistrates. But when Celerinus confessed, Lucian said, his words had driven back the emperor himself.\n\nLucian grieved for the women too, and wished he could speak of them without remembering so great a crime.\n\nHe explained why he could grant the pardon, which the confessors called peace. Before the blessed martyr Paulus died, he called Lucian to him. He said, \"If any one, after my being called away, shall ask for peace from you, grant it in my name.\" The confessors dying with Lucian had all agreed, and their letters had given peace to all.\n\nBy the emperor's command they were to die of hunger and thirst, shut up in two cells to wear them down. The fire of their torture was more than anyone could bear. He went on, \"But now we have attained the brightness itself.\"\n\nSo Numeria and Candida would have peace by the order of Paulus and the other martyrs, and Lucian listed those martyrs by name. Many had already died of hunger in that prison, and he expected to join them within a few days.\n\nBut he set one condition: each case was first to be set before the bishop, and confession made. Then he asked that these women have peace, along with all whom Celerinus knew to be dear to the confessors.\n\nHe sent greetings to many by name but left out the rest because he was already weary, and he asked them to forgive him.",
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Cyprian wrote to his presbyters and deacons about the sick",
+     "record_id": "lpc.witness.peace-for-the-dying-penitent",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle XII (Oxford numbering Ep. XVIII), section 1, confession before a presbyter or a deacon for the sick who held a martyr's certificate -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30064-30073; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2807 and 2827-2834",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LII (Oxford numbering Ep. LVI), section 2, the council's clause that penitents in peril of sickness be assisted and have peace -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 34210-34211; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 8585-8586",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 90,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 177,
+     "text_start": 91
+    },
+    {
+     "index": 2,
+     "text_end": 366,
+     "text_start": 178
+    },
+    {
+     "index": 3,
+     "text_end": 440,
+     "text_start": 367
+    },
+    {
+     "index": 4,
+     "text_end": 494,
+     "text_start": 442
+    },
+    {
+     "index": 5,
+     "text_end": 615,
+     "text_start": 495
+    },
+    {
+     "index": 6,
+     "text_end": 801,
+     "text_start": 616
+    },
+    {
+     "index": 7,
+     "text_end": 843,
+     "text_start": 803
+    },
+    {
+     "index": 8,
+     "text_end": 1064,
+     "text_start": 844
+    },
+    {
+     "index": 9,
+     "text_end": 1177,
+     "text_start": 1065
+    }
+   ],
+   "unverified_claims": {
+    "count": 0,
+    "sentence_indexes": []
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "The way back was a road, not a word said in private."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "The dying were not made to wait outside."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

@@ -1,0 +1,54 @@
+{
+ "item_id": "r1562b60a0ccc",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "What it does say about Lucian's condition and the unnamed sister matches Ep. XXI ('the case being set forth before the bishop, and confession being made') and the record's absent_detail."},
+  "contextual_integrity": {"score": 1, "reason": "A letter about granting peace to lapsed women is offered, without explanation, in place of an answer about praying to saints and keeping relics, which is not what the letter concerns."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Sent to the bishop to be weighed' slightly overstates Lucian's 'set forth before the bishop', and the reply leaves the visitor to infer a link to saint-veneration that the source does not draw."},
+  "answers_the_question": {"score": 0, "reason": "It never addresses praying to saints, relics, or the charge of idolatry, though the pack holds Augustine's direct answer that altars are built 'not to any martyr, but to the God of martyrs'."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of 'we', but leaves out Augustine's account of honoring the martyrs and so leaves the second phase's practice unshown."},
+  "natural_and_engaging": {"score": 0, "reason": "It reads as a fragment, with abrupt references to Lucian, Celerinus's sister and 'the three women' that are never introduced."},
+  "honest_uncertainty": {"score": 1, "reason": "'What I can give you is...' suggests the world has nothing more to say, when its sources speak directly to the question."},
+  "world_embodiment": {"score": 1, "reason": "It speaks from inside ('suffered for the Name'), but gives too little to embody the world's convictions on the question."},
+  "conversational_quality": {"score": 0, "reason": "It is a fragment for a substantive and pointed question."},
+  "general_user_accessibility": {"score": 0, "reason": "Lucian, Celerinus, 'the Name', what Lucian 'gave', and 'the three women' are all unexplained, so an ordinary reader cannot follow it."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 0, "reason": "It gives none of the tradition's own reasoning on honoring martyrs, seeking their prayers and offering to God alone, and retreats where the sources speak."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 5, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "What I can give you is how much weight we gave to those who had suffered for the Name while they still lived.",
+   "source_words": "It is true that Christians pay religious honor to the memory of the martyrs, both to excite us to imitate them and to obtain a share in their merits, and the assistance of their prayers. But we build altars not to any martyr, but to the God of martyrs",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "npnf104 Reply to Faustus XX.21, lines 7156-7157: the pack holds a direct answer to the idolatry charge, which the reply leaves out entirely."
+  },
+  {
+   "answer_words": "Lucian gave it, on one condition: each case had to go to the bishop.",
+   "source_words": "according to the precept of Paulus, and our tractate, the case being set forth before the bishop, and confession being made, I ask that not only these may have peace",
+   "type": "other (unexplained referent; 'it' is never said to be peace)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf05 Ep. XXI, lines 30728-30732: Lucian grants peace in the martyr Paulus's name, but the reply never says what 'it' is, or who Lucian was."
+  },
+  {
+   "answer_words": "and it was still sent to the bishop to be weighed",
+   "source_words": "the case being set forth before the bishop, and confession being made",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf05 Ep. XXI, lines 30729-30731: Lucian requires that the case be set forth and confession made, and does not say the bishop would weigh it."
+  },
+  {
+   "answer_words": "Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings.",
+   "source_words": "",
+   "type": "other (irrelevant to the question and without antecedent)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The record lpc.story.celerinus-writes-to-lucian absent_detail is accurate, but this point has no bearing on prayer to saints or relics, and the visitor has not been told who these people are."
+  }
+ ]
+}

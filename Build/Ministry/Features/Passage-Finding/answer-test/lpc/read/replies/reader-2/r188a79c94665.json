@@ -1,0 +1,46 @@
+{
+ "item_id": "r188a79c94665",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Augustine quotation follows the record's rendering of NPNF lines 28354-28357 faithfully, but the reply invents a binding tithe law and says the world holds to it, against the source's 'a tenth if thou choosest'."},
+  "contextual_integrity": {"score": 1, "reason": "The Psalm 147 sermon is used in its own setting, but the Pontius plague story, which is about mercy in a plague, is brought in loosely as an account of where giving went."},
+  "interpretive_fidelity": {"score": 0, "reason": "It claims the tithe 'binds every believer under church law', which the sermon contradicts and the record's not_for expressly rules out."},
+  "answers_the_question": {"score": 2, "reason": "Both parts are answered early and directly: a tenth was optional and counted little, and the way to decide was to set aside a fixed share."},
+  "fidelity_to_the_world": {"score": 0, "reason": "It ascribes a much later church body's binding ruling to the world as its own position ('we hold to that'), overriding the preacher's own view."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening reads naturally, but the jarring Trent sentence and the loosely tied final paragraph spoil the flow."},
+  "honest_uncertainty": {"score": 1, "reason": "It honestly says the sermon does not show what the church collected, but presents a contrary binding rule as settled."},
+  "world_embodiment": {"score": 1, "reason": "Mostly spoken from within as 'our preacher', but it then reaches outside the world to a later council's authority."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question, with one quotation and a short follow-on."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain and easy to follow; the only names, Augustine and Pontius, are given with enough context."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative names the Council of Trent, a church body more than a thousand years after its own years, as something it knows and holds to."},
+  "depth_score": {"score": 1, "reason": "It gives the fixed-share advice but drops the sermon's own reasoning, that the Pharisees gave a tenth and a believer's righteousness must exceed theirs."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "As the Council of Trent later taught, the tithe binds every believer under church law, and we hold to that.",
+   "source_words": "Cut off some part of thy income; a tenth if thou choosest, though that is but little.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf108_augustine-exposition-psalms.xml lines 28354-28357 (Psalm CXLVII section 13) leaves the tenth to choice; the record lpc.quote.cut-off-then-and-prune-off-some-fixed-sum gives years 391-430 and lists as not_for 'a claim that the church required a tithe of all its members'. The Council of Trent lies far outside the world's years."
+  },
+  {
+   "answer_words": "the tithe binds every believer under church law, and we hold to that.",
+   "source_words": "a tenth if thou choosest, though that is but little.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "npnf108 lines 28354-28357; it also contradicts the reply's own opening, 'A tenth was something a believer among us could choose to give'."
+  },
+  {
+   "answer_words": "Who the giving reached is clearer in Cyprian's years. Pontius tells that when plague came, our bishop preached love even of enemies, and help went out beyond believers, not only to our own.",
+   "source_words": "On the people assembled together in one place he first of all urged the benefits of mercy, teaching by examples from divine lessons, how greatly the duties of benevolence avail to deserve well of God.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 27920-28000 (Pontius, Life of Cyprian 9-10): the passage is about mercy and labor in a plague, some of it given by the poor who had no money, not about how giving was decided or distributed; the link to tithing is loose."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "item_id": "r963ea0c6e346",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Enchiridion 111 rendering matches its record and source clause by clause, but the closing claim that nothing in hand speaks of the devil is false against the sources, including the quoted passage itself."},
+  "contextual_integrity": {"score": 2, "reason": "Enchiridion 111 and 112 are used as they work in Augustine's own argument about the end of the lost."},
+  "interpretive_fidelity": {"score": 2, "reason": "The reply claims no more than the chapters bear: endless punishment, degrees of misery, and only a supposed easing of pain."},
+  "answers_the_question": {"score": 1, "reason": "It answers the first half at once, but refuses the second half on the devil, which the sources do answer."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Augustine as the writer and shows the tension with the 'very many' around him who found the teaching hard."},
+  "natural_and_engaging": {"score": 1, "reason": "The answer is clear, but most of it is one long block quotation and the ending is a flat disclaimer."},
+  "honest_uncertainty": {"score": 1, "reason": "It invents uncertainty about the devil where the sources speak plainly, though it states Augustine's allowed respite honestly."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but the line 'nothing I can give you here speaks' steps outside the world into talk of an evidence set."},
+  "conversational_quality": {"score": 1, "reason": "Its size suits the question, but it leans on a long quotation instead of speaking."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and needs no specialist knowledge."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Nothing later is named, but 'nothing I can give you here speaks' leans on the project's frame rather than the speaker's own world."},
+  "depth_score": {"score": 1, "reason": "It gives Augustine's two kingdoms and the allowed respite, but it retreats into 'I cannot tell you' on the devil where Augustine names the devil's kingdom and the condemned view of Origen."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "On the devil by name, nothing I can give you here speaks, so I cannot tell you what our bishops said of him.",
+   "source_words": "for he believed that even the devil himself and his angels, after suffering those more severe and prolonged pains which their sins deserved, should be delivered from their torments, and associated with the holy angels. But the Church, not without reason, condemned him for this and other errors",
+   "type": "other",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "other: false claim that the sources are silent. City of God XXI.17, cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml lines 43958-43970; also Enchiridion 111 (npnf103 lines 23591-23604): 'the other the devil's ... both, however, consisting of angels and men', in eternal death without end."
+  },
+  {
+   "answer_words": "nothing I can give you here speaks",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the voice uses the project's own frame (a set of materials it can 'give') rather than speaking from inside its world."
+  }
+ ]
+}

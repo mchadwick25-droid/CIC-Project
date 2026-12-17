@@ -1,0 +1,586 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+   ],
+   "sentence": "When the Manichaean Faustus mocked the Sabbath as the fetters of Saturn, Augustine wrote back to him and his followers: “What you call Sunday we call the Lord’s day. On it we do not worship the sun, but the Lord’s resurrection. In the same way, the fathers kept the rest of the Sabbath, but not because they worshipped Saturn. They kept it because it was required of them at that time. For it was a shadow of things to come, as the apostle testifies.”"
+  }
+ ],
+ "citations": [
+  "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Did you worship on Sunday or the Sabbath?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Did you worship on Sunday or the Sabbath?"
+    }
+   ],
+   "kind": "how",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-13",
+ "net_sentences": [
+  {
+   "draft": "We kept the Lord's day.",
+   "sentence": "We kept the Lord's day.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (proper-noun:[\"lord's\"]) with no citation tag"
+  },
+  {
+   "draft": "When the Manichaean Faustus mocked the Sabbath as the fetters of Saturn, Augustine wrote back to him and his followers: [[quote:lpc.quote.what-you-call-sunday-we-call-the-lords-day]]",
+   "placed_quote": "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+   "sentence": "When the Manichaean Faustus mocked the Sabbath as the fetters of Saturn, Augustine wrote back to him and his followers: “What you call Sunday we call the Lord’s day. On it we do not worship the sun, but the Lord’s resurrection. In the same way, the fathers kept the rest of the Sabbath, but not because they worshipped Saturn. They kept it because it was required of them at that time. For it was a shadow of things to come, as the apostle testifies.”",
+   "tags": [
+    "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "That reply says why we kept the day, not what we did when we gathered on it, and it does not tell you whether everyone among us laid down work that day.",
+   "sentence": "That reply says why we kept the day, not what we did when we gathered on it, and it does not tell you whether everyone among us laid down work that day.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  }
+ ],
+ "offered": [
+  "lpc.limit.the-outsiders-own-view",
+  "lpc.witness.blamed-for-the-worlds-troubles",
+  "lpc.story.the-death-of-cyprian",
+  "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+  "lpc.witness.answerability-as-ground",
+  "lpc.term.the-flock",
+  "lpc.term.suffrage",
+  "lpc.story.election-of-cyprian",
+  "lpc.gravity.pastoral-office-flock-keeping",
+  "lpc.force.congregational-acclamation-overriding-preference",
+  "lpc.force.organized-carthaginian-church"
+ ],
+ "raw_text": "We kept the Lord's day. When the Manichaean Faustus mocked the Sabbath as the fetters of Saturn, Augustine wrote back to him and his followers: [[quote:lpc.quote.what-you-call-sunday-we-call-the-lords-day]]\n\nThat reply says why we kept the day, not what we did when we gathered on it, and it does not tell you whether everyone among us laid down work that day.\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.what-you-call-sunday-we-call-the-lords-day": [
+    {
+     "detail": "Manichaean",
+     "kind": "name",
+     "snippet": "fetters of Saturn. Augustine, writing in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Fau",
+     "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    },
+    {
+     "detail": "Faustus",
+     "kind": "name",
+     "snippet": "ies. How Christians view Sunday and the Sabbath. A reply to Faustus, who scoffed at the Sabbath as the fetters of Saturn. Augus",
+     "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    },
+    {
+     "detail": "Sabbath",
+     "kind": "name",
+     "snippet": "rrection. In the same way, the fathers kept the rest of the Sabbath, but not because they worshipped Saturn. They kept it becau",
+     "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    },
+    {
+     "detail": "Saturn",
+     "kind": "name",
+     "snippet": "pt the rest of the Sabbath, but not because they worshipped Saturn. They kept it because it was required of them at that time.",
+     "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    },
+    {
+     "detail": "wrote",
+     "kind": "genre",
+     "snippet": "in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Faustus the Manichaean, Book XVIII, se",
+     "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+  ],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "We kept the Lord's day. When the Manichaean Faustus mocked the Sabbath as the fetters of Saturn, Augustine wrote back to him and his followers: “What you call Sunday we call the Lord’s day. On it we do not worship the sun, but the Lord’s resurrection. In the same way, the fathers kept the rest of the Sabbath, but not because they worshipped Saturn. They kept it because it was required of them at that time. For it was a shadow of things to come, as the apostle testifies.”\n\nThat reply says why we kept the day, not what we did when we gathered on it, and it does not tell you whether everyone among us laid down work that day.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    ],
+    "sentence": "When the Manichaean Faustus mocked the Sabbath as the fetters of Saturn, Augustine wrote back to him and his followers: “What you call Sunday we call the Lord’s day. On it we do not worship the sun, but the Lord’s resurrection. In the same way, the fathers kept the rest of the Sabbath, but not because they worshipped Saturn. They kept it because it was required of them at that time. For it was a shadow of things to come, as the apostle testifies.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "What you call Sunday we call the Lord’s day, and on it we do not worship the sun, but the Lord’s resurrection. And in the same way, the fathers observed the rest of the Sabbath, not because they worshipped Saturn, but because it was incumbent at that time, for it was a shadow of things to come, as the apostle testifies.",
+      "label": "Reply to Faustus the Manichaean, Reply to Faustus the Manichaean, Book XVIII, section 5 — Augustine, our bishop at Hippo",
+      "means": "Augustine says Christians keep the Lord's day to honor the Lord's resurrection, and that the fathers' Sabbath rest was a shadow of things to come.",
+      "original": [],
+      "record_id": "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Reply to Faustus the Manichaean (Contra Faustum), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": null,
+        "locus": "Reply to Faustus the Manichaean, Book XVIII, section 5; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 6554-6565",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-reply-to-faustus-the-manichaean",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+          "label": "English",
+          "lines": "6554-6565"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "What you call Sunday we call the Lord’s day. On it we do not worship the sun, but the Lord’s resurrection. In the same way, the fathers kept the rest of the Sabbath, but not because they worshipped Saturn. They kept it because it was required of them at that time. For it was a shadow of things to come, as the apostle testifies."
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Reply to Faustus the Manichaean (Contra Faustum), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": null,
+      "locus": "Reply to Faustus the Manichaean, Book XVIII, section 5; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 6554-6565",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-reply-to-faustus-the-manichaean",
+      "translator": null,
+      "vendored": [
+       {
+        "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "label": "English",
+        "lines": "6554-6565"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 97
+   }
+  ],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "ratio": 0.67,
+       "sentence": "We kept the Lord's day.",
+       "tags": [
+        "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+       ],
+       "verdict": "ok",
+       "why": "grounded 67% in own tagged records"
+      }
+     },
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+     ],
+     "inherited_from_preceding": true,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "That reply says why we kept the day, not what we did when we gathered on it, and it does not tell you whether everyone among us laid down work that day.",
+       "tags": [
+        "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 1,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day": [
+      {
+       "detail": "Manichaean",
+       "kind": "name",
+       "snippet": "fetters of Saturn. Augustine, writing in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Fau",
+       "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+      },
+      {
+       "detail": "Faustus",
+       "kind": "name",
+       "snippet": "ies. How Christians view Sunday and the Sabbath. A reply to Faustus, who scoffed at the Sabbath as the fetters of Saturn. Augus",
+       "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+      },
+      {
+       "detail": "Sabbath",
+       "kind": "name",
+       "snippet": "rrection. In the same way, the fathers kept the rest of the Sabbath, but not because they worshipped Saturn. They kept it becau",
+       "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+      },
+      {
+       "detail": "Saturn",
+       "kind": "name",
+       "snippet": "pt the rest of the Sabbath, but not because they worshipped Saturn. They kept it because it was required of them at that time.",
+       "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+      },
+      {
+       "detail": "wrote",
+       "kind": "genre",
+       "snippet": "in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Faustus the Manichaean, Book XVIII, se",
+       "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    ],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "We kept the Lord's day.",
+     "sentence": "We kept the Lord's day.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (proper-noun:[\"lord's\"]) with no citation tag"
+    },
+    {
+     "draft": "When the Manichaean Faustus mocked the Sabbath as the fetters of Saturn, Augustine wrote back to him and his followers: [[quote:lpc.quote.what-you-call-sunday-we-call-the-lords-day]]",
+     "placed_quote": "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "sentence": "When the Manichaean Faustus mocked the Sabbath as the fetters of Saturn, Augustine wrote back to him and his followers: “What you call Sunday we call the Lord’s day. On it we do not worship the sun, but the Lord’s resurrection. In the same way, the fathers kept the rest of the Sabbath, but not because they worshipped Saturn. They kept it because it was required of them at that time. For it was a shadow of things to come, as the apostle testifies.”",
+     "tags": [
+      "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "That reply says why we kept the day, not what we did when we gathered on it, and it does not tell you whether everyone among us laid down work that day.",
+     "sentence": "That reply says why we kept the day, not what we did when we gathered on it, and it does not tell you whether everyone among us laid down work that day.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "how",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.blamed-for-the-worlds-troubles",
+    "lpc.witness.answerability-as-ground"
+   ],
+   "force": [
+    "lpc.force.congregational-acclamation-overriding-preference",
+    "lpc.force.organized-carthaginian-church"
+   ],
+   "gravity": [
+    "lpc.gravity.pastoral-office-flock-keeping"
+   ],
+   "honest_limit": [
+    "lpc.limit.the-outsiders-own-view"
+   ],
+   "quote": [
+    "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+   ],
+   "story": [
+    "lpc.story.the-death-of-cyprian",
+    "lpc.story.election-of-cyprian"
+   ],
+   "term": [
+    "lpc.term.the-flock",
+    "lpc.term.suffrage"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.what-you-call-sunday-we-call-the-lords-day": [
+     {
+      "detail": "Manichaean",
+      "kind": "name",
+      "snippet": "fetters of Saturn. Augustine, writing in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Fau",
+      "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+     },
+     {
+      "detail": "Faustus",
+      "kind": "name",
+      "snippet": "ies. How Christians view Sunday and the Sabbath. A reply to Faustus, who scoffed at the Sabbath as the fetters of Saturn. Augus",
+      "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+     },
+     {
+      "detail": "Sabbath",
+      "kind": "name",
+      "snippet": "rrection. In the same way, the fathers kept the rest of the Sabbath, but not because they worshipped Saturn. They kept it becau",
+      "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+     },
+     {
+      "detail": "Saturn",
+      "kind": "name",
+      "snippet": "pt the rest of the Sabbath, but not because they worshipped Saturn. They kept it because it was required of them at that time.",
+      "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+     },
+     {
+      "detail": "wrote",
+      "kind": "genre",
+      "snippet": "in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Faustus the Manichaean, Book XVIII, se",
+      "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+   ],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "We kept the Lord's day. When the Manichaean Faustus mocked the Sabbath as the fetters of Saturn, Augustine wrote back to him and his followers: “What you call Sunday we call the Lord’s day. On it we do not worship the sun, but the Lord’s resurrection. In the same way, the fathers kept the rest of the Sabbath, but not because they worshipped Saturn. They kept it because it was required of them at that time. For it was a shadow of things to come, as the apostle testifies.”\n\nThat reply says why we kept the day, not what we did when we gathered on it, and it does not tell you whether everyone among us laid down work that day.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 82,
+     "char_start": 73,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 451,
+     "char_start": 120,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "Manichaean",
+       "kind": "name",
+       "snippet": "fetters of Saturn. Augustine, writing in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Fau",
+       "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+      },
+      {
+       "detail": "Faustus",
+       "kind": "name",
+       "snippet": "ies. How Christians view Sunday and the Sabbath. A reply to Faustus, who scoffed at the Sabbath as the fetters of Saturn. Augus",
+       "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+      },
+      {
+       "detail": "Sabbath",
+       "kind": "name",
+       "snippet": "rrection. In the same way, the fathers kept the rest of the Sabbath, but not because they worshipped Saturn. They kept it becau",
+       "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+      },
+      {
+       "detail": "Saturn",
+       "kind": "name",
+       "snippet": "pt the rest of the Sabbath, but not because they worshipped Saturn. They kept it because it was required of them at that time.",
+       "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+      },
+      {
+       "detail": "wrote",
+       "kind": "genre",
+       "snippet": "in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Faustus the Manichaean, Book XVIII, se",
+       "span": "record lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+      }
+     ],
+     "record_id": "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "“What you call Sunday we call the Lord’s day. On it we do not worship the sun, but the Lord’s resurrection. In the same way, the fathers kept the rest of the Sabbath, but not because they worshipped Saturn. They kept it because it was required of them at that time. For it was a shadow of things to come, as the apostle testifies.”",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "What you call Sunday we call the Lord’s day, and on it we do not worship the sun, but the Lord’s resurrection. And in the same way, the fathers observed the rest of the Sabbath, not because they worshipped Saturn, but because it was incumbent at that time, for it was a shadow of things to come, as the apostle testifies.",
+     "label": "Reply to Faustus the Manichaean, Reply to Faustus the Manichaean, Book XVIII, section 5 — Augustine, our bishop at Hippo",
+     "means": "Augustine says Christians keep the Lord's day to honor the Lord's resurrection, and that the fathers' Sabbath rest was a shadow of things to come.",
+     "original": [],
+     "record_id": "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Reply to Faustus the Manichaean (Contra Faustum), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": null,
+       "locus": "Reply to Faustus the Manichaean, Book XVIII, section 5; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 6554-6565",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-reply-to-faustus-the-manichaean",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+         "label": "English",
+         "lines": "6554-6565"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "What you call Sunday we call the Lord’s day. On it we do not worship the sun, but the Lord’s resurrection. In the same way, the fathers kept the rest of the Sabbath, but not because they worshipped Saturn. They kept it because it was required of them at that time. For it was a shadow of things to come, as the apostle testifies.",
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 23,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 475,
+     "text_start": 24
+    },
+    {
+     "index": 2,
+     "text_end": 629,
+     "text_start": 477
+    }
+   ],
+   "unverified_claims": {
+    "count": 1,
+    "sentence_indexes": [
+     0
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "We kept the Lord's day."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "That reply says why we kept the day, not what we did when we gathered on it, and it does not tell you whether everyone among us laid down work that day."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

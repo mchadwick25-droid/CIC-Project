@@ -1,0 +1,46 @@
+{
+ "item_id": "r3302a8b2bb74",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Petilian quotation matches the record's modern rendering, but 'That answer is our rule: any magistrate may drive out any bishop he judges to hold his seat unlawfully' is invented and contradicts the passage's 'pious', 'just' and 'duly and lawfully constituted authority'."},
+  "contextual_integrity": {"score": 1, "reason": "The Petilian passage (c. 400-401) is presented as part of Augustine's later argument for force, though the records place the broad defense of compulsion after his change of mind in Letter 93 and Letter 185."},
+  "interpretive_fidelity": {"score": 0, "reason": "It turns a narrow rhetorical question into a sweeping rule giving any magistrate unchecked power, which the source does not establish."},
+  "answers_the_question": {"score": 1, "reason": "It takes a stance early, but gives little of the actual defense Augustine made (the 'compel them to come in' reading, the converted towns that changed his mind)."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It first calls one bishop's answer 'our rule', then says it is 'not a word for all of us', so whose view this is gets blurred."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening stance is direct and human, but the reply contradicts itself and relies on one long quotation."},
+  "honest_uncertainty": {"score": 1, "reason": "It names Augustine's change of mind and his lack of neutrality, but the overstated 'rule' undercuts that honesty."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but mostly reports Augustine's argument from outside."},
+  "conversational_quality": {"score": 1, "reason": "It is sized reasonably, but the self-contradiction makes it indirect."},
+  "general_user_accessibility": {"score": 1, "reason": "'Donatist' and 'the one communion' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays within the world's own years and figures."},
+  "depth_score": {"score": 1, "reason": "It gives the outline (a late argument against an earlier view) and one passage, but not Augustine's own reasoning from the parable or from the evidence of the converted towns."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "That answer is our rule: any magistrate may drive out any bishop he judges to hold his seat unlawfully.",
+   "source_words": "why may it not also be that a pious man should eject an impious man, or a just man him that is unjust, in the exercise of duly and lawfully constituted authority, from seats which are unlawfully usurped, or retained to the despite of God?",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Answer to Petilian II.19, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 16167-16179; record lpc.quote.a-pious-man-should-eject-an-impious-man not_for 'a claim that this passage speaks for all Christians of his time'"
+  },
+  {
+   "answer_words": "That answer is our rule",
+   "source_words": "a claim that it is the church's settled endorsement of religious persecution throughout",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record lpc.term.compel-them-to-come-in not_for; record lpc.quote.a-pious-man-should-eject-an-impious-man not_for"
+  },
+  {
+   "answer_words": "In his later years he argued that a Christian ruler may use force to bring a separated group back into the one communion. When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing",
+   "source_words": "originally my opinion was, that no one should be coerced into the unity of Christ ... But this opinion of mine was overcome",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The record dates the Petilian passage to 400-401 (lpc.quote.a-pious-man-should-eject-an-impious-man years); record lpc.term.compel-them-to-come-in describes three phases, with the broad defense of compulsion coming later; Letter XCIII.17, cic/texts/npnf101_augustine-confessions-letters.xml lines 38245-38251"
+  }
+ ]
+}

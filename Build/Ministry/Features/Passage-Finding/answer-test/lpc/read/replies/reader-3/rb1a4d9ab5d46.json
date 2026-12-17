@@ -1,0 +1,55 @@
+{
+ "item_id": "rb1a4d9ab5d46",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The two practices it names, the sacrifice at the altar and alms in the church for the dead, match Enchiridion 110, and no quotation is made."},
+  "contextual_integrity": {"score": 1, "reason": "Enchiridion 110 is about whether offerings benefit the dead according to their merit, and the reply loosely recasts it as the place 'where we kept our dead close'."},
+  "interpretive_fidelity": {"score": 1, "reason": "Reading the offerings as closeness to the dead is an unmarked gloss, and it leans the opposite way from Augustine's own argument in On Care for the Dead 16 that the dead do not take part in the affairs of the living."},
+  "answers_the_question": {"score": 1, "reason": "It gives the practice side but sidesteps whether the dead were thought to be near, which Augustine addresses directly, and it opens on a 'That' with no antecedent."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It presents the offerings as the community's practice and does not make anyone speak for every believer's feeling."},
+  "natural_and_engaging": {"score": 1, "reason": "Gentle but clipped, beginning mid-thought and turning to what the record lacks."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit on ordinary believers' feelings is real, but it is stretched so as to hide that the world's bishop speaks plainly about whether the dead visit the living."},
+  "world_embodiment": {"score": 1, "reason": "The first paragraph speaks from inside; the second takes an archivist's stance on the record."},
+  "conversational_quality": {"score": 1, "reason": "Suitably short for a tender question, but it starts with a broken reference and gives the visitor little to hold."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words and short sentences an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "'What has come down to us' is something a bishop could say of writings handed down from earlier bishops; nothing later is named."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'our writings do not say' where On Care for the Dead 16 gives Augustine's reasoned answer about whether his own dead mother visits him, and Monica's request at the altar is left unused."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Whether an ordinary believer among us felt a father still in the room, our writings do not say.",
+   "source_words": "If the souls of the dead took part in the affairs of the living, and if it were their very selves that, when we see them, speak to us in sleep; to say nothing of others, there is my own self, whom my pious mother would no night fail to visit",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "On Care to Be Had for the Dead 16, cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 44244-44248: the passage speaks of the dead being seen in sleep and argues they do not visit, so the writings do speak to the question."
+  },
+  {
+   "answer_words": "That is where we kept our dead close.",
+   "source_words": "Then if our parents have forsaken us, how take they part in our cares and affairs?",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Enchiridion 110 (npnf103 lines 23550-23582) frames the offerings by their benefit to the dead, and On Care for the Dead 16 (lines 44244-44248) argues the dead are not present in our affairs; the sentence also has no antecedent."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Whether an ordinary believer among us felt a father still in the room, our writings do not say.",
+   "upheld": true,
+   "reason": "Narrowly no lay believer's feeling survives, but On Care for the Dead 16 speaks directly of the dead seen in sleep and whether they visit, so implying silence misleads the visitor."
+  },
+  {
+   "answer_words": "What we can show you is the practice, and in it the dead were not set aside.",
+   "upheld": false,
+   "reason": "Enchiridion 110 says the offerings were made 'on behalf of all the baptized dead', so the practice did not set the dead aside; the limit Augustine draws concerns their benefit, not whether they were remembered."
+  },
+  {
+   "answer_words": "What has come down to us is mostly what a bishop saw and decided, not what the person in front of him felt.",
+   "upheld": false,
+   "reason": "A bishop inside the world can speak of writings handed down from earlier bishops; the line names no later knowledge, body or event."
+  }
+ ]
+}

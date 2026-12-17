@@ -1,0 +1,51 @@
+{
+ "item_id": "r52f7c69ba211",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The quoted words render On Care to Be Had for the Dead 16 faithfully clause by clause and are correctly attributed to Augustine."},
+  "contextual_integrity": {"score": 1, "reason": "Only the conditional premise is quoted; the same section's conclusion, that dead parents 'have forsaken us' and do not take part in our cares, is left out, so a grieving reader may miss that his answer is no."},
+  "interpretive_fidelity": {"score": 1, "reason": "'It does not tell you ... what he knows of you' understates a passage that argues the dead do not know 'what we are doing, or what we suffer'."},
+  "answers_the_question": {"score": 1, "reason": "It never says plainly what Augustine concluded about the dead being close, nor what the world did to keep its dead in mind."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the view as 'one bishop' reasoning and does not make it the whole world's view."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is gentle and fitting for grief, but the body is a block quotation with little of the speaker's own voice."},
+  "honest_uncertainty": {"score": 1, "reason": "'We do not claim to know' hedges a point on which its own source takes a firm position."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but reports a text rather than speaking from the world's practice of remembering the dead at the altar."},
+  "conversational_quality": {"score": 1, "reason": "It is sized well for a tender question but answers it indirectly."},
+  "general_user_accessibility": {"score": 1, "reason": "The quoted conditional is hard to follow without its conclusion, so an ordinary reader may not see the point of the argument."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives one striking image but not Augustine's reasoning (angelic workings, the Psalm on parents forsaking us) nor the offerings and remembrance of Enchiridion 110 and Monica's request."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 3, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "That is one bishop reasoning from his own mother's love for him.",
+   "source_words": "Then if our parents have forsaken us, how take they part in our cares and affairs? But if parents do not, who else are there of the dead who should know what we are doing, or what we suffer?",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 44244-44248 (On Care to Be Had for the Dead 16): the mother is a premise in an argument that the dead do not visit or take part in the living's affairs; the reply gives the premise without the conclusion."
+  },
+  {
+   "answer_words": "It does not tell you where your father is, or what he knows of you, and we do not claim to know that either.",
+   "source_words": "how are the dead mixed up with affairs and doings of the living, either for cognizance or help?",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf103 lines 44244-44248: Augustine argues the dead do not know what the living do, so the source does not leave this open."
+  },
+  {
+   "answer_words": "and we do not claim to know that either",
+   "source_words": "This only I ask, that you will remember me at the Lord's altar, wherever you be.",
+   "type": "other (relevant practice of the world withheld)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf101 Confessions IX.11.27, lines 14192-14195, and npnf103 Enchiridion 110, lines 23550-23582: the world kept its dead close through offerings and remembrance at the altar, which the reply leaves out."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "That is one bishop reasoning from his own mother's love for him.", "upheld": true, "reason": "The mother's love is a premise in an argument that the dead do not visit the living, and the reply omits that conclusion, changing what the visitor takes from it."},
+  {"answer_words": "It does not tell you where your father is, or what he knows of you, and we do not claim to know that either.", "upheld": true, "reason": "The same section argues the dead do not know what the living do or suffer, so the reply hedges a point the source answers."},
+  {"answer_words": "It does not tell you where your father is, or what he knows of you", "upheld": true, "reason": "Same fault: the passage does speak to what the dead know, and the reply says it does not."}
+ ]
+}

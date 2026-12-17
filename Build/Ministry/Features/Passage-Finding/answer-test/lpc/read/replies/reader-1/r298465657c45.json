@@ -1,0 +1,46 @@
+{
+ "item_id": "r298465657c45",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The quotation faithfully renders Enchiridion 111, but the reply says it comes from 'a letter of the year 417 to a deacon of Hippo named Paulinus', an invented source, date and addressee."},
+  "contextual_integrity": {"score": 2, "reason": "Enchiridion 111-112 are used as they work: a statement of two endless kingdoms, and a concession to the many who soften it."},
+  "interpretive_fidelity": {"score": 1, "reason": "The doctrine on punishment is stated within what the source bears, but the reply wrongly says the sources say nothing of the devil."},
+  "answers_the_question": {"score": 1, "reason": "It answers 'everyone saved' early and plainly, but fails on the devil, which the visitor asked about by name and which the sources address."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We did not hold' is fair for both bishops (Cyprian's To Demetrianus agrees), but the reply rests on Augustine alone and only touches the dissent of the 'very many' he names."},
+  "natural_and_engaging": {"score": 1, "reason": "The quotation is long and makes up most of the reply, and the last line is mechanical, with the voice talking about what it can be given."},
+  "honest_uncertainty": {"score": 0, "reason": "It claims ignorance about the devil where Enchiridion 111 and City of God XXI.17 speak directly, hedging a settled matter into nothing."},
+  "world_embodiment": {"score": 1, "reason": "It opens from within ('we did not hold'), but the last line steps outside the world to speak of what material it can give."},
+  "conversational_quality": {"score": 1, "reason": "A long block quotation dominates a short answer, and the second half of the question is dropped."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and the quotation is in readable modern English."},
+  "inside_time_and_tradition": {"score": 2, "reason": "No later events, bodies or present-day framing appear in Datus's words."},
+  "depth_score": {"score": 1, "reason": "It gives the two-kingdoms text and the concession on respite, but leaves out the condemned view that the devil would be freed, and Augustine's argument against the 'tender-hearted'."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "He set this down in a letter of the year 417 to a deacon of Hippo named Paulinus.",
+   "source_words": "Enchiridion, chapter 111 (chapter CXI in the Latin)",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record lpc.quote.the-life-and-the-death-shall-both-be-without-end and cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 23591-23604: the passage is from the Enchiridion, a handbook, not a letter of 417 to a deacon named Paulinus."
+  },
+  {
+   "answer_words": "On the devil by name, nothing I can give you here speaks, so I cannot tell you what our bishops said of him.",
+   "source_words": "for he believed that even the devil himself and his angels... should be delivered from their torments, and associated with the holy angels. But the Church, not without reason, condemned him for this and other errors",
+   "type": "other: false claim that the sources are silent",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "City of God XXI.17, cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml lines 43958-43970; and Enchiridion 111 itself, quoted in the reply, names 'the devil's' kingdom of bad angels and men, whose death is 'without end'."
+  },
+  {
+   "answer_words": "nothing I can give you here speaks",
+   "source_words": "",
+   "type": "other: the voice talks about the material it has been given instead of speaking from within the world",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The phrase refers to the answer's own evidence, not to anything in the world's record."
+  }
+ ]
+}
