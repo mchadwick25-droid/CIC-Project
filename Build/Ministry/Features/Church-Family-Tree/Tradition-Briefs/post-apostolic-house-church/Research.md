@@ -462,6 +462,8 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | "They met in one another's houses" (as a habit everywhere), or "small gatherings" | At Rome Justin knew no meeting but the one at Martinus's, where he lived; Justin's Apology says all from town and country gathered in one place; Celsus, an opponent, speaks of private houses. No old source gives their size | R94, R99, R135 |
 | "elders chosen by the church" (Rome's letter) | Rome's letter says men appointed by the apostles, or afterwards by other eminent men, with the whole church's consent | R8, R9, R10 |
 | "Christian slaves tortured", or "made to confess to crimes charged against them" (Justin) | Justin says the persecutors dragged "our" household slaves, children or frail women, to torture, to make them admit the made-up crimes charged against the Christians; he does not say the slaves were Christians | R174 |
+| "Rome asked whoever caused the split (or the guilty) to leave" | Rome's letter asks whoever among them is noble-minded, compassionate and full of love to say: if this strife is on my account, I will leave and do what the people decide | R12 |
+| "They prized (or kept) peace with their elders" as a habit of every church | Rome urged Corinth, which had put out some of its elders, to live at peace with them; Ignatius urged churches to hold to their overseer, elders and helpers; Polycarp wrote together with his elders | R10, R11, R12, R45, R56, R160 |
 
 ## Not for the brief
 
