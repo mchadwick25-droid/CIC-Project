@@ -120,11 +120,11 @@ def test_world_codes_come_from_git_when_a_sparse_checkout_holds_only_records_wor
 
 
 def test_world_codes_come_from_git_when_a_sparse_checkout_holds_only_some_worlds(repo):
-    for code in ("syr", "rzg"):
+    for code in ("syr", "witt"):
         (repo / "records" / code).mkdir(parents=True)
         (repo / "records" / code / "a.md").write_text("x\n", encoding="utf-8")
     _git(repo, "add", "-A")
     _git(repo, "commit", "-q", "-m", "records")
     (repo / "records" / "syr" / "a.md").unlink()
     (repo / "records" / "syr").rmdir()
-    assert clc._world_codes() == ["rzg", "syr"]
+    assert clc._world_codes() == ["syr", "witt"]

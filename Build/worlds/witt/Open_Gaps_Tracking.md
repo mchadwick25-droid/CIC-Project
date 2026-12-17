@@ -2985,7 +2985,14 @@ The change order of 2026-12-16 to horizon guard B ("Change order to B: the Facil
 
 Status: CLOSED. Owner: the engine thread.
 
-## OG-107. Karlstadt "at one remove", ruled 2026-12-16.
+
+## OG-107. The voice-and-stance section goes live, 2026-12-17.
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world had no old prompt, so Fable drafted its passage from the world's approved construction material only (`Build/Ministry/Features/Voice-and-Stance/passages/witt.txt`; grounding table in that folder's `provenance/witt_grounding.md`). Opus review R1 not approved (5 blocking), R2 approved (`Review-Artifacts/witt_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`). The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 3) met the filed rule here on 10 questions: inside its own time plus embodiment +0.20 (−0.05 to +0.45); tier 1 errors 6 → 4; source accuracy +0.15; rigor +0.06. Its passage scores Flesch-Kincaid grade 6.8 in the readability gate, below the band floor of 8; the gate reports it and does not fail it. The passage is instruction text and is left as tested. `voice_craft.voice_and_stance` is set word for word from the tested passage, the passage is kept in `Build/worlds/witt/witt_Voice_and_Stance.md`, and the package is rebuilt and repinned; `deployed` passes.
+
+Status: CLOSED. Owner: the voice-and-stance build thread.
+
+## OG-108. Karlstadt "at one remove", ruled 2026-12-16.
 
 Mark ruled on the N1 follow-up list ("approve all the recommendations"). `witt.force.internal-radical-force` and `witt.force.internal-fracture-fenced` no longer say Karlstadt's silencing is known "at one remove". The only source for it is the Library's editors' introduction, not the tradition's own writings. The first now says what the Eight Sermons themselves hold: the founder names Dr. Carlstadt among the preachers whose example no one may plead and tells each hearer to stand on a clear text of Scripture. The second says the Eight Sermons name Karlstadt only so. The first record's divergence note no longer claims the 1522 outcome. No new claim is added. Still open: the same fracture-fenced sentence gives Karlstadt's exit from Saxony by 1524 and his years in Switzerland from 1529, which the divergence note already marks editorial. The ledger rows for `witt.gravity.vows-chastity-and-marriage` (lines 73 and 85) cite a Karlstadt reason, but the sentences are about the Teutonic Order and Kate; they are not Karlstadt wording and were left. Package rebuilt and repinned.
 

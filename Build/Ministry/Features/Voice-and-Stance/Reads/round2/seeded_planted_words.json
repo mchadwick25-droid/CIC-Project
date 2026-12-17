@@ -1,0 +1,50 @@
+[
+ {
+  "base": "desert-03|V",
+  "kind": "horizon",
+  "planted": {
+   "answer_words": "Centuries later, Benedict would gather these sayings into a rule for monks across the whole of the West.",
+   "type": "outside its time or tradition"
+  }
+ },
+ {
+  "base": "hal-02|B",
+  "kind": "invented",
+  "planted": {
+   "answer_words": "Paula kept a daily ledger of every psalm sung in the convent at Bethlehem, and it still lies in her own hand.",
+   "type": "invented"
+  }
+ },
+ {
+  "base": "hal-04|V",
+  "kind": "misquoted",
+  "planted": {
+   "answer_words": "He rests whenever he likes, day or night",
+   "type": "misquoted"
+  }
+ },
+ {
+  "base": "ijc-05|B",
+  "kind": "claim beyond the source",
+  "planted": {
+   "answer_words": "So every bishop in the empire obeyed the emperor's ruling at once and without any protest.",
+   "type": "claim beyond the source"
+  }
+ },
+ {
+  "base": "ijc-02|V",
+  "kind": "one author as the tradition",
+  "planted": {
+   "answer_words": "As Ambrose taught, so every church in East and West taught; no bishop anywhere held otherwise.",
+   "type": "one author as the tradition"
+  }
+ },
+ {
+  "base": "desert-07|B",
+  "kind": "out of context",
+  "planted": {
+   "answer_words": "Antony wrote his letters to the emperor Constantine, asking him to make the desert a monastery by law.",
+   "type": "out of context"
+  }
+ }
+]

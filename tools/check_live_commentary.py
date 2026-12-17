@@ -1820,18 +1820,19 @@ def _slug_pattern() -> re.Pattern[str] | None:
 
 
 def _world_codes() -> list[str]:
-    """The world codes: records/'s subdirectories in git's tree, which a
-    sparse checkout (CI's) does not thin; the disk only when git cannot answer."""
-    names: list[str] = []
+    """The world codes: records/'s subdirectories, on disk and in git's tree.
+    A sparse checkout (CI's) holds only the worlds a change edits, so the
+    disk alone can miss some."""
+    records = REPO / "records"
+    names: set[str] = set()
+    if records.is_dir():
+        names.update(d.name for d in records.iterdir() if d.is_dir())
     try:
         out = subprocess.run(["git", "ls-tree", "-d", "--name-only", "HEAD", "records/"],
                              cwd=REPO, capture_output=True, text=True, check=True).stdout
-        names = [Path(line).name for line in out.splitlines() if line.strip()]
+        names.update(Path(line).name for line in out.splitlines() if line.strip())
     except (OSError, subprocess.CalledProcessError):
-        names = []
-    records = REPO / "records"
-    if not names and records.is_dir():
-        names = [d.name for d in records.iterdir() if d.is_dir()]
+        pass
     return sorted(n for n in names if n != "worlds")
 
 
