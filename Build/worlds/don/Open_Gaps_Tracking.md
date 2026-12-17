@@ -2257,7 +2257,19 @@ The voice-and-stance passage for this world avoids all three. It was not tested 
 
 Status: Open. Owner: the engine-fixes session.
 
-### OG-70. The founding charge is put on Caecilian's consecrator, not on Caecilian, 2026-12-16.
+### OG-70. The room we cannot show you, tag ruled 2026-12-16.
+
+Mark ruled on the N1 follow-up list ("approve all the recommendations"). `don.limit.the-room-we-cannot-show-you` is now Inferential-Thin: its source row names no author, publication or site report. Package rebuilt and repinned.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-71. The room we cannot show you, wording after the independent check, 2026-12-17.
+
+The independent check of the N1 follow-ups found that "It is enough to prove we were there" claims more than an Inferential-Thin record can; the inscriptions rest on one editorial identification (`don.source.deo-laudes-acclamation`). The line now reads "It is enough to show we were there". Package rebuilt and repinned.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-72. The founding charge is put on Caecilian's consecrator, not on Caecilian, 2026-12-16.
 
 The voice build found and logged this fault, and the PM session asked for it to be fixed. Four texts said "a bishop of Carthage was accused of surrendering the scriptures": `don.craft.fidelis-voice` (identity), the registry `doorway_description` (`records/worlds/don.yaml`), the Permanent Prompt, and the World Capsule Core's horizon line. But don's own `don.figure.caecilian` puts the charge on Felix of Aptungi, who consecrated Caecilian. The vendored Optatus agrees (`cic/texts/optatus_against-the-donatists.txt`, line 5797, citing Opt. i.19: nothing could be invented against Caecilian, "but concerning his ordainer, that he was falsely called a traditor").
 

@@ -561,6 +561,20 @@ Wording that I chose, for round 3 to check: `witt.gravity.two-governments`, "And
 7. `don.limit.the-room-we-cannot-show-you`. Its source row names no author or site report, so no search was made for one. The tag is Widely Accepted. Whether to mark it Inferential-Thin is Mark's call.
 8. `rzg.source.dentiere-works` moved from Inferential-Thin to Documented. It is the only formation_confidence change on a source record.
 9. Rows 191, 201 and 202 keep "which we have only at one remove" for Karlstadt, whom the Library carries only through editors' notes. It is a Library-transmission wording; whether to keep it is a rule question.
-10. `ijc.demo.someone-like-me` and `ijc.demo.want-to-believe`. Augustine's Confessions is mapped to ijc for Book IX ch. 7 only (the map note sends the rest to lpc). Book VIII is a first-person struggle to believe, in Milan, in the ijc window. Whether ijc should map it is a corpus-map ruling.
+10. `ijc.demo.someone-like-me` and `ijc.demo.want-to-believe`. Augustine's Confessions is mapped to ijc for Book IX ch. 7 only (the Confessions is also mapped to other traditions, each for its own passages). Book VIII is a first-person struggle to believe, in Milan, in the ijc window. Whether ijc should map it is a corpus-map ruling.
 11. `cappadocian.source.basil-against-eunomius` and the contested record `cappadocian.contested.agennetos-transmission` say Basil's Against Eunomius has no vendored file, but PG 29 (OCR line 98130) carries books I-III on a tradition row. Gate B missed it. Not fixed here, because moving the source record to vendored changes the `m9` waiver counts.
 12. The `m9:voicing-pair/cappadocian` waiver went from 14 on main to 18 and `m9:emic-vendored-only/cappadocian` from 43 to 31 (together 57 to 49), because four records now cite context-role rows with no voice_of that became vendored (`nicaea-325-subscription-lists`, `imperial-communion-law-of-381`). The reason is in the waiver's owner text in `engine/m9/enforce.py`.
+
+### Ruled by Mark, 2026-12-16
+
+Mark: "approve all the recommendations". Outcomes:
+
+1. Kept as it is. No change.
+2. Crespin's Histoire des martyrs counts as the Reformed cities' own book. `rzg.limit.hagiography-refused` is renamed `rzg.limit.saints-cult-refused` and says only what the Second Helvetic Confession holds (no adoring or invoking the departed saints; images, relics and feasts in their honor turned away; the saints held up as examples). The rzg core thinness and its thin-topic note, the facilitator brief and `rzg.craft.theophilus-voice` follow. The martyrs' book is named and not told, as a limit of the account, not a refusal.
+3, 4, 5, 6, 11. Build tasks, handed to the content thread. Not done here.
+7. `don.limit.the-room-we-cannot-show-you` is now Inferential-Thin.
+8. Confirmed: `rzg.source.dentiere-works` stays Documented. Log only.
+9. "At one remove" for Karlstadt is dropped from the voiced fields of `witt.force.internal-radical-force` and `witt.force.internal-fracture-fenced`, which say only what the Eight Sermons hold (the founder names Dr. Carlstadt among the preachers whose example no one may plead). Karlstadt's silencing is carried only by the editors' introduction and is no longer voiced. The kept rows for `witt.gravity.vows-chastity-and-marriage` lines 73 and 85 cite a Karlstadt reason that does not fit them: those sentences are about the Teutonic Order and Kate, and were left.
+10. Book VIII of Augustine's Confessions is mapped to ijc as `context`, in the same form as the Book IX ch. 7 row. The generated bucket, ATLAS-TARGETS and the coverage feed were regenerated; the map's own check passes.
+12. Confirmed: the cappadocian waiver transfer stands. Log only.
+13. The three readability splits (`pahc.witness.hard-texts`, `pahc.witness.prayer-and-struggle`, `witt.dw.true-priests-of-gods-own-making`) get one independent check.

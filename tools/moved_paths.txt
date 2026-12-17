@@ -74,3 +74,4 @@ Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Standard.md       Archive/S
 Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Shapes.md         Archive/Superseded-Method/Church-Family-Tree-Brief-Kit-2026-11-18/Shapes.md
 Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Outline_Template.md Archive/Superseded-Method/Church-Family-Tree-Brief-Kit-2026-11-18/Outline_Template.md
 Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Process.md        Archive/Superseded-Method/Church-Family-Tree-Brief-Kit-2026-11-18/Process.md
+records/rzg/honest_limit/rzg.limit.hagiography-refused.md   records/rzg/honest_limit/rzg.limit.saints-cult-refused.md

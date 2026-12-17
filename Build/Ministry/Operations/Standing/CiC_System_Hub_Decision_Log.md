@@ -7686,7 +7686,7 @@ Mark ruled on 2026-12-16: "apply all of round 3's exact changes and merge". Ever
 - syr: R1 REVISE (8), R2 REVISE (8), R3 PASS.
 No `modern_rendering` changed, so no Opus rendering was needed. The logs are in `Build/Ministry/Features/V7-Controlled-Test/Fixes/<world>.md`, with the passage opened for each change. The reviews are in `Fixes/reviews/`.
 
-**What was fixed.** Every upheld fault, and every "to check" item that the source confirmed. The tracker entries give the details: alx OG-59, pahc OG-67 and syr 64. Three changes went past the logged lines:
+**What was fixed.** Every upheld fault, and every "to check" item that the source confirmed. The tracker entries give the details: alx OG-59, pahc OG-70 and syr 64. Three changes went past the logged lines:
 - alx: the fault "a card's verdict cites the project's own documents" was fixed as a class, across all 26 cards it affected.
 - syr: the twenty-year vacancy was corrected in the six other records that stated it, so the world no longer contradicts itself.
 - New source records: `alx.source.athanasius-apologia-contra-arianos` and `syr.source.aphrahat-demonstrations-parisot`. Both are vendored and public domain.
@@ -7862,6 +7862,22 @@ This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance
 - **What carries the section.** syr, pahc, gallic and witt carry it, because each met the filed rule.
 - **The don identity lines.** don OG-69 (the accusation placed on Caecilian rather than Felix, and the "bishop" label) moves to the engine-fixes session, which already holds that fix.
 
+## 2026-12-16 - N1 follow-ups (project lead)
+
+Mark ruled on 2026-12-16 on the follow-up list in the "Listed for Mark" section of `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`: "approve all the recommendations". Outcomes:
+
+1. Item 1: the absence rule stays as it is. Logged only.
+2. Item 2: Crespin's Histoire des martyrs counts as the Reformed cities' own book. `rzg.limit.hagiography-refused` becomes `rzg.limit.saints-cult-refused` and says only what the Second Helvetic Confession holds, with the martyrs' book named and not told, as a limit of the account and not a refusal. The rzg core thinness follows.
+3. Item 7: `don.limit.the-room-we-cannot-show-you` is Inferential-Thin, because its source names no author or site report.
+4. Item 8: `rzg.source.dentiere-works` stays Documented. Logged only.
+5. Item 9: "which we have only at one remove" is dropped for Karlstadt in the voiced fields; they say only what the Eight Sermons hold.
+6. Item 10: Book VIII of Augustine's Confessions is mapped to ijc as context, in the same form as the Book IX ch. 7 row.
+7. Item 12: the cappadocian waiver transfer stands. Logged only.
+8. Items 3, 4, 5, 6 and 11 go to the content thread as build tasks.
+9. Item 13, the three readability splits in `pahc.witness.hard-texts`, `pahc.witness.prayer-and-struggle` and `witt.dw.true-priests-of-gods-own-making`, gets one independent check.
+
+rzg, don and witt packages were rebuilt and repinned; the rzg site page was recompiled. The ijc source record `ijc.source.augustine-confessions` is widened to license Book IX ch. 7 and Book VIII, and its "belongs to" wording is removed (one source can serve more than one tradition); ijc was rebuilt and repinned too. Gap entries: rzg 98, don OG-70, witt OG-108, ijc 61.
+
 ## 2026-12-16 - don: the founding charge is put on Caecilian's consecrator
 
 The PM session asked that a fault the voice build had logged be fixed at the root. Four don texts said a bishop of Carthage was accused of surrendering the scriptures: the Fidelis voice identity, the registry doorway, the Permanent Prompt and the World Capsule Core. don's own Caecilian figure record, and the vendored Optatus (i.18-20), put the charge on Felix of Aptungi, who consecrated Caecilian. The four texts now say a new bishop of Carthage was made by a man accused of surrendering the scriptures, and that a rival was consecrated beside the new bishop.
@@ -7870,4 +7886,4 @@ This is a factual correction, not an identity change. Reviews:
 - `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/don_founding-charge_R1_review.md`: REVISE. "Beside him" pointed to the accused man.
 - `don_founding-charge_R2_recheck.md`: PASS.
 
-The don package is rebuilt and repinned. Tracker: don OG-70.
+The don package is rebuilt and repinned. Tracker: don OG-72.

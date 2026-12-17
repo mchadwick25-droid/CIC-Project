@@ -1101,7 +1101,14 @@ The pull request's world gate (`regate pahc`) failed two edited fields above the
 
 Status: CLOSED. Owner: this world's build thread.
 
-### OG-67. The V9 record faults fixed at the root, 2026-12-16.
+### OG-67. The Barnabas citation in the hard-texts witness, 2026-12-17.
+
+The independent check of the N1 follow-ups found that `pahc.witness.hard-texts` names the Epistle of Barnabas but did not cite it; OG-64 said Barnabas is cited, which held only for `pahc.witness.prayer-and-struggle`. The record now cites `pahc.source.barnabas` at chapters 18-20, the Two Ways (`anf01_apostolic-fathers-justin-irenaeus.xml:13135-13259`). The same check found the three readability splits of OG-66 faithful. Package rebuilt and repinned.
+
+Status: CLOSED. Owner: this world's build thread.
+
+
+### OG-70. The V9 record faults fixed at the root, 2026-12-16.
 
 Mark's direction of 2026-12-16 (through the project manager thread) was to fix the already-logged V7 record faults. This entry closes "Record faults found in the V9 reading, 2026-12-14". The fixes were checked against the vendored sources and limited to the logged faults, because a second-draw rigor test was running. Sonnet drafted, and Opus reviewed every round: R1 REVISE (9 findings), R2 REVISE (3), R3 PASS. The log is `Build/Ministry/Features/V7-Controlled-Test/Fixes/pahc.md`. The reviews are `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/pahc_V7fix_R*`.
 
