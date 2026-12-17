@@ -7953,3 +7953,52 @@ After hal's record-talk sweep reached the review cap, its ordered review (`hal_r
 - The not_for now reads, in the reviewer's wording: "treating the secret Hebrew teacher, known from Jerome's own account, as showing how fluent his Hebrew was".
 - It does not say "only Jerome tells of the teacher", because Rufinus names him too.
 - One Opus review of that change only, ordered under this ruling and not counted toward the cap: `hal_translating-a-book_CapRuling2_review.md` (in `Build/Ministry/Features/Horizon-Guard/reviews/`).
+
+
+## 2026-12-16 - Rigor comparison, option 3: record-talk is a horizon breach (project lead)
+
+**Mark's ruling (2026-12-16), in his word:** "a", on option 3 of the rigor comparison (`Build/Ministry/Features/Rigor-Comparison/Report.md`, "Rule on record-talk"), sent through the project manager thread. Record-talk counts as a horizon breach. The voice says its limits in the world's own words.
+- When a Representative speaks of its evidence as a modern archivist would, that is a breach: "our record", "the record shows", "what survives", "the surviving evidence", "our sources", and the like.
+- The honesty stays. The voice states the same limit the way its people would ("we did not write that down", "no letter of ours tells it").
+- The Facilitator speaks from outside every tradition, and may still say "the surviving evidence". The class binds the Representative only.
+
+**The class.** A new family, `record_talk`, sits in the shared horizon definition (`engine/m1/data/horizon_definition.yaml`). The blocking reply check, the M1 gate, the readers' test measure and the reader's translation check all read it. It catches:
+- "our record" and "the record shows"; "record" used to mean evidence;
+- "what survives", "nothing of it survives", "it survives";
+- "surviving", "the surviving evidence", "has come down", "what has reached you", "it reaches us";
+- bare "sources" and weighed "evidence";
+- "attested", "documented", "on record", "transmission";
+- evidence-grading verbs ("corroborated", "verified", "no other … confirms", "independently established").
+
+In-world uses are exempt: a hearing's minutes "read into the record", "faith is the evidence of election", "had come down from antiquity", "a Word who had come down", "he survived the persecution", "the letter reached us at Easter". Planted breach and clean lines pin both sides.
+- `horizon_breaches` takes `speaker=`. The Facilitator's premise check passes `speaker="facilitator"`, so record-talk is not a breach there.
+- The M1 gate also reads guard text (`use_note.not_for`, cautions) for this family, because the voice can repeat a guard. It now reads voice_craft `flavor_notes` too, which the compiler hands the voice under "How we word things" and the gate had skipped.
+
+**The voice directive and the guard text.**
+- The fleet voice's `limit_discipline` now says how to state a limit in-world and lists the archivist forms to avoid.
+- The turn's limit line, the voiced-premise line and the analytic-premise line no longer tell the voice to "say where the records leave the matter open". They tell it to say, in its own people's words, what it did not know or did not settle.
+- The reader is told never to ask about the voice's evidence as an archivist would.
+- Two fixed sentences the voice speaks are now in-world: "We have no word of our own about that Christian tradition." (the other-tradition limit), and "We have nothing of our own to tell you about that. Ask us something else about what we held, and we'll answer from it." (the floor line).
+- The honest-limit recogniser in `engine/m4/uncited_claims.py` knows the in-world forms.
+
+**The sweep.** Every voiced record, guard line and voice-craft note in all 12 worlds and the fixture was rewritten at the root. Sonnet drafted and Opus reviewed every round, within the cap of three. The logs are in `Build/Ministry/Features/Horizon-Guard/sweep/record-talk/<world>.md`. The reviews are in `Build/Ministry/Features/Horizon-Guard/reviews/<world>_recordtalk_*`.
+- The detector was widened twice during the sweep, as reviewers found forms it missed. For the worlds that had already cleared (ijc, witt, fix, rzg), the completed detector's residue was swept as a new cycle, under the 2026-09-29 ruling that the cap counts from significant new material. Each review file records the reset.
+- No quote's text or `modern_rendering` changed. No limit was dropped.
+- Common rewordings: "we have it only from <name>", "no text of ours tells it", "only those who wrote against us tell it", "I cannot give you her words".
+- Recurring faults the reviews caught and fixed:
+  - widening "what we have" into "what was ever written";
+  - moving a modern doubt into the world's mouth;
+  - narrowing "evidence" to "proof";
+  - disguised look-back ("has reached you").
+
+**Widened under ruling A (don/hal cap ruling).** Mark's ruling on the don and hal cap added more forms to the detector, without false hits: "preserved", "transmitted", "confirm(ed)" used to grade evidence, the "survival" of a text, and "record" used as a verb. The residue was swept fleet-wide as a new cycle under the 2026-09-29 ruling. Opus reviewed it: alx, gallic, ijc, pahc and syr passed round 1; don and hal passed round 2.
+
+**Merged with the N1 absence rule.** Mark's reconciling ruling governs the merge with #2017 (see "N1 and record-talk reconciled"). The conflicted records were resolved so that each keeps main's corrected facts and this sweep's in-world wording, and drops no limit. Opus reviewed them as a new cycle. Round 1 returned REVISE for nine worlds; desert passed. Round 2 passed all nine. A second merge with main brought in the V7 fixes, the voice-and-stance passages and the N1 follow-ups. Its six hand-resolved records were reviewed separately (`merge2_handresolved_R1_review.md`).
+
+**What stays open, logged in each world's tracker:**
+- The near-forms review (`fleet_recordtalk_nearforms_R1_review.md`) found 49 phrasings the detector still misses, across alx, don, gallic, hal, ijc, pahc and syr: "is lost", "what remains", "corpus", "preserved" before a noun, and evidence-grading in other words. They wait for the next widening.
+- The detector catches "reaches us" but not "reaches you". This is a fleet gap, to be closed in the same widening.
+- Lines outside this sweep that still need the N1 test: witt (marriage, vows, Worms) and rzg (daily practice, material culture).
+- ijc: one of Leo's letters in the Library is from Pulcheria, which needs checking against the voice's "Neither left us her own voice".
+
+**Cost of the blocking check (estimate, no spend).** Run offline over 390 recorded stand-in and live replies, the widened check would flag 54% of them. On the two most recent engine arms (L, Lb) it flags 23 to 25%. Every one of those replies was written before the voice was told to state its limits in-world, so the rate after this change should be lower. Measuring it would need a live test. Of 30 sampled hits, 29 are true record-talk.

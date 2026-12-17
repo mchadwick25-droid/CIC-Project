@@ -28,8 +28,8 @@ thinness_statement: "Richest in the purity doctrine and its rebaptism consequenc
 living_tradition_flag: false
 state: admitted
 package:
-  manifest_hash: "sha256:d5a9de4b9033b4d45ae9ba0fa191b133eb22015243d14f2a08e68c930598c44b"
-  location: "packages/don/2026-12-17T02-29-46Z"
+  manifest_hash: "sha256:0451f69f85ef7ff4982c8972a29ab8a2ab608700a2eb5277b648716aec941e1d"
+  location: "packages/don/2026-12-17T03-21-34Z"
 story_placement: false
 card:
   portrait: "assets/portraits/donatism.png"
