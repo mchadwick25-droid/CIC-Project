@@ -125,10 +125,11 @@ class Router:
     replayed from disk when the same request was already answered; voice
     calls (stream) to the client of the model the request names."""
 
-    def __init__(self, gate_client, voice_clients: dict, gate_dir: Path, log: list, max_tokens: dict | None = None):
+    def __init__(self, gate_client, voice_clients: dict, gate_dir: Path, log: list, max_tokens: dict | None = None, redraft: frozenset = frozenset()):
         self._gate = gate_client
         self._voice = voice_clients
         self._max_tokens = max_tokens or {}
+        self._redraft = redraft
         self._dir = gate_dir
         self._log = log
         self.messages = self
@@ -155,6 +156,10 @@ class Router:
     def stream(self, **kwargs):
         if kwargs["model"] in self._max_tokens:
             kwargs = {**kwargs, "max_tokens": self._max_tokens[kwargs["model"]]}
+        if kwargs["model"] in self._redraft:
+            from ergo_fix import RedraftStream
+
+            return RedraftStream(self._voice[kwargs["model"]], kwargs, self._log, price)
         return _TimedStream(self._voice[kwargs["model"]].messages.stream(**kwargs), kwargs["model"], self._log)
 
 
@@ -199,7 +204,8 @@ def print_settings(args, questions, worlds) -> None:
           f"{ERGO_PATTERN} (Bedrock Converse, cache points on system, voice max_tokens {ERGO_MAX_TOKENS})")
     print(f"  gate model: {GATE_PATTERN}, answered once per question and replayed to the other arms")
     print(f"  engine flags: {json.dumps(ENGINE_FLAGS, sort_keys=True)}; voice max_tokens 2048 (engine default)")
-    print(f"  items: {len(questions)} questions x 3 arms = {3 * len(questions)} voice answers")
+    print(f"  arms: {', '.join(args.arms)}" + ("; ergo_fix: Ergo with the writing note and one redraft below the NorthStar grade (Sandbox/DeepSeek-Trial/ergo_fix.py)" if "ergo_fix" in args.arms else ""))
+    print(f"  items: {len(questions)} questions x {len(args.arms)} arms = {len(args.arms) * len(questions)} voice answers")
     for w in WORLDS:
         qs = [q for q in questions if q["world"] == w]
         loaded, manifest = worlds[w]
@@ -244,6 +250,7 @@ def main() -> None:
     parser.add_argument("--cache-probe", action="store_true", help="two Converse calls with cache points on the syr prompt")
     parser.add_argument("--probe-model", default=CHALLENGER, choices=(CHALLENGER, ERGO_PATTERN), help="the model --cache-probe calls")
     parser.add_argument("--only", nargs="*", help="question ids to run")
+    parser.add_argument("--arms", nargs="+", default=["sonnet", "deepseek", "ergo"], choices=("sonnet", "deepseek", "ergo", "ergo_fix"), help="the arms to run")
     guard.add_arguments(parser)
     args = parser.parse_args()
     args.work = outside_repo(args.work)
@@ -284,12 +291,12 @@ def main() -> None:
 
     for q in questions:
         loaded, _ = worlds[q["world"]]
-        for arm, model_id in (("sonnet", voice_id), ("deepseek", challenger_id), ("ergo", ergo_id)):
-            if (q["id"], arm) in done:
+        for arm, model_id in (("sonnet", voice_id), ("deepseek", challenger_id), ("ergo", ergo_id), ("ergo_fix", ergo_id)):
+            if arm not in args.arms or (q["id"], arm) in done:
                 continue
             log: list = []
             router = Router(anthropic_client, {voice_id: anthropic_client, challenger_id: converse_client, ergo_id: converse_cached}, gate_dir, log,
-                            max_tokens={ergo_id: ERGO_MAX_TOKENS})
+                            max_tokens={ergo_id: ERGO_MAX_TOKENS}, redraft=frozenset({ergo_id}) if arm == "ergo_fix" else frozenset())
             try:
                 row = answer_one(loaded, registry, router, model_id, gate_id, q)
             except guard.LiveTestCapReached:
