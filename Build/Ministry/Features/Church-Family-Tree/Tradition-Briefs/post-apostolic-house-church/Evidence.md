@@ -20,7 +20,7 @@ One line for each sentence of the brief, in order. The brief is one file; every 
 | 1 | 6 | 1 | Elders appointed with the whole church's consent, who | R10 | R10: S1, `anf01_apostolic-fathers-justin-irenaeus.xml` 1930-1943 | Corinth, the time of the letter | the letter, credited (Do not say: appointed with consent, never chosen by the church) |
 | 1 | 6 | 2 | In Rome's eyes, Corinth had put out some | R10 | R10: S1, `anf01_apostolic-fathers-justin-irenaeus.xml` 1930-1943 | Corinth, the time of the letter | Rome's judgment, credited |
 | 1 | 7 | 1 | The letter called on whoever among them was | R12 | R12: S1, `anf01_apostolic-fathers-justin-irenaeus.xml` 2227-2236 | Corinth, the time of the letter | the letter, credited (Do not say wording kept) |
-| 1 | 7 | 2 | If the strife had come about because of | R12 | R12: S1, `anf01_apostolic-fathers-justin-irenaeus.xml` 2227-2236 | Corinth, the time of the letter | in the letter's voice |
+| 1 | 7 | 2 | He was to say that, if the strife had come about | R12 | R12: S1, `anf01_apostolic-fathers-justin-irenaeus.xml` 2227-2236 | Corinth, the time of the letter | in the letter's voice |
 | 1 | 7 | 3 | He was to ask only that Christ's flock | R12 | R12: S1, `anf01_apostolic-fathers-justin-irenaeus.xml` 2227-2236 | Corinth, the time of the letter | in the letter's voice |
 | 1 | 8 | 1 | The letter told of many among its own | R13 | R13: S1, `anf01_apostolic-fathers-justin-irenaeus.xml` 2250-2265 | Rome's letter, of "many among ourselves"; no place or year given | the letter, credited |
 | 1 | 8 | 2 | No old source tells whether Corinth took its | R18 | R18: S15, `anf01_apostolic-fathers-justin-irenaeus.xml` 39824-39835 | Research.md, Not held: any account of the Corinthian side; the Roman answer to Dionysius | the gap said once, where the later letter from Corinth could mislead (bar 22) |
@@ -89,7 +89,7 @@ One line for each sentence of the brief, in order. The brief is one file; every 
 | 1 | 30 | 1 | About 189, Victor began to lead Rome's church. | R126 | R126: S21, `npnf201_eusebius-church-history-life-of-constantine.xml` 31003 | Rome, as Eusebius reckons it (Dates table: about 189) | no |
 | 1 | 30 | 2 | The churches of Asia, the Roman province that | R121 | R121: S21, `npnf201_eusebius-church-history-life-of-constantine.xml` 31136-31138; `npnf201_eusebius-church-history-life-of-constantine.xml` 31218-31222 | Asia, in Victor's time | no: Asia's own day, which no source disputes |
 | 1 | 30 | 3 | Churches elsewhere ended it only on a Sunday, | R121 | R121: S21, `npnf201_eusebius-church-history-life-of-constantine.xml` 31136-31138; `npnf201_eusebius-church-history-life-of-constantine.xml` 31218-31222 | the other churches, in Victor's time | Eusebius: wrote long after, said where he is first named |
-| 1 | 30 | 4 | Victor tried to cut them off from fellowship | R122 | R122: S21, `npnf201_eusebius-church-history-life-of-constantine.xml` 31415-31434 | Rome and the churches, in Victor's time | in Eusebius's telling (Do not say: "tried") |
+| 1 | 30 | 4 | Victor tried to cut Asia's churches off from fellowship | R122 | R122: S21, `npnf201_eusebius-church-history-life-of-constantine.xml` 31415-31434 | Rome and the churches, in Victor's time | in Eusebius's telling (Do not say: "tried") |
 | 1 | 31 | 1 | One copyist after another handed on Smyrna's account | R164 | R164: S5, `anf01_apostolic-fathers-justin-irenaeus.xml` 4314-4321 | the notes of later copyists at the letter's end | the copyists: later writers, for what they did with the text |
 | 1 | 31 | 2 | In 367 Athanasius, bishop of Alexandria, named the | R125 | R125: S23, `npnf204_athanasius-select-works-letters.xml` 68819-68823 | Alexandria, 367 | Athanasius: a later writer, for what he did with the texts |
 | 1 | 31 | 3 | The Teaching gives a prayer over the broken | R28 | R28: S2, `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 12960-12970 | unknown place and date | the Teaching's own prayer, quoted, with its plain sense first |
@@ -202,7 +202,7 @@ Each point of the review, and each finding the recheck left open. The brief is n
 | False or lost 23 (bar 2): "punishment" hides his death | Disputed | Urbicus had him led away to punishment. | The row holds "led away to punishment" and no more (R98, `anf01` 16809-16826); no line in the record says he was put to death. "Execution" would add what the record does not give (bar 1). The card's "led to Ptolemaeus's death" was the fault, and is mended to "punishment" in Card-Handover.md. | R98 |
 | False or lost 24 (bar 22): whose servants, and whose crimes | Changed | Christians' household servants, … the made-up crimes charged against their masters | "Elsewhere in the same defense, Justin wrote that the household servants of Christians, children or frail women, had been dragged to torture and forced by terrible torments to admit made-up crimes against the Christians." Credited, set apart from the woman's case, and nothing said of the servants' faith. | R174 |
 | False or lost 25 (bar 25): "they" made all the companions children of Christian parents | Changed | Paeon said they had received this good confession from their parents. | "Paeon said: We received this good confession from our parents." His own words, so the "we" is his. | R100 |
-| False or lost 26 (bar 22): Commodus's peace heard as no persecution | Changed | Under the emperor Commodus, says the historian Eusebius, the churches everywhere had peace | Cut, under Mark's ruling that pieces with their own briefs are named and not retold; the Commodus years and Apollonius go to the card. | card R145, R146 |
+| False or lost 26 (bar 22): Commodus's peace heard as no persecution | Changed | Under the emperor Commodus, says the historian Eusebius, the churches everywhere had peace | Cut by weight (they have no brief of their own); the Commodus years and Apollonius go to the card. | card R145, R146 |
 | False or lost 27 (bar 22): the decree against informers | Changed | A royal decree forbade such informers to live | Cut, as False or lost 26. | card R146 |
 | False or lost 28 (bar 20): "as if by its decree" | Changed | was beheaded as if by its decree | Cut, as False or lost 26. | card R146 |
 | False or lost 29 (bar 6): Eusebius's legal reason as Roman law | Changed | He died under an old law | Cut, as False or lost 26. | card R146 |
@@ -280,3 +280,15 @@ Each point of the review, and each finding the recheck left open. The brief is n
 | Part | Paragraph | Sentence | Was | Now | Settles | Rows |
 |---|---|---|---|---|---|---|
 | 1 | 13 | 1 | One copyist after another passed on Smyrna's account of Polycarp's death. | One copyist after another handed on Smyrna's account of Polycarp's death. | Last-Check.md, the one break (bar 20) | R164 |
+
+## Mark's choice on the outside check (2026-12-17)
+
+Mark: "use the words if they are accurate and keep rigor". Each of the checker's wordings was read against its source line and taken.
+
+| Sentence | As it stood | As it now stands | Source |
+|---|---|---|---|
+| 7.2 | If the strife had come about because of him, he was to say that he would leave, … | He was to say that, if the strife had come about because of him, he would leave, … | R12: `anf01_apostolic-fathers-justin-irenaeus.xml` 2227-2236, the condition in the speaker's own words |
+| 21.1 | … admit made-up crimes against the Christians. | … admit made-up crimes charged against the Christians. | R174: `anf01_apostolic-fathers-justin-irenaeus.xml` 17180-17186; Research.md's Do not say wording |
+| 30.4 | Victor tried to cut them off from fellowship … | Victor tried to cut Asia's churches off from fellowship … | R122: `npnf201_eusebius-church-history-life-of-constantine.xml` 31415-31434 |
+
+R145 and R146 (the peace under Commodus, Apollonius) went to the card by weight; they have no brief of their own (outside check, note).
