@@ -46,7 +46,9 @@
     "last-check": 177837,
     "ai-skeptic": 143197,
     "outside-mend": 245270,
-    "outside-check": 282981
+    "outside-check": 282981,
+    "whole-hearing": 154768,
+    "listen-outside": 198854
   },
   "reported": {
     "author": 349407,
@@ -70,7 +72,9 @@
     "last-check": 177837,
     "ai-skeptic": 143197,
     "outside-mend": 245270,
-    "outside-check": 282981
+    "outside-check": 282981,
+    "whole-hearing": 154768,
+    "listen-outside": 198854
   },
   "settled": [
     "outside",
