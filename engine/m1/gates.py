@@ -816,6 +816,13 @@ VOICE_CRAFT_WORD_CEILING_BY_WORLD = {
 }
 
 
+# The voice-and-stance passage is its own section with its own ceiling, not
+# part of the four-field budget above: it is the world's whole standing
+# passage on how it speaks and where it stands. The three passages first
+# measured in the prompt ran 1,715 to 2,946 words.
+VOICE_AND_STANCE_WORD_CEILING = 3000
+
+
 def voice_craft_prompt_parts(rec: dict) -> list[str]:
     """The voice_craft fields that compile into every turn's prompt, as the
     texts the word budget counts."""
@@ -854,6 +861,12 @@ def gate_voice_craft_prompt_budget(records, fleet, registry) -> list[str]:
                 f"{rid}: identity+guard+flavor_notes+characteristic_concerns total "
                 f"{total_words} words, above the ceiling of {ceiling} "
                 "(this compiles into every turn's own prompt - see build_prompt())"
+            )
+        stance_words = len((rec.get("voice_and_stance") or "").split())
+        if stance_words > VOICE_AND_STANCE_WORD_CEILING:
+            findings.append(
+                f"{rid}: voice_and_stance is {stance_words} words, above its ceiling of "
+                f"{VOICE_AND_STANCE_WORD_CEILING} (it compiles into every turn's own prompt - see build_prompt())"
             )
     return findings
 
