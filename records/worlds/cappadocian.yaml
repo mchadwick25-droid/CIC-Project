@@ -27,8 +27,8 @@ thinness_statement: "Richest in the letters, orations, and treatises of Basil, G
 living_tradition_flag: true
 state: admitted
 package:
-  manifest_hash: "sha256:d52ac5a45a267c7321cccce2ecfdec1c07c3571a2bdfde1fe645f56ee4460b15"
-  location: "packages/cappadocian/2026-12-17T21-16-45Z"
+  manifest_hash: "sha256:d015e56089313e4d850718fc7008c51fe3ada17deafa722c33f839a0d9a72e14"
+  location: "packages/cappadocian/2026-12-17T21-51-21Z"
 story_placement: false
 card:
   portrait: "assets/portraits/cappadocian.jpg"
