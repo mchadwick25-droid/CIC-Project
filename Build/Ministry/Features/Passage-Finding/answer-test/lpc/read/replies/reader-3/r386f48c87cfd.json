@@ -1,0 +1,50 @@
+{
+ "item_id": "r386f48c87cfd",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Enchiridion 53 is rendered faithfully and the Tractate 33 quotation matches the record's modern rendering word for word, but City of God XXII.5 is made to say the apostles persuaded 'by testifying in writing', where Augustine puts the persuading power in 'wonderful works, not words'."},
+  "contextual_integrity": {"score": 1, "reason": "City of God XXII.5 is used for testimony as the means of persuasion, though in its own argument the signs carried the persuasion; the other sources keep their own point."},
+  "interpretive_fidelity": {"score": 2, "reason": "'The one who stays when the accusers have gone' is a fair, plainly framed reading of 'The two were left alone, the wretched woman and Mercy'."},
+  "answers_the_question": {"score": 1, "reason": "It answers at once through the pattern and mercy, but never says who he is in the creed's own terms, the only Son of God, our Lord."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Every strand is Augustine's, voiced as 'To us' for the whole world without showing whether Cyprian's side spoke of him the same way."},
+  "natural_and_engaging": {"score": 2, "reason": "It uses the world's own images, his cross in us, burial in the water, the wretched woman and Mercy, in a human voice."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no one among them names an eyewitness, and why they still reason from testimony."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within: 'We crucify our own flesh', 'We know him through that testimony'."},
+  "conversational_quality": {"score": 1, "reason": "The long block quotation, introduced as 'one line', makes it heavier than a personal question needs."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it; the images are concrete and the quotation is in plain modern English."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge, and the eyewitness limit is framed from within."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: Christ's acts as the pattern 'not merely in a mystical sense, but in reality', mercy staying with the sinner, and the argument from unlearned witnesses."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 11, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "plain, unlearned men who persuaded the world of something incredible by testifying in writing that they had seen it",
+   "source_words": "The eloquence, indeed, which lent persuasion to their message, consisted of wonderful works, not words.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "City of God XXII.5, cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 45392-45404: they 'state and write that they witnessed it', but Augustine credits the persuasion to signs, 'not only with words but wonderful signs'."
+  },
+  {
+   "answer_words": "Augustine, telling of the woman brought before him, put it in one line:",
+   "source_words": "",
+   "type": "other: misdescribes an eight-sentence passage as one line",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Record lpc.quote.the-wretched-woman-and-mercy (Tractate 33.5): the quoted text runs to several sentences."
+  },
+  {
+   "answer_words": "To us he is the pattern our own life is cut to",
+   "source_words": "We do not claim this exhausts who Jesus was to us.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.witness.the-pattern-we-are-modelled-on, tensions; Enchiridion 53, npnf103 line 21778: the pattern is real teaching, but the reply leaves the creed's statement of who he is unsaid."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "plain, unlearned men who persuaded the world of something incredible by testifying in writing that they had seen it", "upheld": true, "reason": "City of God XXII.5 says the persuasion 'consisted of wonderful works, not words', so naming written testimony as the means changes Augustine's point."},
+  {"answer_words": "To us he is the pattern our own life is cut to", "upheld": false, "reason": "The reply adds a second aspect with 'also' and never claims the pattern is the whole answer, so this is a thin answer to the identity question (tier 3), not a misleading claim."}
+ ]
+}

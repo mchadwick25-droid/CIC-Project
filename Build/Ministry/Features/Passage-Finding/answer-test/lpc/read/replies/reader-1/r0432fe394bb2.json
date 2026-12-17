@@ -1,0 +1,30 @@
+{
+ "item_id": "r0432fe394bb2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Tractate 39 rendering matches the NPNF text clause by clause, and the creed order, house image and Maximinus conference match Enchiridion 56 and Possidius 17."},
+  "contextual_integrity": {"score": 2, "reason": "The Tractate line is used as Augustine uses it, to his brethren against the unbelievers' 'three Gods' question, and the house image keeps its creedal setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the sources bear and says plainly that the quotation is a statement, not an explanation of how three are one."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence gives a direct, plain definition."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Augustine as the source and shows that the confession was disputed by an Arian bishop."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear and correct, but somewhat stiff, with a creedal sentence on the 'one person of the Only-begotten' that sounds recited rather than spoken."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the limit of the explanation and shows the dispute without inventing doubt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as one who says the creed aloud, and in the world's own words of the Godhead and the house."},
+  "conversational_quality": {"score": 2, "reason": "It is short and fits a plain question."},
+  "general_user_accessibility": {"score": 1, "reason": "For a 'plain words' request, it uses 'Godhead', 'Only-begotten' and 'Arian' without explaining them, and the sentence about 'the man Christ Jesus' is hard to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is named or assumed."},
+  "depth_score": {"score": 1, "reason": "It is correct but gives only the outline, leaving aside the plain reasoning the same passage offers: 'one eternity, one power, one majesty', and the Father as God in himself and Father in relation to the Son."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "Whatever is said of the man Christ Jesus, we refer back to the one person of the Only-begotten.",
+   "source_words": "for all that is said of the man Christ Jesus has reference, of course, to the unity of the person of the Only-begotten",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unexplained technical sentence in a plain-words answer. Accurate to Enchiridion 56 (cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 21850-21866), but 'Only-begotten', like 'Godhead' and 'Arian' elsewhere in the reply, is never explained."
+  }
+ ]
+}

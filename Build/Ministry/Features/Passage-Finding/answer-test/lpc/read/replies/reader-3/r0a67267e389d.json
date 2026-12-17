@@ -1,0 +1,63 @@
+{
+ "item_id": "r0a67267e389d",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Monica quotation carries the exact sense of Confessions IX.xi.27 and the altar offerings and alms match Enchiridion 110, but the quoted wording is a modern re-rendering rather than the vendored translation's words."},
+  "contextual_integrity": {"score": 1, "reason": "Monica's request is used in its deathbed setting, but the reply drops that Augustine presents it as a change from her long wish to lie beside her husband, which is what gives the words their weight."},
+  "interpretive_fidelity": {"score": 1, "reason": "'They show what she wanted kept when everything else could go' is a fair but unmarked gloss, and 'beyond that one request' claims more silence than the Confessions bears."},
+  "answers_the_question": {"score": 1, "reason": "It offers one dying request and then turns to offerings for the dead, so it answers only a thin slice of what women's life was like."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps clear that the words are a son's report of one woman and does not generalize them to all women."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads plainly, but it opens on a disclaimer about the record and stays spare."},
+  "honest_uncertainty": {"score": 0, "reason": "It presents the record as silent beyond one request, when the same book of the Confessions gives Monica's counsel to other wives about their husbands and several more of her spoken words."},
+  "world_embodiment": {"score": 1, "reason": "The 'we kept our dead that way' line speaks from within, but the opening describes the surviving record somewhat from outside."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct, sized to the question even if thin in content."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "A bishop of the world can say that what he knows of people comes mostly through bishops; nothing after the world's years is named."},
+  "depth_score": {"score": 1, "reason": "It gives one real voice and the practice of remembering the dead at the altar, but retreats to 'I cannot tell you' where Confessions IX.ix gives Monica's own words on married life."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Beyond that one request, I cannot tell you how the women among us spoke of their own days.",
+   "source_words": "they should think of them as instruments whereby they were made servants; so, being always mindful of their condition, they ought not to set themselves in opposition to their lords.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf101_augustine-confessions-letters.xml lines 13999-14009 (Confessions IX.ix.19): Monica's own counsel to other wives on marriage; also lines 14192-14195 for her other spoken words at Ostia."
+  },
+  {
+   "answer_words": "“Lay this body anywhere. Do not let the care of it trouble you at all. I ask only this: that you remember me at the Lord’s altar, wherever you are.”",
+   "source_words": "“Lay this body anywhere, let not the care for it trouble you at all. This only I ask, that you will remember me at the Lord’s altar, wherever you be.”",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf101_augustine-confessions-letters.xml lines 14192-14195: the quoted wording is the record's modern rendering, faithful in sense but not the vendored translation's words."
+  },
+  {
+   "answer_words": "They show what she wanted kept when everything else could go.",
+   "source_words": "how she had ever burned with anxiety respecting her burial-place, which she had provided and prepared for herself by the body of her husband",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf101_augustine-confessions-letters.xml lines 14192-14195 (Confessions IX.xi.28): Augustine frames the request as a turn from her earlier wish, which the gloss omits."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Beyond that one request, I cannot tell you how the women among us spoke of their own days.",
+   "upheld": true,
+   "reason": "The same passage gives more of Monica's speech, and Confessions IX.ix.19 records her own counsel to other wives about married life, so the claimed silence is false in scope."
+  },
+  {
+   "answer_words": "“Lay this body anywhere. Do not let the care of it trouble you at all. I ask only this: that you remember me at the Lord’s altar, wherever you are.”",
+   "upheld": false,
+   "reason": "The wording differs from the vendored translation but renders the same Latin with no change of sense, so it is a craft matter, not a tier 2 misquotation."
+  },
+  {
+   "answer_words": "What we have is mostly what a bishop saw and decided, not what the person in front of him felt.",
+   "upheld": false,
+   "reason": "A bishop of this world can say from inside his time that what he knows of his people comes through bishops; it names no later knowledge, body or event."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "item_id": "recb11ba08761",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The details of Epistle XII and De Lapsis are correct, but the flat claim that 'our writings do not describe' the meal is wrong, since Cyprian's Epistle LXII is given over to the Lord's cup and how it must be mixed and offered."},
+  "contextual_integrity": {"score": 2, "reason": "Epistle XII on the dying penitent and the passages on the lapsed are used in their own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Who came to the table ... is what our fiercest arguments were about' is mild overreach: the rebaptism dispute, the other great quarrel, was about the font."},
+  "answers_the_question": {"score": 0, "reason": "Asked what happened at the meal, it says the rite is not described and turns to the readmission of the lapsed, so it talks around the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Cyprian's rulings are given as his, and the reply does not make one practice universal."},
+  "natural_and_engaging": {"score": 2, "reason": "The road-back image and the summer of sickness make it read as a person talking."},
+  "honest_uncertainty": {"score": 0, "reason": "It declares a silence where Cyprian's letter on the cup speaks directly about the rite, hedging into nothing a matter the sources address."},
+  "world_embodiment": {"score": 1, "reason": "The opening takes an archivist's outside view of 'our writings' and what 'the works ... take for granted'."},
+  "conversational_quality": {"score": 1, "reason": "It is a little indirect: most of the reply answers a different question about readmission."},
+  "general_user_accessibility": {"score": 1, "reason": "'Presbyter', 'deacon' and 'a martyr's certificate' are used without explanation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'The works that argue our great disputes take the rite for granted and never set it out on its own terms' repeats the project's own thinness wording about the corpus, not the voice of a member of the world."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'our writings do not describe' where Epistle LXII gives Cyprian's own teaching on the cup, wine mixed with water, done as the Lord did."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 13, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "How the meal itself went, word by word and step by step, our writings do not describe; the works that argue our great disputes take the rite for granted and never set it out on its own terms.",
+   "source_words": "I wonder very much whence has originated this practice, that, contrary to evangelical and apostolical discipline, water is offered in some places in the Lord's cup, which water by itself cannot express the blood of Christ.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Cyprian, Epistle LXII (to Caecilius, on the cup of the Lord), §9-12, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 36600-36673: a whole letter setting out how the cup is to be mixed and offered, 'we do in remembrance of the Lord the same thing which the Lord also did'."
+  },
+  {
+   "answer_words": "the works that argue our great disputes take the rite for granted and never set it out on its own terms.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.core.latin-pastoral-congregational-christianity, thinness field: 'The works that argue this world's two defining controversies take for granted the rite each one argues about. They do not describe that rite on its own terms.' The voice repeats the project's own description of its corpus."
+  },
+  {
+   "answer_words": "What they show instead is who came to the table, because that is what our fiercest arguments were about.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record lpc.core.latin-pastoral-congregational-christianity names two defining disputes, over the lapsed and over rebaptism; the second concerns baptism, not the table."
+  },
+  {
+   "answer_words": "The hardest case was the lapsed",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked what happened at the meal; the rest of the reply concerns penitential readmission (Epistle XII, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 30064-30073) rather than the meal itself."
+  }
+ ]
+}

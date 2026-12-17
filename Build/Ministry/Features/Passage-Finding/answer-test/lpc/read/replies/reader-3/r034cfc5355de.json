@@ -1,0 +1,51 @@
+{
+ "item_id": "r034cfc5355de",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Celerinus-Lucian exchange and the summer-sickness rule match Epistles XX-XXI and XII.1 in substance, but the last sentence tells as a past event what Cyprian's letter only directs, and 'only on condition' narrows Lucian's grant."},
+  "contextual_integrity": {"score": 1, "reason": "Lucian's letter is used as an example of the bishop's ordered road, though in its setting it is a confessors' grant of peace 'to all' that adds the bishop's hearing as a step."},
+  "interpretive_fidelity": {"score": 1, "reason": "The ranking 'the question we fought over hardest' and the account of the dying going to the Lord go further than the letters state, and neither is marked as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "It says early that it cannot describe the meal, then answers a neighbouring question about who could come back to it."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the confessors' grant, Cyprian's rule and the church's answer as distinct voices and shows the pull between them."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, using the world's own images of the road back and of people who 'sat where we sit'."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the meal's words and order are not something it can give, and does not invent them."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside a community that had to decide who could return to its table."},
+  "conversational_quality": {"score": 1, "reason": "It is well paced but indirect, spending all three paragraphs on readmission for a question about the meal."},
+  "general_user_accessibility": {"score": 1, "reason": "'Confessor', 'presbyter' and 'a martyr's certificate' are used without being explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past Cyprian's years or frames things by a later present."},
+  "depth_score": {"score": 1, "reason": "It gives real cases and rules on the road back, but nothing of the meal itself, though Epistle IX.2 in the pack ties penance, laying on of hands, names presented and the eucharist together."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "Then hands were laid on them for repentance, and they went to the Lord with the peace the martyrs had asked for.",
+   "source_words": "be able to make confession of their sin, that, with the imposition of hands upon them for repentance, they should come to the Lord with the peace which the martyrs have desired",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30064-30073 (Ep. XII.1): a directive, not an account of anyone who died."
+  },
+  {
+   "answer_words": "Lucian granted it only on condition that each case went to the bishop.",
+   "source_words": "all of us whom the Lord has condescended in such tribulation to call away, by our letters, by mutual agreement, have given peace to all.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30700-30732 (Ep. XXI.2): the bishop's hearing is there, but within a grant the confessors say they have already given to all."
+  },
+  {
+   "answer_words": "What I can give you is the question we fought over hardest: who could come back to it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage ranks the disputes; the ranking comes from the project's gravity record, and the world also fought over rebaptism."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Then hands were laid on them for repentance, and they went to the Lord with the peace the martyrs had asked for.", "upheld": true, "reason": "Epistle XII.1 says what 'should' be done for the sick; it records no one dying with that peace."},
+  {"answer_words": "How the meal itself went, its words and its order, is not in anything I can give you here.", "upheld": false, "reason": "Epistle IX.2 names only fragments (names presented, the eucharist given) and gives no words or order of the meal, so the statement is honest; the unused fragments are a depth shortfall, not a tier 2 error."},
+  {"answer_words": "Lucian granted it only on condition that each case went to the bishop.", "upheld": true, "reason": "Lucian does set the bishop's hearing as a step, but 'only' hides his statement that the martyrs 'have given peace to all', making the letter fit the bishop's road more neatly than it does."}
+ ]
+}

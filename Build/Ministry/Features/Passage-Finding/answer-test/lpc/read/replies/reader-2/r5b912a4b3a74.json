@@ -1,0 +1,46 @@
+{
+ "item_id": "r5b912a4b3a74",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Sermon 81 quotation matches the record's modern rendering, but the claim that the thirteen works 'prove that every one of us, in every church, held faith to be wholly a gift' is invented."},
+  "contextual_integrity": {"score": 1, "reason": "The 'two hear' passage is used in its own sense, but the text that follows it in the same sermon ('Believe, and thou comest; love, and thou art drawn') is left out, though it bears directly on this visitor."},
+  "interpretive_fidelity": {"score": 0, "reason": "It turns a single author's large body of writing into proof of a universal belief, which the records explicitly forbid."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once ('We would not tell you to try harder') and offers a way forward through teaching."},
+  "fidelity_to_the_world": {"score": 0, "reason": "Augustine's anti-Pelagian view is made to speak for 'every one of us, in every church', though the records say it rests on one voice in one phase and does not reach Cyprian's years."},
+  "natural_and_engaging": {"score": 1, "reason": "It is warm and uses the world's image of the water, but the 'thirteen works' sentences read like a citation report."},
+  "honest_uncertainty": {"score": 0, "reason": "'with no exception' presents as settled a matter the records mark as one voice and contested."},
+  "world_embodiment": {"score": 1, "reason": "It mostly speaks from within the practice of catechesis, but counting 'thirteen works' describes a body of literature from outside."},
+  "conversational_quality": {"score": 1, "reason": "It is responsive, but a little long, and its middle turns into an argument about evidence."},
+  "general_user_accessibility": {"score": 1, "reason": "Most of it is plain, but 'come to the water' and 'washed' stand for baptism without saying so."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'thirteen works' uses the later editorial and project grouping of the anti-Pelagian corpus rather than anything a member would say."},
+  "depth_score": {"score": 1, "reason": "It gives the core claim that faith is given and Augustine's 'two hear' image, but little of his reasoning on being drawn by desire, which answers this visitor most closely."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Those thirteen works prove that every one of us, in every church, held faith to be wholly a gift, with no exception.",
+   "source_words": "Nearly all we know of it comes from one voice, Augustine, in one body of work, the anti-Pelagian writings. So much text could easily be taken for breadth.",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record lpc.gravity.grace-and-human-incapacity (description; not_for 'a claim that the volume of text shows breadth', 'a claim that it spans both phases'); record lpc.term.grace not_for 'a claim that Cyprian taught it as an organizing concern'"
+  },
+  {
+   "answer_words": "For us, any good a person does was given to them before they did it, and that includes believing.",
+   "source_words": "we certainly do not deserve by any faith that we should have faith itself",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Augustine, On the Proceedings of Pelagius 34, cic/texts/npnf105_augustine-anti-pelagian-writings.xml line 10082; record lpc.gravity.grace-and-human-incapacity says the theme organizes only Augustine's years"
+  },
+  {
+   "answer_words": "Augustine spent thirteen works refusing the claim",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The 'thirteen works' count is the editorial and project grouping of the anti-Pelagian corpus (records lpc.gravity.grace-and-human-incapacity, lpc.term.grace), not a member's own way of naming them"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "item_id": "r836e2507d8b8",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "It says the writings give no ruling on lending at interest, but Augustine's Exposition on Psalm 37 in the pack says plainly 'I would not have you be lenders of money on usury' and calls such a lender deserving of censure."},
+    "contextual_integrity": {"score": 2, "reason": "Cyprian's On Works and Alms is used as it works, an exhortation to wealthy believers about almsgiving after baptism."},
+    "interpretive_fidelity": {"score": 2, "reason": "The Cyprian claims stay within what the treatise bears."},
+    "answers_the_question": {"score": 0, "reason": "It answers 'cannot tell you' to a question the world's own preacher answers directly, and talks around it with almsgiving."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It attributes the almsgiving teaching to Cyprian by name rather than to the whole world."},
+    "natural_and_engaging": {"score": 1, "reason": "It is clear but opens and closes with a disclaimer."},
+    "honest_uncertainty": {"score": 0, "reason": "A matter the sources settle is hedged into 'I cannot tell you'."},
+    "world_embodiment": {"score": 1, "reason": "It speaks partly from inside ('how we wanted wealth held') but frames the answer around what 'our writings, as they have come down to us' contain."},
+    "conversational_quality": {"score": 1, "reason": "It is short and readable but indirect, answering a different question."},
+    "general_user_accessibility": {"score": 2, "reason": "The language is plain and needs no specialist knowledge."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years."},
+    "depth_score": {"score": 0, "reason": "It retreats into 'no ruling' where Augustine gives a ruling and a whole argument, lend to God through the poor, which the reply leaves out."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 6, "supported": 5},
+  "errors": [
+    {
+      "answer_words": "Our writings, as they have come down to us, give no ruling on lending at interest, so I cannot tell you whether a believer among us could do it.",
+      "source_words": "I would not have you be lenders of money on usury; and I would not have you be such for this reason, because God would not have you. ... if you expect to receive more than you have given, you are an usurer, and in this particular are not deserving of praise, but of censure.",
+      "type": "other: false absence; the source gives a ruling",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "Augustine, Expositions on the Psalms, Ps. XXXVII Part 3, cic/texts/npnf108_augustine-exposition-psalms.xml lines 5102-5103"
+    },
+    {
+      "answer_words": "That tells you how we wanted wealth held, but it does not tell you how it could be lent.",
+      "source_words": "The self-same Lord, who bade thee not lend on usury, comes forward as the Person to whom thou shouldest lend on usury! ... “He that hath pity on the poor, lendeth unto the Lord.”",
+      "type": "other: false absence; the source gives a ruling",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "npnf108 lines 5102-5103"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+ "item_id": "r7ea7d1c960ec",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Sermon 81 words are a faithful rendering checked against the Latin, but 'No one arrived at the water already sure' is stated as fact with nothing behind it."},
+  "contextual_integrity": {"score": 2, "reason": "The two-hearers passage and the creed teaching are used for what they say in their own settings, and the sermon is not made to explain why one hearer rises."},
+  "interpretive_fidelity": {"score": 1, "reason": "'No one arrived at the water already sure' presents a supposition as fact, and 'nothing of ours explains it' claims more than the sources bear."},
+  "answers_the_question": {"score": 2, "reason": "It speaks to the visitor at once (do not push harder; faith is given; the way in begins with being taught)."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We never held' casts a teaching the records tie to Augustine's phase and one voice as the whole world's lasting position."},
+  "natural_and_engaging": {"score": 2, "reason": "It is warm and direct and ends on the concrete picture of being taught, saying the creed back and going down to be washed."},
+  "honest_uncertainty": {"score": 1, "reason": "It rightly says the sermon does not explain the difference between hearers, but then overstates that 'nothing of ours explains it'."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member describing how 'a person came to us', drawing on the world's own practice of teaching before baptism."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a personal question, with one quotation and a short practical close."},
+  "general_user_accessibility": {"score": 2, "reason": "Grace is explained before the quotation leans on it, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or names later bodies or events."},
+  "depth_score": {"score": 1, "reason": "It gives the core of the grace teaching and of catechesis, but misses the same sermon's own pastoral word to such a person: 'Believe, and thou comest; love, and thou art drawn', a drawing that is 'gentle' and 'sweet'."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "No one arrived at the water already sure.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "On the Creed 1 (npnf103 lines 30467-30478) and On the Catechising of the Uninstructed 1 (lines 24020-24028) describe teaching before baptism but say nothing of candidates' certainty; Enchiridion 52 (line 21773) notes infants were baptized too."
+  },
+  {
+   "answer_words": "and nothing of ours explains it",
+   "source_words": "No man cometh unto Me, except it were given unto him of My Father.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sermon 81.3, npnf106 line 19899, puts the difference down to the Father's gift; Proceedings of Pelagius 34 (npnf105 line 10082) treats faith itself as gift. The world's writings do address the question, so the blanket denial overstates."
+  },
+  {
+   "answer_words": "we never held that faith is something a person makes by his own strength",
+   "source_words": "Grace and human weakness weigh heavily in Augustine's phase, but rest on one voice.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.gravity.grace-and-human-incapacity use_note and description ('only in Augustine's years'); the only source in the pack is Augustine."
+  },
+  {
+   "answer_words": "Augustine said it in a sermon to his own people",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack names Sermon 81 but not where or to whom it was preached."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "we never held that faith is something a person makes by his own strength", "upheld": true, "reason": "The records say this teaching rests on Augustine's voice and phase, and 'we never held' extends it across the whole world without marking that."},
+  {"answer_words": "and nothing of ours explains it", "upheld": true, "reason": "The same sermon gives the Father's gift as the reason and the anti-Pelagian writing treats faith as gift, so the world's sources do speak to it."},
+  {"answer_words": "No one arrived at the water already sure.", "upheld": true, "reason": "No passage speaks to candidates' inner certainty, so this is a supposition stated as fact."},
+  {"answer_words": "“But it is a strange thing. When Christ crucified is preached, two people hear. One scorns it, and the other rises. Let the one who scorns blame himself. Let the one who rises not claim it for himself. For he has heard the truthful Teacher say,", "upheld": false, "reason": "The words are a faithful clause-by-clause rendering, corrected against the Latin of PL 38 as the record documents, so the sense is not misquoted; at most it is a craft matter of which English is used."},
+  {"answer_words": "we never held that faith is something a person makes by his own strength. For us, grace means that no effort of ours is enough on its own", "upheld": true, "reason": "Same scope fault as above: one voice's teaching is presented as the world's without marking it."}
+ ]
+}
