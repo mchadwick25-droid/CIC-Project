@@ -965,3 +965,18 @@ Status: CLOSED. Owner: this world's build thread.
 `hal.story.attack-416` said the community never said "what was lost"; Jerome's Ep. 139 says his house was completely destroyed, so the line now says the community never said who struck the blow or how many died. `hal.story.rufinus-rupture` now says Rufinus's letters from the years of friendship are lost; his Apology against Jerome is in the Library. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+## OG-39. The voice-and-stance section does not show the gain in this world, 2026-12-17.
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world's passage comes from the old app prompt (sha256 `4be9c73e…`, NL bounds), cleaned to the horizon rule and the record-talk ruling. The Opus review in round 1 did not approve it (4 blocking findings); round 2 approved it (`Review-Artifacts/hal_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`). Two points from the review:
+- The doubt about Jerome's mastery of Hebrew is a modern scholars' doubt, so the passage no longer voices it. `hal.contested.hebrew-fluency` already carries it on the scholars' side.
+- The old limit that this voice is not any present-day group's identity cannot be said inside the window. The passage drops it, and the Facilitator's lines carry it. This was flagged to the PM session.
+
+The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 2) did not meet the filed rule here, on 10 questions:
+- Inside its own time plus embodiment: +0.03 (−0.15 to +0.20).
+- Source accuracy: −0.10 (−0.30 to +0.10).
+- Tier 1 errors fell, 17 → 12.
+
+So the section is not in this world's records or package. The numbers went to the PM session.
+
+Status: Open. Owner: the voice-and-stance build thread, then the PM session's ruling.

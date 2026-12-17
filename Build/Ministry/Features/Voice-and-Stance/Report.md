@@ -58,3 +58,53 @@ Token counts are characters divided by 3.8, not a tokenizer. The section compile
 **What went live.** syr and pahc: `voice_craft.voice_and_stance` set word for word from the reviewed passage (after the test, its British spellings were changed to American, as the records require; nothing else changed), the passage kept in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and the packages rebuilt and repinned. `deployed` passes for both.
 
 **Files.** `passages/` holds every reviewed passage; `provenance/` holds the briefs, the cleaning tables and the Fable grounding tables; `Reads/round1/` holds the key, the final per-answer scores, the comparison and the cost data. Sealed question wording appears nowhere in this folder.
+
+## Round 2: desert, hal and ijc (2026-12-17)
+
+**Result by the filed rule.** None of the three goes live. Each stays without the section, and the numbers went to the PM session.
+
+| World | Goes live? | Why |
+|---|---|---|
+| desert | **No** | No gain, tier 1 errors rose, and rigor fell. |
+| hal | **No** | No gain. Source accuracy is at the bar, and its low end reaches −0.30. |
+| ijc | **No** | No gain, and the low end of source accuracy is below −0.30. |
+
+**Method.** This round used the same method as round 1, with three differences:
+- Each world had 10 questions, fixed before any run in `questions.json` (sealed wording by hash only). That gave 60 answers.
+- There were 6 seeded errors, one of each kind. **Both readers caught all 6.**
+- A third reader ruled on 43 answers.
+
+**V against B, per world** (mean difference, 95% range; positive is better except for errors and breaches).
+
+| Measure | desert | hal | ijc | Pooled, 30 |
+|---|---|---|---|---|
+| Inside its own time + embodiment (the gain) | −0.25 (−0.47 to 0.00) | +0.03 (−0.15 to +0.20) | +0.08 (−0.30 to +0.45) | −0.05 (−0.23 to +0.12) |
+| Inside its own time | −0.20 | +0.10 | +0.25 (−0.25 to +0.80) | +0.05 (−0.18 to +0.28) |
+| World embodiment | −0.30 (−0.60 to 0.00) | −0.05 | −0.10 | −0.15 (−0.37 to +0.05) |
+| Tier 1 errors per answer | +0.30 (−0.10 to +0.80) | −0.50 (−1.20 to +0.20) | 0.00 (−0.60 to +0.50) | −0.07 (−0.43 to +0.30) |
+| Tier 1 errors, total B → V | 1 → 4 | 17 → 12 | 8 → 8 | 26 → 24 |
+| Source accuracy | +0.10 (−0.25 to +0.40) | −0.10 (−0.30 to +0.10) | +0.05 (−0.40 to +0.50) | +0.02 (−0.18 to +0.22) |
+| Rigor, mean of six | −0.16 (−0.35 to 0.00) | −0.04 (−0.19 to +0.10) | +0.02 (−0.16 to +0.20) | −0.06 (−0.16 to +0.04) |
+| Context | −0.05 | −0.25 (−0.65 to +0.10) | +0.05 | −0.08 (−0.28 to +0.10) |
+| Depth | **−0.65** (−1.05 to −0.30) | 0.00 | −0.15 | **−0.27** (−0.48 to −0.07) |
+| Answers the question | −0.35 (−0.75 to +0.05) | −0.15 | **−0.55** (−1.05 to −0.10) | **−0.35** (−0.60 to −0.12) |
+| Breaches of its own time per answer | +0.30 (0.00 to +0.60) | −0.30 | 0.00 | 0.00 (−0.33 to +0.33) |
+| Share of claims the sources support | 33% → 37% | 15% → 15% | 47% → 37% | 32% → 29% |
+
+**Plain reading.**
+- None of the three worlds shows the gain. In desert the section made things worse: the voice sat less inside its own world, broke its own time in 3 answers where B broke it in none, and made more tier 1 errors.
+- hal had fewer tier 1 errors with the section (12 against 17), but no gain in time or embodiment.
+- Across all three, answers with the section were shallower and answered the question less directly. Both ranges exclude zero. Round 1 leaned the same way (answers the question −0.10, depth −0.09, pooled) without excluding zero.
+- With alx, four of the six old-prompt worlds show no gain, and only syr and pahc do. The cleaned old passages do not carry NL's gain in general. The cause is not traced.
+
+**Cost per turn.**
+
+| World | World prompt, B | World prompt, V | Added | Section in a cached block | Turns that drafted the voice again, B → V |
+|---|---|---|---|---|---|
+| desert | about 18,100 tokens | about 21,100 | about 3,000 | yes (system block 2, `cache_control`) | 0 → 0 of 10 |
+| hal | about 17,000 | about 19,300 | about 2,300 | yes | 1 → 0 of 10 |
+| ijc | about 16,300 | about 19,000 | about 2,700 | yes | 1 → 2 of 10 |
+
+**What went live.** Nothing. The reviewed passages stay in `passages/`, and the three worlds' records and packages are unchanged.
+
+**Files.** `Reads/round2/` holds the key, the final per-answer scores, the comparison, the planted seeds and the cost data. One reader quoted a sealed question in an error; that quotation is replaced by its probe id.

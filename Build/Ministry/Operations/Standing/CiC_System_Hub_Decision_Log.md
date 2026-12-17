@@ -7793,3 +7793,17 @@ Under "Rigor comparison, option 5: an in-world voice-and-stance section for ever
 - **alx does not meet the rule** (time plus embodiment −0.16, tier 1 errors +0.15 per answer) and stays without the section. Its numbers went to the PM session.
 - **Reviews.** All six old-prompt passages and the six Fable passages were reviewed by Opus within the cap. The don role-label question was withdrawn without a ruling: Mark's 2026-10-20 ruling ("The Representative's role is removed everywhere", Conversation-Chooser Decision-Log) already settles it, and the passage carries no role label.
 - **Cost per turn.** The section adds about 2,500 to 4,200 tokens to the world prompt, inside the cached system block; voice redrafts were 9 in B and 10 in V across 60 turns.
+
+## 2026-12-17 - Voice and stance, round 2: desert, hal and ijc do not go live
+
+This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance section for every world" (2026-12-16). The blind test of desert, hal and ijc ran by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md`, on 10 questions per world, and the results are in that folder's `Report.md`. Both readers caught all 6 seeded errors, and a third reader ruled on 43 answers.
+
+- **None of the three meets the rule.**
+  - desert: time plus embodiment −0.25, tier 1 errors 1 → 4, rigor −0.16.
+  - hal: time plus embodiment +0.03; source accuracy −0.10, with its low end at −0.30.
+  - ijc: time plus embodiment +0.08; source accuracy's low end at −0.40.
+  
+  Each stays without the section, and the numbers went to the PM session. The records and packages are unchanged.
+- **Across the three**, answers with the section answered the question less directly (−0.35, −0.60 to −0.12) and went less deep (−0.27, −0.48 to −0.07).
+- **Of the six old-prompt worlds**, only syr and pahc show the gain.
+- **Gap entries:** desert OG-59, hal OG-39 and ijc 60. The scholars'-side doubts the reviews named are already carried by `hal.contested.hebrew-fluency` and `ijc.contested.damasine-decretals`.
