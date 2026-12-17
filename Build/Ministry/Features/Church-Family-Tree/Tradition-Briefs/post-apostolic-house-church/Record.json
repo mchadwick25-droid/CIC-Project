@@ -36,7 +36,9 @@
     "seat-skeptic": 159228,
     "recheck": 270420,
     "recheck-teacher": 156238,
-    "recheck-skeptic": 153272
+    "recheck-skeptic": 153272,
+    "listen": 166033,
+    "listen-apply": 180190
   },
   "reported": {
     "author": 349407,
@@ -54,6 +56,8 @@
     "seat-skeptic": 159228,
     "recheck": 270420,
     "recheck-teacher": 156238,
-    "recheck-skeptic": 153272
+    "recheck-skeptic": 153272,
+    "listen": 166033,
+    "listen-apply": 180190
   }
 }
