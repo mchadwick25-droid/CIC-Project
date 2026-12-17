@@ -9,7 +9,8 @@ sys.path.insert(0, str(_HERE.parent))
 sys.path.insert(0, str(_HERE.parents[2]))
 
 from engine.provider import guard  # noqa: E402
-from index import card, catalog, contract, estimate, generate, report, retrieve, sample, store  # noqa: E402
+from cic.engine.passage_finding import contract  # noqa: E402
+from index import card, catalog, estimate, generate, report, retrieve, sample, store  # noqa: E402
 from index.pricing import MODEL_ID  # noqa: E402
 
 DEFAULT_SAMPLE_WORLD = "lpc"

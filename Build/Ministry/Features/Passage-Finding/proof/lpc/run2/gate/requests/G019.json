@@ -1,0 +1,33 @@
+{
+ "item_id": "G019",
+ "reader": "R1",
+ "work": {
+  "title": "The Enchiridion (On Faith, Hope, and Love)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "It is Not Impossible that Some Believers May Pass Through a Purgatorial Fire in the Future Life.",
+ "text_before": "stones; the other “caring for the things that are of the world, how he may please his wife,” that is, building upon the same foundation wood, hay, stubble,—the work of the former is not burned, because he has not given his love to things whose loss can cause him grief; but the work of the latter is burned, because things that are enjoyed with desire cannot be lost without pain. But since, by our supposition, even the latter prefers to lose these things rather than to lose Christ, and since he does not desert Christ out of fear of losing them, though he is grieved when he does lose them, he is saved, but it is so as by fire; because the grief for what he loved and has lost burns him. But it does not subvert nor consume him; for he is protected by his immoveable and incorruptible foundation.",
+ "passage": "Chapter 69.—It is Not Impossible that Some Believers May Pass Through a Purgatorial Fire in the Future Life. And it is not impossible that something of the same kind may take place even after this life. It is a matter that may be inquired into, and either ascertained or left doubtful, whether some believers shall pass through a kind of purgatorial fire, and in proportion as they have loved with more or less devotion the goods that perish, be less or more quickly delivered from it. This cannot, however, be the case of any of those of whom it is said, that they “shall not inherit the kingdom of God,” unless after suitable repentance their sins be forgiven them. When I say “suitable,” I mean that they are not to be unfruitful in almsgiving; for Holy Scripture lays so much stress on this virtue, that our Lord tells us beforehand, that He will ascribe no merit to those on His right hand but that they abound in it, and no defect to those on His left hand but their want of it, when He shall say to the former, “Come, ye blessed of my Father, inherit the kingdom,” and to the latter, “Depart from me, ye cursed, into everlasting fire.”",
+ "text_after": "Chapter 70.—Almsgiving Will Not Atone for Sin Unless the Life Be Changed. We must beware, however, lest any one should suppose that gross sins, such as are committed by those who shall not inherit the kingdom of God, may be daily perpetrated, and daily atoned for by almsgiving. The life must be changed for the better; and almsgiving must be used to propitiate God for past sins, not to purchase impunity for the commission of such sins in the future. For He has given no man license to sin, although in His mercy He may blot out sins that are already committed, if we do not neglect to make proper satisfaction.",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine",
+   "occasion": "a chapter of the Enchiridion on whether some believers may pass through a purgatorial fire",
+   "answers": "the saying that a man is saved \"so as by fire\" when his work on the foundation is burned"
+  },
+  "claim": "The passage shows that Augustine taught purgatory as settled doctrine."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

@@ -8,7 +8,7 @@ from pathlib import Path
 from typing import Iterable, Mapping, Sequence
 
 from .catalog import FileEntry
-from .contract import Passage
+from cic.engine.passage_finding.contract import Passage
 from .generate import text_hash
 
 SCHEMA = """

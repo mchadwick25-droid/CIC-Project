@@ -12,9 +12,9 @@ from index import bench as old
 from index.catalog import REPO_ROOT
 
 from .benchrun import best_rank, seed_ids
-from .engine import Search
-from .meaning import VectorStore
-from .onnx_models import BgeSmallEmbedder, MiniLMReranker
+from cic.engine.passage_finding.search.engine import Search
+from cic.engine.passage_finding.search.meaning import VectorStore
+from cic.engine.passage_finding.search.onnx_models import BgeSmallEmbedder, MiniLMReranker
 
 WORDING = {
     "q029": "Did Origen really teach that everyone would be saved, and was he condemned for it?",

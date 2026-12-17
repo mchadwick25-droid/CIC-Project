@@ -3,9 +3,9 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Sequence
 
-from . import contract
+from cic.engine.passage_finding import contract
 from .catalog import FileEntry
-from .contract import Passage
+from cic.engine.passage_finding.contract import Passage
 from .pricing import BATCH_DISCOUNT, Usage, price_table
 from .prompting import SYSTEM_PROMPT
 from .tokens import TextStats, estimate_tokens, file_stats

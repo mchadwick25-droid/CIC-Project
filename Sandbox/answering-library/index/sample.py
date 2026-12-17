@@ -4,9 +4,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Sequence
 
-from . import contract
+from cic.engine.passage_finding import contract
 from .catalog import FileEntry
-from .contract import Passage
+from cic.engine.passage_finding.contract import Passage
 from .estimate import PASSAGE_WORDS, FilePlan, plan_from_passages, plan_from_stats
 from .tokens import TextStats, file_stats
 

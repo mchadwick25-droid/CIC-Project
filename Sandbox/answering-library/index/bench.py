@@ -9,7 +9,7 @@ import yaml
 
 from .catalog import REPO_ROOT, TEXTS_DIR
 from .check import fold
-from .retrieve import fts_query
+from cic.engine.passage_finding.search.fulltext import fts_query
 
 QUESTION_COVERAGE = REPO_ROOT / "Build" / "Ministry" / "Features" / "Question-Coverage"
 KS = (5, 10, 20)
