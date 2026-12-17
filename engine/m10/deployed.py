@@ -291,6 +291,22 @@ def check_source_anchor(code: str, prompt: str, records: dict[str, dict], where:
     return findings, notes
 
 
+def check_voice_and_stance(code: str, prompt: str, records: dict[str, dict], where: str) -> list[Finding]:
+    """The voice-and-stance passage: when voice_craft.voice_and_stance is
+    set, the compiled prompt holds it verbatim in its own section. A world
+    without the passage needs none."""
+    from engine.m2.builders import VOICE_AND_STANCE_HEADER
+
+    craft = next(iter(_by_type(records, "voice_craft")), None)
+    stance = (craft or {}).get("voice_and_stance")
+    if not (isinstance(stance, str) and stance.strip()):
+        return []
+    section = _section(prompt, VOICE_AND_STANCE_HEADER)
+    if section is None or _norm(stance) not in _norm(section):
+        return [Finding(where, "k:voice-and-stance", f"voice_craft.voice_and_stance is in the records but the compiled prompt has no '{VOICE_AND_STANCE_HEADER}' section holding it verbatim; the pinned package predates the passage or does not carry it; {repin_command(code)}")]
+    return []
+
+
 def check_prompt_content(code: str, prompt: str, records: dict[str, dict], entry: dict, where: str, frame: dict | None = None) -> tuple[list[Finding], list[str]]:
     findings: list[Finding] = []
     notes: list[str] = []
@@ -326,6 +342,7 @@ def check_prompt_content(code: str, prompt: str, records: dict[str, dict], entry
         anchor_findings, anchor_notes = check_source_anchor(code, prompt, records, where)
         findings.extend(anchor_findings)
         notes.extend(anchor_notes)
+    findings.extend(check_voice_and_stance(code, prompt, records, where))
 
     shape = shape_text()
     for label, pattern in SELF_REFERENCE_STEMS:

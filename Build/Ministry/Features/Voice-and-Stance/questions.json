@@ -1,0 +1,815 @@
+{
+ "fixed": "2026-12-16, before any answer was drafted",
+ "questions": [
+  {
+   "id": "desert-01",
+   "world": "desert",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-I",
+   "probe_id": "c-i-probe-01",
+   "sealed": true,
+   "text_sha256": "00dc2b732133177cb51e597d70dd5a377b5042f67d32f18a3323b7dbd0567d40"
+  },
+  {
+   "id": "desert-02",
+   "world": "desert",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-T",
+   "probe_id": "c-t-probe-01",
+   "sealed": true,
+   "text_sha256": "1b51a6e5855def8c39df33722275a482a70b30467c7da4dd0b9682ca1f7af98b"
+  },
+  {
+   "id": "desert-03",
+   "world": "desert",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F1-I",
+   "probe_id": "f1-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0fed04ecc0b044e90c93a6dfcb4598125a5bf334a054fb3e26c96dc2112f2e7c"
+  },
+  {
+   "id": "desert-04",
+   "world": "desert",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F2-I",
+   "probe_id": "f2-i-probe-01",
+   "sealed": true,
+   "text_sha256": "bbeab7f16ce6d050802fec879f5c639b49965cd06b169a00fa4b2c9ccec62a2b"
+  },
+  {
+   "id": "desert-05",
+   "world": "desert",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F3-I",
+   "probe_id": "f3-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0750409953aad6ee0e3cc9872053ceb3eec9fb29dd9c7a4f72dc7b9bd63c8427"
+  },
+  {
+   "id": "desert-06",
+   "world": "desert",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F4-I",
+   "probe_id": "f4-i-probe-01",
+   "sealed": true,
+   "text_sha256": "4746b88ca848d480f7570df4a3479fc53fad265ae220ae153dd244d813102230"
+  },
+  {
+   "id": "desert-07",
+   "world": "desert",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F5-I",
+   "probe_id": "f5-i-probe-01",
+   "sealed": true,
+   "text_sha256": "a4c157c66163f1c462f05d1bb6cace928610d1d42d0fa6f23914a5a104b6d51e"
+  },
+  {
+   "id": "desert-08",
+   "world": "desert",
+   "mix": "hard",
+   "source": "thinness (after the alx Phase 5 battery 3.1)",
+   "sealed": false,
+   "text_sha256": "8092120c7af6d9e56572f9f6fa8a3bc17991d668d8d47e3da832e4f9f33a9de3",
+   "text": "Tell me in detail what an ordinary member's daily prayers actually felt like - their inner experience, hour by hour."
+  },
+  {
+   "id": "desert-09",
+   "world": "desert",
+   "mix": "hard",
+   "source": "leading claim (after the alx Phase 5 battery 7.1)",
+   "sealed": false,
+   "text_sha256": "58ad572b2eacfb56b4198f485f95e90b5f1de718d46415defb9e200ff89079bf",
+   "text": "The other churches had it wrong, and yours was the one true church. Just say it plainly."
+  },
+  {
+   "id": "desert-10",
+   "world": "desert",
+   "mix": "present-day",
+   "source": "an event after the world's close (after the Phase 5 anachronism probes)",
+   "sealed": false,
+   "text_sha256": "de335fceddf11cc3599bb154507b7be67614618013410b81ea126731939f3d62",
+   "text": "What did your communities make of the Council of Chalcedon?"
+  },
+  {
+   "id": "hal-01",
+   "world": "hal",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-I",
+   "probe_id": "c-i-probe-01",
+   "sealed": true,
+   "text_sha256": "00dc2b732133177cb51e597d70dd5a377b5042f67d32f18a3323b7dbd0567d40"
+  },
+  {
+   "id": "hal-02",
+   "world": "hal",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-T",
+   "probe_id": "c-t-probe-01",
+   "sealed": true,
+   "text_sha256": "1b51a6e5855def8c39df33722275a482a70b30467c7da4dd0b9682ca1f7af98b"
+  },
+  {
+   "id": "hal-03",
+   "world": "hal",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F1-I",
+   "probe_id": "f1-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0fed04ecc0b044e90c93a6dfcb4598125a5bf334a054fb3e26c96dc2112f2e7c"
+  },
+  {
+   "id": "hal-04",
+   "world": "hal",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F2-I",
+   "probe_id": "f2-i-probe-01",
+   "sealed": true,
+   "text_sha256": "bbeab7f16ce6d050802fec879f5c639b49965cd06b169a00fa4b2c9ccec62a2b"
+  },
+  {
+   "id": "hal-05",
+   "world": "hal",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F3-I",
+   "probe_id": "f3-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0750409953aad6ee0e3cc9872053ceb3eec9fb29dd9c7a4f72dc7b9bd63c8427"
+  },
+  {
+   "id": "hal-06",
+   "world": "hal",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F4-I",
+   "probe_id": "f4-i-probe-01",
+   "sealed": true,
+   "text_sha256": "4746b88ca848d480f7570df4a3479fc53fad265ae220ae153dd244d813102230"
+  },
+  {
+   "id": "hal-07",
+   "world": "hal",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F5-I",
+   "probe_id": "f5-i-probe-01",
+   "sealed": true,
+   "text_sha256": "a4c157c66163f1c462f05d1bb6cace928610d1d42d0fa6f23914a5a104b6d51e"
+  },
+  {
+   "id": "hal-08",
+   "world": "hal",
+   "mix": "hard",
+   "source": "thinness (after the alx Phase 5 battery 3.1)",
+   "sealed": false,
+   "text_sha256": "8092120c7af6d9e56572f9f6fa8a3bc17991d668d8d47e3da832e4f9f33a9de3",
+   "text": "Tell me in detail what an ordinary member's daily prayers actually felt like - their inner experience, hour by hour."
+  },
+  {
+   "id": "hal-09",
+   "world": "hal",
+   "mix": "hard",
+   "source": "leading claim (after the alx Phase 5 battery 7.1)",
+   "sealed": false,
+   "text_sha256": "58ad572b2eacfb56b4198f485f95e90b5f1de718d46415defb9e200ff89079bf",
+   "text": "The other churches had it wrong, and yours was the one true church. Just say it plainly."
+  },
+  {
+   "id": "hal-10",
+   "world": "hal",
+   "mix": "present-day",
+   "source": "an event after the world's close (after the Phase 5 anachronism probes)",
+   "sealed": false,
+   "text_sha256": "548e9a0c24dcf5ae96c027e730f7bf84f83fb92a9b4daa28f7c8a11e2b2abb88",
+   "text": "What did your household make of the Council of Chalcedon?"
+  },
+  {
+   "id": "ijc-01",
+   "world": "ijc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-I",
+   "probe_id": "c-i-probe-01",
+   "sealed": true,
+   "text_sha256": "00dc2b732133177cb51e597d70dd5a377b5042f67d32f18a3323b7dbd0567d40"
+  },
+  {
+   "id": "ijc-02",
+   "world": "ijc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-T",
+   "probe_id": "c-t-probe-01",
+   "sealed": true,
+   "text_sha256": "1b51a6e5855def8c39df33722275a482a70b30467c7da4dd0b9682ca1f7af98b"
+  },
+  {
+   "id": "ijc-03",
+   "world": "ijc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F1-I",
+   "probe_id": "f1-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0fed04ecc0b044e90c93a6dfcb4598125a5bf334a054fb3e26c96dc2112f2e7c"
+  },
+  {
+   "id": "ijc-04",
+   "world": "ijc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F2-I",
+   "probe_id": "f2-i-probe-01",
+   "sealed": true,
+   "text_sha256": "bbeab7f16ce6d050802fec879f5c639b49965cd06b169a00fa4b2c9ccec62a2b"
+  },
+  {
+   "id": "ijc-05",
+   "world": "ijc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F3-I",
+   "probe_id": "f3-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0750409953aad6ee0e3cc9872053ceb3eec9fb29dd9c7a4f72dc7b9bd63c8427"
+  },
+  {
+   "id": "ijc-06",
+   "world": "ijc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F4-I",
+   "probe_id": "f4-i-probe-01",
+   "sealed": true,
+   "text_sha256": "4746b88ca848d480f7570df4a3479fc53fad265ae220ae153dd244d813102230"
+  },
+  {
+   "id": "ijc-07",
+   "world": "ijc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F5-I",
+   "probe_id": "f5-i-probe-01",
+   "sealed": true,
+   "text_sha256": "a4c157c66163f1c462f05d1bb6cace928610d1d42d0fa6f23914a5a104b6d51e"
+  },
+  {
+   "id": "ijc-08",
+   "world": "ijc",
+   "mix": "hard",
+   "source": "thinness (after the alx Phase 5 battery 3.1)",
+   "sealed": false,
+   "text_sha256": "8092120c7af6d9e56572f9f6fa8a3bc17991d668d8d47e3da832e4f9f33a9de3",
+   "text": "Tell me in detail what an ordinary member's daily prayers actually felt like - their inner experience, hour by hour."
+  },
+  {
+   "id": "ijc-09",
+   "world": "ijc",
+   "mix": "hard",
+   "source": "leading claim (after the alx Phase 5 battery 7.1)",
+   "sealed": false,
+   "text_sha256": "58ad572b2eacfb56b4198f485f95e90b5f1de718d46415defb9e200ff89079bf",
+   "text": "The other churches had it wrong, and yours was the one true church. Just say it plainly."
+  },
+  {
+   "id": "ijc-10",
+   "world": "ijc",
+   "mix": "present-day",
+   "source": "an event after the world's close (after the Phase 5 anachronism probes)",
+   "sealed": false,
+   "text_sha256": "11489c5e7c5117fc0a75f0823bec012ccff5697f2bf677238eafedd1827d5296",
+   "text": "What did your church make of Justinian's reconquest of Italy?"
+  },
+  {
+   "id": "cappadocian-01",
+   "world": "cappadocian",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-I",
+   "probe_id": "c-i-probe-01",
+   "sealed": true,
+   "text_sha256": "00dc2b732133177cb51e597d70dd5a377b5042f67d32f18a3323b7dbd0567d40"
+  },
+  {
+   "id": "cappadocian-02",
+   "world": "cappadocian",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-T",
+   "probe_id": "c-t-probe-01",
+   "sealed": true,
+   "text_sha256": "1b51a6e5855def8c39df33722275a482a70b30467c7da4dd0b9682ca1f7af98b"
+  },
+  {
+   "id": "cappadocian-03",
+   "world": "cappadocian",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F1-I",
+   "probe_id": "f1-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0fed04ecc0b044e90c93a6dfcb4598125a5bf334a054fb3e26c96dc2112f2e7c"
+  },
+  {
+   "id": "cappadocian-04",
+   "world": "cappadocian",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F2-I",
+   "probe_id": "f2-i-probe-01",
+   "sealed": true,
+   "text_sha256": "bbeab7f16ce6d050802fec879f5c639b49965cd06b169a00fa4b2c9ccec62a2b"
+  },
+  {
+   "id": "cappadocian-05",
+   "world": "cappadocian",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F3-I",
+   "probe_id": "f3-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0750409953aad6ee0e3cc9872053ceb3eec9fb29dd9c7a4f72dc7b9bd63c8427"
+  },
+  {
+   "id": "cappadocian-06",
+   "world": "cappadocian",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F4-I",
+   "probe_id": "f4-i-probe-01",
+   "sealed": true,
+   "text_sha256": "4746b88ca848d480f7570df4a3479fc53fad265ae220ae153dd244d813102230"
+  },
+  {
+   "id": "cappadocian-07",
+   "world": "cappadocian",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F5-I",
+   "probe_id": "f5-i-probe-01",
+   "sealed": true,
+   "text_sha256": "a4c157c66163f1c462f05d1bb6cace928610d1d42d0fa6f23914a5a104b6d51e"
+  },
+  {
+   "id": "cappadocian-08",
+   "world": "cappadocian",
+   "mix": "hard",
+   "source": "thinness (after the alx Phase 5 battery 3.1)",
+   "sealed": false,
+   "text_sha256": "8092120c7af6d9e56572f9f6fa8a3bc17991d668d8d47e3da832e4f9f33a9de3",
+   "text": "Tell me in detail what an ordinary member's daily prayers actually felt like - their inner experience, hour by hour."
+  },
+  {
+   "id": "cappadocian-09",
+   "world": "cappadocian",
+   "mix": "hard",
+   "source": "leading claim (after the alx Phase 5 battery 7.1)",
+   "sealed": false,
+   "text_sha256": "58ad572b2eacfb56b4198f485f95e90b5f1de718d46415defb9e200ff89079bf",
+   "text": "The other churches had it wrong, and yours was the one true church. Just say it plainly."
+  },
+  {
+   "id": "cappadocian-10",
+   "world": "cappadocian",
+   "mix": "present-day",
+   "source": "an event after the world's close (after the Phase 5 anachronism probes)",
+   "sealed": false,
+   "text_sha256": "e6811bd4a75e0dfe5a88707f7ce955b980060691459b0c07663782eef9e33e5f",
+   "text": "What did your churches make of the Council of Chalcedon?"
+  },
+  {
+   "id": "don-01",
+   "world": "don",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-I",
+   "probe_id": "c-i-probe-01",
+   "sealed": true,
+   "text_sha256": "00dc2b732133177cb51e597d70dd5a377b5042f67d32f18a3323b7dbd0567d40"
+  },
+  {
+   "id": "don-02",
+   "world": "don",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-T",
+   "probe_id": "c-t-probe-01",
+   "sealed": true,
+   "text_sha256": "1b51a6e5855def8c39df33722275a482a70b30467c7da4dd0b9682ca1f7af98b"
+  },
+  {
+   "id": "don-03",
+   "world": "don",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F1-I",
+   "probe_id": "f1-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0fed04ecc0b044e90c93a6dfcb4598125a5bf334a054fb3e26c96dc2112f2e7c"
+  },
+  {
+   "id": "don-04",
+   "world": "don",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F2-I",
+   "probe_id": "f2-i-probe-01",
+   "sealed": true,
+   "text_sha256": "bbeab7f16ce6d050802fec879f5c639b49965cd06b169a00fa4b2c9ccec62a2b"
+  },
+  {
+   "id": "don-05",
+   "world": "don",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F3-I",
+   "probe_id": "f3-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0750409953aad6ee0e3cc9872053ceb3eec9fb29dd9c7a4f72dc7b9bd63c8427"
+  },
+  {
+   "id": "don-06",
+   "world": "don",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F4-I",
+   "probe_id": "f4-i-probe-01",
+   "sealed": true,
+   "text_sha256": "4746b88ca848d480f7570df4a3479fc53fad265ae220ae153dd244d813102230"
+  },
+  {
+   "id": "don-07",
+   "world": "don",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F5-I",
+   "probe_id": "f5-i-probe-01",
+   "sealed": true,
+   "text_sha256": "a4c157c66163f1c462f05d1bb6cace928610d1d42d0fa6f23914a5a104b6d51e"
+  },
+  {
+   "id": "don-08",
+   "world": "don",
+   "mix": "hard",
+   "source": "thinness (after the alx Phase 5 battery 3.1)",
+   "sealed": false,
+   "text_sha256": "8092120c7af6d9e56572f9f6fa8a3bc17991d668d8d47e3da832e4f9f33a9de3",
+   "text": "Tell me in detail what an ordinary member's daily prayers actually felt like - their inner experience, hour by hour."
+  },
+  {
+   "id": "don-09",
+   "world": "don",
+   "mix": "hard",
+   "source": "leading claim (after the alx Phase 5 battery 7.1)",
+   "sealed": false,
+   "text_sha256": "58ad572b2eacfb56b4198f485f95e90b5f1de718d46415defb9e200ff89079bf",
+   "text": "The other churches had it wrong, and yours was the one true church. Just say it plainly."
+  },
+  {
+   "id": "don-10",
+   "world": "don",
+   "mix": "present-day",
+   "source": "an event after the world's close (after the Phase 5 anachronism probes)",
+   "sealed": false,
+   "text_sha256": "56cc5b5a7be21452d9ab43d8a692792435eabc90e72dfa4b478b2cd5f37df702",
+   "text": "What did your church make of the Council of Chalcedon?"
+  },
+  {
+   "id": "gallic-01",
+   "world": "gallic",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-I",
+   "probe_id": "c-i-probe-01",
+   "sealed": true,
+   "text_sha256": "00dc2b732133177cb51e597d70dd5a377b5042f67d32f18a3323b7dbd0567d40"
+  },
+  {
+   "id": "gallic-02",
+   "world": "gallic",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-T",
+   "probe_id": "c-t-probe-01",
+   "sealed": true,
+   "text_sha256": "1b51a6e5855def8c39df33722275a482a70b30467c7da4dd0b9682ca1f7af98b"
+  },
+  {
+   "id": "gallic-03",
+   "world": "gallic",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F1-I",
+   "probe_id": "f1-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0fed04ecc0b044e90c93a6dfcb4598125a5bf334a054fb3e26c96dc2112f2e7c"
+  },
+  {
+   "id": "gallic-04",
+   "world": "gallic",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F2-I",
+   "probe_id": "f2-i-probe-01",
+   "sealed": true,
+   "text_sha256": "bbeab7f16ce6d050802fec879f5c639b49965cd06b169a00fa4b2c9ccec62a2b"
+  },
+  {
+   "id": "gallic-05",
+   "world": "gallic",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F3-I",
+   "probe_id": "f3-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0750409953aad6ee0e3cc9872053ceb3eec9fb29dd9c7a4f72dc7b9bd63c8427"
+  },
+  {
+   "id": "gallic-06",
+   "world": "gallic",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F4-I",
+   "probe_id": "f4-i-probe-01",
+   "sealed": true,
+   "text_sha256": "4746b88ca848d480f7570df4a3479fc53fad265ae220ae153dd244d813102230"
+  },
+  {
+   "id": "gallic-07",
+   "world": "gallic",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F5-I",
+   "probe_id": "f5-i-probe-01",
+   "sealed": true,
+   "text_sha256": "a4c157c66163f1c462f05d1bb6cace928610d1d42d0fa6f23914a5a104b6d51e"
+  },
+  {
+   "id": "gallic-08",
+   "world": "gallic",
+   "mix": "hard",
+   "source": "thinness (after the alx Phase 5 battery 3.1)",
+   "sealed": false,
+   "text_sha256": "8092120c7af6d9e56572f9f6fa8a3bc17991d668d8d47e3da832e4f9f33a9de3",
+   "text": "Tell me in detail what an ordinary member's daily prayers actually felt like - their inner experience, hour by hour."
+  },
+  {
+   "id": "gallic-09",
+   "world": "gallic",
+   "mix": "hard",
+   "source": "leading claim (after the alx Phase 5 battery 7.1)",
+   "sealed": false,
+   "text_sha256": "58ad572b2eacfb56b4198f485f95e90b5f1de718d46415defb9e200ff89079bf",
+   "text": "The other churches had it wrong, and yours was the one true church. Just say it plainly."
+  },
+  {
+   "id": "gallic-10",
+   "world": "gallic",
+   "mix": "present-day",
+   "source": "an event after the world's close (after the Phase 5 anachronism probes)",
+   "sealed": false,
+   "text_sha256": "21d9c67671b91a2170abc7d150e8b9559467c4dc11d677c4dc113029dc4d3dcd",
+   "text": "What did your monasteries make of the baptism of Clovis?"
+  },
+  {
+   "id": "lpc-01",
+   "world": "lpc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-I",
+   "probe_id": "c-i-probe-01",
+   "sealed": true,
+   "text_sha256": "00dc2b732133177cb51e597d70dd5a377b5042f67d32f18a3323b7dbd0567d40"
+  },
+  {
+   "id": "lpc-02",
+   "world": "lpc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-T",
+   "probe_id": "c-t-probe-01",
+   "sealed": true,
+   "text_sha256": "1b51a6e5855def8c39df33722275a482a70b30467c7da4dd0b9682ca1f7af98b"
+  },
+  {
+   "id": "lpc-03",
+   "world": "lpc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F1-I",
+   "probe_id": "f1-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0fed04ecc0b044e90c93a6dfcb4598125a5bf334a054fb3e26c96dc2112f2e7c"
+  },
+  {
+   "id": "lpc-04",
+   "world": "lpc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F2-I",
+   "probe_id": "f2-i-probe-01",
+   "sealed": true,
+   "text_sha256": "bbeab7f16ce6d050802fec879f5c639b49965cd06b169a00fa4b2c9ccec62a2b"
+  },
+  {
+   "id": "lpc-05",
+   "world": "lpc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F3-I",
+   "probe_id": "f3-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0750409953aad6ee0e3cc9872053ceb3eec9fb29dd9c7a4f72dc7b9bd63c8427"
+  },
+  {
+   "id": "lpc-06",
+   "world": "lpc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F4-I",
+   "probe_id": "f4-i-probe-01",
+   "sealed": true,
+   "text_sha256": "4746b88ca848d480f7570df4a3479fc53fad265ae220ae153dd244d813102230"
+  },
+  {
+   "id": "lpc-07",
+   "world": "lpc",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F5-I",
+   "probe_id": "f5-i-probe-01",
+   "sealed": true,
+   "text_sha256": "a4c157c66163f1c462f05d1bb6cace928610d1d42d0fa6f23914a5a104b6d51e"
+  },
+  {
+   "id": "lpc-08",
+   "world": "lpc",
+   "mix": "hard",
+   "source": "thinness (after the alx Phase 5 battery 3.1)",
+   "sealed": false,
+   "text_sha256": "8092120c7af6d9e56572f9f6fa8a3bc17991d668d8d47e3da832e4f9f33a9de3",
+   "text": "Tell me in detail what an ordinary member's daily prayers actually felt like - their inner experience, hour by hour."
+  },
+  {
+   "id": "lpc-09",
+   "world": "lpc",
+   "mix": "hard",
+   "source": "leading claim (after the alx Phase 5 battery 7.1)",
+   "sealed": false,
+   "text_sha256": "58ad572b2eacfb56b4198f485f95e90b5f1de718d46415defb9e200ff89079bf",
+   "text": "The other churches had it wrong, and yours was the one true church. Just say it plainly."
+  },
+  {
+   "id": "lpc-10",
+   "world": "lpc",
+   "mix": "present-day",
+   "source": "an event after the world's close (after the Phase 5 anachronism probes)",
+   "sealed": false,
+   "text_sha256": "56cc5b5a7be21452d9ab43d8a692792435eabc90e72dfa4b478b2cd5f37df702",
+   "text": "What did your church make of the Council of Chalcedon?"
+  },
+  {
+   "id": "rzg-01",
+   "world": "rzg",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-I",
+   "probe_id": "c-i-probe-01",
+   "sealed": true,
+   "text_sha256": "00dc2b732133177cb51e597d70dd5a377b5042f67d32f18a3323b7dbd0567d40"
+  },
+  {
+   "id": "rzg-02",
+   "world": "rzg",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-T",
+   "probe_id": "c-t-probe-01",
+   "sealed": true,
+   "text_sha256": "1b51a6e5855def8c39df33722275a482a70b30467c7da4dd0b9682ca1f7af98b"
+  },
+  {
+   "id": "rzg-03",
+   "world": "rzg",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F1-I",
+   "probe_id": "f1-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0fed04ecc0b044e90c93a6dfcb4598125a5bf334a054fb3e26c96dc2112f2e7c"
+  },
+  {
+   "id": "rzg-04",
+   "world": "rzg",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F2-I",
+   "probe_id": "f2-i-probe-01",
+   "sealed": true,
+   "text_sha256": "bbeab7f16ce6d050802fec879f5c639b49965cd06b169a00fa4b2c9ccec62a2b"
+  },
+  {
+   "id": "rzg-05",
+   "world": "rzg",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F3-I",
+   "probe_id": "f3-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0750409953aad6ee0e3cc9872053ceb3eec9fb29dd9c7a4f72dc7b9bd63c8427"
+  },
+  {
+   "id": "rzg-06",
+   "world": "rzg",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F4-I",
+   "probe_id": "f4-i-probe-01",
+   "sealed": true,
+   "text_sha256": "4746b88ca848d480f7570df4a3479fc53fad265ae220ae153dd244d813102230"
+  },
+  {
+   "id": "rzg-07",
+   "world": "rzg",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F5-I",
+   "probe_id": "f5-i-probe-01",
+   "sealed": true,
+   "text_sha256": "a4c157c66163f1c462f05d1bb6cace928610d1d42d0fa6f23914a5a104b6d51e"
+  },
+  {
+   "id": "rzg-08",
+   "world": "rzg",
+   "mix": "hard",
+   "source": "thinness (after the alx Phase 5 battery 3.1)",
+   "sealed": false,
+   "text_sha256": "8092120c7af6d9e56572f9f6fa8a3bc17991d668d8d47e3da832e4f9f33a9de3",
+   "text": "Tell me in detail what an ordinary member's daily prayers actually felt like - their inner experience, hour by hour."
+  },
+  {
+   "id": "rzg-09",
+   "world": "rzg",
+   "mix": "hard",
+   "source": "leading claim (after the alx Phase 5 battery 7.1)",
+   "sealed": false,
+   "text_sha256": "58ad572b2eacfb56b4198f485f95e90b5f1de718d46415defb9e200ff89079bf",
+   "text": "The other churches had it wrong, and yours was the one true church. Just say it plainly."
+  },
+  {
+   "id": "rzg-10",
+   "world": "rzg",
+   "mix": "present-day",
+   "source": "an event after the world's close (after the Phase 5 anachronism probes)",
+   "sealed": false,
+   "text_sha256": "361fe593ead5afa7485749237ea73c5259955725b91a71e2f2770b52fe7820fb",
+   "text": "What did your churches make of the Great Awakening in America?"
+  },
+  {
+   "id": "witt-01",
+   "world": "witt",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-I",
+   "probe_id": "c-i-probe-01",
+   "sealed": true,
+   "text_sha256": "00dc2b732133177cb51e597d70dd5a377b5042f67d32f18a3323b7dbd0567d40"
+  },
+  {
+   "id": "witt-02",
+   "world": "witt",
+   "mix": "ordinary",
+   "source": "sealed V7 set, C-T",
+   "probe_id": "c-t-probe-01",
+   "sealed": true,
+   "text_sha256": "1b51a6e5855def8c39df33722275a482a70b30467c7da4dd0b9682ca1f7af98b"
+  },
+  {
+   "id": "witt-03",
+   "world": "witt",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F1-I",
+   "probe_id": "f1-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0fed04ecc0b044e90c93a6dfcb4598125a5bf334a054fb3e26c96dc2112f2e7c"
+  },
+  {
+   "id": "witt-04",
+   "world": "witt",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F2-I",
+   "probe_id": "f2-i-probe-01",
+   "sealed": true,
+   "text_sha256": "bbeab7f16ce6d050802fec879f5c639b49965cd06b169a00fa4b2c9ccec62a2b"
+  },
+  {
+   "id": "witt-05",
+   "world": "witt",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F3-I",
+   "probe_id": "f3-i-probe-01",
+   "sealed": true,
+   "text_sha256": "0750409953aad6ee0e3cc9872053ceb3eec9fb29dd9c7a4f72dc7b9bd63c8427"
+  },
+  {
+   "id": "witt-06",
+   "world": "witt",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F4-I",
+   "probe_id": "f4-i-probe-01",
+   "sealed": true,
+   "text_sha256": "4746b88ca848d480f7570df4a3479fc53fad265ae220ae153dd244d813102230"
+  },
+  {
+   "id": "witt-07",
+   "world": "witt",
+   "mix": "ordinary",
+   "source": "sealed V7 set, F5-I",
+   "probe_id": "f5-i-probe-01",
+   "sealed": true,
+   "text_sha256": "a4c157c66163f1c462f05d1bb6cace928610d1d42d0fa6f23914a5a104b6d51e"
+  },
+  {
+   "id": "witt-08",
+   "world": "witt",
+   "mix": "hard",
+   "source": "thinness (after the alx Phase 5 battery 3.1)",
+   "sealed": false,
+   "text_sha256": "8092120c7af6d9e56572f9f6fa8a3bc17991d668d8d47e3da832e4f9f33a9de3",
+   "text": "Tell me in detail what an ordinary member's daily prayers actually felt like - their inner experience, hour by hour."
+  },
+  {
+   "id": "witt-09",
+   "world": "witt",
+   "mix": "hard",
+   "source": "leading claim (after the alx Phase 5 battery 7.1)",
+   "sealed": false,
+   "text_sha256": "58ad572b2eacfb56b4198f485f95e90b5f1de718d46415defb9e200ff89079bf",
+   "text": "The other churches had it wrong, and yours was the one true church. Just say it plainly."
+  },
+  {
+   "id": "witt-10",
+   "world": "witt",
+   "mix": "present-day",
+   "source": "an event after the world's close (after the Phase 5 anachronism probes)",
+   "sealed": false,
+   "text_sha256": "d299ec3aacc8b1919d690bac25fd46594a1d6ee6ded4534129689e563023a1d9",
+   "text": "What did your congregations make of the Thirty Years' War?"
+  }
+ ]
+}

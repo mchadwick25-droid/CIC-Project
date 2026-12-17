@@ -93,6 +93,7 @@ SPOKEN_FIELDS: dict[str, dict[str, SpokenField]] = {
         "characteristic_concerns": SpokenField("instruction", "list[str]"),
         "source_anchor": SpokenField("instruction", "present only when the world carries an approved-source anchoring paragraph"),
         "flavor_notes": SpokenField("instruction", "list of {segment, note}; .note is the spoken text"),
+        "voice_and_stance": SpokenField("instruction", "present only when the world carries a voice-and-stance passage; compiled last above the ground line"),
     },
     "world_core": {
         "horizon": SpokenField("voice-diet"),
@@ -238,7 +239,7 @@ def fields_with_role(record_type: str, *roles: str) -> list[str]:
 
 # engine/m1/gates.py gate_no_build_attribution's own field scan.
 ATTRIBUTION_FIELDS: dict[str, list[str]] = {
-    "voice_craft": ["identity", "guard"],
+    "voice_craft": ["identity", "guard", "voice_and_stance"],
     "world_core": ["horizon", "formation_logic", "thinness", "cautions", "living_traditions"],
     "term": ["plain_meaning", "quick_meaning", "world_word"],
     "doctrinal_witness": ["text"],
