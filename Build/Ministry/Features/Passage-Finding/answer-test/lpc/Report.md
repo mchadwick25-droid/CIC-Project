@@ -11,7 +11,7 @@ Yes, on the questions the records were found for. Claims the sources support ros
 | | Before | After |
 |---|---|---|
 | Commit | `2a52227b` (main after step 1) | `19b48159` (the corrected records on the same base) |
-| lpc package | `packages/lpc/2026-12-16T17-43-49Z` | `packages/lpc/2026-12-17T00-53-56Z` |
+| lpc package | the one pinned at `2a52227b` (2026-12-16T17-43-49Z, since repinned) | the one pinned at `19b48159` (2026-12-17T00-53-56Z) |
 | Engine | the same | the same (the commits differ only in records, a waiver count and the passage-finding tools) |
 
 The questions were fixed by a rule written before any finder ran (`questions.json`): 15 of the 19 questions that gained a record, by seed `lpc-answers-2026-12-16`, and 5 of the 28 that did not, as a control.
@@ -63,4 +63,4 @@ Answers that gained a record (15 each arm); control answers (5 each arm).
 2. The new failure is how the voice uses a single strong quote: stretching it, or making one bishop speak for all. Record guards already say this; the voice does not always keep them. That is a voice and guard question, not a finding question.
 3. Routing missed one of fifteen. A record found for a question still has to be reachable by the cell match.
 
-Files: questions `questions.json`; answers `answers/before`, `answers/after`; planted errors `seeded.json`; key `key/key.json`; readings `read/replies/reader-1`, `reader-2`, `reader-3`; tools `../tools/`. The request files are not kept; `tools/export.py` writes them again from the two commits, the record dumps and seed 20261217.
+Files: questions `questions.json`; answers `answers/before`, `answers/after`; planted errors `seeded.json`; key `key/key.json`; readings `read/replies/reader-1`, `reader-2`, `reader-3`; tools `../tools/`. The request files are not kept; `Build/Ministry/Features/Passage-Finding/answer-test/tools/export.py` writes them again from the two commits, the record dumps and seed 20261217.

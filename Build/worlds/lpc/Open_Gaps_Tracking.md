@@ -2907,7 +2907,7 @@ Open: the voice still sees a gist, not the passage, so whether these records imp
 
 Status: OPEN. Owner: this world's build thread.
 
-## OG-176. The Tractates source record names the wrong volume, 2026-12-17.
+## OG-177. The Tractates source record names the wrong volume, 2026-12-17.
 
 `lpc.source.augustine-tractates-on-john-and-related-exegesis` names only `npnf106` as its edition, but the Tractates on John are in `npnf107_augustine-homilies-john-soliloquies.xml`. Evidence packs built from it point Tractate quotes to the Harmony of the Gospels, so the blind answer test of 2026-12-17 could not check one Tractate quote against its source (`Build/Ministry/Features/Passage-Finding/answer-test/lpc/Report.md`). The record also bundles several works across two volumes; one source record per corpus-map row is the shape the passage-finding gate checks.
 
