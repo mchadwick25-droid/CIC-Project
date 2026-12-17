@@ -1100,3 +1100,9 @@ Status: CLOSED. Owner: this world's build thread.
 The pull request's world gate (`regate pahc`) failed two edited fields above the reading ceiling: `pahc.witness.hard-texts` positions[2] (FK 13.0, FRE 59.8) and `pahc.witness.prayer-and-struggle` positions[1] (FK 15.5, FRE 37.3). Both are split into shorter sentences with the same content, now FK 5.8 / FRE 78.8 and within the limits. Word changes: "difficult narrative" is "difficult stories"; "communally" is "together"; "reconciliation was a precondition for worship there" is "There, reconciliation came before worship". This wording is the coordinator's own and had no independent review; it is listed for the project lead with the N1 items. `m1:readability/pahc` is tightened from 63 to 59. Package rebuilt and repinned.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-67. The Barnabas citation in the hard-texts witness, 2026-12-17.
+
+The independent check of the N1 follow-ups found that `pahc.witness.hard-texts` names the Epistle of Barnabas but did not cite it; OG-64 said Barnabas is cited, which held only for `pahc.witness.prayer-and-struggle`. The record now cites `pahc.source.barnabas` at chapters 18-20, the Two Ways (`anf01_apostolic-fathers-justin-irenaeus.xml:13135-13259`). The same check found the three readability splits of OG-66 faithful. Package rebuilt and repinned.
+
+Status: CLOSED. Owner: this world's build thread.

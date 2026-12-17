@@ -2244,3 +2244,9 @@ Status: OPEN for the tag. Owner: this world's build thread.
 Mark ruled on the N1 follow-up list ("approve all the recommendations"). `don.limit.the-room-we-cannot-show-you` is now Inferential-Thin: its source row names no author, publication or site report. Package rebuilt and repinned.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-69. The room we cannot show you, wording after the independent check, 2026-12-17.
+
+The independent check of the N1 follow-ups found that "It is enough to prove we were there" claims more than an Inferential-Thin record can; the inscriptions rest on one editorial identification (`don.source.deo-laudes-acclamation`). The line now reads "It is enough to show we were there". Package rebuilt and repinned.
+
+Status: CLOSED. Owner: this world's build thread.

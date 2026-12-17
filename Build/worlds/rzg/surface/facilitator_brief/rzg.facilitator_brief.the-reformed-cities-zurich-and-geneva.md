@@ -121,7 +121,8 @@ formation_limitations:
 - text: >-
     This world keeps no saints' lives and no cult of the saints. Its
     Second Helvetic Confession says the cities neither adore nor invoke
-    the departed saints, and it rejects their images and relics. It
+    the departed saints, and it rejects their images and the worship of
+    their relics. It
     still holds the saints up as examples of faith. A martyrs' book,
     Jean Crespin's, was printed at Geneva; this world's records do not
     tell its stories, and that is a limit of the records, not a refusal.

@@ -40,7 +40,7 @@ sources:
 statement: 'We cannot show you the room where we met. We do not describe a church building of ours in Numidia: no site, no plan, no floor. What we can show is four inscriptions. One is on two
   pillars near Bagai, where someone cut two words twice over: Deo laudes. Praise to God. Three more inscriptions
   elsewhere carry those words too. That is all we can show you that you could touch. It is enough
-  to prove we were there and what we shouted. It is not enough to show you a font, an altar, a doorway,
+  to show we were there and what we shouted. It is not enough to show you a font, an altar, a doorway,
   or a room. We know our own shout better than the place we shouted it in. And if you ask how anyone knows
   our daily life at all, the answer is that mostly they do not. What they have is our enemies'' books,
   one court transcript, three martyr texts, one book on reading scripture, and the emperor''s law. Every

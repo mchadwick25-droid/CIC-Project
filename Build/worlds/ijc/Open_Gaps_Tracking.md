@@ -485,3 +485,6 @@ Status: OPEN for the project lead to schedule.
 
 60. **Augustine's Confessions, Book VIII, mapped to ijc, ruled 2026-12-16.** Mark ruled on the N1 follow-up list ("approve all the recommendations"). The corpus map now carries Book VIII (`npnf101_augustine-confessions-letters.xml`, file lines 11741-13166) for this world as `context`, in the same form as the Book IX ch. 7 row. `ijc.source.augustine-confessions` is widened by the same ruling to license Book IX ch. 7 and Book VIII, role context, and its ownership wording ("belong to the Latin Pastoral-Congregational world") is removed: one source can serve more than one tradition. Package rebuilt and repinned. Still open: no ijc record yet draws on Book VIII.
    Status: OPEN for the build item named. Owner: this world's build thread.
+
+61. **The Confessions source record after the independent check, 2026-12-17.** The independent check of the N1 follow-ups found that `ijc.source.augustine-confessions` still gave Book 9 alone in its citation and set Book 8 "on the same footing" as the Ambrose corroboration, which it is not. The citation now gives Books 8 and 9, and the boundary paragraph states each passage's own reason. Package rebuilt and repinned.
+   Status: CLOSED. Owner: this world's build thread.

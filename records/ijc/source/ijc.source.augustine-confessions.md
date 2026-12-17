@@ -16,7 +16,7 @@ sources: []
 author: "Augustine of Hippo (354-430), then a young professor of rhetoric at Milan"
 work: "Confessions, Book 9 ch. 7 and Book 8 ONLY - Book 9 ch. 7 is eyewitness testimony to the 386 basilica crisis: the congregation's vigil, the introduction of hymn-singing after the manner of the East, and the finding of Gervasius and Protasius; Book 8 is Augustine's own account, at Milan, of his struggle to believe - NARROWLY LICENSED to these two passages, as an outside witness"
 edition: "trans. J. G. Pilkington, Nicene and Post-Nicene Fathers series 1 vol. 1 (1886), vendored as cic/texts/npnf101_augustine-confessions-letters.xml"
-citation: Augustine of Hippo, Confessions, Book 9, trans. J. G. Pilkington, Nicene and Post-Nicene Fathers, series 1, vol. 1 (1886)
+citation: Augustine of Hippo, Confessions, Books 8 and 9, trans. J. G. Pilkington, Nicene and Post-Nicene Fathers, series 1, vol. 1 (1886)
 kind: vendored
 work_id: augustine-confessiones
 rights_status: public-domain
@@ -28,14 +28,11 @@ Rights verified from the file's own DC.Rights header (Public
 Domain). Translator verified from the file's own front matter
 ("Translated by J.G. Pilkington", line 765).
 
-BOUNDARY (binding, from the legacy Registry rows 8/26): this is a
-deliberate, disclosed Boundary Check judgment call, not an oversight -
-one passage of an otherwise Excluded corpus is Native here because it
-is independent eyewitness corroboration of a Native event (Ambrose's
-conduct in the 386 standoff), the only such corroboration this world's
-record has for any of Ambrose's own claims about his own confrontations.
-Book 8 is licensed on the same footing (project lead, 2026-12-16): Augustine's
-first-person account, at Milan in 386, of his struggle to believe, inside this
-world's window. The license covers Book 9 ch. 7 and Book 8 only, and Augustine
-stays an outside witness (role context). The Confessions is also mapped to
-other traditions, each for its own passages.
+BOUNDARY (binding): Augustine is an outside witness here (role context),
+licensed for two passages only. Book 9 ch. 7 is independent eyewitness
+corroboration of Ambrose's conduct in the 386 standoff, the only such
+corroboration this world's record has for any of Ambrose's own claims
+about his own confrontations. Book 8 is Augustine's first-person account,
+at Milan in 386, of his struggle to believe, inside this world's window.
+The license does not extend to the rest of the Confessions. The work is
+also mapped to other traditions, each for its own passages.
