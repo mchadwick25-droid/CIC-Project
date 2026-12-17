@@ -1,0 +1,38 @@
+{
+ "item_id": "C1.S1",
+ "question": "Who was Jesus, to you and your people?",
+ "work": "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-passion-of-the-scillitan-martyrs",
+ "section_heading": "The Apology of Aristides the Philosopher.  Translated from the Syriac.",
+ "text_before": "which we have spoken, and which of them go astray from it. This is clear to you, O King, that there are four classes of men in this world:—Barbarians and Greeks, Jews and Christians. The Barbarians, indeed, trace the origin of their kind of religion from Kronos and from Rhea and their other gods; the Greeks, however, from Helenos, who is said to be sprung from Zeus. And by Helenos there were born Aiolos and Xuthos; and there were others descended from Inachos and Phoroneus, and lastly from the Egyptian Danaos and from Kadmos and from Dionysos. The Jews, again, trace the origin of their race from Abraham, who begat Isaac, of whom was born Jacob. And he begat twelve sons who migrated from Syria to Egypt; and there they were called the nation of the Hebrews, by him who made their laws; and at length they were named Jews.",
+ "passage": "The Christians, then, trace the beginning of their religion from Jesus the Messiah; and he is named the Son of God Most High. And it is said that God came down from heaven, and from a Hebrew virgin assumed and clothed himself with flesh; and the Son of God lived in a daughter of man. This is taught in the gospel, as it is called, which a short time ago was preached among them; and you also if you will read therein, may perceive the power which belongs to it. This Jesus, then, was born of the race of the Hebrews; and he had twelve disciples in order that the purpose of his incarnation might in time be accomplished. But he himself was pierced by the Jews, and he died and was buried; and they say that after three days he rose and ascended to heaven. Thereupon these twelve disciples went forth throughout the known parts of the world, and kept showing his greatness with all modesty and uprightness. And hence also those of the present day who believe that preaching are called Christians, and they are become famous.",
+ "text_after": "So then there are, as I said above, four classes of men:—Barbarians and Greeks, Jews and Christians. Moreover the wind is obedient to God, and fire to the angels; the waters also to the demons and the earth to the sons of men. III. Let us begin, then, with the Barbarians, and go on to the rest of the nations one after another, that we may see which of them hold the truth as to God and which of them hold error. The Barbarians, then, as they did not apprehend God, went astray among the elements, and began to worship things created instead of their Creator; and for this end they made images and shut them up in shrines, and lo! they worship them, guarding them the while with much care, lest their gods be stolen by robbers. And the Barbarians did not observe that that which acts as guard",
+ "speaker_names": [
+  "Augustine",
+  "Celerinus",
+  "Cyprian",
+  "Lucian",
+  "Numidicus",
+  "Pontius",
+  "Possidius"
+ ],
+ "work_dates": {
+  "from": 246,
+  "to": 430
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "quote": "exact words",
+  "speaker": "name",
+  "setting": {
+   "said_by": "text or empty",
+   "to_whom": "text or empty",
+   "occasion": "text or empty",
+   "answers": "text or empty"
+  },
+  "claim": "one sentence",
+  "years": {
+   "from": "year",
+   "to": "year"
+  }
+ }
+}

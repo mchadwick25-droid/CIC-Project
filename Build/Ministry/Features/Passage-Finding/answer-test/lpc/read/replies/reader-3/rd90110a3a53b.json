@@ -1,0 +1,63 @@
+{
+ "item_id": "rd90110a3a53b",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Epistle LXXII.21 rendering keeps every clause, and the 'stranger', ark and Demetrianus details match their passages."},
+  "contextual_integrity": {"score": 1, "reason": "To Demetrianus is addressed to a pagan who never believed, so using it for a believer who has lost his standing stretches it, though the reply names the addressee honestly."},
+  "interpretive_fidelity": {"score": 1, "reason": "The step from losing communion to losing salvation is Cyprian's for those outside, but 'or being put out of it' is not marked as the reply's own extension."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'Yes' in its first words and gives the reason straight after."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Only Cyprian speaks, and Augustine's teaching in the pack that perseverance to the end, once given, cannot be lost is not shown beside it."},
+  "natural_and_engaging": {"score": 1, "reason": "The ark and 'a tear, not a mere argument' are vivid, but a long, harsh block quotation dominates."},
+  "honest_uncertainty": {"score": 1, "reason": "It does not mark that Augustine adds a distinction, that the gift of final perseverance cannot be lost, which complicates a plain 'yes'."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside: 'a pagan who persecuted us', 'the one body'."},
+  "conversational_quality": {"score": 1, "reason": "The long quotation on heretics' baptism in blood is more than a short personal question needs."},
+  "general_user_accessibility": {"score": 1, "reason": "'Baptized in his own blood' and 'adulterous water' are left unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives Cyprian's reasoning on the one body and the ark, but leaves out communion restored through penance and Augustine's perseverance distinction."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "Yes, we held that you could.",
+   "source_words": "many people may have it, but none can lose it. ... This gift of God, therefore, may be obtained by prayer, but when it has been given, it cannot be lost by contumacy.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Augustine, On the Gift of Perseverance 10, npnf105 lines 21812-21813: he allows other gifts to be 'kept and lost' but says final perseverance cannot be lost; the reply omits this distinction."
+  },
+  {
+   "answer_words": "Lost, though, did not mean finished while a person still lived. Cyprian warned a pagan who persecuted us of a judgment with no end, and in the same treatise he pressed that man to turn",
+   "source_words": "we exhort you while you have the power, while there yet remains to you something of life, to make satisfaction to God, and to emerge from the abyss of darkling superstition",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "To Demetrianus 25, anf05 lines 46296-46303: the call is to a pagan coming to faith, though its principle 'no repentance is too late' is general and the reply names the addressee."
+  },
+  {
+   "answer_words": "So for us the danger was walking out of the one body, or being put out of it.",
+   "source_words": "Whoever is separated from the Church and is joined to an adulteress, is separated from the promises of the Church",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "De Unitate 6, anf05 lines 42317-42323, speaks of those who separate; Ep. IX 2, lines 29767-29773, treats communion lost by discipline as restorable, which the reply does say."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Yes, we held that you could.",
+   "upheld": false,
+   "reason": "Augustine's passage says only that final perseverance cannot be lost and allows that other gifts can be 'kept and lost', so he does not contradict the claim that one could fall away; the omission of his distinction is a depth and nuance point, not a misleading scope error."
+  },
+  {
+   "answer_words": "Yes, we held that you could. For us, communion is a formal standing within the one body, and it can be lost and then given back. Cyprian bound salvation to that body.",
+   "upheld": false,
+   "reason": "The reply names Cyprian as the source, Ep. IX shows communion lost and restored within the world, and the other bishop does not deny that a person can fall away, so the 'we' is not a misleading one-author claim."
+  },
+  {
+   "answer_words": "Lost, though, did not mean finished while a person still lived. Cyprian warned a pagan who persecuted us of a judgment with no end, and in the same treatise he pressed that man to turn",
+   "upheld": false,
+   "reason": "The reply says plainly that the addressee was a pagan, and Cyprian's 'Nor let any one be restrained either by his sins ... no repentance is too late' is stated generally, so the stretch is mild and a craft matter."
+  }
+ ]
+}

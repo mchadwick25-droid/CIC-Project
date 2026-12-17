@@ -9283,6 +9283,17 @@ The release number said only that links had changed. Between releases 60 (2026-1
 
 **Outcome.** 53 packs: ENTER 40, LINK 7, WAIT 6. LINK is a new state for an item ruled "now" whose sources are cite-and-link only. 751 cited lines, each found word for word in its file by two scripts. Three of the five date differences S1 to S5 are settled from held prints. The Foucauld and Chávez items are packed. Drafted on Sonnet; Opus reviewed in three rounds, the cap. Files: `Build/Ministry/Operations/Audits/2026-12-16_era10-e10s5-evidence/`. Open-Gaps 551.
 
+## 2026-12-17 — Brief engine change order M35: one timeline (Mark)
+
+**What Mark heard.** Mark, 2026-12-16, on the Scattered Households recording: "Your right, that was the video, but hold the fix, I have found the audio and video repeat a couple of stories and is not linier in a way that it distracting".
+
+**What the record showed.** The coordinator read the 22 briefs the current engine wrote, as the census holds them on 2026-12-16 (Mark: "A", check every brief before choosing a fix). 15 repeat happenings or people and jump back in time, 6 do so mildly, and 1 (Council of Arles) is clean. Briefs recorded after the whole-brief listen was added on 2026-12-08 have the same faults. The cause is the parts rule of 2026-12-05 (C39): each later part "goes deeper into something part one named" and is "never the next stretch of years", so each part runs through the years again. Bar 13 already blocked an event told twice, but the parts rule licensed it, and the listen heard only changed parts.
+
+**Options put.** A, one timeline; B, keep parts by theme with a spoken time cue on each. Mark: "A". Then, since A meets C39: 1, a short whole-picture part one, then one forward timeline; 2, no parts for a tradition; 3, parts as chapters in time. Mark: "A" (read as 1). Wording on a page; Mark: "Approve M35". Four pages ran past their limits; Mark: "Raise the limits". Before the merge Mark added: "It should be able to complete a story and come back a little to start the next, story if the overlap". Wording on a page (each later part tells one story to its end; the next steps back to its own start, said aloud; the parts go in order of where each starts); Mark: "Yes". The four pages ran past their limits again; Mark: "Yes" (raise them).
+
+**The change, named.** `Engine/standard/telling.md`, Parts: part one stays the whole picture and names the main happenings without telling them; the later parts tell the story once, in time order, with part two's spoken return to the start and, where stories overlap, a spoken step back to where the next one begins; a person is introduced once. `Engine/Bar.md`, bar 13: a person introduced twice, and any jump back in time but part two's, now block. `Engine/steps/plan.md`, item 4: each later part's stretch of years, each happening and person under its one part. `Engine/steps/listen.md`: the whole hearing before release. `Engine/steps/seats.md` and `checks/tally.py`: question 7, `once_in_order`; one seat's "no" blocks as bar 13. Limits in `checks/check_pages.py` and `README.md`: `standard/telling.md` 699, `Bar.md` 1,155, `steps/plan.md` 423, `steps/seats.md` 425. `Rulings.md` M35; `Lock.md` written under M35.
+
+**Not yet done.** The judged set has not been sat again on the new question 7; its texts are older versions than those read here. What to do with the 21 live briefs that carry these faults, and the Scattered Households recording fix (Open-Gaps 535), wait on Mark.
 ## 2026-12-17 — Search names can point to a gap story (PM thread, under Mark's ruling of 2026-12-16 on "told here")
 
 **Done (the CFT/CiC project manager session, 2026-12-16: "make the search-names schema change yourself, the same way you did 'told here'").** A search name may target a census story. The validator checks the story and its basis, the index build carries the story names, and search shows a story hit as "told in this story", opening it on the map. The only new wording is "told in this story", which matches Mark's "told in this entry". Four names are added (Open-Gaps 552). Drafted on Sonnet; Opus reviewed.
@@ -9295,3 +9306,21 @@ The release number said only that links had changed. Between releases 60 (2026-1
 ## 2026-12-17 — E10S-6 carried out as evidence packs (PM thread, under Mark's rulings of 2026-12-14)
 
 **Done (the CFT/CiC project manager session, 2026-12-16 and 2026-12-17, option A as for E10S-5).** 35 tradition packs in six regional slices: ENTER 15, LINK 4, WAIT 16. Also the register rows (Q4 b), the successors (Q2 a and Q11 a, as a proposal for Mark), the WE H-5 pass and the contested claims each item will need (Q12 a). 165 cited lines, each found word for word in its file by two methods. Drafted on Sonnet; Opus reviewed in three rounds, the cap. The rows are written later through the Brief Engine. Files: `Build/Ministry/Operations/Audits/2026-12-17_era10-e10s6-evidence/`. Open-Gaps 554.
+
+## 2026-12-17 — Two era 9 successors ruled (Mark, 2026-12-17)
+
+**Decided (Mark, 2026-12-17, relayed by the CFT/CiC project manager session): "Follow your recommendations"** on Open-Gaps 554 (c).
+- VIII.4, the Holiness movement: its successor is a wider row, the Holiness churches after 1906, with the Church of the Nazarene as one named member among several, not the Nazarene alone. It waits until held texts are found. No other church is named on the record until a held source supports it.
+- VIII.24, the Sunday school and Bible institute movement: it ends at c. 1900 with no successor for now.
+
+**Done.** Both are wants on the Library's list (`Build/Ministry/Features/Source-Library/CFT-Wants.md`, "Later — queued"). The proactive download queue takes only editions verified against a host, and the wants register is generated from world records, so neither fits a want with no edition found yet. Open-Gaps 555 updates 554 (c).
+
+## 2026-12-17 — The era 7–9 writing standard, and the tradition model after M35 (Mark)
+
+**Ruling one.** On Open-Gaps 495 (a), which standard the era 7–9 entries are written under, Mark ruled "Follow your recommendations" (2026-12-17, relayed by the PM thread). The 25 traditions follow the 2026-12-08 tradition models (Syriac, Scattered Households, Antioch); the people follow the eight early-church bar briefs (2026-11-15); the stories follow the story kind, written by Fable (M32). Each goes in as a change order to the frozen eras, with the three-round cap.
+
+**What the coordinator raised.** The three tradition models are among the 15 of 22 current-engine briefs that tell happenings twice and jump back in time (Decision-Log, "Brief engine change order M35: one timeline", 2026-12-17). Writing new traditions after them would repeat what M35 blocks. Options put: B, re-plan Scattered Households under M35 first, and once Mark approves it, it is the tradition model; A, write the 25 under M35 now, with the old models for voice and sentences only.
+
+**Ruling two.** Mark: "B redo Households first" (2026-12-17).
+
+**What follows.** People and stories go ahead under ruling one after the weekly allowance resets on 2026-12-18. The traditions wait for the re-planned Scattered Households and Mark's approval of it. Open-Gaps 556 updates 495 (a). `Build-Plan.md`: E79-5 is unblocked, and E79-6 waits.

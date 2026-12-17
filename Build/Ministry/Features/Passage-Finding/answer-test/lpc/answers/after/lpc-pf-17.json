@@ -1,0 +1,1187 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.term.grace"
+   ],
+   "sentence": "For us, grace means that no effort of ours is enough on its own, and any good a person does was given to them before they did it."
+  },
+  {
+   "record_ids": [
+    "lpc.quote.two-hear-one-scorns-one-rises"
+   ],
+   "sentence": "Augustine said it in a sermon to his own people: “But it is a strange thing. When Christ crucified is preached, two people hear. One scorns it, and the other rises. Let the one who scorns blame himself. Let the one who rises not claim it for himself. For he has heard the truthful Teacher say, ‘No one comes to Me unless it is given to him by My Father.’”"
+  },
+  {
+   "record_ids": [
+    "lpc.term.catechesis"
+   ],
+   "sentence": "You were taught first, told what you were joining before you joined it, and only then did you say the creed back and go down to be washed."
+  }
+ ],
+ "citations": [
+  "lpc.quote.two-hear-one-scorns-one-rises",
+  "lpc.term.catechesis",
+  "lpc.term.grace"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "What would you say to me?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "What would you say to me?"
+    }
+   ],
+   "kind": "other",
+   "premise": null,
+   "premise_record": null,
+   "register_note": "witness-before-answer licensed",
+   "suspend_register_statement_1": true
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "personal_wound",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-17",
+ "net_sentences": [
+  {
+   "draft": "I would not tell you to push harder, because we never held that faith is something a person makes by his own strength.",
+   "sentence": "I would not tell you to push harder, because we never held that faith is something a person makes by his own strength.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "For us, grace means that no effort of ours is enough on its own, and any good a person does was given to them before they did it [[lpc.term.grace]].",
+   "sentence": "For us, grace means that no effort of ours is enough on its own, and any good a person does was given to them before they did it.",
+   "tags": [
+    "lpc.term.grace"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "Augustine said it in a sermon to his own people: [[quote:lpc.quote.two-hear-one-scorns-one-rises]]",
+   "placed_quote": "lpc.quote.two-hear-one-scorns-one-rises",
+   "sentence": "Augustine said it in a sermon to his own people: “But it is a strange thing. When Christ crucified is preached, two people hear. One scorns it, and the other rises. Let the one who scorns blame himself. Let the one who rises not claim it for himself. For he has heard the truthful Teacher say, ‘No one comes to Me unless it is given to him by My Father.’”",
+   "tags": [
+    "lpc.quote.two-hear-one-scorns-one-rises"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "He does not say why one hearer rises and the other does not, and nothing of ours explains it.",
+   "sentence": "He does not say why one hearer rises and the other does not, and nothing of ours explains it.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "What we can tell you is how a person came to us.",
+   "sentence": "What we can tell you is how a person came to us.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "No one arrived at the water already sure.",
+   "sentence": "No one arrived at the water already sure.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "You were taught first, told what you were joining before you joined it, and only then did you say the creed back and go down to be washed [[lpc.term.catechesis]].",
+   "sentence": "You were taught first, told what you were joining before you joined it, and only then did you say the creed back and go down to be washed.",
+   "tags": [
+    "lpc.term.catechesis"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  }
+ ],
+ "offered": [
+  "lpc.witness.the-only-son-and-the-trinity",
+  "lpc.term.the-lapsed",
+  "lpc.term.catechesis",
+  "lpc.term.the-people",
+  "lpc.story.hundred-thousand-sesterces",
+  "lpc.story.the-death-of-cyprian",
+  "lpc.quote.the-father-is-god-the-son-is-god",
+  "lpc.gravity.grace-and-human-incapacity",
+  "lpc.force.augustine-engagement-cyprian-conciliar-acts",
+  "lpc.witness.infants-and-the-sin-of-another",
+  "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+  "lpc.quote.two-hear-one-scorns-one-rises"
+ ],
+ "raw_text": "I would not tell you to push harder, because we never held that faith is something a person makes by his own strength. For us, grace means that no effort of ours is enough on its own, and any good a person does was given to them before they did it [[lpc.term.grace]]. Augustine said it in a sermon to his own people: [[quote:lpc.quote.two-hear-one-scorns-one-rises]]\n\nHe does not say why one hearer rises and the other does not, and nothing of ours explains it.\n\nWhat we can tell you is how a person came to us. No one arrived at the water already sure. You were taught first, told what you were joining before you joined it, and only then did you say the creed back and go down to be washed [[lpc.term.catechesis]].\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.two-hear-one-scorns-one-rises": [
+    {
+     "detail": "sermon",
+     "kind": "genre",
+     "snippet": "No one comes to Me unless it is given to him by My Father.” Sermon 81 (NPNF numbering; Maurist 131), section 3; English at",
+     "span": "record lpc.quote.two-hear-one-scorns-one-rises"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.two-hear-one-scorns-one-rises"
+  ],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "I would not tell you to push harder, because we never held that faith is something a person makes by his own strength. For us, grace means that no effort of ours is enough on its own, and any good a person does was given to them before they did it. Augustine said it in a sermon to his own people: “But it is a strange thing. When Christ crucified is preached, two people hear. One scorns it, and the other rises. Let the one who scorns blame himself. Let the one who rises not claim it for himself. For he has heard the truthful Teacher say, ‘No one comes to Me unless it is given to him by My Father.’”\n\nHe does not say why one hearer rises and the other does not, and nothing of ours explains it.\n\nWhat we can tell you is how a person came to us. No one arrived at the water already sure. You were taught first, told what you were joining before you joined it, and only then did you say the creed back and go down to be washed.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.term.grace"
+    ],
+    "sentence": "For us, grace means that no effort of ours is enough on its own, and any good a person does was given to them before they did it.",
+    "sources": [
+     {
+      "label": "grace",
+      "record_id": "lpc.term.grace",
+      "record_type": "term",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, the anti-Pelagian writings (c. 412-429), including On the Spirit and the Letter and On Rebuke and Grace, Nicene and Post-Nicene Fathers, Series I, vol. V",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+        "edition_date": null,
+        "locus": "the anti-Pelagian corpus, licensed directly for the grace/sufficiency-test gravity candidate; a full sweep, scoped to its own thirteen works, returns 1,798 raw / 1,665 markup-stripped occurrences of 'grace' -- by a wide margin the highest raw-frequency count of any term in this lexicon; On the Proceedings of Pelagius 34 -- 'we certainly do not deserve by any faith that we should have faith itself'; verified directly against cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 10082-10082",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-anti-pelagian-corpus",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+          "label": null,
+          "lines": "10082-10082"
+         }
+        ],
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.quote.two-hear-one-scorns-one-rises"
+    ],
+    "sentence": "Augustine said it in a sermon to his own people: “But it is a strange thing. When Christ crucified is preached, two people hear. One scorns it, and the other rises. Let the one who scorns blame himself. Let the one who rises not claim it for himself. For he has heard the truthful Teacher say, ‘No one comes to Me unless it is given to him by My Father.’”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "But wonderful it is, that when Christ Crucified is preached, two hear, one despiseth, the other ascendeth. Let him that despiseth, impute it to himself; let not him that ascendeth, arrogate it to himself. For he hath heard from the True Master; “No man cometh unto Me, except it were given unto him of My Father.”",
+      "label": "Sermons on Selected Lessons of the New Testament, Sermon 81 — Augustine, our bishop at Hippo",
+      "means": "Augustine marvels that when Christ crucified is preached, two hear, one scorns and one rises, and the one who rises must not claim credit.",
+      "original": [
+       {
+        "file": "cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt",
+        "label": "Latin",
+        "lines": "51152-51156"
+       }
+      ],
+      "record_id": "lpc.quote.two-hear-one-scorns-one-rises",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+         "year": 1887
+        },
+        "locus": "Sermon 81 (NPNF numbering; Maurist 131), section 3; English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, line 19899; Latin at cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt, lines 51152-51156",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+         "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+          "label": "English",
+          "lines": "19899-19899"
+         },
+         {
+          "file": "cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt",
+          "label": "Latin",
+          "lines": "51152-51156"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "But it is a strange thing. When Christ crucified is preached, two people hear. One scorns it, and the other rises. Let the one who scorns blame himself. Let the one who rises not claim it for himself. For he has heard the truthful Teacher say, “No one comes to Me unless it is given to him by My Father.”"
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.term.catechesis"
+    ],
+    "sentence": "You were taught first, told what you were joining before you joined it, and only then did you say the creed back and go down to be washed.",
+    "sources": [
+     {
+      "label": "catechesis",
+      "record_id": "lpc.term.catechesis",
+      "record_type": "term",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On the Catechising of the Uninstructed, Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "On the Catechising of the Uninstructed, a manual for the practice itself, not merely an instance of it; section 1, 'You have requested me, brother Deogratias' through 'an attractive method of discourse'; verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 24020-24028",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-the-catechising-of-the-uninstructed",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. S. D. F. Salmond, D.D.",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 23947: Translated by Rev. S. D. F. Salmond, D.D.,"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+          "label": null,
+          "lines": "24020-24028"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, A Treatise on Faith and the Creed, On the Creed: A Sermon to Catechumens, and Concerning Faith of Things Not Seen, Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+        "edition_date": null,
+        "locus": "the creedal works, teaching catechumens the baptismal creed directly; On the Creed, a sermon to the catechumens, 'Receive, my children, the Rule of Faith' through 'to rehearse and to repeat in answer'; verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 30467-30478",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-creedal-catechetical-works",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+          "label": null,
+          "lines": "30467-30478"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "the Confessions, narrating a catechumenate and baptism from the inside",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-confessions",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "J. G. Pilkington, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On the Lord's Prayer, catechetical exposition of the church's own set prayer",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Chapter 52, baptism reaching \"not adults only, but infants as well\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21773",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+          "label": null,
+          "lines": "21773-21773"
+         }
+        ],
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+       "year": 1887
+      },
+      "locus": "Sermon 81 (NPNF numbering; Maurist 131), section 3; English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, line 19899; Latin at cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt, lines 51152-51156",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "label": "English",
+        "lines": "19899-19899"
+       },
+       {
+        "file": "cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt",
+        "label": "Latin",
+        "lines": "51152-51156"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 249
+   }
+  ],
+  "glosses": [
+   {
+    "confidence": {
+     "citation_specificity": "B",
+     "divergence_note": "The entire evidentiary base for this term is one voice (Augustine) within one evidence stream (the anti-Pelagian corpus), flagged at generation rather than discovered afterwards (Author-Gravity-Risk: Yes). No Pelagian first-person answer survives in our own record. This term also carries a live scholarly contest, kept on its own axis, independent of this historical-fact rating. The contest type is Relationship to present-day traditions, secondarily Meaning. It runs over how the historical position stands to the way living traditions use the word now, including later appropriations and the Catholic-Protestant disagreements that ran through them, and over the modern reassessment of whether the position Augustine argued against is the one Pelagius held. The entry does not present the anti-Pelagian position as the settled meaning of the word across Christian history, and it does not characterize Pelagius.",
+     "evidentiary_weight": "load-bearing",
+     "formation_confidence": "Documented",
+     "verification_state": "verified-via-authority"
+    },
+    "distortion_risk": "high",
+    "false_friend": [
+     "a warm general benevolence, or 'grace under pressure,' with no specific claim about the priority of divine action over human capacity",
+     "a denominational shibboleth in a Protestant-Catholic argument the participant may already hold an opinion about"
+    ],
+    "heard_today": "A modern listener is likely to hear grace as a warm general benevolence, or as 'grace under pressure,' or as a denominational shibboleth they may already have an opinion about, and to hear our anti-Pelagian position as harsh determinism.",
+    "id": "lpc.term.grace",
+    "matched_name": "grace",
+    "meant_here": "We mean a specific and contested claim about the priority of divine action over human capacity, argued against a named opponent over roughly a decade, with direct consequences for how a congregation is taught, how failure is handled, and what a pastor can reasonably ask of anyone.",
+    "plain_meaning": "For us, grace is the insistence that no effort of ours is enough on its own. Any good a person does was given to them before they did it.",
+    "quick_meaning": "For us, grace means this: no one's own effort is ever enough. Whatever good a person does was given to them first.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, the anti-Pelagian writings (c. 412-429), including On the Spirit and the Letter and On Rebuke and Grace, Nicene and Post-Nicene Fathers, Series I, vol. V",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+      "edition_date": null,
+      "locus": "the anti-Pelagian corpus, licensed directly for the grace/sufficiency-test gravity candidate; a full sweep, scoped to its own thirteen works, returns 1,798 raw / 1,665 markup-stripped occurrences of 'grace' -- by a wide margin the highest raw-frequency count of any term in this lexicon; On the Proceedings of Pelagius 34 -- 'we certainly do not deserve by any faith that we should have faith itself'; verified directly against cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 10082-10082",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-anti-pelagian-corpus",
+      "translator": null,
+      "vendored": [
+       {
+        "file": "cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+        "label": null,
+        "lines": "10082-10082"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, the anti-Pelagian writings (c. 412-429), including On the Spirit and the Letter and On Rebuke and Grace, Nicene and Post-Nicene Fathers, Series I, vol. V",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+      "edition_date": null,
+      "locus": "the anti-Pelagian corpus, licensed directly for the grace/sufficiency-test gravity candidate; a full sweep, scoped to its own thirteen works, returns 1,798 raw / 1,665 markup-stripped occurrences of 'grace' -- by a wide margin the highest raw-frequency count of any term in this lexicon; On the Proceedings of Pelagius 34 -- 'we certainly do not deserve by any faith that we should have faith itself'; verified directly against cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 10082-10082",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-anti-pelagian-corpus",
+      "translator": null,
+      "vendored": [
+       {
+        "file": "cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+        "label": null,
+        "lines": "10082-10082"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 127,
+    "translational_sense": "A modern listener is likely to hear grace as a warm general benevolence, or as 'grace under pressure,' or as a denominational shibboleth they may already have an opinion about, and to hear our anti-Pelagian position as harsh determinism. We mean a specific and contested claim about the priority of divine action over human capacity, argued against a named opponent over roughly a decade, with direct consequences for how a congregation is taught, how failure is handled, and what a pastor can reasonably ask of anyone.",
+    "world_word": "grace"
+   }
+  ],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.two-hear-one-scorns-one-rises",
+      "lpc.term.grace"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "I would not tell you to push harder, because we never held that faith is something a person makes by his own strength.",
+       "tags": [
+        "lpc.quote.two-hear-one-scorns-one-rises",
+        "lpc.term.grace"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.quote.two-hear-one-scorns-one-rises",
+      "lpc.term.grace"
+     ],
+     "inherited_from_preceding": true,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "He does not say why one hearer rises and the other does not, and nothing of ours explains it.",
+       "tags": [
+        "lpc.quote.two-hear-one-scorns-one-rises",
+        "lpc.term.grace"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 1,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.term.catechesis"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "What we can tell you is how a person came to us.",
+       "tags": [
+        "lpc.term.catechesis"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      },
+      "1": {
+       "sentence": "No one arrived at the water already sure.",
+       "tags": [
+        "lpc.term.catechesis"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.two-hear-one-scorns-one-rises": [
+      {
+       "detail": "sermon",
+       "kind": "genre",
+       "snippet": "No one comes to Me unless it is given to him by My Father.” Sermon 81 (NPNF numbering; Maurist 131), section 3; English at",
+       "span": "record lpc.quote.two-hear-one-scorns-one-rises"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.two-hear-one-scorns-one-rises"
+    ],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "I would not tell you to push harder, because we never held that faith is something a person makes by his own strength.",
+     "sentence": "I would not tell you to push harder, because we never held that faith is something a person makes by his own strength.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "For us, grace means that no effort of ours is enough on its own, and any good a person does was given to them before they did it [[lpc.term.grace]].",
+     "sentence": "For us, grace means that no effort of ours is enough on its own, and any good a person does was given to them before they did it.",
+     "tags": [
+      "lpc.term.grace"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "Augustine said it in a sermon to his own people: [[quote:lpc.quote.two-hear-one-scorns-one-rises]]",
+     "placed_quote": "lpc.quote.two-hear-one-scorns-one-rises",
+     "sentence": "Augustine said it in a sermon to his own people: “But it is a strange thing. When Christ crucified is preached, two people hear. One scorns it, and the other rises. Let the one who scorns blame himself. Let the one who rises not claim it for himself. For he has heard the truthful Teacher say, ‘No one comes to Me unless it is given to him by My Father.’”",
+     "tags": [
+      "lpc.quote.two-hear-one-scorns-one-rises"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "He does not say why one hearer rises and the other does not, and nothing of ours explains it.",
+     "sentence": "He does not say why one hearer rises and the other does not, and nothing of ours explains it.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "What we can tell you is how a person came to us.",
+     "sentence": "What we can tell you is how a person came to us.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "No one arrived at the water already sure.",
+     "sentence": "No one arrived at the water already sure.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "You were taught first, told what you were joining before you joined it, and only then did you say the creed back and go down to be washed [[lpc.term.catechesis]].",
+     "sentence": "You were taught first, told what you were joining before you joined it, and only then did you say the creed back and go down to be washed.",
+     "tags": [
+      "lpc.term.catechesis"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "other",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.the-only-son-and-the-trinity",
+    "lpc.witness.infants-and-the-sin-of-another"
+   ],
+   "force": [
+    "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+   ],
+   "gravity": [
+    "lpc.gravity.grace-and-human-incapacity"
+   ],
+   "quote": [
+    "lpc.quote.the-father-is-god-the-son-is-god",
+    "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+    "lpc.quote.two-hear-one-scorns-one-rises"
+   ],
+   "story": [
+    "lpc.story.hundred-thousand-sesterces",
+    "lpc.story.the-death-of-cyprian"
+   ],
+   "term": [
+    "lpc.term.the-lapsed",
+    "lpc.term.catechesis",
+    "lpc.term.the-people"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.two-hear-one-scorns-one-rises": [
+     {
+      "detail": "sermon",
+      "kind": "genre",
+      "snippet": "No one comes to Me unless it is given to him by My Father.” Sermon 81 (NPNF numbering; Maurist 131), section 3; English at",
+      "span": "record lpc.quote.two-hear-one-scorns-one-rises"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.two-hear-one-scorns-one-rises"
+   ],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "I would not tell you to push harder, because we never held that faith is something a person makes by his own strength. For us, grace means that no effort of ours is enough on its own, and any good a person does was given to them before they did it. Augustine said it in a sermon to his own people: “But it is a strange thing. When Christ crucified is preached, two people hear. One scorns it, and the other rises. Let the one who scorns blame himself. Let the one who rises not claim it for himself. For he has heard the truthful Teacher say, ‘No one comes to Me unless it is given to him by My Father.’”\n\nHe does not say why one hearer rises and the other does not, and nothing of ours explains it.\n\nWhat we can tell you is how a person came to us. No one arrived at the water already sure. You were taught first, told what you were joining before you joined it, and only then did you say the creed back and go down to be washed.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 13,
+     "char_start": 8,
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "The entire evidentiary base for this term is one voice (Augustine) within one evidence stream (the anti-Pelagian corpus), flagged at generation rather than discovered afterwards (Author-Gravity-Risk: Yes). No Pelagian first-person answer survives in our own record. This term also carries a live scholarly contest, kept on its own axis, independent of this historical-fact rating. The contest type is Relationship to present-day traditions, secondarily Meaning. It runs over how the historical position stands to the way living traditions use the word now, including later appropriations and the Catholic-Protestant disagreements that ran through them, and over the modern reassessment of whether the position Augustine argued against is the one Pelagius held. The entry does not present the anti-Pelagian position as the settled meaning of the word across Christian history, and it does not characterize Pelagius.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-via-authority"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.grace",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "grace",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 9,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 2,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 355,
+     "char_start": 49,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The text field is the NPNF English as printed. modern_rendering follows the Latin of PL 38 where the English misleads: 'wonderful' renders Mirum, 'a strange thing'; 'impute it to himself' renders imputet sibi, 'blame himself'; 'despiseth' and 'ascendeth' render contemnit and ascendit, 'scorns' and 'rises'; and 'True Master' renders veraci Magistro, 'the truthful Teacher'.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "sermon",
+       "kind": "genre",
+       "snippet": "No one comes to Me unless it is given to him by My Father.” Sermon 81 (NPNF numbering; Maurist 131), section 3; English at",
+       "span": "record lpc.quote.two-hear-one-scorns-one-rises"
+      }
+     ],
+     "record_id": "lpc.quote.two-hear-one-scorns-one-rises",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 2,
+     "surface": "“But it is a strange thing. When Christ crucified is preached, two people hear. One scorns it, and the other rises. Let the one who scorns blame himself. Let the one who rises not claim it for himself. For he has heard the truthful Teacher say, ‘No one comes to Me unless it is given to him by My Father.’”",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "Attested through dedicated treatises rather than raw recurrence of a headword -- a different, but not weaker, kind of ground: a manual written to instruct instructors is stronger evidence of a practice's own centrality than word-frequency alone would be. Down-tiered from Doc_03's own Tier 1 proposal alongside preaching, on the same Doc_05 SS5.2 medium-not-force finding.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "catechesis",
+     "record_id": "lpc.term.catechesis",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On the Catechising of the Uninstructed, Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "On the Catechising of the Uninstructed, a manual for the practice itself, not merely an instance of it; section 1, 'You have requested me, brother Deogratias' through 'an attractive method of discourse'; verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 24020-24028",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-the-catechising-of-the-uninstructed",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. S. D. F. Salmond, D.D.",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 23947: Translated by Rev. S. D. F. Salmond, D.D.,"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+         "label": null,
+         "lines": "24020-24028"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, A Treatise on Faith and the Creed, On the Creed: A Sermon to Catechumens, and Concerning Faith of Things Not Seen, Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+       "edition_date": null,
+       "locus": "the creedal works, teaching catechumens the baptismal creed directly; On the Creed, a sermon to the catechumens, 'Receive, my children, the Rule of Faith' through 'to rehearse and to repeat in answer'; verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 30467-30478",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-creedal-catechetical-works",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+         "label": null,
+         "lines": "30467-30478"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "the Confessions, narrating a catechumenate and baptism from the inside",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-confessions",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "J. G. Pilkington, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On the Lord's Prayer, catechetical exposition of the church's own set prayer",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Chapter 52, baptism reaching \"not adults only, but infants as well\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21773",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+         "label": null,
+         "lines": "21773-21773"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "The entire evidentiary base for this term is one voice (Augustine) within one evidence stream (the anti-Pelagian corpus), flagged at generation rather than discovered afterwards (Author-Gravity-Risk: Yes). No Pelagian first-person answer survives in our own record. This term also carries a live scholarly contest, kept on its own axis, independent of this historical-fact rating. The contest type is Relationship to present-day traditions, secondarily Meaning. It runs over how the historical position stands to the way living traditions use the word now, including later appropriations and the Catholic-Protestant disagreements that ran through them, and over the modern reassessment of whether the position Augustine argued against is the one Pelagius held. The entry does not present the anti-Pelagian position as the settled meaning of the word across Christian history, and it does not characterize Pelagius.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "grace",
+     "record_id": "lpc.term.grace",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, the anti-Pelagian writings (c. 412-429), including On the Spirit and the Letter and On Rebuke and Grace, Nicene and Post-Nicene Fathers, Series I, vol. V",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+       "edition_date": null,
+       "locus": "the anti-Pelagian corpus, licensed directly for the grace/sufficiency-test gravity candidate; a full sweep, scoped to its own thirteen works, returns 1,798 raw / 1,665 markup-stripped occurrences of 'grace' -- by a wide margin the highest raw-frequency count of any term in this lexicon; On the Proceedings of Pelagius 34 -- 'we certainly do not deserve by any faith that we should have faith itself'; verified directly against cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 10082-10082",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-anti-pelagian-corpus",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+         "label": null,
+         "lines": "10082-10082"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The text field is the NPNF English as printed. modern_rendering follows the Latin of PL 38 where the English misleads: 'wonderful' renders Mirum, 'a strange thing'; 'impute it to himself' renders imputet sibi, 'blame himself'; 'despiseth' and 'ascendeth' render contemnit and ascendit, 'scorns' and 'rises'; and 'True Master' renders veraci Magistro, 'the truthful Teacher'.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "But wonderful it is, that when Christ Crucified is preached, two hear, one despiseth, the other ascendeth. Let him that despiseth, impute it to himself; let not him that ascendeth, arrogate it to himself. For he hath heard from the True Master; “No man cometh unto Me, except it were given unto him of My Father.”",
+     "label": "Sermons on Selected Lessons of the New Testament, Sermon 81 — Augustine, our bishop at Hippo",
+     "means": "Augustine marvels that when Christ crucified is preached, two hear, one scorns and one rises, and the one who rises must not claim credit.",
+     "original": [
+      {
+       "file": "cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt",
+       "label": "Latin",
+       "lines": "51152-51156"
+      }
+     ],
+     "record_id": "lpc.quote.two-hear-one-scorns-one-rises",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+        "year": 1887
+       },
+       "locus": "Sermon 81 (NPNF numbering; Maurist 131), section 3; English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, line 19899; Latin at cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt, lines 51152-51156",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+         "label": "English",
+         "lines": "19899-19899"
+        },
+        {
+         "file": "cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt",
+         "label": "Latin",
+         "lines": "51152-51156"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "But it is a strange thing. When Christ crucified is preached, two people hear. One scorns it, and the other rises. Let the one who scorns blame himself. Let the one who rises not claim it for himself. For he has heard the truthful Teacher say, “No one comes to Me unless it is given to him by My Father.”",
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "Attested through dedicated treatises rather than raw recurrence of a headword -- a different, but not weaker, kind of ground: a manual written to instruct instructors is stronger evidence of a practice's own centrality than word-frequency alone would be. Down-tiered from Doc_03's own Tier 1 proposal alongside preaching, on the same Doc_05 SS5.2 medium-not-force finding.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "catechesis",
+     "record_id": "lpc.term.catechesis",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On the Catechising of the Uninstructed, Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "On the Catechising of the Uninstructed, a manual for the practice itself, not merely an instance of it; section 1, 'You have requested me, brother Deogratias' through 'an attractive method of discourse'; verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 24020-24028",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-the-catechising-of-the-uninstructed",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. S. D. F. Salmond, D.D.",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 23947: Translated by Rev. S. D. F. Salmond, D.D.,"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+         "label": null,
+         "lines": "24020-24028"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, A Treatise on Faith and the Creed, On the Creed: A Sermon to Catechumens, and Concerning Faith of Things Not Seen, Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+       "edition_date": null,
+       "locus": "the creedal works, teaching catechumens the baptismal creed directly; On the Creed, a sermon to the catechumens, 'Receive, my children, the Rule of Faith' through 'to rehearse and to repeat in answer'; verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 30467-30478",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-creedal-catechetical-works",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+         "label": null,
+         "lines": "30467-30478"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "the Confessions, narrating a catechumenate and baptism from the inside",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-confessions",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "J. G. Pilkington, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On the Lord's Prayer, catechetical exposition of the church's own set prayer",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Chapter 52, baptism reaching \"not adults only, but infants as well\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21773",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+         "label": null,
+         "lines": "21773-21773"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 118,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 248,
+     "text_start": 119
+    },
+    {
+     "index": 2,
+     "text_end": 604,
+     "text_start": 249
+    },
+    {
+     "index": 3,
+     "text_end": 699,
+     "text_start": 606
+    },
+    {
+     "index": 4,
+     "text_end": 749,
+     "text_start": 701
+    },
+    {
+     "index": 5,
+     "text_end": 791,
+     "text_start": 750
+    },
+    {
+     "index": 6,
+     "text_end": 930,
+     "text_start": 792
+    }
+   ],
+   "unverified_claims": {
+    "count": 0,
+    "sentence_indexes": []
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "He does not say why one hearer rises and the other does not, and nothing of ours explains it."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "No one arrived at the water already sure."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

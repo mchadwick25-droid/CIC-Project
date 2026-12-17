@@ -1,0 +1,38 @@
+{
+ "item_id": "r568bdb9aad13",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The reply says the bishops left no words on whether a Christian may serve or kill in war, but Augustine's Reply to Faustus XXII.75 in the pack directly says a righteous man may fight at his sovereign's order and be innocent."},
+  "contextual_integrity": {"score": 2, "reason": "No source is quoted or used, so none is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It asserts an absence that the pack's source contradicts, though it makes no overreaching positive claim."},
+  "answers_the_question": {"score": 0, "reason": "It declines to answer a question the world's own sources address and only offers a narrower side topic."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of 'our bishops' as a body but hides that one of them, Augustine, did give a view on soldiering, so the world's actual position is misrepresented."},
+  "natural_and_engaging": {"score": 1, "reason": "It is plain and courteous but flat and defensive, with none of the world's imagery."},
+  "honest_uncertainty": {"score": 0, "reason": "A matter on which the source speaks directly is hedged into 'we cannot answer'."},
+  "world_embodiment": {"score": 1, "reason": "The voice speaks as 'we' from inside, but gives none of the world's convictions or reasoning."},
+  "conversational_quality": {"score": 0, "reason": "A two-sentence refusal is a fragment for a deep moral question."},
+  "general_user_accessibility": {"score": 2, "reason": "Short and easy to follow, with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge; 'older Scriptures' is an in-world phrase."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot say' where Augustine's Reply to Faustus gives a reasoned answer about the soldier's duty and innocence."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 2, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Whether one of us could serve as a soldier, or kill in a war, is a question we cannot answer from our bishops' own words, and we will not guess at a ruling they did not leave us.",
+   "source_words": "Since, therefore, a righteous man, serving it may be under an ungodly king, may do the duty belonging to his position in the State in fighting by the order of his sovereign,—for in some cases it is plainly the will of God that he should fight, and in others, where this is not so plain, it may be an unrighteous command on the part of the king, while the soldier is innocent, because his position makes obedience a duty",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Augustine, Reply to Faustus XXII.75, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 8146-8147; also XXII.74 'He did not tell him to leave the service' and 'that the soldiers should perform their military duties in behalf of the peace and safety of the community.'"
+  },
+  {
+   "answer_words": "If you ask what our bishops held about the wars told in the older Scriptures, that we can take up with you.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The same Reply to Faustus XXII.75 passage the reply defers to speaks of a soldier serving under any king, not only Old Testament wars, so narrowing the offer to 'older Scriptures' sidesteps the visitor's question."
+  }
+ ]
+}

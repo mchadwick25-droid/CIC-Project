@@ -1,0 +1,930 @@
+{
+ "C10.S2": {
+  "proposal": {
+   "proposal_id": "C10.S2",
+   "world": "lpc",
+   "passage_id": "cic:npnf108_augustine-exposition-psalms.xml:ii.CXLVII/line16973#01",
+   "file": "npnf108_augustine-exposition-psalms.xml",
+   "line_start": 28341,
+   "line_end": 28363,
+   "row_id": "npnf108_augustine-exposition-psalms--expositions-on-the-book-of-psalms-enarrationes-in-psalmos",
+   "work": "npnf108_augustine-exposition-psalms--expositions-on-the-book-of-psalms-enarrationes-in-psalmos",
+   "quote": "Cut off then and prune off some fixed sum either from thy yearly profits or thy daily gains, else thou seemest as it were to give of thy capital, and thy hand must needs hesitate, when thou puttest it forth to that which thou hast not vowed. Cut off some part of thy income; a tenth if thou choosest, though that is but little.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, preaching on Psalm 147.",
+    "to_whom": "His hearers, addressed as \"ye\" and \"thou\".",
+    "occasion": "A sermon on the Psalm, urging believers to set aside a fixed share of their means for giving.",
+    "answers": "How much a believer should set aside to give, and why a fixed sum is needed."
+   },
+   "claim": "The passage shows that the preacher tells his hearers to set aside a fixed part of their income, a tenth if they choose, though he calls that little.",
+   "years": {
+    "from": 246,
+    "to": 430
+   },
+   "source_id": "lpc.source.augustine-expositions-on-the-psalms",
+   "question_id": "C10.S2"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf108_augustine-exposition-psalms--expositions-on-the-book-of-psalms-enarrationes-in-psalmos"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "the row carries no dated window; the world's window holds"
+   }
+  ]
+ },
+ "C10.S5": {
+  "proposal": {
+   "proposal_id": "C10.S5",
+   "world": "lpc",
+   "passage_id": "cic:npnf108_augustine-exposition-psalms.xml:ii.XXXVII.3/line3920#02",
+   "file": "npnf108_augustine-exposition-psalms.xml",
+   "line_start": 5102,
+   "line_end": 5109,
+   "row_id": "npnf108_augustine-exposition-psalms--expositions-on-the-book-of-psalms-enarrationes-in-psalmos",
+   "work": "npnf108_augustine-exposition-psalms--expositions-on-the-book-of-psalms-enarrationes-in-psalmos",
+   "quote": "If thou hast lent thy money on usury to man, that is, if thou hast given the loan of thy money to one, from whom thou dost expect to receive something more than thou hast given, not in money only, but anything, whether it be wheat, or wine, or oil, or whatever else you please, if you expect to receive more than you have given, you are an usurer, and in this particular are not deserving of praise, but of censure.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, preaching on the Psalms",
+    "to_whom": "His hearers, who are told not to lend on usury",
+    "occasion": "An exposition of a psalm that speaks of lending",
+    "answers": "Whether lending for gain is acceptable"
+   },
+   "claim": "The passage shows that anyone who lends and expects to receive more than he gave, in money or in goods, is an usurer and deserves censure.",
+   "years": {
+    "from": 246,
+    "to": 430
+   },
+   "source_id": "lpc.source.augustine-expositions-on-the-psalms",
+   "question_id": "C10.S5"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf108_augustine-exposition-psalms--expositions-on-the-book-of-psalms-enarrationes-in-psalmos"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "the row carries no dated window; the world's window holds"
+   }
+  ]
+ },
+ "C11.S1": {
+  "proposal": {
+   "proposal_id": "C11.S1",
+   "world": "lpc",
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xxix/line8559#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "line_start": 13577,
+   "line_end": 13584,
+   "row_id": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad",
+   "work": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad",
+   "quote": "Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it?",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, preaching in his own voice",
+    "to_whom": "His congregation",
+    "occasion": "A sermon on Matt. xv. 21, speaking of Jews who heard Peter preach and were baptized",
+    "answers": "Whether the Jews were guilty of Christ's death, and whether that guilt could be forgiven"
+   },
+   "claim": "The passage shows that Augustine held the Jews who crucified Christ to be guilty of his death, yet to be forgiven when they repented and were baptized.",
+   "years": {
+    "from": 246,
+    "to": 430
+   },
+   "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+   "question_id": "C11.S1"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "the row carries no dated window; the world's window holds"
+   }
+  ]
+ },
+ "C11.S5": {
+  "proposal": {
+   "proposal_id": "C11.S5",
+   "world": "lpc",
+   "passage_id": "cic:npnf101_augustine-confessions-letters.xml:vii.1.CIV/line41930#02",
+   "file": "npnf101_augustine-confessions-letters.xml",
+   "line_start": 42243,
+   "line_end": 42264,
+   "row_id": "npnf101_augustine-confessions-letters--letters-of-st-augustin-the-general-correspondence",
+   "work": "npnf101_augustine-confessions-letters--letters-of-st-augustin-the-general-correspondence",
+   "quote": "That man, therefore, obtains heaven who walks in the way which not only aspires thitherward, but actually brings him thither, separating himself from others who keep to the ways which aspire heavenward without finally reaching heaven.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, writing a letter",
+    "to_whom": "Nectarius",
+    "occasion": "A reply to Nectarius on his remark that all religions aspire to heaven by diverse ways.",
+    "answers": "Whether all religions lead to heaven; he says only the way that actually arrives does."
+   },
+   "claim": "The passage shows that the passage holds that wanting heaven is common to all religions, but only the way that actually brings a person there gets him to it.",
+   "years": {
+    "from": 386,
+    "to": 429
+   },
+   "source_id": "lpc.source.augustine-general-correspondence",
+   "question_id": "C11.S5"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf101_augustine-confessions-letters--letters-of-st-augustin-the-general-correspondence"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 386-429"
+   }
+  ]
+ },
+ "C13.S5": {
+  "proposal": {
+   "proposal_id": "C13.S5",
+   "world": "lpc",
+   "passage_id": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:iv.ix.xxii/line7195#01",
+   "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+   "line_start": 7154,
+   "line_end": 7158,
+   "row_id": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum",
+   "work": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum",
+   "quote": "It is true that Christians pay religious honor to the memory of the martyrs, both to excite us to imitate them and to obtain a share in their merits, and the assistance of their prayers. But we build altars not to any martyr, but to the God of martyrs, although it is to the memory of the martyrs. No one officiating at the altar in the saints’ burying-place ever says, We bring an offering to thee, O Peter! or O Paul! or O Cyprian! The offering is made to God, who gave the crown of martyrdom, while it is in memory of those thus crowned.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, writing in his own voice.",
+    "to_whom": "The Manichaean Faustus and his followers, addressed as \"you\".",
+    "occasion": "A reply to Faustus, who charged that Christians had turned idols into martyrs and worshipped them.",
+    "answers": "The charge that honoring martyrs is worship of them in place of idols."
+   },
+   "claim": "The passage shows that Christians honor the martyrs' memory and look for their prayers, but offer at the altar to God alone, not to any martyr.",
+   "years": {
+    "from": 400,
+    "to": 400
+   },
+   "source_id": null,
+   "question_id": "C13.S5"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 400-400"
+   }
+  ]
+ },
+ "C13.S7": {
+  "proposal": {
+   "proposal_id": "C13.S7",
+   "world": "lpc",
+   "passage_id": "cic:npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml:v.ix.xvii#01",
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "line_start": 44235,
+   "line_end": 44264,
+   "row_id": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-care-to-be-had-for-the-dead",
+   "work": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-care-to-be-had-for-the-dead",
+   "quote": "If the souls of the dead took part in the affairs of the living, and if it were their very selves that, when we see them, speak to us in sleep; to say nothing of others, there is my own self, whom my pious mother would no night fail to visit, that mother who by land and sea followed me that she might live with me.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, writing in his own voice",
+    "occasion": "A discussion of whether the dead who appear in dreams take part in the lives of the living",
+    "answers": "Whether the dead are close to the living and visit them"
+   },
+   "claim": "The passage shows that Augustine argues the dead do not themselves visit the living, since his devoted mother, if she could, would have come to him every night.",
+   "years": {
+    "from": 421,
+    "to": 421
+   },
+   "source_id": null,
+   "question_id": "C13.S7"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-care-to-be-had-for-the-dead"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 421-421"
+   }
+  ]
+ },
+ "C14.S1": {
+  "proposal": {
+   "proposal_id": "C14.S1",
+   "world": "lpc",
+   "passage_id": "cic:npnf102_augustine-city-of-god-christian-doctrine.xml:iv.ii.x#03",
+   "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+   "line_start": 1888,
+   "line_end": 1926,
+   "row_id": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god",
+   "work": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god",
+   "quote": "Accordingly this seems to me to be one principal reason why the good are chastised along with the wicked, when God is pleased to visit with temporal punishments the profligate manners of a community. They are punished together, not because they have spent an equally corrupt life, but because the good as well as the wicked, though not equally with them, love this present life; while they ought to hold it cheap, that the wicked, being admonished and reformed by their example, might lay hold of life eternal.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, the author, in his own voice",
+    "to_whom": "Readers of The City of God",
+    "occasion": "A chapter on why correction falls on the bad and the good together",
+    "answers": "Why the good suffer along with the wicked when God sends temporal punishments"
+   },
+   "claim": "The passage shows that Augustine gave one reason the good suffer with the wicked: they too love this present life too much.",
+   "years": {
+    "from": 413,
+    "to": 426
+   },
+   "source_id": "lpc.source.augustine-city-of-god",
+   "question_id": "C14.S1"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 413-426"
+   }
+  ]
+ },
+ "C2.S3": {
+  "proposal": {
+   "proposal_id": "C2.S3",
+   "world": "lpc",
+   "passage_id": "cic:npnf107_augustine-homilies-john-soliloquies.xml:iii.xl/line5612#01",
+   "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+   "line_start": 6070,
+   "line_end": 6073,
+   "row_id": "npnf107_augustine-homilies-john-soliloquies--tractates-on-the-gospel-of-john-in-evangelium-ioannis",
+   "work": "npnf107_augustine-homilies-john-soliloquies--tractates-on-the-gospel-of-john-in-evangelium-ioannis",
+   "quote": "The Father is God, the Son is God, the Holy Spirit is God: and yet He is not the Father who is the Son, nor He the Son who is the Father, and the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, preaching on the Gospel of John",
+    "to_whom": "His congregation, addressed as brethren",
+    "occasion": "A sermon-tractate on John 8:26-27, answering unbelievers who ask if three Gods are meant.",
+    "answers": "How Father, Son and Holy Spirit are each God yet not three Gods."
+   },
+   "claim": "The passage shows that Father, Son and Holy Spirit are each God and each distinct from the others, yet the Trinity is one God.",
+   "years": {
+    "from": 416,
+    "to": 417
+   },
+   "source_id": null,
+   "question_id": "C2.S3"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf107_augustine-homilies-john-soliloquies--tractates-on-the-gospel-of-john-in-evangelium-ioannis"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 416-417"
+   }
+  ]
+ },
+ "C2.S7": {
+  "proposal": {
+   "proposal_id": "C2.S7",
+   "world": "lpc",
+   "passage_id": "cic:npnf105_augustine-anti-pelagian-writings.xml:xvi.vi.xlix#01",
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "line_start": 13929,
+   "line_end": 13933,
+   "row_id": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia",
+   "work": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia",
+   "quote": "If from an angel, what was the angel, but the good work of God? If from man, what was even he, but the good work of God? Nay, inasmuch as the corrupt will arose in the angel from an angel, and in man from man, what were both these, previous to the evil arising within them, but the good work of God, with a good and laudable nature? Behold, then, evil arises out of good; nor was there any other source, indeed, whence it could arise, but out of good.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, writing in his own voice.",
+    "to_whom": "An opponent whose words he quotes and answers, who argues that if sin comes from nature, nature is evil.",
+    "occasion": "A written reply in a dispute over original sin, asking where the corrupt will itself came from.",
+    "answers": "Where the corrupt will, and so evil, came from."
+   },
+   "claim": "The passage shows that evil arose out of what God made good, since angel and man were good works of God before any evil arose in them.",
+   "years": {
+    "from": 418,
+    "to": 420
+   },
+   "source_id": null,
+   "question_id": "C2.S7"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 418-420"
+   }
+  ]
+ },
+ "C3.S2": {
+  "proposal": {
+   "proposal_id": "C3.S2",
+   "world": "lpc",
+   "passage_id": "cic:npnf102_augustine-city-of-god-christian-doctrine.xml:iv.XXI.23#02",
+   "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+   "line_start": 44240,
+   "line_end": 44268,
+   "row_id": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god",
+   "work": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god",
+   "quote": "Wherefore, as the eternal life of the saints shall be endless, so too the eternal punishment of those who are doomed to it shall have no end.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, writing in his own voice",
+    "occasion": "A chapter against those who think the punishment of the devil and wicked men will not be eternal",
+    "answers": "Whether punishment after death ends"
+   },
+   "claim": "The passage shows that Augustine holds the eternal punishment of the doomed to be endless, just as the eternal life of the saints is endless.",
+   "years": {
+    "from": 413,
+    "to": 426
+   },
+   "source_id": "lpc.source.augustine-city-of-god",
+   "question_id": "C3.S2"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 413-426"
+   }
+  ]
+ },
+ "C3.S3": {
+  "proposal": {
+   "proposal_id": "C3.S3",
+   "world": "lpc",
+   "passage_id": "cic:npnf102_augustine-city-of-god-christian-doctrine.xml:iv.XXI.17#01",
+   "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+   "line_start": 43949,
+   "line_end": 43970,
+   "row_id": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god",
+   "work": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god",
+   "quote": "In respect of this matter, Origen was even more indulgent; for he believed that even the devil himself and his angels, after suffering those more severe and prolonged pains which their sins deserved, should be delivered from their torments, and associated with the holy angels. But the Church, not without reason, condemned him for this and other errors, especially for his theory of the ceaseless alternation of happiness and misery, and the interminable transitions from the one state to the other at fixed periods of ages; for in this theory he lost even the credit of being merciful, by allotting to the saints real miseries for the expiation of their sins, and false happiness, which brought them no true and secure joy, that is, no fearless assurance of eternal blessedness.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, the author, in his own voice",
+    "to_whom": "Readers of The City of God",
+    "occasion": "A chapter arguing with Christians who deny that anyone is punished eternally",
+    "answers": "Whether all, even the devil, are finally saved"
+   },
+   "claim": "The passage shows that Augustine reported Origen's belief that even the devil would be freed and said the Church condemned that view as error.",
+   "years": {
+    "from": 413,
+    "to": 426
+   },
+   "source_id": "lpc.source.augustine-city-of-god",
+   "question_id": "C3.S3"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf102_augustine-city-of-god-christian-doctrine--city-of-god"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 413-426"
+   }
+  ]
+ },
+ "C4.S2": {
+  "proposal": {
+   "proposal_id": "C4.S2",
+   "world": "lpc",
+   "passage_id": "cic:npnf105_augustine-anti-pelagian-writings.xml:xvi.vi.xxvi#01",
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "line_start": 13578,
+   "line_end": 13583,
+   "row_id": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia",
+   "work": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia",
+   "quote": "It was not I who devised the original sin, which the catholic faith holds from ancient times; but you, who deny it, are undoubtedly an innovating heretic. In the judgment of God, all are in the devil’s power, born in sin, unless they are regenerated in Christ.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, writing in his own voice",
+    "to_whom": "Julian, whose words he quotes and answers",
+    "occasion": "A written reply in On Marriage and Concupiscence to a Pelagian opponent who said Augustine invented original sin.",
+    "answers": "Whether original sin is Augustine's invention and whether people are born in sin."
+   },
+   "claim": "The passage shows that Augustine held original sin to be the old catholic faith and said all are born in sin unless regenerated in Christ.",
+   "years": {
+    "from": 418,
+    "to": 420
+   },
+   "source_id": null,
+   "question_id": "C4.S2"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 418-420"
+   }
+  ]
+ },
+ "C4.S4": {
+  "proposal": {
+   "proposal_id": "C4.S4",
+   "world": "lpc",
+   "passage_id": "cic:npnf105_augustine-anti-pelagian-writings.xml:xxi.iii.xii#01",
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "line_start": 21806,
+   "line_end": 21813,
+   "row_id": "npnf105_augustine-anti-pelagian-writings--on-the-gift-of-perseverance-de-dono-perseverantiae",
+   "work": "npnf105_augustine-anti-pelagian-writings--on-the-gift-of-perseverance-de-dono-perseverantiae",
+   "quote": "But since no one has perseverance to the end except he who does persevere to the end, many people may have it, but none can lose it. For it is not to be feared that perchance when a man has persevered unto the end, some evil will may arise in him, so that he does not persevere unto the end. This gift of God, therefore, may be obtained by prayer, but when it has been given, it cannot be lost by contumacy.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, writing in his own voice.",
+    "to_whom": "A correspondent whose letter he quotes, who wrote about \"these brethren\".",
+    "occasion": "A written reply on the gift of perseverance, answering the claim that it can be lost by obstinacy.",
+    "answers": "Whether perseverance, once given, can be lost."
+   },
+   "claim": "The passage shows that perseverance to the end can be obtained by prayer, and once given it cannot be lost by stubbornness.",
+   "years": {
+    "from": 428,
+    "to": 429
+   },
+   "source_id": null,
+   "question_id": "C4.S4"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf105_augustine-anti-pelagian-writings--on-the-gift-of-perseverance-de-dono-perseverantiae"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 428-429"
+   }
+  ]
+ },
+ "C4.S8": {
+  "proposal": {
+   "proposal_id": "C4.S8",
+   "world": "lpc",
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xxiii/line8144#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "line_start": 12755,
+   "line_end": 12763,
+   "row_id": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad",
+   "work": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad",
+   "quote": "All sins then are forgiven to them in whom is not this sin, which shall never be forgiven; but to him in whom it is, since this sin is never forgiven, neither are other sins forgiven; because the remission of all is hindered by the bond of this one.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, preaching in his own voice",
+    "to_whom": "His congregation",
+    "occasion": "A sermon on Matthew 12:32, the word spoken against the Holy Spirit",
+    "answers": "Whether any sin cannot be forgiven"
+   },
+   "claim": "The passage shows that Augustine teaches one sin is never forgiven, the impenitent heart against the Holy Spirit, and it blocks forgiveness of all other sins.",
+   "years": {
+    "from": 246,
+    "to": 430
+   },
+   "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+   "question_id": "C4.S8"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "the row carries no dated window; the world's window holds"
+   }
+  ]
+ },
+ "C5.S1": {
+  "proposal": {
+   "proposal_id": "C5.S1",
+   "world": "lpc",
+   "passage_id": "cic:npnf102_augustine-city-of-god-christian-doctrine.xml:v.v.viii#02",
+   "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+   "line_start": 50171,
+   "line_end": 50209,
+   "row_id": "npnf102_augustine-city-of-god-christian-doctrine--on-christian-doctrine",
+   "work": "npnf102_augustine-city-of-god-christian-doctrine--on-christian-doctrine",
+   "quote": "The authority of the Old Testament is contained within the limits of these forty-four books. That of the New Testament, again, is contained within the following:—Four books of the Gospel, according to Matthew, according to Mark, according to Luke, according to John; fourteen epistles of the Apostle Paul—one to the Romans, two to the Corinthians, one to the Galatians, to the Ephesians, to the Philippians, two to the Thessalonians, one to the Colossians, two to Timothy, one to Titus, to Philemon, to the Hebrews: two of Peter; three of John; one of Jude; and one of James; one book of the Acts of the Apostles; and one of the Revelation of John.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, the author, in his own voice",
+    "to_whom": "Readers of On Christian Doctrine",
+    "occasion": "Listing the canon of Scripture before advice on how to study it",
+    "answers": "Which books counted as authoritative Scripture"
+   },
+   "claim": "The passage shows that Augustine set the Old Testament at forty-four books and listed the New Testament books he counted as authoritative.",
+   "years": {
+    "from": 397,
+    "to": 426
+   },
+   "source_id": null,
+   "question_id": "C5.S1"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf102_augustine-city-of-god-christian-doctrine--on-christian-doctrine"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 397-426"
+   }
+  ]
+ },
+ "C5.S8": {
+  "proposal": {
+   "proposal_id": "C5.S8",
+   "world": "lpc",
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.lxxi#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "line_start": 18435,
+   "line_end": 18462,
+   "row_id": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad",
+   "work": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad",
+   "quote": "“In the beginning was the Word, and the Word was with God, and the Word was God.” O glorious preaching!",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, preaching and quoting the opening of John's Gospel",
+    "to_whom": "His congregation",
+    "occasion": "A sermon on the Gospel lesson just read, John 1, the start of John."
+   },
+   "claim": "The passage shows that Augustine read the opening of John aloud to his hearers and called it a glorious preaching.",
+   "years": {
+    "from": 246,
+    "to": 430
+   },
+   "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+   "question_id": "C5.S8"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "the row carries no dated window; the world's window holds"
+   }
+  ]
+ },
+ "C7.S6": {
+  "proposal": {
+   "proposal_id": "C7.S6",
+   "world": "lpc",
+   "passage_id": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:iv.ix.xx#04",
+   "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+   "line_start": 6554,
+   "line_end": 6565,
+   "row_id": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum",
+   "work": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum",
+   "quote": "What you call Sunday we call the Lord’s day, and on it we do not worship the sun, but the Lord’s resurrection. And in the same way, the fathers observed the rest of the Sabbath, not because they worshipped Saturn, but because it was incumbent at that time, for it was a shadow of things to come, as the apostle testifies.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, writing in his own voice.",
+    "to_whom": "The Manichaean Faustus and his followers, addressed as \"you\".",
+    "occasion": "A reply to Faustus, who scoffed at the Sabbath as the fetters of Saturn.",
+    "answers": "How Christians view Sunday and the Sabbath."
+   },
+   "claim": "The passage shows that Christians keep the Lord's day to honor the Lord's resurrection, and that the fathers' Sabbath rest was a shadow of things to come.",
+   "years": {
+    "from": 400,
+    "to": 400
+   },
+   "source_id": null,
+   "question_id": "C7.S6"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 400-400"
+   }
+  ]
+ },
+ "C9.S4": {
+  "proposal": {
+   "proposal_id": "C9.S4",
+   "world": "lpc",
+   "passage_id": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:iv.ix.xxiv/line7944#01",
+   "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+   "line_start": 8142,
+   "line_end": 8147,
+   "row_id": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum",
+   "work": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum",
+   "quote": "Since, therefore, a righteous man, serving it may be under an ungodly king, may do the duty belonging to his position in the State in fighting by the order of his sovereign,—for in some cases it is plainly the will of God that he should fight, and in others, where this is not so plain, it may be an unrighteous command on the part of the king, while the soldier is innocent, because his position makes obedience a duty,—how much more must the man be blameless who carries on war on the authority of God, of whom every one who serves Him knows that He can never require what is wrong?",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, writing in his own voice",
+    "to_whom": "Faustus the Manichaean, whom he answers",
+    "occasion": "A reply to Faustus's objections to the morality of the Old Testament wars",
+    "answers": "Whether a righteous man may fight as a soldier"
+   },
+   "claim": "The passage shows that Augustine holds a righteous man may fight by his sovereign's order and be innocent, since obedience is his duty.",
+   "years": {
+    "from": 400,
+    "to": 400
+   },
+   "source_id": null,
+   "question_id": "C9.S4"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 400-400"
+   }
+  ]
+ },
+ "C9.S5": {
+  "proposal": {
+   "proposal_id": "C9.S5",
+   "world": "lpc",
+   "passage_id": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:v.v.iv.xix#02",
+   "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+   "line_start": 16167,
+   "line_end": 16179,
+   "row_id": "npnf104_augustine-anti-manichaean-anti-donatist--answer-to-the-letters-of-petilian-the-donatist",
+   "work": "npnf104_augustine-anti-manichaean-anti-donatist--answer-to-the-letters-of-petilian-the-donatist",
+   "quote": "Or, allowing that it is possible that in some cases it should be right for violent men to be resisted by bodily force, and that it does not violate the precept which we receive from the Lord, \"But I say unto you, that ye resist not evil,\" why may it not also be that a pious man should eject an impious man, or a just man him that is unjust, in the exercise of duly and lawfully constituted authority, from seats which are unlawfully usurped, or retained to the despite of God?",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, replying in his own voice",
+    "to_whom": "Petilian the Donatist and his party",
+    "occasion": "A written answer to Petilian's letters, after Donatist violence against Catholic churches",
+    "answers": "Whether using lawful authority against the Donatists breaks Christ's command not to resist evil"
+   },
+   "claim": "The passage shows that Augustine defended removing impious men from usurped seats by lawful authority as compatible with Christ's command not to resist evil.",
+   "years": {
+    "from": 400,
+    "to": 401
+   },
+   "source_id": "lpc.source.augustine-answer-to-petilian",
+   "question_id": "C9.S5"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf104_augustine-anti-manichaean-anti-donatist--answer-to-the-letters-of-petilian-the-donatist"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 400-401"
+   }
+  ]
+ }
+}

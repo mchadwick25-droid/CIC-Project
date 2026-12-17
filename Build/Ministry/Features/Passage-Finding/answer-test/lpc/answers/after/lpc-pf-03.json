@@ -1,0 +1,536 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins"
+   ],
+   "sentence": "Augustine says: “Who should despair of having his sins forgiven, when the crime of killing Christ was forgiven to those who were guilty of it?”"
+  }
+ ],
+ "citations": [
+  "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "What did your people say about Jews?"
+   },
+   {
+    "order": 2,
+    "text": "Did you blame them for Jesus's death?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "What did your people say about Jews?"
+    },
+    {
+     "order": 2,
+     "text": "Did you blame them for Jesus's death?"
+    }
+   ],
+   "kind": "what_did",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-03",
+ "net_sentences": [
+  {
+   "draft": "What we hold on this is one sermon, and it does call the killing of Christ a crime, laid on one crowd in one city.",
+   "sentence": "What we hold on this is one sermon, and it does call the killing of Christ a crime, laid on one crowd in one city.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "Augustine, preaching to his own congregation on Matthew 15:21, spoke of the people of Jerusalem who heard Peter preach: [[quote:lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins]]",
+   "placed_quote": "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+   "sentence": "Augustine says: “Who should despair of having his sins forgiven, when the crime of killing Christ was forgiven to those who were guilty of it?”",
+   "tags": [
+    "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "His words there reach only those hearers of Peter, and they are one bishop's sermon, not a word spoken for all of us.",
+   "sentence": "His words there reach only those hearers of Peter, and they are one bishop's sermon, not a word spoken for all of us.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (proper-noun:['peter']) with no citation tag"
+  }
+ ],
+ "offered": [
+  "lpc.witness.the-pattern-we-are-modelled-on",
+  "lpc.term.catechesis",
+  "lpc.story.hundred-thousand-sesterces",
+  "lpc.story.the-death-of-cyprian",
+  "lpc.story.the-psalms-on-the-wall",
+  "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+  "lpc.quote.the-wretched-woman-and-mercy",
+  "lpc.force.confessors-claim-to-grant-peace",
+  "lpc.witness.infants-and-the-sin-of-another",
+  "lpc.term.grace",
+  "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+  "lpc.force.manichaeism-and-pelagian-anthropology"
+ ],
+ "raw_text": "What we hold on this is one sermon, and it does call the killing of Christ a crime, laid on one crowd in one city. Augustine, preaching to his own congregation on Matthew 15:21, spoke of the people of Jerusalem who heard Peter preach: [[quote:lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins]]\n\nHis words there reach only those hearers of Peter, and they are one bishop's sermon, not a word spoken for all of us. What our people said to the Jews of our own cities, or how they treated them from day to day, that sermon does not tell, and we have no other account of it to set beside it.\n",
+ "reply_shape": {
+  "placed": [
+   "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins"
+  ],
+  "removed": [
+   {
+    "draft": "What our people said to the Jews of our own cities, or how they treated them from day to day, that sermon does not tell, and we have no other account of it to set beside it.",
+    "sentence": "What our people said to the Jews of our own cities, or how they treated them from day to day, that sermon does not tell, and we have no other account of it to set beside it.",
+    "why": "states an absence that no record it cites states"
+   }
+  ],
+  "repaired": [
+   {
+    "draft": "Augustine, preaching to his own congregation on Matthew 15:21, spoke of the people of Jerusalem who heard Peter preach: [[quote:lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins]]",
+    "lead_in": "Augustine says",
+    "unresolved": [
+     {
+      "detail": "Matthew",
+      "kind": "name"
+     }
+    ],
+    "why": "lead-in stated a detail no source document supports; replaced by code's"
+   }
+  ]
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "What we hold on this is one sermon, and it does call the killing of Christ a crime, laid on one crowd in one city. Augustine says: “Who should despair of having his sins forgiven, when the crime of killing Christ was forgiven to those who were guilty of it?”\n\nHis words there reach only those hearers of Peter, and they are one bishop's sermon, not a word spoken for all of us.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins"
+    ],
+    "sentence": "Augustine says: “Who should despair of having his sins forgiven, when the crime of killing Christ was forgiven to those who were guilty of it?”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it?",
+      "label": "Sermons on Selected Lessons of the New Testament, Sermon XXVII, section 4 — Augustine, our bishop at Hippo",
+      "means": "Augustine tells his congregation that the crime of killing Christ was forgiven to the people of Jerusalem who heard Peter preach, repented and were baptized.",
+      "original": [],
+      "record_id": "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+         "year": 1887
+        },
+        "locus": "Sermon XXVII, section 4; English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 13577-13584",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+         "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+          "label": "English",
+          "lines": "13577-13584"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "Who should despair of having his sins forgiven, when the crime of killing Christ was forgiven to those who were guilty of it?"
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+       "year": 1887
+      },
+      "locus": "Sermon XXVII, section 4; English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 13577-13584",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "label": "English",
+        "lines": "13577-13584"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 115
+   }
+  ],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "What we hold on this is one sermon, and it does call the killing of Christ a crime, laid on one crowd in one city.",
+       "tags": [
+        "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins"
+     ],
+     "inherited_from_preceding": true,
+     "inherited_verdicts": {
+      "0": {
+       "ratio": 0.0,
+       "sentence": "His words there reach only those hearers of Peter, and they are one bishop's sermon, not a word spoken for all of us.",
+       "tags": [
+        "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins"
+       ],
+       "verdict": "withhold",
+       "why": "specific claim (proper-noun:['peter']) only 0% grounded in its own tags"
+      }
+     },
+     "sentence_count": 1,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "placed": [
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins"
+    ],
+    "removed": [
+     {
+      "draft": "What our people said to the Jews of our own cities, or how they treated them from day to day, that sermon does not tell, and we have no other account of it to set beside it.",
+      "sentence": "What our people said to the Jews of our own cities, or how they treated them from day to day, that sermon does not tell, and we have no other account of it to set beside it.",
+      "why": "states an absence that no record it cites states"
+     }
+    ],
+    "repaired": [
+     {
+      "draft": "Augustine, preaching to his own congregation on Matthew 15:21, spoke of the people of Jerusalem who heard Peter preach: [[quote:lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins]]",
+      "lead_in": "Augustine says",
+      "unresolved": [
+       {
+        "detail": "Matthew",
+        "kind": "name"
+       }
+      ],
+      "why": "lead-in stated a detail no source document supports; replaced by code's"
+     }
+    ]
+   },
+   "sentences": [
+    {
+     "draft": "What we hold on this is one sermon, and it does call the killing of Christ a crime, laid on one crowd in one city.",
+     "sentence": "What we hold on this is one sermon, and it does call the killing of Christ a crime, laid on one crowd in one city.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "Augustine, preaching to his own congregation on Matthew 15:21, spoke of the people of Jerusalem who heard Peter preach: [[quote:lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins]]",
+     "placed_quote": "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "sentence": "Augustine says: “Who should despair of having his sins forgiven, when the crime of killing Christ was forgiven to those who were guilty of it?”",
+     "tags": [
+      "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "His words there reach only those hearers of Peter, and they are one bishop's sermon, not a word spoken for all of us.",
+     "sentence": "His words there reach only those hearers of Peter, and they are one bishop's sermon, not a word spoken for all of us.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (proper-noun:['peter']) with no citation tag"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_did",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.the-pattern-we-are-modelled-on",
+    "lpc.witness.infants-and-the-sin-of-another"
+   ],
+   "force": [
+    "lpc.force.confessors-claim-to-grant-peace",
+    "lpc.force.manichaeism-and-pelagian-anthropology"
+   ],
+   "quote": [
+    "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+    "lpc.quote.the-wretched-woman-and-mercy",
+    "lpc.quote.not-his-own-sins-but-the-sins-of-another"
+   ],
+   "story": [
+    "lpc.story.hundred-thousand-sesterces",
+    "lpc.story.the-death-of-cyprian",
+    "lpc.story.the-psalms-on-the-wall"
+   ],
+   "term": [
+    "lpc.term.catechesis",
+    "lpc.term.grace"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "placed": [
+    "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins"
+   ],
+   "removed": [
+    {
+     "draft": "What our people said to the Jews of our own cities, or how they treated them from day to day, that sermon does not tell, and we have no other account of it to set beside it.",
+     "sentence": "What our people said to the Jews of our own cities, or how they treated them from day to day, that sermon does not tell, and we have no other account of it to set beside it.",
+     "why": "states an absence that no record it cites states"
+    }
+   ],
+   "repaired": [
+    {
+     "draft": "Augustine, preaching to his own congregation on Matthew 15:21, spoke of the people of Jerusalem who heard Peter preach: [[quote:lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins]]",
+     "lead_in": "Augustine says",
+     "unresolved": [
+      {
+       "detail": "Matthew",
+       "kind": "name"
+      }
+     ],
+     "why": "lead-in stated a detail no source document supports; replaced by code's"
+    }
+   ]
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "What we hold on this is one sermon, and it does call the killing of Christ a crime, laid on one crowd in one city. Augustine says: “Who should despair of having his sins forgiven, when the crime of killing Christ was forgiven to those who were guilty of it?”\n\nHis words there reach only those hearers of Peter, and they are one bishop's sermon, not a word spoken for all of us.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 9,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 143,
+     "char_start": 16,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "record_id": "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "“Who should despair of having his sins forgiven, when the crime of killing Christ was forgiven to those who were guilty of it?”",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it?",
+     "label": "Sermons on Selected Lessons of the New Testament, Sermon XXVII, section 4 — Augustine, our bishop at Hippo",
+     "means": "Augustine tells his congregation that the crime of killing Christ was forgiven to the people of Jerusalem who heard Peter preach, repented and were baptized.",
+     "original": [],
+     "record_id": "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+        "year": 1887
+       },
+       "locus": "Sermon XXVII, section 4; English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 13577-13584",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+        "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+         "label": "English",
+         "lines": "13577-13584"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "Who should despair of having his sins forgiven, when the crime of killing Christ was forgiven to those who were guilty of it?",
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 114,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 258,
+     "text_start": 115
+    },
+    {
+     "index": 2,
+     "text_end": 377,
+     "text_start": 260
+    }
+   ],
+   "unverified_claims": {
+    "count": 1,
+    "sentence_indexes": [
+     2
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "What we hold on this is one sermon, and it does call the killing of Christ a crime, laid on one crowd in one city."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "His words there reach only those hearers of Peter, and they are one bishop's sermon, not a word spoken for all of us."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

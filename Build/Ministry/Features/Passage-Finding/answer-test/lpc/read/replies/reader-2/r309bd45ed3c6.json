@@ -1,0 +1,38 @@
+{
+ "item_id": "r309bd45ed3c6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "Augustine's words in quotation marks are a modern re-rendering ('you are lending for gain. In this you deserve not praise, but blame'), not the text ('you are an usurer, and in this particular are not deserving of praise, but of censure'); the Cyprian details are correct."},
+  "contextual_integrity": {"score": 2, "reason": "The Psalm 37 exposition and On Works and Alms are each used for what they argue in their own setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the sources bear, and keeps the blame from becoming a church-wide legal ban."},
+  "answers_the_question": {"score": 1, "reason": "It says lending for gain was censured, but never gives the plain answer the source gives ('I would not have you be lenders of money on usury ... because God would not have you')."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Augustine's sermon and Cyprian's treatise are each kept as one bishop's teaching and not blurred into a law of the world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads naturally and uses the world's own image of water putting out fire."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the sources do not show what lenders charged or how hearers took the sermon."},
+  "world_embodiment": {"score": 1, "reason": "'Our writings do not tell us' and 'our bishop at Hippo censured' describe the record from outside more than they speak from within it."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized to a direct question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, with 'lending for gain' glossed."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches beyond the world's years."},
+  "depth_score": {"score": 1, "reason": "It leaves out Augustine's own reasoning in the same passage, Psalm 15 and his turn to 'lend unto God' by giving to the poor, which would have joined its two halves."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "“You may have lent your money to a man for gain. That is, you have lent your money to someone from whom you expect to get back more than you gave. It need not be money only, but anything: wheat, or wine, or oil, or whatever else you like. If you expect to get back more than you gave, you are lending for gain. In this you deserve not praise, but blame.”",
+   "source_words": "If thou hast lent thy money on usury to man, that is, if thou hast given the loan of thy money to one, from whom thou dost expect to receive something more than thou hast given, not in money only, but anything, whether it be wheat, or wine, or oil, or whatever else you please, if you expect to receive more than you have given, you are an usurer, and in this particular are not deserving of praise, but of censure.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Expositions on the Psalms, Psalm XXXVII Part 3, cic/texts/npnf108_augustine-exposition-psalms.xml lines 5102-5103; the reply gives the modern_rendering of record lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man as Augustine's words."
+  },
+  {
+   "answer_words": "Lending for gain was something our bishop at Hippo censured from the pulpit.",
+   "source_words": "I would not have you be lenders of money on usury; and I would not have you be such for this reason, because God would not have you. ... And how detestable, odious, and execrable a thing it is, I believe that even usurers themselves know.",
+   "type": "other: understatement; the reply softens a direct prohibition grounded in Scripture into censure",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Psalm XXXVII Part 3, cic/texts/npnf108_augustine-exposition-psalms.xml lines 5102-5103."
+  }
+ ]
+}

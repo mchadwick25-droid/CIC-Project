@@ -1,0 +1,38 @@
+{
+ "item_id": "r0432fe394bb2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Every fact checks out, but the Tractate 39 quotation is the modern rendering presented as Augustine's words, not the vendored text ('and yet He is not the Father who is the Son, nor He the Son who is the Father')."},
+  "contextual_integrity": {"score": 2, "reason": "The Tractate is used as what it is, a sermon answering those who ask whether three Gods are meant, and the Enchiridion creed order is used as it stands."},
+  "interpretive_fidelity": {"score": 2, "reason": "It explicitly marks that the passage states the teaching and is 'not a proof of how three can be one'."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence gives a direct definition."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It attributes the wording to Augustine and shows that the confession was disputed by an Arian bishop."},
+  "natural_and_engaging": {"score": 1, "reason": "The second and third paragraphs jump between points (the man Christ Jesus, the creed's order, Maximinus) and feel stitched together."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the mystery plainly without hedging and shows the real dispute."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we confess' and 'our creed', from within."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits the question."},
+  "general_user_accessibility": {"score": 1, "reason": "For a visitor asking for 'plain words', 'Godhead', 'the one person of the Only-begotten' and 'Arian' go unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives the core formula but leaves out the tractate's own plain reasoning nearby ('Three what? ... the Father, and the Son, and the Holy Spirit'; God as respects Himself, Father as respects the Son)."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "“The Father is God, the Son is God, the Holy Spirit is God. And yet the one who is the Son is not the Father. The one who is the Father is not the Son.",
+   "source_words": "The Father is God, the Son is God, the Holy Spirit is God: and yet He is not the Father who is the Son, nor He the Son who is the Father",
+   "type": "other (modern rendering presented as a verbatim quotation)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Tractate 39.3, cic/texts/npnf107_augustine-homilies-john-soliloquies.xml lines 6071-6072; the meaning is kept, but the wording differs."
+  },
+  {
+   "answer_words": "Whatever is said of the man Christ Jesus, we refer back to the one person of the Only-begotten.",
+   "source_words": "for all that is said of the man Christ Jesus has reference, of course, to the unity of the person of the Only-begotten.",
+   "type": "other (unexplained technical phrase in a plain-words answer)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Enchiridion 56, npnf103 lines 21850-21866; accurate but dropped in without explanation for a visitor who asked for plain words."
+  }
+ ]
+}

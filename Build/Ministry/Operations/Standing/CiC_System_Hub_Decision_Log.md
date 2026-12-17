@@ -7887,6 +7887,12 @@ This is a factual correction, not an identity change. Reviews:
 - `don_founding-charge_R2_recheck.md`: PASS.
 
 The don package is rebuilt and repinned. Tracker: don OG-72.
+## 2026-12-17 - Cap ruling: lpc's nineteen passage-finding records (project lead)
+
+The nineteen quote records from lpc's first passage-finding run (#2029) reached the three-round cap. Their review files are `PassageFinding_Records_Round1_Review.md`, `PassageFinding_Records_Round2_Review.md` and `PassageFinding_Records_Round3_Review.md`, all in `Build/worlds/lpc/Review-Artifacts/`. Round 1 did not clear, round 2 cleared, and the fleet gates then found two field errors (an `evidentiary_weight` value outside the vocabulary and a missing `modern_lens_note`). Round 3, a targeted recheck of those fixes, confirmed every weight and every rendering, and found the standing null lens note false on two records: "to the despite of God" (despite means contempt) and "profligate manners" (manners means moral conduct). It gave exact replacement text for both.
+
+Mark ruled on 2026-12-17, relayed by the project manager thread: "Follow your recommendations". That is option 1: apply round 3's exact replacement text for the two lens notes and merge. Both are applied word for word. No further review round is held.
+
 
 ## 2026-12-16 - Cap ruling: rzg record-talk sweep, the Zwingli last-words guard (project lead)
 

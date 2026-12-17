@@ -1,0 +1,46 @@
+{
+ "item_id": "r386f48c87cfd",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Enchiridion 53 and City of God XXII.5 are rendered faithfully, and the Tractate 33 quotation matches the record (the pack's passage resolved to the wrong file, so the record is the check), but it is introduced as 'one line' when it runs eight sentences."},
+  "contextual_integrity": {"score": 1, "reason": "City of God XXII.5 is cited for persuasion 'by testifying in writing', when Augustine stresses that the witnesses' eloquence 'consisted of wonderful works, not words'."},
+  "interpretive_fidelity": {"score": 1, "reason": "Reading 'Mercy' as the one who stays is a fair, marked reading, but presenting the life-pattern as who Jesus was 'to us' overreaches what the record allows ('not ... a claim that this exhausts who Jesus was')."},
+  "answers_the_question": {"score": 1, "reason": "It answers through the pattern and mercy, but never says who Jesus was in the world's own confession: the only Son of God, our Lord, risen and ascended."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Augustine's words as his and speaks for the world only where the creed and baptism are shared."},
+  "natural_and_engaging": {"score": 2, "reason": "It is vivid and uses the world's own images: the cross in us, burial in the water, the wretched woman and Mercy."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly says no one names an eyewitness, without hedging the rest."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside baptism and the shared life of the church."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, and the block quotation is heavy for a personal question."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and the quotation is in readable modern English."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge, and the limit about eyewitnesses is framed from within."},
+  "depth_score": {"score": 1, "reason": "It gives real texts and images, but leaves out the core claims about Christ's identity that a member of this world would lead with."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "Augustine, telling of the woman brought before him, put it in one line:",
+   "source_words": "",
+   "type": "other: misdescribes the quotation's length",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Record lpc.quote.the-wretched-woman-and-mercy (Tractate 33.5): the quoted text is a passage of several sentences, not one line."
+  },
+  {
+   "answer_words": "plain, unlearned men who persuaded the world of something incredible by testifying in writing that they had seen it",
+   "source_words": "The eloquence, indeed, which lent persuasion to their message, consisted of wonderful works, not words.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "City of God XXII.5, cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml lines 45392-45404: they 'state and write that they witnessed it', but Augustine credits the persuasion to signs, not to the written testimony alone."
+  },
+  {
+   "answer_words": "To us he is the pattern our own life is cut to",
+   "source_words": "We do not claim this exhausts who Jesus was to us.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.witness.the-pattern-we-are-modelled-on, tensions and not_for: the reply makes Enchiridion 53's pattern the main answer to who Jesus was, and never notes that it does not exhaust the answer."
+  }
+ ]
+}

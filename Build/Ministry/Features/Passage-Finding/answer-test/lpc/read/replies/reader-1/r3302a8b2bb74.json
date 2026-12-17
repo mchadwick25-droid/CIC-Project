@@ -1,0 +1,54 @@
+{
+ "item_id": "r3302a8b2bb74",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Petilian rendering matches the source, but 'That answer is our rule: any magistrate may drive out any bishop he judges to hold his seat unlawfully' states a rule that no source gives."},
+  "contextual_integrity": {"score": 1, "reason": "In Petilian II.19 it is Augustine who turns 'resist not evil' against the Donatists' own cudgels, yet the reply presents it as Petilian's charge. The thrust of Augustine's answer survives that misframing."},
+  "interpretive_fidelity": {"score": 0, "reason": "It turns a 'pious man' acting 'in the exercise of duly and lawfully constituted authority' into 'any magistrate' acting against 'any bishop he judges' unlawful, which the source does not establish."},
+  "answers_the_question": {"score": 1, "reason": "It takes up the challenge at once by neither defending nor disowning, but it never sets out the actual defence Augustine made: compelling the separated to come back in, as he read Luke 14."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It says the argument is 'one bishop's reply ... not a word for all of us' yet also calls it 'our rule', so one author's view and the world's view are blurred and the reply contradicts itself."},
+  "natural_and_engaging": {"score": 1, "reason": "It is direct and unflinching, but the long quotation and the abrupt switch to a 'rule' make it stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks the change in Augustine's view and his partisanship, but then states a sweeping 'rule' as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the communion ('our bishop', 'between us') facing a hard part of its own record."},
+  "conversational_quality": {"score": 2, "reason": "The length suits a pointed challenge and it does not lecture."},
+  "general_user_accessibility": {"score": 1, "reason": "'Donatist', 'separated group' and 'the one communion' are used without explanation, so an ordinary visitor will not know who the Donatists were or why there were rival bishops."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays within Augustine's years and names only Constantine and Petilian, both known to the world."},
+  "depth_score": {"score": 1, "reason": "It gives the change of mind and one proof-text, but not the world's own reasoning: Letter 93's account of the towns won back, and Letter 185's 'compel them to come in' framed as recovery rather than punishment."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "That answer is our rule: any magistrate may drive out any bishop he judges to hold his seat unlawfully.",
+   "source_words": "why may it not also be that a pious man should eject an impious man, or a just man him that is unjust, in the exercise of duly and lawfully constituted authority, from seats which are unlawfully usurped, or retained to the despite of God?",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Answer to Petilian II.19, npnf104 lines 16174-16175. The source is a rhetorical question about a pious or just man acting with lawful authority. It does not give 'any magistrate' leave to act on his own judgment against 'any bishop', and it is not a rule of the community. The record's not_for reads 'a claim that this passage speaks for all Christians of his time'."
+  },
+  {
+   "answer_words": "That answer is our rule",
+   "source_words": "a claim that this passage speaks for all Christians of his time",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record lpc.quote.a-pious-man-should-eject-an-impious-man, use_note.not_for. The reply's next sentence contradicts it: 'it is one bishop's reply to one opponent, not a word for all of us'."
+  },
+  {
+   "answer_words": "When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil",
+   "source_words": "But you say that you must defend your places, and that you resist with cudgels and massacres and with whatever else you can. Wherefore in such a case did you not hearken to the voice of the Lord, when He says, \"But I say unto you, that ye resist not evil\"?",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Answer to Petilian II.19, npnf104 lines 16174-16175. In the passage shown, Augustine himself raises Matt. v. 39 against the Donatists' violent defence of their places. The passage does not show Petilian making this charge."
+  },
+  {
+   "answer_words": "the argument for force is Augustine's, and it came late, against a view he had held earlier. In his later years he argued",
+   "source_words": "originally my opinion was, that no one should be coerced into the unity of Christ",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: chronology blurred. Letter 93.17 (npnf101 lines 38245-38251) and Letter 185 hold the late view, but the passage quoted comes from Answer to Petilian (about 400-402 per the record), the narrower, earlier argument about lawful ejection from seats. Introducing it as the 'later years' argument for force runs two phases together."
+  }
+ ]
+}

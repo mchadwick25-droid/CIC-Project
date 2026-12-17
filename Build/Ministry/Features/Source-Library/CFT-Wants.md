@@ -3240,3 +3240,5 @@ A fresh Opus reviewer that took no part in the batch searched archive.org (metad
 - **Living marks graded none** (Open-Gaps 162): Kongo, Transylvania, the Schwenkfelders, New France.
   These want dated own-voice items after 2010. That is mostly the web, not public-domain print.
 - **The loci pass** for multi-work volumes.
+- **The Holiness churches after 1906** (Mark, 2026-12-17; CFT Open-Gaps 554 c): the successor row of VIII.4, the Holiness movement, with the Church of the Nazarene as one named member among several. Wants the churches' own texts of 1906 to 1930 (a manual of discipline, a general assembly's minutes, a church paper). No church but the Nazarene is named until a held source supports it.
+- **The Bible institutes and the Sunday school association after 1900** (Mark, 2026-12-17; CFT Open-Gaps 554 c): VIII.24, the Sunday school and Bible institute movement, ends at c. 1900 with no successor for now. Wants their own texts after 1900 (an institute's catalogue or statement, a convention report of the Sunday school association).

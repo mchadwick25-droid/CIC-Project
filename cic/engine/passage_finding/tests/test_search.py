@@ -155,3 +155,10 @@ def test_vectors_are_kept_apart_for_different_lenses(tmp_path):
     one = VectorStore.folder_for(tmp_path, db, "wa", "m", [1, 2])
     two = VectorStore.folder_for(tmp_path, db, "wa", "m", [1, 2, 3])
     assert one != two and one == VectorStore.folder_for(tmp_path, db, "wa", "m", [1, 2])
+
+
+def test_a_lone_row_that_lists_its_divisions_binds_only_those():
+    assert lens.bound_row([{"row_id": "r", "locus_ids": None}], "7") == "r"
+    assert lens.bound_row([{"row_id": "r", "locus_ids": ["xiv.iii"]}], "xiv.iii") == "r"
+    assert lens.bound_row([{"row_id": "r", "locus_ids": ["xiv.iii"]}], "xiv.iv") is None
+    assert lens.bound_row([{"row_id": "r", "locus_ids": ["whole-file"]}], "xiv.iv") == "r"

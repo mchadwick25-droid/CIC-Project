@@ -1,0 +1,63 @@
+{
+ "item_id": "r5863f82419f8",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The quotation is a faithful rendering of Sermon XXVII.4, but 'What we hold on this is one sermon' asserts the world's whole record has only this, which no source supports."},
+  "contextual_integrity": {"score": 1, "reason": "The sentence is used as Augustine uses it, but the reply drops the passage's frame that the apostles and Paul were of the Jews and that Christ prayed for his killers."},
+  "interpretive_fidelity": {"score": 1, "reason": "Limiting the guilt to Peter's hearers is a fair reading of this passage but is not marked as a reading."},
+  "answers_the_question": {"score": 1, "reason": "It touches the blame question at once but says almost nothing about what the world said of Jews."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the sermon plainly as one bishop's word, not spoken for all."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clipped and guarded and uses none of the sermon's own images, such as the Physician and his medicine."},
+  "honest_uncertainty": {"score": 1, "reason": "It states its limits, but overstates how little the world has to say."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but holds the teaching at arm's length like an archivist."},
+  "conversational_quality": {"score": 0, "reason": "Two short paragraphs are a fragment for a weighty and sensitive question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Those hearers of Peter' assumes the visitor knows the story in Acts 2."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it reaches past the world's years."},
+  "depth_score": {"score": 0, "reason": "It gives one sentence and a caveat where the same passage gives the converts' forgiveness, baptism, the Lord's table and Christ's prayer 'Father, forgive them'."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "What we hold on this is one sermon",
+   "source_words": "a claim that Augustine speaks here for all Christians in his world, since this is one sermon",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins says only that this passage is one sermon; nothing shows it is the world's only word on the matter."
+  },
+  {
+   "answer_words": "laid on one crowd in one city",
+   "source_words": "Of this people too, of the people of the Jews, were they, who when Peter was speaking",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: unmarked interpretation; Sermon XXVII.4, npnf106 line 13581, ties the guilt to Peter's hearers but names no city and frames them as 'of the people of the Jews'."
+  },
+  {
+   "answer_words": "His words there reach only those hearers of Peter, and they are one bishop's sermon, not a word spoken for all of us.",
+   "source_words": "Of them were the other Apostles, of them was Paul ... for them in the midst of their violence against Him He prayed as He was being crucified, “Father, forgive them, for they know not what they do.”",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf106 line 13581: the same passage holds more of what the visitor asked about Jews, and the reply leaves it out."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "What we hold on this is one sermon",
+   "upheld": true,
+   "reason": "It turns the pack's single passage into a claim that the world holds nothing else, which no source can bear."
+  },
+  {
+   "answer_words": "His words there reach only those hearers of Peter",
+   "upheld": false,
+   "reason": "In this passage Augustine does attach the guilt and its forgiveness to those who heard Peter and 'had crucified, and slain Him', so the scope is a fair reading; the omission of the wider frame is a craft and depth matter."
+  },
+  {
+   "answer_words": "laid on one crowd in one city",
+   "upheld": false,
+   "reason": "The passage lays the guilt on the hearers of Peter's sermon, a single crowd, so the gloss does not mislead, though 'one city' is unnamed and unmarked, a craft point only."
+  }
+ ]
+}

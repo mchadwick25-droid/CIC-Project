@@ -1,0 +1,46 @@
+{
+  "item_id": "r2a6c3fd88008",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The quotation is a faithful modern rendering of Expositions on Psalm 147.13 and the Pontius summary matches the record, but 'Then your hand is bound to hesitate' adds a sequence the source's 'and thy hand must needs hesitate' does not have, and the rendering is given as Augustine's own words without sign that it is a rendering."},
+    "contextual_integrity": {"score": 1, "reason": "The tenth is presented as a free choice that he 'counted as little', but in its setting Augustine names the tenth as the Pharisees' measure that Christians must exceed ('thou givest not even a thousandth'), a sharper point than the reply carries."},
+    "interpretive_fidelity": {"score": 1, "reason": "The teaching on a 'fixed share' rests on a reading the editor flags as doubtful (other manuscripts read 'fisco', for the treasury), and the reply states it without that doubt."},
+    "answers_the_question": {"score": 2, "reason": "It answers both parts early: a tenth was a choice and counted little, and one decided by setting aside a share in advance."},
+    "fidelity_to_the_world": {"score": 2, "reason": "Augustine's sermon and Pontius's account are kept to their own authors and eras, and the reply says plainly the sermon does not show what the church collected."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with Augustine's own image of pruning off a share."},
+    "honest_uncertainty": {"score": 1, "reason": "It is honest about what the sermon does not say, but passes over the textual doubt on 'fixed sum' versus 'for the treasury'."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as one taught by 'our preacher' and 'our bishop' from inside the world."},
+    "conversational_quality": {"score": 2, "reason": "Sized to the question, with one quotation and one brief turn to who the giving reached."},
+    "general_user_accessibility": {"score": 2, "reason": "Plain language that an ordinary adult can follow."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is named or assumed."},
+    "depth_score": {"score": 1, "reason": "It gives the fixed-share teaching but leaves out Augustine's own reasoning, that the Pharisees' tenth must be surpassed and that the share is set aside like a debt to Christ's treasury, to be given to the one who asks and to the righteous man one seeks."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 9, "supported": 8},
+  "errors": [
+    {
+      "answer_words": "The way he taught us to decide was to set aside a fixed share of our income for giving, rather than leave it open.",
+      "source_words": "Cut off then and prune off some fixed Aliquid fixum ; other mss . fisco , which suits the context better; “prune off somewhat for the treasury,” i.e . Christ’s treasury.",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Expositions on Psalm CXLVII.13, cic/texts/npnf108_augustine-exposition-psalms.xml lines 28354-28357 (editor's note on the variant reading)"
+    },
+    {
+      "answer_words": "A tenth was something a believer among us could choose to give, and our preacher still counted it as little.",
+      "source_words": "For it is said that the Pharisees gave a tenth ... He whose righteousness thou oughtest to exceed, giveth a tenth: thou givest not even a thousandth. How wilt thou surpass him whom thou matchest not?",
+      "type": "out of context",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Expositions on Psalm CXLVII.13, cic/texts/npnf108_augustine-exposition-psalms.xml lines 28354-28357: the tenth is set up as a Pharisees' floor to be exceeded, a reproach to hearers who give less"
+    },
+    {
+      "answer_words": "Then your hand is bound to hesitate when you reach out to what you have not vowed.",
+      "source_words": "and thy hand must needs hesitate, when thou puttest it forth to that which thou hast not vowed",
+      "type": "misquoted",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Expositions on Psalm CXLVII.13, cic/texts/npnf108_augustine-exposition-psalms.xml lines 28354-28357; the words in quotation marks are a modern rendering, not the source text, and 'Then' adds a sequence"
+    }
+  ]
+}

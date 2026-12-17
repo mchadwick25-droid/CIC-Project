@@ -1,0 +1,33 @@
+{
+ "item_id": "C9.S4.n",
+ "reader": "R1",
+ "work": {
+  "title": "Reply to Faustus the Manichaean (Contra Faustum)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "Faustus states his objections to the morality of the law and the prophets, and Augustin seeks by the application of the type and the allegory to explain away the moral difficulties of the Old Testament.",
+ "text_before": "man, accuse no man falsely, and be content with your wages.\" But as the Manichæans are in the habit of speaking evil of John, let them hear the Lord Jesus Christ Himself ordering this money to be given to Cæsar, which John tells the soldiers to be content with. \"Give,\" He says, \"to Cæsar the things that are Cæsar’s.\" For tribute-money is given on purpose to pay the soldiers for war. Again, in the case of the centurion who said, \"I am a man under authority, and have soldiers under me: and I say to one, Go, and he goeth; and to another, Come, and he cometh; and to my servant, Do this, and he doeth it,\" Christ gave due praise to his faith; He did not tell him to leave the service. But there is no need here to enter on the long discussion of just and unjust ways.",
+ "passage": "75. A great deal depends on the causes for which men undertake wars, and on the authority they have for doing so; for the natural order which seeks the peace of mankind, ordains that the monarch should have the power of undertaking war if he thinks it advisable, and that the soldiers should perform their military duties in behalf of the peace and safety of the community. When war is undertaken in obedience to God, who would rebuke, or humble, or crush the pride of man, it must be allowed to be a righteous war; for even the wars which arise from human passion cannot harm the eternal well-being of God, nor even hurt His saints; for in the trial of their patience, and the chastening of their spirit, and in bearing fatherly correction, they are rather benefited than injured. No one can have any power against them but what is given him from above. For there is no power but of God, who either orders or permits. Since, therefore, a righteous man, serving it may be under an ungodly king, may do the duty belonging to his position in the State in fighting by the order of his sovereign,—for in some cases it is plainly the will of God that he should fight, and in others, where this is not so plain, it may be an unrighteous command on the part of the king, while the soldier is innocent, because his position makes obedience a duty,—how much more must the man be blameless who carries on war on the authority of God, of whom every one who serves Him knows that He can never require what is wrong?",
+ "text_after": "76. If it is supposed that God could not enjoin warfare, because in after times it was said by the Lord Jesus Christ, \"I say unto you, That ye resist not evil: but if any one strike thee on the right cheek, turn to him the left also,\" the answer is, that what is here required is not a bodily action, but an inward disposition. The sacred seat of virtue is the heart, and such were the hearts of our fathers, the righteous men of old. But order required such a regulation of events, and such a distinction of times, as to show first of all that even earthly blessings (for so temporal kingdoms and victory over enemies are considered to be, and these are the things which the community of the ungodly all over the world are continually begging from idols and devils) are entirely under the control and",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine, writing in his own voice",
+   "occasion": "A reply to Faustus's objections to the morality of the Old Testament wars",
+   "answers": "Whether a righteous man may fight as a soldier"
+  },
+  "claim": "The passage shows that Augustine holds a righteous man may fight by his sovereign's order and be innocent, since obedience is his duty."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}
