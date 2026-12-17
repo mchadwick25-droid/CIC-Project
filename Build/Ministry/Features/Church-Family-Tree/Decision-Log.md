@@ -9335,3 +9335,9 @@ The release number said only that links had changed. Between releases 60 (2026-1
 **Ruling two.** Mark: "B redo Households first" (2026-12-17).
 
 **What follows.** People and stories go ahead under ruling one after the weekly allowance resets on 2026-12-18. The traditions wait for the re-planned Scattered Households and Mark's approval of it. Open-Gaps 556 updates 495 (a). `Build-Plan.md`: E79-5 is unblocked, and E79-6 waits.
+
+## 2026-12-17 — No recording of the six documented stories, and no change to the story recording tool (Mark)
+
+**Mark:** asked whether to make (A) a named change order so `Build/tools/generate_docstory_narration.mjs` records the Documented Stories of entries that have compiled worlds, or (B) no recording: "b" (2026-12-17, relayed by the production coordinator).
+
+The tool is not changed and no recording run is made for the grandsons of Jude, Pergamum's witnesses, Vienne and Lyon, the Scillitan martyrs, the Easter quarrel and Potamiaena and Basilides. The six stories stay live as text. The Scattered Households re-plan after Friday's allowance reset stands.
