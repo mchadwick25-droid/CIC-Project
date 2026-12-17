@@ -1,0 +1,54 @@
+{
+ "item_id": "r2f0ab27b74bf",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The doctrine matches Proceedings of Pelagius 34 and Sermon 81.3, but the sermon is quoted in a modern paraphrase given as Augustine's words, and 'thirteen works' is an edition-dependent count from the project, not a fact from the sources."},
+  "contextual_integrity": {"score": 2, "reason": "Sermon 81.3 is used as it works in its setting, a sermon on being drawn to Christ in which the one who comes must not claim it for himself."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Wanting to believe and finding you cannot is not a strange place to stand among us' is a pastoral inference the sources do not state, and it is not marked as one."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and directly: 'We would not tell you to try harder', and gives the reason."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'For us, any good a person does was given...' presents a teaching that belongs to Augustine's phase as the whole world's, although the world's own records place it in Augustine's years only."},
+  "natural_and_engaging": {"score": 2, "reason": "It is warm and direct, with the world's own images of the water, the creed said back, and two hearers."},
+  "honest_uncertainty": {"score": 2, "reason": "It frames the teaching as a position argued against an opponent, and invents no false certainty about the visitor."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member: 'You were taught before you were washed'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a weighty personal question, and ends with an open offer."},
+  "general_user_accessibility": {"score": 2, "reason": "Grace is explained in plain terms, and 'the water' and 'washed' are clear from the context."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Thirteen works' rests on a later edition's grouping of the anti-Pelagian writings (the project's corpus count), which the speaker could not know."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning (faith itself is given; the one who rises must not claim it; catechesis before the font) rather than generic comfort."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 7, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Augustine spent thirteen works refusing the claim that a person's own effort is enough without grace.",
+   "source_words": "a full sweep, scoped to its own thirteen works, returns 1,798 raw / 1,665 markup-stripped occurrences of 'grace'",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.term.grace source locus. 'Thirteen works' is the scope of the vendored NPNF anti-Pelagian volume (a modern edition), which is the project's own count, not something the world's sources say."
+  },
+  {
+   "answer_words": "“But it is a strange thing. When Christ crucified is preached, two people hear. One scorns it, and the other rises. Let the one who scorns blame himself. Let the one who rises not claim it for himself.",
+   "source_words": "But wonderful it is, that when Christ Crucified is preached, two hear, one despiseth, the other ascendeth. Let him that despiseth, impute it to himself; let not him that ascendeth, arrogate it to himself.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf106 Sermon 81.3, line 19899: a modern paraphrase (following the Latin) is given in quotation marks as Augustine's words."
+  },
+  {
+   "answer_words": "So wanting to believe and finding you cannot is not a strange place to stand among us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Neither Proceedings of Pelagius 34 nor Sermon 81.3 speaks of a person who wants to believe and cannot. The claim is the reply's own pastoral inference and is not marked as interpretation."
+  },
+  {
+   "answer_words": "For us, any good a person does was given to them before they did it, and that includes believing.",
+   "source_words": "a claim that Cyprian taught it as an organizing concern",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record lpc.term.grace use_note (years 391-430; not_for) and lpc.gravity.grace-and-human-incapacity ('only in Augustine's years'). The doctrine is well supported by npnf105 line 10082, but it belongs to one phase and one voice."
+  }
+ ]
+}

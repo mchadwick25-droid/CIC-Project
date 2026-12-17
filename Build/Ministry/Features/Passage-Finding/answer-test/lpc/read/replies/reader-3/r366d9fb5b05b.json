@@ -1,0 +1,60 @@
+{
+ "item_id": "r366d9fb5b05b",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The quotation faithfully renders Answer to Petilian II.19 and the Constantine fact matches Letter 93, but the reply misstates who brought 'resist not evil' into the argument."},
+  "contextual_integrity": {"score": 1, "reason": "In II.19 Augustine turns the precept against the Donatists' own 'cudgels and massacres', not in answer to a Petilian charge about lawful authority; the occasion is reshaped, though the point about removal from seats survives."},
+  "interpretive_fidelity": {"score": 1, "reason": "It limits the passage's reach well, but files a c. 400 text under 'In his later years', blurring the phases the record says must be kept apart."},
+  "answers_the_question": {"score": 1, "reason": "It states its stance at once, but the defence it gives is narrow and leaves out the main reasons Augustine actually offered in Letters 93 and 185."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It rightly keeps the argument from speaking for all, but 'the argument for force is Augustine's' hides that Letter 93 says his colleagues pressed it on him first."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is firm and human, but the last sentence on Constantine is left unconnected and much of the reply is a block quotation."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly marks the position as late, argued against his own earlier view, and partial, without false certainty."},
+  "world_embodiment": {"score": 2, "reason": "Datus speaks from within ('between us', 'not a word for all of us') and owns the past without disowning it."},
+  "conversational_quality": {"score": 1, "reason": "It is a fair size for a pointed challenge, but the reasoning is indirect and the closing point hangs loose."},
+  "general_user_accessibility": {"score": 1, "reason": "'Donatist', 'separated group' and 'one communion' are used without a plain explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or frames things by the present."},
+  "depth_score": {"score": 1, "reason": "It gives one real text and the change of mind, but not the tradition's own fuller reasoning: the recovered towns of Letter 93 and the feast parable of Letter 185."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing",
+   "source_words": "But you say that you must defend your places, and that you resist with cudgels and massacres and with whatever else you can. Wherefore in such a case did you not hearken to the voice of the Lord, when He says, \"But I say unto you, that ye resist not evil\"?",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf104_augustine-anti-manichaean-anti-donatist.xml lines 16174-16175 (Answer to Petilian II.19): Augustine himself raises the precept against the Donatists' armed defence; the passage shows no such charge by Petilian."
+  },
+  {
+   "answer_words": "In his later years he argued that a Christian ruler may use force to bring a separated group back into the one communion. When Petilian the Donatist charged",
+   "source_words": "For originally my opinion was, that no one should be coerced into the unity of Christ",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.quote.a-pious-man-should-eject-an-impious-man dates the passage 400-401; Letter 93.17 (npnf101 lines 38245-38251) and Letter 185 (npnf104 lines 19616-19617) carry the later, broader defence. The early, narrow text is offered as the example of the late argument."
+  },
+  {
+   "answer_words": "the argument for force is Augustine's",
+   "source_words": "I have therefore yielded to the evidence afforded by these instances which my colleagues have laid before me.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Letter 93.17, npnf101 lines 38245-38251: fellow bishops argued for coercion before Augustine accepted it."
+  },
+  {
+   "answer_words": "Augustine was not a neutral judge of rulers either. Petilian's own side had asked Constantine to judge between us, and he ruled against them.",
+   "source_words": "",
+   "type": "other (unconnected point left unexplained)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Supported by Letter 93 (npnf101 lines 38245-38251), but never tied to the question of force."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing", "upheld": true, "reason": "In II.19 it is Augustine who turns 'resist not evil' against the Donatists' violent defence of their places; I hold it at tier 2 since the point about lawful removal survives."},
+  {"answer_words": "In his later years he argued that a Christian ruler may use force to bring a separated group back into the one communion. When Petilian the Donatist charged", "upheld": true, "reason": "The Petilian passage dates to about 400-401, before the broader defence of Letter 185, so presenting it as the late argument compresses the phases."},
+  {"answer_words": "the argument for force is Augustine's", "upheld": true, "reason": "Letter 93.17 says his colleagues laid the case before him and he yielded, so the argument was not his alone."},
+  {"answer_words": "When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing:", "upheld": true, "reason": "Same misframing of who invoked the precept as above, shown by npnf104 lines 16174-16175."}
+ ]
+}

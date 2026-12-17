@@ -1,0 +1,46 @@
+{
+ "item_id": "r0ac59e729bac",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Epistle 72.21 quotation is misquoted at its key clause: the reply has 'because there is no martyrdom outside the Church' where the source reads 'because there is no salvation out of the Church'."},
+  "contextual_integrity": {"score": 1, "reason": "It says plainly that Cyprian wrote about heretics, but it still uses a passage on heretics' baptism and the Demetrianus appeal to a pagan to answer whether a believer can lose salvation."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Yes, we held that you could' takes Cyprian's teaching on separation and turns it into a general rule about losing salvation, a little beyond what the passages establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and directly."},
+  "fidelity_to_the_world": {"score": 0, "reason": "Cyprian speaks for the whole world ('we held'), and Augustine's opposing teaching in the pack, that perseverance once given 'cannot be lost', is left out, so a real tension inside the world is hidden."},
+  "natural_and_engaging": {"score": 1, "reason": "It uses the world's own images (the ark, another altar), but a very long block quotation dominates."},
+  "honest_uncertainty": {"score": 0, "reason": "It presents a matter on which the world's two bishops differ in emphasis as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's sense of communion, schism and the one body."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long because of the extended quotation."},
+  "general_user_accessibility": {"score": 1, "reason": "'stained with the infection of adulterous water' and 'heretic' are left unexplained for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It uses no later knowledge or present-day framing."},
+  "depth_score": {"score": 1, "reason": "It gives Cyprian's reasoning and images well, but leaves out Augustine's distinct argument on the gift of perseverance, which bears directly on the question."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "Not even the baptism of public confession and blood can help a heretic to salvation, because there is no martyrdom outside the Church.",
+   "source_words": "But if not even the baptism of a public confession and blood can profit a heretic to salvation, because there is no salvation out of the Church",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Cyprian, Epistle LXXII.21, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 38899-38919; record lpc.quote.no-salvation-out-of-the-church modern_rendering reads 'because there is no salvation outside the Church'"
+  },
+  {
+   "answer_words": "Yes, we held that you could.",
+   "source_words": "This gift of God, therefore, may be obtained by prayer, but when it has been given, it cannot be lost by contumacy.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Augustine, On the Gift of Perseverance 10, record lpc.quote.but-since-no-one-has-perseverance-to-the-end (cic/texts/npnf105_augustine-anti-pelagian-writings.xml lines 21806-21813); record lpc.witness.no-salvation-outside-the-church not_for 'a claim that Augustine held the same view'"
+  },
+  {
+   "answer_words": "Lost, though, did not mean finished while a person still lived.",
+   "source_words": "To him who still remains in this world no repentance is too late.",
+   "type": "beyond the author's intent",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Cyprian, To Demetrianus 25, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 46296-46303; it is said to a pagan persecutor, not about a believer who has lost his standing"
+  }
+ ]
+}

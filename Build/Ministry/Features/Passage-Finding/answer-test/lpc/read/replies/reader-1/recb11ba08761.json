@@ -1,0 +1,38 @@
+{
+  "item_id": "recb11ba08761",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Epistle XII paraphrase and the lapsed/certificate details match the sources, but the opening claim that our writings do not describe how the meal went is contradicted by De Lapsis 25-26, which describes the deacon offering the cup to those present after the solemnities and the holy bread received into the hands."},
+    "contextual_integrity": {"score": 2, "reason": "Epistle XII is used as what it is, a summer instruction to the clergy for sick holders of martyrs' certificates, and Epistle IX's public road of penance is used in its own setting."},
+    "interpretive_fidelity": {"score": 1, "reason": "The reply turns a gap in the controversy treatises into a blanket claim that the writings never describe the meal, which is more than the sources bear."},
+    "answers_the_question": {"score": 1, "reason": "It says early that it cannot describe the meal and then pivots to who was admitted to the table, answering only part of what was asked."},
+    "fidelity_to_the_world": {"score": 2, "reason": "The dying-penitent rule is credited to Cyprian and kept to those holding a martyr's certificate, without presenting it as universal practice."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own image of the road back and the arrival."},
+    "honest_uncertainty": {"score": 1, "reason": "The stated silence about the rite is overstated, since Cyprian's own writings do show parts of the celebration."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside, as 'our own people' and 'our fiercest arguments', with the world's convictions about readmission."},
+    "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to the question."},
+    "general_user_accessibility": {"score": 2, "reason": "Terms like the lapsed, presbyter and martyr's certificate are explained or clear from context, and sentences are plain."},
+    "inside_time_and_tradition": {"score": 2, "reason": "The Representative speaks only of Cyprian's years and names nothing later."},
+    "depth_score": {"score": 1, "reason": "It gives real content on readmission but retreats into 'our writings do not describe' the meal where De Lapsis does describe the cup, the deacon and the bread in the hand."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 12, "supported": 10},
+  "errors": [
+    {
+      "answer_words": "How the meal itself went, word by word and step by step, our writings do not describe; the works that argue our great disputes take the rite for granted and never set it out on its own terms.",
+      "source_words": "When, however, the solemnities were finished, and the deacon began to offer the cup to those present, and when, as the rest received it, its turn approached",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Cyprian, De Lapsis 25-26, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 44297-44334 (deacon offers the cup to those present; 'the sacrifice celebrated by the priest'; holy bread received in the hands; the box carrying the holy body of the Lord)"
+    },
+    {
+      "answer_words": "What they show instead is who came to the table",
+      "source_words": "",
+      "type": "does not answer",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "The visitor asked what happened at the meal; the reply substitutes the question of admission, which the sources do support but which is not what was asked."
+    }
+  ]
+}

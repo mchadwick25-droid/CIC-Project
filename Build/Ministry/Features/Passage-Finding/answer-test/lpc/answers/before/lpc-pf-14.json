@@ -1,0 +1,208 @@
+{
+ "citation_entries": [],
+ "citations": [],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Could a Christian be a soldier?"
+   },
+   {
+    "order": 2,
+    "text": "Could you kill in a war?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Could a Christian be a soldier?"
+    },
+    {
+     "order": 2,
+     "text": "Could you kill in a war?"
+    }
+   ],
+   "kind": "what_did",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-14",
+ "net_sentences": [
+  {
+   "draft": "Whether one of us could serve as a soldier, or kill in a war, is a question we cannot answer from our bishops' own words, and we will not guess at a ruling they did not leave us.",
+   "sentence": "Whether one of us could serve as a soldier, or kill in a war, is a question we cannot answer from our bishops' own words, and we will not guess at a ruling they did not leave us.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "exempt: honesty scaffolding / sanctioned self-naming"
+  },
+  {
+   "draft": "If you ask what our bishops held about the wars told in the older Scriptures, that we can take up with you.",
+   "sentence": "If you ask what our bishops held about the wars told in the older Scriptures, that we can take up with you.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  }
+ ],
+ "offered": [
+  "lpc.witness.no-one-may-take-his-own-life",
+  "lpc.term.schism",
+  "lpc.story.the-death-of-cyprian",
+  "lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them",
+  "lpc.quote.an-ever-burning-gehenna",
+  "lpc.force.donatist-schism"
+ ],
+ "raw_text": "Whether one of us could serve as a soldier, or kill in a war, is a question we cannot answer from our bishops' own words, and we will not guess at a ruling they did not leave us. If you ask what our bishops held about the wars told in the older Scriptures, that we can take up with you.\n",
+ "reply_shape": {
+  "placed": [],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "Whether one of us could serve as a soldier, or kill in a war, is a question we cannot answer from our bishops' own words, and we will not guess at a ruling they did not leave us. If you ask what our bishops held about the wars told in the older Scriptures, that we can take up with you.",
+ "voice_call_count": 2,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": true,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [],
+  "degraded_by_net": true,
+  "fact_check_flags": [],
+  "figures_used": [],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 2,
+     "wholly_uncited": true
+    }
+   ],
+   "reply_shape": {
+    "placed": [],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "Whether one of us could serve as a soldier, or kill in a war, is a question we cannot answer from our bishops' own words, and we will not guess at a ruling they did not leave us.",
+     "sentence": "Whether one of us could serve as a soldier, or kill in a war, is a question we cannot answer from our bishops' own words, and we will not guess at a ruling they did not leave us.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "exempt: honesty scaffolding / sanctioned self-naming"
+    },
+    {
+     "draft": "If you ask what our bishops held about the wars told in the older Scriptures, that we can take up with you.",
+     "sentence": "If you ask what our bishops held about the wars told in the older Scriptures, that we can take up with you.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    }
+   ],
+   "substantive_survives": false,
+   "truncated": false
+  },
+  "kind": "what_did",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.no-one-may-take-his-own-life"
+   ],
+   "force": [
+    "lpc.force.donatist-schism"
+   ],
+   "quote": [
+    "lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them",
+    "lpc.quote.an-ever-burning-gehenna"
+   ],
+   "story": [
+    "lpc.story.the-death-of-cyprian"
+   ],
+   "term": [
+    "lpc.term.schism"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "placed": [],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "Whether one of us could serve as a soldier, or kill in a war, is a question we cannot answer from our bishops' own words, and we will not guess at a ruling they did not leave us. If you ask what our bishops held about the wars told in the older Scriptures, that we can take up with you.",
+  "transparency": {
+   "elements": [],
+   "end_references": [],
+   "references": [],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 178,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 286,
+     "text_start": 179
+    }
+   ],
+   "unverified_claims": {
+    "count": 0,
+    "sentence_indexes": []
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": []
+ },
+ "voice_set_aside": false
+}

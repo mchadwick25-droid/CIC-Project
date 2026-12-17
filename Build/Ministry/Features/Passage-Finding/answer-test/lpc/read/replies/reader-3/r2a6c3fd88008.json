@@ -1,0 +1,58 @@
+{
+ "item_id": "r2a6c3fd88008",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The content matches Expositions on Psalm 147.13 and Pontius 9-10, but the quoted words are a modern rendering, not the vendored translation, and 'Then' slightly recasts the 'else' clause."},
+  "contextual_integrity": {"score": 1, "reason": "The sermon's own point, that the tenth is the Pharisees' measure which Christians must surpass while most give 'not even a thousandth', is softened into a mild remark that a tenth is little."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the sermon bears, a share set aside in advance with a tenth as optional, and says plainly what the sermon does not show."},
+  "answers_the_question": {"score": 2, "reason": "It answers both parts at once: a tenth was a choice, and one decided by setting aside a share beforehand."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Augustine's sermon and Pontius's account of Cyprian are kept to their own men and years, and neither is made the world's fixed rule."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member talking about 'our preacher' and 'our bishop', using the sermon's image of pruning."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the sermon does not say what the church collected or how it was spent."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the congregation that heard the preaching."},
+  "conversational_quality": {"score": 2, "reason": "Direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is named or assumed."},
+  "depth_score": {"score": 1, "reason": "It gives the rule of the set-aside share but not the sermon's reasoning: the Pharisees' tithe to be exceeded and the share held as a debt to Christ's treasury for the one who asks and the righteous one sought."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "A tenth was something a believer among us could choose to give, and our preacher still counted it as little.",
+   "source_words": "He whose righteousness thou oughtest to exceed, giveth a tenth: thou givest not even a thousandth. How wilt thou surpass him whom thou matchest not?",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf108_augustine-exposition-psalms.xml lines 28354-28357 (Ps. CXLVII.13): the tenth is a floor set by the Pharisees and a reproach to hearers who give less."
+  },
+  {
+   "answer_words": "Then your hand is bound to hesitate when you reach out to what you have not vowed.",
+   "source_words": "else thou seemest as it were to give of thy capital, and thy hand must needs hesitate, when thou puttest it forth to that which thou hast not vowed",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf108_augustine-exposition-psalms.xml lines 28354-28357: modern rendering in quotation marks; sense kept, wording not the vendored text."
+  },
+  {
+   "answer_words": "Who the giving reached is clearer in Cyprian's years.",
+   "source_words": "Thus what is good was done in the liberality of overflowing works to all men, not to those only who are of the household of faith.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 27990-27993 (Pontius 10): the passage describes plague-time relief, not the ordinary course of giving."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The way he taught us to decide was to set aside a fixed share of our income for giving, rather than leave it open.",
+   "upheld": false,
+   "reason": "Even on the variant reading 'for the treasury', the passage still teaches a share set aside beforehand ('unless ye have somewhat set aside from your substance', 'Cut off some part of thy income'), so the teaching does not hang on the doubtful word."
+  },
+  {
+   "answer_words": "Who the giving reached is clearer in Cyprian's years. Pontius tells that when plague came, our bishop preached love even of enemies, and help went out beyond believers",
+   "upheld": false,
+   "reason": "The reply scopes the claim to the plague, and Pontius 10 says good was done 'to all men, not to those only who are of the household of faith', so the use is a little loose but not misleading enough for tier 2."
+  }
+ ]
+}

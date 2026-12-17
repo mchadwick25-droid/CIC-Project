@@ -1,0 +1,46 @@
+{
+ "item_id": "r1562b60a0ccc",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Nothing is misquoted, but 'Lucian gave it' makes Lucian give 'weight' when the source says he granted peace, which garbles the fact."},
+  "contextual_integrity": {"score": 0, "reason": "Celerinus's letter about the lapsed is used to answer a question about praying to saints and relics, a setting it does not address."},
+  "interpretive_fidelity": {"score": 1, "reason": "The little it claims stays close to the story record, but it offers the confessors' standing as if it bore on the honour paid to saints."},
+  "answers_the_question": {"score": 0, "reason": "It never says whether they prayed to saints or kept relics, or whether this was idolatry, though the pack holds Augustine's direct answer to Faustus on exactly that charge."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Lucian's condition and the bishop's role, but gives no view of whose practice or teaching it is speaking for on the question asked."},
+  "natural_and_engaging": {"score": 0, "reason": "It reads as fragments, with unexplained names ('Lucian', 'Celerinus's sister', 'the three women') dropped in without context."},
+  "honest_uncertainty": {"score": 0, "reason": "It retreats to 'what I can give you' where the sources speak plainly on honouring martyrs and offering to God alone."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' and 'among us', but gives none of the world's convictions on the matter asked."},
+  "conversational_quality": {"score": 0, "reason": "It is a fragment for a deep question, and its last sentence answers something nobody asked."},
+  "general_user_accessibility": {"score": 0, "reason": "An ordinary reader cannot follow who Lucian, Celerinus or 'the three women' are, or what 'it' was that Lucian gave."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or present-day framing."},
+  "depth_score": {"score": 0, "reason": "It leaves out the tradition's own distinction, altars built 'not to any martyr, but to the God of martyrs', and says that 'what I can give you' is something else."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 5, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "What I can give you is how much weight we gave to those who had suffered for the Name while they still lived.",
+   "source_words": "It is true that Christians pay religious honor to the memory of the martyrs, both to excite us to imitate them and to obtain a share in their merits, and the assistance of their prayers. But we build altars not to any martyr, but to the God of martyrs",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Reply to Faustus XX.21, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 7156-7157, answers the idolatry charge directly, and the reply ignores it."
+  },
+  {
+   "answer_words": "Lucian gave it, on one condition: each case had to go to the bishop.",
+   "source_words": "Lucian granted the request in the name of the martyr Paulus and the other martyrs, with one condition. Each case was to be set before the bishop, and confession made.",
+   "type": "other: garbled fact (what Lucian gave was peace, not weight)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.story.celerinus-writes-to-lucian (Ep. XX-XXI, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 30528-30750): the reply's 'it' points back to 'weight', and Lucian is never said to have been asked for, or to have given, anything."
+  },
+  {
+   "answer_words": "Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Taken from record lpc.story.celerinus-writes-to-lucian absent_detail; it is true but unrelated to the question, and the sister and 'the three women' are never introduced."
+  }
+ ]
+}

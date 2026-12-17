@@ -1,0 +1,38 @@
+{
+  "item_id": "r81ffc1a4dc92",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The argument matches Reply to Faustus XXII.75, but a modern rendering is presented in quotation marks as Augustine's own words."},
+    "contextual_integrity": {"score": 2, "reason": "It names the setting correctly, a reply to Faustus's attack on the Old Testament wars, and uses the passage for what it argues there."},
+    "interpretive_fidelity": {"score": 2, "reason": "It marks the view as Augustine's ('for him'), and it limits the claim: not every war just, not every order clean."},
+    "answers_the_question": {"score": 2, "reason": "It answers at once that a Christian could fight and kill under orders without guilt, in Augustine's view."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps the view as the bishop of Hippo's and does not make it the practice of all believers."},
+    "natural_and_engaging": {"score": 1, "reason": "It is correct and clear, but the long block quotation makes it a little stiff."},
+    "honest_uncertainty": {"score": 2, "reason": "It says plainly that the writings do not tell how many served or what soldiers felt."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as one of the community about 'our bishop' and 'our own people'."},
+    "conversational_quality": {"score": 1, "reason": "It is a little long for the question because the whole passage is quoted."},
+    "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and Faustus's charge is explained in context."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches beyond the world's years."},
+    "depth_score": {"score": 1, "reason": "It gives the core argument but leaves out the surrounding reasoning in the same passage, such as the cause and authority of war, and turning the other cheek as an inward disposition."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 8, "supported": 7},
+  "errors": [
+    {
+      "answer_words": "“A righteous man may perhaps be serving under an ungodly king. He may do the duty of his place in the state by fighting at his sovereign’s order. ... Everyone who serves God knows that he can never require what is wrong.”",
+      "source_words": "Since, therefore, a righteous man, serving it may be under an ungodly king, may do the duty belonging to his position in the State in fighting by the order of his sovereign ... how much more must the man be blameless who carries on war on the authority of God, of whom every one who serves Him knows that He can never require what is wrong?",
+      "type": "misquoted",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Reply to Faustus XXII.75, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 8146-8147; a modern paraphrase is presented in quotation marks as the text, though the sense is kept."
+    },
+    {
+      "answer_words": "as he held Moses did",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "The pack's passage (XXII.75, lines 8146-8147) does not name Moses; the record's use_note says Augustine does, presumably in the surrounding sections, which I did not check."
+    }
+  ]
+}

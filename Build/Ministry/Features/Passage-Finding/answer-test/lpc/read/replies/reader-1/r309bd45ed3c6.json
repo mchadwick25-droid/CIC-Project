@@ -1,0 +1,38 @@
+{
+  "item_id": "r309bd45ed3c6",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The quotation is a faithful modern rendering of the Exposition of Psalm 37 (Part 3), and the points from On Works and Alms ('share your gains with Christ', alms for sins contracted after baptism) match the source."},
+    "contextual_integrity": {"score": 1, "reason": "Augustine's passage is cut before its own turn, that the hearer should instead 'lend unto God' by pity on the poor, so the link to almsgiving is made through Cyprian rather than through the sermon's own argument."},
+    "interpretive_fidelity": {"score": 1, "reason": "'Censured' and 'blame' understate the sermon, which says 'I would not have you be lenders of money on usury ... because God would not have you' and calls it 'detestable, odious, and execrable'."},
+    "answers_the_question": {"score": 2, "reason": "It answers at once that lending for gain was censured, with the bishop's own words."},
+    "fidelity_to_the_world": {"score": 2, "reason": "Augustine at Hippo and Cyprian at Carthage are kept distinct, and it does not claim to know how lenders acted."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's image of water putting out fire."},
+    "honest_uncertainty": {"score": 2, "reason": "It says plainly what the writings do not tell, what lenders charged or how they took his words."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside, of 'our bishop at Hippo' and 'money had a different work among us'."},
+    "conversational_quality": {"score": 2, "reason": "Well sized: one quotation, one honest limit, one turn to the world's own use of money."},
+    "general_user_accessibility": {"score": 2, "reason": "Plain language, with 'lending for gain' explained in the quotation itself."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is named or assumed."},
+    "depth_score": {"score": 1, "reason": "It gives the ruling and Cyprian's teaching on alms, but leaves out Augustine's own reasoning from Psalm 15 and his inversion, that one should 'lend unto the Lord' by giving to the poor."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 9, "supported": 8},
+  "errors": [
+    {
+      "answer_words": "Lending for gain was something our bishop at Hippo censured from the pulpit.",
+      "source_words": "I would not have you be lenders of money on usury; and I would not have you be such for this reason, because God would not have you.…Whence does it appear that God would not have it so? It is said in another place, “He that putteth not out his money to usury.” ... And how detestable, odious, and execrable a thing it is, I believe that even usurers themselves know.",
+      "type": "other: understates the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Augustine, Exposition of Psalm XXXVII, Part 3, cic/texts/npnf108_augustine-exposition-psalms.xml lines 5102-5103"
+    },
+    {
+      "answer_words": "In this you deserve not praise, but blame.”",
+      "source_words": "“What then,” you say, “am I to do, that I may ‘lend’ profitably?” ... give thou a little, receive much ... “He that hath pity on the poor, lendeth unto the Lord.”",
+      "type": "out of context",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Exposition of Psalm XXXVII, Part 3, cic/texts/npnf108_augustine-exposition-psalms.xml lines 5102-5103: the quoted censure is the set-up for the sermon's call to lend to God through the poor, which the reply omits"
+    }
+  ]
+}

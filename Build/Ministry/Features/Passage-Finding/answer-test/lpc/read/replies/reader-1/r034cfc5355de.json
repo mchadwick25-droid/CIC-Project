@@ -1,0 +1,46 @@
+{
+ "item_id": "r034cfc5355de",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Celerinus-Lucian account and the summer-sickness rule match Epistles XX-XXI and XII.1, but the closing sentence narrates as accomplished fact ('they went to the Lord') what Cyprian's letter only prescribes."},
+  "contextual_integrity": {"score": 2, "reason": "Each letter is used as it works in its own setting: Lucian's grant with its condition, and Cyprian's emergency rule for the sick."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling readmission 'the question we fought over hardest' is the project's synthesis, not something a source states, and it is not marked as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "It turns from the meal itself to who could return to it, and leaves unused the pack's own Epistle IX.2, which speaks of the eucharist being given and names being presented."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the confessors' route and the bishop's control distinct and shows the tension between them through Lucian's condition."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images of the road back and 'sat where we sit'."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what it cannot give, and does not invent the order of the meal."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside a community that had to decide who would come back to its table."},
+  "conversational_quality": {"score": 1, "reason": "It is well paced but indirect, giving three paragraphs on penance for a question about the meal."},
+  "general_user_accessibility": {"score": 1, "reason": "'Confessor', 'presbyter' and 'a martyr's certificate' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or tradition."},
+  "depth_score": {"score": 1, "reason": "It gives real content on the road back, but on the meal itself it offers nothing, though Epistle IX.2 in the pack ties confession, laying on of hands and receiving the eucharist together."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "Then hands were laid on them for repentance, and they went to the Lord with the peace the martyrs had asked for.",
+   "source_words": "be able to make confession of their sin, that, with the imposition of hands upon them for repentance, they should come to the Lord with the peace which the martyrs have desired",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30064-30073 (Ep. XII.1) gives a directive ('should'); record lpc.witness.peace-for-the-dying-penitent, not_for: 'a claim about how many used the rule or what became of any who died'."
+  },
+  {
+   "answer_words": "How the meal itself went, its words and its order, is not in anything I can give you here.",
+   "source_words": "now with their time still unfulfilled ... they are admitted to communion, and their name is presented; and while the penitence is not yet performed, confession is not yet made, the hands of the bishop and clergy are not yet laid upon them, the eucharist is given to them",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29767-29778 (Ep. IX.2), in the pack, speaks of the eucharist, of names being presented, and of the order of penance, confession and laying on of hands before it."
+  },
+  {
+   "answer_words": "What I can give you is the question we fought over hardest: who could come back to it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The ranking 'hardest' comes from the project's gravity record (lpc.gravity.penitential-discipline), not from any source passage; the same world also fought over rebaptism."
+  }
+ ]
+}

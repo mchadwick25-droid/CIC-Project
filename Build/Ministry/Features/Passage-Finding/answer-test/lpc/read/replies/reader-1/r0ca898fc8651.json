@@ -1,0 +1,54 @@
+{
+  "item_id": "r0ca898fc8651",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Jubaianus quotation is faithfully rendered, but calling Demetrianus a 'pagan official' adds a detail the pack's passages do not give."},
+    "contextual_integrity": {"score": 1, "reason": "The ark image comes from On the Unity of the Church, not the letter just quoted, and 'outside' is narrowed to schism although the letter's subject is heretics."},
+    "interpretive_fidelity": {"score": 1, "reason": "It says Cyprian's words do not cover those 'who keep the world's other ways', yet the same reply cites To Demetrianus, which threatens unbelievers with Gehenna."},
+    "answers_the_question": {"score": 2, "reason": "It answers at once and directly: yes, the door was narrow."},
+    "fidelity_to_the_world": {"score": 1, "reason": "Cyprian alone speaks for 'our church', and Augustine's directly relevant answer to Nectarius on 'diverse ways' is missing."},
+    "natural_and_engaging": {"score": 1, "reason": "The stance is firm and in character, but a very long block quotation dominates the reply."},
+    "honest_uncertainty": {"score": 1, "reason": "It is honest that Cyprian never wrote of those who never heard, but it stretches that silence to 'the world's other ways', where the sources do speak."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member who holds the conviction ('we do not widen it')."},
+    "conversational_quality": {"score": 1, "reason": "The quotation is long for the point it serves."},
+    "general_user_accessibility": {"score": 1, "reason": "'Adulterous water' and 'baptized in his own blood' are hard for an ordinary reader and are not explained."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on knowledge from after the world's time."},
+    "depth_score": {"score": 1, "reason": "It gives Cyprian's real maxim and the ark image, but leaves out the world's own reasoning about many ways (Augustine's 'aspire' versus 'arrive')."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 10, "supported": 7},
+  "errors": [
+    {
+      "answer_words": "What Cyprian would say of peoples who never heard of Christ, or who keep the world's other ways, his words here do not tell us, and we will not supply it for him.",
+      "source_words": "Believe Him who will call down on them that believe not, eternal punishments in the fires of Gehenna.",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "To Demetrianus §§23-24, anf05_hippolytus-cyprian-caius-novatian.xml lines 46246-46253: Cyprian does speak of those who keep other religions; only people who never heard of Christ are left unaddressed."
+    },
+    {
+      "answer_words": "For us, being outside meant something concrete, a person who walks out and sets up another altar and another bishop.",
+      "source_words": "Wherefore baptism cannot be common to us and to heretics, to whom neither God the Father, nor Christ the Son, nor the Holy Ghost, nor the faith, nor the Church itself, is common.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Ep. LXXII §21, anf05 lines 38899-38919: the letter concerns heretics, not only schismatics, so narrowing 'outside' to people who walked out understates the claim."
+    },
+    {
+      "answer_words": "He gave the ark of Noah as his picture",
+      "source_words": "If any one could escape who was outside the ark of Noah, then he also may escape who shall be outside of the Church.",
+      "type": "other",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "other: unmarked change of source. The image is in On the Unity of the Church §6, anf05 lines 42317-42323, not the letter to Jubaianus the reply has just quoted."
+    },
+    {
+      "answer_words": "Cyprian wrote to Demetrianus, a pagan official who blamed and persecuted us",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "To Demetrianus §25, anf05 lines 46296-46303, and the project record call him a persecutor and a pagan; no passage in the pack calls him an official."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "item_id": "r9882247816d2",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "It says nothing names a sin that could never be forgiven, but Augustine's Sermon XXI in the pack names exactly such a sin, and the long Cyprian quotation is a modern rendering presented as his words."},
+    "contextual_integrity": {"score": 1, "reason": "Epistle XII is used in its own setting, but the council clause in Epistle LII is said to rule 'the same way' when it names no martyr's certificate."},
+    "interpretive_fidelity": {"score": 1, "reason": "The aphorism about 'no Master' and 'no door' is a project's own phrasing, presented as what 'we held', which the sources do not state."},
+    "answers_the_question": {"score": 0, "reason": "It answers 'no' to a question the world's own sources answer 'yes' (the impenitent heart against the Holy Spirit), then turns to the lapsed."},
+    "fidelity_to_the_world": {"score": 1, "reason": "Cyprian's practice stands in for the world's whole teaching on the question, while Augustine's distinct teaching is left out."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with vivid images of the door and the road back."},
+    "honest_uncertainty": {"score": 0, "reason": "It hedges into 'nothing I can give you' on a matter the sources state plainly."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside, about 'our own people' and what 'we owe someone who is ours'."},
+    "conversational_quality": {"score": 1, "reason": "The long block quotation of the deacon rule weighs down an answer that misses the question's centre."},
+    "general_user_accessibility": {"score": 1, "reason": "'Presbyters', 'deacons' and the martyrs' 'letters of peace' are used without explanation."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches beyond the world's years."},
+    "depth_score": {"score": 0, "reason": "It retreats into 'nothing names' such a sin where Augustine's sermon gives the tradition's own reasoning about the one unforgiven sin."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 10, "supported": 7},
+  "errors": [
+    {
+      "answer_words": "Nothing I can give you here names a sin that could never be forgiven.",
+      "source_words": "All sins then are forgiven to them in whom is not this sin, which shall never be forgiven; but to him in whom it is, since this sin is never forgiven, neither are other sins forgiven; because the remission of all is hindered by the bond of this one.",
+      "type": "other: false absence; the source names the sin",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "Augustine, Sermon XXI.22-23, cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml lines 12755-12756 ('this sin of an impenitent heart against the Holy Ghost')"
+    },
+    {
+      "answer_words": "we held that a church which takes no one back has no Master, just as one which takes everyone back the same afternoon has no door",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "This wording comes from the project record lpc.force.recurring-contest-failed-member, not from any source passage; no source in the pack states it."
+    },
+    {
+      "answer_words": "“I think we must come to the help of our brothers in this way. Some have received letters of peace from the martyrs, and may be helped by the martyrs' standing with God.",
+      "source_words": "I think that our brethren must be dealt with;—that they who have received certificates from the martyrs, and may be assisted by their privilege with God",
+      "type": "misquoted",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Ep. XII.1, anf05 lines 30064-30073; a modern paraphrase is presented in quotation marks as Cyprian's words, though the sense is kept."
+    },
+    {
+      "answer_words": "In another letter he spoke of a council that ruled the same way",
+      "source_words": "For when it was decided in the council that penitents in peril of sickness should be assisted, and have peace granted to them",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Ep. LII.2, anf05 lines 34210-34211; the council clause names no martyr's certificate, and the record's own tension says the letters do not show how the two rules fit together."
+    },
+    {
+      "answer_words": "In a summer of heavy sickness",
+      "source_words": "the summer has already begun—a season that is disturbed with continual and heavy sicknesses",
+      "type": "other: anticipated season presented as an occurring epidemic",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Ep. XII.1, anf05 lines 30064-30073"
+    },
+    {
+      "answer_words": "Even when the bishop could not come, the dying were not left outside.",
+      "source_words": "that they who have received certificates from the martyrs ... if they should be seized with any misfortune and peril of sickness, should, without waiting for my presence",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Ep. XII.1; the provision covered only the sick who held martyrs' certificates (record not_for: 'a claim that the rule covered every penitent')."
+    }
+  ]
+}
