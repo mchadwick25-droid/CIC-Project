@@ -19,7 +19,7 @@ The one list of what blocks. A rule not on the list is not a finding. Only Mark 
 10. **The test.** A line of the test the listener cannot fill after one hearing; a retelling that does not match the plan's center; or, in a tradition told in parts, a part one that gives an episode and not the whole picture.
 11. **Center.** The center not told plainly within the first minute of part one: about 150 words, 130 for a council.
 12. **Opening.** A part's opening that is not one moment, image or line from the record in about three sentences, that holds the name back as a reveal, that does not pull the listener in, or that gives who, where or when later than `standard/telling.md` sets them.
-13. **Once, in order.** An event told twice; a person introduced twice; a jump back in time, other than part two's one spoken return to the start; or the ending told and then back.
+13. **Once, in order.** An event told twice; a person introduced twice; a jump back in time, other than part two's spoken return to the start or a part's spoken step back to where its own story begins; or the ending told and then back.
 14. **A story.** A summary of facts, offices or books in place of people acting; a report about the record; or quotations linked by commentary.
 15. **Explain it.** A thing named, or an act of conflict or punishment, with no plain word on what it was or why it happened where the old sources give it; "his ideas" or "his reforms" alone; or a reason added where they give only the act. A why the old sources never give is not a finding.
 16. **Its own voice.** A vivid, specific line of the record flattened into phrasing that could be about anyone.

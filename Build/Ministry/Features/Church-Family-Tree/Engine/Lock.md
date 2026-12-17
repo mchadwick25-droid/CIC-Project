@@ -4,18 +4,18 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 
 | File | Fingerprint | Change order |
 |---|---|---|
-| `Bar.md` | bfe9414327418180 | M35 |
+| `Bar.md` | 7a82fc4694809595 | M35 |
 | `Focus.md` | ed34f8a0e010ea78 | M29 |
 | `Foundation.md` | 23724b7ed6cf7fa6 | V1 |
 | `Length.md` | d3a9276cbb425a7d | M15 |
-| `README.md` | 5967ee901b635997 | M35 |
-| `Rulings.md` | c48b21977876fd9c | M35 |
+| `README.md` | 49a685cf903ece92 | M35 |
+| `Rulings.md` | 2fc1aee9a04eb779 | M35 |
 | `checks/build_notes.py` | 35ace11bef6dc01c | M23 |
 | `checks/build_page.py` | 34b42a1ddfeb2a3c | M12 |
 | `checks/check_batch.py` | 161094fa38f04cc9 | M26 |
 | `checks/check_brief.py` | b47d8b34ac69b151 | M26 |
 | `checks/check_lock.py` | 8585184968a055ca | M29 |
-| `checks/check_pages.py` | c73bcc59c8c9a766 | M35 |
+| `checks/check_pages.py` | d7e96ea22ec90819 | M35 |
 | `checks/check_record.py` | 7fb52b3a161bbc96 | V1 |
 | `checks/check_rulings.py` | 17e2575e3730de3a | V1 |
 | `checks/replay/post-apostolic-house-church.txt` | e2b47756f6535d8e | M26 |
@@ -103,7 +103,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `standard/accessibility.md` | c9216dc5a444e931 | V1 |
 | `standard/craft.md` | ecb038aab74bdd54 | M26 |
 | `standard/rigor.md` | 18ff15c867b65b26 | V1 |
-| `standard/telling.md` | 7d36856e03e57244 | M35 |
+| `standard/telling.md` | 63d46e04ca6217ff | M35 |
 | `standard/witness-aloud.md` | 811d7320e081fd34 | M26 |
 | `steps/ai-skeptic.md` | c852bbe3ba0336aa | V1 |
 | `steps/batch.md` | 6f9cfa101bacb0e8 | M24 |
@@ -115,12 +115,12 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `steps/judged-set.md` | f00e1954b785eff7 | V1 |
 | `steps/listen.md` | 3e1874184bd7b4e0 | M35 |
 | `steps/outside-review.md` | 5c5d39f210ba3d54 | M25 |
-| `steps/plan.md` | 6a268eb2f847479f | M35 |
+| `steps/plan.md` | 1ae5746fdebf6999 | M35 |
 | `steps/recheck.md` | 3b79b3b179540e8a | M12 |
 | `steps/release.md` | 4af7f69571503866 | M27 |
 | `steps/research-check.md` | 7547a77e3562588b | M12 |
 | `steps/research.md` | 6719b2092632fde2 | M12 |
-| `steps/seats.md` | 20c67e7145f6c960 | M35 |
+| `steps/seats.md` | e09be2e01279302b | M35 |
 | `steps/source-check.md` | 8f933889a14d0849 | M33 |
 | `steps/thread.md` | d7a542f2cb7b56de | M12 |
 | `steps/write.md` | 2274841fa07a6128 | M32 |

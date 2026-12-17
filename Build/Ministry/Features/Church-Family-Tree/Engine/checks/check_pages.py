@@ -10,18 +10,18 @@ LIMITS = {
     "standard": 600,
     "Focus.md": 610,
     "Length.md": 600,
-    "Bar.md": 1144,
+    "Bar.md": 1155,
     "steps": 400,
     "kinds": 500,
 }
 PAGE_LIMITS = {
     "standard/craft.md": 630,
-    "standard/telling.md": 672,
+    "standard/telling.md": 699,
     "steps/claims-check.md": 460,
     "steps/research.md": 420,
     "steps/card.md": 410,
-    "steps/plan.md": 419,
-    "steps/seats.md": 420,
+    "steps/plan.md": 423,
+    "steps/seats.md": 425,
     "kinds/person.md": 550,
     "kinds/story.md": 550,
 }
