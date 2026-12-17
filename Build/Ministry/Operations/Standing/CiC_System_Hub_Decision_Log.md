@@ -7807,3 +7807,19 @@ This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance
 - **Across the three**, answers with the section answered the question less directly (−0.35, −0.60 to −0.12) and went less deep (−0.27, −0.48 to −0.07).
 - **Of the six old-prompt worlds**, only syr and pahc show the gain.
 - **Gap entries:** desert OG-59, hal OG-39 and ijc 60. The scholars'-side doubts the reviews named are already carried by `hal.contested.hebrew-fluency` and `ijc.contested.damasine-decretals`.
+
+## 2026-12-17 - Voice and stance, round 3: gallic and witt go live; cappadocian, don, lpc and rzg do not
+
+This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance section for every world" (2026-12-16). The six Fable-drafted passages were tested blind by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md`, on 10 questions per world, and the results are in that folder's `Report.md`. Both readers caught all 6 seeded errors, and a third reader ruled on 79 answers.
+
+- **gallic and witt meet the rule** and go live:
+  - gallic: time plus embodiment +0.35 (+0.12 to +0.57).
+  - witt: time plus embodiment +0.20 (−0.05 to +0.45).
+  
+  In each, the tested passage is set as `voice_craft.voice_and_stance` and kept in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and the package is rebuilt and repinned.
+- **cappadocian, don, lpc and rzg do not**, and each stays without the section. In all four, tier 1 errors rose, mostly breaches of the world's own time. Their numbers went to the PM session.
+- **After three rounds**, 4 of 12 worlds carry the section: syr, pahc, gallic and witt. The eight others are open in their gap trackers for the PM session's ruling.
+- **Gap entries:**
+  - cappadocian OG-73.
+  - don OG-68, plus OG-69, a flagged change order on two wrong lines in its identity and Permanent Prompt.
+  - gallic OG-58, lpc OG-174, rzg 96 and witt OG-104.
