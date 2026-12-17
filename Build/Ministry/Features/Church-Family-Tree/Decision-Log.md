@@ -9326,7 +9326,7 @@ The release number said only that links had changed. Between releases 60 (2026-1
 - Dates no source settles are the era's own bounds, under the 2026-12-04 date rule.
 - The three new map stories are listed in `STORIES_WITHOUT_RECORDING`, so they show no player.
 
-Drafted on Sonnet; Opus reviewed. Every line was checked against its page. Census release 67. Open-Gaps 556.
+Drafted on Sonnet; Opus reviewed. Every line was checked against its page. Census release 67. Open-Gaps 557.
 ## 2026-12-17 — The era 7–9 writing standard, and the tradition model after M35 (Mark)
 
 **Ruling one.** On Open-Gaps 495 (a), which standard the era 7–9 entries are written under, Mark ruled "Follow your recommendations" (2026-12-17, relayed by the PM thread). The 25 traditions follow the 2026-12-08 tradition models (Syriac, Scattered Households, Antioch); the people follow the eight early-church bar briefs (2026-11-15); the stories follow the story kind, written by Fable (M32). Each goes in as a change order to the frozen eras, with the three-round cap.
