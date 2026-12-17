@@ -9326,6 +9326,18 @@ The release number said only that links had changed. Between releases 60 (2026-1
 
 **Done.** Both are wants on the Library's list (`Build/Ministry/Features/Source-Library/CFT-Wants.md`, "Later — queued"). The proactive download queue takes only editions verified against a host, and the wants register is generated from world records, so neither fits a want with no edition found yet. Open-Gaps 555 updates 554 (c).
 
+## 2026-12-17 — The LINK items go on the tree as credited cards (Mark, 2026-12-17)
+
+**Decided (Mark, 2026-12-17, relayed by the CFT/CiC project manager session).** "Yes", to "put them on the tree as cards, with short credited lines and a link to the source, as Kimbangu's card cites the DACB, and no audio brief until we hold a text the engine can check". Then "Follow the sources and your recommendations": all twelve. E-06, E-08 and E-34 become minimal new era 10 rows, each field taken from the packs and the census's patterns, with nothing unsupported filled in. E-30 gets its contested_claim record first.
+
+**Placement calls under that ruling** (each with its basis in `Build/Ministry/Operations/Audits/2026-12-17_link-cards/Placements.md`):
+- Each row's lane and region follow the era 9 row it continues.
+- E-08 continues VIII.60, Vietnamese Catholicism, by a "continued as" edge. E-34 continues VIII.55, the Maronites, by a "continued as" edge. Both edges are graded Inferential-Thin.
+- E-06 stands beside IX.70, IX.21 and IX.12, with no edge invented.
+- Dates no source settles are the era's own bounds, under the 2026-12-04 date rule.
+- The three new map stories are listed in `STORIES_WITHOUT_RECORDING`, so they show no player.
+
+Drafted on Sonnet; Opus reviewed. Every line was checked against its page. Census release 68. Open-Gaps 559.
 ## 2026-12-17 — The era 7–9 writing standard, and the tradition model after M35 (Mark)
 
 **Ruling one.** On Open-Gaps 495 (a), which standard the era 7–9 entries are written under, Mark ruled "Follow your recommendations" (2026-12-17, relayed by the PM thread). The 25 traditions follow the 2026-12-08 tradition models (Syriac, Scattered Households, Antioch); the people follow the eight early-church bar briefs (2026-11-15); the stories follow the story kind, written by Fable (M32). Each goes in as a change order to the frozen eras, with the three-round cap.

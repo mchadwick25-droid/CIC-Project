@@ -839,3 +839,12 @@ test('the privacy page says what a brief video loads, and when', () => {
   assert.match(page, /<section id="other-services">/);
   assert.match(page, /The page loads nothing from YouTube until you press the video&#0?39;s play button\./);
 });
+
+test('a map story shows its player only when its recording exists: a story with no mp3 is listed, opens as text, and a listed story has no mp3', () => {
+  const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
+  const listed = new Set([...map.match(/const STORIES_WITHOUT_RECORDING=new Set\(\[([^\]]*)\]\)/)[1].matchAll(/'([^']+)'/g)].map(m => m[1]));
+  const recorded = new Set(fs.readdirSync(path.join(root, 'cft-website/audio/stories')).filter(f => f.endsWith('.mp3')).map(f => f.slice(0, -4)));
+  for (const s of census.stories) assert.ok(recorded.has(s.id) !== listed.has(s.id), `${s.id}: a story has a recording or is listed without one, never both and never neither`);
+  for (const id of listed) assert.ok(census.stories.some(s => s.id === id), `${id}: a listed story is in the census`);
+  assert.ok(map.includes("STORIES_WITHOUT_RECORDING.has(s.id)?foldHTML('Read the story'"), 'an unrecorded story opens its text on the card');
+});

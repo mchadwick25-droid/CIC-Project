@@ -270,7 +270,10 @@ body.bp-docked{padding-bottom:6.5rem}
     <details class="read-along"><summary>Read along</summary><div class="reading"><p>The bishops of the Anglican churches met in the Lambeth Conference in 1920, 1930, 1968 and 1998, among other years. In 1920 they sent out an Appeal to All Christian People. It named the Scriptures, the Nicene Creed, the two sacraments and a shared ministry as the ground of a future unity. In 1930 they voted 193 to 67 on limiting or avoiding parenthood. Where a couple clearly felt a moral obligation to do so, they said, the method must be decided on Christian principles. In 1968 Lambeth proposed an Anglican Consultative Council. It first met at Limuru, Kenya, in 1971. Over the century most of the Communion came to live outside the West. In 1998 the bishops passed a resolution on human sexuality. In June 2008 the first Global Anglican Future Conference (GAFCON) met in Jerusalem. It issued the Jerusalem Declaration.</p></div></details>
   </section>
 
-  
+  <section id="timeline">
+    <h2>Timeline</h2>
+    <button type="button" class="tl-all" hidden>Open every period</button><details class="tl-period"><summary><span class="tl-pw">1944</span> <span class="tl-ph">The Bishop of Chichester asks the House of Lords about bombing</span></summary><ol class="tl"><li><span class="tl-when">9 February 1944</span> Hansard is the record of debates in Parliament. It says the Bishop of Chichester gave notice that he would ask the government to state its policy on bombing towns in enemy countries. In the debate the record has him say that half of Berlin had been destroyed, &quot;area by area, the residential and the industrial portions alike&quot;. It has him add: &quot;The policy is obliteration, openly acknowledged. That is not a justifiable act of war.&quot; <span class="source-note">(Hansard, House of Lords, 9 February 1944, &quot;Bombing Policy&quot;, HL Deb vol. 130 cc. 737-55, api.parliament.uk/historic-hansard/lords/1944/feb/09/bombing-policy)</span><span class="tl-note">Hansard names the office, not the man. George Bell was Bishop of Chichester at the time, so the speaker is taken to be him; the record itself does not name him. The government&#039;s reply, by Viscount Cranborne, is in the same record and is not told here.</span></li></ol></details><details class="tl-period"><summary><span class="tl-pw">1993</span> <span class="tl-ph">The Church of England&#039;s Measure on women priests</span></summary><ol class="tl"><li><span class="tl-when">5 November 1993</span> The enacted text of the Priests (Ordination of Women) Measure 1993 is dated 5 November 1993. It calls itself a measure of the General Synod of the Church of England &quot;to make provision for the ordination of women as priests&quot;. It says it is lawful for the General Synod to make provision by Canon for enabling a woman to be ordained to the office of priest. It adds that nothing in the Measure makes it lawful for a woman to be consecrated bishop. <span class="source-note">(Priests (Ordination of Women) Measure 1993 (No. 2), enacted text, s. 1, legislation.gov.uk/ukcm/1993/2/enacted)</span><span class="tl-note">The Synod vote of 11 November 1992 and the first ordinations of 1994 are not on this page.</span></li></ol></details>
+  </section>
   <section>
     <h2>People and Stories</h2>
     <h3>People</h3>
@@ -630,6 +633,7 @@ body.bp-docked{padding-bottom:6.5rem}
   }).catch(function () {});
 })();
 </script>
+<script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/feedback.js" defer></script>
 </body>
 </html>
