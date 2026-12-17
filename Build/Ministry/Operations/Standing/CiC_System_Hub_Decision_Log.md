@@ -7823,3 +7823,19 @@ This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance
   - cappadocian OG-73.
   - don OG-68, plus OG-69, a flagged change order on two wrong lines in its identity and Permanent Prompt.
   - gallic OG-58, lpc OG-174, rzg 96 and witt OG-104.
+
+## 2026-12-17 - Voice and stance: the eight worlds without the gain keep their current prompts (project lead)
+
+**Mark's ruling (2026-12-17), in his words:** "Keep current prompts". The PM session relayed it to the build thread.
+
+- **What it covers.** Eight worlds showed no gain in the blind test: alx, desert, hal, ijc, cappadocian, don, lpc and rzg. They stay without the voice-and-stance section, and their compiled prompts stay as they are today. Their gap entries are closed under this ruling:
+  - alx OG-58
+  - desert OG-59
+  - hal OG-39
+  - ijc 60
+  - cappadocian OG-73
+  - don OG-68
+  - lpc OG-174
+  - rzg 96
+- **What carries the section.** syr, pahc, gallic and witt carry it, because each met the filed rule.
+- **The don identity lines.** don OG-69 (the accusation placed on Caecilian rather than Felix, and the "bishop" label) moves to the engine-fixes session, which already holds that fix.

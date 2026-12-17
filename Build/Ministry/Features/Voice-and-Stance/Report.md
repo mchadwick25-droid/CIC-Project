@@ -168,3 +168,5 @@ Pooled over 60 questions: time + embodiment +0.04 (−0.10 to +0.18), and tier 1
 ## After three rounds
 
 Four of twelve worlds show the gain: syr, pahc, gallic and witt. Eight do not, and each of those went to the PM session with its numbers. NL's gain does not carry over to most worlds: a passage cleaned or drafted to today's rules helps some worlds and hurts others, and no common cause is traced yet.
+
+**Ruling.** On 2026-12-17 Mark ruled "Keep current prompts". The eight worlds without the gain stay without the section (System Hub Decision Log, same date).

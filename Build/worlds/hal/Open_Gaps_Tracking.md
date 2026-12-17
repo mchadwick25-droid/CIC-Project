@@ -979,4 +979,4 @@ The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 2) d
 
 So the section is not in this world's records or package. The numbers went to the PM session.
 
-Status: Open. Owner: the voice-and-stance build thread, then the PM session's ruling.
+Status: CLOSED under Mark's ruling of 2026-12-17, "Keep current prompts", relayed by the PM session: this world stays without the section (System Hub Decision Log, "Voice and stance: the eight worlds without the gain keep their current prompts"). Owner: the voice-and-stance build thread.
