@@ -1291,3 +1291,10 @@ Status: CLOSED. Owner: this world's build thread.
 Two tensions said Cassian's seven books against Nestorius stand "in our record only as a title" (`gallic.dw.the-christ-who-bears-the-wounds`, `gallic.dw.one-person-two-substances`). The books are vendored (`npnf211_sulpitius-severus-vincent-lerins-cassian.xml:48459-53488`, map row `gallic-monastic-ascetic-christianity.yaml:273`, role tradition). Both now say the books are not drawn on. The evidence cells of four class J rows named the work "a title only" and are corrected; their verdicts stand, since De Incarnatione is not a treatise on what Christ's death achieved. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+
+### OG-58. The voice-and-stance section goes live, 2026-12-17.
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world had no old prompt, so Fable drafted its passage from the world's approved construction material only (`Build/Ministry/Features/Voice-and-Stance/passages/gallic.txt`; grounding table in that folder's `provenance/gallic_grounding.md`). Opus review R1 not approved (1 blocking), R2 approved (`Review-Artifacts/gallic_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`). The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 3) met the filed rule here on 10 questions: inside its own time plus embodiment +0.35 (+0.12 to +0.57); tier 1 errors 6 → 4; source accuracy +0.05; rigor +0.09. `voice_craft.voice_and_stance` is set word for word from the tested passage, the passage is kept in `Build/worlds/gallic/gallic_Voice_and_Stance.md`, and the package is rebuilt and repinned; `deployed` passes.
+
+Status: CLOSED. Owner: the voice-and-stance build thread.
