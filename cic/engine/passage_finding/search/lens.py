@@ -3,7 +3,8 @@
 A passage is in a world's lens when the world's own corpus-map rows bind it to exactly one row (the division test
 the corpus-map rows use), it has an English reading, and it is not apparatus:
 
-  a file with one row of the world         every passage of the file is bound to that row;
+  a file with one row of the world         every passage of the file is bound to that row, unless the row lists its
+                                           `locus_ids`: then only the divisions it lists (or `whole-file`) are bound;
   a file with several rows of the world    a passage is bound to the one row whose `locus_ids` hold its division locus
                                            (or `whole-file`); a passage that no row, or more than one row, claims is only
                                            on the shelf at file level, the work is not known, and it is outside.
@@ -38,7 +39,7 @@ def world_rows(world: str) -> dict[str, list[dict]]:
 
 def bound_row(rows: Sequence[dict], division_locus: str) -> str | None:
     """The one row of the file that claims the division, or None when no row or several rows do."""
-    if len(rows) == 1:
+    if len(rows) == 1 and not rows[0].get("locus_ids"):
         return rows[0]["row_id"] or ""
     claimed = [r for r in rows if r.get("locus_ids") and (WHOLE_FILE in r["locus_ids"] or division_locus in r["locus_ids"])]
     return (claimed[0]["row_id"] or "") if len(claimed) == 1 else None
