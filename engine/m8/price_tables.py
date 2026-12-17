@@ -57,6 +57,20 @@ HAIKU_4_5_PRICE_TABLE = PriceTable(
     cache_read_per_token=0.10 / 1_000_000,
     source=PRICE_TABLE_SOURCE,
 )
+DEEPSEEK_V3_2_PRICE_SOURCE = (
+    "AWS Bedrock pricing page (aws.amazon.com/bedrock/pricing, On-Demand, Standard tier, "
+    "US East (N. Virginia), US East (Ohio) and US West (Oregon); fetched 2026-12-17): "
+    "DeepSeek v3.2 $0.62 per 1M input, $1.85 per 1M output; no cache price is listed and "
+    "Bedrock's prompt-caching model list does not include DeepSeek, so any cache token is "
+    "counted at the input rate"
+)
+DEEPSEEK_V3_2_PRICE_TABLE = PriceTable(
+    input_per_token=0.62 / 1_000_000,
+    output_per_token=1.85 / 1_000_000,
+    cache_write_per_token=0.62 / 1_000_000,
+    cache_read_per_token=0.62 / 1_000_000,
+    source=DEEPSEEK_V3_2_PRICE_SOURCE,
+)
 
 # Which model_id each call_kind is actually called with (grepped from the
 # real call sites, not assumed): engine/m4/turn.py passes safety_model_id
@@ -90,6 +104,7 @@ _PRICE_BY_MODEL_FAMILY: dict[str, PriceTable] = {
     "claude-haiku-4-5": HAIKU_4_5_PRICE_TABLE,
     "claude-sonnet-5-5": SONNET_5_5_PRICE_TABLE,
     "claude-opus-5-5": OPUS_5_5_PRICE_TABLE,
+    "deepseek.v3.2": DEEPSEEK_V3_2_PRICE_TABLE,
 }
 
 
