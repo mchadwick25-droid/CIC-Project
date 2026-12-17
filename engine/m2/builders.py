@@ -207,6 +207,16 @@ def _tag_representative_text(text: str, candidates: list[dict]) -> str:
 # turn's ground - never by an address for the instruction.
 SOURCE_ANCHOR_HEADER = "Where our images come from"
 
+# The world's own voice-and-stance passage (voice_craft.voice_and_stance),
+# compiled last above the ground line, after every other standing section,
+# so that what is written above it governs where the two differ.
+VOICE_AND_STANCE_HEADER = "Our own voice and stance"
+VOICE_AND_STANCE_PREFACE = (
+    "The passage below is how we speak and where we stand, in our own words. It is standing instruction, like everything "
+    "above this line: how we speak, not a record of anything, and it carries no record id. Where it differs from what is "
+    "written above, what is written above governs."
+)
+
 _GROUND_LINE = """## Below this line is our world's own record
 
 Everything above this line is our own standing instruction - our register, our
@@ -432,6 +442,9 @@ def build_prompt(records: dict, registry_entry: dict) -> bytes:
                 "\n".join(f"- [{n.get('segment')}] {n.get('note')}" for n in notes),
             )
     instruct(GUARD_HEADER, _guard_section(records))
+    stance = (craft.get("voice_and_stance") or "").strip()
+    if stance:
+        instruct(VOICE_AND_STANCE_HEADER, f"{VOICE_AND_STANCE_PREFACE}\n\n{stance}")
 
     core = _one(records, "world_core")
     if core:

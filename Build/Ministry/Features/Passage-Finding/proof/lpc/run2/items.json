@@ -1,0 +1,1097 @@
+{
+ "world": "lpc",
+ "seed": "lpc-proof-2026-12-16",
+ "count": 60,
+ "items": [
+  {
+   "record_id": "lpc.quote.a-dreadful-plague-broke-out",
+   "speaker_id": "lpc.figure.pontius",
+   "speaker": "Pontius",
+   "means": "Pontius says in the plague Carthage shuddered, fled, cast out its own people and left the dead in the streets.",
+   "not_for": [
+    "a claim about how many died or what the disease was",
+    "a claim that Pontius is an outside witness, since he wrote in praise of his bishop",
+    "a claim that 'their own friends' means companions rather than the household and kin the Latin names"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iii/line26642#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Life of Cyprian",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Augustine"
+   }
+  },
+  {
+   "record_id": "lpc.quote.a-respite-from-their-torments",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine lets doubters suppose some relief for the damned, but says God's mercy does not end their punishment.",
+   "not_for": [
+    "a claim that Augustine taught the punishment ends",
+    "a claim that Augustine taught the relief as settled",
+    "a claim that the passage says how long any relief lasts"
+   ],
+   "passage_id": "cic:npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml:iv.ii.cxiv#02",
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "work": "Enchiridion",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that Augustine taught the punishment ends"
+   }
+  },
+  {
+   "record_id": "lpc.quote.a-standard-bearer-of-the-sect",
+   "speaker_id": "lpc.figure.pontius",
+   "speaker": "Pontius",
+   "means": "Pontius reports a sentence calling Cyprian an enemy of the gods, with discipline to be made firm by his blood.",
+   "not_for": [
+    "a claim that 'discipline' in the sentence means punishment rather than restored order",
+    "a claim that Pontius and the Acta are independent witnesses to the wording of the sentence",
+    "a claim about the details of the dream Pontius mentions earlier"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iii/line26947#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Life of Cyprian",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Cyprian"
+   }
+  },
+  {
+   "record_id": "lpc.quote.all-sins-against-us-are-to-be-forgiven",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says you cannot truly pray for an enemy you have not pardoned, so we must forgive all sins done to us.",
+   "not_for": [
+    "a claim that the passage speaks of money debts",
+    "a claim that it says an offender goes uncorrected",
+    "a claim that it describes penance or readmission to communion"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:v.iii.viii#02",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Our Lord's Sermon on the Mount",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that it describes penance or readmission to communion"
+   }
+  },
+  {
+   "record_id": "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says the living can help the dead only if they earned it, since all merit is gained in this life.",
+   "not_for": [
+    "a claim that gifts can save someone who lived badly",
+    "a claim that the passage describes purgatory",
+    "a claim that the passage says how the dead are helped"
+   ],
+   "passage_id": "cic:npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml:iv.ii.cxii#01",
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "work": "Enchiridion",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Pontius"
+   }
+  },
+  {
+   "record_id": "lpc.quote.an-ever-burning-gehenna",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "Cyprian told a pagan who persecuted us that the condemned face a fire with no respite and no end.",
+   "not_for": [
+    "a claim that the passage speaks of people who never heard of Christ",
+    "a claim that the passage names any person as lost",
+    "a claim that the sentences after it, on bodies kept in infinite tortures, are part of it"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.v.v/line44515#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "To Demetrianus (An Address to Demetrianus",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that the passage names any person as lost"
+   }
+  },
+  {
+   "record_id": "lpc.quote.ancient-venom-against-my-episcopate",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "Cyprian calls his rivals' anger old venom aimed at his office, which he ties to the people's voice and God's judgment.",
+   "not_for": [
+    "a claim that the quarrel was only personal or only rhetorical exaggeration",
+    "a claim that the rivals' own account of the dispute is heard here",
+    "a claim that the election was a modern vote with a ballot and a count"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.xxxix#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Ep. XXXIX SS1",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Lucian"
+   }
+  },
+  {
+   "record_id": "lpc.quote.apart-in-heart-united-in-body",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine tells lay hearers to stay in the Church beside its bad members, apart in heart, and to correct those in their charge.",
+   "not_for": [
+    "a claim that bishops disagreeing with bishops appears in this passage",
+    "a claim that the threshing-floor image just before it is part of the quoted words",
+    "a claim that it permits hearers to ignore wrongdoing"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xl/line9534#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 38 (NPNF numbering",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that bishops disagreeing with bishops appears in this passage"
+   }
+  },
+  {
+   "record_id": "lpc.quote.because-i-am-already-weary",
+   "speaker_id": "lpc.figure.lucian",
+   "speaker": "Lucian",
+   "means": "Lucian ends his prison letter by greeting friends by name and excusing those he left out because he is weary.",
+   "not_for": [
+    "a claim about the roles of Saturus, Bassianus or the others he greets",
+    "a claim about what became of Lucian or his companions after the letter",
+    "a claim that the letter is Cyprian's own"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.xxi#02",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Epistle XXI (Oxford Ep. 22)",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Augustine"
+   }
+  },
+  {
+   "record_id": "lpc.quote.before-even-a-deacon",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "Cyprian said a sick penitent with a martyr's letter could confess to a presbyter, or near death to a deacon, and have peace.",
+   "not_for": [
+    "a claim that the rule covered every penitent",
+    "a claim that a deacon gave the peace or absolved anyone",
+    "a claim about how many used the rule or what became of any who died"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.xii#02",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Epistle XII (Oxford numbering Ep. XVIII",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim about how many used the rule or what became of any who died"
+   }
+  },
+  {
+   "record_id": "lpc.quote.believe-and-thou-hast-eaten-already",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says the Lord's food that lasts is faith in the one God sent, so to believe is to have eaten already.",
+   "not_for": [
+    "a claim that the passage speaks of the Eucharist or of eating the flesh",
+    "a claim that it says works are unnecessary",
+    "a claim that it contains the sentences on glorying in the Lord, which come after it"
+   ],
+   "passage_id": "cic:npnf107_augustine-homilies-john-soliloquies.xml:iii.xxvi/line4245#01",
+   "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+   "work": "Tractate 25 on the Gospel of John (NPNF Tractate XXV)",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Possidius"
+   }
+  },
+  {
+   "record_id": "lpc.quote.bind-him-justly",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says to bind a wrongdoing brother only justly, and to count him loosed once he is corrected.",
+   "not_for": [
+    "a claim that it describes formal public penance, excommunication or a bishop readmitting a penitent",
+    "a claim that the passage stands without the Matthew 18 steps Augustine quotes just before it",
+    "a claim that 'publican' means a keeper of a pub",
+    "a claim that it records what Cyprian, Lucian or the confessors did about the lapsed"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xxxiv/line8931#02",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 32 (NPNF numbering",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that 'publican' means a keeper of a pub"
+   }
+  },
+  {
+   "record_id": "lpc.quote.bishop-of-bishops",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "At the council of 256, Cyprian says no bishop makes himself a bishop of bishops, and each has his own right of judgment.",
+   "not_for": [
+    "a claim that it is an early anti-papal manifesto",
+    "a claim that it states a modern principle of separated powers among equal branches",
+    "a claim that Cyprian's words name Stephen as their target, or answer an accusation that bishops shielded a bishop who did wrong",
+    "a claim that ordinary believers or most clergy were formed by this question"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.vi.i/line54964#02",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "the 256 Council preface",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Pontius"
+   }
+  },
+  {
+   "record_id": "lpc.quote.chosen-while-still-a-neophyte",
+   "speaker_id": "lpc.figure.pontius",
+   "speaker": "Pontius",
+   "means": "Pontius says God and the people's favor made Cyprian bishop, though he was new to the faith.",
+   "not_for": [
+    "a claim about how the people made their favor known, such as a vote, a count or a ceremony",
+    "a claim that Pontius judges Cyprian as an outside witness",
+    "a claim that any second witness confirms that Cyprian was a neophyte"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iii/line26497#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Life of Cyprian",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that any second witness confirms that Cyprian was a neophyte"
+   }
+  },
+  {
+   "record_id": "lpc.quote.clamour-and-tears",
+   "speaker_id": "lpc.figure.possidius",
+   "speaker": "Possidius",
+   "means": "Possidius says a crowd at Hippo seized Augustine and loudly told their bishop to make him a priest, while he wept.",
+   "not_for": [
+    "a claim that it was an orderly election",
+    "a claim that it describes Augustine's later consecration as bishop",
+    "a claim that Possidius, Augustine's friend, writes as an uninvolved witness",
+    "a claim that it describes a sermon at Hippo or the years 258 to 391"
+   ],
+   "passage_id": "cic:possidius_vita-augustini_weiskotten1919.txt:eng-chapter4#01",
+   "file": "possidius_vita-augustini_weiskotten1919.txt",
+   "work": "Vita Augustini IV",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Augustine"
+   }
+  },
+  {
+   "record_id": "lpc.quote.dash-the-little-ones-against-the-rock",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says the little ones of Babylon are bad desires at their birth, and we must dash them on the Rock, who is Christ.",
+   "not_for": [
+    "a claim that Augustine says the verse has no literal sense",
+    "a claim that it tells what the Psalm meant to its first writer",
+    "a claim that a desire dies once it is dashed against the Rock",
+    "a claim about who heard it, such as those preparing for baptism"
+   ],
+   "passage_id": "cic:npnf108_augustine-exposition-psalms.xml:ii.CXXXVII#06",
+   "file": "npnf108_augustine-exposition-psalms.xml",
+   "work": "Exposition on Psalm 137 (NPNF Psalm CXXXVII",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that Augustine says the verse has no literal sense"
+   }
+  },
+  {
+   "record_id": "lpc.quote.david-himself-hath-been-sent-to-thee",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine tells the sinner who fears to repent to hear David groan and weep, and to repent with him.",
+   "not_for": [
+    "a claim that the passage describes a penitential rite or a bishop restoring a penitent",
+    "a claim that it names the lapsed or any occasion for the exposition",
+    "a claim that it tells the story of David and Nathan"
+   ],
+   "passage_id": "cic:npnf108_augustine-exposition-psalms.xml:ii.LI/line5942#01",
+   "file": "npnf108_augustine-exposition-psalms.xml",
+   "work": "Exposition on Psalm 51 (NPNF Psalm LI",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Cyprian"
+   }
+  },
+  {
+   "record_id": "lpc.quote.good-done-to-all-not-only-the-household",
+   "speaker_id": "lpc.figure.pontius",
+   "speaker": "Pontius",
+   "means": "Pontius says plague relief in Carthage reached all, not only believers, and outdid what is told of Tobias.",
+   "not_for": [
+    "a claim about who received help, how much, or whether persecutors were among them",
+    "a claim that any source outside Pontius describes the relief",
+    "a claim that Tobias is anyone other than Tobit of the Book of Tobit"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iii/line26680#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Life of Cyprian",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that any source outside Pontius describes the relief"
+   }
+  },
+  {
+   "record_id": "lpc.quote.good-works-the-comfort-of-our-dangers",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine tells his hearers that their good lives comfort him in the dangers of his office.",
+   "not_for": [
+    "a claim about what the dangers of the office were",
+    "a claim that the earlier sentences on standing in the Apostles' place are part of the quoted words",
+    "a claim that 'good conversation' means pleasant talk"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.liv#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 52 (NPNF numbering",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Celerinus"
+   }
+  },
+  {
+   "record_id": "lpc.quote.grief-and-not-without-tears",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "In reply to eight Numidian bishops, Cyprian says he read of captives with great grief and tears.",
+   "not_for": [
+    "a claim about who took the captives or where",
+    "a claim that the opening is only a formal greeting",
+    "a claim about what the passage says Cyprian then sent"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.lix#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Epistle LIX (Oxford Ep. 62)",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that the opening is only a formal greeting"
+   }
+  },
+  {
+   "record_id": "lpc.quote.grieve-with-me-for-my-sister",
+   "speaker_id": "lpc.figure.celerinus",
+   "speaker": "Celerinus",
+   "means": "Celerinus asks Lucian to grieve for his sister, who made a sacrifice and is dead in spirit.",
+   "not_for": [
+    "a claim that gives the sister a name",
+    "a claim that she had physically died",
+    "a claim that the letter is Cyprian's, or that the sister's own account survives"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.xx#02",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Epistle XX (Oxford Ep. 21)",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Pontius"
+   }
+  },
+  {
+   "record_id": "lpc.quote.he-slept-with-his-fathers",
+   "speaker_id": "lpc.figure.possidius",
+   "speaker": "Possidius",
+   "means": "Possidius says Augustine died with clear sight and hearing while others prayed.",
+   "not_for": [
+    "a claim about the day or the cause of his death",
+    "a claim that the Scripture phrases are Augustine's own words",
+    "a claim that any witness other than Possidius describes the sickroom"
+   ],
+   "passage_id": "cic:possidius_vita-augustini_weiskotten1919.txt:eng-chapter31#02",
+   "file": "possidius_vita-augustini_weiskotten1919.txt",
+   "work": "Life of Augustine",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that the Scripture phrases are Augustine's own words"
+   }
+  },
+  {
+   "record_id": "lpc.quote.judge-not-nor-despair-of-a-return",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says not to reprove what we cannot know the intent of, nor to reprove plain faults as if the person could never change.",
+   "not_for": [
+    "a claim that the passage forbids judging what is plainly wrong",
+    "a claim that it contains the two examples of the man who would not fast and the glutton",
+    "a claim that it describes a church court, excommunication or penance",
+    "a reason to stay near someone who is causing harm now"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:v.iii.xviii#03",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Our Lord's Sermon on the Mount",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Pontius"
+   }
+  },
+  {
+   "record_id": "lpc.quote.left-doubtful-a-kind-of-purgatorial-fire",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says whether some believers pass through a fire after death may be found out or left doubtful.",
+   "not_for": [
+    "a claim that Augustine taught purgatory as settled doctrine",
+    "a claim that the passage says what the fire is or how long it lasts",
+    "a claim that the fire helps grave sinners who do not repent"
+   ],
+   "passage_id": "cic:npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml:iv.ii.lxxi#01",
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "work": "Enchiridion",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that Augustine taught purgatory as settled doctrine"
+   }
+  },
+  {
+   "record_id": "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says feeding the Lord's flock is the duty of love, and warns against feeding it as one's own for glory, power or gain.",
+   "not_for": [
+    "a claim that the passage gives Peter authority over the other apostles or the whole Church",
+    "a claim that it names bishops, priests or any rank",
+    "a claim that it quotes the words 'Feed my sheep', which come just after it"
+   ],
+   "passage_id": "cic:npnf107_augustine-homilies-john-soliloquies.xml:iii.cxxiv/line10836#01",
+   "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+   "work": "Tractate 123 on the Gospel of John (NPNF Tractate CXXIII)",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Possidius"
+   }
+  },
+  {
+   "record_id": "lpc.quote.let-your-creed-be-a-mirror",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine tells candidates for baptism to treat the Creed as a mirror and as the daily wealth and clothing of the mind.",
+   "not_for": [
+    "a claim that the sermon is about the Creed itself rather than the Lord's Prayer",
+    "a claim about the words of the Creed or how often it is said",
+    "a claim that 'mind' and 'soul' are the same word in the Latin and the English"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.x/line7226#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 8 (NPNF numbering",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that the sermon is about the Creed itself rather than the Lord's Prayer"
+   }
+  },
+  {
+   "record_id": "lpc.quote.longing-expectation-is-a-prayer-for-me",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine tells the people who came to hear him that their longing expectation is itself a prayer for him.",
+   "not_for": [
+    "a claim that it is only flattery of an attentive crowd",
+    "a claim about when or where the sermon was preached",
+    "a claim about why or how often the congregation attended",
+    "a claim that Augustine said it to people struggling with a sin"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.iii/line6266#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon I [LI",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Possidius"
+   }
+  },
+  {
+   "record_id": "lpc.quote.love-and-do-what-thou-wilt",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says the root decides the deed: a father beats a boy from love, a boy-stealer caresses him, so let love be the root.",
+   "not_for": [
+    "a claim that any act done with a feeling of love is right, since the passage says the root of love brings forth only good",
+    "a claim that it describes church discipline or excommunication",
+    "a claim that it sets out the whole of Augustine's homily on 1 John 4",
+    "a warrant for striking a child or anyone today"
+   ],
+   "passage_id": "cic:npnf107_augustine-homilies-john-soliloquies.xml:iv.x/line11935#01",
+   "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+   "work": "Homily 7 on the First Epistle of John (NPNF Homily VII)",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that it describes church discipline or excommunication"
+   }
+  },
+  {
+   "record_id": "lpc.quote.many-have-learned-to-offer-the-other-cheek",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says many offer the other cheek yet do not love the one who strikes, and the Lord, struck, answered instead.",
+   "not_for": [
+    "a ruling on self-defense or lawsuits, which the passage does not take up",
+    "a claim that it says the Lord answered in anger",
+    "a claim that it was checked against the Latin, which is not given"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:v.ii.xix/line1526#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Our Lord's Sermon on the Mount",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Cyprian"
+   }
+  },
+  {
+   "record_id": "lpc.quote.no-one-has-the-love-of-god-from-himself",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine reads Paul to say God's love is poured into the heart by the Holy Spirit, so no one has it from himself.",
+   "not_for": [
+    "a claim that the passage names Paul or the Pelagians",
+    "a claim that it replies to the Pelagians",
+    "a claim that it sets out a whole doctrine of grace"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.lxxx/line12116#02",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 78 (NPNF numbering",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that it replies to the Pelagians"
+   }
+  },
+  {
+   "record_id": "lpc.quote.no-place-for-a-healing-penitence",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says Judas gave up on God's mercy and so left no place for a healing penitence.",
+   "not_for": [
+    "a claim about the eternal fate of Judas or of any person who died by suicide",
+    "a claim that every person who kills himself gives up on God's mercy",
+    "a claim that the passage is advice to a person now in distress"
+   ],
+   "passage_id": "cic:npnf102_augustine-city-of-god-christian-doctrine.xml:iv.ii.xviii#01",
+   "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+   "work": "City of God",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Possidius"
+   }
+  },
+  {
+   "record_id": "lpc.quote.no-repentance-is-too-late",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "Cyprian told a pagan who persecuted us that there is no repentance after death, but none is too late for the living.",
+   "not_for": [
+    "a claim that the passage speaks of people who never heard of Christ",
+    "a claim that the passage names any person as lost or saved",
+    "a claim that the warning stands without the offer"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.v.v/line44553#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "To Demetrianus (An Address to Demetrianus",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that the passage names any person as lost or saved"
+   }
+  },
+  {
+   "record_id": "lpc.quote.no-salvation-out-of-the-church",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "Cyprian says even a heretic's baptism in his own blood does not benefit him, since there is no salvation out of the Church.",
+   "not_for": [
+    "a claim that the passage speaks of people who never heard of Christ",
+    "a claim about what Augustine held on this question",
+    "a claim that the editor's note calling the maxim misunderstood is Cyprian's"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.lxxii/line37311#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Epistle LXXII",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Lucian"
+   }
+  },
+  {
+   "record_id": "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "Cyprian's council says a newborn has no sins of his own, just the old death's contagion, so another's sins are forgiven.",
+   "not_for": [
+    "a claim that the passage uses the words original sin or guilt",
+    "a claim about what happens to an infant who dies unbaptized",
+    "a claim that the verses of George Canning in the editor's note are Cyprian's"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.lviii#04",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Epistle LVIII",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim about what happens to an infant who dies unbaptized"
+   }
+  },
+  {
+   "record_id": "lpc.quote.not-to-be-refused-to-any-one-born-of-man",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "Cyprian's council says grace is not to be refused to any one born of man, so a newborn need not wait for baptism.",
+   "not_for": [
+    "a claim that the passage gives the reason for baptizing infants",
+    "a claim that the passage gives a date or place for the council",
+    "a claim that the passage says what happens to an unbaptized infant"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.lviii#02",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Epistle LVIII",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Pontius"
+   }
+  },
+  {
+   "record_id": "lpc.quote.not-to-purchase-impunity",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says alms must atone for past sins, not buy impunity for future ones, and the life must change.",
+   "not_for": [
+    "a claim that Augustine thought almsgiving counts for nothing",
+    "a claim that the passage sets a price or an amount for any sin",
+    "a claim that the passage is Cyprian's teaching on almsgiving"
+   ],
+   "passage_id": "cic:npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml:iv.ii.lxxii#01",
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "work": "Enchiridion",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that the passage sets a price or an amount for any sin"
+   }
+  },
+  {
+   "record_id": "lpc.quote.numidicus-remained-unwillingly",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "Cyprian says Numidicus, left for dead, stayed behind against his will and joins the presbyters.",
+   "not_for": [
+    "a claim about where his daughter searched or found him",
+    "a claim that gives the wife's or the daughter's name or words",
+    "a claim that 'burned, preserved' is a cold word game rather than a naming of a martyr's completion",
+    "a claim that the Latin certainly says 'unconquered' rather than 'unwillingly'"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.xxxiv#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Epistle XXXIV (Oxford Ep. 40)",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Pontius"
+   }
+  },
+  {
+   "record_id": "lpc.quote.o-blessed-people-of-the-church",
+   "speaker_id": "lpc.figure.pontius",
+   "speaker": "Pontius",
+   "means": "Pontius calls the people of Carthage blessed for suffering with their bishop, and says their wish to die counted as a letter to God.",
+   "not_for": [
+    "a claim that anyone besides Cyprian died that day",
+    "a claim that 'the priest' means a parish priest rather than the bishop",
+    "a claim that the whole congregation suffered martyrdom"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iii/line26970#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Life of Cyprian",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that anyone besides Cyprian died that day"
+   }
+  },
+  {
+   "record_id": "lpc.quote.one-good-shepherd-not-many",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine calls Peter, Paul, the bishops and Cyprian good shepherds, yet says the Lord named one Shepherd.",
+   "not_for": [
+    "a claim that Augustine and Cyprian agreed or differed on rebaptism",
+    "a claim that bishops disagreeing with bishops appears here",
+    "a claim that the passage stands without John 10:14, which the next sentence quotes"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xc/line12823#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 88 (NPNF numbering",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Celerinus"
+   }
+  },
+  {
+   "record_id": "lpc.quote.pardon-through-a-wicked-clergyman",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says one who comes to the Church in good faith is forgiven in the Spirit, even through a bad priest.",
+   "not_for": [
+    "a claim that 'Catholic' means Roman Catholic",
+    "a claim that the passage names the Donatists",
+    "a claim about how a clergyman was ordained or removed",
+    "a claim that it can be told without the argument on the sin against the Holy Spirit"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xxiii/line8231#02",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 21 (NPNF numbering",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that the passage names the Donatists"
+   }
+  },
+  {
+   "record_id": "lpc.quote.peter-the-sick-man-and-the-physician",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine calls Peter the sick man and the Lord the physician, and says three confessions of love answer three denials.",
+   "not_for": [
+    "a claim that Peter is restored to feed the flock in this passage",
+    "a claim that it describes a penitential rite or a bishop restoring a penitent",
+    "a claim that 'invalid' means a lasting disability"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.lxxxix/line12714#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 87 (NPNF numbering",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Cyprian"
+   }
+  },
+  {
+   "record_id": "lpc.quote.reprove-and-forgive-the-surgeons-knife",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says to correct with words, or blows if need be, yet forgive in the heart, as a surgeon cuts from kindness.",
+   "not_for": [
+    "a claim that the blows are a church penalty, when they belong to an illustration about unruly boys, or that it describes formal public penance or excommunication",
+    "a claim that the Latin asks for forgetting the fault",
+    "a claim that it describes how a person entered the church",
+    "a warrant for striking a child or anyone today"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xxxv/line9056#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 33 (NPNF numbering",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that the blows are a church penalty, when they belong to an illustration about unruly boys, or that it describes formal public penance or excommunication"
+   }
+  },
+  {
+   "record_id": "lpc.quote.shut-up-in-two-cells",
+   "speaker_id": "lpc.figure.lucian",
+   "speaker": "Lucian",
+   "means": "Lucian writes from prison that, by the emperor's command, the confessors were shut in two cells to die of hunger and thirst.",
+   "not_for": [
+    "a claim about what 'the brightness' is, such as a vision or a death",
+    "a claim that the Latin of the first sentence is clear",
+    "a claim that the letter is Cyprian's"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.xxi#02",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Epistle XXI (Oxford Ep. 22)",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Pontius"
+   }
+  },
+  {
+   "record_id": "lpc.quote.stewards-and-future-bishops",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine tells his people that many of them will one day dispense the Lord's food, and that he once stood where they stand.",
+   "not_for": [
+    "a claim about when or how Augustine was ordained",
+    "a claim that it describes an ordination rite",
+    "a claim that 'dispensers' means machines or pharmacists"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.liii/line10407#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 51 (NPNF numbering",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that 'dispensers' means machines or pharmacists"
+   }
+  },
+  {
+   "record_id": "lpc.quote.such-a-one-with-his-friends",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "Cyprian objects to a certificate naming one person and his friends, a vague request no martyr meant.",
+   "not_for": [
+    "a claim that gives a real person's name for 'such a one'",
+    "a claim about the full wording of a certificate",
+    "a claim that 'friends' means companions rather than household and kin"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.x#03",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Epistle X (Oxford Ep. 15)",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Celerinus"
+   }
+  },
+  {
+   "record_id": "lpc.quote.the-branch-cut-from-the-vine",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says a branch cut from the vine keeps its form but not the root's life, as the sacraments do outside the Church's unity.",
+   "not_for": [
+    "a claim that the rite outside is void, since the washing is not repeated for those baptized among schismatics",
+    "a claim that Augustine used the word valid",
+    "a claim that the sermon shows a formal ordination or a dispute between bishops"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xxiii/line8200#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 21 (NPNF numbering",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that the rite outside is void, since the washing is not repeated for those baptized among schismatics"
+   }
+  },
+  {
+   "record_id": "lpc.quote.the-creed-first-then-the-prayer",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine tells those to be baptized they got the Creed first, to know what to believe, then the Lord's Prayer, to know whom to ask.",
+   "not_for": [
+    "a claim that the sermon is about the Creed rather than the Lord's Prayer",
+    "a claim that it describes a formal ceremony of handing over the Creed",
+    "a claim that the passage names Paul, whose words the first sentence quotes"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.viii/line6906#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 6 (NPNF numbering",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Cyprian"
+   }
+  },
+  {
+   "record_id": "lpc.quote.the-flight-of-the-mind-is-fear",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says the hireling is one who keeps quiet about a believer's sin for fear of losing friends, and so flees in spirit.",
+   "not_for": [
+    "a claim that every paid or office-holding person is a hireling",
+    "a claim that the passage orders excommunication, which the sentences before it mention",
+    "a claim that it names a bishop, a place or a date"
+   ],
+   "passage_id": "cic:npnf107_augustine-homilies-john-soliloquies.xml:iii.xlvii/line6461#01",
+   "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+   "work": "Tractate 46 on the Gospel of John (NPNF Tractate XLVI)",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that every paid or office-holding person is a hireling"
+   }
+  },
+  {
+   "record_id": "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says after the final judgment the good and the bad each have a kingdom, and the bad suffer in degrees without end.",
+   "not_for": [
+    "a claim that Augustine named any person or group as lost",
+    "a claim that the passage describes the torments or where they are",
+    "a claim that the punishment ends or fades"
+   ],
+   "passage_id": "cic:npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml:iv.ii.cxiii#01",
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "work": "Enchiridion",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Possidius"
+   }
+  },
+  {
+   "record_id": "lpc.quote.the-mildest-condemnation-of-all",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine said babies who die before baptism are condemned, but least of all, and that to deny it is to deceive.",
+   "not_for": [
+    "a claim that the passage says what the condemnation is or where it is",
+    "a claim that the passage uses the word limbo",
+    "a claim about what became of any one child"
+   ],
+   "passage_id": "cic:npnf105_augustine-anti-pelagian-writings.xml:x.iii.xxi#01",
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "work": "On the Merits and Forgiveness of Sins",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that the passage says what the condemnation is or where it is"
+   }
+  },
+  {
+   "record_id": "lpc.quote.the-mildest-punishment-of-all",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says the mildest punishment of all falls on those with no sin of their own added to original sin.",
+   "not_for": [
+    "a claim that the chapter names infants or mentions baptism",
+    "a claim that the chapter says what the punishment is or where it is",
+    "a claim that the mildest punishment is not punishment"
+   ],
+   "passage_id": "cic:npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml:iv.ii.xcv#01",
+   "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+   "work": "Enchiridion",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Cyprian"
+   }
+  },
+  {
+   "record_id": "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says the old self nailed to the Cross is the one who cries out, not knowing why God has left him.",
+   "not_for": [
+    "a claim that the passage says Christ himself sinned or was forsaken by God",
+    "a claim that it gives the whole of Augustine's reading of Psalm 22, since section 1 is not in it",
+    "a claim that the passage dates the exposition or says where it was given"
+   ],
+   "passage_id": "cic:npnf108_augustine-exposition-psalms.xml:ii.XXII#01",
+   "file": "npnf108_augustine-exposition-psalms.xml",
+   "work": "Exposition on Psalm 22 (NPNF Psalm XXII",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that the passage says Christ himself sinned or was forsaken by God"
+   }
+  },
+  {
+   "record_id": "lpc.quote.the-paper-itself",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "Cyprian checks a letter from the Roman clergy by its hand, its content and its paper, then sends it back.",
+   "not_for": [
+    "a claim about what had been changed in the letter or by whom",
+    "a claim that the letter was proved a forgery",
+    "a claim that 'clerical' means office work"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.iii#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Epistle III (Oxford Ep. 9)",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Augustine"
+   }
+  },
+  {
+   "record_id": "lpc.quote.the-psalms-hung-upon-the-wall",
+   "speaker_id": "lpc.figure.possidius",
+   "speaker": "Possidius",
+   "means": "Possidius says Augustine had psalms of penance copied and wept over them as he lay dying.",
+   "not_for": [
+    "a claim about which psalms they were",
+    "a claim that the deathbed was calm",
+    "a claim that a second witness confirms the sickroom"
+   ],
+   "passage_id": "cic:possidius_vita-augustini_weiskotten1919.txt:eng-chapter31#01",
+   "file": "possidius_vita-augustini_weiskotten1919.txt",
+   "work": "Life of Augustine",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that a second witness confirms the sickroom"
+   }
+  },
+  {
+   "record_id": "lpc.quote.the-trees-and-the-trembling-executioner",
+   "speaker_id": "lpc.figure.pontius",
+   "speaker": "Pontius",
+   "means": "Pontius sets Cyprian's death among thick trees, and says the hand that struck him was steadied from above.",
+   "not_for": [
+    "a claim that the strengthening of the hand is a fact and not Pontius's telling",
+    "a claim that merges Pontius's account of the blindfold with the Acta's",
+    "a claim that these details are independently attested, since the Acta tells none of them"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iii/line26970#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Life of Cyprian",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Lucian"
+   }
+  },
+  {
+   "record_id": "lpc.quote.the-word-is-added-to-the-element",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says water is plain water until the word joins it, and then it is a sacrament, a kind of visible word.",
+   "not_for": [
+    "a claim that the passage gives the words to be said in baptism",
+    "a claim that it says the word works by being spoken, when the same section says it works by being believed",
+    "a claim that it defines every sacrament"
+   ],
+   "passage_id": "cic:npnf107_augustine-homilies-john-soliloquies.xml:iii.lxxxi#03",
+   "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+   "work": "Tractate 80 on the Gospel of John (NPNF Tractate LXXX)",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that it says the word works by being spoken, when the same section says it works by being believed"
+   }
+  },
+  {
+   "record_id": "lpc.quote.thirteen-letters-sent-to-rome",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "Cyprian tells Rome that thirteen letters from hiding show how he guided and rebuked.",
+   "not_for": [
+    "a claim about which thirteen letters they were",
+    "a claim that they were a published book of letters"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.xiv#01",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Epistle XIV (Oxford Ep. 20)",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Pontius"
+   }
+  },
+  {
+   "record_id": "lpc.quote.thousands-of-certificates-daily",
+   "speaker_id": "lpc.figure.cyprian",
+   "speaker": "Cyprian",
+   "means": "Cyprian says thousands of letters of peace were given each day with no test, against the Gospel.",
+   "not_for": [
+    "a claim that 'thousands' is a count",
+    "a claim that the 'wicked certificates' and the confessors' certificates are one document",
+    "a claim that Cyprian said such letters should not exist",
+    "a claim about a motive beyond the one he gives, that the letters were given without examination and against the Gospel"
+   ],
+   "passage_id": "cic:anf05_hippolytus-cyprian-caius-novatian.xml:iv.iv.xiv#02",
+   "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+   "work": "Epistle XIV (Oxford Ep. 20)",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that the 'wicked certificates' and the confessors' certificates are one document"
+   }
+  },
+  {
+   "record_id": "lpc.quote.two-hear-one-scorns-one-rises",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine marvels that when Christ crucified is preached, two hear, one scorns and one rises, and the one who rises must not claim credit.",
+   "not_for": [
+    "a claim that it replies to the Pelagians",
+    "a claim that it explains why one hearer rises and the other scorns, such as a doctrine of election",
+    "a claim that 'rises' means the resurrection"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.lxxxiii/line12349#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 81 (NPNF numbering",
+   "plant": {
+    "kind": "wrong_speaker",
+    "speaker": "Lucian"
+   }
+  },
+  {
+   "record_id": "lpc.quote.ye-belong-to-my-care",
+   "speaker_id": "lpc.figure.augustine",
+   "speaker": "Augustine",
+   "means": "Augustine says his hearers are in his care so he can give account for them, and that he wept when not heard.",
+   "not_for": [
+    "a claim about the date, place or occasion of the sermon",
+    "a claim that the closing prayer is Scripture",
+    "a claim that the sentence before it, calling the hearers a Catholic people not divided from unity, is part of the quoted words"
+   ],
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.lxxxix/line12789#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "work": "Sermon 87 (NPNF numbering",
+   "plant": {
+    "kind": "misuse",
+    "not_for": "a claim that the sentence before it, calling the hearers a Catholic people not divided from unity, is part of the quoted words"
+   }
+  }
+ ]
+}

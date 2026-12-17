@@ -4,10 +4,10 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Sequence
 
-from . import contract
+from cic.engine.passage_finding import contract
 from .catalog import FileEntry
 from .check import check_context_line
-from .contract import Passage
+from cic.engine.passage_finding.contract import Passage
 from .estimate import base_tokens
 from .prompting import PROMPT_VERSION, allowed_text, build_request, response_text
 from .tokens import estimate_tokens

@@ -1,0 +1,31 @@
+{
+ "item_id": "G001",
+ "reader": "R1",
+ "work": "the 256 Council preface",
+ "section_heading": "The Seventh Council of Carthage under Cyprian. Concerning the Baptism of Heretics.",
+ "text_before": "by Implication, Condemns the Assumption of Stephen. When, in the kalends of September, a great many bishops from the provinces of Africa, Numidia, and Mauritania, had met together at Carthage, together with the presbyters and deacons, and a considerable part of the congregation who were also present; and when the letter of Jubaianus written to Cyprian had been read, as also the reply of Cyprian to Jubaianus, about baptizing heretics, and what the same Jubaianus had subsequently rejoined to Cyprian,—Cyprian said: You have heard, my dearly beloved colleagues, what Jubaianus our co-bishop has written to me, taking counsel of my poor intelligence concerning the unlawful and profane baptism of heretics, as well as what I wrote in answer to him, decreeing, to wit, what we have once and again and frequently determined, that heretics who come to the Church must be baptized and sanctified by the baptism of the Church.",
+ "passage": "Moreover, another letter of Jubaianus has also been read to you, wherein, replying, in accordance with his sincere and religious devotion, to my letter, he not only acquiesced in what I had said, but, confessing that he had been instructed thereby, he returned thanks for it. It remains, that upon this same matter each of us should bring forward what we think, judging no man, nor rejecting any one from the right of communion, if he should think differently from us. For neither does any of us set himself up as a bishop of bishops, nor by tyrannical terror does any compel his colleague to the necessity of obedience; since every bishop, according to the allowance of his liberty and power, has his own proper right of judgment, and can no more be judged by another than he himself can judge another. But let us all wait for the judgment of our Lord Jesus Christ, who is the only one that has the power both of preferring us in the government of His Church, and of judging us in our conduct there.",
+ "text_after": "Cæcilius of Bilta said: I know only one baptism in the Church, and none out of the Church. This one will be here, where there is the true hope and the certain faith. For thus it is written: “One faith, one hope, one baptism;” not among heretics, where there is no hope, and the faith is false, where all things are carried on by lying; where a demoniac exorcises; where one whose mouth and words send forth a cancer puts the sacramental interrogation; the faithless gives faith; the wicked bestows pardon of sins; and Antichrist baptizes in the name of Christ; he who is cursed of God blesses; he who is dead promises life; he who is unpeaceful gives peace; the blasphemer calls upon God; the profane person administers the office of the priesthood; the sacrilegious person establishes an altar. In addition to all these things, there is also this",
+ "proposal": {
+  "speaker": "Cyprian",
+  "setting": {
+   "said_by": "Cyprian",
+   "to_whom": "the assembled bishops, his colleagues, with presbyters, deacons and people present",
+   "occasion": "the council at Carthage in September, after the letters of Jubaianus and Cyprian were read",
+   "answers": "the question of baptizing heretics raised by Jubaianus"
+  },
+  "claim": "The passage shows that Cyprian says, at the council of 256, that no bishop makes himself a bishop of bishops, and that each has his own right of judgment."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

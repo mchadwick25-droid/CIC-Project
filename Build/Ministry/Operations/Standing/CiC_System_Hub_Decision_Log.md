@@ -7722,3 +7722,74 @@ The reader runs on Haiku 4.5, whose minimum cacheable prefix is 4,096 tokens. Be
 Exact counts need the token-counting endpoint, which was not called (no spend). So the change caches for some worlds now and costs nothing where it doesn't. The safety prompt (about 1,600 tokens) is well under the minimum and is left uncached.
 
 Test: engine/m4/tests/test_turn_false_premise.py, `test_the_reader_prompt_and_catalogue_ride_in_one_cached_block_and_the_message_does_not`.
+## 2026-12-16 - Change order: a passage-finding step in the build (project lead)
+
+Mark adopted the passage-finding design on 2026-12-16. His answer was "1" to "Do we adopt this shape and start building it? 1. Adopt it and build in the order above, with the stop after step 2". The design and its tests are on the page "Answering from the whole tradition", sections 6 to 13.
+
+**Old.** Record builders find passages by hand and memory, from Source Ecology (Doc_02) onward. A quote record's `setting` is optional and empty in every world.
+
+**New.** A passage-finding step sits after Source Ecology (Doc_02) and before records are written. In order:
+1. A question list for the world, written and fixed before any finder runs.
+2. A wide net over the world's own shelf: word search and meaning search, merged, top twenty per question. Only tradition rows inside the world's window are searched. Signposts from scholarship come later (build order step 3).
+3. One strict blind Opus reader sees the question and the twenty passages shuffled, and picks one or says "none". Only a "sure" pick goes forward.
+4. The gate. A Sonnet writer proposes the quote, speaker, setting and claim. Code checks the quote word for word inside the passage's own lines, the passage, the work (the corpus-map row and its source record) and the dates. A fresh blind Opus reader must agree on speaker, setting and claim. A failure is dropped, never repaired.
+5. One narrowing pass for a claim or setting failure: it may only remove or weaken, and code holds it to that. A fresh blind reader re-checks. A second failure is final. A speaker failure is never narrowed.
+6. What passes becomes a draft record with its setting filled. It goes through the world's normal record review: Sonnet drafts, Opus reviews with the cap of three, and Opus authors any `modern_rendering`.
+
+**Standing guard.** Before the gate guards a world's records, its reader must catch at least 95% of a planted set of wrong speakers and out-of-context uses drawn from that world's own reviewed quote records. A proof counts only while the gate brief and the reader model are unchanged; the tool refuses to gate a world without a current proof.
+
+The code is `cic/engine/passage_finding/`. Unchanged: the scholarship rules, Decision 75 (no live retrieval), reading cards for search only, and Sonnet drafts with Opus reviews. Build order: the gate, then the plain net on lpc's thin questions, then a stop for a blind before-and-after test of answers. Signposts, the Desert world and other traditions wait on Mark's ruling on that test.
+
+## 2026-12-16 - Change order: the containment gate covers signpost notes and scholar text (project lead)
+
+Under Mark's adoption of the passage-finding design ("1", 2026-12-16).
+
+**Old.** `tools/check_card_containment.py` kept curation cards out of records, packages and the voice.
+
+**New.** It also keeps out signpost notes (`Build/Ministry/Features/Passage-Finding/signposts/`) and any run of fourteen words from a signposting scholar's treatment (the scholars listed in `cic/engine/passage_finding/signposts/scholars.py`). A record may hold only source text and our own reviewed words. The check fails, rather than skips, when a scholar's file is missing; the CI job adds the scholar files to its checkout.
+
+## 2026-12-16 - Change order: Sandbox search and lead-finder code move into the corpus tools (project lead)
+
+Under Mark's adoption of the passage-finding design ("1", 2026-12-16).
+
+The search (lens, word search, meaning search, fusion, the local models), the lead finder (citation reader, resolver, scholar registry) and the passage contract move from `Sandbox/answering-library/` to `cic/engine/passage_finding/`, held to live-surface discipline, with their tests in CI. The segmenter and the index builder that write the derived passage index stay in the Sandbox under their own change orders; the corpus tools read that index by path, as they read `cic/texts/INDEX.sqlite`. The Sandbox's card pipeline and bench tools now import the moved code from its new home.
+
+## 2026-12-16 - Change order: a gate check or narrowing pass is not a review round (project lead)
+
+Under Mark's adoption of the passage-finding design ("1", 2026-12-16).
+
+The cap of three review rounds counts review files on a document. A gate check, a narrowing pass and the re-check after it are steps of the passage-finding step, before a draft record exists. They are not review rounds and do not count toward the cap. The draft records that come out of the step start their own count at their first record review.
+
+## 2026-12-16 - Change order: dropped passages and "none" questions go in each world's Open Gaps (project lead)
+
+Under Mark's adoption of the passage-finding design ("1", 2026-12-16).
+
+After each passage-finding run, every question the strict reader answered "none", and every passage the gate or the re-check dropped, is logged in that world's `Open_Gaps_Tracking.md` as one numbered entry per run, so thin areas stay visible.
+
+## 2026-12-16 - Rigor comparison, option 5: an in-world voice-and-stance section for every world (project lead)
+
+**Mark's ruling (2026-12-16), in his word:** "A", on option 5 of the rigor comparison (`Build/Ministry/Features/Rigor-Comparison/Report.md`, PR #2019, c45c13eb). Today's engine adopts an in-world voice-and-stance section for every world. Relayed to the build thread by the PM session.
+
+**The evidence.** Arm NL was today's compiled prompt plus the old app's voice-and-stance passages, word for word. Against NR, on the same 45 questions in the same reading round: inside its own time +0.32 (+0.12 to +0.52); embodiment +0.13 (+0.01 to +0.28); tier 1 errors per answer −0.38, 16 against 33; claim support level, 44% against 43%; context −0.16 (−0.27 to −0.04).
+
+**What changes.**
+1. **Engine.** The section is a compiled part of the prompt, not a load-time patch. It is the `voice_craft` field `voice_and_stance`, compiled by `engine/m2/builders.py` as the last standing section above the ground line ("Our own voice and stance"), with no record id and with NL's preface: what is written above it governs where the two differ. The horizon, absence, readability and build-attribution gates read it; it has its own 3,000-word ceiling; `deployed` checks that a pinned prompt holds it verbatim. A world without the field compiles exactly as before, so no pinned package goes stale.
+2. **Its home.** Each passage's text is kept in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and word for word in the record. Reviews sit in the world's `Review-Artifacts/`.
+3. **The six worlds with old prompts: alx, syr, pahc, desert, hal, ijc.** The old app's passages (the `build/phase-1` files `world_manifest.py` loads), with NL's bounds, cleaned to the horizon rule and to the record-talk ruling (2026-12-16, option 3). Nothing else changes. Sonnet cleans; Opus reviews.
+4. **The six worlds with a decided Representative and no old prompt: cappadocian, don, gallic, lpc, rzg, witt.** Fable drafts a matching passage from the world's approved construction material only. Opus reviews within the three-round cap. Representative identity does not change.
+5. **The test.** A world goes live only after an in-plan blind test shows the gain, against the same world without the section, by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md` before any run. A world that does not show it stays without the section and goes to the PM session with its numbers.
+
+**Present-day disclaimers leave the voice passage.** The old desert, hal and ijc passages each said, in the voice, that it is no claim about any church or group today. That speaks from the present, so the horizon rule bars it from the voice. The Opus cleaning reviews required the cut to be flagged rather than dropped. The PM session ruled (2026-12-16): the cut stands, because horizon guard B already gives the present-day part to the Facilitator, whose present_church and voice_historicity lines carry it. Where it fits the world, a wholly in-world line such as "We speak only for our own years" stays.
+
+Worlds with no decided Representative (aec, hus, jes, latap, meth, obel, rcg, wsyr) get no passage; the fixture world is out of scope. The PM session corrected the build thread's first scope the same day: desert, hal and ijc also had old prompts, so they are cleaned, not drafted by Fable.
+
+No metered spend. Nothing is promoted to live. Work and results: `Build/Ministry/Features/Voice-and-Stance/`.
+
+## 2026-12-17 - Voice and stance, round 1: syr and pahc go live, alx does not
+
+Under "Rigor comparison, option 5: an in-world voice-and-stance section for every world" (2026-12-16). The blind test of alx, syr and pahc ran by the rule filed in `Build/Ministry/Features/Voice-and-Stance/Plan.md`; results in that folder's `Report.md`. Both readers caught all 18 seeded errors; a third reader ruled on 82 answers.
+
+- **syr and pahc meet the rule** and go live: the reviewed passage is set as `voice_craft.voice_and_stance`, kept in `Build/worlds/<code>/<code>_Voice_and_Stance.md`, and both packages are rebuilt and repinned. pahc's honest uncertainty fell (−0.33, −0.53 to −0.12), outside the rule; reported to the PM session.
+- **alx does not meet the rule** (time plus embodiment −0.16, tier 1 errors +0.15 per answer) and stays without the section. Its numbers went to the PM session.
+- **Reviews.** All six old-prompt passages and the six Fable passages were reviewed by Opus within the cap. The don role-label question was withdrawn without a ruling: Mark's 2026-10-20 ruling ("The Representative's role is removed everywhere", Conversation-Chooser Decision-Log) already settles it, and the passage carries no role label.
+- **Cost per turn.** The section adds about 2,500 to 4,200 tokens to the world prompt, inside the cached system block; voice redrafts were 9 in B and 10 in V across 60 turns.

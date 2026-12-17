@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 from typing import Callable, Sequence
 
-from .contract import Passage
+from cic.engine.passage_finding.contract import Passage
 
 MIN_PREFIX_TOKENS = 4300
 MAX_PREFIX_TOKENS = 9000

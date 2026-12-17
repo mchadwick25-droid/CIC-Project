@@ -3,7 +3,7 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from index.catalog import FileEntry
-from index.contract import Passage
+from cic.engine.passage_finding.contract import Passage
 
 FILE_NAME = "fixture_de-lapsis-lat_test.txt"
 

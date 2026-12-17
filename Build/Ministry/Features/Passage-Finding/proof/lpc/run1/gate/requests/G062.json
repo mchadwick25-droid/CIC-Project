@@ -1,0 +1,31 @@
+{
+ "item_id": "G062",
+ "reader": "R2",
+ "work": "Epistle LXXII",
+ "section_heading": "To Jubaianus, Concerning the Baptism of Heretics.",
+ "text_before": "Himself lays down in the Gospel, and says, “He that curseth father or mother, let him die the death;” if He who bids that those who curse their parents after the flesh should be punished and slain, Himself quickens those who revile their heavenly and spiritual Father, and are hostile to the Church, their Mother? An execrable and detestable thing is actually asserted by some, that He who threatens the man who blasphemes against the Holy Spirit, that he shall be guilty of eternal sin, Himself condescends to sanctify those who blaspheme against God the Father with saving baptism. And now, those who think that they must communicate with such as come to the Church without baptism, do not consider that they are becoming partakers with other men’s, yea, with eternal sins, when they admit without baptism those who cannot, except in baptism, put off the sins of their blasphemies.",
+ "passage": "20. Besides, how vain and perverse a thing it is, that when the heretics themselves, having repudiated and forsaken either the error or the wickedness in which they had previously been, acknowledge the truth of the Church, we should mutilate the rights and sacrament of that same truth, and say to those who come to us and repent, that they had obtained remission of sins when they confess that they have sinned, and are for that reason come to seek the pardon of the Church! Wherefore, dearest brother, we ought both firmly to maintain the faith and truth of the Catholic Church, and to teach, and by all the evangelical and apostolical precepts to set forth, the plan of the divine dispensation and unity. 21. Can the power of baptism be greater or of more avail than confession, than suffering, when one confesses Christ before men and is baptized in his own blood? And yet even this baptism does not benefit a heretic, although he has confessed Christ, and been put to death outside the Church, unless the patrons and advocates of heretics declare that the heretics who are slain in a false confession of Christ are martyrs, and assign to them the glory and the crown of martyrdom contrary to the testimony of the apostle, who says that it will profit them nothing although they were burnt and slain.",
+ "text_after": "But if not even the baptism of a public confession and blood can profit a heretic to salvation, because there is no salvation out of the Church, how much less shall it be of advantage to him, if in a hiding-place and a cave of robbers, stained with the contagion of adulterous water, he has not only not put off his old sins, but rather heaped up still newer and greater ones! Wherefore baptism cannot be common to us and to heretics, to whom neither God the Father, nor Christ the Son, nor the Holy Ghost, nor the faith, nor the Church itself, is common. And therefore it behoves those to be baptized who come from heresy to the Church, that so they who are prepared, in the lawful, and true, and only baptism of the holy Church, by divine regeneration, for the kingdom of God, may be born of",
+ "proposal": {
+  "speaker": "Lucian",
+  "setting": {
+   "said_by": "Lucian",
+   "to_whom": "Jubaianus, his dear brother",
+   "occasion": "a letter on the baptism of heretics",
+   "answers": "the view that heretics who come to the Church need not be baptized again"
+  },
+  "claim": "The passage shows that Cyprian says even a heretic's baptism in his own blood does not benefit him, since there is no salvation out of the Church."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

@@ -1,7 +1,7 @@
 from typing import Sequence
 
 from .catalog import FileEntry
-from .contract import Passage
+from cic.engine.passage_finding.contract import Passage
 from .windows import NEIGHBOR_WORDS, Window, neighbor_outside
 
 PROMPT_VERSION = "ctx-1"
