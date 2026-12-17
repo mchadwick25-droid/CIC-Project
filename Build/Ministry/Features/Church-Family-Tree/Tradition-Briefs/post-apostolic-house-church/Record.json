@@ -17,6 +17,10 @@
     {
       "stage": "recheck",
       "result": "OPEN"
+    },
+    {
+      "stage": "outside",
+      "result": "MARK"
     }
   ],
   "outcome": "",
@@ -41,7 +45,8 @@
     "listen-apply": 180190,
     "last-check": 177837,
     "ai-skeptic": 143197,
-    "outside-mend": 245270
+    "outside-mend": 245270,
+    "outside-check": 282981
   },
   "reported": {
     "author": 349407,
@@ -64,6 +69,7 @@
     "listen-apply": 180190,
     "last-check": 177837,
     "ai-skeptic": 143197,
-    "outside-mend": 245270
+    "outside-mend": 245270,
+    "outside-check": 282981
   }
 }
