@@ -401,3 +401,11 @@ This closes "The present-day lines and the Rabbula correction, findings of the N
 "The syr-09 turn ground offers one unrelated record, 2026-12-16" stays open. `syr.dw.outsiders-empire` carries the probe's cell (F3-E), and the offered `syr.term.catholicos` carries F3-I. So the cause lies in cell routing or the full-text fallback. Tracing it needs the sealed question, which a build thread must not read. Owner: the session that holds the sealed set (the rigor-comparison or validation session).
 
 Status: CLOSED for entry 60. Entry 61 stays OPEN. Owner: the engine thread, and the sealed-set holder for entry 61.
+
+## 66. The voice-and-stance section goes live, 2026-12-17
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world's passage is the old app prompt's (sha256 `5f0f663a…`, NL bounds), cleaned to the horizon rule and the record-talk ruling. Opus review R1 not approved (4 blocking), R2 approved (`Review-Artifacts/syr_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`).
+
+The blind test met the filed rule (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 1): inside its own time plus embodiment +0.26 (+0.06 to +0.45), tier 1 errors −0.15 per answer, tier 1 or 2 errors −0.65 (−1.05 to −0.25), source accuracy +0.08, rigor +0.07. The passage is now `voice_craft.voice_and_stance` and `syr_Voice_and_Stance.md`; the package was rebuilt and repinned.
+
+Status: CLOSED. Owner: the voice-and-stance build thread.

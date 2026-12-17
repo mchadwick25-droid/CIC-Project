@@ -13,7 +13,7 @@ source by any path - which a live M3 admission probe did produce,
 [[desert.voice.craft]] on f3-t-probe-01. Synthetic fixture records, same
 discipline as test_demo_tagging.py's own.
 """
-from engine.m2.builders import _GROUND_LINE, build_prompt
+from engine.m2.builders import _GROUND_LINE, VOICE_AND_STANCE_HEADER, VOICE_AND_STANCE_PREFACE, build_prompt
 
 CRAFT = {
     "id": "fix.voice.craft",
@@ -187,3 +187,27 @@ def test_quote_records_are_not_listed_in_the_prompt():
     assert prompt == _prompt()
     assert "fix.quote.witness-saying" not in prompt
     assert "with our own eyes" not in prompt
+
+
+STANCE = "We speak of our life the way a people speaks of itself.\n\nWhen a question comes, we answer it from the table in front of us."
+
+
+def _stance_prompt() -> str:
+    craft = dict(CRAFT, voice_and_stance=STANCE)
+    return build_prompt({**REPOSITORY, craft["id"]: craft}, REGISTRY_ENTRY).decode("utf-8")
+
+
+def test_voice_and_stance_is_the_last_standing_section_and_carries_no_id():
+    """It stands directly above the ground line, after the guard section,
+    so every section above it governs where the two differ."""
+    prompt = _stance_prompt()
+    section = f"## {VOICE_AND_STANCE_HEADER}\n\n{VOICE_AND_STANCE_PREFACE}\n\n{STANCE}\n\n{_GROUND_LINE}"
+    assert section in prompt
+    assert prompt.index("## What we keep out of our answers") < prompt.index(f"## {VOICE_AND_STANCE_HEADER}")
+    head = prompt[prompt.index(f"## {VOICE_AND_STANCE_HEADER}"):prompt.index(_GROUND_LINE)]
+    assert "[[" not in head
+
+
+def test_a_world_without_voice_and_stance_compiles_as_before():
+    assert f"## {VOICE_AND_STANCE_HEADER}" not in _prompt()
+    assert _prompt() == build_prompt({**REPOSITORY, CRAFT["id"]: dict(CRAFT, voice_and_stance="  ")}, REGISTRY_ENTRY).decode("utf-8")
