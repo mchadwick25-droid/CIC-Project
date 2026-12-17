@@ -9295,3 +9295,11 @@ The release number said only that links had changed. Between releases 60 (2026-1
 ## 2026-12-17 — E10S-6 carried out as evidence packs (PM thread, under Mark's rulings of 2026-12-14)
 
 **Done (the CFT/CiC project manager session, 2026-12-16 and 2026-12-17, option A as for E10S-5).** 35 tradition packs in six regional slices: ENTER 15, LINK 4, WAIT 16. Also the register rows (Q4 b), the successors (Q2 a and Q11 a, as a proposal for Mark), the WE H-5 pass and the contested claims each item will need (Q12 a). 165 cited lines, each found word for word in its file by two methods. Drafted on Sonnet; Opus reviewed in three rounds, the cap. The rows are written later through the Brief Engine. Files: `Build/Ministry/Operations/Audits/2026-12-17_era10-e10s6-evidence/`. Open-Gaps 554.
+
+## 2026-12-17 — Two era 9 successors ruled (Mark, 2026-12-17)
+
+**Decided (Mark, 2026-12-17, relayed by the CFT/CiC project manager session): "Follow your recommendations"** on Open-Gaps 554 (c).
+- VIII.4, the Holiness movement: its successor is a wider row, the Holiness churches after 1906, with the Church of the Nazarene as one named member among several, not the Nazarene alone. It waits until held texts are found. No other church is named on the record until a held source supports it.
+- VIII.24, the Sunday school and Bible institute movement: it ends at c. 1900 with no successor for now.
+
+**Done.** Both are wants on the Library's list (`Build/Ministry/Features/Source-Library/CFT-Wants.md`, "Later — queued"). The proactive download queue takes only editions verified against a host, and the wants register is generated from world records, so neither fits a want with no edition found yet. Open-Gaps 555 updates 554 (c).
