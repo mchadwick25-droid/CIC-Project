@@ -11,9 +11,9 @@
 
 ## Parts
 
-Part one stands alone. In a tradition or a cross-church movement, part one is the whole picture: who they were across their whole time, what they gave themselves to, how they lived, what pressed on them and what came of them. A listener who stops there has the tradition.
+Part one stands alone. In a tradition or a cross-church movement, part one is the whole picture: who they were across their whole time, what they gave themselves to, how they lived, what pressed on them and what came of them. A listener who stops there has the tradition. It names the main happenings and tells none of them in full. Each is told once, later, where it falls in time.
 
-A later part goes deeper into something part one named. It is never a new story, and never the next stretch of years. Each later part can be started by itself.
+The later parts tell the story once, in time order, from its start to its end. Part two goes back to the start, once, and says so aloud. Each later part tells one story through to its end. Where the next story began before that end, the next part steps back to its own start and says when aloud. The parts go in order of where each starts: none steps back to before the one before it began. Each happening is told in full in the one part where it falls. A person is introduced once; a later part may recall who they are in a few words, never introduce them again. Each later part can be started by itself.
 
 - Each part has a title from the subject's own story: a place, a time or an act.
 - A later part opens as part one does, on one moment, image or line from the record, and gives who, where and when through it by its third sentence. It never opens by saying the center or the brief's premise again.
