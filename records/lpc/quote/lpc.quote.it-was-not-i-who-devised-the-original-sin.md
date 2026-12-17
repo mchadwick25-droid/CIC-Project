@@ -12,7 +12,7 @@ use_note:
   not_for:
     - "a claim that the whole church agreed on original sin in the form Augustine gives it"
     - "a claim about how original sin passes from parent to child"
-    - "a claim that unbaptised infants are lost"
+    - "a claim that unbaptized infants are lost"
   years: {from: 418, to: 420}
   status: reviewed
 confidence:
@@ -32,7 +32,7 @@ retrieval:
   - "participant asks whether original sin was Augustine's invention"
   prefer_instead: []
 claim_guards:
-- "The passage says nothing of infants who die unbaptised or of how the sin is passed on; the speaker must not add either."
+- "The passage says nothing of infants who die unbaptized or of how the sin is passed on; the speaker must not add either."
 relations: []
 text: "It was not I who devised the original sin, which the catholic faith holds from ancient times; but you, who deny it, are undoubtedly an innovating heretic. In the judgment of God, all are in the devil’s power, born in sin, unless they are regenerated in Christ."
 speaker_or_author: lpc.figure.augustine
