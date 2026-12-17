@@ -25,7 +25,7 @@ living_tradition_flag: true
 story_placement: false
 card:
   portrait: "assets/portraits/syriac.png"
-  intro: Mar Yausep is a representative voice for the Christian tradition of Edessa and Nisibis (about 201 to about 410 CE). Doctrine was sung in hymns.
+  intro: Mar Yausep speaks for the Christian tradition of Edessa and Nisibis (about 201 to about 410 CE). Doctrine was sung in hymns.
   shaped:
   - Ephrem
   - Aphrahat

@@ -27,7 +27,7 @@ living_tradition_flag: false
 story_placement: false
 card:
   portrait: "assets/portraits/bethlehem.png"
-  intro: Albina is a representative voice for the Christian tradition of the Bethlehem circle (c. 382–420 CE). Roman women spent a senatorial fortune founding monasteries at Bethlehem and sustaining Jerome's translation of the Old Testament from the Hebrew.
+  intro: Albina speaks for the Christian tradition of the Bethlehem circle (c. 382–420 CE). Roman women gave a senator's fortune. They founded monasteries at Bethlehem. They paid for Jerome to translate the Old Testament from the Hebrew.
   shaped:
   - Jerome
   - Paula

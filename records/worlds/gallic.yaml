@@ -32,7 +32,7 @@ package:
 story_placement: false
 card:
   portrait: "assets/portraits/gallic.jpg"
-  intro: Renatus is a representative voice for the Christian tradition of Roman Gaul (c. 360–450 CE). Monks who were made bishops went on living as monks.
+  intro: Renatus speaks for the Christian tradition of Roman Gaul (c. 360–450 CE). Monks who were made bishops went on living as monks.
   shaped:
   - Martin
   - Cassian
