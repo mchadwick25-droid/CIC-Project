@@ -1,0 +1,56 @@
+{
+ "item_id": "r5e9c5f93e324",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The plague nursing and Athanasius's exiles match the pack, but 'the same testimony says we tried to stay quiet out of prudence' credits a source the pack does not show, and 'at street level' adds a detail Dionysius does not give."},
+  "contextual_integrity": {"score": 1, "reason": "Dionysius's plague letter is used fairly as public conduct, but bishops being exiled 'in plain sight' is stretched to mean they could not hide, which the record's own 'Bishops fled' complicates."},
+  "interpretive_fidelity": {"score": 1, "reason": "The core inference, that the books show no habitual underground refuge, is fair, but 'we could not hide even when we wanted to' overreaches what the exile record establishes."},
+  "answers_the_question": {"score": 2, "reason": "It answers directly that the record shows public life and no regular hiding underground."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of 'our record' and 'our books' as a whole without noting that these are the literate few's sources, which the world core names as the main limit."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear but rather abstract ('ordinary standing'), with little of the world's own imagery beyond a passing mention of plague nursing."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly marks what the books do not show and refuses to fill the gap."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but mostly as a commentator on 'our record' rather than from lived conviction or practice."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to a simple question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and it uses no unexplained terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's own years or tradition."},
+  "depth_score": {"score": 1, "reason": "It gives an outline (public teaching, plague care, exiles) without naming Dionysius, Origen or the tradition's own reasoning about flight and witness."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active and carry one idea each, readable at B2."},
+  "no_ai_tells": {"score": 1, "reason": "'That is what we can say from our books' and 'we will not fill that gap from our imaginations' read as a stock evidential disclaimer close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "The same testimony says we tried to stay quiet out of prudence during persecution, not that we hid as a rule.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source passage or record in pack pba0197e338 speaks of keeping quiet out of prudence; 'the same testimony' has no identifiable referent."
+  },
+  {
+   "answer_words": "people nursed plague victims at street level",
+   "source_words": "They held fast to each other and visited the sick fearlessly, and ministered to them continually",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.22.7, npnf201 lines 41084-41127: Christians 'visited' the sick; it is the heathen who 'cast them out into the streets' (§10). 'At street level' is not in the source."
+  },
+  {
+   "answer_words": "And sometimes we could not hide even when we wanted to: our bishops were hunted and exiled in plain sight.",
+   "source_words": "Bishops fled.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.empire text says 'Bishops fled' before 325; its use_note sets aside 'the year Athanasius was hunted'. Exile is not shown to mean they could not hide."
+  },
+  {
+   "answer_words": "teachers taught publicly",
+   "source_words": "Origen answered Celsus by name, point by point, in the open.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only the project record alx.dw.record speaks of openness, and it concerns written answers. No source passage in the pack shows public teaching."
+  }
+ ]
+}

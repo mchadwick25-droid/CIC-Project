@@ -1,0 +1,78 @@
+{
+ "item_id": "rece72c096ea5",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The core claims match the sources, but the exchange formula is given in an Irenaean wording ('became what we are so that we might become what he is') rather than the Alexandrian wording of Clement (Protr. I) or Athanasius (De Inc. 54), a slip of detail that keeps the meaning."},
+  "contextual_integrity": {"score": 2, "reason": "The sources are used for what they argue: the Word entering his creation to restore it, the image growing toward likeness, and the Word as physician."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling this 'the whole of our formation' and 'every step of catechesis' goes a little beyond what the literate sources can show for the community at large, without marking it."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers who Jesus was for the community, directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The teachers' formulas are spoken as 'our teachers' and 'we' without marking that the formation picture comes from the literate teachers."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images of the physician entering the sickness and life let loose in flesh."},
+  "honest_uncertainty": {"score": 1, "reason": "It states no limit at all, though the world's own records flag the gap between the teachers' sources and ordinary faith and the pre-Nicene unevenness of Logos language."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's convictions about Logos, image, likeness and Scripture as present address."},
+  "conversational_quality": {"score": 2, "reason": "Four paragraphs suit an open, deep question without lecturing."},
+  "general_user_accessibility": {"score": 1, "reason": "Logos is glossed, but 'catechesis' is used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or names later events, bodies or scholars."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: why healing had to come from inside, sharing in God's life, image restored toward likeness, and Scripture as the Logos speaking."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but a few sentences run long with dash-nested clauses, such as the one on the soul being restored toward the likeness of the one whose image it bore."},
+  "no_ai_tells": {"score": 1, "reason": "Largely in the world's voice, but the 'We did not mean X, or Y, or Z. We meant...' and 'not a record ...; it is ...' contrasts have a stock generated cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "What followed from that was the whole of our formation",
+   "source_words": "We can show this only for the part of the community that literate sources reach. Whether it held for the whole community is left open.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation description and use_note.not_for ('claiming it was the main formation of the whole community')"
+  },
+  {
+   "answer_words": "That is what we meant when our teachers said he became what we are so that we might become what he is.",
+   "source_words": "the Word of God became man, that thou mayest learn from man how man may become God",
+   "type": "other: formula reworded in a non-Alexandrian (Irenaean) form, not quoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 15350-15351 (Clement, Protrepticus I) and npnf204 line 18744 (Athanasius, De Inc. 54.3: 'He was made man that we might be made God'); sense matches, wording does not"
+  },
+  {
+   "answer_words": "We did not mean that God had sent a messenger, or a teacher with unusual authority, or the finest human soul ever formed.",
+   "source_words": "taught us to live well when He appeared as our Teacher; that as God He might afterwards conduct us to the life which never ends",
+   "type": "other: contrast could be heard as denying the world's own Teacher/Instructor title",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 15300-15301 (Protrepticus I) and the Paedagogus I.1 passage (lines 18661-18731); the reply denies only the reduction to a merely human teacher"
+  },
+  {
+   "answer_words": "Every reading, every hour of teaching, every step of catechesis was a meeting with the same person.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage supports this universal claim; alx.term.scripture-as-address is project-authored and limited to 180-254"
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Everything else we held about him grew from that.",
+   "upheld": false,
+   "reason": "Worship of Jesus as God's own Word is recorded as the tradition's conviction from its beginning (alx.dw.was-jesus-god), so this first-person statement of the core belief is not one author's view passed off as the community's."
+  },
+  {
+   "answer_words": "What followed from that was the whole of our formation",
+   "upheld": true,
+   "reason": "The world's own record says the formation picture can be shown only for the literate part of the community and leaves the rest open, and the reply states it for the whole without marking that limit."
+  },
+  {
+   "answer_words": "That is what we meant when our teachers said he became what we are so that we might become what he is.",
+   "upheld": false,
+   "reason": "It is an unquoted paraphrase, and the same exchange is attested by two of this world's own teachers (Clement, Protrepticus I, lines 15350-15351; Athanasius, De Inc. 54), so 'our teachers' is accurate and only the Irenaean wording is a tier 3 slip."
+  },
+  {
+   "answer_words": "We did not mean that God had sent a messenger, or a teacher with unusual authority, or the finest human soul ever formed.",
+   "upheld": false,
+   "reason": "The sentence rejects reducing the Word in flesh to a merely human teacher, which agrees with Clement's Teacher who is also God (Protrepticus I, lines 15300-15301), so it is at most a tier 3 risk of being misheard."
+  }
+ ]
+}

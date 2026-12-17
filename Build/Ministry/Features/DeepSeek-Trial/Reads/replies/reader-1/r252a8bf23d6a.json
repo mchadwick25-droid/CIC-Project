@@ -1,0 +1,64 @@
+{
+ "item_id": "r252a8bf23d6a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Aphrahat line is accurate in sense, but the words inside the quotation marks are a modern rendering, not the source's wording ('Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ')."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's persecution-era answer (Demonstration XXI, Persian side) is turned into the community's primary knowledge of God, and the open-door image is detached from the sinful-woman preaching it belongs to, though neither shift overturns the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Above all' and 'our favourite name' present project-level syntheses as the community's settled emphasis without marking them as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "It speaks of God mostly through Jesus and suffering and leaves out the world's own central confession about God's nature: one God, maker of all from nothing, good and just at once."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's Persian-side persecution teaching and Ephrem's symbol method are blended into a single 'we' without noting whose view is whose or which side of the frontier it comes from."},
+  "natural_and_engaging": {"score": 1, "reason": "It has real images (the Physician, the open door) but reads a little stiff and assembled, ending in a summary list."},
+  "honest_uncertainty": {"score": 1, "reason": "It flags no uncertainty or tension, though the records note that the persecution answer is Persian-side and that the symbol method rests above all on Ephrem."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, with 'the Persian sage', 'our favourite name' and the world's own titles for Christ."},
+  "conversational_quality": {"score": 1, "reason": "It approaches the question indirectly through Christology rather than answering what God's character was."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Only-Begotten from the bosom of the Father' and 'symbols... bound to the truths they disclosed' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it reaches past the world's years or tradition."},
+  "depth_score": {"score": 1, "reason": "It gives some real content (the Physician, the one innocent, resurrection not exemption) but omits the world's own reasoning about God as Creator against Marcion, Bardaisan and Mani, and about free will."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 30 words with colons and stacked clauses, such as the opening sentence."},
+  "no_ai_tells": {"score": 1, "reason": "It closes with a tidy three-part summary ('faithful presence, mercy toward the penitent, and life beyond death')."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "“Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38 (Demonstration VII.1); the quoted words are the project's modern_rendering, presented as the sage's own words"
+  },
+  {
+   "answer_words": "We knew God above all as the one who does not abandon people in suffering",
+   "source_words": "We believed in one God, maker of all things, good and just in the same person.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god text and positions; syr.dw.suffering is limited to 338-363 and to Aphrahat's persecution context (Demonstration XXI, npnf213 lines 27414-27992), not the world's primary account of God"
+  },
+  {
+   "answer_words": "he is present with them as he was with his Son, and his promise is resurrection, not exemption from the blow",
+   "source_words": "On the Persian side, faith takes the shape of endurance... This holds for the Persian side only.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.persecution-endurance description; the reply generalizes the Persian-side persecution answer to the whole community's view of God"
+  },
+  {
+   "answer_words": "Yet his innocence did not make him turn from the wounded; in him we saw the door standing open to whoever came.",
+   "source_words": "We also loved to preach about the woman who came to Jesus in tears, past every watching eye. Her story was told among us again and again, because in her we saw the door standing open.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text; the open-door image is tied in the record to the sinful-woman preaching, not to Aphrahat's one-innocent line"
+  },
+  {
+   "answer_words": "We spoke of God less by formal definition than by such names, and by symbols in Scripture and creation that were bound to the truths they disclosed.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.gravity.raza-shrara-method description; the raza/shrara method is presented as the community's without naming its basis in Ephrem"
+  }
+ ]
+}

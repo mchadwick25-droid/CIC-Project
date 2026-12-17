@@ -1,0 +1,72 @@
+{
+ "item_id": "r20f55325e87e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Death's rule from Adam matches Aphrahat XXII, but 'had not sinned the way Adam did' narrows the source's 'those who had not sinned'."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's death-from-Adam teaching is used fairly, but his own 'sentence of judgment' language is set aside to deny a 'courtroom verdict'."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The emphasis in our own teaching fell on healing more than on guilt' outruns the record's 'healing as much as pardon'."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is given as 'our own teaching' for the whole community, and no author is named."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with images of death's kingdom and the wound."},
+  "honest_uncertainty": {"score": 1, "reason": "It states as settled that 'we did not ... argue' about infant guilt, an absence the sources cannot fully establish."},
+  "world_embodiment": {"score": 1, "reason": "It speaks mostly from within, but comments from outside on how 'that question now frames it'."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it easily."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'Not the way that question now frames it' and 'That framing belongs to a later argument, not to ours' claim knowledge of later debates and speak from the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the core of death's rule and the cross, but little of the tradition's own reasoning or images beyond that."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and clear, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The opening 'No. Not the way that question now frames it.' and the tidy closing triad carry assistant cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "That framing belongs to a later argument, not to ours.",
+   "source_words": "'original guilt' and 'transubstantiation' are later frames: the record answers beside them, not inside them",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.adam-grace, tensions: the Representative claims knowledge of a later argument, which belongs to the project's view, not the speaker's own."
+  },
+  {
+   "answer_words": "No. Not the way that question now frames it.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: framing by 'now' places the speaker in the visitor's present."
+  },
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "other: paraphrase narrows the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1."
+  },
+  {
+   "answer_words": "A sickness in the human race, more than a courtroom verdict passed on infants.",
+   "source_words": "They know that by the sentence of judgment death has held sway ... the sentence of death was passed upon his progeny",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1-2: Aphrahat himself uses judicial 'sentence' language about Adam's progeny."
+  },
+  {
+   "answer_words": "The emphasis in our own teaching fell on healing more than on guilt.",
+   "source_words": "Christ took sin and nailed it to the cross; salvation is healing as much as pardon",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.adam-grace, positions: 'as much as', not 'more than'."
+  },
+  {
+   "answer_words": "The Physician came for the wounded",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage calls Christ the Physician; Hallock VII is not resolved in the pack."
+  }
+ ]
+}

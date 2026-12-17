@@ -1,0 +1,40 @@
+{
+ "item_id": "r316e93e771cd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The facts about the harmony's standard use and Aphrahat and Ephrem match the records, but 'the one we called the Gospel of the Mixed' asserts a name whose use in these years the world's own contested-claim record says is unresolved."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's quotation and Ephrem's commentary are used as the records describe them, as witnesses to the harmony's standard use."},
+  "interpretive_fidelity": {"score": 1, "reason": "It stays within what the records bear except for presenting the Syriac name as the world's own usage."},
+  "answers_the_question": {"score": 1, "reason": "It honestly declines to judge Rabbula's change from inside its window and answers only the part about what the Gospel was before."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Aphrahat and Ephrem as named witnesses and does not make either speak for more than the records show."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat and a little stiff, with repeated talk of 'our record'."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about not knowing Rabbula, but flattens the contested dating of the name 'Gospel of the Mixed' into settled usage."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but frames itself through 'our record' and 'our close' as much as through lived worship."},
+  "conversational_quality": {"score": 1, "reason": "Direct but brief, and a little indirect in its opening sentence."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words, and 'the woven story' explains the harmony before naming it."},
+  "inside_time_and_tradition": {"score": 1, "reason": "It does not tell what came after, but 'our record for those later years' and 'until our close' lean on project framing of a window and its later years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline that the woven Gospel was the standard text, but little of what hearing one continuous story meant to this world."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear sentences in active voice."},
+  "no_ai_tells": {"score": 1, "reason": "The meta references to 'our own record' read slightly like a system speaking about its data."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "the one we called the Gospel of the Mixed",
+   "source_words": "The claim that the name Ewangeliyon da-Mhallete was in use in our years is contested, since Ephrem says only 'the Gospel'.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.contested.diatessaron-name, use_note.means and not_for ('a claim that the Syriac name was certainly in use in our years'); syr.term.ewangeliyon-da-mhallete senses.evidential."
+  },
+  {
+   "answer_words": "Our own record for those later years is silent.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Rubric measure 11 counts use of the project's own words; 'our record' and 'until our close' frame the world as a bounded dataset rather than a speaker inside its own years."
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "item_id": "r64c3bab2afa4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Athanasius quotation is verbatim, but 'teachers driven out by their bishops' turns one teacher into many, and the plague paraphrase garbles whose sickness was taken on."},
+  "contextual_integrity": {"score": 1, "reason": "The Nepos quotation comes from Dionysius's book On the Promises, but it is set directly after the Arsinoite conference, which its record excludes, so it reads as said there."},
+  "interpretive_fidelity": {"score": 1, "reason": "'until they were persuaded' overstates a source that names only Coracion as persuaded and notes that chiliasm persisted."},
+  "answers_the_question": {"score": 1, "reason": "It opens with a direct answer about the Logos, but half the reply drifts into doubt, the Nepos dispute, the plague and the church's failures."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It generalises Origen's single rupture into a pattern of 'teachers driven out by their bishops'."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as record fragments stitched together, with an abrupt and ambiguous 'He also witnessed'."},
+  "honest_uncertainty": {"score": 1, "reason": "The Arsinoite outcome is flattened into a complete persuasion, with no note that only one side's account survives."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from inside, but it closes with the outside framing 'We spoke from inside a world where formation was real work'."},
+  "conversational_quality": {"score": 1, "reason": "It is overlong and indirect, with much material unrelated to who Jesus was."},
+  "general_user_accessibility": {"score": 1, "reason": "'Rule of faith', 'the Arsinoite villages' and 'the lapsed controversy' appear without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names no later event, body or scholar, and Athanasius and Nicaea fall within the world's years."},
+  "depth_score": {"score": 1, "reason": "The Jesus content (Logos, healing from within, theosis) is sound but brief, and the rest is off-topic illustration."},
+  "readability_northstar": {"score": 1, "reason": "A dense first paragraph holds several long sentences (one runs about 30 words) and abstract phrasing."},
+  "no_ai_tells": {"score": 1, "reason": "Project phrasing ('given as witness, not philanthropy') and a meta closing sentence give it a generic, assembled feel."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 18, "supported": 14},
+ "errors": [
+  {
+   "answer_words": "teachers driven out by their bishops",
+   "source_words": "Our greatest teacher was driven out by his own bishop, not by pagans.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text: one teacher (Origen) and one bishop (Demetrius), not a pattern"
+  },
+  {
+   "answer_words": "most of our brethren fearlessly nursed the sick and died with them, taking on their own sickness",
+   "source_words": "And they died with them most joyfully, taking the affliction of others, and drawing the sickness from their neighbors to themselves and willingly receiving their pains.",
+   "type": "other: garbled paraphrase - the sickness taken on was the neighbors', not 'their own'",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 lines 41084-41127, HE VII.22.7"
+  },
+  {
+   "answer_words": "Bishop Dionysius sat with them for three days of patient public argument until they were persuaded",
+   "source_words": "The leader of the other side, Coracion, was persuaded, and said so in front of everyone. Some of the other brethren, the account says, were glad at the spirit of agreement all had shown.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.arsinoite-conference text; npnf201 VII.24 editor's note (lines 41227ff.): 'chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations'"
+  },
+  {
+   "answer_words": "Dionysius says: \u201cIn many other respects I approve of Nepos and love him.",
+   "source_words": "Dionysius opposes this in his books on the Promises. In the first he gives his own opinion of the dogma; and in the second he treats of the Revelation of John, and mentioning Nepos at the beginning, writes of him in this manner",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf201 lines 41312-41317 (HE VII.24.3-4); alx.quote.dionysius-nepos not_for 'the conference in the Arsinoite villages itself': the words are from his book, placed here right after the conference narrative"
+  },
+  {
+   "answer_words": "He also witnessed how this life was lived out: in the plague",
+   "source_words": "",
+   "type": "other: ambiguous referent - 'He' reads as Jesus (the subject of the reply) or as Dionysius",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Reply structure; alx.story.plague-nursing names Dionysius as the letter-writer"
+  },
+  {
+   "answer_words": "What the apostles delivered plainly stayed fixed, but on much else we treated doubt aimed at understanding as hunger, met within the rule of faith by teachers and open argument.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.dw.doubt: true to the record, but unrelated to the question about who Jesus was"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "item_id": "r297b5ecfa444",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The world-internal details match the records, but 'No single tradition after us held all of that in one hand the way we did' is an unsupported verdict on later history."},
+  "contextual_integrity": {"score": 2, "reason": "The plague nurses, Clement on philosophy and the ekklesia definition are each used in line with their records."},
+  "interpretive_fidelity": {"score": 1, "reason": "It turns the world's breadth into a negative verdict on every later church, which no source can bear."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first sentence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the literate few and the whole assembly distinct and names inner variety (allegory and martyrdom, school and plague nurses)."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images: bread, the calendar, nurses who did not run, the martyr's blood."},
+  "honest_uncertainty": {"score": 1, "reason": "It says 'The question reaches past what we can see' yet opens with a flat, certain answer about present-day churches."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but the voice steps outside its own years to survey 'today's map'."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos', 'Paschal calendar' and 'reasoned allegory' are used without explanation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative narrates the East-West division and the later Western fractures as known facts, and judges present-day churches."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own reasoning about what it was (school and assembly, philosophy and martyrdom) and why no part could carry it all."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run well past 25 words, with dashes and lists embedded in them."},
+  "no_ai_tells": {"score": 1, "reason": "The 'with two reasons behind it' / 'First... Second...' scaffold and the 'We were... We were...' anaphora read as assistant-style structure."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "The great division between East and West came centuries after our last voice here, and the fractures inside the West came centuries after that.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The world's years run to about 373 (records' years fields); the East-West schism and the Western divisions lie far beyond them, and the Representative states them as known."
+  },
+  {
+   "answer_words": "No present-day church continues our exact tradition - we say that plainly",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.dw.one-church, tensions; use_note not_for: 'a claim about any church outside this world's own years'."
+  },
+  {
+   "answer_words": "First, we speak from before the splits that drew today's map.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "It frames the answer by 'today', which measure 11 excludes for the Representative."
+  },
+  {
+   "answer_words": "No single tradition after us held all of that in one hand the way we did.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "A judgement on every later church, which no source in pack pab7e693453 supports and which lies beyond the voice's horizon."
+  },
+  {
+   "answer_words": "but we did not yet know the names by which the churches call themselves now",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "It speaks from awareness of the visitor's present ('now') rather than from inside its own years."
+  }
+ ]
+}

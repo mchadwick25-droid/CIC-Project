@@ -1,0 +1,72 @@
+{
+ "item_id": "r2ab77359bd76",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The flat 'we never claimed that' is contradicted by Clement's own words that 'the ancient and Catholic Church is alone', and the Clement quotation gives the modern rendering in place of the source's words."},
+  "contextual_integrity": {"score": 0, "reason": "Clement's line on philosophy as a preparation for the Greeks is about pagan learning before Christ, but here it is turned into evidence against church exclusivity, a question on which the same author takes the opposite line."},
+  "interpretive_fidelity": {"score": 0, "reason": "It claims the world's deepest teachers refused to call their church the one true church, which the sources do not bear and which Clement's Stromateis VII.17 denies."},
+  "answers_the_question": {"score": 2, "reason": "It answers the challenge at once and directly with 'No'."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks for 'our deepest teachers' as a group and turns the Alexandrian community's own fight over the lapsed into something done by 'some churches'."},
+  "natural_and_engaging": {"score": 1, "reason": "The voice is engaged, but the second paragraph jumps between Gnostics, hamartia, the lapsed and the John story without a clear thread."},
+  "honest_uncertainty": {"score": 1, "reason": "It keeps the John story as Clement's handed-down tradition, but it states a contested and largely false self-description as settled fact."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community, with its own stories and words."},
+  "conversational_quality": {"score": 1, "reason": "For a pointed yes-or-no challenge it wanders into hamartia and the plague, which do not bear on the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Logos' is used without explanation, though gnosis and hamartia get glosses."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is spoken of as known."},
+  "depth_score": {"score": 1, "reason": "It names real material (true gnosis, the John story, the plague letter, Clement on philosophy), but it misses the tradition's own reasoning on what the one Church is."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 25 words, for example the Gnostic sentence and the plague sentence."},
+  "no_ai_tells": {"score": 1, "reason": "The last sentence is a tidy, balanced summary close in an assistant cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "No, we never claimed that.",
+   "source_words": "it is my opinion that the true Church, that which is really ancient, is one, and that in it those who according to God’s purpose are just, are enrolled. ... we say that the ancient and Catholic Church is alone",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Clement, Stromateis VII.17, anf02 lines 52988-53008. The same chapter calls the rival groups 'heresies' that 'strive to cut asunder' the one Church into sects."
+  },
+  {
+   "answer_words": "To call ourselves the one true church would claim a purity our own history denies and a monopoly on God's work that our deepest teachers refused to claim.",
+   "source_words": "the pre-eminence of the Church, as the principle of union, is, in its oneness, in this surpassing all things else, and having nothing like or equal to itself.",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Clement, Stromateis VII.17, anf02 lines 53010-53012. No source in the pack shows a teacher refusing the claim."
+  },
+  {
+   "answer_words": "But we also saw God at work beyond our visible walls. Clement wrote: “Perhaps, too, philosophy was given to the Greeks directly and in the first place, until the Lord should call the Greeks.",
+   "source_words": "Accordingly, before the advent of the Lord, philosophy was necessary to the Greeks for righteousness. ... And now it becomes conducive to piety; being a kind of preparatory training to those who attain to faith through demonstration.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis I.5, anf02 lines 27890-27894. The passage is about Greek philosophy as preparation for faith. It says nothing about other churches, and the record's not_for warns against reading it as philosophy saving apart from Christ."
+  },
+  {
+   "answer_words": "“Perhaps, too, philosophy was given to the Greeks directly and in the first place, until the Lord should call the Greeks. For philosophy was a guardian to bring the Greek mind to Christ, as the law was for the Hebrews. So philosophy was a preparation. It paved the way for the one who is made perfect in Christ.”",
+   "source_words": "Perchance, too, philosophy was given to the Greeks directly and primarily, till the Lord should call the Greeks. For this was a schoolmaster to bring “the Hellenic mind,” as the law, the Hebrews, “to Christ.” Philosophy, therefore, was a preparation, paving the way for him who is perfected in Christ.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf02 lines 27890-27894. The quoted words are the record's modern_rendering, introduced with 'Clement wrote:' as if they were the source text."
+  },
+  {
+   "answer_words": "and we watched as some churches contested how to bring even the lapsed back",
+   "source_words": "When peace came, the community fought bitterly over them. The strict party demanded they stay out.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.church-failure text. The lapsed controversy was the community's own conflict, which Dionysius took part in, not something it watched in other churches."
+  },
+  {
+   "answer_words": "The Gnostic schools taught a knowing for a secret few, and we countered with gnosis offered to all",
+   "source_words": "Gnostics as to what is unknown and disbelieved by all, but believed and known by a few",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Clement, Stromateis V.1, anf02 Book V opening (pack passage lines 40876ff). Clement says his own true gnosis is 'known by a few', so the clean contrast between Gnostic 'few' and orthodox 'all' is sharper than the source."
+  }
+ ]
+}

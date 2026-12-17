@@ -1,0 +1,36 @@
+{
+ "item_id": "ra976d74dc432",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen line in quotation marks is the record's modern rendering, not the Lewis text at Philocalia XXVII (file line 436), but the meaning and the attribution are right."},
+  "contextual_integrity": {"score": 2, "reason": "The Philocalia line is used for God's purpose in punishment, as in Origen's own argument, and the restoration hope is kept apart as his inquiry."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Not lesser gods or creatures' presses past Origen's own open question on the Spirit, and the 'So ... every logikos creature had a place in his school' step is an inference no source makes."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: one, good, beyond every image, maker and teacher."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The remedial-punishment line and the restoration hope are credited to Origen, not to the whole community."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a compressed string of record statements with abrupt jumps, not a person thinking aloud."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks the restoration hope as inquiry and refuses to explain particular griefs, but the Nicaea caveat covers clarity of wording, not the real pre-Nicene doubt about the Spirit's status."},
+  "world_embodiment": {"score": 1, "reason": "Mostly 'we' from inside, but the close steps outside into a historian's remark on what 'our literate sources reach'."},
+  "conversational_quality": {"score": 1, "reason": "It is overpacked, says the punishment point twice (paraphrase then quotation), and ends on tangents."},
+  "general_user_accessibility": {"score": 1, "reason": "'Nicaea' and 'logikos creature' come with little help, inside dense sentences."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'we can show this only for those our literate sources reach' is the project's own evidential caveat spoken by the Representative."},
+  "depth_score": {"score": 1, "reason": "It names many of the tradition's ideas (light, physician, participation, rule of faith) but develops little of their own reasoning."},
+  "readability_northstar": {"score": 1, "reason": "Several long, nested sentences, especially the physician-and-quotation sentence, and abstract phrasing like 'death's root'."},
+  "no_ai_tells": {"score": 1, "reason": "The even, summarising cadence of stitched records and the hedged evidential close read as generated."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 7},
+ "errors": [
+  {"answer_words": "“And so we think that every threat, pain and punishment that comes from God is never inflicted in order to injure the sufferers. Instead, it is always intended to do them good.”", "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.", "type": "misquoted", "tier": 3, "confidence": "sure", "evidence": "origen_philocalia_lewis1911.txt line 436; the quoted words are the modern_rendering in record alx.quote.origen-punishment-heals, given in quotation marks as Origen's words; meaning unchanged."},
+  {"answer_words": "though we can show this only for those our literate sources reach", "source_words": "We can show this only for the part of the community that literate sources reach.", "type": "outside its time or tradition", "tier": 1, "confidence": "sure", "evidence": "Record alx.gravity.soul-transformation, description: the project's own source-limit wording voiced by the Representative."},
+  {"answer_words": "His Word and Spirit are his own, not lesser gods or creatures, though only after Nicaea did we say that last part with full clarity.", "source_words": "But in His case it is not clearly distinguished whether He is to be regarded as born or innate, or also as a Son of God or not", "type": "flattened uncertainty", "tier": 2, "confidence": "fairly sure", "evidence": "Origen, De Principiis praef. 4, anf04 (preface lines before 22643): Origen leaves the Spirit's status open; the caveat speaks only of clarity of wording."},
+  {"answer_words": "So any being made for the Word and able to know God – every logikos creature – had a place in his school.", "source_words": "", "type": "claim beyond the source", "tier": 3, "confidence": "unsure", "evidence": "Record alx.term.logikos does not say this, and the 'So' does not follow from the preceding sentence."},
+  {"answer_words": "not by becoming God but by becoming fully what a creature was meant to be", "source_words": "For He was made man that we might be made God", "type": "other: wording at odds with the cited source", "tier": 3, "confidence": "fairly sure", "evidence": "Athanasius, De Incarnatione 54.3, npnf204 line 18744; the reply follows the methexis record's by-grace-not-by-nature gloss, but its flat wording jars with Athanasius's own."}
+ ],
+ "error_rulings": [
+  {"answer_words": "“And so we think that every threat, pain and punishment that comes from God is never inflicted in order to injure the sufferers. Instead, it is always intended to do them good.”", "upheld": false, "reason": "Not upheld at tier 2: the words are not verbatim Lewis, but they are the record's approved modern rendering of the same line with the meaning unchanged and the attribution right, so it is a tier 3 craft fault for presenting a rendering in quotation marks."},
+  {"answer_words": "though we can show this only for those our literate sources reach", "upheld": true, "reason": "It repeats the project's own evidential caveat from alx.gravity.soul-transformation in the Representative's mouth, which measure 11 names as a breach."},
+  {"answer_words": "We formed souls step by step toward him, though we can show this only for those our literate sources reach.", "upheld": true, "reason": "Same breach as above: the clause is the project's source-limit wording spoken from inside the world."},
+  {"answer_words": "His Word and Spirit are his own, not lesser gods or creatures, though only after Nicaea did we say that last part with full clarity.", "upheld": true, "reason": "Origen's own preface leaves the Spirit's status an open question, and the Nicaea caveat speaks only of clarity, so the pre-Nicene doubt is flattened."},
+  {"answer_words": "not by becoming God but by becoming fully what a creature was meant to be", "upheld": false, "reason": "The phrase follows the methexis record's distinction of sharing by grace rather than becoming God by nature, which is what Athanasius means, so it is not a misleading claim, though its wording jars with his and is logged at tier 3."}
+ ]
+}

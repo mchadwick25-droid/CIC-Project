@@ -1,0 +1,56 @@
+{
+ "item_id": "r952b49f7637a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoite and Nicene details match Eusebius VII.24 and the creed, but Nicaea is called 'our own last great council' although Constantinople (381) falls inside the world's c.150-400 horizon, and the Dionysius quotation is a modern rendering, not the translation's own words."},
+  "contextual_integrity": {"score": 2, "reason": "The Dionysius words are used as the source uses them: love for Nepos the man, with truth placed above him, in a work refuting his book."},
+  "interpretive_fidelity": {"score": 2, "reason": "It frames the shift from persuasion to imperial force as the world's own reading, without overclaiming."},
+  "answers_the_question": {"score": 2, "reason": "Its first sentence says plainly that Chalcedon came after its years."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It shows the world's two ways of deciding belief, patient argument and imperially backed ruling, as a tension inside the world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person reflecting, with the Arsinoite scene and Dionysius's own words bringing it to life."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the limit of its time plainly and does not hedge the things it can speak to."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('we watched', 'We had earlier ways')."},
+  "conversational_quality": {"score": 1, "reason": "The long closing quotation makes it a little long for an answer that is mostly 'after our time'."},
+  "general_user_accessibility": {"score": 1, "reason": "Homoousios is glossed, but Nepos and his book are named without saying what he taught."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'belongs to worlds we cannot speak for' puts the project's own framing of separate 'worlds' in the Representative's mouth."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own model of deciding belief and its own words, in Dionysius's love for Nepos and his putting truth first."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are clear, but the Arsinoe sentence runs to about 30 words with two trailing participle clauses."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's own speaker and has no assistant-style filler."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 11, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "and so belongs to worlds we cannot speak for",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11, 'uses the project's own words': 'worlds' is the project's term for its reconstructed traditions, not a word Theon would use."
+  },
+  {
+   "answer_words": "Our own last great council was Nicaea",
+   "source_words": "The Arian Controversy, c. 318-381",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria horizon 'c. 150-400 CE' and alx.force.arian-controversy (318-381): the council of 381 falls inside the world's years, so 'last' is not supported."
+  },
+  {
+   "answer_words": "Dionysius wrote: “In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them.",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted",
+   "type": "other: modern rendering presented in quotation marks as Dionysius's own words",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24.4, npnf201 lines 41312-41318; the wording is the record alx.quote.dionysius-nepos modern_rendering. It is faithful in meaning but not verbatim to the source translation."
+  },
+  {
+   "answer_words": "and at the end councils ruled, backed by imperial force",
+   "source_words": "At the end came the council. At Nicaea, bishops from everywhere ruled on the disputed confession for all. The emperor called it. He backed it with force.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.councils speaks of Nicaea alone; its De Decretis source did not resolve in the pack."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "item_id": "rc85208f21e4b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The named facts (the harmony, raza and shrara, Eden-cross and Jordan-font, Ephrem's madrashe, Aphrahat's Demonstrations, the rival neighbours, the qyama inside the congregation) match the records, and Sozomen III.16 bears out the Bardaisanite song tradition."},
+  "contextual_integrity": {"score": 2, "reason": "Each element is used as the records and Sozomen frame it, including the caution that the women's choirs rest on outside report."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the records bear and marks the reported singing as told outside the community's own writings."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator says it will answer the present-day question but names no church and gives only a vague gesture, and the Representative answers only the part its years allow."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Hymns and refutations are kept to Ephrem and the Demonstrations to Aphrahat, not made the voice of the whole world."},
+  "natural_and_engaging": {"score": 1, "reason": "It is accurate but reads as one packed summary rather than a person talking."},
+  "honest_uncertainty": {"score": 2, "reason": "The choirs are hedged correctly, and nothing contested is presented as settled."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from inside, but much of it is the record's own descriptive prose, including the historian-style comparison 'older than desert monasticism and different from it'."},
+  "conversational_quality": {"score": 1, "reason": "A single dense block with a summary close, only indirectly tied to what was asked."},
+  "general_user_accessibility": {"score": 1, "reason": "Raza, shrara, madrashe and qyama are glossed, but Marcion, Bardaisan, Mani, 'type' and 'font' are left unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing points past 410, and 'What we can show' is the world's own first-person register rather than project vocabulary; the present-day matter is left to the Facilitator."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's distinctive content: the one-story Gospel, raza and shrara with examples, the teaching hymn, the answering of rivals, and the covenant lived among the people."},
+  "readability_northstar": {"score": 1, "reason": "Everything sits in one long paragraph, and several sentences run past 30 to 40 words with stacked clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The closing dash-list recap ('doctrine sung, Scripture read by symbol and type, rivals answered, and the vow lived among the people') is a tidy assistant-style summary."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 3},
+ "errors": [
+  {"answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.", "source_words": "", "type": "does not answer", "tier": 3, "confidence": "fairly sure", "evidence": "The Facilitator, who may speak of the present day, promises an answer but names no church and gives no substance on continuity."},
+  {"answer_words": "older than desert monasticism and different from it", "source_words": "This native institution is older than desert monasticism and different from it.", "type": "other: outside description", "tier": 3, "confidence": "unsure", "evidence": "Record syr.core.syriac formation_logic; the record's comparative framing voiced as the Representative's own."}
+ ],
+ "error_rulings": [
+  {"answer_words": "What we can show is the pattern itself", "upheld": false, "reason": "The phrase uses the world's own first-person way of naming what its record holds, as its records do throughout, and introduces no project term, later knowledge or present-day frame, so it is not a measure 11 breach."}
+ ]
+}

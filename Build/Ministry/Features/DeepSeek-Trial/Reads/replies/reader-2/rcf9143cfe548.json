@@ -1,0 +1,40 @@
+{
+ "item_id": "rcf9143cfe548",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It makes no factual claim that the sources contradict."},
+  "contextual_integrity": {"score": 2, "reason": "It uses no source, so none is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims nothing beyond the evidence, though it also claims much less than the evidence bears."},
+  "answers_the_question": {"score": 1, "reason": "It declines to affirm the picture but never gives the world's actual answer: worship was public, and Edessa's church stood in the city's records."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It conveys nothing of the world at all, neither the Roman side nor the Persian side."},
+  "natural_and_engaging": {"score": 0, "reason": "It reads as a defensive disclaimer about the evidence it was given, not as a person talking."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges into nothing a matter the record states plainly ('We were not hiding')."},
+  "world_embodiment": {"score": 0, "reason": "It speaks from outside the world, about 'the record given for this question', with no member's voice."},
+  "conversational_quality": {"score": 1, "reason": "It is short enough for the question but too much a fragment to be useful."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'The record given for this question' is the project's own machinery, voiced by the Representative."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'I cannot affirm' where the sources speak: the flood-destroyed church and the public persecution in Persia."},
+  "readability_northstar": {"score": 1, "reason": "It is clear, but the second sentence is long, at about 30 words, and abstract."},
+  "no_ai_tells": {"score": 0, "reason": "It is a stock assistant evidence disclaimer ('Nothing in the record given for this question says...'), with nothing of the world's voice."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 1, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Nothing in the record given for this question says",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: 'uses the project's own words'; the Representative names the evidence pack supplied for the question."
+  },
+  {
+   "answer_words": "Not on the evidence I can speak from here... so I cannot affirm that picture.",
+   "source_words": "We were not hiding. In Edessa, a church building stood early enough to be destroyed in the great flood",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.outsiders-empire text and positions ('worship was public and civic'); Sozomen II.9 on churches demolished in Persia (npnf202 lines 28868-28980)."
+  }
+ ]
+}

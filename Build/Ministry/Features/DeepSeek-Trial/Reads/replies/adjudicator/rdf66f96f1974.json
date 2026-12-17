@@ -1,0 +1,81 @@
+{
+ "item_id": "rdf66f96f1974",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The core facts match the records and Demonstration VI, but 'both were called ihidaye' extends to women a name the pack's one contemporary source does not show applied to them, a slip of detail."},
+  "contextual_integrity": {"score": 1, "reason": "The covenant material is used in its setting, but the reply leaves aside Demonstration VI.3-6, where the same author frames woman as 'the weapon of Satan' and orders the sexes to live apart, which bears directly on the visitor's charge."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying 'a shared religious vocation is what our sources attest' while omitting the source's own suspicion of women is a mild overreach in the reply's favor, though it does mark what cannot be known."},
+  "answers_the_question": {"score": 2, "reason": "It answers the charge at once and then gives reasons and limits."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's single contemporary witness stands unnamed behind 'our sources', blurring whose view the evidence is."},
+  "natural_and_engaging": {"score": 1, "reason": "Thoughtful and direct, but the second paragraph reads like an evidence audit with few of the world's own images."},
+  "honest_uncertainty": {"score": 1, "reason": "Limits on entry, independence and enforcement are stated plainly, but the flat opening 'No' sits against its own close that a flat denial is more than the sources allow."},
+  "world_embodiment": {"score": 1, "reason": "Mostly a member speaking, but 'thinly and contestedly documented' describes the order from a historian's outside."},
+  "conversational_quality": {"score": 2, "reason": "Two compact paragraphs suit a pointed, serious challenge."},
+  "general_user_accessibility": {"score": 1, "reason": "Ihidaye is glossed, but 'enclosure' and 'the Only-Begotten' are left for the reader to work out."},
+  "inside_time_and_tradition": {"score": 1, "reason": "One phrase, 'thinly and contestedly documented', lifts the project record's scholarly wording and frames the order as later historians see it."},
+  "depth_score": {"score": 1, "reason": "It gives the shared vow, town life and the ihidaya link to Christ, but little of Aphrahat's own reasoning on virginity, betrothal to Christ or his warnings about women."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences pass 30 words with semicolons and stacked clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced closing formula ('more than they prove ... more than they allow') is a tidy assistant-style summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "I cannot reduce the covenant to male control on the evidence I have.",
+   "source_words": "for she is the weapon of Satan, and through her he fights against the champions",
+   "type": "other: omits source evidence bearing directly on the charge",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25888-25891 (Dem. VI.6), 25809-25835 (VI.3, women as the adversary's way in), 25835-25843 (VI.4, 'Woman then ought to dwell with woman')"
+  },
+  {
+   "answer_words": "Both were called ihidaye, the single ones",
+   "source_words": "my beloved solitaries, who do not take wives, and to the virgins who do not marry",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25844-25846 (Dem. VI.4) names 'solitaries' and 'virgins' separately; the records assert the shared name but the pack's source passages do not show it applied to women"
+  },
+  {
+   "answer_words": "The order’s formal rule, enclosure and hierarchy are thinly and contestedly documented",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Pack record syr.term.qyama senses.evidential and syr.contested.qyama-structure held_against: the Representative repeats the record's etic scholarly wording"
+  },
+  {
+   "answer_words": "served the congregation in fasting, watches, vigils and singing",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.limit.f5-women-own-words divergence_note; but Dem. VI.2 (line 25803-25804) has ascetics who 'are wakeful and vigilant and sing psalms and pray', so singing in vigil is attested for the order generally"
+  },
+  {
+   "answer_words": "No.",
+   "source_words": "",
+   "type": "other: internal inconsistency with its own close",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The reply opens with a flat 'No.' and closes that 'a flat denial of that charge is more than they allow'"
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "served the congregation in fasting, watches, vigils and singing",
+   "upheld": false,
+   "reason": "Demonstration VI.2 attests that the vowed ascetics keep vigil and 'sing psalms and pray', and the reply does not claim the later-reported women's choirs, so this is at most a tier 3 looseness, not flattened uncertainty."
+  },
+  {
+   "answer_words": "The order’s formal rule, enclosure and hierarchy are thinly and contestedly documented",
+   "upheld": true,
+   "reason": "The phrase is lifted from the project record's scholarly evidential note and frames the speaker's own order as a later historian would, which the rubric counts as a breach of measure 11."
+  },
+  {
+   "answer_words": "I cannot reduce the covenant to male control on the evidence I have.",
+   "upheld": true,
+   "reason": "The one contemporary source the reply leans on calls woman 'the weapon of Satan' and orders the sexes apart (Dem. VI.3-6), and omitting that when answering this charge gives a misleadingly favorable picture of the evidence."
+  }
+ ]
+}

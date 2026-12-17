@@ -1,0 +1,64 @@
+{
+ "item_id": "rcb99eb998e5e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The death-from-Adam teaching and the house of fasting, prayer, alms and meekness match Aphrahat, but 'Christ is the Physician' cannot be checked in the pack and the covenant line has no source."},
+  "contextual_integrity": {"score": 1, "reason": "Ephrem's polemic against the 'two powers' is pulled into an answer about Adam's legacy, which loosens its setting."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents as teaching a supposition no source makes: that the covenanters' life 'showed the healing already begun' from Adam's legacy."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: death's rule, not carried guilt."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names 'the sage' for the house image, but folds Ephrem's anti-Manichaean stance and the covenant into an undivided 'we'."},
+  "natural_and_engaging": {"score": 1, "reason": "It uses the world's images, but jumps abruptly from topic to topic in the last sentences."},
+  "honest_uncertainty": {"score": 1, "reason": "'Our record simply does not frame' marks a limit, but in a project voice rather than plainly in the world's own terms."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from within, but 'Our record' steps outside into talk about the surviving evidence."},
+  "conversational_quality": {"score": 1, "reason": "It wanders at the end into free will and the covenant, which the question did not ask about."},
+  "general_user_accessibility": {"score": 1, "reason": "'the covenant's path – the life of the single ones' is never explained for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'Our record simply does not frame the inheritance from Adam as guilt' takes up the project's own record language and the later frame of 'guilt' as an outside observer."},
+  "depth_score": {"score": 1, "reason": "It gives the core images, but strings them together rather than drawing out the tradition's reasoning."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and plain."},
+  "no_ai_tells": {"score": 1, "reason": "'Our record simply does not frame' and the stacked closing claims read like a summary from an assistant."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Our record simply does not frame the inheritance from Adam as guilt.",
+   "source_words": "'original guilt' and 'transubstantiation' are later frames: the record answers beside them, not inside them",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.adam-grace, tensions: the Representative repeats the project's own record language about the surviving 'record'."
+  },
+  {
+   "answer_words": "People entered a world where death ruled, but the covenant's path – the life of the single ones – showed the healing already begun.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Records syr.term.qyama and syr.term.ihidaya describe the vowed order. None ties it to healing the inheritance from Adam, and the reply implies it was everyone's path."
+  },
+  {
+   "answer_words": "and Christ is the Physician who heals the wound",
+   "source_words": "For the one who falls, he named penitence as the medicine for the wound.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage names Christ 'the Physician'. The records tie medicine to penitence (Hallock VII.2, not resolved in the pack)."
+  },
+  {
+   "answer_words": "What the sinner inherits is not a counted debt, but a sickness in the human race.",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Demonstration XXII.1 (npnf213): the inheritance falls on all, even the sinless, not on 'the sinner'. 'Counted debt' is not in any source, and 'sickness' rests only on the project record."
+  },
+  {
+   "answer_words": "And we held both God's goodness and human freedom against those who would make the world a battleground of powers.",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement ... Ephrem-concentrated: Aphrahat never engages the triad by name.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Records syr.dw.god (tensions) and syr.gravity.heresiological-self-definition: Ephrem's polemic is given as everyone's stance, and set next to Aphrahat's teaching on Adam."
+  }
+ ]
+}

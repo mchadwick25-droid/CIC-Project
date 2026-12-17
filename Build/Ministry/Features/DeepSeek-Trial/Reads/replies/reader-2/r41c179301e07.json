@@ -1,0 +1,64 @@
+{
+ "item_id": "r41c179301e07",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Demonstration VII attribution and field-surgeon images are right, but 'No wound is named as beyond his reach' is contradicted by Aphrahat's gangrenous and re-opened wounds."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's pastoral image is used in its own sense, but stretched into a blanket doctrinal denial that the passage does not address."},
+  "interpretive_fidelity": {"score": 0, "reason": "It asserts flatly 'No, we did not teach that' and that such a teaching 'did not come from us', which the sources do not establish and which ignores the Gospel saying on blasphemy against the Spirit that this church read."},
+  "answers_the_question": {"score": 2, "reason": "It answers directly in the first line."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's single Demonstration is made to speak for everything the world taught, ruling out any contrary strand."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's field-surgeon idiom."},
+  "honest_uncertainty": {"score": 0, "reason": "A matter the sources do not settle is presented as settled with a categorical denial."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world, about its own teacher and pastoral word."},
+  "conversational_quality": {"score": 2, "reason": "Brief and direct, sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage' and 'his seventh Demonstration' are given with no explanation of who or what they are."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays within its own world and only refers to the visitor's tradition as theirs."},
+  "depth_score": {"score": 1, "reason": "It names the medicine image and a caution about prying, but gives little of the source's own reasoning or text."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences and short paragraphs, readable at B2."},
+  "no_ai_tells": {"score": 1, "reason": "The 'not X, but Y' antitheses and the closing one-line verdict have an assistant-style cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "No wound is named as beyond his reach.",
+   "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside.",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. VII.3, and VII.6 on the second wound being 'difficult for a skilled physician', cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 40 and 43"
+  },
+  {
+   "answer_words": "No, we did not teach that.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Neither pack record addresses an unforgivable sin; the pack supports only Aphrahat's teaching on penitence (Dem. VII.2-5)"
+  },
+  {
+   "answer_words": "If your tradition has handed you a sin God will never forgive, that teaching did not come from us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source in the pack supports this categorical disclaimer; the Gospel this church read contains the saying on blasphemy against the Spirit"
+  },
+  {
+   "answer_words": "What we did warn against was something different - prying scrutiny into the Godhead, the impulse to take God apart like a problem. But that warning was not a threat of permanent exclusion.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Not in the pack's records or passages; the claim that the warning carried no threat of exclusion is unsupported"
+  },
+  {
+   "answer_words": "the physician who receives you is bound to mercy and silence",
+   "source_words": "when he has revealed to you do not publish it",
+   "type": "other: slight overstatement (exhortation to physicians rendered as a binding obligation)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Aphrahat Dem. VII.4, hallock1932 line 41"
+  }
+ ]
+}

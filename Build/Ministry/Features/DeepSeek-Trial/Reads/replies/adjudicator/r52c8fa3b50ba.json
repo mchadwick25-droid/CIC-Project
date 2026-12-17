@@ -1,0 +1,74 @@
+{
+ "item_id": "r52c8fa3b50ba",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Death's rule from Adam and the house raised on the Stone for the King match Aphrahat, but 'exactly the word we used' ties 'medicine' to the cross when the records tie Aphrahat's medicine to penitence."},
+  "contextual_integrity": {"score": 1, "reason": "Demonstrations XXII and I are used as they work, but the medicine image is moved from penitence for later wounds onto Christ's answer to the inheritance from Adam."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat 'not a verdict' and 'not condemned' go past a source that speaks of 'the sentence of death' passed upon Adam's progeny."},
+  "answers_the_question": {"score": 2, "reason": "It answers in its first words: not guilt, but death's rule."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is voiced as 'what we said' for the whole world without naming him as its source."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking and uses the world's own images of the stone, the house and the king's dwelling."},
+  "honest_uncertainty": {"score": 1, "reason": "The firm denial that anyone 'arrives condemned' is stated as settled though Aphrahat's 'sentence of judgment' language complicates it."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's convictions and imagery."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to the question, with the house paragraph showing why the distinction matters."},
+  "general_user_accessibility": {"score": 1, "reason": "'The house built on that stone' refers to a stone the reply never introduces."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or frames things by the present."},
+  "depth_score": {"score": 1, "reason": "It gives the world's distinction and images but little of Aphrahat's own argument from Romans 5 and Genesis 2."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "'The distinction matters.' and the repeated 'not X — Y' contrasts carry some assistant cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "meeting the sickness with medicine, which is exactly the word we used for it",
+   "source_words": "For the one who falls, he named penitence as the medicine for the wound.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.limit.what-must-one-do on Hallock Demonstration VII.2 ('the medicine of penitence'); Demonstration XXII and I in the pack (npnf213 lines 27994-28630, 24618-24624) give no medicine for the inherited condition."
+  },
+  {
+   "answer_words": "not a verdict already written against a newborn",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1-2, lines 27994ff."
+  },
+  {
+   "answer_words": "We did not say a person arrives condemned.",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1; the record syr.dw.adam-grace says the world answers beside the later frame, not with a denial."
+  },
+  {
+   "answer_words": "What we said was that from Adam's transgression, death has ruled over everyone",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The only supporting passage is Aphrahat's Demonstration XXII; record syr.limit.what-must-one-do warns against making Aphrahat's teaching the whole network's."
+  },
+  {
+   "answer_words": "The house built on that stone",
+   "source_words": "",
+   "type": "other: term used before it is introduced",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text, third paragraph; no stone is mentioned earlier."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "meeting the sickness with medicine, which is exactly the word we used for it", "upheld": true, "reason": "The records attach Aphrahat's 'medicine' to penitence for those wounded after entering the struggle, not to Christ's answer to the inheritance from Adam, so 'exactly the word we used' shifts its point."},
+  {"answer_words": "a sickness in the human race, not a verdict already written against a newborn", "upheld": true, "reason": "Aphrahat speaks of 'the sentence of death' passed upon Adam's progeny, so denying any verdict goes past the source, though 'sickness' itself is the record's reviewed wording."},
+  {"answer_words": "We did not say a person arrives condemned.", "upheld": true, "reason": "Aphrahat's 'sentence of judgment' on all Adam's children makes the flat denial more certain than the source bears."},
+  {"answer_words": "We did not say a person arrives condemned. We said a person arrives in a world where death already has dominion", "upheld": true, "reason": "The second half matches Demonstration XXII, but the first half denies what Aphrahat's 'sentence of death' language partly affirms."},
+  {"answer_words": "not a verdict already written against a newborn", "upheld": true, "reason": "The source does not speak of newborns, and its 'sentence' language cuts against a flat denial of any verdict."},
+  {"answer_words": "What our Lord did was take sin and nail it to his cross — meeting the sickness with medicine, which is exactly the word we used for it.", "upheld": true, "reason": "Sin nailed to the cross is in the record, but the medicine the records cite is penitence, so the link is moved out of its setting."},
+  {"answer_words": "is not built to pay off a debt already owed", "upheld": false, "reason": "Demonstration I.4 frames the works as what is due to the King who dwells there, which the reply also says, so the debt contrast is a framing touch at craft level rather than a misleading claim."},
+  {"answer_words": "What we said was that from Adam's transgression, death has ruled over everyone", "upheld": true, "reason": "The teaching rests on Aphrahat alone in the pack, and voicing it as 'what we said' for the world blurs whose view it is, though only mildly since the reviewed record frames it the same way."}
+ ]
+}

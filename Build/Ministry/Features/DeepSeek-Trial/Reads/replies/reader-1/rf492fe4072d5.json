@@ -1,0 +1,40 @@
+{
+ "item_id": "rf492fe4072d5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every named fact (the covenant's vow lived in town, the first-day assembly and fasting, the one Gospel, Edessa's mixed population) matches the project records, and it quotes nothing."},
+  "contextual_integrity": {"score": 2, "reason": "It uses the records for what they say and does not stretch the Nisibis reconstruction to the whole world."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the records bear and says openly that it will not turn the covenant's rhythm into a timetable."},
+  "answers_the_question": {"score": 1, "reason": "It answers honestly that a lay day cannot be shown, and gives the covenant's pattern instead, which answers only part of the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the covenanters' discipline from being presented as everyone's practice."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct and personal, but it reads as guarded and a little defensive, with little of the world's imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "The silence of ordinary householders is stated plainly and not overstated."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('my teachers', 'alongside us')."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct, sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words; the covenant is explained in the act of describing it."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from within its years."},
+  "depth_score": {"score": 1, "reason": "Accurate in outline, but it gives none of the tradition's own reasoning or images (the sung teaching, the house of faith, the single ones), so what is left is a description of duties."},
+  "readability_northstar": {"score": 2, "reason": "Short paragraphs, mostly short active sentences, B2-friendly."},
+  "no_ai_tells": {"score": 1, "reason": "The closing 'I can give you ... I cannot ... and I will not ...' is a disclaimer-style summary close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "I can give you those obligations and that setting. I cannot follow one person from waking to sleep, and I will not turn the covenant’s attested rhythm into a timetable for everyone.",
+   "source_words": "",
+   "type": "other: disclaimer close (craft)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 14: a disclaimer-style summary close."
+  },
+  {
+   "answer_words": "Edessa lived under Roman rule",
+   "source_words": "It was first a client kingdom and was taken over by Rome in 214.",
+   "type": "other: slight flattening of the client-kingdom phase",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.force.frontier-plural-milieu description: Roman rule began as a client kingdom; the reply's phrasing is broadly fair for most of the window."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "item_id": "r3f623028906c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen line is introduced with 'Origen wrote:' and set in quotation marks, but it gives the project's modern rendering rather than the source's words, though the meaning is kept."},
+  "contextual_integrity": {"score": 2, "reason": "The Philocalia XXVII line is used for God's purpose in punishment, which is its own point in the Pharaoh discussion, and it is not stretched into universal restoration."},
+  "interpretive_fidelity": {"score": 1, "reason": "The firm 'not lesser gods, not made things' goes further than Origen's own preface, which leaves open whether the Spirit is 'born or innate'. The 'wider than our own door' claim also has nothing behind it."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with one good maker God beyond every image and keeps to God's character throughout."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The remedial-punishment line is marked as Origen's own 'hardest edge' rather than as the whole community's teaching."},
+  "natural_and_engaging": {"score": 1, "reason": "It uses the world's own images (teacher, physician, light), but it paraphrases the Origen line in full and then repeats it as a quotation, which reads stiffly."},
+  "honest_uncertainty": {"score": 1, "reason": "It flags the gap between pre-Nicene and Nicene wording, yet still states the Word's and Spirit's full divinity as the community's plain belief where its own teacher held it open."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the Alexandrian teaching tradition, using its convictions and imagery."},
+  "conversational_quality": {"score": 2, "reason": "The length fits a broad question and the reply moves through it in clear steps."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Logos' and 'the baptismal formula' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nicaea falls inside the world's years, and nothing later or modern is spoken of as known."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: God as teacher and physician, the light image, and participation grounded in the Logos becoming human."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are short, but the quotation sentence runs long, and phrases like 'what drew the whole structure of formation' are abstract."},
+  "no_ai_tells": {"score": 1, "reason": "There are assistant-style touches: 'That is where we begin, and it shapes everything after it', the 'not X, not Y, but Z' cadence, and a tidy summary close."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Origen wrote: “And so we think that every threat, pain and punishment that comes from God is never inflicted in order to injure the sufferers. Instead, it is always intended to do them good.”",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/origen_philocalia_lewis1911.txt line 436 (Philocalia XXVII.7). The quoted words are the record's modern_rendering, not the source text, though the meaning is unchanged."
+  },
+  {
+   "answer_words": "He is never alone: his Word and his Spirit are his own - not lesser gods, not made things.",
+   "source_words": "the Holy Spirit was associated in honour and dignity with the Father and the Son.  But in His case it is not clearly distinguished whether He is to be regarded as born or innate, or also as a Son of God or not",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis praef. 4, anf04 lines 22481-22498. Jerome's note in the same place reports that Origen professed ignorance 'whether he were created or not'. The reply's later caveat names only imprecise wording, not this open question."
+  },
+  {
+   "answer_words": "His reach, we believed, was wider than our own door. That is not a claim that any path leads home without Christ - Clement names Christ as the goal",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack speaks to God's reach beyond the church or to Clement naming Christ as the goal in this sense, and the claim is too vague to check."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "item_id": "rece72c096ea5",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "'he became what we are so that we might become what he is' is Irenaeus's wording, credited to 'our teachers'; the Alexandrian formula in the pack is Athanasius's 'He was made man that we might be made God'."},
+  "contextual_integrity": {"score": 2, "reason": "The records on incarnation, psyche and Scripture are used for their own points."},
+  "interpretive_fidelity": {"score": 1, "reason": "It flatly denies that Jesus was 'a teacher', yet Clement calls him 'the only Teacher' and Instructor, so a 'not merely' is read as 'not'."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first sentence and stays on the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'our teachers said' blurs whose formula is cited, and 'we' presents the intellectual sources as the whole community's view."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful speaker using the world's images (the physician entering the sickness, the soul not a ghost caged in the body)."},
+  "honest_uncertainty": {"score": 2, "reason": "It does not overstate disputed matters and states its convictions as convictions."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's convictions and practices, including catechesis and Scripture heard as address."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well to a deep question and stays direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'catechesis' is used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names no later events or bodies and speaks within its years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: healing from within, sharing in God's life, image and likeness, Scripture as the Logos speaking."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and clear, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "It reads in the world's own voice, without stock assistant phrasing."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 11},
+ "errors": [
+  {
+   "answer_words": "That is what we meant when our teachers said he became what we are so that we might become what he is.",
+   "source_words": "For He was made man that we might be made God",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf204 line 18744 (De Inc. 54); the editor's note there cites Irenaeus for the related idea; the reply's wording follows Irenaeus (not an Alexandrian) and credits it to 'our teachers' in the plural"
+  },
+  {
+   "answer_words": "We did not mean that God had sent a messenger, or a teacher with unusual authority, or the finest human soul ever formed.",
+   "source_words": "For none can be superior to the Word, or the teacher of the only Teacher.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 19262-20137 (Paedagogus I.6) and lines 18661-18731 (Paed. I.1, the Word as Instructor); alx.term.incarnation translational: 'not only to teach it from outside'"
+  },
+  {
+   "answer_words": "or the finest human soul ever formed",
+   "source_words": "",
+   "type": "other: possible conflict with Origen's teaching on Christ's human soul, not in the pack",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage; flagged only as a possible tension with the world's own Origenist strand"
+  }
+ ]
+}

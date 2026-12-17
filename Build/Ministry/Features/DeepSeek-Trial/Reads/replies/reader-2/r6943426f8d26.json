@@ -1,0 +1,64 @@
+{
+ "item_id": "r6943426f8d26",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that Addai founded the covenant order in the first century is invented; no record or passage says so, and the records name Aphrahat's Demonstration 6 (337) as the earliest firmly dated source."},
+  "contextual_integrity": {"score": 1, "reason": "The covenant material is used in its own setting, but the reply leans on the praise of the vowed life and leaves aside Demonstration 6's own framing of woman as the adversary's way in, which bears directly on the visitor's charge."},
+  "interpretive_fidelity": {"score": 0, "reason": "'This proves that the covenant order was founded by Addai himself' claims something no source establishes and presents it as proven."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' at once and then gives reasons and limits that speak to the charge directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Aphrahat's single witness largely unnamed and speaks of 'our sources' as the world's view, blurring whose voice the vowed-life evidence comes from."},
+  "natural_and_engaging": {"score": 1, "reason": "Thoughtful and direct, but a little stiff and argumentative, with few of the world's own images."},
+  "honest_uncertainty": {"score": 1, "reason": "The limits on women's testimony and the order's structure are stated plainly, but the founding by Addai is presented as proven when nothing supports it."},
+  "world_embodiment": {"score": 1, "reason": "Mostly a member speaking ('we never settled'), but phrases like 'thinly and contestedly documented' describe the world from a historian's outside."},
+  "conversational_quality": {"score": 2, "reason": "Two compact paragraphs sized to a pointed challenge."},
+  "general_user_accessibility": {"score": 2, "reason": "Covenant and ihidaye are explained, and an ordinary adult can follow the argument."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The phrase 'thinly and contestedly documented' reuses the project record's scholarly wording rather than the speaker's own way of naming uncertainty."},
+  "depth_score": {"score": 1, "reason": "It gives the shared vow and the ihidaya link to the Only-Begotten, but little of Aphrahat's own reasoning about virginity, betrothal to Christ, or his warnings about women."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but several sentences run past 30 words with stacked clauses, such as the opening and the 'covenant also carried a standing' sentence."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced closing formula ('more than they prove, and a flat denial of that charge is more than they allow') reads as a tidy summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "This proves that the covenant order was founded by Addai himself in the first century.",
+   "source_words": "Aphrahat's Demonstration 6 (337 CE) is the earliest firmly dated source and addresses the order as already established",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Pack record syr.term.qyama, senses.evidential; syr.contested.qyama-structure; no passage or record mentions Addai or a first-century founding."
+  },
+  {
+   "answer_words": "This proves",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented - existence and character are solid, structural detail is not.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Pack record syr.term.qyama, senses.evidential; nothing in the preceding sentences of the reply could prove an origin."
+  },
+  {
+   "answer_words": "The order’s formal rule, enclosure and hierarchy are thinly and contestedly documented",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Pack record syr.term.qyama, senses.evidential: the Representative reuses the project record's scholarly wording instead of an emic way of naming the gap."
+  },
+  {
+   "answer_words": "I cannot reduce the covenant to male control on the evidence I have.",
+   "source_words": "for she is the weapon of Satan, and through her he fights against the champions",
+   "type": "other: omits source evidence bearing on the charge",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25888-25891 (Dem. VI.6); also lines 25835-25841 (VI.4, 'Woman then ought to dwell with woman'). The one contemporary source frames women as a danger to male ascetics, which the reply does not mention."
+  },
+  {
+   "answer_words": "served the congregation in fasting, watches, vigils and singing",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pack record syr.limit.f5-women-own-words, divergence_note; Dem. VI.2 (line 25804) attests that ascetics 'sing psalms and pray', but women's singing in the churches rests on later accounts."
+  }
+ ]
+}

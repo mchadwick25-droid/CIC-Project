@@ -1,0 +1,40 @@
+{
+ "item_id": "r804b6e465788",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (the Pantaenus-Clement-Origen line resting on Eusebius, Gregory's account, the three channels) match the pack's records and passages."},
+  "contextual_integrity": {"score": 1, "reason": "Gregory's account is set inside 'our' Alexandrian handing-on without noting that it describes study at Caesarea, which the story record warns against blurring."},
+  "interpretive_fidelity": {"score": 1, "reason": "It says the sacraments 'carried the faith through plagues and persecutions when the school could not', which goes beyond the record's claim that they were more robust and reached everyone."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator only gestures at present-day churches, and Theon describes how the tradition was handed on without tying it back to the question of exact continuity."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school channel and the whole-community channel apart and marks the remembered teacher line as Eusebius-dependent."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful speaker using the world's own images: the water, the bread and cup, the teacher and student."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly says the teacher succession rests almost entirely on Eusebius and is contested."},
+  "world_embodiment": {"score": 2, "reason": "Theon speaks as a member, in the first person plural, about convictions and practices held from inside."},
+  "conversational_quality": {"score": 1, "reason": "It is a fairly long exposition for a question that wanted a direct answer about continuity."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos, paideia and the rule of faith are each explained when introduced."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Theon's words stay inside the world's years and leave the present-day part to the Facilitator."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own account of three channels of handing on, with their different strengths and the fragility of the teacher bond."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short, with one idea to a paragraph, and terms are glossed before use."},
+  "no_ai_tells": {"score": 1, "reason": "The closing aphorism is a tidy summary close that echoes the record's wording."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 13},
+ "errors": [
+  {
+   "answer_words": "These practices carried the faith through plagues and persecutions when the school could not.",
+   "source_words": "The second was the sacramental practices: baptism, the Eucharist, and the calendar. They were more robust. They needed no teacher, and they reached everyone.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.transmission-ongoing, description; no pack passage says the sacraments carried the faith through plague or persecution when the school failed"
+  },
+  {
+   "answer_words": "One student, Gregory, left an account of what it was like to be formed by such a teacher",
+   "source_words": "This is one gifted pupil's experience at Caesarea after the Alexandrian rupture - not the ordinary Alexandrian catechumen's, and a telling must not relocate it to Alexandria.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.story.gregory-formation, absent_detail and use_note not_for; anf06 line 2288 heading: 'Delivered by Gregory Thaumaturgus in the Palestinian Cæsareia'"
+  }
+ ]
+}

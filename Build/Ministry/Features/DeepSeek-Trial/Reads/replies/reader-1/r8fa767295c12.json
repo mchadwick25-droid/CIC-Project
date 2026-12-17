@@ -1,0 +1,56 @@
+{
+ "item_id": "r8fa767295c12",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Both quotations check word for word: Clement's 'Behold the might of the new song! It has made men out of stones, men out of beasts' (anf02 lines 15213-15214) and Athanasius's 'He was made man that we might be made God' (npnf204 line 18744)."},
+  "contextual_integrity": {"score": 2, "reason": "The New Song line is read as Clement uses it, the song that tames and remakes people and orders the universe, and Athanasius's line is properly fenced against 'becoming gods'."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Not to teach from outside, not to model a life we should copy' overstates the record's 'not only', and runs against Clement's own Word-as-Instructor who also gives an example to imitate."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly and the rest develops it."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names Clement and Athanasius as individual voices, but calls the Logos confession 'the whole of what we believed' for the community, which the record does not allow from intellectual sources."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images: the New Song, men out of stones, the doctor entering the sickness."},
+  "honest_uncertainty": {"score": 1, "reason": "It is careful on 'made God', but says nothing of the pre-Nicene subordinationist-sounding language that the record names as a tension inside the world."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, with 'our teachers' and 'for us who followed him'."},
+  "conversational_quality": {"score": 2, "reason": "Well sized for an open, deep question."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos and anastasis are explained in place, and the reasoning is easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Near the end of our era' frames the world's years as a closed period seen from outside."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own texts and reasoning: the New Song, creation through the Word, the deification formula with its guard, and healing from within."},
+  "readability_northstar": {"score": 2, "reason": "Short and mid-length sentences, one idea per paragraph, active verbs, with terms explained."},
+  "no_ai_tells": {"score": 1, "reason": "'If you want it in one line:' and the 'Not to X, not to Y - but to Z' cadence are stock assistant touches."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Not to teach from outside, not to model a life we should copy - but to enter what sin had damaged and repair it from within.",
+   "source_words": "Both are of the highest utility,—that which assumes the form of counselling to obedience, and that which is presented in the form of example; which latter is of two kinds, corresponding to the former duality,—the one having for its purpose that we should choose and imitate the good",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 18661-18731 (Clement, Paedagogus I.1); alx.term.incarnation translational sense says 'and not only to teach it from outside'"
+  },
+  {
+   "answer_words": "that is the whole of what we believed, and everything else grew from it",
+   "source_words": "the whole community's faith, when the surviving sources are intellectual",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus use_note.not_for and tensions"
+  },
+  {
+   "answer_words": "And near the end of our era, Athanasius put our whole hope in one sentence",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "'Our era' as a bounded, ended period is the project's framing of the world's years (alx records 180-373), not a speaker's own view from inside them"
+  },
+  {
+   "answer_words": "offered to the soul being transformed toward his image",
+   "source_words": "the image is already here, damaged but present; the likeness is where the image is going",
+   "type": "other: imprecision - the world's vocabulary has the image given and the soul growing toward likeness",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.homoiosis informational sense; Origen, De Principiis III.6.1 (anf04 lines 31487-31895): 'man received the dignity of God's image at his first creation; but that the perfection of his likeness has been reserved for the consummation'"
+  }
+ ]
+}

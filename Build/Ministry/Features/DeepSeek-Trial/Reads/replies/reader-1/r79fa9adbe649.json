@@ -1,0 +1,64 @@
+{
+ "item_id": "r79fa9adbe649",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Dionysius quotation is the project's modern rendering presented as his words, and the before-dawn prayer is stated as fact without a source."},
+  "contextual_integrity": {"score": 1, "reason": "A bishop's praise of his flock in one plague is used to state what 'the community believed a day required of it'."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing claim that the plague shows 'what formation had been building toward all along' is interpretation not marked as such."},
+  "answers_the_question": {"score": 1, "reason": "It sketches the start of a day and the assembly, then says the hours between cannot be recovered, so it answers only part."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Dionysius's letter is made to speak for the whole community's belief."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear and fairly vivid, but the doubled 'Dionysius wrote' and the block quotation make it stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It states before-dawn prayer with certainty and calls household life almost absent where Clement's household instruction speaks to it."},
+  "world_embodiment": {"score": 1, "reason": "It moves between a member's voice and an outside account of 'our record' and 'what survives'."},
+  "conversational_quality": {"score": 1, "reason": "It is reasonably sized, but the long quotation takes up much of a reply about an ordinary day."},
+  "general_user_accessibility": {"score": 1, "reason": "Psyche and eucharistia are glossed, but 'the Logos speaking now' is used without explaining Logos."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our record is richest in teaching... what survives' frames the world from a later historian's vantage."},
+  "depth_score": {"score": 1, "reason": "It gives some of the world's own ideas (Scripture as the Logos speaking, the whole person turned toward God) but only in outline."},
+  "readability_northstar": {"score": 1, "reason": "Mostly short sentences, but some abstract, nested phrasing such as 'not as a private devotion sealed off from the body, but as the whole person, the psyche, orienting itself'."},
+  "no_ai_tells": {"score": 1, "reason": "Repeated 'not X but Y' turns and the tidy moral close ('That was not every day. But it shows...') have an assistant-like cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "The day began before dawn, with prayer.",
+   "source_words": "not in a specified place, or selected temple, or at certain festivals and on appointed days, but during his whole life",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source passage sets prayer before dawn as the start of the day; Clement, Stromata VII.7 (anf02 lines 50695-51139) speaks of prayer through the whole of life."
+  },
+  {
+   "answer_words": "Our record is richest in teaching and argument, and thin on the texture of work and household.",
+   "source_words": "It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria thinness; alx.term.oikos evidential sense: 'Clement's Paedagogus instructs householders directly on daily household life - eating, relationships, possessions'."
+  },
+  {
+   "answer_words": "the day as they lived it is almost absent from what survives",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Speaking of 'what survives' and 'our record' is a later historian's vantage, not a member's (rubric measure 11)."
+  },
+  {
+   "answer_words": "“Most of our people held nothing back in their overflowing love and kindness toward one another. They stayed close to each other, visited the sick without fear, and cared for them continually, serving them in Christ. And they died alongside them most joyfully. They took on others' suffering, drawing the sickness from their neighbors onto themselves, and willingly taking on their pain.”",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ. And they died with them most joyfully, taking the affliction of others, and drawing the sickness from their neighbors to themselves and willingly receiving their pains.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.22.7, npnf201 lines 41084-41090; the reply quotes the project's modern rendering as Dionysius's words; the sense is kept but the wording is not the source's."
+  },
+  {
+   "answer_words": "But it shows what the community believed a day required of it: the whole person, through the body, given over - which is what formation had been building toward all along.",
+   "source_words": "an outsider's report, when this is the bishop praising his own flock",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.dionysius-plague use_note.not_for and reading_card whose_view ('A bishop praising his own flock'); the letter shows Dionysius's praise in one crisis, not the community's belief about every day."
+  }
+ ]
+}

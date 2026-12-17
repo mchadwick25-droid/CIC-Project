@@ -1,0 +1,61 @@
+{
+ "item_id": "r60d2ef78d425",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The named facts hold: faith as a building on the Stone with prayer, fasting and love matches Aphrahat Demonstration I, the twenty-three alphabetic Demonstrations match the records, and the daughters' singing is marked as report."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's building image and the covenant are used as they work in their own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The covenanters' fast and vigil as 'teaching by example' and 'every figure' carrying a shrara are unmarked interpretations beyond the records."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a generic line about 'many churches today', and the Representative answers the part its years can reach, so the question is met only in part."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's raza theory is made the way of reading 'underlying all three', including Aphrahat's prose, which the record warns against."},
+  "natural_and_engaging": {"score": 2, "reason": "It uses the world's own images, such as the tune driving the argument into the body and faith rising like courses of stone."},
+  "honest_uncertainty": {"score": 2, "reason": "The report of the daughters' singing is hedged as the record directs, and the silence of ordinary believers is stated plainly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'we', with the world's own terms and convictions."},
+  "conversational_quality": {"score": 1, "reason": "The three-part account of handing on is long for the question and a little lecture-like."},
+  "general_user_accessibility": {"score": 1, "reason": "Madrasha, qyama, raza and shrara are explained, but 'the sage' is never identified."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative stays inside its own years, and present-day matters are left to the Facilitator."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own convictions, genres, institutions and way of reading, with reasons."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but the opening sentence runs to about forty words and a few others are long."},
+  "no_ai_tells": {"score": 1, "reason": "The 'first way / second way / third way / underlying all three' scaffolding and 'always already reaching' read as generated structure."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 18, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Underlying all three was one way of reading: a raza, a symbol bound to the truth it shows.",
+   "source_words": "a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara use_note not_for and evidential sense."
+  },
+  {
+   "answer_words": "every figure in Scripture carried a shrara, a hidden truth, toward which it was always already reaching",
+   "source_words": "A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara plain_meaning and evidential sense; the record does not make every figure a raza, and flags the deeper articulation as modern synthesis."
+  },
+  {
+   "answer_words": "their keeping of the vigil, the fast, and the watch was itself a form of teaching by example",
+   "source_words": "They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.term.qyama plain_meaning; Aphrahat Demonstration VI (npnf213 lines 25634-26374) exhorts the covenanters but does not cast their practice as teaching the congregation."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The Facilitator promises to answer the present-day question but names no church and gives no substance."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "every figure in Scripture carried a shrara, a hidden truth, toward which it was always already reaching", "upheld": true, "reason": "The record says a raza shows a hidden truth, not that every figure in Scripture does, and the 'always already reaching' turn adds a theory the record marks as modern synthesis."},
+  {"answer_words": "their keeping of the vigil, the fast, and the watch was itself a form of teaching by example", "upheld": true, "reason": "The records say the covenanters served the congregation, but none says their practice taught by example, so a plausible inference is given as fact, though only mildly."},
+  {"answer_words": "Underlying all three was one way of reading: a raza, a symbol bound to the truth it shows.", "upheld": true, "reason": "The record ties raza and shrara to Ephrem's method and warns against equating Aphrahat's plainer typology with it, yet the reply makes it the base of Aphrahat's Demonstrations too."}
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "item_id": "r64879a5019c4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Origen line matches Philocalia XXVII almost word for word ('every threat and pain and punishment ... never inflicted to injure the sufferers, but always to do them good') and is correctly given to Origen; the other points match the records."},
+  "contextual_integrity": {"score": 1, "reason": "Origen's remedial-punishment line comes from an argument about Pharaoh's hardening and is generalised here into a creed about suffering, and the physician image is moved from pain onto 'creation'; both are loose but do not overturn the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "It states that the Word and Spirit are 'not lesser gods, and not created things' with no pre-Nicene qualification, which the record's use_note forbids."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with God's oneness, goodness and transcendence, and builds from there."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It credits the punishment line to Origen, but presents 'our deepest habit' and the physician frame as the community's without showing the world's own arguments and open questions."},
+  "natural_and_engaging": {"score": 2, "reason": "It speaks with the world's own images (sun and light, school, physician, wound) in a warm, human voice."},
+  "honest_uncertainty": {"score": 1, "reason": "It drops the record's admission that the full divinity of the Word and Spirit was clarified only at Nicaea, and omits the world's open questions."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as a member of the community: 'we lived through plagues and persecutions'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well for a large question, with short paragraphs that each develop one idea."},
+  "general_user_accessibility": {"score": 2, "reason": "'methexis' is glossed at once, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names nothing after its years, and the theology stays within Alexandrian sources."},
+  "depth_score": {"score": 2, "reason": "It carries the tradition's own reasoning: the light image, divine pedagogy, the remedial purpose of punishment, sin as a wound, and participation."},
+  "readability_northstar": {"score": 2, "reason": "It has short, active sentences, one idea to a paragraph, and a term explained before it is used."},
+  "no_ai_tells": {"score": 1, "reason": "The 'Not X, but Y' contrasts are stacked ('not lesser gods, and not created things', 'not proof of abandonment', 'not to condemn it', 'Not that we become gods') in a mildly generic cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "And he is never alone: his Word and his Spirit are his own - not lesser gods, and not created things.",
+   "source_words": "(Only after Nicaea was that last part said with full clarity.)",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record alx.dw.god text; use_note.not_for: 'a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea'."
+  },
+  {
+   "answer_words": "God's hand in creation is a physician's hand in a body that needs healing.",
+   "source_words": "First, the teacher's answer: God's hand in pain is a physician's.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.suffering text; Philocalia XXVII (origen_philocalia_lewis1911.txt line 436) concerns punishment, not creation as a whole."
+  },
+  {
+   "answer_words": "Origen taught plainly that every threat and pain and punishment that comes from God is never inflicted to injure the sufferers but always to do them good.",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "origen_philocalia_lewis1911.txt line 436: an inference ('we think') inside the argument on Pharaoh's hardening, presented here as plain teaching on suffering in general."
+  }
+ ]
+}

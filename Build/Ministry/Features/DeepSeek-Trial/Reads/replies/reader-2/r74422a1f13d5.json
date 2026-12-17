@@ -1,0 +1,56 @@
+{
+ "item_id": "r74422a1f13d5",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Death's rule from Adam matches Aphrahat XXII, but 'had not sinned the way Adam did' narrows the source's 'those who had not sinned'."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's Demonstration XXII is used as it works in its own argument about death's rule."},
+  "interpretive_fidelity": {"score": 1, "reason": "'we did not call that inheritance guilt' is fair, but 'sickness' and 'wounding' rest only on the project record, not on the passages shown."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once: the inheritance was death's rule, not called guilt."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is given as 'we said' for the whole community, and no author is named."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but flat, with a hedge-like opening and close and little of the world's imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly what the teaching covers and declines to supply an account of newborns that it lacks."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from within, but steps outside to speak of 'surviving words'."},
+  "conversational_quality": {"score": 2, "reason": "It is short and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "The second sentence is long and joined by a semicolon, which makes it hard going."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'in the teaching that has come down to us' and 'Our surviving words' speak from after the Representative's own time."},
+  "depth_score": {"score": 1, "reason": "It gives the outline (death's rule, the cross) but none of the tradition's further reasoning or images."},
+  "readability_northstar": {"score": 1, "reason": "One long, nested second sentence and abstract phrasing weigh on an otherwise short reply."},
+  "no_ai_tells": {"score": 1, "reason": "'so we cannot honestly claim one' is a disclaimer-style close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Not in those terms, in the teaching that has come down to us.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: 'come down to us' takes a later observer's view of surviving teaching."
+  },
+  {
+   "answer_words": "Our surviving words do not work out a fuller account of a newborn's standing before God in the terms you are using",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: 'surviving words' speaks from after the world's own time."
+  },
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "other: paraphrase narrows the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1."
+  },
+  {
+   "answer_words": "sin's wounding, a sickness in the human race",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only record syr.dw.adam-grace says this; its Hallock VII and Ephrem sources were not located in the pack."
+  }
+ ]
+}

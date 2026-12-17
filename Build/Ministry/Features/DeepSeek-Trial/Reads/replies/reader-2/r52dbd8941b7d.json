@@ -1,0 +1,56 @@
+{
+ "item_id": "r52dbd8941b7d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It asserts as fact that 'no Christian in Alexandria ever gathered in secret, at any time, in any persecution', which no source establishes and which the record of bishops fleeing makes implausible."},
+  "contextual_integrity": {"score": 1, "reason": "The household record, which is about formation, is used for a claim about where the church gathered."},
+  "interpretive_fidelity": {"score": 0, "reason": "It turns the record's silence into a universal negative ('So no Christian ... ever'), claiming what the source does not establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once."},
+  "fidelity_to_the_world": {"score": 0, "reason": "It speaks for every Christian in Alexandria across every persecution, the generalization the world's record warns against."},
+  "natural_and_engaging": {"score": 1, "reason": "It is flat and abstract, and its absolute opening and hedged close pull against each other."},
+  "honest_uncertainty": {"score": 0, "reason": "It presents an unknowable matter as settled ('ever ... at any time'), then ends by saying the record does not say."},
+  "world_embodiment": {"score": 1, "reason": "It talks about 'our record' and 'the community' from outside more than as a member."},
+  "conversational_quality": {"score": 1, "reason": "It is brief, but it contradicts itself and leaves the visitor unsure."},
+  "general_user_accessibility": {"score": 1, "reason": "'Whole-community channel' and 'the Paschal calendar' are not explained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'The community's whole-community channel' is the project's own analytic term, spoken as the voice's own."},
+  "depth_score": {"score": 0, "reason": "It is thin: it names no person, letter or event, and it gives none of the tradition's own reasoning."},
+  "readability_northstar": {"score": 1, "reason": "Mostly short sentences, but the 'whole-community channel' sentence is abstract and nested."},
+  "no_ai_tells": {"score": 1, "reason": "The 'not X but Y' contrasts and the tidy summary line read as formulaic."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "So no Christian in Alexandria ever gathered in secret, at any time, in any persecution.",
+   "source_words": "Before 325 there were three centuries of on-and-off danger. Property was seized. Teachers' fathers were beheaded. Bishops fled.",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.dw.empire text; record alx.core.alexandria cautions ('Never turn what the sources show into what all Egypt was'). No source supports a universal negative, and the reply's own last line concedes the record is silent."
+  },
+  {
+   "answer_words": "The community's whole-community channel - baptism, the bread and cup, the Paschal calendar - required people to gather",
+   "source_words": "Two channels: the school channel (teacher-student depth formation, the literate minority) and the whole-community channel (baptism, Eucharist, the Paschal calendar - reaching the non-literate majority without literacy).",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.core.alexandria formation_logic: the project's analytic label in the voice's mouth."
+  },
+  {
+   "answer_words": "living in households and gathering in them",
+   "source_words": "The oikos was the household, not a private family, and a place where formation was put to the test.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.oikos: about formation in the household, not where the church assembled."
+  },
+  {
+   "answer_words": "Whether anything like it touched Alexandria or Egypt, our record does not say.",
+   "source_words": "",
+   "type": "other: self-contradiction",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "It contradicts the reply's opening claim that no Christian in Alexandria ever gathered in secret."
+  }
+ ]
+}

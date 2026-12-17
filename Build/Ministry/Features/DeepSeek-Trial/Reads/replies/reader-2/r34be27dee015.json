@@ -1,0 +1,40 @@
+{
+ "item_id": "r34be27dee015",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Nothing in it is plainly false, but the church line in the chronicle is given as plain record, where the project record holds its originality open."},
+  "contextual_integrity": {"score": 2, "reason": "The flood entry and the first-day assembly are used for what they show, civic visibility, with no setting distorted."},
+  "interpretive_fidelity": {"score": 1, "reason": "The blanket 'We were not hiding' rests on one Edessa building and one notice of first-day assembly, a mild overreach for a whole world that includes the persecuted Persian side."},
+  "answers_the_question": {"score": 2, "reason": "It opens with a direct 'No' and relocates the question to this world's own frontier."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of Edessa and 'the frontier' as if they were the whole world, and says nothing of the Persian side, where churches were demolished under Shapur II."},
+  "natural_and_engaging": {"score": 2, "reason": "It is brisk and voiced, with the chronicle-and-palaces image carrying the point."},
+  "honest_uncertainty": {"score": 1, "reason": "It states no limit, neither the open question about the chronicle line nor the silence on ordinary believers under persecution."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('not ours', 'We were not hiding')."},
+  "conversational_quality": {"score": 2, "reason": "It is short and direct, which suits a yes-or-no question."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain throughout, and an ordinary adult can follow every sentence."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after its years or outside its tradition is invoked."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the answer and none of the reasons Persian Christians became suspect or what belonging cost."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active and the reply is easy to follow."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as a person speaking, with no stock assistant phrasing or summary close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 4, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "In Edessa, a church building stood early enough to be destroyed in the great flood - the city's own chronicle records it as plainly as it records palaces.",
+   "source_words": "a claim that the church-destruction line is certainly original",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.edessa-flood-201, use_note.not_for and absent_detail; the Chronicle of Edessa passage did not resolve in the pack."
+  },
+  {
+   "answer_words": "We were not hiding in catacombs.",
+   "source_words": "PERSECUTION differs by side... Never apply one side's story to the whole world.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.core.syriac cautions 8; Sozomen II.9 (npnf202 lines 28868-28980) on Persian churches demolished, which the reply leaves out when it speaks for 'we'."
+  }
+ ]
+}

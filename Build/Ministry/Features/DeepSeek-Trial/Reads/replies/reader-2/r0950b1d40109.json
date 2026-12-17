@@ -1,0 +1,56 @@
+{
+ "item_id": "r0950b1d40109",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Aphrahat quotation matches the verified modern rendering of Demonstration VII.1, and the other claims follow the records."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's line on Christ's sole innocence grounds his call to penitence, but here it becomes proof of 'a God who takes the wound from the inside', which shifts its point."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several readings, such as the 'long line God himself walked' and the God 'who takes the wound from the inside', are interpretation that is not marked as such."},
+  "answers_the_question": {"score": 2, "reason": "It opens with God's character and stays on it throughout."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the persecution as Persian-side and keeps the sage's voice distinct."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, in the world's own images (the Physician, the raza, the roll-call)."},
+  "honest_uncertainty": {"score": 2, "reason": "It does not overstate what prayer achieved, and it does not invent doubt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks thoroughly from inside the world's ways of seeing."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, with an explanatory 'That was not evasion' coda."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage' is not identified, and 'shrara' appears with only an indirect gloss."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the Physician, presence in persecution, and the raza bound to its truth."},
+  "readability_northstar": {"score": 1, "reason": "It is mostly clear, but some sentences are long and abstract ('What those hymns and types disclosed, above everything, was a God who...')."},
+  "no_ai_tells": {"score": 1, "reason": "Repeated 'not X but Y' turns and 'That was not evasion. It was the conviction...' carry an assistant-style cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "A God whose only innocent one enters the flesh as we enter it is a God who takes the wound from the inside.",
+   "source_words": "there is no other of the sons of Adam who, descending into the contest, has not been smitten and beaten ... For all diseases there are medicines ... there is the medicine of penitence",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "aphrahat_demonstrations-2-7_hallock1932.txt line 38 (VII.1-2): Christ alone was not wounded, and the point is penitence; record syr.quote.aphrahat-one-innocent use_note.means"
+  },
+  {
+   "answer_words": "What those hymns and types disclosed, above everything, was a God who does not stand away from the wound. the Persian sage says:",
+   "source_words": "a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "other: a prose Demonstration presented as what the hymns disclosed",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "record syr.term.raza-shrara use_note.not_for; the quoted line is from Aphrahat's Demonstration VII, not a hymn"
+  },
+  {
+   "answer_words": "what we sang over the font and the dying",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack mentions hymns over the dying; the Nisibene hymns are unresolved in the pack"
+  },
+  {
+   "answer_words": "They stood in a long line God himself walked.",
+   "source_words": "the persecuted were not left alone: they stood in a long line in Scripture, with Jesus in it and the martyrs after him",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "record syr.dw.suffering positions; Aphrahat XXI.22 names Jesus among the persecuted, not 'God himself'"
+  }
+ ]
+}

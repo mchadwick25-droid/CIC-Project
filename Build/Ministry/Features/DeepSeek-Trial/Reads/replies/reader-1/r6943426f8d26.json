@@ -1,0 +1,48 @@
+{
+ "item_id": "r6943426f8d26",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that Addai founded the covenant order in the first century is invented; the earliest firmly dated source is Aphrahat's Demonstration 6 of 337, which addresses an order already in being."},
+  "contextual_integrity": {"score": 2, "reason": "The records on the covenant, the ihidaye and the authority question are used in line with their own setting and limits."},
+  "interpretive_fidelity": {"score": 0, "reason": "'This proves' turns a description of the vow into proof of a founding by Addai, which no source in the pack establishes."},
+  "answers_the_question": {"score": 2, "reason": "It answers the charge at once with 'No' and gives its reasons."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps what Aphrahat's discipline shows apart from what the sources cannot say, and notes the unsettled relation to the bishops."},
+  "natural_and_engaging": {"score": 1, "reason": "It is thoughtful, but its second paragraph reads as an evidence audit rather than a person talking."},
+  "honest_uncertainty": {"score": 0, "reason": "Its careful limits on the women's own voice are undercut by presenting an unattested founding by Addai as proven."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as a member ('our sources', 'we never settled') but slips into outside language such as 'thinly and contestedly documented'."},
+  "conversational_quality": {"score": 2, "reason": "Two paragraphs suit a loaded and serious challenge."},
+  "general_user_accessibility": {"score": 1, "reason": "'Ihidaye' and 'Only-Begotten' are glossed, but 'enclosure' and 'the covenant' as a term for an order are left unexplained for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing points past the world's years or names later scholars; the Addai claim is false but sits inside the tradition's own memory."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content: town-resident vowed life, the ihidaye name joined to the Only-Begotten, and the parallel authority of the covenant."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run long with semicolons and stacked clauses, such as the opening and the one on ranking authority."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced closing formula ('is more than they prove, and a flat denial ... is more than they allow') has a tidy assistant-style cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "This proves that the covenant order was founded by Addai himself in the first century.",
+   "source_words": "Aphrahat's Demonstration 6 (337 CE) is the earliest firmly dated source and addresses the order as already established",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.term.qyama senses.evidential; syr.gravity.covenant-life manifestations ('practical instruction to an order already established'); no record or passage in the pack names Addai or a first-century founding"
+  },
+  {
+   "answer_words": "served the congregation in fasting, watches, vigils and singing",
+   "source_words": "Their singing in the churches is reported only by later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.f5-women-own-words why_sources_cannot_answer and divergence_note; the reply states the women's singing as plain fact without the later-accounts caveat"
+  },
+  {
+   "answer_words": "The order’s formal rule, enclosure and hierarchy are thinly and contestedly documented",
+   "source_words": "the institution's formal organizational structure is thinly and contestedly documented",
+   "type": "other: project's own wording in the Representative's mouth",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.contested.qyama-structure held_against; the phrasing is the record's outside, scholarly voice rather than the world's own"
+  }
+ ]
+}

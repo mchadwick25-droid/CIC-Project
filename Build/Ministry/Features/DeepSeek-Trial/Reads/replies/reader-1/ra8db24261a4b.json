@@ -1,0 +1,72 @@
+{
+ "item_id": "ra8db24261a4b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says Leonides died 'when the boy was seventeen' (the record has sixteen, 'not yet seventeen') and invents that pagan critics 'knew exactly where to find' Clement and Origen."},
+  "contextual_integrity": {"score": 1, "reason": "Dionysius's plague letter is used fairly, but 'stayed in the streets' borrows the streets from his description of the heathen casting their sick out."},
+  "interpretive_fidelity": {"score": 0, "reason": "'ran a school that drew students from across the world' presents the contested institutional school as settled fact."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' at once and explains why."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It casts a 'visible community' as the steady state for all, without marking that the sources are the literate few's."},
+  "natural_and_engaging": {"score": 1, "reason": "It is vivid and concrete, but defensive in tone ('we will not let it stand', 'it makes good theater')."},
+  "honest_uncertainty": {"score": 1, "reason": "It allows that some hid, fled or died, but states the school and the critics' knowledge with unwarranted certainty."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, with named people of its own world (Leonides, Dionysius, Potamiaena)."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long and lecture-like for a yes-or-no question."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's own years."},
+  "depth_score": {"score": 2, "reason": "It gives concrete episodes from the world's own record: Leonides, the plague, Potamiaena and the teachers' public argument."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active, readable at B2."},
+  "no_ai_tells": {"score": 1, "reason": "'Here is what our record actually shows' and the punchy closing line ('it makes good theater, but it is not our history') are assistant-style framing."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Origen's own father, Leonides, was beheaded when the boy was seventeen.",
+   "source_words": "Leonides, father of the sixteen-year-old Origen, was arrested and held for beheading ... Origen, not yet seventeen",
+   "type": "other (wrong detail: age)",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.story.leonides-martyrdom text; Eusebius HE VI.2, npnf201 lines 32520-32565."
+  },
+  {
+   "answer_words": "Clement and Origen taught openly enough that pagan critics knew exactly where to find them and what to argue against.",
+   "source_words": "why you wished me to write a reply to the false charges brought by Celsus against the Christians",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum praef. 1 (anf04 lines 35870-39086): Origen answers Celsus's attack on Christians in general, and Celsus is not shown targeting Clement or Origen."
+  },
+  {
+   "answer_words": "and ran a school that drew students from across the world",
+   "source_words": "What is well attested is a remembered line of teachers and students in Alexandria, while that a formal school stood behind it rests almost entirely on Eusebius.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record alx.term.catechetical-school use_note (formation_confidence Contested; not_for 'calling it a documented ancient university')."
+  },
+  {
+   "answer_words": "our people stayed in the streets to nurse the sick while others ran",
+   "source_words": "visited the sick fearlessly, and ministered to them continually ... they cast them out into the streets when they were half dead",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.22.7-10, npnf201 lines 41084-41127."
+  },
+  {
+   "answer_words": "We met in houses, yes - the ordinary homes where most formation happened.",
+   "source_words": "The oikos was the whole household, a place of formation.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.oikos: nothing in the pack shows worship meetings in houses; the record also warns against reading the oikos as a private home."
+  },
+  {
+   "answer_words": "We were sometimes driven out of our buildings.",
+   "source_words": "First, they drove us out; and when alone, and persecuted, and put to death by all, even then we kept the feast.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VII.22.4, npnf201 lines 41021-41147: being driven out is not said to be from buildings."
+  }
+ ]
+}

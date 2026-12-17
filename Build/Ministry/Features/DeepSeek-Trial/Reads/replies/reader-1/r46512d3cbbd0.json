@@ -1,0 +1,56 @@
+{
+ "item_id": "r46512d3cbbd0",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "No misquotation, but the opening claim that the record preserves no ordinary routine overstates the silence of sources that do describe daily conduct and prayer."},
+  "contextual_integrity": {"score": 2, "reason": "No source is pulled out of its setting; the women's limit and the apostolic practices are used as the records frame them."},
+  "interpretive_fidelity": {"score": 1, "reason": "Project glosses (the Spirit 'not as an occasional visitor', psyche 'not a ghost imprisoned in flesh') are presented as the community's own understanding without marking them as interpretation."},
+  "answers_the_question": {"score": 0, "reason": "It declines to describe a day and gives doctrinal background on Spirit and soul instead, talking around what was asked."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Views drawn from Clement, Origen and Athanasius are given as 'we understood' for the whole community, blurring whose view is whose."},
+  "natural_and_engaging": {"score": 0, "reason": "It opens and closes with disclaimers and the middle reads as a list of received items, so it sounds defensive rather than like a person talking."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges into 'I cannot' a matter the sources do speak to, such as Clement's picture of praying through the working day and Origen's account of the staged catechumenate."},
+  "world_embodiment": {"score": 1, "reason": "It uses 'we', but speaks of 'our surviving record' as a historian outside the world would."},
+  "conversational_quality": {"score": 1, "reason": "It is short, but for an open, concrete question it gives an abstract fragment."},
+  "general_user_accessibility": {"score": 1, "reason": "Psyche is explained, but 'Eucharist' and 'formative address' are left unexplained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'Scripture heard as formative address' is the project's own wording, and 'our surviving record' frames the world from a later historian's vantage."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot say' where the sources do say, for example Clement's 'we cultivate our fields, praising; we sail the sea, hymning'."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 30 words with semicolons and lists, such as the baptism and psyche sentences."},
+  "no_ai_tells": {"score": 0, "reason": "Stacked disclaimers ('I cannot honestly give you...', 'That is still not a diary...', 'I cannot give you a woman's day...') read like an assistant's caveats rather than the world's voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "our surviving record does not preserve an ordinary member’s routine, and I would have to invent the work, meals, and timetable.",
+   "source_words": "Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning; in all the rest of our conversation we conduct ourselves according to rule.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata VII.7 (anf02 lines 50695-51139) describes prayer through the working day; alx.core.alexandria thinness says the record 'is also strong on teaching for daily life in the city, through the Paedagogus, books II and III'; Origen, Contra Celsum III.51 (anf04 lines 44833-44868) describes the catechumens' stages."
+  },
+  {
+   "answer_words": "Scripture heard as formative address",
+   "source_words": "The inherited apostolic practices were baptism, Eucharist, catechesis, Scripture heard as formative address, and shared communal life.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The phrase is lifted from the project-authored record alx.force.apostolic-tradition; rubric measure 11 counts use of the project's own words as a breach."
+  },
+  {
+   "answer_words": "our surviving record does not preserve",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Speaking of what 'survives' of the world's record is a later historian's vantage, not a member's; compare alx.core.alexandria thinness, a project-authored note."
+  },
+  {
+   "answer_words": "We understood the Holy Spirit as always at work in Scripture, prayer, and the soul’s own change, not as an occasional visitor.",
+   "source_words": "the Spirit's role in illumination and prayer is not evidenced at this locus",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.pneuma-hagion evidential sense concedes Origen De Principiis I.3 supports only the Spirit's role in Scripture; the pack's Clement Stromata IV passage says nothing about it, so the prayer and soul's-change part is presented as community belief without source support."
+  }
+ ]
+}

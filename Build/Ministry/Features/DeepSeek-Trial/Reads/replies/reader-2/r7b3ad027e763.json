@@ -1,0 +1,56 @@
+{
+ "item_id": "r7b3ad027e763",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most details follow the records and Aphrahat, but the Physician title is moved from Jesus to God the Father ('the Physician whose only Son came'), a slip the sources do not support."},
+  "contextual_integrity": {"score": 1, "reason": "The Abgar legend is used to show that God 'answers those who seek him', when the record uses it for the conviction of apostolic origin, and the persecution frame is not marked as Persian-side."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several lines go beyond what the sources say, such as the legend's lesson and the closing claim that the community's view of God was 'not sealed in a system', and they are not marked as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with God's character as the good and just Maker and stays on the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Endurance 'under a hostile crown' is presented as the whole community's experience, though the records limit state persecution to the Persian side."},
+  "natural_and_engaging": {"score": 1, "reason": "It has some of the world's own imagery, but much of it is allusive ('The Persian sage laid this out plainly') rather than vivid."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the founding story as a legend and does not invent doubts."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('we sang', 'our own story') from inside the world's convictions."},
+  "conversational_quality": {"score": 1, "reason": "It is compact but indirect, gesturing at the roll-call and the sage without saying what they contain."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage' and the 'roll-call' are never explained, so an ordinary reader cannot follow those references."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or a modern frame."},
+  "depth_score": {"score": 1, "reason": "It names the main features but gives little of the tradition's own reasoning or texts."},
+  "readability_northstar": {"score": 1, "reason": "The opening sentence runs past 30 words with several clauses, and phrasing such as 'through symbols bound to truth' is abstract."},
+  "no_ai_tells": {"score": 1, "reason": "The closing line ('woven into how we lived, not sealed in a system') is a tidy summary close of the generic kind."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "He was also the Physician whose only Son came among the wounded",
+   "source_words": "O physicians! disciples of our wise Physician ... until our Saviour came, and took it, and nailed it on His cross.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38 (VII.1-2); record syr.dw.physician names Jesus, not the Father, as the Physician"
+  },
+  {
+   "answer_words": "That nature was lived out under a hostile crown, where trust meant endurance",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "record syr.gravity.persecution-endurance, description and use_note.not_for"
+  },
+  {
+   "answer_words": "Our own story of our founding, though a legend, showed our conviction that he answers those who seek him.",
+   "source_words": "The Abgar and Addai story is our own foundation legend ... showing our conviction of apostolic origin.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "record syr.story.abgar-addai-legend, use_note.means; not_for 'a claim that any detail beyond the telling above belongs to our own story'"
+  },
+  {
+   "answer_words": "We sang his nature more than we defined it, through symbols bound to truth.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "record syr.gravity.raza-shrara-method, description; the Ephrem sources are unresolved in the pack"
+  }
+ ]
+}

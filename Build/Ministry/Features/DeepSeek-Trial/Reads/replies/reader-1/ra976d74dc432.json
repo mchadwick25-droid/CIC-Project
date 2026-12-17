@@ -1,0 +1,48 @@
+{
+ "item_id": "ra976d74dc432",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The words in quotation marks are the project's modern rendering, not the text of Philocalia XXVII, so the quotation fails a word-for-word check."},
+  "contextual_integrity": {"score": 1, "reason": "Origen's line from his argument on Pharaoh's hardening is generalised into an account of God's character, which is loose but not overturning."},
+  "interpretive_fidelity": {"score": 1, "reason": "'So ... every logikos creature ... had a place in his school' draws an inference that no source makes."},
+  "answers_the_question": {"score": 2, "reason": "The opening sentence answers directly: one, good, beyond every image, maker and teacher."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Origen's universal hope stays his own inquiry, and the punishment line is correctly credited to him."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a recital of record summaries strung together, with abrupt jumps."},
+  "honest_uncertainty": {"score": 2, "reason": "It keeps the Nicaea caveat, marks the universal hope as inquiry, and declines to explain particular griefs."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but often in summary voice describing its own sources from outside."},
+  "conversational_quality": {"score": 1, "reason": "It is dense and overpacked, with the paraphrase and the quotation saying the same thing twice."},
+  "general_user_accessibility": {"score": 1, "reason": "'Nicaea' is unexplained, and the long quotation sentence is hard going."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'we can show this only for those our literate sources reach' is the project's own source-limit wording, spoken by the Representative."},
+  "depth_score": {"score": 2, "reason": "It covers the tradition's own reasoning (light, pedagogy, the physician, participation, the rule of faith, logikos)."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences are long and nested, especially the physician-and-quotation sentence."},
+  "no_ai_tells": {"score": 1, "reason": "It reads as stitched summary points with a tidy hedging close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "“And so we think that every threat, pain and punishment that comes from God is never inflicted in order to injure the sufferers. Instead, it is always intended to do them good.”",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "origen_philocalia_lewis1911.txt line 436; the quoted words are the project's modern_rendering in record alx.quote.origen-punishment-heals."
+  },
+  {
+   "answer_words": "though we can show this only for those our literate sources reach",
+   "source_words": "We can show this only for the part of the community that literate sources reach.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.gravity.soul-transformation, description: the project's evidential caveat, voiced by the Representative."
+  },
+  {
+   "answer_words": "So any being made for the Word and able to know God – every logikos creature – had a place in his school.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.logikos does not say this; the 'So' does not follow from the preceding sentence."
+  }
+ ]
+}

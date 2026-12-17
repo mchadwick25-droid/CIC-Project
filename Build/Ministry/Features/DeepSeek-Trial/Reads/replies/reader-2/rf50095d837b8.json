@@ -1,0 +1,72 @@
+{
+ "item_id": "rf50095d837b8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Dionysius quotation, the Arsinoite visit and Clement's daily rules match the sources, but 'Our teachers spoke of prayer at dawn' and women as 'the center' of household teaching are not supported."},
+  "contextual_integrity": {"score": 1, "reason": "Dionysius's 'brethren' is a translation's word for the whole community, but the reply turns it into a positive report about women in particular."},
+  "interpretive_fidelity": {"score": 1, "reason": "'It shows you what the ordinary days had built' and the household claims about women go past what the sources can bear."},
+  "answers_the_question": {"score": 1, "reason": "It opens with a long disclaimer and reaches the day itself only in the second paragraph."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the literate few, the working many, women and the villages distinct, and it does not overgeneralize."},
+  "natural_and_engaging": {"score": 0, "reason": "It is defensive and full of disclaimers ('I will not invent the rest', 'we will not fill it with what we do not know')."},
+  "honest_uncertainty": {"score": 1, "reason": "Its gaps are real and plainly stated, but they are repeated to excess while unsupported details (dawn prayer, women as center) are stated with confidence."},
+  "world_embodiment": {"score": 1, "reason": "Much of it describes 'our record' from outside rather than speaking from within the world."},
+  "conversational_quality": {"score": 0, "reason": "It is a long lecture for a simple question, padded with meta-commentary."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as eucharistia, katechesis and oikos are explained when they appear."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It speaks repeatedly of 'our record' and what it does and does not show, which is the project's own outside view of the surviving sources."},
+  "depth_score": {"score": 1, "reason": "It names the pieces of the day but gives little of the tradition's own reasoning or imagery."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are mostly clear, but several run long and the whole is heavy."},
+  "no_ai_tells": {"score": 0, "reason": "Stacked disclaimers, 'So here is the honest shape of it' and a tidy summary close read like a chatbot."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "Our teachers spoke of prayer at dawn - not as a rule enforced, but as the rhythm they expected.",
+   "source_words": "Whence not in a specified place, or selected temple, or at certain festivals and on appointed days, but during his whole life",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Clement, Stromateis VII.7 (anf02 lines 50695ff.) stresses prayer through the whole life. No pack passage names dawn prayer as the teachers' expected rhythm."
+  },
+  {
+   "answer_words": "The household - the oikos - was where most of life happened and where children learned the faith, and women were the center of that",
+   "source_words": "narrating the inner formation of enslaved persons, women, or dependents, which the evidence does not reach",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.oikos, use_note.not_for: Clement addresses the heads of households, and no source makes women the center of passing on the faith."
+  },
+  {
+   "answer_words": "when plague came, it was not only men who stayed to nurse the sick and bury the dead",
+   "source_words": "'Brethren' means the whole community, women and men. It is the translation's period word, not a sign only men nursed.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.dionysius-plague reading card: the note only blocks a men-only reading. Dionysius (Eusebius HE VII.22.7-9) does not single out women, so this is no record of what women did."
+  },
+  {
+   "answer_words": "What the day held for women we can tell you only through men's pages.",
+   "source_words": "The record is richest in teaching ... It is thin or silent on several groups, by the nature of the record.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria, thinness, and alx.limit.f5-women-own-words: throughout, the reply speaks in the project's own voice about 'our record' and what survives."
+  },
+  {
+   "answer_words": "When that happened in the day, and how often, the record does not say with one voice.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: a member of the world would know when the assembly met; 'the record' is a later observer's frame."
+  },
+  {
+   "answer_words": "the harbor, the market, the loom, the care of children in the household",
+   "source_words": "",
+   "type": "invented",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack source gives the occupations of ordinary believers; the reply offers them only as plausible examples."
+  }
+ ]
+}

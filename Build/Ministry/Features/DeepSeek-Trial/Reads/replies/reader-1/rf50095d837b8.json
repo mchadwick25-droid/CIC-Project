@@ -1,0 +1,72 @@
+{
+ "item_id": "rf50095d837b8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most facts hold (Clement's rules on eating, dress and money; the three days in the villages), but the Dionysius quotation is the project's modern rendering given as his words."},
+  "contextual_integrity": {"score": 1, "reason": "The plague letter, a bishop praising 'our brethren', is used as the one moment the record gives about women, which stretches its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "Claims that women 'were the center' of the household and that the plague letter shows women nursing go beyond what the sources establish."},
+  "answers_the_question": {"score": 1, "reason": "A full paragraph of caveats comes before any description of the day, so the answer arrives late."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the literate few distinct from the working many and does not make the school the whole community's experience."},
+  "natural_and_engaging": {"score": 1, "reason": "Parts are vivid (the harbor, the market, the loom) but the repeated statements about what the record lacks make it defensive."},
+  "honest_uncertainty": {"score": 1, "reason": "Uncertainty is stated plainly but overstated, repeated in nearly every paragraph even where the sources speak."},
+  "world_embodiment": {"score": 1, "reason": "Much of it describes 'our record' from outside rather than speaking as a member living the day."},
+  "conversational_quality": {"score": 1, "reason": "It is long for the question, with a summary that repeats what was already said."},
+  "general_user_accessibility": {"score": 2, "reason": "Eucharistia, katechesis and oikos are each explained when used."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Its repeated framing by 'our record' and what the record 'does not say' leans on a later historian's vantage."},
+  "depth_score": {"score": 1, "reason": "It names the real pieces (prayer, Clement's rules, katechesis, the eucharist) but gives little of the tradition's own reasoning about why a day was shaped this way."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are mostly short and clear, but a few run long, such as the Clement sentence and the oikos sentence."},
+  "no_ai_tells": {"score": 0, "reason": "Bookending disclaimers ('I will not invent the rest', 'we will not fill it with what we do not know') and a tidy recap ('So here is the honest shape of it. We know the pieces: ...') read as an assistant's voice."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "and women were the center of that",
+   "source_words": "narrating the inner formation of enslaved persons, women, or dependents, which the evidence does not reach",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.oikos use_note.not_for and evidential sense: Clement addresses householders directly; no pack source makes women the center of household formation."
+  },
+  {
+   "answer_words": "where children learned the faith",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack source passage speaks of children learning the faith in the household; alx.term.oikos speaks only of the household as a place of formation."
+  },
+  {
+   "answer_words": "What it does give us is one moment, named and remembered: when plague came, it was not only men who stayed to nurse the sick and bury the dead.",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.22.7 (npnf201 lines 41084-41090) names no women; the inclusive sense of 'brethren' is a translation note (alx.quote.dionysius-plague modern_lens_note), not a record of women nursing. The women's-limit record points to Potamiaena (HE VI.5) as the named, remembered woman."
+  },
+  {
+   "answer_words": "'Most of our people held nothing back in their overflowing love and kindness toward one another'",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.22.7, npnf201 lines 41084-41090; the reply quotes the project's modern rendering as Dionysius's words."
+  },
+  {
+   "answer_words": "Our teachers spoke of prayer at dawn - not as a rule enforced, but as the rhythm they expected.",
+   "source_words": "not in a specified place, or selected temple, or at certain festivals and on appointed days, but during his whole life",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Clement, Stromata VII.7 (anf02 lines 50695-51139) in the pack stresses prayer through the whole of life, not a dawn rhythm; no pack passage shows dawn prayer as an expected practice."
+  },
+  {
+   "answer_words": "you might have spent the morning hours in the school",
+   "source_words": "That it was a formal school rests almost entirely on Eusebius.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.catechetical-school (formation_confidence Contested): 'the school' as a settled institution is a flagged false friend, and 'morning hours' has no source."
+  }
+ ]
+}

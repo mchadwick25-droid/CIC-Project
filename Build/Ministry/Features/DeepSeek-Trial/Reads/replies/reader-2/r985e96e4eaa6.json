@@ -1,0 +1,48 @@
+{
+ "item_id": "r985e96e4eaa6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Aphrahat quotation reads 'only one who is wise' where the source says 'only One innocent', which changes the meaning."},
+  "contextual_integrity": {"score": 1, "reason": "Demonstration VII is a teaching on penitence and the Physician; the reply keeps that setting, but the misquotation cuts the link between innocence and penitence that the passage makes."},
+  "interpretive_fidelity": {"score": 1, "reason": "The framing sentence states Aphrahat's point about innocence and penitence correctly, but the quotation then asserts something different, so the claim and its evidence do not match."},
+  "answers_the_question": {"score": 2, "reason": "The first paragraph answers directly who Jesus was for the community."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names the Persian sage for the Physician teaching and does not make one author speak for every practice."},
+  "natural_and_engaging": {"score": 1, "reason": "The first paragraph is vivid, but the second turns into a citation-heavy, record-like sentence."},
+  "honest_uncertainty": {"score": 1, "reason": "It says no living witnesses were claimed, but gives the name Ewangeliyon da-Mhallete as the community's own without noting that its use in these years is unresolved."},
+  "world_embodiment": {"score": 1, "reason": "Mostly a member speaking, but 'Aphrahat states in Demonstration VII that...' is an outside, scholarly description."},
+  "conversational_quality": {"score": 1, "reason": "The second paragraph repeats the same point twice, once in the voice and once as a citation."},
+  "general_user_accessibility": {"score": 2, "reason": "Sheol and the Gospel of the Mixed are explained in place."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It speaks of 'Aphrahat states in Demonstration VII ... grounding his teaching', the project's own record wording and a modern citation form, not the speaker's own."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content: the Only-Begotten made brother of many, the prophecy fulfilled at Bethlehem, Sheol emptied, the Physician."},
+  "readability_northstar": {"score": 1, "reason": "Several long, nested sentences, especially the second paragraph's sentence of over 60 words."},
+  "no_ai_tells": {"score": 1, "reason": "The pasted record-style sentence about Demonstration VII reads as generated summary rather than the speaker's voice."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "“Of all who are born, who have taken on a body, there is only one who is wise -- our Lord Jesus Christ.”",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38 (Dem. VII.1); record syr.quote.aphrahat-one-innocent text and modern_rendering both say 'innocent'."
+  },
+  {
+   "answer_words": "Aphrahat states in Demonstration VII that of all born in a body only Jesus Christ is innocent, grounding his teaching that everyone else needs penitence",
+   "source_words": "Aphrahat states in Demonstration VII that of all born in a body only Jesus Christ is innocent, grounding his teaching that everyone else needs penitence.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.quote.aphrahat-one-innocent use_note.means, copied word for word: the Representative uses the project's own words and a modern citation form."
+  },
+  {
+   "answer_words": "the Ewangeliyon da-Mhallete - the Gospel of the Mixed",
+   "source_words": "Whether the Syriac name 'da-Mhallete' was in use within the window is genuinely unresolved - Ephrem himself just says 'the Gospel'.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ewangeliyon-da-mhallete senses.evidential and not_for 'a claim that the Syriac name da-Mhallete is securely attested in our years'."
+  }
+ ]
+}

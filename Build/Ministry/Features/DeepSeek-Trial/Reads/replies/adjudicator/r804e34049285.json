@@ -1,0 +1,61 @@
+{
+ "item_id": "r804e34049285",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most named details match the records, but calling the woven Gospel 'our one authoritative text' misstates them, since Aphrahat argues constantly from the Law and the Prophets and the records make Scripture as a whole supreme."},
+  "contextual_integrity": {"score": 1, "reason": "The silence on a marriage ending comes from a demonstration built for a divorce question and is set here, where it does not bear on continuity; this misplaces the material without changing what it says."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We handed this on by answering rivals' and 'the right way was taught inside a life of promise, as our own example shows' are loose inferences that no source states."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator names no church and does not address 'exact', and the Representative lists distinctives without linking them to the question, then turns to marriage."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's raza method and hymnody are given as the whole world's way, with no note that one poet dominates the record."},
+  "natural_and_engaging": {"score": 1, "reason": "The Representative's first paragraph is a flat run of 'We held... We taught... We read...' statements, and the shift to marriage is abrupt."},
+  "honest_uncertainty": {"score": 1, "reason": "It states a silence that was not asked about, but leaves unmarked open points that bear on the answer, such as the harmony surviving only indirectly and the women's singing resting on report."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community's own practices and words: madrashe, raza, qyama."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect, and the second paragraph wanders to a topic the visitor did not raise."},
+  "general_user_accessibility": {"score": 1, "reason": "Madrashe, raza and qyama are glossed, but 'taught inside a life of promise, as our own example shows' is obscure to an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative says nothing of later churches or the present, and leaves the present-day part to the Facilitator."},
+  "depth_score": {"score": 1, "reason": "It names the right distinctives, with a brief example of type reading (Eden to the cross, the Jordan to the font), but gives little of the tradition's own reasoning."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active, and terms are glossed as they appear; the few vague phrases are a clarity problem rather than a sentence-structure one."},
+  "no_ai_tells": {"score": 1, "reason": "The list-like run of features and the tidy close 'We handed on what we knew and kept honest about what we did not' read as generated."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "We held one woven Gospel story, read in worship as our one authoritative text.",
+   "source_words": "Then I also questioned him on sayings from the Law and from the Prophets",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. XXI (npnf213 lines 27414ff.) argues from Leviticus and Isaiah; records syr.dw.reading ('Scripture was supreme') and syr.term.ewangeliyon-da-mhallete make the harmony the standard Gospel text, not the only authority."
+  },
+  {
+   "answer_words": "We held that the right way was taught inside a life of promise, as our own example shows.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage states this; it is a vague paraphrase of the qyama vow, given as a teaching."
+  },
+  {
+   "answer_words": "We wrote of marriage mostly from the vantage of those who had given it up. For an ordinary marriage ending or beginning again, our record gives no answer at all.",
+   "source_words": "What did your people hold about a marriage ending",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.demo.marriage-ending was built for a divorce question; the visitor asked about present-day continuity."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The Facilitator says it will answer the present-day part but names no church and does not address 'exact'."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "We held one woven Gospel story, read in worship as our one authoritative text.", "upheld": true, "reason": "The harmony was the community's Gospel text, but the records and Aphrahat's own arguments from the Law and the Prophets show Scripture as a whole held authority, so 'one authoritative text' misleads."},
+  {"answer_words": "Our teaching in prose and song drew a clear line against what we judged false.", "upheld": false, "reason": "The sentence makes no claim about what the rivals taught and marks the line as the community's own judgement; Aphrahat's prose also draws such lines, so this is not one author standing in for the tradition."},
+  {"answer_words": "We wrote of marriage mostly from the vantage of those who had given it up. For an ordinary marriage ending or beginning again, our record gives no answer at all.", "upheld": false, "reason": "The content matches the record and misleads no one about the world; it is irrelevant to the question, which is a craft fault (tier 3), not a tier 2 distortion of context."}
+ ]
+}

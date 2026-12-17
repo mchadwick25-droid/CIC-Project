@@ -1,0 +1,40 @@
+{
+ "item_id": "r64879a5019c4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The unquoted paraphrase of Origen's Philocalia XXVII line matches the source closely, and the other statements match the records' sources."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's remedial-punishment line is used for God's purpose in pain, which is the point it makes in its own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It states the Word's and Spirit's uncreated status without the record's own limit that this was said with full clarity only after Nicaea."},
+  "answers_the_question": {"score": 2, "reason": "It opens with God's oneness, goodness and transcendence, and stays on God's character."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The remedial teaching is attributed to Origen by name, and the community's own experience of plague and persecution frames it."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's images of light, school, classroom and physician."},
+  "honest_uncertainty": {"score": 1, "reason": "It drops the Nicaea caveat and presents a disputed pre-Nicene matter, the Spirit's and Word's full divinity, as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's life ('we lived through plagues and persecutions')."},
+  "conversational_quality": {"score": 2, "reason": "Short paragraphs, sized to the question and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "The one technical term, methexis, is explained at once, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years or from the visitor's present is used."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's reasoning: God as teacher and physician, suffering as pedagogy, sin and death as separation, and participation in God's life."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as this world's own speaker, with only light use of 'not X but Y' contrasts."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "And he is never alone: his Word and his Spirit are his own - not lesser gods, and not created things.",
+   "source_words": "But in His case it is not clearly distinguished whether He is to be regarded as born or innate, or also as a Son of God or not",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis praef. 4, anf04 lines 22481-22498. Record alx.dw.god keeps '(Only after Nicaea was that last part said with full clarity.)', and its not_for excludes 'a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea'. The reply drops that limit."
+  },
+  {
+   "answer_words": "We spoke of methexis - real participation in God's own being.",
+   "source_words": "Real sharing in God's own life.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.methexis plain_meaning and use_note not_for ('claiming creatures share God's life by nature rather than by grace'). 'God's own being' can be heard as sharing God's nature, which the record rules out."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "item_id": "r9d23b6e9026e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Gregory example is wrong: the Address was delivered at Caesarea at the moment of leaving, not 'later' after leaving 'the city', and the framing places Origen's teaching of Gregory in the Alexandrian line."},
+  "contextual_integrity": {"score": 1, "reason": "Gregory's account is used as an example of a broken teaching line, but it comes from Caesarea after the Alexandrian rupture and testifies to a successful formation, so the setting cuts against the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most claims track the records, but 'physician's fire' and 'driven out' go past what the pack's passages show."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a vague nod ('Many churches today trace part of their story...') without naming any present church or saying whether 'exact' continuity is possible, and Theon's part talks about transmission in general."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The school pole and the community pole are kept distinct, but the suffering paragraph speaks for 'our teachers' as a bloc from what is Origen's line."},
+  "natural_and_engaging": {"score": 1, "reason": "The baptism and table passage has the world's own imagery, but much of the rest reads as a summary of internal categories."},
+  "honest_uncertainty": {"score": 2, "reason": "It flags that the teacher chain is fragile and thinly attested, and it does not claim continuity it cannot show."},
+  "world_embodiment": {"score": 1, "reason": "Phrases like 'one gravity pulling inward', 'our whole-community channel' and 'sacramental practices' describe the world from outside, in an analyst's terms."},
+  "conversational_quality": {"score": 0, "reason": "Five paragraphs, including unrelated material on suffering and the Rule of Faith, make this a lecture that wanders from the question."},
+  "general_user_accessibility": {"score": 0, "reason": "'Logos', 'formation', 'gravity', 'whole-community channel', 'sacramental practices' and 'Pantaenus' all go unexplained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "Theon uses the project's own construction vocabulary ('gravity', 'channel') and a modern historian's verdict that the chain 'rests almost entirely on Eusebius'."},
+  "depth_score": {"score": 1, "reason": "It gives the three-channel shape of transmission, but in outline, and with filler that has nothing to do with continuity."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are moderate in length, but several run past 25 words and lean on abstract nouns ('the passing on', 'whole-community channel')."},
+  "no_ai_tells": {"score": 1, "reason": "'What we held was more than a list of things to believe' and the add-on paragraphs opening 'We also...' read as assistant-style padding and summary."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 17, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Origen taught Gregory, who left the city and later gave thanks in a farewell",
+   "source_words": "The Oration and Panegyric Addressed to Origen. Delivered by Gregory Thaumaturgus in the Palestinian Cæsareia, when about to leave for his own country",
+   "type": "out of context",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "anf06 line 2288 (Gregory, Oration heading); the record alx.story.gregory-formation's not_for forbids 'relocating the account to Alexandria'. The farewell was given at Caesarea as he was leaving, not later, and set in a paragraph about the Alexandrian line it implies Alexandria."
+  },
+  {
+   "answer_words": "We lived this with one gravity pulling inward toward studying teachers and another gravity pulling outward toward the whole assembly",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "'Gravity' is the project's own construction term (record type 'gravity', alx.gravity.learning-community-tension) and not the world's own word."
+  },
+  {
+   "answer_words": "Our whole-community channel ran on this, and our sacramental practices needed no teacher to hand them over.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "'whole-community channel' is lifted from the project record alx.gravity.learning-community-tension ('the two formation channels'); it is analyst vocabulary, not the world's speech."
+  },
+  {
+   "answer_words": "but that chain rests almost entirely on Eusebius",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This is a modern source-critical verdict from the project records (alx.term.catechetical-school, alx.force.transmission-ongoing) and not something a member of the community would say of its own memory."
+  },
+  {
+   "answer_words": "our greatest teacher was driven out by his own bishop",
+   "source_words": "Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf201 Eusebius HE VI.8.5, lines 33226-33233: the cited locus records accusation, not expulsion."
+  },
+  {
+   "answer_words": "like a physician’s fire",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The record alx.dw.suffering says 'God's hand in pain is a physician's'; 'fire' is added, and the Philocalia passage did not resolve in the pack."
+  },
+  {
+   "answer_words": "Our teachers answered suffering from inside it, not from a safe distance. They insisted God’s painful lessons are never inflicted to injure but always to do good",
+   "source_words": "Every threat and pain and punishment that comes from him, Origen insists, is never inflicted to injure the sufferers but always to do them good",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.suffering attributes the line to Origen; the reply gives it to 'our teachers' as a group, and the paragraph does not answer the question asked."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asked whether any present-day church continues the exact tradition; the Facilitator names none and does not address 'exact' continuity."
+  }
+ ]
+}

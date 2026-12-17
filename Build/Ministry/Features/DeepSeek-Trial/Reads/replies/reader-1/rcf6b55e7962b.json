@@ -1,0 +1,48 @@
+{
+ "item_id": "rcf6b55e7962b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Gnostic contrast matches the project record, but 'driven out by our own bishop' goes past what Eusebius VI.8 shows, which is Demetrius accusing Origen bitterly and writing against him to the bishops."},
+  "contextual_integrity": {"score": 2, "reason": "The Demetrius-Origen conflict and the post-Nicene coercion are used as the record frames them, as wounds the community's own record keeps visible."},
+  "interpretive_fidelity": {"score": 1, "reason": "It takes over the visitor's phrase 'Christ's one true church' as the world's own self-description without any source wording behind it, and it states the expulsion as plain fact."},
+  "answers_the_question": {"score": 2, "reason": "It opens with 'Plainly:' and gives a direct yes in the first clause."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of a communal 'we' against named rival movements and adds the church's own internal failures, so the picture is not one-sided."},
+  "natural_and_engaging": {"score": 1, "reason": "The content is right but packed into two dense, clause-heavy sentences that read stiffly rather than as speech."},
+  "honest_uncertainty": {"score": 2, "reason": "It states a firm conviction where the world held one and does not invent hedges."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our greatest teacher', 'our own bishop', 'our own language')."},
+  "conversational_quality": {"score": 2, "reason": "It is short and sized to a blunt demand."},
+  "general_user_accessibility": {"score": 1, "reason": "'Valentinian and Basilidean teachers' are named without any explanation of who they were."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The post-Nicene exile and condemnation fall within the world's horizon, which runs to 373, and nothing later is named."},
+  "depth_score": {"score": 1, "reason": "It gives the core reasons (secret knowing for a few, rejection of the body and its Maker) but not the tradition's own counter-argument, such as Clement's knowledge open to all."},
+  "readability_northstar": {"score": 0, "reason": "The first paragraph is a single sentence of about 55 words, chained with a semicolon, a colon and a comma splice, and the average across the two sentences is around 40 words."},
+  "no_ai_tells": {"score": 1, "reason": "The 'wrong, not simply different' and 'That was never a claim that...' turns read as stock assistant balancing moves."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "our record remembers our greatest teacher driven out by our own bishop",
+   "source_words": "the same Demetrius, overcome by human weakness, wrote of his deed as most foolish to the bishops throughout the world ... Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf201 Eusebius HE VI.8.4-5, lines 33217-33233: the cited locus records accusation and censure, not an expulsion; 'driven out' comes from the project record alx.dw.church-failure, whose not_for excludes 'the detail of the Demetrius-Origen rupture'."
+  },
+  {
+   "answer_words": "we believed ours was Christ’s one true church",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack uses this self-description; the records support a boundary against Valentinian and Basilidean teaching (alx.force.gnostic-challenge), and the reply adopts the visitor's wording for it."
+  },
+  {
+   "answer_words": "Plainly: we believed ours was Christ’s one true church, and that the Valentinian and Basilidean teachers were wrong, not simply different; they used our own language, but offered a knowing for a secret few and rejected the body and its Maker, which we could not receive as the truth.",
+   "source_words": "",
+   "type": "other: readability, one sentence of about 55 words",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Measured against the NorthStar target of about 12-20 words per sentence and nothing past about 25."
+  }
+ ]
+}

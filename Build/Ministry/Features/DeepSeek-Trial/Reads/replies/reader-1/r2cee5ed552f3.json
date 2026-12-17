@@ -1,0 +1,32 @@
+{
+ "item_id": "r2cee5ed552f3",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It quotes nothing and names no wrong fact; each statement matches the alx.dw.original-sin record and the physician frame in Clement's Instructor."},
+  "contextual_integrity": {"score": 2, "reason": "The physician image is used as Clement uses it, for the Word healing the soul, without stretching it."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the record and Clement's physician passage can bear, and keeps the point that each soul makes the fall its own."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' in the first word and explains what was inherited instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks for the whole community with 'We believed' and does not mark that this rests on the teachers' writings, or that Origen speculated further."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own image of the wound and the physician."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the position plainly but leaves out the open question of Origen's speculation on the soul's descent, which the record names."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world in the first person plural, with its own medical frame."},
+  "conversational_quality": {"score": 2, "reason": "It is brief and sized to a direct question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow every sentence."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge, and it avoids the later phrase 'original sin'."},
+  "depth_score": {"score": 1, "reason": "It is correct but gives only the outline, with no named teacher, text or argument behind the physician picture."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences, one idea per paragraph, active voice."},
+  "no_ai_tells": {"score": 1, "reason": "The closing 'So ... rather than ...' sentence is a tidy summary close, though the voice is otherwise the world's own."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We believed that something had gone wrong at the root of humanity. Adam’s fall cast its shadow over every soul",
+   "source_words": "Origen wondered about the soul's own descent, but as open inquiry, not doctrine.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.original-sin text and tensions; the reply gives the common ground but omits the speculative strand inside the world, whose Origen source is unresolved in the pack"
+  }
+ ]
+}

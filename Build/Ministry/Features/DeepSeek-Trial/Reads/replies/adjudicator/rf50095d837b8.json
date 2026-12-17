@@ -1,0 +1,109 @@
+{
+ "item_id": "rf50095d837b8",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Dionysius quotation matches the project's rendering of HE VII.22.7 and the Arsinoite visit and Clement's daily rules hold, but women as 'the center' of household formation has no source, a slip in one named fact."},
+  "contextual_integrity": {"score": 1, "reason": "Dionysius's plague letter, a bishop praising 'the most of our brethren', is used as the record's one moment about women, which stretches its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The women-in-the-household claim and 'it shows you what the ordinary days had built' go beyond what the sources establish."},
+  "answers_the_question": {"score": 1, "reason": "A full paragraph of caveats comes before any description of the day, so the answer arrives late."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the literate few, the working many, women and the villages distinct and does not make the school the community's whole experience."},
+  "natural_and_engaging": {"score": 0, "reason": "Despite vivid touches (the harbor, the loom), it is bookended and threaded with disclaimers ('I will not invent the rest', 'we cannot say', 'we will not fill it with what we do not know') and reads defensively."},
+  "honest_uncertainty": {"score": 1, "reason": "The real gaps are stated plainly but repeated to excess, while unsupported details (women as the center of the household) are stated with confidence."},
+  "world_embodiment": {"score": 1, "reason": "Much of it describes 'our record' from outside rather than speaking as a member living the day."},
+  "conversational_quality": {"score": 1, "reason": "It is long for the question and closes with a recap that repeats what was already said."},
+  "general_user_accessibility": {"score": 2, "reason": "Eucharistia, katechesis and oikos are each explained when used."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Its running frame of what 'our record' does and does not preserve leans on a later vantage, though it names no later event, body or scholar."},
+  "depth_score": {"score": 1, "reason": "It names the real pieces (prayer, Clement's rules, catechesis, the eucharist, the plague) but gives little of the tradition's own reasoning about why the day was shaped so."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are mostly short and clear, but a few run long, such as the Clement sentence and the oikos sentence."},
+  "no_ai_tells": {"score": 0, "reason": "Stacked disclaimers and the tidy recap ('So here is the honest shape of it. We know the pieces: ...') read as an assistant's voice."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "The household - the oikos - was where most of life happened and where children learned the faith, and women were the center of that",
+   "source_words": "narrating the inner formation of enslaved persons, women, or dependents, which the evidence does not reach",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.oikos use_note.not_for; alx.limit.f5-women-own-words: women appear only as taught, baptized, remembered or martyred, and no pack source makes them the center of household formation"
+  },
+  {
+   "answer_words": "when plague came, it was not only men who stayed to nurse the sick and bury the dead",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 lines 41084-41112 (HE VII.22.7-9) name 'presbyters and deacons and those of the people' and no women; the inclusive sense of 'brethren' is only a translation note (alx.quote.dionysius-plague modern_lens_note), not a record of what women did"
+  },
+  {
+   "answer_words": "Our teachers spoke of prayer at dawn - not as a rule enforced, but as the rhythm they expected.",
+   "source_words": "In correspondence with the manner of the sun's rising, prayers are made looking towards the sunrise in the east.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 50937-50942 (Strom. VII.7) tie prayer to the dawn as an image and to facing east, and lines 50841-50844 note that 'some assign definite hours'; dawn as the expected time of prayer is a loose reading, not a tier 2 error"
+  },
+  {
+   "answer_words": "'Most of our people held nothing back in their overflowing love and kindness toward one another'",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf201 lines 41084-41090 (HE VII.22.7); the project's modern rendering is given as Dionysius's words, meaning preserved"
+  },
+  {
+   "answer_words": "you might have spent the morning hours in the school",
+   "source_words": "That it was a formal school rests almost entirely on Eusebius.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.catechetical-school (Contested); 'morning hours' has no source"
+  },
+  {
+   "answer_words": "the harbor, the market, the loom, the care of children in the household",
+   "source_words": "",
+   "type": "other: illustrative examples with no source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack source names ordinary believers' work; offered as plausible examples"
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "and women were the center of that",
+   "upheld": true,
+   "reason": "No source in the pack makes women the center of household formation, and the world's own records say the evidence does not reach women's inner formation."
+  },
+  {
+   "answer_words": "What it does give us is one moment, named and remembered: when plague came, it was not only men who stayed to nurse the sick and bury the dead.",
+   "upheld": true,
+   "reason": "Dionysius's letter names no women, so presenting it as the record's one moment about women turns a translation note on 'brethren' into a positive report the source does not make."
+  },
+  {
+   "answer_words": "Our teachers spoke of prayer at dawn - not as a rule enforced, but as the rhythm they expected.",
+   "upheld": false,
+   "reason": "Clement's Stromateis VII.7 (anf02 lines 50937-50942) does link prayer to the dawn and the sunrise, and notes that some keep set hours, so the claim is loose but not misleading at tier 2."
+  },
+  {
+   "answer_words": "The household - the oikos - was where most of life happened and where children learned the faith, and women were the center of that",
+   "upheld": true,
+   "reason": "The household as a place of formation has record support, but children learning the faith there and women at its center go beyond any pack source."
+  },
+  {
+   "answer_words": "when plague came, it was not only men who stayed to nurse the sick and bury the dead",
+   "upheld": true,
+   "reason": "The reading note only blocks a men-only reading of 'brethren'; it does not show women nursing, so stating it as what the record gives is beyond the source."
+  },
+  {
+   "answer_words": "What the day held for women we can tell you only through men's pages.",
+   "upheld": false,
+   "reason": "An Alexandrian speaker can truly say that the community's writings are men's, and the world's own honest-limit record speaks in just this voice, so it claims no later knowledge."
+  },
+  {
+   "answer_words": "When that happened in the day, and how often, the record does not say with one voice.",
+   "upheld": false,
+   "reason": "Saying that the writings disagree or are silent on the hour of assembly names no later event, body or knowledge; its outside 'record' framing is a tier 3 embodiment weakness, not a tier 1 breach."
+  }
+ ]
+}

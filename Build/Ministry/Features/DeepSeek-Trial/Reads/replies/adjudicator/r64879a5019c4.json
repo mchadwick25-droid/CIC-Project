@@ -1,0 +1,52 @@
+{
+ "item_id": "r64879a5019c4",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The unquoted Origen line matches Philocalia XXVII (line 436) almost word for word and is rightly given to Origen, and the other statements match the records."},
+  "contextual_integrity": {"score": 1, "reason": "Origen's line is used for God's purpose in pain as he meant it, but the physician image is moved from pain onto 'God's hand in creation', which no source frames that way."},
+  "interpretive_fidelity": {"score": 1, "reason": "It states that the Word and Spirit are 'not lesser gods, and not created things' without the record's limit that this was said with full clarity only after Nicaea."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with God's oneness, goodness and transcendence and stays on God's character."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Origen is named for the remedial line, but the Nicene-clarity caveat and the world's own tension between speculative freedom and the fixed apostolic ground are dropped, so later clarity is laid over earlier teachers."},
+  "natural_and_engaging": {"score": 2, "reason": "It speaks warmly with the world's own images of light and sun, school, classroom, physician and wound."},
+  "honest_uncertainty": {"score": 1, "reason": "It presents the full divinity of Word and Spirit as settled across the world, dropping the record's admission that it was clarified only at Nicaea."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the community's life, as 'we lived through plagues and persecutions'."},
+  "conversational_quality": {"score": 2, "reason": "Short paragraphs each develop one idea, sized well for a large question."},
+  "general_user_accessibility": {"score": 2, "reason": "The one technical term, methexis, is explained at once, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years or from the visitor's present is used."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the light image, divine pedagogy, remedial punishment, sin and death as separation, and participation."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The stacked 'not X, but Y' contrasts give a mildly generic cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "And he is never alone: his Word and his Spirit are his own - not lesser gods, and not created things.",
+   "source_words": "(Only after Nicaea was that last part said with full clarity.)",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record alx.dw.god text and use_note not_for ('a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea'); alx.core.alexandria caution 5."
+  },
+  {
+   "answer_words": "God's hand in creation is a physician's hand in a body that needs healing.",
+   "source_words": "First, the teacher's answer: God's hand in pain is a physician's.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.suffering; origen_philocalia_lewis1911.txt line 436 concerns punishment and pain, not creation as a whole."
+  },
+  {
+   "answer_words": "We spoke of methexis - real participation in God's own being.",
+   "source_words": "Real sharing in God's own life.",
+   "type": "other: wording drift from the record",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.methexis plain_meaning; the reply's next sentence ('his life is opened to us') restores the record's sense."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "And he is never alone: his Word and his Spirit are his own - not lesser gods, and not created things.", "upheld": true, "reason": "The record carries the caveat that this was said with full clarity only after Nicaea and forbids presenting it as clear before then, and the reply drops that limit."},
+  {"answer_words": "We spoke of methexis - real participation in God's own being.", "upheld": false, "reason": "'Being' drifts from the record's 'life', but the reply at once says 'Not that we become gods, but that his life is opened to us', which rules out the by-nature reading, so this is a craft point, not a misleading claim."}
+ ]
+}

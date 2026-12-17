@@ -1,0 +1,40 @@
+{
+ "item_id": "rd91b270d355e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every claim about the three ways of handing on, the teacher line and the open table matches the records, and no fact is invented."},
+  "contextual_integrity": {"score": 2, "reason": "The material is used as the transmission record uses it, as an account of how the community passed itself on."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims what the records bear and marks the teacher line as contested."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator's part is a vague gesture that names no church and does not address 'exact', and Theon answers only the inward half, how the tradition was handed on."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school's literate few distinct from the whole community reached by baptism and the table."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear, with some of the world's images ('the door', 'walked that road'), but the first-second-third scaffold makes it read as exposition."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the line is thinly attested and that the giving could fail."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but the source-critical aside about Eusebius steps outside to a historian's view."},
+  "conversational_quality": {"score": 2, "reason": "It is compact and sized to the part of the question it takes on."},
+  "general_user_accessibility": {"score": 1, "reason": "Pantaenus and Eusebius are named without saying who they were."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'that line rests almost entirely on Eusebius and is contested' is a modern scholarly verdict drawn from the project records, not the world's own speech."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own distinctions between the three ways of handing on and its reasons for their different strengths."},
+  "readability_northstar": {"score": 2, "reason": "Short paragraphs with one idea each, mostly short active sentences, and terms like 'Rule of Faith' glossed."},
+  "no_ai_tells": {"score": 1, "reason": "The three-way enumeration and the aphoristic closing summary read as an assistant-style structure."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "but that line rests almost entirely on Eusebius and is contested",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "A modern source-critical judgement from project records alx.force.transmission-ongoing ('That line rests almost entirely on Eusebius, and it is contested') and alx.term.catechetical-school, voiced by the Representative as his own."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asked whether any present-day church continues the exact tradition; the Facilitator names none and does not address 'exact', and Theon does not return to it."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "rb31e9e4e9372",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents 'Clement set this out in a letter to the bishop of Jerusalem in the year 198' for a line from Origen's Philocalia, and its quoted words are not the source's words."},
+  "contextual_integrity": {"score": 1, "reason": "The Philocalia line is lifted from Origen's argument on Pharaoh's hardening into a general account of God's character, a loose but not overturning use."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most claims stay within the records, but 'So ... every logikos creature ... had a place in his school' draws an inference no source makes."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: one, good, beyond every image, maker and teacher."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Origen's universal hope as his own inquiry, but then credits Origen's line to Clement, blurring whose view is whose."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a recital of record summaries strung together, with abrupt jumps ('So any being ...')."},
+  "honest_uncertainty": {"score": 2, "reason": "It keeps the Nicaea caveat, marks the universal hope as 'held open as inquiry', and declines to explain particular griefs."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but often in summary voice describing the world from outside ('our literate sources')."},
+  "conversational_quality": {"score": 1, "reason": "It is dense and overpacked, with a doubled quotation and a stray appended attribution."},
+  "general_user_accessibility": {"score": 1, "reason": "'Nicaea' is used unexplained, and the long quotation sentence and the 'logikos' line are hard going."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'we can show this only for those our literate sources reach' is the project's own source-limit wording, spoken by the Representative."},
+  "depth_score": {"score": 2, "reason": "It covers the tradition's own reasoning (light, pedagogy, the physician, participation, the rule of faith, logikos), though as a list."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences are long and nested, especially the physician-and-quotation sentence."},
+  "no_ai_tells": {"score": 1, "reason": "It reads as stitched summary points with a tidy hedging close, more compiler than speaker."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "Clement set this out in a letter to the bishop of Jerusalem in the year 198.",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "origen_philocalia_lewis1911.txt line 436 (Origen, Philocalia XXVII); record alx.quote.origen-punishment-heals names alx.figure.origen as author. No such letter by Clement appears in any source."
+  },
+  {
+   "answer_words": "“And so we think that every threat, pain and punishment that comes from God is never inflicted in order to injure the sufferers. Instead, it is always intended to do them good.”",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "origen_philocalia_lewis1911.txt line 436; the quoted words are the project's modern_rendering in record alx.quote.origen-punishment-heals, set in quotation marks as if they were the source's own."
+  },
+  {
+   "answer_words": "though we can show this only for those our literate sources reach",
+   "source_words": "We can show this only for the part of the community that literate sources reach.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.gravity.soul-transformation, description: the project's own evidential caveat placed in the Representative's mouth."
+  },
+  {
+   "answer_words": "So any being made for the Word and able to know God – every logikos creature – had a place in his school.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.logikos says nothing of a place in God's school; the 'So' draws a conclusion from the rule-of-faith line that does not follow."
+  }
+ ]
+}

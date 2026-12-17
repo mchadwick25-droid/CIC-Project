@@ -1,0 +1,56 @@
+{
+ "item_id": "ra976d74dc432",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen quotation gives the project's modern rendering rather than the source's words, though the meaning is kept and the attribution is right."},
+  "contextual_integrity": {"score": 2, "reason": "The Philocalia XXVII line is used for God's purpose in punishment, as in its own argument, and the restoration hope is kept apart as Origen's inquiry."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Not lesser gods or creatures' goes further than Origen's open question about the Spirit, and 'not by becoming God' cuts against Athanasius's own wording."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: one, good, beyond every image, maker and teacher."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Origen's restoration hope is marked as his own inquiry, and the remedial-punishment line is attributed to him."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a compressed run of stitched record statements rather than a person thinking aloud."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks the restoration hope and the limits on explaining grief well, but it states the Word's and Spirit's full divinity as the community's belief where Origen himself left the Spirit's status open."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly 'we' from inside, but the close steps outside into a historian's comment on what 'our literate sources reach'."},
+  "conversational_quality": {"score": 1, "reason": "It is crammed, and it ends on tangents (the bishop driving out the teacher, the evidence base) instead of the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logikos creature' and 'the Word' are used with little or no explanation, in dense sentences."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'We can show this only for those our literate sources reach' is the project's own evidential framing, spoken from outside the world's time."},
+  "depth_score": {"score": 1, "reason": "It touches many of the tradition's ideas but only names them, with little of their own reasoning or images developed."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences are long and nested, especially the physician-and-quotation sentence, and the phrasing is abstract ('death's root', 'every logikos creature')."},
+  "no_ai_tells": {"score": 1, "reason": "It has the even, summarising cadence of record text stitched together, with a hedged evidential close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "“And so we think that every threat, pain and punishment that comes from God is never inflicted in order to injure the sufferers. Instead, it is always intended to do them good.”",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "origen_philocalia_lewis1911.txt line 436. The quoted words are the record's modern_rendering, not the source text, though the meaning is unchanged."
+  },
+  {
+   "answer_words": "We formed souls step by step toward him, though we can show this only for those our literate sources reach.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "This echoes the project-authored gravity record alx.gravity.soul-transformation ('We can show this only for the part of the community that literate sources reach'), a modern evidential comment that a member of the world would not make."
+  },
+  {
+   "answer_words": "His Word and Spirit are his own, not lesser gods or creatures, though only after Nicaea did we say that last part with full clarity.",
+   "source_words": "But in His case it is not clearly distinguished whether He is to be regarded as born or innate, or also as a Son of God or not",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis praef. 4, anf04 lines 22481-22498. Jerome's note in the same place reports that Origen was unsure 'whether he were created or not'. The caveat covers clarity of wording, not this open question."
+  },
+  {
+   "answer_words": "not by becoming God but by becoming fully what a creature was meant to be",
+   "source_words": "For He was made man that we might be made God",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Athanasius, De Incarnatione 54.3, npnf204 line 18744. The reply's flat denial follows the record's gloss, but it contradicts the wording of the source the record cites."
+  }
+ ]
+}

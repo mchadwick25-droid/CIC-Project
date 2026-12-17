@@ -1,0 +1,64 @@
+{
+ "item_id": "r52c8fa3b50ba",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Death's rule from Adam, the stone and the king's dwelling match Aphrahat, but 'not a verdict already written against a newborn' sits against his own words that 'the sentence of death was passed upon his progeny'."},
+  "contextual_integrity": {"score": 0, "reason": "Aphrahat's 'medicine' is the medicine of penitence for sins committed after baptism, and calling it 'exactly the word we used' for Christ's answer to the inherited sickness changes its point."},
+  "interpretive_fidelity": {"score": 1, "reason": "It presents 'We did not say a person arrives condemned' and 'not built to pay off a debt' as the world's teaching, though the sources only stay silent on those points."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first line: 'Not guilt, exactly — death.'"},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is voiced as what 'we said' for the whole world without naming whose view it is."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking and uses the world's images of the house, the stone and the king's dwelling."},
+  "honest_uncertainty": {"score": 1, "reason": "It turns the sources' silence on inherited guilt into firm denials ('We did not say')."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's convictions and images."},
+  "conversational_quality": {"score": 1, "reason": "The third paragraph on the house of faith drifts a little beyond the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'that stone' is used with nothing before it to explain what stone is meant."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or frames things by the present."},
+  "depth_score": {"score": 1, "reason": "It gives the outline and some of the world's images, but little of Aphrahat's own scriptural argument from Romans and Genesis."},
+  "readability_northstar": {"score": 2, "reason": "Mostly short sentences in active voice, one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "'The distinction matters.' and the stacked em-dash asides have an assistant-style cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "meeting the sickness with medicine, which is exactly the word we used for it",
+   "source_words": "And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Demonstration VII.2 (Hallock, line 39): the 'medicine' is penitence for those wounded after entering the conflict, not Christ's answer to the inheritance from Adam; the pack's own source passages give no 'medicine' for inherited sickness"
+  },
+  {
+   "answer_words": "a sickness in the human race, not a verdict already written against a newborn",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration XXII.1-2 (lines 27994ff.): the source speaks of a sentence of judgment on Adam's progeny; 'sickness' is the project record's wording"
+  },
+  {
+   "answer_words": "We did not say a person arrives condemned.",
+   "source_words": "They know that by the sentence of judgment death has held sway",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration XXII.1; the record syr.dw.adam-grace says the world answers 'beside' the later frame, so a firm denial over-claims"
+  },
+  {
+   "answer_words": "is not built to pay off a debt already owed",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Demonstration I.2-4 (npnf213 lines 24618-24624) speaks of building on the Stone and a dwelling for the King; it does not contrast this with paying a debt"
+  },
+  {
+   "answer_words": "The distinction matters.",
+   "source_words": "",
+   "type": "other: AI tell (stock assistant phrase)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Reply text, second paragraph"
+  }
+ ]
+}

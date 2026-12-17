@@ -21,6 +21,7 @@ exactly what has and hasn't crossed that line.
 | [V7-Controlled-Test](V7-Controlled-Test/README.md) | Controlled test approved 2026-11-03 (Answering-From-Sources Decision-Log 75): reading cards and a switched-off B arm against the saved production baseline (fleet graded run 1) on alx, pahc and syr, with a $12 cap. Plan and specs written; no chunk started |
 | [Church-Family-Tree](Church-Family-Tree/README.md) | Converged 2026-11-06: the tree moves to www.churchfamilytree.com as Faithways Studio's second product and lead public product, with its own build thread. Nothing built yet |
 | [Brief-Videos](Brief-Videos/README.md) | Pilot approved to proceed 2026-12-10: Scattered Households, rendered by code from the brief's recording; code in `Sandbox/Brief-Videos/`. On the Faithways Studio YouTube channel; the tree page plays it with a click-to-load player once its YouTube id is entered (2026-12-14). No second episode started |
+| [DeepSeek-Trial](DeepSeek-Trial/README.md) | Live test `deepseek-voice-trial` run 2026-12-17 ($5 cap, $1.75 spent): DeepSeek V3.2 and Amazon Ergo 1.0 against Sonnet 4.6 and October's Sonnet 4.5, read blind. Report filed; decisions are Mark's |
 
 Not here: Communication/Branding, Marketplace, Organization, Funding, and
 Scholarly-Review stay as their own top-level Ministry domains — they're not scattered
