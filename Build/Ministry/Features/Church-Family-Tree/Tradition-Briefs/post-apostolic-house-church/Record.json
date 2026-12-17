@@ -48,7 +48,8 @@
     "outside-mend": 245270,
     "outside-check": 282981,
     "whole-hearing": 154768,
-    "listen-outside": 198854
+    "listen-outside": 198854,
+    "hearing-mend": 292684
   },
   "reported": {
     "author": 349407,
@@ -74,7 +75,8 @@
     "outside-mend": 245270,
     "outside-check": 282981,
     "whole-hearing": 154768,
-    "listen-outside": 198854
+    "listen-outside": 198854,
+    "hearing-mend": 292684
   },
   "settled": [
     "outside",
