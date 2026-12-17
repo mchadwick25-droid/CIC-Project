@@ -7,9 +7,9 @@
   ],
   "scope": "vendored coverage only - see this script's own docstring for why the acquirable/purchasable/no-edition-exists breakdown is not included here",
   "counts": {
-    "total_entries": 628,
+    "total_entries": 631,
     "entries_with_coverage": 309,
-    "entries_zero_coverage": 319
+    "entries_zero_coverage": 322
   },
   "entries": {
     "post-apostolic-house-church": {
@@ -50259,6 +50259,21 @@
     "humbert-of-silva-candida": {
       "name": "Humbert of Silva Candida",
       "status": "Within Another World (A5)",
+      "works": []
+    },
+    "catholics-under-communism-in-central-europe": {
+      "name": "Catholics Under Communism in Central Europe",
+      "status": "Pre-Survey Candidate",
+      "works": []
+    },
+    "vietnamese-catholicism-after-1906": {
+      "name": "Vietnamese Catholicism After 1906",
+      "status": "Pre-Survey Candidate",
+      "works": []
+    },
+    "maronite-church-after-1906": {
+      "name": "The Maronite Church After 1906",
+      "status": "Pre-Survey Candidate",
       "works": []
     }
   }
