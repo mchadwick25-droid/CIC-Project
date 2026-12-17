@@ -7675,3 +7675,19 @@ This is a change order to the horizon rule of 2026-12-14. The safety protocol is
 N1 (the absence rule, gates A and B, and the 103-sentence sweep) reached the three-round cap. Its review files are `2026-12-16_N1_Review_Round1.md`, `2026-12-16_N1_Review_Round2.md` and `2026-12-16_N1_Review_Round3.md`, all in `Build/Ministry/Operations/Audits/`. Round 3 returned FAIL on one blocking finding, N3-1: the Peace of Augsburg is in the Library as Kidd No. 149, so a voiced witt record was wrong to say the Library mentions it only in passing.
 
 Mark ruled on 2026-12-16: "apply all of round 3's exact changes and merge". Every exact change round 3 gives, the blocking one and the six non-blocking ones, was applied word for word. No further review round is held.
+
+## 2026-12-16 - N1 follow-ups (project lead)
+
+Mark ruled on 2026-12-16 on the follow-up list in the "Listed for Mark" section of `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`: "approve all the recommendations". Outcomes:
+
+1. Item 1: the absence rule stays as it is. Logged only.
+2. Item 2: Crespin's Histoire des martyrs counts as the Reformed cities' own book. `rzg.limit.hagiography-refused` becomes `rzg.limit.saints-cult-refused` and says only what the Second Helvetic Confession holds, with the martyrs' book named and not told, as a limit of the account and not a refusal. The rzg core thinness follows.
+3. Item 7: `don.limit.the-room-we-cannot-show-you` is Inferential-Thin, because its source names no author or site report.
+4. Item 8: `rzg.source.dentiere-works` stays Documented. Logged only.
+5. Item 9: "which we have only at one remove" is dropped for Karlstadt in the voiced fields; they say only what the Eight Sermons hold.
+6. Item 10: Book VIII of Augustine's Confessions is mapped to ijc as context, in the same form as the Book IX ch. 7 row.
+7. Item 12: the cappadocian waiver transfer stands. Logged only.
+8. Items 3, 4, 5, 6 and 11 go to the content thread as build tasks.
+9. Item 13, the three readability splits in `pahc.witness.hard-texts`, `pahc.witness.prayer-and-struggle` and `witt.dw.true-priests-of-gods-own-making`, gets one independent check.
+
+rzg, don and witt packages were rebuilt and repinned; the rzg site page was recompiled. The ijc source record `ijc.source.augustine-confessions` is widened to license Book IX ch. 7 and Book VIII, and its "belongs to" wording is removed (one source can serve more than one tradition); ijc was rebuilt and repinned too. Gap entries: rzg 96, don OG-68, witt OG-107, ijc 60.

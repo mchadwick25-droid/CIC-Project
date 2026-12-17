@@ -119,14 +119,16 @@ formation_limitations:
   - rzg.limit.consistory-case-narrative
   - rzg.gravity.consistorial-church-discipline
 - text: >-
-    This world keeps no saints' lives, no martyrs' cults, and no Tier 2,
-    3, or 4 story material of any kind. Its own confessional core actively
-    refused that devotional genre from its first founding statement
-    onward, and the absence is evidence the refusal worked, not a gap this
-    world's build failed to fill. A participant expecting legend or
-    devotional narrative will not find it here.
+    This world keeps no saints' lives and no cult of the saints. Its
+    Second Helvetic Confession says the cities neither adore nor invoke
+    the departed saints, and it rejects their images and relics. It
+    still holds the saints up as examples of faith. A martyrs' book,
+    Jean Crespin's, was printed at Geneva; this world's records do not
+    tell its stories, and that is a limit of the records, not a refusal.
+    A participant expecting legend or devotional narrative will not find
+    it here.
   grounded_in:
-  - rzg.limit.hagiography-refused
+  - rzg.limit.saints-cult-refused
 - text: >-
     Three of this world's own most consequential documented disputes - the
     Marburg Colloquy (1529), the Bolsec controversy (1551), and the

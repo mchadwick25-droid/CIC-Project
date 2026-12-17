@@ -2978,3 +2978,9 @@ Status: OPEN for the two items named in OG-104. Owner: this world's build thread
 The pull request's world gate (`regate witt`) failed `witt.dw.true-priests-of-gods-own-making` positions[0] (FK 13.3, FRE 47.8). It is split into three short sentences with the same words, now FK 6.3 / FRE 66.1. This wording is the coordinator's own and had no independent review; it is listed for the project lead with the N1 items. `m1:readability/witt` is tightened from 72 to 70. Package rebuilt and repinned.
 
 Status: CLOSED. Owner: this world's build thread.
+
+## OG-107. Karlstadt "at one remove", ruled 2026-12-16.
+
+Mark ruled on the N1 follow-up list ("approve all the recommendations"). `witt.force.internal-radical-force` and `witt.force.internal-fracture-fenced` no longer say Karlstadt's silencing is known "at one remove". The only source for it is the Library's editors' introduction, not the tradition's own writings. The first now says what the Eight Sermons themselves hold: the founder names Dr. Carlstadt among the preachers whose example no one may plead and tells each hearer to stand on a clear text of Scripture. The second says the Eight Sermons name Karlstadt only so. The first record's divergence note no longer claims the 1522 outcome. No new claim is added. Still open: the same fracture-fenced sentence gives Karlstadt's exit from Saxony by 1524 and his years in Switzerland from 1529, which the divergence note already marks editorial. The ledger rows for `witt.gravity.vows-chastity-and-marriage` (lines 73 and 85) cite a Karlstadt reason, but the sentences are about the Teutonic Order and Kate; they are not Karlstadt wording and were left. Package rebuilt and repinned.
+
+Status: OPEN for the two items named. Owner: this world's build thread.

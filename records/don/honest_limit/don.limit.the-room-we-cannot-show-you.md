@@ -11,7 +11,7 @@ confidence:
   citation_specificity: B
   verification_state: verified-via-authority
   evidentiary_weight: load-bearing
-  formation_confidence: Widely Accepted
+  formation_confidence: Inferential-Thin
   divergence_note: >-
     A genuine, disclosed absence rather than an unexplored one. The Numidian basilica archaeology row
     in this world's own source ecology names no author, no publication and no site report - its own source

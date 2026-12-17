@@ -2238,3 +2238,9 @@ Status: OPEN for the tag. Owner: this world's build thread.
 `don.story.tyconius-condemnation` said what survives of Parmenian's letter is Augustine's report of it; Augustine quotes and answers the letter section by section, so the line now says the letter is known from the lines he quotes. The other sentences of the five new absence forms in this world were tested and kept: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: OPEN for the tag. Owner: this world's build thread.
+
+### OG-68. The room we cannot show you, tag ruled 2026-12-16.
+
+Mark ruled on the N1 follow-up list ("approve all the recommendations"). `don.limit.the-room-we-cannot-show-you` is now Inferential-Thin: its source row names no author, publication or site report. Package rebuilt and repinned.
+
+Status: CLOSED. Owner: this world's build thread.

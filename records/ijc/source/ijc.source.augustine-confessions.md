@@ -14,7 +14,7 @@ confidence:
   divergence_note: null
 sources: []
 author: "Augustine of Hippo (354-430), then a young professor of rhetoric at Milan"
-work: "Confessions, Book 9 ch. 7 ONLY - eyewitness testimony to the 386 basilica crisis: the congregation's vigil, the introduction of hymn-singing after the manner of the East, and the finding of Gervasius and Protasius - NARROWLY LICENSED: Augustine's corpus generally belongs to the Latin pastoral world"
+work: "Confessions, Book 9 ch. 7 and Book 8 ONLY - Book 9 ch. 7 is eyewitness testimony to the 386 basilica crisis: the congregation's vigil, the introduction of hymn-singing after the manner of the East, and the finding of Gervasius and Protasius; Book 8 is Augustine's own account, at Milan, of his struggle to believe - NARROWLY LICENSED to these two passages, as an outside witness"
 edition: "trans. J. G. Pilkington, Nicene and Post-Nicene Fathers series 1 vol. 1 (1886), vendored as cic/texts/npnf101_augustine-confessions-letters.xml"
 citation: Augustine of Hippo, Confessions, Book 9, trans. J. G. Pilkington, Nicene and Post-Nicene Fathers, series 1, vol. 1 (1886)
 kind: vendored
@@ -34,6 +34,8 @@ one passage of an otherwise Excluded corpus is Native here because it
 is independent eyewitness corroboration of a Native event (Ambrose's
 conduct in the 386 standoff), the only such corroboration this world's
 record has for any of Ambrose's own claims about his own confrontations.
-Augustine's formation, theology, and the rest of the Confessions belong
-to the Latin Pastoral-Congregational world (World #8, not yet built);
-do not extend this license.
+Book 8 is licensed on the same footing (project lead, 2026-12-16): Augustine's
+first-person account, at Milan in 386, of his struggle to believe, inside this
+world's window. The license covers Book 9 ch. 7 and Book 8 only, and Augustine
+stays an outside witness (role context). The Confessions is also mapped to
+other traditions, each for its own passages.
