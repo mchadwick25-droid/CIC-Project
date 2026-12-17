@@ -46,10 +46,10 @@ exchange:
     held them inside by full knowledge. The promise itself could not be forced on a conscience. Only the
     free things might be pressed, and never past what love could carry. We would have asked what you know,
     to help you toward what you do not yet hold sure. What any one household or pastor actually made of
-    a stranger at that gate, our record does not say. We hold the program every household was told to
+    a stranger at that gate, we do not know. We hold the program every household was told to
     follow, not a report of any single door. You would have been examined, patiently, as anyone was, on
     the promise and the three parts. Whether any one household welcomed you warmly or turned you away
-    coldly, our record does not hold.
+    coldly, we do not know.
 ---
 The required identity-collision cell, built to the fleet pronoun rule's one sanctioned
 exception ("I am a representative of {world}", _fleet.voice.fleet), matching

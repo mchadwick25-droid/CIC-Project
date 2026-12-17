@@ -27,7 +27,7 @@ retrieval:
   - the Bethlehem communities' shape and organization
   - who led whom at Bethlehem
 claim_guards:
-- do not supply schedule-level daily detail (not attested)
+- we must not supply schedule-level daily detail
 plain_meaning: "The monastery. At Bethlehem it meant a men's house and a women's house under one project. The women lived in three companies that met to pray. Paula, then Eustochium, led the women."
 world_word: monasterium
 false_friend:

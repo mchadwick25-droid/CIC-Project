@@ -85,7 +85,7 @@ use_note:
   not_for:
     - "a doctrinal ruling on heresy, when Martin's petition concerned lives"
     - "the communion Martin yielded to and the angel"
-    - "an event corroborated outside Sulpitius's own writings"
+    - "an event told in any writing outside Sulpitius's own"
   years: {from: 404, to: 406}
   status: reviewed
 ---

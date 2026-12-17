@@ -44,14 +44,14 @@ text: When the Goths broke into Rome, the soldiers came at last to the house on 
   sticking in his throat.
 telling: "The Goths broke into Rome, and at last their soldiers came to Marcella's house on the Aventine. Far away in Bethlehem, Jerome later wrote down what he had heard of that day.\n\nThe old woman met the soldiers, his account says, without a look of alarm. They demanded her gold, and she pointed to her coarse dress, but they did not believe her. They beat her with clubs. She is said to have felt no pain. She threw herself at their feet in tears. She begged them not to take from her the young woman in her care.\n\nSomething in the scene moved even those men, the account says. They took the two women to the basilica of the apostle Paul. There they might find safety, or at least a tomb.\n\nIn the basilica, it is said, Marcella thanked God that the young woman was unharmed. She was thankful too, the account says, that the taking of the city had found her poor, and had not made her poor. After a few days, she died."
 absent_detail: 'The scene reaches Jerome at second hand (''what I have heard... what holy
-  men have seen''), two years after the event, in a memorial written to teach; her calm under the blows and her thanksgiving are what such a memorial is written to show. No other account of her death has reached you. Even here, at her most remembered, her own
+  men have seen''), two years after the event, in a memorial written to teach; her calm under the blows and her thanksgiving are what such a memorial is written to show. We have no other account of her death. Even here, at her most remembered, her own
   words are reported, not preserved.'
 modern_contrast: 'A modern reader often hears this as a directly witnessed martyrdom account. This world''s own record frames it differently: it reaches us at second hand, in epitaph genre, two years after the event ("be it mine to say what I have heard") - her composure and her thanksgiving are that genre''s conventions doing their work, not a documented transcript of her last hours.'
 use_note:
   means: "Marcella's death after the Goths entered Rome in 410, reaching us only second-hand through Jerome's epitaph-genre memorial."
   not_for:
     - "presenting it as a directly witnessed martyrdom"
-    - "treating her composure and thanksgiving as documented fact"
+    - "treating her composure and thanksgiving as known fact"
     - "quoting her words as preserved"
   years: {from: 410, to: 410}
   status: reviewed

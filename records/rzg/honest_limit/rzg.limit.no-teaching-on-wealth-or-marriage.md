@@ -27,8 +27,8 @@ nearest_material:
 use_note:
   means: The cities' teachers wrote on marriage and on wealth, but that teaching is not given here, and we cannot tell you how ordinary people lived with marriage, wealth or want.
   not_for:
-  - a claim about Geneva's marriage ordinance beyond what a checked record carries
-  - a claim about the cities' teaching on wealth and poverty beyond what a checked record carries
+  - a claim about Geneva's marriage ordinance beyond what its draft says
+  - a claim about the cities' teaching on wealth and poverty, which this account does not give
   years:
     from: 1519
     to: 1650

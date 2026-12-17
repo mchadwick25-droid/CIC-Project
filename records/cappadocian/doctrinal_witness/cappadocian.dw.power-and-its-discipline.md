@@ -41,8 +41,7 @@ text: >-
   For wrongdoing inside our communities, we had working discipline. Our
   canonical letters graded penance by the offense, set terms of exclusion,
   and set the path back into communion. We cannot show you that discipline
-  handling a specific kind of institutional cover-up. It was real, but what
-  survives of it is incomplete. The empire that had pressed a different
+  handling a specific kind of institutional cover-up. It was real, but we have only part of it in writing. The empire that had pressed a different
   creed on us finally backed our own instead. The law it wrote named our own
   bishops as the touchstones for who counted as in communion with the wider
   church. So Christians who held a different confession, not only pagans,
@@ -51,7 +50,7 @@ text: >-
 positions:
 - once establishment came under a friendly emperor, it used state power to enforce communion on our terms.
   It did so even against other Christians. We do not deny that
-- what our leaders did with that power after 381 is thinly documented. We say so rather than claim innocence
+- we have little in writing of what our leaders did with that power after 381. We say so rather than claim innocence
   by silence
 - our communities had real discipline for wrongdoing. Penance came in grades, with set terms for being
   shut out and taken back
@@ -65,8 +64,8 @@ relations:
 use_note:
   means: "The law of 381 used state power against other Christians, and our canonical letters built graded penance for wrongdoing among us."
   not_for:
-    - "claims about what leaders did with power after 381, which the record says it cannot document"
-    - "a claim that this world never shielded a wrongdoer, when the record is simply silent"
+    - "claims about what leaders did with power after 381, which we cannot show"
+    - "a claim that this world never shielded a wrongdoer, when we simply said nothing of it"
     - "the staged penance of one canon as the whole system"
   years: {from: 340, to: 381}
   status: reviewed

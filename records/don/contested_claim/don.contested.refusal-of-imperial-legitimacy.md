@@ -97,7 +97,7 @@ relations:
 - type: associated-with
   target: don.gravity.refusal-of-imperial-legitimacy
 use_note:
-  means: "On the Donatist claim, the state cannot judge which church is true, though three documented turns to imperial power make the refusal dominant, not absolute."
+  means: "On the Donatist claim, the state cannot judge which church is true, though three turns to imperial power that can be shown make the refusal dominant, not absolute."
   not_for:
     - "a claim that the refusal was absolute"
     - "a claim that the Donatists themselves gave the unifying frame of principled refusal"

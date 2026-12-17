@@ -73,8 +73,8 @@ telling: "Palladius tells of a virgin of Alexandria who hid Athanasius, the arch
 absent_detail: >-
   She is not named, here or anywhere. Nothing is said about what she thought of the arrangement
   beyond that she was astonished and then joyful, and nothing about what it cost her to keep a
-  wanted man in her house. Athanasius' own writings do not mention it, and neither does any other
-  source. The "thirty years" cannot be right, and the text is confused about which emperor's reign this was.
+  wanted man in her house. Athanasius' own writings do not mention it, nor does any other
+  writing. The "thirty years" cannot be right, and the text is confused about which emperor's reign this was.
 modern_contrast: >-
   A modern reader will hear a story about a woman being useful to a great man, and will notice
   that she is the only person in it without a name. Both are fair. The story also takes things for
@@ -85,10 +85,10 @@ modern_contrast: >-
   closing line is one a modern reader is likely to read as self-serving and his hearers would have
   read as the point: he says he saved two lives, and puts hers second, but he puts it in.
 use_note:
-  means: "Palladius reports that an unnamed Alexandrian virgin hid Athanasius from his enemies, a story the tradition remembered but no other source confirms."
+  means: "Palladius reports that an unnamed Alexandrian virgin hid Athanasius from his enemies, a story the tradition remembered but no other teller backs."
   not_for:
     - "Dating it, counting its years, or presenting it as an established episode in Athanasius's life"
-    - "Naming the woman, whom no source names"
+    - "Naming the woman, whom no text names"
     - "Repeating the thirty years, which cannot be right"
   years: {from: 388, to: 420}
   status: reviewed

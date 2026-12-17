@@ -39,10 +39,8 @@ relations:
   target: don.gravity.ministerial-purity
 - type: associated-with
   target: don.gravity.rebaptism-boundary-marking
-claim: The mainstream (Primianist) Donatist party's own reception of returning Maximianist clergy without
-  repeating either ordination or baptism is decisive evidence that the two Donatist bodies shared one
-  formation pattern all along -- proof the two bodies were never truly distinct communions, not merely a
-  rhetorical embarrassment Augustine happened to exploit.
+claim: >-
+  The Primianists were the main Donatist party. When Maximianist clergy came back, the Primianists took them in. They did not repeat the ordination or the baptism. That is a decisive sign that the two Donatist bodies shared one pattern of formation all along. It proves they were never truly separate communions. It was more than a point of shame in debate that Augustine happened to use.
 held_against:
 - A later Donatist apologetic account, known only through Augustine's answer to Cresconius (*Contra Cresconium* III)
   (Doc_02 SS1, Registry rows 17, 31), held that the reception rested on a specific, bounded synodal dispensation
@@ -80,7 +78,7 @@ use_note:
   means: "Whether receiving Maximianist clergy without repeating ordination or baptism proves the two Donatist bodies were never distinct communions is contested; the reception itself is not."
   not_for:
     - "a claim that the reception proves the two bodies were never truly distinct communions"
-    - "a claim that a first-hand Maximianist or mainstream Donatist statement of the reception's justification survives"
+    - "a claim that a first-hand Maximianist or mainstream Donatist statement of the reception's justification can be shown"
   years: {from: 393, to: 411}
   status: reviewed
 ---

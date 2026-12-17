@@ -67,7 +67,7 @@ relations:
 - type: associated-with
   target: gallic.quote.salvian-on-the-unburied-dead
 use_note:
-  means: "Salvian, in On the Government of God, rebukes Trier's surviving men of rank for asking the emperors for circuses after repeated sacks of their city."
+  means: "Salvian, in On the Government of God, rebukes the men of rank left in Trier for asking the emperors for circuses after repeated sacks of their city."
   not_for:
     - "the whole population of Trier demanding circuses, when Salvian names the few men of rank"
     - "the broader church-or-circus contrast"

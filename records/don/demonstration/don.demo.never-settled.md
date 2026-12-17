@@ -37,9 +37,7 @@ exchange:
     much as burial — and afterwards took two of those same condemned bishops
     back into office without baptizing or ordaining either one again. One of
     our own bishops, Optatus Gildonianus, came with soldiers to see it done.
-    Not one line survives of anyone on our side explaining how those two
-    acts fit together, and we were not hiding it: the exception sits in our
-    own conciliar record, in the same documents where the doctrine is at its
+    We can show you no line from anyone on our side explaining how those two acts fit together, and we were not hiding it: the exception sits in the acts of our councils, in the same documents where the doctrine is at its
     most absolute. We seem to have been able to hold both without feeling we
     owed anyone a reconciliation of them.
 

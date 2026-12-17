@@ -11,7 +11,7 @@ use_note:
   means: "In 256 Cyprian's council said it would cast out no one for a different view, and Augustine called it wrong but never cast Cyprian out."
   not_for:
     - "a claim that the church never broke communion"
-    - "a claim that any source states a link between the early separations and the rule, since that link is our own reading"
+    - "a claim that any text of ours states a link between the early separations and the rule, since that link is our own reading"
     - "a claim that Cyprian and Augustine reached the same ruling"
     - "a claim that Carthage and Rome stayed in communion through the 256 dispute"
   years: {from: 246, to: 430}

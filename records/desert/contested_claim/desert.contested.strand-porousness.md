@@ -42,7 +42,7 @@ use_note:
   not_for:
     - "Presenting how sharply participants felt the patterns' edges as settled"
     - "Placing a rival community cleanly in any one of the three patterns"
-    - "Citing Kellia's founding on Antony's advice as pinned to a source, when the attribution is inferred"
+    - "Citing Kellia's founding on Antony's advice as pinned to a named text, when the attribution is inferred"
   years: {from: 320, to: 430}
   status: reviewed
 ---

@@ -55,7 +55,7 @@ matrix_cell: 3A
 description: >-
   "A movement that argued its case in occasional treatises in 1517-1520 had, by 1530, produced a single
   formal confession subscribed by named princes... a real change in institutional register, from protest
-  literature to settled confession." The documents' own dates and contents are well attested, but how
+  literature to settled confession." The documents' own dates and contents stand plain in what we hold, but how
   sharp the change really felt is harder to pin down.
 
   The change was gradual, running from 1522 to 1529 to 1530, not a sudden overwhelming. What this world became afterward was a new form of itself, not a different community. We do not claim that the change ended anything, nor that it was complete by 1545. We claim nothing here about 1555.

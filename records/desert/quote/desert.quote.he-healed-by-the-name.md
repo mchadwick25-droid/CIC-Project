@@ -11,7 +11,7 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: illustrative
   formation_confidence: Contested
-  divergence_note: "Contested for incident-level attribution, the same basis desert.quote.antony-nicene-formula carries for material from this Vita: reported speech inside a bishop-author's own constructed narrative, written for his own purposes. The words themselves are quoted verbatim from the vendored file."
+  divergence_note: "Contested for incident-level attribution, the standing bound on this Vita: the narrator's own statement inside a bishop-author's constructed exemplar, written for his own purposes. The wording is verbatim from the vendored file."
 sources:
 - source_id: desert.source.athanasius-vita-antonii
   locus: "SS84 - the narrator, not Antony, on how Antony's healings actually worked (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 33320-33323)"
@@ -21,7 +21,7 @@ modern_rendering: >-
   Antony, in any case, healed not by giving commands, but by prayer and by speaking the name of
   Christ. So it was clear to everyone that Antony himself was not the one working. It was the Lord
   who showed mercy through him and healed those who suffered.
-speaker_or_author: desert.figure.antony
+speaker_or_author: Athanasius, Life of Antony
 license: verbatim
 modern_lens_note: "This is the Vita's own author speaking about Antony, not Antony speaking - which is why its evidentiary_weight is illustrative where desert.quote.christ-worketh-them-not-we, reporting Antony's own words to the same effect, is load-bearing."
 retrieval:
@@ -40,7 +40,7 @@ use_note:
   means: "Athanasius, as narrator, states that Antony healed by prayer and the name of Christ, so that the Lord, not Antony, was seen to work."
   not_for:
     - "Antony's own words"
-    - "the healings as verified historical events"
+    - "the healings as known historical events"
   years: {from: 356, to: 362}
   status: reviewed
 ---

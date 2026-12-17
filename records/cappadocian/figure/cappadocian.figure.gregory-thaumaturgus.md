@@ -31,8 +31,7 @@ dates:
 narratable: true
 bridge_line: >-
   A bishop of Neocaesarea in the third century. The story says he won his city to the faith and got
-  its creed in a vision. He is our founding legend. Apart from the legend, one real letter of his on
-  church rules survives.
+  its creed in a vision. He is our founding legend. Apart from the legend, we have one real letter of his on church rules.
 relations:
 - type: associated-with
   target: cappadocian.story.thaumaturgus-legend

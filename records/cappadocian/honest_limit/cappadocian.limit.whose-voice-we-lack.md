@@ -32,19 +32,15 @@ sources:
   license: public-domain
 statement: >-
   What did we never settle? Whose voice you are really hearing, most of the
-  time. Almost everything you have from us was written down by one big
+  time. Almost everything we have was written down by one big
   family and one small circle of friends who went to school together. No
-  woman among us left one line in her own hand. The woman her brother called
-  the Teacher reaches you only through his pen, in a book he wrote after she
-  died, giving her his own words to speak. Our sharpest foes survive mostly
-  inside our own case against them. Only a few left words of their own that
+  woman among us left one line in her own hand. We have the woman her brother called the Teacher only through his pen, in a book he wrote after she
+  died, giving her his own words to speak. We have our sharpest foes mostly inside our own case against them. Only a few left words of their own that
   we did not write for them. The country villages beyond our great towns
   show up only as crowds fed in a famine, or crowds at a feast day. They
   never speak for themselves. This gap is not small. It runs close to the
-  center of what we left. The letter most often used to show that our three
-  teachers agreed about God may not be by the man whose name it carries. It
-  has come down as Basil's. It may be his brother Gregory's. If so, that
-  agreement may be one man's work.
+  center of what we left. Even the letter most often used to show that our three
+  teachers agreed about God comes from that same family. It is Basil's letter to his brother Gregory.
 why_sources_cannot_answer: >-
   This is the single largest structural feature of this world's own
   evidentiary base, named directly in cappadocian.core.cappadocian's
@@ -63,6 +59,9 @@ why_sources_cannot_answer: >-
   the winning side's own polemic, with Eunomius' own First Apology the
   sole substantial exception. This is not a gap this build's own search
   could close - it is the shape of what survived antiquity at all.
+  The authorship of Letter XXXVIII, the flagship letter on ousia and
+  hypostasis, is itself in doubt: it goes under Basil's name, but it has also
+  been ascribed to Gregory of Nyssa, and modern scholars are divided.
 nearest_material:
 - cappadocian.figure.macrina
 - cappadocian.figure.emmelia
@@ -73,12 +72,16 @@ retrieval:
   prefer_instead:
   - "participant asks about the dispute over how fairly Eunomius is represented - retrieve cappadocian.contested.agennetos-transmission instead"
   - "participant asks about the dispute over whether the three teachers agreed - retrieve cappadocian.contested.settlement-historiography instead"
+relations:
+- type: associated-with
+  target: cappadocian.contested.letter-38-authorship
 use_note:
-  means: "Nearly everything of ours that has reached you was written by one family and its school friends, so women, villagers and defeated opponents reach you only through them."
+  means: "Nearly everything we have was written by one family and its school friends, so we have women, villagers and defeated opponents only through them."
   not_for:
-    - "a claim that Macrina's own words survive, when they reach us only inside her brother's writing"
+    - "a claim that we have Macrina's own words, when we have them only inside her brother's writing"
     - "a claim that any woman of this world left a line in her own hand"
     - "the dispute over how fairly Eunomius is represented"
+    - "a claim that Basil's authorship of Letter XXXVIII is settled"
   years: {from: 325, to: 394}
   status: reviewed
 ---

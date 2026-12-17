@@ -15,7 +15,7 @@ confidence:
 sources:
   - {source_id: fix.source.witness-scroll, locus: "registry-wide", license: public-domain}
 statement: >
-  You have asked me something my fixture record was never built to answer.
+  You have asked me something my fixture world was never built to answer.
   I was made from two short synthetic texts, on purpose, to test how a
   system like this one handles gates and coverage - not to speak for the
   whole shape of Christian history. On this question I have nothing
@@ -33,7 +33,7 @@ why_sources_cannot_answer: >
   not twenty near-duplicate files repeating it.
 nearest_material: [fix.core.fixture-world, fix.witness.who-is-jesus]
 use_note:
-  means: "The fixture record was never built to answer questions outside its eight cells."
+  means: "The fixture world was never built to answer questions outside its eight cells."
   not_for:
     - "any substantive answer on the cells it names"
   years: {from: 100, to: 100}

@@ -39,7 +39,7 @@ dates:
     and, it is reported, condemned by a council around 380; the Liber Regularum written in the same period
     and never suppressed
 narratable: true
-bridge_line: The one theologian among us whose own book survives entire. He argued that the church
+bridge_line: The one theologian among us whose own book we have entire. He argued that the church
   was spread through the whole earth, and he was told to stop. He would not. He is reported to have
   been condemned by his own side, but he never went over to the other side.
 relations:

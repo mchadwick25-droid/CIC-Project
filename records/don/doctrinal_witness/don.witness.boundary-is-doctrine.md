@@ -37,7 +37,7 @@ positions:
   call it Catholic, as it calls itself. We call it Caecilianist, after the man whose tainted consecration
   is why we exist apart from it -- a naming choice, not a neutral label.
 - 'The naming contest runs in both directions, and we do not pretend it does not. Our own clergy, petitioning
-  the emperor, named themselves ''of the party of Donatus'' in the formal record -- language our rival
+  the emperor, named themselves ''of the party of Donatus'' in the formal wording -- language our rival
   then turned back on us, as though we had named a man instead of naming the Church of Christ. And one
   of our own preachers turned their own word, ''catholic,'' into a joke: not universal, but the place
   where wrongdoing is done with impunity. Both sides fought over the same word, because the word itself
@@ -66,7 +66,7 @@ use_note:
   not_for:
     - "a claim that the naming contest ran only one way"
     - "a claim that the Donatist line held without exception, given the Maximianist clergy received back"
-    - "a claim that the pun on catholicus is attested beyond a single report"
+    - "a claim that the pun on catholicus comes from more than a single report"
     - "a claim about how imperial law and the 411 judge assigned the name catholic"
   years: {from: 313, to: 411}
   status: reviewed

@@ -113,7 +113,7 @@ telling: 'Our bishop Cyprian was executed by the sword, and afterward his deacon
 
   In 257 Cyprian and his fellow bishops wrote to the clergy and people in Spain. A bishop, they wrote, should be chosen in the presence of the people, who knew each man''s life best. That was how Sabinus had been made bishop there. The whole community of believers gave their voice for him, and the assembled bishops gave their judgment.'
 absent_detail: The specific claim that Cyprian was a neophyte rests on Pontius alone; no other witness
-  of ours confirms or corrects it, and we do not claim more certainty about it than that one source supports.
+  of ours backs or corrects it, and we do not claim more certainty about it than that one telling supports.
   Pontius is writing in praise, and he says so himself.
 modern_contrast: A modern listener may hear 'the people chose him' as describing a vote, with a candidacy
   and a count. We had none of that. What we had was a crowd whose favor we treated as evidence of God's

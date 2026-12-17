@@ -55,8 +55,7 @@ text: >-
   singing it: worshipped and glorified together with the Father and the Son.
 positions:
 - the Spirit's worthiness of worship, not merely his work in the world, was our own central late argument
-- the doxology itself - words of praise, not a treatise - was treated as evidence for the church's actual
-  belief
+- "the doxology itself was taken to show what the church actually believed. It was words of praise, not a treatise"
 - deliberate reserve about naming the Spirit outright as God was real, argued over inside the winning
   side itself, and never simply resolved
 tensions:
@@ -70,7 +69,7 @@ use_note:
   not_for:
     - "a claim that Basil plainly called the Spirit God"
     - "a settled judgment on whether Basil's reserve was wisdom or timidity"
-    - "the doxology challenge as the whole dispute, when the opening of On the Holy Spirit records only its occasion"
+    - "the doxology challenge as the whole dispute, when the opening of On the Holy Spirit gives only its occasion"
   years: {from: 375, to: 381}
   status: reviewed
 ---

@@ -48,15 +48,13 @@ text: >-
   of them found her dying on bare boards, and their last conversation
   became, in his hands, a whole book on the soul and the resurrection. Her
   authority had a cost. No see, no pulpit, was ever hers; her authority ran
-  through household and community, not office. And every word attributed to
-  her reaches you through that same brother's pen. He was there, and he
+  through household and community, not office. And we have every word attributed to her only through that same brother's pen. He was there, and he
   grieved, and he wrote her life, giving her the very arguments she makes on
   his page. Which words are truly hers, and which are his shaping of her, we
   cannot now tell apart. Her own voice was never written down in her own
   hand.
 positions:
-- Macrina's leadership of a real ascetic community is well attested and treated as the founding resolve
-  behind her whole household's reordering
+- "Macrina led a real ascetic community. This is well known. We treat it as the founding resolve behind the reordering of her whole household"
 - her authority ran entirely through household and community, never through the sees or pulpits her own
   brothers held
 - her own words are not recoverable independent of her brother's literary framing of her, and we say so
@@ -68,7 +66,7 @@ relations:
 - type: associated-with
   target: cappadocian.quote.macrina-refuses-remarriage
 use_note:
-  means: "Macrina held real authority through household and community, never office, and her words reach you only through her brother."
+  means: "Macrina held real authority through household and community, never office, and we have her words only through her brother."
   not_for:
     - "any quoted words as Macrina's own, when Gregory of Nyssa shaped them"
     - "a claim that women held sees or pulpits in this world"

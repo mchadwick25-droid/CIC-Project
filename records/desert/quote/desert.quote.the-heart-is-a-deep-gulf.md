@@ -40,7 +40,7 @@ relations:
 use_note:
   means: "A Macarian homily teaches that abstaining from evil is not perfection until the serpent beneath the thoughts is slain, for the heart is a deep gulf."
   not_for:
-    - "Macarius the Egyptian's own words, an ascription with no external evidence"
+    - "Macarius the Egyptian's own words, an ascription that nothing outside backs"
     - "heart as feeling opposed to thinking rather than the whole interior person"
     - "the same teaching as Evagrius's observable logismoi, which it sits against"
   years: {from: 380, to: 430}

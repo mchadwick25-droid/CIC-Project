@@ -75,8 +75,8 @@ text: >-
   are said to have sought death, provoked it, thrown themselves at it.
   That accusation is real and we cannot dismiss it - but almost
   everything specific about their conduct comes from people who needed
-  them to look like a mob, and the one independent record of them, an
-  imperial law, confirms only that they existed and were fined. We can
+  them to look like a mob, and the one text outside their enemies'
+  telling, an imperial law, shows only that they existed and were fined. We can
   neither repeat that portrait as fact nor produce a better one, and
   saying so is more honest than doing either.
 positions:
@@ -99,7 +99,7 @@ use_note:
   means: "Donatist martyr texts praise settled readiness and a life already formed rather than an appetite for death, and the charge that Circumcellions sought death rests almost wholly on hostile portraits."
   not_for:
     - "a claim that the polemical portrait of the rural Circumcellions, including the charge that they killed themselves, is established fact"
-    - "a claim that any Donatist set down a rule defining the martyr ideal, or that the martyr texts record how Donatists actually behaved"
+    - "a claim that any Donatist set down a rule defining the martyr ideal, or that the martyr texts tell how Donatists actually behaved"
     - "a claim about the eternal fate of any person who died by suicide"
     - "a claim about which Donatist texts escape hostile hands"
   years: {from: 311, to: 412}

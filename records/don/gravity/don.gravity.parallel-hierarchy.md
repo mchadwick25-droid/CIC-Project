@@ -83,7 +83,7 @@ use_note:
   means: "Two complete rival churches, each with bishops, basilicas, councils and an ordination line, contested the same sees, the structure around the central practices, which formed people only through them."
   not_for:
     - "a claim that the hierarchy formed people as directly as purity, rebaptism and the martyr cult did"
-    - "a claim that individual bishops' conduct and motives are known beyond hostile sources"
+    - "a claim that individual bishops' conduct and motives are known from anyone but those who wrote against them"
     - "a claim about the Maximianist reception decision itself"
   years: {from: 311, to: 439}
   status: reviewed

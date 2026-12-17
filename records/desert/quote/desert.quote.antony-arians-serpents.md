@@ -40,7 +40,7 @@ relations:
 use_note:
   means: "Athanasius narrates that Antony drove Arians from his mountain, saying their words were worse than the poison of serpents."
   not_for:
-    - "the scene as an independent record of Antony's views apart from Athanasius's anti-Arian purposes"
+    - "the scene as anything but Athanasius's telling of Antony's views, shaped by his anti-Arian purposes"
     - "Antony's positive statement of Nicene doctrine"
     - "ordinary desert monks generally as active combatants in the Arian controversy"
   years: {from: 356, to: 362}

@@ -10,7 +10,7 @@ canon_cells:
 use_note:
   means: "A Roman official blamed Christians for war, plague and famine, and Cyprian wrote a reply."
   not_for:
-    - "a claim that the neighbor's own words survive, since the charge is reported in Cyprian's reply"
+    - "a claim that we have the neighbor's own words, since the charge is reported in Cyprian's reply"
     - "a claim about whether Christians hid in catacombs"
     - "a claim about what an outsider found strangest about them"
   years: {from: 246, to: 258}
@@ -50,7 +50,7 @@ tensions:
   us, in his own voice. Were we hiding in catacombs? We cannot answer that from inside our own record
   either. Whether Constantine corrupted what we were is a different matter. Augustine took up the charge
   behind it when a Donatist bishop said we had no business with kings.
-text: One charge our neighbors made comes down to us, because Cyprian wrote a whole reply to it. A
+text: We know one charge our neighbors made, because Cyprian wrote a whole reply to it. A
   Roman official named Demetrianus accused us of causing the wars, plague, and famine troubling the
   world, by refusing to worship the old gods. He said many around him believed the same thing. That
   is a neighbor's own charge, reported in our own bishop's words.

@@ -71,7 +71,7 @@ def test_a_sentence_is_found_by_its_first_person_absence_form():
 
 
 def test_a_lost_work_voiced_in_the_traditions_own_terms_passes():
-    records = _rec("w.limit.a", "honest_limit", statement="Her own letters have not come down to you. We do not hold her sermons.")
+    records = _rec("w.limit.a", "honest_limit", statement="Her own letters were burned when the church was taken. We do not hold her sermons.")
     assert gates.gate_absence_voiced(records, {}, REGISTRY) == []
 
 
@@ -174,12 +174,12 @@ def test_a_library_gap_the_review_found_is_caught(sentence):
 
 
 @pytest.mark.parametrize("sentence", [
-    "Her own letters have not come down to you.",
+    "Her own letters were burned when the church was taken.",
     "The account the council kept is lost; we know it only from one bishop's retelling.",
     "The sermons of that year do not survive.",
     "No account tells how the Eastern churches or the Western churches felt.",  # common words name no work
     "The creed of 800 is lost.",  # a year outside the world's window names no work
-    "The Archbishop's letters have not come down to you, and Rome never answered.",
+    "The Archbishop's letters were burned, and Rome never answered.",
 ])
 def test_a_lost_work_voiced_in_the_traditions_own_terms_still_passes(sentence):
     records = _rec("w.limit.a", "honest_limit", statement=sentence)
@@ -187,7 +187,7 @@ def test_a_lost_work_voiced_in_the_traditions_own_terms_still_passes(sentence):
 
 
 def test_a_rare_word_in_the_sentence_before_does_not_name_the_work_alone():
-    records = _rec("w.limit.a", "honest_limit", statement="The Confutation came in August. Her own letters have not come down to you.")
+    records = _rec("w.limit.a", "honest_limit", statement="The Confutation came in August. Her own letters were burned when the church was taken.")
     assert gates.gate_absence_voiced(records, {}, REGISTRY) == []
 
 

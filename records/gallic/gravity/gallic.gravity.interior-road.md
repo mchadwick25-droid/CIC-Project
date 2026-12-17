@@ -115,7 +115,7 @@ manifestations:
 use_note:
   means: "Purity of heart as goal, discretion as regulator and the eight faults as combats together form the southern formation program, which pulls against office and against the saint's wonders."
   not_for:
-    - "the program as documented Gallic practice or as Tours vocabulary, when it is Egypt's teaching received through Cassian"
+    - "the program as Gallic practice any text of ours tells or as Tours vocabulary, when it is Egypt's teaching received through Cassian"
     - "the faults, discretion or purity of heart taken singly"
     - "the south's teaching on chastity, since we do not speak from Conferences XII and XXII"
     - "a remark on how our writings were gathered, sorted or judged by others, in place of what they say"

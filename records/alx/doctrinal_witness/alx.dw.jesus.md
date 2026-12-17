@@ -54,7 +54,7 @@ use_note:
   means: "This witness presents Jesus as the Logos in flesh, in Clement's New Song and in Athanasius's line that he became man so we might become God."
   not_for:
     - "a claim that pre-Nicene writers spoke with Nicene precision, when some sound subordinationist"
-    - "the whole community's faith, when the surviving sources are intellectual"
+    - "the whole community's faith, when the texts we have are intellectual"
     - "the Nicene question of whether Jesus was God"
   years: {from: 180, to: 373}
   status: reviewed

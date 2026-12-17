@@ -84,7 +84,7 @@ manifestations:
 use_note:
   means: "The conviction of being the persecuted true church, proved by suffering, stood at the center of our church's life; it was lived in yearly graveside commemoration, the Passio texts and the Deo laudes stones, and it rests on our own words more than any other."
   not_for:
-    - "a claim that this pattern reaches us only through Augustine or other hostile sources"
+    - "a claim that this pattern is told only by Augustine or by other writers against us"
     - "a claim about the refusal of the state's authority as such"
     - "a claim about the purity doctrine itself"
   years: {from: 317, to: 348}

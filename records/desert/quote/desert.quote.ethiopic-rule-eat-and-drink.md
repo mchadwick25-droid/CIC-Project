@@ -60,7 +60,7 @@ use_note:
   not_for:
     - "Palladius's Greek form of the same clause, as if the two were one text"
     - "a diet or efficiency rule rather than a refusal of a single standard for all"
-    - "the angel's ordinance as a verified event rather than the founding narrative"
+    - "the angel's ordinance as a known event rather than the founding narrative"
   years: {from: 318, to: 346}
   status: reviewed
 ---

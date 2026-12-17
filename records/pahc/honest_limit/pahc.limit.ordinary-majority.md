@@ -19,7 +19,7 @@ sources:
   locus: "the world's own source ecology as the core record carries it: every registered text literary and urban in origin (Antioch, the Asia Minor circuit, Rome, Corinth), with no rural provenance and no non-literate authorship anywhere in the registry"
   license: public-domain
 statement: 'Most of us could not read. Most of us left no letters because we could not have written one.
-  Everything we left behind was written by the few among us who could write - and it is a city record:
+  Everything we left behind was written by the few among us who could write - and it comes from the cities:
   Antioch, the towns of Asia Minor, Rome. What an ordinary believer made of the teaching as it was read
   aloud, what faith sounded like in a village rather than a city street, how the gospel traveled where
   no letters went - our own words cannot show you. When we tell you what we taught and how we gathered,
@@ -32,7 +32,7 @@ nearest_material:
 - pahc.limit.material-remains
 relations: []
 use_note:
-  means: "Most believers could not read and left no letters, so the surviving record is the voice of a few writers in the cities."
+  means: "Most believers could not read and left no letters, so what we have is the voice of a few writers in the cities."
   not_for:
     - "a claim about what an ordinary village believer made of the teaching"
     - "a claim about how the gospel traveled where no letters went"

@@ -1156,3 +1156,18 @@ The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 2) d
 So the section is not in this world's records or package. The cause is not traced. The numbers went to the PM session.
 
 Status: CLOSED under Mark's ruling of 2026-12-17, "Keep current prompts", relayed by the PM session: this world stays without the section (System Hub Decision Log, "Voice and stance: the eight worlds without the gain keep their current prompts"). Owner: the voice-and-stance build thread.
+
+### OG-60. Speakers of two Life of Antony quotes corrected to Athanasius, 2026-12-16.
+
+The second follow-up item of the "Live-reply claim check findings re-confirmed and fixed" entry (2026-10-23) noted that two records named `desert.figure.antony` as speaker over narrated or indirect speech. In the answering-from-sources design record (an artifact outside the repo, https://claude.ai/artifact/EPwipcVuKpfqcCbRm9M1cU, section 8), a blind Opus checker flagged the same two records. The PM session asked for them to be fixed. Checked against the vendored Life (`cic/texts/npnf204_athanasius-select-works-letters.xml`):
+- `desert.quote.he-healed-by-the-name` (§84) is Athanasius's own narration, since §83 closes Antony's speech with "Such are the words of Antony". Its speaker is now "Athanasius, Life of Antony", and its divergence_note no longer calls the passage reported speech.
+- `desert.quote.antony-nicene-formula` (§69) is indirect report ("he taught the people that..."). Its speaker is now "Athanasius, Life of Antony, reporting Antony's teaching".
+- `desert.limit.doubt-and-doctrine` and `Build/worlds/desert/build/STEP4-INDEX.md` were brought into line.
+
+The other seven quotes credited to Antony were checked and are all direct speech Athanasius puts in Antony's mouth, so their speaker stands. Reviews: `Build/Ministry/Features/Horizon-Guard/reviews/desert_speaker_R1_review.md` (REVISE: two prose fields and the index), then the R2 recheck.
+
+This resolves the speaker half of that follow-up item. The `register: emic` question, whether a sympathetic outsider's report counts as emic, stays open for the project lead as a fleet-wide methodology question.
+
+### OG-61. The record-talk sweep of this world's voice, 2026-12-17.
+
+Under Mark's ruling of 2026-12-16 (rigor comparison, option 3, "a"), record-talk is a horizon breach: the Representative never speaks of its evidence as an archivist would ("our record", "what survives", "our sources"), and states its limits in its own people's words. Mark's reconciling ruling of 2026-12-16 ("Yes follow the recomondation that has always been the rule") makes "has (not) come down to you" record-talk too, and keeps the N1 rule that a gap in our Library is never voiced as the tradition's own absence. Every voiced record, guard line and voice-craft note of this world was swept; Sonnet drafted and Opus reviewed every round within the cap, and the merge with the N1 absence rule (#2017) was reviewed again as a new cycle. The change log is `Build/Ministry/Features/Horizon-Guard/sweep/record-talk/desert.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/desert_recordtalk_*` and `desert_n1merge_*`. The M1 horizon gate finds no record-talk in this world, the absence gate passes, and the package is rebuilt and repinned. The Life of Antony speakers were corrected in the same branch (OG-60). The detector also misses "reaches you" (it catches "reaches us"); that is logged fleet-wide in the System Hub Decision Log.

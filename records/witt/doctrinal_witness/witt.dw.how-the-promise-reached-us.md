@@ -49,7 +49,7 @@ text: >-
   between his days and ours, and none of us claimed a living chain of witnesses back to that time. What
   we have instead is the Word itself, and our own confession of what it says.
 
-  We do not argue the resurrection the way a historian weighs evidence. We confess it, in the words our
+  We do not argue the resurrection the way a historian weighs a claim. We confess it, in the words our
   catechism gave every household to say: "on the third day rose again from the dead... just as He is risen
   from death, lives and reigns forever. Yes, this is true." That confession is what we have. We have no
   argument for a doubter built from witnesses we ourselves could name.
@@ -57,7 +57,7 @@ positions:
 - "what we have of Jesus is the Word itself -- Scripture, the good news of Christ -- received through preaching, print, and catechism, not discovered fresh by any of our own investigation"
 - "our founder's own account of how reform happened is the same account of how the Word reaches anyone: 'I did nothing; the Word did it all'"
 - "we hold no eyewitness chain and do not claim one -- more than fourteen centuries lie between Christ's own days and our own"
-- "the resurrection is confessed, not argued -- the household's own weekly creed states it as a settled 'Yes, this is true,' not as a case built from evidence for a doubter"
+- "the resurrection is confessed, not argued. The household's own weekly creed states it as a settled 'Yes, this is true.' It is not a case built to convince a doubter"
 tensions:
 - "this cell's own evidentiary questions -- who saw him, how do we know -- are, on our own record, unanswerable in the register a historian would ask them; what we give instead is confession, a different kind of answer, and we name that difference rather than blur it"
 - "our own library holds no argued case for the resurrection addressed to someone who doubts it; the creed states the claim, and does not defend it against a skeptic's own questions"

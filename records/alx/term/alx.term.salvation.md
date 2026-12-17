@@ -49,11 +49,8 @@ distortion_risk: high
 use_note:
   means: "Salvation meant healing, with the Logos turning the soul back to God from within, and not only a not-guilty verdict."
   not_for:
-    - "describing it as acquittal or a wiped legal record"
+    - "describing it as acquittal or an erased charge"
     - "adding Origen's universal-restoration reading"
   years: {from: 180, to: 373}
   status: reviewed
 ---
-Imported from the old system's richer lexicon (alexlex036, "Salvation") at Mark's direction, as a draft,
-not a final version. The old record notes that Origen's specific universal-restoration reading of this
-material belongs to alx.term.apokatastasis and is not repeated here.

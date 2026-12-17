@@ -75,9 +75,7 @@ text: >-
   This is the one story here where the people being formed are not Luther alone, and not his students,
   but the gathered congregation itself, called together and addressed. Even so, the account reaches us
   only through Luther's own recorded prayer, not through any one congregant's voice.
-absent_detail: No source of ours independently confirms the drought's severity, the prayer's exact wording,
-  or the rain's precise timing beyond this one Table Talk account - there is no second witness, and no
-  weather record, to check any of it against. The account does not name a single member of the congregation
+absent_detail: Nothing else of ours tells the drought's severity, the prayer's exact wording, or the rain's precise timing beyond this one Table Talk account - no other teller and no weather log backs any of it. The account does not name a single member of the congregation
   present that day.
 modern_contrast: A modern reader may be tempted either to dismiss this story outright, as an unverifiable
   weather claim, or to treat the rain itself as the point. What the account itself actually dwells on
@@ -88,8 +86,8 @@ modern_contrast: A modern reader may be tempted either to dismiss this story out
 use_note:
   means: "In a drought in 1532 Luther prayed aloud before the whole congregation against the rich's covetousness, and the Table Talk tradition says rain fell within half an hour."
   not_for:
-    - "the rain's timing or the drought's severity as independently verified, there being one Table Talk witness"
-    - "an ordinary parish Sunday, since this was a documented public event"
+    - "the rain's timing or the drought's severity as backed by any second teller, there being one Table Talk witness"
+    - "an ordinary parish Sunday, since the account tells of a public event"
     - "Luther's exact words of prayer as certain"
   years: {from: 1532, to: 1532}
   status: reviewed

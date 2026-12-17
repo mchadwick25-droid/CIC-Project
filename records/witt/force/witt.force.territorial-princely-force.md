@@ -58,12 +58,10 @@ matrix_cell: 2A
 description: >-
   Frederick protected the movement. In 1522 Duke George banned the September Testament. In March 1523
   he complained to the Elector about Luther's Secular Authority. These events are widely accepted. Luther's
-  Secular Authority was dedicated to Duke John and preached before him at Weimar. It is well documented
-  as the movement's own teaching about the state. The turning of the Teutonic Order into a secular state
-  is also widely accepted. The Wittenberg Council's own call to the founder to preach is well documented.
+  Secular Authority was dedicated to Duke John and preached before him at Weimar. We hold it as the movement's own teaching about the state. The turning of the Teutonic Order into a secular state
+  is also widely accepted. The Wittenberg Council's own call to the founder to preach is in our own texts.
   One piece is missing: this force's inspecting arm, which was the Saxon visitation of 1527-28 and Melanchthon's
-  Instructions for the Visitors. We know it only through references to it. It is documented
-  at the level of the Empire and the Saxon court, but not at the level of the parish.
+  Instructions for the Visitors. We know it only through references to it. Our texts cover the Empire and the Saxon court, but not the parish.
 
   This world met the force in several roles. First, the rulers guaranteed that a change came "from God,"
   since abolishing the mass rightly would have required "the aid of the authorities" (v2 14764-14765).

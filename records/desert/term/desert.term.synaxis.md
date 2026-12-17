@@ -58,7 +58,7 @@ use_note:
   not_for:
     - "Hearing it as going to church as one routine among many"
     - "Applying the name to Pachomian houses, whose common prayer ran daily on a different rhythm"
-    - "Presenting Cassian's liturgical details as independently confirmed for Nitria, Kellia, and Scetis"
+    - "Presenting Cassian's liturgical details as backed by any other teller for Nitria, Kellia, and Scetis"
   years: {from: 320, to: 430}
   status: reviewed
 ---

@@ -51,7 +51,7 @@ description: |-
 
   Its practice is the city's. It holds contemplation, asceticism, prayer, and teaching for baptism. The intensified desert versions are not part of it.
 
-  We can show this only for the part of the community that literate sources reach. Whether it held for the whole community is left open.
+  We can show this only for the part of the community that our literate texts reach. Whether it held for the whole community is left open.
 manifestations:
 - the staged catechumenate as a path of becoming (Paedagogus)
 - prayer and fasting as formation instruments (Festal Letters; On Prayer's English translation excluded
@@ -61,7 +61,7 @@ manifestations:
 - Gregory's first-person account of being re-formed by teaching (Address, Arguments VI-IX)
 classification: primary
 use_note:
-  means: "Formation was the whole person's stepwise turning toward a share in divine life, shown for those the literate sources reach, and distinct from theosis, its goal."
+  means: "Formation was the whole person's stepwise turning toward a share in divine life, shown for those our literate texts reach, and distinct from theosis, its goal."
   not_for:
     - "claiming it was the main formation of the whole community"
     - "including the intensified desert practices"

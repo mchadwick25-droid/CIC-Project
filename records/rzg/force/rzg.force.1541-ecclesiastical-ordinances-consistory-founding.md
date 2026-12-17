@@ -22,7 +22,7 @@ relations:
   target: rzg.gravity.council-led-authority-vs-consistorial-independence
 name: The 1541 Ecclesiastical Ordinances and the founding of the Consistory
 kind: initiating
-description: "Calvin was recalled to Geneva in 1541. The Ecclesiastical Ordinances followed. They set up a Consistory of pastors and lay elders that could censure. It did not answer to the civil council alone. The general doctrine is well attested, in Calvin's own words, at first hand. Calvin's own draft of the plan is dated September and October 1541. The Consistory claimed independence from the start. The Perrinist crisis tested that claim years on. It did not invent it."
+description: "Calvin was recalled to Geneva in 1541. The Ecclesiastical Ordinances followed. They set up a Consistory of pastors and lay elders that could censure. It did not answer to the civil council alone. Calvin's own words set out the general doctrine plainly, at first hand. Calvin's own draft of the plan is dated September and October 1541. The Consistory claimed independence from the start. The Perrinist crisis tested that claim years on. It did not invent it."
 manifestations:
 - the magistrate governs bodies and property; he does not sit in judgment on whether a soul may come to
   the Lord's own table

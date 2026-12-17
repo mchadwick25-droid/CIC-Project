@@ -90,8 +90,7 @@ text: >-
   condemned hand is void - did not hold even for the party that preached
   it most fiercely.
 telling: "In 393 a deacon named Maximian was made rival primate at Cebarsussi, against Primian, our primate at Carthage. In miniature, it was the act our founders had once taken against Caecilian.\n\nThe answer came the next year at Bagai. Three hundred and ten of our bishops met there and condemned the followers of Maximian in the harshest terms they had. Augustine quotes the decree word for word in his books against us. It calls them shipwrecked men, dashed by the waves of truth onto the sharp rocks. Their bodies cover the shore, it says, and they cannot even find a grave.\n\nLater our party took back two of those condemned bishops, Felicianus of Musti and Praetextatus of Assuris. Neither was baptized again or ordained again. Optatus Gildonianus, one of our bishops, used soldiers to enforce their return.\n\nThese two had baptized while in schism. Augustine made this the center of his case against us. If their baptisms could stand on our own authority, he argued, then our rule did not hold even for us."
-absent_detail: No account of the Bagai council from our own side survives beyond the decree Augustine quotes,
-  and nothing at all survives of the reasoning by which the same council that wrote those words received
+absent_detail: No account of ours of the Bagai council can be shown beyond the decree Augustine quotes, and nothing at all tells the reasoning by which the same council that wrote those words received
   Felicianus and Praetextatus back unrepeated. We do not know what was said in the room, or whether anyone
   present named the inconsistency out loud.
 modern_contrast: >-
@@ -109,7 +108,7 @@ use_note:
   not_for:
     - "a claim that the episode simply exposes the rigorists as no better than anyone else"
     - "a claim that the exception was hidden"
-    - "a claim that the council's reasoning for the reception survives"
+    - "a claim that anyone can show the council's reasoning for the reception"
   years: {from: 393, to: 398}
   status: reviewed
 ---

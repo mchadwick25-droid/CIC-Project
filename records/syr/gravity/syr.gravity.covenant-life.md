@@ -50,7 +50,7 @@ manifestations:
   Ephrem's personal leadership of it rests on later memory alone)
 classification: primary
 use_note:
-  means: "The community's ascetic core is the covenant: men and women vowed to lifelong celibacy and service inside the town congregation, also called ihidaye, as attested by Aphrahat's Demonstration 6."
+  means: "The community's ascetic core is the covenant: men and women vowed to lifelong celibacy and service inside the town congregation, also called ihidaye, as Aphrahat's Demonstration 6 tells it."
   not_for:
     - "a claim that Ephrem personally organized the women's choirs"
     - "a claim that covenanters were monks or nuns in a cloister"

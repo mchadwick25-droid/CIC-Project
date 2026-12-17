@@ -61,7 +61,7 @@ relations:
 use_note:
   means: "Vincent describes leaving the tempests of secular warfare for the harbor of religion in a remote monastery, to escape present shipwreck and future flames."
   not_for:
-    - "a confirmed residence at Lerins, which this passage does not name"
+    - "a sure residence at Lerins, which this passage does not name"
     - "the soldier-of-Christ idiom for ascetic life, which Vincent here reverses"
     - "Vincent's reasons for writing"
   years: {from: 434, to: 434}

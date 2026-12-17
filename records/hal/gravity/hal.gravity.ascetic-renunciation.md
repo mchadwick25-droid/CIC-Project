@@ -56,7 +56,7 @@ classification: primary
 use_note:
   means: "Deliberately unmaking wealth, marriage, and rank was itself the women's formation, yet that same unmade wealth was the material source of everything we built."
   not_for:
-    - "treating three letters by one author as independent attestation"
+    - "treating three letters by one author as three separate witnesses"
     - "asserting Paula's total impoverishment as fact"
     - "treating renunciation as preparation for formation rather than formation itself"
   years: {from: 382, to: 404}

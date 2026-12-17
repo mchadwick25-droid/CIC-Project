@@ -501,7 +501,7 @@ def test_a_turn_the_net_cannot_ground_still_reaches_the_participant_whole():
     client = FakeBedrockClient(safety_response=_safety("NO_SIGNAL"), reader_response=_reader(asks=[{"order": 1, "text": "what's the weather like"}]), stream_chunks=["We enjoy talking about many things."])
     result = run_turn(session_id="test-session", voice_client=client, voice_model_id="m", safety_client=client, safety_model_id="m", world=_world(), participant_message="what's the weather like today", pressed={}, anachronistic_term_ids=set())
     assert result.voice_event["text"] == "We enjoy talking about many things."
-    assert "We don't have grounded material of our own for that." not in result.voice_event["text"]
+    assert "We have nothing of our own to tell you about that." not in result.voice_event["text"]
     # the verdict is still carried, for the SS5 audit
     assert result.voice_event["degraded_by_net"] is True
 
@@ -1496,7 +1496,7 @@ def test_self_revision_a_draft_with_no_tags_never_spends_a_call():
     # answer, for instance).
     client = FakeBedrockClient(
         safety_response=_safety("NO_SIGNAL"), reader_response=_reader(),
-        stream_scripts=[["Our record doesn't mention that Christian tradition."]],
+        stream_scripts=[["We have no word of our own about that Christian tradition."]],
     )
     voice_event, _usage = run_voice_turn_for_world(
         voice_client=client, voice_model_id="m", world=_world(),

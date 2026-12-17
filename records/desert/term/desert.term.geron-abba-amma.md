@@ -56,7 +56,7 @@ use_note:
   not_for:
     - "Hearing it as a mentor, life coach, or therapist"
     - "Presenting it as an appointed office, or as the authority model of the Pachomian communities"
-    - "Suggesting ammas are well documented, when the surviving evidence is thin"
+    - "Suggesting much is told of the ammas, when little is"
   years: {from: 320, to: 430}
   status: reviewed
 ---

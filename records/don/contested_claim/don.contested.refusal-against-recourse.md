@@ -28,11 +28,7 @@ sources:
     by the party that won it
   license: public-domain
 claim: >-
-  The three turns to imperial and proconsular machinery - the 313 petition to Constantine, the 361 petition
-  to Julian for the restoration of confiscated basilicas, and the 390s use of existing anti-heretical
-  legislation against our own Maximianist dissidents - are named, undenied exceptions held inside a
-  principled refusal, not evidence that the refusal was opportunism all along. The gap was held openly,
-  inside the same conviction, and naming it was never thought to require closing it.
+  We turned to imperial and proconsular machinery three times. In 313 we petitioned Constantine. In 361 we petitioned Julian to give back our seized church buildings. In the 390s we used laws against heretics that already existed. We aimed them at our own Maximianist dissidents. We name these three turns. We do not deny them. They are exceptions inside a principled refusal. They do not show that the refusal was opportunism all along. We held the gap in the open, inside the same conviction. Naming it was never thought to require closing it.
 held_against:
 - The characterization is the build's, not this communion's. Doc_04 SS3.6 states it plainly - calling this
   "principled refusal against pragmatic exception" rather than simple incoherence is that document's own
@@ -77,7 +73,7 @@ relations:
 - type: associated-with
   target: don.gravity.refusal-against-recourse
 use_note:
-  means: "On a contested reading, the three turns to imperial machinery were exceptions within a principled refusal, not opportunism; no Donatist account of them survives."
+  means: "On a contested reading, the three turns to imperial machinery were exceptions within a principled refusal, not opportunism; no Donatist account of them can be shown."
   not_for:
     - "a claim that the label 'principled refusal against pragmatic exception' comes from the Donatists"
     - "a claim that the three turns were opportunism all along"

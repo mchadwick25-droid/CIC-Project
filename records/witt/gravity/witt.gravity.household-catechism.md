@@ -91,7 +91,7 @@ description: 'The three parts every Christian must know are to be taught by the 
 
   This is a claim about the program only. It never claims that any household actually held to it.
 
-  As a prescribed program it holds fully. It is the most fully specified way of forming people in all we hold. It reaches down to reciting at mealtimes and to food withheld until the lessons are repeated (LC 333-336). As formation actually achieved, we cannot say. No visitation record, parish register, or lay witness confirms that any household did it.
+  As a prescribed program it holds fully. It is the most fully specified way of forming people in all we hold. It reaches down to reciting at mealtimes and to food withheld until the lessons are repeated (LC 333-336). As formation actually achieved, we cannot say. No visitation report, parish register, or lay witness tells that any household did it.
 
   It persists across kinds of writing from 1520 to 1543. Luther''s letter to the Elector of May 1530 says the young people were well taught in Scripture and the catechism.
 
@@ -115,7 +115,7 @@ manifestations:
 use_note:
   means: "The household catechism names this world's prescribed formation mechanism: the father teaches the three parts, examines weekly and leads morning and evening prayer, in a program specified in detail."
   not_for:
-    - "the prescription as attested practice in any household, which is contested"
+    - "the prescription as what any household actually did, which is contested"
     - "a typical household's routine"
     - "Luther's own table"
     - "the definitions of the catechism and the household"

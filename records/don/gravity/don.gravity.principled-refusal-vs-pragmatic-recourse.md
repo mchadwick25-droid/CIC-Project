@@ -46,7 +46,7 @@ description: >-
 
   Yet at three points we also turned to that same imperial power for our own gain. In 313 we petitioned Constantine, through Anulinus's report, called a relatio. In 361 we asked Julian to give back basilicas that had been seized. In the 390s we used the laws against heretics on our own Maximianist dissidents. Those laws were imperial and proconsular.
 
-  These are three separate, documented acts. Each came at a separate moment. Anulinus's report sits in the Appendix of Documents in Optatus's work. Augustine's own writing confirms the legal moves of the Maximianist years.
+  These are three separate acts that can be shown. Each came at a separate moment. Anulinus's report sits in the Appendix of Documents in Optatus's work. Augustine's own writing tells of the legal moves of the Maximianist years.
 
   No text of ours calls these acts a tension. They look more like refusal under pressure. They do not look like a refusal held without exception.
 manifestations:
@@ -57,7 +57,7 @@ manifestations:
   own Maximianist dissidents
 classification: tensional
 use_note:
-  means: "The movement denied the state could judge the true church yet turned to imperial machinery at three dated points, 313, 361 and the 390s, a tension read from three documented acts."
+  means: "The movement denied the state could judge the true church yet turned to imperial machinery at three dated points, 313, 361 and the 390s, a tension read from three acts that can be shown."
   not_for:
     - "a claim about the standing refusal on its own, such as the rejection of the Rome and Arles rulings"
     - "a claim that the Donatists themselves described this as a tension"

@@ -29,8 +29,7 @@ exchange:
     about who should lead. Instructions for how to gather. Once, a Roman governor had some of us brought
     before him. People who had left us told him how we met. He also had two of our enslaved women tortured,
     to learn the truth. What he wrote down comes closer to an outside view of a meeting than anything we wrote ourselves. Beyond
-    that - an ordinary day, an ordinary meal, what our houses really looked like - none of that has come
-    down to us. We would rather tell you plainly that it is missing than describe a house we cannot actually
+    that - an ordinary day, an ordinary meal, what our houses really looked like - we hold none of that. We would rather tell you plainly that it is missing than describe a house we cannot actually
     show you.
 ---
 Worked exchange voicing an honest_limit record directly in

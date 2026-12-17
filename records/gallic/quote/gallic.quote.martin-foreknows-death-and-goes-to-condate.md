@@ -62,7 +62,7 @@ modern_rendering: >-
 use_note:
   means: "Sulpitius writes that Martin foreknew his death yet traveled to Condate to reconcile its quarreling clergy, counting restored peace a crown for his virtues."
   not_for:
-    - "corroborated fact about the foreknowledge, which rests on Sulpitius alone"
+    - "a fact about the foreknowledge backed by any other teller, when it rests on Sulpitius alone"
     - "the deathbed scene"
   years: {from: 397, to: 397}
   status: reviewed

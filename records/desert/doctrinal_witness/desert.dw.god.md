@@ -56,7 +56,7 @@ use_note:
   means: "This witness pairs Antony's public Nicene confession and refusal of the Arians with the Evagrian teaching that God is seen through stilled passions."
   not_for:
     - "contemplative theoria as ordinary desert experience rather than that of a few"
-    - "a claim either source makes, when the joining of the two is not theirs"
+    - "a claim either text makes, when the joining of the two is not theirs"
     - "the desert's only answer, beside the Macarian current"
   years: {from: 313, to: 399}
   status: reviewed

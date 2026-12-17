@@ -57,7 +57,7 @@ description: >-
 
 
   That the contest lasts into the second phase is a qualified claim, not an assumed one. The concern does
-  not continue under its own name. What survives is a family resemblance to two other concerns: sacramental
+  not continue under its own name. What we find is a family resemblance to two other concerns: sacramental
   validity, and grace and human incapacity. The debate over grace reshapes the old concern but does not
   continue it. So the later link is a resemblance, not a direct connection. This force connects to penitential
   discipline and sacramental validity, both in the first phase. It does not connect to grace.

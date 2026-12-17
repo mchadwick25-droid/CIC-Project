@@ -43,7 +43,7 @@ use_note:
   not_for:
     - "Antony as a poor peasant fleeing poverty"
     - "a pure gift, when one reading of the text makes it a transaction for tax immunity"
-    - "a verified incident rather than part of Athanasius's constructed exemplar"
+    - "a known incident rather than part of Athanasius's constructed exemplar"
   years: {from: 269, to: 275}
   status: reviewed
 ---

@@ -66,7 +66,7 @@ relations: []
 use_note:
   means: "This witness gives no outsider's account of our worship, and holds that John and Henry were burned at Brussels, celebrated in our founder's ballad."
   not_for:
-    - "the martyrs' reported words and cheerfulness as verified reportage rather than the ballad's commemorative voice"
+    - "the martyrs' reported words and cheerfulness as reported fact rather than the ballad's commemorative voice"
     - "a claim that we held a broad cult or theology of martyrdom"
     - "the Roman Confutation as an outside account of our worship, which it is not"
     - "the event itself as told"

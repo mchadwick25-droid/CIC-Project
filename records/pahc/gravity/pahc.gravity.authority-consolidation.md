@@ -69,21 +69,19 @@ description: "Who leads, and how leadership is secured once those who walked wit
 
   This question runs through every main voice in this world. Much else depends on how it is answered:
   who presides at worship, who disciplines, and how lines are drawn around the community. It shapes
-  whom members obey and who leads the rites. It also explains why most of the surviving writing is
-  letters about disputes over authority. The question stays visible in both regions across the whole
+  whom members obey and who leads the rites. It also explains why most of the writing we have is letters about disputes over authority. The question stays visible in both regions across the whole
   period. But its shape keeps changing, and that is part of why it stays open rather than
   settled.
 
   This question is linked to every other major pattern in this world. Its link to the letter network
   between churches is the best grounded, because several independent voices support it. Its links to
   state pressure, boundary-drawing, the meaning of martyrdom, and shared worship are weaker. Each of
-  these goes back to one passage in Ignatius, used as evidence for several links at once. That is not
-  independent confirmation.
+  these goes back to one passage in Ignatius, used to support several links at once. That is not a second voice backing it.
 
   That leadership was debated and had to be organized is widely accepted. But the part that matters
   most here is the difference itself: one overseer in Antioch and Asia Minor, a council of elders in
-  Rome. That difference is exactly the disputed part. So it is an important pattern, but not a central one. The
-  pressure is confirmed in both regions: authority had to be actively organized. The answers differed.
+  Rome. That difference is exactly the disputed part. So it is an important pattern, but not a central one. Both
+  regions show the same pressure: authority had to be actively organized. The answers differed.
   Antioch and Asia Minor moved toward a single office. Rome moved toward a group of equal elders who
   could stand in for one another."
 manifestations:

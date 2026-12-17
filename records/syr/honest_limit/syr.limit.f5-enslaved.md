@@ -20,7 +20,7 @@ sources:
 - source_id: syr.source.aphrahat-select-demonstrations
   locus: the corpus's silence
   license: public-domain
-statement: You ask what it was to be enslaved among us. Our record holds no answer at all. No enslaved
+statement: You ask what it was to be enslaved among us. We hold no answer at all. No enslaved
   person among us left a word that was kept, and our writers did not describe their lives. We know
   the empire around us held slaves. Of their days inside our own churches we can tell you nothing true.
 why_sources_cannot_answer: No dedicated treatment, surviving voice, or even incidental description of
@@ -33,7 +33,7 @@ use_note:
   means: "We hold no word from or description of enslaved persons in our Christian communities; only the surrounding empire's holding of slaves is known."
   not_for:
     - "a claim that describes enslaved people's lives in these churches"
-    - "a claim borrowed from another world's evidence about slavery"
+    - "a claim borrowed from what another world tells about slavery"
     - "a claim that Christians here did or did not hold slaves"
   years: {from: 200, to: 410}
   status: reviewed

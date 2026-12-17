@@ -67,7 +67,7 @@ use_note:
   not_for:
     - "Martin's own recorded words, when Sulpitius frames the speech as his own composition"
     - "the disciples' plea and Martin's actual reply at his death"
-    - "evidence that Martin called himself a soldier on his deathbed"
+    - "anything showing that Martin called himself a soldier on his deathbed"
   years: {from: 397, to: 397}
   status: reviewed
 ---

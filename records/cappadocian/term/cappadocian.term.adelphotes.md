@@ -67,7 +67,7 @@ use_note:
     - "a settled monastic institution read back onto these years"
     - "the Annisa sisterhood as independently seen, since Gregory of Nyssa's presentation shapes it"
     - "the teaching that people are made for shared life"
-    - "the radicals' own communities, which survive only through Gangra's censure"
+    - "the radicals' own communities, which we know only through Gangra's censure"
   years: {from: 340, to: 379}
   status: reviewed
 ---

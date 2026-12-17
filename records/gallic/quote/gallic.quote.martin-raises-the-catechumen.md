@@ -92,7 +92,7 @@ relations:
 use_note:
   means: "Sulpitius narrates how Martin, near Tours, prayed over a catechumen who had died unbaptized and saw him return to life after two hours."
   not_for:
-    - "an independently attested resurrection rather than the account of an author who was not present"
+    - "a resurrection told by more than one teller, rather than the account of an author who was not present"
     - "the catechumen's later witness and Martin's growing fame"
     - "a display of commanding power, when the passage shows Martin waiting in prayer"
     - "a separate witness from the other passage, whose sentence sits inside this passage"

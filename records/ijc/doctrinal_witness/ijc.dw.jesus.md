@@ -51,7 +51,7 @@ use_note:
   means: "For us Jesus was truly God, of one being with the Father, and truly man, one Christ in two natures, confessed through exact conciliar definitions."
   not_for:
     - "a claim that the confessed center went uncontested within the imperial church"
-    - "a claim that the record shows what Jesus meant to ordinary believers' inner lives"
+    - "a claim that anything we wrote shows what Jesus meant to ordinary believers' inner lives"
   years: {from: 325, to: 451}
   status: reviewed
 ---

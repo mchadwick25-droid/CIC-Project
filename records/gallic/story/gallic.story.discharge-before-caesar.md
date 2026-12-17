@@ -115,7 +115,7 @@ modern_contrast: >-
   idiom - Cassian's "a monk, then, as a soldier of Christ," the "young soldiers who had just taken the
   oath" at Martin's funeral - reads back to this donative, this Caesar, this prison.
 use_note:
-  means: "Sulpitius records Martin, at a donative before battle, telling Julian Caesar he is now Christ's soldier and offering to stand unarmed, whereupon the enemy surrenders without bloodshed."
+  means: "In Sulpitius, Martin, at a donative before battle, tells Julian Caesar he is now Christ's soldier and offers to stand unarmed, whereupon the enemy surrenders without bloodshed."
   not_for:
     - "the cloak scene and Martin's years as an unbaptized catechumen"
     - "Cassian's dress-mysticism soldier"

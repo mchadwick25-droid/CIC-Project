@@ -49,7 +49,7 @@ text: >-
   not pretend the failure away, and we did not make the failed
   unforgivable.
 positions:
-- The community's own writings record these conflicts. Its critics are not the only source.
+- The community's own writings tell these conflicts. Its critics are not the only ones who tell them.
 - restoration of the fallen prevailed over rigorism - with real struggle
 - Bishops condemned at Nicaea. Later, rival bishops' charges led the emperor to exile our own bishop. The blame was not his alone.
 tensions:
@@ -60,7 +60,7 @@ relations:
 - type: associated-with
   target: alx.quote.demetrius-accused-him-bitterly
 use_note:
-  means: "This witness says the community's own record keeps the wounds visible: Demetrius against Origen, the lapsed controversy, and post-Nicene exile and condemnation."
+  means: "This witness says the community's own writings keep the wounds visible: Demetrius against Origen, the lapsed controversy, and post-Nicene exile and condemnation."
   not_for:
     - "a claim that the church always chose well, when what we hold says it did not"
     - "the detail of the Demetrius-Origen rupture"

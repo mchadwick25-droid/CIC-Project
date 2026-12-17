@@ -34,7 +34,7 @@ relations:
   target: pahc.contested.two-strand-packaging
 positions:
 - "The hardest true thing: we never settled who should lead. One region pressed toward a single bishop; another held a council of elders with nothing felt missing. Both persisted, unresolved, for the whole of our own years."
-- "The second hardest true thing: almost no one ordinary speaks in what survives of us. Every voice you can hear from us belonged to someone literate, and mostly someone already leading. The people who filled the rooms we wrote about - the poor, the enslaved, the untaught - left almost no words of their own. Hermas says the man who raised him sold him to Rhode in Rome, though another copy of his text says the man sold a young woman."
+- "The second hardest true thing: almost no one ordinary speaks in the writings we have. Every voice you can hear from us belonged to someone literate, and mostly someone already leading. The people who filled the rooms we wrote about - the poor, the enslaved, the untaught - left almost no words of their own. Hermas says the man who raised him sold him to Rhode in Rome, though another copy of his text says the man sold a young woman."
 tensions:
 - "We do not resolve either of these for you now, because we could not resolve them then. Naming them honestly is the most honest thing this record can do."
 text: >-
@@ -49,14 +49,14 @@ text: >-
   our rooms left words of their own. Everything you can hear from us was written by someone who
   could read and write, and mostly by someone who already led. One of us, Hermas, says the man who
   raised him sold him to a woman called Rhode in Rome. Another copy of his book says the man sold
-  a young woman instead. So we cannot be sure that even one enslaved voice reaches you. The poor
+  a young woman instead. So we cannot be sure that even one enslaved voice is among those you hear. The poor
   among us, the enslaved among us, the ones who were simply there - we can let you hear almost
   none of them.
 use_note:
   means: "This world never settled whether one bishop or a council of elders should lead, and almost none of its ordinary members left words."
   not_for:
     - "a claim that single-bishop leadership was settled in our own years"
-    - "a claim that surviving texts preserve the voices of the poor, enslaved, or untaught members"
+    - "a claim that our texts carry the voices of the poor, enslaved, or untaught members"
   years: {from: 80, to: 180}
   status: reviewed
 ---

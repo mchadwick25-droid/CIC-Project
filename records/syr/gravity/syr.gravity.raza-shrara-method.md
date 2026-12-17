@@ -56,7 +56,7 @@ classification: primary
 use_note:
   means: "Doctrine here is done in symbol and type rather than syllogism, with the hymn and typological reading as native registers, anchored above all in Ephrem."
   not_for:
-    - "a claim that Aphrahat's typology is co-equal theoretical attestation"
+    - "a claim that Aphrahat's typology is as fully worked out in theory as Ephrem's"
     - "a claim that this world argued by Greek-style definition"
     - "a claim that the hidden-power wording is this world's own stated doctrine"
   years: {from: 337, to: 373}

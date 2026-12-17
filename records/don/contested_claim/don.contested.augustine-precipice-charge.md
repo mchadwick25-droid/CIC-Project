@@ -44,7 +44,7 @@ held_against:
 - His harshest verdict on these deaths (II.114) answers a taunt in Petilian's own letter. It is a judgment in a quarrel, not a report of events.
 concedes: That both opponents made the charge is not in doubt, and Augustine treats such deaths as common. Whether any Donatist died this way, and how many, cannot be settled from hostile writers and one hagiography. This record does not say it happened or that it did not.
 use_note:
-  means: "Two Catholic opponents charge that Donatists honored as martyrs people who took their own lives; this is hostile polemic about a contested group, not an independent report."
+  means: "Two Catholic opponents charge that Donatists honored as martyrs people who took their own lives; this is hostile polemic about a contested group, not a report from anyone else."
   not_for:
     - "a claim about the eternal fate of any person who died by suicide"
     - "a claim that the passage is advice to a person now in distress"

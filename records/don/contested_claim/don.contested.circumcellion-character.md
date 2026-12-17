@@ -58,11 +58,11 @@ divergence_partners:
 - don.source.codex-theodosianus-book-16
 - don.source.optatus-against-donatists
 use_note:
-  means: "Whether the hostile portrait of the Circumcellions as wandering, outcast and violent is accurate is contested; only their existence is independently attested."
+  means: "Whether the hostile portrait of the Circumcellions as wandering, outcast and violent is accurate is contested; only that they existed is told outside the books written against them: an imperial law names them and fines them."
   not_for:
     - "a claim that the hostile portrait is settled as accurate"
     - "a claim that the opposing reading is settled in its favor"
-    - "a claim that anything beyond the group's bare existence is independently corroborated"
+    - "a claim that anyone but those who wrote against them tells anything beyond the group's bare existence"
     - "a claim that the Circumcellions are known to have killed themselves, which rests only on hostile charges"
   years: {from: 311, to: 439}
   status: reviewed

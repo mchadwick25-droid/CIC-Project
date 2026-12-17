@@ -11,7 +11,7 @@ use_note:
   means: "Confessors claimed a loose power to give peace to the lapsed, against the bishop's own penance, and neither won."
   not_for:
     - "a claim that the tension was resolved"
-    - "a claim that evidence beyond Cyprian's letters supports it"
+    - "a claim that anything beyond Cyprian's letters supports it"
     - "a claim that the confessors were either usurpers or heroes"
   years: {from: 246, to: 258}
   status: reviewed
@@ -51,7 +51,7 @@ relations:
 name: Confessor Authority vs. Episcopally Regulated Peace
 description: >-
   This is a tension among us, not a settled concern. Two real pressures pull against each other, and neither
-  wins. One limit comes first: what we know rests mainly on one source, Cyprian's letters.
+  wins. One limit comes first: what we know rests mainly on one set of writings, Cyprian's letters.
 
 
   The first side is the confessors. These were Christians who held firm when questioned under persecution.
@@ -77,7 +77,7 @@ description: >-
 
 
   Both sides speak in their own words. The confessors' own letters, XX and XXI, and the argument of De
-  Lapsis show both sides. Neither side lacks evidence.
+  Lapsis show both sides. Neither side depends on a rival's telling.
 
 
   The forces around it hold the tension in place. The Decian persecution put confessors in one congregation

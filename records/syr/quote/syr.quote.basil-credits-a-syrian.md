@@ -65,7 +65,7 @@ use_note:
   not_for:
     - "a claim that the unnamed Syrian was Ephrem or any other identified person"
     - "a claim that Basil judged Syriac superior to Greek in general rather than on this one verb"
-    - "evidence that Basil himself read Syriac"
+    - "anything showing that Basil himself read Syriac"
     - "a claim that Ephrem and Basil met, or that Basil made Ephrem a deacon"
   years: {from: 370, to: 378}
   status: reviewed

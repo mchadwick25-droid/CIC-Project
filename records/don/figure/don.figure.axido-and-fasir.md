@@ -39,8 +39,7 @@ dates:
     Clarius
 narratable: false
 bridge_line: Two named leaders of the Circumcellions. Their followers are said to have called them
-  captains of the saints. The hostile writer who names them describes a reign of terror. Nothing from
-  their own side survives to say which is true.
+  captains of the saints. The hostile writer who names them describes a reign of terror. No word from their own side tells which is true.
 relations: []
 ---
 narratable: false IS THE POINT OF THIS RECORD, and it is a deliberate

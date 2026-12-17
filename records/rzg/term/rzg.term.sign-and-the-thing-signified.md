@@ -58,7 +58,7 @@ senses:
     question that we do not settle ourselves. But we did not treat it as empty diplomacy when we agreed
     to it. Each side judged that it could mean these words.
   translational: That very suspicion - that this was more compromise than conviction - is a real, unresolved
-    question about our own record, not one we can wave away. What we can say is that neither side treated
+    question about our own agreement, not one we can wave away. What we can say is that neither side treated
     the words as empty.
 quick_meaning: The exact words our cities agreed to in 1549. We told the bread apart from the reality
   it points to, but never split the two. Whether this was real agreement or careful diplomacy is a question

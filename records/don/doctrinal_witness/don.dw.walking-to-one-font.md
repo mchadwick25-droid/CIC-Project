@@ -86,8 +86,8 @@ positions:
   from the rival communion was a first baptism and not a second
 - the purity our doctrine examined was the minister's and not the person coming forward; the conscience
   under scrutiny at our font was the giver's
-- our own council received clergy it had condemned without repeating either baptism or ordination, which
-  is the one preserved instance of the door being wider than the rule sounds
+- our own council received clergy it had condemned without repeating either baptism or ordination. That
+  is the one time we know of when the door was wider than the rule sounds
 tensions:
 - no account survives of what undergoing that washing was actually like, from anyone who underwent it
 - no ordinary member of ours left any statement of personal devotion; what is known of our interior life

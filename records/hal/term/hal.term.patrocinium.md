@@ -53,7 +53,7 @@ use_note:
   not_for:
     - "treating patronage as a minor financial detail behind real authority"
     - "attributing this world's authority to ordained office"
-    - "presenting Jerome's account of the financial mechanics as independently confirmed"
+    - "presenting Jerome's account of the financial mechanics as backed by any other teller"
   years: {from: 382, to: 404}
   status: reviewed
 ---

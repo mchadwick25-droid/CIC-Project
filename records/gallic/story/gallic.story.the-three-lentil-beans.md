@@ -94,7 +94,7 @@ text: >-
   earns a reward from the Lord - just as carelessness with an equally small thing earns a penance.
 absent_detail: >-
   No house, brother, steward, or abbot is named, and nothing places the episode at Marseilles or in
-  any Gallic house; Cassian himself did not think any Gallic house matched it. The north records
+  any Gallic house; Cassian himself did not think any Gallic house matched it. The north tells of
   common property and a ban on buying and selling at Martin's monastery, but no such graded
   sanctions, no steward, and no dean - the two houses' pictures of property differ in kind.
 modern_contrast: >-

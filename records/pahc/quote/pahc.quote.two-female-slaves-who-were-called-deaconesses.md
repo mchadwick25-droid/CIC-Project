@@ -58,7 +58,7 @@ relations:
 use_note:
   means: "Pliny reports torturing two enslaved women called ministrae, deaconesses, and finding nothing but a depraved and immoderate superstition."
   not_for:
-    - "evidence for the women's office detached from the torture that produced it"
+    - "anything showing the women's service, detached from the torture that produced it"
     - "a claim that ministrae was the community's own word rather than Pliny's"
     - "a neutral survey of Christian practice rather than findings from interrogation"
   years: {from: 111, to: 113}

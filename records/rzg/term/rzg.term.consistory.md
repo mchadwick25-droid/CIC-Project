@@ -63,8 +63,7 @@ senses:
     real cases, or what a summons before it involved. They cannot support a vivid, specific picture of that
     daily work.
 quick_meaning: Geneva's own body of pastors and lay elders. It held our whole population's daily conduct
-  to account. We can state the general doctrine plainly. Our own day-to-day case history is not yet something
-  our sources can supply.
+  to account. We can state the general doctrine plainly. We cannot yet supply our own day-to-day case history.
 distortion_risk: high
 use_note:
   means: "At Geneva the Consistory is a body of pastors and lay elders that holds the whole population's daily conduct to account, while Zurich's council governs church and city directly."

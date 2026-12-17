@@ -98,7 +98,7 @@ modern_contrast: A modern reader may expect a martyr story to read as reportage 
 use_note:
   means: "Two young monks named John and Henry were burned at Brussels on 1 July 1523, and Luther's ballad about them is the only account we hold of it."
   not_for:
-    - "the stake-side dialogue or last words as verified reportage rather than the ballad's commemorative voice"
+    - "the stake-side dialogue or last words as reported fact rather than the ballad's commemorative voice"
     - "the two men as named Augustinians, which the ballad's own text never says"
     - "the Peasants' War or any 1525 event, which no story covers (Luther's 1525 writings are given only in his own words)"
     - "the sense of the word 'martyr' in this world"

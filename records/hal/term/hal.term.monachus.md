@@ -37,10 +37,10 @@ senses:
 quick_meaning: A monk - the ordinary word for a male ascetic.
 distortion_risk: low
 use_note:
-  means: "The ordinary word for a male ascetic, a monk, used of the Bethlehem men's community, whose members no surviving source names."
+  means: "The ordinary word for a male ascetic, a monk, used of the Bethlehem men's community, whose members no text of ours names."
   not_for:
     - "supplying names or individual stories for the Bethlehem men"
-    - "claiming a documented inner life for the men's community"
+    - "claiming we know the inner life of the men's community"
   years: {from: 385, to: 420}
   status: reviewed
 ---

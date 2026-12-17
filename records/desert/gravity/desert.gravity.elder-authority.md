@@ -62,7 +62,7 @@ use_note:
   not_for:
     - "Presenting the sayings collection's structure as a transcript of how authority worked"
     - "Presenting elder authority as a conferred office"
-    - "Presenting amma authority as well documented, when it is thin"
+    - "Presenting amma authority as much told of, when little is told"
   years: {from: 320, to: 430}
   status: reviewed
 ---

@@ -83,7 +83,7 @@ relations:
 use_note:
   means: "Cassian, in Institutes II, relates the Egyptian tradition that an angel chanting twelve psalms settled the fathers' dispute over how many psalms the offices should hold."
   not_for:
-    - "an attested event, when Cassian names no witness and points to ecclesiastical history"
+    - "a known event, when Cassian names no witness and points to ecclesiastical history"
     - "a custom already kept in Gaul, when Cassian writes it for Castor's new house"
     - "the two added lessons as angelic, when the fathers added them by their own appointment"
     - "a remark about who first wrote this down, which the passage does not make"

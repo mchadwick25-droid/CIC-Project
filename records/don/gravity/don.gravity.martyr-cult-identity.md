@@ -72,7 +72,7 @@ classification: primary
 use_note:
   means: "Donatist identity centered on the martyrs, lived in graveside commemoration and carried by three Donatist-voiced texts and the Deo laudes stones, with the claim to legitimacy and the worship calendar drawing on it."
   not_for:
-    - "a claim that this pattern reaches us only through Augustine or other hostile sources"
+    - "a claim that this pattern is told only by Augustine or by other writers against us"
     - "a claim about the refusal of the state's authority as such"
     - "a claim about the purity doctrine itself"
   years: {from: 317, to: 348}

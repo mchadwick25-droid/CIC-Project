@@ -10,7 +10,7 @@ canon_cells:
 use_note:
   means: "Bishops here argued hard but worked to keep communion, not break it, from Cyprian to Augustine."
   not_for:
-    - "a claim that any source states this pattern across both phases, since it is our own reading"
+    - "a claim that any text of ours states this pattern across both phases, since it is our own reading"
     - "a claim that bishops never broke communion"
   years: {from: 246, to: 430}
   status: reviewed

@@ -57,8 +57,7 @@ relations:
   target: lpc.quote.believe-and-thou-hast-eaten-already
 name: Grace and Human Incapacity
 description: >-
-  This concern is real, but it does not run nearly as wide as the others. It organizes a large and very
-  well attested part of our life, but only in Augustine's years. It does not span the whole of our life
+  This concern is real, but it does not run nearly as wide as the others. It organizes a large part of our life, one written about at great length, but only in Augustine's years. It does not span the whole of our life
   the way pastoral office, penitential discipline, collegial communion, and sacramental validity do.
 
 
@@ -72,7 +71,7 @@ description: >-
   exactly that form, we leave open.
 
 
-  It is real and heavily attested, but it stands on its own. Nothing else in our life depends on how it
+  It is real and written about at great length, but it stands on its own. Nothing else in our life depends on how it
   is resolved. It explains why the anti-Pelagian writings exist and why they are so large. But the controversy
   does not reach back to Cyprian. It came more than a century after him.
 

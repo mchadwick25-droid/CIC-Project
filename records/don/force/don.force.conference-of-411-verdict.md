@@ -47,7 +47,7 @@ matrix_cell: 3A
 description: >-
   In 411 the emperor called a conference at Carthage, with Marcellinus presiding. It seated 279 Donatist bishops against 286 Catholic bishops. It ruled against the Donatist party. Sustained penal laws followed the verdict.
 
-  The acts of the conference record Emeritus of Caesarea and our other bishops speaking at length for our side. Their words on the verdict itself can be read. We cannot say how our people at home received it.
+  The acts of the conference show Emeritus of Caesarea and our other bishops speaking at length for our side. Their words on the verdict itself can be read. We cannot say how our people at home received it.
 
   Other writings do show a conviction. A council's verdict does not settle who the true church is, even a council this large and this formal. We held that conviction throughout. Here it met its sharpest test.
 

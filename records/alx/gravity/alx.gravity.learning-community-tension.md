@@ -30,7 +30,7 @@ relations:
   target: alx.gravity.learning-formation
 - {type: illustrated-by, target: alx.quote.timothy-ordinary-questions}
 name: Learning-Community (School-Breadth) Tension [TENSIONAL]
-description: 'One pole is the depth-formation the school could give the few. The other is the breadth-formation owed to the whole worshipping community. The poles are separated by population. Both are real. Neither is given up. We held the tension ourselves. Our evidence makes it hard to see from the community side. The school side is well attested. The community side is thin.'
+description: 'One pole is the depth-formation the school could give the few. The other is the breadth-formation owed to the whole worshipping community. The poles are separated by population. Both are real. Neither is given up. We held the tension ourselves. What we have makes it hard to see from the community side. The school side is well told. The community side is thin.'
 manifestations:
 - Clement's true-gnostic ideal against the Gnostic elite-knowing it refuses (knowledge for all, not a
   secret few)
@@ -39,9 +39,9 @@ manifestations:
 - the Festal Letters as the bishop's whole-community formation instrument
 classification: tensional
 use_note:
-  means: "The depth-formation the school gave the few and the breadth-formation owed the whole community are held together, the school side well attested and the community side thin."
+  means: "The depth-formation the school gave the few and the breadth-formation owed the whole community are held together, the school side well told and the community side thin."
   not_for:
-    - "narrating the community pole's interior experience as if attested"
+    - "narrating the community pole's interior experience as if our writings told it"
     - "resolving the tension toward either pole"
     - "treating the school's depth-formation as the whole community's"
   years: {from: 180, to: 373}

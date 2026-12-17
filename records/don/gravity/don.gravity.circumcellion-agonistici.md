@@ -59,9 +59,9 @@ classification: supporting
 description: >-
   In Numidia there were the Circumcellions, and Augustine reports that they called themselves agonistici, the contestants. Imperial law shows that they existed: it fined them ten pounds of silver.
 
-  Beyond that bare fact and their own name, all we have comes from those who wrote against us, Optatus and Augustine, and from the laws. Their portrait of what the Circumcellions were like, and how many they were, is contested, and no writing we hold confirms it.
+  Beyond that bare fact and their own name, all we have comes from those who wrote against us, Optatus and Augustine, and from the laws. Their portrait of what the Circumcellions were like, and how many they were, is contested, and no writing we hold backs it.
 
-  They began in Numidia, and that is where they mattered. Augustine puts them in the country around Hippo. The purity doctrine, rebaptism, the memory of the martyrs and our line of bishops all stand without them. Our opponents report that they took part in putting down the Maximianists, but nothing else confirms it.
+  They began in Numidia, and that is where they mattered. Augustine puts them in the country around Hippo. Nothing we hold carries them to Carthage or Cirta. The purity doctrine, rebaptism, the memory of the martyrs and our line of bishops all stand without them. Our opponents report that they took part in putting down the Maximianists, but no other teller backs it.
 
   The emperor's laws named them and struck at them. That ties them to our refusal of the emperor's standing in the church, but only narrowly.
 manifestations:
@@ -75,11 +75,11 @@ manifestations:
   confirming character
 - the character-and-conduct portrait itself, which survives only in hostile polemic and is left contested
 use_note:
-  means: "Within Numidia only, the agonistici matter: imperial law attests their bare existence, their name comes only through Augustine, and their character and scale come through hostile sources."
+  means: "Within Numidia only, the agonistici matter: imperial law shows only that they existed, their name comes only through Augustine, and their character and scale come from those who wrote against them."
   not_for:
     - "a claim that the agonistici shaped our whole church, beyond Numidia"
-    - "a claim that the group's character and scale are established by independent evidence"
-    - "a claim that the name agonistici is independently attested rather than reported by Augustine"
+    - "a claim that anyone but those who wrote against them tells the group's character and scale"
+    - "a claim that anyone but Augustine gives the name agonistici"
     - "a claim about the Maximianist reception itself"
   years: {from: 311, to: 439}
   status: reviewed

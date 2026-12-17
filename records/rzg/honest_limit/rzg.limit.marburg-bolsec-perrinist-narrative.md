@@ -53,8 +53,8 @@ nearest_material:
 - rzg.force.perrinist-crisis
 - rzg.gravity.council-led-authority-vs-consistorial-independence
 use_note:
-  means: The Marburg Colloquy, the Bolsec controversy and the Perrinist crisis are attested events, but
-    Marburg was reported by men who sat in the room, and for Bolsec and the Perrin conflict the first-hand account is Calvin's own letters.
+  means: The Marburg Colloquy, the Bolsec controversy and the Perrinist crisis are events we know of, but
+    Marburg was reported by men who sat in the room, and for Bolsec and the Perrin conflict the first-hand telling is Calvin's own letters.
   not_for:
   - a claim that a detailed narrative of Marburg, Bolsec or the Perrinist crisis can be told in full
   years:

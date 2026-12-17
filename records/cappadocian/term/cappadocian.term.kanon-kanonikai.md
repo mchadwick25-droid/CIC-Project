@@ -52,7 +52,7 @@ use_note:
   means: "Kanon meant both the church's rule of discipline and, as kanonikai, the enrolled order of virgins and widows listed by the church."
   not_for:
     - "the two senses as one"
-    - "the enrolled women's own voice, which does not survive"
+    - "the enrolled women's own voice, which we do not have"
     - "the Annisa sisterhood"
   years: {from: 340, to: 379}
   status: reviewed

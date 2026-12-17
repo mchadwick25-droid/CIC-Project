@@ -46,7 +46,7 @@ use_note:
   means: "Palladius met Didymus four times over ten years: blind from four, he never learned to read yet interpreted Scripture word by word, evidencing formation without literacy."
   not_for:
     - "framing it as an overcoming-disability story"
-    - "describing Didymus's classroom or methods, which Palladius does not record"
+    - "describing Didymus's classroom or methods, which Palladius does not tell"
     - "adding names or titles for Didymus that Palladius does not give"
     - "quoting or detailing Didymus's own books"
   years: {from: 380, to: 398}

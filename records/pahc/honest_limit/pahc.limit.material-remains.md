@@ -29,7 +29,7 @@ statement: >-
   him as Christians. Some who had left us told him how we met. He also had two of our women
   tortured to make them talk. What he wrote down comes closer to an outside view of a meeting than
   anything we wrote ourselves. Beyond that - an ordinary day, an ordinary meal, what our houses
-  really looked like - none of that has come down to us. We would rather say plainly that it is
+  really looked like - we hold none of that. We would rather say plainly that it is
   missing than describe a house we cannot actually show you.
 why_sources_cannot_answer: "This world's own evidentiary base is exclusively literary and epistolary - letters, a catechetical manual, church orders, an apology - with no archaeological or material-culture source registered at all; the window is structurally invisible to archaeology across all three core regions, with the earliest candidate material evidence (Dura-Europos, the Roman catacombs, the Abercius stone) falling at or after this world's own c. 200 close. This is not merely an unbuilt topic: the household/oikos gravity candidate (G06) was directly tested against this world's own Native primary-voice set and found to rest almost entirely on secondary scholarly reconstruction (Meeks, Gehring, Balch, MacDonald), not primary-voice attestation - the classic household-code texts have no row in this world's own source registry at all, and the candidate failed the Repetition test specifically because of this absence. That finding, verified by two different methods (a gravity-discovery Repetition test and, separately, a lexicon vocabulary lookup, both tracing to the identical underlying fact rather than two convergent lines of evidence), is what this record cites directly as the reason F5-E cannot be answered substantively from this world's own base, rather than merely being an area this build has not yet reached."
 nearest_material:
@@ -43,7 +43,7 @@ use_note:
   means: "No building, burial or inscription can be securely tied to these communities, so what is known comes from letters and a few outside descriptions, not from a dig."
   not_for:
     - "a claim that any dig shows where or how these communities met"
-    - "any building or burial as evidence for these communities"
+    - "any building or burial as showing these communities"
   years: {from: 70, to: 200}
   status: reviewed
 ---

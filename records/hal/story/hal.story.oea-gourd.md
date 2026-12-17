@@ -47,9 +47,9 @@ text: 'In a North African town called Oea, a bishop read the prophet Jonah to hi
   were ignorant or mocking. Neither man conceded. The letters kept crossing for years, courteous
   and unyielding.'
 telling: "In Oea, a town in North Africa, a bishop read the prophet Jonah to his congregation from Jerome's new translation. In the old, familiar version, God's plant shading the prophet was a gourd. The new version gave a different word, ivy.\n\nThe congregation erupted, and the Greeks among them corrected the reader aloud and called the translation false. Close to losing his people, the bishop asked the town's Jewish residents about the Hebrew. They sided with the old version, whether from ignorance or spite, as Augustine reports it. The bishop corrected the reading.\n\nAugustine sent the story across the sea to Bethlehem. He said it made him think Jerome might sometimes be mistaken.\n\nJerome answered him point by point. The Hebrew word, he said, named a shrub that was neither gourd nor ivy. He had chosen ivy, he wrote, so as not to differ from the other translators. If the Jews had said otherwise, he wrote, they were ignorant or mocking.\n\nNeither man gave way, and their letters kept crossing for years."
-absent_detail: 'The incident reaches us only through Augustine''s summary (and Jerome''s
+absent_detail: 'We have the incident only through Augustine''s summary (and Jerome''s
   reply to it): the bishop of Oea is unnamed, the date is approximate, and the Jewish
-  residents'' actual answer about the Hebrew survives only in Augustine''s report of the
+  residents'' actual answer about the Hebrew is known only from Augustine''s report of the
   bishop''s report - with Augustine''s own aside (''whether from ignorance or spite'')
   showing the layers of hearsay that Augustine himself admits.'
 modern_contrast: 'A modern reader often hears this as a quaint, minor pedantic squabble over one word of translation. This world''s own record frames it differently: changing a word a congregation had prayed for generations threatened real trust and unity, nearly cost a bishop his people, and produced a years-long, unresolved argument between two of this world''s most serious minds - both of whom, in their own ways, this record holds to be right.'

@@ -50,9 +50,7 @@ text: >-
   founding resolve behind the whole household's transformation into a
   community.
 absent_detail: >-
-  No account of this decision survives from Macrina's own hand, or from her
-  parents, whose later proposals of marriage are recorded only as something
-  Macrina refused.
+  We have no account of this decision from Macrina's own hand, or from her parents, whose later proposals of marriage we know only as something Macrina refused.
 modern_contrast: >-
   A modern reader might read this as grief-driven refusal of a second
   chance at happiness. This world's own record frames it as a theological
@@ -64,7 +62,7 @@ use_note:
   means: "Macrina's betrothed died and she refused remarriage, reasoning from the resurrection, in her brother's memory of the resolve behind her household's ascetic turn."
   not_for:
     - "an eyewitness or chronicle-level account, since it is family memory set down a generation later"
-    - "Macrina's own words, which survive only inside her brother's frame"
+    - "Macrina's own words, which we have only inside her brother's frame"
     - "the wording of her refusal"
     - "the deathbed scene"
   years: {from: 327, to: 379}

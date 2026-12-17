@@ -34,7 +34,7 @@ relations:
   target: pahc.force.apostolic-testimony-inheritance
 positions:
 - "Scripture was not this world's only authority. The apostles' teaching was handed on by preaching and by the men they appointed after them (1 Clement 42, 44). At Rome the memoirs of the apostles were read at the gathering, and then the one presiding instructed the people (Justin, First Apology 67). Which of these weighed more, no text of ours says."
-- "Reading Genesis as a science question, as you may be asking it, is not a question this world's own texts ask. Where this world's own voices do use Genesis's creation account, it is to argue that Moses was older than Greek philosophy and its true source. Justin argues that Plato himself drew on Moses."
+- "Reading Genesis as a science question, as you may be asking it, is not a question this world's own texts ask. Where this world's own voices do use Genesis's creation account, it is to argue that Moses was older than Greek philosophy and its true origin. Justin argues that Plato himself drew on Moses."
 tensions:
 - "This world did not have a closed Bible in the later sense at all - what later became the New Testament was still forming alongside a living stream of apostolic letters, teaching, and testimony. Asking whether 'the Bible' was our only authority applies a later, settled category to a world that had not settled it yet."
 text: >-

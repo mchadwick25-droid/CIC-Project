@@ -44,10 +44,10 @@ modern_lens_note: >
 use_note:
   means: "The Address to Origen, ascribed to Gregory Thaumaturgus, describes love kindled at once for the Holy Word and for Origen, his teacher."
   not_for:
-    - "the Address's authorship and dating as settled, given the caveat its source carries"
+    - "the Address's authorship and dating as settled, given the caveat that goes with it"
     - "a plain factual report, when the Address is epideictic praise"
     - "one student's experience generalized as how every pupil came to faith"
-    - "evidence for the school at Alexandria, when Gregory studied under Origen at Caesarea"
+    - "taking it as showing the school at Alexandria, when Gregory studied under Origen at Caesarea"
   years: {from: 238, to: 238}
   status: reviewed
 reading_card:

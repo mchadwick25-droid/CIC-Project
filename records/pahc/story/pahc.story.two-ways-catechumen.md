@@ -51,7 +51,7 @@ text: 'This is how it would have been, in the typical life of one of us entering
   fasted one or two days beforehand. This is not the account of one named person. It is a composite of
   the instructions the Didache itself gives for anyone undergoing this preparation, reconstructed as a
   continuous path from teaching to water.'
-absent_detail: "We name no single person who actually walked this path - every element is instructional, drawn from what the Didache tells a community to do, never a record of one specific catechumen doing it."
+absent_detail: "We name no single person who actually walked this path - every element is instructional, drawn from what the Didache tells a community to do, never the story of one specific catechumen doing it."
 modern_contrast: >
   A modern reader often hears "taught before baptism" as a fixed
   confirmation-class curriculum, set and approved by a central
@@ -62,7 +62,7 @@ use_note:
   means: "Before baptism one of us is taught the Two Ways, then baptized in running water where found, with fasting beforehand for baptizer and baptized."
   not_for:
     - "a fixed curriculum set by a central authority"
-    - "a record of one named person walking this path"
+    - "an account of one named person walking this path"
   years: {from: 80, to: 150}
   status: reviewed
 ---

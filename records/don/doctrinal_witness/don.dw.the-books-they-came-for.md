@@ -75,8 +75,7 @@ text: >-
 
 
   On how we knew the resurrection happened, we will not manufacture an
-  answer. No writing of ours arguing that case has survived. What
-  survived is what we did with it. We buried our dead inside the walls
+  answer. We can show no writing of ours arguing that case. What we can show is what we did with it. We buried our dead inside the walls
   of the basilica where they were killed, kept the day they died, and
   read the account of each death aloud again every year. That is an
   answer of a kind. It is not an argument.
@@ -85,8 +84,7 @@ positions:
   is the founding fact of our division rather than background to it
 - we claimed descent through Carthage and through Cyprian's own African church and councils, not through
   Rome, and treated that African line as sufficient
-- we did not argue from surviving eyewitness memory, which stood three centuries behind us; the continuity
-  we argued from was an unbroken line of ordaining hands
+- "we did not argue from living eyewitness memory. Eyewitnesses stood three centuries behind us. We argued from a line of ordaining hands that never broke."
 tensions:
 - no writing of ours arguing that the resurrection happened survives at all, so what we can show is the
   practice built on it and not the case for it

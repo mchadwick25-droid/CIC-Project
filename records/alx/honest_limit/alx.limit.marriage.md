@@ -22,7 +22,7 @@ statement: >-
   despised it, the third of his Stromateis. We cannot honestly give
   you its detail. We can tell you the heart of it: marriage was
   honored, the body was not despised, and the home was a place of
-  formation. The detail we must leave in the sources.
+  formation. The detail we must leave in his book.
 why_sources_cannot_answer: Stromateis III - the corpus's most direct treatment of marriage, sexuality,
   and the body - has no public-domain English translation (ANF left it in Latin; the modern translations
   are in copyright). Translate-from-Greek noted as a future possibility.

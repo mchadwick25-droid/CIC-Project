@@ -29,7 +29,7 @@ retrieval:
 text: >-
   We were not hiding. In Edessa, a
   church building stood early enough to be destroyed in the great flood, and
-  the city's own chronicle records it as plainly as it records palaces. On the
+  the city's own chronicle tells of it as plainly as it tells of palaces. On the
   frontier, believers gathered openly on the first day of the week. Here the
   story turns strange and sharp. When Rome's emperor became a Christian, the
   church on the PERSIAN side paid for it. Our tellers say the Magi, the priests of the Persian faith,
@@ -37,7 +37,7 @@ text: >-
   They said he was a friend of the emperor of the Romans and passed the affairs of the Persians to him.
   Being Christian began to sound like being the enemy's friend.
 positions:
-- 'worship was public and civic: buildings, assemblies, a place in the city''s own records'
+- "worship was public and civic. It had buildings and assemblies. It had a place in the city's own written accounts"
 - Rome's christianization made Persian Christians politically suspect
 - 'an outsider would have found strangest, perhaps, the covenant: vowed celibates living at home among
   their kin'

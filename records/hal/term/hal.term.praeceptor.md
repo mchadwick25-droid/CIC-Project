@@ -46,9 +46,9 @@ senses:
 quick_meaning: A named, lasting bond between a teacher and a student, not a vague influence.
 distortion_risk: low
 use_note:
-  means: "A named, lasting teacher-student bond, well attested for Jerome and Donatus and only reconstructed for his later direction of study at Bethlehem."
+  means: "A named, lasting teacher-student bond, well known for Jerome and Donatus and only reconstructed for his later direction of study at Bethlehem."
   not_for:
-    - "presenting Jerome's use of praeceptor for his Bethlehem teaching as documented"
+    - "presenting Jerome's use of praeceptor for his Bethlehem teaching as known"
     - "reading it as a vague mentor or a classroom teacher"
   years: {from: 382, to: 420}
   status: reviewed

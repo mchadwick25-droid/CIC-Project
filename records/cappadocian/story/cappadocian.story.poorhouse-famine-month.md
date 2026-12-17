@@ -77,10 +77,10 @@ text: >-
   this scene documents, honestly, is the founder's and the encomiast's own
   side of the story: no account survives of the complex from a patient's
   own cot, whichever crisis is imagined finding them there.
-absent_detail: No specific hard season of this kind is attested. What is attested is the poorhouse complex's
+absent_detail: No one tells of a specific hard season of this kind. What we know is the poorhouse complex's
   existence and staffing, and the recurring risk of hunger in our country, which makes such a crisis plausible
   once the institution existed to meet one. We know it only from the founder's side and the speech in
-  his praise - no account survives from a patient's own cot.
+  his praise - we have no word from a patient's own cot.
 modern_contrast: >-
   A modern reader might expect an institution, once founded, to simply
   "have a history" of crises it responded to, documented as they happened.
@@ -90,9 +90,9 @@ modern_contrast: >-
   this scene is offered as what such a crisis would plausibly have found
   there, not as something known to have happened.
 use_note:
-  means: "Imagines a hard season meeting the poorhouse complex Basil built, with ascetic nurses and stewards, though no such famine is attested."
+  means: "Imagines a hard season meeting the poorhouse complex Basil built, with ascetic nurses and stewards, though no one tells of such a famine."
   not_for:
-    - "a documented event"
+    - "an event known to have happened"
     - "the famine of 368/9"
     - "Basil's famine homilies as preached at the complex, since they came before it existed"
     - "the complex as the first hospital anywhere"

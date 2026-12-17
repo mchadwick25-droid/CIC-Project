@@ -38,7 +38,7 @@ retrieval:
 use_note:
   means: "Jerome, in his 412 memorial of Marcella, recalls that she questioned and disputed his scriptural explanations, not for argument but to learn the answers."
   not_for:
-    - "Marcella's own account; her words reach us only through Jerome's admiring report"
+    - "Marcella's own account; we have her words only in Jerome's admiring report"
     - "a claim that women in general could openly challenge teachers in this world"
     - "a claim that her questioning was doubt about the faith rather than study"
   years: {from: 382, to: 412}

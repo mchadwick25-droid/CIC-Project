@@ -88,12 +88,19 @@ def test_the_shape_asks_for_the_speaker_in_the_markers_own_sentence_and_whole_id
 
 @pytest.mark.parametrize("world, q, sentence", [
     ("rzg", 5, "What it does hold is the doctrine itself, in his own words, and the institutions he shaped."),
-    ("pahc", 2, "Beyond that - what he taught, where he walked, the particular things he said and did before the "
-                "cross - our own record does not lay those out the way a connected account would."),
 ])
 def test_in_his_own_words_and_things_he_said_in_narration_are_not_attributions(world, q, sentence):
     assert sentence not in _cut(world, q)
     assert _shown(world, q, sentence)
+
+
+@pytest.mark.parametrize("world, q, sentence", [
+    ("pahc", 2, "Beyond that - what he taught, where he walked, the particular things he said and did before the "
+                "cross - our own record does not lay those out the way a connected account would."),
+])
+def test_narration_that_speaks_as_an_archivist_is_cut_for_the_horizon_not_as_an_attribution(world, q, sentence):
+    whys = [r["why"] for r in _replayed(world, q)["first_net"]["reply_shape"]["removed"] if r["sentence"] == sentence]
+    assert whys == ["speaks from outside the world's own time"]
 
 
 def test_ijc_q6_is_shown_and_not_cut_by_the_attribution_check():
@@ -287,8 +294,11 @@ def test_the_replay_over_all_66_drafts():
     # pahc Q1's "how calling Jesus God fits with calling the Father God none
     # of us ... ever wrote out" is cut: pahc.witness.jesus-as-god gives
     # Justin's account of it from the First Apology.
-    assert counts["cuts"] == 55
-    assert counts["overcuts_still_cut"] == 6
+    # The record-talk check withholds 15 sentences in these drafts that speak of
+    # the world's evidence as an archivist would ("our record", "what survives").
+    assert counts["cuts"] == 68
+    # one more listed overcut, pahc Q2, is cut now for record-talk, not as an attribution
+    assert counts["overcuts_still_cut"] == 7
     assert counts["placed_quotes"] == 12 and counts["placed_without_speaker_named"] == 0
     assert counts["stray_punctuation_sentences"] == 1
 

@@ -37,7 +37,7 @@ retrieval:
 relations:
 - {type: illustrates, target: ijc.story.tome-that-would-not-bend}
 use_note:
-  means: "The session record reports bishops at Chalcedon acclaiming Leo's letter as the faith of the fathers and apostles, crying that Peter has spoken through Leo."
+  means: "The acts of the session report bishops at Chalcedon acclaiming Leo's letter as the faith of the fathers and apostles, crying that Peter has spoken through Leo."
   not_for:
     - "a claim that the same council accepted Rome's standing without contest, when it also passed the canon Leo refused"
     - "a claim that 'anathema' means merely something disliked rather than a formal curse and exclusion"

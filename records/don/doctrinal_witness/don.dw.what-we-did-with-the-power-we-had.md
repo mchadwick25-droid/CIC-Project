@@ -57,8 +57,7 @@ text: >-
   You ask whether we held our own people to account. Here is the transcript.
 
 
-  In the year 320 an official heard sworn witnesses on a charge against one of our bishops, a charge that named four hundred pieces of silver, and read our bishops' letters
-  into the record. One of them wrote to another urging him to settle a
+  In the year 320 an official heard sworn witnesses on a charge against one of our bishops, a charge that named four hundred pieces of silver, and had our bishops' letters read out in court. One of them wrote to another urging him to settle a
   charge quietly, before the flame burst out - and said in the same
   letter that he knew the accusation was true. Another wrote: let us not
   come into a public court and be condemned by the gentiles. Several of those letters end the same way. Let no one learn of it. A deacon
@@ -76,10 +75,8 @@ text: >-
   not be dislodged, we went to the imperial and proconsular authorities
   and used the law against heretics on them - the very law and the very
   machinery we spent a century saying had no standing to judge the
-  church. Not one page survives of anyone on our side explaining how
-  those two things go together. We are not going to invent the page.
-  What we will not accept is being told this was hidden: it was not. It
-  sits in the surviving record of our councils, in the same documents
+  church. We can show you not one page from anyone on our side explaining how those two things go together. We are not going to invent the page.
+  What we will not accept is being told this was hidden: it was not. It sits in the acts of our councils, in the same documents
   where our doctrine is at its hardest.
 
 
@@ -109,19 +106,17 @@ text: >-
   The temples, and what became of the old gods once Christians had the
   power - that was never our question to answer. We never held that kind
   of power. The state was against us for nearly our whole existence, and
-  nothing survives of what we did about the old religion in the regions
+  nothing tells of what we did about the old religion in the regions
   where we were the church of everyone. We would be guessing, and you
   would not be able to tell.
 positions:
-- our founding generation is documented, in a court transcript, advising each other in writing to keep
-  an accusation quiet because it was true
-- we used force and imperial law against fellow Christians who broke from us. Troops that came with a bishop enforced the Bagai reconciliation. Laws against heretics were used against our own dissidents. No defense of this from our own side survives
-- 'none of this was concealed: it stands in our own conciliar record and in the same texts that state our
+- "a court transcript shows our founding generation advising each other in writing. They said to keep an accusation quiet because it was true."
+- we used force and imperial law against fellow Christians who broke from us. Troops that came with a bishop enforced the Bagai reconciliation. Laws against heretics were used against our own dissidents. We can show no defense of this from our own side
+- 'none of this was concealed: it stands in the acts of our councils and in the same texts that state our
   doctrine at its most absolute'
 - a bread boycott ordered by a leader of ours reached an ordinary baker and, through him, a Catholic
   deacon's own household - the fight was not only fought by bishops and generals
-- we never held the kind of power the question about the temples assumes, and nothing survives of what
-  we did about the old religion where we were locally dominant
+- "we never held the kind of power the question about the temples assumes. Nothing tells of what we did about the old religion where we were locally dominant."
 tensions:
 - the reasoning behind the Bagai decision and behind the appeal to anti-heretical law is a genuine blank,
   and we will not supply one

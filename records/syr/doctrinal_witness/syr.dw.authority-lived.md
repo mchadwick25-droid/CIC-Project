@@ -51,7 +51,7 @@ use_note:
   not_for:
     - "a claim that the Persian church had a settled hierarchy under one head throughout"
     - "a known office or rank for Aphrahat"
-    - "an account of how members experienced plural authority, which is unattested"
+    - "an account of how members experienced plural authority, which no text of ours gives"
   years: {from: 300, to: 410}
   status: reviewed
 ---

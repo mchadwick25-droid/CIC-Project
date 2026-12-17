@@ -32,7 +32,7 @@ relations:
   target: syr.figure.simeon-bar-sabbae
 name: Sasanian State Persecution Under Shapur II [2A-1 - ongoing/external]
 kind: ongoing
-description: 'From the 340s the Persian crown turns on its Christians. The Great Massacre falls in c. 344-345. Simeon bar Sabbae and his clergy are executed, and bishop after bishop is martyred. After Barba''shmin the primatial seat stands empty for about twenty years by one count, and longer by others. Aphrahat''s later Demonstrations are pastoral address into that fear. The lived interior of the long vacancy is attested nowhere and is not invented.'
+description: 'From the 340s the Persian crown turns on its Christians. The Great Massacre falls in c. 344-345. Simeon bar Sabbae and his clergy are executed, and bishop after bishop is martyred. After Barba''shmin the primatial seat stands empty for about twenty years by one count, and longer by others. Aphrahat''s later Demonstrations are pastoral address into that fear. We do not tell the lived interior of the long vacancy, and we do not invent it.'
 manifestations:
 - Simeon bar Sabbae's martyrdom (traditionally 341; c. 344 argued - the dispute carried, not resolved)
 - the named martyred bishops - Shahdost, Barba'shmin, Milles of Susa and others - with roughly 250 clergy

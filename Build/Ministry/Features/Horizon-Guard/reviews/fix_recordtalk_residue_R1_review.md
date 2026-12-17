@@ -1,0 +1,10 @@
+# Record-talk sweep, fix: detector residue, round 1 review
+Reviewer: Opus. Date: 2026-12-16. Scope: the new-cycle residue edits.
+Cycle reset: Library Decision Log 2026-09-29, "The three-round cap counts from significant new material" (the completed record-talk detector is new material after this world cleared review).
+Verdict: REVISE
+
+## Findings
+1. `fix.core.fixture-world` `cautions`: a fact is lost. The old text named two kinds of selftest that use the fixture as their target, gate and admission. The new text names only the gate selftests, yet admission tests do use it (e.g. engine/api/tests/test_admission_parity.py). The stage numbers are also gone. Neither "admission" nor "stage" is a project-language or record-talk term: "admission" already passes in the same field. Before: "It is the target of the stage-5 live safety script and the stage-1/4 gate and admission selftests." After: "The live safety script and the gate selftests use it as their target." Fix: "The stage-5 live safety script and the stage-1 and stage-4 gate and admission selftests use it as their target." If that fails readability, split it into two sentences and keep both names.
+
+## Checked and sound
+The other five rows read sound in place. "Testland's own account dates" keeps the claim and its dispute. "My fixture world was never built" and "The fixture world was never built" keep the same limit. "Taken as a claim about the past" keeps the scholarly-scrutiny limit, and it is read against the guard "a claim about any real community's history". The statement sentence runs to 24 words. In the cautions rewrite, "goes no further than 'built'" and "has no census id" keep their facts. The dropped file path and "(a mechanical, gates-green transition)" are explanatory gloss, not lost facts. No YAML damage. Lister: TOTAL 0. `python -m engine.m10.cli records fix`: PASS. `pytest engine/m1/tests/test_selftest.py`: 1 passed. The drafter reported no false hits, and I agree. The note that engine/m3/reports/selftest-report.json holds generated text is correct. It is generated output, not a record.

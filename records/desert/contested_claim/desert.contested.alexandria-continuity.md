@@ -39,11 +39,11 @@ relations:
 - type: associated-with
   target: desert.force.origenist-controversy
 use_note:
-  means: "The claim that desert monasticism is Alexandria's intensified continuation is contested, and the one place the evidence raises an affinity is itself disputed."
+  means: "The claim that desert monasticism is Alexandria's intensified continuation is contested, and the one place our writings raise an affinity is itself disputed."
   not_for:
     - "Presenting the continuity as settled either way"
     - "Presenting the disputed reading of Antony's Letters as the majority view"
-    - "Presenting Evagrius as establishing the link, which our sources do not claim"
+    - "Presenting Evagrius as establishing the link, which none of our writings claim"
   years: {from: 320, to: 430}
   status: reviewed
 ---

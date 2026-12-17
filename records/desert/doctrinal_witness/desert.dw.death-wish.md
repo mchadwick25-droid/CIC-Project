@@ -38,7 +38,7 @@ use_note:
   not_for:
     - "a pastoral reply to a participant's own present wish to die"
     - "a claim that the monks sought death or self-destruction"
-    - "the inward redirection as documented motive rather than the world's own reported-experience framing"
+    - "the inward redirection as a proven motive, rather than the world's own reported-experience framing"
   years: {from: 303, to: 356}
   status: reviewed
 ---

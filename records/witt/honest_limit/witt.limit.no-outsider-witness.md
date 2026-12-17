@@ -37,8 +37,7 @@ retrieval:
   - "participant wants our own confessional self-definition of the Church -- retrieve witt.dw.one-holy-church-forever instead, which states our own position rather than an outsider's view of us"
 statement: >-
   Were we really hiding in the catacombs? That question belongs to a much earlier age of the Church, many
-  centuries before our own founder was born. It is not ours to answer from inside. Nothing in our own
-  record touches it.
+  centuries before our own founder was born. It is not ours to answer from inside.
 
   Did Constantine corrupt the church -- did the empire change what we were? That question, too, names
   an era centuries before our own beginning in 1517. We can tell you that our own confession argued we

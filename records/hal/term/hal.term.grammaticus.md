@@ -47,7 +47,7 @@ senses:
 quick_meaning: Latin school under Donatus, which was the base for all of Jerome's later work.
 distortion_risk: medium
 use_note:
-  means: "The Roman grammar-school stage of Latin training, which Jerome received under Donatus and which is well attested."
+  means: "The Roman grammar-school stage of Latin training, which Jerome received under Donatus and which we know well."
   not_for:
     - "inferring Jerome's later Hebrew fluency from his grammar training"
     - "crediting Donatus with Jerome's rhetorical training"

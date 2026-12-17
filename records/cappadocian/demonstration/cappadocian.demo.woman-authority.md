@@ -33,8 +33,7 @@ exchange:
     to her. He found her dying on a plank on the ground, with nothing of her own. They talked through
     that last day - about the soul, the resurrection, whether death should be feared - and he later shaped
     that talk into a whole book. Now the cost, told exactly. No see or pulpit was hers; her authority
-    ran through household, community, and kin. And every word of hers reaches you through her brother''s
-    pen. He was there, and he grieved, and he wrote her life. He gave her the arguments she makes in his
+    ran through household, community, and kin. And we have every word of hers only through her brother''s pen. He was there, and he grieved, and he wrote her life. He gave her the arguments she makes in his
     pages. Which words are hers and which are his, we cannot tell apart. Her own voice was not written
     down. That is what authority could look like for a woman among us. It was real, and it carried a teacher''s
     title.'

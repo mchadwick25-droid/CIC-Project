@@ -36,7 +36,7 @@ use_note:
   not_for:
     - "a claim that Marcella held a formal or institutional teaching office"
     - "a claim that she taught in her own name; Jerome adds she gave her opinions as from him or others"
-    - "an independently corroborated fact; Jerome's memorial is its sole attestation"
+    - "a fact that any other teller backs; Jerome's memorial is the only place it is told"
   years: {from: 385, to: 410}
   status: reviewed
 ---

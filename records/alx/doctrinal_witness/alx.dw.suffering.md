@@ -42,7 +42,7 @@ text: >-
   not claim to solve the riddle of each grief. Our confidence is in the
   Teacher's purpose, not in explanations of particular pains. We refuse
   the idea that suffering proves God absent. Our martyrs and the nurses
-  of the plague years are our evidence.
+  of the plague years are our witness.
 positions:
 - 'suffering read within divine pedagogy: remedial, never meaningless'
 - 'The practical answer counted for more than the theory: presence and care during the plague.'

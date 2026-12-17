@@ -28,9 +28,9 @@ name: "The great generation's close [3B - ending/internal]"
 kind: ending
 matrix_cell: 3B
 description: >-
-  Basil died; the year that has come down to you is 379, though it is not certain. The Life of
+  Basil died around 379. The Life of
   Macrina dates her death nine months after his. Gregory of Nazianzus withdrew after 381 and died
-  around 390. The last word you have of Gregory of Nyssa falls around 394. This world buried its
+  around 390. The last word we have of Gregory of Nyssa falls around 394. This world buried its
   great ones one by one and wrote their memorials itself: the brother at his sister's deathbed, the
   friend speaking over his friend's grave. It met its own ending as grief rather than defeat. The
   faith stood, now the law. The voices that had carried it fell silent, and those who remained wrote

@@ -77,7 +77,7 @@ use_note:
   not_for:
     - "a refusal of pay on grounds of money, when the passage turns on a change of service"
     - "the offer to stand unarmed and the enemy's surrender"
-    - "a verbatim record of the exchange rather than Sulpitius's report of it"
+    - "a word-for-word account of the exchange rather than Sulpitius's report of it"
     - "a rule binding every Christian soldier of the time"
   years: {from: 397, to: 397}
   status: reviewed

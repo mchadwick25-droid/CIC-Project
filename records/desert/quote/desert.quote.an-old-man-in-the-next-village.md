@@ -42,8 +42,8 @@ use_note:
   means: "Athanasius's Life of Antony records that when Antony began, monks practiced discipline alone near their villages, and he imitated an unnamed old hermit nearby."
   not_for:
     - "Antony as the inventor or first practitioner of the monastic life"
-    - "the anonymous village hermit as a named or otherwise attested figure"
-    - "the episode as a verified incident rather than part of Athanasius's constructed portrait"
+    - "the anonymous village hermit as a named figure or one known from any other writing"
+    - "the episode as a known incident rather than part of Athanasius's constructed portrait"
   years: {from: 268, to: 275}
   status: reviewed
 ---

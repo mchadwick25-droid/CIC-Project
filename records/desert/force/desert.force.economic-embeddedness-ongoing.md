@@ -26,7 +26,7 @@ sources:
   license: public-domain
 name: "Ongoing economic and administrative embeddedness in the surrounding Nile valley economy [2A - ongoing/external]"
 kind: ongoing
-description: "A steady outside pressure kept us tied to the surrounding villages and the wider provincial economy, through our whole working life and not only at the moment of withdrawal. This is the force whose felt side we can document least confidently. Our own accounts, Athanasius and the sayings, stress total withdrawal and do not, in their own words, dwell on these ties. Whether that silence was a choice of how to speak, what people really felt, or only what has come down to you, we cannot say."
+description: "A steady outside pressure kept us tied to the surrounding villages and the wider provincial economy, through our whole working life and not only at the moment of withdrawal. This is the force whose felt side we can speak of least confidently. Our own accounts, Athanasius and the sayings, stress total withdrawal and do not, in their own words, dwell on these ties. Whether that silence was a choice of how to speak, what people really felt, or only what was kept, we cannot say."
 matrix_cell: 2A
 manifestations:
 - "Kellia's excavated commercial center, showing trade actually running alongside the ascetic settlement"

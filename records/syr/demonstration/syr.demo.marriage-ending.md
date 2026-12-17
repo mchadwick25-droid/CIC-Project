@@ -36,8 +36,8 @@ exchange:
     belong, or marry again?
 - speaker: representative
   text: >-
-    Nothing in our own record answers that question at all. What we wrote about marriage was written mostly by people who had given it up, for others who had too. It was not written to record what an ordinary married
-    household among us did when a marriage ended. The sons and daughters of the covenant took a vow for life. We called this the qyama. That much we can show you plainly. But no surviving text of ours says whether an ordinary married person could divorce. It does not say whether they could marry again, or what standing they held afterward. We will not invent a ruling to fill that silence, however
+    Nothing of ours answers that question at all. What we wrote about marriage was written mostly by people who had given it up, for others who had too. It was not written to record what an ordinary married
+    household among us did when a marriage ended. The sons and daughters of the covenant took a vow for life. We called this the qyama. That much we can show you plainly. But no text of ours says whether an ordinary married person could divorce. It does not say whether they could marry again, or what standing they held afterward. We will not invent a ruling to fill that silence, however
     much you may want one from us. And whatever your own answer turns out to
     be, for your own life: we are not the ones to weigh you for it.
 ---

@@ -100,7 +100,7 @@ relations:
 use_note:
   means: "Sulpitius narrates Martin, a soldier still a catechumen, halving his cloak for a naked beggar at Amiens and then seeing Christ wearing that half."
   not_for:
-    - "an independently attested event rather than the tradition's own account"
+    - "an event told by more than one teller rather than the tradition's own account"
     - "Martin's wider conduct as a soldier"
     - "the guest received as Christ"
   years: {from: 397, to: 397}

@@ -43,7 +43,7 @@ concedes: 'What IS secure: the Homoian establishment''s institutional history (i
   difference.'
 divergence_partners: []
 use_note:
-  means: "On one reading, Homoian belief can be stated with the same confidence as Nicene belief; the record survives mostly through opponents, so this is contested."
+  means: "On one reading, Homoian belief can be stated with the same confidence as Nicene belief; we hold the Homoians' own account of their belief mostly as their opponents told it, so this is contested."
   not_for:
     - "a claim that Homoian belief is fully known from its own voice"
     - "a claim that Homoian belief was a caricature rather than a considered confession"

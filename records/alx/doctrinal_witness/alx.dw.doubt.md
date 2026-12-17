@@ -57,7 +57,7 @@ use_note:
   not_for:
     - "a private crisis of faith as a category, which this world lacked"
     - "unbounded inquiry, when questions stayed inside the rule of faith"
-    - "ordinary doubters' own experience, which the teachers' sources barely show"
+    - "ordinary doubters' own experience, which the teachers' writings barely show"
     - "post-Nicene practice, when the same tradition learned to anathematize"
   years: {from: 180, to: 264}
   status: reviewed

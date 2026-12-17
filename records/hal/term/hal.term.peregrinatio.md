@@ -43,7 +43,7 @@ use_note:
   means: "Devout travel to the holy places, which for this elite community ended in the choice to stay at Bethlehem."
   not_for:
     - "equating it with tourism or mass pilgrimage"
-    - "presenting the devotional scene detail in Paula's journey as documented"
+    - "presenting the devotional scene detail in Paula's journey as known fact"
   years: {from: 385, to: 420}
   status: reviewed
 ---

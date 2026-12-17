@@ -33,8 +33,7 @@ exchange:
     for her courage. And we can point to the household, where Origen learned
     Scripture from his father and was kept from martyrdom by his mother.
     But we will not put words in their mouths. If you want the women of
-    Alexandria in their own voice, we do not have them to give. That absence is
-    part of our record's truth, and you deserve to have it stated plainly.
+    Alexandria in their own voice, we do not have them to give. That absence is part of the truth about us, and you deserve to have it stated plainly.
 
 ---
 The honest-limit-in-voice demonstration the spec requires: the limit

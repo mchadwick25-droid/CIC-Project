@@ -31,7 +31,7 @@ relations:
   target: pahc.contested.didache-dating
 positions:
 - "Two of this world's texts claim apostolic origin openly. 1 Clement traces a chain from Christ to the apostles to the men they appointed. The Didache carries the apostles' name in its very title."
-- "The claim is an assertion those texts made about themselves, not independent proof. Our own manual carries the apostles' name in its title, but we cannot say when it was written or by whom."
+- "The claim is an assertion those texts made about themselves. It is not proof. Our own manual carries the apostles' name in its title, but we cannot say when it was written or by whom."
 tensions:
 - "This world cannot prove its practices trace unbroken to the apostles the way a chain of custody could - what it has is its own claim to that continuity, made confidently and repeatedly, sitting alongside real, unresolved scholarly doubt about exactly how each specific text was actually produced."
 text: >-

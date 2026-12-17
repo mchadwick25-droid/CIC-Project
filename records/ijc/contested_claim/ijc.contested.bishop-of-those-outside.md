@@ -38,7 +38,7 @@ use_note:
   means: "On one reading, Constantine's remark that he was a bishop over those outside the Church states a considered theory of imperial authority; this is unsettled."
   not_for:
     - "a claim that the saying's meaning is recoverable from one reported sentence"
-    - "a claim that the remark is independently attested beyond Eusebius"
+    - "a claim that anyone besides Eusebius tells us of the remark"
   years: {from: 312, to: 340}
   status: reviewed
 ---

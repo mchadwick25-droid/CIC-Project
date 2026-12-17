@@ -64,7 +64,7 @@ use_note:
   means: "Cassian recounts meeting Bishop Archebius, taken from the anchorites to be bishop of Panephysis, who kept his solitary strictness and called his election an expulsion."
   not_for:
     - "Archebius's own words to the travelers"
-    - "a claim independently attested outside Cassian's own writings"
+    - "a claim confirmed by any writing outside Cassian's own"
     - "a modesty formula, when Cassian presents the complaint as a real loss"
     - "a separate witness from the other passage, whose parenthesis sits inside this sentence"
   years: {from: 426, to: 426}

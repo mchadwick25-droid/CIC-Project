@@ -45,7 +45,7 @@ use_note:
   means: "Aphrahat, in Demonstration VI on the vowed, contrasts the seven-day wedding feast of the daughters of Eve with the Bridegroom who never departs from consecrated virgins."
   not_for:
     - "a full description of ordinary weddings or married life in this world"
-    - "married people's own view of marriage, which does not survive here"
+    - "married people's own view of marriage, which we do not hold here"
     - "a claim that most people in this world were celibate"
   years: {from: 337, to: 337}
   status: reviewed

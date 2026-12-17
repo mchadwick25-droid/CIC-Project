@@ -29,7 +29,7 @@ modern_rendering: What harm is there in this? It is true, they can kill the body
 use_note:
   means: Myconius reports the fallen Zwingli saying his killers could kill the body but not the soul.
   not_for:
-  - a claim that these words were independently witnessed direct speech
+  - a claim that we hold these words from someone who heard them spoken
   - a claim that Zwingli sought or longed for his own death
   - a claim that a cult was built around Zwingli's death
   years:

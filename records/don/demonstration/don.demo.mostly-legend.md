@@ -36,8 +36,7 @@ exchange:
 
 
     Nearly every page of our own history passes through the hands of two men
-    who were writing to refute us. Our best theologian's letters survive
-    chopped into clauses inside the book built to demolish them. The fullest
+    who were writing to refute us. We have our best theologian's letters only chopped into clauses inside the book built to demolish them. The fullest
     account of our founding decade is a polemic aimed at proving us wrong.
     So when you hear us tell a story with rich detail, the right question is
     whether the detail is ours or the detail of a man who needed it to land

@@ -51,7 +51,7 @@ def test_self_stance_with_no_topic_passes(records):
 
 
 def test_fixed_other_tradition_sentence_passes():
-    assert check_absence("Our record doesn't mention that Christian tradition.", []) is None
+    assert check_absence("We have no word of our own about that Christian tradition.", []) is None
 
 
 def test_prohibition_field_is_not_support(records):
@@ -70,16 +70,16 @@ def _ship(draft, records):
 
 def test_net_removes_the_widened_sentence_and_keeps_the_scoped_one(records):
     draft = (
-        f"Women reach us in men's words [[{LIMIT}]]. "
-        f"No text a woman wrote survives from our two cities [[{LIMIT}]]."
+        f"Women come to us in men's words [[{LIMIT}]]. "
+        f"We hold no text a woman wrote from our two cities [[{LIMIT}]]."
     )
     text, _citations, net = _ship(draft, records)
-    assert "survives" not in text and "Women reach us" in text
+    assert "no text a woman wrote" not in text and "Women come to us" in text
     assert any(s["why"] == REASON_ABSENCE_SCOPE for s in net["reply_shape"]["removed"])
     kept = _ship(
-        f"In all our years, no text a woman wrote survives from our two cities [[{LIMIT}]].", records,
+        f"In all our years, we hold no text a woman wrote from our two cities [[{LIMIT}]].", records,
     )[0]
-    assert "survives" in kept
+    assert "no text a woman wrote" in kept
 
 
 @pytest.mark.parametrize("sentence", [
@@ -91,7 +91,7 @@ def test_a_claim_that_inverts_or_widens_the_record_is_withheld(records, sentence
 
 
 def test_the_fixed_sentence_with_more_after_it_is_checked():
-    assert check_absence("Our record doesn't mention that Christian tradition, and no text a man wrote survives either.", []) is not None
+    assert check_absence("We have no word of our own about that Christian tradition, and no text a man wrote survives either.", []) is not None
 
 
 def test_a_possessive_is_matched_as_its_word():

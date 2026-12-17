@@ -68,7 +68,7 @@ description: >-
 
   Imperial law paid it sustained attention. Rebaptizing Catholics was itself a targeted offense. It also shaped the concerns of the 411 Conference. It held from our beginning through that conference.
 
-  Petilian argues for the practice in his own words, as Augustine quotes them. His words reach us inside a hostile text. Augustine attests the practice directly and often.
+  Petilian argues for the practice in his own words, as Augustine quotes them. We have his words only inside a hostile text. Augustine speaks of the practice directly and often.
 
   Its roots lie in the rebaptism theology of Cyprian.
 manifestations:
@@ -80,7 +80,7 @@ manifestations:
 - the Maximianist clergy received back without repeated baptism - the exception that presupposes the norm
 - Gregory the Great's letters to Columbus (592) and Pantaleon (594), naming Donatist rebaptism - in Numidia in 592, in Africa in 594
 use_note:
-  means: "Rebaptism is the enacted rite by which a person crossed into the communion, counted as a first true baptism and named as an offense in imperial edicts, a central practice Augustine attests directly."
+  means: "Rebaptism is the enacted rite by which a person crossed into the communion, counted as a first true baptism and named as an offense in imperial edicts, a central practice Augustine speaks of directly."
   not_for:
     - "a claim about the doctrine that a tainted hand confers nothing, the rite's doctrinal ground"
     - "a claim about the Maximianist clergy received back without rebaptism"

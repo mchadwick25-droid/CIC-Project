@@ -42,7 +42,7 @@ matrix_cell: 2B
 description: >-
   From 311/312 through the Conference of 411, the purity doctrine and the rite that enacted it were our settled institutional pattern. It was a contested pattern the whole time.
 
-  Augustine's own writing attests it directly, and does not merely describe it. Petilian's own argument, quoted in Augustine's reply, attests it too.
+  Augustine's own writing speaks of it directly, and does not merely describe it. Petilian's own argument, quoted in Augustine's reply, speaks of it too.
 
   To belong among us was to have been washed again, on purpose, by a hand of unbroken standing. This was not a repeat of something already valid. It was the first true baptism a person had ever received.
 

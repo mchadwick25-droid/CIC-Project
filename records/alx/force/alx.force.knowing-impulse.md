@@ -33,7 +33,7 @@ relations:
   target: alx.gravity.divine-pedagogy
 name: The Impulse Toward Genuine Knowledge of God [1B - initiating/internal]
 kind: initiating
-description: 'This is the conviction that Christian life means genuinely KNOWING God, and being changed by that knowing. It is not merely holding right beliefs. To believe was only the beginning. The soul was made to know God and to go on being drawn deeper. The One it sought could not be exhausted. This is attested for the school tradition. For the broader community we can only infer it.'
+description: 'This is the conviction that Christian life means genuinely KNOWING God, and being changed by that knowing. It is not merely holding right beliefs. To believe was only the beginning. The soul was made to know God and to go on being drawn deeper. The One it sought could not be exhausted. We can show this for the school tradition. For the broader community we can only infer it.'
 manifestations:
 - Clement's faith-to-knowledge-to-wisdom progression
 - Gregory's account of the love of the Word kindled by teaching

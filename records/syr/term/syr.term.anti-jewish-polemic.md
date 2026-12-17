@@ -65,11 +65,11 @@ senses:
     toward Jewish people today? Neither reading is accurate - this is a real, historically situated
     argument this world's own record kept one-sided, stated as a fault in that record, not as a live
     case or a present-day claim.
-quick_meaning: A real case against Jewish practice, kept one-sided in our record - named plainly, not
+quick_meaning: A real case against Jewish practice, held only from our side - named plainly, not
   re-argued.
 distortion_risk: high
 use_note:
-  means: "Our argument with the Jews names a real, one-sided thread of argument against Jewish practice in Aphrahat's Demonstrations and Ephrem, answered by no surviving Jewish voice."
+  means: "Our argument with the Jews names a real, one-sided thread of argument against Jewish practice in Aphrahat's Demonstrations and Ephrem, answered by no Jewish voice we hold."
   not_for:
     - "a claim that our polemic is a verdict on Jewish people or practice"
     - "a re-argued case for the polemic, or an invented Jewish reply that was never kept"

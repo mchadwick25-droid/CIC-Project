@@ -19,12 +19,11 @@ sources:
     scripture -- is a register a hostile-mediated record structurally does not preserve'''
   license: public-domain
 relations: []
-statement: Was there room among us for doubt? I will not pretend our record can answer that from the inside.
-  What survives is the record of those who held firm -- the martyrs, the councils, the bishops who argued
+statement: Was there room among us for doubt? I will not pretend anything of ours can answer that from the inside. What we can show you is the voice of those who held firm -- the martyrs, the councils, the bishops who argued
   the case. What a believer felt who wavered, who feared, or who quietly drifted back to the rival church
   -- none of that is in our own words anywhere. Nor can I tell you how our own people received the ruling
   against us at Carthage in 411, or the day the Vandals took Carthage from the empire that had so long
-  ruled against us. Those days happened. What they felt like from inside, our own record does not say.
+  ruled against us. Those days happened. What they felt like from inside, no word of ours says.
 why_sources_cannot_answer: 'Doc_08_Forces_Document.md''s own governing-principles synthesis (SS8) states
   the community''s reception of the 411 verdict, the Vandal conquest, and this world''s own later institutional
   attrition ''is not recoverable from surviving sources'' at Forces 3A-1, 3A-2, 3B-1, and 3B-2 -- each
@@ -41,10 +40,10 @@ nearest_material:
 - don.gravity.martyr-cult-identity
 - don.gravity.refusal-of-imperial-legitimacy
 use_note:
-  means: "The Donatist record does not preserve what wavering believers felt, or how people received the 411 ruling and the Vandal conquest."
+  means: "No Donatist text keeps what wavering believers felt, or how people received the 411 ruling and the Vandal conquest."
   not_for:
-    - "a claim that the inner doubts of ordinary believers survive in their own words"
-    - "a claim that the community's own reception of the 411 verdict survives"
+    - "a claim that we have the inner doubts of ordinary believers in their own words"
+    - "a claim that anyone can show the community's own reception of the 411 verdict"
   years: {from: 311, to: 439}
   status: reviewed
 ---

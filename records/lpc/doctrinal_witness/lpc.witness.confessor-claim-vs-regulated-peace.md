@@ -12,7 +12,7 @@ use_note:
   not_for:
     - "a claim that the confessors' claim was a pretense or counted for nothing"
     - "a claim that the church found a single rule saying which governs when the two conflict"
-    - "a claim that the confessors' own voice survives beyond a general letter to Cyprian"
+    - "a claim that we have the confessors' own voice beyond a general letter to Cyprian"
   years: {from: 246, to: 258}
   status: reviewed
 confidence:

@@ -95,7 +95,7 @@ use_note:
   not_for:
     - "a claim that Cyprian's Carthage of 256 is simply this rite's earlier self"
     - "a claim that the rite was held without exception, since Maximianist clergy were received without repeated baptism"
-    - "a claim that the reasoning for suspending the rite for Maximianist clergy survives"
+    - "a claim that anyone can show the reasoning for suspending the rite for Maximianist clergy"
   years: {from: 311, to: 439}
   status: reviewed
 ---

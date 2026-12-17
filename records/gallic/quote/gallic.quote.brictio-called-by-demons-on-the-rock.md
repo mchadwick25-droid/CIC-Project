@@ -51,7 +51,7 @@ modern_rendering: "Again, one day, he had sat down on that wooden seat of his, w
 use_note:
   means: "Gallus tells in the Dialogues how Martin saw two demons on the rock calling Brictio, who then burst in and heaped reproaches on Martin."
   not_for:
-    - "an independently attested event, when the demons rest on Gallus's account"
+    - "an event told by more than one teller, when the demons rest on Gallus's account"
     - "the reproof over horses and slaves"
     - "Brictio's own side of the quarrel, which our books do not give"
   years: {from: 404, to: 406}

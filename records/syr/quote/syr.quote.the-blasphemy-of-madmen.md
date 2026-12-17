@@ -43,7 +43,7 @@ use_note:
   means: "Ephrem, in his First Discourse to Hypatius, defends arguing in seemingly blasphemous terms to refute the blasphemy of madmen, likening it to leaving the road to fetch a wanderer."
   not_for:
     - "a fair account of what Mani, Marcion, or Bardaisan actually taught"
-    - "evidence that opponents were met with courts or force"
+    - "anything showing that opponents were met with courts or force"
     - "a claim that the refutations were charitable because the method sounds gentle"
   years: {from: 340, to: 373}
   status: reviewed

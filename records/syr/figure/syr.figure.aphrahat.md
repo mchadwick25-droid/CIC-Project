@@ -35,7 +35,7 @@ dates:
     Persian empire, traditionally associated with the Adiabene region
   died: unknown
 narratable: false
-bridge_line: the Persian sage whose dated letters survive where his life does not - a voice from inside
+bridge_line: the Persian sage of whom we hold the dated letters but not the life - a voice from inside
   the persecution
 ---
 narratable FALSE is deliberate: outside his own text nothing of his

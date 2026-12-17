@@ -94,8 +94,7 @@ text: >-
   Caecilian's place, Optatus writes, "at her instigation, and through her
   bribes."
 absent_detail: Optatus's own characterization of personal spite as Lucilla's true motive is his own hostile
-  framing, not an independently established fact; no surviving Donatist-authored account of these specific
-  events exists to confirm or correct it.
+  framing, not something anyone else tells; no account of ours tells these events, to back it or to set it right.
 modern_contrast: A modern reader tends to assume a church schism begins over abstract doctrine debated
   by theologians in a council hall. This world's own founding dispute began with a personal rebuke over
   an unauthorized relic-kiss, a mishandled treasury, and two men passed over for an office they wanted
@@ -103,7 +102,7 @@ modern_contrast: A modern reader tends to assume a church schism begins over abs
 use_note:
   means: "As Optatus tells it, a rebuke of Lucilla, a mishandled treasury and a rival consecration started the schism; her spite as motive is his hostile framing."
   not_for:
-    - "a claim that Lucilla's personal spite as motive is independently established"
+    - "a claim that Lucilla's personal spite as motive is told by anyone but Optatus"
   years: {from: 311, to: 312}
   status: reviewed
 ---

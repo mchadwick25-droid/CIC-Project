@@ -37,9 +37,9 @@ relations:
 use_note:
   means: "The city chronicle's year-513 flood entry records that the waters destroyed the Christians' church building and drowned more than two thousand men, many as they slept."
   not_for:
-    - "an eyewitness account rather than an account drawn from archival records"
+    - "an eyewitness account rather than an account drawn from the archives"
     - "evidence of what worship took place inside the building"
-    - "a death toll confirmed by any independent source"
+    - "a death toll that any other teller backs"
   years: {from: 201, to: 201}
   status: reviewed
 ---

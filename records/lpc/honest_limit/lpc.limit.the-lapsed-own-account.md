@@ -12,7 +12,7 @@ use_note:
   not_for:
     - "a claim about why a particular person gave way"
     - "a claim that a lapsed believer judged the terms of return just"
-    - "a claim that a first-person text from a lapsed believer survives"
+    - "a claim that we have a first-person text from a lapsed believer"
   years: {from: 246, to: 258}
   status: reviewed
 confidence:

@@ -67,7 +67,7 @@ use_note:
   not_for:
     - "one agreed Cappadocian settlement, which is disputed"
     - "a claim that any one church beyond our own years is simply ours"
-    - "the rivals' own self-description, which survives mostly through their opponents"
+    - "the rivals' own self-description, which we have mostly through their opponents"
   years: {from: 360, to: 381}
   status: reviewed
 ---

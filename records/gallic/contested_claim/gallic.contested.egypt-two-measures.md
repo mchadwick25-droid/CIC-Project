@@ -119,7 +119,7 @@ use_note:
     - "Egypt's own judgment of Martin, when Postumianus is a character in Sulpitius's Dialogue"
     - "one shared standard as settled"
     - "the gravity itself"
-    - "a documented exchange between north and south, when the two literatures never cite each other"
+    - "an exchange between north and south that either side wrote of, when the two literatures never cite each other"
   years: {from: 404, to: 435}
   status: reviewed
 ---

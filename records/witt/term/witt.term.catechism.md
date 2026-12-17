@@ -124,7 +124,7 @@ use_note:
   not_for:
   - the catechism as a children's textbook learned once and set aside
   - "the household as an institution"
-  - "the weekly examination as attested practice, since we hold the prescription only"
+  - "the weekly examination as what households actually did, since we hold the prescription only"
   years:
     from: 1520
     to: 1546

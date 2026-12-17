@@ -38,12 +38,11 @@ text: >-
   churches we were in communion with. And our rule of faith matched
   the apostolic writings we read. What we cannot show, and did not
   think to show, is documentary proof of unbroken practice for each
-  rite. Between the apostles and our first witnesses lies a gap our
-  sources do not fill.
+  rite. Between the apostles and our first witnesses lies a gap our writings do not fill.
 positions:
 - 'The claim is that the faith was received as a deposit. It was handed down, and checked against the churches'' shared practice and the scriptures.'
 - The tradition's own memory vouches for continuity as far back as it can reach. It cannot vouch for more.
-- There is a real gap in the evidence between the apostles' age and our first witnesses, and the answer says so.
+- There is a real gap in what we can show between the apostles' age and our first witnesses, and the answer says so.
 tensions:
 - the tradition's confidence in its inheritance vs the historian's gap - held open, not resolved
 relations:

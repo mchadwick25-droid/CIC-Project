@@ -18,8 +18,7 @@ sources:
 - source_id: hal.source.jerome-ep46
   locus: whole letter (the contested text itself)
   license: public-domain
-claim: Epistula 46, transmitted as 'Paula and Eustochium to Marcella,' is the authentic
-  composition of the two women whose names it carries.
+claim: "Epistula 46 is headed 'Paula and Eustochium to Marcella.' It is the authentic work of the two women whose names it carries."
 held_against:
 - 'the scholarly consensus (Nautin''s stylistic analysis; Cain) holds it to be Jerome''s
   own composition in the women''s names - its style, learning-apparatus, and rhetorical
@@ -35,7 +34,7 @@ use_note:
   not_for:
     - "quoting Ep. 46 as the women's own words"
     - "presenting its authorship as settled in either direction"
-    - "dismissing it as worthless as evidence"
+    - "dismissing it as worthless as showing anything"
   years: {from: 386, to: 404}
   status: reviewed
 ---

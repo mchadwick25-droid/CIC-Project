@@ -7892,3 +7892,119 @@ The don package is rebuilt and repinned. Tracker: don OG-72.
 The nineteen quote records from lpc's first passage-finding run (#2029) reached the three-round cap. Their review files are `PassageFinding_Records_Round1_Review.md`, `PassageFinding_Records_Round2_Review.md` and `PassageFinding_Records_Round3_Review.md`, all in `Build/worlds/lpc/Review-Artifacts/`. Round 1 did not clear, round 2 cleared, and the fleet gates then found two field errors (an `evidentiary_weight` value outside the vocabulary and a missing `modern_lens_note`). Round 3, a targeted recheck of those fixes, confirmed every weight and every rendering, and found the standing null lens note false on two records: "to the despite of God" (despite means contempt) and "profligate manners" (manners means moral conduct). It gave exact replacement text for both.
 
 Mark ruled on 2026-12-17, relayed by the project manager thread: "Follow your recommendations". That is option 1: apply round 3's exact replacement text for the two lens notes and merge. Both are applied word for word. No further review round is held.
+
+
+## 2026-12-16 - Cap ruling: rzg record-talk sweep, the Zwingli last-words guard (project lead)
+
+**Mark's ruling (2026-12-16), in his words:** "Use the reviewer's wording with one review". This answers the build thread's cap escalation, sent through the project manager thread.
+
+**The escalation.** rzg's record-talk sweep took three rounds (R1 REVISE with 4 findings, R2 REVISE with 1, R3 REVISE with 1). The last finding was in two guard lines, `rzg.quote.zwinglis-last-words` and `rzg.witness.not-a-death-he-sought` (`use_note.not_for`). Round 3 had narrowed "independently witnessed direct speech" to "Myconius heard these words himself", and Myconius himself reports the words as hearsay.
+
+**What changes.** Both guards take the round-3 reviewer's wording: "a claim that we hold these words from someone who heard them spoken" (in the witness record, "his last words"). One review follows, ordered by Mark. It does not count toward the cap: `rzg_recordtalk_CapRuling_review.md`. If it clears, rzg ships in the record-talk pull request. If it does not, the finding goes to Mark and nothing is revised again.
+
+## 2026-12-16 - Cap ruling: don and hal record-talk sweep (project lead)
+
+**Mark's ruling (2026-12-16), in his word:** "A". This answers the build thread's cap escalation, sent through the project manager thread.
+
+**The escalation.** don and hal each reached round 3 of the record-talk sweep with findings still open: don 1 and hal 2. They were in `don.story.lucilla-consecration-dispute` (`absent_detail`), `hal.dw.record` (`not_for`) and `hal.story.translating-a-book` (`not_for`).
+
+**What changes.**
+1. The three lines take the round-3 reviewer's own wording.
+2. One review each, ordered by Mark, not counted toward the cap: `don_recordtalk_CapRuling_review.md` and `hal_recordtalk_CapRuling_review.md`. If either does not clear, the finding goes to Mark and nothing is revised again.
+3. The record-talk detector widens to "preserved" and "transmitted as", evidence-grading "confirm(ed)", the "survival" of a text, and "record" used as a verb. Exemptions keep in-world uses clear: "God preserved us", a bishop "confirmed in his see", the doctrine of sin "inherited by transmission". The residue is fixed across the fleet as a new cycle, under the 2026-09-29 cap ruling. Near-forms still missed go in an open fleet gap entry.
+
+## 2026-12-16 - Letter XXXVIII: the doubt moves to the scholars' side (project lead)
+
+Mark's ruling, relayed by the PM session on 2026-12-16, was option A: "Move the doubt to the scholars' side". The question was how the Cappadocian voice should speak of Letter XXXVIII (ousia and hypostasis), whose authorship is disputed between Basil and Gregory of Nyssa.
+
+What changed:
+- The voice's own fields call it Basil's letter to his brother Gregory, as the tradition knew it. These are `cappadocian.core.cappadocian` (the voiced passage and caution 4) and `cappadocian.quote.ousia-and-hypostasis` (`use_note.means`).
+- The doubt stays where scholars speak:
+  - in `why_sources_cannot_answer` of `cappadocian.limit.whose-voice-we-lack`;
+  - in the guard line "a claim that Basil's authorship of Letter XXXVIII is settled";
+  - in a new analytic record, `cappadocian.contested.letter-38-authorship`. It cites `cappadocian.source.basil-epistle-38-ousia-hypostasis` at npnf208 lines 25400-25406, the Benedictine note that the letter is "also included among the works of Gregory of Nyssa", and it meets the #2014 contested-claim rule.
+- The limit and the contested record are linked both ways.
+
+Reviews: Opus wrote and reviewed it.
+- `Build/Ministry/Features/Horizon-Guard/reviews/cappadocian_letter38_R1_review.md`: REVISE, for reciprocity, readability of `claim`, overreach in `means` and `held_against` ("copied", "handed down"), and the source locus.
+- `cappadocian_letter38_R2_recheck.md`: PASS. All four findings were fixed, `correction_problems` returned [], and `engine.m10.cli records cappadocian` passed.
+
+## 2026-12-16 - N1 and record-talk reconciled: "has not come down to you" is record-talk (project lead)
+
+Two of Mark's rulings of 2026-12-16 conflicted on one phrase. The N1 absence rule (#2017, "Fleet method: a gap in the Library is never voiced as the tradition's own absence") gave "Her own letters have not come down to you" as the form in which a Representative may voice a lost work. The record-talk ruling (rigor comparison, option 3, "a") counts "what survives", "has come down" and the like as archivist talk. When main was merged into the record-talk branch, 66 records conflicted. The PM session put the question to Mark with three options.
+
+**Mark's ruling (2026-12-16), relayed by the PM session:** "Yes follow the recomondation that has always been the rule". That is option A.
+- Record-talk governs the phrase "has (not) come down to you/us".
+- A work the tradition itself never had, or lost within its own years, is voiced in its own words: "we never had his letters", "the acts were burned when the church was taken".
+- A work lost after the world's window is a fact the speaker cannot know. Like a library gap, it stays in an unvoiced field, or the Facilitator says it.
+- N1's two gates and its library-gap rule stand. Only the sanctioned voiced form changes.
+
+**Also ruled, the same day:** a world does not say it lacked what it held. The three don lines found by the near-forms review are treated as record-talk under the same reasoning and rewritten:
+- `don.figure.petilian` bridge_line;
+- `don.story.tyconius-condemnation` absent_detail;
+- `don.story.acta-purgationis-felicis` telling.
+
+**Done:**
+- `engine/m1/data/horizon_definition.yaml` keeps both families. The absence comment names the in-window forms, and its lost-work example is now "Her own letters were lost when the church was taken."
+- The planted clean line "nothing of it has come down to us" is now a record-talk breach.
+- The absence-gate fixtures use in-window forms.
+- `horizon_breaches` lets the Facilitator name a modern scholar and speak of the evidence. Record-talk binds the Representative only.
+- The conflicted records and every voiced "come down to you/us" line were rewritten in the same cycle. Sonnet drafted and Opus reviewed. The logs are in `Build/Ministry/Features/Horizon-Guard/sweep/record-talk/<world>.md`, under "Merge with the N1 absence rule (#2017)".
+
+## 2026-12-17 - Cap ruling: hal, the secret Hebrew teacher guard (project lead)
+
+After hal's record-talk sweep reached the review cap, its ordered review (`hal_recordtalk_CapRuling_review.md`) did not clear. The remaining finding was a guard on `hal.story.translating-a-book`: "treating the secret Hebrew teacher as showing a fluency that anyone but Jerome tells of". The question went to Mark through the PM session.
+
+**Mark's ruling (2026-12-17), in his words:** "Apply with one review".
+- The not_for now reads, in the reviewer's wording: "treating the secret Hebrew teacher, known from Jerome's own account, as showing how fluent his Hebrew was".
+- It does not say "only Jerome tells of the teacher", because Rufinus names him too.
+- One Opus review of that change only, ordered under this ruling and not counted toward the cap: `hal_translating-a-book_CapRuling2_review.md` (in `Build/Ministry/Features/Horizon-Guard/reviews/`).
+
+
+## 2026-12-16 - Rigor comparison, option 3: record-talk is a horizon breach (project lead)
+
+**Mark's ruling (2026-12-16), in his word:** "a", on option 3 of the rigor comparison (`Build/Ministry/Features/Rigor-Comparison/Report.md`, "Rule on record-talk"), sent through the project manager thread. Record-talk counts as a horizon breach. The voice says its limits in the world's own words.
+- When a Representative speaks of its evidence as a modern archivist would, that is a breach: "our record", "the record shows", "what survives", "the surviving evidence", "our sources", and the like.
+- The honesty stays. The voice states the same limit the way its people would ("we did not write that down", "no letter of ours tells it").
+- The Facilitator speaks from outside every tradition, and may still say "the surviving evidence". The class binds the Representative only.
+
+**The class.** A new family, `record_talk`, sits in the shared horizon definition (`engine/m1/data/horizon_definition.yaml`). The blocking reply check, the M1 gate, the readers' test measure and the reader's translation check all read it. It catches:
+- "our record" and "the record shows"; "record" used to mean evidence;
+- "what survives", "nothing of it survives", "it survives";
+- "surviving", "the surviving evidence", "has come down", "what has reached you", "it reaches us";
+- bare "sources" and weighed "evidence";
+- "attested", "documented", "on record", "transmission";
+- evidence-grading verbs ("corroborated", "verified", "no other … confirms", "independently established").
+
+In-world uses are exempt: a hearing's minutes "read into the record", "faith is the evidence of election", "had come down from antiquity", "a Word who had come down", "he survived the persecution", "the letter reached us at Easter". Planted breach and clean lines pin both sides.
+- `horizon_breaches` takes `speaker=`. The Facilitator's premise check passes `speaker="facilitator"`, so record-talk is not a breach there.
+- The M1 gate also reads guard text (`use_note.not_for`, cautions) for this family, because the voice can repeat a guard. It now reads voice_craft `flavor_notes` too, which the compiler hands the voice under "How we word things" and the gate had skipped.
+
+**The voice directive and the guard text.**
+- The fleet voice's `limit_discipline` now says how to state a limit in-world and lists the archivist forms to avoid.
+- The turn's limit line, the voiced-premise line and the analytic-premise line no longer tell the voice to "say where the records leave the matter open". They tell it to say, in its own people's words, what it did not know or did not settle.
+- The reader is told never to ask about the voice's evidence as an archivist would.
+- Two fixed sentences the voice speaks are now in-world: "We have no word of our own about that Christian tradition." (the other-tradition limit), and "We have nothing of our own to tell you about that. Ask us something else about what we held, and we'll answer from it." (the floor line).
+- The honest-limit recogniser in `engine/m4/uncited_claims.py` knows the in-world forms.
+
+**The sweep.** Every voiced record, guard line and voice-craft note in all 12 worlds and the fixture was rewritten at the root. Sonnet drafted and Opus reviewed every round, within the cap of three. The logs are in `Build/Ministry/Features/Horizon-Guard/sweep/record-talk/<world>.md`. The reviews are in `Build/Ministry/Features/Horizon-Guard/reviews/<world>_recordtalk_*`.
+- The detector was widened twice during the sweep, as reviewers found forms it missed. For the worlds that had already cleared (ijc, witt, fix, rzg), the completed detector's residue was swept as a new cycle, under the 2026-09-29 ruling that the cap counts from significant new material. Each review file records the reset.
+- No quote's text or `modern_rendering` changed. No limit was dropped.
+- Common rewordings: "we have it only from <name>", "no text of ours tells it", "only those who wrote against us tell it", "I cannot give you her words".
+- Recurring faults the reviews caught and fixed:
+  - widening "what we have" into "what was ever written";
+  - moving a modern doubt into the world's mouth;
+  - narrowing "evidence" to "proof";
+  - disguised look-back ("has reached you").
+
+**Widened under ruling A (don/hal cap ruling).** Mark's ruling on the don and hal cap added more forms to the detector, without false hits: "preserved", "transmitted", "confirm(ed)" used to grade evidence, the "survival" of a text, and "record" used as a verb. The residue was swept fleet-wide as a new cycle under the 2026-09-29 ruling. Opus reviewed it: alx, gallic, ijc, pahc and syr passed round 1; don and hal passed round 2.
+
+**Merged with the N1 absence rule.** Mark's reconciling ruling governs the merge with #2017 (see "N1 and record-talk reconciled"). The conflicted records were resolved so that each keeps main's corrected facts and this sweep's in-world wording, and drops no limit. Opus reviewed them as a new cycle. Round 1 returned REVISE for nine worlds; desert passed. Round 2 passed all nine. A second merge with main brought in the V7 fixes, the voice-and-stance passages and the N1 follow-ups. Its six hand-resolved records were reviewed separately (`merge2_handresolved_R1_review.md`).
+
+**What stays open, logged in each world's tracker:**
+- The near-forms review (`fleet_recordtalk_nearforms_R1_review.md`) found 49 phrasings the detector still misses, across alx, don, gallic, hal, ijc, pahc and syr: "is lost", "what remains", "corpus", "preserved" before a noun, and evidence-grading in other words. They wait for the next widening.
+- The detector catches "reaches us" but not "reaches you". This is a fleet gap, to be closed in the same widening.
+- Lines outside this sweep that still need the N1 test: witt (marriage, vows, Worms) and rzg (daily practice, material culture).
+- ijc: one of Leo's letters in the Library is from Pulcheria, which needs checking against the voice's "Neither left us her own voice".
+
+**Cost of the blocking check (estimate, no spend).** Run offline over 390 recorded stand-in and live replies, the widened check would flag 54% of them. On the two most recent engine arms (L, Lb) it flags 23 to 25%. Every one of those replies was written before the voice was told to state its limits in-world, so the rate after this change should be lower. Measuring it would need a live test. Of 30 sampled hits, 29 are true record-talk.

@@ -55,7 +55,7 @@ use_note:
   means: "Martyr meant the two young monks burned at Brussels, our one martyr-song, remembered as 'true priests of God's own making' in a ballad."
   not_for:
     - "a broader account of persecution among the Wittenberg people, since only this one ballad is held"
-    - "a martyr-cult, or a bare fact record, in place of the ballad's commemorative voice"
+    - "a martyr-cult, or a bare list of facts, in place of the ballad's commemorative voice"
     - "the account of the burning itself"
   years: {from: 1523, to: 1523}
   status: reviewed

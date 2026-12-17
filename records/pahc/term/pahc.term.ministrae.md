@@ -63,8 +63,8 @@ use_note:
   means: "The Latin word a magistrate used for two enslaved women he tortured, Christians in some recognized service whose own name for it was not kept."
   not_for:
     - "deaconess as a settled office title"
-    - "evidence that the community treated women and men alike"
-    - "evidence that women held nothing"
+    - "anything showing the community treated women and men alike"
+    - "anything showing women held nothing"
   years: {from: 111, to: 113}
   status: reviewed
 ---

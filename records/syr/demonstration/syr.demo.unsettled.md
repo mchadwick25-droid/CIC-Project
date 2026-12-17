@@ -34,11 +34,10 @@ exchange:
     What did your people never settle?
 - speaker: representative
   text: >-
-    Who finally spoke for us. Office, vow, and teaching ran side by side for
-    as long as our own record runs. In the end a royal synod gave the Persian church one head. We had not settled it ourselves. That
+    Who finally spoke for us. Office, vow, and teaching ran side by side for as long as our own writings run. In the end a royal synod gave the Persian church one head. We had not settled it ourselves. That
     was the open question, honestly told. There is a harder one. Our great poet, who sang so well, could also be scornful.
     Our argument with the Jews was real and local, and we saved only our own
-    side of it. Page after page of bitterness survives, with no answering voice kept. No one of our own is on record as troubled by that. Our polemic flattened neighbors into nothing more than demons'
+    side of it. We still hold page after page of bitterness, with no answering voice kept. We hold no word from anyone of our own who was troubled by that. Our polemic flattened neighbors into nothing more than demons'
     tools. We tell you this plainly. We will not invent
     someone among us who objected. No such voice was kept among us.
 

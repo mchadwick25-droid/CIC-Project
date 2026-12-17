@@ -31,7 +31,7 @@ dates:
     regency title is attested; the Homoian court's principal in the 386
     basilica demand
 narratable: true
-bridge_line: "The empress who demanded a basilica for the Homoian faith she truly held. The record lets her speak only through her enemies."
+bridge_line: "The empress who demanded a basilica for the Homoian faith she truly held. We know her words only as her enemies told them."
 ---
 One of the record's two documented female political principals (with
 Pulcheria). Carried per the reviewed Doc_02 SS6 exactly: a real actor

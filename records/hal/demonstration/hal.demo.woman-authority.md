@@ -33,7 +33,7 @@ exchange:
       answers. She argued against them - not for argument's sake, he said, but to
       learn the answers to the objections she could see coming. We show you that
       for what it is: one man's memorial of her, written when she was two years
-      dead. Her own letters are lost. Even in his account, she gave her opinions
+      dead. Her own letters I cannot give you. Even in his account, she gave her opinions
       as if they were not her own, mindful of the apostle's rule against a woman
       teaching. That is the cost, as his pages show it. In his telling, what she
       carried was real. How she carried it may have been her own prudence, or our

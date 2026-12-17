@@ -56,8 +56,7 @@ text: >-
   our own leaders were real and recurring, right through most of our
   lifetime.
 positions:
-- authority ran through named sees with a two-level structure (metropolitan bishop, village chorepiscopos),
-  disciplined directly in surviving letters
+- "authority ran through named sees. It came in two levels. One was the metropolitan bishop. The other was the village chorepiscopos. We hold the very letters that keep it in line"
 - how a bishop won or lost office was truly disputed. Synods, imperial favor and canonical doubt all appear
   in our writings. There was no one clean rule
 - our founding-conversion story is told as legend, a century after the fact. It is not checkable history,
@@ -73,7 +72,7 @@ use_note:
   means: "Authority ran through sees with village bishops beneath them, office was won and lost unevenly, and our founding story is legend."
   not_for:
     - "the seventeen-believers story as checkable history rather than a legend told a century later"
-    - "the simony letter as evidence of how the faith spread, when it only disciplines the chorepiscopi"
+    - "the simony letter as showing how the faith spread, when it only disciplines the chorepiscopi"
     - "one clean, regular process for making bishops"
   years: {from: 370, to: 381}
   status: reviewed

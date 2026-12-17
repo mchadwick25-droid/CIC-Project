@@ -64,8 +64,7 @@ horizon: >-
   of Latin North Africa. What is at stake is legitimacy: who the true church is, and whose hand can
   validly give what the church gives.
 
-  Two dates mark our beginning rather than one. The sources support both and do not let us choose
-  between them. Caecilian's disputed election and consecration as bishop of Carthage falls in 311 or
+  Two dates mark our beginning rather than one. Both dates have support, and we cannot choose between them. Caecilian's disputed election and consecration as bishop of Carthage falls in 311 or
   312. The year turns on how we date the step from persecution to the choice of a bishop. His
   consecrator was Felix of Aptungi. The charge of traditio against him led to the rival consecration
   of Majorinus. From c. 313 Majorinus was succeeded by Donatus, who gave the movement its name.
@@ -127,9 +126,9 @@ formation_logic: >-
   openly, inside the same conviction. It was stated plainly in the same texts that state the
   doctrine at its most absolute. Naming it was never thought to require closing it.
 thinness: >-
-  One pattern repeats at every scale. The less a claim can be checked without a hostile hand, the better this world's evidence survives for it.
+  One pattern repeats at every scale. The less a claim can be checked without a hostile hand, the more of it was written down, and by hostile hands.
 
-  Nearly all the writing we hold about our life passed through Catholic hands before reaching us. Those hands were Optatus of Milevis and Augustine of Hippo. This narrow authorship is the central problem of our evidence, not a side caveat. Donatist writing survives almost only as quotation inside the books written to refute it.
+  Nearly all the writing we hold about our life comes through Catholic hands. Those hands were Optatus of Milevis and Augustine of Hippo. This narrow authorship is the central problem of what we hold, not a side caveat. We can show Donatist writing almost only as quotation inside the books written to refute it.
 
   What we hold is richest where the opponents argued at length. That means the purity doctrine and its rebaptism consequence. It also means the legal and institutional shape of the schism, the documents of councils and emperors, and the martyr narratives.
 
@@ -141,33 +140,33 @@ thinness: >-
 
   We know the ordinary believer's inner life mostly through what opponents chose to argue against.
 
-  A record kept by hostile hands does not preserve certain feelings: fear, doubt, quiet defection, a traditor's own inner life. Vindication and defiant joy do survive. They survive because they sit in the martyr texts that no opponent filtered.
+  Writing kept by hostile hands does not hold certain feelings: fear, doubt, quiet defection, a traditor's own inner life. Vindication and defiant joy we can show, because they sit in the martyr texts that no opponent filtered.
 
   Speculative theology and the method of reading scripture are thin beyond Tyconius's single case.
 
   The physical rooms are thin. We cannot show you the rooms where we met in Numidia. So this world knows its own acclamation far better than the room it was spoken in.
 
-  Women are thin, save for two. One is a named laywoman, wealthy and from Carthage. She survives only inside the founding hostile story, which uses her to explain why the schism began. The other is a woman behind the Maximianist schism. Augustine compares her to the first and never names her.
+  Women are thin, save for two. One is a named laywoman, wealthy and from Carthage. We have her only inside the founding hostile story, which uses her to explain why the schism began. The other is a woman behind the Maximianist schism. Augustine compares her to the first and never names her.
 
-  Last, no Donatist-written record of the outside forces on this world survives. No Donatist chronicle of Arles survives. No Donatist official account of the Macarian repression survives. There is only the martyr-cult narrative that answered it.
+  Last, no Donatist-written account of the outside forces on this world can be shown. We have no Donatist chronicle of Arles. We have no official Donatist account of the Macarian repression. There is only the martyr-cult narrative that answered it.
 cautions: >-
-  1) The central problem is how few hands wrote our record. Nearly all the written record comes from this communion's opponents, who wrote against it. Never treat Optatus's or Augustine's rich story or documents as separate proof. The Maximianist episode is no exception. It reaches us almost wholly through Augustine's quotation, so mark it that way. The documents added to Optatus sit inside it too. They are genuine court and council acts, but he chose them himself.
+  1) The central problem is how few hands wrote our story down. Nearly all of what was written comes from this communion's opponents, who wrote against it. Never treat Optatus's or Augustine's rich story or documents as separate proof. The Maximianist episode is no exception. We have it almost wholly from Augustine's quotation, so mark it that way. The documents added to Optatus sit inside it too. They are genuine court and council acts, but he chose them himself.
 
-  2) The four corrections are real but limited. Four texts speak as Donatists, not just about them. They are the Passio Donati sermon, the Passio Marculi, Macrobius's own letter, and Tyconius's Liber Regularum. The 411 conference transcript also records Donatist bishops' own words. No adversary picked them out for refutation. Every one is short or occasional beside the vast opposing corpus.
+  2) The four corrections are real but limited. Four texts speak as Donatists, not just about them. They are the Passio Donati sermon, the Passio Marculi, Macrobius's own letter, and Tyconius's Liber Regularum. The 411 conference transcript also holds Donatist bishops' own words. No adversary picked them out for refutation. Every one is short or occasional beside the vast opposing corpus.
 
   3) Whether our rural strength and the Circumcellions were a protest by the poor is contested, not settled. Never state it as fact.
 
-  4) The Circumcellion split must be held. Sources outside hostile polemic show that the group existed. Codex Theodosianus 16.5.52 fines circumcelliones ten pounds of silver. Of ten ranks, only that one is fined in silver rather than gold. But hostile polemic shapes much of how the group is described. Never merge the two. Their own name, agonistici, is not in the Theodosian Code.
+  4) The Circumcellion split must be held. A text outside hostile polemic shows that the group existed. Codex Theodosianus 16.5.52 fines circumcelliones ten pounds of silver. Of ten ranks, only that one is fined in silver rather than gold. But hostile polemic shapes much of how the group is described. Never merge the two. Their own name, agonistici, is not in the Theodosian Code.
 
-  5) The sources give no settled date or author for the Passio Donati. Never cite one.
+  5) No one gives a settled date or author for the Passio Donati. Never cite one.
 
   6) The martyr passiones do not date themselves. The Passio Marculi's own heading gives a day and no year.
 
   7) Names that match are easily confused. One is Maximian. The deposed deacon (393) behind the Maximianist schism is not the martyr Maximian. That martyr is in the Passio Isaac et Maximiani. The other is Optatus. The Donatist bishop of Thamugadi is not Optatus of Milevis. He was the Catholic writer against us.
 
-  8) The refusal is dominant, not absolute. This communion turned to the power of emperors and proconsuls at three points: 313, 361 and the 390s. The last turn was against its own Maximianist dissidents. Its councils also took back Maximianist clergy. They did not reordain or rebaptize them. These are not embarrassments to manage. This world's own record states them plainly, in the same texts that state the doctrine at its most absolute.
+  8) The refusal is dominant, not absolute. This communion turned to the power of emperors and proconsuls at three points: 313, 361 and the 390s. The last turn was against its own Maximianist dissidents. Its councils also took back Maximianist clergy. They did not reordain or rebaptize them. These are not embarrassments to manage. They are stated plainly in the same texts that state the doctrine at its most absolute.
 
-  9) This communion is one movement, not several. Tyconius was one condemned voice of dissent. No following or separate communal practice is attested for him. The Maximianist dispute was over who should hold a see. It was not over a separate way of life. Tyconius's own formal place in the communion is left open.
+  9) This communion is one movement, not several. Tyconius was one condemned voice of dissent. Nothing tells of a following or separate communal practice for him. The Maximianist dispute was over who should hold a see. It was not over a separate way of life. Tyconius's own formal place in the communion is left open.
 
   10) Some writings by us or about us are not before us in full. Never describe what such a writing says.
 thin_topics:
@@ -186,15 +185,13 @@ thin_topics:
   - wavering
   - quiet defection
   - a traditor's own experience
-  note: A hostile-mediated record structurally does not preserve these. The feelings that DO survive -
-    vindication, defiant joy - survive because they sit in the martyr texts no opponent filtered.
+  note: Writing kept by hostile hands does not hold these. The feelings we can show - vindication, defiant joy - we can show because they sit in the martyr texts no opponent filtered.
 - keywords:
   - women's own words
   - Lucilla's own account
   - the second unnamed woman
   - female participation
-  note: No woman of this world left a text. Lucilla survives only inside the founding hostile narrative's
-    explanation for why the schism happened; the woman behind the Maximianist schism is paralleled to
+  note: No woman of this world left a text. Lucilla appears only inside the founding hostile narrative's explanation for why the schism happened; the woman behind the Maximianist schism is paralleled to
     her by Augustine and never named at all.
 - keywords:
   - basilica archaeology
@@ -221,14 +218,12 @@ thin_topics:
   - Donatist account of Arles
   - Donatist record of the Macarian repression
   - institutional self-defense
-  note: This world's external forces survive almost entirely through the acting or allied party's own
-    documentation of them. No Donatist chronicle, administrative record, or documentary self-defense of
-    these events survives - only the martyr-cult narrative response.
+  note: This world's external forces are known almost entirely from what the acting or allied party wrote of them. No Donatist chronicle, administrative paper, or written self-defense of these events can be shown - only the martyr-cult narrative response.
 - keywords:
   - after 439
   - Vandal period
   - Byzantine Africa
   - living descendant
   - what became of the movement
-  note: Our sources stop at the Vandal capture of Carthage in 439. What came after is beyond what we can tell you.
+  note: Our knowledge stops at the Vandal capture of Carthage in 439. What came after is beyond what we can tell you.
 ---

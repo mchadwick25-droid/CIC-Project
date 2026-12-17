@@ -25,7 +25,7 @@ relations:
 name: Transmission - Archival and Documentary Preservation [2B - ongoing/internal, transmission]
 kind: ongoing
 matrix_cell: 2B
-description: "This is how this world passed itself on, as a force of its own. Some institutions had a strong culture of keeping records. They kept council acts, decretals, and bishops' letters far better than anything else. These were Rome's growing chancery and the keepers of council records. They also included Damasus's deliberate program of public inscription, which he commissioned. The world's institutions did not treat record-keeping as neutral. What is written down and kept is part of how a claim lasts. This is why our sources have the shape they do. The juridical self-presentation is kept. The ordinary believer's experience is not. Nor is the losing side's testimony."
+description: "This is how this world passed itself on, as a force of its own. Some institutions had a strong culture of keeping what they wrote. They kept council acts, decretals, and bishops' letters far better than anything else. These were Rome's growing chancery and the keepers of council acts. They also included Damasus's deliberate program of public inscription, which he commissioned. The world's institutions did not treat the keeping of papers as neutral. What is written down and kept is part of how a claim lasts. This is why what we wrote has the shape it does. The juridical self-presentation is kept. The ordinary believer's experience is not. Nor is the losing side's testimony."
 manifestations:
 - Leo's corpus surviving through his own see's record-keeping - the archive as the claim's instrument
 - Damasus commissioning inscription in a lettering made for permanence and public reading

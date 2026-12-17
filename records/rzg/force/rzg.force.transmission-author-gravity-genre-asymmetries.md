@@ -21,14 +21,14 @@ name: Transmission - the Author-Gravity and genre asymmetries within this world'
 kind: ongoing
 description: 'What we have of our life came down through our own church''s continuing life, not through
   the books of those who wrote against us. Within that, two things are uneven. In the texts we hold, Calvin''s
-  writings are about four times Zwingli''s in size. And the records of daily church life are almost all
+  writings are about four times Zwingli''s in size. And the papers of daily church life are almost all
   absent from the texts we hold, for both cities alike. Those are the 1541 Ordinances and Geneva''s own
   consistory registers.
 
 
   The gap in size is part of why our teaching on election looks uneven. Both strands hold its core belief.
   But its fully worked-out form is found mostly in Calvin and Beza. The gap in size is not the whole cause.
-  The texts that survive also differ in kind. The Second Helvetic Confession (1566) speaks of predestination
+  The texts we hold also differ in kind. The Second Helvetic Confession (1566) speaks of predestination
   in a pastoral way, with Christ at the center. Calvin''s Institutes set it out as a system. So the difference
   is partly about what survived to be copied, and partly a real difference in how the two strands taught.
   It does not show that either strand held the belief more centrally.'

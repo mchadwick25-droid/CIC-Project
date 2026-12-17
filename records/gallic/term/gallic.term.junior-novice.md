@@ -127,7 +127,7 @@ use_note:
   means: "The junior meant the newcomer as Egypt receives him, scorned at the door, then a year under the guest-Elder, a standard Cassian says Gallic houses did not keep."
   not_for:
     - "a novitiate with fixed vows, or the scorning at the door as hazing"
-    - "a documented reception at Marseilles, when Cassian says no one there kept Egypt's perseverance even a year"
+    - "a reception at Marseilles told in any text of ours, when Cassian says no one there kept Egypt's perseverance even a year"
     - "a forced turning to the monastic life, such as the murderer Moses of Calamus"
     - "a Tours grade, where disciples appear but no probationary rank"
   years: {from: 397, to: 426}

@@ -66,7 +66,7 @@ relations:
 use_note:
   means: "Sulpitius describes Martin as a soldier before baptism who served his own servant, kept free of soldiers' vices, and was regarded more as a monk."
   not_for:
-    - "an eyewitness record, when Sulpitius had it from Martin and his companions years later"
+    - "an eyewitness account, when Sulpitius had it from Martin and his companions years later"
     - "the cloak at Amiens"
     - "the discharge from the army"
   years: {from: 397, to: 397}

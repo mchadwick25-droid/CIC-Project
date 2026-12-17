@@ -139,7 +139,7 @@ description: >-
   Lérins answered it, a generation later, with reception and careful adaptation. Once the fight over
   grace broke out, the receptive mode hardened further. The south pleaded that its teaching was the
   teaching of every Catholic father who had taught perfection of heart (Conf. XIII.18). Under the
-  barbarian collapse, Egypt survives as little more than a byword for holiness, in the one place
+  barbarian collapse, Egypt stands as little more than a byword for holiness, in the one place
   Salvian mentions it. The standard itself never moved. What moved was what we needed it for.
 manifestations:
 - "Cassian's Institutes Preface: the customs 'which we have seen observed throughout Egypt and Palestine, as they were there delivered to us by the Fathers,' adapted only where 'the severity of the climate, or ... some difficulty or diversity of habits' makes them impossible in Gaul"

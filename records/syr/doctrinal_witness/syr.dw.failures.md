@@ -29,7 +29,7 @@ retrieval:
 text: >-
   You ask about our failures. Here is what our own writings show, and we will not hide it. Our
   greatest teacher's gift for poetry was also a gift for scorn. His attacks
-  flattened three different rivals into one 'deception,' though each taught something different. Our argument with the Jews was real and local. It survives entirely one-sided. We saved our own harsh words
+  flattened three different rivals into one 'deception,' though each taught something different. Our argument with the Jews was real and local. We hold it entirely one-sided. We saved our own harsh words
   and nothing of our neighbors' answers. At least nine of the sage's letters
   argue against the Jews. Four of them attack Jewish practice itself: circumcision, the Passover, the Sabbath and the foods. They carry a bitterness our writings never balance.
   Mostly, we did not see the scorn or the anti-Jewish writing as failures. Our tools for the fallen were real: confession, the medicine of penitence, restoration. They were for the sins we named, and we did not name these.
@@ -49,7 +49,7 @@ use_note:
   means: "We admit polemical scorn that flattened rivals and a one-sided anti-Jewish argument, and say we mostly did not see those as failures; we also say the letter of 344 named pride, envy and quarreling among our leaders, writers included, as faults."
   not_for:
     - "a claim that any Christian in this world dissented from the anti-Jewish polemic"
-    - "a claim that the Jewish side of the argument survives"
+    - "a claim that we hold the Jewish side of the argument"
     - "a verdict on Jewish people or practice"
   years: {from: 315, to: 373}
   status: reviewed

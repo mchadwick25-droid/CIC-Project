@@ -54,7 +54,7 @@ positions:
   giving to all what they deserved."
 - A command carried out is not the same act as the same violence chosen on one's own. Abraham killing
   his son of his own accord would have been unnatural. Abraham obeying God's own command was, our bishop
-  held, praiseworthy compliance. The moral weight sits in the command's own source, not in the bare act
+  held, praiseworthy compliance. The moral weight sits in who gives the command, not in the bare act
   alone.
 tensions:
 - We do not claim this settles the question for a modern reader, or that it will not still trouble you.

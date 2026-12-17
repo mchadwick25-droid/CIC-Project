@@ -37,7 +37,7 @@ relations:
 use_note:
   means: "The first Macarian homily says the soul in communion with the Spirit's light becomes all light, all face, all eye, made God's own seat."
   not_for:
-    - "Macarius the Egyptian's own words, an ascription with no external evidence"
+    - "Macarius the Egyptian's own words, an ascription that nothing outside backs"
     - "all eye as cleverness or insight rather than the image of Ezekiel's living creatures"
     - "the same teaching as Evagrius's nous beholding its own radiance"
     - "the feminine her as a claim about women rather than the grammar of psyche"

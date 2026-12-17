@@ -122,7 +122,7 @@ modern_contrast: >-
 use_note:
   means: "Sulpitius tells that Martin, a catechumen soldier, cut his cloak in two for a beggar at a city gate and that night saw Christ wearing the half he gave."
   not_for:
-    - "evidence that the vision really happened, which our books do not assess"
+    - "anything showing that the vision really happened, which our books do not assess"
     - "the discharge scene"
     - "a proof that anyone saw the Lord in the flesh"
     - "the rustics the saint's power was shown for"

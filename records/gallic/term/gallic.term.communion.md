@@ -118,7 +118,7 @@ use_note:
   not_for:
     - "communion as the eucharist alone"
     - "a denominational body, or excommunication as a legal penalty"
-    - "documented Gallic eucharistic frequency, when our text does not give it"
+    - "a Gallic eucharistic frequency, when our text does not give one"
   years: {from: 397, to: 435}
   status: reviewed
 ---

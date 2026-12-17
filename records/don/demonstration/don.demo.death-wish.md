@@ -53,8 +53,8 @@ exchange:
     are said to have sought death, provoked it, thrown themselves at it.
     That accusation is real and we cannot dismiss it. But you should know
     that almost everything specific about their conduct comes from people
-    who needed them to look like a mob, and that the one independent record
-    of them, an imperial law, confirms only that they existed and were
+    who needed them to look like a mob, and that the one text outside
+    their enemies' telling, an imperial law, shows only that they existed and were
     fined. We can neither repeat that portrait as fact nor produce a better
     one, and saying so is more honest than doing either.
 ---

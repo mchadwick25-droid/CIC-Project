@@ -40,7 +40,7 @@ text: In his letter to the Philippians, Polycarp tells the Philippian church tha
   passage. It shows letters moving between named people, at specific requests. It also shows at least
   one community collecting them to pass on to others.
 telling: "The Philippians asked for the letters of Ignatius, which the community at Smyrna had collected. Polycarp of Smyrna answered their request in a letter of his own to the church at Philippi.\n\nWe cannot be sure of the letter's date. Polycarp opens it in his own name and that of the presbyters who are with him. He never calls himself bishop, though Ignatius writes to him as one, and Smyrna's letter on his death calls him its bishop.\n\nHe writes that he has sent the letters Ignatius wrote to Smyrna, along with all the others they had, just as the Philippians asked. The letters went with his own, and he told the Philippians they could gain a great deal from them."
-absent_detail: "Nothing survives of what the Philippians did with the letters once received, or how long Polycarp's own collection of them had been kept before this request arrived."
+absent_detail: "We do not tell what the Philippians did with the letters once received, or how long Polycarp's own collection of them had been kept before this request arrived."
 modern_contrast: >
   A modern reader often hears "forwarding copies of letters" as routine
   secretarial record-keeping. This world's own record frames it
@@ -51,7 +51,7 @@ modern_contrast: >
 use_note:
   means: "Polycarp of Smyrna forwards the collected copies of Ignatius's letters to the church at Philippi because the Philippians asked for them."
   not_for:
-    - "routine secretarial record-keeping"
+    - "routine secretarial work"
     - "what the Philippians did with the letters"
   years: {from: 107, to: 140}
   status: reviewed

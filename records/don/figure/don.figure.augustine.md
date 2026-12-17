@@ -40,9 +40,9 @@ dates:
     his anti-Donatist works run from the later 390s through Letter 185 around 417; present and speaking
     at the 411 Conference of Carthage
 narratable: true
-bridge_line: A bishop of the other communion, not one of us. He preserved more of our own arguments than
-  anyone else did - by quoting them in order to take them apart - and after the Conference went wrong for
-  us, he wrote the defense of using the state against us.
+bridge_line: A bishop of the other communion, not one of us. He quoted more of our own arguments than
+  anyone else did, so that he could take them apart. After the Conference went wrong for us, he wrote
+  the defense of using the state against us.
 relations:
 - type: associated-with
   target: don.story.passio-marculi

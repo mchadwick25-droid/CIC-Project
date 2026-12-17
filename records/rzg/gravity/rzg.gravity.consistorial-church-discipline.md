@@ -33,7 +33,7 @@ relations:
 - type: associated-with
   target: rzg.limit.consistory-case-narrative
 name: Consistorial Church Discipline
-description: 'At Geneva, a body of pastors and lay elders holds our whole population''s daily conduct answerable to what we profess. The civil magistrate does not. The founding act was the 1541 Ecclesiastical Ordinances. They built the independence claim into the body from the start. The Perrinist crisis tested that claim years on. The Consistory won it, in the main, only by 1555. The general doctrine is well attested, directly in Calvin''s own words. Geneva''s own weekly practice, case by case, we cannot show. This was real and central to Geneva''s life. It was not shared by both strands. Zurich''s own council ran church and city as one body from the start. It built nothing like it.'
+description: 'At Geneva, a body of pastors and lay elders holds our whole population''s daily conduct answerable to what we profess. The civil magistrate does not. The founding act was the 1541 Ecclesiastical Ordinances. They built the independence claim into the body from the start. The Perrinist crisis tested that claim years on. The Consistory won it, in the main, only by 1555. Calvin''s own words set out the general doctrine plainly. Geneva''s own weekly practice, case by case, we cannot show. This was real and central to Geneva''s life. It was not shared by both strands. Zurich''s own council ran church and city as one body from the start. It built nothing like it.'
 manifestations:
 - 'Calvin''s Institutes IV.3.8: ''seniors selected from the people to unite with the bishops in pronouncing
   censures'''

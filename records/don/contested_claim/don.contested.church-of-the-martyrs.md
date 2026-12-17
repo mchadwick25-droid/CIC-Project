@@ -93,7 +93,7 @@ relations:
 use_note:
   means: "Donatists claimed to be the pure, persecuted true church, their suffering proving sincerity; Optatus, our opponent, accepted the killings but denied they made martyrs, so 'martyr' stays contested."
   not_for:
-    - "a claim that the surviving texts establish verified events rather than a formation ideal"
+    - "a claim that our texts tell the events as they happened rather than a formation ideal"
     - "a claim that suffering under persecution alone distinguishes the Donatists from their rivals"
     - "a claim that the rivals denied the killings"
   years: {from: 317, to: 348}

@@ -123,7 +123,7 @@ description: 'The temporal sword is ordained by God and is to be obeyed "save on
   In 1530 the movement''s own radicals reshaped it: Article XVI names the
   Anabaptists as the reason civil office must be affirmed.
 
-  In the confessional and territorial change at the end of the period, its princes-as-confessors side is attested
+  In the confessional and territorial change at the end of the period, its princes-as-confessors side is shown
   at the Diet. We do not describe its legal settlement of 1555. Its hardest test, in 1525, is told here through
   the founder''s own writings of that year.'
 manifestations:
@@ -142,7 +142,7 @@ use_note:
   not_for:
     - "the word 'kingdom' as one settled system across the founder's career, which is contested"
     - "the obedience limit as a general right of resistance"
-    - "the 1525 Peasants' War itself as told from a text of the war (we hold the founder's 1525 writings; the war is known to us only from a source several steps removed)"
+    - "the 1525 Peasants' War itself as told from a text of the war (we hold the founder's 1525 writings; we know the war only from a telling several steps removed)"
     - "the term-level definition"
   years: {from: 1520, to: 1531}
   status: reviewed

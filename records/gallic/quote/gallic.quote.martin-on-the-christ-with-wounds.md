@@ -62,7 +62,7 @@ relations:
 use_note:
   means: "Sulpitius reports Martin telling a devil disguised as a crowned Christ that he would believe only in a Christ showing the wounds of the cross."
   not_for:
-    - "an independently witnessed event, when Sulpitius says he had it from Martin's own lips"
+    - "an event seen by anyone but Martin, when Sulpitius says he had it from Martin's own lips"
     - "a doctrine of Christ's two natures"
     - "the whole answer to who Christ was for this world"
   years: {from: 397, to: 397}

@@ -39,7 +39,7 @@ description: 'HISTORICAL EVENT: Marcion broke with the church at Rome around 144
   belonged to. A member did not feel this as a boundary already secured. The boundary against them had
   to be argued. It had to be held, letter after letter, city after city. FORMATION IMPACT: this is the
   outside pressure that boundary-drawing answers from within. Ignatius argued at length against docetism
-  because these rivals existed and pressed close. This pressure sat beside the state''s legal risk. For members in Antioch and Asia Minor above all, holding any boundary, doctrinal or legal, may have felt like one kind of refusal. That is an interpretation. No source links the two directly.'
+  because these rivals existed and pressed close. This pressure sat beside the state''s legal risk. For members in Antioch and Asia Minor above all, holding any boundary, doctrinal or legal, may have felt like one kind of refusal. That is an interpretation. No text links the two directly.'
 manifestations:
 - Marcion's own churches, an established rival institution by c. 180-208 per Tertullian's and Irenaeus's
   shared treatment

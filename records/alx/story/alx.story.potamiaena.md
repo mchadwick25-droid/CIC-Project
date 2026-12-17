@@ -46,8 +46,8 @@ text: 'The church remembered Potamiaena, a young woman martyred under Severus, a
 telling: "When Eusebius wrote, Potamiaena was still famous among the people of the country for all she had endured. Her story reached him already shaped by devotion.\n\nShe was a young woman put to death under the emperor Severus, and her mother Marcella died with her. She was threatened with what ancient cruelty kept for women, and she stood fast. The tradition says the judge sentenced her to die by burning pitch, poured slowly.\n\nA soldier named Basilides led her out. The tradition says he held back the crowd's abuse with such gentleness that she told him to take courage. She promised, it says, to ask her Lord for him when she was gone.\n\nNot long after, his fellow soldiers asked Basilides to swear an oath. He refused, because he was a Christian. At first they thought he was joking, but he was not. The tradition says he told them the reason. Potamiaena had come to him in the night and set a crown on his head.\n\nOur church baptized him in prison. Then he was beheaded."
 absent_detail: Everything specific - the pitch, the promise, the vision, the crown - comes through tradition
   already devotionally shaped when Eusebius received it; the vision especially is the tradition's own
-  testimony, not a verifiable event, and the telling must keep 'the tradition says' audible. Potamiaena's
-  own words are not preserved; even here, at her most remembered, she speaks only through others.
+  testimony, not an event we can check, and the telling must keep 'the tradition says' audible. We hold none of Potamiaena's
+  own words; even here, at her most remembered, she speaks only through others.
 modern_contrast: >
   A modern reader may read the torture-execution account either as violence
   presented for its own sake or dismiss it outright as invented hagiography.
@@ -58,9 +58,9 @@ modern_contrast: >
 use_note:
   means: "Devotionally shaped tradition remembers Potamiaena's martyrdom under Severus and the conversion of Basilides, who led her out, evidencing witness that moved its executioner."
   not_for:
-    - "narrating the pitch, the promise, or the vision as verified fact"
+    - "narrating the pitch, the promise, or the vision as settled fact"
     - "calling her a disciple of Origen"
-    - "quoting her own words, none of which survive"
+    - "quoting her own words, none of which we have"
   years: {from: 203, to: 211}
   status: reviewed
 reading_card:

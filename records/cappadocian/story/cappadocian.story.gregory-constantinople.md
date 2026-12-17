@@ -62,7 +62,7 @@ telling: |-
   Then the tide turned, and a new emperor, Theodosius, favored the Nicene faith. A council met at Constantinople in 381. Gregory was made bishop of the city and given the council's presiding chair.
 
   He did not hold the chair long. By his own account, some disputed whether his election was lawful under church rules. He says he was also worn out by the whole contest. He resigned before the council's work was done, and gave a farewell oration on his way out.
-absent_detail: "No account of this episode survives from the Homoian establishment's own side, or from whoever specifically opposed Gregory's election on canonical grounds; both are known only through Gregory's own retrospective framing of them as adversaries."
+absent_detail: "We have no account of this episode from the Homoian establishment's own side, or from whoever specifically opposed Gregory's election on canonical grounds; both are known only through Gregory's own retrospective framing of them as adversaries."
 modern_contrast: >-
   A modern reader might expect a resignation this dramatic to need an
   external villain or a single clear cause. This world's own record offers
@@ -73,9 +73,9 @@ modern_contrast: >-
 use_note:
   means: "Gregory of Nazianzus led a small Nicene congregation in Constantinople from 379, preached five sermons on the Trinity, was made bishop and resigned, all in his own telling."
   not_for:
-    - "his account of his opponents' motives as independently checked"
+    - "his account of his opponents' motives as backed by any other teller"
     - "his reasons for resigning as settled"
-    - "a Homoian account of the episode, which does not survive"
+    - "a Homoian account of the episode, which we do not have"
     - "his earlier trouble over Sasima"
   years: {from: 379, to: 381}
   status: reviewed

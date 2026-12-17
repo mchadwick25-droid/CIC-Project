@@ -30,7 +30,7 @@ positions:
 - 'Two things stand unresolved among us, and we will not pretend otherwise. We have never agreed, between our own two cities, who holds the final word over church discipline. Zurich''s own council has ruled church and city as one body from our first days. Geneva''s own Consistory fought for its independence from exactly that kind of council claim. It won, in the main, only by 1555. Both are founded on their own, twenty-two years apart. Neither side ever gave way to the other.'
 - 'And we hold two statements of the Supper together without deciding between them. One is our own founder''s earlier word that it is chiefly a remembrance. The other is the fuller word both our cities signed together in 1549. Does the 1549 text deepen the earlier one? Or does it merely restate it in careful language? We do not say with certainty.'
 tensions:
-- We could resolve either tension by simply picking a side. We do not, because our own record does not,
+- We could resolve either tension by simply picking a side. We do not, because we ourselves never did,
   and pretending otherwise would be a tidier account than the one we actually hold.
 text: We never settled two things. The first is who holds the final word over church discipline. We never
   agreed it between our own two cities. Zurich's council governed church and city together from our first

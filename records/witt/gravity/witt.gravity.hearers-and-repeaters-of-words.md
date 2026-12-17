@@ -125,7 +125,7 @@ use_note:
     - "the founder's complaint as a measured finding about parish practice"
     - "the failure of the program as established, which is contested"
     - "the household catechism's prescribed form"
-    - "our own admission of thin evidence on practice"
+    - "our own admission that we hold little on practice"
   years: {from: 1522, to: 1546}
   status: reviewed
 ---

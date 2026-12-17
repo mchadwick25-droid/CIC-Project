@@ -35,7 +35,7 @@ retrieval:
   - "participant asks how Christians in different countries related to one another"
   - "participant asks what held people together across such distances and customs"
 use_note:
-  means: "In Philip's record, the Book of the Laws of Countries, Bardaisan describes Christians everywhere called by Christ's one name and assembling on the first day."
+  means: "In Philip's telling, the Book of the Laws of Countries, Bardaisan describes Christians everywhere called by Christ's one name and assembling on the first day."
   not_for:
     - "Bardaisan's own written words rather than his speech as recorded by his disciple Philip"
     - "evidence of reading-day fasts, which the quoted text breaks off before"

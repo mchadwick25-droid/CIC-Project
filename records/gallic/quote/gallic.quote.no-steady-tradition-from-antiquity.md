@@ -46,7 +46,7 @@ relations:
 - type: associated-with
   target: gallic.force.legitimacy-by-reception
 use_note:
-  means: "Sulpitius reports Martin's stated reason for doubting a local martyr cult: no steady tradition about it had come down from antiquity."
+  means: "Sulpitius reports Martin's stated reason for doubting a local martyr cult: no steady tradition about it had been handed down from antiquity."
   not_for:
     - "a general rejection of martyr cults or miracles"
     - "Vincent's formal test of antiquity and consent"

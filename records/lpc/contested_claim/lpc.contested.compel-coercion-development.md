@@ -14,7 +14,7 @@ use_note:
   not_for:
   - a claim that the change of mind is settled as either genuine or a story he built afterward
   - a claim that Cyprian's writings have anything corresponding to it
-  - a claim that a contemporaneous statement of the earlier view survives
+  - a claim that we have a contemporaneous statement of the earlier view
   - a claim about any practice of force that took its reasons from this position
   years:
     from: 391

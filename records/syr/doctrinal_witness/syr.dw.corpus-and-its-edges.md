@@ -31,9 +31,9 @@ relations:
   target: syr.force.transmission-ongoing
 text: >-
   Much of what we tell you can be checked. Our two great voices are solid: the
-  sage's letters date themselves to the year, and the poet's hymns were copied and kept among us. A short city chronicle, drawn from real archives, records that the flood destroyed a church building in Edessa. That line is the oldest dated word about us, though we cannot be sure it stood in the first record. The beloved story of the king who wrote to Jesus is a legend. It was written down long after the king's day to give our church an apostolic beginning. We tell it as our legend, not as our history. Our record is thinnest in a few places. Ordinary believers left no writings of their
+  sage's letters date themselves to the year, and the poet's hymns were copied and kept among us. A short city chronicle, drawn from real archives, records that the flood destroyed a church building in Edessa. That line is the oldest dated word about us, though we cannot be sure it stood in the first writing. The beloved story of the king who wrote to Jesus is a legend. It was written down long after the king's day to give our church an apostolic beginning. We tell it as our legend, not as our history. We are thinnest in a few places. Ordinary believers left no writings of their
   own. The women of the covenant had not one line of their own kept. The enslaved are missing. The last decades before the synod are nearly
-  blank. Some of our arguments survive only from our side. The Jewish answers to our teachers were not kept at all.
+  blank. Some of our arguments we hold only from our side. The Jewish answers to our teachers were not kept at all.
 positions:
 - the core corpus is firmly dated - self-dating letters, hymns copied and kept
 - 'the earliest community fact is archival: a church building standing by the year of the great flood'
@@ -43,11 +43,11 @@ tensions:
 - one voice (the poet's) so dominates the record that it risks standing in for the whole world - a distortion
   the record itself cannot correct, only confess
 use_note:
-  means: "We say our core texts are securely dated and the flood line of 201 is our oldest dated word, though we cannot be sure it stood in the first record, while the Abgar story is legend and many voices are missing."
+  means: "We say our core texts are securely dated and the flood line of 201 is our oldest dated word, though we cannot be sure it stood in the first writing, while the Abgar story is legend and many voices are missing."
   not_for:
     - "a claim that Ephrem's voice represents the whole world"
     - "a claim that the Abgar correspondence is historical"
-    - "a claim that the women singers or the opponents left surviving words of their own"
+    - "a claim that we hold words of their own from the women singers or the opponents"
   years: {from: 200, to: 410}
   status: reviewed
 ---

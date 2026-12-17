@@ -77,9 +77,9 @@ text: >-
   That is all Cassian gives. The abbot said the sun had never seen him eat. The hermit said it had
   never seen him angry.
 absent_detail: >-
-  Cassian records both answers without comment in this chapter; which the tradition preferred is
+  Cassian gives both answers without comment in this chapter; which the tradition preferred is
   stated elsewhere in Cassian's books (fastings "are not perfection, but aids to perfection," Conf.
-  I.7; anger as the soul's food, Inst. V.21), not here. Tours records Martin's fasts and whole
+  I.7; anger as the soul's food, Inst. V.21), not here. Tours tells of Martin's fasts and whole
   nights of watching but no saying of this shape - the north's teaching is the master's example
   seen, not the elder's word remembered.
 modern_contrast: >-

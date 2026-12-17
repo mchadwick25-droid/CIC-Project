@@ -112,7 +112,7 @@ text: >-
   might find it. And he took up his staff and bag, as was the custom there for monks setting out on a
   journey, and led them himself.
 absent_detail: >-
-  No witness to Archebius survives outside Cassian, and the interval between the journey and the
+  No one outside Cassian tells of Archebius, and the interval between the journey and the
   writing is not stated. The sermon that tells of Honoratus does not mention Archebius. Cassian
   names his holy brothers Honoratus and Eucherius, but he does not name Lerins, and he does not say
   that Honoratus read this story.
@@ -126,7 +126,7 @@ modern_contrast: >-
 use_note:
   means: "Cassian reports meeting Archebius, an Egyptian bishop taken from the anchorites, who called his consecration an expulsion from monastic life and sent the travelers to the old men."
   not_for:
-    - "an independent witness to Archebius, when none survives outside Cassian"
+    - "a second teller of Archebius, when no one outside Cassian tells of him"
     - "Gallic bishops as such"
     - "Cassian's teaching that the wish for office is vainglory"
     - "the identification of the holy brothers with Lerins and its abbot as the text's own, when Cassian does not make it"

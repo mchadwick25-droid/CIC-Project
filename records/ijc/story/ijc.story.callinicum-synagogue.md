@@ -40,7 +40,7 @@ text: >-
   promised then and there to amend the order and end the inquiry. Theodosius gave in. Refusing the sacrament was the same tool Ambrose used, in another story,
   to make an emperor repent of a massacre. Here the same tool was used to protect the arsonists. They never had to pay for what they burned. It left a burned community with nowhere to turn.
 telling: "At Callinicum, on the eastern frontier, Christians burned the town's synagogue, and it was reported that the local bishop had urged it. In a separate attack, monks burned a meeting house of the Valentinians.\n\nTheodosius heard of it and ordered the usual remedy. The bishop would pay to rebuild the synagogue, and the monks would be punished.\n\nAmbrose wrote to the emperor himself to get the order reversed. He did not deny the burning. He judged it unbearable for a bishop to be forced to pay for a synagogue. He judged it worse that anyone should answer for burning the Valentinian house, which he likened to a heathen temple.\n\nWhen the order stood, Ambrose preached in front of Theodosius in church. He refused to offer the sacrament until the emperor promised, then and there, to change the order and end the inquiry. Theodosius gave in.\n\nHis refusal protected the people who set the fire, and they never had to pay for what they burned."
-absent_detail: "The Jewish community at Callinicum has no voice anywhere in our sources - not their loss, not their appeal, not their reaction to the reversed order. What survives is entirely Ambrose's own account, addressed to the emperor and then to his sister; no independent witness corroborates his version of events, unlike the 386 standoff, which Augustine's testimony corroborates from outside."
+absent_detail: "The Jewish community at Callinicum has no voice anywhere in what we wrote - not their loss, not their appeal, not their reaction to the reversed order. All we have is Ambrose's own account, addressed to the emperor and then to his sister; no other teller backs his version of events, unlike the 386 standoff, which Augustine's testimony backs from outside."
 modern_contrast: >-
   A modern reader, primed by this world's other standoff stories, may expect a bishop's resistance
   to imperial power to read as principled courage - a civil-rights-style parable. Here the same
@@ -49,10 +49,10 @@ modern_contrast: >-
   valence inverts, and this record names that inversion rather than letting the leverage read as
   uniformly admirable.
 use_note:
-  means: "In 388 at Callinicum, Ambrose used his sacramental leverage to protect those who burned a synagogue; the Jewish community has no voice in the record."
+  means: "In 388 at Callinicum, Ambrose used his sacramental leverage to protect those who burned a synagogue; the Jewish community has no voice in anything we wrote."
   not_for:
     - "a claim that Ambrose's resistance here was principled courage like his other standoffs"
-    - "a claim that his version of events is independently corroborated"
+    - "a claim that any other teller backs his version of events"
   years: {from: 388, to: 388}
   status: reviewed
 ---

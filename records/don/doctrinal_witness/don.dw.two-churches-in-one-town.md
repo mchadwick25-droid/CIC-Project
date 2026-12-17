@@ -73,7 +73,7 @@ text: >-
   bishops back.
 
 
-  Less survives of our gatherings than you would think. We know the
+  We can show less of our gatherings than you would think. We know the
   sound of it: where the other church said thanks to God, we said praise
   to God, and we cut those two words into stone near Bagai where anyone
   could read them. We know one day of the year in detail - the day we
@@ -112,8 +112,8 @@ relations:
 use_note:
   means: "Donatists formed a whole rival church, 279 bishops against 286 in 411, made by people and bishops together, the ordinary church in Numidia, gathering under standing legal jeopardy."
   not_for:
-    - "a claim about an ordinary Donatist service, as no liturgical text survives"
-    - "a claim that a Donatist procedural rule for making bishops survives"
+    - "a claim about an ordinary Donatist service, as no liturgical text of ours can be shown"
+    - "a claim that anyone can show a Donatist procedural rule for making bishops"
     - "a claim that the Donatists spread across Africa by mission"
     - "a claim about councils rejecting state-convened rulings or keeping procedure at 411"
   years: {from: 320, to: 412}

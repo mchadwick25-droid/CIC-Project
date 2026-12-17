@@ -34,7 +34,7 @@ divergence_partners: []
 use_note:
   means: "On one reading, the decretals under Damasus's name are authentic early evidence of Roman decretal authority; their authenticity is doubted."
   not_for:
-    - "a claim that the decretal corpus is the evidence for Rome's primacy-claiming under Damasus"
+    - "a claim that the decretal corpus proves Rome's primacy-claiming under Damasus"
   years: {from: 366, to: 384}
   status: reviewed
 ---

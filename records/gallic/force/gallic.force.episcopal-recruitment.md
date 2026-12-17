@@ -63,8 +63,8 @@ name: "The churches' recruitment of monks as bishops [2A - ongoing/external]"
 kind: ongoing
 matrix_cell: 2A
 description: >-
-  Throughout this period, the Gallic churches drew bishops from these houses, and the houses' texts
-  record the drain at Tours and in the south.
+  Throughout this period, the Gallic churches drew bishops from these houses, and the houses' own texts
+  tell of the drain at Tours and in the south.
 
   At Tours the Life says: 'we have seen numbers of these afterwards made bishops. For what city or
   church would there be that would not desire to have its priests from among those in the monastery

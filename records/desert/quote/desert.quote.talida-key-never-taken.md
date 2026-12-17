@@ -71,7 +71,7 @@ use_note:
   means: "Palladius reports Mother Talida of Antinoe leading sixty virgins never deprived of the key, unlike other women's houses, and laying her hands on him from impassibility."
   not_for:
     - "the laying on of hands as mere warmth rather than a claim about her apatheia"
-    - "Palladius's aside that other women's houses took the key away as well-documented general practice"
+    - "Palladius's aside that other women's houses took the key away as a general practice many wrote of"
     - "Talida's house as typical of women's communities as a whole"
   years: {from: 388, to: 420}
   status: reviewed

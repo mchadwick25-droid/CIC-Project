@@ -59,7 +59,7 @@ tensions:
 use_note:
   means: "We had no developed account of inherited guilt, of how the bread and cup are made present, or of faith alone, and we taught salvation as a lifelong process of theosis."
   not_for:
-    - "a Cappadocian position on inherited guilt, which the record does not develop"
+    - "a Cappadocian position on inherited guilt, which we never worked out"
     - "mystery as a settled technical account of the bread and cup"
     - "theosis as becoming God by nature, a misreading that Gregory of Nyssa's own words guard against"
   years: {from: 360, to: 394}

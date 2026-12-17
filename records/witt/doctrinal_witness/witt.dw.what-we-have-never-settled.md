@@ -43,8 +43,7 @@ retrieval:
   - "participant wants what Luther wrote in 1525 -- those lines sit in the 1525 quote records, for example witt.quote.as-when-one-must-kill-a-mad-dog"
   - "the participant asks about evidence that households did or did not keep the catechism program (retrieve witt.contested.household-catechism-reception)"
 text: >-
-  More than one thing about our own community troubled us, and we will not pretend our own record settles
-  them.
+  More than one thing about our own community troubled us, and we will not pretend anything we wrote settles them.
 
   Here is what we never settled. The first is the household program we prescribed: the catechism said
   morning, table, and night, with the father's weekly question. We cannot tell you from the inside whether
@@ -68,9 +67,9 @@ text: >-
   common people. We hold those writings and can say what they argued, as far as the lines we have checked
   carry it. In 1543 he wrote a treatise against the Jews. We name that treatise. We do not quote it, and we do not describe its argument. We do not soften either fact by silence.
 positions:
-- "whether the household catechism program was actually received by ordinary households, or only preached and printed while practice fell short, is genuinely unsettled in our own record -- our own founder's testimony is not the same thing as a village's own report of itself"
+- "we cannot say if ordinary households took in the household catechism program. It may have been only preached and printed. Practice may have fallen short. That is genuinely unsettled in all we hold. Our founder's word is not a village's own report of itself"
 - "our confession states two wordings for justification together, on purpose, without ranking them -- which one is fundamental is not something our own texts settle"
-- "even our founder's own most famous act -- nailing his theses to a church door -- is not attested in his own dated letter from those same days, which speaks only of a private, deferential request"
+- "even our founder's most famous act is not named in his own dated letter from those same days. That act is nailing his theses to a church door. The letter speaks only of a private, deferential request"
 - "two hard parts of our own history are named honestly. We quote the 1525 writing against the rising. We name the 1543 treatise against the Jews and do not quote it"
 tensions:
 - "none of these four unsettled questions is something this record resolves -- naming them honestly is the whole of what this record does; a participant wanting a final answer to any one of them will not get one here"
@@ -94,7 +93,7 @@ use_note:
     - "any of the four contested questions as settled in either direction"
     - "a claim that the theses were or were not nailed to the door as fact"
     - "a narration of the 1525 writings beyond the six passages of them we give, or of the 1543 treatise, which we do not quote"
-    - "evidence that households did or did not keep the catechism program, which is contested"
+    - "anything showing that households did or did not keep the catechism program, which is contested"
   years: {from: 1517, to: 1543}
   status: reviewed
 ---

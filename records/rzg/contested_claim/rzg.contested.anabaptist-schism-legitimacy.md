@@ -58,7 +58,7 @@ use_note:
     of voluntary adult profession unmakes the unity of church and city.
   not_for:
   - a claim that the Anabaptists did not read Scripture or were outside Zurich's founding circle
-  - a claim that our sources settle whether the Anabaptists applied the Reformed method consistently
+  - a claim that anything we hold settles whether the Anabaptists applied the Reformed method consistently
   years:
     from: 1525
     to: 1650

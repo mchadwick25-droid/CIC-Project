@@ -113,7 +113,7 @@ use_note:
     - "sacramental confession of sins to a priest with absolution, or therapy"
     - "public penance for a committed fault"
     - "the virtue that regulates all others on the royal road"
-    - "a documented Gallic practice, when whether any Gallic house kept it is unrecorded"
+    - "a Gallic practice any text of ours tells, when no text of ours says whether any Gallic house kept it"
   years: {from: 415, to: 426}
   status: reviewed
 ---

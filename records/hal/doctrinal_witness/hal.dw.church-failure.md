@@ -55,7 +55,7 @@ relations:
 use_note:
   means: "This witness holds that our writings openly name clergy corruption seen from inside and wounds Christians dealt one another, which the community both gave and took."
   not_for:
-    - "a claim that Jerome confessed his own faults; they are documented chiefly by his enemies"
+    - "a claim that Jerome confessed his own faults; chiefly his enemies tell of them"
     - "a claim that this world's church was clean or blameless"
     - "a claim that these failures match any case from another age"
   years: {from: 384, to: 417}

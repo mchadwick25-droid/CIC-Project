@@ -80,7 +80,7 @@ use_note:
     - "Macrina the Younger, Basil's sister, who is a different woman"
     - "a disinterested family memoir rather than a defense under accusation"
     - "a chain of witnesses reaching back to Jesus, when it reaches only to Gregory Thaumaturgus"
-    - "evidence that every believer received the faith as a finished deposit, a position held in tension with this letter"
+    - "anything showing that every believer received the faith as a finished deposit, a position held in tension with this letter"
   years: {from: 375, to: 375}
   status: reviewed
 ---

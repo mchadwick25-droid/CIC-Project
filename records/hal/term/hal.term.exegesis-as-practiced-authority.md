@@ -47,7 +47,7 @@ senses:
 quick_meaning: "Being asked about hard Bible questions because of what you knew, not an office. Only Jerome's letter on Marcella says so."
 distortion_risk: high
 use_note:
-  means: "Standing to be consulted on hard scriptural questions through learning rather than office, attested only in Jerome's obituary for Marcella and therefore contested."
+  means: "Standing to be consulted on hard scriptural questions through learning rather than office, told only in Jerome's obituary for Marcella and therefore contested."
   not_for:
     - "presenting Marcella's consulted standing as settled fact"
     - "equating it with ordained clerical authority"
@@ -56,8 +56,3 @@ use_note:
   years: {from: 385, to: 410}
   status: reviewed
 ---
-Imported from the old system's fuller lexicon development document (hal_Doc_06, entry 11, "Exegesis as
-practiced authority") at Mark's direction, as a draft, not a final version. This is the single most
-Author-Gravity-constrained entry in the old lexicon, and that constraint is carried forward explicitly
-here rather than smoothed over - the sole source is Jerome's own account, written after Marcella's
-death, in a genre with a partly self-vindicating purpose.

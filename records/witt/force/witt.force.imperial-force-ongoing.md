@@ -53,9 +53,8 @@ kind: ongoing
 matrix_cell: 2A
 description: 'The Edict of Worms and the Council of Regency''s edict of January 1522 are widely accepted. Then
   came the Wartburg absence, from 4 May 1521 to 6 March 1522. The Diets of Speyer and the appeal to "a general,
-  free Christian Council" are documented (AC 116-161). The Diet of Augsburg met in 1530, where nine signatories
-  submitted the Confession in German and Latin and the Confutation was read before the Emperor; these Augsburg
-  events are documented too.
+  free Christian Council" are told in our own texts (AC 116-161). The Diet of Augsburg met in 1530, where nine signatories
+  submitted the Confession in German and Latin and the Confutation was read before the Emperor; our own texts tell these Augsburg events too.
 
   One piece is not told here: this force''s legal settlement of 1555.
 

@@ -55,7 +55,7 @@ use_note:
   not_for:
     - "Cassian's stated position on effort and grace"
     - "an argument in the grace dispute rather than a practical habit of speech"
-    - "evidence that Cassian taught grace alone without effort"
+    - "anything showing that Cassian taught grace alone without effort"
   years: {from: 415, to: 426}
   status: reviewed
 ---

@@ -34,7 +34,7 @@ use_note:
   means: "The claim of a formal Alexandrian school with an unbroken line of heads from Pantaenus onward is held open, since it rests almost entirely on Eusebius."
   not_for:
     - "presenting a continuous school as an established institution"
-    - "speaking of the School as documented rather than of a teaching tradition"
+    - "speaking of the School as a settled institution rather than of a teaching tradition"
     - "saying Clement headed a formal school"
   years: {from: 180, to: 265}
   status: reviewed

@@ -50,17 +50,16 @@ text: 'Blaesilla was Paula''s daughter, widowed young. She turned to the discipl
   infamous. He sailed east, and Paula followed. The circle''s life went on at Bethlehem.'
 telling: "Blaesilla was Paula's daughter, widowed young, and she took up the ascetic discipline with a convert's fire. Within months she was dead, at about twenty years old.\n\nAt the funeral, Paula collapsed and was carried fainting through the procession. Jerome tells us what the crowd began to mutter. See what comes of their fasting, they said, and she weeps for a daughter killed by it. How long, they asked, before we drive these detestable monks out of Rome, stone them and throw them into the Tiber?\n\nThat winter the old pope, Damasus, died. In Jerome's telling, the pope had been his shelter, and with him gone the whispers became open slander.\n\nWithin the year, Jerome stood on a ship at Ostia, writing a last letter to a friend. Before he knew Paula's house, he wrote, all Rome had praised him, and now he was called infamous. He sailed east, and Paula followed."
 absent_detail: 'Every voice in this story is Jerome''s: the crowd''s words are his
-  reconstruction of funeral murmur, the slander survives only in his rebuttal, and the
-  Roman clergy''s side of the quarrel was never written down or did not survive. Whether
-  any formal church process reviewed his conduct is not attested. Blaesilla herself -
+  reconstruction of funeral murmur, the slander is known only from his rebuttal, and the
+  Roman clergy''s side of the quarrel we cannot give you, and we cannot say whether they ever wrote it down. No text of ours says whether any formal church process reviewed his conduct. Blaesilla herself -
   her own choice, her own words - is entirely silent in our letters; even her death''s
   cause is the crowd''s accusation and the circle''s grief, not a physician''s account.'
 modern_contrast: 'A modern reader often hears this as a straightforward disgrace-and-exile narrative - a man driven out for scandal. This world''s own record frames it differently: it preserves the crowd''s hostile murmur rather than omitting it, though only because Jerome himself recorded it in his own rebuttal - every voice in this telling is his, the Roman clergy''s own side was never written down or does not survive, and the departure becomes, in the community''s own later telling, the founding of Bethlehem rather than only a disgrace.'
 use_note:
-  means: "The crisis that drove Jerome from Rome in 385, attested only in his own letters, which carry every voice in the story."
+  means: "The crisis that drove Jerome from Rome in 385, told only in his own letters, which carry every voice in the story."
   not_for:
     - "asserting a formal church proceeding against Jerome"
-    - "treating the crowd's words as independently recorded"
+    - "treating the crowd's words as written down by anyone but Jerome"
     - "giving Blaesilla a voice or a certain cause of death"
   years: {from: 384, to: 385}
   status: reviewed

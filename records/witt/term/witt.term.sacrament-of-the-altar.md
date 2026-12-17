@@ -111,7 +111,7 @@ use_note:
     - "the Supper as a memorial meal only"
     - "'consubstantiation' as a word or theory the world used"
     - "the argument at Marburg with those who read the Supper differently, which we do not narrate"
-    - "the thinness of the evidence for this doctrine's boundary role"
+    - "how little we hold on this doctrine's boundary role"
   years: {from: 1519, to: 1531}
   status: reviewed
 ---

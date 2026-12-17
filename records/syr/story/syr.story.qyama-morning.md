@@ -57,9 +57,8 @@ text: >-
   single unfolding account. The feast this season keeps the Lord's birth and
   his baptism together, in one observance, as this city then did. When the
   light is full, the covenanters keep their fast and go back to their own households and their work in town. There is no cloister.
-telling: "Before dawn in Nisibis, those bound by the covenant gather for the vigil. No single morning like this was written down. This one is pieced together from separate sources, from the years before the city was handed to Persia in 363.\n\nThe covenanters are men and women who have taken the vow and stay unmarried. They walk through the dark streets from their own family houses, since there is no cloister. Among them, so it is told outside our own writings, stands the choir of the daughters of the covenant. They will raise the madrasha, the teaching hymn.\n\nThe hymn carries the teaching on its tune, stanza answering refrain, until the whole gathering holds the argument by heart. The Gospel read out is the harmony, the Gospels woven into one unbroken story.\n\nThe feast this season keeps the Lord's birth and his baptism together in one observance, as this city then did. When the light is full, the covenanters keep their fast and go back to their own households and their work in town."
-absent_detail: 'This is a reconstruction: no such specific morning is recorded anywhere, and the interior experience
-  of the worshippers is not attested. The calendar detail (birth and baptism kept together) belongs to
+telling: "Before dawn in Nisibis, those bound by the covenant gather for the vigil. No single morning like this was written down. This one is pieced together from separate accounts of the years before the city was handed to Persia in 363.\n\nThe covenanters are men and women who have taken the vow and stay unmarried. They walk through the dark streets from their own family houses, since there is no cloister. Among them, so it is told outside our own writings, stands the choir of the daughters of the covenant. They will raise the madrasha, the teaching hymn.\n\nThe hymn carries the teaching on its tune, stanza answering refrain, until the whole gathering holds the argument by heart. The Gospel read out is the harmony, the Gospels woven into one unbroken story.\n\nThe feast this season keeps the Lord's birth and his baptism together in one observance, as this city then did. When the light is full, the covenanters keep their fast and go back to their own households and their work in town."
+absent_detail: 'This is a reconstruction: no such specific morning is told anywhere, and no text tells the interior experience of the worshippers. The calendar detail (birth and baptism kept together) belongs to
   pre-363 Nisibis specifically and must not be generalized to Edessa after the move or to the Persian-side
   communities.'
 modern_contrast: 'A modern reader might take this as an account of one particular,
@@ -69,11 +68,11 @@ modern_contrast: 'A modern reader might take this as an account of one particula
   offered openly as reconstruction of what a typical gathering would have looked like,
   never as a remembered event.'
 use_note:
-  means: "A reconstruction of a typical pre-363 Nisibis morning, every element separately attested, shows the covenant's vigil with sung madrashe, the harmony read, and the vow lived at home."
+  means: "A reconstruction of a typical pre-363 Nisibis morning, every element told separately, shows the covenant's vigil with sung madrashe, the harmony read, and the vow lived at home."
   not_for:
     - "a claim that the scene is a remembered event with named participants"
     - "a claim that Nisibis practice describes all Syriac Christian communities"
-    - "a claim that the record gives a step-by-step order of worship"
+    - "a claim that any text of ours gives a step-by-step order of worship"
   years: {from: 337, to: 363}
   status: reviewed
 ---

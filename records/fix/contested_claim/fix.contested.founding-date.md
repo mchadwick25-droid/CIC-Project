@@ -20,7 +20,7 @@ held_against: ["fix.source.secondary-summary places it a full season later than 
 concedes: "The exact founding month is not recoverable from either fixture source."
 divergence_partners: [fix.source.witness-scroll, fix.source.secondary-summary]
 use_note:
-  means: "Testland's own record dates the gathering's start to year 100, and the claim is held as disputed."
+  means: "Testland's own account dates the gathering's start to year 100, and the claim is held as disputed."
   not_for:
     - "a settled founding date"
     - "a date for any real church"

@@ -59,7 +59,7 @@ description: "Real, local, lethal exposure under law nobody was fully sure of - 
   It connects with leadership: Ignatius uses his own coming death as an argument for his case for the
   bishop. It also changed how the letter network was used, since Ignatius relied on that network
   precisely because he was under guard. That link rests on this one episode. It connects too with the
-  meaning of martyrdom. All three links are drawn by inference, not from independent sources. No text
+  meaning of martyrdom. All three links are drawn by inference, not from separate texts. No text
   links it directly to boundary-drawing or to shared worship, and no such link is assumed here.
 
   The risk of relying on one writer is moderate. Pliny gives the clearest single description. But
@@ -67,11 +67,10 @@ description: "Real, local, lethal exposure under law nobody was fully sure of - 
   though it does not remove it.
 
   Care is needed here, as with leadership. The broad picture that explains so much comes from joining
-  separate episodes together, and that joined-up picture is the disputed part. The part that is directly
-  documented is narrow: one governor, in one province, around 111-113. On its own, that does not explain
+  separate episodes together, and that joined-up picture is the disputed part. The part that is directly told is narrow: one governor, in one province, around 111-113. On its own, that does not explain
   the silence around the churches' institutions. Nor does it drive the meaning of martyrdom, which is
-  built entirely from Ignatius and Polycarp, not from Pliny. The danger is confirmed on its own terms in
-  Rome, through Tacitus's account of Nero. It is confirmed separately in Antioch and Asia Minor, through
+  built entirely from Ignatius and Polycarp, not from Pliny. The danger shows on its own terms in
+  Rome, through Tacitus's account of Nero. It shows separately in Antioch and Asia Minor, through
   Ignatius's own arrest. Pliny's material from Bithynia-Pontus supports the general pattern. But
   Bithynia-Pontus is not one of this world's own regions, so it adds a third example, not a third region."
 manifestations:

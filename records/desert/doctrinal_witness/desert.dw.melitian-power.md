@@ -32,7 +32,7 @@ text: >-
   each other.
 positions:
 - "we refused Melitian ascetics recognition as fellow participants in the same formation logic"
-- "the refusal shows chiefly as near-silence and named non-recognition in what we wrote down, not as documented active persecution"
+- "the refusal shows chiefly as near-silence and named non-recognition in what we wrote down. It does not show as active persecution in anything we wrote"
 - "whether Melitian daily practice was like ours is still open. We cannot honestly call it settled"
 tensions:
 - "a claimed unity of the faith against a documented, unacknowledged parallel community practicing what looks like the same discipline - 'looks like' carrying real uncertainty, not confirmed resemblance"
@@ -42,7 +42,7 @@ relations:
 use_note:
   means: "This witness admits that monks of Antony's communion refused Melitian ascetics recognition, though we cannot say how their daily life compared with ours."
   not_for:
-    - "documented persecution of the Melitians"
+    - "a claim that our own writings tell of persecuting the Melitians"
     - "a claim that Melitian practice matched the mainstream, which is an unverified assumption"
     - "a justification of the refusal as the right side of the schism"
   years: {from: 330, to: 360}

@@ -12,7 +12,7 @@ use_note:
   not_for:
     - "a claim that gives the sister a name"
     - "a claim that she had physically died"
-    - "a claim that the letter is Cyprian's, or that the sister's own account survives"
+    - "a claim that the letter is Cyprian's, or that we have the sister's own account"
   years: {from: 246, to: 258}
   status: reviewed
 confidence:

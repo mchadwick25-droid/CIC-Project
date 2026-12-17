@@ -36,7 +36,7 @@ exchange:
     froze, or what got said to someone who did. Most of us could not read or write, so the people who
     walked this road left no account in their own words. Here is what we can point to. Teaching came first.
     Then came fasting, and the one baptizing fasted beside you. Whether anyone meant that as kindness
-    to the scared, our record does not say.
+    to the scared, no text of ours says.
 ---
 F4-I conversational flow: the two-ways path first, then the follow-up pressed to the hesitant person at the water - answered as the honest limit ordinary-majority carries, with the path's own built-in slowness offered without overclaim.
 

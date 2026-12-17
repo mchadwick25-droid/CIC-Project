@@ -52,11 +52,10 @@ name: "Spiritual combat against tempting thoughts, general form [PRIMARY]"
 description: >-
   This is the struggle against logismoi, the tempting or distracting thoughts.
   It was the ordinary subject of this world in every strand. Here it is taken
-  in its general form. That is apart from Evagrius's systematization, which rests on one author. The
-  general struggle is attested separately in Athanasius's account, in the
-  sayings, and in Evagrius's own outline. It recurs in every kind of source.
+  in its general form. That is apart from Evagrius's systematization, which rests on one author. The general struggle is told separately in Athanasius's account, in the
+  sayings, and in Evagrius's own outline. It recurs in every kind of writing we have.
   It shapes what the teaching says and the short form of the sayings. It
-  formed monks, and it explains why so much of what survives looks this way.
+  formed monks, and it explains why so much of what we kept looks this way.
   It runs through all three strands. It is most developed in the
   semi-anchoritic one, but it is found in the anchoritic and cenobitic ones
   too. It backs up discernment and elder authority. It answered the end of martyrdom, and it grew stronger as martyrdom ended.

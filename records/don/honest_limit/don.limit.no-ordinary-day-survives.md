@@ -57,9 +57,8 @@ sources:
 statement: We cannot walk you through a day. Not one of us wrote a morning down. No letter of ours describes
   a meal, a field, a workshop, or a bed where someone lay dying. That is the shape of what was lost. And
   the loss is not the usual one. We were not a small circle of the learned. In whole regions we were simply
-  the church, most of the people in it, so the voices missing here are not a few poor cousins at the edge
-  of our record. They are nearly all of us. Of our women you have one name, Lucilla, who was rich, and
-  one more woman nobody troubled to name at all. Both of them reach you through our opponents' pages,
+  the church, most of the people in it, so the voices missing here are not a few poor cousins at the edge of our story. They are nearly all of us. Of our women you have one name, Lucilla, who was rich, and
+  one more woman nobody troubled to name at all. We know both of them only from our opponents' pages,
   written to blame them for a split. Our own sermon, the one we read every year, mentions virgins among
   us who were raped, in a single clause of things it says it will not dwell on - no name, no number, nothing
   more. No child of ours speaks. No one enslaved among us speaks. What we can hand you instead is one
@@ -105,7 +104,7 @@ nearest_material:
 - don.term.agonistici
 - don.figure.lucilla
 use_note:
-  means: "No Donatist account of an ordinary day survives, and the missing voices are most of the communion, including women, of whom only Lucilla is named."
+  means: "No Donatist account of an ordinary day can be shown, and the missing voices are most of the communion, including women, of whom only Lucilla is named."
   not_for:
     - "a claim that ordinary daily life, household or village religion is recoverable from the communion's own words"
     - "a claim that the gap is a few marginal voices rather than most of the communion"

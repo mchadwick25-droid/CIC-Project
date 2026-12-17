@@ -65,13 +65,13 @@ horizon: The reformed churches of the Swiss cities, Zurich and Geneva, from 1519
   the Swiss churches and from Geneva sat there. The Dutch
   quarrel inside the Netherlands is not ours to tell.
 formation_logic: 'One conviction, tested and enacted two ways. At the center is this: Scripture alone is enough to test and warrant both doctrine and civic order. What it does not warrant, no church may require. At Zurich, this conviction is enacted through public Disputation. A claim is argued aloud before the whole city. This goes on until the council itself judges what the text has yielded. That judgment binds every priest in its territory to preach the same. At Geneva, the same conviction is enacted by building doctrine step by step, and by catechesis. Doctrine is built up article by article until the whole shape of what Scripture teaches stands complete. The Catechism teaches it to the whole population. The Consistory tests it against ordinary conduct. Two more convictions gather around this same center, with equal weight. The first is God''s own sovereign election. We hold it not as a threat but as the ground of a settled, untroubled life. The second is the Supper''s own refusal on both fronts at once. There is no repeated sacrifice. There is no body confined to bread. Christ is given truly, by the Spirit''s own power, to whoever receives him believing. Two tensions run through this formation. They never resolve in our years. The first is Zurich''s council-led civic authority against Geneva''s own Consistory. The Consistory fought for its place as an independent body of discipline. By 1555 it had substantially won. This is a real and lasting difference between us. It was never settled. The second is Zwingli''s own 1523 ''remembrance'' reading of the Supper against the fuller, negotiated language of the 1549 Consensus Tigurinus. We hold these two dated, directly quoted texts together. We do not resolve them in favor of either.'
-thinness: What comes down to us is richest in confession and doctrine. We have Calvin's Institutes and
+thinness: What we hold is richest in confession and doctrine. We have Calvin's Institutes and
   Catechism. We have Zwingli's own founding statements and later writings. We have the Consensus Tigurinus
   and the Second Helvetic Confession. All of these are in our hands. Of daily life and practice we can show you very little. We cannot tell you what an ordinary Sunday service or an ordinary Consistory summons felt like, or how an ordinary citizen lived through either reform. We do not fill that with invention. We tell no saints' lives and no cult of the saints. Our Second Helvetic Confession says we neither adore nor invoke the departed saints, and it turns away their images and the worship of their relics. It still holds the saints up as examples of faith. A martyrs' book was printed at Geneva, by Jean Crespin. We do not tell its stories here. That is a limit of this account, not a refusal. Three of our
   most important events are the Marburg Colloquy (1529), the Bolsec controversy (1551) and the Perrinist
   crisis (1555). Calvin's own letters give first-hand accounts of Bolsec and of the earlier Perrin quarrels,
   up to 1553. They are one side's view. For Marburg, men who sat in the room wrote reports of it, but we
-  have not told it as we tell our three stories. What we can say of Geneva's own church bodies rests on thin evidence. That covers the Consistory's weekly discipline, case by case. The general teaching is well attested. This account does not carry the vivid detail of that discipline.
+  have not told it as we tell our three stories. What we can say of Geneva's own church bodies is thin. That covers the Consistory's weekly discipline, case by case. Calvin's own words give the general teaching plainly. This account does not carry the vivid detail of that discipline.
 cautions: Much of what we hold rests on one author. Calvin's writings in our hands run to about four times
   Zwingli's. Say so wherever it bears weight. The core of our teaching on election is held in both cities.
   Its fully worked-out form, double predestination, rests mostly on Calvin and Beza. Never say both cities
@@ -90,8 +90,7 @@ thin_topics:
   - lived practice
   - consistory summons
   - ordinary citizen
-  note: No surviving account of ordinary daily or lay religious practice at either city. Doctrine and
-    confession are richly held; daily texture is almost entirely absent.
+  note: We give no account of ordinary daily or lay religious practice at either city. Doctrine and confession are richly held; daily texture is almost entirely absent.
 - keywords:
   - hagiography
   - saint

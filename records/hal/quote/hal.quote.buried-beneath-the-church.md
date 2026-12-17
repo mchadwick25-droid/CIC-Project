@@ -39,9 +39,9 @@ relations:
 - type: associated-with
   target: hal.limit.f5-material-remains
 use_note:
-  means: "Jerome's 404 memorial of Paula records psalms chanted in Greek, Latin and Syriac for a week and her burial beneath the church near the Nativity cave."
+  means: "Jerome's 404 memorial of Paula tells of psalms chanted in Greek, Latin and Syriac for a week and her burial beneath the church near the Nativity cave."
   not_for:
-    - "a claim about any building or burial at the site that has come down to us"
+    - "a claim about any building or burial at the site that anyone can show"
     - "a claim that the community's ordinary daily worship was trilingual"
     - "a neutral eyewitness report free of the memorial's persuasive shaping"
   years: {from: 404, to: 404}

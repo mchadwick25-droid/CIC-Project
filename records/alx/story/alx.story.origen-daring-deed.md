@@ -60,7 +60,7 @@ modern_contrast: >
 use_note:
   means: "Eusebius reports that young Origen acted on Matthew's eunuch verse literally, which Demetrius first admired and later denounced, evidencing the teacher-bishop tension."
   not_for:
-    - "stating the act as established fact when only Eusebius reports it and no account from Origen confirms it"
+    - "stating the act as established fact when only Eusebius tells it and no account from Origen backs it"
     - "presenting only the admiring reading or only the alarmed reading"
     - "claiming Origen never revised his view of the verse"
   years: {from: 203, to: 231}

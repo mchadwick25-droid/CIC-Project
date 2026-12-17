@@ -49,11 +49,11 @@ name: 'The papal force, ongoing: the Confutation, the persecution of married pri
   1522-1531'
 kind: ongoing
 matrix_cell: 2A
-description: 'After the bull, the papal force continues in three documented forms. The first is the Roman Confutation of 1530,
+description: 'After the bull, the papal force continues in three forms our own texts show. The first is the Roman Confutation of 1530,
   which was read before the Emperor while our party was refused a written copy: "they were unwilling to
   exhibit to us a copy of their Apology" (Ap 8447-8449). Our side cites it again and again as "the
   adversaries." The second is the confession''s own report that "men, and that, priests, are cruelly put to
-  death... for no other cause than marriage" (AC 765-766). That the confession makes this argument is documented,
+  death... for no other cause than marriage" (AC 765-766). We hold the confession making this argument,
   while the practice the argument takes for granted is widely accepted. The third is the Easter communion law, the
   fast, and the seven hours, which the world remembers as compulsions it had left behind. We give the Roman side of this period only as the answering side quotes it.
 
@@ -62,7 +62,7 @@ description: 'After the bull, the papal force continues in three documented form
   "the Church of Rome as known from its writers" (AC 631-633). The body remembers it as a command with a graveyard
   attached: "he who does not go [to the sacrament at Eastertide] shall not be buried in consecrated ground" (v2
   15468-15470). The conscience remembers it as its tormentor: "The Pope is a mere tormentor of the conscience" (TT
-  3083-3084), though whether the Table Talk records these exact words is contested.
+  3083-3084), though whether the Table Talk gives these exact words is contested.
 
   This force held in place and strengthened four of the world''s gravities: justification by faith alone, the
   authority of the Word, promise and sign in the sacraments, and the terrified and comforted conscience. This

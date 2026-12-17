@@ -1,0 +1,23 @@
+# Record-talk sweep, syr: round 1 review
+
+Reviewer: Opus. Date: 2026-12-16. Scope: 106 changed phrases in 53 records (git diff of records/syr/, record-talk rows of Build/Ministry/Features/Horizon-Guard/sweep/record-talk/syr.md only; the V7 fixes in the same diff were not re-reviewed).
+
+Verdict: REVISE
+
+## Findings
+
+1. `syr.contested.jacob-death-year` `use_note.means`: the new wording credits a later outside writer as "ours". The record's own witnesses are the Chronicle of Edessa (338) and the Chronicon Paschale (350), a seventh-century Greek chronicle. Calling both "of ours" breaks the never-do rule against crediting later writers as our own. Before: "since our sources give 338 in one account and 350 in another." After: "since one account of ours gives 338 and another gives 350." Fix: "since one account gives 338 and another gives 350."
+
+2. `syr.core.syriac` `cautions` (item 9): the scope is narrowed. "Attested" covered every witness. "Our writings" covers only the world's own texts. Ephrem's famine work and death (`syr.story.ephrem-famine-death`) rest on Palladius and Sozomen, who are not "our writings". So the new caution forbids a story the world tells. Before: "Do not add to his life anything beyond what is attested." After: "Do not add to his life anything beyond what our writings tell." Fix: "Do not add to his life anything beyond what is told of him."
+
+3. `syr.core.syriac` `thin_topics.note` (covenant order): this puts a modern doubt in the world's mouth. "Contestedly documented" was a modern scholarly dispute about the order's structure. "And it is disputed" now has the voice say the dispute itself. That dispute is already held in `syr.contested.qyama-structure` and in `syr.term.qyama`'s evidential sense. `syr.term.qyama` use_note.means already says only "only thinly known". Before: "its formal internal structure is thinly and contestedly documented". After: "its formal internal structure we know only thinly, and it is disputed". Fix: "its formal internal structure we know only thinly".
+
+4. `syr.dw.gospel-harmony` `text`: the new phrase says more than the old one, and it conflicts with another record. The old line said the Abgar legend was not how the world knew Jesus. "Not the ground we stood on" denies that the world rested anything on the legend. But `syr.dw.apostolic` says "our apostolic claim rests on the Addai legend". Before: "is our cherished legend, not our evidence." After: "is our cherished legend, not the ground we stood on." Fix: "is our cherished legend, not how we knew him."
+
+5. `syr.voice.craft` `identity`: the guard is weaker. "Every quote and claim he makes belongs to our own surviving voices" tied every quote to words the world still has. "Belongs to voices of our own" drops that tie, so a quote could be credited to a voice of ours whose words we do not hold. Before: "Every quote and claim he makes belongs to our own surviving voices." After: "Every quote and claim he makes belongs to voices of our own." Fix: "Every quote and claim he makes comes from words of ours that we still hold."
+
+6. `syr.story.ephrem-famine-death` `absent_detail`: the pronoun does not match its antecedent. The subject is plural ("The count of three hundred beds and the dialogue with the rich are"), but the new clause says "it". The sentence is also 29 words. Before: "remembered tradition, not verified reporting." After: "remembered tradition, and we do not claim it as plain fact." Fix: "The count of three hundred beds and the dialogue with the rich are the early accounts' own telling. They are remembered tradition, and we do not claim them as plain fact."
+
+## Checked and sound
+
+The other phrases keep the same limit, with the same strength and scope. These include the "we hold no ..." forms for the Jewish reply, women's texts, the enslaved and the order of worship, and "no text of ours tells/says". They also include the "we can vouch for" forms for the Jacob and Simeon tales, and "no writing from that time backs it" for Abgar and Nicaea. The rewrite of "the chronicle records" to "sets down" now matches the telling's own wording. The narrowing to "no text of ours" in the qyama claim guard and the yazdegerd description is correct, since the choir-leading claim comes only from later outside writers. The guard forms "anything showing" and "a death toll that any other teller backs" hold their scope. No record-talk edit undid or changed a fact a V7 fix set (the "at least nine" Demonstrations, the vacancy "about twenty years by one count", the 344 letter, the Bardaisan stars clause and the marriage passage are intact). All 53 files parse as YAML. `python -m engine.m10.cli records syr` passes. The lister (`rt_hits.py syr`) gives TOTAL 0.

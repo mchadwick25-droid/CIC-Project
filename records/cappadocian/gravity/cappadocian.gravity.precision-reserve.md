@@ -49,8 +49,7 @@ description: >-
   question of oikonomia. Basil kept a careful reserve. In what we hold to be his own writing he
   never plainly calls the Spirit God, and he never applies homoousios to him. He argues for equal
   glorification instead. Allies grew impatient and wanted the word. This was an argument inside the
-  winning side. It differs from the fight with opponents. The impatient critics survive only in the
-  circle's own telling. Their side was passed down by one party only, like all the losing or
+  winning side. It differs from the fight with opponents. We know the impatient critics only from the circle's own telling. Their side was passed down by one party only, like all the losing or
   opposing parties among us. Why Basil held back is disputed, and we leave it so. This tension
   reshapes the Triune confession from inside, through its question of timing. The ascetic party
   feeds it, since the impatient critics are ascetics. It draws its craft from our schooling, where
@@ -59,7 +58,7 @@ description: >-
   grew as the fight over the Spirit sharpened and made every word count. It became personally costly
   when the friendship came under strain. The settlement of 381 changed its form and did not resolve
   it. The article in the doxological form at 381 stands as either the reserve's vindication or its
-  monument, and our sources do not decide. It is practiced in the see and the circle. It is argued
+  monument, and nothing we wrote decides it. It is practiced in the see and the circle. It is argued
   in the brotherhoods, since the impatient critics are ascetics. Its protective object is the
   congregation, the weak who must not be driven off by a word. Across the quarrel over the Spirit,
   it is the winning side's inner argument about how to fight.
@@ -78,7 +77,7 @@ use_note:
     - "a claim that Basil plainly called the Spirit God or applied homoousios to him"
     - "a settled verdict on why he held back, since his motives are contested"
     - "the fight over the doxology with outside objectors"
-    - "the impatient critics' own account, which survives only in the circle's telling"
+    - "the impatient critics' own account, which we know only from the circle's telling"
   years: {from: 375, to: 381}
   status: reviewed
 ---

@@ -43,7 +43,7 @@ use_note:
   not_for:
     - "a claim that anyone in this world was martyred by a hostile state; the violence came from fellow Christians"
     - "a claim identifying the attackers or naming the dead"
-    - "the women's own account; their letter is lost"
+    - "the women's own account, which is given only in Innocent's summary"
   years: {from: 416, to: 417}
   status: reviewed
 ---

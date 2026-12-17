@@ -22,7 +22,7 @@ relations:
   target: syr.gravity.covenant-life
 name: Early Institutional Commitment to the Covenant Order [1B-2 - initiating/internal]
 kind: initiating
-description: The covenant order stood at the heart of the community early on. Its first datable witness is Demonstration 6, from 337. That text treats the order as already set up. It needs correcting more than founding. No source says how much earlier it began.
+description: The covenant order stood at the heart of the community early on. Its first datable witness is Demonstration 6, from 337. That text treats the order as already set up. It needs correcting more than founding. No text of ours says how much earlier it began.
 manifestations:
 - Aphrahat's 'rule'-like instruction to standing covenanters
 - vowed celibacy entered for life, lived among kin, serving the congregation

@@ -152,10 +152,9 @@ text: >-
   reserved. He put his name to the notary's account of his own words and
   refused, in the same stroke, to accept the proceeding they were being
   recorded for.
-telling: "The judge sat, and our bishops stood. Flavius Marcellinus offered them chairs, and said it weighed on him to sit while so many venerable men stood. Petilian thanked him and refused. We do not blush and we do not fear, he said. Christ himself stood before the governor, so how could we refuse to stand?\n\nThis was Carthage in the summer of 411. The emperor had ordered our whole quarrel settled at law, and imperial notaries took down what was said.\n\nEmeritus of Caesarea carried our argument. He would not let the court touch the case itself until it had settled the day, the mandates and who was bringing the charge. When the other side claimed the name Catholic, Petilian answered that it meant nothing until the case was decided. Marcellinus agreed that the name belonged to whichever side the truth was found with. Then he said he was bound by the emperor's written order, which had already given them that name.\n\nOn the third day Augustine argued from the wheat and the weeds that the church holds good and bad together. Emeritus answered him verse for verse from the same books. He signed the notary's record of most of what he said. At times he added that he kept his right to appeal.\n\nIn the end Marcellinus ruled against us, though the acts we have break off before his sentence."
-absent_detail: The verdict is not here. The numbered acts we have break off before any sentence is pronounced. Nothing survives of what our bishops said to one another between
-  the sessions, or on the road home; the transcript preserves only what was said inside the room, on the
-  record, to the judge.
+telling: "The judge sat, and our bishops stood. Flavius Marcellinus offered them chairs, and said it weighed on him to sit while so many venerable men stood. Petilian thanked him and refused. We do not blush and we do not fear, he said. Christ himself stood before the governor, so how could we refuse to stand?\n\nThis was Carthage in the summer of 411. The emperor had ordered our whole quarrel settled at law, and imperial notaries took down what was said.\n\nEmeritus of Caesarea carried our argument. He would not let the court touch the case itself until it had settled the day, the mandates and who was bringing the charge. When the other side claimed the name Catholic, Petilian answered that it meant nothing until the case was decided. Marcellinus agreed that the name belonged to whichever side the truth was found with. Then he said he was bound by the emperor's written order, which had already given them that name.\n\nOn the third day Augustine argued from the wheat and the weeds that the church holds good and bad together. Emeritus answered him verse for verse from the same books. He signed the notary's account of most of what he said. At times he added that he kept his right to appeal.\n\nIn the end Marcellinus ruled against us, though the acts we have break off before his sentence."
+absent_detail: The verdict is not here. The numbered acts we have break off before any sentence is pronounced. Nothing tells what our bishops said to one another between
+  the sessions, or on the road home; the transcript holds only what was said inside the room, to the judge.
 modern_contrast: >-
   A modern reader hearing "conference" expects a meeting between equals
   who came to talk. This was a trial. The emperor had convened it, an
@@ -169,7 +168,7 @@ use_note:
   means: "In 411, 279 Donatist bishops faced 286 rivals before an imperial judge, refused his chairs, and argued three days that the court had prejudged the case."
   not_for:
     - "a claim that the conference was a meeting between equals who came to talk"
-    - "a claim that the transcript records the court's verdict"
+    - "a claim that the transcript gives the court's verdict"
     - "a claim that a full transcript settles what happened"
   years: {from: 411, to: 411}
   status: reviewed

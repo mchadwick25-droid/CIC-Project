@@ -44,7 +44,7 @@ name: 'The papal force, initiating: the indulgence trade, the Leipzig polemic, a
 kind: initiating
 matrix_cell: 1A
 description: 'It began with the sale of indulgences. The protest came in a letter to Albrecht of Mainz, with the Theses
-  enclosed, signed "From Wittenberg on the Vigil of All Saints, MDXVII". The letter itself is well attested, but no document of that year that we hold tells of the Theses being posted on a door. Then came the response. Alveld and Emser wrote tracts, which were
+  enclosed, signed "From Wittenberg on the Vigil of All Saints, MDXVII". We hold the letter itself, in full, but no document of that year that we hold tells of the Theses being posted on a door. Then came the response. Alveld and Emser wrote tracts, which were
   answered in 1520-21, and the bull Exsurge Domine (15 June 1520) condemned forty-one articles, which were
   answered article by article. Luther''s answers quote Alveld and Emser, and we give their words only as he quotes them. Print carried the exchange: The Papacy at Rome
   ran to twelve editions.

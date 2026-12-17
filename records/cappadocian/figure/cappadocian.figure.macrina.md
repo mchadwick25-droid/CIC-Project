@@ -27,8 +27,7 @@ dates:
 narratable: true
 bridge_line: >-
   Basil's elder sister, and the best known woman teacher of the circle. She turned the family home
-  into a house of prayer for women. You know her only from her brother Gregory's book about her. Her
-  own words have not come down to you.
+  into a house of prayer for women. You know her only from her brother Gregory's book about her. We do not have her own words.
 relations:
 - type: associated-with
   target: cappadocian.story.macrina-deathbed

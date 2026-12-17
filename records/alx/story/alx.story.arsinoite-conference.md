@@ -57,7 +57,7 @@ text: >-
   were glad at the spirit of agreement all had shown.
 telling: "The village churches near Arsinoe loved a bishop named Nepos. He had written a book against the allegorists. The promises in Scripture, he said, meant a thousand-year kingdom of plenty on this earth, plainly read. Nepos had died, and his book now ruled whole congregations. We know his book only from the bishop who answered it.\n\nOur bishop Dionysius went out to the villages. He told the story himself, in his book On the Promises, and Eusebius later quoted it. He called together the elders and the teachers, and any of the people who wished to come. For three days, from morning to evening, he sat with them and examined the book, argument by argument.\n\nHe wrote afterward that he loved Nepos for his faith, his hard work in the Scriptures and his psalms. Even so, he wrote, \"the truth should be loved and honored most of all.\" He rejoiced in the constancy and sincerity of the believers, and in their willingness to reconsider as they weighed the arguments together.\n\nAt the end, Coracion, the leader of the other side, was persuaded. He said so in front of everyone. Some of the other believers, the account says, were glad at the spirit of agreement all had shown."
 absent_detail: The arguments exchanged across the three days are summarized by Dionysius, not transcribed;
-  the villagers' own voices survive only in his report of their patience and honesty. Nepos's book itself
+  we hear the villagers' own voices only in his report of their patience and honesty. Nepos's book itself
   is lost - it is known only through the man who refuted it, and a telling should say so.
 modern_contrast: >
   A modern reader may hear three days of a bishop examining a beloved local
@@ -71,8 +71,8 @@ use_note:
   means: "Dionysius answered Nepos's book in the Arsinoite villages with three days of open argument until Coracion was persuaded, evidencing authority working by patient reasoning."
   not_for:
     - "presenting it as an inquisition or as a session that left the split open"
-    - "reporting the arguments exchanged, which survive only in Dionysius's summary"
-    - "describing Nepos's book or the villagers' own words as surviving"
+    - "reporting the arguments exchanged, which we have only in Dionysius's summary"
+    - "describing Nepos's book or the villagers' own words as if we still had them"
   years: {from: 248, to: 265}
   status: reviewed
 reading_card:

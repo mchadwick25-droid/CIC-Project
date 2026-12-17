@@ -40,7 +40,7 @@ use_note:
   means: "Jerome reports that Paula, at the Bethlehem cave around 386, declared she could see the Nativity scene with the eyes of faith."
   not_for:
     - "a claim that Paula reported a literal vision or physical sight of the Nativity"
-    - "Paula's own words; they reach us in Jerome's 404 epitaph, shaped by its genre"
+    - "Paula's own words; we have them in Jerome's 404 epitaph, shaped by its genre"
   years: {from: 386, to: 404}
   status: reviewed
 ---

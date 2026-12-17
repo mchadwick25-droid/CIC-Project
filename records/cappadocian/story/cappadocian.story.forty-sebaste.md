@@ -59,7 +59,7 @@ text: >-
   the relics were placed. That tied our freshest martyr memory
   directly into our own household.
 telling: "It was around the year 320, in one of the last persecutions. At Sebaste in Lesser Armenia, forty soldiers were condemned for being Christians.\n\nAs our church remembers it, they were stripped and made to stand through a winter night on a frozen pond. A warm bath steamed on the shore. It was offered to any man who would deny the faith and step out of the cold.\n\nThe tradition says one of the forty broke before the night ended and went to the warm water. It says a guard set to watch them was moved by what he saw. He took off his own clothes and joined the rest on the ice. He confessed the faith the other man had just abandoned, so the martyrs still numbered forty. All of them died.\n\nBasil and Gregory of Nyssa both preached on the feast of the Forty. Their mother, Emmelia, is remembered for building the family's chapel at Annisa for the Forty, where the relics were placed."
-absent_detail: "Nothing written by any of the Forty themselves, or by the guard who is remembered as joining them, is told here; the specific narrative details belong to the tradition that grew up around the cult, not to a contemporary eyewitness record."
+absent_detail: "Nothing written by any of the Forty themselves, or by the guard who is remembered as joining them, is told here. The specific narrative details belong to the tradition that grew up around the cult, not to a contemporary eyewitness's telling."
 modern_contrast: >-
   A modern reader might expect a martyr story this vivid to come from a
   contemporary trial record. This world's own record is closer to a homily
@@ -71,7 +71,7 @@ use_note:
   means: "Forty soldiers were left to freeze on a pond around 320, and the cult with its feast and family relics shows how fresh our memory of martyrs was."
   not_for:
     - "the passion details as eyewitness report, since they are traditional"
-    - "the soldier who broke and the guard who took his place as attested fact"
+    - "the soldier who broke and the guard who took his place as known fact"
     - "the feast's crowd and market"
     - "the meaning of martyr and shrine"
   years: {from: 320, to: 394}

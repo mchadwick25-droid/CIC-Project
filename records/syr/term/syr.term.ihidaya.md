@@ -69,7 +69,7 @@ quick_meaning: 'The Single One: our word for the vowed celibate - and, at the sa
   title for Christ the Only-Begotten.'
 distortion_risk: medium
 use_note:
-  means: "Ihidaya, the Single One, names both the vowed celibate and Christ as the Only-Begotten, two senses sharing the root yhd and attested together in Aphrahat and Ephrem."
+  means: "Ihidaya, the Single One, names both the vowed celibate and Christ as the Only-Begotten, two senses sharing the root yhd and found together in Aphrahat and Ephrem."
   not_for:
     - "a claim that an ihidaya was a solitary, hermit or monk"
     - "a claim that our usage matches the sense of monk"

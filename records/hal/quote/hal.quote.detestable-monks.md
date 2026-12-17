@@ -39,7 +39,7 @@ retrieval:
 use_note:
   means: "Jerome reports the Roman crowd at Blaesilla's funeral saying she was killed by fasting and calling for the monks to be driven from Rome."
   not_for:
-    - "a verbatim record of what the crowd said rather than Jerome's reconstruction of it"
+    - "a word-for-word account of what the crowd said rather than Jerome's reconstruction of it"
     - "a medically established cause of Blaesilla's death"
     - "a claim that Jerome himself accepted the crowd's charge"
   years: {from: 384, to: 385}

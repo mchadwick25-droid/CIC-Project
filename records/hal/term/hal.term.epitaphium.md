@@ -46,10 +46,10 @@ quick_meaning: The letter for the dead, which mourned them and taught the living
   life looked like.
 distortion_risk: high
 use_note:
-  means: "The commemorative letter for the dead, which fused mourning with a lesson in holy living and survives mainly through Jerome's hand."
+  means: "The commemorative letter for the dead, which fused mourning with a lesson in holy living, and which we have mainly in Jerome's hand."
   not_for:
     - "treating an epitaphium as neutral biography"
-    - "quoting its scene-level detail or reported words as documented fact"
+    - "quoting its scene-level detail or reported words as known fact"
     - "calling Ep. 127 formally titled an epitaphium"
   years: {from: 404, to: 412}
   status: reviewed

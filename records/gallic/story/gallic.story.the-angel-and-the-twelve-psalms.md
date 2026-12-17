@@ -45,7 +45,7 @@ retrieval:
   - participant wants the desert's own founding narratives as such - this is Egypt's story, carried here because a Gallic monk was formed by it, and the origin must be disclosed, never presented as Gaul's
   - "the participant asks for Martin's angels or the singing at Tours (retrieve gallic.term.angels and gallic.term.unceasing-prayer)"
 claim_guards:
-- participant is asking about worship at Tours - what Martin's brethren sang is not documented, and this story must not be made to answer for it
+- participant is asking about worship at Tours - no text of ours tells what Martin's brethren sang, and this story must not be made to answer for it
 relations:
 - type: associated-with
   target: gallic.figure.cassian

@@ -34,7 +34,7 @@ nearest_material:
 - ijc.dw.original-sin-transmitted
 - ijc.dw.bread-made-body
 use_note:
-  means: "Faith alone versus works is not a question our sources set up as a dispute, though they engage original sin and the eucharist."
+  means: "Faith alone versus works is not a question we set up as a dispute, though we engaged original sin and the eucharist."
   not_for:
     - "a claim that this world took a side in a faith-versus-works dispute"
   years: {from: 312, to: 451}

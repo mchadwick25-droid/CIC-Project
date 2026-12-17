@@ -25,7 +25,7 @@ def test_the_story_pack_is_what_the_voice_was_shown_not_the_source_text(records)
 def test_the_pack_carries_force_and_years(records):
     pack = vs.record_pack(records[LIMIT], records)
     assert "limited to the years 246 to 430" in pack and "formation confidence: Documented" in pack
-    assert "(1) " in pack and "MUST NOT ASSERT: a claim that a woman's own writing survives" in pack
+    assert "(1) " in pack and "MUST NOT ASSERT: a claim that we have a woman's own writing" in pack
     assert "lpc.source" not in pack and "Doc_09" not in pack
 
 

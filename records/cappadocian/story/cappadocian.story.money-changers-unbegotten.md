@@ -53,7 +53,7 @@ text: >-
   substance, as part of his own preaching against that argument; the
   precise wording popularly attributed to it is not independently checked
   against a secured translation, so none of it is quoted here as verbatim.
-absent_detail: "No independent confirmation exists that ordinary tradespeople in Constantinople actually discussed this doctrine as described; the complaint survives only as the preacher's own rhetorical report of his own frustration."
+absent_detail: "No one else tells us that ordinary tradespeople in Constantinople actually discussed this doctrine as described; we have the complaint only as the preacher's own rhetorical report of his own frustration."
 modern_contrast: >-
   A modern reader might take this as literal social-historical evidence
   that ancient laypeople were unusually theologically engaged. This
@@ -66,7 +66,7 @@ use_note:
   not_for:
     - "a literal census of what tradespeople said"
     - "ordinary laypeople as unusually theologically engaged"
-    - "Eunomius as the named target, since the record does not name him"
+    - "Eunomius as the named target, since the preacher does not name him"
     - "the agennetos argument itself"
   years: {from: 372, to: 394}
   status: reviewed

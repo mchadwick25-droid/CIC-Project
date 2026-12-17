@@ -46,7 +46,7 @@ use_note:
   not_for:
     - "mere modesty rather than a claim that Christ is the agent of the healing"
     - "the narrator's own gloss on Antony's healings"
-    - "the healing as a verified historical incident"
+    - "the healing as a known historical incident"
   years: {from: 356, to: 362}
   status: reviewed
 ---

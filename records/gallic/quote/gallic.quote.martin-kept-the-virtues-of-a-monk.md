@@ -49,9 +49,9 @@ relations:
 use_note:
   means: "Sulpitius, in the Life of Martin, judges that Martin kept a bishop's dignity at Tours without laying aside the aims and virtues of a monk."
   not_for:
-    - "evidence that Gallic bishops in general combined the monk's life with the office"
+    - "anything showing that Gallic bishops in general combined the monk's life with the office"
     - "the noble disciples later made bishops"
-    - "an independent report rather than an admiring biographer's summary judgment"
+    - "a report from anyone but his admiring biographer, rather than that biographer's summary judgment"
   years: {from: 397, to: 397}
   status: reviewed
 ---

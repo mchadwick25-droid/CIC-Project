@@ -73,7 +73,7 @@ use_note:
   not_for:
     - "a claim that these councils were ecumenical councils of the whole church, like Nicaea"
     - "a claim that they were advisory bodies without binding force"
-    - "a claim that their records survive on their own terms rather than through an opponent's quotation"
+    - "a claim that we have their acts on their own terms rather than through an opponent's quotation"
   years: {from: 393, to: 394}
   status: reviewed
 ---

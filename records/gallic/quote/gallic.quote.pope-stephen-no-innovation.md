@@ -47,7 +47,7 @@ relations:
 use_note:
   means: "Vincent quotes Pope Stephen's rule, written to Africa in the dispute over rebaptism, that nothing be innovated beyond what has been handed down."
   not_for:
-    - "a verified text of Stephen's letter, which survives only through Vincent's and Cyprian's citations"
+    - "a first-hand text of Stephen's letter, which we have only through Vincent's and Cyprian's citations"
     - "Pope Celestine's letter to Gaul"
     - "Vincent's own keeper-not-author teaching"
     - "a rule widely repeated in this world, when Vincent's single citation is its only witness here"

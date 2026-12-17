@@ -57,7 +57,7 @@ use_note:
   means: "Petilian held that the giver's holy conscience is what cleanses the recipient, so faith knowingly taken from the faithless brings guilt instead."
   not_for:
     - "a claim that validity turned on the minister's private, subjective sincerity"
-    - "a claim that these words survive in a Donatist text rather than inside Augustine's refutation"
+    - "a claim that these words come to us in a Donatist text rather than inside Augustine's refutation"
     - "a claim about Augustine's counter-argument"
     - "a claim about the doctrine as a central pattern"
   years: {from: 395, to: 401}

@@ -20,10 +20,8 @@ sources:
 relations:
 - {type: illustrated-by, target: ijc.quote.leo-sinner-be-glad}
 statement: >-
-  You ask who Jesus was to us ourselves, not just to our councils. Our record has the church's public
-  words about him, not its private ones. We can tell you what some of our own men went into exile
-  rather than take back. We cannot show you one ordinary person's own answer, because those pages do
-  not survive.
+  You ask who Jesus was to us ourselves, not just to our councils. We have the church's public words about him, not its private ones. We can tell you what some of our own men went into exile
+  rather than take back. We cannot show you one ordinary person's own answer, because we have no such pages.
 why_sources_cannot_answer: 'The surviving corpus is doctrinal, juridical, and administrative - creeds,
   canons, letters between office-holders. Personal devotion to Jesus certainly existed (men do not
   accept exile over words that mean nothing to them), but no first-person devotional testimony from
@@ -40,7 +38,7 @@ nearest_material:
 - ijc.story.emperor-penance
 - ijc.source.leo-sermons
 use_note:
-  means: "The record has the church's public words about Jesus, not its private ones; no ordinary person's own answer survives."
+  means: "We have the church's public words about Jesus, not its private ones; we have no ordinary person's own answer."
   not_for:
     - "a claim about what Jesus personally meant to an ordinary believer of this world"
   years: {from: 312, to: 451}

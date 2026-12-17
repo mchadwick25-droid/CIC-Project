@@ -51,28 +51,26 @@ description: "Giving thanks over bread and cup. It forms this world more than an
   Three independent voices from different regions describe it: the Didache, Ignatius, and Justin. Much
   depends on it. It marks who belongs, and the basic shape of gathering depends on it. Ignatius's call
   for one eucharist is at once a claim about authority and a claim about boundaries. It is the central
-  ritual the community repeats together. It also explains real variation in the sources themselves.
+  ritual the community repeats together. It also explains real variation in our texts themselves.
   Some give the cup before the bread; others follow the words of the Last Supper. That variation is why
-  this world's sources must be read with their diversity in mind first. The practice appears in all
+  this world's texts must be read with their diversity in mind first. The practice appears in all
   three regions.
 
   It has fewer links to other patterns than the letter network does. It connects with leadership and
   with boundary-drawing. Both links come from Ignatius's single passage on 'one eucharist,' which
-  serves as both an authority claim and a boundary claim. But the weight given to this practice rests
-  on the strength of its own evidence, not on how many links it has.
+  serves as both an authority claim and a boundary claim. But the weight given to this practice rests on how firmly its own texts show it, not on how many links it has.
 
   The risk of leaning on one writer is moderate. Three independent voices lower it. But Justin gives
   the fullest description, and that brings its own danger. A fuller, better-explained account must not
   be read as more typical just because it explains more.
 
-  What gives this practice its weight is the documented core. Three writers, far apart from each other
+  What gives this practice its weight is its firm core. Three writers, far apart from each other
   and spread across the whole period, independently describe a shared thanksgiving meal in related but
   not identical forms. Its weight does not rest on the disputed question of which form was typical. In
   that, it differs from leadership and state pressure. One soft spot is admitted. Reading Ignatius's
   bishop-led eucharist as a move to secure authority takes one small interpretive step. That step is
   real and stated. It does not change the conclusion, which rests on the broader fact that the practice
-  existed and varied. It is confirmed independently in Antioch and Asia Minor (Ignatius) and in Rome
-  (Justin). The Didache adds a separate witness from a single community."
+  existed and varied. Ignatius shows it for Antioch and Asia Minor, and Justin shows it separately for Rome. The Didache adds a separate witness from a single community."
 manifestations:
 - "the Didache's cup-before-bread thanksgiving, with no institution narrative at all ('We thank thee, our Father, for the holy vine of David Thy servant')"
 - "Ignatius's instruction that only the bishop-validated eucharist is proper (Smyrnaeans 8; Philadelphians 4's 'one eucharist')"

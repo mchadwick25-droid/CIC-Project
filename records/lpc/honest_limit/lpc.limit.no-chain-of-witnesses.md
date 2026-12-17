@@ -41,8 +41,7 @@ statement: 'Had anyone among us known someone who saw him? No one among us names
   a living memory passed hand to hand back to one. That much I cannot give you. But we do argue for the
   resurrection''s own credibility, and not only by confessing it. Augustine pointed to
   the world itself. Obscure, unlearned men persuaded the whole world of something incredible, by testifying,
-  in writing, that they had seen it themselves. We reason from their testimony, transmitted to us, even
-  though none of us knew any of them.'
+  in writing, that they had seen it themselves. We reason from their written testimony, even though none of us knew any of them.'
 why_sources_cannot_answer: 'City of God XXII.5 mounts a real evidential argument for the resurrection,
   built on the apostles'' own eyewitness testimony as transmitted through the world''s belief. What remains
   true, checked against every pre-existing term/story/quote/gravity/force/contested_claim/figure record

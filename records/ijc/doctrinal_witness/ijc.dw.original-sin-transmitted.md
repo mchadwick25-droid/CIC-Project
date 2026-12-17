@@ -18,8 +18,7 @@ sources:
   locus: Ep. LIX.4 (to the clergy and people of Constantinople)
   license: public-domain
 text: >-
-  Yes, we taught that original sin passed down from Adam to everyone. Our own record says so in plain
-  words, in a letter written against a different error entirely. Writing to Constantinople against
+  Yes, we taught that original sin passed down from Adam to everyone. We say so in plain words, in a letter written against a different error entirely. Writing to Constantinople against
   Eutyches, Leo states why the Word had to become flesh at all. The state of everyone descended from
   our first parents was this: original sin passed down to all. No one would have escaped condemnation
   if the Word had not become flesh and lived among us. Leo reaches for Paul to say it twice over. As
@@ -32,8 +31,7 @@ positions:
   own act
 - the remedy is correspondingly total - the Word's assumption of the same nature that carried the
   transmitted guilt, argued from the same Adam/Christ typology Paul supplies
-- this is stated in passing, as the settled premise of an anti-Eutychian Christological argument, not as
-  a treatise on sin in its own right - the record's engagement is real but occasional
+- "this is stated in passing. It is the settled premise of an argument about Christ against Eutyches. It is not a treatise on sin in its own right. Our engagement with it is real but occasional"
 tensions:
 - 'the vocabulary is this world''s own ("transmission of original sin"), but the fully worked Augustinian
   system (inherited guilt distinct from inherited mortality, its relation to concupiscence and baptism)

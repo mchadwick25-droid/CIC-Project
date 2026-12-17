@@ -30,8 +30,7 @@ text: >-
   What we actually had about Jesus was the Gospel woven into one continuous story. This harmony was what our churches read in worship. The name Ewangeliyon da-Mhallete, the Gospel of the Mixed, belongs to it, though we cannot say how early it was used. Alongside it stood the Law and the
   Prophets, read as one long promise pointing to him. We did not claim living
   eyewitnesses. A century and more stood between us and the events, and our
-  own story of an apostle sent to our king is our cherished legend, not our
-  evidence. Asked how we knew the resurrection really happened, we answered
+  own story of an apostle sent to our king is our cherished legend, not how we knew Jesus. Asked how we knew the resurrection really happened, we answered
   from the preaching we had received. The sage's picture of the seed answers a
   different question. His readers already held that the dead will rise. They
   asked with what body. He gave them the Apostle's picture: what you sow does
@@ -52,7 +51,7 @@ tensions:
 use_note:
   means: "We say our Gospel was the harmony read in worship, that we claimed no living eyewitnesses, and that we held the resurrection on received preaching and trust."
   not_for:
-    - "a claim that the Abgar correspondence gives documentary eyewitness evidence"
+    - "a claim that the Abgar correspondence is a written eyewitness account"
     - "a claim that the resurrection was argued from archives or living memory"
     - "a claim that a translated copy of the harmony reproduces the Syriac text exactly"
   years: {from: 200, to: 373}

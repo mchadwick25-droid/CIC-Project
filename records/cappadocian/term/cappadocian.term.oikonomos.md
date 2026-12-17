@@ -47,7 +47,7 @@ use_note:
   not_for:
     - "a manager of money for its own sake"
     - "oikonomia as pastoral reserve"
-    - "a claim that a treatise on stewardship survives"
+    - "a claim that we have a treatise on stewardship"
   years: {from: 370, to: 379}
   status: reviewed
 ---

@@ -60,7 +60,7 @@ classification: tensional
 use_note:
   means: "Authority here never resolves into one pattern: covenant standing and episcopal office run alongside each other, Aphrahat's rank is unknown and Papa's primacy was contested."
   not_for:
-    - "a claim that the ambiguity was lived in a particular way, for which no evidence was found"
+    - "a claim that the ambiguity was lived in a particular way, since no text of ours shows it"
     - "a claim that authority was settled in either episcopal or covenant hands"
     - "a claim that Aphrahat was or was not a bishop"
   years: {from: 315, to: 410}

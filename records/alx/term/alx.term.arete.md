@@ -51,10 +51,7 @@ use_note:
   not_for:
     - "describing it as Aristotelian excellence built through repeated practice"
     - "presenting it as correct moral choices reached by good reasoning"
-    - "treating Antony as plain evidence for Alexandrian virtue, since he sits at the boundary of the school and desert traditions"
+    - "treating Antony as plainly showing Alexandrian virtue, since he sits at the boundary of the school and desert traditions"
   years: {from: 180, to: 362}
   status: reviewed
 ---
-Imported from the old system's richer lexicon (alexlex042, "Virtue / Arete") at Mark's direction, as a
-draft, not a final version. The old record notes Antony sits at the boundary of the school and desert
-traditions and carries a cross-build constraint; that caution is preserved here rather than resolved.

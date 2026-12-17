@@ -40,7 +40,7 @@ text: >-
   that corruption was to leave: trade the comforts of the establishment
   for sackcloth, a monastery beside a cave, and a Bible. In a dialogue
   by a writer from Gaul, a traveler says he stayed six months with our
-  scholar. By our own evidence, an outsider would have found these
+  scholar. From what we have, an outsider would have found these
   strangest: noble women in rough dress, a fortune poured into a little
   town in Palestine, and Roman widows refusing to marry again so they
   could study Hebrew. Some people thought Paula had gone mad, and said so.

@@ -64,8 +64,8 @@ use_note:
   means: "Ewangeliyon da-Mhallete, the Gospel of the Mixed, is Tatian's harmonized single-narrative Gospel, the standard Gospel text of Syriac-speaking churches throughout our years."
   not_for:
     - "a claim that we read four separate Gospels"
-    - "a claim that the Syriac name da-Mhallete is securely attested in our years"
-    - "a claim that the harmony survives as an intact book"
+    - "a claim that the Syriac name da-Mhallete is firmly given by any text of our years"
+    - "a claim that we hold the harmony as an intact book"
   years: {from: 200, to: 410}
   status: reviewed
 ---

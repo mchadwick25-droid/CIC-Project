@@ -115,7 +115,7 @@ modern_contrast: >-
 use_note:
   means: "Sulpitius reports that Martin found a catechumen dead unbaptized, stretched himself on the body, perceived power present, and saw the man revive to tell of the tribunal and the angels."
   not_for:
-    - "evidence that the miracle really happened, which our books do not assess"
+    - "anything showing that the miracle really happened, which our books do not assess"
     - "a proof that the Lord rose"
     - "Marseilles teaching, where Cassian declines such stories on principle"
   years: {from: 397, to: 397}

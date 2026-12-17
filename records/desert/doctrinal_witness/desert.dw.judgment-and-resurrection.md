@@ -27,7 +27,7 @@ text: 'We taught the certainty of judgment and resurrection. We did not leave be
 positions:
 - "judgment - each person answering for whether they kept the faith and the commandments - was taught as the reason to treat every day as possibly the last"
 - "resurrection of the body, whole and undecaying, was affirmed directly, including in a dying man's own words"
-- "no developed teaching survives about the sequence or shape of the end itself - only its certainty"
+- "we hold no developed teaching about the sequence or shape of the end itself. We hold only its certainty"
 tensions:
 - "constant urgency about judgment's certainty against total silence on its timing or shape - this world taught that it was coming, not when or how"
 relations:
@@ -42,7 +42,7 @@ use_note:
   not_for:
     - "a desert timetable or sequence for the end"
     - "an answer to the born-again question"
-    - "Antony's deathbed words as verified history rather than Athanasius's narrative"
+    - "Antony's deathbed words as what Antony truly said, rather than Athanasius's narrative"
   years: {from: 356, to: 362}
   status: reviewed
 ---

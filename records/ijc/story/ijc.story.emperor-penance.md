@@ -61,7 +61,7 @@ text: >-
   emperor laying aside his purple robes and weeping his sin publicly in the church at Milan. Neither
   one copies only the other.
 telling: "In the year 390, a riot in Thessalonica killed one of the emperor's generals. Theodoret writes that in his rage Theodosius ordered a reprisal. His soldiers massacred the crowd in the circus with no trial, cutting down innocent and guilty together. It is said, Theodoret adds, that seven thousand died.\n\nAmbrose wrote to the emperor in his own hand, for his eyes alone, and says he chose private words over public ones. \"I, I say, have no reason to charge you with defiance, but I have reason to fear,\" he wrote. \"I dare not offer the sacrifice if you intend to be present.\"\n\nHe asked whether what is not allowed after one innocent person's blood is shed could be allowed after the blood of many. He wanted the emperor's repentance shown before he stood at the altar again.\n\nTwo church historians, Sozomen and Theodoret, say that Theodosius did it. Decades later they tell the famous scene. In it the emperor lays aside his purple robes and weeps for his sin in the church at Milan."
-absent_detail: "What passed between the two men beyond the letter is not recorded by either; the penance's own liturgical form and duration come from Sozomen and Theodoret, who wrote decades afterward, not from Ambrose's letter; and Theodosius's own inward state is exactly what no source can give. The casualty figure is Theodoret's, carried with his own hedge (\"it is said that seven thousand perished\"); the detail that Theodosius countermanded the order too late is not in the accounts we hold, and we do not tell it."
+absent_detail: "What passed between the two men beyond the letter is not recorded by either; the penance's own liturgical form and duration come from Sozomen and Theodoret, who wrote decades afterward, not from Ambrose's letter; and Theodosius's own inward state is exactly what no account we have can give. The casualty figure is Theodoret's, carried with his own hedge (\"it is said that seven thousand perished\"); the detail that Theodosius countermanded the order too late is not in the accounts we hold, and we do not tell it."
 modern_contrast: >-
   A modern reader likely knows the vivid public scene - the emperor stripped of purple, weeping
   before the congregation - from later art and retelling, and may assume that is simply what
@@ -72,7 +72,7 @@ modern_contrast: >-
 use_note:
   means: "After the 390 massacre at Thessalonica, Ambrose wrote that he dared not offer the sacrifice with the emperor present, and Sozomen and Theodoret later say Theodosius did public penance."
   not_for:
-    - "a claim that the stripped-of-purple public scene is first-hand contemporary evidence"
+    - "a claim that the stripped-of-purple public scene was told by a first-hand witness of his own day"
     - "a claim about Theodosius's inward state"
   years: {from: 390, to: 390}
   status: reviewed

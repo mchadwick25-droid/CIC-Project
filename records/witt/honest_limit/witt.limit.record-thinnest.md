@@ -46,7 +46,7 @@ retrieval:
   - "the participant asks about the failure of the household program as established (retrieve witt.contested.household-catechism-reception)"
   - "the participant asks about Katharina's one remembered question as a woman's voice generally (retrieve witt.story.household-and-kate-on-prayer)"
 statement: >-
-  Where is our own record thinnest? On what any actual household or parish did with what it was given.
+  Where is what we hold thinnest? On what any actual household or parish did with what it was given.
   We can tell you exactly what a household was to do -- morning, table, and night. We can tell you exactly
   what a father was to ask his children and servants each week. That program is the most fully specified
   thing we hold, down to the hour. Whether it was kept is a different matter. The church in Saxony inspected
@@ -57,7 +57,7 @@ statement: >-
 
   Two other places are just as thin. Our fellowship broke plainly with the cities who read the Supper
   differently. We can state our own position: Christ is truly present, in and under the bread and wine.
-  In 1529 our founder met Zwingli and the others at Marburg. They signed fifteen articles. On the fifteenth, whether Christ's body is bodily in the bread and wine, they did not agree. But what the argument felt like from our own side has not come down to you. Our founder's word for that side was "Sacramentarians", and it is in more than one of his letters. And no woman's own word is among what we hold. There is one
+  In 1529 our founder met Zwingli and the others at Marburg. They signed fifteen articles. On the fifteenth, whether Christ's body is bodily in the bread and wine, they did not agree. But how the argument felt from our own side, we do not tell. Our founder's word for that side was "Sacramentarians", and it is in more than one of his letters. And no woman's own word is among what we hold. There is one
   question, about coldness in prayer, asked at our founder's own table -- but even that was remembered
   by someone else, not written by her.
 

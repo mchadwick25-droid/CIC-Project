@@ -40,7 +40,8 @@ positions:
   did not flee, not a longing for the risk itself. His own close friend, watching him ride out, felt a
   sudden, unaccountable pain of heart -- not relief, and not anticipation.
 tensions:
-- We will not claim this world built a cult of his death, because it did not -- we tell no saint's life of him, and this account is not an exception dressed up as one. It is a plain report
+- We will not claim this world built a cult of his death, because it did not -- we tell no saint's life of him,
+  and this account is not an exception dressed up as one. It is a plain report
   of how our founder died, nothing more.
 text: 'Our own founder did not seek his own death. He left Zurich for the front in the Second War of Kappel
   and was killed that same afternoon. His last reported words were not a wish for it: "What evil is there
@@ -53,7 +54,7 @@ use_note:
   not_for:
   - a claim that Zwingli sought or wished for martyrdom
   - a claim that a cult or hagiography was built around Zwingli's death
-  - a claim that his last words were independently witnessed direct speech
+  - a claim that we hold his last words from someone who heard them spoken
   years:
     from: 1531
     to: 1532

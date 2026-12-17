@@ -37,7 +37,7 @@ positions:
   do not tell an anxious soul to search themselves for proof. Our own confession says it directly: to
   know whether we are chosen, we look to Christ, never away from him.'
 tensions:
-- We will not claim a distinctive Christ where our own record has none. If you are looking for a Reformed
+- We will not claim a distinctive Christ where we hold none. If you are looking for a Reformed
   Christology unlike the church's own inherited one, you will not find it here -- what you will find is
   a distinct teaching about what his death secures for the one who believes.
 text: To us Jesus is what the whole church says he is -- that was never our own quarrel, not with Rome

@@ -41,9 +41,9 @@ exchange:
 
     Now think about what that telling costs the man making it. The
     accusation only works if her power was real: a household, a fortune, the
-    standing to make or unmake a bishop. A hostile source that needs a
-    woman's agency in order to blame her has recorded that agency, whatever
-    it meant to do.
+    standing to make or unmake a bishop. A hostile writer who needs a
+    woman's agency in order to blame her has written of that agency, whatever
+    he meant to do.
 
 
     What it cost her, we do not know, except that it cost her this. She is
@@ -54,9 +54,7 @@ exchange:
 
 
     We can point you to no office a woman held among us, no council seat, no
-    ordination. A hostile account of a rich woman's anger is the whole of
-    what came down, and we will not build a role out of it that our own
-    record never recorded.
+    ordination. A hostile account of a rich woman's anger is the whole of what we have, and we will not build a role out of it that nothing of ours ever set down.
 ---
 Worked exchange for F6-P's woman-authority variant, from
 `don.dw.hypocrites-and-those-who-left`'s fourth movement, which

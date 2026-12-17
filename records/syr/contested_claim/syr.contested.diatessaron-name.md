@@ -40,7 +40,7 @@ use_note:
   not_for:
     - "a claim that the Syriac name was certainly in use in our years"
     - "a claim that the harmony's normative use depends on its name"
-    - "a claim that any outside account attests the Syriac name"
+    - "a claim that any outside account gives the Syriac name"
   years: {from: 200, to: 410}
   status: reviewed
 ---

@@ -44,7 +44,7 @@ description: >-
   inheritance was the fathers' faith, the founder's customs and the family's dead. So we wrote that
   way. A brother finished a brother's book. A friend praised a friend before the whole church.
   Letters were kept like deeds in a strongbox. We kept things as a household does. Where our view of
-  ourselves goes beyond the evidence, we say so.
+  ourselves goes beyond what we can show, we say so.
 manifestations:
 - Gregory Nazianzen gathering his own letter collection, with Basil's letters placed first (Letters LII-LIII)
 - Gregory of Nyssa completing his brother's unfinished works and writing the family's memorials (the Vita)

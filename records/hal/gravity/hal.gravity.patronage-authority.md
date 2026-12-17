@@ -57,7 +57,7 @@ use_note:
   not_for:
     - "attributing authority here to ordained office or territory"
     - "treating patronage as a minor funding detail"
-    - "presenting Jerome's account of the financial mechanics as independently confirmed"
+    - "presenting Jerome's account of the financial mechanics as backed by any other teller"
   years: {from: 382, to: 404}
   status: reviewed
 ---

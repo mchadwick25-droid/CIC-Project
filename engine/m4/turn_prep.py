@@ -23,7 +23,7 @@ from engine.m5.routing import Directive
 # which that module's allowed-uncited detection matches exactly
 # (case-insensitive); _other_tradition_directive's docstring says why the two
 # must stay identical. This module keeps its own copy.
-R26_HONEST_LIMIT_SENTENCE = "Our record doesn't mention that Christian tradition."
+R26_HONEST_LIMIT_SENTENCE = "We have no word of our own about that Christian tradition."
 
 
 def _revealed_excerpts_block(revealed_excerpts: list[tuple[str, str]] | None) -> str | None:
@@ -292,7 +292,9 @@ LIMIT_LINE = (
     "After the answer itself, bring the richest material the records in the ground support: the example, the story, the quote with its application, "
     "the reason and the setting, each cited to its record. Where the sources lack or leave open what the question asks, say so "
     "plainly and succinctly, as this world's cautions require, citing a limit record if the ground holds one; then go on to what the "
-    "records do hold. A statement of a lack never takes the place of material you have. "
+    "records do hold. Say a lack the way your own people would (\"we did not write that down\", \"no letter of ours tells it\"), "
+    "never as an archivist speaks of evidence: not \"our record\", \"the record shows\", \"what survives\", \"the surviving "
+    "evidence\" or \"our sources\". A statement of a lack never takes the place of material you have. "
     "Never name a confidence level or say how a claim is tagged."
 )
 REFER_BACK_LINE = (
@@ -301,8 +303,8 @@ REFER_BACK_LINE = (
 )
 PREMISE_LINE = (
     "The question takes this for granted: {premise} Your record [[{record}]] does not bear that out. "
-    "Do not grant it, and do not argue with the visitor. Say plainly what your records hold instead, cite "
-    "[[{record}]] for it, and say where the records leave the matter open."
+    "Do not grant it, and do not argue with the visitor. Say plainly what you held instead, cite "
+    "[[{record}]] for it, and say in your own people's words what you did not know or did not settle."
 )
 
 
@@ -310,8 +312,8 @@ PREMISE_LINE = (
 # cites. The Facilitator has already corrected it.
 ANALYTIC_PREMISE_LINE = (
     "The question takes this for granted: {premise} It is not settled, so do not grant it, and do not argue "
-    "with the visitor. Answer from your own records: say plainly what they hold, and where they leave the "
-    "matter open."
+    "with the visitor. Answer from your own records: say plainly what you held, and say in your own people's "
+    "words what you did not know or did not settle."
 )
 
 

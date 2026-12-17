@@ -41,8 +41,7 @@ matrix_cell: 3B
 description: 'Our texts show the beginning of a split, the crisis of 1522, and they also show that split being fenced in
   rather than carried through. The Eight Sermons name Karlstadt only as one preacher whose example no one may plead. He was out of Saxony by 1524 and in Switzerland from 1529, which takes him outside this world rather than
   making him a second pattern within it. This world''s own confessions testify that the split did not come from
-  inside: "In our Churches no Anabaptists have arisen" (Ap 4701). It is documented that Melanchthon made this
-  claim, and the Augsburg Confession also gives its five condemnations by name. No text of ours shows a separate community growing from within this world, and we read the 1522 episode as a passing crisis, not a separate
+  inside: "In our Churches no Anabaptists have arisen" (Ap 4701). We hold Melanchthon''s claim in his own words, and the Augsburg Confession also gives its five condemnations by name. No text of ours shows a separate community growing from within this world, and we read the 1522 episode as a passing crisis, not a separate
   line within it.
 
   The world itself named the edge of the split in two ways: some were brothers not yet won, while others were

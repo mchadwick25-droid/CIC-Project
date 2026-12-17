@@ -12,7 +12,11 @@ Dated mentions (post_window_mentions):
 The wider definition (horizon_breaches) adds the families in
 engine/m1/data/horizon_definition.yaml: relative-time narration ("came
 later", "later councils"), present-day framing ("today", "modern"), modern
-church bodies and modern scholars after the window, and project language.
+church bodies and modern scholars after the window, project language, and
+record-talk: a Representative speaking of its own evidence as a modern
+archivist would ("our record", "what survives"). Record-talk binds the
+Representative only; the Facilitator, speaking from outside every
+tradition, is checked with speaker="facilitator".
 A dated name the visitor brought may be echoed as theirs ("what you call
 the Old Testament"); everything else is a breach wherever it stands.
 
@@ -97,11 +101,13 @@ def post_window_mentions(text: str, window_end: int, terms: list[tuple[str, int,
 
 
 FAMILIES = ("gazetteer", "modern_term", "year", "century", "relative_time", "present_day",
-            "modern_church", "modern_scholar", "project_language")
+            "modern_church", "modern_scholar", "project_language", "record_talk")
 # The Facilitator speaks from outside every tradition: it may name a modern
-# scholar (a premise correction gives one scholar's view as that scholar's).
+# scholar (a premise correction gives one scholar's view as that scholar's),
+# and it may speak of "the surviving evidence", which in a Representative's
+# mouth is record-talk.
 SPEAKERS = ("representative", "facilitator")
-_FACILITATOR_MAY = frozenset({"modern_scholar"})
+_FACILITATOR_MAY = frozenset({"modern_scholar", "record_talk"})
 # Families a visitor's own later word may be echoed under.
 ECHOABLE = frozenset({"gazetteer", "modern_term", "modern_church"})
 
@@ -127,6 +133,7 @@ def _compiled() -> dict:
         "modern_scholar": [(e["label"], int(scholar["generic_year"]), re.compile(e["pattern"], flags)) for e in scholar["generic"]]
         + [(e["label"], int(e["year"]), _whole_words(e["patterns"])) for e in scholar["named"]],
         "project_language": [(e["label"], re.compile(e["pattern"], 0 if e["label"] == "the machine" else flags)) for e in d["project_language"]],
+        "record_talk": [(e["label"], re.compile(e["pattern"], flags)) for e in d["record_talk"]],
         "echo_before": re.compile(d["echo"]["before"] + r"[^.?!;]{0,40}$", flags),
         "echo_after": re.compile(d["echo"]["after"], flags),
         "echo_never": re.compile(d["echo"]["never_after"], flags),
@@ -150,7 +157,8 @@ def horizon_breaches(
     {"family", "label", "match"}; empty when it stays inside. Project
     language and present-day framing count in every world; dated names
     count only after `window_end` (None checks the undated families only).
-    A Facilitator text may name a modern scholar."""
+    A Facilitator text may name a modern scholar and may speak of the
+    evidence; record-talk counts only for the Representative."""
     if speaker not in SPEAKERS:
         raise ValueError(f"unknown speaker {speaker!r}; expected one of {SPEAKERS}")
     found: list[dict] = []
@@ -178,7 +186,8 @@ def horizon_breaches(
             elif mention.startswith("the ") and "century" in mention:
                 add("century", mention, mention.removeprefix("the "))
     c = _compiled()
-    for family in ("relative_time", "present_day", "project_language"):
+    undated = ("relative_time", "present_day", "project_language", "record_talk")
+    for family in undated:
         for label, pattern in c[family]:
             if m := pattern.search(text):
                 add(family, label, m.group(0))

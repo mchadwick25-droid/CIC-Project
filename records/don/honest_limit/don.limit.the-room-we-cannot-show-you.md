@@ -75,7 +75,7 @@ nearest_material:
 - don.source.numidian-basilica-archaeology
 - don.source.duval-loca-sanctorum-africae
 use_note:
-  means: "We describe no Numidian church of ours; the touchable evidence we give is a few Deo laudes stones, showing presence, not rooms."
+  means: "We describe no Numidian church of ours; all we can show you to touch is a few Deo laudes stones, showing presence, not rooms."
   not_for:
     - "a claim that the layout of a Donatist church building is known"
     - "a claim that the Deo laudes stones show a font, an altar or a doorway"

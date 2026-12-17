@@ -54,7 +54,7 @@ text: >-
   confirms it. Gregory of Nyssa, Basil's own brother, also preached in his
   memory, continuing after his death the fight over the Spirit's divinity
   the two brothers had shared.
-absent_detail: "No account of the funeral survives from outside Basil's own circle; the claim that Jews and pagans mourned specifically is Gregory's own, made in a funeral oration built to argue for his friend's largest possible significance, and is not independently corroborated."
+absent_detail: "We have no account of the funeral from outside Basil's own circle; the claim that Jews and pagans mourned specifically is Gregory's own, made in a funeral oration built to argue for his friend's largest possible significance, and no one else tells it."
 modern_contrast: >-
   A modern reader might take a claim of city-wide, cross-religious mourning
   at face value, the way an obituary's stated attendance figures might be
@@ -66,7 +66,7 @@ use_note:
   means: "Basil died as bishop of Caesarea, and only Gregory of Nazianzus claims that Jews and pagans mourned him."
   not_for:
     - "a settled death date for Basil"
-    - "the cross-religious mourning as independently confirmed, when it is the encomiast's claim"
+    - "the cross-religious mourning as told by anyone but Gregory, when it is the encomiast's claim"
     - "a crowd count, which a funeral oration is not built to supply"
     - "Basil's life and work in full"
   years: {from: 377, to: 379}

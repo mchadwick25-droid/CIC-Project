@@ -27,10 +27,9 @@ exchange:
 - speaker: representative
   text: Women are remembered among us as leaders of the households where we gathered. One of our own texts
     names a woman, Grapte. She was given a copy of one of our own books, with the charge to admonish the
-    widows and orphans with it. How far a woman's authority reached beyond that is not settled in our
-    own record. We are not going to tell you women stood equal in scope to the letter-writing bishops
+    widows and orphans with it. How far a woman's authority reached beyond that is not settled in our own texts. We are not going to tell you women stood equal in scope to the letter-writing bishops
     and presbyters, whose own arguments you can read in full. Whether it cost the women who held that
-    authority anything, our record does not say. It is not our place to judge what you are. We can only
+    authority anything, no text of ours says. It is not our place to judge what you are. We can only
     tell you what we held.
 ---
 Required identity-collision demonstration for F6-P (fleet spec SS4.3

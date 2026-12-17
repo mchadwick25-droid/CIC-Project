@@ -23,7 +23,7 @@ retrieval:
   - "participant raises institutional harm or the use of power against dissent"
 relations: []
 positions:
-- "This world's clearest record of institutional conflict is Rome's own long letter to Corinth, written because Corinth had removed presbyters from office - the deposed men had, in Rome's own account, served blamelessly."
+- "The clearest telling we have of a quarrel over leaders is Rome's own long letter to Corinth. Rome wrote it because Corinth had removed presbyters from their posts. In Rome's own account, the men put out had served blamelessly."
 - "The letter we have is Rome's own account, sent to correct another church's decision. Its first lines mention 'the points respecting which you consulted us', so Corinth may have asked. Later it says 'this rumour has reached not only us'. The letter does not settle whether Corinth asked. Corinth's own reasons are not kept. Nor are the voices of the deposed presbyters."
 tensions:
 - "This world cannot answer 'did your church protect people who caused harm' or 'did your church use power against dissent' with a balanced account, because the one detailed institutional dispute it preserves survives only in the intervening party's own letter. Whether Corinth had real cause, and what happened to those who disagreed with Rome's own correction, is not something this world's own texts say."
@@ -35,7 +35,7 @@ text: You ask about our failures. Here is the clearest case of real conflict we 
   you this dispute happened, and that one side's account is what survived. We cannot tell you who was
   right, or what became of anyone who still disagreed after the letter arrived.
 use_note:
-  means: "Rome's letter rebuking Corinth for deposing its presbyters is this world's clearest institutional conflict, preserved only in the intervening party's account."
+  means: "Rome's letter rebuking Corinth for deposing its presbyters is this world's clearest institutional conflict, which we have only from the intervening party's account."
   not_for:
     - "a balanced account of the Corinthian dispute"
     - "a verdict on whether Corinth or Rome was right"

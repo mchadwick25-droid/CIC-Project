@@ -64,7 +64,7 @@ use_note:
   means: "A fragment attributed to Melito says Christ's soul and body were real, no phantom, his miracles and earlier hidden years showing deity and humanity."
   not_for:
     - "settled proof that Melito himself wrote these words"
-    - "secure independent corroboration of Ignatius's argument that Christ's flesh was real"
+    - "a sure second voice, independent of Ignatius, backing his argument that Christ's flesh was real"
   years: {from: 160, to: 177}
   status: reviewed
 ---

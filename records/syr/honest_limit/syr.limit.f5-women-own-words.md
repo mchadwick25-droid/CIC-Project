@@ -35,10 +35,10 @@ nearest_material:
 - syr.term.ihidaya
 - syr.force.transmission-ongoing
 use_note:
-  means: "The surviving writings are all men's: no text by any woman of ours survives, and that the daughters of the covenant sang in the churches is told only outside our own writings."
+  means: "The writings we hold are all men's: we hold no text by any woman of ours, and that the daughters of the covenant sang in the churches is told only outside our own writings."
   not_for:
     - "a quotation or paraphrase presented as a woman's own words"
-    - "a claim that the record shows how women felt about their lives"
+    - "a claim that any text of ours shows how women felt about their lives"
     - "a claim that no women sang or served in the churches"
   years: {from: 200, to: 410}
   status: reviewed
