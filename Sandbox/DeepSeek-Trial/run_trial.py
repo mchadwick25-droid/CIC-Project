@@ -30,6 +30,7 @@ VOICE_PATTERN = "us.anthropic.claude-sonnet-4-6"
 GATE_PATTERN = "us.anthropic.claude-haiku-4-5"
 CHALLENGER = "deepseek.v3.2"
 ERGO_PATTERN = "us.amazon.ergo-1.0"
+ERGO_MAX_TOKENS = 8192  # the Ergo model card: reasoning is fixed and uses part of the output budget; keep >= 8192
 ENGINE_FLAGS = {"r27_enforce": True, "self_revision_enabled": True, "citation_attach_enabled": False, "streaming_enabled": False}
 CAP_CEILING_USD = 5.00
 
@@ -124,9 +125,10 @@ class Router:
     replayed from disk when the same request was already answered; voice
     calls (stream) to the client of the model the request names."""
 
-    def __init__(self, gate_client, voice_clients: dict, gate_dir: Path, log: list):
+    def __init__(self, gate_client, voice_clients: dict, gate_dir: Path, log: list, max_tokens: dict | None = None):
         self._gate = gate_client
         self._voice = voice_clients
+        self._max_tokens = max_tokens or {}
         self._dir = gate_dir
         self._log = log
         self.messages = self
@@ -151,6 +153,8 @@ class Router:
         return response
 
     def stream(self, **kwargs):
+        if kwargs["model"] in self._max_tokens:
+            kwargs = {**kwargs, "max_tokens": self._max_tokens[kwargs["model"]]}
         return _TimedStream(self._voice[kwargs["model"]].messages.stream(**kwargs), kwargs["model"], self._log)
 
 
@@ -192,7 +196,7 @@ def print_settings(args, questions, worlds) -> None:
     print(f"  region: {args.region}")
     print(f"  voice arms: {VOICE_PATTERN} (Bedrock Messages API, cache_control as the engine sends it); "
           f"{CHALLENGER} (Bedrock Converse, no cache points: Bedrock refuses them for this model); "
-          f"{ERGO_PATTERN} (Bedrock Converse, cache points on system)")
+          f"{ERGO_PATTERN} (Bedrock Converse, cache points on system, voice max_tokens {ERGO_MAX_TOKENS})")
     print(f"  gate model: {GATE_PATTERN}, answered once per question and replayed to the other arms")
     print(f"  engine flags: {json.dumps(ENGINE_FLAGS, sort_keys=True)}; voice max_tokens 2048 (engine default)")
     print(f"  items: {len(questions)} questions x 3 arms = {3 * len(questions)} voice answers")
@@ -284,7 +288,8 @@ def main() -> None:
             if (q["id"], arm) in done:
                 continue
             log: list = []
-            router = Router(anthropic_client, {voice_id: anthropic_client, challenger_id: converse_client, ergo_id: converse_cached}, gate_dir, log)
+            router = Router(anthropic_client, {voice_id: anthropic_client, challenger_id: converse_client, ergo_id: converse_cached}, gate_dir, log,
+                            max_tokens={ergo_id: ERGO_MAX_TOKENS})
             try:
                 row = answer_one(loaded, registry, router, model_id, gate_id, q)
             except guard.LiveTestCapReached:
