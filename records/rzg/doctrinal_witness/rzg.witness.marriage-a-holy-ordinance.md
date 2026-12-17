@@ -78,7 +78,7 @@ positions:
 tensions:
 - We say that marriage is no sacrament of the church, and our old rule left marriage cases to the Council.
   Yet our church still watched over marriage. The Consistory heard the parties in a marriage case and gave
-  the Council its advice. It also called quarrelling couples before it and urged them to live in peace. We
+  the Council its advice. It also called quarreling couples before it and urged them to live in peace. We
   hold both. Marriage belongs to the city's law, and the church still has a word for it.
 use_note:
   means: The Reformed cities held marriage a good and holy order of God, not a sacrament, open to clergy,

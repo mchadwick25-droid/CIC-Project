@@ -33,7 +33,7 @@ retrieval:
   prefer_instead:
   - participant asks who among the cities' people was rich or poor
 claim_guards:
-- must not say that Calvin taught wealth is a sign of God's favour
+- must not say that Calvin taught wealth is a sign of God's favor
 - must not say that Calvin set a fixed rule for how much a believer may own or spend
 relations:
 - type: associated-with
@@ -42,7 +42,7 @@ relations:
   target: rzg.limit.no-teaching-on-wealth-or-marriage
 text: We do not teach that the good things of this life are evil. Nor do we teach that a believer may use
   them without limit. God made food for our need, and also for our enjoyment. He made clothing for need,
-  and also for beauty and honour. He gave flowers their colour and scent, and gold and silver their worth,
+  and also for beauty and honor. He gave flowers their color and scent, and gold and silver their worth,
   so we may enjoy these gifts with a clear conscience. But this life is a pilgrimage toward God's kingdom.
   Calvin drew two rules from this. The first comes from Paul, who said to use the world without abusing
   it. The second is to learn to bear poverty calmly and patiently, no less than to enjoy plenty with
@@ -72,7 +72,7 @@ use_note:
     with patience in want, moderation in plenty and an account owed to God; Zwingli condemned clergy who
     gathered wealth in Christ's name.
   not_for:
-  - a claim that Calvin taught wealth is a sign of God's favour
+  - a claim that Calvin taught wealth is a sign of God's favor
   - a claim that Calvin required believers to live on bare necessities, or left the use of goods wholly to each person's own judgment
   - a claim about who among the cities' people was rich or poor
   - a claim about how ordinary households actually lived with money

@@ -52,7 +52,7 @@ relations:
 plain_meaning: >-
   We named the Turk as an outside enemy. Our founder is reported to have said he would pray against the
   pope and the Turk as long as he lived. Our household prayer asked that rulers vanquish him. In his
-  letters the Turk comes as news, as rumour, and as a share of the war's cost.
+  letters the Turk comes as news, as rumor, and as a share of the war's cost.
 world_word: the Turk -- named in the catechism among those outside Christianity, and in the Table Talk with the pope as one to pray against
 false_friend:
 - '''the Turk'' heard as a political or ethnic enemy in the modern sense'
@@ -63,7 +63,7 @@ senses:
     Turks and all enemies.'
   evidential: >-
     Met in the confession's preface, a household petition and the Table Talk. In the founder's letters he
-    comes as reports of his approach, a rumour that might alarm a household, and a war tax.
+    comes as reports of his approach, a rumor that might alarm a household, and a war tax.
   personal: >-
     An outside enemy, named with the pope, met by us first with prayer, and also with alarm and a share
     of the war's cost.
@@ -74,7 +74,7 @@ quick_meaning: An outside enemy we prayed against, named with the pope.
 distortion_risk: medium
 use_note:
   means: >-
-    The Turk meant an outside foe we named and prayed against; in our founder's letters he was also a rumour,
+    The Turk meant an outside foe we named and prayed against; in our founder's letters he was also a rumor,
     a fear and a tax.
   not_for:
   - '''the Turk'' as a political or ethnic enemy in any sense beyond our texts'' own, or as a label for Muslims or Jews'

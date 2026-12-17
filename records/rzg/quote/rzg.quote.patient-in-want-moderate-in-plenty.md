@@ -33,7 +33,7 @@ setting:
 use_note:
   means: Calvin teaches that believers must learn to bear poverty patiently and to enjoy plenty with moderation.
   not_for:
-  - a claim that Calvin taught wealth was a sign of God's favour
+  - a claim that Calvin taught wealth was a sign of God's favor
   - a claim that Calvin taught poverty was holier than plenty
   years:
     from: 1559

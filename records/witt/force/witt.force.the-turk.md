@@ -47,7 +47,7 @@ description: 'The Diet of 1530 was called "concerning measures against the Turk,
   outside (LC 2959-2961). Our founder said, "I will pray against the Pope and the Turk as long as I live" (TT
   3133-3134).
 
-  His letters show the Turk as news, rumour and cost. In November 1529 he praised Frederick Myconius at Gotha
+  His letters show the Turk as news, rumor and cost. In November 1529 he praised Frederick Myconius at Gotha
   for "praying against the Turks and the gates of hell, with your congregation." God, he wrote, had driven the
   Turks away "through a marvellous fright." In 1539 he wrote to all the clergy that "reports of the Turks''
   approach" had left them unsure what to believe. He called on all to arm themselves through prayer. He begged
@@ -60,7 +60,7 @@ description: 'The Diet of 1530 was called "concerning measures against the Turk,
   "sermon against the Turks" going to print. We name that writing, but we neither quote it nor describe what
   it argued.
 
-  This force came to us as a summons, a petition, a rumour and a tax. Its mark on how this world was formed
+  This force came to us as a summons, a petition, a rumor and a tax. Its mark on how this world was formed
   lies in prayer and in the naming of enemies. The Turk became one of the three named enemies of an embattled
   Christendom, beside the devil and the pope. He also set a war on the Diet''s agenda, beside the quarrel over
   religion, at the hour our princes confessed.'
