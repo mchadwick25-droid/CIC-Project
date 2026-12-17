@@ -20,9 +20,17 @@ MAP = {
         {"row_id": "r6", "work": "Sermons of the Western Churches", "source_file": "sermons.txt", "role": "tradition"},
         {"row_id": "r7", "work": "The Marburg Articles of 1529", "source_file": "marburg.txt", "role": "tradition"},
         {"row_id": "r8", "work": "The Philocalia of Origen", "source_file": "philocalia.txt", "role": "tradition"},
-        {"row_id": "r9", "work": "Gregory of Nyssa, Homilies on Ecclesiastes", "source_file": "nyssa.txt", "role": "tradition"},
+        {"row_id": "r9", "work": "Gregory of Nyssa, Homilies on Ecclesiastes", "author": "gregory_nyssa", "source_file": "nyssa.txt",
+         "role": "tradition"},
         {"row_id": "r10", "work": "Council of Nicaea, subscription lists, 325", "source_file": "nicaea.txt", "role": "tradition"},
         {"row_id": "r11", "work": "The Consensus Tigurinus", "source_file": "consensus.txt", "role": "tradition"},
+        # an author's volume that carries a work named for the man it answers, and that man's own work
+        {"row_id": "r12", "work": "Basil, Opera omnia, PG 29: Hexaemeron, Against Eunomius I-III", "author": "basil",
+         "source_file": "basil_pg29.txt", "role": "tradition"},
+        {"row_id": "r13", "work": "The First Apology", "author": "eunomius", "source_file": "eunomius.txt", "role": "context"},
+        # a work about two of the map's authors, by a third
+        {"row_id": "r14", "work": "Jerome, Lives of Illustrious Men: Basil, Gregory of Nyssa", "author": "jerome",
+         "source_file": "jerome.txt", "role": "context"},
     ] + [
         # common words: "Articles" and "Ecclesiastical" are carried by too many rows to name a work alone
         {"row_id": f"c{i}", "work": f"{title} {i}", "source_file": f"common{i}.txt", "role": "tradition"}
@@ -42,17 +50,17 @@ def library(tmp_path, monkeypatch):
     texts.mkdir()
     (maps / "test-census.yaml").write_text(yaml.safe_dump(MAP))
     for name in ("cr27_confutatio.txt", "mansi6.txt", "hymns.txt", "sermons.txt", "marburg.txt", "philocalia.txt",
-                 "nyssa.txt", "nicaea.txt", "consensus.txt"):
+                 "nyssa.txt", "nicaea.txt", "consensus.txt", "basil_pg29.txt", "eunomius.txt", "jerome.txt"):
         (texts / name).write_text("x")
     for i in range(15):
         (texts / f"common{i}.txt").write_text("x")
     (texts / "letters.txt").write_text("Dear friend,\nThe man from Zurich, Zwingli, wrote again.\n")
     monkeypatch.setattr(absence, "MAP_DIR", maps)
     monkeypatch.setattr(absence, "TEXTS_DIR", texts)
-    for fn in (absence.map_rows, absence._document_frequency):
+    for fn in (absence.map_rows, absence._document_frequency, absence._person_names):
         fn.cache_clear()
     yield
-    for fn in (absence.map_rows, absence._document_frequency):
+    for fn in (absence.map_rows, absence._document_frequency, absence._person_names):
         fn.cache_clear()
 
 
@@ -212,6 +220,63 @@ def test_a_records_own_in_copyright_wording_does_not_exempt_a_pre_1931_imprint()
 def test_a_copyrighted_modern_translation_is_credited_for_a_modern_imprint():
     records = _modern_source(edition="The 1981 translation is copyrighted and excluded", rights_status="in-copyright modern publication",
                              citation="A. Scholar, The Marburg Articles of 1529 (Baltimore: Hopkins, 1981)")
+    assert gates.gate_unvendored_but_mapped(records, {}, REGISTRY) == []
+
+
+def test_a_modern_translation_named_in_the_edition_text_does_not_exempt_the_ancient_work():
+    # cappadocian.source.basil-against-eunomius: its edition text called the only complete English
+    # translation copyrighted, and the gate took that as the record's own rights; its rights_status
+    # claims no copyright, so the record is for the ancient work, whose Greek the map lists.
+    records = _source(work="Basil, Against Eunomius (books 1-3; later books spurious, Widely Accepted)", author="Basil of Caesarea",
+                      edition="No open edition acquired -- the only complete English translation (2011) is copyrighted and excluded",
+                      rights_status="not applicable to the treatise itself - no text of it is vendored",
+                      citation="Basil of Caesarea, Against Eunomius (books 1-3)")
+    findings = gates.gate_unvendored_but_mapped(records, {}, REGISTRY)
+    assert len(findings) == 1 and "basil_pg29.txt" in findings[0]
+
+
+def test_a_work_named_for_the_man_it_answers_is_found_by_its_author_and_that_name():
+    # The opponent's name is the title's subject, not an author word to set aside.
+    records = _source(work="Basil, Against Eunomius", author="Basil of Caesarea")
+    findings = gates.gate_unvendored_but_mapped(records, {}, REGISTRY)
+    assert len(findings) == 1 and "basil_pg29.txt" in findings[0]
+
+
+@pytest.mark.parametrize("work, author", [
+    ("Against Eunomius", "Philostorgius"),  # the same subject by another author is another work
+    ("Eunomius, the Apology for the Apology", "Eunomius of Cyzicus"),  # one shared word that names no person
+    # the title is more than the one name, so the same-author rule does not apply, and Eunomius is its one word the row carries
+    ("Basil, Against Eunomius and the Sabellians, with the Anomoean creed", "Basil of Caesarea"),
+])
+def test_a_shared_name_alone_does_not_name_another_work(work, author):
+    records = _source(work=work, author=author)
+    assert gates.gate_unvendored_but_mapped(records, {}, REGISTRY) == []
+
+
+def test_a_title_that_shares_only_its_subjects_names_with_a_row_by_another_author_names_another_work():
+    # A study of Basil and Gregory of Nyssa is not Jerome's Lives, which names the same two men.
+    records = _source(work="Basil and Gregory of Nyssa", author="A. Historian", rights_status="public-domain")
+    assert gates.gate_unvendored_but_mapped(records, {}, REGISTRY) == []
+
+
+@pytest.mark.parametrize("rights_status", [
+    # rzg.source.ecclesiastical-ordinances-1541: the copyright clause is about another edition
+    "public-domain; 1871 imprint, as recorded in cic/texts/REGISTRY.yaml. A 1977 modern translation of the Articles "
+    "exists in a modern series (in-copyright); it is not vendored and no record rests on it",
+    # cappadocian.source.evagrius-ponticus-cappadocian-formation-fact: copyright named only to deny it
+    "not applicable in the ordinary sense -- no text exists to hold rights over; this row records a documentary fact, "
+    "not a copyrighted or public-domain work.",
+    "not a copyrighted or public-domain work: a documentary fact",
+])
+def test_a_rights_status_that_does_not_claim_copyright_for_what_the_record_cites_does_not_exempt_it(rights_status):
+    records = _modern_source(rights_status=rights_status, citation="A. Scholar, The Marburg Articles of 1529")
+    findings = gates.gate_unvendored_but_mapped(records, {}, REGISTRY)
+    assert len(findings) == 1 and "marburg.txt" in findings[0]
+
+
+def test_a_copyright_claim_that_says_not_about_something_else_still_exempts():
+    records = _modern_source(rights_status="in-copyright, not vendored",
+                             citation="A. Scholar, The Marburg Articles of 1529 (Oxford 2005)")
     assert gates.gate_unvendored_but_mapped(records, {}, REGISTRY) == []
 
 

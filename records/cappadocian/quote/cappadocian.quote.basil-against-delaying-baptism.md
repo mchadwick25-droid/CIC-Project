@@ -20,16 +20,16 @@ confidence:
     (endnote 646, '§5.'), but it survives in this vendored file only as a quotation embedded inside the
     Prolegomena's own 'Works: Homiletical' survey (div1 Prolegomena > div2 Works > div3 Homiletical) - the
     homily itself has no standalone div anywhere in npnf208_basil-letters-select-works.xml, unlike the
-    Hexaemeron homilies or De Spiritu Sancto, which are fully vendored as their own divisions. This is a
-    different, more favorable gap than cappadocian.source.basil-against-eunomius documents for the
+    Hexaemeron homilies or De Spiritu Sancto, which are fully vendored as their own divisions. Within npnf208
+    this is a more favorable case than cappadocian.source.basil-against-eunomius documents for the
     three-book treatise: there, the Prolegomena only discusses the work in third-person summary with no
     quotation at all; here, real quoted, translated, section-numbered sermon prose is genuinely present -
     just as a curated excerpt rather than the homily's complete text. The text is checked directly against
     what the vendored file prints, but what the file prints is itself the NPNF editor's own selected
-    citation of Basil's homily, not the homily's own complete, independently-checkable text (which is not
-    vendored at all, per world_core's own caution and this world's established verification_state mapping:
-    A-grade direct primary-text access is verified-direct; content resting on a citing authority's own
-    selection/quotation is verified-via-authority). That is why this record's verification_state is
+    citation of Basil's homily, not the homily's own complete, independently-checkable text (its Greek is
+    vendored in Migne, PG 31, cic/texts/basil_opera-omnia-pg31-grc-lat_migne1857.txt, from file line 31840,
+    and is not checked here; under this world's verification_state mapping, content resting on a citing
+    authority's own selection is verified-via-authority). That is why this record's verification_state is
     verified-via-authority."
 sources:
 - source_id: cappadocian.source.basil-antiphonal-psalmody-baptismal-letters
@@ -83,9 +83,9 @@ baptism." A structural check (`grep -n 'div1'`) shows this file's only
 top-level divisions are Title Page, Preface, Genealogical/Chronological
 Tables, Prolegomena (id="vi"), De Spiritu Sancto, The Hexaemeron, The
 Letters, and Indexes - there is no "Homily XIII" or "On Holy Baptism"
-div anywhere, so, like cappadocian.source.basil-against-eunomius's
-three-book treatise, this homily's complete text was never vendored on
-its own.
+div anywhere, so this homily's complete text is not in that file. The
+three-book treatise of cappadocian.source.basil-against-eunomius is not
+in that file either; its Greek is in PG 29.
 
 Unlike that treatise, though, the Prolegomena does not just summarize
 Homily XIII in the third person - it quotes it. Lines 7017-7024 (para
@@ -107,10 +107,12 @@ makes, rather than splicing two separately-numbered sections into one
 field.
 
 Checked per the build brief's step 4: `ls cic/texts/ | grep -i basil`
-turns up `basil_address-to-young-men_padelford1902.txt`,
-`basil_ascetic-works-longer-shorter-rules_clarke1925.txt`, and
-`morison_st-basil-and-his-rule_1912.txt` alongside the NPNF volume; none
-of the three concerns baptismal delay (young-men is on classical
+turns up, for Basil, `basil_address-to-young-men_padelford1902.txt`,
+`basil_ascetic-works-longer-shorter-rules_clarke1925.txt`,
+`morison_st-basil-and-his-rule_1912.txt`, and Migne's Greek volumes
+`basil_opera-omnia-pg29-grc-lat_migne1857.txt` and
+`basil_opera-omnia-pg31-grc-lat_migne1857.txt`, alongside the NPNF
+volume. None of the first three concerns baptismal delay (young-men is on classical
 literature for students, the ascetic rules govern monastic life, and the
 Morison volume is a modern secondary study). A file-wide sweep for
 `viaticum|eleventh hour|delay.*baptism|postpon.*baptism|hour of death`
@@ -122,8 +124,10 @@ to a bishopric, not about deathbed baptism of ordinary believers; line
 the hour of death," a penance question, not a baptism one; line 26901
 ("the hour of death, the imminent sentence of God") is inside an
 unrelated letter of consolation to a fallen virgin meditating on her own
-mortality, not a baptism argument. No other Basil-on-delayed-baptism
-material exists in the vendored corpus.
+mortality, not a baptism argument. The whole homily is in Greek in PG 31
+(`cic/texts/basil_opera-omnia-pg31-grc-lat_migne1857.txt`, Homily XIII
+from file line 31840); it is not read here, and the English quoted above
+is the NPNF editors' excerpt.
 
 Normalization: the source hard-wraps prose and double-spaces after
 periods (e.g. "baptism.  Has thy prime"); normalized to single spaces

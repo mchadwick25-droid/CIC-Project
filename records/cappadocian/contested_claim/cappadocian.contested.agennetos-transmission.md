@@ -21,8 +21,9 @@ sources:
   locus: "survives only as quoted inside Gregory of Nyssa's own refutation - no independent text exists
     to verify against, per this source's own divergence_note"
 - source_id: cappadocian.source.basil-against-eunomius
-  locus: "the treatise is named, not held: it has no vendored file. Its existence and general
-    anti-Eunomian argument are Widely Accepted; the Prolegomena in npnf208 summarizes it"
+  locus: "the treatise as a whole, not read here: its Greek is vendored in PG 29 and no passage of it
+    is checked for this claim. Its existence and general anti-Eunomian argument are Widely Accepted;
+    the Prolegomena in npnf208 summarizes it"
 - source_id: cappadocian.source.gregory-nyssa-against-eunomius
   locus: "the continuing refutation, completed after Basil's death. The Answer to Eunomius' Second Book, in this work, quotes Basil's
     own words ('We call the Universal Deity ... imperishable and ungenerate ... and we arrive at these names
@@ -36,9 +37,10 @@ held_against:
 - Beyond Eunomius' one intact surviving work, the First Apology, his position reaches this world's own
   record almost entirely through his refuters - the Apology for the Apology survives only as quoted
   inside Gregory of Nyssa's own refutation, with no independent text to check it against
-- Basil's own three-book Against Eunomius, the fight's opening full-scale refutation, has no vendored
-  file - its content is known here through the Prolegomena's scholarly summary and through the words of
-  Basil that Gregory of Nyssa quotes, not through a checked primary text of the treatise
+- Basil's own three-book Against Eunomius, the fight's opening full-scale refutation, is held in
+  Migne's Greek (PG 29), which is not yet checked here - its content is known here through the
+  Prolegomena's scholarly summary and through the words of Basil that Gregory of Nyssa quotes, not
+  through a checked primary text of the treatise
 - This world's own working summary of Eunomius - "he claims to know God as God knows himself" - is
   itself hostile paraphrase, carried as such by the lexicon entry it is drawn from (Doc_06 entry 16),
   not a statement Eunomius' own surviving Apology makes in those words
@@ -53,8 +55,8 @@ concedes: >-
   summary drawn from them, represent the whole of a position whose second work and whose entire
   refutation-context survive only through the opponents who were trying to defeat it.
 divergence_partners:
-- A structurally similar Author Gravity disclosure is carried in this fleet at hal.contested.marcella-
-  agency, where the single most consequential source for the strongest claim is entirely the opposing
+- A structurally similar Author Gravity disclosure is carried in this fleet at
+  hal.contested.marcella-agency, where the single most consequential source for the strongest claim is entirely the opposing
   or framing author's own words. This claim's held_against is this world's own version of that same
   discipline - the deepest Author Gravity constraint on this world's anti-Eunomian material is that the
   losing side speaks almost nowhere in its own voice.
@@ -90,11 +92,11 @@ meaning-dispute or a scope-dispute - closer in kind to an Author Gravity flag th
 what a term means or how far its reach extends. This record names that mismatch rather than forcing
 agennētos's own contest type into one of the four labels it does not actually fit.
 
-cappadocian.source.basil-against-eunomius has no vendored file; npnf208's Prolegomena summarizes the
-treatise. This record cites it accordingly - the historical fact of the treatise and its argument,
-Widely Accepted, not a checked primary text. Basil's own words on the names "ungenerate" and
-"imperishable" are carried through Gregory of Nyssa's quotation of them. cappadocian.source.gregory-
-nyssa-against-eunomius, by contrast, genuinely is verified-via-authority per its own current record and
+cappadocian.source.basil-against-eunomius is held in Migne's Greek (PG 29), which is not yet
+checked here; npnf208's Prolegomena summarizes the treatise. This record cites it accordingly - the
+historical fact of the treatise and its argument, Widely Accepted, not a checked primary text. Basil's own words on the names "ungenerate" and
+"imperishable" are carried through Gregory of Nyssa's quotation of them.
+cappadocian.source.gregory-nyssa-against-eunomius, by contrast, genuinely is verified-via-authority per its own current record and
 is cited as such, not downgraded by association. Eunomius' confession of 383 (Doc_02 §1.5: "survives
 independently") is named here for completeness but not carried in sources[] above - it has not been
 independently located as a vendored text this session (cappadocian.source.eunomius-confession-of-383's

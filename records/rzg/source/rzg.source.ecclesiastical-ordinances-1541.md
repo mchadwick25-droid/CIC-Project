@@ -29,4 +29,4 @@ citation: Geneva city council and John Calvin, John Calvin's 'Ecclesiastical Ord
 kind: vendored
 shelf_row: calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871--ordonnances-ecclesiastiques-1541-and-1561
 ---
-Consistory authority-structure claims (Doc_01 SS5 Strand Determination limb 2), no claim rests on this text yet (Confidence E). T1's own Geneva pole (the Consistory's own founding instrument) currently rests on Doc_01's general historical account rather than this text directly.
+Consistory authority-structure claims (Doc_01 SS5 Strand Determination limb 2). One locus is cited: the rule that marriage cases belong to the Council, with the Consistory hearing the parties, as kept in the Ordinances of 1561 (file lines 7812-7818), in rzg.limit.no-teaching-on-wealth-or-marriage. T1's own Geneva pole (the Consistory's own founding instrument) currently rests on Doc_01's general historical account rather than this text directly.
