@@ -966,7 +966,13 @@ Status: CLOSED. Owner: this world's build thread.
 
 Status: CLOSED. Owner: this world's build thread.
 
-## OG-39. The voice-and-stance section does not show the gain in this world, 2026-12-17.
+## OG-39. The card intro reads under the limit, 2026-12-17.
+
+The card intro is 8.1 grade, reading ease 53.4 (was 11.7 / 32.5). Shorter wordings dropped "senatorial fortune" or who spent it, which the independent review named as blocking. The card summary also still fails (9.4 / 57.5). Record: `Build/Ministry/Operations/Audits/2026-12-17_doorway-card-intro-readability/README.md`.
+
+Status: OPEN for the limit. Owner: this world's build thread.
+
+## OG-40. The voice-and-stance section does not show the gain in this world, 2026-12-17.
 
 Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world's passage comes from the old app prompt (sha256 `4be9c73e…`, NL bounds), cleaned to the horizon rule and the record-talk ruling. The Opus review in round 1 did not approve it (4 blocking findings); round 2 approved it (`Review-Artifacts/hal_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`). Two points from the review:
 - The doubt about Jerome's mastery of Hebrew is a modern scholars' doubt, so the passage no longer voices it. `hal.contested.hebrew-fluency` already carries it on the scholars' side.

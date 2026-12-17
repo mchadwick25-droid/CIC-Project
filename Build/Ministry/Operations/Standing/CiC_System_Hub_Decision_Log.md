@@ -7806,7 +7806,7 @@ This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance
   Each stays without the section, and the numbers went to the PM session. The records and packages are unchanged.
 - **Across the three**, answers with the section answered the question less directly (−0.35, −0.60 to −0.12) and went less deep (−0.27, −0.48 to −0.07).
 - **Of the six old-prompt worlds**, only syr and pahc show the gain.
-- **Gap entries:** desert OG-59, hal OG-39 and ijc 60. The scholars'-side doubts the reviews named are already carried by `hal.contested.hebrew-fluency` and `ijc.contested.damasine-decretals`.
+- **Gap entries:** desert OG-59, hal OG-40 and ijc 60. The scholars'-side doubts the reviews named are already carried by `hal.contested.hebrew-fluency` and `ijc.contested.damasine-decretals`.
 
 ## 2026-12-17 - Voice and stance, round 3: gallic and witt go live; cappadocian, don, lpc and rzg do not
 
@@ -7822,7 +7822,7 @@ This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance
 - **Gap entries:**
   - cappadocian OG-73.
   - don OG-68, plus OG-69, a flagged change order on two wrong lines in its identity and Permanent Prompt.
-  - gallic OG-58, lpc OG-174, rzg 96 and witt OG-104.
+  - gallic OG-58, lpc OG-174, rzg 97 and witt OG-107.
 
 ## 2026-12-17 - Voice and stance: the eight worlds without the gain keep their current prompts (project lead)
 
@@ -7831,11 +7831,11 @@ This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance
 - **What it covers.** Eight worlds showed no gain in the blind test: alx, desert, hal, ijc, cappadocian, don, lpc and rzg. They stay without the voice-and-stance section, and their compiled prompts stay as they are today. Their gap entries are closed under this ruling:
   - alx OG-58
   - desert OG-59
-  - hal OG-39
+  - hal OG-40
   - ijc 60
   - cappadocian OG-73
   - don OG-68
   - lpc OG-174
-  - rzg 96
+  - rzg 97
 - **What carries the section.** syr, pahc, gallic and witt carry it, because each met the filed rule.
 - **The don identity lines.** don OG-69 (the accusation placed on Caecilian rather than Felix, and the "bishop" label) moves to the engine-fixes session, which already holds that fix.
