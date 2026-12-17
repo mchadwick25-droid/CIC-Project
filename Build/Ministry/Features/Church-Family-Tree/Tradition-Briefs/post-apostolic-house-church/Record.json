@@ -1,6 +1,6 @@
 {
   "kind": "tradition",
-  "parts": null,
+  "parts": 3,
   "rounds": [
     {
       "stage": "plan",
@@ -9,21 +9,41 @@
     {
       "stage": "plan",
       "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
     }
   ],
   "outcome": "",
   "usage": {
-    "author": 613560,
+    "author": 986703,
     "plan-seeker": 141594,
     "plan-skeptic": 142031,
     "plan2-seeker": 141004,
-    "plan2-skeptic": 141547
+    "plan2-skeptic": 141547,
+    "source-check": 342160,
+    "claims-check": 228167,
+    "seat-scholar": 163045,
+    "seat-pastor": 161084,
+    "seat-teacher": 158744,
+    "seat-reassessing": 159886,
+    "seat-seeker": 156264,
+    "seat-skeptic": 159228
   },
   "reported": {
     "author": 279386,
     "plan-seeker": 141594,
     "plan-skeptic": 142031,
     "plan2-seeker": 141004,
-    "plan2-skeptic": 141547
+    "plan2-skeptic": 141547,
+    "source-check": 342160,
+    "claims-check": 228167,
+    "seat-scholar": 163045,
+    "seat-pastor": 161084,
+    "seat-teacher": 158744,
+    "seat-reassessing": 159886,
+    "seat-seeker": 156264,
+    "seat-skeptic": 159228
   }
 }
