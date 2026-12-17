@@ -1,0 +1,34 @@
+{
+ "item_id": "G042",
+ "reader": "R2",
+ "work": {
+  "title": "Sermons on Selected Lessons of the New Testament (Sermones ad populum, NPNF selection)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "On the words of the Gospel, Matt. xvii. 21, ‘How oft shall my brother sin against me,’ etc.",
+ "text_before": "the Truth doth not speak falsely; Christ neither deceiveth, nor is deceived, and He hath said at the close of the parable, “So likewise shall your Father which is in heaven do unto you.” Thou findest a Father, imitate thy Father. For if thou wilt not imitate Him, thou art devising to be disinherited. “So likewise” then “shall My heavenly Father do also unto you, if ye from your hearts forgive not every one his brother their trespasses.” Say not with the tongue, “I forgive,” and put off to forgive in the heart; for by His threat of vengeance God showeth thee thy punishment. God knoweth where thou speakest. Man can hear thy voice; God looketh into thy conscience. If thou sayest, I forgive; forgive. Better is it that thou shouldest be violent in words, and forgive in the heart, than in words be soft, and in the heart relentless.",
+ "passage": "8. Now then unruly boys will beg, and take it hard to be beat taking exception against us when we wish to chastise them after this fashion. “I have sinned, but forgive me.” Well, I have forgiven, and he sins again. “Forgive me,” he cries, and I have forgiven him. He sins a third time. “Forgive me,” he cries, and a third time I have forgiven him. Now then the fourth time let him be beat. And he will say, “What! have I tired you out to seventy-seven times?” Now if by such exceptions the severity of discipline sleep, upon the suppression of discipline wickedness will rage with impunity. What then is to be done? Let us reprove with words, and if need be with scourges; but let us withal forgive the sin, and cast away the remembrance of it from the heart. For therefore did the Lord add, “from your hearts,” that though through affection discipline be exercised, gentleness might not depart out of the heart. For what is so kind and gentle as the surgeon with his knife? He that is to be cut cries, yet cut he is; he that is to be cauterized cries, but cauterized he is. This is not cruelty; on no account let that surgeon’s treatment be called cruelty. Cruel he is against the wounded part that the patient may be cured; for if the wound be softly dealt with, the man is lost. Thus then would I advise, my Brethren, that we love our brethren, howsoever they may have sinned against us; that we let not affection toward them depart out of our hearts, and that when need is, we exercise discipline toward them; lest by the relaxation of discipline, wickedness increase, and we begin to be accused on God’s behalf, for it has been read to us, “Them that sin rebuke before all, that others also may fear.” Certainly, if one, as is the only true way, distinguishes the times, and so solves the question, all is true. If the sin be in secret, rebuke it in secret. If the sin be public and open, rebuke it publicly that the sinner may be reformed; and “that others also may fear.”",
+ "text_after": "Sermon XXXIV. [LXXXIV. Ben.] On the words of the Gospel, Matt. xix. 17, “If thou wouldest enter into life, keep the commandments.” 1. The Lord said to a certain young man, “If thou wilt enter into life, keep the commandments.” He did not say, “If thou wilt enter into life eternal,” but “If thou wilt enter into life;” laying down that as life, which is to be life eternal. Let us first then set forth the value of the love of this life. For even this present life, under whatever circumstances, is loved; and men fear and dread to end it of whatever kind it be; however full of trouble and misery. Hence may we see, hence consider, how the life eternal should be loved; when this life so miserable, and which must sometime come to an end, is loved so much. Consider, Brethren, how greatly should that life be",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine",
+   "to_whom": "his hearers, addressed as Brethren",
+   "occasion": "a sermon on how often to forgive a brother who sins against you",
+   "answers": "the plea of unruly boys who ask forgiveness again and again to escape being beaten"
+  },
+  "claim": "The passage shows that Augustine says to correct with words, or with blows if need be, yet to forgive in the heart, as a surgeon cuts from kindness."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

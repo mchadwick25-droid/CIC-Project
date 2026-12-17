@@ -1,0 +1,34 @@
+{
+ "item_id": "G113",
+ "reader": "R4",
+ "work": {
+  "title": "Sermons on Selected Lessons of the New Testament (Sermones ad populum, NPNF selection)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "The tenth chapter of the Gospel of John. Of the shepherd, and the hireling, and the thief.",
+ "text_before": "but I am not hereby justified. But He That judgeth me is the Lord.” My conscience is not therefore good, because ye praise it. For how praise ye what ye do not see? Let Him praise, who seeth; yea let Him correct, if He seeth ought there which offendeth His Eyes. For I too do not say that I am perfectly whole; but I beat my breast, and say to God, “Be merciful, that I sin not.” Yet I do think, for I speak in His Presence, that I seek nothing from you, but your salvation; and constantly do I groan over the sins of my brethren, and I suffer distress, and am tormented in mind, and often do I reprove them; yea, I never cease reproving them. All who remember what I say are witnesses, how often my brethren who sin have been reproved, and earnestly reproved, by me.",
+ "passage": "15. I am now treating of my counsel with you, holy Brethren. In Christ’s Name ye are the people of God, ye are a Catholic people, ye are members of Christ; ye are not divided from unity. Ye are in communion with the members of the Apostles, ye are in communion with the memories of the Holy Martyrs, who are spread over the whole world, and ye belong to my cure, that I may render a good account of you. Now my whole account, what it is ye know. “Lord, Thou knowest that I have spoken, Thou knowest that I have not kept silence, Thou knowest in what spirit I have spoken, Thou knowest that I have wept before Thee, when I spake, and was not heard.” This I imagine is my whole account. For the Holy Spirit by the prophet Ezekiel hath given me sure hope. Ye know this passage concerning the watchman; “O son of man,” saith He, “I have set thee a watchman unto the house of Israel; if when I say unto the wicked, O wicked man, thou shalt die the death, thou dost not speak;” that is (for I speak to thee that thou mayest speak), “if thou dost not announce it, and the sword,” that is, what I have threatened on the sinner, “come, and take him away; that wicked man indeed shall die in his iniquity; but his blood will I require at the watchman’s hand.”",
+ "text_after": "Why? Because he did not speak. “But if the watchman see the sword coming, and blow the trumpet,” that he may fly, and he took not to himself, that is, amend not himself, that it find him not in the punishment which God threateneth, and “the sword shall come and take any one away; that wicked man indeed shall die in his iniquity; but thou,” saith He, “hast delivered thine own soul.” And in that place of the Gospel, what else saith He to the servant? when he said, “Lord, I knew Thee to be a” difficult or “hard Man, in that Thou reapest where Thou hast not sowed, and gatherest where Thou hast not strawed; and I was afraid, and went and hid Thy talent in the earth, lo, Thou hast that is Thine.” And He said, “‘Thou wicked and slothful servant,’ because thou knewest Me to be a",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine",
+   "to_whom": "his hearers, addressed as holy Brethren",
+   "occasion": "a sermon on John 10, the shepherd, the hireling and the thief",
+   "answers": "his hearers' praise of his conscience"
+  },
+  "claim": "The passage shows that Augustine says his hearers belong to his care so that he can give an account of them, and that he wept when he was not heard."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

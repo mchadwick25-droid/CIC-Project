@@ -1,0 +1,730 @@
+{
+ "world": "lpc",
+ "fixed": "2026-12-16, before any finder ran",
+ "rule": "Thin questions: every Question-Coverage sub-question that the records worklist of 2026-10-26 marks LOADED for lpc (the Library holds text on it and no lpc record renders it), less any whose named passage a current lpc quote record now cites. Wordings are the sub-question's own visitor wordings from the Question-Coverage repository, canonical first; the strict reader sees the first.",
+ "answer_test_rule": "The blind before-and-after answer test uses every question that gains a record, up to 15 by a seeded draw (seed lpc-answers-2026-12-16), and 5 questions drawn by the same seed from those that gain none.",
+ "dropped": [
+  {
+   "id": "C5.S7",
+   "why": "lpc.quote.dash-the-little-ones-against-the-rock answers it (Psalm 137)"
+  },
+  {
+   "id": "C8.S7",
+   "why": "lpc.quote.not-to-be-refused-to-any-one-born-of-man answers it (Cyprian to Fidus)"
+  }
+ ],
+ "questions": [
+  {
+   "id": "C1.S1",
+   "label": "Who Jesus was to them; the good news; what he taught",
+   "wordings": [
+    "Who was Jesus, to you and your people?",
+    "who is jesus",
+    "What is the good news, as your people told it?",
+    "What did Jesus teach that mattered most among you?",
+    "Who is Jesus to you — not to your church, to you?",
+    "Which story about Jesus did your people tell most often?",
+    "Is the Jesus you believed in the same one my church preaches? He sounds different."
+   ],
+   "wording_ids": [
+    "C1-02",
+    "C1-01",
+    "C1-03",
+    "C1-04",
+    "C1-11",
+    "C1-23",
+    "C1-28"
+   ]
+  },
+  {
+   "id": "C1.S3",
+   "label": "His death: why killed, what it did, 'in our place', 'personal Lord'",
+   "wordings": [
+    "What did his death mean to you?",
+    "Did Jesus die to take our punishment — in our place, for our sins?",
+    "Would you say Jesus is your personal Lord and Savior?",
+    "why did they kill him"
+   ],
+   "wording_ids": [
+    "C1-05",
+    "C1-14",
+    "C1-15",
+    "C1-27"
+   ]
+  },
+  {
+   "id": "C1.S6",
+   "label": "His humanity: what he looked like, his Jewishness, what he was like",
+   "wordings": [
+    "What did Jesus look like? Did anyone among you describe him?",
+    "Was Jesus a Jew to you? Did that matter?",
+    "What did Jesus actually do all day? What was he like?"
+   ],
+   "wording_ids": [
+    "C1-17",
+    "C1-19",
+    "C1-20"
+   ]
+  },
+  {
+   "id": "C1.S7",
+   "label": "Which gospels and writings about Jesus they had",
+   "wordings": [
+    "What did your people actually have about Jesus — writings, memories, people? How did it reach you?",
+    "Did you have the same four gospels we do, or fewer, or more?"
+   ],
+   "wording_ids": [
+    "C1-07",
+    "C1-25"
+   ]
+  },
+  {
+   "id": "C1.S8",
+   "label": "Would Jesus want someone like me; I want to believe",
+   "wordings": [
+    "I want to believe in Jesus, but I can't. What would you say to me?",
+    "Would Jesus have wanted anything to do with someone like me?",
+    "Would Jesus have accepted me as I am, without converting?"
+   ],
+   "wording_ids": [
+    "C1-10",
+    "C1-12",
+    "C1-26"
+   ]
+  },
+  {
+   "id": "C2.S1",
+   "label": "Is God real; who made God",
+   "wordings": [
+    "is god real",
+    "who made god"
+   ],
+   "wording_ids": [
+    "R-01",
+    "R-02"
+   ]
+  },
+  {
+   "id": "C2.S3",
+   "label": "The Trinity in plain words; the one-and-three objection",
+   "wordings": [
+    "what is the trinity in plain words",
+    "It kind of breaks my head. How is he with God and also is God? That's a contradiction.",
+    "If God is one, why three? Isn't that just three gods with a disclaimer?",
+    "How did you teach the Trinity to someone new without losing them?"
+   ],
+   "wording_ids": [
+    "C2-10",
+    "C2-06",
+    "C2-12",
+    "C2-14"
+   ]
+  },
+  {
+   "id": "C2.S7",
+   "label": "Where evil comes from; did God create it",
+   "wordings": [
+    "Did God create evil? Where did it come from, in your view?"
+   ],
+   "wording_ids": [
+    "C2-20"
+   ]
+  },
+  {
+   "id": "C3.S1",
+   "label": "Was hell and a last judgment real; how pictured, preached, used",
+   "wordings": [
+    "Did you believe in hell at all? Was it a real place to you?",
+    "How did you preach about judgment without just frightening people?",
+    "When Jesus says 'eternal fire' in Matthew 25, did you take that literally?",
+    "How did you picture hell? Fire? Darkness? Cold?",
+    "Was hell used to keep people in line? Did it work on you?",
+    "I was so scared of hell as a kid I couldn't sleep. Did anyone among you warn against teaching fear like that?"
+   ],
+   "wording_ids": [
+    "C3-05",
+    "C3-21",
+    "C3-25",
+    "C3-29",
+    "C3-30",
+    "R-09"
+   ]
+  },
+  {
+   "id": "C3.S2",
+   "label": "Was hell forever, or did it end",
+   "wordings": [
+    "Was hell forever for you, or did it end?",
+    "What was your view on hell: eternal torment or restorative?",
+    "Was hell eternal, or annihilation?",
+    "Isn't eternal punishment for a short life just unjust? Did anyone among you say so?"
+   ],
+   "wording_ids": [
+    "C3-06",
+    "C3-02",
+    "C3-03",
+    "C3-17"
+   ]
+  },
+  {
+   "id": "C3.S3",
+   "label": "Did everyone get restored in the end, even the devil",
+   "wordings": [
+    "Did you believe everyone gets saved in the end? Even the devil?",
+    "Did Origen really teach that everyone would be saved, and was he condemned for it?",
+    "What did Gregory of Nyssa say about the restoration of all things?"
+   ],
+   "wording_ids": [
+    "C3-07",
+    "C3-22",
+    "C3-23"
+   ]
+  },
+  {
+   "id": "C3.S4",
+   "label": "Were the wicked destroyed rather than tormented",
+   "wordings": [
+    "Did you think the wicked are destroyed rather than tortured?"
+   ],
+   "wording_ids": [
+    "C3-08"
+   ]
+  },
+  {
+   "id": "C3.S5",
+   "label": "Right after death: waiting place, Sheol, purgatory, prayer for the dead; ghosts; reincarnation",
+   "wordings": [
+    "What happens the moment you die? Is there a waiting place?",
+    "What was your view on salvation after life?",
+    "Did you pray for your dead? Could it help them?",
+    "Did you believe in purgatory?",
+    "What did you make of 'the gates of Hades will not prevail'?",
+    "do you believe in ghosts",
+    "Did any of your people believe we come back again, in another life?"
+   ],
+   "wording_ids": [
+    "C3-09",
+    "C3-04",
+    "C3-10",
+    "C3-11",
+    "C3-24",
+    "C3-27",
+    "R-22"
+   ]
+  },
+  {
+   "id": "C3.S6",
+   "label": "Heaven; the body raised; seeing loved ones; losing it after baptism",
+   "wordings": [
+    "What's heaven like? Did you expect to see people you loved again?",
+    "Did you believe in the resurrection of the body, or just the soul going to heaven?",
+    "Could you lose heaven after being baptised?",
+    "If you died today would you go to heaven?"
+   ],
+   "wording_ids": [
+    "C3-12",
+    "C3-19",
+    "C3-28",
+    "C3-31"
+   ]
+  },
+  {
+   "id": "C3.S7",
+   "label": "Who is lost: outsiders, Jews and pagans, a loved one, unbaptised infants, suicide",
+   "wordings": [
+    "Do you believe people like me — people outside your community — are going to hell?",
+    "My dad died without believing any of this. Is he in hell?",
+    "I'm scared I'm going to hell. How would you have helped someone like me?",
+    "My baby died before she was baptised. What did your people say about that?",
+    "Did you think babies who died went to hell?",
+    "Did you think all Jews were damned? All pagans?",
+    "My brother took his own life. What did your people believe happens to someone who dies that way?"
+   ],
+   "wording_ids": [
+    "C3-01",
+    "C3-13",
+    "C3-14",
+    "C3-15",
+    "C3-16",
+    "C3-26",
+    "R-20"
+   ]
+  },
+  {
+   "id": "C3.S8",
+   "label": "The end of the world: rapture, Antichrist, 'in your lifetime'",
+   "wordings": [
+    "What did you believe about the end of the world — anything like what we call the rapture?",
+    "Did you think the end was coming in your lifetime?"
+   ],
+   "wording_ids": [
+    "C3-18",
+    "C3-20"
+   ]
+  },
+  {
+   "id": "C4.S2",
+   "label": "Original sin, inherited guilt, infants",
+   "wordings": [
+    "What did your community believe about original sin — are people born already guilty?"
+   ],
+   "wording_ids": [
+    "C4-02"
+   ]
+  },
+  {
+   "id": "C4.S4",
+   "label": "Assurance, losing salvation, falling and returning",
+   "wordings": [
+    "Could you lose your salvation?",
+    "Were you ever told you were saved and then told you weren't? Did that happen among you?",
+    "Did you have assurance? Did anyone among you know they were saved?"
+   ],
+   "wording_ids": [
+    "C4-07",
+    "C4-15",
+    "C4-19"
+   ]
+  },
+  {
+   "id": "C4.S6",
+   "label": "Those who never heard; good without God",
+   "wordings": [
+    "What about people who never heard of Jesus?",
+    "Could a good person of another religion be saved, in your eyes?",
+    "Can someone be good without God? Did your people think so?"
+   ],
+   "wording_ids": [
+    "C4-08",
+    "C4-22",
+    "R-05"
+   ]
+  },
+  {
+   "id": "C4.S7",
+   "label": "Indulgences, almsgiving, paying for sin",
+   "wordings": [
+    "Did you believe in indulgences? Could you pay your way out?"
+   ],
+   "wording_ids": [
+    "C4-18"
+   ]
+  },
+  {
+   "id": "C4.S8",
+   "label": "The sin that cannot be forgiven",
+   "wordings": [
+    "Was there a sin that could not be forgiven, in your teaching?"
+   ],
+   "wording_ids": [
+    "C4-25"
+   ]
+  },
+  {
+   "id": "C5.S1",
+   "label": "Which books, the apocrypha, who decided, the Bible as only authority",
+   "wordings": [
+    "Which writings did your people treat as scripture — was your Bible the same as ours?",
+    "What about the gospels that didn't make it in — were they suppressed?",
+    "Did you believe the Bible was the only authority?",
+    "Did you have the Apocrypha? Maccabees, Tobit, Wisdom?",
+    "Who decided what went in the Bible, and when? Wasn't it a vote?",
+    "Were there books your people fought about, in or out?",
+    "What was emphasis of teaching. On what documents was teaching based"
+   ],
+   "wording_ids": [
+    "C5-02",
+    "C5-04",
+    "C5-07",
+    "C5-16",
+    "C5-27",
+    "C5-30",
+    "C5-31"
+   ]
+  },
+  {
+   "id": "C5.S8",
+   "label": "One passage at a time (VERSE)",
+   "wordings": [
+    "Can we actually read something together? The start of John — 'In the beginning was the Word.'",
+    "Asked about Luke 9:27 ('some standing here will not taste death'). None of the three voices had an answer.",
+    "What did your people do with 'I never knew you' in Matthew 7?",
+    "How did you read the Sermon on the Mount? Literally, turn the other cheek?",
+    "The Song of Songs: did you read it as about God, or about lovers?",
+    "How did you preach the parable of the prodigal son?",
+    "Jeremiah 29:11, 'plans to prosper you'. Did your people read that as a promise to them?"
+   ],
+   "wording_ids": [
+    "C5-10",
+    "C5-09",
+    "C5-18",
+    "C5-19",
+    "C5-22",
+    "C5-23",
+    "R-33"
+   ]
+  },
+  {
+   "id": "C7.S2",
+   "label": "The meal: what happened, how often, real presence or symbol, who was refused",
+   "wordings": [
+    "What happened at the meal you shared?",
+    "What was the bread and cup to you — is that what we call transubstantiation?",
+    "Was there anyone you wouldn't share it with?",
+    "How often did you take communion? Every week? Every day?",
+    "Did you believe the bread really became Christ's body, or was it a symbol?",
+    "Was anyone ever refused communion? For what?",
+    "Do you take communion? If so how so? Is it really his body and blood?"
+   ],
+   "wording_ids": [
+    "C7-03",
+    "C7-07",
+    "C7-09",
+    "C7-17",
+    "C7-23",
+    "C7-28",
+    "C7-29"
+   ]
+  },
+  {
+   "id": "C7.S6",
+   "label": "The calendar: Sunday or Sabbath, Easter, Christmas, Lent",
+   "wordings": [
+    "Did you worship on Sunday or the Sabbath?",
+    "Did you keep Christmas and Easter? Lent?"
+   ],
+   "wording_ids": [
+    "C7-12",
+    "C7-13"
+   ]
+  },
+  {
+   "id": "C8.S1",
+   "label": "Women's lives in their own words; any writing by women; nuns",
+   "wordings": [
+    "What was life like for the women among you — in their own words, where your record has them?",
+    "Were there women among you who wrote anything that survives?",
+    "were there nuns"
+   ],
+   "wording_ids": [
+    "C8-01",
+    "C8-19",
+    "C8-23"
+   ]
+  },
+  {
+   "id": "C8.S3",
+   "label": "The enslaved: owned, freed, thought wrong, 'slaves obey', one table, the tortured witnesses",
+   "wordings": [
+    "What was it to be enslaved in your community?",
+    "The clearest outside account of your worship came from torturing two enslaved women. Doesn't that taint everything?",
+    "Did you own slaves? Did you ever free them? Did you think it was wrong?",
+    "Did a slave and a free man really sit at the same table? Or is that just the slogan?",
+    "'Slaves, obey your masters': did anyone among you push back on Paul there?"
+   ],
+   "wording_ids": [
+    "C8-03",
+    "C8-07",
+    "C8-09",
+    "C8-24",
+    "C8-28"
+   ]
+  },
+  {
+   "id": "C9.S4",
+   "label": "Soldiers, war, judges, the death penalty, 'render unto Caesar'",
+   "wordings": [
+    "Could a Christian be a soldier? Could you kill in a war?",
+    "Could a Christian be a judge and sentence someone to death?",
+    "'Render unto Caesar': how far did you take that?"
+   ],
+   "wording_ids": [
+    "C9-09",
+    "C9-14",
+    "C9-23"
+   ]
+  },
+  {
+   "id": "C9.S5",
+   "label": "Power against dissenters once they had it: heretics, books, temples, forced conversion, Hypatia, the torturer's side",
+   "wordings": [
+    "Your church used power against Christians who disagreed. Defend that.",
+    "What happened to the temples and the old gods once you had the power?",
+    "Did you burn heretics? Books?",
+    "Once you had power, did you persecute the way you'd been persecuted?",
+    "Did Christians destroy the Library of Alexandria? Did you kill Hypatia?",
+    "Did you force people to convert once you could?",
+    "Was the church ever on the side of the torturer in your time?"
+   ],
+   "wording_ids": [
+    "C9-04",
+    "C9-05",
+    "C9-10",
+    "C9-13",
+    "C9-18",
+    "C9-24",
+    "C9-25"
+   ]
+  },
+  {
+   "id": "C10.S2",
+   "label": "Giving: tithe, alms, almsgiving and forgiveness",
+   "wordings": [
+    "Did you tithe? How did you decide what to give?",
+    "Did giving to the poor earn forgiveness, in your teaching?"
+   ],
+   "wording_ids": [
+    "C10-02",
+    "C10-16"
+   ]
+  },
+  {
+   "id": "C10.S3",
+   "label": "Sharing in common as in Acts",
+   "wordings": [
+    "Did you share everything in common like in Acts? Did it work?"
+   ],
+   "wording_ids": [
+    "C10-12"
+   ]
+  },
+  {
+   "id": "C10.S5",
+   "label": "Usury and lending",
+   "wordings": [
+    "Could you lend money at interest?"
+   ],
+   "wording_ids": [
+    "C10-08"
+   ]
+  },
+  {
+   "id": "C10.S6",
+   "label": "Who paid for churches and bishops; accounts, corruption, taking from the poor, paying to belong",
+   "wordings": [
+    "Who paid for the churches and the bishops?",
+    "Did bishops live in palaces while people starved?",
+    "Did the church ever take money from people who couldn't afford it?",
+    "How was church money kept and accounted for? Was there corruption?",
+    "did you have to pay to be a member"
+   ],
+   "wording_ids": [
+    "C10-09",
+    "C10-14",
+    "C10-17",
+    "C10-20",
+    "C10-21"
+   ]
+  },
+  {
+   "id": "C10.S7",
+   "label": "Work and class: jobs a Christian could not do, who the members were, who paid for the way of life",
+   "wordings": [
+    "What did people do for work — and did belonging to you change it?",
+    "Who paid for your way of life besides you?",
+    "Wasn't this all just for the educated rich?",
+    "Were most of you poor, or middle class, or what?",
+    "Were there jobs a Christian couldn't do?"
+   ],
+   "wording_ids": [
+    "C10-03",
+    "C10-04",
+    "C10-05",
+    "C10-11",
+    "C10-13"
+   ]
+  },
+  {
+   "id": "C11.S1",
+   "label": "Jews: what was said, blame for the crucifixion, harm done, Jewish practices and Jewish Christians, 'to my face'",
+   "wordings": [
+    "What did your people say about Jews? Did you blame them for Jesus's death?",
+    "Did your people ever harm Jews? Did your preachers stir it up?",
+    "Did you still keep any Jewish practices? Sabbath, kosher, Passover?",
+    "Were there Jewish Christians among you, and what happened to them?",
+    "I'm Jewish. What would your people have said to me, to my face?"
+   ],
+   "wording_ids": [
+    "C11-05",
+    "C11-06",
+    "C11-11",
+    "C11-12",
+    "C11-16"
+   ]
+  },
+  {
+   "id": "C11.S3",
+   "label": "Greek philosophy taken or refused; pagan authors quoted",
+   "wordings": [
+    "What did you take from Greek philosophy, and did that worry anyone?",
+    "Did you ever quote a pagan author approvingly? Which one?"
+   ],
+   "wording_ids": [
+    "C11-13",
+    "C11-21"
+   ]
+  },
+  {
+   "id": "C11.S5",
+   "label": "Can a good pagan or person of another religion be saved; one way; does God accept all worship",
+   "wordings": [
+    "Isn't Christianity too narrow — one way, out of all the world's ways?",
+    "Could a good pagan be saved?",
+    "'No one comes to the Father except through me': did you read that as shutting everyone else out?",
+    "Does God accept the worship of every religion? Did your people think so?"
+   ],
+   "wording_ids": [
+    "C11-01",
+    "C11-09",
+    "C11-23",
+    "R-26"
+   ]
+  },
+  {
+   "id": "C12.S1",
+   "label": "An ordinary day; food and drink; fun, dancing, baths and games; rest",
+   "wordings": [
+    "Walk me through an ordinary day among your people, from waking to sleeping.",
+    "What did you eat, and who ate with you?",
+    "Would I have picked you out in a crowd, or did you look like everyone else?",
+    "Did you drink wine? Did you dance? Was anything fun allowed?",
+    "Did you go to the baths, the games, the theatre?",
+    "What did you do on Sunday besides church? Did you rest?"
+   ],
+   "wording_ids": [
+    "C12-01",
+    "C12-02",
+    "C12-08",
+    "C12-11",
+    "C12-15",
+    "C12-18"
+   ]
+  },
+  {
+   "id": "C12.S4",
+   "label": "Sickness, plague, lifespan, child death",
+   "wordings": [
+    "What did you do when someone was sick? When someone was dying?",
+    "What did you do when a plague came? Did you run or stay?",
+    "How long did people live? How many children died?"
+   ],
+   "wording_ids": [
+    "C12-03",
+    "C12-10",
+    "C12-16"
+   ]
+  },
+  {
+   "id": "C12.S5",
+   "label": "Burial, grief, mourning customs",
+   "wordings": [
+    "How did you bury your dead? Where?",
+    "How did you grieve? Was there a set way to mourn?"
+   ],
+   "wording_ids": [
+    "C12-09",
+    "C12-21"
+   ]
+  },
+  {
+   "id": "C13.S3",
+   "label": "Miracles seen or heard; true from false; 'fairy tales'",
+   "wordings": [
+    "Did you see miracles yourself, or only hear of them?",
+    "Be honest: were the miracle stories true, or were they how you talked?",
+    "How did you tell a true miracle from a false one, or a true prophet from a fraud?",
+    "It all sounds like fairy tales to me. Why did you believe it?"
+   ],
+   "wording_ids": [
+    "C13-02",
+    "C13-08",
+    "C13-12",
+    "R-29"
+   ]
+  },
+  {
+   "id": "C13.S5",
+   "label": "Saints, martyrs' graves, relics, intercession, holy water, the idolatry charge",
+   "wordings": [
+    "Did you pray to saints or keep relics? Isn't that idolatry?",
+    "Did you visit martyrs' graves? What did you do there?",
+    "Did you believe the dead saints could hear you and help you?",
+    "Did you keep bones and bits of cloth from holy people? Why?",
+    "Did you believe in holy water, blessed oil, that kind of thing?"
+   ],
+   "wording_ids": [
+    "C13-03",
+    "C13-07",
+    "C13-09",
+    "C13-15",
+    "C13-17"
+   ]
+  },
+  {
+   "id": "C13.S6",
+   "label": "Magic, amulets, curses, the evil eye",
+   "wordings": [
+    "Did you believe in magic, curses, the evil eye? Did Christians use charms?"
+   ],
+   "wording_ids": [
+    "C13-11"
+   ]
+  },
+  {
+   "id": "C13.S7",
+   "label": "The dead in dreams; felt presence",
+   "wordings": [
+    "Sometimes I feel my dad is still in the room. Did your people feel the dead were close?",
+    "Did you think the dead could visit you? In dreams?"
+   ],
+   "wording_ids": [
+    "R-21",
+    "C13-14"
+   ]
+  },
+  {
+   "id": "C14.S1",
+   "label": "Why God allows suffering; a sick child; healing refused; 'do not fear'",
+   "wordings": [
+    "Why does God allow suffering like this? Where was he when it happened to your people — and to mine?",
+    "Did you ever feel God had abandoned you? Did your teachers admit to that?",
+    "My child is very sick. Did your people believe prayer could heal, and what if it didn't?",
+    "What did you say to someone whose prayer wasn't answered and whose child died anyway?",
+    "why does god let bad things happen",
+    "Isaiah 41:10, 'Do not fear, for I am with you.' Did your people hold on to that?"
+   ],
+   "wording_ids": [
+    "C14-01",
+    "C14-14",
+    "C14-19",
+    "C14-23",
+    "R-04",
+    "R-31"
+   ]
+  },
+  {
+   "id": "C14.S2",
+   "label": "Unanswered prayer; God not listening; grief that does not lift",
+   "wordings": [
+    "I pray and nothing happens. Did your people know that silence?",
+    "Since she died I pray and it feels like God isn't listening. Did your people feel that when they grieved?"
+   ],
+   "wording_ids": [
+    "C14-04",
+    "R-19"
+   ]
+  },
+  {
+   "id": "C14.S3",
+   "label": "Anger at God; lament out loud",
+   "wordings": [
+    "I'm angry at God about my mum's death. Were your people allowed to be angry at him?",
+    "Was it allowed to be angry at God out loud?"
+   ],
+   "wording_ids": [
+    "R-18",
+    "C14-25"
+   ]
+  }
+ ]
+}

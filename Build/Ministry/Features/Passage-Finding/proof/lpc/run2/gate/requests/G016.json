@@ -1,0 +1,34 @@
+{
+ "item_id": "G016",
+ "reader": "R1",
+ "work": {
+  "title": "Sermons on Selected Lessons of the New Testament (Sermones ad populum, NPNF selection)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "On the words of the Gospel, John x. 14, ‘I am the good shepherd,’ etc. Against the Donatists.",
+ "text_before": "mountains, but have not charity, I am nothing.” Now a great thing truly is this faith that removes mountains. They are indeed all great things; but if I have them without charity, saith he, not they, but I am nothing. But up to this point he hath not touched them, who glory in sufferings under the false name of martyrdom. Hear how he toucheth, yea rather pierceth them through and through. “If I should distribute,” saith he, “all my goods to the poor, and deliver my body to be burned.” Now here they are. But mark what follows; “but have not charity, it profiteth me nothing.” Lo, they have come to suffering, come even to the shedding of blood, yea come to the burning of the body; and yet it profiteth them nothing, because charity is lacking. Add charity, they all profit; take charity away, all the rest profit nothing.",
+ "passage": "3. What a good is this charity, Brethren! What more precious? what yieldeth greater light? or strength? or profit? or security? Many are the gifts of God, which even the wicked have, who shall say, “Lord, we have prophesied in Thy Name, in Thy Name have cast out devils, in Thy Name done many mighty works.” And He will not answer, “Ye have not done them.” For in the Presence of so great a Judge, they will not dare to lie or boast of things they have not done. But for that they had not charity, He answereth them all, “I know you not.” Now how can he have so much as the smallest charity, who when even convicted, loves not unity? It was then as impressing on good shepherds this unity, that our Lord was unwilling to mention many shepherds. For it is not, as I have said already, that Peter was not a good shepherd, and Paul, the rest of the Apostles, and the holy Bishops who were after them, and blessed Cyprian. All these were good shepherds; and notwithstanding to good shepherds, He commended not good shepherds, but a good Shepherd. “I,” saith He, “am the good Shepherd.”",
+ "text_after": "4. Let us question the Lord with such little understanding as we have, and in most humble discourse hold converse with so great a Master. What sayest Thou, O Lord, Thou good Shepherd? For Thou art the good Shepherd, who art also the good Lamb; at once Pastor and Pasturage, at once Lamb and Lion. What sayest Thou? Let us give ear and aid us, that we may understand. “I,” saith He, “am the good Shepherd.” What is Peter? is he either not a shepherd, or a bad one? Let us see, if he be not a shepherd. “Lovest thou Me?” Thou saidst to Him Lord, “Lovest thou Me?” And he answered, “I do love Thee.” And Thou to him, “Feed My sheep.” Thou, Thou, Lord, by Thine Own questioning, by the strong assurance of Thine Own words, madest of the lover a shepherd. He is a shepherd then to",
+ "proposal": {
+  "speaker": "Celerinus",
+  "setting": {
+   "said_by": "Celerinus",
+   "to_whom": "his hearers, addressed as brethren",
+   "occasion": "a sermon on John 10, 'I am the good shepherd', directed against the Donatists",
+   "answers": "the question why the Lord spoke of one good Shepherd and not of many"
+  },
+  "claim": "The passage shows that Augustine calls Peter, Paul, the bishops and Cyprian good shepherds, yet says the Lord named one Shepherd."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

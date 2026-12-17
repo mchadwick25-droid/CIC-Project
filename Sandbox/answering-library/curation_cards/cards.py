@@ -39,7 +39,9 @@ from pathlib import Path
 
 from index.catalog import TEXTS_DIR
 
-from . import cardcheck, gather, resolve, scholars, verify
+from cic.engine.passage_finding.signposts import resolve, scholars
+
+from . import cardcheck, gather, verify
 
 USE = "curation-search-only"
 BATCH = 28
@@ -107,7 +109,7 @@ def anf_oxford_letters() -> dict[str, int]:
     """ANF 5 letter div -> the Oxford (Hartel) number its own note gives."""
     if hasattr(anf_oxford_letters, "_cache"):
         return anf_oxford_letters._cache
-    from .leads import roman
+    from cic.engine.passage_finding.signposts.leads import roman
     data = (TEXTS_DIR / resolve.ANF05).read_text(encoding="utf-8")
     out = {}
     for m in re.finditer(r'<div3 id="(iv\.iv\.[ivxlc]+)"', data):

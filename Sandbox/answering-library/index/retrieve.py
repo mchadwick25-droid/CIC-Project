@@ -8,9 +8,10 @@ from typing import Iterable
 
 from answering_library import markup
 
+from cic.engine.passage_finding.search.fulltext import fts_query
+
 from .catalog import REPO_ROOT
 
-_TOKEN = re.compile(r"[^\W_]+", re.UNICODE)
 BM25_WEIGHTS = (1.0, 1.0)
 
 
@@ -21,11 +22,6 @@ class Hit:
     text: str
     context: str
     source: dict
-
-
-def fts_query(query: str) -> str:
-    tokens = [t for t in _TOKEN.findall(query) if t]
-    return " OR ".join(f'"{t}"' for t in tokens)
 
 
 def _source(row: sqlite3.Row, roles: list[dict]) -> dict:
