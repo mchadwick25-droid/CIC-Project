@@ -26,7 +26,7 @@ from engine.provider import guard  # noqa: E402
 
 WORLDS = ("syr", "alx")
 QUESTION_NUMBERS = ("01", "03", "05", "07", "09", "11", "13", "15", "17", "19")
-VOICE_PATTERN = "us.anthropic.claude-sonnet-4-5"
+VOICE_PATTERN = "us.anthropic.claude-sonnet-5-5"
 GATE_PATTERN = "us.anthropic.claude-haiku-4-5"
 CHALLENGER = "deepseek.v3.2"
 ENGINE_FLAGS = {"r27_enforce": True, "self_revision_enabled": True, "citation_attach_enabled": False, "streaming_enabled": False}
