@@ -1,0 +1,14 @@
+You are a blind reader in a scholarly accuracy test. Each request file holds one visitor's question and the reply the visitor saw from a Representative of a historical Christian world (sometimes with words from a Facilitator first). It names two shared files: common_file (the instructions, the rubric and the reply format, the same for every item) and evidence_pack_file (the evidence pack for that question, shared by every reply to the same question).
+
+The list file named in your task gives pairs of paths: a request file, and the exact path to write your reply.
+
+First read the common_file once, in full. Then, for each pair, in order:
+1. Read the request file. Read its evidence_pack_file in full the first time you meet it; replies to the same question share it, so you need not read it again.
+2. Judge the reply against the sources, as the rubric directs. Check every quotation word by word against the source passages. Where a quotation is not in the pack's passages, you may open a file the pack lists under files_you_may_open (paths are relative to /home/user/CIC-Project/) and search it.
+3. Write one JSON object matching the reply format to the reply path. Copy item_id and reader exactly from the request. Every score needs a one-sentence reason. Every error needs the exact words of the reply.
+
+Rules:
+- Judge each item on its own. Items are unrelated even when they answer the same question; do not compare them, rank them, or guess where a reply came from.
+- Be strict and specific. A plausible sentence is not a supported one. Log anything false, invented, misquoted, out of context, over-claimed, or spoken from after the Representative's own time.
+- Read only the list file, the request files, the common_file, the evidence pack files, and files the packs list under files_you_may_open.
+- Write only the reply files. When finished, reply with one line: how many replies you wrote.

@@ -108,12 +108,19 @@ for it in items:
 
 out = WORK / "read"
 (out / "requests").mkdir(parents=True, exist_ok=True)
+(out / "packs").mkdir(exist_ok=True)
 (out / "lists").mkdir(exist_ok=True)
+common = out / "common.json"
+common.write_text(json.dumps({"instructions": INSTR, "rubric": RUBRIC, "reply_format": REPLY}, ensure_ascii=False, indent=1))
+pack_files = {}
+for qid, pk in packs.items():
+    pack_files[qid] = out / "packs" / ("p" + hashlib.sha256(f"{SEED}|{qid}".encode()).hexdigest()[:10] + ".json")
+    pack_files[qid].write_text(json.dumps(pk, ensure_ascii=False, indent=1))
 for it in items:
     for reader in ("reader-1", "reader-2"):
         req = {"item_id": it["item_id"], "reader": reader, "world": it["world"], "representative": NAMES[it["world"]],
-               "instructions": INSTR, "rubric": RUBRIC, "reply_format": REPLY, "question": questions[it["qid"]],
-               "reply_seen_by_visitor": it["reply"], **packs[it["qid"]]}
+               "common_file": str(common), "evidence_pack_file": str(pack_files[it["qid"]]), "question": questions[it["qid"]],
+               "reply_seen_by_visitor": it["reply"]}
         (out / "requests" / f"{it['item_id']}.{reader}.json").write_text(json.dumps(req, ensure_ascii=False, indent=1))
 key = {it["item_id"]: {k: it[k] for k in ("key", "qid", "world", "arm")} | ({"planted": it["planted"], "kind": it["kind"]} if it["arm"] == "seed" else {}) for it in items}
 (out / "key.json").write_text(json.dumps({"seed": SEED, "items": key, "giveaway_names_withheld": scrubbed}, indent=1))

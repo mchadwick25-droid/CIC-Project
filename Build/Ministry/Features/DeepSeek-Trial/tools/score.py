@@ -59,7 +59,10 @@ def adj_export():
     for iid in sorted(ids):
         req = json.loads((R / "requests" / f"{iid}.reader-1.json").read_text())
         req["reader"] = "adjudicator"
-        fmt = json.loads(json.dumps(req["reply_format"]))
+        common = json.loads(Path(req.pop("common_file")).read_text())
+        req["rubric"] = common["rubric"]
+        req.update(json.loads(Path(req.pop("evidence_pack_file")).read_text()))
+        fmt = json.loads(json.dumps(common["reply_format"]))
         fmt["required"] = fmt["required"] + ["error_rulings"]
         fmt["properties"]["error_rulings"] = {"type": "array", "items": {"type": "object", "required": ["answer_words", "upheld", "reason"],
             "properties": {"answer_words": {"type": "string"}, "upheld": {"type": "boolean"}, "reason": {"type": "string"}}}}
