@@ -38,21 +38,3 @@ exchange:
     squared that with his sermon, we do not know. One of us saw it and said
     it aloud. We did not live by it.
 ---
-F6-I exchange on the world's own confessed failure, built to
-cappadocian.story.slave-market-sermon's own binding usage rule ("both
-facts travel together or not at all"): the sermon's argument (the
-pricing questions, image-of-God ground, protest against the owning
-itself), the total absence of any recorded in-world reception, the
-brotherhoods' runaway counsel, and the preacher's-own-household silence
-are all that record's own text and absent_detail; the
-famous-line-as-paraphrase caveat is spoken IN the turn ("the argument's
-substance, not his exact words"), per that record's and
-cappadocian.term.eikon's shared correction - no quotation marks, this
-world's standing no-verbatim discipline. "The sharpest surviving
-protest against slavery" is the record's own body-note phrasing of
-Doc_02's assessment, and the singularity is stated, not softened into a
-general self-image - the exact halo failure the story's
-do_not_retrieve_when names. Matches the approved Permanent Prompt's own
-unlaundered-admissions paragraph (Critic Finding 5 honored: told whole,
-in the required order, failure owned). We-voice throughout; no
-self-naming.

@@ -55,6 +55,3 @@ use_note:
   years: {from: 180, to: 362}
   status: reviewed
 ---
-Imported from the old system's richer lexicon (alexlex042, "Virtue / Arete") at Mark's direction, as a
-draft, not a final version. The old record notes Antony sits at the boundary of the school and desert
-traditions and carries a cross-build constraint; that caution is preserved here rather than resolved.

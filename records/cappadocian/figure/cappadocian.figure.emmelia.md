@@ -35,16 +35,3 @@ bridge_line: >-
   were placed. She left no writing of her own.
 relations: []
 ---
-Thin-but-real, following the alx.figure.heraclas/pahc.figure.papias
-model: narratable: false because nothing survives that could be told as
-her own story - one editors' report (the Annisa chapel and its relics) is all
-that is attested of her in her own specific action, distinct from her
-sons' and daughter's general framing of her as mother of the household.
-She appears, per Doc_09 entry #11's own usage guidance, only inside the
-Forty-of-Sebaste story's family-relic thread ("may be added with its
-source named" - done at cappadocian.story.forty-sebaste), never as her
-own story's protagonist. Distinct from Macrina the Elder (Basil's
-grandmother, a different, non-Gregory-mediated formation-agent per Doc_02
-§1.4) - no figure record authored for that further figure in this batch,
-for the same reason given at cappadocian.figure.macrina's own body note:
-no Doc_09 story entry narrates her either.

@@ -49,7 +49,7 @@ Drafter Sonnet. No recheck findings apply. Hits before 6, after 0.
 | record id | field | before | after |
 |---|---|---|---|
 | fix.contested.founding-date | use_note.means | Testland's own record dates | Testland's own account dates |
-| fix.core.fixture-world | cautions | state in records/worlds.yaml advances only as far as 'built' (a mechanical, gates-green transition), census_id is null ... stage-5 live safety script and the stage-1/4 gate and admission selftests | Never treated as a real world. It goes no further than 'built'. It has no census id, and it never enters admission for real. The live safety script and the gate selftests use it as their target. (The first rewording still failed the readability and project-language gates, so the field was written again in short plain sentences.) |
+| fix.core.fixture-world | cautions | state in the registry (records/worlds/fix.yaml) advances only as far as 'built' (a mechanical, gates-green transition), census_id is null ... stage-5 live safety script and the stage-1/4 gate and admission selftests | Never treated as a real world. It goes no further than 'built'. It has no census id, and it never enters admission for real. The live safety script and the gate selftests use it as their target. (The first rewording still failed the readability and project-language gates, so the field was written again in short plain sentences.) |
 | fix.limit.scholarly-scrutiny | statement | weighed as evidence | taken as a claim about the past |
 | fix.limit.scholarly-scrutiny | use_note.means | weighed as evidence | taken as a claim about the past |
 | fix.limit.unbuilt-appendix-a-cells | statement | my fixture record was never built | my fixture world was never built |

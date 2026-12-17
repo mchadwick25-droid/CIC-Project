@@ -19,8 +19,8 @@ state: admitted
 census_id: "alexandria-catechetical"
 public_open: true
 package:
-  manifest_hash: "sha256:2c81160629f9e5f1f3f03520b590a373bd79b1b4efe5bb3dadf6ee6f574587ed"
-  location: "packages/alx/2026-12-17T03-20-55Z"
+  manifest_hash: "sha256:ee988774b5ccf9031be3bbcf09f8c3153f12e96317486a18efcf0d11486c4909"
+  location: "packages/alx/2026-12-17T03-58-53Z"
 thinness_statement: "Richest in teaching, argument, and the theology of formation; thinner on women's own words, ordinary believers, and rural Coptic Egypt."
 living_tradition_flag: true
 story_placement: false

@@ -59,5 +59,3 @@ use_note:
   years: {from: 318, to: 373}
   status: reviewed
 ---
-Imported from the old system's richer lexicon (alexlex019, "Resurrection") at Mark's direction, as a
-draft, not a final version.

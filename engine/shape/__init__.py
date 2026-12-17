@@ -12,7 +12,7 @@ from functools import lru_cache
 from engine.m1.loader import load_fleet_records
 from engine.m2.canonical import sha256_prefixed
 
-SHAPE_HASH = "sha256:b5d3c0bf44f176d968bb8451dca4e1a92c60c6cbe736211c91b4634990914ad5"
+SHAPE_HASH = "sha256:f6d5521f4ffbc720adc28a25c5ca236078aac6c7aa562c6a939709ec766bab78"
 
 
 class ShapeMismatch(RuntimeError):
