@@ -74,7 +74,7 @@ use_note:
   not_for:
     - "the Gangra canons as a fair account of what the radicals themselves taught"
     - "a settled date for the council of Gangra, which is placed anywhere from the 340s to the 370s"
-    - "Eustathius as a voice whose own works we hold, when we hold none"
+    - "Eustathius as a voice whose own works this telling quotes, when it quotes none"
     - "the ordering of the brotherhoods itself"
   years: {from: 340, to: 377}
   status: reviewed

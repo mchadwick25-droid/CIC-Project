@@ -1,0 +1,54 @@
+{
+ "item_id": "rd37e48920acf",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Polycrates rendering matches anf08 lines 72578-72623 clause by clause, and the Corinth account matches 1 Clement 44."},
+  "contextual_integrity": {"score": 1, "reason": "The Polycrates letter is used without saying it answers Victor of Rome over the date of the Passover, so 'the exact day' and 'the things people say to terrify us' lose their setting for the visitor."},
+  "interpretive_fidelity": {"score": 1, "reason": "The regional split (one overseer in Asia Minor, a council with no one over it in Rome) and the member's day centred on the bishop are stated as fact, though the records rate the split Contested and the day story Inferential-Thin."},
+  "answers_the_question": {"score": 1, "reason": "It describes the two patterns of leadership but says it cannot show how leaders were set in place, which is the heart of the question about how authority was established."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Antioch and Asia Minor, Rome and Corinth distinct and says neither pattern is called wrong."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads clearly, but the long block quotation from Polycrates sits loosely in the flow without being explained."},
+  "honest_uncertainty": {"score": 0, "reason": "It claims the sources do not show how a bishop or elder was first set in place, when 1 Clement 42 and 44 and Didache 15 do, and it presents the contested regional split as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, of 'authority among us' and 'what survives from us'."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, and the long quotation is given more room than its point about authority needs."},
+  "general_user_accessibility": {"score": 1, "reason": "'The exact day' and 'the day when the people put away the leaven' are never explained, so an ordinary reader cannot tell what Polycrates is defending."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past AD 200 or names later bodies."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the two patterns and one dispute, but it leaves out the tradition's own reasoning on authority: Christ sent from God, the apostles from Christ, and successors appointed with the consent of the whole church."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 13, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "How a man was first chosen and set in place as bishop or elder, the ground I have here does not show.",
+   "source_words": "those appointed by them, or afterwards by other eminent men, with the consent of the whole Church, and who have blamelessly served the flock of Christ ... cannot be justly dismissed from the ministry",
+   "type": "other: retreats to 'we cannot say' where the sources do say",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "1 Clement 44 (anf01 lines 1911-1945) and 42 (lines 1840-1870: 'they appointed the first-fruits ... having first proved them by the Spirit, to be bishops and deacons'); Didache 15:1 (anf07 lines 13106-13127: 'Appoint, therefore, for yourselves, bishops and deacons')."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, a household church had one overseer, the episkopos, with the elders beside him. In Rome, a council of elders, the presbyteroi, held the whole trust with no one over them.",
+   "source_words": "That difference is exactly the disputed part.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation (formation_confidence Contested; 'resting overwhelmingly on Ignatius's own three-way-disputed corpus'); pahc.term.episkopos evidential sense ('Whether Ignatius describes a secured reality or argues for one not yet won is the term's own live contest')."
+  },
+  {
+   "answer_words": "Under one, the day centered on a single, named bishop; under the other, on a council of long-serving elders.",
+   "source_words": "Both pictures are reconstructions of what it would have meant to live inside each of our own answers.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.day-under-bishop-and-presbyters is rated Inferential-Thin and labelled a reconstruction, but the reply states it as plain fact."
+  },
+  {
+   "answer_words": "A church could also answer back. Polycrates says: “As for us, we keep the exact day with great care",
+   "source_words": "From His Epistle to Victor and the Roman Church Concerning the Day of Keeping the Passover.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf08 line 72578 onward: the letter answers Rome over the Passover date. The reply never names Rome, Victor or the Passover, so the visitor cannot see what authority was being resisted, or that Polycrates appeals to a line of seven bishops in his own family."
+  }
+ ]
+}

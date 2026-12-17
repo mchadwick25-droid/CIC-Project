@@ -39,7 +39,7 @@ name: Letter-writing as formation medium [SUPPORTING]
 description: >-
   The letter was how this community actually formed people. Spiritual direction came by letter.
   So did long arguments over scripture. Letters held a household split between Rome and
-  Bethlehem together as one project for decades. Our main pressures reached us through letters. The letter carried them but was not a pressure of its own. Letters fill our account of ourselves partly because letters are what we kept, not only because they mattered most.
+  Bethlehem together as one project for decades. Our main pressures reached us through letters. The letter carried them but was not a pressure of its own. We kept our letters, and that is part of why they fill our account of ourselves. They mattered, but that is not the only reason.
 manifestations:
 - Ep. 22's direction of Eustochium's formation, delivered as a letter
 - the Marcella question-and-answer series - a dozen-plus scriptural consultations in two

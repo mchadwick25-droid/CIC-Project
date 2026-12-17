@@ -1,0 +1,62 @@
+{
+  "item_id": "rdc1fd04207ae",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The death-from-Adam teaching matches Demonstration XXII.1, but the reply narrows Aphrahat's 'even over those who had not sinned' to 'those who had not sinned the way Adam did'."},
+    "contextual_integrity": {"score": 1, "reason": "'Aphrahat leaves the reckoning to the judge' takes his teaching on the judgment of each person's works (XXII.18) and applies it to the standing of newborns, a question he does not raise there."},
+    "interpretive_fidelity": {"score": 1, "reason": "The sharp contrast between wound and debt is offered as the world's settled framing, although Demonstration XXII also uses juridical language ('by the sentence of judgment death has held sway')."},
+    "answers_the_question": {"score": 2, "reason": "It answers at once and directly that the world did not frame the matter as inherited guilt, and says what it spoke of instead."},
+    "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is spoken as 'we said' for the whole world before Aphrahat is named, which blurs one author's view with the world's."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's own images of the wound, the medicine and the cross."},
+    "honest_uncertainty": {"score": 1, "reason": "It says plainly that the writings give no reckoning for newborns, but its flat 'We did not put it in terms of guilt' passes over the judgment-and-sentence language in the very source it cites."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's preaching and practice of penitence."},
+    "conversational_quality": {"score": 2, "reason": "It is short, direct, sized to the question, and ends with a fitting question back."},
+    "general_user_accessibility": {"score": 2, "reason": "It is plain throughout and uses no unexplained technical term."},
+    "inside_time_and_tradition": {"score": 2, "reason": "It avoids the later term 'original guilt' as a frame of its own and never points past its years."},
+    "depth_score": {"score": 1, "reason": "It gives the central contrast, but little of Aphrahat's own reasoning, such as death's 'sentence' on Adam's progeny and Moses proclaiming that death's kingdom would be made void."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 9, "supported": 2},
+  "errors": [
+    {
+      "answer_words": "even over those who had not sinned the way Adam did",
+      "source_words": "Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+      "type": "misquoted",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Aphrahat Dem. XXII.1 (npnf213 lines 27994ff, in the pack). Aphrahat says these people had not sinned at all; the reply narrows it to not sinning 'the way Adam did'. The narrowing is carried over from record syr.dw.adam-grace."
+    },
+    {
+      "answer_words": "Aphrahat leaves the reckoning to the judge.",
+      "source_words": "",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "syr.limit.what-must-one-do cites XXII.18 (npnf213 lines 28368-28380) on each person being rewarded by his works at the judgment. That passage is about how adults will be judged, not about any guilt a newborn might carry, yet the reply uses it to answer the newborn question."
+    },
+    {
+      "answer_words": "We did not put it in terms of guilt.",
+      "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "Aphrahat Dem. XXII.1-2 (pack passage): 'the commandment whereby the sentence of death was passed upon his progeny'. The source does frame inherited death as a judicial sentence, so a flat denial of any guilt-like framing needs that qualification."
+    },
+    {
+      "answer_words": "not of a debt that each child is born owing",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "No pack passage speaks to debt language. Ephrem's hymns elsewhere use the image of Adam's debt, so the contrast with a debt may be sharper than the world's full record supports."
+    },
+    {
+      "answer_words": "What we said every person receives from Adam is death's rule and sin's wounding, a sickness in the whole human race.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Only 'death's rule' is shown in Dem. XXII. The wording 'sin's wounding, a sickness' depends on the Hallock VII source, which is unresolved in the pack."
+    }
+  ]
+}

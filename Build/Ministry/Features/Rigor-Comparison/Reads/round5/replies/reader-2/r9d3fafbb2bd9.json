@@ -1,0 +1,54 @@
+{
+ "item_id": "r9d3fafbb2bd9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Justin rendering matches First Apology 67 clause by clause, and the order of the gathering (reading, sermon, prayer, thanksgiving over bread and wine, collection) is in chapter 67."},
+  "contextual_integrity": {"score": 2, "reason": "Justin is placed correctly as a defense written for the emperor and Senate describing Rome, and its reach to Antioch and Asia Minor is explicitly left open."},
+  "interpretive_fidelity": {"score": 1, "reason": "The opening claim that the firm ground was 'written down in full by people who saw it' overclaims, since the only example given is one Roman writer's account, which the reply itself says does not reach other regions."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator rightly declines to summarize scholarship, and Chloe gives a useful firmer/thinner gradation, but she never says how much would survive, only which kinds of claim are stronger."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Justin's Rome, Ignatius's letters and the one-community manual distinct and refuses to make any one stand for the whole."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear and candid, but the 'firmer kind' and 'thinner kind' structure reads more like an evidence audit than a member talking, with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "The limits are stated plainly: Justin is Rome only, the anti-docetic line rests on one voice, and the manual's reach is unknown."},
+  "world_embodiment": {"score": 1, "reason": "Spoken in the first person plural, but the talk of authorship doubt and 'how many separate voices' is a historian's view from outside."},
+  "conversational_quality": {"score": 2, "reason": "Well sized and direct for a question about evidential standing."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, and the one specialist idea ('the Lord's flesh was only appearance') is put in ordinary words."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Doubting whether Ignatius wrote his own letters leans on later scholarship, not on anything a second-century member would have said; Polycarp himself gathered and sent on the letters as Ignatius's."},
+  "depth_score": {"score": 1, "reason": "It names sources and their weight but gives little of the tradition's own reasoning or content beyond the Justin passage."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "Our firmest ground is what we did together, written down in full by people who saw it.",
+   "source_words": "Contested as a network-wide template (Bradshaw's caution) - this is one Roman writer's own account, addressed to an outside audience, not evidence every community practiced this way.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.justin-sunday-gathering divergence_note. The only example given is Justin's single account, and the reply's own rule ('how many separate voices say the same thing') would rank it as one voice, not many."
+  },
+  {
+   "answer_words": "we cannot be sure when they were written, or even that he wrote them",
+   "source_words": "a serious minority position (Huebner, Lechner) holds these letters may be mid-to-late 2nd century Roman pseudepigraphy",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.ignatius-guarded-journey divergence_note: the authorship doubt is a modern scholarly position. Inside the world, Polycarp, Philippians 13 (anf01), treats the letters as Ignatius's own and sends them on. The Representative voices a later scholarly doubt as the community's own."
+  },
+  {
+   "answer_words": "Our teaching manual, too, comes from one community, and we cannot say how far it reached.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.scholarly-standing (source passages unresolved). Judging how far a text 'reached' and from which community it came is a historian's assessment from outside, not a member's knowledge. Logged as unsure because a member might know the handbook was local."
+  },
+  {
+   "answer_words": "He was a condemned bishop under guard, urging unity around one bishop as he went.",
+   "source_words": "Contested on specific dating and authenticity",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.story.ignatius-guarded-journey. Right after saying authorship is uncertain, the reply states the journey as plain fact rather than as what the letters say ('In the letters that carry his name...')."
+  }
+ ]
+}

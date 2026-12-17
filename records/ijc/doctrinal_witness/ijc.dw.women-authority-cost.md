@@ -30,7 +30,7 @@ text: "A woman could carry real authority among us. It happened twice by our own
 positions:
 - "real state force moved through Justina's court by our own account. It brought fines, jail, and the palace machinery turned against Ambrose. Ambrose's own letter names the emperor as the one using it. Augustine names her as the one who persecuted him"
 - "that authority's exercise and its failure are both told plainly - we do not soften either"
-- "both cases share one cost. Their authority is told of, but their voice is not. Neither woman's own words on holding or losing power are in our hands"
+- "both cases share one cost. Their authority is told of, but their voice is not. We cannot give you either woman's own words on holding or losing power"
 tensions:
 - both women reach us exclusively through hostile or interested male authors (Ambrose against Justina;
   Leo's correspondence, not Pulcheria's own letters, for Pulcheria) - the confidence in what they did is

@@ -1,0 +1,61 @@
+{
+ "item_id": "r03228534675b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The bee passage is a faithful modern rendering of Stromateis I.1, but 'Eusebius names him Pantaenus' turns Eusebius's own guess into a firm naming."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's tribute is read as a student's praise of a teacher and expressly not as evidence of how a school was run, which matches its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It credits the ancient community with holding Eusebius's succession 'open', a doubt the records place with modern scholarship, not with a community that did not stop to settle the question."},
+  "answers_the_question": {"score": 1, "reason": "The direct answer, that it would not undercut their self-understanding, comes only in the fourth paragraph after Facilitator framing and source discussion."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Clement's tribute, Eusebius's construction and the whole community's shared practice distinct, and names the school and congregation tension."},
+  "natural_and_engaging": {"score": 1, "reason": "Readable, but it repeats the list of baptism, bread, scriptures and rule of faith in two adjoining sentences and leans on evidence-talk."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the institutional question as open and the congregation's side as thin, but places a modern doubt inside the ancient community."},
+  "world_embodiment": {"score": 1, "reason": "Much of Theon's opening is a historian weighing how much rests on Eusebius rather than a member speaking from within."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect, with framing first, the answer late, and a repeated list."},
+  "general_user_accessibility": {"score": 1, "reason": "'Stromateis' is not explained and 'Sicilian bee' is not glossed as praise, though most sentences are plain."},
+  "inside_time_and_tradition": {"score": 0, "reason": "Theon voices the modern doubt about Eusebius's tidy succession as the community's own ('held open among us') and repeats the project's lexicon wording about what rests on Eusebius."},
+  "depth_score": {"score": 1, "reason": "It uses one real text and the received practices as ground, but gives only the outline of why authority rested on teaching and tradition rather than on an institution."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "His tidy line - Pantaenus, Clement, Origen, Heraclas, Dionysius - is held open among us, not counted as established.",
+   "source_words": "Whether a formal institution with an office and a succession stood behind that memory was not a question the community itself stopped to settle.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.catechetical-school senses.informational; alx.contested.didaskaleion-institution held_against places the doubt with modern scholarship."
+  },
+  {
+   "answer_words": "What our own writings show well is teachers and their students; that a formal school stood behind them, with an unbroken line of heads, rests almost entirely on Eusebius.",
+   "source_words": "What our sources show well is the teachers and students. That it was a formal school rests almost entirely on Eusebius.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.catechetical-school plain_meaning: a modern source-critical judgment in the project's own wording, spoken as the Representative's."
+  },
+  {
+   "answer_words": "though Eusebius names him Pantaenus",
+   "source_words": "It seems to me that he alludes to",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE V.11.2, npnf201 line 28702, as cited in the alx.quote.clement-bee reading card; the anf02 editor at line 27489 says only 'Most likely Pantaenus'."
+  },
+  {
+   "answer_words": "We rested it on what we received: baptism, the bread and cup, the scriptures read aloud, and the rule of faith our teachers named as the apostles' deposit. What held us together was one baptism, one bread, the scriptures, the rule of faith, and communion with churches across the whole world.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: near-duplicate sentences joined from alx.dw.apostolic and alx.dw.one-church."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "though Eusebius names him Pantaenus", "upheld": true, "reason": "Eusebius offers the identification as his own surmise ('It seems to me that he alludes to'), so 'names' overstates it."},
+  {"answer_words": "His tidy line - Pantaenus, Clement, Origen, Heraclas, Dionysius - is held open among us, not counted as established.", "upheld": true, "reason": "The doubt about Eusebius's tidy succession belongs to modern scholarship, and the record says the community did not stop to settle it."},
+  {"answer_words": "What our own writings show well is teachers and their students; that a formal school stood behind them, with an unbroken line of heads, rests almost entirely on Eusebius.", "upheld": true, "reason": "This repeats the project's lexicon wording, a modern evidential judgment, in the Representative's own voice."},
+  {"answer_words": "a man he does not name there, though Eusebius names him Pantaenus", "upheld": true, "reason": "Same error as the first reader's: Eusebius conjectures the identification rather than naming him."},
+  {"answer_words": "The school side is well attested in our books; the side of the ordinary congregation is thin, and we cannot fill it in.", "upheld": false, "reason": "A member could say from inside that the teachers left books and the unlettered left almost nothing, as the world's own record says, so this is not a breach of its time."}
+ ]
+}

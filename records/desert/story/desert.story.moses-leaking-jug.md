@@ -44,7 +44,7 @@ use_note:
   not_for:
     - "Presenting the council scene as a single event known to have happened"
     - "Presenting the jug of water as the image in our telling, which has a basket of sand"
-    - "Presenting it as a community making a wrong right, which no account we hold supplies"
+    - "Presenting it as a community making a wrong right"
   years: {from: 320, to: 430}
   status: reviewed
 ---

@@ -139,3 +139,27 @@ The round 3 recheck (`lpc_recordtalk_R3_recheck.md`) found one broken sentence m
 | record id | field | before | after |
 |---|---|---|---|
 | lpc.story.the-death-of-cyprian | absent_detail | What the crowd said as a body, the Acta gives their words: Et nos cum ipso decollemur. | The Acta gives what the crowd said as a body: Et nos cum ipso decollemur. |
+
+
+## Merge with the N1 absence rule (#2017), under Mark's reconciling ruling, 2026-12-16
+
+| record id | field | main's text | HEAD's text | resolved text | why |
+|---|---|---|---|---|---|
+| lpc.term.compel-them-to-come-in | use_note.not_for | a claim that Augustine always held it, since an earlier letter of his speaks against coercion / a claim that a Donatist answer to it survives | ...since we have his earlier opinion against coercion only through his own later account / a claim that we have a Donatist answer to it | a claim that Augustine always held it, since an earlier letter of his speaks against coercion / a claim that a Donatist answer to it exists | first line is main's fact; second line avoids 'survives' (record-talk) and 'we have' |
+
+### Flags for the builder
+
+- None of the conflicts held a `modern_rendering`.
+- `lpc.term.compel-them-to-come-in`: 'a Donatist answer to it exists' is a plain restatement of main's 'survives'; builder may prefer another form.
+
+### Merge, round 2 (after lpc_n1merge_R1_review)
+
+| record id | field | before | after | finding |
+|---|---|---|---|---|
+| lpc.term.compel-them-to-come-in | use_note.not_for[2] | a claim that a Donatist answer to it exists | a claim to give a Donatist answer to it in the Donatists' own words, beyond what Augustine quotes of Gaudentius | L-1 |
+
+### Merge, gate residue (after round 1)
+
+| record id | field | before | after | gate |
+|---|---|---|---|---|
+| lpc.story.the-death-of-cyprian | telling_medium | 186 words | 180 words (restatement trimmed, no claim lost) | m1:narratability |

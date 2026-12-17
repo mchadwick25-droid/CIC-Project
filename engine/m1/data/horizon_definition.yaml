@@ -18,6 +18,9 @@
 #                     Representative only: the Facilitator, speaking from
 #                     outside every tradition, may say "the surviving evidence".
 #
+# Absence is a separate rule, below (absence). A work the tradition lost, or
+# never had, may be voiced in its own terms. A gap in our Library never is.
+#
 # The gazetteer (gazetteer.yaml) and the fleet modern_term records remain the
 # dated-event and dated-term families, read alongside this file.
 #
@@ -112,6 +115,307 @@ modern_scholar:
     - {label: "Theodor Mommsen", year: 1854, patterns: ["Mommsen"]}
     - {label: "Neil McLynn", year: 1994, patterns: ["McLynn"]}
     - {label: "Timothy Barnes", year: 1971, patterns: ["Timothy Barnes", "T. D. Barnes"]}
+    - {label: "Roelof van den Broek", year: 1995, patterns: ["van den Broek", "Van den Broek"]}
+    - {label: "G. W. Butterworth", year: 1919, patterns: ["Butterworth"]}
+    - {label: "Annewies van den Hoek", year: 1988, patterns: ["van den Hoek", "Van den Hoek"]}
+    - {label: "Andrew Louth", year: 1981, patterns: ["Andrew Louth"]}
+    - {label: "Birger Pearson", year: 2004, patterns: ["Birger Pearson", "Birger A. Pearson"]}
+    - {label: "David Runia", year: 1993, patterns: ["David Runia", "D. T. Runia"]}
+    - {label: "Clemens Scholten", year: 1995, patterns: ["Clemens Scholten"]}
+    - {label: "Rowan Williams", year: 1987, patterns: ["Rowan Williams"]}
+    - {label: "William Wilson", year: 1885, patterns: ["William Wilson"]}
+    - {label: "Ewa Wipszycka", year: 2009, patterns: ["Wipszycka"]}
+    - {label: "Charles Duke Yonge", year: 1854, patterns: ["Yonge"]}
+    - {label: "Frances Young", year: 1997, patterns: ["Frances Young"]}
+    - {label: "Khaled Anatolios", year: 2011, patterns: ["Anatolios"]}
+    - {label: "Lewis Ayres", year: 2004, patterns: ["Lewis Ayres"]}
+    - {label: "Michel Rene Barnes", year: 1998, patterns: ["Michel Barnes", "Michel Rene Barnes", "Michel René Barnes"]}
+    - {label: "Christopher Beeley", year: 2008, patterns: ["Beeley"]}
+    - {label: "John Behr", year: 2004, patterns: ["John Behr"]}
+    - {label: "Daniel Caner", year: 2002, patterns: ["Daniel Caner"]}
+    - {label: "Anders Cavallin", year: 1944, patterns: ["Cavallin"]}
+    - {label: "Elizabeth A. Clark", year: 1998, patterns: ["Elizabeth A. Clark", "Elizabeth Clark"]}
+    - {label: "Sarah Coakley", year: 2003, patterns: ["Coakley"]}
+    - {label: "Brian Daley", year: 2006, patterns: ["Brian Daley"]}
+    - {label: "Raymond Van Dam", year: 2002, patterns: ["Raymond Van Dam", "Van Dam"]}
+    - {label: "Mark DelCogliano", year: 2011, patterns: ["DelCogliano"]}
+    - {label: "Volker Drecoll", year: 1996, patterns: ["Drecoll"]}
+    - {label: "Susanna Elm", year: 1994, patterns: ["Susanna Elm"]}
+    - {label: "Paul Fedwick", year: 1993, patterns: ["Fedwick"]}
+    - {label: "Jean Gribomont", year: 1953, patterns: ["Gribomont"]}
+    - {label: "Susan Holman", year: 2001, patterns: ["Susan Holman"]}
+    - {label: "Morwenna Ludlow", year: 2000, patterns: ["Morwenna Ludlow"]}
+    - {label: "Pierre Maraval", year: 1988, patterns: ["Maraval"]}
+    - {label: "John McGuckin", year: 2001, patterns: ["McGuckin"]}
+    - {label: "Stephen Mitchell", year: 1993, patterns: ["Stephen Mitchell"]}
+    - {label: "E. F. Morison", year: 1912, patterns: ["E. F. Morison"]}
+    - {label: "Frederick Morgan Padelford", year: 1902, patterns: ["Padelford"]}
+    - {label: "Clyde Pharr", year: 1952, patterns: ["Pharr"]}
+    - {label: "Jean-Robert Pouchet", year: 1992, patterns: ["Pouchet"]}
+    - {label: "Andrew Radde-Gallwitz", year: 2011, patterns: ["Radde-Gallwitz"]}
+    - {label: "Philip Rousseau", year: 1985, patterns: ["Philip Rousseau"]}
+    - {label: "S. Y. Rudberg", year: 1953, patterns: ["Rudberg"]}
+    - {label: "Anna Silvas", year: 2005, patterns: ["Anna Silvas"]}
+    - {label: "Andrea Sterk", year: 2004, patterns: ["Andrea Sterk"]}
+    - {label: "Columba Stewart", year: 1991, patterns: ["Columba Stewart"]}
+    - {label: "Raymond Vaggione", year: 1987, patterns: ["Vaggione"]}
+    - {label: "Edward Walford", year: 1855, patterns: ["Walford"]}
+    - {label: "William Whiston", year: 1711, patterns: ["Whiston"]}
+    - {label: "Johannes Zachhuber", year: 2000, patterns: ["Zachhuber"]}
+    - {label: "John Eudes Bamberger", year: 1972, patterns: ["John Eudes Bamberger"]}
+    - {label: "H. Idris Bell", year: 1924, patterns: ["H. I. Bell", "H. Idris Bell", "Idris Bell"]}
+    - {label: "David Brakke", year: 1995, patterns: ["Brakke"]}
+    - {label: "Douglas Burton-Christie", year: 1993, patterns: ["Burton-Christie"]}
+    - {label: "James E. Goehring", year: 1999, patterns: ["Goehring"]}
+    - {label: "Graham Gould", year: 1993, patterns: ["Graham Gould"]}
+    - {label: "Antoine Guillaumont", year: 1962, patterns: ["Guillaumont"]}
+    - {label: "Joel Kalvesmaki", year: 2005, patterns: ["Kalvesmaki"]}
+    - {label: "Arthur James Mason", year: 1921, patterns: ["A. J. Mason", "Arthur James Mason"]}
+    - {label: "Samuel Rubenson", year: 1990, patterns: ["Rubenson"]}
+    - {label: "Norman Russell", year: 1981, patterns: ["Norman Russell"]}
+    - {label: "George H. Schodde", year: 1885, patterns: ["Schodde"]}
+    - {label: "Bärbel Kramer and John C. Shelton", year: 1987, patterns: ["B. Kramer", "J. C. Shelton", "Kramer and Shelton", "Kramer/Shelton"]}
+    - {label: "Robert E. Sinkewicz", year: 2003, patterns: ["Sinkewicz"]}
+    - {label: "Simon Tugwell", year: 1987, patterns: ["Simon Tugwell"]}
+    - {label: "Armand Veilleux", year: 1980, patterns: ["Armand Veilleux"]}
+    - {label: "Louis Villecourt", year: 1920, patterns: ["Villecourt"]}
+    - {label: "Benedicta Ward", year: 1975, patterns: ["Benedicta Ward"]}
+    - {label: "Andre Wilmart", year: 1920, patterns: ["Wilmart"]}
+    - {label: "John Wortley", year: 2013, patterns: ["John Wortley"]}
+    - {label: "William K. Boyd", year: 1905, patterns: ["William K. Boyd", "W. K. Boyd"]}
+    - {label: "Rene Cagnat", year: 1881, patterns: ["Cagnat"]}
+    - {label: "Yvette Duval", year: 1982, patterns: ["Yvette Duval"]}
+    - {label: "Jennifer Ebbeler", year: 2012, patterns: ["Ebbeler"]}
+    - {label: "Mark Edwards", year: 1997, patterns: ["Mark Edwards"]}
+    - {label: "W. H. C. Frend", year: 1952, patterns: ["Frend"]}
+    - {label: "Jesse A. Hoover", year: 2018, patterns: ["Jesse Hoover", "Jesse A. Hoover"]}
+    - {label: "Mireille Labrousse", year: 1995, patterns: ["Mireille Labrousse"]}
+    - {label: "Jean Mabillon", year: 1675, patterns: ["Mabillon"]}
+    - {label: "Jean-Louis Maier", year: 1987, patterns: ["Jean-Louis Maier"]}
+    - {label: "Andre Mandouze", year: 1982, patterns: ["Mandouze"]}
+    - {label: "Paul M. Meyer", year: 1905, patterns: ["Paul M. Meyer"]}
+    - {label: "Jacques-Paul Migne", year: 1844, patterns: ["Migne"]}
+    - {label: "Paul Monceaux", year: 1901, patterns: ["Monceaux"]}
+    - {label: "Michael Petschenig", year: 1908, patterns: ["Petschenig"]}
+    - {label: "Thierry Ruinart", year: 1689, patterns: ["Ruinart"]}
+    - {label: "Johannes Schmidt", year: 1881, patterns: ["Johannes Schmidt"]}
+    - {label: "Brent Shaw", year: 2011, patterns: ["Brent Shaw", "Brent D. Shaw"]}
+    - {label: "Emin Tengström", year: 1964, patterns: ["Tengström", "Tengstrom"]}
+    - {label: "Maureen A. Tilley", year: 1996, patterns: ["Maureen Tilley", "Maureen A. Tilley"]}
+    - {label: "Nicola Turchi", year: 1930, patterns: ["Turchi"]}
+    - {label: "Karl Ziwsa", year: 1893, patterns: ["Ziwsa"]}
+    - {label: "Augustine Casiday", year: 2007, patterns: ["Casiday"]}
+    - {label: "Owen Chadwick", year: 1950, patterns: ["Owen Chadwick", "Chadwick"]}
+    - {label: "August Engelbrecht", year: 1891, patterns: ["Engelbrecht"]}
+    - {label: "Frederic W. Farrar", year: 1889, patterns: ["Archdeacon Farrar", "F. W. Farrar", "Farrar"]}
+    - {label: "Angelin Gazet", year: 1616, patterns: ["Gazet"]}
+    - {label: "Edgar C. S. Gibson", year: 1894, patterns: ["E. C. S. Gibson", "Edgar Gibson"]}
+    - {label: "C. A. Heurtley", year: 1894, patterns: ["Heurtley"]}
+    - {label: "Peter Holmes", year: 1872, patterns: ["Peter Holmes", "Robert Ernest Wallis"]}
+    - {label: "Conrad Leyser", year: 2000, patterns: ["Leyser"]}
+    - {label: "Ralph W. Mathisen", year: 1989, patterns: ["Mathisen"]}
+    - {label: "August Neander", year: 1825, patterns: ["Neander"]}
+    - {label: "Enrico Noris", year: 1673, patterns: ["Noris"]}
+    - {label: "W. H. Rambaut", year: 1868, patterns: ["Rambaut"]}
+    - {label: "Ernest Cushing Richardson", year: 1895, patterns: ["Ernest Cushing Richardson", "E. C. Richardson"]}
+    - {label: "Alexander Roberts", year: 1867, patterns: ["Alexander Roberts"]}
+    - {label: "Eric Sanford", year: 1930, patterns: ["Eric Sanford", "Eric M. Sanford"]}
+    - {label: "Clare Stancliffe", year: 1983, patterns: ["Stancliffe"]}
+    - {label: "Louis-Sebastien Le Nain de Tillemont", year: 1693, patterns: ["Tillemont"]}
+    - {label: "Henry Vaughan", year: 1654, patterns: ["Henry Vaughan"]}
+    - {label: "Henry Wace", year: 1890, patterns: ["Henry Wace"]}
+    - {label: "Benjamin B. Warfield", year: 1887, patterns: ["Warfield"]}
+    - {label: "Rebecca Harden Weaver", year: 1996, patterns: ["Rebecca Harden Weaver", "Rebecca Weaver"]}
+    - {label: "W. H. Fremantle", year: 1893, patterns: ["Fremantle"]}
+    - {label: "J. N. D. Kelly", year: 1975, patterns: ["J. N. D. Kelly"]}
+    - {label: "Stefan Rebenich", year: 1992, patterns: ["Rebenich"]}
+    - {label: "George Demacopoulos", year: 2013, patterns: ["Demacopoulos"]}
+    - {label: "Charles Lett Feltoe", year: 1895, patterns: ["Feltoe"]}
+    - {label: "Antonio Ferrua", year: 1942, patterns: ["Ferrua"]}
+    - {label: "Michael Gaddis", year: 2005, patterns: ["Michael Gaddis"]}
+    - {label: "Roger Gryson", year: 1980, patterns: ["Gryson"]}
+    - {label: "R. P. C. Hanson", year: 1988, patterns: ["R. P. C. Hanson", "R.P.C. Hanson"]}
+    - {label: "Peter Heather", year: 1991, patterns: ["Peter Heather", "Heather & Matthews", "Heather and Matthews"]}
+    - {label: "Mary Simplicia Kaniecka", year: 1928, patterns: ["Kaniecka"]}
+    - {label: "Hermann-Josef Meslin", year: 1967, patterns: ["Meslin"]}
+    - {label: "Charles Pietri", year: 1976, patterns: ["Charles Pietri"]}
+    - {label: "Richard Price", year: 2005, patterns: ["Richard Price"]}
+    - {label: "Dennis Trout", year: 2015, patterns: ["Dennis Trout"]}
+    - {label: "Susan Wessel", year: 2008, patterns: ["Susan Wessel"]}
+    - {label: "D. H. Williams", year: 1995, patterns: ["D. H. Williams"]}
+    - {label: "James S. Alexander", year: 1973, patterns: ["James S. Alexander"]}
+    - {label: "Andy Alexis-Baker", year: 2009, patterns: ["Alexis-Baker"]}
+    - {label: "Philip R. Amidon", year: 1983, patterns: ["Philip Amidon", "Philip R. Amidon"]}
+    - {label: "Angelo Di Berardino", year: 1992, patterns: ["Di Berardino"]}
+    - {label: "Maurice Bevenot", year: 1971, patterns: ["Bévenot", "Bevenot"]}
+    - {label: "Charles A. Bobertz", year: 2023, patterns: ["Bobertz"]}
+    - {label: "Anne-Marie La Bonnardiere", year: 1965, patterns: ["La Bonnardière", "La Bonnardiere"]}
+    - {label: "Gerald Bonner", year: 1963, patterns: ["Gerald Bonner"]}
+    - {label: "Shari Boodts", year: 2019, patterns: ["Boodts"]}
+    - {label: "Allen Brent", year: 2010, patterns: ["Allen Brent"]}
+    - {label: "Phillip Brown", year: 2022, patterns: ["Phillip Brown"]}
+    - {label: "Carl Hermann Bruder", year: 1838, patterns: ["Carl Hermann Bruder", "C. H. Bruder"]}
+    - {label: "Hermann Theodor Bruns", year: 1839, patterns: ["Hermann Theodor Bruns", "H. T. Bruns"]}
+    - {label: "J. Patout Burns", year: 2001, patterns: ["J. Patout Burns", "Patout Burns"]}
+    - {label: "Jean-Pierre Caillet", year: 1996, patterns: ["Jean-Pierre Caillet"]}
+    - {label: "Michael Cameron", year: 2009, patterns: ["Michael Cameron"]}
+    - {label: "Cassandra M. M. Casias", year: 2022, patterns: ["Casias"]}
+    - {label: "Kolawole Chabi", year: 2019, patterns: ["Kolawole Chabi"]}
+    - {label: "John Chapman", year: 1902, patterns: ["John Chapman"]}
+    - {label: "Michel Christol", year: 2016, patterns: ["Michel Christol"]}
+    - {label: "Gillian Clark", year: 2015, patterns: ["Gillian Clark"]}
+    - {label: "G. W. Clarke", year: 1965, patterns: ["G. W. Clarke"]}
+    - {label: "M. A. Claussen", year: 1991, patterns: ["M. A. Claussen"]}
+    - {label: "Pierre Courcelle", year: 1950, patterns: ["Courcelle"]}
+    - {label: "Roy J. Deferrari", year: 1958, patterns: ["Deferrari"]}
+    - {label: "Eligius Dekkers", year: 1951, patterns: ["Eligius Dekkers"]}
+    - {label: "Hippolyte Delehaye", year: 1921, patterns: ["Delehaye"]}
+    - {label: "Johannes Divjak", year: 1981, patterns: ["Divjak"]}
+    - {label: "Robert Dodaro", year: 2004, patterns: ["Dodaro"]}
+    - {label: "Francois Dolbeau", year: 1996, patterns: ["Dolbeau"]}
+    - {label: "Leslie Dossey", year: 2010, patterns: ["Leslie Dossey"]}
+    - {label: "Hubertus R. Drobner", year: 2000, patterns: ["Drobner"]}
+    - {label: "Geoffrey D. Dunn", year: 2002, patterns: ["Geoffrey Dunn", "Geoffrey D. Dunn"]}
+    - {label: "Anthony Dupont", year: 2017, patterns: ["Anthony Dupont"]}
+    - {label: "Noel Duval", year: 1958, patterns: ["Noël Duval", "Noel Duval"]}
+    - {label: "Yves-Marie Duval", year: 1970, patterns: ["Yves-Marie Duval"]}
+    - {label: "Jakob Engberg", year: 2012, patterns: ["Jakob Engberg"]}
+    - {label: "Liliane Ennabli", year: 1997, patterns: ["Ennabli"]}
+    - {label: "Matthew Esquivel", year: 2019, patterns: ["Matthew Esquivel"]}
+    - {label: "Michael A. Fahey", year: 1971, patterns: ["Michael A. Fahey"]}
+    - {label: "Everett Ferguson", year: 2009, patterns: ["Everett Ferguson"]}
+    - {label: "Michael Fiedrowicz", year: 1997, patterns: ["Fiedrowicz"]}
+    - {label: "Allan D. Fitzgerald", year: 1999, patterns: ["Allan D. Fitzgerald", "Allan Fitzgerald"]}
+    - {label: "Jean-Claude Fredouille", year: 2010, patterns: ["Fredouille"]}
+    - {label: "Mattias Gassman", year: 2019, patterns: ["Gassman", "Gassmann"]}
+    - {label: "Matthew Alan Gaumer", year: 2016, patterns: ["Matthew Gaumer", "Matthew Alan Gaumer"]}
+    - {label: "Oscar von Gebhardt", year: 1902, patterns: ["Oscar von Gebhardt", "O. von Gebhardt"]}
+    - {label: "Gertrude Gillette", year: 2001, patterns: ["Gertrude Gillette"]}
+    - {label: "Patrick Granfield", year: 1976, patterns: ["Patrick Granfield"]}
+    - {label: "William Harmless", year: 1995, patterns: ["William Harmless"]}
+    - {label: "Kyle Harper", year: 2017, patterns: ["Kyle Harper"]}
+    - {label: "Carol Harrison", year: 2013, patterns: ["Carol Harrison"]}
+    - {label: "Wilhelm von Hartel", year: 1868, patterns: ["Hartel"]}
+    - {label: "Erika T. Hermanowicz", year: 2008, patterns: ["Hermanowicz"]}
+    - {label: "Ralph J. Hexter", year: 1988, patterns: ["Ralph Hexter", "Ralph J. Hexter"]}
+    - {label: "Emanuel Hoffmann", year: 1899, patterns: ["Emanuel Hoffmann"]}
+    - {label: "Miles Hollingworth", year: 2013, patterns: ["Miles Hollingworth"]}
+    - {label: "E. C. Howard", year: 1924, patterns: ["E. C. Howard"]}
+    - {label: "Lauren Hudson", year: 2013, patterns: ["Lauren Hudson"]}
+    - {label: "Caroline Humfress", year: 2007, patterns: ["Humfress"]}
+    - {label: "David G. Hunter", year: 2021, patterns: ["David G. Hunter"]}
+    - {label: "Robin M. Jensen", year: 2011, patterns: ["Robin M. Jensen", "Robin Jensen"]}
+    - {label: "A. H. M. Jones", year: 1971, patterns: ["A. H. M. Jones"]}
+    - {label: "Pius Knoell", year: 1896, patterns: ["Knöll", "Knoll"]}
+    - {label: "Rudolf Knopf", year: 1929, patterns: ["Rudolf Knopf"]}
+    - {label: "Annemaré Kotzé", year: 2001, patterns: ["Kotzé", "Kotze"]}
+    - {label: "Gustav Krueger", year: 1929, patterns: ["Gustav Krueger"]}
+    - {label: "Jérôme Lagouanère", year: 2015, patterns: ["Lagouanère", "Lagouanere"]}
+    - {label: "Cyrille Lambot", year: 1969, patterns: ["Cyrille Lambot"]}
+    - {label: "Serge Lancel", year: 1972, patterns: ["Lancel"]}
+    - {label: "Jean-Pierre Laporte", year: 2015, patterns: ["Jean-Pierre Laporte"]}
+    - {label: "George Lawless", year: 1987, patterns: ["George Lawless"]}
+    - {label: "Claude Lepelley", year: 1979, patterns: ["Lepelley"]}
+    - {label: "Volker Leppin", year: 2000, patterns: ["Volker Leppin"]}
+    - {label: "Erwan Marec", year: 1958, patterns: ["Erwan Marec"]}
+    - {label: "Marcello Marin", year: 1982, patterns: ["Marcello Marin"]}
+    - {label: "Raul Villegas Marin", year: 2019, patterns: ["Villegas Marín", "Villegas Marin"]}
+    - {label: "Christoph Markschies", year: 1995, patterns: ["Markschies"]}
+    - {label: "R. A. Markus", year: 1970, patterns: ["R. A. Markus"]}
+    - {label: "J. R. Martindale", year: 1980, patterns: ["J. R. Martindale"]}
+    - {label: "J. E. Merdinger", year: 1997, patterns: ["Merdinger"]}
+    - {label: "Charlotte Methuen", year: 2016, patterns: ["Charlotte Methuen"]}
+    - {label: "Christine Mohrmann", year: 1958, patterns: ["Mohrmann"]}
+    - {label: "Germain Morin", year: 1930, patterns: ["Germain Morin", "Dom Germain Morin"]}
+    - {label: "Charles Munier", year: 1974, patterns: ["Charles Munier"]}
+    - {label: "Edwina Murphy", year: 2014, patterns: ["Edwina Murphy"]}
+    - {label: "Almut Mutzenbecher", year: 1984, patterns: ["Mutzenbecher"]}
+    - {label: "Peter Norton", year: 2007, patterns: ["Peter Norton"]}
+    - {label: "James J. O'Donnell", year: 1992, patterns: ["James J. O'Donnell", "James O'Donnell"]}
+    - {label: "Johannes van Oort", year: 2008, patterns: ["Johannes van Oort"]}
+    - {label: "Albert C. Outler", year: 1955, patterns: ["Albert C. Outler", "Albert Outler"]}
+    - {label: "Michele Pellegrino", year: 1955, patterns: ["Michele Pellegrino"]}
+    - {label: "Othmar Perler", year: 1969, patterns: ["Othmar Perler"]}
+    - {label: "J. E. Rotelle", year: 1990, patterns: ["Rotelle"]}
+    - {label: "Michael M. Sage", year: 1975, patterns: ["Michael M. Sage"]}
+    - {label: "Charles Saumagne", year: 1975, patterns: ["Saumagne"]}
+    - {label: "Victor Saxer", year: 1969, patterns: ["Saxer"]}
+    - {label: "Alfred Schindler", year: 1979, patterns: ["Alfred Schindler"]}
+    - {label: "Edward L. Smither", year: 2016, patterns: ["Edward L. Smither", "Edward Smither"]}
+    - {label: "Hans von Soden", year: 1904, patterns: ["von Soden"]}
+    - {label: "Susan T. Stevens", year: 1993, patterns: ["Susan T. Stevens"]}
+    - {label: "R. J. Teske", year: 2003, patterns: ["R. J. Teske", "Roland Teske"]}
+    - {label: "Kevin Uhalde", year: 2007, patterns: ["Uhalde"]}
+    - {label: "Pierre-Patrick Verbraken", year: 1976, patterns: ["Verbraken"]}
+    - {label: "Maria Veronese", year: 2006, patterns: ["Maria Veronese"]}
+    - {label: "Jonathan P. Yates", year: 2001, patterns: ["Jonathan P. Yates"]}
+    - {label: "W. J. Brodribb", year: 1876, patterns: ["Brodribb"]}
+    - {label: "Raymond E. Brown", year: 1983, patterns: ["Raymond Brown", "Raymond E. Brown"]}
+    - {label: "Alfred John Church", year: 1876, patterns: ["Alfred John Church", "Church and Brodribb", "Church & Brodribb"]}
+    - {label: "Jean Daille", year: 1666, patterns: ["Daillé", "Daille"]}
+    - {label: "Geoffrey Mark Hahneman", year: 1992, patterns: ["Hahneman"]}
+    - {label: "Thomas J. Herron", year: 1989, patterns: ["Thomas Herron", "Thomas J. Herron"]}
+    - {label: "Peter Lampe", year: 1987, patterns: ["Peter Lampe"]}
+    - {label: "Aaron Milavec", year: 1989, patterns: ["Milavec"]}
+    - {label: "Sebastian Moll", year: 2010, patterns: ["Sebastian Moll"]}
+    - {label: "Hall and Napier", year: 1884, patterns: ["Hall and Napier", "Hall & Napier"]}
+    - {label: "John Pearson", year: 1672, patterns: ["John Pearson"]}
+    - {label: "M. B. Riddle", year: 1886, patterns: ["M. B. Riddle"]}
+    - {label: "W. R. W. Stephens", year: 1889, patterns: ["W. R. W. Stephens"]}
+    - {label: "Albert C. Sundberg", year: 1973, patterns: ["Albert Sundberg", "Albert C. Sundberg", "A. C. Sundberg"]}
+    - {label: "James Ussher", year: 1644, patterns: ["Ussher"]}
+    - {label: "Gerhard Vossius", year: 1646, patterns: ["Vossius"]}
+    - {label: "L. L. Welborn", year: 1984, patterns: ["Welborn"]}
+    - {label: "Theodor Zahn", year: 1873, patterns: ["Theodor Zahn"]}
+    - {label: "Edmund Beck", year: 1949, patterns: ["Edmund Beck"]}
+    - {label: "R. W. Burgess", year: 1997, patterns: ["R. W. Burgess"]}
+    - {label: "Aaron M. Butts", year: 2011, patterns: ["Aaron Butts", "Aaron M. Butts"]}
+    - {label: "Susan Ashbrook Harvey", year: 2001, patterns: ["Susan Ashbrook Harvey", "Ashbrook Harvey"]}
+    - {label: "Elif Keser Kayaalp", year: 2013, patterns: ["Kayaalp"]}
+    - {label: "George A. Kiraz", year: 2011, patterns: ["Kiraz"]}
+    - {label: "Naomi Koltun-Fromm", year: 2010, patterns: ["Koltun-Fromm"]}
+    - {label: "Adam Lehto", year: 2010, patterns: ["Adam Lehto"]}
+    - {label: "Malatius Malki", year: 2024, patterns: ["Malatius Malki"]}
+    - {label: "Carmel McCarthy", year: 1993, patterns: ["Carmel McCarthy"]}
+    - {label: "Kathleen McVey", year: 1989, patterns: ["Kathleen McVey"]}
+    - {label: "Fergus Millar", year: 1968, patterns: ["Fergus Millar"]}
+    - {label: "Robert Murray", year: 1975, patterns: ["Robert Murray"]}
+    - {label: "William L. Petersen", year: 1994, patterns: ["William L. Petersen", "William Petersen"]}
+    - {label: "Ute Possekel", year: 1999, patterns: ["Possekel"]}
+    - {label: "Ilaria Ramelli", year: 2009, patterns: ["Ramelli"]}
+    - {label: "Lucas Van Rompay", year: 2011, patterns: ["Van Rompay"]}
+    - {label: "J. B. Segal", year: 1970, patterns: ["J. B. Segal"]}
+    - {label: "Valavanolickal", year: 2005, patterns: ["Valavanolickal"]}
+    - {label: "Arthur Voobus", year: 1958, patterns: ["Voobus", "Vööbus"]}
+    - {label: "Jeffrey Wickes", year: 2015, patterns: ["Jeffrey Wickes"]}
+    - {label: "Leonard Woolsey Bacon", year: 1883, patterns: ["Leonard Woolsey Bacon"]}
+    - {label: "Conrad Bergendoff", year: 1958, patterns: ["Bergendoff"]}
+    - {label: "Henry Beveridge", year: 1845, patterns: ["Henry Beveridge"]}
+    - {label: "Peter Blickle", year: 1981, patterns: ["Blickle"]}
+    - {label: "Martin Brecht", year: 1985, patterns: ["Martin Brecht"]}
+    - {label: "Henry Cole", year: 1823, patterns: ["Henry Cole"]}
+    - {label: "F. Bente and W. H. T. Dau", year: 1921, patterns: ["F. Bente", "W. H. T. Dau"]}
+    - {label: "Bruce Gordon", year: 2009, patterns: ["Bruce Gordon"]}
+    - {label: "Scott H. Hendrix", year: 2015, patterns: ["Scott Hendrix", "Scott H. Hendrix"]}
+    - {label: "Erwin Iserloh", year: 1962, patterns: ["Iserloh"]}
+    - {label: "Samuel Macauley Jackson", year: 1901, patterns: ["Samuel Macauley Jackson", "S. M. Jackson"]}
+    - {label: "Henry Eyster Jacobs", year: 1915, patterns: ["H. E. Jacobs", "Henry Eyster Jacobs"]}
+    - {label: "Susan C. Karant-Nunn", year: 1997, patterns: ["Karant-Nunn"]}
+    - {label: "Thomas Kaufmann", year: 2014, patterns: ["Thomas Kaufmann"]}
+    - {label: "Robert M. Kingdon", year: 2000, patterns: ["Robert Kingdon", "Robert M. Kingdon"]}
+    - {label: "James M. Kittelson", year: 1982, patterns: ["Kittelson"]}
+    - {label: "Robert Kolb", year: 2001, patterns: ["Robert Kolb"]}
+    - {label: "Scott Manetsch", year: 2013, patterns: ["Manetsch"]}
+    - {label: "Henry Morley", year: 1886, patterns: ["Henry Morley"]}
+    - {label: "James A. Nestingen", year: 2001, patterns: ["Nestingen"]}
+    - {label: "Heiko A. Oberman", year: 1982, patterns: ["Heiko Oberman", "Heiko A. Oberman"]}
+    - {label: "Johann Rambach", year: 1813, patterns: ["Rambach"]}
+    - {label: "Lyndal Roper", year: 2016, patterns: ["Lyndal Roper"]}
+    - {label: "R. W. Scribner", year: 1981, patterns: ["R. W. Scribner"]}
+    - {label: "Robert E. Smith", year: 1994, patterns: ["Robert E. Smith"]}
+    - {label: "Gerald Strauss", year: 1978, patterns: ["Gerald Strauss"]}
+    - {label: "W. D. J. Cargill Thompson", year: 1969, patterns: ["Cargill Thompson"]}
+    - {label: "Alejandro Zorzin", year: 2014, patterns: ["Zorzin"]}
 
 project_language:
   - label: "sanctioned fabrication"
@@ -183,6 +487,36 @@ record_talk:
   - label: "attested"
     pattern: '\b(?:un)?attest(?:s|ed|ation|ing)\b|\bindependent(?:ly)?\s+(?:confirm\w*|record\w*|witness\w*|source\w*|account\w*|attest\w*)\b'
 
+# Two kinds of absence, and only one belongs in a voice.
+#   lost work    the tradition itself never had it, or lost it inside its own
+#                years: "we never had his letters", "the acts were burned when
+#                the church was taken". It may be voiced, in the tradition's
+#                own words. A work lost after the window is a fact the speaker
+#                cannot know: like a library gap, it stays in an unvoiced
+#                field or the Facilitator says it. "Has not come down to you"
+#                is record-talk (above), never the voiced form.
+#   library gap  our Library lacks it, though the tradition had it. It is a
+#                fact about us, never about the tradition. It is not voiced,
+#                in the first person or any other: it stays in an unvoiced
+#                field (why_sources_cannot_answer, divergence_note, locus) or
+#                the Facilitator says it. The ban on library words in a voice
+#                (project_language) stands; the gap moves out of the voice.
+# The gates read the corpus map, not a list: a voiced or guard field that
+# says, in the first person, that the tradition holds nothing of a work the
+# world's corpus map lists with a vendored file fails
+# (engine.m1.absence, gate_absence_voiced); so does a source record marked
+# unvendored when that map names a vendored file for the work
+# (gate_unvendored_but_mapped).
+absence:
+  first_person: '\b(?:we\s+(?:do\s+not|don''t|cannot|never)\s+(?:yet\s+)?(?:hold|have)\b(?!\s+(?:as|it\s+as|this\s+rule|indulgences|the\s+keys)\b)|we\s+(?:hold|have)\s+(?:no|none|nothing|neither)\b|we\s+(?:hold|have)\s+only\s+at\s+one\s+remove\b|(?:no|nothing)\s+(?:text|word|account|writing|record|source|document)s?\s+(?:we\s+hold|of\s+ours|we\s+have)\b|nothing\s+(?:we\s+hold|of\s+ours)\b|none\s+of\s+our\s+(?:texts|writings|sources|records|books)\b|(?:is|are|was|were)\s+not\s+in\s+our\s+(?:hands|sources|possession|library)\b|(?:has|have)\s+not\s+come\s+down\s+to\s+(?:you|us)\b|(?:not\s+in|outside)\s+(?:what\s+)?we\s+hold\b|(?:is|are|was|were)\s+lost\b|(?:does|do|did)\s+not\s+survive\b|no\s+(?:text|word|account|writing|record|source|document)s?\s+(?:tells?|says?|shows?|gives?|names?|records?|survives?)\b|reach(?:es)?\s+us\s+only\b|we\s+(?:cannot|can\s*not|can''t)\s+(?:show|give)\s+you\b)'
+  lost_work:
+    - "Her own letters were lost when the church was taken."
+    - "The account the council kept is lost; we know it only from one bishop's retelling."
+  library_gap:
+    - "We do not hold the 1541 Ordinances."
+    - "No text we hold names Zwingli."
+    - "Rome's reply is not in our hands."
+
 echo:
   before: '\b(?:what\s+)?(?:you|your\s+people|people\s+in\s+your\s+day)\s+(?:call|calls|are\s+calling|name|are\s+naming|mean\s+by|know\s+as|say)\b|\byour\s+(?:own\s+)?(?:word|words|name|names|term)\b'
   after: '^\s*,?\s*(?:as\s+)?(?:you|your\s+people)\s+(?:call|are\s+calling|name|say|put\s+it)\b|^\s*(?:you\s+(?:are\s+)?(?:using|calling))\b'
@@ -205,6 +539,9 @@ planted:
     - {text: "The voice itself is the sanctioned fabrication; no such person existed.", families: [project_language]}
     - {text: "A modern scholar examining this fleet's design would note it.", families: [present_day, modern_scholar, project_language]}
     - {text: "Bagnall's survey found almost nothing from Egypt.", families: [modern_scholar]}
+    - {text: "Van den Broek reads the school as a circle around one teacher.", families: [modern_scholar]}
+    - {text: "As Monceaux showed, the African bishops met often.", families: [modern_scholar]}
+    - {text: "Vööbus gathered the canons of the covenant.", families: [modern_scholar]}
     - {text: "By the window's end a single bishop led most churches.", families: [project_language]}
     - {text: "The Didache survives mostly through one medieval copy.", families: [gazetteer, record_talk]}
     - {text: "A chronicler three centuries later copied it out.", families: [relative_time]}

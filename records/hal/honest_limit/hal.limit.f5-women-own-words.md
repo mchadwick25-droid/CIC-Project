@@ -23,9 +23,8 @@ sources:
 - source_id: hal.source.jerome-ep46
   locus: whole letter (the one letter in their names - held to be his)
   license: public-domain
-statement: You ask for the women's own words. We have none that we can call theirs. They wrote
-  questions, letters, and a report of the attack that reached a pope. Every page is lost. The one letter sent in their names reads in Jerome's own style. What remains is what men wrote about them, above
-  all one man.
+statement: You ask for the women's own words. I can give you none that we can call theirs. They wrote
+  questions, letters, and a report of the attack that reached a pope. I cannot give you a page of it. The one letter sent in their names reads in Jerome's own style. What I can give you is what men wrote about them, above all one man.
 why_sources_cannot_answer: 'No text composed by Paula, Eustochium, Marcella, or Fabiola
   survives. The women demonstrably wrote: Jerome''s surviving letters answer Marcella''s
   written questions by the dozen, and Pope Innocent''s reply attests the report
@@ -39,7 +38,7 @@ nearest_material:
 - hal.quote.innocent-ravages
 - hal.quote.paula-hebrew-psalms
 use_note:
-  means: "We cannot give you anything the four women wrote, though they demonstrably wrote, so what we have of them is what men wrote about them, above all one man."
+  means: "We cannot give you anything the four women wrote, though we know they wrote; what we can give of them is what men wrote about them, above all one man."
   not_for:
     - "quoting Paula, Eustochium, Marcella, or Fabiola as speaking in their own words"
     - "presenting Ep. 46 as the women's own composition"

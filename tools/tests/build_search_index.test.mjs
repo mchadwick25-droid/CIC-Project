@@ -119,12 +119,14 @@ test('sourced names join the index with their kind, for an entry or for a place'
   const rows = [
     { name: 'Nestorians', entry: 'a', kind: 'name given by opponents', basis: {} },
     { name: 'Mar Ephrem', entry: 'b', kind: 'spelling', basis: {} },
+    { name: 'Nicene Creed', entry: 'c', kind: 'told here', basis: {} },
     { name: 'Persia', country: 'Iran', kind: 'older name', basis: {} },
     { name: 'Asia Minor', region: 'Asia Minor', kind: 'older name', basis: {} },
   ];
   const idx = buildNamesIndex(small, FAMILIES, { rows });
   assert.ok(idx.names.some(([n, i, k]) => n === 'nestorians' && i === 0 && k === 'x'));
   assert.ok(idx.names.some(([n, i, k]) => n === 'mar ephrem' && i === 1 && k === 'p'));
+  assert.ok(idx.names.some(([n, i, k]) => n === 'nicene creed' && i === 2 && k === 't'));
   assert.deepEqual(idx.places, [['persia', 'c', 'Iran', 'l'], ['asia minor', 'r', 'Asia Minor', 'l']]);
 });
 

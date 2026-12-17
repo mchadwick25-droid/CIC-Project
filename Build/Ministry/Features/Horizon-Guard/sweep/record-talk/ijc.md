@@ -251,3 +251,38 @@ False hits: none. In-world uses that could not be reworded: none.
 V7 facts: untouched.
 
 Gate: rt_hits.py ijc TOTAL 0; `python -m engine.m10.cli records ijc` PASS. Edited sentences re-read on disk.
+
+
+## Merge with the N1 absence rule (#2017), under Mark's reconciling ruling, 2026-12-16
+
+| record id | field | main's text | HEAD's text | resolved text | why |
+|---|---|---|---|---|---|
+| ijc.demo.hypocrisy | exchange (representative text) | We do not give that community's voice... The account we give is the bishop's own, and his follower Paulinus tells it too. | That community's own voice is not in our hands... We have only the bishop's own account. | main's text | main's Paulinus fact, and its wording has no record-talk |
+| ijc.limit.later-questions | sources, statement | adds source ijc.source.chrysostom-homilies-romans (Homily V on Rom. i. 28); 'how our teachers put the question'; Chrysostom's nearest word; ends 'Our own teaching engages both directly.' | 'Among our writings'... 'faith-versus-works... is not something we answered, and we will not invent an answer we did not give.' | main's text | main's Chrysostom fact makes HEAD's flat 'not answered' false; the limit stays as 'one preacher's answer... not an answer to your question put in your terms' |
+| ijc.story.altar-of-victory | absent_detail | ...Memorial preserves; ...deliberation survives only as its outcome... (the laws' existence is documented; Theodoret tells of Marcellus... Socrates and Sozomen tell of the destruction of the Serapeum) | ...Memorial speaks of; we know the emperor's own deliberation only as its outcome... (we know the laws existed; we did not write down how they were enforced) | HEAD's wording with main's facts: (we know the laws existed; Theodoret tells of Marcellus, bishop of Apamea... Serapeum) | HEAD's 'we did not write down how they were enforced' is false by main's facts; the limit stays as 'carried only as far as we wrote of it' |
+| ijc.story.tome-that-would-not-bend | telling | The session record has them crying out | The acts of the session have them crying out | HEAD's telling | same facts, HEAD's in-world wording |
+| ijc.story.tome-that-would-not-bend | absent_detail | this telling draws only extracts from the Council's acts... the acts themselves, which it does not quote | the acts we hold are extracts... the complete acts, which we do not hold | main's text | main's correction (the full acts exist; the telling only quotes extracts) |
+| ijc.story.vigil-in-basilica | absent_detail | No unnamed congregant's own account survives. ... Paulinus's Life of Ambrose... the court's own word is its law of January 386... cannot be known from the sources we have... does not quote the law's own text (Codex Theodosianus 16.1.4) | We have no unnamed congregant's own account... only through Augustine's memory and Ambrose's own interested telling; Justina's court's side exists only in its opponents' words... We do not hold the law's own text | We have no unnamed congregant's own account. We know the vigil's interior through Augustine's memory, Ambrose's own interested telling and Paulinus's Life of Ambrose... cannot be known from anything we have... does not quote the law's own text (Codex Theodosianus 16.1.4). | main's facts (Paulinus, the law as the court's word, Codex citation), HEAD's voice |
+| ijc.demo.someone-like-me | exchange (no conflict; clean merge left 'Our record keeps no such words') | Our record keeps no such words | no such words were saved | No such words were written down, for you or for anyone. | rt_hits found 'our record' in the merged result; fixed in the file's own register |
+
+### Flags for the builder
+
+- None of the conflicts held a `modern_rendering`.
+- `ijc.demo.someone-like-me` had no conflict, but the clean merge produced 'Our record keeps no such words'; fixed here.
+- `ijc.story.altar-of-victory`: kept HEAD's 'carried only as far as we wrote of it'. Builder may want to check that against the laws and the three later writers now named.
+
+### Merge, round 2 (after ijc_n1merge_R1_review)
+
+| record id | field | before | after | finding |
+|---|---|---|---|---|
+| ijc.demo.someone-like-me | exchange | No such words were written down, for you or for anyone. | We did not set such words down, for you or for anyone. | I-1 |
+| ijc.demo.argued-about | exchange | We must tell you what we do not have: that confession's own fullest account of itself is not in our hands. Almost everything we know of it comes through the very side that eventually defeated it. | We must tell you what we cannot give you: that confession's own fullest account of itself. Almost everything we can tell of it comes through the very side that eventually defeated it. | I-2 |
+| ijc.core.imperial-juridical | thin_topics.note (Homoian) | the Homoian establishment's own word about itself is in our hands only in one scrap; most of what we know of it comes from its opponents | the Homoian establishment's own word about itself is given here only in part; most of what we tell of it comes from its opponents | I-3 |
+| ijc.dw.women-authority-cost | positions | Neither woman's own words on holding or losing power are in our hands | We cannot give you either woman's own words on holding or losing power | I-4 |
+| ijc.story.letter-that-outranked-a-council | absent_detail | - the one he was answering - is not in our hands independently; we have their side of the argument only through their opponents. | - the one he was answering - we cannot give you apart from his answer; their side of the argument is told here only in their opponents' words. | I-5 |
+
+### Merge, gate residue (after round 1)
+
+| record id | field | before | after | gate |
+|---|---|---|---|---|
+| ijc.story.letter-that-outranked-a-council | use_note.means | two sentences ("...primacy claim. Athanasius kept it, and those it addressed disputed it.") | one sentence ("...primacy claim, kept by Athanasius and disputed by those it addressed.") | m1:use-note-shape |

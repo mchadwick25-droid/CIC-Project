@@ -39,7 +39,7 @@ dates:
     in three books around 400-403; one of the seven Donatist pleaders at the 411 Conference of Carthage
     and, with Emeritus, one of the two principal voices there
 narratable: true
-bridge_line: The bishop of Constantina whose letters we have only inside the book written to answer them. At Carthage in 411 he refused the judge's offered chair. Christ, he said, had stood before
+bridge_line: The bishop of Constantina whose letters Augustine quotes, clause by clause, in the book he wrote to answer them. At Carthage in 411 he refused the judge's offered chair. Christ, he said, had stood before
   his own governor.
 relations:
 - type: associated-with

@@ -297,3 +297,54 @@ Gate: lister TOTAL 0. `python -m engine.m10.cli records cappadocian`: PASS.
 | cappadocian.quote.ousia-and-hypostasis | use_note.means | Letter XXXVIII, which goes as Basil's and also stands among Gregory of Nyssa's writings, distinguishes hypostasis... | Letter XXXVIII, Basil's letter to his brother Gregory, distinguishes hypostasis... |
 
 Left as they were: speaker_or_author, the not_for guard, quote text, modern_rendering. Gate: rt_hits.py cappadocian TOTAL 0; `python -m engine.m10.cli records cappadocian` PASS.
+
+## Merge with the N1 absence rule (#2017), under Mark's reconciling ruling, 2026-12-16
+
+| record id | field | main's text | HEAD's text | resolved text | why |
+|---|---|---|---|---|---|
+| cappadocian.contested.homoian-nicene-reversal | use_note.means | "...because this telling gives the Homoian establishment's side only as the Nicene writers report it." | "...because we do not have the Homoian establishment's own voice." | "...because we know the Homoian establishment's side only from the Nicene writers who told it." | Main's fact (side known through Nicene writers) in the world's own "we have it only from" form. |
+| cappadocian.dw.stillness-and-the-summons | use_note.not_for | "...which this answer does not give" | "...which none of us wrote down" | main's text | HEAD's line denied that the circle wrote on it. Main's names a limit of this answer. |
+| cappadocian.dw.where-record-thinnest | positions (2 lines) | "nearly all that has reached you from us..."; "no woman's words survive. Most of our defeated opponents survive only inside our own side's case against them, and only a few left words of their own" | "nearly all that we have..."; "we have no woman's words. We do not have the words of a defeated opponent either, save one in part" | "nearly all that we have comes from one family and one circle of friends"; "outside our leading circle, we have no woman's words. Most of our defeated opponents we know only through our own side's case against them, and only a few left words of their own" | Main's corrected fact (opponents mostly inside our case, a few left words), in HEAD's register. |
+| cappadocian.force.family-archive-transmission | description | adds "Who put it together is not known for certain." | without it | main's text | Same content, not record-talk; keeps main's added limit on the Philocalia. |
+| cappadocian.gravity.triune-confession | use_note.not_for | "...which reaches us only through refuters" | "...which we have only through refuters" | "Eunomius' reply to Basil as fairly stated, which only his refuters tell" | Main's narrower fact (reply to Basil); "reaches us" is banned, so the world's own form. |
+| cappadocian.story.famine-open-barns | absent_detail | "No phrase from the homilies is quoted here. No account survives from any one household... only the homilies themselves, the funeral oration for the preacher and a line in his brother's books against Eunomius." | "We cannot give you the homilies' exact wording... We have no account from any one household... only the preacher's own account" | "No phrase from the homilies is quoted here. We have no account from any one household that was fed. We have the famine only from the homilies themselves, the funeral oration for the preacher and a line in his brother's books against Eunomius." | Main's fuller list of what carries the famine, in HEAD's voice. |
+| cappadocian.story.forty-sebaste | absent_detail | "Nothing written by any of the Forty themselves... is told here; ... not to a contemporary eyewitness record." | "We have no account from any of the Forty themselves..." | Main's meaning, split into two sentences, "eyewitness's telling" | Main states the limit as what is told here; "record" dropped; line shortened. |
+| cappadocian.story.julian-schools | telling | "His reasoning survives in his own words." | "We have his reasoning in his own words." | HEAD's sentence | Same fact; "survives" is banned. |
+| cappadocian.story.julian-schools | absent_detail | adds that Socrates tells only of the two Apollinaris teachers; "What survives is..." | "We have no account of how an ordinary Christian schoolteacher... only the emperor's own legal reasoning and our own leadership's furious retrospective reply." | "No ordinary Christian schoolteacher told how he lived through this measure... Only Socrates, the church historian, tells of the two teachers named Apollinaris, father and son... For the rest we have the emperor's own legal reasoning and our own leadership's furious reply, written afterward." | Main's Socrates fact kept, in the "only from <name>" form. |
+| cappadocian.story.valens-caesarea | use_note.not_for | "...which this telling does not give" | "...which we do not have" | main's text | Main's states a limit of the telling, with no denial of a held work. |
+| cappadocian.contested.agennetos-transmission (not in conflict) | use_note.not_for | "...its Greek is in PG 29, and no record has checked it" | n/a | "Basil's Against Eunomius quoted from its own pages: its Greek is in PG 29, but none of it is quoted here" | Main's text carried a banned "record" hit into the guard; reworded, same limit and same PG 29 fact. |
+
+### Flags for the builder
+
+- No `modern_rendering` was in conflict. None changed.
+- `cappadocian.dw.where-record-thinnest`: the record's own `text` says "We have our defeated opponents... mostly inside our own side's case", so positions now agree with it.
+- The last row was not a conflict hunk. It came in clean from main and tripped the record-talk gate.
+- No "has come down to" line was found in this world's voiced fields.
+
+### Gate
+
+`rt_hits.py cappadocian`: TOTAL 0. `python -m engine.m10.cli records cappadocian`: PASS. No conflict markers remain.
+
+### Merge, round 2 (after cappadocian_n1merge_R1_review)
+
+| record id | field | before | after | finding |
+|---|---|---|---|---|
+| cappadocian.figure.emmelia | bridge_line | We have no words of her own. | She left no writing of her own. | C1 |
+| cappadocian.story.thaumaturgus-legend | absent_detail | We have nothing in Gregory Thaumaturgus's own voice describing these events; ... | Gregory Thaumaturgus left no telling of these events in his own voice. The seventeen-to-seventeen figures are not census data and are not treated as such here. | C1 |
+| cappadocian.story.thaumaturgus-legend | use_note.not_for | since we have none | since he left none | C1 |
+| cappadocian.story.valens-caesarea | absent_detail | We have no account of the confrontation or the visitation from Modestus's or Valens's own side; both scenes come entirely through Gregory's public telling, ... (43 words) | We know of no account of the confrontation or the visitation from Modestus's or Valens's own side. Both scenes come entirely through Gregory's telling, in his funeral speech for Basil. He gave it years later, to an audience that included people who had been present. | C1 |
+| cappadocian.story.julian-schools | absent_detail | No ordinary Christian schoolteacher told how he lived... Only Socrates, the church historian, tells of the two teachers named Apollinaris... | We can tell you nothing from an ordinary Christian schoolteacher about how he lived through this measure, forced out of his livelihood, or how he answered it. Two teachers named Apollinaris, father and son, answered the law by remaking the classics in Christian forms. For the rest we have the emperor's own legal reasoning and our own leadership's furious reply, written afterward. | C2 |
+| cappadocian.story.julian-schools | confidence.divergence_note | (ended at "citation_specificity D).") | appended: The two Apollinarii's answer to the law is told by the church historians Socrates (HE 3.16) and Sozomen (HE 5.18), both writing after this world's window; neither names any other Christian teacher's experience of the measure. | C2 |
+| cappadocian.story.julian-schools | use_note.not_for | which we do not have | which this telling does not give | C2 |
+| cappadocian.contested.homoian-nicene-reversal | use_note.means | because we know the Homoian establishment's side only from the Nicene writers who told it. | because this telling gives the Homoian establishment's side only as the Nicene writers report it. | C3 |
+| cappadocian.contested.homoian-nicene-reversal | use_note.not_for | the Homoian court church's own reasons, which we do not have in its own words | the Homoian court church's own reasons in its own words, which this telling does not give | C3 |
+| cappadocian.gravity.triune-confession | use_note.not_for | as fairly stated, which only his refuters tell | as fairly stated, when this telling gives it only as his refuters quote it | C4 |
+| cappadocian.contested.agennetos-transmission | use_note.means | because we have most of his position only through his refuters. | because this telling gives most of his position only as his refuters state it. | C4 |
+| cappadocian.dw.where-record-thinnest | positions | Most of our defeated opponents we know only through our own side's case against them, and only a few left words of their own | Most of our defeated opponents appear only inside our own side's case against them, and only a few left words of their own | C5 |
+| cappadocian.figure.eustathius | bridge_line | We do not have his own side of the break. | We give his side of the break only as Basil answered it. | C6 |
+| cappadocian.contested.eustathian-radicals | use_note.not_for | whose own works we hold, when we hold none | whose own works this telling quotes, when it quotes none | C6 |
+| cappadocian.story.athens-friendship | absent_detail | We have no account of the friendship from Basil's own side; everything here is Gregory's retrospective portrait, ... | Everything here is Gregory's portrait, composed after his friend's death and after their own falling-out at Sasima. We tell you nothing of the friendship from Basil's own pen. | C6 |
+| cappadocian.story.athens-friendship | use_note.not_for | Basil's own account of the friendship, since we have none | Basil's own account of the friendship, which this telling does not give | C6 |
+| cappadocian.story.sasima-wound | telling | We have no account from Basil's side. | Basil's side of it we do not tell. | C6 |
+| cappadocian.story.sasima-wound | use_note.means | and we have only his side. | and this telling gives only his side. | C6 |
+| cappadocian.quote.basil-against-delaying-baptism | use_note.means | which we have only as an excerpt | quoted here only in part | C6 |

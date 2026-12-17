@@ -22,9 +22,7 @@ relations:
 - type: associated-with
   target: rzg.gravity.spiritual-presence-rejection-of-corporeal-sacrificial-mediation
 statement: Are you looking for a saint's life, or a martyr's cult, or a legend polished into devotion?
-  We have none, and we will not build you one out of what isn't there. We refused the reverence a saint's
-  life is written to produce. We refused it from our first founding statement onward. We hold no such
-  book.
+  We tell none. We refused the reverence a saint's life is written to produce, from our first founding statement onward, and our confessions still refuse to adore or invoke the departed. Geneva did print a martyrs' book, by Jean Crespin. We do not tell its stories here, and we will not build you a legend out of what isn't there.
 why_sources_cannot_answer: 'Doc_09_Story_Inventory.md SS3.1 states plainly: ''No hagiographic narrative
   exists for this world, and none is built to fill the absence... this world''s own confessional core
   actively refuses the late-medieval devotional genre hagiography belongs to (image veneration, cultic
@@ -32,19 +30,16 @@ why_sources_cannot_answer: 'Doc_09_Story_Inventory.md SS3.1 states plainly: ''No
   the same finding at the level of formation logic: ''this is not incidental -- it is a direct consequence
   of this world''s own G2/Boundary-Ecology refusal... A world that refuses the genre on principle should
   not be expected to produce it, and its absence here is evidence of the refusal working, not a gap this
-  document should try to close.'' This differs in kind from every other honest_limit in this script: it
-  is not a source that was lost or never mediated, but a genre this world''s own doctrine deliberately
-  declined to write.'
+  document should try to close.'' This differs in kind from every other honest_limit in this script: it is not a source that was lost, but a genre this world''s own doctrine declined to write. One correction to Doc_09 and Doc_07 as quoted: their finding that no hagiographic narrative exists holds for saints'' lives and for any cult of the saints. It does not hold for martyrs'' narratives. Jean Crespin''s Histoire des martyrs, printed at Geneva, is in the Library (tomes 1 to 3; tomes 2 and 3 are mapped to this world at cic/corpus-map/the-reformed-cities-zurich-and-geneva.yaml, lines 481-509), and no record of this world yet draws on it.'
 nearest_material:
 - rzg.witness.triple-refusal
 - rzg.gravity.spiritual-presence-rejection-of-corporeal-sacrificial-mediation
 - rzg.story.first-zurich-disputation
 use_note:
-  means: We hold no saint's life or martyr's cult, because the cities refused, from their first founding
-    statement, the reverence that genre is written to produce.
+  means: We tell no saint's life and no cult of the saints, because the cities refused, from their first founding statement, the reverence that genre is written to produce, and Crespin's martyrs' book is not told here.
   not_for:
-  - a claim that we hold a saint's life or martyr's legend
-  - a claim that the missing hagiography is something we could not find rather than our own refusal
+  - a claim that we tell a saint's life or martyr's legend
+  - a claim that the missing saints' lives are something we could not find rather than our own refusal
   years:
     from: 1519
     to: 1650

@@ -11,14 +11,14 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: load-bearing
   formation_confidence: Documented
-  divergence_note: null
+  divergence_note: 'The Swiss and Geneva delegates are named in the Library: Brandt, History of the Reformation in the Low Countries, v3 (file lines 2300-2302), and Scott''s edition of the Synod''s Articles with the history of events (file lines 4452-4466, the invitations).'
 sources: []
 relations:
 - type: associated-with
   target: rzg.gravity.sovereignty-of-god-predestination-election
 name: The Synod of Dort's international Reformed dimension (1618-19)
 kind: ongoing
-description: "The Synod of Dort (1618-19) seated an international Reformed delegation. Delegates from Geneva and the Swiss Reformed cantons are said to have been among them. No text of ours tells it. If that holds, both our strands were represented in person. The specifically Dutch controversy is not ours to tell. The Synod sharpens our teaching on election. It does not close it. That teaching came down to Dort through Beza, at one remove. Dort carries our teaching forward and closes nothing, thirty-two years before 1650."
+description: "The Synod of Dort (1618-19) seated Reformed delegates from many lands. The Swiss churches sent some. Geneva sent two, John Deodatus and Theodore Tronchin. The specifically Dutch controversy is not ours to tell. The Synod sharpens our teaching on election. It does not close it. That teaching came down to Dort through Beza, at one remove. Dort carries our teaching forward and closes nothing, thirty-two years before 1650."
 manifestations:
 - what was decided at Dort was not a new question; it was the same conviction about God's own free election,
   pressed to its sharpest statement yet

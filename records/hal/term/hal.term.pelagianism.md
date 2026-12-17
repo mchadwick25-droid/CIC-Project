@@ -43,7 +43,7 @@ use_note:
   not_for:
     - "supplying precise casualties, attackers, or scene detail"
     - "treating it as only an abstract debate"
-    - "quoting the women's lost report to Rome"
+    - "quoting the women's own report to Rome"
   years: {from: 416, to: 416}
   status: reviewed
 ---

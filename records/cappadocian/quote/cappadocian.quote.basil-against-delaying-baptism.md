@@ -67,7 +67,7 @@ modern_rendering: >-
   not treat the eleventh hour as if it were the first. Even at the beginning of life, it
   is fitting that we keep the end in view.
 use_note:
-  means: "Basil's Homily on Holy Baptism, which we have only as an excerpt, urges young and old alike not to postpone baptism."
+  means: "Basil's Homily on Holy Baptism, quoted here only in part, urges young and old alike not to postpone baptism."
   not_for:
     - "the whole text of the homily as checked by us, when the volume we quote from gives only an editor's excerpt"
     - "a claim that this world baptized infants or did not, a question we cannot settle"

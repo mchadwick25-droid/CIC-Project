@@ -1,0 +1,62 @@
+{
+ "item_id": "r6ecba813f882",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The attribution to the first Pearl hymn is right, but the words in quotation marks are a modern re-rendering, not Morris's text in the source file."},
+  "contextual_integrity": {"score": 2, "reason": "The Pearl passage is used as it works in Ephrem's hymn: turning the pearl in the hand is itself the act of reading toward a hidden truth."},
+  "interpretive_fidelity": {"score": 1, "reason": "\"the purpose of reading was never to collect facts from the page\" claims more than one hymn shows, and Aphrahat's plainer readings point the other way."},
+  "answers_the_question": {"score": 2, "reason": "The first paragraph states both the approach and the purpose directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It marks the method as taught most fully in Edessa's hymns. It then says the same symbol-reading belonged to both sides of the border, which blurs Ephrem's theory with Aphrahat's plainer typology."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, built around the world's own image of the pearl that shows faces on every side."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that how ordinary believers read is not recorded, because their words were not kept."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the reading practice (\"We read Scripture, and creation too\")."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized, and it closes with a natural invitation."},
+  "general_user_accessibility": {"score": 2, "reason": "Raza and shrara are explained before they are used, and the prose is clear."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Calling him \"Ephrem the Syrian\" uses the later Greek and Western epithet, not how a Syriac-speaking contemporary would name him."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinction (raza and shrara), its own text, and the reasoning that the sign is bound to the truth, not chosen by the reader."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 9, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "“One day, my brothers, I picked up a pearl. In it I saw mysteries of the Kingdom, likenesses and symbols of the Majesty. It became a fountain, and from it I drank mysteries of the Son. I set it, my brothers, on the palm of my hand so I could examine it. I went to look at it from one side, and it showed faces on every side. I discovered that the Son cannot be grasped, since he is wholly Light.”",
+   "source_words": "On a certain day a pearl did I take up, my brethren; I saw in it mysteries pertaining to the Kingdom; semblances and types of the Majesty; it became a fountain, and I drank out of it mysteries of the Son. I put it, my brethren, upon the palm of my hand, that I might examine it: I went to look at it on one side, and it proved faces on all sides. I found out that the Son was incomprehensible, since He is wholly Light.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21794-21801 (The Pearl, Hymn I.1): a re-rendering is set in quotation marks as if it were Ephrem's text. The meaning is kept."
+  },
+  {
+   "answer_words": "The same way of reading by symbol belonged to our people on both sides of the border",
+   "source_words": "a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.raza-shrara, not_for and evidential sense: the raza method is Ephrem's, and Aphrahat \"uses the same typological move more plainly\". The reply turns one poet's theory into both empires' practice."
+  },
+  {
+   "answer_words": "So the purpose of reading was never to collect facts from the page.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack supports \"never\". The only source given is one Ephrem hymn."
+  },
+  {
+   "answer_words": "Ephrem the Syrian wrote",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "\"the Syrian\" is the epithet of later Greek and Western tradition (compare the NPNF heading \"Ephraim Syrus\"). It is not how a member of his own Syriac world would name him."
+  },
+  {
+   "answer_words": "and it reaches us by report",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source in the pack says the hymns reached the Persian side only by report. Record syr.force.transmission-ongoing says they were carried in worship."
+  }
+ ]
+}

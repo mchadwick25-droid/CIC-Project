@@ -101,12 +101,12 @@ concedes: >-
   on what they show. The question is contested at the scholarly level.
 divergence_partners: []
 use_note:
-  means: "The claim that the household catechism program failed in Saxon parishes is contested, and the visitation records it rests on are held only as a named absence."
+  means: "The claim that the household catechism program failed in Saxon parishes is contested, and the visitation reports it rests on are not quoted here."
   not_for:
-    - "the program's failure as established, when we do not hold the visitation protocols"
+    - "the program's failure as established, when the visitation protocols are not quoted here"
     - "the prescribed program itself, which both voices state in full"
     - "the prescription as proof of practice"
-    - "any study of the Saxon visitation reports, since we hold none"
+    - "any study of the visitation reports, since none is quoted here"
   years: {from: 1529, to: 1531}
   status: reviewed
 ---

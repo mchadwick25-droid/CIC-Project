@@ -49,7 +49,7 @@ text: >-
   before this - Victor around 190, Stephen in 256 - but outside our
   own years.) Rome did not keep it. Athanasius did, the man it had helped.
 telling: "A council in the East had condemned Athanasius of Alexandria and removed him from office. Julius, bishop of Rome, was expected to accept that decision. Instead he wrote back, questioning the council's right to settle the matter before Rome had heard it.\n\nHe put it to them as a question. \"Are you unaware that the custom has been to write to us first, and then for a just decision to be passed from this place?\" Julius had not attended their council. Those he wrote to disputed how old and settled that custom was."
-absent_detail: "The Eusebian party's own letter to Julius (the anti-Nicene faction named for Eusebius of Nicomedia, not Eusebius of Caesarea the historian) - the one he was answering - is not in our hands independently; we have their side of the argument only through their opponents. And whether the \"custom\" Julius appeals to was as ancient or as settled as he implies is exactly what his correspondents disputed; all we have is the claim, not its acceptance."
+absent_detail: "The Eusebian party's own letter to Julius (the anti-Nicene faction named for Eusebius of Nicomedia, not Eusebius of Caesarea the historian) - the one he was answering - we cannot give you apart from his answer; their side of the argument is told here only in their opponents' words. And whether the \"custom\" Julius appeals to was as ancient or as settled as he implies is exactly what his correspondents disputed; all we have is the claim, not its acceptance."
 modern_contrast: >-
   A modern reader may take this letter as evidence Rome already held a settled, universally
   recognized supreme authority - reading a fully developed later papacy back into 341. What the
@@ -58,7 +58,7 @@ modern_contrast: >-
   invoke a 'custom,' is itself evidence the claim was not yet settled, not proof that it already
   was.
 use_note:
-  means: "Julius's letter of 341 is the earliest voice we hold of Rome's primacy claim. Athanasius kept it, and those it addressed disputed it."
+  means: "Julius's letter of 341 is the earliest voice we hold of Rome's primacy claim, kept by Athanasius and disputed by those it addressed."
   not_for:
     - "a claim that Rome already held a settled, universally recognized supreme authority in 341"
   years: {from: 341, to: 341}

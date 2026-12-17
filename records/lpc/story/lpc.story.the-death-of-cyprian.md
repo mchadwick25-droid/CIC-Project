@@ -204,22 +204,22 @@ telling_short: >-
 
 
   And so the blessed Cyprian suffered martyrdom.
-telling_medium: 'Our great bishop Cyprian was executed on 14 September. His deacon Pontius told it in a saint''s life, and the Acta, built around the records of his hearings, tells it too.
+telling_medium: 'Our great bishop Cyprian was executed on 14 September. His deacon Pontius told it in a saint''s life, and the Acta, drawn from the records of his hearings, tells it too.
 
 
-  On his last night he was held in an officer''s house, while all his people kept watch before the door.
+  On his last night he was held in an officer''s house, while his people kept watch before the door.
 
 
   Next morning he was sentenced as a standard-bearer of the Christian sect and an enemy of the gods. Cyprian said, Thanks be to God, and the believers cried out to be beheaded with him. Pontius calls them blessed for sharing their bishop''s suffering by speaking out.
 
 
-  He was led out to the field of Sextus. Pontius says people climbed trees to see him, as in the story of Zacchaeus. Cyprian took off his cloak and knelt in prayer, and had his people give the executioner twenty-five gold pieces.
+  He was led to the field of Sextus. Pontius says people climbed trees to see him, as in the story of Zacchaeus. Cyprian took off his cloak, knelt in prayer, and had his people give the executioner twenty-five gold pieces.
 
 
-  The two texts differ: Pontius says Cyprian blindfolded himself, but in the Acta two clergy named Julianus tied the cloth.
+  The texts differ: Pontius says Cyprian blindfolded himself, but in the Acta two clergy named Julianus tied the cloth.
 
 
-  In Pontius, the executioner''s fingers shook until the time came for Cyprian''s glorious death, and power from above steadied them.
+  In Pontius, the executioner''s fingers shook until power from above steadied them for Cyprian''s glorious death.
 
 
   And so the blessed Cyprian suffered martyrdom.'

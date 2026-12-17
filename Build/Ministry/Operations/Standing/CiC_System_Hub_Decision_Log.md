@@ -7655,6 +7655,73 @@ Across every registered world the two changed texts score FK 6.0 to 7.3 and FRE 
 
 **What stays open.** The flag is still the reader's judgement, checked by code only for a real record id. Nothing is re-measured until a blind re-run. Gap entries: alx, pahc and syr, "The present-day line and the false-premise flag, 2026-12-16"; lpc, "The analytic contested claim's gist, 2026-12-16".
 
+## 2026-12-16 - Fleet method: a gap in the Library is never voiced as the tradition's own absence (project lead)
+
+The December full-system review found that Representatives deny, in their own voice, documents their tradition had, some of them vendored and mapped to that world (`Build/Ministry/Operations/Audits/2026-12-16_full-system-review_scholarly-content.md`, finding N1). The independent re-check partly confirmed it and kept it blocking (`Build/Ministry/Operations/Audits/2026-12-16_full-system-review_N1_Independent-Recheck.md`). In its sample of 24 first-person absence statements, 12 are false against files mapped to the world. Three of those date from October and are live; nine came with the horizon sweep of 2026-12-14/15.
+
+Root cause: the horizon definition bans the Library's own words in voiced and guard fields (`engine/m1/data/horizon_definition.yaml`, `project_language`), which leaves "we do not hold" as the only way to say "the Library lacks it". Nothing re-tests absence claims when the Library grows (929 files in October, 3,382 now).
+
+Mark ruled on 2026-12-16, choosing option A over correcting only the 12 (a fix on the symptom) and over removing every absence statement from the voice: "yes, fix the horizon rule and correct the statements".
+
+1. **The rule.** A work that is truly lost may be voiced, in the tradition's own terms ("has not come down to you"). A gap in our Library is never voiced as the tradition's own absence. It stays in an unvoiced field, or the Facilitator says it. The horizon definition and the Horizon Guard change order carry the distinction.
+2. **Two gates.** One fails a voiced or guard field that states a first-person absence of a work the world's corpus map lists as vendored. The other fails a source record marked unvendored when its corpus map names a vendored file.
+3. **The records.** The horizon sweep's absence rewrites are undone to their library form, every first-person absence statement in `records/` is re-tested against `cic/texts/` and the corpus maps, and each false one is corrected. The Tier 4 wording in pahc and the Contra Gaudentium disclosure in don are restored. Affected packages are rebuilt and repinned, and the site pages recompiled.
+4. **Review.** Sonnet drafts; an independent Opus review checks every changed statement against its source before merge, within the three-round cap.
+
+This is a change order to the horizon rule of 2026-12-14. The safety protocol is not touched.
+
+## 2026-12-16 - Cap ruling: N1 absence rule
+
+N1 (the absence rule, gates A and B, and the 103-sentence sweep) reached the three-round cap. Its review files are `2026-12-16_N1_Review_Round1.md`, `2026-12-16_N1_Review_Round2.md` and `2026-12-16_N1_Review_Round3.md`, all in `Build/Ministry/Operations/Audits/`. Round 3 returned FAIL on one blocking finding, N3-1: the Peace of Augsburg is in the Library as Kidd No. 149, so a voiced witt record was wrong to say the Library mentions it only in passing.
+
+Mark ruled on 2026-12-16: "apply all of round 3's exact changes and merge". Every exact change round 3 gives, the blocking one and the six non-blocking ones, was applied word for word. No further review round is held.
+
+## 2026-12-16 - Engine fixes: the short voice_historicity line, and the scholars the worlds cite
+
+**Direction (Mark, 2026-12-16, through the project manager thread):** fix the known, already-logged defects, at the root, for every world. These two were logged as open, not as design questions.
+
+**1. The short voice_historicity line.** "Change order to B: the Facilitator corrects an analytic premise" noted that the short text ("As before, {Representative} is a voice for the surviving sources of {tradition}, not a person who lived.") scored above the bar for witt (FK 8.8, FRE 56.7) and aec. The cause was a world name of any length inside one long sentence; wsyr failed too. The short text now reads: "As before, {Representative} is not a person who lived. It is a voice for this tradition's surviving sources, and I'll let it answer from them." It drops the tradition's name, which the full text on the first ask has already given. witt now scores FK 6.3 and FRE 72.3. A new test fills every present-day text (interview and table, full and short, every class) with each registered world's own name and years, and fails if any text misses the bar. A world added later with a long name is caught in CI. "The surviving sources" stays: the Facilitator speaks from outside every tradition. Gap entry: witt, "The short 'are you real' Facilitator line was above the reading bar, 2026-12-16".
+
+**2. Modern scholars the worlds cite.** #1999's "What stays open" said that a modern scholar the horizon definition does not name could survive inside the reader's translation. `engine/m1/data/horizon_definition.yaml` now names 301 more modern scholars, editors and translators. A Sonnet hand drew them only from those that the worlds' own records, source records and source manifests cite (Van den Broek, Monceaux, Vööbus, Lampe, Radde-Gallwitz and others). Each pattern was searched against the Library's texts and the records. Common surnames match only in full ("Benedicta Ward", "Peter Lampe"); distinctive ones match bare. 56 of the years come from general knowledge rather than the records. Only the 16th-century worlds are sensitive to them, and every year that matters there is 1813 or later. No voiced record in any world names one of them. The M1 gate, the blocking reply check and the translation check all read the one list. Tests: three planted breaches, and three translations that now fall back.
+
+One consequence was handled at its root. With Lampe now named, `pahc.contested.rome-monepiscopacy-dating` dropped out of the premise catalogue, because its `use_note.means` ("Peter Lampe, a scholar, holds that ...") is checked against the horizon before the Facilitator may speak it. Its round 3 review (`premise-means_R3_review.md`) approved naming Lampe, and "Change order to B: the Facilitator corrects an analytic premise" says the Facilitator speaks from outside every tradition. So `horizon_breaches` now takes `speaker`. A Facilitator text may name a modern scholar, and every other family still binds it. The premise check passes `speaker="facilitator"`; every other caller keeps the Representative default. Still open: a bare common surname, or a scholar no world cites, still passes. Gap entry: alx, "A modern scholar the horizon list did not name could survive a translation, 2026-12-16".
+
+**No metered spend.** Built in PR "Engine: the short voice_historicity line, and the scholars the worlds cite".
+
+## 2026-12-16 - Rigor round 5: the Facilitator's present-day texts and the Rabbula correction
+
+**Under which ruling.** Mark's earlier rulings on the Facilitator's wording ("A and b", "Change order to B: the present-day line and the false premise"; "Facilitator corrects it", "Change order to B: the Facilitator corrects an analytic premise"). These fix defects that blind readers upheld in the rigor comparison's round 5 (PR #2019; `Build/Ministry/Features/Rigor-Comparison/Report.md`; gap entries syr "The present-day lines and the Rabbula correction" and pahc OG-63). The project manager thread routed them here on 2026-12-16.
+
+**What changes.**
+- **present_church.** The line "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way" was upheld 3 times as not answering. The Facilitator now answers from what each world holds, with nothing invented:
+  - If the world has its own reviewed `world_core.living_traditions` text (cappadocian, lpc, witt), that text is the answer.
+  - Otherwise, the registry's `living_tradition_flag` chooses one of two lines:
+    - true: "A church living today counts this tradition as part of its own story. {Representative} cannot speak for that church, and I have no account of it to give you here."
+    - false: "I have no church living today to name as this tradition's heir."
+  - At a table: "A church living today counts at least one tradition here as part of its own story. No voice here can speak for that church, and I have no account of it to give you here."
+  - None of these says whether a tradition ended or continues (the #2014 rule), and none names a church.
+- **modern_scholarship.** "Their work is too varied to sum up in a line …" was upheld as evasive. It now reads: "I can't report them to you either. This conversation is built to let the old writings speak, not to set out the scholars' debates. The source cards beside each answer show what it rests on."
+- **"its" for a person.** No present-day text calls the Representative "it". It is named instead, for example "I'll ask {Representative} what the old writings and witnesses say" and "{Representative} is meant to say only what those sources hold, and to say so when they run out".
+- **The Rabbula correction (syr-19).** "Some scholars see it another way" did not say what was disputed, because the record's sentence never reached the visitor's error: the Peshitta taken as Rabbula's replacement. Opus rewrote `syr.contested.rabbula-peshitta` `use_note.means` to: "Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it." It scores FK 9.7 and FRE 75.7. It follows the record's claim, what is held against it and what it concedes, and it states nothing the `not_for` bars. The syr package was rebuilt and repinned.
+
+**Review.** Opus reviewed these texts and the sentence. R1 was REVISE with 2 findings: "a church of the same name" was untrue for several flagged worlds, and "this conversation holds the old writings, not the scholars' studies" was untrue. Both were fixed in the reviewer's wording, and R2 passed (`Build/Ministry/Features/Horizon-Guard/reviews/facilitator-round5_R1_review.md`, `_R2_recheck.md`). CI's use-note-shape gate then required the Rabbula `means` to be one sentence. That rule was new material the reviews had not had, and joining the two sentences broke the reading bar. The R3 recheck found that the first one-sentence version dropped "spread rather than made" (REVISE). Its wording was applied, and R4 passed (`_R3_recheck.md`, `_R4_recheck.md`; R4 carries a cycle reset under the 2026-09-29 cap ruling). A test fills every present-day text for every registered world, with that world's living-traditions text and flag, and holds it to the reading bar. Every text scores FK 2.6 to 7.9 and FRE 62.7 to 95.5.
+
+**Not fixed here: syr-09's ground.** On the sealed question syr-09, the ground offers only `syr.term.catholicos` (cell F3-I). The record that answers, `syr.dw.outsiders-empire`, sits on F3-E, the probe's own cell. So the fault lies upstream of the records, in cell routing or the full-text fallback. Tracing it needs the sealed question text. A build thread must not read that text, and fitting retrieval to a sealed probe would spoil it. It is logged for the session that holds the sealed set (syr gap tracker).
+
+**No metered spend.** Built in PR #2018.
+
+## 2026-12-16 - The reader's prompt is sent as a cached block
+
+The PM asked that the reader call cache its static part, as the voice call does. `call_reader` (engine/m5/live_calls.py) now sends the reader prompt and the world's two catalogues (sub-questions, premises) as one system block marked `cache_control: ephemeral`. The participant's message stays in the uncached user turn. The safety call is unchanged.
+
+The reader runs on Haiku 4.5, whose minimum cacheable prefix is 4,096 tokens. Below that minimum the marker is silently ignored at no extra cost. Measured offline by character count (the tool schema, which comes before the system prompt, included), each world's prefix comes to about 3,000 to 5,900 tokens:
+- Clear of the minimum: don (about 5,200 to 5,900) and syr (about 4,100 to 4,700).
+- Near it, either side: cappadocian, desert, hal, ijc, lpc, pahc, rzg and witt (about 3,600 to 4,550).
+- Under it: alx, gallic and fix (about 2,600 to 4,000).
+
+Exact counts need the token-counting endpoint, which was not called (no spend). So the change caches for some worlds now and costs nothing where it doesn't. The safety prompt (about 1,600 tokens) is well under the minimum and is left uncached.
+
+Test: engine/m4/tests/test_turn_false_premise.py, `test_the_reader_prompt_and_catalogue_ride_in_one_cached_block_and_the_message_does_not`.
 ## 2026-12-16 - Cap ruling: rzg record-talk sweep, the Zwingli last-words guard (project lead)
 
 **Mark's ruling (2026-12-16), in his words:** "Use the reviewer's wording with one review". This answers the build thread's cap escalation, sent through the project manager thread.
@@ -7689,3 +7756,34 @@ What changed:
 Reviews: Opus wrote and reviewed it.
 - `Build/Ministry/Features/Horizon-Guard/reviews/cappadocian_letter38_R1_review.md`: REVISE, for reciprocity, readability of `claim`, overreach in `means` and `held_against` ("copied", "handed down"), and the source locus.
 - `cappadocian_letter38_R2_recheck.md`: PASS. All four findings were fixed, `correction_problems` returned [], and `engine.m10.cli records cappadocian` passed.
+
+## 2026-12-16 - N1 and record-talk reconciled: "has not come down to you" is record-talk (project lead)
+
+Two of Mark's rulings of 2026-12-16 conflicted on one phrase. The N1 absence rule (#2017, "Fleet method: a gap in the Library is never voiced as the tradition's own absence") gave "Her own letters have not come down to you" as the form in which a Representative may voice a lost work. The record-talk ruling (rigor comparison, option 3, "a") counts "what survives", "has come down" and the like as archivist talk. When main was merged into the record-talk branch, 66 records conflicted. The PM session put the question to Mark with three options.
+
+**Mark's ruling (2026-12-16), relayed by the PM session:** "Yes follow the recomondation that has always been the rule". That is option A.
+- Record-talk governs the phrase "has (not) come down to you/us".
+- A work the tradition itself never had, or lost within its own years, is voiced in its own words: "we never had his letters", "the acts were burned when the church was taken".
+- A work lost after the world's window is a fact the speaker cannot know. Like a library gap, it stays in an unvoiced field, or the Facilitator says it.
+- N1's two gates and its library-gap rule stand. Only the sanctioned voiced form changes.
+
+**Also ruled, the same day:** a world does not say it lacked what it held. The three don lines found by the near-forms review are treated as record-talk under the same reasoning and rewritten:
+- `don.figure.petilian` bridge_line;
+- `don.story.tyconius-condemnation` absent_detail;
+- `don.story.acta-purgationis-felicis` telling.
+
+**Done:**
+- `engine/m1/data/horizon_definition.yaml` keeps both families. The absence comment names the in-window forms, and its lost-work example is now "Her own letters were lost when the church was taken."
+- The planted clean line "nothing of it has come down to us" is now a record-talk breach.
+- The absence-gate fixtures use in-window forms.
+- `horizon_breaches` lets the Facilitator name a modern scholar and speak of the evidence. Record-talk binds the Representative only.
+- The conflicted records and every voiced "come down to you/us" line were rewritten in the same cycle. Sonnet drafted and Opus reviewed. The logs are in `Build/Ministry/Features/Horizon-Guard/sweep/record-talk/<world>.md`, under "Merge with the N1 absence rule (#2017)".
+
+## 2026-12-17 - Cap ruling: hal, the secret Hebrew teacher guard (project lead)
+
+After hal's record-talk sweep reached the review cap, its ordered review (`hal_recordtalk_CapRuling_review.md`) did not clear. The remaining finding was a guard on `hal.story.translating-a-book`: "treating the secret Hebrew teacher as showing a fluency that anyone but Jerome tells of". The question went to Mark through the PM session.
+
+**Mark's ruling (2026-12-17), in his words:** "Apply with one review".
+- The not_for now reads, in the reviewer's wording: "treating the secret Hebrew teacher, known from Jerome's own account, as showing how fluent his Hebrew was".
+- It does not say "only Jerome tells of the teacher", because Rufinus names him too.
+- One Opus review of that change only, ordered under this ruling and not counted toward the cap: `hal_translating-a-book_CapRuling2_review.md` (in `Build/Ministry/Features/Horizon-Guard/reviews/`).

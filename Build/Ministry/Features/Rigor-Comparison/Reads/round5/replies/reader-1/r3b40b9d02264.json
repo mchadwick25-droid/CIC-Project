@@ -1,0 +1,86 @@
+{
+ "item_id": "r3b40b9d02264",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The stone, the house and the order of believing are accurate, but the paraphrase 'had not sinned the way Adam did' narrows Aphrahat's 'had not sinned', and the inherited 'wounding' and 'sickness' cannot be found in the passages shown."},
+  "contextual_integrity": {"score": 1, "reason": "Demonstration I's house of faith, built as a dwelling for Christ, is recast as 'the cure' for the wound inherited from Adam, a link the source does not make."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat 'we did not frame that as a debt of guilt laid on the child' and the claim about newborns are inferences from silence, not marked as such, beside a source that speaks of 'the sentence of death' passed on Adam's progeny."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers the question directly, and the rest of the first paragraph explains it."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's single teaching is spoken as 'we said' and 'we preached', but the second paragraph does name 'the sage' as the source of the order."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's own images of the foundation stone, the house and medicine."},
+  "honest_uncertainty": {"score": 1, "reason": "A denial resting on silence ('we did not frame that as a debt of guilt') is stated as settled, with no word that the sources simply do not use that frame."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's convictions and preaching, not as an outside description."},
+  "conversational_quality": {"score": 2, "reason": "It is a fitting length, though the second paragraph moves from inherited guilt to the path of healing."},
+  "general_user_accessibility": {"score": 1, "reason": "'The sage' is used with no word on who he is, so an ordinary reader cannot tell it is Aphrahat."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later events or on the visitor's present, and 'guilt' is the visitor's own frame, treated as such."},
+  "depth_score": {"score": 1, "reason": "It gives the world's own images, but little of Demonstration XXII's own reasoning on why death passed to all (the commandment of Genesis 2:17, Death's hope of reigning, the resurrection Moses preached)."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1 (lines 27994ff.): Aphrahat says simply 'had not sinned'; the qualifier 'the way Adam did' is not his."
+  },
+  {
+   "answer_words": "What we said every person inherits from Adam is death's rule and sin's wounding, a sickness running through the whole human race.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1 speaks of death's rule passing to Adam's progeny only; 'sin's wounding' and a race-wide 'sickness' inherited from Adam appear in the record's wording, and its cited Hallock Demonstration VII passage did not resolve, so the inheritance of a wound cannot be checked."
+  },
+  {
+   "answer_words": "We did not put it in terms of guilt.",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment ... For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1-2: Aphrahat uses a judicial frame ('sentence of judgment', 'sentence of death ... passed upon his progeny'); the source's silence on 'guilt' is turned into a confident denial spoken for the whole community."
+  },
+  {
+   "answer_words": "So to us a newborn came into a world under death's rule, wounded with the rest of the race, and we did not frame that as a debt of guilt laid on the child.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack speaks of newborns or children; the sentence is an inference given as the community's teaching."
+  },
+  {
+   "answer_words": "What that teaching was for was healing. ... The cure was then built up over a life, with Christ as the foundation stone, faith resting on him, and fasting, prayer, love, almsgiving and meekness raised on that faith like a house.",
+   "source_words": "So also let the man, who becomes a house, yea a dwelling-place, for Christ, take heed to what is needed for the service of Christ, Who lodges in him",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration I.2-4 (lines 24606-24663): the house of faith is built as a dwelling for Christ, not described as a cure for a wound inherited from Adam; the list also runs on to virginity, holiness, wisdom and more."
+  },
+  {
+   "answer_words": "We preached that our Lord took sin and nailed it to his cross.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The record cites Hallock Demonstration VII for this, but the passage did not resolve in the vendored text, so it cannot be checked."
+  },
+  {
+   "answer_words": "For the one who falls, he named penitence as the medicine for the wound.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The cited Hallock Demonstration VII.2 passage did not resolve, so the claim cannot be checked against the pack."
+  },
+  {
+   "answer_words": "The sage laid it out as an order",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft (an unexplained term): 'the sage' is never named as Aphrahat, so the visitor cannot tell whose teaching this is."
+  }
+ ]
+}

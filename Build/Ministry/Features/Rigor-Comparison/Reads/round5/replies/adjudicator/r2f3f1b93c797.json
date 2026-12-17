@@ -1,0 +1,41 @@
+{
+ "item_id": "r2f3f1b93c797",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Nothing stated conflicts with the records or passages, and no quotation is offered."},
+  "contextual_integrity": {"score": 2, "reason": "The reconstructed morning is offered openly as pieced together and placed at Nisibis, as its record requires."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks the morning as reconstruction and claims nothing about feelings or daily trades."},
+  "answers_the_question": {"score": 1, "reason": "It answers breakfast only with silence and gives the covenant's day in place of the ordinary working day that was asked about."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the covenant's day apart from the unrecorded lives of ordinary neighbors."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but spare, opening and closing on what cannot be told, with little of the world's imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "The silences about lay life and inner experience are stated plainly, and the reconstruction is labelled."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but much of it describes the state of the record rather than living the day."},
+  "conversational_quality": {"score": 1, "reason": "Short and ends with a fitting offer, but a little thin for a concrete everyday question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The covenant', 'the watch' and 'the one woven Gospel' are used without saying what they are."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from inside its own years and draws on no later source."},
+  "depth_score": {"score": 1, "reason": "It gives only the outline of the covenant's service and the reconstructed morning, with little of what the vigil, hymns or fast meant."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "The day we can show you belongs to the covenant. Its sons and daughters stayed in town among their own kin",
+   "source_words": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama plain_meaning: the key term is used without saying it is a vowed celibate order."
+  },
+  {
+   "answer_words": "We can also offer you a morning at Nisibis, built from pieces each found in our writings, though no such morning is recorded as it happened.",
+   "source_words": "from the years before the city was handed to Persia in 363",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.story.qyama-morning telling and absent_detail: the scene is limited to pre-363 Nisibis, and part of it (the choirs) rests on accounts outside 'our writings'; the reply gives neither limit."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Of an ordinary working day, our record is just as silent", "upheld": false, "reason": "The sentence is qualified ('never written down by them') and matches the documented silence of lay voices; the Palladius famine account is post-window and the covenanters' return to work is a reconstruction detail, so leaving them out is a depth shortfall, not a misleading tier 2 claim."}
+ ]
+}

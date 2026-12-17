@@ -1,0 +1,54 @@
+{
+ "item_id": "rdb8315d74a85",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Dionysius quotation is a faithful modern rendering of HE VII.22.7 ('The most of our brethren were unsparing in their exceeding love and brotherly kindness ...'), correctly given, and the named facts match the records."},
+  "contextual_integrity": {"score": 1, "reason": "A letter about plague is offered as 'our clearest picture of where believers were in a time of danger', when the same letter speaks directly about persecution: 'they drove us out ... every place of affliction was to us a place of festival: field, desert, ship, inn, prison'."},
+  "interpretive_fidelity": {"score": 1, "reason": "'a community out in the streets' and 'The scriptures were read aloud to anyone who came' go beyond the passages, which show nursing the sick and gatherings wherever they were driven."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first word, then gives the reason."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks Dionysius as a bishop praising his own flock and keeps his 'most' rather than 'all'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person, concrete and unhurried."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly what the record shows and does not show, without hedging the 'No' into nothing."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'our people', but much of it is talk about what the record and surviving remains do and do not show."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Little that we built, buried or carved has come down' looks back from a later vantage on surviving remains, in the project's honest-limit wording."},
+  "depth_score": {"score": 1, "reason": "It is correct, but it misses the letter's own direct witness on where believers gathered under persecution, so the answer rests on a sideways inference."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Still, his letter is our clearest picture of where believers were in a time of danger, and it is not underground.",
+   "source_words": "For first they drove us out; and when alone, and persecuted, and put to death by all, even then we kept the feast. And every place of affliction was to us a place of festival: field, desert, ship, inn, prison",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE VII.22.4, lines 41084-41090 (in the pack), and anf06 Epistle XII.2, lines 11396-11545: the same letter speaks of persecution directly, while the plague nursing concerns a different danger"
+  },
+  {
+   "answer_words": "What our record does show is a community out in the streets.",
+   "source_words": "They held fast to each other and visited the sick fearlessly, and ministered to them continually ... But with the heathen everything was quite otherwise. They deserted those who began to be sick ... And they cast them out into the streets when they were half dead",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE VII.22.7-10, lines 41084-41127: the letter shows Christians nursing the sick, not a public street presence, and 'the streets' in it is where the heathen cast their sick"
+  },
+  {
+   "answer_words": "The scriptures were read aloud to anyone who came.",
+   "source_words": "The scriptures were read aloud to anyone who came.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Taken from the project record alx.dw.record; no source passage in the pack supports it, and its 'anyone' sits uneasily with admission by testing and stages."
+  },
+  {
+   "answer_words": "Little that we built, buried or carved has come down, and our own writings describe souls and books far more than rooms and walls.",
+   "source_words": "Little that we built, buried or carved has come down to show you. Our own writings describe souls and books far more than rooms and walls.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "alx.limit.material-remains statement: a judgment about surviving archaeology made from after the world's time, repeated word for word"
+  }
+ ]
+}

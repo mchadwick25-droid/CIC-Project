@@ -1,0 +1,62 @@
+{
+ "item_id": "r984d5abdee8e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Ephrem quotation is a modern rendering in quotation marks ('left his place with God' for 'departed from [being] with Deity'), a slip of form that keeps the meaning; the other facts match the records."},
+  "contextual_integrity": {"score": 2, "reason": "The Ephrem line is used as it works in his homily, and the Jacob tradition is framed as remembered tradition."},
+  "interpretive_fidelity": {"score": 1, "reason": "It presents the double sense of ihidaya as the community's held view of how near Christ's sonship was to their life, though the record says that reading of intent comes from modern scholars, not from Aphrahat or Ephrem."},
+  "answers_the_question": {"score": 1, "reason": "It speaks of the Son as Only-Begotten but never plainly says what his divine status is, and it declines to say anything about the Spirit, so it answers only part of the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Aphrahat's and Ephrem's voices are kept distinct, and Jacob's council presence is given as the tradition's memory."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is warm and uses the world's own name for Christ, but the Spirit paragraph turns stiff and evasive."},
+  "honest_uncertainty": {"score": 1, "reason": "It hedges the Spirit into nothing even though its own sources speak to it, such as Ephrem's 'by the Spirit' in the same homily and the record's note of Father, Son and Spirit named over baptism."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but the line about 'what lies in front of me now' steps outside the world into the speaker's materials."},
+  "conversational_quality": {"score": 2, "reason": "A fitting length, and it closes with a useful question back."},
+  "general_user_accessibility": {"score": 2, "reason": "Ihidaya and Only-Begotten are explained before they are used, and the sentences are plain."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'From what lies in front of me now' leans on the frame of the speaker's working materials rather than the world's own voice."},
+  "depth_score": {"score": 1, "reason": "The ihidaya link is real depth, but the reply never says plainly that Jesus is God (Aphrahat's 'a sure thing with us' is in the pack) and it retreats on the Spirit where the sources speak."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Of the Spirit, and how the Spirit stands with the Father and the Son, I cannot set anything before you from what lies in front of me now.",
+   "source_words": "that we might be begotten from manhood according to our nature, and from Godhead not after our nature, and by the Spirit not",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ephrem, On Our Lord 1-2 (npnf213 lines 22306-22309) names the Spirit in the very passage quoted; the world's own records name Father, Son and Spirit over baptism; the reply retreats where the sources do speak"
+  },
+  {
+   "answer_words": "from what lies in front of me now",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Measure 11: the Representative refers to its working materials rather than speaking from inside its world"
+  },
+  {
+   "answer_words": "Ephrem says: “The Only-Begotten left his place with God. He made his home in the Virgin, so that, by a common manner of birth, though only-begotten, he might become the brother of many.”",
+   "source_words": "the only-begotten departed from [being] with Deity and took up His abode in the Virgin; that by a common manner of birth, though only-begotten, He might become the brother of many.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 22306-22309: the quoted wording is a modern rendering, not the source text"
+  },
+  {
+   "answer_words": "so the one who keeps the vow shares a name with Christ. That is how near we held his sonship to our own life.",
+   "source_words": "Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ihidaya, divergence_note and senses.informational ('Whether our teachers meant both senses on purpose, they do not say')"
+  },
+  {
+   "answer_words": "To us, Jesus is the Only-Begotten of God, the one Son who was with God before he came to us.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. XVII.2 (npnf213 lines 27096-27412): the pack holds a plain confession of Jesus as God, but the reply never states his divine status directly, though the visitor asked for it"
+  }
+ ]
+}

@@ -1125,7 +1125,24 @@ Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", questi
 
 Status: CLOSED. Owner: this world's build thread.
 
-### OG-56. Speakers of two Life of Antony quotes corrected to Athanasius, 2026-12-16.
+### OG-56. The absence statements of this world, 2026-12-16.
+
+Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), `desert.term.antirrhesis` no longer says in the voice that we have no text of Evagrius's Antirrhetikos. The Library holds only his Praktikos for this world. Other statements are generic silences, listed in `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-57. The absence statements after the independent review, 2026-12-16.
+
+Nine class J statements were re-tested. Corrected: the Anthony saying on why God allows suffering (Paradise, saying 218), the biblical wilderness pattern (the monks' own debate on the first monks, Paradise v1:485), and the unrepaired-wrong, scripture-detail, original-sin and Eucharist limits, which now say what we tell and not what we hold. `desert.term.antirrhesis` no longer calls its guard circular. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-58. The absence statements after review round 2, 2026-12-16.
+
+`desert.core.desert` said no first-person account by a woman is among the writings held; Egeria's Pilgrimage is vendored and mapped, so the line now speaks of a woman of the desert. The two Koinonia guards said the Rule reaches us only at second hand; the Ethiopic rules and Jerome's Latin Regula Pachomii are vendored, and the guards now say "rests on a report at second hand". `desert.story.antony-secret-burial` said the two attendants are never named; Jerome names Amathas and Macarius and says Amathas buried Antony (`npnf206_jerome-principal-works.xml:29750-29752`), and the story now says so. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+### OG-59. Speakers of two Life of Antony quotes corrected to Athanasius, 2026-12-16.
 
 The second follow-up item of the "Live-reply claim check findings re-confirmed and fixed" entry (2026-10-23) noted that two records named `desert.figure.antony` as speaker over narrated or indirect speech. In the answering-from-sources design record (an artifact outside the repo, https://claude.ai/artifact/EPwipcVuKpfqcCbRm9M1cU, section 8), a blind Opus checker flagged the same two records. The PM session asked for them to be fixed. Checked against the vendored Life (`cic/texts/npnf204_athanasius-select-works-letters.xml`):
 - `desert.quote.he-healed-by-the-name` (§84) is Athanasius's own narration, since §83 closes Antony's speech with "Such are the words of Antony". Its speaker is now "Athanasius, Life of Antony", and its divergence_note no longer calls the passage reported speech.

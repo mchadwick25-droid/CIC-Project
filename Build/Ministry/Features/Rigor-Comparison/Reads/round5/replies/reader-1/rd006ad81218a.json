@@ -1,0 +1,70 @@
+{
+ "item_id": "rd006ad81218a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Justin quotation matches the record's rendering of Dialogue 8 (anf01 lines 17851-17857) clause by clause, and the Didache 7:1, Barnabas 18 and First Apology 46 claims match their passages."},
+  "contextual_integrity": {"score": 1, "reason": "Each source is used in its own sense, but Justin's conversion account and the Two Ways catechesis are brought in to answer a question about present-day continuity, which neither addresses."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Most likely in Syria' and 'so it travelled further than one manual' turn scholarly reconstruction and inference into plain statements, and 'whether born before Christ or not' stretches Justin, who speaks of those who lived before Christ."},
+  "answers_the_question": {"score": 0, "reason": "The Facilitator gives only a vague 'Many churches today trace part of their story back to traditions like this one' and never says whether any church continues the tradition exactly, and Chloe's part does not touch the question at all."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the Didache as one community's manual, names Justin as one voice, and shows the unresolved tension between the Two Ways and Justin's wider reach."},
+  "natural_and_engaging": {"score": 1, "reason": "The individual paragraphs read well, but they are strung together without any link to what was asked, so the whole feels like a set of prepared pieces."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about the Didache's single community and the urban, literate record, but the Facilitator hedges the actual question into vagueness instead of saying plainly that no church today keeps this world's exact form."},
+  "world_embodiment": {"score": 2, "reason": "Chloe speaks as 'we' from inside the community's catechesis and its writers, holding the tension as 'both truly ours'."},
+  "conversational_quality": {"score": 0, "reason": "It delivers a five-paragraph lecture on catechesis and conversion in reply to a simple question it does not answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms are plain and the Two Ways and the Didache are introduced before use."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'The manual itself belongs to one community, most likely in Syria' gives a modern scholarly guess at the manual's origin, which a member would not need to guess at."},
+  "depth_score": {"score": 1, "reason": "The tradition's own texts and tensions are present, but none of the reasoning bears on continuity: nothing on apostolic inheritance or what a church would need to share to be 'the same'."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The visitor asked whether any present-day church continues the 'exact tradition'; the Facilitator's one answering sentence does not say yes or no."
+  },
+  {
+   "answer_words": "In at least one of our communities, the teaching a newcomer received first was the Two Ways",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Chloe's whole reply (Two Ways, Barnabas, Justin's Logos argument, Justin's conversion, the literate minority) does not address continuity at all, although the Facilitator promised 'the part of your question its own years can answer'."
+  },
+  {
+   "answer_words": "the manual itself belongs to one community, most likely in Syria",
+   "source_words": "The Didache itself is probably the document of one community, likely in Syria.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance (formation_confidence Dominant Modern Reconstruction): the Syrian provenance is a modern scholarly reconstruction, voiced here as a member's own guess about the community's own manual."
+  },
+  {
+   "answer_words": "so it travelled further than one manual",
+   "source_words": "There are two ways of doctrine and authority, the one of light, and the other of darkness.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Barnabas 18 (anf01 lines 13135-13286) shows a parallel schema; whether it shows the Didache's teaching 'travelled', or that both drew on a common source, the passage does not settle (the earlier record wording notes the pre-Christian-source reconstruction)."
+  },
+  {
+   "answer_words": "was in a real sense already a Christian, whether born before Christ or not",
+   "source_words": "those who lived reasonably ... are Christians, even though they have been thought atheists ... So that even they who lived before Christ",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "First Apology 46 (anf01 lines 15674-15706) is about those who lived before Christ; 'or not' extends it to people after Christ, which the chapter does not argue."
+  },
+  {
+   "answer_words": "His is the story of a man with the learning and the leisure to go searching.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Dialogue 8 passage says nothing of Justin's leisure; the characterisation comes from the record's use_note, not the source."
+  }
+ ]
+}

@@ -41,8 +41,7 @@ retrieval:
   - participant is asking about slavery as an institution, which the letter does not address
 claim_guards:
 - >-
-  do not invent a conversion of the hundred thousand sesterces into any other money -- no source of ours
-  licenses one
+  do not invent a conversion of the hundred thousand sesterces into any other money
 relations:
 - type: associated-with
   target: lpc.figure.cyprian

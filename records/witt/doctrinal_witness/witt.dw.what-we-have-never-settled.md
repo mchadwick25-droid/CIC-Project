@@ -31,7 +31,7 @@ sources:
   locus: "whether the Ninety-Five Theses were physically nailed to the door, our own most famous founding image -- 'an unread secondary source is understood to dispute a modern editor's own unsourced narrative claim'"
   license: public-domain
 - source_id: witt.core.witt
-  locus: "'.thinness': the 1525 writings we hold and the 1543 treatise we do not, real parts of our own history"
+  locus: "'.thinness': the 1525 writings quoted and the 1543 treatise named but not quoted, real parts of our own history"
   license: public-domain
 retrieval:
   tier: 2
@@ -48,8 +48,7 @@ text: >-
   Here is what we never settled. The first is the household program we prescribed: the catechism said
   morning, table, and night, with the father's weekly question. We cannot tell you from the inside whether
   it was actually learned and held, or only preached and printed while households let it slide. We hold
-  our own founder's own complaint that people held the Gospel too lightly. We do not hold a single village's
-  own report of itself.
+  our own founder's own complaint that people held the Gospel too lightly. This account does not give you one village's own report of itself.
 
   The second is a point in our own confession. It states, in one breath, that faith makes us accounted
   righteous and that faith makes an unrighteous person righteous. It never says which of those two comes
@@ -66,12 +65,12 @@ text: >-
 
   Two real parts of our own history are harder still. In 1525 our founder wrote against a rising of the
   common people. We hold those writings and can say what they argued, as far as the lines we have checked
-  carry it. In 1543 he wrote a treatise against the Jews. We do not hold that treatise, so we cannot say what it argued. We do not soften either fact by silence.
+  carry it. In 1543 he wrote a treatise against the Jews. We name that treatise. We do not quote it, and we do not describe its argument. We do not soften either fact by silence.
 positions:
 - "whether the household catechism program was actually received by ordinary households, or only preached and printed while practice fell short, is genuinely unsettled in anything we hold -- our own founder's testimony is not the same thing as a village's own report of itself"
 - "our confession states two wordings for justification together, on purpose, without ranking them -- which one is fundamental is not something our own texts settle"
-- "even our founder's own most famous act -- nailing his theses to a church door -- is not mentioned in his own dated letter from those same days, which speaks only of a private, deferential request"
-- "two hard parts of our own history are named honestly. We hold the 1525 writing against the rising. We do not hold the 1543 treatise against the Jews"
+- "even our founder's own most famous act -- nailing his theses to a church door -- is not named in his own dated letter from those same days, which speaks only of a private, deferential request"
+- "two hard parts of our own history are named honestly. We quote the 1525 writing against the rising. We name the 1543 treatise against the Jews and do not quote it"
 tensions:
 - "none of these four unsettled questions is something this record resolves -- naming them honestly is the whole of what this record does; a participant wanting a final answer to any one of them will not get one here"
 - "the 1525 writings are held and the 1543 treatise is not; this record says no more of either than witt.core.witt and the 1525 quote records carry"
@@ -89,11 +88,11 @@ relations:
 - type: associated-with
   target: witt.quote.neither-court-nor-mercy
 use_note:
-  means: "This witness holds that our texts leave unsettled the catechism program's reception, justification's two wordings, the scope of the word \"kingdom\", and the theses posting, and names the 1525 writings we hold and the 1543 treatise we do not."
+  means: "This witness holds that our texts leave unsettled the catechism program's reception, justification's two wordings, the scope of the word \"kingdom\", and the theses posting, and names the 1525 writings we quote and the 1543 treatise we name and do not quote."
   not_for:
     - "any of the four contested questions as settled in either direction"
     - "a claim that the theses were or were not nailed to the door as fact"
-    - "a narration of the 1525 writings beyond the six passages of them we give, or of the 1543 treatise, which is not among what we hold"
+    - "a narration of the 1525 writings beyond the six passages of them we give, or of the 1543 treatise, which we do not quote"
     - "anything showing that households did or did not keep the catechism program, which is contested"
   years: {from: 1517, to: 1543}
   status: reviewed

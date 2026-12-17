@@ -184,3 +184,32 @@ False hits: none. In-world uses that could not be reworded: none.
 V7 facts: untouched.
 
 Gate: rt_hits.py syr TOTAL 0; `python -m engine.m10.cli records syr` PASS. Edited sentences re-read on disk.
+
+
+## Merge with the N1 absence rule (#2017), under Mark's reconciling ruling, 2026-12-16
+
+| record id | field | main's text | HEAD's text | resolved text | why |
+|---|---|---|---|---|---|
+| syr.story.jacob-nicaea | telling and absent_detail | No speech of Jacob's at the council is told here. One later writer calls him a champion of the faithful there. / ...and one later writer's word that he was a champion of the faithful there | We have nothing of what Jacob said or did at the council. / We hold no account of what Jacob said or did... | main's text | main's added fact (a later writer's word); limit kept as 'No speech of Jacob's... is told here' |
+| syr.core.syriac | thinness | (same as the common ancestor: 'No ordinary lay believer's own words survive', 'no independent Jewish testimony', etc.) | We hold no words of any ordinary lay believer... We hold no Jewish voice of their own... We hold no word from enslaved or lower-status people. | HEAD's text | main did not change thinness; HEAD's has no record-talk |
+| syr.core.syriac | cautions | Item 6: The DIATESSARON is known only from citations and translated copies. Other items as in the common ancestor. | Items 1, 2, 4, 6, 7, 9 rewritten (nine Demonstrations, four attack Jewish practice itself; 'We have the DIATESSARON only in citations...') | HEAD's cautions, with item 6 set to main's 'The DIATESSARON is known only from citations and translated copies.' | the Diatessaron was held by the tradition (N1); every other item is HEAD's since main left it as the common ancestor |
+
+### Flags for the builder
+
+- None of the conflicts held a `modern_rendering`.
+- `syr.core.syriac` cautions item 4: HEAD says 'at least nine' Demonstrations and names four on Jewish practice; main still carried 'about four'. HEAD's count was taken since main never changed it. Builder should confirm the count against Aphrahat.
+- `syr.core.syriac` thinness keeps 'We hold no...' phrases for lay believers, Jewish voices and enslaved people; the N1 gate passes them.
+
+### Merge, round 2 (after syr_n1merge_R1_review)
+
+| record id | field | before | after | finding |
+|---|---|---|---|---|
+| syr.story.jacob-nicaea | telling | No speech of Jacob's at the council is told here. One later writer calls him a champion of the faithful there. No document | No speech of Jacob's at the council is told here. No document | S-1 |
+| syr.story.jacob-nicaea | absent_detail | No speech of Jacob's at the council is told here - only the memory of his presence and his stand, and one later writer's word that he was a champion of the faithful there. | No speech of Jacob's at the council is told here - only the memory of his presence and his stand. | S-1 |
+| syr.story.jacob-nicaea | text (unvoiced) | Jacob first among its bishops. | Jacob first among its bishops. Theodoret, writing after our years, calls him a champion of the faithful there. | S-1 |
+
+### Merge, gate residue (after round 1)
+
+| record id | field | before | after | gate |
+|---|---|---|---|---|
+| syr.force.shapur-persecution | description | No text of ours tells the lived interior of the long vacancy, and we do not invent it. | We do not tell the lived interior of the long vacancy, and we do not invent it. | m1:absence-voiced |

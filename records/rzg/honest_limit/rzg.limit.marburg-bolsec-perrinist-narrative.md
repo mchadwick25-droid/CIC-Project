@@ -16,7 +16,7 @@ confidence:
 sources:
 - source_id: rzg.core.the-reformed-cities-zurich-and-geneva
   locus: 'this world''s own thinness field: Calvin''s own letters give first-hand accounts of Bolsec and of
-    the Perrin conflict; for Marburg, no primary narrative is on hand like those behind the three built stories'
+    the Perrin conflict; for Marburg, the participants'' reports are in the Library (Weimar edition 30/3) but no story is built from them'
   license: public-domain
 - source_id: rzg.source.calvin-letters-vol2
   locus: letter CCLXXXV, To the Ministers of Switzerland, Statement of the controversy with Bolsec regarding Election, Geneva, October 1551; the letters to and about Amy Perrin, 1546 to 1553 (letters CLXIV, CLXXIII; this volume ends in 1553, before the 1555 crisis)
@@ -34,28 +34,27 @@ statement: You ask when belief was disputed among us, and who had the right to d
   challenge to our doctrine of election was raised at Geneva. The third is the Perrinist crisis, fought
   out at Geneva and largely settled by 1555. All three happened. All three mattered. For the Bolsec dispute
   and the earlier Perrin quarrels, up to 1553, we have Calvin's own letters, written as he lived them.
-  They give one man's side, not the whole account. For Marburg, no account from anyone who was there has
-  reached us. We cannot walk you through it the way we can walk you through the First Disputation at Zurich.
+  They give one man's side, not the whole account. For Marburg, men who sat in the room wrote reports
+  of it. We cannot walk you through it the way we can walk you through the First Disputation at Zurich.
 why_sources_cannot_answer: 'Doc_09_Story_Inventory.md SS6/SS7 item 3 states this directly: all three events
   ''are Documented as historical fact and all three function as forces or gravity-tests throughout this
   build, but none currently has a vendored primary narrative source comparable to Hegenwald''s preface,
   Calvin''s own prefatory letter, or Myconius''s own biography of Zwingli.'' Calvin''s own letters (vol. 2 of the
   vendored Bonnet edition) do give first-hand accounts of the Bolsec controversy, including his statement of
   October 1551 to the Ministers of Switzerland, and of the Perrin conflict; they are one party''s letters, not
-  a narrative comparable to those three. Only Marburg remains a true gap: it is mentioned once, in passing, within Myconius''s own
-  biography (''He made also the long journey to Marburg... He feared nothing there, for the place was
-  suitable'') -- real and Native, but ''too thin to support a story chunk on its own... no narrative detail
-  of the colloquy''s own proceedings.'' This is a live acquisition question, not a claim no such source
-  could ever exist -- standard historiography attests participant correspondence and contemporary records
-  for at least Marburg and the Perrinist crisis that are outside this world''s own vendored corpus.'
+  a narrative comparable to those three. Only Marburg lacks a built story: Myconius''s own biography mentions it once, in passing (''He made also the long
+  journey to Marburg... He feared nothing there, for the place was suitable''), too thin to support a story chunk
+  on its own. The participants'' own reports are in the Library, in the Weimar edition 30/3 (the reports of Hedio, the
+  anonymous reporter and Collinus from file line 7649, Osiander''s from 9888, Brenz''s from 10531, a summary from a Zurich
+  manuscript from 11059, and the Marburg Articles from 11161). No story has been built from them.'
 nearest_material:
 - rzg.force.marburg-colloquy
 - rzg.force.bolsec-controversy
 - rzg.force.perrinist-crisis
 - rzg.gravity.council-led-authority-vs-consistorial-independence
 use_note:
-  means: The Marburg Colloquy, the Bolsec controversy and the Perrinist crisis are events we know of, but we hold no first-hand narrative of Marburg and only Calvin's own letters on Bolsec and the Perrin
-    conflict.
+  means: The Marburg Colloquy, the Bolsec controversy and the Perrinist crisis are events we know of, but
+    Marburg was reported by men who sat in the room, and for Bolsec and the Perrin conflict the first-hand telling is Calvin's own letters.
   not_for:
   - a claim that a detailed narrative of Marburg, Bolsec or the Perrinist crisis can be told in full
   years:

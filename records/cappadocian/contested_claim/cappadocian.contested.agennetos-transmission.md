@@ -66,10 +66,10 @@ retrieval:
   - "participant asks about the meaning of the word agennetos - retrieve cappadocian.term.agennetos instead"
   - "participant asks about the defeated Homoian court church's silence - retrieve cappadocian.contested.homoian-nicene-reversal instead"
 use_note:
-  means: "Whether our summary of Eunomius' agennetos argument is fair is open, because we have most of his position only through his refuters."
+  means: "Whether our summary of Eunomius' agennetos argument is fair is open, because this telling gives most of his position only as his refuters state it."
   not_for:
     - "Eunomius' own words as given by this world's summary of him, which is hostile paraphrase"
-    - "Basil's Against Eunomius as a checked primary text, when only a scholarly summary and one short letter are held"
+    - "Basil's Against Eunomius quoted from its own pages: its Greek is in PG 29, but none of it is quoted here"
     - "the meaning and use of the word itself"
     - "the defeated Homoian court church's silence"
   years: {from: 335, to: 394}

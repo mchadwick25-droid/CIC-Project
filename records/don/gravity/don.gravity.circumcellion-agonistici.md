@@ -61,7 +61,7 @@ description: >-
 
   Beyond that bare fact and their own name, all we have comes from those who wrote against us, Optatus and Augustine, and from the laws. Their portrait of what the Circumcellions were like, and how many they were, is contested, and no writing we hold backs it.
 
-  They began in Numidia, and that is where they mattered. Nothing we hold carries them to Carthage, Cirta or Hippo. The purity doctrine, rebaptism, the memory of the martyrs and our line of bishops all stand without them. Our opponents report that they took part in putting down the Maximianists, but no other teller backs it.
+  They began in Numidia, and that is where they mattered. Augustine puts them in the country around Hippo. Nothing we hold carries them to Carthage or Cirta. The purity doctrine, rebaptism, the memory of the martyrs and our line of bishops all stand without them. Our opponents report that they took part in putting down the Maximianists, but no other teller backs it.
 
   The emperor's laws named them and struck at them. That ties them to our refusal of the emperor's standing in the church, but only narrowly.
 manifestations:

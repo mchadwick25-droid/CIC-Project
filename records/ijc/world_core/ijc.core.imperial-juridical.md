@@ -51,7 +51,7 @@ thin_topics:
     - Homoian
     - Arian
     - Ulfila
-  note: "the Homoian establishment's own word about itself is in our hands only in one scrap; most of what we know of it comes from its opponents"
+  note: "the Homoian establishment's own word about itself is given here only in part; most of what we tell of it comes from its opponents"
 - keywords:
     - prayer
     - devotion

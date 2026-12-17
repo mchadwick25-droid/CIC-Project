@@ -29,7 +29,7 @@ dates:
 narratable: true
 bridge_line: >-
   The ascetic movement's reformer and Basil's mentor, until the friendship
-  broke over the Spirit's honor. We do not have his own side of the break.
+  broke over the Spirit's honor. We give his side of the break only as Basil answered it.
   We have only Basil's account of it.
 relations:
 - type: associated-with

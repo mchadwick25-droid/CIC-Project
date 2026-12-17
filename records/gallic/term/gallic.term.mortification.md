@@ -41,7 +41,7 @@ retrieval:
   - "the participant asks for the act of giving things up (retrieve gallic.term.renunciation)"
   - "the participant asks for Tours' sackcloth and ashes as practices named with this word (retrieve gallic.term.sackcloth-and-ashes)"
 claim_guards:
-- "self-flagellation, which no one here wrote of"
+- "a claim that self-flagellation was practiced here; we must not supply it"
 relations:
 - type: associated-with
   target: gallic.term.purity-of-heart

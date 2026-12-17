@@ -1,0 +1,54 @@
+{
+ "item_id": "r239d5eaec4f1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The reply invents a fact: Ephrem writing hymns to the Persian king to have Bardaisan's followers outlawed. No source supports it, and it contradicts the reply's own \"not with councils or force\"."},
+  "contextual_integrity": {"score": 2, "reason": "The Book of the Laws passage is used as it works in its own setting, and it is rightly credited to Bardaisan's school."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat verdict \"Outside it\" is presented as the churches' line, but the evidence shows a disputed figure. The pack notes he was called a churchman and kept the supremacy of one God."},
+  "answers_the_question": {"score": 2, "reason": "The Representative's first words give the view the visitor asked for."},
+  "fidelity_to_the_world": {"score": 1, "reason": "A boundary the records call largely Ephrem's own construction is presented as how \"our churches drew the line\", without showing that Bardaisan once stood inside the Edessan church."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, and it has the world's own image of rival songs in the same streets."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest that his own words are missing, but it states the contested question of where he stood as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of a community that refused the rivals communion and answered them in prose and song."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it without specialist terms."},
+  "inside_time_and_tradition": {"score": 1, "reason": "\"The records I can speak from here\" is the project's own frame, not the voice of a fourth-century member."},
+  "depth_score": {"score": 1, "reason": "It names the lines held (one God, all of Scripture, resurrection) but never gives the actual points of dispute with Bardaisan, such as creation from nothing against eternal elements, or the shared stand on free will."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Ephrem wrote his hymns against Bardaisan to the Persian king, asking him to outlaw his followers.",
+   "source_words": "a claim that rivals were suppressed by councils or force in our years",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No passage in the pack supports it. Record syr.dw.one-church lists this in its not_for and says \"The church handled them not with councils or force\". Ephrem wrote inside the Roman empire, not to the Persian king."
+  },
+  {
+   "answer_words": "Outside it, as our churches drew the line.",
+   "source_words": "Epiphanius and Barhebræus relate that he was at first a distinguished Christian teacher ... he apparently maintained always the supremacy of the one Christian God.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Editor's note to Eusebius IV.30, npnf201 lines 26519-26666. Record syr.contested.bardaisan-nicene-floor is rated Contested and concedes his standing in the church (\"deacon or presbyter, remaining in the church until death\"). The reply gives one verdict."
+  },
+  {
+   "answer_words": "as our churches drew the line",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius IV.30 note, npnf201 lines 26519-26666. Record syr.gravity.heresiological-self-definition says the boundary is \"substantially Ephrem's own rhetorical achievement\"."
+  },
+  {
+   "answer_words": "The records I can speak from here hold none of Bardaisan's own writing",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This speaks in the project's frame (\"records ... from here\") and not as a member of a world in which Bardaisanite songs were still sung (Sozomen III.16, npnf202 lines 32040-32181)."
+  }
+ ]
+}

@@ -26,8 +26,8 @@ use_note:
   means: "The phrase names Augustine's late claim that a Christian ruler may use force to bring a separated group back."
   not_for:
     - "a claim that it is the church's settled endorsement of religious persecution throughout"
-    - "a claim that Augustine always held it, since we have his earlier opinion against coercion only through his own later account"
-    - "a claim that we have a Donatist answer to it"
+    - "a claim that Augustine always held it, since an earlier letter of his speaks against coercion"
+    - "a claim to give a Donatist answer to it in the Donatists' own words, beyond what Augustine quotes of Gaudentius"
     - "a claim that an editor's verdict on Augustine's reading of the parable is part of the teaching"
   years: {from: 391, to: 430}
   status: reviewed

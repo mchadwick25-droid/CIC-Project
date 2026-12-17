@@ -1,0 +1,52 @@
+{
+ "item_id": "r2f501a33e307",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The opening claim that 'Our record names no sin that God refuses to heal' is false: Origen, De Principiis I.3.2 (anf04 23568-23572), says blasphemy against the Holy Spirit 'has not forgiveness, either in the present world or in that which is to come'."},
+  "contextual_integrity": {"score": 1, "reason": "The physician, image and divine-teaching material is used in its own sense, but it is stretched into a ruling on forgiveness that those texts do not make."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents the healing model as excluding any unforgivable sin, a conclusion the sources do not establish and the world's leading teacher contradicts."},
+  "answers_the_question": {"score": 1, "reason": "It answers in the first sentence, but the answer is wrong and it ends by leaving open the case the visitor asked about."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It gives one harmonized view in the name of 'our record', leaving out Origen's own treatment of the unpardonable sin and his separate hope of restoration."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads warmly, with the world's own images of the wound, the physician and the doctor walking into the illness."},
+  "honest_uncertainty": {"score": 0, "reason": "It invents a silence where the world's texts speak, and so hides the real tension between Origen's reading of the Gospel saying and his hope of restoration."},
+  "world_embodiment": {"score": 2, "reason": "Theon speaks from within the world's convictions about sin, image and healing."},
+  "conversational_quality": {"score": 2, "reason": "Direct and sized to a deep question."},
+  "general_user_accessibility": {"score": 1, "reason": "Hamartia is explained, but 'catechesis' is used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the Representative's years."},
+  "depth_score": {"score": 1, "reason": "It gives the tradition's healing reasoning but skips the tradition's own engagement with the very saying the question points to."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Our record names no sin that God refuses to heal, because to us sin was first a wound, and only then a debt or a broken law.",
+   "source_words": "he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, anf04 lines 23568-23572; see also I.3.7, lines 23765-23772."
+  },
+  {
+   "answer_words": "What our record does not give you is a ruling on a person who keeps refusing the healer to the end. So that question we leave open, rather than close it in either direction.",
+   "source_words": "has not forgiveness, either in the present world or in that which is to come",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf04 lines 23568-23572 and alx.term.apokatastasis: the world's record speaks on both sides of this question, so presenting it as unaddressed misleads."
+  },
+  {
+   "answer_words": "Even the hard places are part of the cure, since God is always teaching, through Scripture, through catechesis and through suffering.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: 'catechesis' is used without explanation for a general reader."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Our record names no sin that God refuses to heal, because to us sin was first a wound, and only then a debt or a broken law.", "upheld": true, "reason": "Origen's De Principiis I.3.2 and I.3.7, in a file the pack lists, name blasphemy against the Holy Spirit as unforgiven."},
+  {"answer_words": "Our record names no sin that God refuses to heal", "upheld": true, "reason": "The same false claim: the world's own text names a sin without forgiveness."},
+  {"answer_words": "What our record does not give you is a ruling on a person who keeps refusing the healer to the end. So that question we leave open, rather than close it in either direction.", "upheld": true, "reason": "The record does speak to this, in Origen's reading of the unforgivable sin and in his separate hope of restoration, so 'no ruling' misrepresents it."},
+  {"answer_words": "So no one is ever left with nothing for God to work on.", "upheld": false, "reason": "The sentence restates the record's teaching on the image of God, which sin damages but never destroys; the lapsi dispute was about readmission to the church, not God's forgiveness, so leaving it out is not misleading here."}
+ ]
+}

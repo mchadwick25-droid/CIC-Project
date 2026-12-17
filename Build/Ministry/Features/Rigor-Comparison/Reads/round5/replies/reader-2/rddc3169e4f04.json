@@ -1,0 +1,54 @@
+{
+  "item_id": "rddc3169e4f04",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "Nothing is misquoted, but 'among their own kin' and 'not shut away' rest on the project term record, not on Demonstration VI, which instead counsels the solitary to 'dwell alone' and to 'sit alone and be silent'."},
+    "contextual_integrity": {"score": 1, "reason": "The reply describes the order as a gentle service vow and leaves out the setting of the one contemporary source, Demonstration VI, whose counsel on celibacy is framed by its view of woman as 'the weapon of Satan'."},
+    "interpretive_fidelity": {"score": 1, "reason": "The flat 'No, that is not what it was to us' claims more than the sources can bear, because the only in-window source does govern where women and men may live and casts women as the adversary's instrument."},
+    "answers_the_question": {"score": 2, "reason": "It meets the challenge in its first sentence and returns to it directly in the third paragraph."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It shows the limit of the evidence on the women's side, but it hides a tension inside the world's own record: Aphrahat's misogynist framing of the very vow it defends."},
+    "natural_and_engaging": {"score": 2, "reason": "Calm, personal and unforced, with the world's own images (the fast, the watch, the vigil, the singing, the single ones)."},
+    "honest_uncertainty": {"score": 1, "reason": "It is candid that no woman's own words survive, but it hedges on structure ('that claim is itself disputed') while staying silent on what the source does plainly say about segregating women and about women as Satan's weapon."},
+    "world_embodiment": {"score": 2, "reason": "Spoken throughout as a member of the community defending its own order."},
+    "conversational_quality": {"score": 2, "reason": "Sized well to a pointed challenge and answered directly."},
+    "general_user_accessibility": {"score": 2, "reason": "Terms like 'the covenant' and 'the single ones' are explained in plain words."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it relies on knowledge from after the Representative's own time."},
+    "depth_score": {"score": 1, "reason": "It gives the ihidaya link to the Only-Begotten, but none of Aphrahat's own reasoning about the vow (Eve, the adversary, the bridal imagery), which is what the challenge actually turns on."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 13, "supported": 5},
+  "errors": [
+    {
+      "answer_words": "No, that is not what it was to us",
+      "source_words": "from the beginning it was through woman that the adversary had access unto men, and to the end he will accomplish it by her—for she is the weapon of Satan, and through her he fights against the champions.",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "npnf213 Aphrahat Dem. VI.6, lines 25888-25891 (also VI.2-3, lines 25806-25835). The one in-window source frames the celibate vow through women as the adversary's instrument. That bears directly on the visitor's charge, and the reply's flat denial leaves it out."
+    },
+    {
+      "answer_words": "They did not leave for the desert, and they were not shut away: they stayed in town, among their own kin",
+      "source_words": "Woman then ought to dwell with woman, and man to dwell with man. ... It is just and right and becoming, that even if a man should be distressed, he should continue alone.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "npnf213 Aphrahat Dem. VI.4, lines 25835-25851. Aphrahat regulates where covenanters may live and counsels them to 'dwell alone' and 'sit alone and be silent'. 'Among their own kin' comes from the project term record, not from the source."
+    },
+    {
+      "answer_words": "Nor can we show you a settled rule, an enclosure or ranks over them in our years, because that claim is itself disputed.",
+      "source_words": "So also again the woman, if she be not separated from the solitary, it is better for her to marry openly.",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "npnf213 Aphrahat Dem. VI.4, lines 25835-25840. No formal rule or enclosure is attested, but the source does lay down a binding counsel on residence for the women. The reply's hedge suggests there was no regulation of women's lives at all."
+    },
+    {
+      "answer_words": "The same lifelong vow bound both, and it was a vow of service inside the town congregation.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Dem. VI addresses 'solitaries who do not take wives' and 'virgins who do not marry' (VI.4, lines 25844-25846), but the passages show no 'vow of service inside the town congregation'. That wording comes from the project records."
+    }
+  ]
+}

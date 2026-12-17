@@ -34,8 +34,8 @@ text: >-
   came to interpret the singer rather than waiting to be interpreted -
   understanding built slowly on top of repetition, not the other way round.
   That was not a lesser path than the treatise-reader's path. For most of us
-  it was the only path there was, and we did not treat it as second-best. We
-  cannot give you our teachers' answer on the violence in our scriptures.
+  it was the only path there was, and we did not treat it as second-best. This
+  answer does not give our teachers' reading of the violence in our scriptures.
 positions:
 - reception before analysis was how most of us were formed in scripture. We sang psalms over and over,
   at set hours

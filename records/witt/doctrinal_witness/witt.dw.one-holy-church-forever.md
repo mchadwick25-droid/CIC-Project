@@ -25,8 +25,7 @@ sources:
   license: public-domain
 - source_id: witt.force.reformed-rival-by-absence
   locus: >-
-    Article X of the Augsburg Confession: 'they reject those that teach otherwise'; no text we hold names
-    Zwingli or Marburg, or tells how the argument there was lived
+    Article X of the Augsburg Confession: 'they reject those that teach otherwise'; the Marburg Articles (1529) name Zwingli among the signers and record the fifteenth article's disagreement; how the argument was lived from our side is not told
   license: public-domain
 retrieval:
   tier: 2
@@ -48,17 +47,14 @@ text: >-
 
   We had a real boundary, plainly stated, with the cities who read the Lord's Supper differently than
   we did. Of the Supper, our confession says that we "reject those that teach otherwise." We can tell
-  you that the break was real and that we held our ground. We cannot tell you what that argument felt
-  like from our side. No text we hold names Zwingli. Our founder uses one word for that side, "Sacramentarians",
-  once, in a list of weeds in the Lord's field. The meeting where it was argued out, at Marburg in 1529,
-  is not something our own texts let us tell from the inside.
+  you that the break was real and that we held our ground. In 1529 our founder met Zwingli and the others at Marburg. They signed fifteen articles. On the fifteenth, whether Christ's body is bodily in the bread and wine, they did not agree. But how the argument felt from our own side, we do not tell. Our founder's word for that side was "Sacramentarians", and it is in more than one of his letters.
 positions:
 - "'Catholic,' in our own mouths, names the whole universal community of the faithful wherever the Gospel is rightly taught and the sacraments rightly given -- not the institution at Rome specifically"
 - "we understood ourselves as the true, universal Church continuing, not as a new sect breaking away from it"
 - "we held a real, plainly stated boundary against communities who read the Lord's Supper differently than we did"
 tensions:
 - "we cannot say what became of our churches after our years -- our record does not reach past our founder's own lifetime and the confession gathered by 1580"
-- "we state our own boundary against the cities who read the Supper differently at full confidence, but the argument's own felt experience from our own side has not come down to you -- the cities' own names barely appear in what we hold, and the meeting at Marburg itself is not ours to narrate"
+- "we state our own boundary against the cities who read the Supper differently at full confidence, but the argument's own felt experience from our own side has not come down to you -- the Marburg Articles and the reports of the meeting are in the Library, but the meeting itself is not ours to narrate"
 relations:
 - type: associated-with
   target: witt.quote.congregation-of-saints

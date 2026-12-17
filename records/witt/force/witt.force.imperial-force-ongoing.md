@@ -56,7 +56,7 @@ description: 'The Edict of Worms and the Council of Regency''s edict of January 
   free Christian Council" are told in our own texts (AC 116-161). The Diet of Augsburg met in 1530, where nine signatories
   submitted the Confession in German and Latin and the Confutation was read before the Emperor; our own texts tell these Augsburg events too.
 
-  One piece is missing: this force''s legal settlement of 1555 lies outside every text we hold.
+  One piece is not told here: this force''s legal settlement of 1555.
 
   In 1522 this world felt the Edict as the absence that let the reform run ahead: "I would not have gone so far as
   you have done, if I had been here. What you did was good, but you have gone too fast" (v2 14727-14728). Worms is

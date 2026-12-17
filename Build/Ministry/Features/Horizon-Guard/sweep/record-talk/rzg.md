@@ -146,3 +146,37 @@ None. Two were close to in-world uses (election "evidence", Calvin's "faithful r
 ### Gate
 
 `rt_hits.py rzg`: TOTAL 0. `python -m engine.m10.cli records rzg`: PASS (existing waiver: no search_record). `engine/m1/tests/test_selftest.py`: 1 passed.
+
+## Merge with the N1 absence rule (#2017), under Mark's reconciling ruling, 2026-12-16
+
+| record id | field | main's text | HEAD's text | resolved text | why |
+|---|---|---|---|---|---|
+| rzg.witness.not-a-death-he-sought | tensions | "we tell no saint's life of him" | "we hold no hagiography anywhere among our writings" | main's text (wrapped over two lines) | Main's corrected fact: the world refused hagiography, it did not lack it. |
+| rzg.force.1541-ecclesiastical-ordinances-consistory-founding | description | "The general doctrine is well attested, in Calvin's own words... Calvin's own draft of the plan is dated September and October 1541." | "Calvin's own words set out the general doctrine plainly, at first hand. Geneva's own 1541 text is not in our hands." | "Calvin's own words set out the general doctrine plainly, at first hand. Calvin's own draft of the plan is dated September and October 1541." | Main's facts, HEAD's register. "Not in our hands" dropped: Geneva held its own Ordinances (N1). The limit stays in `divergence_note`. |
+| rzg.force.synod-of-dort-international-dimension | description | "Reformed delegates from many lands... Geneva sent two, John Deodatus and Theodore Tronchin." | "Delegates from Geneva and the Swiss cantons are said to have been among them. No text of ours tells it." | main's text | Main found the delegates named in the Library, so HEAD's absence claim is false. |
+| rzg.gravity.consistorial-church-discipline | description | "well attested, directly in Calvin's own words" | "Calvin's own words set out the general doctrine plainly... We do not hold the 1541 Ordinances. We do not hold the Consistory's own registers." | main's text with HEAD's "Calvin's own words set out the general doctrine plainly" | HEAD's two "we do not hold" lines denied what Geneva held; main removed them. "Geneva's own weekly practice, case by case, we cannot show" keeps the limit. |
+| rzg.limit.consistory-case-narrative | statement | "This account does not give you an ordinary member's case... The Consistory kept those registers... We do not tell them here." | "What we cannot give you is a single real case... We do not hold them." | main's text | Main's states the limit as what the account tells and says the Consistory kept the registers. |
+| rzg.limit.dentiere-and-womens-voice | statement; why_sources_cannot_answer | Epistre tres utile (1539) to Marguerite of Navarre, signed M. D., with its argument; Library holds shortened text only | "What she actually argued... has not reached us" | main's text, both fields | Main found the letter and its argument; HEAD's claim is false. The unabridged-edition limit lives in `why_sources_cannot_answer`. |
+| rzg.limit.dentiere-and-womens-voice | use_note.means | "...what it cost her herself is not told." | "...we do not hold what she argued." | main's text | Same reason. |
+| rzg.limit.hagiography-refused | use_note.not_for | "we tell a saint's life..."; "the missing saints' lives are a hole in our sources rather than our own refusal" | "we hold a saint's life..."; "...something we could not find rather than our own refusal" | "a claim that we tell a saint's life or martyr's legend"; "a claim that the missing saints' lives are something we could not find rather than our own refusal" | Main's "tell" for "hold"; "our sources" is banned, so HEAD's wording on the second line. |
+| rzg.limit.marburg-bolsec-perrinist-narrative | use_note.means | "attested events, but Marburg was reported by men who sat in the room, and ... the first-hand account is Calvin's own letters" | "events we know of, but we hold no first-hand narrative of Marburg and only Calvin's own letters on Bolsec and the Perrin conflict" | "...events we know of, but Marburg was reported by men who sat in the room, and for Bolsec and the Perrin conflict the first-hand telling is Calvin's own letters." | Main's fact (Marburg was reported first-hand); "attested" is banned. |
+| rzg.core.the-reformed-cities-zurich-and-geneva | body, Dort sentence | "the Swiss churches and from Geneva sat there" | "are said to have sat there, though no text of ours tells it" | main's text | As for the Dort force. |
+| rzg.core.the-reformed-cities-zurich-and-geneva | body, thinness paragraph | "we can show you very little... We tell no saints' lives... A martyrs' book was printed at Geneva, by Jean Crespin. We do not tell it here... men who sat in the room wrote reports of Marburg... rests on thin evidence... The general teaching is well attested." | "we have very little... We have no saints' lives... For Marburg, we have no first-hand narrative... We do not hold the writings of those bodies themselves." | main's text, with "rests on thin evidence" changed to "is thin" and "The general teaching is well attested" changed to "Calvin's own words give the general teaching plainly" | Main's facts, with record-talk taken out. |
+| rzg.limit.no-teaching-on-wealth-or-marriage (not in conflict) | use_note.not_for | "beyond what a checked record carries" (twice) | "a recorded teaching on marriage / on wealth and poverty" | "a claim about Geneva's marriage ordinance beyond what its draft says"; "a claim about the cities' teaching on wealth and poverty, which this account does not give" | Main's text carried a banned "record" hit into the guard; same limit kept. |
+
+### Flags for the builder
+
+- No `modern_rendering` was in conflict. None changed.
+- The Geneva 1541 Ordinances and the Consistory registers: HEAD said "we do not hold" them in voiced fields. These denied held works, so they were dropped. The limit survives in `divergence_note` (1541 force) and "we cannot show" (consistorial gravity). The registers' absence from the Library has no voiced home in the consistorial gravity record, which has no free unvoiced field for it beyond its existing confidence block. Please check this.
+- `rzg.limit.no-teaching-on-wealth-or-marriage` and the Agennetos record were not conflicts. They were edited because merged main text tripped the gate.
+- No "has come down to" line was found in this world's voiced fields.
+
+### Gate
+
+`rt_hits.py rzg`: TOTAL 0. `python -m engine.m10.cli records rzg`: PASS (existing waiver: no search_record). No conflict markers remain.
+
+### Merge, round 2 (after rzg_n1merge_R1_review)
+
+| record id | field | before | after | finding |
+|---|---|---|---|---|
+| rzg.core.the-reformed-cities-zurich-and-geneva | thin_topics[].note (ordinary practice) | We hold no account of ordinary daily or lay religious practice at either city. ... | We give no account of ordinary daily or lay religious practice at either city. Doctrine and confession are richly held; daily texture is almost entirely absent. | R1 |

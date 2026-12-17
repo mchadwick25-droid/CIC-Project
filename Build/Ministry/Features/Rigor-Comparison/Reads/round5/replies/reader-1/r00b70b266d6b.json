@@ -1,0 +1,70 @@
+{
+ "item_id": "r00b70b266d6b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'Our record names no sin that God refuses to heal' is contradicted by Origen's De Principiis I.3.7, which names blasphemy against the Holy Spirit by one who relapses, and 'none of us argued otherwise' is invented."},
+  "contextual_integrity": {"score": 1, "reason": "The physician image and the divine-pedagogy frame are drawn from records that are not tied to the forgiveness question in their sources, but they are not turned against their setting."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents a supposition, that the world named no unforgivable sin and spoke with one voice, as established teaching, when the world's own texts say otherwise."},
+  "answers_the_question": {"score": 2, "reason": "It answers the question at once, even though the answer is unsupported."},
+  "fidelity_to_the_world": {"score": 0, "reason": "'Origen's view was simply the view of the whole church of Egypt; none of us argued otherwise' makes one author speak for the world and erases the rigorist dispute over the lapsed recorded in the world's own records."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the wound, physician and image."},
+  "honest_uncertainty": {"score": 0, "reason": "A matter the world argued over bitterly (whether the fallen could return) is presented as settled and undisputed."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's own convictions about sin, image and healing."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and of a fitting length."},
+  "general_user_accessibility": {"score": 2, "reason": "Hamartia and 'catechesis' are the only special terms, and hamartia is explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing later than the world's years is invoked."},
+  "depth_score": {"score": 1, "reason": "It gives the tradition's healing frame but leaves out the world's own direct material on the question: Origen on the sin against the Spirit, and the lapsed controversy over whether failure was final."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 13, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Origen's view was simply the view of the whole church of Egypt; none of us argued otherwise.",
+   "source_words": "The deeper question was whether failure was final. The church said no, though its rigorists disagreed.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.term.lapsi senses.personal and evidential ('the rigorists resisted'); alx.dw.church-failure ('the community fought bitterly over them. The strict party demanded they stay out'); alx.gravity.divine-pedagogy not_for: 'treating Origen's systematic form of it as settled across Alexandria'"
+  },
+  {
+   "answer_words": "Origen's view was simply the view of the whole church of Egypt",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria cautions 2: 'Origen dominates the record, and much of it is one voice'; Eusebius HE VI.8 (in the pack) on Demetrius's opposition to Origen"
+  },
+  {
+   "answer_words": "Our record names no sin that God refuses to heal",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness ... whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis I.3.7, anf04 lines 23765-23772 (Rufinus's Latin): the world's own leading teacher names the sin against the Holy Spirit and contrasts it with the forgivable sin"
+  },
+  {
+   "answer_words": "What our record does not give you is a ruling on a person who keeps refusing the healer to the end.",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Other (retreat where the sources speak): De Principiis I.3.7 (anf04 23765-23772) and the record of the lapsed controversy (alx.term.lapsi, alx.dw.church-failure) address relapse and return directly"
+  },
+  {
+   "answer_words": "God set his image in every one of us at creation, the mark that makes it possible to know him, and sin can damage that image but never destroy it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on the named-not-rechecked record alx.term.eikon, whose Athanasius source did not resolve; Stromateis II.19 in the pack speaks of image and likeness as imitation, not of indestructibility"
+  },
+  {
+   "answer_words": "A wound is something a physician treats, not something a judge files away.",
+   "source_words": "At this stage some rise up, saying that the Lord, by reason of the rod, and threatening, and fear, is not good",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Paedagogus I.8, anf02 20139-20813: Clement defends God's justice and correction alongside his goodness, so the judicial side is not simply set aside"
+  }
+ ]
+}

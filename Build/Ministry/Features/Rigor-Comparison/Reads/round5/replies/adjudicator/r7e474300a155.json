@@ -1,0 +1,53 @@
+{
+ "item_id": "r7e474300a155",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Tatian's date and the roles of Aphrahat and Ephrem fit the records, but 'in all our years' and 'not four separate books' state an exclusivity that no passage in the pack shows and that the separated Syriac gospels of the period call into question."},
+  "contextual_integrity": {"score": 2, "reason": "No source is quoted or pulled from its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The harmony's exclusive use in every church for two centuries is stated as settled, a mild overreach, though the name's date is properly marked uncertain."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked about Rabbula's decision, and the reply never mentions Rabbula or the Peshitta nor says why it cannot judge them, talking around the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The harmony is presented as the uniform practice of 'our churches' with no room for variation."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear but flat, reading like a definition of a term rather than a reply to the visitor."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about the name, but silent on the contested Rabbula attribution and states the harmony's exclusivity as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' and 'among us', from within the world's worship."},
+  "conversational_quality": {"score": 1, "reason": "It is short but an unexplained sidestep of the topic raised."},
+  "general_user_accessibility": {"score": 1, "reason": "Tatian, Aphrahat and Ephrem are named with no word on who they were."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing past the speaker's years is claimed; a year given for the visitor and the plain phrase 'our main voices' do not lean on later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of what the harmony was but none of the tradition's own reasoning about the one Gospel, and nothing on the question asked."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "What we can tell you is what the Gospel was among us: in all our years, the text read aloud in worship was one continuous woven story.",
+   "source_words": "Bishop Rabbula of Edessa, at the close of our years or just after, was the one who set the harmony aside.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.contested.rabbula-peshitta claim and use_note; the reply never says the change lies at or past its years or that Rabbula's role is contested."
+  },
+  {
+   "answer_words": "For some two hundred years, when our churches spoke of the Gospel, they meant that one unfolding story, not four separate books.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source passage in the pack resolved; the harmony's sole use over the whole period is asserted only by project records (syr.gravity.diatessaron-normative), while separated Old Syriac gospels are commonly dated within these centuries."
+  },
+  {
+   "answer_words": "Aphrahat quotes it, and Ephrem comments on it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Every source passage for syr.force.diatessaron-adoption is unresolved."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "What we can tell you is what the Gospel was among us: in all our years, the text read aloud in worship was one continuous woven story.", "upheld": true, "reason": "The reply never takes up Rabbula or the Peshitta, nor says why it cannot, so the visitor's question goes unanswered."},
+  {"answer_words": "Tatian wove the four accounts into that single telling around 172. For some two hundred years, when our churches spoke of the Gospel, they meant that one unfolding story", "upheld": false, "reason": "A speaker near 410 could know the harmony's age and its two centuries of use, and giving a year in the visitor's reckoning is not a claim of later knowledge."},
+  {"answer_words": "Tatian wove the four accounts into that single telling around 172.", "upheld": false, "reason": "The year is a convention offered to the visitor, not knowledge from after the speaker's time, and Tatian's work was known within the world."},
+  {"answer_words": "That woven story was the Gospel as we lived it in devotion, and both our main voices simply took it for granted.", "upheld": false, "reason": "'Our main voices' is plain speech a member could use of two revered teachers, not project jargon or later knowledge; at most it is a tier 3 craft point."},
+  {"answer_words": "in all our years, the text read aloud in worship was one continuous woven story", "upheld": true, "reason": "The harmony's exclusive use across the whole period is stated as settled though no passage shows it and separated Syriac gospels likely circulated."}
+ ]
+}

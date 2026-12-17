@@ -179,3 +179,23 @@ None.
 ### Gate
 
 rt_hits.py desert: TOTAL 0. `python -m engine.m10.cli records desert`: PASS. `PYTHONPATH=. python3 -m pytest engine/m1/tests/test_selftest.py -q`: 1 passed.
+
+
+## Merge with the N1 absence rule (#2017), under Mark's reconciling ruling, 2026-12-16
+
+| record id | field | main's text | HEAD's text | resolved text | why |
+|---|---|---|---|---|---|
+| desert.gravity.koinonia | use_note.not_for | ...as verified when it rests on a report at second hand | ...as first-hand when we have it only at second hand | ...as first-hand when it rests on a report at second hand | main's clause kept; 'verified' grades evidence, so HEAD's 'first-hand' is used |
+| desert.term.koinonia | use_note.not_for | ...as verified when they rest on a report at second hand | ...as first-hand when we have them only at second hand | ...as first-hand when they rest on a report at second hand | same as above |
+| desert.limit.communal-wrong-unrepaired | statement | We do not tell the other story... We tell no account, in full, of a community of ours that harmed someone... | What we do not have is the other story... We hold no account, told in full, of a community of ours... | We do not tell the other story - the one where the wrong was ours. We tell no account, in full, of a community of ours that harmed someone and then made it right. It would name the harm, go to the one harmed, and restore what was taken. | main's 'tell' wording (no claim of lacking); long sentence split to stay near 25 words; limit kept |
+| desert.story.antony-secret-burial | absent_detail | Athanasius does not name the two attendants. Jerome names Amathas and Macarius... No account survives in their own words... | The two attendants are never named, and no account in their own words was kept... | Athanasius does not name the two attendants. Jerome names Amathas and Macarius as Antony's disciples and says Amathas laid him in the grave. No account in their own words was kept... | main's Jerome fact; HEAD's 'was kept' replaces 'survives' |
+| desert.story.antony-secret-burial | use_note.not_for | Narrating what the attendants felt or thought, which no source gives | Naming the attendants or narrating their experience, which no text gives | Narrating what the attendants felt or thought, which no text gives | main's fix (Jerome names them); 'text' for 'source' |
+| desert.story.kellia-day | tellable_as | rebuilt from the evidence, not one monk's own account of a day | rebuilt from what our writings tell, since no account of ours tells a day like it | rebuilt from what our writings tell, not from one monk's own account of a day | main dropped the absence claim; HEAD's in-world wording |
+| desert.core.desert | thin_topics.note (women) | Named women and their sayings survive... What does not survive is a woman of the desert speaking at length in her own person. | We hold the sayings of named women... What is missing is a woman speaking at length in her own person; no first-person account by a woman is among the writings we hold. | We hold the sayings of named women... What is missing is a woman of the desert speaking at length in her own person. | main dropped the 'no first-person account among our writings' claim; HEAD's voice kept for the rest |
+| desert.core.desert | thin_topics.note (Melitian) | We do not give you a Melitian monk's own voice, and we cannot say... | We have no account in a Melitian monk's own voice, and we cannot say... | main's text | main's N1 wording; limit kept |
+
+### Flags for the builder
+
+- None of the conflicts held a `modern_rendering`; none was taken from main.
+- Antony's attendants: HEAD said they are 'never named'; main's Jerome fact corrects it. Builder should confirm Amathas and Macarius belong in the voiced absent_detail.
+- desert.core.desert (women's note): HEAD's 'What is missing is a woman of the desert speaking at length in her own person' is still an absence claim. The N1 gate passes it. Builder may want to re-check it against the corpus map.

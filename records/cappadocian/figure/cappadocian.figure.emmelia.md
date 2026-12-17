@@ -32,7 +32,7 @@ narratable: false
 bridge_line: >-
   The mother of Basil, Gregory of Nyssa and Macrina. She is remembered
   for building the family chapel for the Forty Martyrs, where their relics
-  were placed. We have no words of her own.
+  were placed. She left no writing of her own.
 relations: []
 ---
 Thin-but-real, following the alx.figure.heraclas/pahc.figure.papias

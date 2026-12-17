@@ -1,0 +1,70 @@
+{
+ "item_id": "r29d0c8004d4b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Palladius details and Timothy's rulings match their sources, but the Timothy passage inside quotation marks is a modern paraphrase ('a boy of seven', 'a woman who has just given birth'), not the source text."},
+  "contextual_integrity": {"score": 1, "reason": "Timothy's Canonical Answers, which are 'Questions Proposed to Him concerning Bishops and Clerics', are presented as 'plain questions people brought to the bishop' and as evidence that the weight of teaching shifted, which is somewhat loose."},
+  "interpretive_fidelity": {"score": 1, "reason": "The five-step scheme ('teaching for baptism through purification and illumination to knowledge and wisdom') and the learning-as-formation thesis are project reconstructions, presented as plain practice."},
+  "answers_the_question": {"score": 0, "reason": "The Facilitator gives only 'Many churches today trace part of their story back to traditions like this one' and names none, and Theon's long account of transmission does not address whether any present church continues the tradition."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school channel and the whole-community channel distinct and says plainly that the sources reach only part of the community."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct in parts but list-like, with a long block of rulings dropped in."},
+  "honest_uncertainty": {"score": 1, "reason": "The Facilitator hedges a matter that has a plain answer, that no church continues it 'exactly' while named churches claim descent from this see, until the answer says nothing."},
+  "world_embodiment": {"score": 1, "reason": "Theon speaks partly from within, but 'Our record is thin' and 'what our written sources reach' take the outside view of a historian."},
+  "conversational_quality": {"score": 0, "reason": "It is a long lecture on formation and transmission in reply to a yes/no question about present-day churches."},
+  "general_user_accessibility": {"score": 1, "reason": "Most of it is clear, but the long Timothy block, with 'Paschal fast' left unexplained, is hard going for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 0, "reason": "Theon cites Palladius's Lausiac History, written about 419-420, after the world's years, and speaks of what that book 'does not record'."},
+  "depth_score": {"score": 1, "reason": "It gives real material on the two channels of transmission, but as outline aimed at the wrong question, with little of the tradition's own reasoning about continuity, such as its understanding of 'catholic' as the whole church."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 18, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word. What his lessons were like hour to hour, Palladius does not record.",
+   "source_words": "I met him four times in all, visiting him at intervals during a period of ten years. He was 85 years old when he died.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Palladius, Lausiac History IV (palladius_lausiac-history_clarke1918.txt line 211), records Didymus's death, which falls at the very end of the world's span, and the project's reading card dates the work to 'about 419-420'. Project record alx.core.alexandria, caution 4: 'Writings from after them sit among the texts, but they are not ours to cite.'"
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator, who may speak of the present day, takes on the question but answers it with a generality. It never says plainly that no church continues the tradition 'exactly', and it does not name the churches that claim descent from the see of Alexandria."
+  },
+  {
+   "answer_words": "You can see that shift in the plain questions people brought to the bishop near the end of our years.",
+   "source_words": "The Canonical Answers of Timothy the Most Holy Bishop of Alexandria, ... to the Questions Proposed to Him concerning Bishops and Clerics.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214 lines 44111-44129. The questions concern clergy discipline and are not lay people's questions. They are disciplinary rulings, not evidence that 'the weight of teaching moved to the bishop'."
+  },
+  {
+   "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance. What should be done in this case? Answer. Let him be illuminated, that is, baptized, for he is called by God. ... Question VIII. Should a woman who has just given birth keep the Paschal fast? Answer. No. ... Question X. Is a sick man required to keep the Paschal fast? Answer. No. Question XI. A clergyman is called to celebrate a marriage, and he has heard that it is incestuous. Should he comply and perform the offering? Answer. No; he must not share in other men's sins.”",
+   "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case? Answer . Let him be illuminated, i.e. baptized, for he is called by God. ... Question VIII. Ought a woman in child-bed to keep the Paschal fast? Answer . No. ... Question X. Is a sick man obliged to keep the Paschal fast? Answer . No. Question XI. If a clergyman be called to celebrate a marriage, and have heard that it is incestuous; ought he to comply, and perform the oblation? Answer . No; he must not be partaker of other men’s sins.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: a paraphrase is presented inside quotation marks as Timothy's words. Compare npnf214 lines 44111-44129. The meaning holds."
+  },
+  {
+   "answer_words": "Those coming in were taught step by step, and the steps ran from teaching for baptism through purification and illumination to knowledge and wisdom.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "This comes from the project record alx.gravity.soul-transformation, a reconstruction whose own use_note limits it to 'the literate sources' and which merges the catechumenate with Clement's faith-knowledge-wisdom ascent. No pack passage gives this five-step sequence as the instruction of 'those coming in'."
+  },
+  {
+   "answer_words": "The women were taught and baptized among us, but their own words about it were not saved.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This draws on the project record alx.limit.f5-women-own-words ('No female-authored Alexandrian Christian text survives from the window'). 'Were not saved' is a statement about later survival, made from after the world's time."
+  }
+ ]
+}

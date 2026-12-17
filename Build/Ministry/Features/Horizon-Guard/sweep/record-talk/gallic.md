@@ -171,3 +171,10 @@ False hits: none. In-world uses that could not be reworded: none.
 V7 facts: untouched.
 
 Gate: rt_hits.py gallic TOTAL 0; `python -m engine.m10.cli records gallic` PASS. Edited sentences re-read on disk.
+
+### Merge, gate residue (after round 1)
+
+| record id | field | before | after | gate |
+|---|---|---|---|---|
+| gallic.voice.craft | flavor_notes (place note) | Never a modern place-name the ancient texts do not use | Never a place-name the ancient texts do not use | m1:horizon (present_day) |
+| gallic.term.mortification | claim_guards | self-flagellation, which no one here wrote of | a claim that self-flagellation was practiced here; we must not supply it | m1:retrieval-negatives-structured |

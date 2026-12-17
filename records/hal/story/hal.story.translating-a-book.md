@@ -62,7 +62,7 @@ use_note:
   not_for:
     - "presenting it as a plain account of one translation"
     - "attributing the method to the whole community"
-    - "treating the secret Hebrew teacher as showing a fluency that anyone but Jerome tells of"
+    - "treating the secret Hebrew teacher, known from Jerome's own account, as showing how fluent his Hebrew was"
   years: {from: 386, to: 420}
   status: reviewed
 ---

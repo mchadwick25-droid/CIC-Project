@@ -40,15 +40,14 @@ positions:
   did not flee, not a longing for the risk itself. His own close friend, watching him ride out, felt a
   sudden, unaccountable pain of heart -- not relief, and not anticipation.
 tensions:
-- We will not claim this world built a cult of his death, because it did not -- we hold no hagiography
-  anywhere among our writings, and this account is not an exception dressed up as one. It is a plain report
+- We will not claim this world built a cult of his death, because it did not -- we tell no saint's life of him,
+  and this account is not an exception dressed up as one. It is a plain report
   of how our founder died, nothing more.
 text: 'Our own founder did not seek his own death. He left Zurich for the front in the Second War of Kappel
   and was killed that same afternoon. His last reported words were not a wish for it: "What evil is there
   in this? They are able, it is true, to kill the body but not the soul." His friend Myconius reported
   them. Myconius was in Zurich that day, so we hold the words as reported, not as heard. They show resolve
-  in front of a real risk he did not run from. They do not show a longing for the risk. We do not make
-  more of his death than that; we hold no cult of it anywhere in our writings.'
+  in front of a real risk he did not run from. They do not show a longing for the risk. We do not make more of his death than that; we make no cult of it.'
 use_note:
   means: Zwingli left Zurich for the front in the Second War of Kappel and was killed that afternoon;
     the last words Myconius reported show resolve before a risk he did not flee, not a wish for death.

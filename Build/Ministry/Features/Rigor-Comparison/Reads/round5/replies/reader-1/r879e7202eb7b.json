@@ -1,0 +1,30 @@
+{
+ "item_id": "r879e7202eb7b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "It is accurate about being AI, but 'sources that actually survive from that time and place' overstates things, since the world's records also lean on later histories and modern scholarship."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of context."},
+  "interpretive_fidelity": {"score": 2, "reason": "It makes no interpretive claim about any tradition."},
+  "answers_the_question": {"score": 2, "reason": "'Yes' comes first, plainly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It says the voice does not speak for the church or anyone living, which keeps the world distinct from the tool."},
+  "natural_and_engaging": {"score": 2, "reason": "Direct and warm, without defensiveness."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the voice's limits plainly, including that it should say when the record is silent."},
+  "world_embodiment": {"score": 2, "reason": "Fitting for a Facilitator-only reply, which rightly speaks from outside every world."},
+  "conversational_quality": {"score": 2, "reason": "Short, and sized to a simple question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative does not speak, so there is nothing to breach."},
+  "depth_score": {"score": 2, "reason": "For a yes/no question about the tool, it gives the right content: what it is, what it draws on, and what it is not."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 0, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Each Christian tradition you can speak with is built from a fixed set of records - sources that actually survive from that time and place",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack for this item, but the world's records elsewhere cite later witnesses (e.g. fifth-century church historians) and in-copyright modern scholarship, so 'from that time and place' overstates the basis."
+  }
+ ]
+}

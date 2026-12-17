@@ -17,13 +17,16 @@ sources:
 - source_id: ijc.source.leo-sermons
   locus: Sermon LXXIV.I
   license: public-domain
-statement: "You ask whether we thought people were saved by faith alone, apart from works. That is not how we put the question. Among our writings, faith and works are not set against each other as two sides of a dispute. So we have no fight to report on those lines. Ask us instead about original sin, or about what the bread and cup are. We spoke to both directly. But faith-versus-works, put in your terms, is not something we answered, and we will not invent an answer we did not give."
+- source_id: ijc.source.chrysostom-homilies-romans
+  locus: Homily V on Rom. i. 28
+  license: public-domain
+statement: "You ask whether we thought people were saved by faith alone, apart from works. That is not how our teachers put the question. Faith and works are not set against each other as two sides of a dispute, so we have no fight to report on those lines. The nearest word is Chrysostom's, preaching on Romans. It is not right to trust in faith only, he said. Deeds are also what that tribunal will inquire into. That is one preacher's answer to his own hearers, not an answer to your question put in your terms. Ask us instead about original sin, or about what the bread and cup are. Our own teaching engages both directly."
 why_sources_cannot_answer: 'The faith-alone/works question is a Reformation-era formulation (Pauline
   grace-versus-law material exists in the record''s own quotations of Paul, but never framed as a
   contest between "faith alone" and "works" the way later controversy states it); this world''s window
   closes before that framing exists to be argued. The record does directly engage original sin (Leo, Ep. LIX.4, transmission of guilt from
   Adam) and the nature of the eucharistic elements (Ambrose, De Mysteriis IX, a real change of nature by
-  consecration); this honest_limit is narrowed here to the one question that genuinely remains unanswered.'
+  consecration); this honest_limit is narrowed here to the one question the world''s teachers did not frame in these terms; Chrysostom''s nearest word, on Romans, is quoted in the statement.'
 nearest_material:
 - ijc.term.homoousios
 - ijc.dw.baptism-threshold

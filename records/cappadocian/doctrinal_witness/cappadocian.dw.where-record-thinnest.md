@@ -38,7 +38,7 @@ text: >-
   appears only as people fed in famine and crowds at festivals, never speaking for itself. We have our defeated opponents, the men we argued against hardest, mostly inside our own side's case against them. Only a few left words of their own to check our account against. Even our best-known letter on the words for God comes from that same circle. It is Basil's letter to his brother Gregory. That is where a serious reader should press hardest.
 positions:
 - nearly all that we have comes from one family and one circle of friends
-- outside our leading circle, we have no woman's words. We do not have the words of a defeated opponent either, save one in part
+- outside our leading circle, we have no woman's words. Most of our defeated opponents appear only inside our own side's case against them, and only a few left words of their own
 - three named teachers are said to have shared one technical vocabulary. Even that claim is disputed.
   We cannot call it plain fact
 tensions:

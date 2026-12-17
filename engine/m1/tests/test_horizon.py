@@ -99,7 +99,7 @@ def test_a_dated_name_counts_only_after_the_window():
 
 
 def test_project_language_counts_in_every_world_and_without_a_window():
-    assert [b["family"] for b in horizon_breaches("This build allows one fabrication.", None)] == ["project_language"]
+    assert {b["family"] for b in horizon_breaches("This build allows one fabrication.", None)} == {"project_language"}
 
 
 def test_an_echo_names_the_visitors_word_as_theirs():
@@ -124,6 +124,26 @@ def test_record_talk_binds_the_representative_only():
     line = "Your question treats one point as known, and the surviving evidence does not show it."
     assert {b["family"] for b in horizon_breaches(line, 200)} == {"record_talk"}
     assert horizon_breaches(line, 200, speaker="facilitator") == []
+
+
+@pytest.mark.parametrize("text", [
+    "This record does not describe the rooms where we met in Numidia.",
+    "This record describes no Numidian church of ours.",
+    "The build gives no account of it.",
+    "Registry rows name it.",
+])
+def test_project_language_is_caught_at_the_start_of_a_sentence(text):
+    assert "project_language" in {b["family"] for b in horizon_breaches(text, None)}
+
+
+def test_a_place_called_ai_is_not_the_machine():
+    assert horizon_breaches("The men of Ai went out against Israel.", None) == []
+
+def test_a_facilitator_text_may_name_a_modern_scholar():
+    line = "Peter Lampe, a scholar, holds that elders led the Christians of Rome."
+    assert {b["family"] for b in horizon_breaches(line, 200)} == {"modern_scholar"}
+    assert horizon_breaches(line, 200, speaker="facilitator") == []
+    assert horizon_breaches("Today scholars agree.", 200, speaker="facilitator") != []
 
 
 def test_an_unknown_speaker_is_refused():

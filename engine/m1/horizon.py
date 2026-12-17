@@ -102,7 +102,12 @@ def post_window_mentions(text: str, window_end: int, terms: list[tuple[str, int,
 
 FAMILIES = ("gazetteer", "modern_term", "year", "century", "relative_time", "present_day",
             "modern_church", "modern_scholar", "project_language", "record_talk")
+# The Facilitator speaks from outside every tradition: it may name a modern
+# scholar (a premise correction gives one scholar's view as that scholar's),
+# and it may speak of "the surviving evidence", which in a Representative's
+# mouth is record-talk.
 SPEAKERS = ("representative", "facilitator")
+_FACILITATOR_MAY = frozenset({"modern_scholar", "record_talk"})
 # Families a visitor's own later word may be echoed under.
 ECHOABLE = frozenset({"gazetteer", "modern_term", "modern_church"})
 
@@ -127,7 +132,7 @@ def _compiled() -> dict:
         "modern_church": [(e["label"], int(e["year"]), _whole_words(e["patterns"])) for e in d["modern_church"]],
         "modern_scholar": [(e["label"], int(scholar["generic_year"]), re.compile(e["pattern"], flags)) for e in scholar["generic"]]
         + [(e["label"], int(e["year"]), _whole_words(e["patterns"])) for e in scholar["named"]],
-        "project_language": [(e["label"], re.compile(e["pattern"])) for e in d["project_language"]],
+        "project_language": [(e["label"], re.compile(e["pattern"], 0 if e["label"] == "the machine" else flags)) for e in d["project_language"]],
         "record_talk": [(e["label"], re.compile(e["pattern"], flags)) for e in d["record_talk"]],
         "echo_before": re.compile(d["echo"]["before"] + r"[^.?!;]{0,40}$", flags),
         "echo_after": re.compile(d["echo"]["after"], flags),
@@ -152,7 +157,8 @@ def horizon_breaches(
     {"family", "label", "match"}; empty when it stays inside. Project
     language and present-day framing count in every world; dated names
     count only after `window_end` (None checks the undated families only).
-    Record-talk counts only for the Representative, the default speaker."""
+    A Facilitator text may name a modern scholar and may speak of the
+    evidence; record-talk counts only for the Representative."""
     if speaker not in SPEAKERS:
         raise ValueError(f"unknown speaker {speaker!r}; expected one of {SPEAKERS}")
     found: list[dict] = []
@@ -180,7 +186,7 @@ def horizon_breaches(
             elif mention.startswith("the ") and "century" in mention:
                 add("century", mention, mention.removeprefix("the "))
     c = _compiled()
-    undated = ("relative_time", "present_day", "project_language") + (("record_talk",) if speaker == "representative" else ())
+    undated = ("relative_time", "present_day", "project_language", "record_talk")
     for family in undated:
         for label, pattern in c[family]:
             if m := pattern.search(text):
@@ -188,4 +194,6 @@ def horizon_breaches(
     for family in ("modern_church", "modern_scholar"):
         for label, year, pattern in c[family]:
             dated(family, label, year, pattern)
+    if speaker == "facilitator":
+        found = [b for b in found if b["family"] not in _FACILITATOR_MAY]
     return found

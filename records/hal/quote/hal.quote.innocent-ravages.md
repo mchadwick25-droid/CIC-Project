@@ -37,7 +37,7 @@ retrieval:
 use_note:
   means: "Pope Innocent's letter to John of Jerusalem reports Eustochium and the younger Paula's complaint of murders, fires and outrages in their church's district, perpetrator unnamed."
   not_for:
-    - "the women's own account; their letter is lost, and we have it only in Innocent's summary"
+    - "the women's own account, which is given only in Innocent's summary"
     - "a claim identifying who led or carried out the attack"
     - "a claim that this Paula is the elder Paula, who died in 404"
   years: {from: 416, to: 417}

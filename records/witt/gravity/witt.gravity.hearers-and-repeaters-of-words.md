@@ -95,7 +95,7 @@ description: '''Let us beware lest Wittenberg become Capernaum. I notice that yo
   it was held. This world''s most distinctive institution, the self-checking visitation (known to us only by reference),
   is its answer.
 
-  The parishes'' actual state, as the territorial princes'' inspecting arm saw it, is not in our hands.
+  The parishes'' actual state, as the territorial princes'' inspecting arm saw it, is not told here.
 
   Its target shifts three times: in 1522 it is one congregation''s conduct, in 1529 the parishes'' pastors, people,
   and nobles, and in 1543 the print market. The founder''s response shifts with it, moving from rebuke to program
@@ -105,8 +105,7 @@ description: '''Let us beware lest Wittenberg become Capernaum. I notice that yo
   Something taken away also set it off: the lifting of the Easter compulsion, part of the ongoing papal force. The
   founder reports this as the reason some now go years without the Sacrament.
 
-  One text would give this gravity an institutional form rather than a preaching form: the Small Catechism''s 1529
-  preface. We do not hold it. This world keeps teaching as if its program works, while its own founder keeps saying,
+  One text gives this gravity an institutional form rather than a preaching form: the Small Catechism''s 1529 preface. In it our founder tells what he found on a visit to the congregations. This world keeps teaching as if its program works, while its own founder keeps saying,
   in his own voice, that it does not yet land.'
 manifestations:
 - '"Let us beware lest Wittenberg become Capernaum... God does not want hearers and repeaters of words,

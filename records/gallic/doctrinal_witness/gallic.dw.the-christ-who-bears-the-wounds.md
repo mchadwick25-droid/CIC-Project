@@ -105,7 +105,7 @@ positions:
 - the good news - he calls the ignorant and unwilling and draws them toward salvation; none perish by his will
 tensions:
 - we have no treatise on what his death accomplished; the sixth-hour sentence about the debt taken away is the nearest our own read books come, and it is Cassian's reason for hours of prayer he took from Palestine and Mesopotamia; it explains an hour of prayer and is not a teaching on what his death achieved
-- the councils' fine arguments about the Lord's two natures were not where our life pressed; the books Cassian wrote against Nestorius at the end of his life stand in our record as a title only - we can say they exist, not what they say
+- the councils' fine arguments about the Lord's two natures were not where our life pressed; the books Cassian wrote against Nestorius at the end of his life are not drawn on in this answer
 - the Christ with wounds is one man's word, told by one author who says he had it from Martin's own lips; the cloak vision is the same author's, and the same tradition's
 - the resurrection is confessed at the hours, never argued; how we knew it happened is not a question our record answers
 - the grace sentences come from the Conference that was reported to Africa and Rome, and whether its two phrasings on the beginning of a good will agree is a question its own text does not settle

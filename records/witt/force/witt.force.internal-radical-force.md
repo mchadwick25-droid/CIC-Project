@@ -64,7 +64,7 @@ kind: ongoing
 matrix_cell: 2B
 description: 'In 1522, while the founder was away at the Wartburg, Karlstadt and Zwilling ran their own program in Wittenberg.
   It included abolishing the mass, communion in both kinds, images, and monks and nuns leaving, and Karlstadt''s own theses are quoted. The founder then returned and preached the Eight Sermons, on 9 March and the
-  seven days after, and we hold these sermons. The outcome, which we have only at one remove, was that Karlstadt was silenced and the city council gave way to the founder. Then, in 1529-31, the Large Catechism speaks of "enthusiasts," "new spirits," and "fanatics," and the
+  seven days after, and we hold these sermons. The outcome, which we see only at one remove, was that Karlstadt was silenced and the city council gave way to the founder. Then, in 1529-31, the Large Catechism speaks of "enthusiasts," "new spirits," and "fanatics," and the
   Augsburg Confession condemns the Anabaptists by name five times. Of every force our texts show, this is the one
   shown reaching directly into a congregation''s shared life.
 

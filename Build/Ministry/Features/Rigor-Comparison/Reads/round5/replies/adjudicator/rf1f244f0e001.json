@@ -1,0 +1,63 @@
+{
+ "item_id": "rf1f244f0e001",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe details, Arius's teaching, Nicaea in 325 and the homoousios gloss match the pack, but 'The council our years knew was Nicaea' leaves out the council of Constantinople in 381, inside the world's years and attended by Alexandria's bishop Timothy."},
+  "contextual_integrity": {"score": 2, "reason": "Dionysius at Arsinoe and the Nicene creed are each used as they work in their own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The teacher-bishop-council sequence is the record's own reconstruction, given as plain history without being marked as a reading."},
+  "answers_the_question": {"score": 1, "reason": "It only implies that Chalcedon lies beyond its years and never says so plainly, then answers a neighbouring question about how disputes were decided."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Dionysius's persuasion and the empire-backed council as two faces of the world, without making either the whole."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a reflective speaker, with a memorable closing contrast between patient argument and power with an empire behind it."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit of its knowledge is only implied, so a visitor may not grasp that Chalcedon lies beyond its horizon, and Nicaea is made to sound like the only council."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, as 'us' who felt the Nicene settlement and remember Dionysius as 'our best picture'."},
+  "conversational_quality": {"score": 1, "reason": "After one terse line on the actual question, most of the reply addresses a question the visitor did not ask."},
+  "general_user_accessibility": {"score": 1, "reason": "Homoousios is glossed, but 'the Arsinoite dispute' and 'presbyters' are not explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names nothing after its years and does not treat Chalcedon as known."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of how authority moved and the Nicene word, but little of the tradition's own reasoning about councils or the confession."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The council our years knew was Nicaea.",
+   "source_words": "The Canonical Answers of Timothy the Most Holy Bishop of Alexandria, Who was One of the CL Fathers Gathered Together at Constantinople",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214 heading of Timothy's Canonical Answers; alx.core.alexandria horizon runs c. 150-400, so the council of 381 lies inside the world's years."
+  },
+  {
+   "answer_words": "So our best picture of deciding well is Dionysius at Arsinoe, patient argument in public, and our harder picture is the same power with an empire behind it.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The reply closes without ever telling the visitor plainly that Chalcedon lies beyond its knowledge."
+  },
+  {
+   "answer_words": "first the teachers argued, then the bishop judged, and at the end came the council",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils (project-authored) scheme; its council-stage source did not resolve in the pack."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The council our years knew was Nicaea.",
+   "upheld": true,
+   "reason": "The council of Constantinople in 381 lies within the world's years and is tied to Alexandria through Timothy, so naming Nicaea as the council it knew narrows the record misleadingly."
+  },
+  {
+   "answer_words": "first the teachers argued, then the bishop judged, and at the end came the council",
+   "upheld": false,
+   "reason": "The world's own record states this sequence and the pack's Eusebius passages fit it; it is a broad simplification given without a marker, a tier 3 matter, not a misleading claim."
+  },
+  {
+   "answer_words": "For us that settlement was relief and burden at once: what had been held loosely now had to be held within a drawn line.",
+   "upheld": false,
+   "reason": "It is framed as the community's own judgment ('For us'), matches the world's record, and states no fact the sources contradict, so it does not mislead on scope or context."
+  }
+ ]
+}

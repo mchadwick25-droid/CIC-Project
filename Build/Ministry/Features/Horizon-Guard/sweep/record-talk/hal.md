@@ -247,3 +247,52 @@ The reviewer's replacement text was applied exactly; see `reviews/hal_recordtalk
 | record id | field | before | after |
 |---|---|---|---|
 | hal.contested.ep46-authorship | claim | "Epistula 46, which goes as 'Paula and Eustochium to Marcella,'…" | "Epistula 46, which is headed 'Paula and Eustochium to Marcella,'…" ("goes as" could read as a judgment on authorship) |
+
+
+## Merge with the N1 absence rule (#2017), under Mark's reconciling ruling, 2026-12-16
+
+| record id | field | main's text | HEAD's text | resolved text | why |
+|---|---|---|---|---|---|
+| hal.story.attack-416 | text (tail) and telling | ...who struck the blow or how many died. The women's own report is gone, and the pope's account is all that survives. / 'The surviving letters'... 'Their letter has not reached you; its report reaches you only through his.' | ...the blow, how many died, or what was lost. ...account is all we have. / 'The letters of that year'... 'I cannot give you their letter; it is not in our hands. We have its report only through his.' | ...blow or how many died. ...all we have. / 'The letters of that year'... 'I cannot give you their letter; it is not in our hands. We have its report only through his. Our community never said who struck the blow or how many died.' | main's shorter list ('or what was lost' dropped); HEAD's in-world voice for the lost letter. The record has no unvoiced field for this limit (see flags) |
+| hal.story.rufinus-rupture | absent_detail | ...the two surviving accounts fight over... Rufinus's letters to Jerome from the years of their friendship do not survive; the friendship itself is attested mostly in the letters of its breaking. | ...the two men's defenses fight over... Rufinus's side of the earlier friendship (his letters to Jerome) is not in our hands; the friendship itself is known mostly from the letters of its breaking. | ...the two men's defenses fight over... Rufinus's letters to Jerome from the years of their friendship are not in our hands; the friendship itself is known mostly from the letters of its breaking. | main's added detail (years of friendship); HEAD's voice. No unvoiced field (see flags) |
+
+### Flags for the builder
+
+- None of the conflicts held a `modern_rendering`.
+- `hal.story.attack-416`: the women's letter to Innocent is lost, but the record has no unvoiced field to hold when it was lost. The voiced line 'I cannot give you their letter; it is not in our hands' is left as is. Builder: decide whether the loss was in the world's own years.
+- `hal.story.rufinus-rupture`: same for Rufinus's early letters to Jerome ('are not in our hands'). The absent_detail field is voiced; the story has no unvoiced field for it.
+
+### Merge, round 2 (after hal_n1merge_R1_review)
+
+| record id | field | before | after | finding |
+|---|---|---|---|---|
+| hal.story.attack-416 | telling | I cannot give you their letter; it is not in our hands. We have its report only through his. | I cannot give you their letter. What they told him, I tell you as he wrote it back. | H-1 |
+| hal.story.attack-416 | absent_detail | The women''s own letter - the fullest account that ever existed - is not in our hands; we have only Innocent''s report of it, in his own letter to the bishop of Jerusalem. | The women''s own letter was the fullest account of it. This telling gives it only as Innocent reports it, in his letter to the bishop of Jerusalem. | H-1 |
+| hal.story.attack-416 | use_note.means | An attack on the Bethlehem monasteries in 416, told in outline through a pope's letters, while the attackers went unnamed and the women's own report is lost. | An attack on the Bethlehem monasteries in 416, told in outline through a pope's letters, while the attackers went unnamed and the women's own report is told only through the pope's. | H-1 |
+| hal.story.attack-416 | narrative_tier_justification | no scene-level narration attested).' | no scene-level narration attested). The women''s letter to Innocent is lost, and when it was lost is not known, so the voice gives it only through Innocent''s report.' | H-1 |
+| hal.story.rufinus-rupture | absent_detail | Rufinus''s letters to Jerome from the years of their friendship are not in our hands; the friendship itself is known mostly from the letters of its breaking. | Rufinus''s letters to Jerome from the years of their friendship are not given here; the friendship itself is told mostly from the letters of its breaking. | H-2 |
+| hal.story.rufinus-rupture | use_note.not_for[2] | giving Rufinus's lost letters to Jerome | quoting or giving the content of Rufinus's letters to Jerome from their years of friendship | H-2 |
+| hal.story.rufinus-rupture | narrative_tier_justification | that the telling must not resolve.' | that the telling must not resolve. Rufinus''s letters to Jerome from the years of friendship are lost; when they were lost is not known, so the voice does not speak of the loss.' | H-2 |
+| hal.core.hieronymian | thinness | I cannot give you a text any of the women wrote; their words are not in our hands. | I cannot give you a text any of the women wrote. | H-3 |
+| hal.story.rome-crisis | absent_detail | Roman clergy''s side of the quarrel we cannot give you; no text of theirs is in our hands. | Roman clergy''s side of the quarrel we cannot give you, and we cannot say whether they ever wrote it down. | H-4 |
+| hal.demo.women-own-words | exchange | Not one written word of theirs was kept. They wrote - questions, letters, a report of the attack that reached a pope - and every page is lost. All we have is what one man wrote about them. | I cannot give you one written word of theirs. They wrote - questions, letters, a report of the attack that reached a pope. What I can give you is what one man wrote about them. | H-5 |
+| hal.demo.woman-authority | exchange | Her own letters are lost. | Her own letters I cannot give you. | H-5 |
+| hal.limit.f5-women-own-words | statement | We have none that we can call theirs. | I can give you none that we can call theirs. | H-5 |
+| hal.limit.f5-women-own-words | statement | Every page is lost. | I cannot give you a page of it. | H-5 |
+| hal.limit.f5-women-own-words | statement | What remains is what men wrote about them, above all one man. | What I can give you is what men wrote about them, above all one man. | H-5 |
+| hal.story.marcella-standing | telling | Her letters to him are lost. | Her letters to him I cannot give you. | H-5 |
+| hal.story.marcella-standing | absent_detail | Her own letters and her own exegesis were not kept. | Her own letters and her own exegesis we cannot give you. | H-5 |
+| hal.quote.innocent-ravages | use_note.not_for | the women's own account; their letter is lost, and we have it only in Innocent's summary | the women's own account, which is given only in Innocent's summary | H-6 |
+| hal.quote.they-have-left-untold-the-name | use_note.not_for | the women's own account; their letter is lost | the women's own account, which is given only in Innocent's summary | H-6 |
+| hal.limit.f5-women-own-words | use_note.means | We cannot give you anything the four women wrote, though they demonstrably wrote, so what we have of them is what men wrote about them, above all one man. | We cannot give you anything the four women wrote, though we know they wrote; what we can give of them is what men wrote about them, above all one man. | H-5 |
+| hal.term.pelagianism | use_note.not_for | quoting the women's lost report to Rome | quoting the women's own report to Rome | H-6 |
+
+### Merge, gate residue (after round 1)
+
+| record id | field | before | after | gate |
+|---|---|---|---|---|
+| hal.story.day-at-monastery | claim_guards | never with schedule-level precision (hours, specific psalms) - no text of ours gives it | never with schedule-level precision (hours, specific psalms); we must not supply it | m1:retrieval-negatives-structured |
+| hal.term.monasterium | claim_guards | do not supply schedule-level daily detail (no text of ours gives it) | we must not supply schedule-level daily detail | m1:retrieval-negatives-structured |
+| hal.gravity.epistolary-formation | description (last sentence) | We kept ... Letters fill our account of ourselves partly because letters are what we kept, not only because they mattered most. | We kept our letters, and that is part of why they fill our account of ourselves. They mattered, but that is not the only reason. | m1:readability (FRE 58.3 to passing) |
+
+Left as is: hal.term.pelagianism senses.translational ("Their own words are lost") and hal.force.pelagian-attack manifestations ("whose own letter is lost") are not horizon fields for term or force, so the voice does not read them.

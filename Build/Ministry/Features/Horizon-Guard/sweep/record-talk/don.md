@@ -320,3 +320,30 @@ The reviewer's replacement text was applied exactly; see `reviews/don_recordtalk
 |---|---|---|---|
 | don.figure.augustine | bridge_line | "He kept more of our own arguments than anyone else did - by quoting them in order to take them apart - and after the Conference went wrong for us, he wrote…" | "He quoted more of our own arguments than anyone else did, so that he could take them apart. After the Conference went wrong for us, he wrote…" ("kept" was a claim about what survives today) |
 | don.dw.walking-to-one-font | positions, last item | "…without repeating either baptism or ordination, which is the one case we hold of the door being wider than the rule sounds" | "…without repeating either baptism or ordination. That is the one time we know of when the door was wider than the rule sounds" ("hold" read as doctrine; 31 words split) |
+
+
+## Merge with the N1 absence rule (#2017), under Mark's reconciling ruling, 2026-12-16
+
+| record id | field | main's text | HEAD's text | resolved text | why |
+|---|---|---|---|---|---|
+| don.gravity.circumcellion-agonistici | body (gravity text) | Augustine puts them in the country around Hippo... nothing else confirms it. | Nothing we hold carries them to Carthage, Cirta or Hippo... no other teller backs it. | Augustine puts them in the country around Hippo. Nothing we hold carries them to Carthage or Cirta... no other teller backs it. | main's Hippo fact; the Carthage and Cirta limit kept from HEAD; HEAD's 'no other teller' for 'confirms' |
+| don.limit.the-room-we-cannot-show-you | statement | That is all we can show you that you could touch. | That is the whole of what we have that you could touch. | main's text | main avoids 'we have' |
+| don.limit.the-room-we-cannot-show-you | use_note.means | We describe no Numidian church of ours; the touchable evidence we give is a few Deo laudes stones... | Nothing we hold describes a Numidian church of ours; all we can show you to touch is a few Deo laudes stones... | We describe no Numidian church of ours; all we can show you to touch is a few Deo laudes stones, showing presence, not rooms. | main's clause; 'evidence' replaced by HEAD's wording |
+| don.story.tyconius-condemnation | absent_detail | Parmenian's letter does not survive on its own; it is known from the lines Augustine quotes in his answer. No act of any council... survives... Nothing survives of Tyconius's own answer... | Parmenian's letter itself we cannot show you; we have only Augustine's report of it. No act of any council... can be shown... Nothing tells of Tyconius's own answer... | Augustine kept lines of Parmenian's letter in his answer to it. No act of any council condemning Tyconius can be shown, which is why the report of one carries a hedge. Nothing tells of Tyconius's own answer to the rebuke, or of who if anyone stood with him. | Mark's don ruling: stops saying 'we have only'; states who kept the lines (main's fact) |
+| don.figure.petilian | bridge_line | (no conflict; same on both sides) | whose letters we have only inside the book written to answer them | whose letters Augustine quotes, clause by clause, in the book he wrote to answer them | Mark's don ruling; wording from the record's own body ('Augustine quotes him clause by clause') |
+| don.story.acta-purgationis-felicis | telling | (no conflict) | We have those words only in the dossier of documents Optatus kept. | Optatus kept those words in his own dossier of documents. | Mark's don ruling; Optatus's dossier is named in the record's sources |
+
+### Flags for the builder
+
+- None of the conflicts held a `modern_rendering`.
+- `don.gravity.circumcellion-agonistici`: 'Nothing we hold carries them to Carthage or Cirta' is HEAD's claim, kept after main dropped the whole sentence. The N1 gate passes it. Builder should check it against the Library, since main did not.
+- `don.story.tyconius-condemnation`: the line 'Nothing tells of Tyconius's own answer' is unchanged HEAD wording.
+
+### Merge, round 2 (after don_n1merge_R1_review)
+
+| record id | field | before | after | finding |
+|---|---|---|---|---|
+| don.force.institutional-attrition | description | What it was like to live through it reaches you through our opponents' books, not our own. | What it was like to live through it is told here only from our opponents' books. | D-1 |
+| don.limit.fate-of-those-who-end-their-own-lives | use_note.means | The Donatist texts read hold no teaching on the fate of a person who dies by suicide, and no verdict on any such person; Contra Gaudentium, which quotes a Donatist bishop on a chosen death under coercion, was not read. | We give no teaching on the fate of a person who dies by suicide, and no verdict on any such person. | D-2 |
+| don.limit.fate-of-those-who-end-their-own-lives | use_note.not_for[2] | a claim that no Donatist text on chosen death exists, since Contra Gaudentium was not read | a claim that no Donatist text on chosen death exists | D-2 |
+| don.figure.parmenian | bridge_line | The bishop of Carthage whose writings we lost, though we have his opponents' answers to them. | The bishop of Carthage whose writings Optatus and Augustine wrote books to answer. | D-3 |

@@ -1,0 +1,62 @@
+{
+ "item_id": "r08325938df82",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The opening claim that the writings name no unforgiven sin is false for the very Demonstration quoted, which says 'the sins of the mockers shall not be forgiven' (Hallock VII.24); the quotation itself matches the record's rendering of VII.2."},
+  "contextual_integrity": {"score": 1, "reason": "The physician and wound teaching is used as Aphrahat uses it, but his own limits in the same Demonstration (the second wound, the mockers, the self-justifying who die the second death) are cut away, which softens the setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The only fatal one is hiding the wound' turns one of several dangers in Demonstration VII into the single one."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once, and directly, though with the wrong answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's single Demonstration is presented as what 'our teachers said', which blurs one author into the community."},
+  "natural_and_engaging": {"score": 2, "reason": "The field-surgeon imagery is the world's own and is told with warmth."},
+  "honest_uncertainty": {"score": 1, "reason": "It invents an uncertainty ('whether every wounded one among us came back') that VII.25 answers, while stating as certain an absence the source contradicts."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the community's pastoral practice."},
+  "conversational_quality": {"score": 2, "reason": "Well sized, and it closes with a humane question back."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language with a clear, concrete image."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives Aphrahat's central image but leaves out the tradition's own reasoning on the limits of healing that bears directly on the question."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "The writings we can speak from here do not name one, and we will not draw up a list they never gave.",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 61 (Demonstration VII.24), the same Demonstration the reply quotes; see also line 62 (VII.25): those who 'do not wish to draw near to repentance... die the second death'."
+  },
+  {
+   "answer_words": "our teachers said the only fatal one is hiding the wound until it gets worse.",
+   "source_words": "For the healing of him who has been smitten a second time will be difficult for a skilled physician... he will not be able to wear arms",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hallock VII.6 (line 43) and VII.24-25 (lines 61-62) name further dangers besides concealment; 'only' is the record syr.dw.penitence-prayer's wording, not Aphrahat's."
+  },
+  {
+   "answer_words": "What our record does not show is whether every wounded one among us came back to be healed.",
+   "source_words": "And there are some of us who are vanquished and swallowed up, and when those who are vanquished justify themselves... and do not wish to draw near to repentance, they, on account of their shame, die the second death",
+   "type": "other: invented uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Hallock VII.25, line 62: Aphrahat says plainly that some of the vanquished did not return to repentance."
+  },
+  {
+   "answer_words": "And the fallen fighter, once healed, goes back into the line.",
+   "source_words": "although it may be healed again, he will not be able to wear arms",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Hallock VII.3 (line 40) supports the return, but VII.6 (line 43) qualifies it for one wounded a second time; the reply gives the return without the qualification."
+  },
+  {
+   "answer_words": "Confess, our teachers said, to one who can help.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The confession teaching is Aphrahat's Demonstration VII (Hallock lines 40-41); the Ephrem homily the record also cites is unresolved, so only one author stands behind 'our teachers'."
+  }
+ ]
+}

@@ -564,7 +564,6 @@ story:anne-askew
 story:asad-shidyaq
 story:benjamin-lay-burlington
 story:bianchi-of-1399
-story:blandina-and-the-martyrs-of-lyon
 story:bruder-klaus-at-stans
 story:caedmons-hymn
 story:cambuslang-wark

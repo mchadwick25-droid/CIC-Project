@@ -53,9 +53,9 @@ description: 'After the bull, the papal force continues in three forms our own t
   which was read before the Emperor while our party was refused a written copy: "they were unwilling to
   exhibit to us a copy of their Apology" (Ap 8447-8449). Our side cites it again and again as "the
   adversaries." The second is the confession''s own report that "men, and that, priests, are cruelly put to
-  death... for no other cause than marriage" (AC 765-766). We hold the confession making this argument, while the practice the argument takes for granted is widely accepted. The third is the Easter communion law, the
-  fast, and the seven hours, which the world remembers as compulsions it had left behind. The Roman side of this
-  period appears in our texts only as the answering side quotes it. We say so rather than correct it.
+  death... for no other cause than marriage" (AC 765-766). We hold the confession making this argument,
+  while the practice the argument takes for granted is widely accepted. The third is the Easter communion law, the
+  fast, and the seven hours, which the world remembers as compulsions it had left behind. We give the Roman side of this period only as the answering side quotes it.
 
   Inside this world, the name for this force changes with the kind of writing. The sermons call it "the pope...
   the Antichrist," the catechism calls it "the old way under the Pope" (LC 4327), and the confession speaks of

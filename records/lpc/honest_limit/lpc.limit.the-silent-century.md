@@ -32,7 +32,7 @@ sources:
   locus: 391, Augustine's own ordination, the first dated act of this world's second phase
   license: public-domain
 relations: []
-statement: Between Cyprian's death in 258 and Augustine's ordination in 391, our own pastoral voice is quiet. About a hundred and thirty years lie between those two dates. A few old sermons may come from those years. We have not yet weighed them, so we do not lean on them or rule them out. That does not mean nothing happened in those years. It means we have no pastor's words of our own to give you for them.
+statement: Between Cyprian's death in 258 and Augustine's ordination in 391, our own pastoral voice is quiet. About a hundred and thirty years lie between those two dates. A few old sermons may come from those years. That does not mean nothing happened in those years. It means this account gives no pastor's words of our own for them.
 why_sources_cannot_answer: 'This world''s construction window runs from roughly 246 to 430. Its Native corpus,
   as this build has assessed it, attests two bounded phases: Cyprian''s, ending 258, and Augustine''s,
   beginning 391. No ordinary-pastoral voice from in between has been assessed. Nine tractatus in Morin

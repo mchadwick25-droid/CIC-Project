@@ -11,7 +11,7 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: load-bearing
   formation_confidence: Documented
-  divergence_note: "Documented on the strength of the dominant sources (Julian's own letter and rescript; Gregory's invectives), all verified-direct in this world's registry. Weaker corroborating material rides alongside this core: the general school law CTh 13.3.5 is named-not-rechecked and its exact relationship to the separately transmitted rescript is debated in the scholarship (Doc_02 §2), and Julian's own direct measures against Caesarea specifically are unverified (citation_specificity D)."
+  divergence_note: "Documented on the strength of the dominant sources (Julian's own letter and rescript; Gregory's invectives), all verified-direct in this world's registry. Weaker corroborating material rides alongside this core: the general school law CTh 13.3.5 is named-not-rechecked and its exact relationship to the separately transmitted rescript is debated in the scholarship (Doc_02 §2), and Julian's own direct measures against Caesarea specifically are unverified (citation_specificity D). The two Apollinarii's answer to the law is told by the church historians Socrates (HE 3.16) and Sozomen (HE 5.18), both writing after this world's window; neither names any other Christian teacher's experience of the measure."
 sources:
 - source_id: cappadocian.source.julian-letter-to-the-athenians
   locus: "Julian's own account of his Macellum boyhood and his turn from Christian formation"
@@ -71,9 +71,7 @@ text: >-
   and our own furious reply - rather than one side
   reconstructed only through the other's report.
 telling: "Julian spent part of his boyhood at Macellum, an estate in Cappadocia. His family had been purged, and he was kept there under Christian tutors he did not choose. As a grown man he rejected that schooling entirely. He turned back to the old gods and to the classical culture.\n\nJulian ruled as emperor from 361 to 363. He issued a school law. Separately, he issued a second, narrower ruling aimed at Christian teachers. Those who taught Homer and the old poets, he ruled, must believe in the gods those texts honored, or stop teaching them. We have his reasoning in his own words. A Christian teacher who explained stories he said he did not believe was dishonest, Julian argued, at the very root of his craft.\n\nThe measure struck at the Greek learning, our paideia, which our leaders had spent their lives mastering. They had defended it as compatible with their faith. Julian is also remembered for taking measures against Caesarea itself, in the region of his own schooling, because of its Christian loyalties.\n\nJulian died on campaign in Persia in 363. The fury of Gregory of Nazianzus outlived him. Gregory wrote a pair of speeches against the dead emperor, ferocious even for attacks of that kind. They refused Julian any of the honor a dead emperor might expect."
-absent_detail: We have no account of how an ordinary Christian schoolteacher, forced out of a livelihood
-  by this measure, actually experienced or responded to it; we have only the emperor's own legal reasoning
-  and our own leadership's furious retrospective reply.
+absent_detail: We can tell you nothing from an ordinary Christian schoolteacher about how he lived through this measure, forced out of his livelihood, or how he answered it. Two teachers named Apollinaris, father and son, answered the law by remaking the classics in Christian forms. For the rest we have the emperor's own legal reasoning and our own leadership's furious reply, written afterward.
 modern_contrast: >-
   A modern reader might expect a law like this argued in the vocabulary of
   employment discrimination or free expression. This world's own record
@@ -86,7 +84,7 @@ use_note:
   not_for:
     - "Julian's measures against Caesarea as firmly known, since they rest on weak tellings"
     - "the school law and the rescript as one settled measure, when their relationship is debated"
-    - "the experience of ordinary Christian teachers, which we do not have"
+    - "the experience of ordinary Christian teachers, which this telling does not give"
     - "the church's inner tension over dialectic"
   years: {from: 361, to: 363}
   status: reviewed

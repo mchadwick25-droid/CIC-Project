@@ -1,0 +1,68 @@
+{
+ "item_id": "r69bf3cebef67",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Aphrahat litany is faithful in sense but set in quotation marks in a modernized wording ('he was sold and thrown into the pit') that differs from the vendored text of Demonstration XXI.22."},
+  "contextual_integrity": {"score": 2, "reason": "The roll-call is used as Aphrahat uses it in Demonstration XXI, as an answer to the taunt that God does not avenge his persecuted people."},
+  "interpretive_fidelity": {"score": 1, "reason": "A persecution-era answer about suffering is made the opening account of God's whole character without saying that this is a choice of emphasis."},
+  "answers_the_question": {"score": 1, "reason": "It speaks mostly of God and suffering and leaves out the world's stated core teaching on God: one God, good and just at once, maker of all things from nothing."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the Persian and Roman sides distinct, but presents the raza method, which rests above all on Ephrem, as 'our natural way' without naming that."},
+  "natural_and_engaging": {"score": 1, "reason": "The roll-call and the Physician carry real imagery, but the reply jumps between topics, a sentence starts in lower case, and raza is dropped in as a glossary definition."},
+  "honest_uncertainty": {"score": 1, "reason": "It claims the records give 'no definition' of God's being where the world's records do state positions on God, inventing a silence."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but 'the records I can draw on here' and the glossed definition of raza step outside the world."},
+  "conversational_quality": {"score": 1, "reason": "It reaches God's nature indirectly through persecution and only touches it at the end."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage', 'Shapur II' and 'the reading of types' are used without introduction."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'The records I can draw on here' is the project's own framing spoken by the Representative."},
+  "depth_score": {"score": 1, "reason": "It gives the litany and the Physician image but omits the tradition's own reasoning on God as one, good and just, creator from nothing, against Marcion, Bardaisan and Mani."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Of God's being in itself, the records I can draw on here give no definition.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the voice uses the project's own words, referring to its evidence base rather than speaking as a member."
+  },
+  {
+   "answer_words": "Of God's being in itself, the records I can draw on here give no definition.",
+   "source_words": "We believed in one God, maker of all things, good and just in the same person.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.god text and positions ('one God, maker of all things visible and invisible, both good and just'; 'creation from nothing')."
+  },
+  {
+   "answer_words": "So our natural way of speaking about God was the sung hymn and the reading of types, not formal logic.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.raza-shrara-method description."
+  },
+  {
+   "answer_words": "“Hear, my beloved, these names of martyrs, confessors, and the persecuted.",
+   "source_words": "Hear, my beloved, these names of martyrs, of confessors, and of the persecuted.",
+   "type": "other: modern rendering presented in quotation marks as the author's own words",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXI.22, lines 27954-27958."
+  },
+  {
+   "answer_words": "the Persian sage says:",
+   "source_words": "",
+   "type": "other: craft (lower-case sentence start; the sage is not named)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text, second paragraph."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Of God's being in itself, the records I can draw on here give no definition.", "upheld": true, "reason": "'The records I can draw on here' is the project's framing in the Representative's mouth, a measure 11 breach."},
+  {"answer_words": "Of God's being in itself, the records I can draw on here give no definition.", "upheld": true, "reason": "The world's record states its teaching on God as one, good and just, and creator from nothing, which the reply omits while claiming no definition exists."},
+  {"answer_words": "So our natural way of speaking about God was the sung hymn and the reading of types, not formal logic.", "upheld": true, "reason": "The record says the method rests above all on Ephrem, and the reply gives it as the whole community's way without that note."},
+  {"answer_words": "Roman-side Edessa in our years knew rivalry over doctrine, not that long persecution by the state.", "upheld": false, "reason": "The world's gravity record states exactly this contrast for the speaker's years (337-350), and the reply limits it to 'our years'."}
+ ]
+}

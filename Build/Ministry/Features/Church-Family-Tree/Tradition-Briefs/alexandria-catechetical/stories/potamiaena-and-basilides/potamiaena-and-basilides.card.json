@@ -1,0 +1,190 @@
+{
+  "title": "Potamiaena, her mother Marcella and the soldier Basilides",
+  "when": "in the persecution under Severus, which began about 202; no year is given for her death",
+  "tier": "1",
+  "verification": "checked directly against the primary text",
+  "teaser": "At Alexandria the judge Aquila has a Christian named Potamiaena tortured and sentenced to death. The soldier Basilides leads her away, holds back the crowd that insults her, and hears her promise to ask her Lord for him. Not long after, he refuses an oath because he is a Christian.",
+  "caveat": "There is one account near the time, by Eusebius of Caesarea, who wrote his Church History early in the 300s, about a century later. He had the story at second hand, from what the people of that country told and still sang. He hedges much of it with they say, he is said and are recorded. No account from the judge, the crowd or the soldiers survives. We read his Greek in Schwartz's print, where the scan is damaged in places, beside McGiffert's English, and the quotations are rendered from the Greek. The old Syriac and Armenian versions of his book are known here only through Schwartz's notes. Eusebius gives no year for her death. About 202 is when the persecution began, and she died while Aquila governed Alexandria. He does not give her answer to the judge. Old copies and translations differ in four places. Most Greek copies say she struggled against men who desired her, and two say for virtues. The Greek says the judge threatened her with gladiators, and the old Syriac and Armenian versions say brothel-keepers. The Greek says Basilides was put in chains, and those versions say handed over to tortures. The Greek says she stood beside him three days after her death, and those versions say three days before. The telling gives what the readings share and follows the Greek for the vision. Rufinus, who put Eusebius into Latin about 402, adds to him and makes Potamiaena a pupil of Origen. Palladius, a bishop writing about 420, tells a different story of a Potamiaena at Alexandria. She is a slave who refuses her master and is lowered into a cauldron of pitch, in the time of Maximianus, about a century after Severus. There is no Basilides and no Marcella. No old source says her Potamiaena and Eusebius's are one woman. The versions of Palladius differ among themselves. Later books carry the story further. They are a martyr act from Nicopolis of unknown date, the Coptic church's history of its bishops and the Greek book of saints. Chemnitz argued against her promise and the vision, and van Braght left her out.",
+  "sources": [
+    {
+      "work": "Eusebius of Caesarea, Church History VI.1 to VI.5, in the English of Arthur Cushman McGiffert",
+      "type": "primary",
+      "note": "Written at Caesarea in Palestine early in the 300s, about a century after the happening. Gives the persecution at Alexandria, her struggles, the judge and his threat, her answer, the sentence, Basilides on the road, her promise, her death and her mother's, his oath, the vision he is said to have told, his baptism and death, and the others who came to the faith. The printed English of each quotation is read here.",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "32397-32433, 32515-32533, 32670-32674, 32732-32756, 32893-33006"
+    },
+    {
+      "work": "Eusebius of Caesarea, Church History VI.1 to VI.5, in Greek, in Schwartz's print",
+      "type": "primary",
+      "note": "The Greek of the same chapters, with Schwartz's notes giving the readings of the Greek copies and of the old Syriac and Armenian versions. The scan is damaged in places. The brief's quotations are rendered from it.",
+      "file": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+      "lines": "866-871, 882-886, 952-956, 1224-1226, 1483-1490, 1607-1633, 1646-1648, 1653, 1745-1772, 1782-1783"
+    },
+    {
+      "work": "Rufinus of Aquileia, his Latin of Eusebius, Church History VI.4 and VI.5",
+      "type": "primary",
+      "note": "A free Latin translation made about 402, some 200 years after the happening, that adds to the Greek: her noble birth, Basilides as her executioner, her promise as direct speech, a saying from Scripture in the vision, and her fellow pupils at Origen's school.",
+      "file": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+      "lines": "1696-1715, 1799-1825"
+    },
+    {
+      "work": "Palladius, Lausiac History 3, in the English of W. K. Lowther Clarke",
+      "type": "primary",
+      "note": "Written about 420, some 220 years after the happening. Palladius says he had the story from Isidore, hospitaller of the church of Alexandria, who had it from Antony. It tells of a slave and her master, a cauldron of pitch, and the time of Maximianus. The Greek is not held, so this is read in English, with the Syriac and the Latin beside it.",
+      "file": "cic/texts/palladius_lausiac-history_clarke1918.txt",
+      "lines": "185, 197, 205-207"
+    },
+    {
+      "work": "Palladius, Lausiac History 3, in the Syriac Paradise of Ânân-Îshô, in the English of E. A. Wallis Budge",
+      "type": "primary",
+      "note": "A Syriac monk's version of Palladius, made in the late 500s or early 600s, with its own wording: her plea not to be stripped, and the pitch that grows cold. The Syriac itself is not held.",
+      "file": "cic/texts/palladius_paradise-v1-syriac_budge1907.txt",
+      "lines": "831-837"
+    },
+    {
+      "work": "Palladius, Lausiac History 3, in a Latin version printed by Ruinart in 1689",
+      "type": "primary",
+      "note": "A third version of Palladius's chapter, from the Latin of a work of about 420. It has her plea not to be stripped, three hours in the pitch, and the time of Maximinus. Who made the Latin is not given at these lines.",
+      "file": "cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+      "lines": "19099-19133"
+    },
+    {
+      "work": "The Acts of the Forty-Five Martyrs of Nicopolis in Armenia, in the Latin of the Bollandist editor",
+      "type": "primary",
+      "note": "A martyr act whose writer, place and date are not known. In it the martyr Leontius tells his fellow prisoners Palladius's version of her story, through a teacher from Egypt who had it from Antony. The Greek scan is garbled, so the Latin the editor made from it is read.",
+      "file": "cic/texts/acta-sanctorum_julii-tomus-3-lat-grc_palme1868.txt",
+      "lines": "11512-11523, 11670-11691"
+    },
+    {
+      "work": "The History of the Patriarchs of the Coptic Church of Alexandria, life of Demetrius, in the English of B. Evetts",
+      "type": "primary",
+      "note": "Compiled in Arabic many centuries after the happening; the edition attributes it to Severus ibn al-Muqaffa in the tenth century. It lists Potamiaena and Marcella among the martyrs in Demetrius's days and tells Basilides's dream in its own way. The Arabic is unreadable in our copy, so the English is read.",
+      "file": "cic/texts/severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt",
+      "lines": "9846-9858"
+    },
+    {
+      "work": "Nikodemos the Hagiorite, Synaxaristes, the entry on Potamiaena, in Greek",
+      "type": "primary",
+      "note": "The Greek church's book of the saints for each day, compiled before 1809, some 1,600 years after the happening. It retells Palladius's version with its own ending. The scan is badly garbled, and the plain sense is read from it with care.",
+      "file": "cic/texts/nikodemos-hagiorite_synaxaristes-vol2-mar-aug-grc_1900.txt",
+      "lines": "22659-22708"
+    },
+    {
+      "work": "Martin Chemnitz, Examen Concilii Tridentini (Examination of the Council of Trent), in Latin",
+      "type": "primary",
+      "note": "Written 1565 to 1573 by a Lutheran theologian answering the Council of Trent. Named here for what he did with the text: he cites Eusebius's account of her promise and Basilides's vision as the point where belief that the saints pray for the living began to rest on apparitions, and judges it against Scripture.",
+      "file": "cic/texts/chemnitz-martin_examen-concilii-tridentini-lat_preuss1861.txt",
+      "lines": "119199-119244"
+    },
+    {
+      "work": "Thieleman van Braght, Martyrs Mirror, in the English of Joseph Sohm",
+      "type": "primary",
+      "note": "A martyrology of the defenseless Christians, from the Dutch edition of 1660. Named here for what he did with the text: he keeps Marcella and Basilides and leaves Potamiaena out on account of remarks she made to Basilides, which he does not name.",
+      "file": "cic/texts/van-braght_martyrs-mirror_sohm-elkhart1886.txt",
+      "lines": "16716-16762"
+    }
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "She urged him to take heart. When she had gone, she would ask her Lord for him, and before long she would repay him for what he had done for her.",
+      "printed": "she exhorted him to be of good courage, for she would supplicate her Lord for him after her departure, and he would soon receive a reward for the kindness he had shown her.",
+      "work": "Eusebius, Church History VI.5, English by Arthur Cushman McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "32973-32976",
+      "secondReading": "minor",
+      "uncertain": "These are her words in reported speech, as Eusebius gives them. The Greek (Schwartz, lines 1748-1752) is held only in a damaged scan, so it is not printed here. In the Greek, Potamiaena herself is the one who will repay Basilides, the same one who will ask her Lord for him; the print turns this round to he would soon receive a reward. The print also says exhorted him to be of good courage where we say urged him to take heart. Rufinus gives her words as direct speech (lines 1805-1807)."
+    },
+    {
+      "modern": "He insisted that he was not allowed to swear at all, for he was a Christian and confessed it openly.",
+      "printed": "declared that it was not lawful for him to swear at all, for he was a Christian, and he confessed this openly.",
+      "work": "Eusebius, Church History VI.5, English by Arthur Cushman McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "32986-32987",
+      "original": "μὴ ἐξεῖναι αὐτῷ τὸ παράπαν ὀμνύναι διεβεβαιοῦτο Χριστιανὸν γὰρ ὑπάρχειν καὶ τοῦτο ἐμφανῶς ὁμολογεῖν",
+      "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+      "originalLines": "1757-1758",
+      "secondReading": "same",
+      "uncertain": "The Greek and the print say the same. Eusebius says the soldiers asked him for some reason and does not say what the oath was sworn by or what it was for."
+    },
+    {
+      "modern": "He is said to have told them that three days after her martyrdom Potamiaena stood beside him at night and set a crown on his head. She said she had called on the Lord for him and been granted her request, and that before long she would take him to herself.",
+      "printed": "he is reported to have said that Potamiæna, for three days after her martyrdom, stood beside him by night and placed a crown on his head and said that she had besought the Lord for him and had obtained what she asked, and that soon she would take him with her.",
+      "work": "Eusebius, Church History VI.5, English by Arthur Cushman McGiffert (Nicene and Post-Nicene Fathers, series 2, volume 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "32991-32995",
+      "secondReading": "minor",
+      "uncertain": "The Greek (Schwartz, lines 1763-1766) is held only in a damaged scan, so it is not printed here. The Greek says three days after her martyrdom; the print's for three days after her martyrdom could be heard as a stay of three days. The old Syriac and Armenian versions say three days before it (Schwartz's note, line 1783). The vision is a wonder in its witness's voice, which is why the quotation keeps he is said to have told them."
+    }
+  ],
+  "modernWorks": [
+    {
+      "title": "Eusebius Werke, Zweiter Band: Die Kirchengeschichte, with Rufinus's Latin",
+      "author": "Eduard Schwartz and Theodor Mommsen (eds.)",
+      "year": "1908",
+      "publisher": "J. C. Hinrichs, Leipzig",
+      "note": "The Greek of Eusebius's Church History with Rufinus's Latin beside it, and notes giving the readings of the Greek copies and of the old Syriac and Armenian versions."
+    },
+    {
+      "title": "Eusebius Pamphilius: Church History, Life of Constantine, Oration in Praise of Constantine (Nicene and Post-Nicene Fathers, second series, volume 1)",
+      "author": "Arthur Cushman McGiffert (tr.)",
+      "year": "1890",
+      "note": "The English of Eusebius's Church History whose wording is printed beside each quotation."
+    },
+    {
+      "title": "The Lausiac History of Palladius",
+      "author": "W. K. Lowther Clarke (tr.)",
+      "year": "1918",
+      "publisher": "Society for Promoting Christian Knowledge, London",
+      "note": "The English of Palladius's chapter on Potamiaena, from the Greek."
+    },
+    {
+      "title": "The Paradise, or Garden of the Holy Fathers, volume 1",
+      "author": "E. A. Wallis Budge (tr.)",
+      "year": "1907",
+      "publisher": "Chatto and Windus, London",
+      "note": "The English of the Syriac version of Palladius's chapter on Potamiaena."
+    },
+    {
+      "title": "Acta martyrum, collected by Thierry Ruinart (Verona edition)",
+      "author": "Thierry Ruinart (ed.)",
+      "year": "1859",
+      "publisher": "G. Josephus Manz, Regensburg",
+      "note": "A Latin version of Palladius's chapter on Potamiaena."
+    },
+    {
+      "title": "Acta Sanctorum, July, volume 3",
+      "author": "The Bollandists",
+      "year": "1868",
+      "publisher": "Victor Palmé, Paris and Rome",
+      "note": "The Latin the editor made from the Greek Acts of the Forty-Five Martyrs of Nicopolis, with the passage where Leontius tells her story."
+    },
+    {
+      "title": "History of the Patriarchs of the Coptic Church of Alexandria, part 1",
+      "author": "B. Evetts (ed. and tr.)",
+      "year": "1904",
+      "publisher": "Patrologia Orientalis, Paris",
+      "note": "The English of the Coptic history of its bishops, with the life of Demetrius."
+    },
+    {
+      "title": "Synaxaristes of the Twelve Months of the Year, volume 2",
+      "author": "Nikodemos the Hagiorite",
+      "year": "1900",
+      "publisher": "K. Spanos, Athens",
+      "note": "The Greek book of the saints for each day, with its entry on Potamiaena."
+    },
+    {
+      "title": "Examen Concilii Tridentini",
+      "author": "Eduard Preuss (ed.)",
+      "year": "1861",
+      "publisher": "Gustav Schlawitz, Berlin",
+      "note": "The Latin of Chemnitz's examination of the Council of Trent, with the passage on her promise and Basilides's vision."
+    },
+    {
+      "title": "The Bloody Theatre, or Martyrs Mirror of the Defenseless Christians",
+      "author": "Joseph F. Sohm (tr.)",
+      "year": "1886",
+      "publisher": "Mennonite Publishing Company, Elkhart, Indiana",
+      "note": "The English of van Braght's Martyrs Mirror from the Dutch edition of 1660, with his notice of Marcella and Basilides."
+    }
+  ]
+}

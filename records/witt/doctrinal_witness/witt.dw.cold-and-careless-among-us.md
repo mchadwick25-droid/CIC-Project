@@ -50,8 +50,7 @@ text: >-
   more than once.
 
   We need to be careful here. That testimony is his own. It is real, and he gave it more than once, but
-  it is testimony. No report from an actual parish stands beside it to check it against. We do not have the parish reports that would tell us whether he was right about how bad it really was, only that he believed
-  it and said so.
+  it is testimony. No report from an actual parish stands beside it to check it against. We cannot tell you whether he was right about how bad it really was, only that he believed it and said so.
 
   On this same question of coldness, we hold one more voice, briefer, closer to home. At our founder's
   own table, his wife Katharina asked why some prayed with such fervor under the old system while we,

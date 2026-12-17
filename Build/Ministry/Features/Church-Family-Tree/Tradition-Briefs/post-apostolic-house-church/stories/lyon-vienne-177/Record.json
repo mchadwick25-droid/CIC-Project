@@ -13,8 +13,12 @@
     {
       "stage": "recheck",
       "result": "PASS"
+    },
+    {
+      "stage": "outside",
+      "result": "PASS"
     }
   ],
-  "outcome": "",
+  "outcome": "released",
   "usage": {}
 }

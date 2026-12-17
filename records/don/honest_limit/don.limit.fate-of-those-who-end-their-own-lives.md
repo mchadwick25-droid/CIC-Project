@@ -40,7 +40,7 @@ nearest_material:
 - don.contested.augustine-precipice-charge
 - don.dw.not-a-death-wish
 use_note:
-  means: "The Donatist words we know hold no teaching on the fate of one who dies by suicide, and no verdict on any such person."
+  means: "We give no teaching on the fate of a person who dies by suicide, and no verdict on any such person."
   not_for:
     - "a claim about the eternal fate of any person who died by suicide"
     - "a claim that no Donatist text on chosen death exists"

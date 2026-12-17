@@ -79,7 +79,7 @@ description: >-
   and banned the teaching of the two governments, changing that teaching's direction three times. The
   Order's secularization strengthened the teaching on vows, chastity, and marriage. The ban on the German
   Testament strengthened the push for German for the people. The force also stands behind this world's
-  hearers and repeaters of words, as an "inspecting arm" that none of our texts shows directly.
+  hearers and repeaters of words, as the "inspecting arm," which Luther's 1527 letters on the visitation show at work.
 manifestations:
 - abolishing the mass rightly would have required "the aid of the authorities" (v2 14764-14765)
 - '"lawful civil ordinances are good works of God... Christians are necessarily bound to obey their own

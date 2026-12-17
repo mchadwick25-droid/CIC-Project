@@ -17,10 +17,11 @@ relations: []
 author: Leo X
 work: bull Exsurge Domine
 edition: (15 June 1520) — forty-one condemned articles, as answered article by article in R17; full English
-  in "Jacobs, Luther, Appendix I" per the editor; not independently vendored, embedded within "luther_works-v3-selected_various1930.txt" (see rights_status)
+  in "Jacobs, Luther, Appendix I" per the editor; the Latin text of the bull is vendored in Kidd, Documents Illustrative of the Continental Reformation (1911), No. 38, file lines 5388-5420 of cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt
 citation: Leo X, bull Exsurge Domine (15 June 1520), forty-one condemned articles
-kind: unvendored
-rights_status: "Not independently vendored; this work reaches the build only as quoted or embedded within a vendored text, marked (context)"
+kind: vendored
+shelf_row: kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911--kidd-documents-of-the-continental-reformation-worms-marburg-and-augsburg
+rights_status: public-domain; 1911 imprint, as recorded in cic/texts/REGISTRY.yaml
 attribution_status: attributed
 discovery_channel: builder-direct-read; Source Registry row 40; v3 file; 2026-09-15
 external_ids:

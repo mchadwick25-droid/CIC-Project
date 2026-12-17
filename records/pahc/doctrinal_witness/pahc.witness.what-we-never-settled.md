@@ -49,7 +49,7 @@ text: >-
   our rooms left words of their own. Everything you can hear from us was written by someone who
   could read and write, and mostly by someone who already led. One of us, Hermas, says the man who
   raised him sold him to a woman called Rhode in Rome. Another copy of his book says the man sold
-  a young woman instead. So we cannot be sure that even one enslaved voice reaches you. The poor
+  a young woman instead. So we cannot be sure that even one enslaved voice is among those you hear. The poor
   among us, the enslaved among us, the ones who were simply there - we can let you hear almost
   none of them.
 use_note:

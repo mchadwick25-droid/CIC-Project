@@ -182,3 +182,35 @@ False hits: none. In-world uses that could not be reworded: none.
 V7 facts: untouched.
 
 Gate: rt_hits.py pahc TOTAL 0; `python -m engine.m10.cli records pahc` PASS. Edited sentences re-read on disk.
+
+
+## Merge with the N1 absence rule (#2017), under Mark's reconciling ruling, 2026-12-16
+
+| record id | field | main's text | HEAD's text | resolved text | why |
+|---|---|---|---|---|---|
+| pahc.witness.hard-texts | exchange text (Marcion bullet) | What reaches you about him comes from his opponents... | We have him only through his opponents, not in his own words... | HEAD's bullet | main did not change it from the common ancestor; its 'reaches you' is record-talk |
+| pahc.witness.hard-texts | exchange text (Two Ways bullet) | ...The Epistle of Barnabas gives the same Two Ways in its own words, so the teaching reached beyond that one community. How far, we cannot say. | ...we have no record that it reached beyond it. | main's text | main's Barnabas fact; the limit stays as 'How far, we cannot say' |
+| pahc.witness.prayer-and-struggle | forgiveness bullet | ...The Epistle of Barnabas tells its reader to confess his sins... It does not mention an assembly. We cannot say how far... | ...No text of ours tells how far this specific practice reached... | main's text | main's Barnabas fact; limit kept |
+| pahc.witness.prayer-and-struggle | body text (reconcile) | A writing from outside our churches, the Epistle of Barnabas... Our manual says nothing about forgiving someone who will not be reconciled. | We have nothing written for you about forgiving someone who will not be reconciled. Our manual tells us to reprove one another in peace... | main's text | main corrects 'we have nothing written' (the manual speaks of it); limit kept |
+| pahc.story.nero-scapegoating | telling | Tacitus names no Christian who died in these events. Tacitus says they were put to death... | No one who tells of these events names a single Christian who died. Tacitus says... | Tacitus names no Christian who died in these events. He says they were put to death... | main's fact (First Clement names Peter and Paul); second 'Tacitus' turned to 'He' |
+| pahc.story.nero-scapegoating | absent_detail | Tacitus, who tells this episode, names no Christian individual caught up in it. First Clement speaks of the deaths of Peter and Paul and of a great multitude, but it does not name Nero or the fire. | No text, inside or outside our own writings, names a single Christian individual... not even Peter or Paul | main's text | main's correction; limit kept |
+| pahc.story.two-ways-catechumen | absent_detail | We name no single person who actually walked this path - ... never a record of one specific catechumen doing it. | No text names a single person who actually walked this path... never an account of one specific catechumen | We name no single person who actually walked this path - ... never the story of one specific catechumen doing it. | main's wording; 'a record of' flagged by rt_hits, so 'the story of' |
+
+### Flags for the builder
+
+- None of the conflicts held a `modern_rendering`.
+- `pahc.story.two-ways-catechumen`: main's 'a record of' was changed to 'the story of' to clear rt_hits.
+
+### Merge, round 2 (after pahc_n1merge_R1_review)
+
+| record id | field | before | after | finding |
+|---|---|---|---|---|
+| pahc.witness.hard-texts | positions (Marcion bullet) | We have him only through his opponents, not in his own words - take it as their account of him, not his own. | What we tell of him is what his opponents said, not his own words - take it as their account of him. | P-1 |
+| pahc.witness.hard-texts | text | We should say plainly: we have him only through his opponents, not from him. | We should say plainly: what we tell of him comes from his opponents, not from him. | P-1 |
+
+### Merge, gate residue (after round 1)
+
+| record id | field | before | after | gate |
+|---|---|---|---|---|
+| pahc.story.polycarp-forwards-letters | absent_detail | We hold nothing of what the Philippians did with the letters once received, or how long ... | We do not tell what the Philippians did with the letters once received, or how long ... (both unknowns kept) | m1:absence-voiced |
+| pahc.witness.what-we-never-settled | text | even one enslaved voice reaches you. | even one enslaved voice is among those you hear. | record-talk (voiced) |

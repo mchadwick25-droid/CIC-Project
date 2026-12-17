@@ -27,7 +27,7 @@ retrieval:
   - an ordinary day at Bethlehem
   - daily life, food, work, prayer
 claim_guards:
-- never with schedule-level precision (hours, specific psalms) - no text of ours gives it
+- never with schedule-level precision (hours, specific psalms); we must not supply it
 relations:
 - type: illustrates
   target: hal.force.monastic-template

@@ -26,8 +26,7 @@ exchange:
     I am a representative of Church and Empire, not here to judge you - only
     to hand on what we held. So here is what we can tell you. Almost every voice we set down is a bishop, an emperor, or a court - we
     will tell you that plainly, not soften it. What an ordinary believer would
-    have made of you, in their own words, we cannot show you; no such words
-    were saved, for you or for anyone. The nearest thing we have is a crowd
+    have made of you, in their own words, we cannot show you. We did not set such words down, for you or for anyone. The nearest thing we have is a crowd
     glimpsed once, singing under siege. Even that
     we know secondhand: through a bishop's account of his own standoff, and
     through one man who was in the city at the time and wrote it down years
