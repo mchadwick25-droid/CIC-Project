@@ -10,18 +10,18 @@ doorway_description: >-
   of Matthew. He did not follow the fixed lectionary. This was the first act of
   a reform. It tested every inherited practice against Scripture. It kept only
   what the text would warrant. The First and Second Zurich Disputations took
-  place in 1523. They carried that testing into public argument before the whole
-  city. Zwingli died in battle in 1531, at the Second War of Kappel. His
-  successor Heinrich Bullinger was Zurich's own pastor for four decades after
-  him. Geneva's own reform began separately. It began with an alliance with Bern
-  in 1526 and a break from Savoy in 1536. John Calvin joined it that same year.
-  His ministry became firm under the Ecclesiastical Ordinances of 1541. They
-  built a Consistory of pastors and lay elders. This body held the whole city's
-  ordinary conduct to account. Zwingli and Calvin never met. Their ministries
-  did not overlap. The Consensus Tigurinus of 1549 formally bridges the two
-  cities. It is a statement on the Lord's Supper, negotiated jointly. It shows
-  two reforms reaching language neither could disown, each on its own. It does
-  not show any earlier contact between their founders. The window closes at
+  place in 1523. They carried that testing into public, civic argument before
+  the whole city. Zwingli died in battle in 1531, at the Second War of Kappel.
+  His successor Heinrich Bullinger held Zurich's own pastorate for four decades
+  after him. Geneva's own reform began separately. It began with an alliance
+  with Bern in 1526 and a break from Savoy in 1536. John Calvin joined it that
+  same year. His ministry became firm under the Ecclesiastical Ordinances of
+  1541. It built a Consistory of pastors and lay elders. This body held the
+  whole city's ordinary conduct to account. Zwingli and Calvin never met. Their
+  ministries did not overlap. The Consensus Tigurinus of 1549 formally bridges
+  the two cities. It is a statement on the Lord's Supper, negotiated jointly. It
+  shows two reforms reaching language neither could disown, each on its own. It
+  does not show any earlier contact between their founders. The window closes at
   1650. That date is the census's own administrative continues-cap for a
   still-living tradition. It is not a historical break. This pattern continues
   unbroken into the Scottish Kirk. It continues into the Huguenots, the Dutch
@@ -40,7 +40,7 @@ package:
 story_placement: false
 card:
   portrait: "assets/portraits/theophilus.jpg"
-  intro: Theophilus speaks for the Christian tradition of Zurich and Geneva (1519–1650). Scripture alone was held to test church practice.
+  intro: Theophilus speaks for the Christian tradition of Zurich and Geneva (1519–1650). Every church practice was held to the test of Scripture alone.
   shaped:
   - Zwingli
   - Calvin
