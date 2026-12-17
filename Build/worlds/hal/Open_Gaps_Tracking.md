@@ -965,3 +965,9 @@ Status: CLOSED. Owner: this world's build thread.
 `hal.story.attack-416` said the community never said "what was lost"; Jerome's Ep. 139 says his house was completely destroyed, so the line now says the community never said who struck the blow or how many died. `hal.story.rufinus-rupture` now says Rufinus's letters from the years of friendship are lost; his Apology against Jerome is in the Library. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+## OG-39. The card intro reads under the limit, 2026-12-17.
+
+The card intro is 8.1 grade, reading ease 53.4 (was 11.7 / 32.5). Shorter wordings dropped "senatorial fortune" or who spent it, which the independent review named as blocking. The card summary also still fails (9.4 / 57.5). Record: `Build/Ministry/Operations/Audits/2026-12-17_doorway-card-intro-readability/README.md`.
+
+Status: OPEN for the limit. Owner: this world's build thread.

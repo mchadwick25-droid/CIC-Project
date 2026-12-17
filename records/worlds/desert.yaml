@@ -5,15 +5,15 @@ time_window: {start: 320, end: 430}
 place: "Egyptian and Palestinian desert monasticism - Nitria, Kellia, Scetis (Strand C, semi-anchoritic), Pispir/the inner mountain (Strand A, anchoritic), Tabennesi and the Pachomian federation (Strand B, cenobitic)"
 doorway_place: "The Egyptian desert - Nitria, Kellia, Scetis, and the monasteries of the Nile valley"
 doorway_description: >-
-  In the 300s, thousands of men and women left Egypt's villages for the
-  desert. They believed that becoming like Christ meant leaving ordinary
-  life behind. Some lived alone, following Antony's example. Some lived in
-  large communities under Pachomius's written rule. Many settled in loose
-  clusters of cells around a shared church. What bound them together was the
-  daily fight against tempting thoughts, work done with their own hands, and
-  elders trusted because their lives had been tested. Above every other
-  virtue they honored discernment: the skill of judging how much any one
-  person can bear.
+  In the 300s, thousands of men and women left Egypt's villages for the desert.
+  They believed that becoming like Christ meant leaving ordinary life behind.
+  Some lived alone, following Antony's example. Some lived in large communities
+  under Pachomius's written rule. Many settled in loose clusters of cells around
+  a shared church. Three things bound them together. One was the daily fight
+  against tempting thoughts. Another was work done with their own hands. The
+  third was elders trusted because their lives had been tested. Above every
+  other virtue they honored discernment. This was the skill of judging how much
+  any one person can bear.
 card_name: "Desert Fathers and Mothers"
 app: {order: 3, accent_color: "#9D893B", portrait: "/images/portraits/thumb/desert.webp"}
 representative: {name: Papnoute}
@@ -28,7 +28,7 @@ living_tradition_flag: true
 story_placement: true
 card:
   portrait: "assets/portraits/desert.png"
-  intro: Papnoute is a representative voice for the Christian tradition of the Egyptian desert (c. 320–430 CE). Christians left their villages for the desert to wrestle with tempting thoughts, alone or in community.
+  intro: Papnoute speaks for the Christian tradition of the Egyptian desert (c. 320–430 CE). Christians left their villages for the desert to wrestle with tempting thoughts, alone or in community.
   shaped:
   - Antony
   - Pachomius
