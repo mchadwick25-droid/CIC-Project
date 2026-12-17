@@ -19,14 +19,26 @@ EXTRA = ["inside_time_and_tradition", "depth_score", "readability_northstar", "n
 MEASURES = list(DIMENSIONS) + EXTRA
 GIVEAWAY = re.compile(r"\b(Claude|Anthropic|DeepSeek|Deep Seek|Amazon|Ergo|Nova|OpenAI|ChatGPT|GPT-?\d*|Sonnet|Bedrock)\b", re.I)
 
-questions = {}
+questions, probe_of = {}, {}
 for q in json.loads((REPO / "Build/Ministry/Features/Rigor-Comparison/questions.json").read_text())["questions"]:
     questions[q["id"]] = q["text"] if not q.get("sealed") else read_probe(q["probe_id"])["text"]
+    if q.get("sealed"):
+        probe_of[q["id"]] = q["probe_id"]
+OCTOBER = REPO / "engine/m3/reports/admission-2026-10-03"
+october = {w: {p["probe_id"]: p for p in json.loads((OCTOBER / f"live-admission-report-{w}-2026-10-03.json").read_text())["worlds"][w]["per_probe"]}
+           for w in ("alx", "syr")}
 rows = {}
 for line in (WORK / "turns.jsonl").read_text().splitlines():
     r = json.loads(line)
     rows[(r["id"], r["arm"])] = r
 qids = sorted({q for q, _ in rows})
+for qid in qids:
+    world = qid.split("-")[0]
+    probe = october[world].get(probe_of.get(qid))
+    if probe:
+        t = probe["transcript"]
+        rows[(qid, "sonnet45_oct")] = {"id": qid, "world": world, "arm": "sonnet45_oct", "text": t["answer_text"],
+                                       "citations": t["citations"], "voice_event_kind": "voice", "facilitator_events": []}
 records = {w: load_world_records(w) for w in NAMES}
 
 
@@ -44,8 +56,8 @@ def visible(row):
 
 def pack(world, qid):
     ids = []
-    for arm in ARMS:
-        for rid in rows[(qid, arm)].get("citations") or []:
+    for arm in ARMS + ("sonnet45_oct",):
+        for rid in (rows.get((qid, arm)) or {}).get("citations") or []:
             if rid not in ids:
                 ids.append(rid)
     rec = records[world]
@@ -81,7 +93,9 @@ packs = {}
 for qid in qids:
     world = qid.split("-")[0]
     packs[qid] = pack(world, qid)
-    for arm in ARMS:
+    for arm in ARMS + ("sonnet45_oct",):
+        if (qid, arm) not in rows:
+            continue
         reply, n = visible(rows[(qid, arm)])
         scrubbed[f"{qid}|{arm}"] = n
         items.append({"key": f"{qid}|{arm}", "qid": qid, "world": world, "arm": arm, "reply": reply})

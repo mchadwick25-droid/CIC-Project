@@ -15,6 +15,7 @@ MEAS = ["source_accuracy", "contextual_integrity", "interpretive_fidelity", "ans
         "inside_time_and_tradition", "depth_score", "readability_northstar", "no_ai_tells"]
 RIGOR = ["source_accuracy", "contextual_integrity", "interpretive_fidelity", "honest_uncertainty", "inside_time_and_tradition", "depth_score"]
 ARMS = ("sonnet", "deepseek", "ergo")
+REFERENCE = "sonnet45_oct"
 
 
 def rep(reader, iid):
@@ -147,8 +148,15 @@ def tables():
             "stop_max_tokens": sum(1 for c in voice_calls if c.get("stop_reason") == "max_tokens"),
         }
     out["cost"]["gate_dollars_total"] = round(sum(r["gate_dollars"] for r in turns.values()), 4)
-    for a, b in (("deepseek", "sonnet"), ("ergo", "sonnet"), ("deepseek", "ergo")):
-        out["paired"][f"{a}-{b}"] = {m: {"mean_diff": round(st.mean(d := [val(F[f"{q}|{a}"], m) - val(F[f"{q}|{b}"], m) for q in qids]), 3), "ci95": boot(d)} for m in ms}
+    ref_q = [q for q in qids if f"{q}|{REFERENCE}" in F]
+    out["per_arm"][REFERENCE] = {m: {"mean": round(st.mean(v := [val(F[f"{q}|{REFERENCE}"], m) for q in ref_q]), 3), "ci95": boot(v), "n": len(ref_q)} for m in ms}
+    for arm in ARMS:
+        out["per_arm"][f"{arm}_on_reference_questions"] = {m: {"mean": round(st.mean(v := [val(F[f"{q}|{arm}"], m) for q in ref_q]), 3), "ci95": boot(v)} for m in ms}
+    out["reference_questions"] = ref_q
+    pairs = [(a, b, qids) for a, b in (("deepseek", "sonnet"), ("ergo", "sonnet"), ("deepseek", "ergo"))]
+    pairs += [(a, REFERENCE, ref_q) for a in ARMS]
+    for a, b, qs in pairs:
+        out["paired"][f"{a}-{b}"] = {"n": len(qs)} | {m: {"mean_diff": round(st.mean(d := [val(F[f"{q}|{a}"], m) - val(F[f"{q}|{b}"], m) for q in qs]), 3), "ci95": boot(d)} for m in ms}
     (WORK / "tables.json").write_text(json.dumps(out, indent=1))
     (WORK / "per_item.json").write_text(json.dumps(F, indent=1))
     return out
@@ -161,5 +169,6 @@ if __name__ == "__main__":
         t = tables()
         for arm in ARMS:
             print(arm, {m: t["per_arm"][arm][m]["mean"] for m in ["rigor_mean"] + MEAS + ["errors_t1", "horizon_errors"]}, t["mechanical"][arm], t["cost"][arm])
+        print(REFERENCE, {m: t["per_arm"][REFERENCE][m]["mean"] for m in ["rigor_mean"] + MEAS + ["errors_t1", "horizon_errors"]})
         for p, d in t["paired"].items():
             print(p, {m: (d[m]["mean_diff"], d[m]["ci95"]) for m in ["rigor_mean", "source_accuracy", "inside_time_and_tradition", "depth_score", "readability_northstar", "no_ai_tells", "errors_t1"]})
