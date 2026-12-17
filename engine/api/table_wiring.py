@@ -1231,6 +1231,7 @@ def _handle_table_message_unlocked(
         limit_text=grant.limit_text,
         present_day_explained=state.present_day_explained,
         window_ends=[(worlds[k].frame.get("time_window") or {}).get("end") for k in state.world_keys],
+        living_traditions=[bool(worlds[k].frame.get("living_tradition_flag")) for k in state.world_keys],
         analytic_premise_records={rid: r for k in state.world_keys for rid, r in worlds[k].analytic_premise_records.items()},
     )
 

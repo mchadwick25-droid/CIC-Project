@@ -1106,3 +1106,9 @@ Status: CLOSED. Owner: this world's build thread.
 The independent check of the N1 follow-ups found that `pahc.witness.hard-texts` names the Epistle of Barnabas but did not cite it; OG-64 said Barnabas is cited, which held only for `pahc.witness.prayer-and-struggle`. The record now cites `pahc.source.barnabas` at chapters 18-20, the Two Ways (`anf01_apostolic-fathers-justin-irenaeus.xml:13135-13259`). The same check found the three readability splits of OG-66 faithful. Package rebuilt and repinned.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-68. The present-day church line, fixed, 2026-12-16.
+
+This closes the present-day church finding in OG-63 (rigor round 5). The line "Many churches today trace part of their story back to traditions like this one" was upheld as not answering. The Facilitator now answers from this world's registry flag: "A church living today counts this tradition as part of its own story. Chloe cannot speak for that church, and I have no account of it to give you here." It names no church and does not say whether the tradition ended or continues. The modern-scholarship text and the "its" wording were fixed fleet-wide. Opus reviewed: R1 REVISE, R2 PASS. Decision Log: "Rigor round 5: the Facilitator's present-day texts and the Rabbula correction" (2026-12-16). PR #2018.
+
+Status: CLOSED for the Facilitator-text findings. Owner: the engine thread.

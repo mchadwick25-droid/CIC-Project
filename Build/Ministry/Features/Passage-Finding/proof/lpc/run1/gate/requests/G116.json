@@ -1,0 +1,29 @@
+{
+ "item_id": "G116",
+ "reader": "R4",
+ "work": "Life of Cyprian",
+ "section_heading": "The Life and Passion of Cyprian, Bishop and Martyr. By Pontius the Deacon.",
+ "text_before": "he might become perfect who would do something more than the publican or the heathen, who, overcoming evil with good, and practising a clemency which was like the divine clemency, loved even his enemies, who would pray for the salvation of those that persecute him, as the Lord admonishes and exhorts. God continually makes His sun to rise, and from time to time gives showers to nourish the seed, exhibiting all these kindnesses not only to His people, but to aliens also. And if a man professes to be a son of God, why does not he imitate the example of his Father? “It becomes us,” said he, “to answer to our birth; and it is not fitting that those who are evidently born of God should be degenerate, but rather that the propagation of a good Father should be proved in His offspring by the emulation of His goodness.”",
+ "passage": "10. I omit many other matters, and, indeed, many important ones, which the necessity of a limited space does not permit to be detailed in more lengthened discourse, and concerning which this much is sufficient to have been said. But if the Gentiles could have heard these things as they stood before the rostrum, they would probably at once have believed. What, then, should a Christian people do, whose very name proceeds from faith? Thus the ministrations are constantly distributed according to the quality of the men and their degrees. Many who, by the straitness of poverty, were unable to manifest the kindness of wealth, manifested more than wealth, making up by their own labour a service dearer than all riches. And under such a teacher, who would not press forward to be found in some part of such a warfare, whereby he might please both God the Father, and Christ the Judge, and for the present so excellent a priest? Thus what is good was done in the liberality of overflowing works to all men, not to those only who are of the household of faith. Something more was done than is recorded of the incomparable benevolence of Tobias. He must forgive, and forgive again, and frequently forgive; or, to speak more truly, he must of right concede that, although very much might be done before Christ, yet that something more might be done after Christ, since to His times all fulness is attributed. Tobias collected together those who were slain by the king and cast out, of his own race only.",
+ "text_after": "11. Banishment followed these actions, so good and so benevolent. For impiety always makes this return, that it repays the better with the worse. And what God’s priest replied to the interrogation of the proconsul, there are Acts which relate. In the meantime, he is excluded from the city who had done some good for the city’s safety; he who had striven that the eyes of the living should not suffer the horrors of the infernal abode; he, I say, who, vigilant in the watches of benevolence, had provided—oh wickedness! with unacknowledged goodness—that when all were forsaking the desolate appearance of the city, a destitute state and a deserted country should not perceive its many exiles. But let the world look to this, which accounts banishment a penalty. To them, their country is too dear, and they have the same name as their parents; but we abhor even our parents",
+ "proposal": {
+  "speaker": "Pontius",
+  "setting": {
+   "said_by": "Pontius",
+   "occasion": "Pontius's life of Cyprian, listing his good works"
+  },
+  "claim": "The passage shows that a source outside Pontius describes the relief."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

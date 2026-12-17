@@ -393,3 +393,11 @@ Status: CLOSED. Owner: this world's build thread.
 `syr.story.jacob-nicaea` said nothing of Jacob at the council survives; Theodoret's Religious History (through an editor's note, npnf203:11110-11118) calls him a champion of the faithful there, and the story now says so. `syr.core.syriac` no longer says the Diatessaron "reaches us only" in citations. `syr.limit.f5-enslaved` was re-tested: the Synodicon's canons on slaves begin after the synod of 410, so the claim holds inside the window. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+## 65. The present-day lines and the Rabbula correction, fixed; syr-09's ground handed on, 2026-12-16
+
+This closes "The present-day lines and the Rabbula correction, findings of the N4 re-run, 2026-12-16". The Facilitator now answers a question about churches today from the world's registry flag, without naming a church or saying whether the tradition ended. The modern-scholarship text no longer evades. No present-day text calls Mar Yausep "it". `syr.contested.rabbula-peshitta` `use_note.means` now reads "Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it." Opus wrote and reviewed these (R1 REVISE, R2 PASS; after CI required one sentence, R3 REVISE, R4 PASS). Decision Log: "Rigor round 5: the Facilitator's present-day texts and the Rabbula correction" (2026-12-16). PR #2018.
+
+"The syr-09 turn ground offers one unrelated record, 2026-12-16" stays open. `syr.dw.outsiders-empire` carries the probe's cell (F3-E), and the offered `syr.term.catholicos` carries F3-I. So the cause lies in cell routing or the full-text fallback. Tracing it needs the sealed question, which a build thread must not read. Owner: the session that holds the sealed set (the rigor-comparison or validation session).
+
+Status: CLOSED for entry 60. Entry 61 stays OPEN. Owner: the engine thread, and the sealed-set holder for entry 61.

@@ -2979,6 +2979,12 @@ The pull request's world gate (`regate witt`) failed `witt.dw.true-priests-of-go
 
 Status: CLOSED. Owner: this world's build thread.
 
+## OG-103. The short "are you real" Facilitator line was above the reading bar, 2026-12-16.
+
+The change order of 2026-12-16 to horizon guard B ("Change order to B: the Facilitator corrects an analytic premise", System Hub Decision Log) noted that the Facilitator's short voice_historicity text scored FK 8.8 and FRE 56.7 for this world. The cause was this world's long name inside one long sentence; aec and wsyr failed for the same reason. The short text now says the voice is not a person in one sentence and what it speaks for in another, without repeating the tradition's name, which the full text has already given. For this world it now scores FK 6.3 and FRE 72.3. A test scores every present-day text, interview and table, full and short, for every registered world, so a world whose name breaks the bar fails CI. Decision Log: "Engine fixes: the short voice_historicity line, and the scholars the worlds cite" (2026-12-16).
+
+Status: CLOSED. Owner: the engine thread.
+
 ## OG-107. Karlstadt "at one remove", ruled 2026-12-16.
 
 Mark ruled on the N1 follow-up list ("approve all the recommendations"). `witt.force.internal-radical-force` and `witt.force.internal-fracture-fenced` no longer say Karlstadt's silencing is known "at one remove". The only source for it is the Library's editors' introduction, not the tradition's own writings. The first now says what the Eight Sermons themselves hold: the founder names Dr. Carlstadt among the preachers whose example no one may plead and tells each hearer to stand on a clear text of Scripture. The second says the Eight Sermons name Karlstadt only so. The first record's divergence note no longer claims the 1522 outcome. No new claim is added. Still open: the same fracture-fenced sentence gives Karlstadt's exit from Saxony by 1524 and his years in Switzerland from 1529, which the divergence note already marks editorial. The ledger rows for `witt.gravity.vows-chastity-and-marriage` (lines 73 and 85) cite a Karlstadt reason, but the sentences are about the Teutonic Order and Kate; they are not Karlstadt wording and were left. Package rebuilt and repinned.

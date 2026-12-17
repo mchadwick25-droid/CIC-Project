@@ -22,7 +22,9 @@ import yaml
 
 from index.catalog import REPO_ROOT
 
-from . import gather, resolve, scholars
+from cic.engine.passage_finding.signposts import resolve, scholars
+
+from . import gather
 
 HOLDS = ("yes", "partly", "no", "unclear")
 SECTION_BATCH = 22

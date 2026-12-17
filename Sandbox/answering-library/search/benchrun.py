@@ -18,9 +18,9 @@ import yaml
 from index import bench as old
 from index.catalog import REPO_ROOT
 
-from .engine import Search
-from .meaning import VectorStore
-from .onnx_models import BgeSmallEmbedder, MiniLMReranker
+from cic.engine.passage_finding.search.engine import Search
+from cic.engine.passage_finding.search.meaning import VectorStore
+from cic.engine.passage_finding.search.onnx_models import BgeSmallEmbedder, MiniLMReranker
 
 KS = (5, 10, 20)
 METHODS = ("keyword_unlensed", "keyword", "meaning", "fused", "fused_seeds")

@@ -851,6 +851,8 @@ const namedOpenSentence = namedOpen.length === 0
   : `${namedOpen.length === 1 ? 'One item is' : `${namedOpen.length} items are`} still without a source held. ${namedOpen.length === 1 ? 'It is' : 'They are'} listed here, by era.`;
 const facts = {
   namedTotalCount: String(namedRows.length),
+  namedEarlierCount: String(namedRows.filter(r => r.loggedIn !== 'era 10').length),
+  namedEra10Count: String(namedRows.filter(r => r.loggedIn === 'era 10').length),
   namedHeldCount: String(namedRows.length - namedOpen.length),
   namedOpenSentence,
   releaseNumber: String(release.number),
@@ -896,12 +898,13 @@ function namedListHtml() {
   const windows = [
     { key: 'era 7', label: `Era 7 (${era(7).dates})` },
     { key: 'eras 8 and 9', label: `Eras 8 and 9 (${era(8).dates.split('-')[0]}-${era(9).dates.split('-')[1]})` },
+    { key: 'era 10', label: `Era 10 (${era(10).dates})` },
   ];
   return windows.map(w => {
     const rows = namedOpen.filter(r => r.loggedIn === w.key);
     const body = rows.length
       ? `  <ul>\n${rows.map(r => `    <li>${escapeHtml(r.name)}. Source wanted: ${escapeHtml(r.wanted)}.</li>`).join('\n')}\n  </ul>`
-      : '  <p class="lineage-none">Nothing is left on the list for these eras.</p>';
+      : `  <p class="lineage-none">Nothing is left on the list for ${w.key.startsWith('eras') ? 'these eras' : 'this era'}.</p>`;
     return `  <h3>${escapeHtml(w.label)}</h3>\n${body}`;
   }).join('\n');
 }

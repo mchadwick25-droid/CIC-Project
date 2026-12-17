@@ -42332,8 +42332,8 @@ queue:
     world: no entry yet (AF-04, Charles de Foucauld)
     why: 'Era 10 sweep, AF-04: the first life of Foucauld, in French.'
     url: https://archive.org/details/charlesdefoucau00bazi
-    rights_basis: 'pd-us-by-date: printed 1921'
-    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read'
+    rights_basis: 'pd-us-by-date: first published 1921; the scan is the printing of 1947, whose added matter of 1931 was removed'
+    verified_by: 'Library thread, era 10 sweep chunk E10S-1, 2026-12-14: host record read, title page or masthead read, passages located, text fetched, end read; rights rechecked 2026-12-16 against the 1921 printing (charlesdefoucaul1921bazi)'
     status: downloaded
     vendored_as: bazin_charles-de-foucauld-fra_1921.txt
   - title: 'Charles de Foucauld: hermit and explorer'

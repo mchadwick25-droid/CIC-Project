@@ -7,7 +7,8 @@ from pathlib import Path
 
 import pytest
 
-from index import bench, benchreport, catalog, contract, estimate, generate, retrieve, sample, store, windows
+from cic.engine.passage_finding import contract
+from index import bench, benchreport, catalog, estimate, generate, retrieve, sample, store, windows
 from index.check import check_context_line
 from index.pricing import MODEL_ID, price_table
 from index.prompting import allowed_text, build_request, window_block
