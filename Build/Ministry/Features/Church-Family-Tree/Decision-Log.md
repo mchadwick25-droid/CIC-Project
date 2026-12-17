@@ -9314,3 +9314,13 @@ The release number said only that links had changed. Between releases 60 (2026-1
 - VIII.24, the Sunday school and Bible institute movement: it ends at c. 1900 with no successor for now.
 
 **Done.** Both are wants on the Library's list (`Build/Ministry/Features/Source-Library/CFT-Wants.md`, "Later — queued"). The proactive download queue takes only editions verified against a host, and the wants register is generated from world records, so neither fits a want with no edition found yet. Open-Gaps 555 updates 554 (c).
+
+## 2026-12-17 — The era 7–9 writing standard, and the tradition model after M35 (Mark)
+
+**Ruling one.** On Open-Gaps 495 (a), which standard the era 7–9 entries are written under, Mark ruled "Follow your recommendations" (2026-12-17, relayed by the PM thread). The 25 traditions follow the 2026-12-08 tradition models (Syriac, Scattered Households, Antioch); the people follow the eight early-church bar briefs (2026-11-15); the stories follow the story kind, written by Fable (M32). Each goes in as a change order to the frozen eras, with the three-round cap.
+
+**What the coordinator raised.** The three tradition models are among the 15 of 22 current-engine briefs that tell happenings twice and jump back in time (Decision-Log, "Brief engine change order M35: one timeline", 2026-12-17). Writing new traditions after them would repeat what M35 blocks. Options put: B, re-plan Scattered Households under M35 first, and once Mark approves it, it is the tradition model; A, write the 25 under M35 now, with the old models for voice and sentences only.
+
+**Ruling two.** Mark: "B redo Households first" (2026-12-17).
+
+**What follows.** People and stories go ahead under ruling one after the weekly allowance resets on 2026-12-18. The traditions wait for the re-planned Scattered Households and Mark's approval of it. Open-Gaps 556 updates 495 (a). `Build-Plan.md`: E79-5 is unblocked, and E79-6 waits.
