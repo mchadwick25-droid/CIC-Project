@@ -8186,6 +8186,14 @@
           "rights": "Public Domain"
         },
         {
+          "work": "The Confessions, Book VIII",
+          "author": "augustine",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "npnf101_augustine-confessions-letters.xml",
+          "rights": "Public Domain"
+        },
+        {
           "work": "The Correction of the Donatists (De Correctione Donatistarum, Letter 185)",
           "author": "augustine",
           "role": "tradition",

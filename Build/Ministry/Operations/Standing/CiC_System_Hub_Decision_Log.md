@@ -7839,3 +7839,19 @@ This entry falls under "Rigor comparison, option 5: an in-world voice-and-stance
   - rzg 97
 - **What carries the section.** syr, pahc, gallic and witt carry it, because each met the filed rule.
 - **The don identity lines.** don OG-69 (the accusation placed on Caecilian rather than Felix, and the "bishop" label) moves to the engine-fixes session, which already holds that fix.
+
+## 2026-12-16 - N1 follow-ups (project lead)
+
+Mark ruled on 2026-12-16 on the follow-up list in the "Listed for Mark" section of `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`: "approve all the recommendations". Outcomes:
+
+1. Item 1: the absence rule stays as it is. Logged only.
+2. Item 2: Crespin's Histoire des martyrs counts as the Reformed cities' own book. `rzg.limit.hagiography-refused` becomes `rzg.limit.saints-cult-refused` and says only what the Second Helvetic Confession holds, with the martyrs' book named and not told, as a limit of the account and not a refusal. The rzg core thinness follows.
+3. Item 7: `don.limit.the-room-we-cannot-show-you` is Inferential-Thin, because its source names no author or site report.
+4. Item 8: `rzg.source.dentiere-works` stays Documented. Logged only.
+5. Item 9: "which we have only at one remove" is dropped for Karlstadt in the voiced fields; they say only what the Eight Sermons hold.
+6. Item 10: Book VIII of Augustine's Confessions is mapped to ijc as context, in the same form as the Book IX ch. 7 row.
+7. Item 12: the cappadocian waiver transfer stands. Logged only.
+8. Items 3, 4, 5, 6 and 11 go to the content thread as build tasks.
+9. Item 13, the three readability splits in `pahc.witness.hard-texts`, `pahc.witness.prayer-and-struggle` and `witt.dw.true-priests-of-gods-own-making`, gets one independent check.
+
+rzg, don and witt packages were rebuilt and repinned; the rzg site page was recompiled. The ijc source record `ijc.source.augustine-confessions` is widened to license Book IX ch. 7 and Book VIII, and its "belongs to" wording is removed (one source can serve more than one tradition); ijc was rebuilt and repinned too. Gap entries: rzg 98, don OG-70, witt OG-108, ijc 61.
