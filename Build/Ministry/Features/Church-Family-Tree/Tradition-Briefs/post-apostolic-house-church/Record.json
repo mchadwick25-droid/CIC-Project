@@ -1,7 +1,29 @@
 {
   "kind": "tradition",
   "parts": null,
-  "rounds": [],
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
+    }
+  ],
   "outcome": "",
-  "usage": {}
+  "usage": {
+    "author": 613560,
+    "plan-seeker": 141594,
+    "plan-skeptic": 142031,
+    "plan2-seeker": 141004,
+    "plan2-skeptic": 141547
+  },
+  "reported": {
+    "author": 279386,
+    "plan-seeker": 141594,
+    "plan-skeptic": 142031,
+    "plan2-seeker": 141004,
+    "plan2-skeptic": 141547
+  }
 }
