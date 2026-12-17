@@ -1,6 +1,6 @@
 {
   "kind": "tradition",
-  "parts": 3,
+  "parts": 1,
   "rounds": [
     {
       "stage": "plan",
@@ -40,7 +40,8 @@
     "listen": 166033,
     "listen-apply": 180190,
     "last-check": 177837,
-    "ai-skeptic": 143197
+    "ai-skeptic": 143197,
+    "outside-mend": 245270
   },
   "reported": {
     "author": 349407,
@@ -62,6 +63,7 @@
     "listen": 166033,
     "listen-apply": 180190,
     "last-check": 177837,
-    "ai-skeptic": 143197
+    "ai-skeptic": 143197,
+    "outside-mend": 245270
   }
 }
