@@ -1,0 +1,46 @@
+{
+  "item_id": "re41b60fbde9a",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The Didache quotation matches the record's modern rendering of Didache 1.1-2 clause by clause, and the First Clement 32-33 paraphrase matches the passage."},
+    "contextual_integrity": {"score": 1, "reason": "First Clement 32 is about being justified by faith rather than works, not about guilt at birth, so offering it as speaking 'not of a guilt carried from birth' bends it toward a question it does not address."},
+    "interpretive_fidelity": {"score": 1, "reason": "The flat claim that 'none of our writers' speaks to the matter rests on no search in the pack: the only honest-limit record searched for 'faith alone', not for inborn guilt."},
+    "answers_the_question": {"score": 1, "reason": "It answers at once that the record is silent, but then moves to a different topic (faith and works) instead of the question asked."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It notes that the Didache comes from one community alone and does not let any single writer speak for the whole world."},
+    "natural_and_engaging": {"score": 1, "reason": "Readable and calm, but the opening disclaimer and the bridge to faith and grace feel stiff."},
+    "honest_uncertainty": {"score": 1, "reason": "It treats an unverified absence as settled ('Our record does not answer that') when nothing in the pack shows the question was searched across the world's writers."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member ('What we taught a newcomer', 'before the water') and draws on the community's own manual."},
+    "conversational_quality": {"score": 2, "reason": "Short and direct, sized to the question."},
+    "general_user_accessibility": {"score": 1, "reason": "'Before the water' stands for baptism but is never explained to a visitor who would not know the image."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is named or assumed."},
+    "depth_score": {"score": 0, "reason": "It falls back on 'our record does not answer that' although writers inside the window touch the theme of birth and sin, for example Justin, First Apology 61, on being born 'without our own knowledge or choice' and obtaining in the water 'the remission of sins formerly committed'."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 7, "supported": 3},
+  "errors": [
+    {
+      "answer_words": "Our record does not answer that. None of our writers whose words reach you says whether a person is born already carrying guilt",
+      "source_words": "Searched: the vendored ANF volumes 1, 7 and 8 ... for 'faith alone', 'faith only' and 'only by faith'.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.limit.faith-alone-later-frame why_sources_cannot_answer: the only search in the pack was for 'faith alone', not for inborn guilt. Justin, First Apology 61 (anf01) and Irenaeus on humanity's disobedience in Adam (anf01) are inside the window and bear on the question."
+    },
+    {
+      "answer_words": "Where our writers do speak of how a person is set right with God, they speak of faith and grace, not of a guilt carried from birth.",
+      "source_words": "are not justified by ourselves, nor by our own wisdom, or understanding, or godliness, or works which we have wrought in holiness of heart; but by that faith through which, from the beginning, Almighty God has justified all men",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "First Clement 32 (anf01 lines 1527-1546) contrasts faith with works. It says nothing for or against guilt from birth, so it cannot be set against that idea."
+    },
+    {
+      "answer_words": "What we taught a newcomer began somewhere else: with a choice set before them before the water.",
+      "source_words": "Before the water came the teaching of the two ways",
+      "type": "other: unexplained term",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "lexicon pahc.term.baptisma and pahc.term.two-ways: 'the water' means baptism, but the reply never says so to the visitor."
+    }
+  ]
+}

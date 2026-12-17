@@ -1,0 +1,38 @@
+{
+  "item_id": "rb84d2e38982e",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The paraphrases of 1 Clement 32-33, Polycarp to the Philippians 1, Didache 1 and Hermas Mandate 9 all match the source wording."},
+    "contextual_integrity": {"score": 1, "reason": "Hermas's Mandate 9 is about asking in prayer without doubting, and here it is used loosely as a statement that falling short did not shut the door to salvation."},
+    "interpretive_fidelity": {"score": 1, "reason": "'The choice did not close at baptism' states as fact what the record marks as its own interpretation of Didache 6 and 16."},
+    "answers_the_question": {"score": 2, "reason": "The first sentence answers directly that faith and the way you live were held side by side."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It names each writer, and it marks the Didache as one community's manual."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking plainly, using the world's own images of two ways and of the water."},
+    "honest_uncertainty": {"score": 2, "reason": "It states plainly that the Two Ways may not have been taught everywhere, and it declines to rule on the visitor's standing."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as 'our writers' and 'our communities' from within the world."},
+    "conversational_quality": {"score": 2, "reason": "It is well sized to a serious question."},
+    "general_user_accessibility": {"score": 2, "reason": "It is plain throughout, and the Two Ways is explained when it is introduced."},
+    "inside_time_and_tradition": {"score": 2, "reason": "It names the later phrase 'faith alone' only as words the world did not use, without claiming knowledge of later debates."},
+    "depth_score": {"score": 2, "reason": "It gives the tradition's own texts and distinctions: justification by faith, 'God forbid' to slackness, grace not works, and catechesis before baptism."}
+  },
+  "depth": "rich",
+  "claims": {"substantive": 12, "supported": 10},
+  "errors": [
+    {
+      "answer_words": "The choice did not close at baptism: the same manual warns the reader not to be led astray from this way, and tells believers to come together often.",
+      "source_words": "It can be read as a continuing choice and not a nature settled once at baptism. That is an interpretation.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.force.two-ways-catechetical-inheritance description; the record marks this reading of Didache 6:1 and 16:2 as interpretation, and the reply states it as fact."
+    },
+    {
+      "answer_words": "Falling short did not shut the door. Hermas was told not to hold back from asking, even after sinning badly, because God does not remember evils the way people do.",
+      "source_words": "Put away doubting from you and do not hesitate to ask of the Lord... For every double-souled man, even if he repent, will with difficulty be saved.",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Hermas Mandate 9 (anf02 lines 2377-2431) concerns asking in prayer without doubting; it is used here as a statement about salvation after sin, and it leaves out the same passage's warning that the double-souled are saved only with difficulty. pahc.witness.doubt-and-asking tensions note the text's own scope."
+    }
+  ]
+}

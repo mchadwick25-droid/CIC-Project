@@ -80,7 +80,7 @@ retrieval:
   prefer_instead:
   - "participant asks about how the contest with the court ranks beside the other pulls on our life - retrieve cappadocian.gravity.contested-church instead"
 use_note:
-  means: "Whether the Nicene account of long persecution and sudden vindication tells the whole story is open, because the Homoian establishment's own voice does not survive."
+  means: "Whether the Nicene account of long persecution and sudden vindication tells the whole story is open, because this telling gives the Homoian establishment's side only as the Nicene writers report it."
   not_for:
     - "the Homoian court church's own reasons, which survive nowhere in its own words"
     - "Philostorgius as a Homoian voice, when he is a Eunomian historian known only through a hostile epitome"

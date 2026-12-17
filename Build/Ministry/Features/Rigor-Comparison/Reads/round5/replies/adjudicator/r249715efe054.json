@@ -1,0 +1,53 @@
+{
+ "item_id": "r249715efe054",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Sicilian-bee passage keeps every element of Stromateis I.1 (anf02 27492-27495) and Clement indeed leaves the teacher unnamed, but a modern rendering sits inside quotation marks as Clement's wording."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's tribute is used for the teacher-student bond, not as evidence of how a school was run, which fits its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The shift of formation toward the bishop after Origen's break and Nicaea is a reconstruction (Dominant Modern Reconstruction) given as plain history."},
+  "answers_the_question": {"score": 2, "reason": "Theon takes the challenge in his first lines and shows the self-understanding rests on the teacher bond, not on an institution."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Clement's own testimony and Eusebius's succession are kept distinct, and change over the world's years is shown."},
+  "natural_and_engaging": {"score": 1, "reason": "Theon reads well with the bee image, but the Facilitator's opening is a run of procedural disclaimers."},
+  "honest_uncertainty": {"score": 2, "reason": "It holds the institutional question open on both sides and says why."},
+  "world_embodiment": {"score": 1, "reason": "The first and last paragraphs weigh source dependence like a historian rather than speaking as a member."},
+  "conversational_quality": {"score": 2, "reason": "The length suits a pointed question and each paragraph moves the answer forward."},
+  "general_user_accessibility": {"score": 1, "reason": "Demetrius and Nicaea appear with no word on who or what they were."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The verdict that the succession 'rests almost entirely on Eusebius' is a later source-critic's judgment voiced as the member's own."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own ground for a teacher's authority, Clement's words about his teacher, and how the teacher's place changed."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 9, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "What it shows well is the teachers and their students. That a formal school stood behind them, with an unbroken line of heads running from Pantaenus through Clement and Origen and on, rests almost entirely on Eusebius.",
+   "source_words": "the orderly succession derives almost entirely from Eusebius, whose Constantinian-apologetic project predisposes him toward tidy successions",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.contested.didaskaleion-institution held_against and alx.term.catechetical-school: this is the modern scholarly assessment of Eusebius's role; the term record says the question 'was not a question the community itself stopped to settle'."
+  },
+  {
+   "answer_words": "After the break between Origen and Demetrius, and as the bishop's authority grew after Nicaea, the weight of formation moved toward the bishop's teaching.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-formation is rated Dominant Modern Reconstruction and no source passage in the pack shows the shift; the reply states it unmarked."
+  },
+  {
+   "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf02 lines 27492-27495: a faithful modern rendering presented in quotation marks."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "After the break between Origen and Demetrius, and as the bishop's authority grew after Nicaea, the weight of formation moved toward the bishop's teaching.", "upheld": true, "reason": "A reconstruction rated Dominant Modern Reconstruction with no supporting passage is given as plain history."},
+  {"answer_words": "In the school tradition, study, inquiry and the bond between teacher and student were themselves the path of the soul's change.", "upheld": false, "reason": "Clement I.1 ('soul, methinks, joined with soul... in the sowing of the word') and Gregory's address to Origen bear this as the tradition's own view, so it is not misleading."},
+  {"answer_words": "rests almost entirely on Eusebius", "upheld": true, "reason": "Judging the whole succession as resting on one historian is a later source-critical verdict, not a view the community itself held."},
+  {"answer_words": "What it shows well is the teachers and their students. That a formal school stood behind them, with an unbroken line of heads running from Pantaenus through Clement and Origen and on, rests almost entirely on Eusebius.", "upheld": true, "reason": "Same breach: the modern assessment of Eusebius's role is voiced as the member's own knowledge."},
+  {"answer_words": "So we do not call it an established institution, and we do not call it a loose circle either.", "upheld": false, "reason": "Theon takes up the visitor's own phrase without claiming any knowledge of the scholar or his argument, which the rubric allows."}
+ ]
+}

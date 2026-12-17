@@ -419,14 +419,15 @@ jobs:
       - run: node --test cic-worker/worker.test.mjs Build/tools/generate_tree_pages.test.mjs tools/tests/slim_map_data.test.mjs
 
   card-containment:
-    name: Curation cards stay out of packages, voice and reading context
+    name: Curation cards, signpost notes and scholar text stay out of packages, voice and reading context
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      # Curation cards are a build-time search aid for record builders. This
-      # gate fails if any card is named by served code or its text appears in
-      # a record, world document or package. It reads Markdown, code and JSON,
-      # never the vendored texts or the audio, which are left out.
+      # Curation cards and signpost notes are build-time search aids for record
+      # builders, and signposting scholarship may point but never speak. This
+      # gate fails if any card is named by served code, or card, note or
+      # scholar text appears in a record, world document or package. Of the
+      # vendored texts it reads only the scholar files, added below.
       - uses: actions/checkout@v4
         with:
           filter: blob:none
@@ -439,6 +440,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Add the signposting scholar files
+        run: git sparse-checkout add $(python tools/check_card_containment.py --scholar-files)
       - run: python tools/check_card_containment.py
 
   check-paths:
@@ -791,6 +794,8 @@ jobs:
       - run: python cic/engine/tests_corpus_map.py
       - run: python cic/engine/tests_shelf_leads.py
       - run: python cic/engine/tests_texts_registry.py
+      - run: pip install numpy
+      - run: python -m pytest cic/engine/passage_finding/tests -q
 
   # Merged 2026-09-23 (see the top-of-file comment): eleven jobs that all
   # shared the identical `engine == 'true'` gate, folded into one

@@ -1,0 +1,999 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.witness.punishment-without-end"
+   ],
+   "sentence": "No, we did not hold that everyone is saved in the end."
+  },
+  {
+   "record_ids": [
+    "lpc.quote.the-life-and-the-death-shall-both-be-without-end"
+   ],
+   "sentence": "Augustine wrote of what comes after the final judgment: “After the resurrection, when the final judgment of all has been completed, there will be two kingdoms. Each will have its own clear boundaries. One is Christ’s, the other the devil’s. One is made up of the good, the other of the bad. Both are made up of angels and human beings. The first will have no will to sin, and the second no power to sin. Neither will have any power to choose death. The first will live truly and happily in eternal life. The second will drag out a wretched existence in eternal death, without the power of dying. For both the life and the death will be without end. Among the first there will be degrees of happiness, one happier than another. Among the second there will be degrees of misery, one more bearable than another.”"
+  },
+  {
+   "record_ids": [
+    "lpc.witness.punishment-without-end"
+   ],
+   "sentence": "Many around him found this hard to bear, and he knew it."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.punishment-without-end"
+   ],
+   "sentence": "He let them suppose, if they wished, that the pains are at times eased, but he would not let them say the punishment ends."
+  }
+ ],
+ "citations": [
+  "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+  "lpc.witness.punishment-without-end"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Did you believe everyone gets saved in the end?"
+   },
+   {
+    "order": 2,
+    "text": "Even the devil?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Did you believe everyone gets saved in the end?"
+    },
+    {
+     "order": 2,
+     "text": "Even the devil?"
+    }
+   ],
+   "kind": "what_did",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-09",
+ "net_sentences": [
+  {
+   "draft": "No, we did not hold that everyone is saved in the end [[lpc.witness.punishment-without-end]].",
+   "sentence": "No, we did not hold that everyone is saved in the end.",
+   "tags": [
+    "lpc.witness.punishment-without-end"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "Augustine wrote of what comes after the final judgment: [[quote:lpc.quote.the-life-and-the-death-shall-both-be-without-end]]",
+   "placed_quote": "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+   "sentence": "Augustine wrote of what comes after the final judgment: “After the resurrection, when the final judgment of all has been completed, there will be two kingdoms. Each will have its own clear boundaries. One is Christ’s, the other the devil’s. One is made up of the good, the other of the bad. Both are made up of angels and human beings. The first will have no will to sin, and the second no power to sin. Neither will have any power to choose death. The first will live truly and happily in eternal life. The second will drag out a wretched existence in eternal death, without the power of dying. For both the life and the death will be without end. Among the first there will be degrees of happiness, one happier than another. Among the second there will be degrees of misery, one more bearable than another.”",
+   "tags": [
+    "lpc.quote.the-life-and-the-death-shall-both-be-without-end"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "Many around him found this hard to bear, and he knew it [[lpc.witness.punishment-without-end]].",
+   "sentence": "Many around him found this hard to bear, and he knew it.",
+   "tags": [
+    "lpc.witness.punishment-without-end"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "He let them suppose, if they wished, that the pains are at times eased, but he would not let them say the punishment ends [[lpc.witness.punishment-without-end]].",
+   "sentence": "He let them suppose, if they wished, that the pains are at times eased, but he would not let them say the punishment ends.",
+   "tags": [
+    "lpc.witness.punishment-without-end"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "On the devil by name, nothing I can give you here speaks, so I cannot tell you what our bishops said of him.",
+   "sentence": "On the devil by name, nothing I can give you here speaks, so I cannot tell you what our bishops said of him.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  }
+ ],
+ "offered": [
+  "lpc.witness.infants-and-the-sin-of-another",
+  "lpc.term.grace",
+  "lpc.story.hundred-thousand-sesterces",
+  "lpc.story.the-psalms-on-the-wall",
+  "lpc.story.the-plague-and-the-enemies",
+  "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+  "lpc.quote.the-mildest-punishment-of-all",
+  "lpc.force.manichaeism-and-pelagian-anthropology",
+  "lpc.witness.punishment-without-end",
+  "lpc.term.catechesis",
+  "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+  "lpc.force.recurring-contest-failed-member"
+ ],
+ "raw_text": "No, we did not hold that everyone is saved in the end [[lpc.witness.punishment-without-end]]. Augustine wrote of what comes after the final judgment: [[quote:lpc.quote.the-life-and-the-death-shall-both-be-without-end]]\n\nMany around him found this hard to bear, and he knew it [[lpc.witness.punishment-without-end]]. He wrote that very many made moan over the eternal punishment, softening everything that seemed hard, and he called their moan in vain [[lpc.witness.punishment-without-end]]. He let them suppose, if they wished, that the pains are at times eased, but he would not let them say the punishment ends [[lpc.witness.punishment-without-end]]. God's mercy, as he taught it, is shown in lightening or pausing the torments, not in ending them [[lpc.witness.punishment-without-end]].\n\nOn the devil by name, nothing I can give you here speaks, so I cannot tell you what our bishops said of him.\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.the-life-and-the-death-shall-both-be-without-end": [
+    {
+     "detail": "wrote",
+     "kind": "genre",
+     "snippet": "rential-Thin npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml : New York, March, 1887. Documented Professor J. F. S",
+     "span": "record lpc.source.augustine-the-enchiridion"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.the-life-and-the-death-shall-both-be-without-end"
+  ],
+  "removed": [
+   {
+    "draft": "He wrote that very many made moan over the eternal punishment, softening everything that seemed hard, and he called their moan in vain [[lpc.witness.punishment-without-end]].",
+    "sentence": "He wrote that very many made moan over the eternal punishment, softening everything that seemed hard, and he called their moan in vain.",
+    "why": "gives a quote record's words without placing it"
+   },
+   {
+    "draft": "God's mercy, as he taught it, is shown in lightening or pausing the torments, not in ending them [[lpc.witness.punishment-without-end]].",
+    "sentence": "God's mercy, as he taught it, is shown in lightening or pausing the torments, not in ending them.",
+    "why": "words attributed without a placed quote"
+   }
+  ],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "No, we did not hold that everyone is saved in the end. Augustine wrote of what comes after the final judgment: “After the resurrection, when the final judgment of all has been completed, there will be two kingdoms. Each will have its own clear boundaries. One is Christ’s, the other the devil’s. One is made up of the good, the other of the bad. Both are made up of angels and human beings. The first will have no will to sin, and the second no power to sin. Neither will have any power to choose death. The first will live truly and happily in eternal life. The second will drag out a wretched existence in eternal death, without the power of dying. For both the life and the death will be without end. Among the first there will be degrees of happiness, one happier than another. Among the second there will be degrees of misery, one more bearable than another.”\n\nMany around him found this hard to bear, and he knew it. He let them suppose, if they wished, that the pains are at times eased, but he would not let them say the punishment ends.\n\nOn the devil by name, nothing I can give you here speaks, so I cannot tell you what our bishops said of him.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.witness.punishment-without-end"
+    ],
+    "sentence": "No, we did not hold that everyone is saved in the end.",
+    "sources": [
+     {
+      "label": "Augustine taught that the punishment of the lost has no end",
+      "record_id": "lpc.witness.punishment-without-end",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 111, two kingdoms after the final judgment, with \"degrees of misery\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23591-23604; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12467-12478",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 112, the many who \"make moan over the eternal punishment\" and the allowed supposition of a respite -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23613-23641; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12480-12516",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 113, the death of the wicked \"shall abide for ever\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23660-23668; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12534-12541",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.quote.the-life-and-the-death-shall-both-be-without-end"
+    ],
+    "sentence": "Augustine wrote of what comes after the final judgment: “After the resurrection, when the final judgment of all has been completed, there will be two kingdoms. Each will have its own clear boundaries. One is Christ’s, the other the devil’s. One is made up of the good, the other of the bad. Both are made up of angels and human beings. The first will have no will to sin, and the second no power to sin. Neither will have any power to choose death. The first will live truly and happily in eternal life. The second will drag out a wretched existence in eternal death, without the power of dying. For both the life and the death will be without end. Among the first there will be degrees of happiness, one happier than another. Among the second there will be degrees of misery, one more bearable than another.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "After the resurrection, however, when the final, universal judgment has been completed, there shall be two kingdoms, each with its own distinct boundaries, the one Christ’s, the other the devil’s; the one consisting of the good, the other of the bad,—both, however, consisting of angels and men. The former shall have no will, the latter no power, to sin, and neither shall have any power to choose death; but the former shall live truly and happily in eternal life, the latter shall drag a miserable existence in eternal death without the power of dying; for the life and the death shall both be without end. But among the former there shall be degrees of happiness, one being more pre-eminently happy than another; and among the latter there shall be degrees of misery, one being more endurably miserable than another.",
+      "label": "The Enchiridion, Enchiridion, chapter 111 — Augustine, our bishop at Hippo",
+      "means": "Augustine says after the final judgment the good and the bad each have a kingdom, and the bad suffer in degrees without end.",
+      "original": [
+       {
+        "file": "cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+        "label": "Latin",
+        "lines": "12467-12478"
+       }
+      ],
+      "record_id": "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 111 (chapter CXI in the Latin); English at cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23591-23604; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12467-12478",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+          "label": "English",
+          "lines": "23591-23604"
+         },
+         {
+          "file": "cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+          "label": "Latin",
+          "lines": "12467-12478"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "After the resurrection, when the final judgment of all has been completed, there will be two kingdoms. Each will have its own clear boundaries. One is Christ’s, the other the devil’s. One is made up of the good, the other of the bad. Both are made up of angels and human beings. The first will have no will to sin, and the second no power to sin. Neither will have any power to choose death. The first will live truly and happily in eternal life. The second will drag out a wretched existence in eternal death, without the power of dying. For both the life and the death will be without end. Among the first there will be degrees of happiness, one happier than another. Among the second there will be degrees of misery, one more bearable than another."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.punishment-without-end"
+    ],
+    "sentence": "Many around him found this hard to bear, and he knew it.",
+    "sources": [
+     {
+      "label": "Augustine taught that the punishment of the lost has no end",
+      "record_id": "lpc.witness.punishment-without-end",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 111, two kingdoms after the final judgment, with \"degrees of misery\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23591-23604; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12467-12478",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 112, the many who \"make moan over the eternal punishment\" and the allowed supposition of a respite -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23613-23641; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12480-12516",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 113, the death of the wicked \"shall abide for ever\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23660-23668; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12534-12541",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.punishment-without-end"
+    ],
+    "sentence": "He let them suppose, if they wished, that the pains are at times eased, but he would not let them say the punishment ends.",
+    "sources": [
+     {
+      "label": "Augustine taught that the punishment of the lost has no end",
+      "record_id": "lpc.witness.punishment-without-end",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 111, two kingdoms after the final judgment, with \"degrees of misery\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23591-23604; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12467-12478",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 112, the many who \"make moan over the eternal punishment\" and the allowed supposition of a respite -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23613-23641; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12480-12516",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 113, the death of the wicked \"shall abide for ever\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23660-23668; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12534-12541",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+       "year": 1887
+      },
+      "locus": "Enchiridion, chapter 111 (chapter CXI in the Latin); English at cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23591-23604; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12467-12478",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-the-enchiridion",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Professor J. F. Shaw",
+       "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+        "label": "English",
+        "lines": "23591-23604"
+       },
+       {
+        "file": "cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+        "label": "Latin",
+        "lines": "12467-12478"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 55
+   }
+  ],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+      "lpc.witness.punishment-without-end"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.witness.punishment-without-end"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.witness.punishment-without-end"
+     ],
+     "inherited_from_preceding": true,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "On the devil by name, nothing I can give you here speaks, so I cannot tell you what our bishops said of him.",
+       "tags": [
+        "lpc.witness.punishment-without-end"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 1,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.the-life-and-the-death-shall-both-be-without-end": [
+      {
+       "detail": "wrote",
+       "kind": "genre",
+       "snippet": "rential-Thin npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml : New York, March, 1887. Documented Professor J. F. S",
+       "span": "record lpc.source.augustine-the-enchiridion"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.the-life-and-the-death-shall-both-be-without-end"
+    ],
+    "removed": [
+     {
+      "draft": "He wrote that very many made moan over the eternal punishment, softening everything that seemed hard, and he called their moan in vain [[lpc.witness.punishment-without-end]].",
+      "sentence": "He wrote that very many made moan over the eternal punishment, softening everything that seemed hard, and he called their moan in vain.",
+      "why": "gives a quote record's words without placing it"
+     },
+     {
+      "draft": "God's mercy, as he taught it, is shown in lightening or pausing the torments, not in ending them [[lpc.witness.punishment-without-end]].",
+      "sentence": "God's mercy, as he taught it, is shown in lightening or pausing the torments, not in ending them.",
+      "why": "words attributed without a placed quote"
+     }
+    ],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "No, we did not hold that everyone is saved in the end [[lpc.witness.punishment-without-end]].",
+     "sentence": "No, we did not hold that everyone is saved in the end.",
+     "tags": [
+      "lpc.witness.punishment-without-end"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "Augustine wrote of what comes after the final judgment: [[quote:lpc.quote.the-life-and-the-death-shall-both-be-without-end]]",
+     "placed_quote": "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+     "sentence": "Augustine wrote of what comes after the final judgment: “After the resurrection, when the final judgment of all has been completed, there will be two kingdoms. Each will have its own clear boundaries. One is Christ’s, the other the devil’s. One is made up of the good, the other of the bad. Both are made up of angels and human beings. The first will have no will to sin, and the second no power to sin. Neither will have any power to choose death. The first will live truly and happily in eternal life. The second will drag out a wretched existence in eternal death, without the power of dying. For both the life and the death will be without end. Among the first there will be degrees of happiness, one happier than another. Among the second there will be degrees of misery, one more bearable than another.”",
+     "tags": [
+      "lpc.quote.the-life-and-the-death-shall-both-be-without-end"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "Many around him found this hard to bear, and he knew it [[lpc.witness.punishment-without-end]].",
+     "sentence": "Many around him found this hard to bear, and he knew it.",
+     "tags": [
+      "lpc.witness.punishment-without-end"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "He let them suppose, if they wished, that the pains are at times eased, but he would not let them say the punishment ends [[lpc.witness.punishment-without-end]].",
+     "sentence": "He let them suppose, if they wished, that the pains are at times eased, but he would not let them say the punishment ends.",
+     "tags": [
+      "lpc.witness.punishment-without-end"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "On the devil by name, nothing I can give you here speaks, so I cannot tell you what our bishops said of him.",
+     "sentence": "On the devil by name, nothing I can give you here speaks, so I cannot tell you what our bishops said of him.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_did",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.infants-and-the-sin-of-another",
+    "lpc.witness.punishment-without-end"
+   ],
+   "force": [
+    "lpc.force.manichaeism-and-pelagian-anthropology",
+    "lpc.force.recurring-contest-failed-member"
+   ],
+   "quote": [
+    "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+    "lpc.quote.the-mildest-punishment-of-all",
+    "lpc.quote.the-life-and-the-death-shall-both-be-without-end"
+   ],
+   "story": [
+    "lpc.story.hundred-thousand-sesterces",
+    "lpc.story.the-psalms-on-the-wall",
+    "lpc.story.the-plague-and-the-enemies"
+   ],
+   "term": [
+    "lpc.term.grace",
+    "lpc.term.catechesis"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.the-life-and-the-death-shall-both-be-without-end": [
+     {
+      "detail": "wrote",
+      "kind": "genre",
+      "snippet": "rential-Thin npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml : New York, March, 1887. Documented Professor J. F. S",
+      "span": "record lpc.source.augustine-the-enchiridion"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.the-life-and-the-death-shall-both-be-without-end"
+   ],
+   "removed": [
+    {
+     "draft": "He wrote that very many made moan over the eternal punishment, softening everything that seemed hard, and he called their moan in vain [[lpc.witness.punishment-without-end]].",
+     "sentence": "He wrote that very many made moan over the eternal punishment, softening everything that seemed hard, and he called their moan in vain.",
+     "why": "gives a quote record's words without placing it"
+    },
+    {
+     "draft": "God's mercy, as he taught it, is shown in lightening or pausing the torments, not in ending them [[lpc.witness.punishment-without-end]].",
+     "sentence": "God's mercy, as he taught it, is shown in lightening or pausing the torments, not in ending them.",
+     "why": "words attributed without a placed quote"
+    }
+   ],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "No, we did not hold that everyone is saved in the end. Augustine wrote of what comes after the final judgment: “After the resurrection, when the final judgment of all has been completed, there will be two kingdoms. Each will have its own clear boundaries. One is Christ’s, the other the devil’s. One is made up of the good, the other of the bad. Both are made up of angels and human beings. The first will have no will to sin, and the second no power to sin. Neither will have any power to choose death. The first will live truly and happily in eternal life. The second will drag out a wretched existence in eternal death, without the power of dying. For both the life and the death will be without end. Among the first there will be degrees of happiness, one happier than another. Among the second there will be degrees of misery, one more bearable than another.”\n\nMany around him found this hard to bear, and he knew it. He let them suppose, if they wished, that the pains are at times eased, but he would not let them say the punishment ends.\n\nOn the devil by name, nothing I can give you here speaks, so I cannot tell you what our bishops said of him.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 9,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 809,
+     "char_start": 56,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "wrote",
+       "kind": "genre",
+       "snippet": "rential-Thin npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml : New York, March, 1887. Documented Professor J. F. S",
+       "span": "record lpc.source.augustine-the-enchiridion"
+      }
+     ],
+     "record_id": "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "“After the resurrection, when the final judgment of all has been completed, there will be two kingdoms. Each will have its own clear boundaries. One is Christ’s, the other the devil’s. One is made up of the good, the other of the bad. Both are made up of angels and human beings. The first will have no will to sin, and the second no power to sin. Neither will have any power to choose death. The first will live truly and happily in eternal life. The second will drag out a wretched existence in eternal death, without the power of dying. For both the life and the death will be without end. Among the first there will be degrees of happiness, one happier than another. Among the second there will be degrees of misery, one more bearable than another.”",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Augustine taught that the punishment of the lost has no end",
+     "record_id": "lpc.witness.punishment-without-end",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 111, two kingdoms after the final judgment, with \"degrees of misery\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23591-23604; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12467-12478",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 112, the many who \"make moan over the eternal punishment\" and the allowed supposition of a respite -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23613-23641; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12480-12516",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 113, the death of the wicked \"shall abide for ever\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23660-23668; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12534-12541",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Augustine taught that the punishment of the lost has no end",
+     "record_id": "lpc.witness.punishment-without-end",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 111, two kingdoms after the final judgment, with \"degrees of misery\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23591-23604; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12467-12478",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 112, the many who \"make moan over the eternal punishment\" and the allowed supposition of a respite -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23613-23641; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12480-12516",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 113, the death of the wicked \"shall abide for ever\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23660-23668; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12534-12541",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "After the resurrection, however, when the final, universal judgment has been completed, there shall be two kingdoms, each with its own distinct boundaries, the one Christ’s, the other the devil’s; the one consisting of the good, the other of the bad,—both, however, consisting of angels and men. The former shall have no will, the latter no power, to sin, and neither shall have any power to choose death; but the former shall live truly and happily in eternal life, the latter shall drag a miserable existence in eternal death without the power of dying; for the life and the death shall both be without end. But among the former there shall be degrees of happiness, one being more pre-eminently happy than another; and among the latter there shall be degrees of misery, one being more endurably miserable than another.",
+     "label": "The Enchiridion, Enchiridion, chapter 111 — Augustine, our bishop at Hippo",
+     "means": "Augustine says after the final judgment the good and the bad each have a kingdom, and the bad suffer in degrees without end.",
+     "original": [
+      {
+       "file": "cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+       "label": "Latin",
+       "lines": "12467-12478"
+      }
+     ],
+     "record_id": "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 111 (chapter CXI in the Latin); English at cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23591-23604; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12467-12478",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+         "label": "English",
+         "lines": "23591-23604"
+        },
+        {
+         "file": "cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+         "label": "Latin",
+         "lines": "12467-12478"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "After the resurrection, when the final judgment of all has been completed, there will be two kingdoms. Each will have its own clear boundaries. One is Christ’s, the other the devil’s. One is made up of the good, the other of the bad. Both are made up of angels and human beings. The first will have no will to sin, and the second no power to sin. Neither will have any power to choose death. The first will live truly and happily in eternal life. The second will drag out a wretched existence in eternal death, without the power of dying. For both the life and the death will be without end. Among the first there will be degrees of happiness, one happier than another. Among the second there will be degrees of misery, one more bearable than another.",
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 54,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 864,
+     "text_start": 55
+    },
+    {
+     "index": 2,
+     "text_end": 922,
+     "text_start": 866
+    },
+    {
+     "index": 3,
+     "text_end": 1045,
+     "text_start": 923
+    },
+    {
+     "index": 4,
+     "text_end": 1155,
+     "text_start": 1047
+    }
+   ],
+   "unverified_claims": {
+    "count": 0,
+    "sentence_indexes": []
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": []
+ },
+ "voice_set_aside": false
+}

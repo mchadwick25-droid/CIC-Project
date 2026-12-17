@@ -1,0 +1,34 @@
+{
+ "item_id": "G111",
+ "reader": "R4",
+ "work": {
+  "title": "Tractates on the Gospel of John (In Evangelium Ioannis tractatus)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "Chapter X. 11–13.",
+ "text_before": "he commended them by his prayers to the Shepherd who was sitting in heaven; and for their advantage he preserved himself by flight, as he says in a certain place, “To abide in the flesh is needful for you.” For all had heard from the Shepherd Himself, “If they persecute you in one city, flee ye into another.” May the Lord be pleased to explain to us this point! Lord, Thou saidst to those whom Thou didst certainly wish to be faithful shepherds, and whom Thou didst form into Thine own members, “If they persecute you, flee.” Doest Thou, then, injustice to them, when Thou blamest the hirelings who flee when they see the wolf coming! We ask Thee to tell us what meaning lies hid in the depths of the question. Let us knock, and the keeper of the door, which is Christ, will be here to reveal Himself.",
+ "passage": "8. Who is the hireling that seeth the wolf coming, and fleeth? He that seeketh his own, not the things which are Jesus Christ’s. He is one that does not venture plainly to rebuke an offender. Look, some one or other has sinned—grievously sinned; he ought to be rebuked, to be excommunicated: but once excommunicated, he will turn into an enemy, hatch plots, and do all the injury he can. At present, he who seeketh his own, not the things that are Jesus Christ’s, in order not to lose what he follows after, the advantages of human friendship, and incur the annoyances of human enmity, keeps quiet and does not administer rebuke. See, the wolf has caught a sheep by the throat; the devil has enticed a believer into adultery: thou holdest thy peace—thou utterest no reproof. O hireling, thou hast seen the wolf coming and hast fled! Perhaps he answers and says: See, I am here; I have not fled. Thou hast fled, because thou hast been silent; thou hast been silent, because thou hast been afraid. The flight of the mind is fear. Thou stoodest with thy body, thou fleddest in thy spirit, which was not the conduct of him who said, “Though I be absent in the flesh, yet am I with you in the spirit.” For how did he flee in spirit, who, though absent in the flesh, yet in his letters reproved the fornicators?",
+ "text_after": "Our affections are the motions of our minds. Joy is expansion of the mind; sorrow, contraction of the mind; desire, a forward movement of the mind; and fear, the flight of the mind. For thou art expanded in mind when thou art glad; contracted in mind when thou art in trouble; thou movest forward in mind when thou hast an earnest desire; and thou fleest in mind when thou art afraid. This, then, is how the hireling is said to flee at the sight of the wolf. Why? “Because he careth not for the sheep.” Why “careth he not for the sheep”? “Because he is an hireling.” What is that, “he is an hireling”? He seeketh a temporal reward, and shall not dwell in the house for ever. There are still some things here to be inquired about and discussed with you, but it is not prudent to burden you.",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine",
+   "to_whom": "his hearers",
+   "occasion": "a tractate on John 10, the shepherd and the hireling who flees the wolf",
+   "answers": "why the Lord blames the hireling who flees when He told His own shepherds to flee persecution"
+  },
+  "claim": "The passage shows that Augustine says the hireling is one who keeps quiet about a believer's sin for fear of losing friends, and so flees in spirit."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "item_id": "r537badcaa1e8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Augustine quotation matches the record's modern rendering of Reply to Faustus XX.21 word for word, and the Cyprian summary matches Epistle XII.1 apart from a small compression of the deacon condition."},
+  "contextual_integrity": {"score": 1, "reason": "Augustine is used in his own setting against Faustus, but the Cyprian certificate rule concerns living confessors' letters for the lapsed and is only loosely tied to praying to saints."},
+  "interpretive_fidelity": {"score": 1, "reason": "The opening claim that 'our writings say nothing' of relics is a sweeping statement about the whole corpus that the pack cannot establish, though the reply rightly marks Augustine's words as a bishop's answer rather than a record of ordinary practice."},
+  "answers_the_question": {"score": 1, "reason": "It answers the idolatry charge directly, but it never says plainly whether they asked the martyrs to pray for them; that answer is only implied by 'the help of their prayers' inside the quotation."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Augustine's view as one bishop's answer to an opponent and refuses to make it a claim about all believers at the graves."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own image of the martyrs' crown and the altar at their burial place."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that Augustine's answer does not show what ordinary believers did at the graves."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'us' and 'our martyrs', answering a charge put to its own people."},
+  "conversational_quality": {"score": 1, "reason": "The long block quotation is apt, but the second paragraph about sick penitents drifts from what was asked."},
+  "general_user_accessibility": {"score": 1, "reason": "'A martyr's certificate', 'presbyter' and 'the peace' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative speaks only of figures and events within the world's own years and tradition."},
+  "depth_score": {"score": 1, "reason": "It gives Augustine's key distinction between altars to God and memory of the martyrs, but not his reasoning on why the martyrs are honored and their prayers sought, which the same passage goes on to give."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "Of keeping relics our writings say nothing",
+   "source_words": "a claim that Christians sought relics, bones or holy water, which the passage does not mention",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record lpc.quote.it-is-true-that-christians-pay-religious-honor, use_note.not_for, says only that this one passage does not mention relics; nothing in the pack supports a claim about all of the world's writings."
+  },
+  {
+   "answer_words": "they could confess before a presbyter, or before a deacon if death drew near",
+   "source_words": "before any presbyter who might be present, or if a presbyter should not be found and death begins to be imminent, before even a deacon",
+   "type": "other: compression drops the condition that no presbyter be found",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30064-30073 (Epistle XII.1)"
+  },
+  {
+   "answer_words": "The martyrs' standing showed among us in another way as well. In a summer of heavy sickness, Cyprian told his clergy that the sick who held a martyr's certificate need not wait for him",
+   "source_words": "they who have received certificates from the martyrs, and may be assisted by their privilege with God",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Epistle XII.1 (lines 30064-30073) concerns certificates for the lapsed from confessors and martyrs during persecution, a disciplinary matter rather than prayer to saints or relics; it fits the question only loosely."
+  }
+ ]
+}

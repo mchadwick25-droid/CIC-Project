@@ -1,0 +1,62 @@
+{
+ "item_id": "ra850272f43ec",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The penitence quotation is given in a modernized wording ('wounded' for 'smitten', present tense for future) and marked as a quotation, and 'the only fatal mistake' over-states what Demonstration VII says."},
+  "contextual_integrity": {"score": 1, "reason": "The physician images are used as Aphrahat uses them, but they are offered as the whole of a Demonstration that also sets limits to forgiveness."},
+  "interpretive_fidelity": {"score": 1, "reason": "By saying the teaching was 'not to sort the wounded into the healable and the lost', the reply implies that no wound is past healing, while the same Demonstration says some wounds cannot be healed and some sins will not be forgiven."},
+  "answers_the_question": {"score": 0, "reason": "It steers away ('The danger our teachers warned of was a different one') and never says whether any sin goes unforgiven, though Demonstration VII speaks to exactly that."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One author's Demonstration is spoken as what 'our teachers' all said."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's own field-surgeon and physician imagery."},
+  "honest_uncertainty": {"score": 0, "reason": "The source's own hard limits (the scoffer's wound with 'no healing', the 'second death' of those who refuse repentance, no repentance after death) are left out, so a mixed teaching is presented as simple mercy."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's pastoral practice and images."},
+  "conversational_quality": {"score": 1, "reason": "It is a fitting length but indirect, answering a question the visitor did not ask."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and 'the Persian sage' and 'Demonstration' are clear enough in context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or on the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the world's real medicine-of-penitence teaching but leaves out the reasoning the source gives on the very question asked."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "The danger our teachers warned of was a different one",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 61 (Demonstration VII.24); also line 64 (VII.27): 'a limit is set (at) the departure (from this life), thenceforth there is not again repentance.' The source answers the visitor's question directly, and the reply sidesteps it."
+  },
+  {
+   "answer_words": "the only fatal mistake is hiding the wound until it gets worse",
+   "source_words": "And he who becomes gangrenous is not able to be healed ... when those who are vanquished justify themselves ... and do not wish to draw near to repentance, they, on account of their shame, die the second death",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Hallock Demonstration VII.3, VII.24, VII.25, VII.27 (lines 40, 61, 62, 64): hiding the wound is fatal, but so is scoffing and mocking, so is refusing repentance, and so is reaching death unrepentant; 'only' is not in the source."
+  },
+  {
+   "answer_words": "That is what the teaching was for: not to sort the wounded into the healable and the lost, but to bring the wound into the open where it can be treated.",
+   "source_words": "For the wound of the scoffer there is no healing ... For the healing of him who has been smitten a second time will be difficult for a skilled physician",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hallock Demonstration VII.6 and VII.24 (lines 43, 61): Aphrahat does mark some wounds as hard or impossible to heal; his warning that the servants not purge the tares before harvest (VII.25, line 62) is about pastors' judgment, not a denial that any are lost."
+  },
+  {
+   "answer_words": "\u201cFor all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.\u201d",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Hallock Demonstration VII.2, line 39: the words in quotation marks are a modernized rendering ('there is healing ... finds' for 'there will be healing ... shall have found'; 'wounded' for 'smitten'), not the translation's own words; the meaning is unchanged."
+  },
+  {
+   "answer_words": "Our teachers talked like field surgeons",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The pack's passages show only Aphrahat's Demonstration VII; the Ephrem source cited by the record did not resolve, so 'our teachers' widens one author to the whole world."
+  }
+ ]
+}

@@ -45,8 +45,8 @@ text: >-
   may be one man's work. That is where a serious reader should press hardest.
 positions:
 - nearly all that has reached you from us comes from one family and one circle of friends
-- outside our leading circle, no woman's words survive. The words of a defeated opponent do not survive
-  either, save one in part
+- outside our leading circle, no woman's words survive. Most of our defeated opponents survive only inside
+  our own side's case against them, and only a few left words of their own
 - three named teachers are said to have shared one technical vocabulary. Even that claim is disputed.
   We cannot call it plain fact
 tensions:

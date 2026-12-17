@@ -95,7 +95,7 @@ description: 'The sacrament is God''s own promise joined to an element and recei
   carried by the bodily presence in the Supper.
 
   It lasts from 1519 to 1531, with a documented shift inside the world. In 1520 the logic was to abolish. In 1522
-  the question was pace. By 1530 the Mass is "retained." We hold no service order of our own.
+  the question was pace. By 1530 the Mass is "retained." Luther''s German Mass of 1526 sets out the service order.
 
   It grew from the refusal of the inherited system of seven sacraments and of the mass as a sacrifice. Papal pressure
   intensified it once the Babylonian Captivity was written, in the year of the bull. The movement''s own radicals

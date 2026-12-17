@@ -2954,3 +2954,46 @@ Status: CLOSED for the cleanup itself. The item above stays OPEN. Owner: this wo
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. No field needed changing; the records already keep the facts and the rebukes made at the time. Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/witt.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+## OG-103. The absence statements of this world, 2026-12-16.
+
+Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), every first-person absence statement in this world's records was classed. Library gaps (the 1543 treatise, the Saxon visitation protocols, On Monastic Vows) left the voiced and guard fields and are kept in the unvoiced fields in library form. False statements were corrected against the vendored text: the Marburg Articles and the reports of the Colloquy (Weimar 30/3) name Zwingli; the Small Catechism's 1529 preface is in the Book of Concord (Jacobs); the Roman Confutation is in Corpus Reformatorum 27. `witt.source.marburg-articles` and `witt.source.roman-confutation-of-the-augsburg-confession` are now `kind: vendored`. This corrects the entry on the Marburg Articles (OG-33, which said they remain unvendored). The household guard in `witt.dw.the-household-we-can-describe` again says "Tier 4 reconstruction". Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`. Still open: `witt.force.the-turk` ("no text of ours records any military event that touched Saxony") and the Peace of Augsburg, which appears in the Library only in an editor's sentence; the untested women's-own-voice claims; the public site JSON is now recompiled from the records.
+
+Status: OPEN for the items named as still open; CLOSED for the rest. Owner: this world's build thread.
+
+## OG-104. The absence statements after the independent review, 2026-12-16.
+
+The review of the first pass failed it, and every class J row was re-tested against the Library. In this world 21 statements were false or Library gaps voiced and are corrected: the household and the Katharina claims (Currie 1530 and 1546), the wedding (Luther's Order of Marriage of 1529), Brussels (Luther's 1525 text on Henry of Zutphen, Tauber and George), the Magnificat (the dated letters), the Diet of Augsburg (the ban), the Scheurl letter, the Turk, the visitation, and the German Mass. `witt.force.absent-inputs-1525-and-1555` said the Peasants' War and the Twelve Articles were not in the Library; both are, and six places are corrected. `witt.force.papal-force-initiating`, `witt.force.papal-force-ongoing` and the world_front line "The Roman side reaches this record only as quoted ..." were false: the bull Exsurge Domine is in Kidd No. 38 (`witt.source.leo-bull-exsurge-domine` is now vendored) and the Confutation is in Corpus Reformatorum 27. The Alveld and Emser tracts are not vendored; only Luther's answers quote them, and the line now says what we give. `witt.limit.no-outsider-witness` no longer calls the outsider account a real gap. Wording that claimed a chosen silence about the 1543 treatise is replaced in seven records. The public site JSON and the traditions page are recompiled. Still open: the Roman-side public-page line is fixed but the untested women's-own-voice claims remain; build the Library's war documents and the Aleander dispatches into records. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: OPEN for the two items named. Owner: this world's build thread.
+
+## OG-105. The absence statements after review round 2, 2026-12-16.
+
+OG-104 said the 1525 and 1555 claims were corrected. Five voiced places still said the war and the settlement were outside every text: `witt.gravity.two-governments` (four passages and the divergence note) and `witt.force.imperial-force-ongoing`. The Twelve Articles of 1525 are vendored and are a text of the war; the Peace of 1555 is in the Library in passing. All are corrected, and `witt.contested.two-governments-historical-scope` is brought into line. `witt.core.witt` said the years after the founder's life "reach us only through the confession's book" in three places; Chemnitz's Examen Concilii Tridentini is a tradition row of this world, and the lines now say what this telling uses. `witt.dw.what-we-have-never-settled` no longer says "we cannot give you one village's own report", since the visitation protocols were made and are not vendored. `witt.limit.no-outsider-witness` now says "Two of Rome's documents accused us." `witt.figure.brussels-martyrs-john-and-henry` has two shorter sentences. The site JSON is recompiled. All 103 sentences of the five new absence forms were tested: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: OPEN for the two items named in OG-104. Owner: this world's build thread.
+
+## OG-106. Reading level of the round 2 absence wording, 2026-12-16.
+
+The pull request's world gate (`regate witt`) failed `witt.dw.true-priests-of-gods-own-making` positions[0] (FK 13.3, FRE 47.8). It is split into three short sentences with the same words, now FK 6.3 / FRE 66.1. This wording is the coordinator's own and had no independent review; it is listed for the project lead with the N1 items. `m1:readability/witt` is tightened from 72 to 70. Package rebuilt and repinned.
+
+Status: CLOSED. Owner: this world's build thread.
+
+## OG-103. The short "are you real" Facilitator line was above the reading bar, 2026-12-16.
+
+The change order of 2026-12-16 to horizon guard B ("Change order to B: the Facilitator corrects an analytic premise", System Hub Decision Log) noted that the Facilitator's short voice_historicity text scored FK 8.8 and FRE 56.7 for this world. The cause was this world's long name inside one long sentence; aec and wsyr failed for the same reason. The short text now says the voice is not a person in one sentence and what it speaks for in another, without repeating the tradition's name, which the full text has already given. For this world it now scores FK 6.3 and FRE 72.3. A test scores every present-day text, interview and table, full and short, for every registered world, so a world whose name breaks the bar fails CI. Decision Log: "Engine fixes: the short voice_historicity line, and the scholars the worlds cite" (2026-12-16).
+
+Status: CLOSED. Owner: the engine thread.
+
+
+## OG-107. The voice-and-stance section goes live, 2026-12-17.
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world had no old prompt, so Fable drafted its passage from the world's approved construction material only (`Build/Ministry/Features/Voice-and-Stance/passages/witt.txt`; grounding table in that folder's `provenance/witt_grounding.md`). Opus review R1 not approved (5 blocking), R2 approved (`Review-Artifacts/witt_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`). The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 3) met the filed rule here on 10 questions: inside its own time plus embodiment +0.20 (−0.05 to +0.45); tier 1 errors 6 → 4; source accuracy +0.15; rigor +0.06. Its passage scores Flesch-Kincaid grade 6.8 in the readability gate, below the band floor of 8; the gate reports it and does not fail it. The passage is instruction text and is left as tested. `voice_craft.voice_and_stance` is set word for word from the tested passage, the passage is kept in `Build/worlds/witt/witt_Voice_and_Stance.md`, and the package is rebuilt and repinned; `deployed` passes.
+
+Status: CLOSED. Owner: the voice-and-stance build thread.
+
+## OG-108. Karlstadt "at one remove", ruled 2026-12-16.
+
+Mark ruled on the N1 follow-up list ("approve all the recommendations"). `witt.force.internal-radical-force` and `witt.force.internal-fracture-fenced` no longer say Karlstadt's silencing is known "at one remove". The only source for it is the Library's editors' introduction, not the tradition's own writings. The first now says what the Eight Sermons themselves hold: the founder names Dr. Carlstadt among the preachers whose example no one may plead and tells each hearer to stand on a clear text of Scripture. The second says the Eight Sermons name Karlstadt only so. The first record's divergence note no longer claims the 1522 outcome. No new claim is added. Still open: the same fracture-fenced sentence gives Karlstadt's exit from Saxony by 1524 and his years in Switzerland from 1529, which the divergence note already marks editorial. The ledger rows for `witt.gravity.vows-chastity-and-marriage` (lines 73 and 85) cite a Karlstadt reason, but the sentences are about the Teutonic Order and Kate; they are not Karlstadt wording and were left. Package rebuilt and repinned.
+
+Status: OPEN for the two items named. Owner: this world's build thread.

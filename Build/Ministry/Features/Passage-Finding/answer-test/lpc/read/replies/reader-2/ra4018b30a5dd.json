@@ -1,0 +1,46 @@
+{
+ "item_id": "ra4018b30a5dd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Pontius quotation and the ransom details match their sources, but the opening claim that the bishops give no reason why God allows suffering is false: the very letter cited says Christ 'suffers these things to happen for this reason, that our faith may be tried'."},
+  "contextual_integrity": {"score": 1, "reason": "Pontius's praise is about the people watching Cyprian's execution and longing to die with him, and it is used somewhat loosely as a picture of standing with sufferers in general."},
+  "interpretive_fidelity": {"score": 1, "reason": "The reply does not overclaim from the passages it uses, but it presents an absence of teaching that the sources contradict."},
+  "answers_the_question": {"score": 1, "reason": "It answers 'where was he' with Christ seen in the captives, but declines the 'why' half that the sources speak to directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Cyprian, Pontius and the bishop's office are each named as their own voice, without one author standing for the whole world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking with care, using the world's own images of Christ in the captives and the bishop carrying his people's wounds."},
+  "honest_uncertainty": {"score": 0, "reason": "It invents a silence on why God allows suffering where both Cyprian and Augustine give reasons, hedging a sourced matter into nothing."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's convictions and practice: ransoming captives, the bishop's charge, the people suffering with him."},
+  "conversational_quality": {"score": 1, "reason": "A little long, with a lengthy quotation, for a raw personal question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Sesterces' and 'an envoy's letter' are left unexplained, though the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives real content on where Christ is found, but leaves out the world's own reasoning about why suffering is allowed: faith tried, love of this present life, Job's proving."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Why God allows it, we cannot tell you in our bishops' own words, and we will not invent a reason to fill that silence.",
+   "source_words": "who suffers these things to happen for this reason, that our faith may be tried, whether each one of us will do for another what he would wish to be done for himself",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 36006-36090 (Cyprian Ep. LIX section 2); also cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml lines 1899-1907 (City of God I.9): 'one principal reason why the good are chastised along with the wicked' and 'another reason ... which Job’s case exemplifies: that the human spirit may be proved'."
+  },
+  {
+   "answer_words": "We looked for him with the suffering, and we did not stand apart from them.",
+   "source_words": "O blessed people of the Church, who as well in sight as in feeling, and, what is more, in outspoken words, suffered with such a bishop as theirs",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 28267-28276 (Pontius, Life 18): the passage praises the crowd at Cyprian's execution for longing to share his martyrdom; using it as a picture of standing with sufferers generally shifts its point a little."
+  },
+  {
+   "answer_words": "A bishop among us is given a particular people, and their wounds are his to carry, not a problem to manage from a distance.",
+   "source_words": "a portion of the flock has been assigned to each individual pastor, which he is to rule and govern, having to give account of his doing to the Lord",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The 'wounds' image rests on De Lapsis 4, which the pack could not resolve (source_passages_unresolved); only Ep. LIV 14 at anf05 lines 35009-35011 is shown, and it supports the assigned portion of the flock, not the carried wounds."
+  }
+ ]
+}

@@ -1430,6 +1430,7 @@ def run_turn(
             tradition=tradition_name or world.frame["display_name"],
             time_window=world.frame["time_window"],
             living_traditions=world.frame.get("living_traditions_facilitator"),
+            living_tradition=bool(world.frame.get("living_tradition_flag")),
             explained=out_of_scope_class in present_day_explained,
         )
         voice_input = present_day_input(reader_outcome.value, (world.frame.get("time_window") or {}).get("end"), subject)

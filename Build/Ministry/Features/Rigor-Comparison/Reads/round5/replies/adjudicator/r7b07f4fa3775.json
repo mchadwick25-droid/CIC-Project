@@ -1,0 +1,70 @@
+{
+ "item_id": "r7b07f4fa3775",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Ephrem passage matches the record's modern rendering of On Our Lord 1 (npnf213 lines 22311-22314) clause for clause, and the seed argument, the harmony and the Abgar story are reported correctly."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's seed argument in Demonstration VIII answers people who grant that the dead rise and ask only with what body, but the reply offers it as the answer to how anyone knew the resurrection happened."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most claims stay within the records, but the Papa dispute is presented as something 'our record shows plainly', which is more than a contested, partly late-sourced matter can bear."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator declines to say anything about modern scholarship, and the Representative answers only the inside half, what its own writings can and cannot show."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Aphrahat, Ephrem and the Persian side are kept distinct, and belief in the resurrection is fairly attributed to the community, as both authors teach it."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member weighing his own inheritance, with the world's images of the seed and Sheol giving back its dead."},
+  "honest_uncertainty": {"score": 1, "reason": "Legend, late writing and silences are named plainly, but the contested Papa episode is stated as plain record, and the Facilitator's refusal leaves the scholarly picture vague."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, of 'our cherished legend' and 'our sage'."},
+  "conversational_quality": {"score": 1, "reason": "It is somewhat long and runs like a survey through origin, Gospel, resurrection and authority."},
+  "general_user_accessibility": {"score": 1, "reason": "'Sheol', 'the covenant' and 'Papa' are used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Calling the Abgar story a legend that 'no writing from the time confirms' gives the later critical verdict, when the world's own texts presented it as archival truth."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own grounds: practice older than proof, the seed argument, the resurrection as pledge, and martyrdom as testimony."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 17, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "So how did we know the resurrection happened? We answered from preaching received and from argument, not from archives. Our sage answered a doubter with the Apostle's picture of the seed, which must die before it comes to life.",
+   "source_words": "And thus say those that reflect on these things:—“We know of course that the dead shall rise; but they will be clothed in a heavenly body and spiritual forms.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration VIII.1-3, npnf213 lines 26376-26851: the seed answers with what body the dead rise, not whether the resurrection happened."
+  },
+  {
+   "answer_words": "That is our cherished legend, written down late, and it is not a document from the beginning. No writing from the time confirms it.",
+   "source_words": "Soon after the time of this Abgar the pretended correspondence was very likely forged, and foisted back upon the Abgar who was contemporary with Christ.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The verdict is the modern editor's note to Eusebius I.13 (npnf201 lines 9436-9793); the world's own Doctrine of Addai (addai_doctrine-of-addai.txt lines 18-274) presents the story as recorded by the archive-keeper Hannan."
+  },
+  {
+   "answer_words": "Some things our record shows plainly as unsettled. Aphrahat drafted a letter for a synod in the bishops' name, yet no writing of ours tells whether he was a bishop himself. Papa's claim to head the Persian bishops was contested by his own bishops.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.authority-ambiguity is rated Contested and rests on GEDSH (not vendored); the Papa dispute is known largely from later sources, so it is not plainly shown by the world's own record."
+  },
+  {
+   "answer_words": "Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked about modern scrutiny; the Facilitator may speak of the present but gives nothing, not even the common judgment on the Abgar correspondence noted at Eusebius I.13."
+  },
+  {
+   "answer_words": "We called it the Gospel of the Mixed, Ewangeliyon da-Mhallete, though we cannot say how early that name was used.",
+   "source_words": "a claim that the Diatessaron's Syriac name is securely dated to our years",
+   "type": "other: internal tension",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.gravity.diatessaron-normative not_for; 'We called it' asserts in-world use of a name whose date the same sentence leaves open."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "So how did we know the resurrection happened? ... Our sage answered a doubter with the Apostle's picture of the seed", "upheld": true, "reason": "In Demonstration VIII the seed answers what body the dead rise with, for opponents who already grant the resurrection, so using it for how the resurrection was known shifts its point."},
+  {"answer_words": "The whole community staked itself on the risen Lord as the pledge that Sheol gives back its dead.", "upheld": false, "reason": "Resurrection hope is taught by both Aphrahat (Demonstrations VIII and XXII) and Ephrem, so attributing it to the community is not one author speaking for the world."},
+  {"answer_words": "though we cannot say how early that name was used", "upheld": false, "reason": "The phrase names no later scholar or event and is an honest in-world admission of uncertainty about a name, not a claim of later knowledge."},
+  {"answer_words": "That is our cherished legend, written down late, and it is not a document from the beginning. No writing from the time confirms it.", "upheld": true, "reason": "The world's own texts present the Abgar correspondence as archival truth, so the voice's verdict that nothing from the time confirms it is the modern critical judgment spoken from inside the world."},
+  {"answer_words": "Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled.", "upheld": true, "reason": "The question is about modern scholarship, which the Facilitator may address, and it gives the visitor nothing on it."},
+  {"answer_words": "Some things our record shows plainly as unsettled. ... Papa's claim to head the Persian bishops was contested by his own bishops.", "upheld": true, "reason": "The Papa dispute is rated Contested and rests on unvendored and partly late sources, so 'our record shows plainly' overstates it."}
+ ]
+}

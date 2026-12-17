@@ -816,6 +816,13 @@ VOICE_CRAFT_WORD_CEILING_BY_WORLD = {
 }
 
 
+# The voice-and-stance passage is its own section with its own ceiling, not
+# part of the four-field budget above: it is the world's whole standing
+# passage on how it speaks and where it stands. The three passages first
+# measured in the prompt ran 1,715 to 2,946 words.
+VOICE_AND_STANCE_WORD_CEILING = 3000
+
+
 def voice_craft_prompt_parts(rec: dict) -> list[str]:
     """The voice_craft fields that compile into every turn's prompt, as the
     texts the word budget counts."""
@@ -854,6 +861,12 @@ def gate_voice_craft_prompt_budget(records, fleet, registry) -> list[str]:
                 f"{rid}: identity+guard+flavor_notes+characteristic_concerns total "
                 f"{total_words} words, above the ceiling of {ceiling} "
                 "(this compiles into every turn's own prompt - see build_prompt())"
+            )
+        stance_words = len((rec.get("voice_and_stance") or "").split())
+        if stance_words > VOICE_AND_STANCE_WORD_CEILING:
+            findings.append(
+                f"{rid}: voice_and_stance is {stance_words} words, above its ceiling of "
+                f"{VOICE_AND_STANCE_WORD_CEILING} (it compiles into every turn's own prompt - see build_prompt())"
             )
     return findings
 
@@ -1756,6 +1769,57 @@ def gate_horizon(records, fleet, registry) -> list[str]:
                 findings.append(f"{rid}.{field}: guard text uses the build's own words ({named}); "
                                 "write the limit in plain words, and move a pointer to another record into retrieval.prefer_instead")
     return findings
+
+
+def gate_absence_voiced(records, fleet, registry) -> list[str]:
+    """A voiced or guard field never says, in the first person, that the
+    tradition holds nothing of a work the world's corpus map lists with a
+    vendored file. A work truly lost may be voiced in the tradition's own
+    terms ("has not come down to you"); a gap in the Library never is
+    (engine.m1.absence). NOT registered in GATES, for the reason
+    gate_retrieve_when_questions gives: registering it would stale every
+    pinned package. engine/m9/enforce.py calls it under its own key."""
+    from .absence import absence_statements, census_id_for, file_naming, named_rows, names_claimed_absent, window_for
+
+    census_id = census_id_for(records, registry)
+    window = window_for(records, registry)
+    findings = []
+    for rid, r in sorted(voiced_records(records).items()):
+        rtype = r.get("record_type")
+        if rtype == "fleet_voice":
+            continue
+        fields = [(f, _voiced_texts(r, f)) for f in horizon_fields(rtype) + list(_EVIDENCE_RIDERS.get(rtype, ()))]
+        for field, texts in fields + _guard_texts(r):
+            for text in texts:
+                for sentence, context in absence_statements(text):
+                    advice = ("a gap in the Library is not the tradition's own absence: move it to an unvoiced field, "
+                              "or correct the claim against the file")
+                    for row, shared in named_rows(census_id, context, need=2, window=window, own=sentence)[:1]:
+                        findings.append(
+                            f"{rid}.{field}: says in its own voice that the tradition holds no work that the corpus map lists "
+                            f"({row['source_file']}; shared: {', '.join(shared)}) - {sentence!r}; {advice}")
+                    for name in names_claimed_absent(sentence):
+                        if (file := file_naming(census_id, name)):
+                            findings.append(f"{rid}.{field}: says no text names {name}, but {file} does - {sentence!r}; {advice}")
+    return findings
+
+
+def gate_unvendored_but_mapped(records, fleet, registry) -> list[str]:
+    """A source record marked `kind: unvendored` names no work that the
+    world's corpus map lists with a vendored file (engine.m1.absence). A
+    record for modern in-copyright scholarship is left alone: a different
+    edition of the same title is a different work. NOT registered in GATES
+    (see gate_absence_voiced); engine/m9/enforce.py calls it."""
+    from .absence import census_id_for, unvendored_matches
+
+    census_id = census_id_for(records, registry)
+    return [
+        f"{rid}: marked kind: unvendored, but the corpus map lists {row['source_file']} for this work "
+        f"(shared title words: {', '.join(shared)}); point the record at the file and mark it vendored, or say what differs"
+        for rid, r in sorted(records.items())
+        if r.get("record_type") == "source" and r.get("kind") == "unvendored"
+        for row, shared in unvendored_matches(census_id, r)[:1]
+    ]
 
 
 def gate_question_ending(records, fleet, registry) -> list[str]:

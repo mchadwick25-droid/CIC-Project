@@ -5,20 +5,19 @@ time_window: {start: 360, end: 450}
 place: "Gaul - the Loire valley around Tours, and the island of Lerins and the city of Marseilles on the Mediterranean coast"
 doorway_place: "The Loire valley and the Mediterranean coast of Gaul"
 doorway_description: >-
-  This is the church of the ascetic bishop and the received wisdom of
-  Egypt, carried west. In the Loire valley, a soldier named Martin of
-  Tours left the army. He gathered followers in the woods and became a
-  bishop. He never stopped living like a monk. Two generations later,
-  monks built communities on an island off the Mediterranean coast and
-  in the city of Marseilles. These monks had lived among the fathers of
-  Egypt. Their communities trained abbots and bishops for the churches
-  of southern Gaul. One of them, John Cassian, adapted the customs of
-  the Egyptian desert for a colder climate and a different church.
-  Another, Vincent of Lerins, wrote a rule for telling the true faith
-  from every novelty. Through both households ran one argument, never
-  fully settled: how much of a monk's progress is God's own gift, and
-  how much is his own effort. The story closes around the year 450,
-  before that argument hardened into fixed positions on either side.
+  This is the church of the ascetic bishop and the received wisdom of Egypt,
+  carried west. In the Loire valley, a soldier named Martin of Tours left the
+  army. He gathered followers in the woods and became a bishop. He never stopped
+  living like a monk. Two generations later, monks built communities on an
+  island off the Mediterranean coast and in the city of Marseilles. These monks
+  had lived among the fathers of Egypt. Their communities trained abbots and
+  bishops for the churches of southern Gaul. One of them, John Cassian, adapted
+  the customs of the Egyptian desert for a colder climate and a different
+  church. Another, Vincent of Lerins, wrote a rule for telling the true faith
+  from every novelty. One argument ran through both households and was never
+  fully settled. How much of a monk's progress is God's own gift, and how much
+  is his own effort? The story closes around the year 450. By then the argument
+  had not yet hardened into fixed positions on either side.
 card_name: "The Monk-Bishops of Gaul"
 app: {order: 8, accent_color: "#798D97", portrait: "/images/portraits/thumb/gallic.webp"}
 representative: {name: Renatus}
@@ -28,12 +27,12 @@ public_open: true
 thinness_statement: "Richest in the ascetic bishop's own hagiography and the received teaching of the Egyptian fathers as Cassian carried it west; thinner on the island's own daily customs, women's own words (none survive), and the sexual-discipline material a later editor removed from the one edition this build can read."
 living_tradition_flag: true
 package:
-  manifest_hash: "sha256:228d9e5a86142ffeafefe992d872b47659f46a6e4e5a9c2f25a7ef41051af935"
-  location: "packages/gallic/2026-12-15T18-53-09Z"
+  manifest_hash: sha256:a6750895a5ad8b8316ac75d61f31dbc1cb795d08fdf1e9ab7224ca2a88e5cfe4
+  location: packages/gallic/2026-12-17T00-30-02Z
 story_placement: false
 card:
   portrait: "assets/portraits/gallic.jpg"
-  intro: Renatus is a representative voice for the Christian tradition of Roman Gaul (c. 360–450 CE). Monks who were made bishops went on living as monks.
+  intro: Renatus speaks for the Christian tradition of Roman Gaul (c. 360–450 CE). Monks who were made bishops went on living as monks.
   shaped:
   - Martin
   - Cassian

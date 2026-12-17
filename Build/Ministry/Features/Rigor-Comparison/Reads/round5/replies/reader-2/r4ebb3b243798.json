@@ -1,0 +1,62 @@
+{
+ "item_id": "r4ebb3b243798",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (baptism called illumination, Gregory's study under Origen at Caesarea) match the passages."},
+  "contextual_integrity": {"score": 2, "reason": "Gregory's account is kept at Caesarea and marked as one gifted pupil's road, not the ordinary catechumen's."},
+  "interpretive_fidelity": {"score": 1, "reason": "It puts the project's five-stage formation scheme ('catechesis, purification, illumination, knowledge and wisdom') inside pre-baptismal teaching as something 'our teachers set out', though no passage gives that sequence, and it clashes with illumination as baptism a paragraph later."},
+  "answers_the_question": {"score": 2, "reason": "It gives a step-by-step path (faith, instruction, baptism, the Eucharist) straight away."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It separates Gregory's elite road from the ordinary path and limits the picture to those the written sources reach."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but stiff, built from 'not X but Y' glosses taken from term records rather than the world's own scenes."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the road is shown only for those the written sources reach."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('A person joined us', 'We called it')."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized and direct for a step-by-step question."},
+  "general_user_accessibility": {"score": 1, "reason": "A run of Greek terms (pistis, katechesis, photismos, eucharistia) comes in quick succession, and 'Logos' is never explained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'not a ceremony announcing a choice already made' answers a later view of baptism, using the project's lexicon words rather than the world's."},
+  "depth_score": {"score": 1, "reason": "It leaves out the one concrete source on the process: Origen's account of souls tested and taught in private, sorted into classes, and of appointed persons inquiring into candidates' lives."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Our teachers set formation out in steps - catechesis, purification, illumination, knowledge and wisdom - as real, active work done one stage at a time.",
+   "source_words": "Formation is a real turning of the whole person toward a share in the divine life. It is active work, done step by step. The steps are catechesis, purification, illumination, knowledge, and wisdom.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation description (project-authored); no source passage in the pack sets out this five-step sequence. Placed in the katechesis paragraph, it makes a lifelong school progression look like the pre-baptismal course."
+  },
+  {
+   "answer_words": "We called it photismos, illumination, so to be baptized was to be enlightened.",
+   "source_words": "This work is variously called grace, χάρισμα and illumination, and perfection, and washing",
+   "type": "other (internal inconsistency: 'illumination' is a stage inside catechesis above but baptism here)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Paedagogus I.6, lines 19262-19924"
+  },
+  {
+   "answer_words": "It was staged and tested, and it ran over a long time",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf04 Contra Celsum III.51, lines 44833-44868, supports staged and tested, but nothing in the pack gives the length"
+  },
+  {
+   "answer_words": "which was a real crossing, in the body, into the new life, not a ceremony announcing a choice already made",
+   "source_words": "Not a ceremony announcing a choice already made. A real crossing, in the body, into the new life.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "alx.term.baptism plain_meaning, a project lexicon gloss aimed at a later false friend, repeated word for word in the voice"
+  },
+  {
+   "answer_words": "Next came katechesis, the teaching given to those preparing for baptism. It was staged and tested",
+   "source_words": "privately forming one class of those who are beginners, and are receiving admission, but who have not yet obtained the mark of complete purification; and another of those who have manifested to the best of their ability their intention ... and among these there are certain persons appointed to make inquiries regard ing the lives and behaviour of those who join them",
+   "type": "other (thin where the source is specific: the classes and the inquiry into lives are left out)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf04 Contra Celsum III.51, lines 44833-44868"
+  }
+ ]
+}

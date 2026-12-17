@@ -1,0 +1,29 @@
+{
+ "item_id": "G036",
+ "reader": "R2",
+ "work": "Life of Augustine",
+ "section_heading": "",
+ "text_before": "in the church incessantly, vigorously and powerfully, with a clear mind and sound judgment. With all the members of his body intact, 142 SANCTI AUGUSTINI VITA incolumis, integro aspectu atque auditu, et, ut scriptum est,4 nobis astantibus et videntibus et orantibus, dormivit cum patri- bus suis, enutritus in bona senectute: et nobis coram pro eius commendanda corporis depositione, sacrificium Deo oblatum 5 est, et sepultus est. Testamentum nullum fecit, quia unde faceret pauper Dei non habuit. Ecclesiae bibliothecam omnes- que codices diligenter posteris custodiendos semper iubebat. Si quid vero ecclesia vel in sumptibus, vel in ornamentis hab- uit, fidei presbyteri, qui sub eodem domus ecclesiae curam gere- 10 bat, dimisit. Nee suos consanguineos, vel in proposito vel extra constitutes, in sua vita et morte vulgi more tractavit. Quibus cum adhuc superesset, id si opus fuit quod et ceteris erogavit, non ut divitias haberent, sed ut aut non aut minus egerent.",
+ "passage": "Clerum sufficientissimum, et monasteria virorum ac 15 feminarum continentibus cum suis praepositis plena Ecclesiae dimisit, una cum bibliotheca et libris tractatus vel suos vel aliorum sanctorum habentibus, in quibus dono Dei qualis quan- tusque in Ecclesia fuerit noscitur, et his semper vivere a fideli- bus invenitur. luxta quod etiam secularium [quidam] poeta 20 iubens quo sibi tumulum mortuo in aggere publico collocarent, programmate fixit, dicens, Vivere post obitum vates vis nosse viator? Quod legis ecce loquor, vox tua nempe mea est.5 Et in suis quidem scriptis ille Deo acceptus et carus sacerdos, 25 quantum lucente veritate videre conceditur, recte ac sane, fidei, spei et caritatis Catholicae Ecclesiae vixisse manifestatur, 2 et videntibus et orantibus om. EJhn cum eo pariter orantibus H edd. LMNOPbcdegjklmopqr om. cum eo pariter dormivit] -fin pace H, obdormivit CDF edd 3 et nutritus DFJ, enutritus om. N 5 sepultus est]+vixit autem annis LXXVI in clericatu vero vel episcopa- tu annis ferme XL H 10 dimisit] hie disinit J 12 dum BCDE* FGH edd., quibusdam E 15 continentium E Sal., contin// F 16 bibliothecis libros et tracatus BCD*EFGH edd., libris D 18 in his BCDEFG edd 19 quidam] BCDEFGH edd., om. A poetarum B edd 20 suis iubens CDEFH edd., sui G 21 programmate] ABDEG Hbcdeghjkmnop, pragrammate r, programatice F, epigrammate C, pro epigrammate p* edd finxit G edd 22 vatem BCDEFGH edd 24 acceptus est carus A LIFE OF SAINT AUGUSTINE 143 with sight and hearing unimpaired, while we stood by and watched and prayed, \"he slept with his fathers,\" as it is written, \"well-nourished in a good old age.\" And in our presence, after a service was offered to God for the peaceful repose of his body, he was buried. He made no will, because as a poor man of God he had nothing from which to make it. He re- peatedly ordered that the library of the church and all the books should be carefully preserved for future generations. Whatever the church had in the way of possessions or orna- ments he left in charge of his presbyter, who had the care of the church building under his direction. Neither in life nor death did he treat his relatives according to the general cus- tom, whether they observed his manner of life or not.",
+ "text_after": "But while he was still living, whenever there was need he gave to them the same as he gave others, not that they should have riches, but that they might not be in want, or at least might be less in want. He left to the Church a fully sufficient body of clergy and monasteries of men and women with their con- tinent overseers, together with the library and books contain- ing treatises of his own and of other holy men. By the help of God, one may find therein how great he was in the Church and therein the faithful may always find him living. Where- fore also a secular poet, who directed that a monument be erected to himself in a public place after his death, composed this as an inscription, saying: Wouldst know that poets live again, O traveller, after death? These words thou readest, lo, I",
+ "proposal": {
+  "speaker": "Possidius",
+  "setting": {
+   "said_by": "Possidius",
+   "occasion": "Possidius's account of Augustine's death and burial"
+  },
+  "claim": "The passage shows that Possidius says Augustine died with sight and hearing unimpaired while others stood by and prayed."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

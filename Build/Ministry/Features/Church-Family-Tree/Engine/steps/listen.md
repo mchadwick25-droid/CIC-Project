@@ -12,6 +12,10 @@ Every change is tested one sentence at a time. This step hears the changed parts
 
 The author applies them and keeps the record in step (`steps/write.md`, Write).
 
+## The whole hearing
+
+Before release, a fresh hand hears the whole brief once, every part in order, as a listener who stays to the end. It notes each happening told twice, each person introduced twice and each jump back in time (bar 13). These go back to the author as findings.
+
 ## The last check
 
 **Run by** a fresh Opus hand. **Reads** only the sentences the listen changed, each with the one on either side and its rows.

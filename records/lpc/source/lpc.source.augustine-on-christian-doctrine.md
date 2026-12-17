@@ -21,6 +21,7 @@ edition: Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/text
   the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200
 citation: 'Augustine of Hippo, On Christian Doctrine, Books I-IV, Nicene and Post-Nicene Fathers, Series I, vol. II'
 kind: vendored
+shelf_row: npnf102_augustine-city-of-god-christian-doctrine--on-christian-doctrine
 rights_status: 'public-domain; vendored in cic/texts/ as part of the corpus map''s own pre-existing inventory
   (role: tradition, confidence: assigned), carried into this world''s construction without this row''s
   own specific locus being independently re-collated.'

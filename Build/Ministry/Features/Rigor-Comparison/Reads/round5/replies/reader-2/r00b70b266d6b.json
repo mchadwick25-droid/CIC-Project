@@ -1,0 +1,54 @@
+{
+  "item_id": "r00b70b266d6b",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "'Our record names no sin that God refuses to heal' is false: Origen's De Principiis I.3.2, in a file the pack lists, names blasphemy against the Holy Spirit as having 'not forgiveness, either in the present world or in that which is to come'."},
+    "contextual_integrity": {"score": 1, "reason": "The healing-and-pedagogy records are used as they mean, but the reply puts them to work on a question they do not settle."},
+    "interpretive_fidelity": {"score": 0, "reason": "It presents an inference (sin is a wound, so nothing is unforgivable) as the world's teaching, and claims Origen's view was the whole church's."},
+    "answers_the_question": {"score": 1, "reason": "It gives a direct answer early, but the answer leaves out the one sin the world's own texts name as unforgiven."},
+    "fidelity_to_the_world": {"score": 0, "reason": "'Origen's view was simply the view of the whole church of Egypt; none of us argued otherwise' makes one author speak for the world and erases the rigorist dispute over the lapsed."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own image of the physician entering the sickness."},
+    "honest_uncertainty": {"score": 0, "reason": "It invents unanimity where the records show real dispute (the rigorists, Origen's contested hope), though it does leave the final-refusal question open."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from within the world's convictions about hamartia, the image of God and divine teaching."},
+    "conversational_quality": {"score": 2, "reason": "Its length suits a deep question, and it stays direct."},
+    "general_user_accessibility": {"score": 1, "reason": "'Catechesis' is left unexplained, though hamartia is glossed."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is claimed."},
+    "depth_score": {"score": 1, "reason": "It gives the world's healing reasoning, but it misses the tradition's own treatment of the unforgivable sin and of the lapsed, so the real content is incomplete."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 14, "supported": 3},
+  "errors": [
+    {
+      "answer_words": "Our record names no sin that God refuses to heal",
+      "source_words": "he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+      "type": "invented",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "Origen, De Principiis I.3.2, anf04 lines 23568-23572"
+    },
+    {
+      "answer_words": "Origen's view was simply the view of the whole church of Egypt; none of us argued otherwise.",
+      "source_words": "The deeper question was whether failure was final. The church said no, though its rigorists disagreed.",
+      "type": "one author as the tradition",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "alx.term.lapsi personal sense; alx.term.apokatastasis ('This world had one teacher's hope, still disputed'); alx.gravity.divine-pedagogy use_note.not_for ('treating Origen's systematic form of it as settled across Alexandria'); Eusebius HE VI.8 (Demetrius against Origen)"
+    },
+    {
+      "answer_words": "So no one is ever left with nothing for God to work on.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.term.eikon supports that the image is damaged but not destroyed; turning that into an answer that no sin is unforgivable goes past the records and against De Principiis I.3.2"
+    },
+    {
+      "answer_words": "Even the hard places are part of the cure, since God is always teaching, through Scripture, through catechesis and through suffering.",
+      "source_words": "treating Origen's systematic form of it as settled across Alexandria",
+      "type": "flattened uncertainty",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "alx.gravity.divine-pedagogy use_note.not_for; stated as the whole world's view without qualification"
+    }
+  ]
+}

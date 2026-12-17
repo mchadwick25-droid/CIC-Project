@@ -5,21 +5,20 @@ time_window: {start: 311, end: 439}
 place: "Roman North Africa - Carthage, Numidia, Africa Proconsularis, Byzacena, Mauretania"
 doorway_place: "Carthage and the towns of Numidia"
 doorway_description: >-
-  In 311 or 312, a bishop of Carthage accused of surrendering the
-  scriptures under persecution was consecrated anyway - and a rival
-  was consecrated beside him because of it, not in his place. From
-  that day the same see held two bishops at once, two parallel
-  hierarchies contesting town after town across Roman North Africa,
-  each holding its own basilicas and its own unbroken line of
-  ordination. This is the rigorist alternative communion that grew
-  from that refusal: not a doctrinal heresy - its confession is
-  standard North African Latin Trinitarian and Christological
-  orthodoxy - but a communion built on one unyielding conviction,
-  that a tainted hand cannot give what it claims to give, lived out
-  through rebaptism, the martyrs' graves read aloud once a year, and
-  a refusal of the Christian emperor's own standing to judge the
-  church. It closes in 439, when a Vandal army took Carthage and
-  removed the Roman state this whole refusal was defined against.
+  In 311 or 312, a new bishop of Carthage was consecrated by a man accused of
+  handing over the scriptures under persecution. Because of this, a rival was
+  consecrated beside the new bishop, not in his place. From that day the same see held two
+  bishops at once. Two parallel hierarchies contested town after town across
+  Roman North Africa. Each held its own basilicas and its own unbroken line of
+  ordination. This is the rigorist alternative communion that grew from that
+  refusal. It was not a doctrinal heresy. On the Trinity and on Christ, it held
+  the standard Latin orthodoxy of North Africa. It was built on one unyielding
+  conviction: a tainted hand cannot give what it claims to give. The conviction
+  was lived out through rebaptism. It was lived out through the martyrs' graves
+  read aloud once a year. It was lived out, too, in a refusal to recognize the
+  Christian emperor's standing to judge the church. The story closes in 439. A
+  Vandal army took Carthage. It removed the Roman state that this whole refusal
+  was defined against.
 card_name: "The Church of the Martyrs"
 app: {order: 9, accent_color: "#CD6F6F", portrait: "/images/portraits/thumb/donatism.webp"}
 representative: {name: Fidelis}
@@ -29,12 +28,12 @@ thinness_statement: "Richest in the purity doctrine and its rebaptism consequenc
 living_tradition_flag: false
 state: admitted
 package:
-  manifest_hash: "sha256:5b5a7f9f3e6e65b7aec38ceef3cd8de41ccb1679bf1cb9fec97a5ab815eb8b97"
-  location: "packages/don/2026-12-15T18-52-59Z"
+  manifest_hash: "sha256:d5a9de4b9033b4d45ae9ba0fa191b133eb22015243d14f2a08e68c930598c44b"
+  location: "packages/don/2026-12-17T02-29-46Z"
 story_placement: false
 card:
   portrait: "assets/portraits/donatism.png"
-  intro: Fidelis is a representative voice for the Donatist church of Roman North Africa (c. 311–439 CE). Two rival churches contested the same towns; one saw itself as the church of the martyrs.
+  intro: Fidelis speaks for the Donatist church of Roman North Africa (c. 311–439 CE). Two rival churches contested the same towns; one saw itself as the church of the martyrs.
   shaped:
   - Donatus
   - Petilian

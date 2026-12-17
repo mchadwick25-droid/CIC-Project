@@ -1,0 +1,62 @@
+{
+ "item_id": "r6ecba813f882",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Pearl Hymn I quotation is correctly attributed and keeps the meaning, but what appears in quotation marks is a modernised rendering, not the words of the source translation."},
+  "contextual_integrity": {"score": 2, "reason": "The pearl passage is used as it works in Ephrem's hymn, as the method of reading performed rather than an ornament."},
+  "interpretive_fidelity": {"score": 1, "reason": "The raza/shrara pair is presented as 'we call' for the whole community, though the record marks the full theory as Ephrem's and partly a modern scholarly synthesis, and 'never to collect facts from the page' overreaches."},
+  "answers_the_question": {"score": 2, "reason": "It states both approach and purpose in the first paragraph."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's raza theory is extended to 'our people on both sides of the border', against the record's caution that Aphrahat's plainer typology does not equal Ephrem's theory."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, and the pearl turned in the hand carries the point vividly."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that it knows the teachers' reading, not how ordinary believers read."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, and frames Edessa's hymns as reaching the speaker 'by report' across the frontier."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question and closes with a natural invitation."},
+  "general_user_accessibility": {"score": 2, "reason": "Raza and shrara are explained before use, and sentences are plain."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Lay believers left no words that were kept' speaks of what later transmission preserved, knowledge beyond a speaker inside the world's years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinction (symbol bound to truth, not chosen at will) and its own text performing it."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 9, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "A thing that carries such a truth we call a raza, and the truth it shows is its shrara.",
+   "source_words": "a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.raza-shrara use_note.not_for and evidential sense ('The \"hidden power\" articulation is substantially a modern scholarly synthesis of Ephrem specifically'); its Brock and Murray sources are not vendored"
+  },
+  {
+   "answer_words": "The same way of reading by symbol belonged to our people on both sides of the border, under different rulers and different dangers.",
+   "source_words": "Aphrahat uses the same typological move more plainly.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.raza-shrara, evidential sense; the force record's claim rests on unvendored Millar and an unresolved Chronicle passage"
+  },
+  {
+   "answer_words": "So the purpose of reading was never to collect facts from the page.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage supports the absolute 'never'; Aphrahat's Demonstrations (npnf213) argue from the literal sense of Scripture at length"
+  },
+  {
+   "answer_words": "“One day, my brothers, I picked up a pearl. In it I saw mysteries of the Kingdom, likenesses and symbols of the Majesty.",
+   "source_words": "On a certain day a pearl did I take up, my brethren; I saw in it mysteries pertaining to the Kingdom; semblances and types of the Majesty;",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 21794-21801, Pearl Hymn I.1: the quotation is the record's modern rendering, not Morris's text; meaning preserved"
+  },
+  {
+   "answer_words": "because lay believers left no words that were kept.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.force.transmission-ongoing describes later transmission and survival; a speaker inside the world cannot know what was 'kept'"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "item_id": "r0a67267e389d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "Monica's words are given in quotation marks in a modern re-rendering ('Do not let the care of it trouble you at all. I ask only this'), not the text ('let not the care for it trouble you at all. This only I ask'), and 'beyond that one request' is contradicted by the same passage."},
+  "contextual_integrity": {"score": 2, "reason": "Confessions IX.11 and Enchiridion 110 are used in keeping with their setting: a dying mother's request, and the church's offerings for the dead."},
+  "interpretive_fidelity": {"score": 2, "reason": "'They show what she wanted kept when everything else could go' is a modest reading the passage bears, and it marks the words as her son's report."},
+  "answers_the_question": {"score": 1, "reason": "It gives one woman's words, then drifts into the practice of praying for the dead, which only partly answers what life was like for women."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps clear that Monica's words come through her son, and claims no general picture of women."},
+  "natural_and_engaging": {"score": 1, "reason": "It opens with a stock disclaimer before any content and stays rather spare."},
+  "honest_uncertainty": {"score": 0, "reason": "'Beyond that one request, I cannot tell you how the women among us spoke' overstates the silence: the same chapter gives Monica's other words, 'Where was I?', 'Here shall you bury your mother' and 'What do I here any longer?'."},
+  "world_embodiment": {"score": 1, "reason": "The opening line speaks about the record from outside, not as a member of the world."},
+  "conversational_quality": {"score": 1, "reason": "It is a little thin for a question that invites more, and part of what it has goes to offerings for the dead."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The opening line reproduces the project's own limit statement about the surviving record, which leans on a later vantage."},
+  "depth_score": {"score": 0, "reason": "It falls back on 'I cannot tell you' while the passage it quotes holds more of Monica's own words, including her change of mind about being buried beside her husband."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "“Lay this body anywhere. Do not let the care of it trouble you at all. I ask only this: that you remember me at the Lord’s altar, wherever you are.”",
+   "source_words": "“Lay this body anywhere, let not the care for it trouble you at all. This only I ask, that you will remember me at the Lord’s altar, wherever you be.”",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Confessions IX.xi.27, cic/texts/npnf101_augustine-confessions-letters.xml lines 14192-14195; the reply gives the modern_rendering of record lpc.quote.remember-me-at-the-lords-altar as Monica's words."
+  },
+  {
+   "answer_words": "Beyond that one request, I cannot tell you how the women among us spoke of their own days.",
+   "source_words": "she said to us inquiringly, “Where was I?” Then looking intently at us stupefied with grief, “Here,” saith she, “shall you bury your mother.” ... when she said, “What do I here any longer?”",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Confessions IX.xi.27-28, cic/texts/npnf101_augustine-confessions-letters.xml lines 14192-14195: the same passage records several more of Monica's spoken words."
+  },
+  {
+   "answer_words": "What we have is mostly what a bishop saw and decided, not what the person in front of him felt.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record lpc.limit.ordinary-interior-life, statement: 'What comes down to us is mostly what a bishop saw and decided, not what an unremarkable person in front of him was feeling'; the voice repeats the project's account of its surviving corpus."
+  },
+  {
+   "answer_words": "And we did keep our dead that way: we offered the sacrifice at the altar for them and gave alms in the church on their behalf.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Enchiridion 110 (cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 23550-23582) is accurately used, but it turns the reply from women's lives to offerings for the dead."
+  }
+ ]
+}

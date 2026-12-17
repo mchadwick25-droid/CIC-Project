@@ -1,0 +1,59 @@
+{
+ "item_id": "r5cc2cdb48d73",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The one quotation faithfully renders 'Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations' (Paedagogus I.2, anf02 lines 18785-18786) and is rightly given to Clement."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's line sits in his chapter on the Instructor's treatment of sins, beside 'the all-sufficient Physician of humanity', so it is used as it works there."},
+  "interpretive_fidelity": {"score": 1, "reason": "A flat 'No' for every teacher, a settled verdict on how Origen held his speculation, and 'the cure ... came from inside our own nature' go past what the sources establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers in its first word and then explains what was held instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Origen apart as one voice, but lets a single 'No' and Clement's physician frame stand for all the teachers without a hint of variation."},
+  "natural_and_engaging": {"score": 1, "reason": "The sickroom-against-courtroom imagery is vivid, but the hamartia sentence is ungrammatical and breaks the flow."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks Origen's speculation as open, but states the community-wide denial and Origen's own stance as settled where the sources are mixed or disputed."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'we' and 'our teachers', in the world's own images."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to a doctrinal question that needs a few distinctions."},
+  "general_user_accessibility": {"score": 1, "reason": "The sentence 'The soul turned away from God, toward lesser goods - our word was hamartia - was more a wound than only a law broken' has lost its subject and is hard to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge, later terms or later figures."},
+  "depth_score": {"score": 1, "reason": "It gives the tradition's distinctions and one real text, but asserts inherited death rather than debt and a fall each soul signs onto without the reasoning behind them."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "No, we did not speak of guilt at birth",
+   "source_words": "'original sin' is not a phrase this world used; the question is answered from what its teachers said about the fall",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.original-sin tensions say only that the phrase was not used, and its Origen source is unresolved in the pack; Origen elsewhere links infant baptism to an inborn stain of sin, so a flat 'No' for every teacher is more certain than the sources bear."
+  },
+  {
+   "answer_words": "The cure, for us, came from inside our own nature.",
+   "source_words": "the good Instructor, the Wisdom, the Word of the Father, who made man, cares for the whole nature of His creature; the all-sufficient Physician of humanity, the Saviour, heals both body and soul.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Paedagogus I.2, anf02 lines 18785-18786: the healer is the Word coming to human nature; the reply's sentence reads as human nature curing itself, which the next sentence only partly corrects."
+  },
+  {
+   "answer_words": "Origen wondered about the soul's own descent, but he raised it as an open question, never as our doctrine.",
+   "source_words": "Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Lexicon alx.term.fall-descent: whether Origen held it as his own view is disputed; the reply settles it as only an open question."
+  },
+  {
+   "answer_words": "The soul turned away from God, toward lesser goods - our word was hamartia - was more a wound than only a law broken.",
+   "source_words": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.term.hamartia plain_meaning spliced into a sentence with no subject for 'was more a wound'."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "No, we did not speak of guilt at birth", "upheld": true, "reason": "The record says only that the phrase was not used and its Origen source did not resolve, so a flat denial for every teacher is more certain than the sources can bear."},
+  {"answer_words": "The cure, for us, came from inside our own nature.", "upheld": true, "reason": "Clement makes the Word the physician who comes to human nature, and the sentence as written says the cure arose from within that nature itself."},
+  {"answer_words": "Origen wondered about the soul's own descent, but he raised it as an open question, never as our doctrine.", "upheld": true, "reason": "The world's own lexicon says whether he held it as his own view is disputed, and the reply settles that dispute, though only mildly."}
+ ]
+}

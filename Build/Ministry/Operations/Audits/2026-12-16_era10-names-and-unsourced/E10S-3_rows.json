@@ -1,0 +1,1036 @@
+[
+ {
+  "name": "Scopes trial",
+  "kind": "other name",
+  "entry": "fundamentalism-1910-1970s",
+  "basis": {
+   "source": "tree",
+   "entry": "fundamentalism-1910-1970s",
+   "field": "relationsSummary",
+   "text": "suffered public defeats at the Scopes trial in 1925 and in Princeton Seminary's reorganization in 1929"
+  }
+ },
+ {
+  "name": "Peoples Temple",
+  "kind": "other name",
+  "entry": "disciples-of-christ-and-independent-christian-churches",
+  "basis": {
+   "source": "tree",
+   "entry": "disciples-of-christ-and-independent-christian-churches",
+   "field": "documentedStories.1.text",
+   "text": "Jim Jones had founded Peoples Temple in Indianapolis in the 1950s as a racially integrated congregation, and in 1960 affiliated it with the Disciples of Christ, whose congregational polity asked nothing of a member church but that it be listed."
+  }
+ },
+ {
+  "name": "Waco",
+  "kind": "other name",
+  "entry": "branch-davidians-and-apocalyptic-splinters",
+  "basis": {
+   "source": "tree",
+   "entry": "branch-davidians-and-apocalyptic-splinters",
+   "field": "documentedStories.0.text",
+   "text": "On 28 February 1993 agents of the Bureau of Alcohol, Tobacco and Firearms raided Mount Carmel, the Branch Davidian center outside Waco, on a warrant for illegal weapons."
+  }
+ },
+ {
+  "name": "Religious Right",
+  "kind": "other name",
+  "entry": "the-christian-right",
+  "basis": {
+   "source": "tree",
+   "entry": "the-christian-right",
+   "field": "informalName",
+   "text": "the Religious Right"
+  }
+ },
+ {
+  "name": "Moral Majority",
+  "kind": "other name",
+  "entry": "the-christian-right",
+  "basis": {
+   "source": "tree",
+   "entry": "the-christian-right",
+   "field": "longDescription",
+   "text": "Jerry Falwell, Tim LaHaye, Charles Stanley, D. James Kennedy and Greg Dixon founded the Moral Majority on 6 June 1979."
+  }
+ },
+ {
+  "name": "Jesus People",
+  "kind": "other name",
+  "entry": "charismatic-renewal-and-the-jesus-movement",
+  "basis": {
+   "source": "tree",
+   "entry": "charismatic-renewal-and-the-jesus-movement",
+   "field": "informalName",
+   "text": "The Charismatic Renewal and the Jesus People"
+  }
+ },
+ {
+  "name": "Calvary Chapel",
+  "kind": "other name",
+  "entry": "charismatic-renewal-and-the-jesus-movement",
+  "basis": {
+   "source": "tree",
+   "entry": "charismatic-renewal-and-the-jesus-movement",
+   "field": "longDescription",
+   "text": "Calvary Chapel, begun in 1965, became its best-known institutional home"
+  }
+ },
+ {
+  "name": "Toronto Blessing",
+  "kind": "other name",
+  "entry": "the-third-wave-and-the-vineyard",
+  "basis": {
+   "source": "tree",
+   "entry": "the-third-wave-and-the-vineyard",
+   "field": "longDescription",
+   "text": "In 1994 a revival called the Toronto Blessing began at the Toronto Airport Vineyard."
+  }
+ },
+ {
+  "name": "Civil rights movement",
+  "kind": "other name",
+  "entry": "the-black-church-in-the-twentieth-century",
+  "basis": {
+   "source": "tree",
+   "entry": "the-black-church-in-the-twentieth-century",
+   "field": "relationsSummary",
+   "text": "the civil rights movement grew out of these congregations, with Martin Luther King Jr and the Southern Christian Leadership Conference, founded in 1957"
+  }
+ },
+ {
+  "name": "Martin Luther King",
+  "kind": "other name",
+  "entry": "the-black-church-in-the-twentieth-century",
+  "basis": {
+   "source": "tree",
+   "entry": "the-black-church-in-the-twentieth-century",
+   "field": "longDescription",
+   "text": "Martin Luther King Jr and the Southern Christian Leadership Conference, founded in 1957, worked out of them"
+  }
+ },
+ {
+  "name": "Church of God in Christ",
+  "kind": "other name",
+  "entry": "the-black-church-in-the-twentieth-century",
+  "basis": {
+   "source": "tree",
+   "entry": "the-black-church-in-the-twentieth-century",
+   "field": "longDescription",
+   "text": "The Church of God in Christ, which took its Pentecostal turn in 1907 out of Memphis, rose fast and became one of the century's major bodies."
+  }
+ },
+ {
+  "name": "Catholic Worker",
+  "kind": "other name",
+  "entry": "catholic-lay-renewal-worlds-catholic-worker-foco",
+  "basis": {
+   "source": "tree",
+   "entry": "catholic-lay-renewal-worlds-catholic-worker-foco",
+   "field": "longDescription",
+   "text": "Dorothy Day and Peter Maurin founded the Catholic Worker in 1933: a newspaper, houses of hospitality, and a refusal of war that cost them readers."
+  }
+ },
+ {
+  "name": "Dorothy Day",
+  "kind": "other name",
+  "entry": "catholic-lay-renewal-worlds-catholic-worker-foco",
+  "basis": {
+   "source": "tree",
+   "entry": "catholic-lay-renewal-worlds-catholic-worker-foco",
+   "field": "longDescription",
+   "text": "Dorothy Day and Peter Maurin founded the Catholic Worker in 1933: a newspaper, houses of hospitality, and a refusal of war that cost them readers."
+  }
+ },
+ {
+  "name": "Orthodox Church in America",
+  "kind": "other name",
+  "entry": "american-orthodoxy-autocephaly-and-the-convert-wave",
+  "basis": {
+   "source": "tree",
+   "entry": "american-orthodoxy-autocephaly-and-the-convert-wave",
+   "field": "longDescription",
+   "text": "In 1970 the Orthodox Church in America received autocephaly, and an immigrant church became, at least in part, an American one."
+  }
+ },
+ {
+  "name": "Left Behind",
+  "kind": "other name",
+  "entry": "dispensational-prophecy-culture",
+  "basis": {
+   "source": "tree",
+   "entry": "dispensational-prophecy-culture",
+   "field": "longDescription",
+   "text": "Then came the bestsellers: Hal Lindsey's The Late Great Planet Earth in 1970 and the sixteen Left Behind novels between 1995 and 2007, whose sales figures are the measure of how far this way of reading actually traveled."
+  }
+ },
+ {
+  "name": "Rapture",
+  "kind": "other name",
+  "entry": "dispensational-prophecy-culture",
+  "basis": {
+   "source": "tree",
+   "entry": "dispensational-prophecy-culture",
+   "field": "longDescription",
+   "text": "a reading of scripture divided into dispensations with a rapture ahead"
+  }
+ },
+ {
+  "name": "What would Jesus do",
+  "kind": "other name",
+  "entry": "the-social-gospel",
+  "basis": {
+   "source": "tree",
+   "entry": "the-social-gospel",
+   "field": "legacy",
+   "text": "The question 'what would Jesus do' was still being asked a hundred years after the novel that put it there."
+  }
+ },
+ {
+  "name": "Vatican II",
+  "kind": "other name",
+  "entry": "the-post-vatican-ii-parish-world",
+  "basis": {
+   "source": "tree",
+   "entry": "the-post-vatican-ii-parish-world",
+   "field": "shortName",
+   "text": "Vatican II Parish"
+  }
+ },
+ {
+  "name": "Second Vatican Council",
+  "kind": "other name",
+  "entry": "the-post-vatican-ii-parish-world",
+  "basis": {
+   "source": "tree",
+   "entry": "the-post-vatican-ii-parish-world",
+   "field": "longDescription",
+   "text": "The Second Vatican Council opened in 1962, and what it changed most was the ordinary Sunday."
+  }
+ },
+ {
+  "name": "Society of St Pius X",
+  "kind": "other name",
+  "entry": "the-post-vatican-ii-parish-world",
+  "basis": {
+   "source": "tree",
+   "entry": "the-post-vatican-ii-parish-world",
+   "field": "documentedStories.1.text",
+   "text": "Marcel Lefebvre, former archbishop of Dakar and founder of the Society of St Pius X, had refused the reformed Mass since 1974 and been suspended from priestly functions since 1976."
+  }
+ },
+ {
+  "name": "Modernist crisis",
+  "kind": "other name",
+  "entry": "the-catholic-church-pius-x-to-the-council",
+  "basis": {
+   "source": "tree",
+   "entry": "the-catholic-church-pius-x-to-the-council",
+   "field": "relationsSummary",
+   "text": "The modernist crisis — condemned in the 1907 decree Lamentabili and encyclical Pascendi, and enforced by an anti-modernist oath from 1910, targeting scholars like Alfred Loisy and George Tyrrell — ran the same argument over history, scripture, and doctrine inside Catholicism a generation before it split American Protestantism."
+  }
+ },
+ {
+  "name": "Anti-modernist oath",
+  "kind": "other name",
+  "entry": "the-catholic-church-pius-x-to-the-council",
+  "basis": {
+   "source": "tree",
+   "entry": "the-catholic-church-pius-x-to-the-council",
+   "field": "longDescription",
+   "text": "In 1907 Rome moved against what it called modernism: the decree Lamentabili and the encyclical Pascendi condemned it, and in 1910 an anti-modernist oath was required of clergy and teachers."
+  }
+ },
+ {
+  "name": "Worker-priests",
+  "kind": "other name",
+  "entry": "the-catholic-church-pius-x-to-the-council",
+  "basis": {
+   "source": "tree",
+   "entry": "the-catholic-church-pius-x-to-the-council",
+   "field": "longDescription",
+   "text": "The worker-priest experiment sent clergy into ordinary workplaces."
+  }
+ },
+ {
+  "name": "Nouvelle théologie",
+  "kind": "other name",
+  "entry": "the-catholic-church-pius-x-to-the-council",
+  "basis": {
+   "source": "tree",
+   "entry": "the-catholic-church-pius-x-to-the-council",
+   "field": "longDescription",
+   "text": "The nouvelle théologie went back behind the manuals to the fathers and to the liturgy."
+  }
+ },
+ {
+  "name": "Barmen Declaration",
+  "kind": "other name",
+  "entry": "the-confessing-church",
+  "basis": {
+   "source": "tree",
+   "entry": "the-confessing-church",
+   "field": "legacy",
+   "text": "The Barmen Declaration was taken up well beyond Germany."
+  }
+ },
+ {
+  "name": "German Church Struggle",
+  "kind": "other name",
+  "entry": "the-confessing-church",
+  "basis": {
+   "source": "tree",
+   "entry": "the-confessing-church",
+   "field": "longDescription",
+   "text": "Its own record refuses to flatter it: the church struggle was largely about the church's own freedom, and the near-silence about what was being done to Jews is named by the movement's own historians as part of the story."
+  }
+ },
+ {
+  "name": "German Christians",
+  "kind": "other name",
+  "entry": "the-confessing-church",
+  "basis": {
+   "source": "tree",
+   "entry": "the-confessing-church",
+   "field": "longDescription",
+   "text": "When the Nazi state and the pro-Nazi 'German Christians' moved to reorganize the German Protestant churches in 1933, a minority refused."
+  }
+ },
+ {
+  "name": "Bonhoeffer",
+  "kind": "other name",
+  "entry": "the-confessing-church",
+  "basis": {
+   "source": "tree",
+   "entry": "the-confessing-church",
+   "field": "longDescription",
+   "text": "Dietrich Bonhoeffer ran an illegal seminary at Finkenwalde from 1935 until it was shut down in 1937, and wrote Discipleship and Life Together out of that community."
+  }
+ },
+ {
+  "name": "Finkenwalde",
+  "kind": "other name",
+  "entry": "the-confessing-church",
+  "basis": {
+   "source": "tree",
+   "entry": "the-confessing-church",
+   "field": "longDescription",
+   "text": "Dietrich Bonhoeffer ran an illegal seminary at Finkenwalde from 1935 until it was shut down in 1937, and wrote Discipleship and Life Together out of that community."
+  }
+ },
+ {
+  "name": "Stuttgart Declaration",
+  "kind": "other name",
+  "entry": "the-confessing-church",
+  "basis": {
+   "source": "tree",
+   "entry": "the-confessing-church",
+   "field": "longDescription",
+   "text": "In October 1945 the survivors issued the Stuttgart Declaration of Guilt."
+  }
+ },
+ {
+  "name": "World Council of Churches",
+  "kind": "other name",
+  "entry": "the-ecumenical-movement-and-the-wcc",
+  "basis": {
+   "source": "tree",
+   "entry": "the-ecumenical-movement-and-the-wcc",
+   "field": "longDescription",
+   "text": "The last two merged into the World Council of Churches."
+  }
+ },
+ {
+  "name": "WCC",
+  "kind": "other name",
+  "entry": "the-ecumenical-movement-and-the-wcc",
+  "basis": {
+   "source": "tree",
+   "entry": "the-ecumenical-movement-and-the-wcc",
+   "field": "livingEvidence.evidence",
+   "text": "The council's exclusion of the Kimbanguist church (2021): the WCC's own act; verified (IX.4 record); Sjollema, Never Bow to Racism (WCC, 2015): published by the council; [S]."
+  }
+ },
+ {
+  "name": "Faith and Order",
+  "kind": "other name",
+  "entry": "the-ecumenical-movement-and-the-wcc",
+  "basis": {
+   "source": "tree",
+   "entry": "the-ecumenical-movement-and-the-wcc",
+   "field": "longDescription",
+   "text": "Faith and Order, which dealt with the teachings that divided them, followed in 1927."
+  }
+ },
+ {
+  "name": "Life and Work",
+  "kind": "other name",
+  "entry": "the-ecumenical-movement-and-the-wcc",
+  "basis": {
+   "source": "tree",
+   "entry": "the-ecumenical-movement-and-the-wcc",
+   "field": "longDescription",
+   "text": "Life and Work, which dealt with the churches' common action in society, took shape in 1925."
+  }
+ },
+ {
+  "name": "Neo-orthodoxy",
+  "kind": "other name",
+  "entry": "the-mainline-century-liberal-and-neo-orthodox",
+  "basis": {
+   "source": "tree",
+   "entry": "the-mainline-century-liberal-and-neo-orthodox",
+   "field": "relationsSummary",
+   "text": "From within liberal theology, Barth's turn to neo-orthodoxy (1919/1922) was carried further by Niebuhr, Bultmann, and Tillich; Barth's line also runs into the Confessing Church and the Barmen Declaration."
+  }
+ },
+ {
+  "name": "Karl Barth",
+  "kind": "other name",
+  "entry": "the-mainline-century-liberal-and-neo-orthodox",
+  "basis": {
+   "source": "tree",
+   "entry": "the-mainline-century-liberal-and-neo-orthodox",
+   "field": "longDescription",
+   "text": "Karl Barth's Romans commentary of 1919, rewritten in 1922, opened the neo-orthodox turn"
+  }
+ },
+ {
+  "name": "Lambeth Conference",
+  "kind": "other name",
+  "entry": "the-anglican-communion-twentieth-century",
+  "basis": {
+   "source": "tree",
+   "entry": "the-anglican-communion-twentieth-century",
+   "field": "longDescription",
+   "text": "The bishops of the Anglican churches met in the Lambeth Conference in 1920, 1930, 1968 and 1998, among other years."
+  }
+ },
+ {
+  "name": "GAFCON",
+  "kind": "other name",
+  "entry": "the-anglican-communion-twentieth-century",
+  "basis": {
+   "source": "tree",
+   "entry": "the-anglican-communion-twentieth-century",
+   "field": "longDescription",
+   "text": "In June 2008 the first Global Anglican Future Conference (GAFCON) met in Jerusalem."
+  }
+ },
+ {
+  "name": "Welsh revival of 1904–05",
+  "kind": "other name",
+  "entry": "the-1904-07-revival-family-wales-mukti-india-pyo",
+  "basis": {
+   "source": "tree",
+   "entry": "the-1904-07-revival-family-wales-mukti-india-pyo",
+   "field": "voices.0",
+   "text": "the public face of the Welsh revival of 1904–05"
+  }
+ },
+ {
+  "name": "Evan Roberts",
+  "kind": "other name",
+  "entry": "the-1904-07-revival-family-wales-mukti-india-pyo",
+  "basis": {
+   "source": "tree",
+   "entry": "the-1904-07-revival-family-wales-mukti-india-pyo",
+   "field": "longDescription",
+   "text": "with Evan Roberts as its public face"
+  }
+ },
+ {
+  "name": "St Sergius Institute",
+  "kind": "other name",
+  "entry": "emigre-orthodoxy-and-the-paris-school",
+  "basis": {
+   "source": "tree",
+   "entry": "emigre-orthodoxy-and-the-paris-school",
+   "field": "longDescription",
+   "text": "The St Sergius Institute was founded there in 1925 and became the center of it."
+  }
+ },
+ {
+  "name": "Mother Maria Skobtsova",
+  "kind": "other name",
+  "entry": "emigre-orthodoxy-and-the-paris-school",
+  "basis": {
+   "source": "tree",
+   "entry": "emigre-orthodoxy-and-the-paris-school",
+   "field": "longDescription",
+   "text": "Mother Maria Skobtsova ran a hostel in Paris, sheltered Jews under the occupation, and died at Ravensbrück on 31 March 1945."
+  }
+ },
+ {
+  "name": "L'Arche",
+  "kind": "other name",
+  "entry": "catholic-lay-renewal-worlds-catholic-worker-foco",
+  "basis": {
+   "source": "tree",
+   "entry": "catholic-lay-renewal-worlds-catholic-worker-foco",
+   "field": "longDescription",
+   "text": "Jean Vanier founded L'Arche in 1964, communities in which people with and without intellectual disabilities share a household."
+  }
+ },
+ {
+  "name": "Jean Vanier",
+  "kind": "other name",
+  "entry": "catholic-lay-renewal-worlds-catholic-worker-foco",
+  "basis": {
+   "source": "tree",
+   "entry": "catholic-lay-renewal-worlds-catholic-worker-foco",
+   "field": "longDescription",
+   "text": "Jean Vanier founded L'Arche in 1964, communities in which people with and without intellectual disabilities share a household."
+  }
+ },
+ {
+  "name": "Focolare",
+  "kind": "other name",
+  "entry": "catholic-lay-renewal-worlds-catholic-worker-foco",
+  "basis": {
+   "source": "tree",
+   "entry": "catholic-lay-renewal-worlds-catholic-worker-foco",
+   "field": "longDescription",
+   "text": "Chiara Lubich began Focolare in 1943."
+  }
+ },
+ {
+  "name": "Chiara Lubich",
+  "kind": "other name",
+  "entry": "catholic-lay-renewal-worlds-catholic-worker-foco",
+  "basis": {
+   "source": "tree",
+   "entry": "catholic-lay-renewal-worlds-catholic-worker-foco",
+   "field": "longDescription",
+   "text": "Chiara Lubich began Focolare in 1943."
+  }
+ },
+ {
+  "name": "Brother Roger",
+  "kind": "other name",
+  "entry": "ecumenical-community-worlds-taize-and-iona",
+  "basis": {
+   "source": "tree",
+   "entry": "ecumenical-community-worlds-taize-and-iona",
+   "field": "longDescription",
+   "text": "Brother Roger was murdered on 16 August 2005, and the community carried on under Brother Alois."
+  }
+ },
+ {
+  "name": "George MacLeod",
+  "kind": "other name",
+  "entry": "ecumenical-community-worlds-taize-and-iona",
+  "basis": {
+   "source": "tree",
+   "entry": "ecumenical-community-worlds-taize-and-iona",
+   "field": "longDescription",
+   "text": "George MacLeod founded the Iona Community in 1938."
+  }
+ },
+ {
+  "name": "Parish Communion",
+  "kind": "other name",
+  "entry": "the-liturgical-movement",
+  "basis": {
+   "source": "tree",
+   "entry": "the-liturgical-movement",
+   "field": "longDescription",
+   "text": "Hebert's collection The Parish Communion (1937) set out a practice that changed the pattern of Sunday-morning worship."
+  }
+ },
+ {
+  "name": "Redeemed Christian Church of God",
+  "kind": "other name",
+  "entry": "african-diaspora-and-reverse-mission-churches-in",
+  "basis": {
+   "source": "tree",
+   "entry": "african-diaspora-and-reverse-mission-churches-in",
+   "field": "longDescription",
+   "text": "The Redeemed Christian Church of God, founded in Nigeria in 1952, opened British parishes from the 1980s and Jesus House in London in 1994."
+  }
+ },
+ {
+  "name": "Jesus House",
+  "kind": "other name",
+  "entry": "african-diaspora-and-reverse-mission-churches-in",
+  "basis": {
+   "source": "tree",
+   "entry": "african-diaspora-and-reverse-mission-churches-in",
+   "field": "longDescription",
+   "text": "The Redeemed Christian Church of God, founded in Nigeria in 1952, opened British parishes from the 1980s and Jesus House in London in 1994."
+  }
+ },
+ {
+  "name": "Kingsway",
+  "kind": "other name",
+  "entry": "african-diaspora-and-reverse-mission-churches-in",
+  "basis": {
+   "source": "tree",
+   "entry": "african-diaspora-and-reverse-mission-churches-in",
+   "field": "longDescription",
+   "text": "Matthew Ashimolowo founded Kingsway International Christian Centre in London in 1992."
+  }
+ },
+ {
+  "name": "Liberation theology",
+  "kind": "other name",
+  "entry": "latin-american-base-communities",
+  "basis": {
+   "source": "tree",
+   "entry": "latin-american-base-communities",
+   "field": "longDescription",
+   "text": "Rome's doctrinal office issued two instructions on liberation theology, in 1984 and 1986."
+  }
+ },
+ {
+  "name": "Teología de la liberación",
+  "kind": "other name",
+  "entry": "latin-american-base-communities",
+  "basis": {
+   "source": "tree",
+   "entry": "latin-american-base-communities",
+   "field": "voices.3",
+   "text": "Gustavo Gutiérrez — whose Teología de la liberación (1971) gave the movement's theology its name"
+  }
+ },
+ {
+  "name": "Óscar Romero",
+  "kind": "other name",
+  "entry": "latin-american-base-communities",
+  "basis": {
+   "source": "tree",
+   "entry": "latin-american-base-communities",
+   "field": "why",
+   "text": "Many of these communities' people were killed for it, among them Archbishop Óscar Romero, shot at the altar in March 1980."
+  }
+ },
+ {
+  "name": "Solentiname",
+  "kind": "other name",
+  "entry": "latin-american-base-communities",
+  "basis": {
+   "source": "tree",
+   "entry": "latin-american-base-communities",
+   "field": "longDescription",
+   "text": "Ernesto Cardenal published four volumes of the conversations his peasant neighbors at Solentiname had about the Sunday gospel, beginning in 1975 — one of the few records anywhere of poor people doing theology in their own words, printed as they said them."
+  }
+ },
+ {
+  "name": "Cristero War",
+  "kind": "other name",
+  "entry": "latin-american-catholicism-twentieth-century",
+  "basis": {
+   "source": "tree",
+   "entry": "latin-american-catholicism-twentieth-century",
+   "field": "relationsSummary",
+   "text": "The Cristero War of 1926-29 is told here."
+  }
+ },
+ {
+  "name": "Cristeros",
+  "kind": "other name",
+  "entry": "latin-american-catholicism-twentieth-century",
+  "basis": {
+   "source": "tree",
+   "entry": "latin-american-catholicism-twentieth-century",
+   "field": "longDescription",
+   "text": "So did rural fighters called cristeros."
+  }
+ },
+ {
+  "name": "CELAM",
+  "kind": "other name",
+  "entry": "latin-american-catholicism-twentieth-century",
+  "basis": {
+   "source": "tree",
+   "entry": "latin-american-catholicism-twentieth-century",
+   "field": "longDescription",
+   "text": "There they set up CELAM, their continental council, under Pius XII."
+  }
+ },
+ {
+  "name": "Medellín 1968",
+  "kind": "other name",
+  "entry": "latin-american-catholicism-twentieth-century",
+  "basis": {
+   "source": "tree",
+   "entry": "latin-american-catholicism-twentieth-century",
+   "field": "longDescription",
+   "text": "The second General Conference met at Medellín, Colombia, in August and September 1968."
+  }
+ },
+ {
+  "name": "Puebla 1979",
+  "kind": "other name",
+  "entry": "latin-american-catholicism-twentieth-century",
+  "basis": {
+   "source": "tree",
+   "entry": "latin-american-catholicism-twentieth-century",
+   "field": "longDescription",
+   "text": "The third General Conference met at Puebla, Mexico, in 1979."
+  }
+ },
+ {
+  "name": "Assembleias de Deus",
+  "kind": "other name",
+  "entry": "global-south-pentecostal-christianity",
+  "basis": {
+   "source": "tree",
+   "entry": "global-south-pentecostal-christianity",
+   "field": "longDescription",
+   "text": "The Assembleias de Deus in Brazil date from 1911."
+  }
+ },
+ {
+  "name": "Igreja Universal do Reino de Deus",
+  "kind": "other name",
+  "entry": "global-south-pentecostal-christianity",
+  "basis": {
+   "source": "tree",
+   "entry": "global-south-pentecostal-christianity",
+   "field": "voices.2",
+   "text": "Edir Macedo — founder of the Igreja Universal do Reino de Deus in Brazil in 1977"
+  }
+ },
+ {
+  "name": "Panama Congress 1916",
+  "kind": "other name",
+  "entry": "protestantism-in-latin-america",
+  "basis": {
+   "source": "tree",
+   "entry": "protestantism-in-latin-america",
+   "field": "longDescription",
+   "text": "The Panama congress met from 10 to 20 February 1916."
+  }
+ },
+ {
+  "name": "CLAI",
+  "kind": "other name",
+  "entry": "protestantism-in-latin-america",
+  "basis": {
+   "source": "tree",
+   "entry": "protestantism-in-latin-america",
+   "field": "longDescription",
+   "text": "That council, CLAI, was set up at Huampaní in 1982."
+  }
+ },
+ {
+  "name": "Integral mission",
+  "kind": "other name",
+  "entry": "lausanne-era-global-evangelicalism",
+  "basis": {
+   "source": "tree",
+   "entry": "lausanne-era-global-evangelicalism",
+   "field": "longDescription",
+   "text": "That argument won enough of the room to change the movement's direction, which is why 'integral mission' became a Lausanne word."
+  }
+ },
+ {
+  "name": "La Luz del Mundo",
+  "kind": "other name",
+  "entry": "iglesia-ni-cristo-the-way-international-unificat",
+  "basis": {
+   "source": "tree",
+   "entry": "iglesia-ni-cristo-the-way-international-unificat",
+   "field": "longDescription",
+   "text": "Eusebio Joaquín González founded La Luz del Mundo in Guadalajara on 6 April 1926."
+  }
+ },
+ {
+  "name": "Iglesia Apostólica de la Fe en Cristo Jesús",
+  "kind": "other name",
+  "entry": "oneness-pentecostalism",
+  "basis": {
+   "source": "tree",
+   "entry": "oneness-pentecostalism",
+   "field": "longDescription",
+   "text": "The Iglesia Apostólica de la Fe en Cristo Jesús grew from it."
+  }
+ },
+ {
+  "name": "Ethiopian Orthodox Church in Jamaica",
+  "kind": "other name",
+  "entry": "modern-ethiopian-and-eritrean-christianity",
+  "basis": {
+   "source": "tree",
+   "entry": "modern-ethiopian-and-eritrean-christianity",
+   "field": "longDescription",
+   "text": "In May 1970 Archimandrite Laike Mariam Mandefro, later Archbishop Yesehaq, established the Ethiopian Orthodox Church in Jamaica."
+  }
+ },
+ {
+  "name": "Hillsong",
+  "kind": "other name",
+  "entry": "the-megachurch-and-seeker-movement",
+  "basis": {
+   "source": "tree",
+   "entry": "the-megachurch-and-seeker-movement",
+   "field": "longDescription",
+   "text": "The other great carrier was music: Hillsong, founded in Australia in 1983, became a global publisher of congregational songs, and licensing data shows how widely they were sung."
+  }
+ },
+ {
+  "name": "Three-Self",
+  "kind": "other name",
+  "entry": "the-chinese-church-indigenous-and-suffering",
+  "basis": {
+   "source": "tree",
+   "entry": "the-chinese-church-indigenous-and-suffering",
+   "field": "longDescription",
+   "text": "After 1950 the Christian Manifesto and the Three-Self Patriotic Movement brought Protestant church life under the state."
+  }
+ },
+ {
+  "name": "House churches (China)",
+  "kind": "other name",
+  "entry": "the-chinese-church-indigenous-and-suffering",
+  "basis": {
+   "source": "tree",
+   "entry": "the-chinese-church-indigenous-and-suffering",
+   "field": "teaser",
+   "text": "China, 1920s to 2010 — house churches carrying forward the pattern of the earliest Chinese Christianity"
+  }
+ },
+ {
+  "name": "Little Flock",
+  "kind": "other name",
+  "entry": "the-chinese-church-indigenous-and-suffering",
+  "basis": {
+   "source": "tree",
+   "entry": "the-chinese-church-indigenous-and-suffering",
+   "field": "longDescription",
+   "text": "Watchman Nee's Little Flock assemblies date from 1922, and the Jesus Family from 1927."
+  }
+ },
+ {
+  "name": "Yoido Full Gospel Church",
+  "kind": "other name",
+  "entry": "global-south-pentecostal-christianity",
+  "basis": {
+   "source": "tree",
+   "entry": "global-south-pentecostal-christianity",
+   "field": "longDescription",
+   "text": "Yoido Full Gospel Church in Seoul dates from 1958, and the Igreja Universal in Brazil from 1977."
+  }
+ },
+ {
+  "name": "Kyodan",
+  "kind": "other name",
+  "entry": "japanese-christianity-after-1906",
+  "basis": {
+   "source": "tree",
+   "entry": "japanese-christianity-after-1906",
+   "field": "why",
+   "text": "Japan's Protestant leaders used the demand to form one church, the Kyodan."
+  }
+ },
+ {
+  "name": "United Church of Christ in Japan",
+  "kind": "other name",
+  "entry": "japanese-christianity-after-1906",
+  "basis": {
+   "source": "tree",
+   "entry": "japanese-christianity-after-1906",
+   "field": "livingEvidence.basis",
+   "text": "The mark rests on dated records of the United Church of Christ in Japan."
+  }
+ },
+ {
+  "name": "Batak church",
+  "kind": "other name",
+  "entry": "indonesian-christianity-the-independent-century",
+  "basis": {
+   "source": "tree",
+   "entry": "indonesian-christianity-the-independent-century",
+   "field": "longDescription",
+   "text": "The Batak church, the HKBP, became independent in 1930 — the first self-governing church in the Dutch East Indies."
+  }
+ },
+ {
+  "name": "HKBP",
+  "kind": "other name",
+  "entry": "indonesian-christianity-the-independent-century",
+  "basis": {
+   "source": "tree",
+   "entry": "indonesian-christianity-the-independent-century",
+   "field": "longDescription",
+   "text": "The Batak church, the HKBP, became independent in 1930 — the first self-governing church in the Dutch East Indies."
+  }
+ },
+ {
+  "name": "Unification Church",
+  "kind": "other name",
+  "entry": "iglesia-ni-cristo-the-way-international-unificat",
+  "basis": {
+   "source": "tree",
+   "entry": "iglesia-ni-cristo-the-way-international-unificat",
+   "field": "longDescription",
+   "text": "Sun Myung Moon founded the Unification Church in Seoul on 1 May 1954."
+  }
+ },
+ {
+  "name": "Mizo revival",
+  "kind": "other name",
+  "entry": "northeast-india-and-mar-thoma-twentieth-century",
+  "basis": {
+   "source": "tree",
+   "entry": "northeast-india-and-mar-thoma-twentieth-century",
+   "field": "relationsSummary",
+   "text": "The Mizo revivals that began in 1906 transformed the northeastern hills, helping make Mizoram and Nagaland among the most Christian regions on earth."
+  }
+ },
+ {
+  "name": "Maramon Convention",
+  "kind": "other name",
+  "entry": "northeast-india-and-mar-thoma-twentieth-century",
+  "basis": {
+   "source": "tree",
+   "entry": "northeast-india-and-mar-thoma-twentieth-century",
+   "field": "longDescription",
+   "text": "In Kerala, the Mar Thoma Church — the reform wing of the ancient St Thomas Christians — went through its own century under indigenous leadership, with the annual Maramon Convention as its great gathering, and sent congregations out with the diaspora."
+  }
+ },
+ {
+  "name": "Catacomb Church",
+  "kind": "other name",
+  "entry": "the-russian-new-martyrs-and-the-catacomb-church",
+  "basis": {
+   "source": "tree",
+   "entry": "the-russian-new-martyrs-and-the-catacomb-church",
+   "field": "informalName",
+   "text": "The Russian New Martyrs and the Catacomb Church"
+  }
+ },
+ {
+  "name": "Underground church (Ukraine)",
+  "kind": "other name",
+  "entry": "the-ukrainian-greek-catholic-underground",
+  "basis": {
+   "source": "tree",
+   "entry": "the-ukrainian-greek-catholic-underground",
+   "field": "informalName",
+   "text": "The Ukrainian Greek Catholic Underground"
+  }
+ },
+ {
+  "name": "Karol Wojtyła",
+  "kind": "other name",
+  "entry": "polish-catholicism-wyszynski-and-john-paul-ii",
+  "basis": {
+   "source": "tree",
+   "entry": "polish-catholicism-wyszynski-and-john-paul-ii",
+   "field": "longDescription",
+   "text": "On 2 June 1979 Wojtyła, now Pope John Paul II, preached in Victory Square in Warsaw."
+  }
+ },
+ {
+  "name": "Chronicle of the Catholic Church in Lithuania",
+  "kind": "other name",
+  "entry": "polish-catholicism-wyszynski-and-john-paul-ii",
+  "basis": {
+   "source": "tree",
+   "entry": "polish-catholicism-wyszynski-and-john-paul-ii",
+   "field": "longDescription",
+   "text": "In neighboring Lithuania, Father Sigitas Tamkevičius produced the Chronicle of the Catholic Church in Lithuania at Simnas."
+  }
+ },
+ {
+  "name": "Lord's Army",
+  "kind": "other name",
+  "entry": "persecuted-church-worlds-of-the-communist-era-in",
+  "basis": {
+   "source": "tree",
+   "entry": "persecuted-church-worlds-of-the-communist-era-in",
+   "field": "longDescription",
+   "text": "In Romania the Lord's Army, founded in 1923 by the priest Iosif Trifa around his weekly paper, went on under Communist rule; Traian Dorz wrote hymns and prison memoirs."
+  }
+ },
+ {
+  "name": "Burning Bush",
+  "kind": "other name",
+  "entry": "orthodoxy-in-the-communist-balkans",
+  "basis": {
+   "source": "tree",
+   "entry": "orthodoxy-in-the-communist-balkans",
+   "field": "longDescription",
+   "text": "In Bucharest a prayer movement called the Burning Bush met at the Antim monastery from about 1945."
+  }
+ },
+ {
+  "name": "Patriarchate of Constantinople",
+  "kind": "other name",
+  "entry": "the-greek-church-and-the-ecumenical-patriarchate",
+  "basis": {
+   "source": "tree",
+   "entry": "the-greek-church-and-the-ecumenical-patriarchate",
+   "field": "livingEvidence.basis",
+   "text": "The mark rests on dated records of the Ecumenical Patriarchate of Constantinople."
+  }
+ },
+ {
+  "name": "Assyrians",
+  "kind": "other name",
+  "entry": "the-sayfo-and-the-syriac-diaspora",
+  "basis": {
+   "source": "tree",
+   "entry": "the-sayfo-and-the-syriac-diaspora",
+   "field": "longDescription",
+   "text": "The Assyrian side of the story has its own twentieth century, including the assassination of Mar Shimun XXIII in 1975, a split in 1968, and a Common Christological Declaration with Rome in 1994."
+  }
+ },
+ {
+  "name": "Armenian Genocide",
+  "kind": "other name",
+  "entry": "the-armenian-church-after-the-genocide-medz-yegh",
+  "basis": {
+   "source": "tree",
+   "entry": "the-armenian-church-after-the-genocide-medz-yegh",
+   "field": "why",
+   "text": "In 1915 the Armenian genocide left the church's homeland base destroyed, its clergy killed and its dioceses emptied"
+  }
+ },
+ {
+  "name": "Antelias",
+  "kind": "other name",
+  "entry": "the-armenian-church-after-the-genocide-medz-yegh",
+  "basis": {
+   "source": "tree",
+   "entry": "the-armenian-church-after-the-genocide-medz-yegh",
+   "field": "longDescription",
+   "text": "The Holy See of Cilicia relocated to Antelias in Lebanon in 1930."
+  }
+ },
+ {
+  "name": "Catholicosate of Cilicia",
+  "kind": "other name",
+  "entry": "the-armenian-church-after-the-genocide-medz-yegh",
+  "basis": {
+   "source": "tree",
+   "entry": "the-armenian-church-after-the-genocide-medz-yegh",
+   "field": "documentedStories.0.text",
+   "text": "The parishes divided: those who held to Etchmiadzin remained the Diocese, and those who would not were formed into a separate Prelacy, which from 1957 placed itself under the Catholicosate of Cilicia in Lebanon."
+  }
+ },
+ {
+  "name": "Russian Church Abroad",
+  "kind": "other name",
+  "entry": "the-russian-orthodox-church-council-patriarchate-and-reunion",
+  "basis": {
+   "source": "tree",
+   "entry": "the-russian-orthodox-church-council-patriarchate-and-reunion",
+   "field": "longDescription",
+   "text": "It restored communion between the church in Russia and the Russian Church Abroad."
+  }
+ },
+ {
+  "name": "Greek Orthodox Patriarchate of Alexandria and All Africa",
+  "kind": "other name",
+  "entry": "african-initiated-churches-harrist-aladura-zioni",
+  "basis": {
+   "source": "tree",
+   "entry": "african-initiated-churches-harrist-aladura-zioni",
+   "field": "longDescription",
+   "text": "In 1946 he visited Alexandria and was made the patriarch's trustee, and from then his church was linked to the Greek Orthodox Patriarchate there."
+  }
+ }
+]

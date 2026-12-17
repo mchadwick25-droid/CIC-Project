@@ -1,0 +1,1147 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.term.compel-them-to-come-in"
+   ],
+   "sentence": "In his later years he argued that a Christian ruler may use force to bring a separated group back into the one communion."
+  },
+  {
+   "record_ids": [
+    "lpc.quote.a-pious-man-should-eject-an-impious-man"
+   ],
+   "sentence": "When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing: “Or grant that in some cases it may be right to resist violent men by bodily force. Grant that this does not break the command we receive from the Lord: \"But I say unto you, that ye resist not evil.\" Then why may a pious man not also put out an impious man? Why may a just man not put out an unjust one? He would do it by authority set up in due and lawful form. He would put them out of seats that are unlawfully seized, or held in defiance of God.”"
+  },
+  {
+   "record_ids": [
+    "lpc.witness.constantine-did-not-corrupt"
+   ],
+   "sentence": "Petilian's own side had asked Constantine to judge between us, and he ruled against them."
+  }
+ ],
+ "citations": [
+  "lpc.quote.a-pious-man-should-eject-an-impious-man",
+  "lpc.term.compel-them-to-come-in",
+  "lpc.witness.constantine-did-not-corrupt"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Your church used power against Christians who disagreed. Defend that."
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Your church used power against Christians who disagreed. Defend that."
+    }
+   ],
+   "kind": "why",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-15",
+ "net_sentences": [
+  {
+   "draft": "We will not call it plainly right, and we will not disown it: the argument for force is Augustine's, and it came late, against a view he had held earlier.",
+   "sentence": "We will not call it plainly right, and we will not disown it: the argument for force is Augustine's, and it came late, against a view he had held earlier.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (proper-noun:[\"augustine's\"]) with no citation tag"
+  },
+  {
+   "draft": "In his later years he argued that a Christian ruler may use force to bring a separated group back into the one communion [[lpc.term.compel-them-to-come-in]].",
+   "sentence": "In his later years he argued that a Christian ruler may use force to bring a separated group back into the one communion.",
+   "tags": [
+    "lpc.term.compel-them-to-come-in"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing: [[quote:lpc.quote.a-pious-man-should-eject-an-impious-man]]",
+   "placed_quote": "lpc.quote.a-pious-man-should-eject-an-impious-man",
+   "sentence": "When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing: “Or grant that in some cases it may be right to resist violent men by bodily force. Grant that this does not break the command we receive from the Lord: \"But I say unto you, that ye resist not evil.\" Then why may a pious man not also put out an impious man? Why may a just man not put out an unjust one? He would do it by authority set up in due and lawful form. He would put them out of seats that are unlawfully seized, or held in defiance of God.”",
+   "tags": [
+    "lpc.quote.a-pious-man-should-eject-an-impious-man"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "That answer reaches one thing only, men removed by lawful authority from church seats they held unlawfully, and it is one bishop's reply to one opponent, not a word for all of us.",
+   "sentence": "That answer reaches one thing only, men removed by lawful authority from church seats they held unlawfully, and it is one bishop's reply to one opponent, not a word for all of us.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (figure-name:[\"bishop's\"]) with no citation tag"
+  },
+  {
+   "draft": "Augustine was not a neutral judge of rulers either.",
+   "sentence": "Augustine was not a neutral judge of rulers either.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "Petilian's own side had asked Constantine to judge between us, and he ruled against them [[lpc.witness.constantine-did-not-corrupt]].",
+   "ratio": 1.0,
+   "sentence": "Petilian's own side had asked Constantine to judge between us, and he ruled against them.",
+   "tags": [
+    "lpc.witness.constantine-did-not-corrupt"
+   ],
+   "verdict": "ok",
+   "why": "grounded 100% in own tagged records"
+  }
+ ],
+ "offered": [
+  "lpc.limit.the-lapsed-own-account",
+  "lpc.witness.tradition-tested-by-apostolic-warrant",
+  "lpc.witness.judged-on-the-life-lived-here",
+  "lpc.term.compel-them-to-come-in",
+  "lpc.story.the-psalms-on-the-wall",
+  "lpc.quote.a-pious-man-should-eject-an-impious-man",
+  "lpc.gravity.collegial-communion-preserved",
+  "lpc.limit.the-outsiders-own-view",
+  "lpc.witness.constantine-did-not-corrupt",
+  "lpc.term.heresy",
+  "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+  "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+ ],
+ "raw_text": "We will not call it plainly right, and we will not disown it: the argument for force is Augustine's, and it came late, against a view he had held earlier. In his later years he argued that a Christian ruler may use force to bring a separated group back into the one communion [[lpc.term.compel-them-to-come-in]]. When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing: [[quote:lpc.quote.a-pious-man-should-eject-an-impious-man]]\n\nThat answer reaches one thing only, men removed by lawful authority from church seats they held unlawfully, and it is one bishop's reply to one opponent, not a word for all of us. Augustine was not a neutral judge of rulers either. Petilian's own side had asked Constantine to judge between us, and he ruled against them [[lpc.witness.constantine-did-not-corrupt]]. So his view on force was never one fixed position across his life, and we hold the later argument beside the earlier one, not in place of it [[lpc.term.compel-them-to-come-in]].\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.a-pious-man-should-eject-an-impious-man": [
+    {
+     "detail": "Petilian",
+     "kind": "name",
+     "snippet": "aks Christ's command not to resist evil A written answer to Petilian's letters Augustine, replying in his own voice Petilian the D",
+     "span": "record lpc.quote.a-pious-man-should-eject-an-impious-man"
+    },
+    {
+     "detail": "Donatist",
+     "kind": "name",
+     "snippet": "defiance of God. Whether using lawful authority against the Donatists breaks Christ's command not to resist evil A written answer",
+     "span": "record lpc.quote.a-pious-man-should-eject-an-impious-man"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.a-pious-man-should-eject-an-impious-man"
+  ],
+  "removed": [
+   {
+    "draft": "So his view on force was never one fixed position across his life, and we hold the later argument beside the earlier one, not in place of it [[lpc.term.compel-them-to-come-in]].",
+    "sentence": "So his view on force was never one fixed position across his life, and we hold the later argument beside the earlier one, not in place of it.",
+    "why": "speaks from outside the world's own time"
+   }
+  ],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "We will not call it plainly right, and we will not disown it: the argument for force is Augustine's, and it came late, against a view he had held earlier. In his later years he argued that a Christian ruler may use force to bring a separated group back into the one communion. When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing: “Or grant that in some cases it may be right to resist violent men by bodily force. Grant that this does not break the command we receive from the Lord: \"But I say unto you, that ye resist not evil.\" Then why may a pious man not also put out an impious man? Why may a just man not put out an unjust one? He would do it by authority set up in due and lawful form. He would put them out of seats that are unlawfully seized, or held in defiance of God.”\n\nThat answer reaches one thing only, men removed by lawful authority from church seats they held unlawfully, and it is one bishop's reply to one opponent, not a word for all of us. Augustine was not a neutral judge of rulers either. Petilian's own side had asked Constantine to judge between us, and he ruled against them.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.term.compel-them-to-come-in"
+    ],
+    "sentence": "In his later years he argued that a Christian ruler may use force to bring a separated group back into the one communion.",
+    "sources": [
+     {
+      "label": "compel them to come in",
+      "record_id": "lpc.term.compel-them-to-come-in",
+      "record_type": "term",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "Letter 185, SS24 (Chapter 6), the imperial-coercion defence; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19616-19617; Latin at cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt, lines 911-916",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-correction-of-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+          "label": null,
+          "lines": "19616-19617"
+         },
+         {
+          "file": "cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+          "label": "Latin",
+          "lines": "911-916"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": null,
+        "locus": "Letter XCIII, SS17, the retrospective account of the earlier, contrary opinion -- 'originally my opinion was, that no one should be coerced into the unity of Christ'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 38245-38251",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+          "label": null,
+          "lines": "38245-38251"
+         }
+        ],
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.quote.a-pious-man-should-eject-an-impious-man"
+    ],
+    "sentence": "When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing: “Or grant that in some cases it may be right to resist violent men by bodily force. Grant that this does not break the command we receive from the Lord: \"But I say unto you, that ye resist not evil.\" Then why may a pious man not also put out an impious man? Why may a just man not put out an unjust one? He would do it by authority set up in due and lawful form. He would put them out of seats that are unlawfully seized, or held in defiance of God.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "Or, allowing that it is possible that in some cases it should be right for violent men to be resisted by bodily force, and that it does not violate the precept which we receive from the Lord, \"But I say unto you, that ye resist not evil,\" why may it not also be that a pious man should eject an impious man, or a just man him that is unjust, in the exercise of duly and lawfully constituted authority, from seats which are unlawfully usurped, or retained to the despite of God?",
+      "label": "Answer to the Letters of Petilian, the Donatist, Answer to the Letters of Petilian the Donatist, Book II, chapter 19 — Augustine, our bishop at Hippo",
+      "means": "Augustine defends removing impious men from usurped seats by lawful authority as compatible with Christ's command not to resist evil.",
+      "original": [],
+      "record_id": "lpc.quote.a-pious-man-should-eject-an-impious-man",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Answer to the Letters of Petilian, the Donatist, Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": null,
+        "locus": "Answer to the Letters of Petilian the Donatist, Book II, chapter 19; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 16167-16179",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-answer-to-petilian",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+          "label": "English",
+          "lines": "16167-16179"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "Or grant that in some cases it may be right to resist violent men by bodily force. Grant that this does not break the command we receive from the Lord: \"But I say unto you, that ye resist not evil.\" Then why may a pious man not also put out an impious man? Why may a just man not put out an unjust one? He would do it by authority set up in due and lawful form. He would put them out of seats that are unlawfully seized, or held in defiance of God."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.constantine-did-not-corrupt"
+    ],
+    "sentence": "Petilian's own side had asked Constantine to judge between us, and he ruled against them.",
+    "sources": [
+     {
+      "label": "A Donatist bishop named Petilian once told us we had no business with the kings of this w…",
+      "record_id": "lpc.witness.constantine-did-not-corrupt",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Answer to the Letters of Petilian, the Donatist, Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": null,
+        "locus": "Book II, SSSS202-205 (NPNF Chapter 93), Petilian's charge that Christianity never found anything in kings save envy, and Augustine's answer naming Constantine -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 17610-17726; the work was written about 400 to 402",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-answer-to-petilian",
+        "translator": null,
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+         "year": 1886
+        },
+        "locus": "Book V, Chapter 25, on the prosperity God granted the Christian emperor Constantine -- verified directly against cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 11099-11122; the work was begun in 413",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-city-of-god",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Answer to the Letters of Petilian, the Donatist, Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": null,
+      "locus": "Answer to the Letters of Petilian the Donatist, Book II, chapter 19; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 16167-16179",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-answer-to-petilian",
+      "translator": null,
+      "vendored": [
+       {
+        "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "label": "English",
+        "lines": "16167-16179"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 88
+   }
+  ],
+  "glosses": [
+   {
+    "confidence": {
+     "citation_specificity": "A",
+     "divergence_note": "The chunk's own Key Sources section states this precisely rather than leaving it to inference: 'The underlying primary-source facts reach Documented. The synthesis -- that these constitute one named cross-phase gravity rather than two separate historical facts -- is this build's own reasoning, at Widely Accepted, and Doc_04 SS3 flags the divergence rather than upgrading it.' This term record IS that synthesis, so its own formation_confidence follows the synthesis's own rating, not the underlying quoted facts' rating. Doc_03 itself characterizes the pattern the same way: inferred from both bishops' conduct across more than one text, not a term either bishop names as such.",
+     "evidentiary_weight": "load-bearing",
+     "formation_confidence": "Widely Accepted",
+     "verification_state": "verified-direct"
+    },
+    "distortion_risk": "high",
+    "false_friend": [
+     "a specific liturgical rite alone, going up to receive, with no broader sense of standing attached",
+     "a general warmth of fellowship and mutual good feeling, so that any real disagreement looks like a failure of it"
+    ],
+    "heard_today": "A modern listener is likely to hear either a specific liturgical rite -- going up to receive -- or a general warmth of fellowship, and the second makes disagreement look like a failure of communion.",
+    "id": "lpc.term.communion",
+    "matched_name": "communion",
+    "meant_here": "We mean a formal, structural status of standing within the body, with public consequences, that, on Cyprian's own principle, disagreement should not dissolve. Disagreement is expected among us; what would break communion is not arguing but separating.",
+    "plain_meaning": "For us, communion is a formal standing within the one body. You can lose it, and be given it back. At the council of 256, Cyprian said no one would be put out of it for thinking differently.",
+    "quick_meaning": "For us, communion is a real standing inside the one body. You can lose it, and be given it back. Cyprian held that it should survive sharp disagreement.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage and the African bishops, The Seventh Council of Carthage under Cyprian (on the baptism of heretics, 256), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "the 256 Council preface -- 'It remains, that upon this same matter each of us should bring forward what we think, judging no man, nor rejecting any one from the right of communion, if he should think differently from us'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56868-56871; Latin at cic/texts/cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt, lines 121 and 138-139",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-seventh-council-of-carthage",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "56868-56871"
+       },
+       {
+        "file": "cic/texts/cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "121-121"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Epistle IX 2 -- 'do penance for a set time, and according to the rules of discipline come to public confession, and by imposition of the hand of the bishop and clergy receive the right of communion'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29767-29773; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2566-2569",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "29767-29773"
+       },
+       {
+        "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "2566-2569"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+       "year": 1887
+      },
+      "locus": "On Baptism, Against the Donatists -- Augustine disputing Cyprian's own specific rebaptism ruling at book length without placing him outside",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+      },
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+       "year": 1887
+      },
+      "locus": "Letter 185's own pastoral-corrective register, recovering a separated party rather than expelling one still inside",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-correction-of-the-donatists",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+      },
+      "vendored": [],
+      "work": null
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+       "year": 1887
+      },
+      "locus": "Letter 185, SS24 (Chapter 6), the imperial-coercion defence; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19616-19617; Latin at cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt, lines 911-916",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-correction-of-the-donatists",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "label": null,
+        "lines": "19616-19617"
+       },
+       {
+        "file": "cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+        "label": "Latin",
+        "lines": "911-916"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": null,
+      "locus": "Letter XCIII, SS17, the retrospective account of the earlier, contrary opinion -- 'originally my opinion was, that no one should be coerced into the unity of Christ'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 38245-38251",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+      "translator": null,
+      "vendored": [
+       {
+        "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+        "label": null,
+        "lines": "38245-38251"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 266,
+    "translational_sense": "A modern listener is likely to hear either a specific liturgical rite -- going up to receive -- or a general warmth of fellowship, and the second makes disagreement look like a failure of communion. We mean a formal, structural status of standing within the body, with public consequences, that, on Cyprian's own principle, disagreement should not dissolve. Disagreement is expected among us; what would break communion is not arguing but separating.",
+    "world_word": "communion"
+   }
+  ],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.a-pious-man-should-eject-an-impious-man",
+      "lpc.term.compel-them-to-come-in"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "We will not call it plainly right, and we will not disown it: the argument for force is Augustine's, and it came late, against a view he had held earlier.",
+       "tags": [
+        "lpc.quote.a-pious-man-should-eject-an-impious-man",
+        "lpc.term.compel-them-to-come-in"
+       ],
+       "verdict": "withhold",
+       "why": "quote record's speaker named without its placed quote"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.witness.constantine-did-not-corrupt"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "ratio": 0.2,
+       "sentence": "That answer reaches one thing only, men removed by lawful authority from church seats they held unlawfully, and it is one bishop's reply to one opponent, not a word for all of us.",
+       "tags": [
+        "lpc.witness.constantine-did-not-corrupt"
+       ],
+       "verdict": "withhold",
+       "why": "specific claim (figure-name:[\"bishop's\"]) only 20% grounded in its own tags"
+      },
+      "1": {
+       "sentence": "Augustine was not a neutral judge of rulers either.",
+       "tags": [
+        "lpc.witness.constantine-did-not-corrupt"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.a-pious-man-should-eject-an-impious-man": [
+      {
+       "detail": "Petilian",
+       "kind": "name",
+       "snippet": "aks Christ's command not to resist evil A written answer to Petilian's letters Augustine, replying in his own voice Petilian the D",
+       "span": "record lpc.quote.a-pious-man-should-eject-an-impious-man"
+      },
+      {
+       "detail": "Donatist",
+       "kind": "name",
+       "snippet": "defiance of God. Whether using lawful authority against the Donatists breaks Christ's command not to resist evil A written answer",
+       "span": "record lpc.quote.a-pious-man-should-eject-an-impious-man"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.a-pious-man-should-eject-an-impious-man"
+    ],
+    "removed": [
+     {
+      "draft": "So his view on force was never one fixed position across his life, and we hold the later argument beside the earlier one, not in place of it [[lpc.term.compel-them-to-come-in]].",
+      "sentence": "So his view on force was never one fixed position across his life, and we hold the later argument beside the earlier one, not in place of it.",
+      "why": "speaks from outside the world's own time"
+     }
+    ],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "We will not call it plainly right, and we will not disown it: the argument for force is Augustine's, and it came late, against a view he had held earlier.",
+     "sentence": "We will not call it plainly right, and we will not disown it: the argument for force is Augustine's, and it came late, against a view he had held earlier.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (proper-noun:[\"augustine's\"]) with no citation tag"
+    },
+    {
+     "draft": "In his later years he argued that a Christian ruler may use force to bring a separated group back into the one communion [[lpc.term.compel-them-to-come-in]].",
+     "sentence": "In his later years he argued that a Christian ruler may use force to bring a separated group back into the one communion.",
+     "tags": [
+      "lpc.term.compel-them-to-come-in"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing: [[quote:lpc.quote.a-pious-man-should-eject-an-impious-man]]",
+     "placed_quote": "lpc.quote.a-pious-man-should-eject-an-impious-man",
+     "sentence": "When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing: “Or grant that in some cases it may be right to resist violent men by bodily force. Grant that this does not break the command we receive from the Lord: \"But I say unto you, that ye resist not evil.\" Then why may a pious man not also put out an impious man? Why may a just man not put out an unjust one? He would do it by authority set up in due and lawful form. He would put them out of seats that are unlawfully seized, or held in defiance of God.”",
+     "tags": [
+      "lpc.quote.a-pious-man-should-eject-an-impious-man"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "That answer reaches one thing only, men removed by lawful authority from church seats they held unlawfully, and it is one bishop's reply to one opponent, not a word for all of us.",
+     "sentence": "That answer reaches one thing only, men removed by lawful authority from church seats they held unlawfully, and it is one bishop's reply to one opponent, not a word for all of us.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (figure-name:[\"bishop's\"]) with no citation tag"
+    },
+    {
+     "draft": "Augustine was not a neutral judge of rulers either.",
+     "sentence": "Augustine was not a neutral judge of rulers either.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "Petilian's own side had asked Constantine to judge between us, and he ruled against them [[lpc.witness.constantine-did-not-corrupt]].",
+     "ratio": 1.0,
+     "sentence": "Petilian's own side had asked Constantine to judge between us, and he ruled against them.",
+     "tags": [
+      "lpc.witness.constantine-did-not-corrupt"
+     ],
+     "verdict": "ok",
+     "why": "grounded 100% in own tagged records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "why",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.tradition-tested-by-apostolic-warrant",
+    "lpc.witness.judged-on-the-life-lived-here",
+    "lpc.witness.constantine-did-not-corrupt"
+   ],
+   "gravity": [
+    "lpc.gravity.collegial-communion-preserved"
+   ],
+   "honest_limit": [
+    "lpc.limit.the-lapsed-own-account",
+    "lpc.limit.the-outsiders-own-view"
+   ],
+   "quote": [
+    "lpc.quote.a-pious-man-should-eject-an-impious-man",
+    "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+    "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+   ],
+   "story": [
+    "lpc.story.the-psalms-on-the-wall"
+   ],
+   "term": [
+    "lpc.term.compel-them-to-come-in",
+    "lpc.term.heresy"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.a-pious-man-should-eject-an-impious-man": [
+     {
+      "detail": "Petilian",
+      "kind": "name",
+      "snippet": "aks Christ's command not to resist evil A written answer to Petilian's letters Augustine, replying in his own voice Petilian the D",
+      "span": "record lpc.quote.a-pious-man-should-eject-an-impious-man"
+     },
+     {
+      "detail": "Donatist",
+      "kind": "name",
+      "snippet": "defiance of God. Whether using lawful authority against the Donatists breaks Christ's command not to resist evil A written answer",
+      "span": "record lpc.quote.a-pious-man-should-eject-an-impious-man"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.a-pious-man-should-eject-an-impious-man"
+   ],
+   "removed": [
+    {
+     "draft": "So his view on force was never one fixed position across his life, and we hold the later argument beside the earlier one, not in place of it [[lpc.term.compel-them-to-come-in]].",
+     "sentence": "So his view on force was never one fixed position across his life, and we hold the later argument beside the earlier one, not in place of it.",
+     "why": "speaks from outside the world's own time"
+    }
+   ],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "We will not call it plainly right, and we will not disown it: the argument for force is Augustine's, and it came late, against a view he had held earlier. In his later years he argued that a Christian ruler may use force to bring a separated group back into the one communion. When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing: “Or grant that in some cases it may be right to resist violent men by bodily force. Grant that this does not break the command we receive from the Lord: \"But I say unto you, that ye resist not evil.\" Then why may a pious man not also put out an impious man? Why may a just man not put out an unjust one? He would do it by authority set up in due and lawful form. He would put them out of seats that are unlawfully seized, or held in defiance of God.”\n\nThat answer reaches one thing only, men removed by lawful authority from church seats they held unlawfully, and it is one bishop's reply to one opponent, not a word for all of us. Augustine was not a neutral judge of rulers either. Petilian's own side had asked Constantine to judge between us, and he ruled against them.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 97,
+     "char_start": 88,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 0,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 120,
+     "char_start": 111,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The chunk's own Key Sources section states this precisely rather than leaving it to inference: 'The underlying primary-source facts reach Documented. The synthesis -- that these constitute one named cross-phase gravity rather than two separate historical facts -- is this build's own reasoning, at Widely Accepted, and Doc_04 SS3 flags the divergence rather than upgrading it.' This term record IS that synthesis, so its own formation_confidence follows the synthesis's own rating, not the underlying quoted facts' rating. Doc_03 itself characterizes the pattern the same way: inferred from both bishops' conduct across more than one text, not a term either bishop names as such.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Widely Accepted",
+      "verification_state": "verified-direct"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.communion",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "communion",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 609,
+     "char_start": 159,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "Petilian",
+       "kind": "name",
+       "snippet": "aks Christ's command not to resist evil A written answer to Petilian's letters Augustine, replying in his own voice Petilian the D",
+       "span": "record lpc.quote.a-pious-man-should-eject-an-impious-man"
+      },
+      {
+       "detail": "Donatist",
+       "kind": "name",
+       "snippet": "defiance of God. Whether using lawful authority against the Donatists breaks Christ's command not to resist evil A written answer",
+       "span": "record lpc.quote.a-pious-man-should-eject-an-impious-man"
+      }
+     ],
+     "record_id": "lpc.quote.a-pious-man-should-eject-an-impious-man",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 2,
+     "surface": "“Or grant that in some cases it may be right to resist violent men by bodily force. Grant that this does not break the command we receive from the Lord: \"But I say unto you, that ye resist not evil.\" Then why may a pious man not also put out an impious man? Why may a just man not put out an unjust one? He would do it by authority set up in due and lawful form. He would put them out of seats that are unlawfully seized, or held in defiance of God.”",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "This doctrine is known in our own corpus only through Augustine's own advocacy, in his own defense, with no Donatist first-person answer surviving in our Native record (Author-Gravity-Risk: Yes). The vendored volume's own 19th-century preface calls the anti-Donatist works as a body 'least satisfactory to Protestant readers' and says Augustine defended coercion by 'a false exegesis' -- that is the editor's own theological verdict, not Augustine's and not ours, and it is excluded entirely from this record. This term also carries a live scholarly contest, of the type Relationship to present-day traditions, secondarily Meaning. It is the most-cited patristic warrant in the modern historiography of religious coercion, and the argument runs over how far the position is the ancestor of later inquisitorial practice, how far its framing as pastoral correction should be credited, and whether the three-phase development is a genuine change of mind or a retrospective self-presentation. The entry does not adjudicate that question, does not endorse or condemn the position, and does not characterize the Donatists.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "compel them to come in",
+     "record_id": "lpc.term.compel-them-to-come-in",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "Letter 185, SS24 (Chapter 6), the imperial-coercion defence; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19616-19617; Latin at cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt, lines 911-916",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-correction-of-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+         "label": null,
+         "lines": "19616-19617"
+        },
+        {
+         "file": "cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+         "label": "Latin",
+         "lines": "911-916"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": null,
+       "locus": "Letter XCIII, SS17, the retrospective account of the earlier, contrary opinion -- 'originally my opinion was, that no one should be coerced into the unity of Christ'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 38245-38251",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+         "label": null,
+         "lines": "38245-38251"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": null,
+      "evidentiary_weight": "illustrative",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "A Donatist bishop named Petilian once told us we had no business with the kings of this w…",
+     "record_id": "lpc.witness.constantine-did-not-corrupt",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Answer to the Letters of Petilian, the Donatist, Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": null,
+       "locus": "Book II, SSSS202-205 (NPNF Chapter 93), Petilian's charge that Christianity never found anything in kings save envy, and Augustine's answer naming Constantine -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 17610-17726; the work was written about 400 to 402",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-answer-to-petilian",
+       "translator": null,
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+        "year": 1886
+       },
+       "locus": "Book V, Chapter 25, on the prosperity God granted the Christian emperor Constantine -- verified directly against cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 11099-11122; the work was begun in 413",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-city-of-god",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+        "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "This doctrine is known in our own corpus only through Augustine's own advocacy, in his own defense, with no Donatist first-person answer surviving in our Native record (Author-Gravity-Risk: Yes). The vendored volume's own 19th-century preface calls the anti-Donatist works as a body 'least satisfactory to Protestant readers' and says Augustine defended coercion by 'a false exegesis' -- that is the editor's own theological verdict, not Augustine's and not ours, and it is excluded entirely from this record. This term also carries a live scholarly contest, of the type Relationship to present-day traditions, secondarily Meaning. It is the most-cited patristic warrant in the modern historiography of religious coercion, and the argument runs over how far the position is the ancestor of later inquisitorial practice, how far its framing as pastoral correction should be credited, and whether the three-phase development is a genuine change of mind or a retrospective self-presentation. The entry does not adjudicate that question, does not endorse or condemn the position, and does not characterize the Donatists.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "compel them to come in",
+     "record_id": "lpc.term.compel-them-to-come-in",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "Letter 185, SS24 (Chapter 6), the imperial-coercion defence; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19616-19617; Latin at cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt, lines 911-916",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-correction-of-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+         "label": null,
+         "lines": "19616-19617"
+        },
+        {
+         "file": "cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+         "label": "Latin",
+         "lines": "911-916"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": null,
+       "locus": "Letter XCIII, SS17, the retrospective account of the earlier, contrary opinion -- 'originally my opinion was, that no one should be coerced into the unity of Christ'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 38245-38251",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+         "label": null,
+         "lines": "38245-38251"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "Or, allowing that it is possible that in some cases it should be right for violent men to be resisted by bodily force, and that it does not violate the precept which we receive from the Lord, \"But I say unto you, that ye resist not evil,\" why may it not also be that a pious man should eject an impious man, or a just man him that is unjust, in the exercise of duly and lawfully constituted authority, from seats which are unlawfully usurped, or retained to the despite of God?",
+     "label": "Answer to the Letters of Petilian, the Donatist, Answer to the Letters of Petilian the Donatist, Book II, chapter 19 — Augustine, our bishop at Hippo",
+     "means": "Augustine defends removing impious men from usurped seats by lawful authority as compatible with Christ's command not to resist evil.",
+     "original": [],
+     "record_id": "lpc.quote.a-pious-man-should-eject-an-impious-man",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Answer to the Letters of Petilian, the Donatist, Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": null,
+       "locus": "Answer to the Letters of Petilian the Donatist, Book II, chapter 19; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 16167-16179",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-answer-to-petilian",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+         "label": "English",
+         "lines": "16167-16179"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "Or grant that in some cases it may be right to resist violent men by bodily force. Grant that this does not break the command we receive from the Lord: \"But I say unto you, that ye resist not evil.\" Then why may a pious man not also put out an impious man? Why may a just man not put out an unjust one? He would do it by authority set up in due and lawful form. He would put them out of seats that are unlawfully seized, or held in defiance of God.",
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": null,
+      "evidentiary_weight": "illustrative",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "A Donatist bishop named Petilian once told us we had no business with the kings of this w…",
+     "record_id": "lpc.witness.constantine-did-not-corrupt",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Answer to the Letters of Petilian, the Donatist, Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": null,
+       "locus": "Book II, SSSS202-205 (NPNF Chapter 93), Petilian's charge that Christianity never found anything in kings save envy, and Augustine's answer naming Constantine -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 17610-17726; the work was written about 400 to 402",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-answer-to-petilian",
+       "translator": null,
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+        "year": 1886
+       },
+       "locus": "Book V, Chapter 25, on the prosperity God granted the Christian emperor Constantine -- verified directly against cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 11099-11122; the work was begun in 413",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-city-of-god",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+        "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 154,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 276,
+     "text_start": 155
+    },
+    {
+     "index": 2,
+     "text_end": 886,
+     "text_start": 277
+    },
+    {
+     "index": 3,
+     "text_end": 1067,
+     "text_start": 888
+    },
+    {
+     "index": 4,
+     "text_end": 1119,
+     "text_start": 1068
+    },
+    {
+     "index": 5,
+     "text_end": 1209,
+     "text_start": 1120
+    }
+   ],
+   "unverified_claims": {
+    "count": 2,
+    "sentence_indexes": [
+     0,
+     3
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "That answer reaches one thing only, men removed by lawful authority from church seats they held unlawfully, and it is one bishop's reply to one opponent, not a word for all of us."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "Augustine was not a neutral judge of rulers either."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

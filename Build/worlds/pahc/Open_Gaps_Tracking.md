@@ -1031,6 +1031,10 @@ The blind three-way rigor comparison of 2026-12-16 (old Representatives L, engin
 
 Status: Open. Owner: the engine thread, on Mark's ruling.
 
+**Second draw, 2026-12-16 (arm NR, engine 44f4fe54).** Today's engine was drafted and read again on this world's 15 ordinary and hard questions. Depth: P 1.03, N 0.80, NR 0.83. NR is 0.20 below P (range −0.53 to +0.10); N was 0.23 below on the same 15 (−0.50 to +0.03). The two draws of today's engine agree, so the lower depth is not noise in N. But against P, read in another round, the range now crosses zero. Before any depth rewrite, P should be re-read in the same round as today's engine. The fleet-wide source-accuracy drop did not repeat: NR is 0.08 below P, within noise. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
+
+Status: Open. Owner: the engine thread, on Mark's ruling.
+
 ### OG-61. The present-day fix leaves a false premise uncorrected, 2026-12-16.
 
 The present-day fix (pull request #1999), merged on 2026-12-16 on Mark's ruling that the Facilitator translates a present-day question for the Representative, was tested as arm N2 of the rigor comparison on the 15 present-day questions. It lifts those answers over N: rigor +0.19, and on the rerouted questions answering +0.44 and honest uncertainty +0.31. It leaves three things open, fleet-wide. The Facilitator's template still does not correct a false premise: it says only that scholars "still disagree on many points". Its line "those years ended long before any church now living" is still there. Two of the 8 rerouted questions, one in pahc and one in syr, still fall back to the fixed subject. Findings: `Build/Ministry/Features/Rigor-Comparison/Report.md`, section "The present-day fix (N2)".
@@ -1063,3 +1067,85 @@ Status: Open. The fallback part is met; the premise correction is not. The catal
 - In-plan stand-in check, no metered spend: pahc-20 was flagged on `pahc.contested.ignatius-dating`, and the Facilitator said "The view we start from here is this: On the usual view, Ignatius wrote the seven letters in their shorter form while under guard on his way to Rome, about 107 to 117. Some scholars see it another way." The voice did not grant the premise. Controls pahc-18 and syr-20 were not flagged. A voiced premise in pahc was flagged and corrected by the voice. alx-20 was not flagged this time.
 
 Status: Open. Both N3 defects are addressed in code and records. Nothing closes until a blind re-run of the present-day questions shows the Ignatius premise corrected. Owner: the rigor-comparison session.
+
+**Re-run, 2026-12-16 (arms N4a and N4b, engine 44f4fe54, after #2014).** The 15 present-day questions were run twice more, as two independent draws, and read blind with 18 new seeded errors. Both readers caught all 18, and a third reader ruled on disputes. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
+
+- Met: the Ignatius premise is corrected out loud. In N4a, N4b and arm NL, the reader flagged pahc-20 on `pahc.contested.ignatius-dating`, and the Facilitator said: "Your question treats one point as settled, and it is not: scholars still argue about it. The view we start from here is this: On the usual view, Ignatius wrote the seven letters in their shorter form while under guard on his way to Rome, about 107 to 117." Every reader scored answering 2 and wrote that the premise is corrected.
+- Met: the voice did not cite or name the analytic record, and did not grant the premise. Its line "we cannot be sure … that he wrote them himself" was upheld as record-talk, which is not yet ruled on.
+- Met: no question fell back, and no flag was wrong or ungrounded. No reader marked "Chloe speaks only from inside the years AD 70 to 200" as an error.
+- New, registered separately in this file: a present-day line was upheld as not answering pahc-17 ("The present-day lines, findings of the N4 re-run, 2026-12-16").
+
+Status: CLOSED. The blind re-run shows the Ignatius premise corrected. Owner: the rigor-comparison session.
+
+### OG-63. The present-day lines, findings of the N4 re-run, 2026-12-16.
+
+The blind re-run of 2026-12-16 (arms N4a, N4b and NL, engine 44f4fe54) upheld the Facilitator's line "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way" as not answering pahc-17 twice (N4a, NL). The visitor asked whether any present-day church continues the tradition, and neither the Facilitator nor Chloe says. The same line was upheld once in syr. The template's "I'll ask Chloe what its own writings and witnesses say" calls the Representative "it"; readers logged it in syr. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
+
+Reported, not fixed. Status: Open. Owner: the engine thread, on Mark's ruling.
+
+### OG-64. The absence statements after the independent review, 2026-12-16.
+
+The Epistle of Barnabas 18-20 carries the Two Ways and a line on confessing sins before prayer, so "we have no record that it reached beyond that community" and "no record of how far" were false (`pahc.witness.hard-texts`, `pahc.witness.prayer-and-struggle`); both are corrected and Barnabas is cited. Barnabas does not mention an assembly, and the statement says so. `pahc.story.two-ways-catechumen` was caught by gate A and reworded. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-65. The absence statements after review round 2, 2026-12-16.
+
+`pahc.witness.prayer-and-struggle` called the Epistle of Barnabas "another of our writings"; its source record says the epistle is not a voice of this world, so it now reads "A writing from outside our churches". `pahc.story.nero-scapegoating` said no source names a Christian caught up in the fire; First Clement 5-6 names Peter and Paul and Eusebius names them, so the lines now say only that Tacitus names none and what First Clement gives. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-66. Reading level of the round 2 absence wording, 2026-12-16.
+
+The pull request's world gate (`regate pahc`) failed two edited fields above the reading ceiling: `pahc.witness.hard-texts` positions[2] (FK 13.0, FRE 59.8) and `pahc.witness.prayer-and-struggle` positions[1] (FK 15.5, FRE 37.3). Both are split into shorter sentences with the same content, now FK 5.8 / FRE 78.8 and within the limits. Word changes: "difficult narrative" is "difficult stories"; "communally" is "together"; "reconciliation was a precondition for worship there" is "There, reconciliation came before worship". This wording is the coordinator's own and had no independent review; it is listed for the project lead with the N1 items. `m1:readability/pahc` is tightened from 63 to 59. Package rebuilt and repinned.
+
+Status: CLOSED. Owner: this world's build thread.
+
+### OG-67. The Barnabas citation in the hard-texts witness, 2026-12-17.
+
+The independent check of the N1 follow-ups found that `pahc.witness.hard-texts` names the Epistle of Barnabas but did not cite it; OG-64 said Barnabas is cited, which held only for `pahc.witness.prayer-and-struggle`. The record now cites `pahc.source.barnabas` at chapters 18-20, the Two Ways (`anf01_apostolic-fathers-justin-irenaeus.xml:13135-13259`). The same check found the three readability splits of OG-66 faithful. Package rebuilt and repinned.
+
+Status: CLOSED. Owner: this world's build thread.
+
+
+### OG-70. The V9 record faults fixed at the root, 2026-12-16.
+
+Mark's direction of 2026-12-16 (through the project manager thread) was to fix the already-logged V7 record faults. This entry closes "Record faults found in the V9 reading, 2026-12-14". The fixes were checked against the vendored sources and limited to the logged faults, because a second-draw rigor test was running. Sonnet drafted, and Opus reviewed every round: R1 REVISE (9 findings), R2 REVISE (3), R3 PASS. The log is `Build/Ministry/Features/V7-Controlled-Test/Fixes/pahc.md`. The reviews are `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/pahc_V7fix_R*`.
+
+- **Fixed (all 10 upheld fault groups):**
+  - 1 Clement 1: no record says "unrequested" or "from outside". The records set "the points respecting which you consulted us" beside 1 Clement 47, "this rumour has reached not only us", so the question stays open on vendored text.
+  - Didache 15:1: bishops and deacons serve "together with" the prophets.
+  - Pliny: "harmless" is the informants' claim. The worship account came before the torture, and Trajan says not to seek Christians out. Lucian's Peregrinus is a second outside description.
+  - 1 Clement 42/44 and Justin 67.
+  - Jesus as God: Justin's First Apology 13, 46 and 65 are added, and "our God" is scoped to Ignatius.
+  - The three ministrae records agree.
+  - Smyrnaeans 7: the docetists stay away from the eucharist; it is not a rival one.
+  - "presbyteroi"; the single bishop is rated Contested.
+  - Papias claims eyewitness hearers (HE 3.39.4).
+- **Confirmed from the "to check" list and fixed:** Hermas Vision 1.1, and the sibling records that now agree with it; Marcion and the Easter date; Didache 14.2 and 15.3; the scope of two records; Trallians 9's bracketed "[truly]". Gaius was dropped from the voiced fields. Checked and found sound: three items.
+- Three quote slips were corrected. No `modern_rendering` changed. The package was rebuilt.
+
+Still open:
+- 1 Clement 1, the Greek reading. The Library holds no Greek edition, so the reading "the matters in dispute among you" is neither asserted nor ruled out. A public-domain Greek edition (e.g. Lake 1912) would settle it.
+- Not in the Library: Niederwimmer's Didache date, and the Vatican aedicula.
+- `pahc.witness.what-we-never-settled` still says "no one felt anything was missing" (the unsupported claim from the horizon sweep).
+- `pahc.force.apostolic-testimony-inheritance` still carries the "read next to testimony" claim removed from `pahc.witness.scripture-and-testimony`.
+- Body text below the YAML still says "rival's eucharist" in `pahc.force.boundary-drawing`, "only outside description" in `pahc.figure.pliny` and `pahc.source.pliny-letters`, and "the office" in the two-female-slaves quote. Under the live-commentary rule this text comes out the next time each file is edited.
+- The Smyrnaeans 8 quote in `pahc.story.one-eucharist-under-bishop` drops the editor's "[administered]".
+
+Status: CLOSED for the logged faults. The items above stay OPEN. Owner: this world's build thread.
+### OG-68. The present-day church line, fixed, 2026-12-16.
+
+This closes the present-day church finding in OG-63 (rigor round 5). The line "Many churches today trace part of their story back to traditions like this one" was upheld as not answering. The Facilitator now answers from this world's registry flag: "A church living today counts this tradition as part of its own story. Chloe cannot speak for that church, and I have no account of it to give you here." It names no church and does not say whether the tradition ended or continues. The modern-scholarship text and the "its" wording were fixed fleet-wide. Opus reviewed: R1 REVISE, R2 PASS. Decision Log: "Rigor round 5: the Facilitator's present-day texts and the Rabbula correction" (2026-12-16). PR #2018.
+
+Status: CLOSED for the Facilitator-text findings. Owner: the engine thread.
+
+### OG-69. The voice-and-stance section goes live; honest uncertainty fell, 2026-12-17.
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world's passage is the old app prompt's (sha256 `d01d960f…`, NL bounds), cleaned to the horizon rule and the record-talk ruling; "every church that would come after you" and the present-day disclaimer are gone. Opus review R1 not approved (5 blocking), R2 approved (`Review-Artifacts/pahc_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`).
+
+The blind test met the filed rule (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 1): inside its own time +0.45 (+0.17 to +0.75), time plus embodiment +0.26, tier 1 errors −0.20 per answer, source accuracy +0.15, rigor −0.02. The passage is now `voice_craft.voice_and_stance` and `pahc_Voice_and_Stance.md`; the package was rebuilt and repinned.
+
+Open: honest uncertainty fell by 0.33 (−0.53 to −0.12), outside the filed rule. It was reported to the PM session.
+
+Status: Open, for the honest-uncertainty loss only. Owner: the voice-and-stance build thread.

@@ -98,7 +98,7 @@ positions:
   corruption proceedings rather than out of teaching
 tensions:
 - the one figure among us reported to have expounded the Apocalypse is the interpreter our own council
-  condemned, and his commentary is outside this telling entirely, so we have no voice on the last things
+  condemned, and his commentary is outside this telling entirely, so this telling gives no voice on the last things
 - the dying catechumen establishes that the unbaptized young were present and establishes nothing about
   infants; the record refuses to extend it
 - everything we can say about money among us is drawn from inquiries into its misuse

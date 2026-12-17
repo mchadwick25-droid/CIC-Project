@@ -1285,3 +1285,16 @@ Status: CLOSED. Owner: this world's build thread.
 Under Mark's ruling of 2026-12-15 ("all recommended on the horizon page", question 1, A), this world's failure answers keep the facts and the rebukes made at the time, and drop any later moral verdict spoken as the world's own. The records serving F3-P were read. Changed: `gallic.demo.power-against-dissent` (closing lines). Sonnet drafted and Opus reviewed (`Build/Ministry/Features/Horizon-Guard/reviews/moral-verdict_R1_review.md`, REVISE; `moral-verdict_R2_review.md`, PASS). The log is in `Build/Ministry/Features/Horizon-Guard/sweep/gallic.md`.
 
 Status: CLOSED. Owner: this world's build thread.
+
+### OG-57. The absence statements after review round 2, 2026-12-16.
+
+Two tensions said Cassian's seven books against Nestorius stand "in our record only as a title" (`gallic.dw.the-christ-who-bears-the-wounds`, `gallic.dw.one-person-two-substances`). The books are vendored (`npnf211_sulpitius-severus-vincent-lerins-cassian.xml:48459-53488`, map row `gallic-monastic-ascetic-christianity.yaml:273`, role tradition). Both now say the books are not drawn on. The evidence cells of four class J rows named the work "a title only" and are corrected; their verdicts stand, since De Incarnatione is not a treatise on what Christ's death achieved. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+
+### OG-58. The voice-and-stance section goes live, 2026-12-17.
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world had no old prompt, so Fable drafted its passage from the world's approved construction material only (`Build/Ministry/Features/Voice-and-Stance/passages/gallic.txt`; grounding table in that folder's `provenance/gallic_grounding.md`). Opus review R1 not approved (1 blocking), R2 approved (`Review-Artifacts/gallic_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`). The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 3) met the filed rule here on 10 questions: inside its own time plus embodiment +0.35 (+0.12 to +0.57); tier 1 errors 6 → 4; source accuracy +0.05; rigor +0.09. `voice_craft.voice_and_stance` is set word for word from the tested passage, the passage is kept in `Build/worlds/gallic/gallic_Voice_and_Stance.md`, and the package is rebuilt and repinned; `deployed` passes.
+
+Status: CLOSED. Owner: the voice-and-stance build thread.

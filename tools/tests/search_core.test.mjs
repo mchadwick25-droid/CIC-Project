@@ -81,6 +81,7 @@ test('a sourced name keeps its kind, so the screen can say who gave it', () => {
   assert.equal(hit.via, 'x');
   assert.equal(S.NAME_NOTE[hit.via], 'a name its opponents gave it');
   assert.equal(S.NAME_NOTE.l, 'an older name');
+  assert.equal(S.NAME_NOTE.t, 'told in this entry');
 });
 
 test('a country finds the entries that list it, and an older name finds the country', () => {
@@ -200,4 +201,25 @@ test('on the real tree the headline searches find what they should', () => {
   assert.equal(s.search('nestorian').entries.length, 0, 'until the names batch, the tree holds no such name');
   const text = s.searchWords('what does origen say about heaven');
   assert.deepEqual(text.shown, ['origen', 'heaven']);
+});
+
+test('a name that targets a story finds the story, and a told-here name says so', () => {
+  const d = { ...data, stories: [{ id: 'barvas', title: 'The Two Old Women of Barvas', year: 1949 }, { id: 'other', title: 'Other', year: 1700 }] };
+  const r = [
+    { name: 'Lewis Revival', story: 'barvas', kind: 'told here' },
+    { name: 'Lewis Awakening', story: 'barvas', kind: 'other name' },
+    { name: 'Lewis Wake', story: 'other', kind: 'other name' },
+  ];
+  const s = make(d, r);
+  const hit = s.search('Lewis Revival').stories;
+  assert.deepEqual(hit.map((h) => [h.id, h.title, h.year, h.rank, h.note]), [['barvas', 'The Two Old Women of Barvas', 1949, 0, 'told in this story']]);
+  assert.equal(S.NAME_NOTE.t, 'told in this entry');
+  const other = s.search('Lewis Awakening').stories[0];
+  assert.equal(other.note, 'another name');
+  assert.equal(s.search('Lewis Revival').strong, true);
+  const spelled = make(d, [{ name: 'André Trocmé', story: 'barvas', kind: 'told here' }, { name: 'Nestorians', entry: 'east', kind: 'name given by opponents' }, { name: 'Pérsia', country: 'Iran', kind: 'older name' }]);
+  assert.equal(spelled.search('Andre Trocme').stories[0].shown, 'André Trocmé');
+  assert.equal(spelled.search('Persia').places[0].shown, 'Pérsia');
+  assert.equal(spelled.search('nestorians').entries[0].shown, 'Nestorians');
+  assert.deepEqual(s.search('Baptists').stories, []);
 });

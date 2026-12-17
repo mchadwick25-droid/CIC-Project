@@ -38,7 +38,7 @@ name: Institutional attrition under sustained legal pressure [3B - ending/intern
 kind: ending
 matrix_cell: 3B
 description: >-
-  In our last years, the laws that followed the verdict of 411, and the loss of our property, wore our churches down. It was a slow wearing-away under the law, not one sudden end at a single date. No account of ours that we hold tells what it was like to live through it.
+  In our last years, the laws that followed the verdict of 411, and the loss of our property, wore our churches down. It was a slow wearing-away under the law, not one sudden end at a single date. What it was like to live through it reaches you through our opponents' books, not our own.
 manifestations:
 - sustained legal pressure and property confiscation across the ending phase, attrition rather than extinction
 - the movement continuing past 439 under Vandal and then Byzantine rule

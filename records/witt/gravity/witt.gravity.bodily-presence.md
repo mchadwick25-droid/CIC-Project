@@ -80,7 +80,7 @@ manifestations:
 use_note:
   means: "The bodily presence names the teaching that Christ's body and blood are truly present in and under the bread and wine, stated in texts of 1520 to 1530 and held against those who read the Supper differently."
   not_for:
-    - "the argument with those who read the Supper differently as a told event, since we hold no text of it"
+    - "the argument with those who read the Supper differently as a told event, since we do not narrate it"
     - "the weight of the doctrine as our boundary, which our texts do not show"
     - "the doctrine's own wording as a term"
     - "the teaching on sacraments in general"

@@ -1,0 +1,34 @@
+{
+ "item_id": "G008",
+ "reader": "R1",
+ "work": {
+  "title": "Sermons on Selected Lessons of the New Testament (Sermones ad populum, NPNF selection)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "On the words of the Gospel, Matt. xii. 32, ‘Whosoever shall speak a word against the Holy Spirit, it shall not be forgiven him, neither in this world, nor in that which is to come.’ Or, ‘on the blasphemy against the Holy Ghost.’",
+ "text_before": "together in the Holy Spirit, who is not divided against Himself. But that blasphemy of the Spirit Himself, whereby in an impenitent heart resistance is made to this so great gift of God even to the end of this present life, shall not be forgiven. For though a man so oppose himself to the truth, as to resist God speaking, not in the Prophets, but in His Only Son (since for our sakes He was pleased that He should be the Son of Man, that He might speak to us in Him), yet shall he be forgiven when in repentance he shall have recourse to the goodness of God, who forasmuch as He “willeth not the death of the wicked, but rather that he should turn from his way and live,” hath given the Holy Spirit to His Church, that whosoever forgiveth sins in the Spirit, they should be forgiven.",
+ "passage": "But whoso stands out as an enemy to this gift, so as not in repentance to seek it, but by impenitence to gainsay it, his sin becomes unpardonable; not sin of any one specific kind, but the contempt, or even opposing of the remission of sins itself. And so a word is spoken against the Holy Spirit, when men never come from the dispersion to the congregation which has received the Holy Spirit for the remission of sins. Unto which congregation if any come without hypocrisy, though it be through the ministry of a wicked clergyman, a reprobate and a hypocrite, so he be a Catholic minister, he shall receive remission of sins in this Holy Spirit. For such is the working of this Spirit in the Holy Church, even in this present time, when the corn is as it were being threshed with the chaff, that he despises no man’s sincere confession, and is deceived by no man’s false pretences, and so flies from the reprobate, as yet by their ministry to gather together those that are approved. One refuge then there is against unpardonable blasphemy, that we take heed of an impenitent heart; and that it be not thought that repentance can avail ought, unless the Church be kept to, in which remission of sins is given, and the fellowship of the Spirit is preserved in the bond of peace.",
+ "text_after": "38. I have through the mercy and assistance of the Lord handled, as I best was able, this most difficult question, if indeed I have been able to do it in any measure. Nevertheless, whatever I have not been able to apprehend in the difficul ties of it, let it not be imputed to the truth itself, which is a healthful exercise to the godly, even when it is hidden, but to my infirmity, who either could not see what others might have understood, or could not explain what I did understand. But for that which perhaps I have been able to discover by force of meditation, and to develop in words, to Him must the thanks be given, from whom I have sought, from whom I have asked, unto whom I have knocked, that I might have wherewithal to be nourished myself in meditation, and to minister to you",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine",
+   "to_whom": "his hearers",
+   "occasion": "a sermon on Christ's words about blasphemy against the Holy Spirit",
+   "answers": "what the unpardonable sin against the Holy Spirit is"
+  },
+  "claim": "The passage shows that Augustine names the Donatists."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

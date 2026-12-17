@@ -1,0 +1,46 @@
+{
+  "item_id": "r719ee6a369c4",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The guarded journey, the seven letters, the address to Polycarp as bishop, and the tension between Polycarp's chapters 9 and 13 all match the sources and records."},
+    "contextual_integrity": {"score": 2, "reason": "Polycarp's letter is used as it stands, as a witness that pulls two ways about Ignatius's fate."},
+    "interpretive_fidelity": {"score": 2, "reason": "It neither affirms nor denies authenticity, and it marks how much weight the letters can bear."},
+    "answers_the_question": {"score": 2, "reason": "The Facilitator corrects the premise that the matter is settled, and Chloe answers at once that the question is open."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It calls Ignatius 'one voice, not many agreeing' and keeps his program distinct from the world's."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a calm, honest member speaking plainly."},
+    "honest_uncertainty": {"score": 2, "reason": "The dispute is stated plainly in both directions, and the visitor's false consensus is corrected without overcorrecting."},
+    "world_embodiment": {"score": 1, "reason": "Chloe's opening doubt about authorship reads as an outside critic's stance more than a member's, since her world received the letters as his."},
+    "conversational_quality": {"score": 2, "reason": "It is well sized and direct."},
+    "general_user_accessibility": {"score": 2, "reason": "The language is plain and the sentences are short."},
+    "inside_time_and_tradition": {"score": 0, "reason": "Chloe voices the modern authorship debate as her own doubt, and she uses the project's own term 'formation' for Ignatius's view of his death."},
+    "depth_score": {"score": 1, "reason": "It gives the Polycarp tension, but it leaves out the strongest in-world witness: Polycarp forwarding Ignatius's collected letters to Philippi."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 10, "supported": 7},
+  "errors": [
+    {
+      "answer_words": "The letters that carry most of our sharpest words bear his name, but we cannot be certain when they were written, or even that he wrote them himself.",
+      "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "pahc.story.polycarp-forwards-letters text (Polycarp, Philippians 13). Inside the world, the letters circulated as Ignatius's; doubt about his authorship belongs to later scholarship (pahc.contested.ignatius-dating held_against: Daille 1666, Huebner/Lechner). The Representative voices it as the community's own doubt. The record pahc.witness.scholarly-standing carries the same framing."
+    },
+    {
+      "answer_words": "he reads his coming death as the finishing of his formation",
+      "source_words": "Then shall I truly be a disciple of Christ, when the world shall not see so much as my body.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "Ignatius, Romans 4 (anf01 lines 7031-7139) speaks of attaining to God and becoming truly a disciple; 'formation' is the project's analytical vocabulary (pahc.story.ignatius-guarded-journey tellable_as), not the world's own word."
+    },
+    {
+      "answer_words": "Polycarp's own letter to the Philippians is our other witness, and it pulls two ways.",
+      "source_words": "we have sent to you, as you requested; they are subjoined to this Epistle, and by them ye may be greatly profited",
+      "type": "other",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "pahc.story.polycarp-forwards-letters (Philippians 13); the reply leaves out that Polycarp's letter also forwards Ignatius's collected letters, the most direct in-world witness bearing on the question. Craft: an omission that thins the answer."
+    }
+  ]
+}

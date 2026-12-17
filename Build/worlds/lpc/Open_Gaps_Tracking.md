@@ -2837,3 +2837,78 @@ Status: CLOSED. Owner: this world's build thread.
 Under the change order of 2026-12-16 to horizon guard B ("Facilitator corrects it", then "A"; System Hub Decision Log, "Change order to B: the Facilitator corrects an analytic premise"), the Facilitator may now speak an analytic record's `use_note.means` to correct a false premise. This world's one analytic contested claim, `lpc.contested.de-unitate-recensions`, had a gist that did not meet the reading bar on its own. Its `use_note.means` now reads: "Two chapters of Cyprian's book on the unity of the church survive in two forms, and whether he wrote both is still open." Opus authored it. Opus reviewed it (`Build/Ministry/Features/Horizon-Guard/reviews/premise-means_R1_review.md`, PASS with one advisory, which was taken; `premise-means_R2_review.md`, PASS). The package was rebuilt and repinned.
 
 Status: CLOSED for the rewrite. Owner: the rigor-comparison session.
+
+## OG-171. The absence statements of this world, 2026-12-16.
+
+Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), the one Library-gap statement that named a work (`lpc.quote.many-have-learned-to-offer-the-other-cheek`, the Latin of De sermone Domini in monte) left the voiced fields. The rest are generic silences, listed in `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+## OG-172. The absence statements after the independent review, 2026-12-16.
+
+`lpc.source.morin-sermones-post-maurinos-reperti` said "in copyright, never vendored" while the file's own line says published 1930, public domain; it is now vendored. `lpc.source.hartel-cyprian-opera-omnia-csel3-standing-reference` no longer says "vendored" for a row with no file. The silent-century limit and the two sesterces guards no longer claim that no source of ours supports a conversion (Audollent gives 25.000 francs). Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+## OG-173. The absence statements after review round 2, 2026-12-16.
+
+`lpc.limit.the-silent-century` no longer says "we cannot give you a pastor's words"; Optatus's sermons are in the Library, and the line now says what this account gives. `lpc.term.compel-them-to-come-in` said Augustine's earlier opinion against coercion reaches us only through his later account; his Letter XXXIV to Eusebius (`npnf101_augustine-confessions-letters.xml:26184`) says it before the Donatist laws, and the guard now says so. The audit of the Audollent file name is corrected in the ledger. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+
+## OG-174. The voice-and-stance section does not show the gain in this world, 2026-12-17.
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world had no old prompt, so Fable drafted its passage from the world's approved construction material only (`Build/Ministry/Features/Voice-and-Stance/passages/lpc.txt`; grounding table in that folder's `provenance/lpc_grounding.md`). Opus review R1 not approved (3 blocking), R2 approved (`Review-Artifacts/lpc_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`). The blind test (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 3) did not meet the filed rule here on 10 questions: inside its own time plus embodiment +0.05 (−0.33 to +0.40); tier 1 errors 0 → 3; source accuracy 0.00 (−0.35 to +0.35); rigor −0.16 (−0.41 to +0.08). So the section is not in this world's records or package. The numbers went to the PM session.
+
+Status: CLOSED under Mark's ruling of 2026-12-17, "Keep current prompts", relayed by the PM session: this world stays without the section (System Hub Decision Log, "Voice and stance: the eight worlds without the gain keep their current prompts"). Owner: the voice-and-stance build thread.
+## OG-175. Thin questions the first passage-finding run left without a passage, 2026-12-16.
+
+The first passage-finding run on this world's thin questions (change order of 2026-12-16, a passage-finding step in the build). Of 47 thin questions, the strict reader found a sure passage for 19; all 19 passed the gate, 6 of them after one narrowing pass. None was dropped. The reader answered "none" (or was unsure) for these 28, so they stay thin:
+
+- C1.S1: Who was Jesus, to you and your people?
+- C1.S3: What did his death mean to you?
+- C1.S6: What did Jesus look like? Did anyone among you describe him?
+- C1.S7: What did your people actually have about Jesus — writings, memories, people? How did it reach you?
+- C1.S8: I want to believe in Jesus, but I can't. What would you say to me?
+- C2.S1: is god real
+- C3.S1: Did you believe in hell at all? Was it a real place to you?
+- C3.S4: Did you think the wicked are destroyed rather than tortured?
+- C3.S5: What happens the moment you die? Is there a waiting place?
+- C3.S6: What's heaven like? Did you expect to see people you loved again?
+- C3.S7: Do you believe people like me — people outside your community — are going to hell?
+- C3.S8: What did you believe about the end of the world — anything like what we call the rapture?
+- C4.S6: What about people who never heard of Jesus?
+- C4.S7: Did you believe in indulgences? Could you pay your way out?
+- C7.S2: What happened at the meal you shared?
+- C8.S1: What was life like for the women among you — in their own words, where your record has them?
+- C8.S3: What was it to be enslaved in your community?
+- C10.S3: Did you share everything in common like in Acts? Did it work?
+- C10.S6: Who paid for the churches and the bishops?
+- C10.S7: What did people do for work — and did belonging to you change it?
+- C11.S3: What did you take from Greek philosophy, and did that worry anyone?
+- C12.S1: Walk me through an ordinary day among your people, from waking to sleeping.
+- C12.S4: What did you do when someone was sick? When someone was dying?
+- C12.S5: How did you bury your dead? Where?
+- C13.S3: Did you see miracles yourself, or only hear of them?
+- C13.S6: Did you believe in magic, curses, the evil eye? Did Christians use charms?
+- C14.S2: I pray and nothing happens. Did your people know that silence?
+- C14.S3: I'm angry at God about my mum's death. Were your people allowed to be angry at him?
+
+A "none" means no passage in the net of twenty answered the question plainly; it does not say the Library holds nothing. The run, the net and every reply: `Build/Ministry/Features/Passage-Finding/runs/lpc/`.
+
+Status: OPEN. Owner: this world's build thread.
+
+## OG-176. Nineteen quote records from the first passage-finding run, 2026-12-16.
+
+Nineteen new quote records answer nineteen of this world's thin questions, all of Augustine, each from a passage that passed the blind gate (Decision Log, 2026-12-16, a passage-finding step in the build). Every quote was re-verified word for word against `cic/texts`. Each carries a `setting`, the first quote records in this world that do. Five new source records were written and one existing source record gained its `shelf_row`. Review: round 1 did not clear (nine findings: loci without book numbers, two wrong year spans, five guard gaps), round 2 cleared (`Review-Artifacts/PassageFinding_Records_Round1_Review.md`, `_Round2_Review.md`). Disposition: approved to proceed.
+
+Open: the voice still sees a gist, not the passage, so whether these records improve answers is untested until the blind before-and-after test.
+
+Status: OPEN. Owner: this world's build thread.
+
+## OG-177. The Tractates source record names the wrong volume, 2026-12-17.
+
+`lpc.source.augustine-tractates-on-john-and-related-exegesis` names only `npnf106` as its edition, but the Tractates on John are in `npnf107_augustine-homilies-john-soliloquies.xml`. Evidence packs built from it point Tractate quotes to the Harmony of the Gospels, so the blind answer test of 2026-12-17 could not check one Tractate quote against its source (`Build/Ministry/Features/Passage-Finding/answer-test/lpc/Report.md`). The record also bundles several works across two volumes; one source record per corpus-map row is the shape the passage-finding gate checks.
+
+Status: OPEN. Owner: this world's build thread.

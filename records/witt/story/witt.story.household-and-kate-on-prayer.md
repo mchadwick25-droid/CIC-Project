@@ -73,11 +73,10 @@ text: >-
   answer, as his students recorded it, was that the devil drives on his own servants continually. They
   are diligent in their false worship, "but we, indeed, are ice cold therein, and negligent."
 
-  Katharina von Bora's words are recorded here and nowhere else we hold: one question, set down by a student
+  Katharina von Bora's words are recorded here, and in one line of a letter of Luther's that quotes her on the little catechism: one question, set down by a student
   and passed through later editors. It tells us little about her. It is a single sentence.
 telling: "His students wrote down what Luther said one day at table about patience. \"I must have patience with the Pope,\" he told them. He went on to heretics and seducers, to the roaring courtiers, and to his own servants. \"I must have patience with Kate my wife; to conclude, the patiences are so many, that my whole life is nothing but patience.\"\n\nIn another conversation, Luther told how his wife had been sick, and how he had prayed for her to recover. He believed God answered that prayer, and gave the household a good farm and a fruitful year besides.\n\nAt that time, Katharina herself is remembered asking him a question. She asked him why, under the Pope, people prayed so often and so hard, while their own household was cold and careless in prayer.\n\nLuther answered, as his students recorded it, that the devil drives his own servants on continually. They are diligent in their false worship, while we are ice cold and negligent in prayer."
-absent_detail: We hold no other recorded words from Katharina von Bora anywhere - no letter
-  of her own, no second conversation, nothing beyond this one question. The exchange's exact date is not
+absent_detail: One line of a letter of Luther's quotes her on the little catechism ("This book tells all about me"). Beyond that and this one question, we hold no letter of her own and no second conversation. The exchange's exact date is not
   given, and it reaches us through several hands (a student's own notes, then Aurifaber's collection), none of them checkable against Katharina's own account of the moment.
 modern_contrast: A modern reader might expect a founder's household to be either fully documented or entirely
   silent. What this library actually holds is one sentence - a single question, asked by one woman, about

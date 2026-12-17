@@ -1,0 +1,58 @@
+{
+ "item_id": "r259c46ab69ae",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The creed order, the 'one person of the Only-begotten', the house-and-dweller image, the creed said back before baptism and the Maximinus conference before many witnesses all match Enchiridion 56, On the Creed 1 and Possidius 17."},
+  "contextual_integrity": {"score": 1, "reason": "Enchiridion 56 explains why the Church is placed below the Trinity in the creed, and its sentence on the unity of Christ's person is carried into a definition of the Trinity where it does not belong."},
+  "interpretive_fidelity": {"score": 1, "reason": "'What it is for shows in where it stands in the creed' draws a purpose for the Trinity that Augustine does not state, and it is not marked as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "It names the three and calls them one Godhead, but never gives the plain core the pack holds: each is God, none is the other, and yet there are not three Gods."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks from the shared creed and marks the Arian dispute as Augustine's, without one author standing in for a contested point."},
+  "natural_and_engaging": {"score": 1, "reason": "It is readable but stiff, assembled from creed and treatise phrasing rather than plain talk."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the confession was disputed in its own time and invents no doubt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, as a creed said back before washing and a confession defended at Hippo."},
+  "conversational_quality": {"score": 1, "reason": "It is sized right but answers a request for plain words indirectly and through formula."},
+  "general_user_accessibility": {"score": 1, "reason": "'Godhead', 'the Only-begotten' and 'Arian' are left unexplained in an answer asked for in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything stays within Augustine's years and the world's own texts."},
+  "depth_score": {"score": 1, "reason": "It gives the creed's frame but not the tradition's own reasoning, from Tractate 39 in the pack, about three who are each God yet one God."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "What it is for shows in where it stands in the creed.",
+   "source_words": "Therefore the true order of the Creed demanded that the Church should be made subordinate to the Trinity, as the house to Him who dwells in it",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Enchiridion 56, cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 21850-21866: the passage explains the Church's place after the Trinity, not what the Trinity is for."
+  },
+  {
+   "answer_words": "Everything we say of the man Christ Jesus points back to that one person, the Only-begotten.",
+   "source_words": "for all that is said of the man Christ Jesus has reference, of course, to the unity of the person of the Only-begotten.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Enchiridion 56, npnf103 lines 21850-21866: the sentence concerns the unity of Christ's person and does not explain the Trinity."
+  },
+  {
+   "answer_words": "To us the Trinity is the one God we confess in our creed: the Father, Jesus Christ his only Son our Lord, and the Holy Ghost, together making up one Godhead.",
+   "source_words": "The Father is God, the Son is God, the Holy Spirit is God: and yet He is not the Father who is the Son, nor He the Son who is the Father, and the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Tractate 39.3 on John, cic/texts/npnf107_augustine-homilies-john-soliloquies.xml, lines 6071-6072: the plain statement asked for is in the pack but not given."
+  },
+  {
+   "answer_words": "We confess the Son first, and then go on to confess the Holy Ghost as well",
+   "source_words": "having spoken of Jesus Christ, the only Son of God, our Lord, with the brevity suitable to a confession of our faith, we go on to say that we believe also in the Holy Ghost",
+   "type": "other: ambiguous ordering that can be heard as the Son before the Father",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Enchiridion 56, npnf103 lines 21850-21866: the order is Son then Holy Ghost, after the Father; 'first' is accurate only relative to the Spirit."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "We confess the Son first, and then go on to confess the Holy Ghost as well, and that completes the Trinity.", "upheld": false, "reason": "Relative to the Holy Ghost the order matches Enchiridion 56 and there is no quotation to misquote; the possible reading of the Son before the Father is a tier 3 wording fault, not a tier 2 misquotation."},
+  {"answer_words": "What it is for shows in where it stands in the creed.", "upheld": true, "reason": "Enchiridion 56 speaks of the Church's place under the Trinity, and gives no purpose for the Trinity, so the sentence claims more than the source bears."}
+ ]
+}

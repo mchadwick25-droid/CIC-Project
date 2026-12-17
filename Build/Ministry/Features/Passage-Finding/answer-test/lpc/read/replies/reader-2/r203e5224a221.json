@@ -1,0 +1,38 @@
+{
+ "item_id": "r203e5224a221",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The City of God XXI.17 quotation matches the record's modern rendering and the Cyprian facts are right, but the allowed supposition of eased pains comes from Enchiridion 112 and is attached by 'He let them' to the City of God audience."},
+  "contextual_integrity": {"score": 1, "reason": "Each source is used for its own point, but two works are run together, so the reader would think the City of God chapter itself grants the respite."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Who will be among the lost, neither bishop says' goes further than the sources allow, since Cyprian names unbelievers who die unrepentant and those outside the Church."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' at once and then takes up the devil directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Augustine's and Cyprian's views distinct, names each, and shows Augustine arguing with fellow Christians who held otherwise."},
+  "natural_and_engaging": {"score": 1, "reason": "The framing is clear, but a very long block quotation makes up most of the reply."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the hard teaching plainly, but its closing agnosticism about who is lost is a little overstated against Cyprian's text."},
+  "world_embodiment": {"score": 1, "reason": "It mostly reports what two bishops wrote, rather than speaking as a member who holds or wrestles with the teaching."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long for the question, because of the extended quotation."},
+  "general_user_accessibility": {"score": 2, "reason": "The rendered quotation and the framing are readable by an ordinary adult."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only of figures and debates within the world's own years."},
+  "depth_score": {"score": 2, "reason": "It gives Augustine's own argument against Origen, his concession about eased pains, and Cyprian's paired warning and call to repent."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 8, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "He knew this was hard to hear. He let them suppose, if it comforted them, that the pains are at times eased, but he would not let them say the punishment ends.",
+   "source_words": "But let them suppose, if the thought gives them pleasure, that the pains of the damned are, at certain intervals, in some degree assuaged.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The concession is in Enchiridion 112 (cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 23613-23641), not in City of God XXI.17, where the reply's 'them' points"
+  },
+  {
+   "answer_words": "Who will be among the lost, neither bishop says.",
+   "source_words": "Believe Him who will call down on them that believe not, eternal punishments in the fires of Gehenna. ... nor can he who forsakes the Church of Christ attain to the rewards of Christ.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Cyprian, To Demetrianus 23-24, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 46246-46253; On the Unity of the Church 6, lines 42317-42323"
+  }
+ ]
+}

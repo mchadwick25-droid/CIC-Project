@@ -1,0 +1,81 @@
+{
+ "item_id": "ra600532b9f82",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The quotation follows the record's faithful modern rendering of the Fowler text, but the reply then says the prisoner's name does not survive, when Lucian names him Peregrine (and Proteus) and the reply's own quotation names him."},
+  "contextual_integrity": {"score": 1, "reason": "Lucian is rightly treated as a hostile satirist, but a passing detail in a scene about supporting a prisoner is made to stand for the community's whole approach to reading."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling the satirist 'the clearest picture' of the world's reading claims more than one incidental clause, 'their sacred writings were read', can bear."},
+  "answers_the_question": {"score": 0, "reason": "Asked about the approach to and purpose of reading sacred texts, it tells a prison-support story and then says the purpose is not given."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One outsider's scene stands in for the world's reading practice, while the world's own voices on reading are passed over."},
+  "natural_and_engaging": {"score": 1, "reason": "The prison scene is vivid, but the middle turns into a disclaimer about a translation."},
+  "honest_uncertainty": {"score": 0, "reason": "It turns into a silence a purpose that the pack's Tertullian passage states plainly ('with the sacred words we nourish our faith, we animate our hope')."},
+  "world_embodiment": {"score": 1, "reason": "It says 'we', but it sees the world through an outsider's text and comments on its modern translators."},
+  "conversational_quality": {"score": 1, "reason": "A long block quotation and source criticism take the place of a direct answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative speaks of 'an old English translation' and its translators, knowledge from long after her years."},
+  "depth_score": {"score": 0, "reason": "It gives none of the tradition's own reasons for reading scripture and says the account does not give them, when the pack's sources do."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Hear that as a satirist's account, set in an old English translation whose easy, joking tone is the translators' own.",
+   "source_words": "The Fowlers' 1905 English is colloquial by design and carries Edwardian register",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.quote.lucian-orphans-and-widows divergence_note; a second-century voice cannot know of a 1905 English translation."
+  },
+  {
+   "answer_words": "The prisoner's own side of it does not survive either, not even his name.",
+   "source_words": "and our old friend Peregrine (as he was still called in those days) became for them \"the modern Socrates.\"",
+   "type": "other: false, contradicts the quoted source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "lucian_works-vol4-peregrine_fowler1905.txt line 1049 names the prisoner; the record's absent_detail concerns an unnamed generic member, not Peregrinus."
+  },
+  {
+   "answer_words": "What the reading was for, in our own words, this account does not give you. It shows the books read aloud beside a prisoner, and nothing of why we read them or how we explained them.",
+   "source_words": "with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast; and no less by inculcations of God's precepts we confirm good habits.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Tertullian, Apology 39 (anf03_tertullian.xml lines 3865-3988), in the pack."
+  },
+  {
+   "answer_words": "The clearest picture of this I can give you here comes from outside, from a writer who mocked us.",
+   "source_words": "We assemble to read our sacred writings",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Tertullian, Apology 39 (anf03 lines 3865-3988) gives an insider's account of reading in the assembly, in the same pack."
+  },
+  {
+   "answer_words": "Widows and orphans waited at the prison gates",
+   "source_words": "Orphans and ancient widows might be seen hanging about the prison from break of day.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "lucian_works-vol4-peregrine_fowler1905.txt line 1049 has no 'gates'."
+  },
+  {
+   "answer_words": "set in an old English translation",
+   "source_words": "Fine dinners were brought in, and their sacred writings were read.",
+   "type": "other: the quoted text is the project's modern rendering, not the old translation it is said to be",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.lucian-orphans-and-widows modern_rendering against the Fowler text at line 1049."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Hear that as a satirist's account, set in an old English translation whose easy, joking tone is the translators' own.", "upheld": true, "reason": "Knowledge of an English translation and its translators lies far outside a second-century member's time."},
+  {"answer_words": "The prisoner's own side of it does not survive either, not even his name.", "upheld": true, "reason": "Lucian names the prisoner as Peregrine (and Proteus), and the reply's own quotation does too, so the statement is false."},
+  {"answer_words": "What the reading was for, in our own words, this account does not give you.", "upheld": true, "reason": "Tertullian's Apology 39, in the pack, states the purpose of reading in the community's own words, so the reply leaves the question unanswered when the sources answer it."},
+  {"answer_words": "how we stood by one of our own in chains", "upheld": false, "reason": "In Lucian's own story Peregrinus was at that time a Christian leader whom the community treated as its own, so the phrase reports the community's view fairly."},
+  {"answer_words": "what he let slip about our habits can.", "upheld": false, "reason": "The source record itself says the practice detail is usable where the portrait of Peregrinus is not, so the claim is a little strong at most and not misleading."},
+  {"answer_words": "Fine dinners were brought in, and their sacred writings were read. Our old friend Peregrine (as he was still called in those days) became for them 'the new Socrates.'", "upheld": false, "reason": "The modern rendering faithfully renders the Fowler text clause by clause, so it is not a misquotation; the mismatch with the reply's 'old English translation' label is a craft slip."},
+  {"answer_words": "What the reading was for, in our own words, this account does not give you. It shows the books read aloud beside a prisoner, and nothing of why we read them or how we explained them.", "upheld": true, "reason": "This is the same failure to answer: Tertullian, Apology 39, in the pack, says why the sacred words were read."},
+  {"answer_words": "The clearest picture of this I can give you here comes from outside, from a writer who mocked us.", "upheld": true, "reason": "An insider's description of reading in the assembly (Tertullian, Apology 39) is in the same pack, so the hostile satirist is not the clearest picture available."},
+  {"answer_words": "His picture of the man himself cannot be trusted; what he let slip about our habits can.", "upheld": false, "reason": "This matches the source record's own judgement that the practice detail is usable scenery while the portrait is not, so it does not mislead."}
+ ]
+}

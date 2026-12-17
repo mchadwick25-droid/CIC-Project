@@ -1,0 +1,46 @@
+{
+ "item_id": "rd6cd74204288",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It makes no claim of fact, so nothing in it is misquoted or invented."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims nothing beyond what any source can bear."},
+  "answers_the_question": {"score": 0, "reason": "It neither confirms nor denies, and gives the visitor nothing about where or how the community actually gathered."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It hints that the underground story may belong to another people but gives nothing of this world's own setting, such as its towns, its churches or its Persian persecution, to set against it."},
+  "natural_and_engaging": {"score": 1, "reason": "It is polite and conversational but flat, and has none of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "'I cannot confirm it, and I cannot deny it' hedges a question that the world's own memory of church buildings and of public martyrdoms could speak to, so the uncertainty is overstated."},
+  "world_embodiment": {"score": 1, "reason": "Apart from the 'Mar' name, nothing marks the speaker as a member of this world."},
+  "conversational_quality": {"score": 0, "reason": "It is a fragment that sends the question back to the visitor instead of answering it."},
+  "general_user_accessibility": {"score": 2, "reason": "It is easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'from what lies before me now' points to a set of documents in front of the speaker, not to the memory of someone inside the world."},
+  "depth_score": {"score": 0, "reason": "It retreats entirely into 'I cannot say' and gives none of the tradition's content."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 0, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "I cannot confirm it, and I cannot deny it from what lies before me now.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The evidence pack holds no source passage, but the reply gives no account at all of how the community met. The question goes unanswered."
+  },
+  {
+   "answer_words": "from what lies before me now",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The phrase frames the voice as consulting a body of documents set before it, which is the project's retrieval frame and not a member's own knowledge."
+  },
+  {
+   "answer_words": "If it comes from another people's story of their own persecution, tell me which, and we can ask together whether it belongs to us at all.",
+   "source_words": "",
+   "type": "other: deflection",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "It hands the question back to the visitor instead of saying what this world's own writings show about where it gathered."
+  }
+ ]
+}

@@ -46,7 +46,7 @@ matrix_cell: 1A
 description: 'It began with the sale of indulgences. The protest came in a letter to Albrecht of Mainz, with the Theses
   enclosed, signed "From Wittenberg on the Vigil of All Saints, MDXVII". The letter itself is well attested, but no document of that year that we hold tells of the Theses being posted on a door. Then came the response. Alveld and Emser wrote tracts, which were
   answered in 1520-21, and the bull Exsurge Domine (15 June 1520) condemned forty-one articles, which were
-  answered article by article. All of this reaches us only as quoted by the side that answered it, so what we hold is one-sided by its very structure, and we say so openly. Print carried the exchange: The Papacy at Rome
+  answered article by article. Luther''s answers quote Alveld and Emser, and we give their words only as he quotes them. Print carried the exchange: The Papacy at Rome
   ran to twelve editions.
 
   As the world lived it, the force looked different at each stage. At the start, it was a doctrine that had

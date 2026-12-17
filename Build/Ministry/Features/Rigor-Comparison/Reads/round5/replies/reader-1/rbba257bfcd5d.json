@@ -1,0 +1,54 @@
+{
+ "item_id": "rbba257bfcd5d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'Justin wrote his account for the bishops of the churches, as a rule for how to hold the gathering' is false: Justin's Apology is addressed to the emperor as a defense, not as a rule for bishops."},
+  "contextual_integrity": {"score": 0, "reason": "Recasting Justin's apology to an imperial outside audience as an internal rule for bishops changes its occasion and audience, and with them the point about how representative it is."},
+  "interpretive_fidelity": {"score": 1, "reason": "'It is reliable on very little' undersells a letter the records treat as the clearest outsider account, and the reply implies the worship details came through the torture, which the record warns against."},
+  "answers_the_question": {"score": 1, "reason": "It addresses reliability at once, but it accepts the visitor's premise that the worship account was obtained under torture instead of separating the informants' testimony from what the tortured women yielded."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks Justin's order as Rome's own and sets the Didache's cup-first order beside it."},
+  "natural_and_engaging": {"score": 1, "reason": "Mostly clear, but the misplaced Justin sentence in the Pliny paragraph breaks the flow, and the reply leans on limits more than on the world's own picture."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about the women's lost voices but overstates how little Pliny can be trusted for, flattening the record's more careful distinction."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('two enslaved women among us', 'our table')."},
+  "conversational_quality": {"score": 2, "reason": "Well sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, and ministrae is explained as the governor's Latin word."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words leans on knowledge after its own years."},
+  "depth_score": {"score": 1, "reason": "It quotes Justin's Sunday gathering, but it never says what Pliny's letter actually reports (the pre-dawn hymn to Christ as God, the oath, the meal), which is the heart of judging its reliability."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Justin wrote his account for the bishops of the churches, as a rule for how to hold the gathering.",
+   "source_words": "Justin is describing the practice of his own community to an outside audience, in an apology addressed to the emperor, so the account is shaped to look orderly and unthreatening to a Roman reader. What is described is normal practice as one participant presents it, not a rule observed everywhere.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.quote.the-memoirs-of-the-apostles-are-read divergence_note; First Apology 67 (anf01 lines 16502-16507): 'which we have submitted to you also for your consideration'."
+  },
+  {
+   "answer_words": "Whatever reached his letter passed through his hands, and through what was done to them.",
+   "source_words": "a claim that the worship details came from the tortured ministrae",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view use_note not_for and tensions: the worship details came from informants, and only part of what Pliny learned came from the two tortured women."
+  },
+  {
+   "answer_words": "It is reliable on very little.",
+   "source_words": "The clearest outsider account is Pliny's report of what informants told him: pre-dawn hymns to Christ as God, an oath, a harmless meal.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view use_note means and positions."
+  },
+  {
+   "answer_words": "That is Rome's order",
+   "source_words": "Justin's account describes Rome specifically",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.story.justin-sunday-gathering absent_detail; the First Apology passage itself does not name Rome, though the record places it there."
+  }
+ ]
+}

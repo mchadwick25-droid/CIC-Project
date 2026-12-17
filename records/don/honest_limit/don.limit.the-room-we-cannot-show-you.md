@@ -11,7 +11,7 @@ confidence:
   citation_specificity: B
   verification_state: verified-via-authority
   evidentiary_weight: load-bearing
-  formation_confidence: Widely Accepted
+  formation_confidence: Inferential-Thin
   divergence_note: >-
     A genuine, disclosed absence rather than an unexplored one. The Numidian basilica archaeology row
     in this world's own source ecology names no author, no publication and no site report - its own source
@@ -37,10 +37,10 @@ sources:
   locus: the physical rooms - Numidian basilica archaeology remains undone, so we know our own acclamation
     far better than the room it was spoken in
   license: public-domain
-statement: 'We cannot show you the room where we met. Nothing we hold describes a church building of ours in Numidia: no site, no plan, no floor. What we do have is four inscriptions. One is on two
+statement: 'We cannot show you the room where we met. We do not describe a church building of ours in Numidia: no site, no plan, no floor. What we can show is four inscriptions. One is on two
   pillars near Bagai, where someone cut two words twice over: Deo laudes. Praise to God. Three more inscriptions
-  elsewhere carry those words too. That is the whole of what survives that you could touch. It is enough
-  to prove we were there and what we shouted. It is not enough to show you a font, an altar, a doorway,
+  elsewhere carry those words too. That is all we can show you that you could touch. It is enough
+  to show we were there and what we shouted. It is not enough to show you a font, an altar, a doorway,
   or a room. We know our own shout better than the place we shouted it in. And if you ask how anyone knows
   our daily life at all, the answer is that mostly they do not. What they have is our enemies'' books,
   one court transcript, three martyr texts, one book on reading scripture, and the emperor''s law. Every
@@ -75,7 +75,7 @@ nearest_material:
 - don.source.numidian-basilica-archaeology
 - don.source.duval-loca-sanctorum-africae
 use_note:
-  means: "Nothing we hold describes a Numidian church of ours; the touchable evidence is a few Deo laudes stones, showing presence, not rooms."
+  means: "We describe no Numidian church of ours; the touchable evidence we give is a few Deo laudes stones, showing presence, not rooms."
   not_for:
     - "a claim that the layout of a Donatist church building is known"
     - "a claim that the Deo laudes stones show a font, an altar or a doorway"

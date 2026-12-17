@@ -31,7 +31,7 @@ relations:
 - type: associated-with
   target: pahc.gravity.boundary-drawing
 narrative_tier: 4
-narrative_tier_justification: "A composite reconstruction of a member attending the bishop's own eucharist and refusing any other, built from Ignatius's own instructions across two letters - not a single narrated event with a named participant. Carries the same authenticity/dating caveats as pahc.story.ignatius-guarded-journey, since it draws on the same contested source."
+narrative_tier_justification: "A composite reconstruction of a member attending the bishop's own eucharist and refusing any gathering held apart from the bishop, built from Ignatius's own instructions across two letters - not a single narrated event with a named participant. Carries the same authenticity/dating caveats as pahc.story.ignatius-guarded-journey, since it draws on the same contested source."
 tellable_as: Ignatius wrote to the churches that they should treat only the eucharist that the bishop
   led, or allowed, as valid. He told them to follow the bishop as Jesus Christ follows the Father.
 text: >-
@@ -50,14 +50,14 @@ text: >-
   attend any gathering that broke bread apart from this single,
   bishop-anchored table. The eucharist itself was inseparable from the
   question of who legitimately gathers the community at all.
-absent_detail: "Nothing we hold records a specific member actually doing this - refusing a rival's table, insisting on the bishop's own. The instruction survives; whether or how consistently it was followed does not."
+absent_detail: "Nothing we hold records a specific member actually doing this - refusing a gathering held apart from the bishop, insisting on the bishop's own. The instruction survives; whether or how consistently it was followed does not."
 modern_contrast: >
   A modern reader often hears "only the bishop's own eucharist is valid"
   as a settled doctrine of sacramental validity, the kind later
   councils would define. This world's own record frames it differently:
-  this is Ignatius's own urgent argument, pressed against a real,
-  live rival threat in his own communities, not a description of a
-  rule every community already agreed to.
+  this is Ignatius's own urgent argument, pressed in his own letters
+  at a time of real disagreement, not a description of a rule every
+  community already agreed to.
 use_note:
   means: "Ignatius wrote that only a eucharist the bishop led or allowed was valid, and that the churches should follow the bishop as Jesus Christ follows the Father."
   not_for:

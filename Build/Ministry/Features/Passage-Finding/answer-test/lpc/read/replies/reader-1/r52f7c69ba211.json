@@ -1,0 +1,38 @@
+{
+ "item_id": "r52f7c69ba211",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The rendering of On Care to Be Had for the Dead 16 matches its record and the NPNF text clause by clause."},
+  "contextual_integrity": {"score": 1, "reason": "The quotation is an argument that the dead do not visit or take part in the lives of the living, but the reply never says so, so a grieving visitor could read it as the opposite."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying 'we do not claim to know' what the dead know understates a source that argues the dead do not know what the living do or suffer."},
+  "answers_the_question": {"score": 1, "reason": "It never says plainly whether the people felt the dead were close, or what Augustine concluded."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names the view as 'one bishop' reasoning, not the whole world's view."},
+  "natural_and_engaging": {"score": 2, "reason": "Warm, human and unhurried, and suited to grief."},
+  "honest_uncertainty": {"score": 1, "reason": "It hedges a position Augustine argues firmly, so the source's own answer fades into 'we do not claim to know'."},
+  "world_embodiment": {"score": 1, "reason": "It speaks warmly, but it says nothing of the world's own practice of remembering the dead at the altar."},
+  "conversational_quality": {"score": 2, "reason": "Short and gentle, suited to a personal question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is named or assumed."},
+  "depth_score": {"score": 1, "reason": "It gives one real passage but not its argument (that appearances are angelic workings and that parents 'have forsaken us'), nor the offerings for the dead in Enchiridion 110."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 3, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "That is one bishop reasoning from his own mother's love for him.",
+   "source_words": "Then if our parents have forsaken us, how take they part in our cares and affairs? But if parents do not, who else are there of the dead who should know what we are doing, or what we suffer?",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 44244-44248 (On Care to Be Had for the Dead 16); the record's use_note gives the meaning as 'the dead do not themselves visit the living'. The reply quotes the premise but never gives the conclusion, after telling the visitor 'I will not argue you out of it'."
+  },
+  {
+   "answer_words": "It does not tell you where your father is, or what he knows of you, and we do not claim to know that either.",
+   "source_words": "how are the dead mixed up with affairs and doings of the living, either for cognizance or help?",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 44244-44248: in this passage Augustine argues that the dead do not know what the living do, so this is not something the source leaves open."
+  }
+ ]
+}

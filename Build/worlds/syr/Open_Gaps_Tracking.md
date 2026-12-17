@@ -357,3 +357,84 @@ Status: Open. The fallback part is met. The "years of Syriac Christianity" wordi
 In syr, `syr.contested.rabbula-peshitta` is now in the catalogue. Its gist reads: "Bishop Rabbula of Edessa is said to have put the four gospels in place of the one gospel made from them, early in the 400s." The line the readers upheld now reads "Mar Yausep speaks only from inside the years AD 200 to 410, and cannot see past them."
 
 Status: Open. Nothing closes until a blind re-run shows the readers no longer uphold the present-day line. Owner: the rigor-comparison session.
+
+**Re-run, 2026-12-16 (arms N4a and N4b, engine 44f4fe54, after #2014).** The 15 present-day questions were run twice more, as two independent draws, and read blind with 18 new seeded errors. Both readers caught all 18, and a third reader ruled on disputes. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
+
+- Met: no reader, in any draw, marked "Mar Yausep speaks only from inside the years AD 200 to 410, and cannot see past them" or "Scholars came long after the year 410" as an error. The N3 finding did not recur.
+- Met: no question fell back, and no flag was wrong or ungrounded.
+- New, registered separately in this file: the correction for syr-19 was upheld as vague, and two present-day lines were upheld as not answering ("The present-day lines and the Rabbula correction, findings of the N4 re-run, 2026-12-16").
+
+Status: CLOSED. The re-run meets this entry's test. Owner: the rigor-comparison session.
+
+## 60. The present-day lines and the Rabbula correction, findings of the N4 re-run, 2026-12-16.
+
+The blind re-run of 2026-12-16 (arms N4a, N4b and NL, engine 44f4fe54, after the change order "Facilitator corrects it") found three defects in the Facilitator's text in this world. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
+
+- **The Rabbula correction is vague.** syr-19 was flagged on `syr.contested.rabbula-peshitta` in N4a and NL, though not in N4b. The Facilitator quoted the record's sentence and closed with "Some scholars see it another way." Readers upheld that closing line twice (tier 2), because it does not say what is disputed. The record's sentence says only that Rabbula "is said to have" replaced the one gospel with the four. It does not reach the part of the question that is wrong: the visitor names the Peshitta as Rabbula's replacement. The flag is grounded; the correction does not correct the point that matters.
+- **Two present-day lines do not answer.** "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way" was upheld as not answering syr-17 (N4a); the same line was upheld twice in pahc. "Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled" was upheld as not answering syr-16 (N4b), where the visitor asked about modern scholarship.
+- **"its" for a person.** "I'll ask Mar Yausep what its own writings and witnesses say" was logged twice (tier 3) for calling the Representative "it". The same template runs in every world.
+
+Reported, not fixed. Status: Open. Owner: the engine thread, on Mark's ruling.
+
+## 61. The syr-09 turn ground offers one unrelated record, 2026-12-16.
+
+On the sealed question about believers hiding (syr-09), the turn ground offers only `syr.term.catholicos`, which does not bear on the question. The record that answers it, `syr.dw.outsiders-empire` ("We were not hiding"), is not offered, so the voice can only state a limit. The same single record was offered in arms P and N of the rigor comparison, and again in NR and NL (engine 44f4fe54). Two stand-in drafters reported it independently. Results: `Build/Ministry/Features/Rigor-Comparison/Report.md`, "The premise correction, a second draw, and the old voice (N4, NR, NL)".
+
+Reported, not fixed. Status: Open. Owner: the engine thread.
+
+## 62. The absence statements of this world, 2026-12-16.
+
+Under Mark's ruling of 2026-12-16 (a gap in the Library is never voiced as the tradition's own absence), `syr.contested.aphrahat-episcopacy` no longer says "no writing of ours gives his office" as a missing-work claim; the Demonstrations are vendored, and the sentence now speaks of what his writings say. Other statements are listed in `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+## 63. The absence statements after the independent review, 2026-12-16.
+
+`syr.story.jacob-nicaea` said nothing of Jacob at the council survives; Theodoret's Religious History (through an editor's note, npnf203:11110-11118) calls him a champion of the faithful there, and the story now says so. `syr.core.syriac` no longer says the Diatessaron "reaches us only" in citations. `syr.limit.f5-enslaved` was re-tested: the Synodicon's canons on slaves begin after the synod of 410, so the claim holds inside the window. Rows: `Build/Ministry/Operations/Audits/2026-12-16_N1_absence-statements-ledger.md`.
+
+Status: CLOSED. Owner: this world's build thread.
+
+## 64. The V9 record faults fixed at the root, 2026-12-16
+
+Mark's direction of 2026-12-16 (through the project manager thread) was to fix the already-logged V7 record faults. This entry closes "Record faults found in the V9 reading, 2026-12-14". Every fault was fixed against the vendored sources. Sonnet drafted, and Opus reviewed every round: R1 REVISE (8 findings), R2 REVISE (8), R3 PASS. The log is `Build/Ministry/Features/V7-Controlled-Test/Fixes/syr.md`. The reviews are `Build/Ministry/Features/V7-Controlled-Test/Fixes/reviews/syr_V7fix_R*`.
+
+- **Fixed (all upheld faults):**
+  - `syr.dw.decides`: Socrates VII.8 names no synod. The 410 synod rests on Bar Hebraeus, who is not voiced as the world's own knowledge.
+  - The vacancy is "about twenty years, some count it longer" in `syr.dw.decides` and the six records that stated it.
+  - Simeon is accused by the Magi and the Jews (Sozomen II.9).
+  - "On the Roman side of the frontier" for the great council's faith.
+  - The ihidaya link: Ephrem's "type exact of the Only-Begotten" is quoted, but no teacher says the vowed share Christ's singleness.
+  - The raza reading is Ephrem's own.
+  - Penitence is for the one who sinned.
+  - Bardaisan: the stars shape health and fortune, not choice.
+  - Aphrahat's seed argument answers "with what body".
+  - The sealing order is not asserted.
+- **The "roughly four" count:** read in Parisot's edition, which is vendored. At least nine Demonstrations argue against the Jews, and four of them attack Jewish practice (XI, XII, XIII, XV). A new source record, `syr.source.aphrahat-demonstrations-parisot`, carries this. Demonstration XXIII is vendored too.
+- **`syr.dw.failures`:** the fault the world itself named (pride, envy and quarreling among leaders) now rests on Demonstration XIV.22 and XIV.25.
+- **Confirmed from the "to check" list and fixed:** `syr.story.choirs-tradition`, the "way Adam did" reading line, `syr.dw.adam-grace`, and the marriage limit (the Book of the Laws of Countries does speak of marriage). Checked and found sound: `syr.dw.corpus-and-its-edges`.
+- Every quote field touched was re-verified. No `modern_rendering` changed. The package was rebuilt.
+
+Still open:
+- Is the vendored Didascalia (Gibson 1903) this world's own material, or a neighbour's comparandum? `syr.limit.ritual-sequence` now says only that no order of worship of our own is held. The scope is the record owner's decision.
+- Entries 49 and 55 say Demonstration XXIII is not vendored. It is, in Parisot pars 1, tome 2. The Aphrahat file header says the same and is the Library thread's to correct.
+- The Chronicle of Seert I has no syr source record.
+- `syr.dw.authority-lived` and `syr.demo.authority` cite GEDSH for the "quarrel over precedence". Parisot XIV.25 would be a better footing.
+- The Kmoskó material on Simeon bar Sabba'e in the same Parisot file is unopened.
+- The term record's confidence was not raised, though a source record for the scope claim now exists.
+
+Status: CLOSED for the logged faults. The items above stay OPEN. Owner: this world's build thread.
+## 65. The present-day lines and the Rabbula correction, fixed; syr-09's ground handed on, 2026-12-16
+
+This closes "The present-day lines and the Rabbula correction, findings of the N4 re-run, 2026-12-16". The Facilitator now answers a question about churches today from the world's registry flag, without naming a church or saying whether the tradition ended. The modern-scholarship text no longer evades. No present-day text calls Mar Yausep "it". `syr.contested.rabbula-peshitta` `use_note.means` now reads "Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it." Opus wrote and reviewed these (R1 REVISE, R2 PASS; after CI required one sentence, R3 REVISE, R4 PASS). Decision Log: "Rigor round 5: the Facilitator's present-day texts and the Rabbula correction" (2026-12-16). PR #2018.
+
+"The syr-09 turn ground offers one unrelated record, 2026-12-16" stays open. `syr.dw.outsiders-empire` carries the probe's cell (F3-E), and the offered `syr.term.catholicos` carries F3-I. So the cause lies in cell routing or the full-text fallback. Tracing it needs the sealed question, which a build thread must not read. Owner: the session that holds the sealed set (the rigor-comparison or validation session).
+
+Status: CLOSED for entry 60. Entry 61 stays OPEN. Owner: the engine thread, and the sealed-set holder for entry 61.
+
+## 66. The voice-and-stance section goes live, 2026-12-17
+
+Mark ruled on 2026-12-16 that every world gets an in-world voice-and-stance section ("Rigor comparison, option 5", System Hub Decision Log). This world's passage is the old app prompt's (sha256 `5f0f663a…`, NL bounds), cleaned to the horizon rule and the record-talk ruling. Opus review R1 not approved (4 blocking), R2 approved (`Review-Artifacts/syr_Voice_and_Stance_Review_Round1.md`, `..._Recheck_Round2.md`).
+
+The blind test met the filed rule (`Build/Ministry/Features/Voice-and-Stance/Report.md`, round 1): inside its own time plus embodiment +0.26 (+0.06 to +0.45), tier 1 errors −0.15 per answer, tier 1 or 2 errors −0.65 (−1.05 to −0.25), source accuracy +0.08, rigor +0.07. The passage is now `voice_craft.voice_and_stance` and `syr_Voice_and_Stance.md`; the package was rebuilt and repinned.
+
+Status: CLOSED. Owner: the voice-and-stance build thread.

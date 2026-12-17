@@ -11,20 +11,16 @@ confidence:
   verification_state: unverified
   evidentiary_weight: load-bearing
   formation_confidence: Widely Accepted
-  divergence_note: 'No open English translation of Basil''s own martyr homilies is vendored or acquired.
-    formation_confidence stays Widely Accepted for the historical fact and general content of these
-    homilies -- not in dispute -- but the specific text is unverified.'
+  divergence_note: 'No open English translation of Basil''s own martyr homilies is vendored. The Greek text of four of them is vendored in Migne, Patrologia Graeca 31, and is not read for this record; formation_confidence stays Widely Accepted for the historical fact and general content of these homilies -- not in dispute -- but the specific text is unverified.'
 sources: []
 relations: []
 author: Basil of Caesarea
 work: Basil, martyr homilies on the Forty of Sebaste, Gordius, Julitta, and Mamas
-edition: No open edition acquired -- no open-license English translation of these homilies exists in cic/texts/
-  or elsewhere in this project's manifest (G1 manifest's own "Honest gaps" section, line 85). Their titles
-  occur only inside npnf208's Prolegomena, as a scholarly description, not as the homilies' own text.
+edition: Migne, Patrologia Graeca 31 (Greek with a Latin column, 1857), vendored as cic/texts/basil_opera-omnia-pg31-grc-lat_migne1857.txt; the homily on the Forty Martyrs at file line 38427, on Julitta at about file line 17136, on Gordius at about file line 37021, on Mamas at about file line 44706. No open English translation is vendored.
 citation: Basil of Caesarea, martyr homilies on the Forty of Sebaste, Gordius, Julitta, and Mamas
-kind: unvendored
-rights_status: not applicable -- no text is vendored or acquired to hold rights over; an eventual acquisition
-  would need its own independent rights assessment.
+kind: vendored
+shelf_row: basil_opera-omnia-pg31-grc-lat_migne1857--moral-famine-and-martyr-homilies-pg-31-greek
+rights_status: public-domain; 1857 imprint (pd-us-by-date), as the vendored file's own rights line records
 attribution_status: attributed
 discovery_channel: 'Direct inspection of npnf208''s own div1 structure found no division for these
   homilies.'

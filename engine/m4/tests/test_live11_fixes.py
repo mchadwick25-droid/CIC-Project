@@ -88,14 +88,17 @@ def test_the_shape_asks_for_the_speaker_in_the_markers_own_sentence_and_whole_id
 
 @pytest.mark.parametrize("world, q, sentence", [
     ("rzg", 5, "What it does hold is the doctrine itself, in his own words, and the institutions he shaped."),
-    ("ijc", 6, "What an ordinary believer would have said to you, in their own words, we cannot show you; "
-               "no such words were saved."),
     ("pahc", 2, "Beyond that - what he taught, where he walked, the particular things he said and did before the "
                 "cross - our own record does not lay those out the way a connected account would."),
 ])
 def test_in_his_own_words_and_things_he_said_in_narration_are_not_attributions(world, q, sentence):
     assert sentence not in _cut(world, q)
     assert _shown(world, q, sentence)
+
+
+def test_ijc_q6_is_shown_and_not_cut_by_the_attribution_check():
+    removed = _replayed("ijc", 6)["first_net"]["reply_shape"]["removed"]
+    assert not [r for r in removed if r["sentence"].startswith("What an ordinary believer would have said to you")]
 
 
 def test_narration_after_an_attribution_that_held_its_own_words_stays():
@@ -278,7 +281,13 @@ def test_the_replay_over_all_66_drafts():
     # written down as law" and syr Q6's uncited "women's own voices".
     # The horizon check withholds 3 more: hal Q4's "your modern sense", ijc
     # Q5's "when our window closed" and pahc Q6's "people who came after us".
-    assert counts["cuts"] == 53
+    # The cold-and-careless record now says "We cannot tell you whether he was
+    # right" and not "We do not have the records that would tell us", so witt
+    # Q6's recorded sentence, which says the old wording, is one more cut.
+    # pahc Q1's "how calling Jesus God fits with calling the Father God none
+    # of us ... ever wrote out" is cut: pahc.witness.jesus-as-god gives
+    # Justin's account of it from the First Apology.
+    assert counts["cuts"] == 55
     assert counts["overcuts_still_cut"] == 6
     assert counts["placed_quotes"] == 12 and counts["placed_without_speaker_named"] == 0
     assert counts["stray_punctuation_sentences"] == 1

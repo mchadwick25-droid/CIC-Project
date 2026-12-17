@@ -1,0 +1,62 @@
+{
+ "item_id": "rddb0273e2334",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most facts match the records, but the reply credits Demonstration VI with setting down that covenanters lived 'inside the town congregation', which the Demonstration's text does not state and which the records draw from modern studies."},
+  "contextual_integrity": {"score": 2, "reason": "The Addai story, the Jacob tale and Aphrahat's covenant teaching are each used for what they are, legend as legend and instruction as instruction."},
+  "interpretive_fidelity": {"score": 1, "reason": "Ranking 'firm' against 'weak' ground is a critic's judgment presented as the community's own self-assessment, and the town-dwelling covenant is stated as Aphrahat's own testimony rather than a reconstruction."},
+  "answers_the_question": {"score": 2, "reason": "After a short Facilitator frame, the Representative says at once what is firm and what is weak, which answers the question directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Aphrahat's and Ephrem's roles are kept distinct and the Persian and Edessene strands are not merged."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as an audit in sorted categories ('firm witness', 'not attested', 'the condition itself is'), correct but stiff and short on the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "Legend is named as legend, the late date of the harmony's name and the unknown siege are stated plainly, and nothing settled is hedged away."},
+  "world_embodiment": {"score": 1, "reason": "The voice speaks as 'we', but it judges its own founding stories from outside, as a critical historian would, more than as a member who holds them."},
+  "conversational_quality": {"score": 2, "reason": "Length suits the question, and it closes with a clear choice for the visitor."},
+  "general_user_accessibility": {"score": 1, "reason": "'Demonstration', 'Shapur' and 'Gospel of the Mixed' are used without a word of explanation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative tells the gnats tale, which is attested only in Theodoret about forty years after the world closes, and gives the modern critics' verdict on the Addai text and on dating the siege."},
+  "depth_score": {"score": 1, "reason": "It sorts the evidence correctly but gives almost none of the tradition's own reasoning, such as why the community held its Gospel and resurrection faith as trustworthy."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "The tale that Bishop Jacob's prayer brought gnats to break Shapur's siege of Nisibis is a saint's tale too, and even which siege it belongs to is unsettled.",
+   "source_words": "While on a journey into Persia with the object at once of confirming his own faith ... he was supposed to work wonders, of which the following, related by Theodoretus, is a specimen.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 11049-11186 (Theodoret HE II.26, written c. 450): the gnat particulars come from Theodoret, after the world's 410 close; the project record syr.story.jacob-deliverance says Ephrem's hymns 'say nothing of gnats'; the 338/346/350 debate is a modern dating question"
+  },
+  {
+   "answer_words": "That story was written down late, and it is our cherished legend, not a document from the beginning.",
+   "source_words": "Soon after the time of this Abgar the pretended correspondence was very likely forged, and foisted back upon the Abgar who was contemporary with Christ.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 9436-9793 (the editor's note to Eusebius I.13): the judgment that the account is a late legend is the modern editors' verdict; within the world's own years Eusebius and the Doctrine of Addai offer it as history"
+  },
+  {
+   "answer_words": "The second is the covenant: men and women vowed for life, living inside the town congregation, which Aphrahat sets down in his sixth Demonstration.",
+   "source_words": "Let us be strangers to the world, John xvii. 14 . even as Christ was not of it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374 (Demonstration VI): the text exhorts the covenanters but does not describe them as living inside the town congregation; record syr.term.qyama draws that from Harvey, Griffith and Malki, none of which is vendored"
+  },
+  {
+   "answer_words": "The first is the Gospel as one woven story, which Aphrahat quotes and Ephrem comments on.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage resolved for syr.gravity.diatessaron-normative; Aphrahat's Gospel citations are not shown in the pack, and calling this 'firm witness' cannot be checked"
+  },
+  {
+   "answer_words": "And how it felt to live between bishop, vow and teacher day to day is not attested, though the condition itself is.",
+   "source_words": "What this plurality felt like to negotiate day to day is not attested; the condition itself is.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.force.authority-ambiguity-condition, description: the Representative repeats the project's own record wording almost word for word instead of speaking in the world's voice"
+  }
+ ]
+}

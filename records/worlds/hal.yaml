@@ -20,14 +20,14 @@ state: admitted
 census_id: "hieronymian-ascetic-literary"
 public_open: true
 package:
-  manifest_hash: "sha256:5bb0afe967160a3e3859b6813eabc8b4943f0b4baaab4ebee368d83fd5d97fb8"
-  location: "packages/hal/2026-12-15T18-52-16Z"
+  manifest_hash: sha256:4d57c5f10fbf17016b7b64641c20aa39a4f3cb577c42c7b9e9d8876396bd01e6
+  location: packages/hal/2026-12-16T17-43-21Z
 thinness_statement: "Richest in Jerome's own letters, translation prefaces, and the remembered lives of the Roman women who sustained the work; thinner on the women's own words (none survive), ordinary monastery residents, and daily-life detail beyond one letter."
 living_tradition_flag: false
 story_placement: false
 card:
   portrait: "assets/portraits/bethlehem.png"
-  intro: Albina is a representative voice for the Christian tradition of the Bethlehem circle (c. 382–420 CE). Roman women spent a senatorial fortune founding monasteries at Bethlehem and sustaining Jerome's translation of the Old Testament from the Hebrew.
+  intro: Albina speaks for the Christian tradition of the Bethlehem circle (c. 382–420 CE). Roman women spent a senatorial fortune. With it they founded monasteries at Bethlehem and kept Jerome at work translating the Old Testament from the Hebrew.
   shaped:
   - Jerome
   - Paula

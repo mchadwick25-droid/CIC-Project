@@ -31,7 +31,7 @@ from engine.m1.spoken_fields import SPOKEN_FIELDS, fields_with_role
 
 def test_attribution_fields_relocated_unchanged():
     assert gates._ATTRIBUTION_FIELDS == {
-        "voice_craft": ["identity", "guard"],
+        "voice_craft": ["identity", "guard", "voice_and_stance"],
         "world_core": ["horizon", "formation_logic", "thinness", "cautions", "living_traditions"],
         "term": ["plain_meaning", "quick_meaning", "world_word"],
         "doctrinal_witness": ["text"],
@@ -89,7 +89,7 @@ def test_cross_world_participant_fields_are_all_declared():
 # quote/story's emit() calls) and engine/shape build_shape() (fleet_voice's
 # own six fields).
 _BUILD_PROMPT_READS = {
-    "voice_craft": ["identity", "guard", "characteristic_concerns", "source_anchor", "flavor_notes"],
+    "voice_craft": ["identity", "guard", "characteristic_concerns", "source_anchor", "flavor_notes", "voice_and_stance"],
     "world_core": ["horizon", "formation_logic", "thinness", "cautions", "living_traditions"],
     "term": ["plain_meaning", "quick_meaning", "world_word"],
     "doctrinal_witness": ["text"],
@@ -205,7 +205,7 @@ def test_fields_with_role_filters_correctly():
     assert fields_with_role("story") == ["tellable_as", "text", "telling", "telling_short", "telling_medium", "telling_long", "heart"]
     assert fields_with_role("story", "voice-diet") == ["tellable_as", "text"]
     assert fields_with_role("voice_craft", "instruction") == [
-        "identity", "guard", "characteristic_concerns", "source_anchor", "flavor_notes",
+        "identity", "guard", "characteristic_concerns", "source_anchor", "flavor_notes", "voice_and_stance",
     ]
     assert fields_with_role("nonexistent-type") == []
     assert fields_with_role("nonexistent-type", "voice-diet") == []
@@ -219,3 +219,12 @@ def test_card_page_fields_stay_out_of_what_the_voice_sees():
     assert not set(card_only) & set(voiced_fields("term"))
     record = {"record_type": "term", "plain_meaning": "A certificate.", "senses": {"heard_today": "A modern ear hears a licence."}}
     assert spoken_text(record) == "A certificate."
+
+
+def test_voice_and_stance_has_its_own_ceiling_outside_the_four_field_budget():
+    rec = {"record_type": "voice_craft", "world_id": "w", "identity": "We.", "voice_and_stance": "word " * gates.VOICE_AND_STANCE_WORD_CEILING}
+    assert gates.gate_voice_craft_prompt_budget({"w.craft": rec}, {}, {}) == []
+    assert "word" not in " ".join(gates.voice_craft_prompt_parts(rec))
+    rec["voice_and_stance"] += "over"
+    findings = gates.gate_voice_craft_prompt_budget({"w.craft": rec}, {}, {})
+    assert len(findings) == 1 and "voice_and_stance is 3001 words" in findings[0]

@@ -55,9 +55,8 @@ reading_card:
   source_says: What is in our power, like belief or unbelief, we can choose either way. So praise, blame
     and punishment are just.
   historians_conclude:
-    text: 'The construction lexicon treats the soul''s real freedom as formation''s condition: God forms
-      through it, not over it.'
-    confidence: Widely Accepted
+    text: "Clement counts belief and unbelief among the things 'in our power', as choosing to philosophize is. So he says people are 'liable to praise and blame' for them."
+    confidence: Documented
   contributes: It shows formation assuming a free soul that turns itself.
   whose_view: Clement's argument, set against Basilides on which sins are forgiven.
   open: It is not an ordinary believer's account of doubt.
@@ -66,8 +65,7 @@ reading_card:
   sources:
     setting: alx.source.clement-stromateis, Stromateis IV.24 heading, anf02 line 40326
     source_says: alx.source.clement-stromateis, Stromateis IV.24, anf02 lines 40327-40340
-    historians_conclude: Build/worlds/alx/Lexicon-Chunks/alexlex013_freedom-autexousia.md, Quick Meaning;
-      alx.term.autexousia, confidence
+    historians_conclude: "anf02 Stromateis IV.24 (lines 40325-40340)"
     contributes: alx.term.autexousia; alx.term.pistis
     whose_view: alx.source.clement-stromateis, Stromateis IV.24, anf02 lines 40336-40340
     open: alx.quote.to-believe-or-disbelieve, use_note.not_for

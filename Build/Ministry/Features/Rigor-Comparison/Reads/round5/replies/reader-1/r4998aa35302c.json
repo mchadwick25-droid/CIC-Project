@@ -1,0 +1,46 @@
+{
+ "item_id": "r4998aa35302c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Ephrem line is faithful in sense, but it is put in quotation marks as Ephrem's words when it is a modernized rendering that adds 'He would bring them to', which is not in the source."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's seed argument in Demonstration VIII answers people who already grant 'that the dead shall rise' and dispute only the kind of body, so it is not a reply to a 'doubter' asking 'how we knew the resurrection really happened'."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks the Addai story as legend, does not claim eyewitness proof, and keeps lived claim apart from documentary chain."},
+  "answers_the_question": {"score": 2, "reason": "The Representative's first sentence says what holds (practices, the one Gospel) and what does not (the founding story), which answers the question directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It calls the first-day assembly and fasting 'our writings', though the earliest witness to them is the dialogue of Bardaisan's school, a rival circle, and the reply does not say whose witness that is."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with the world's own images: the seed, Sheol, the pledge."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the Addai story is unconfirmed legend and that the date of the harmony's Syriac name is unknown."},
+  "world_embodiment": {"score": 2, "reason": "Mar Yausep speaks as a member, from the community's own ways of knowing (received witness, martyrdom)."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a weighty question, without padding."},
+  "general_user_accessibility": {"score": 1, "reason": "'The covenant', 'the sage', 'the poet' and 'Sheol' are used without being introduced to a reader who does not know them."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative speaks from inside its own years and leaves the judgment of modern scholars to the Facilitator."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: practice older than proof, the seed argument, the resurrection as pledge, and witness tested in martyrdom."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Ephrem put it this way in his homily On Our Lord: \u201cFor our Lord gave his resurrection as a pledge to mortals. He would remove them from Sheol, which receives the departed without distinction. He would bring them to the Kingdom, which admits the invited with distinction.\u201d",
+   "source_words": "For our Lord gave His resurrection as a pledge to mortals, that He would remove them from Sheol, which receives the departed without distinction, to the Kingdom which admits the invited with distinction",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 Ephrem, Three Homilies, On Our Lord 1, lines 22311-22314; the quoted words are the record's modern_rendering, not the source text, and 'He would bring them to' is added"
+  },
+  {
+   "answer_words": "Asked how we knew the resurrection really happened, we answered from preaching received and from argument. The sage met the doubter with the Apostle's picture of the seed",
+   "source_words": "And thus say those that reflect on these things:\u2014\u201cWe know of course that the dead shall rise; but they will be clothed in a heavenly body and spiritual forms.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat, Demonstration VIII.1-3, lines 26376-26851: the seed argument answers people who dispute the bodily form of the resurrection, not whether the resurrection happened"
+  },
+  {
+   "answer_words": "When our writings begin, the practices are already there: assembly on the first day, fasting",
+   "source_words": "On one day, the first of the week, we assemble ourselves together, and on the days of the readings ... we abstain from taking sustenance.",
+   "type": "other: blurs whose witness (the earliest attestation is the Bardaisanite dialogue, a rival circle, presented as 'our writings')",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.dw.apostolic cites syr.source.bardaisan-book-of-laws for these practices; syr.dw.one-church tensions: the line 'is preserved in the rival's own dialogue'"
+  }
+ ]
+}

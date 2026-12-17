@@ -1,0 +1,34 @@
+{
+ "item_id": "C5.S1",
+ "reader": "R3",
+ "work": {
+  "title": "On Christian Doctrine",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "The Canonical Books.",
+ "text_before": "are held by the smaller number and those of less authority. If, however, he shall find that some books are held by the greater number of churches, and others by the churches of greater authority (though this is not a very likely thing to happen), I think that in such a case the authority on the two sides is to be looked upon as equal. 13. Now the whole canon of Scripture on which we say this judgment is to be exercised, is contained in the following books:—Five books of Moses, that is, Genesis, Exodus, Leviticus, Numbers, Deuteronomy; one book of Joshua the son of Nun; one of Judges; one short book called Ruth, which seems rather to belong to the beginning of Kings; next, four books of Kings, and two of Chronicles—these last not following one another, but running parallel, so to speak, and going over the same ground.",
+ "passage": "The books now mentioned are history, which contains a connected narrative of the times, and follows the order of the events. There are other books which seem to follow no regular order, and are connected neither with the order of the preceding books nor with one another, such as Job, and Tobias, and Esther, and Judith, and the two books of Maccabees, and the two of Ezra, which last look more like a sequel to the continuous regular history which terminates with the books of Kings and Chronicles. Next are the Prophets, in which there is one book of the Psalms of David; and three books of Solomon, viz., Proverbs, Song of Songs, and Ecclesiastes. For two books, one called Wisdom and the other Ecclesiasticus, are ascribed to Solomon from a certain resemblance of style, but the most likely opinion is that they were written by Jesus the son of Sirach. Still they are to be reckoned among the prophetical books, since they have attained recognition as being authoritative. The remainder are the books which are strictly called the Prophets: twelve separate books of the prophets which are connected with one another, and having never been disjoined, are reckoned as one book; the names of these prophets are as follows:—Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi; then there are the four greater prophets, Isaiah, Jeremiah, Daniel, Ezekiel. The authority of the Old Testament is contained within the limits of these forty-four books. That of the New Testament, again, is contained within the following:—Four books of the Gospel, according to Matthew, according to Mark, according to Luke, according to John; fourteen epistles of the Apostle Paul—one to the Romans, two to the Corinthians, one to the Galatians, to the Ephesians, to the Philippians, two to the Thessalonians, one to the Colossians, two to Timothy, one to Titus, to Philemon, to the Hebrews: two of Peter; three of John; one of Jude; and one of James; one book of the Acts of the Apostles; and one of the Revelation of John.",
+ "text_after": "Chapter 9.—How We Should Proceed in Studying Scripture. 14. In all these books those who fear God and are of a meek and pious disposition seek the will of God. And in pursuing this search the first rule to be observed is, as I said, to know these books, if not yet with the understanding, still to read them so as to commit them to memory, or at least so as not to remain wholly ignorant of them. Next, those matters that are plainly laid down in them, whether rules of life or rules of faith, are to be searched into more carefully and more diligently; and the more of these a man discovers, the more capacious does his understanding become. For among the things that are plainly laid down in Scripture are to be found all matters that concern faith and the manner of life,—to wit, hope and love,",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine, the author, in his own voice",
+   "to_whom": "Readers of On Christian Doctrine",
+   "occasion": "Listing the canon of Scripture before advice on how to study it",
+   "answers": "Which books counted as authoritative Scripture"
+  },
+  "claim": "The passage shows that Augustine set the Old Testament at forty-four books and listed the New Testament books he counted as authoritative."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

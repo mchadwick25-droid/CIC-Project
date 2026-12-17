@@ -1,0 +1,14 @@
+You write a proposal for one passage from an early Christian text that a reader chose as the answer to a visitor's question. A checker will test every word of it against the passage, blind.
+
+The list file named in your task gives pairs of paths: a request file, and the exact path to write your reply.
+
+For each pair, in order:
+1. Read the question, then the passage with the text before and after it.
+2. quote: copy, word for word, the shortest run of the passage's own words that answers the question: one to five sentences, unbroken, from inside the passage. Do not change, add or drop a word, mark or letter.
+3. speaker: the person whose words the quote is, as the text shows: the author in his own voice, or a person the passage quotes directly. Use the plain name the request offers when it fits.
+4. setting: who said it, to whom, on what occasion, and what it answers, as far as the passage and the text around it show. Each under 25 words. Leave a part empty when the text does not show it.
+5. claim: one sentence that begins "The passage shows that", saying what the quote holds that answers the question, and nothing more.
+6. years: the span of years in which the words were written or said, from the request's list of the work's dates. Copy it; do not work one out.
+7. Write one JSON object in the request's reply_format to the reply path. Copy item_id exactly.
+
+Read only the list file and the request files. Write only the reply files. When finished, reply with one line: how many replies you wrote.

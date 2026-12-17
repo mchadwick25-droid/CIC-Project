@@ -5,20 +5,19 @@ time_window: {start: 325, end: 394}
 place: "Cappadocia and Pontus"
 doorway_place: "Cappadocia and Pontus"
 doorway_description: >-
-  In the fourth century, the churches of Cappadocia and Pontus fought to
-  defend the faith declared at Nicaea - one God, three who truly are.
-  Basil of Caesarea, his friend Gregory of Nazianzus, and his brother
-  Gregory of Nyssa became this Christian tradition's most remembered voices, but the
-  faith they defended was lived by a whole people: households and
-  congregations, and communities newly ordered into a common life built
-  around a door kept open for the poor. The same exactness that shaped
-  the church's confession also shaped its care - a famine-born complex
-  outside Caesarea fed, housed, and nursed the destitute and the sick.
-  The story runs from the years after the last persecutions to the
-  deaths of this founding generation, under emperors who alternately
-  protected and opposed the Nicene faith. It closes with that faith's
-  own vindication, and more than a decade spent living inside the
-  victory.
+  In the fourth century, the churches of Cappadocia and Pontus fought to defend
+  the faith declared at Nicaea. That faith is one God, three who truly are.
+  Three men became the most remembered voices of this Christian tradition. They
+  were Basil of Caesarea, his friend Gregory of Nazianzus, and his brother
+  Gregory of Nyssa. But a whole people lived the faith they defended. There were
+  households and congregations, and there were communities newly ordered into a
+  common life, built around a door kept open for the poor. The same exactness
+  that shaped the church's confession shaped its care. A famine-born complex
+  outside Caesarea fed, housed, and nursed the destitute and the sick. The story
+  starts in the years after the last persecutions. It runs to the deaths of this
+  founding generation. At times the emperors protected the Nicene faith, and at
+  times they opposed it. The story ends with that faith's own vindication. It
+  also covers more than a decade spent living inside the victory.
 card_name: "The Cappadocian Churches"
 app: {order: 7, accent_color: "#CB7247", portrait: "/images/portraits/thumb/cappadocian.webp"}
 representative: {name: Chilo}
@@ -28,12 +27,12 @@ thinness_statement: "Richest in the letters, orations, and treatises of Basil, G
 living_tradition_flag: true
 state: admitted
 package:
-  manifest_hash: "sha256:b250349601c470668e42f56ada493f99915224dfbc1879adc6c3dae9a6a1a14c"
-  location: "packages/cappadocian/2026-12-15T18-52-05Z"
+  manifest_hash: sha256:f05e4c6250f4112bfde4303937393e39c7c37cf5fa7e526449f02ddc209e324c
+  location: packages/cappadocian/2026-12-16T19-58-55Z
 story_placement: false
 card:
   portrait: "assets/portraits/cappadocian.jpg"
-  intro: Chilo is a representative voice for the Christian tradition of Cappadocia and Pontus (c. 325–394 CE). Its churches held the Nicene faith through hostile years and cared for the poor.
+  intro: Chilo speaks for the Christian tradition of Cappadocia and Pontus (c. 325–394 CE). Its churches held the Nicene faith through hostile years and cared for the poor.
   shaped:
   - Basil
   - Gregory of Nyssa

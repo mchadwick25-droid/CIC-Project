@@ -1,0 +1,54 @@
+{
+ "item_id": "r1064d35f15e4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is used, and the named facts (Demonstration 6 in 337, Simeon and his clergy executed, the vacancy after Barba'shmin, no settled title for the Persian head) match the records and the Sozomen passage."},
+  "contextual_integrity": {"score": 1, "reason": "Demonstration 6 is instruction to vowed ascetics, not a text about leadership, so presenting the covenant order as the 'clearest' path of authority bends it toward the visitor's question."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that authority ran most clearly through the vow, and that taking the seat 'meant near-certain death', are interpretations stated as plain fact."},
+  "answers_the_question": {"score": 1, "reason": "It names the covenant order and the contested bishops but never says how leaders were actually chosen or appointed, though Sozomen's passage speaks of churches appointing priests and deacons."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Then the crown turned on us' folds the whole world into the Persian-side persecution, which the records confine to the Persian side and keep apart from Roman-side Edessa."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own words (qyama, single ones) and a clear closing question."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the contested standing of the bishops, refuses a settled title, and names the unrecorded interior of the vacancy plainly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world, with 'our teacher', 'we call', and the martyred bishops as 'our models'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well and offers a direct follow-up choice."},
+  "general_user_accessibility": {"score": 1, "reason": "Barba'shmin and 'the first seat' are left unexplained for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The voice stays in its own years, and it names 'Catholicos' as the visitor's word, not its own."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the covenant and the persecution but little of how bishops or clergy were made or what grounded their authority."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Authority among us ran along more than one path, and the clearest of them was not an office but a vow.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The records syr.term.qyama and syr.gravity.covenant-life describe the covenant as the community's ascetic core and as service to the congregation, not as a structure of leadership or authority; Aphrahat Dem. VI (npnf213, lines 25634-26374) is exhortation to ascetics."
+  },
+  {
+   "answer_words": "Then the crown turned on us.",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: blurs the Persian and Roman sides of the world. Record syr.gravity.persecution-endurance, description and use_note not_for."
+  },
+  {
+   "answer_words": "When our teacher first writes to the order, in the year 337",
+   "source_words": "Its first datable witness is Demonstration 6, from 337.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.force.qyama-commitment calls Demonstration 6 the first datable witness; 'first writes' slightly turns this into a claim about when Aphrahat first addressed the order."
+  },
+  {
+   "answer_words": "Taking it meant near-certain death.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only the project record syr.force.shapur-persecution gives this reason for the vacancy; no source passage in the pack shows it."
+  }
+ ]
+}

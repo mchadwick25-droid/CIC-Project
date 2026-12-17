@@ -13,7 +13,7 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: load-bearing
   formation_confidence: Documented
-  divergence_note: null
+  divergence_note: 'The 1541 draft Ordinances (''Projet d''ordonnances ecclesiastiques'', September and October 1541) are in the Library, in calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt from file line 1362, and the 1576 revision in calvin-geneva-council_ordonnances-ecclesiastiques-fra_tournes1735.txt. Geneva''s Consistory registers are not in the Library.'
 sources:
 - source_id: rzg.source.calvin-institutes-book4
   locus: 'IV.3.8: ''seniors selected from the people to unite with the bishops in pronouncing censures''
@@ -33,7 +33,7 @@ relations:
 - type: associated-with
   target: rzg.limit.consistory-case-narrative
 name: Consistorial Church Discipline
-description: 'At Geneva, a body of pastors and lay elders holds our whole population''s daily conduct answerable to what we profess. The civil magistrate does not. The founding act was the 1541 Ecclesiastical Ordinances. They built the independence claim into the body from the start. The Perrinist crisis tested that claim years on. The Consistory won it, in the main, only by 1555. The general doctrine is well attested, directly in Calvin''s own words. Geneva''s own weekly practice, case by case, we cannot show. We do not hold the 1541 Ordinances. We do not hold the Consistory''s own registers. This was real and central to Geneva''s life. It was not shared by both strands. Zurich''s own council ran church and city as one body from the start. It built nothing like it.'
+description: 'At Geneva, a body of pastors and lay elders holds our whole population''s daily conduct answerable to what we profess. The civil magistrate does not. The founding act was the 1541 Ecclesiastical Ordinances. They built the independence claim into the body from the start. The Perrinist crisis tested that claim years on. The Consistory won it, in the main, only by 1555. The general doctrine is well attested, directly in Calvin''s own words. Geneva''s own weekly practice, case by case, we cannot show. This was real and central to Geneva''s life. It was not shared by both strands. Zurich''s own council ran church and city as one body from the start. It built nothing like it.'
 manifestations:
 - 'Calvin''s Institutes IV.3.8: ''seniors selected from the people to unite with the bishops in pronouncing
   censures'''

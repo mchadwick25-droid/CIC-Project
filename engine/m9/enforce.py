@@ -141,7 +141,7 @@ ACCEPTED_OPEN: dict[str, Waiver] = {
     "m1:readability/lpc": Waiver(count=5, deadline="2027-01-15", owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
     "m1:cells-required/lpc": Waiver(count=1, deadline="2027-01-15", owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
     "m1:voice-perspective/lpc": Waiver(count=2, deadline="2027-01-15", owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
-    "m9:shelf-row/lpc": Waiver(count=18, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md", approved_by=PROJECT_LEAD),
+    "m9:shelf-row/lpc": Waiver(count=17, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md", approved_by=PROJECT_LEAD),
     "m9:shelf-row/alx": Waiver(count=19, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
     "m9:voicing-pair/alx": Waiver(count=41, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
     "m9:shelf-row/desert": Waiver(count=11, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
@@ -154,8 +154,8 @@ ACCEPTED_OPEN: dict[str, Waiver] = {
     "m9:voicing-pair/gallic": Waiver(count=55, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
     "m9:emic-vendored-only/gallic": Waiver(count=8, deadline="2027-01-15", owner="gallic's own build thread - each emic force/term/limit record needs re-grounding in a vendored primary source or its citation removed"),
     "m9:shelf-row/cappadocian": Waiver(count=39, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
-    "m9:voicing-pair/cappadocian": Waiver(count=14, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
-    "m9:emic-vendored-only/cappadocian": Waiver(count=43, deadline="2027-01-15", owner="cappadocian's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed; this count includes the emic records that cite sources the Library does not hold"),
+    "m9:voicing-pair/cappadocian": Waiver(count=18, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map. 14 became 18 across the N1 absence work because nicaea-325-subscription-lists (cappadocian.force.imperial-church-arrival, cappadocian.term.homoousios) and imperial-communion-law-of-381 (cappadocian.force.theodosian-settlement, cappadocian.gravity.contested-church) are now vendored on context-role rows with no voice_of; the same records left the emic-vendored-only waiver, so the two together went from 57 to 49"),
+    "m9:emic-vendored-only/cappadocian": Waiver(count=31, deadline="2027-01-15", owner="cappadocian's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed; this count includes the emic records that cite sources the Library does not hold"),
     "m9:shelf-row/hal": Waiver(count=21, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
     "m9:voicing-pair/hal": Waiver(count=10, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
     "m9:shelf-row/ijc": Waiver(count=27, deadline="2027-03-15", owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; date is a ceiling, not a real target - revisit when CM-1 lands"),
@@ -163,7 +163,7 @@ ACCEPTED_OPEN: dict[str, Waiver] = {
     "m9:shelf-row/pahc": Waiver(count=15, deadline="2027-03-15", owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; date is a ceiling, not a real target - revisit when CM-1 lands"),
     "m9:voicing-pair/pahc": Waiver(count=1, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
     "m9:shelf-row/syr": Waiver(count=16, deadline="2027-03-15", owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; date is a ceiling, not a real target - revisit when CM-1 lands"),
-    "m9:emic-vendored-only/syr": Waiver(count=38, deadline="2027-01-15", owner="syr's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
+    "m9:emic-vendored-only/syr": Waiver(count=37, deadline="2027-01-15", owner="syr's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
     "m1:reciprocity/desert": Waiver(count=1, deadline="2027-01-15", owner="pre-existing, unwritten-up until this run; desert's own build thread"),
     "m1:reciprocity/don": Waiver(count=52, deadline="2027-01-15", owner="D2 SS1.3(e) - don's own known reciprocity gap; don's build thread"),
     "m1:reciprocity/gallic": Waiver(count=14, deadline="2027-01-15", owner="pre-existing, unwritten-up until this run; gallic's own build thread"),
@@ -185,10 +185,10 @@ ACCEPTED_OPEN: dict[str, Waiver] = {
     "m1:readability/gallic": Waiver(count=34, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; gallic's own build thread"),
     "m1:readability/hal": Waiver(count=44, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; hal's own build thread"),
     "m1:readability/ijc": Waiver(count=66, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; ijc's own build thread"),
-    "m1:readability/pahc": Waiver(count=63, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; pahc's own build thread"),
+    "m1:readability/pahc": Waiver(count=42, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; pahc's own build thread"),
     "m1:readability/rzg": Waiver(count=25, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; rzg's own build thread"),
-    "m1:readability/syr": Waiver(count=76, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; syr's own build thread"),
-    "m1:readability/witt": Waiver(count=72, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; witt's own build thread"),
+    "m1:readability/syr": Waiver(count=71, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; syr's own build thread"),
+    "m1:readability/witt": Waiver(count=70, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; witt's own build thread"),
     # gate_readability_fleet's own findings (fleet_voice and modern_term
     # spoken fields) - counted once against the
     # FLEET_PSEUDO_WORLD key, never against any single real world's own
@@ -243,11 +243,13 @@ def collect_findings(registry: dict | None = None) -> dict[str, dict[str, list[s
         # permanently excludes from the waiver mechanism: a sub-8 field is
         # reported, never failed, so it needs no waiver to stay green.
         merged["m1:readability-floor"] = gates.gate_readability_floor(records, fleet, registry)
-        # gate_retrieve_when_questions and gate_reading_card are not in GATES
+        # gate_retrieve_when_questions, gate_reading_card and the two absence gates are not in GATES
         # either (their docstrings say why); their findings are waivable like
         # any gate's.
         merged["m1:retrieve-when-question"] = gates.gate_retrieve_when_questions(records, fleet, registry)
         merged["m1:reading-card"] = gates.gate_reading_card(records, fleet, registry)
+        merged["m1:absence-voiced"] = gates.gate_absence_voiced(records, fleet, registry)
+        merged["m1:unvendored-mapped"] = gates.gate_unvendored_but_mapped(records, fleet, registry)
         shelf = loader.load_shelf(world_key=world_key, census_id=entry["census_id"], records=records)
         for name, findings in confinement_run_all(records, shelf).items():
             merged[f"m9:{name}"] = findings

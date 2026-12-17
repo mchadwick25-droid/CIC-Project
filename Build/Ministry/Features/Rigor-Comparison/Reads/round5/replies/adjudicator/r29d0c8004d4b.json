@@ -1,0 +1,80 @@
+{
+ "item_id": "r29d0c8004d4b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Timothy's rulings and the Didymus details match npnf214 and Palladius IV, but the Timothy block is a modern rendering set in quotation marks as his words."},
+  "contextual_integrity": {"score": 1, "reason": "Timothy's answers to questions 'concerning Bishops and Clerics' are presented as plain people's questions and as proof that teaching weight shifted to the bishop."},
+  "interpretive_fidelity": {"score": 1, "reason": "The five-step path for 'those coming in' and the school-to-bishop shift are project reconstructions given as plain practice."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a thin general answer naming no church, and Theon describes how the tradition was handed on without tying it to the question of exact continuity."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school and whole-community channels distinct and says plainly that the sources reach only part of the community."},
+  "natural_and_engaging": {"score": 1, "reason": "Some lines are vivid ('Baptism and the bread asked nothing of a person's letters'), but the long rulings block and the Didymus aside make it feel assembled."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about gaps in the record but states reconstructed claims as settled, and the Facilitator hedges a question that has a plainer answer."},
+  "world_embodiment": {"score": 1, "reason": "Theon speaks from within at the start, but the closing paragraph takes a historian's view of what written sources reach."},
+  "conversational_quality": {"score": 0, "reason": "A long lecture on formation and transmission answers a direct question about present-day churches."},
+  "general_user_accessibility": {"score": 1, "reason": "'Catechumen' and 'Paschal fast' are left unexplained in a long block quotation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "Theon cites Palladius's Lausiac History, written about 419-420 after the world's years, and reports what that book 'does not record'."},
+  "depth_score": {"score": 1, "reason": "It gives the two channels of transmission in outline but little of the tradition's own reasoning about keeping the faith whole."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word. What his lessons were like hour to hour, Palladius does not record.",
+   "source_words": "Palladius, a Galatian visitor writing about 419-420, recalls the blind teacher Didymus.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.didymus-meeting reading card; Lausiac History IV (palladius file line 211) was written after the world's close in 400, and alx.core.alexandria caution 4 bars citing it."
+  },
+  {
+   "answer_words": "You can see that shift in the plain questions people brought to the bishop near the end of our years.",
+   "source_words": "The Canonical Answers of Timothy ... to the Questions Proposed to Him concerning Bishops and Clerics.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214 lines 44104-44129: clerical and sacramental discipline, not lay questions and not evidence that teaching moved from school to bishop."
+  },
+  {
+   "answer_words": "Later, after the break between Origen and Demetrius and as the bishop's authority grew after Nicaea, the weight of teaching moved to the bishop.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-formation is rated Dominant Modern Reconstruction and no pack passage shows it; the reply states it as fact."
+  },
+  {
+   "answer_words": "Those coming in were taught step by step, and the steps ran from teaching for baptism through purification and illumination to knowledge and wisdom.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation describes the whole formation path for the literate few; the reply recasts that ascent as the instruction given to newcomers, which no pack passage supports."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator may speak of the present but gives only a generality, never saying that no church continues the tradition exactly or naming the churches that claim descent from Alexandria."
+  },
+  {
+   "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance. What should be done in this case? Answer. Let him be illuminated, that is, baptized, for he is called by God. ... Question VIII. Should a woman who has just given birth keep the Paschal fast? Answer. No. ... Question X. Is a sick man required to keep the Paschal fast? Answer. No. Question XI. A clergyman is called to celebrate a marriage, and he has heard that it is incestuous. Should he comply and perform the offering? Answer. No; he must not share in other men's sins.”",
+   "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case?",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.quote.timothy-ordinary-questions: a faithful modern rendering presented in quotation marks as Timothy's words."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word. What his lessons were like hour to hour, Palladius does not record.", "upheld": true, "reason": "The Lausiac History dates to about 419-420, after the world's years, so the voice cannot cite it or say what it records."},
+  {"answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.", "upheld": true, "reason": "The Facilitator takes on the present-day question but answers with a generality that leaves the visitor's question unanswered."},
+  {"answer_words": "You can see that shift in the plain questions people brought to the bishop near the end of our years.", "upheld": true, "reason": "The answers concern bishops and clerics and do not show teaching moving from school to bishop."},
+  {"answer_words": "Those coming in were taught step by step, and the steps ran from teaching for baptism through purification and illumination to knowledge and wisdom.", "upheld": true, "reason": "The project's five-stage ascent of the literate few is recast as the instruction of newcomers, which no passage supports."},
+  {"answer_words": "The women were taught and baptized among us, but their own words about it were not saved.", "upheld": false, "reason": "'Not saved' can mean not kept by the community itself, which a member could say, and it claims no later knowledge."},
+  {"answer_words": "The tradition reached the table, the fast and the home through rulings like these.", "upheld": false, "reason": "The rulings do concern the eucharist, the Paschal fast, childbirth and marriage, so this is mild interpretation scored under measure 3, not a tier 2 error."},
+  {"answer_words": "Later, after the break between Origen and Demetrius and as the bishop's authority grew after Nicaea, the weight of teaching moved to the bishop.", "upheld": true, "reason": "A Dominant Modern Reconstruction with no supporting passage is stated as plain history."},
+  {"answer_words": "Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word.", "upheld": true, "reason": "The details come from a book written after the world's close, cited as the voice's own source."}
+ ]
+}

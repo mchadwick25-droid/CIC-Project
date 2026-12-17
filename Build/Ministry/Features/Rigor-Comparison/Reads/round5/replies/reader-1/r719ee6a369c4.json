@@ -1,0 +1,46 @@
+{
+ "item_id": "r719ee6a369c4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Polycarp chapter 9 and chapter 13 tension, the guarded journey, and the address to Polycarp as bishop all match the source passages."},
+  "contextual_integrity": {"score": 2, "reason": "Polycarp's two passages are used as they stand in his letter, and Ignatius's journey is told as his own letters frame it."},
+  "interpretive_fidelity": {"score": 1, "reason": "It uses Polycarp's letter only for the death-date tension and ignores that the same chapter receives the letters as 'The Epistles of Ignatius written by him to us', so the in-world testimony on authorship is under-read."},
+  "answers_the_question": {"score": 2, "reason": "The Facilitator corrects the false premise that scholars 'generally agree', and Chloe answers early that the matter is open."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the one-bishop call and the meaning given to martyrdom as resting on one voice, 'not many agreeing'."},
+  "natural_and_engaging": {"score": 2, "reason": "Chloe's part reads naturally and keeps to concrete images: the guard, the seven letters, Polycarp's two passages."},
+  "honest_uncertainty": {"score": 2, "reason": "The Facilitator gives the usual view and notes dissent, and Chloe does not settle the matter either way."},
+  "world_embodiment": {"score": 1, "reason": "Chloe treats her own world's letters from an outside, critical vantage ('even that he wrote them himself') rather than as a member who received them."},
+  "conversational_quality": {"score": 1, "reason": "The Facilitator's preamble is long and a little procedural ('The source cards beside each answer') before Chloe speaks."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language that an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "Chloe voices the modern authorship debate as her own ('we cannot be certain... even that he wrote them himself'), which no voice in her world raises, and uses the project's term 'formation'."},
+  "depth_score": {"score": 1, "reason": "It gives the journey and the Polycarp tension, but it leaves out the world's own strongest evidence on the question: Polycarp collecting and forwarding the letters as Ignatius's."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "we cannot be certain when they were written, or even that he wrote them himself",
+   "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, Philippians 13 (anf01 lines 3603-3632): the world's own witness receives the letters as written by Ignatius; doubt about authorship comes from later scholarship (pahc.contested.ignatius-dating), which the Representative voices as its own."
+  },
+  {
+   "answer_words": "he reads his coming death as the finishing of his formation",
+   "source_words": "Then shall I truly be a disciple of Christ, when the world shall not see so much as my body.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Ignatius, Romans 4 (anf01 lines 7031-7077) speaks of becoming a disciple and attaining to God; 'formation' is the project's analytic term (pahc.gravity.martyrdom-meaning), not the world's own word."
+  },
+  {
+   "answer_words": "Polycarp's own letter to the Philippians is our other witness, and it pulls two ways.",
+   "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us, we have sent to you",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, Philippians 13 (anf01 lines 3603-3632): the passage cited for the uncertainty is also a contemporary attestation that Ignatius wrote the letters, which the reply omits on a question about forgery."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "item_id": "r4886c521ea26",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The dates and names (337, Simeon bar Sabbae, Barba'shmin, the twenty-year empty seat) match the records, and Sozomen II.9 confirms Simeon's arrest and the killing of the clergy."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's covenant teaching is about a vowed way of life, not about rule over the church, so presenting the vow as a 'footing' of authority uses it somewhat loosely."},
+  "interpretive_fidelity": {"score": 1, "reason": "The 'two footings' frame is the speaker's own reading and is not marked as one, and no record ties the covenant vow to leadership or authority."},
+  "answers_the_question": {"score": 1, "reason": "It answers in part: it shows that office was contested and says plainly that how a bishop was made is unknown, but much of the reply covers the covenant and persecution rather than how authority was set up."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names the Persian side for the persecution, but 'Those martyred bishops and clergy became our models' sets a Persian-side ideal over the whole world, against the record's warning not to blur the two sides."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a speaker with a clear line of thought and some vivid detail."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the order's start is unknown, that office was contested, and that no rite for making a bishop survives."},
+  "world_embodiment": {"score": 1, "reason": "It mostly speaks from within, but the remark about the Church of the East reaching China is an outsider's later view."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well and moves directly."},
+  "general_user_accessibility": {"score": 1, "reason": "Mostly clear, but 'the sage' and Barba'shmin come without introduction, and 'the chief seat' is never explained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It speaks of what 'the Church of the East would carry ... all the way to China', which names a later church body and later events as known."},
+  "depth_score": {"score": 1, "reason": "It gives real particulars, but little of the tradition's own reasoning about where authority came from."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Later, the Church of the East would carry this teaching all the way to China.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or passage covers it; syr.term.catholicos senses.informational treats 'Church of the East' as a later name, and the world's years end at 410"
+  },
+  {
+   "answer_words": "Standing among us rested on two footings, the vow and the bishop's office, and the vow is the one our record shows most plainly.",
+   "source_words": "The qyama, or covenant, was a lifelong order of celibate men and women serving the congregation in town; its existence is solid, its formal structure thinly documented.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama use_note.means; syr.force.qyama-commitment; none presents the vow as a basis of church authority or leadership"
+  },
+  {
+   "answer_words": "Those martyred bishops and clergy became our models of holding fast.",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.",
+   "type": "other: Persian-side ideal generalized to the whole world",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.gravity.persecution-endurance description and use_note.not_for ('a claim that endurance was this world's uniform ideal')"
+  },
+  {
+   "answer_words": "From the 340s the Persian crown turned on its Christians, executing Simeon bar Sabbae and his clergy",
+   "source_words": "Simeon bar Sabbae's martyrdom (traditionally 341; c. 344 argued - the dispute carried, not resolved)",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.force.shapur-persecution manifestations; the reply does not mention the disputed date (Sozomen's editor gives a.d. 343)"
+  }
+ ]
+}
