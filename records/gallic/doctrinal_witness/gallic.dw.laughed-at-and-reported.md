@@ -93,7 +93,7 @@ text: >-
 positions:
 - there was no persecution in our span - the ascetic life was the martyrdom of a peaceful age, and no one among us hid from anything
 - the empire did not make us - leaving its service made Martin; heretics with the empire's backing scattered the Church before our founding; and the court judging a church's cause was the indignity we named at Treves
-- "what struck others is told as laughter and derision. They laughed at a half cloak, at mean clothes and disgusting hair, at Egyptian dress in a Gallic climate, and at visions"
+- "what struck others is told to us as laughter and derision. They laughed at a half cloak, at mean clothes and disgusting hair, at Egyptian dress in a Gallic climate, and at visions"
 - the accusations we can name came from bishops, from inside our own house, and from reporters carrying what we held about grace to Africa and Rome
 tensions:
 - no pagan neighbor speaks anywhere in our record; every mocking or accusing voice reaches us through our own writers, and the bishops at the election and at Treves are heard only through the man who opposed them

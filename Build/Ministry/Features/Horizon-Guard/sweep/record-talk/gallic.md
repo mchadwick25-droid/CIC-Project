@@ -184,3 +184,7 @@ Gate: rt_hits.py gallic TOTAL 0; `python -m engine.m10.cli records gallic` PASS.
 | record id | field | before (FK/FRE) | after (FK/FRE) | full new text |
 |---|---|---|---|---|
 | gallic.dw.laughed-at-and-reported | positions[2] | 12.6/57.9 | 7.2/71.0 | what struck others is told as laughter and derision. They laughed at a half cloak, at mean clothes and disgusting hair, at Egyptian dress in a Gallic climate, and at visions |
+
+### Reading bar, round 2 (after gallic_regate_R1_review)
+
+The reviewer's replacement text was applied word for word. See `reviews/gallic_regate_R1_review.md` for each before and after.

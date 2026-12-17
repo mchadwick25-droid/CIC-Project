@@ -186,3 +186,7 @@ None. Two were close to in-world uses (election "evidence", Calvin's "faithful r
 | record id | field | before (FK/FRE) | after (FK/FRE) | full new text |
 |---|---|---|---|---|
 | rzg.witness.one-conviction-two-enactments | positions[1] | 10.4/62.4 | 5.8/74.6 | We do not read this as two churches that happen to agree. We read it as a sign that the conviction is real. The same scriptural authority was argued for aloud in one city. In the other it was built up in fixed sequence. It produced doctrine that neither city could have dictated to the other, and neither had to. In 1549 we did put our names to one page together. It changed nothing about how either city tests doctrine day to day. We did not need to become one method to already share one authority. |
+
+### Reading bar, round 2 (after rzg_regate_R1_review)
+
+The reviewer's replacement text was applied word for word. See `reviews/rzg_regate_R1_review.md` for each before and after.

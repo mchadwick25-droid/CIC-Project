@@ -358,3 +358,7 @@ Left as they were: speaker_or_author, the not_for guard, quote text, modern_rend
 | cappadocian.dw.cost-and-the-letters-that-held-us | positions[0] | 12.6/35.3 | 5.6/69.8 | belonging cost real friendships and the peace of the family. We tell it in specific, named cases. We do not only assert it in general |
 | cappadocian.dw.holy-spirit-honored | positions[1] | 9.8/57.0 | 6.0/69.8 | the doxology itself was taken to show what the church actually believed. It was words of praise, not a treatise |
 | cappadocian.dw.macrina-and-its-cost | positions[0] | 14.5/28.4 | 6.7/61.2 | Macrina led a real ascetic community. This is well known. We treat it as the founding resolve behind the reordering of her whole household |
+
+### Reading bar, round 2 (after cappadocian_regate_R1_review)
+
+The reviewer's replacement text was applied word for word. See `reviews/cappadocian_regate_R1_review.md` for each before and after.

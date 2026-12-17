@@ -40,7 +40,7 @@ relations:
 - type: associated-with
   target: don.gravity.rebaptism-boundary-marking
 claim: >-
-  The Primianists were the main Donatist party. They took Maximianist clergy back when they returned. They did not repeat the ordination or the baptism. That is a decisive sign. The two Donatist bodies shared one pattern of formation all along. They were never truly separate communions. It was more than a point of shame in debate that Augustine happened to use.
+  The Primianists were the main Donatist party. When Maximianist clergy came back, the Primianists took them in. They did not repeat the ordination or the baptism. That is a decisive sign that the two Donatist bodies shared one pattern of formation all along. It proves they were never truly separate communions. It was more than a point of shame in debate that Augustine happened to use.
 held_against:
 - A later Donatist apologetic account, known only through Augustine's answer to Cresconius (*Contra Cresconium* III)
   (Doc_02 SS1, Registry rows 17, 31), held that the reception rested on a specific, bounded synodal dispensation

@@ -221,3 +221,7 @@ Gate: rt_hits.py syr TOTAL 0; `python -m engine.m10.cli records syr` PASS. Edite
 | syr.dw.outsiders-empire | positions[0] | 9.1/56.3 | 4.1/77.4 | worship was public and civic. It had buildings and assemblies. It had a place in the city's own written accounts |
 | syr.force.raza-inheritance | description | 14.7/44.1 | 7.4/66.1 | From the earliest voices we hold, this world does theology in symbol and song, not in Greek categorical argument. The raza, the hidden sign, is bound to the shrara, the truth it discloses. The disposition precedes and seeds the mature method. The world did not adopt poetry for lack of philosophy. It held that the world itself is woven with real connections that a formed eye can perceive. |
 | syr.force.yazdegerd-toleration | description | 12.0/52.5 | 5.2/76.4 | In 399 Yazdegerd I came to the throne, and the Persian crown's posture turned. There had been decades of persecution and fragile quiet. Now the church received its first formal toleration. Without it the synod of 410 could not have met. No text of ours tells what the end of the killing meant from inside. |
+
+### Reading bar, round 2 (after syr_regate_R1_review)
+
+The reviewer's replacement text was applied word for word. See `reviews/syr_regate_R1_review.md` for each before and after.

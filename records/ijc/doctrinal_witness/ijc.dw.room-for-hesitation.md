@@ -35,7 +35,7 @@ text: >-
   explained in a letter. But refusing the enforced confession could cost a man his position, under any
   of this era's governments. So there was room for doubt, but its price depended on who held power.
 positions:
-- "hesitation about the church's defining word shows at the founding council itself. We see it in a letter. The hesitater wrote that letter in person"
+- "hesitation about the church's defining word shows at the founding council itself. The man who hesitated says so in his own letter"
 - the century's arguments were conducted by men who took disagreement seriously enough to argue, exile,
   and be exiled rather than shrug
 tensions:

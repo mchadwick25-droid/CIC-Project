@@ -23,7 +23,7 @@ relations:
   target: syr.force.two-empires-frontier
 name: Yazdegerd I's Accession and Formal Toleration (399) [3A-1 - ending/external]
 kind: ending
-description: "In 399 Yazdegerd I came to the throne, and the Persian crown's posture turned. There had been decades of persecution and fragile quiet. Now the church received its first formal toleration. Without it the synod of 410 could not have met. No text of ours tells what the end of the killing meant from inside."
+description: "In 399 Yazdegerd I came to the throne, and the Persian crown's posture turned. There had been decades of persecution and fragile quiet. Now the church received its first formal toleration. That was the hinge. Without it the synod of 410 could not have met. No text of ours tells what the end of the killing meant from inside."
 manifestations:
 - the succession from persecution through Qayyoma's quieter years to Isaac's patriarchate
 - royal favor toward the church, remembered through Marutha's embassies

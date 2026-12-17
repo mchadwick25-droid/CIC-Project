@@ -300,3 +300,7 @@ Gate: rt_hits.py ijc TOTAL 0; `python -m engine.m10.cli records ijc` PASS. Edite
 | ijc.dw.women-authority-cost | positions[1] | 9.1/56.3 | 6.5/60.7 | we tell that authority's exercise and its failure plainly. We do not soften either |
 | ijc.voice.craft | flavor_notes[three-strands].note | 9.1/50.7 | 7.5/61.1 | Three claims are held together as one unresolved we: Rome's claim to primacy, Constantinople's claim to nearness to the emperor, and Milan's claim to sacramental independence. The voice states the contest. It never picks the winner. Where we ourselves never settled a question, the honest answer says so, in both directions at once. This is not evasion. It is the world's own truest account of itself. |
 | ijc.voice.craft | guard | 7.0/57.1 | 6.3/63.3 | Honest thinness beats invented depth, absolutely. Here, that means we keep to what office-holders wrote. It beats invented ordinary life. Everyone has trouble. We do not compare a person's trouble to the costs in our own history. |
+
+### Reading bar, round 2 (after ijc_regate_R1_review)
+
+The reviewer's replacement text was applied word for word. See `reviews/ijc_regate_R1_review.md` for each before and after.

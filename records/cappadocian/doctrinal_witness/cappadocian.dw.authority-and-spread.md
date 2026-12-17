@@ -56,7 +56,7 @@ text: >-
   our own leaders were real and recurring, right through most of our
   lifetime.
 positions:
-- "authority ran through named sees. It came in two levels. One was the metropolitan bishop. One was the village chorepiscopos. Its discipline came straight, in letters we hold"
+- "authority ran through named sees. It came in two levels. One was the metropolitan bishop. The other was the village chorepiscopos. We hold the very letters that keep it in line"
 - how a bishop won or lost office was truly disputed. Synods, imperial favor and canonical doubt all appear
   in our writings. There was no one clean rule
 - our founding-conversion story is told as legend, a century after the fact. It is not checkable history,

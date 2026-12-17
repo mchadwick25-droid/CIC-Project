@@ -376,3 +376,7 @@ The reviewer's replacement text was applied exactly; see `reviews/don_recordtalk
 | don.dw.who-jesus-was-among-us | positions[1] | 14.0/49.8 | 7.6/66.7 | in the speech of ours we can show, the Christ we reach for stands condemned before lawful authority. Our own bishop invoked him to refuse a judge's offered chair. |
 | don.dw.written-by-our-opponents | positions[0] | 13.9/36.4 | 6.9/64.9 | almost all that was written about us came from our opponents. We have our own writers mostly as quotes inside their refutations. |
 | don.dw.written-by-our-opponents | positions[2] | 14.0/39.3 | 6.9/62.8 | the one wholly unmediated witness is epigraphic, which means cut in stone. It is a two-word acclamation. So what we shouted is better kept than anything we explained. |
+
+### Reading bar, round 2 (after don_regate_R1_review)
+
+The reviewer's replacement text was applied word for word. See `reviews/don_regate_R1_review.md` for each before and after.
