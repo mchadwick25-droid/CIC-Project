@@ -1,38 +1,129 @@
-# Final check: Post-Apostolic Household-Church Christianity
+# Final check: The Scattered Households
 
-**FIX: 12 changes.** All are worded fixes. None needs the brief or the card rebuilt.
+**FIX: 7 fixes, below, all blocking. One point goes to Mark. Three notes, not blocking.**
+
+In plain words: the card holds its evidence and changes only what `Card_Edits.md` lists. Seven things need mending before release. Two quotes need their second-reading verdict. One timeline line adds a word no source gives. One summary sentence, one topic note and one source note would leave a reader believing something false. Twelve timeline notes point to line numbers from other cards, which lead nowhere here or to the wrong line. The people list's years for Clement and Ignatius are modern years. Changing them is Mark's call.
+
+Each card text is a JSON string value, quoted here without its JSON escapes. The brief is the one-file trial, so `longDescription` taking the brief and `briefParts` going are not findings. The rendering for step 5 was compared against `Source-Check.md`, Renderings; for Diognetus also against `Recheck.md`, Renderings, which reads the brief's present wording.
 
 ## What holds
 
-- **Quotes (steps 4, 5).** Each quote's `modern` matches the brief word for word. Each `printed` and `englishPrinted` reads as printed at its file and lines: Lake 312-316, ANF 1 2735-2737, ANF 7 12966-12968 and ANF 2 2903-2907. No quote's rendering changed after the source check. I compared each with the source checker's own rendering and set `secondReading`. Diognetus: same ("resident foreigners" and "resident aliens"). Didache: same ("gathered together" and "brought together"; "gathered from" and "brought together from"). Hermas: same ("fields" and "land"; "in trouble" and "in distress"). The card's three "same" values stand. No printed wording rests on a damaged scan.
-- **Nothing unlisted (step 2).** All 53 old timeline lines keep their text, `when`, reference and notes. The only changes are the four pointer notes and the first period's `when`, as `Card_Edits.md` lists. Old briefSources 1-3 and 5 are unchanged. The uncertain and quotationOriginals changes are as listed.
-- **Plan items (step 3).** All are on the card: how each source names its leaders, no year, Corinth's lost side, Victor's quarrel, the Teaching's discovery (see fix 5), Pliny's ministrae, and the census leads.
-- **Timeline (step 6).** I read all 139 new lines against their cited lines. Three lines fail (fixes 1-3) and one softens an opponent's charge (fix 4). The period headlines, `when` values and witnesses hold. The order holds.
-- **Census rules (step 7).** The short description says the name is the tree's own. There is no modern work and `modernWorks` is empty. No audit file is named. The card's own text uses American spelling, but the brief's text that the card carries does not (fix 12).
-- **Entry-field rulings.** Ignatius's years, the Ignatius and Ephesians notes, the Clement voice and 1 Clement note, the Justin voice, the Polycarp and Justin martyrdom notes, the Pliny note, `entry.intro` and the legacy cut are all held by their evidence. "No fixed hierarchy" is contradicted by Ignatius's one bishop, and "earliest" is a modern judgment (bar 3). The hosts, ministrae and Shepherd rows are not held as written (fixes 7-9). Further changes are owed (fixes 6, 10, 11).
+- **Step 1, the edits.** Each row of `Card_Edits.md`, Changes to the existing card, stands on its cited lines. The new 1 Clement 54 line matches `anf01` 2228-2236: the noble-minded one speaks, "if on my account". The new Martyrdom of Justin 5 line matches `anf01` 29396-29406: the sentence, the usual place, the secret burial. The new open questions hold. The Aristides heading names Hadrian and the address gives Antoninus Pius's style (`aristides_apology-syriac-grc-eng_harris-robinson1893.txt` 2136-2141). Justin says only that Urbicus had Ptolemaeus led away to punishment (`anf01` 16810-16826). Eusebius's "so-called Teachings of the Apostles" is R187, Athanasius's list R125, and Justin's "one place" against his trial is R94 against R99. The Blandina note now points to the line above, which is her words.
+- **Step 2, nothing unlisted.** Against the census entry: three timeline lines change, all listed. The other 396 lines and all 53 periods are word for word. Two open questions change and four are added, at the places listed; the other 31 keep their order and words. `briefSources` loses the Muratorian list, Jerome's Chronicle and Celsus, and gains Justin's Second Apology in Greek and the Scillitan Acts. The other 11 are unchanged. The quotes change as listed.
+- **Step 3, plan items.** Each item the plan sent to the card is on it, where `Card_Edits.md` says. The plan's line on Irenaeus's order of Rome's leaders (R114) is not in that list but is on the card: the period "In Clement's time, Irenaeus says", line 16, gives Clement as third, and Irenaeus's count to Eleutherius stands in the period "Near the end of the 2nd century", line 1. Every research row from R1 to R193 has a timeline line at its file and lines, R87 through its Greek.
+- **Step 4, quotes.** Each `modern` is the brief's quoted span word for word. Each `printed` and `englishPrinted` stands at its file and lines. The Greek of Diognetus is printed with Lake's colon, as the card has it. Hermas's print is given without its footnote marker, and the footnote's reading is in `uncertain`. The Greek of Hermas and of the Teaching is not in the Library, so their English stands alone.
+- **Step 7, census rules.** The short description keeps "the tree's own name". It names no audit file or ruling and uses American spelling. Quotation marks are used only around a source's own words. The connections name live homes; the two homes not yet on the tree say so.
+- **Step 8, entry fields.** `why`, `sourcing`, `floorNote`, the Baptism, Bible, Church leaders and Martyrs topic notes, and legacy paragraphs 1 and 3 hold on their rows. The `floorNote` holds: Nicaea's creed in 325 is Widely Accepted. The dropped sentence was a judgment no held source makes, in a "not a departure" turn. No start or end year changes.
+
+## secondReading (step 5)
+
+| Quote (its `modern` begins) | Set | Against the source checker's rendering |
+|---|---|---|
+| "They live in their own homelands" | same (fix 1) | "resident foreigners" for "resident aliens", "take part in" for "share in", "strangers" for "foreigners"; a semicolon for a full stop. `Recheck.md` judges the same wording: every clause kept. |
+| "As this broken bread" | same (stands) | "gathered from" for "gathered together from"; the clause and its sense are kept. The earlier card check judged it same against the earlier rendering. |
+| "Instead of fields, then" | same (fix 2) | "fields" for "lands", "in trouble" for "in distress", "each as you are able" for "as each of you is able", "overlook" for "neglect"; the print's own "and" before "visit". |
+
+Same 3, minor 0, changes meaning 0. No printed wording rests on a damaged scan.
 
 ## Fixes
 
-| # | Bar | File | Old text | New text |
-|---|---|---|---|---|
-| 1 | 30, 22: the line speaks of Ignatius just before it, so "He" makes Ignatius quote himself; the speaker is Irenaeus (`anf01` 53556-53560, R188) | `post-apostolic-house-church.card.json` (timeline, Ignatius period) | He quotes the words of one of his own who was condemned to the beasts | Irenaeus quotes the words of a fellow believer who was condemned to the beasts |
-| 2 | 30, 7: Polycarp says Ignatius sent the letters to Smyrna ("sent to us by him", `npnf201` 20090-20101; R189 "the letters Ignatius sent us"). "sent them" moves them to the Philippians | same file, same period | the letters Ignatius sent them and the others they had. | the letters Ignatius sent to Smyrna and the others they had. |
-| 3 | 30, 22: the line before is Polycarp's, so "He" makes Polycarp praise his own letter; the speaker is Irenaeus (`anf01` 39889-39896, R192) | same file (timeline, Polycarp period) | He calls Polycarp's letter to the Philippians a most powerful letter, | Irenaeus calls Polycarp's letter to the Philippians a most powerful letter, |
-| 4 | 2, 30: Caecilius's "promisce" belongs to a charge of lust and incest (`minucius-felix_octavius-lat_halm1867-csel2-tei.txt` 882-885). Cut off from that charge, the line sounds like praise; the opponent's charge is to be given in its own content | same file (timeline, outsiders' period), text | They call one another brothers and sisters, without distinction. | A kind of cult of lust, he says, runs among them: they call one another brothers and sisters without distinction, so that even ordinary lust, under that sacred name, becomes incest. |
-| 4 | (same) | same line, reference | lines 881-884; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17617-17621 | lines 881-885; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17617-17623 |
-| 5 | 30, 1: R134 and the held notice (`anf07` 12522-12527) give a volume of manuscripts found in 1873, dated 1056. No held line says the Teaching "survives in one manuscript" | `post-apostolic-house-church.card.json` (uncertain) | The one manuscript. The Teaching of the Twelve Apostles survives in one manuscript, found at Constantinople in 1873. | Who wrote the Teaching. The Teaching of the Twelve Apostles was found at Constantinople in 1873, in a volume of manuscripts dated 1056. |
-| 5 | (same) | `Card-Handover.md` (Qualifications, printed on the notes page) | The Teaching of the Twelve Apostles survives in one manuscript, found at Constantinople in 1873. | The Teaching of the Twelve Apostles was found at Constantinople in 1873, in a volume of manuscripts dated 1056. |
-| 5 | (same) | `Card_Edits.md` (Added to the card) | the one manuscript of the Teaching (R134) | who wrote the Teaching (R134) |
-| 5 | (same) | `Card_Edits.md`, Entry fields: add a row | (none) | \| sources, Didache \| "...recovered from a single surviving manuscript only in the 1870s." \| "...found again in 1873, in a volume of manuscripts dated 1056." \| R134 \| |
-| 6 | 22, 30: the brief contradicts this. Charito, Euelpistus and Biblias speak in their own words, and the brief says so (part 1, R100, R144, R178) | `Card_Edits.md`, Entry fields: add a row | (none) | \| sourcing, last sentence \| "Individual, first-person voice stays thin throughout: no woman and no non-literate believer — the majority of this movement — speaks to us in words of their own." \| "Individual, first-person voice stays thin throughout: ordinary believers, women and slaves among them, speak in their own words almost only at their trials." \| R100, R144, R178; the brief, part 1 \| |
-| 7 | 30, 1: Tavias and the wife of Epitropus are households Ignatius greets, and no source says a church met in their homes. The old second sentence, which stays unless it is replaced, repeats "met in their homes" (Do not say) and is contradicted by Martinus (R99) | `Card_Edits.md`, Entry fields, voices hosts row | \| voices, hosts \| "Most of these communities' hosts and householders are never named in the record." \| "Few hosts are named: Martinus at Rome, and Tavias and the wife of Epitropus at Smyrna." \| R53, R99 \| | \| voices, hosts \| "Most of these communities' hosts and householders are never named in the record. The gatherings met in their homes, but no record says whose." \| "Few householders are named in the record. At Rome, Justin lived above a man named Martinus and knew of no meeting but the one there. At Smyrna, Ignatius greeted the house of Tavias and the wife of Epitropus with all her household." \| R53, R99 \| |
-| 8 | 30: the row gives no exact text for the release to set. The old voice's dash is a tell (bar 17) | `Card_Edits.md`, Entry fields, voices ministrae row, "Needs" cell | Drop that clause; say Pliny calls them ministrae, servers, and whether this was a title is not known. | "Two enslaved women who served among these communities, called ministrae, servers, are named in their Roman interrogator's letter only by what they were called, never by their own names. A governor had them tortured early in the second century to learn what Christians did. Whether ministrae was a title in their churches is not known." |
-| 9 | 30: the row replaces only part of the note. The rest ("widely read ... in the House-Churches of second-century Rome") is left, and it is not held | `Card_Edits.md`, Entry fields, sources Shepherd row | \| sources, Shepherd \| "...by some congregations nearly treated as Scripture..." \| "Irenaeus quoted it as Scripture; an old list says it should be read but not made public in church." \| R185, R86 \| | \| sources, Shepherd \| "A vision-and-parable text widely read — and by some congregations nearly treated as Scripture — in the House-Churches of second-century Rome." \| "A book of visions and parables by Hermas of Rome. Irenaeus quoted it as Scripture; an old list says it should be read but not made public in church." \| R185, R86 \| |
-| 10 | 30, 25: `entry.summary` repeats "gathered in households", which the brief dropped as not held (Source-Check F2), and the "no hierarchy" summary that the intro row removes | `Card_Edits.md`, Entry fields: add a row | (none) | \| entry.summary, first four sentences \| "From about 70 to 200 CE, Christians in Antioch, the cities of Asia Minor and Rome gathered in households. No central body ruled them. Letters carried by hand held them together. After the apostles died, these churches had not yet settled who should lead." \| "From about 70 to 200 CE, Christians in Antioch, the cities of Asia Minor and Rome formed churches. Letters carried by hand held them together. The old sources name their leaders in different ways." \| Source-Check F2; R8, R34, R45, R56, R78 \| |
-| 11 | 3, 30: the same kinds of modern judgment that the card's own rows cut ("earliest"; a modern account of how the offices took shape) stay in `legacy` | `Card_Edits.md`, Entry fields, legacy row, "Needs" cell | Cut that sentence (a modern account; "enduring" is a stock word). The Eusebius and Athanasius lines stand. | Cut that sentence (a modern account; "enduring" is a stock word). Also: "shows up earliest here" becomes "shows up here", and cut "The roles of bishop, presbyter, and deacon were already named in the apostolic writings, but trying to live out those instructions under local pressures gave the offices more concrete form." (a modern account). The Eusebius and Athanasius lines stand. |
-| 12 | Census rules (American spelling): the card carries the brief's text | `post-apostolic-house-church.part2.txt` and `post-apostolic-house-church.brief.txt` | in his First Apology, a defence of the Christians. | in his First Apology, a defense of the Christians. |
+### 1. Diognetus quote: `secondReading` (validator error)
+
+- File: `post-apostolic-house-church.card.json`, `quotationOriginals[0]`
+- Old: `"englishLines": "2735-2737"` followed by the closing `}`
+- New: `"englishLines": "2735-2737",` then a new line `"secondReading": "same"` before the closing `}`
+- `Card_Edits.md`, the row "the same: `secondReading`" under Diognetus: new-words cell `removed: the wording changed, and the quote is six words or more` becomes `"same" (set at the card check)`.
+
+### 2. Hermas quote: `secondReading` (validator error)
+
+- File: `post-apostolic-house-church.card.json`, `quotationOriginals[2]`
+- Old: `"uncertain": "The Greek of Hermas is not held, so the English stands alone. A note in the printed English gives another reading from the Vatican copy: acquit widows, and do justice to orphans."` followed by the closing `}`
+- New: the same line ending in `,` then a new line `"secondReading": "same"` before the closing `}`
+- `Card_Edits.md`, the row "the same: `secondReading`" under Hermas: new-words cell `removed, as for Diognetus` becomes `"same" (set at the card check)`.
+
+### 3. Timeline, "In Clement's time, Irenaeus says", line 5 (bars 1, 30)
+
+The cited lines (`anf01` 605-615, 1932-1943, 2053-2055) give the removal, the elders' blameless service, envy and "one or two persons". None says the elders led together. "Together" carries the reading of a council of elders leading, which `Card_Edits.md` itself takes out of `entry.summary` as modern (Research, Not for the brief).
+
+- File: `post-apostolic-house-church.card.json`, `timeline[2].lines[4].text`
+- Old: `Corinth has removed some of its elders, the senior men who led the church together.`
+- New: `Corinth has removed some of its elders, the senior men who led the church.`
+- `Card_Edits.md`, Claims with no support found: old `None found among the lines and fields touched. The timeline line "Corinth has removed some of its elders, the senior men who led the church together" stands as it was: no held source contradicts it, but no research row says "together". It is listed for the card check.` new `None found among the lines and fields touched.` And add a row to Changes to the existing card: `| \`timeline\`, Rome's letter, the line from 1 Clement 3, 44 and 47 | "...the senior men who led the church together." | "...the senior men who led the church." | anf01 605-615, 1932-1943, 2053-2055: no line says the elders led together. |`
+
+### 4. `entry.summary`, sentence 5 (bar 22)
+
+Sentence 4, which stands, says Ignatius "urged one bishop with elders beside him". Sentence 5 then gives Rome's letter "overseers". A reader takes these as two different offices, and so believes Rome's letter does not speak of bishops. It does: the card's own timeline line from 1 Clement 42 says "bishops and deacons" (R8; Research, Do not say, the row on bishops).
+
+- File: `post-apostolic-house-church.card.json`, `entryFields["entry.summary"]`
+- Old: `Rome's letter speaks of overseers and elders, and Hermas of the elders who lead the church at Rome.`
+- New: `Rome's letter speaks of bishops and elders, and Hermas of the elders who lead the church at Rome.`
+- `Card_Edits.md`, Entry fields, the `entry.summary` row: in the Needs cell, the same change.
+
+### 5. `entry.topics`, Communion, note (bars 9, 25)
+
+`Card_Edits.md` mends the Baptism, Bible and Church leaders notes for telling one source as everyone, and leaves this one. "Households gave thanks" tells the household as the place of worship everywhere, which Do not say bars: at Rome Justin knew one meeting, at Martinus's, and his Apology says all from town and country gathered in one place (R94, R99). "An order that varied by place" makes the difference one of place, but the Teaching's place is unknown (R20). The card's own open question says it plainly: "The witnesses describe it differently."
+
+- File: `post-apostolic-house-church.card.json`, `entryFields`: after the line `"entry.topics.Baptism.note": ...`, add `"entry.topics.Communion.note": "Believers gave thanks over bread and cup; the witnesses describe the thanksgiving differently.",`
+- `Card_Edits.md`, Entry fields: add the row `| \`entry.topics\`, Communion, note | "Households gave thanks over bread and cup, in an order that varied by place." | "Believers gave thanks over bread and cup; the witnesses describe the thanksgiving differently." | Do not say, the row on meeting in houses; R94, R99; the Teaching's place is unknown (R20); \`uncertain\`, "The thanksgiving". |`, and take "the other topic notes" in the Not changed paragraph to read "the other topic notes, except Communion".
+
+### 6. `sources`, Justin Martyr, First Apology, note (bars 3, 22)
+
+"The earliest detailed ... description" is a modern judgment no held source makes, of the kind Research's Census leads lists for Clement. "Outside" makes Justin an outsider. He writes as a Christian, "myself being one of them" (`anf01` 13962-13969).
+
+- File: `post-apostolic-house-church.card.json`, `entryFields`: after the new Communion line, add `"sources.Justin Martyr, First Apology.note": "An open defense addressed to the Roman emperor and Senate; it tells what the Christians at Rome did when they gathered on Sunday.",`
+- Census field it sets: the `sources` item whose `work` is `Justin Martyr, First Apology`, its `note`. Old: `An open defense addressed to the Roman emperor and Senate; contains the earliest detailed outside description of what a Christian Sunday gathering actually looked like.`
+- `Card_Edits.md`, Entry fields: add the row `| \`sources\`, Justin Martyr, First Apology, note | "...contains the earliest detailed outside description of what a Christian Sunday gathering actually looked like." | "...it tells what the Christians at Rome did when they gathered on Sunday." | anf01 13962-13969 (Justin writes as one of the Christians); R92, R94, R95; "earliest" is a modern judgment. |`, and take \`sources\` out of the Not changed paragraph.
+
+### 7. Timeline notes that point to other cards' line numbers (bars 22, 30)
+
+`Card_Edits.md` mends one note because "line 1.16" points to nothing on this card. Twelve more pointers of the same kind came in from the story cards. The site numbers lines within each period and does not number periods. These numbers lead nowhere here, or to the wrong line: "line 1.1" would send a reader to the grandsons of Jude, and "line 5.3" to Pliny. Each pointer is taken out, and one is replaced with words. File for each: `post-apostolic-house-church.card.json`, the `note` of the line named.
+
+| Period (`when`, headline) and line | Old | New |
+|---|---|---|
+| Date unknown, Carpus, Papylus and Agathonice die at Pergamum, line 21 | `at greater length (12.23), and Carpus has other last words (12.24).` | `at greater length, and Carpus has other last words.` |
+| the same, line 23 | `a different prayer (12.21).` | `a different prayer.` |
+| the same, line 24 | `another prayer (12.21), and` | `another prayer, and` |
+| the same, line 25 | `after they die (12.27).` | `after they die.` |
+| the same, line 28 | `unjust decrees (12.26).` | `unjust decrees.` |
+| About 177, The churches of Vienne and Lyon are shut out, accused and tested, line 1 | `about ten years earlier (line 3.1).` | `about ten years earlier.` |
+| the same, line 8 | `forty-eight martyrs (line 5.3).` | `forty-eight martyrs.` |
+| Before Victor's time, Earlier writers in Asia take up the Passover, line 1 | `who sleeps at Laodicea (line 20.9).` | `who sleeps at Laodicea.` |
+| Early in the 4th century, about 130 years later, Eusebius dates the persecution and keeps parts of the letter, line 3 | `with forty-five names (lines 5.2 and 5.3).` | `with forty-five names.` |
+| the same, line 7 | `The letter says more than ninety (line 1.23).` | `The letter says more than ninety.` |
+| Late in the 4th century, Jerome carries the martyrs of Gaul and Irenaeus's errand into Latin, line 1 | `The two differ, and the year in line 1.1 is the History's.` | `The two differ, and the year given for Vienne and Lyon, about 177, is the History's.` |
+| Date unknown, A later Passion and a late commentator remember Lyon, line 4 | `to Biblias (line 1.21).` | `to Biblias.` |
+
+`Card_Edits.md`, Changes to the existing card: add one row, `| \`timeline\`, twelve notes | the pointers (12.21), (12.23), (12.24), (12.26), (12.27), line 3.1, line 5.3, line 20.9, lines 5.2 and 5.3, line 1.23, line 1.1, line 1.21 | taken out; "the year in line 1.1" becomes "the year given for Vienne and Lyon, about 177" | They point to other cards' lines, not to lines on this card. |`
+
+The pointers in words ("the line above", "the Armenian line below", "told above", "given below", "the periods below") each lead to the right place on this card and stand.
+
+## To Mark
+
+The census `people` list gives Clement of Rome the year 96 and Ignatius the year 107. The held sources give neither year, and the research's Do not say bars both as modern. The site does not show these years today. A tradition's list shows only person entries, and both rows are named voices. The validator needs a whole year for every named voice and keeps the list in date order. So the choice is yours:
+
+- Ignatius: the list already holds his person entry, `ignatius-of-antioch`, so the named-voice row `{"name": "Ignatius", "year": 107, ...}` repeats him. Recommended: take that row out. The entry's own start and end are untouched.
+- Clement: no year can be given that a held source holds. Either keep 96 as an unshown sort key, or take the row out. The row is his only place in the list.
+
+Neither change moves this entry on the map.
 
 ## Notes, not blocking
 
-- The timeline keeps the printed "Timiotinian Bath" in Justin's trial line, but the brief says "the bath of Timotheus". This is an old line, and it is not false.
-- Under the rows above, `sourcing` still calls Ignatius's letters "one contested corpus" in "a genuine, unresolved scholarly dispute". That is a modern view, which Mark may want weighed under bar 3. `steps/card.md` keeps an unsupported claim and lists it, while `standard/rigor.md` keeps a modern judgment off the card. For entry texts the two rules pull different ways.
+1. Timeline, "Under Antoninus Pius, and after him", line 22: "Rusticus sentences those who refused to sacrifice to the gods and obey the emperor's command to be scourged and beheaded" can be read at first as "the emperor's command to be scourged". If wanted: "Those who refused to sacrifice to the gods and obey the emperor's command, Rusticus rules, are to be scourged and beheaded."
+2. Open question "What became of Ptolemaeus": "The lines held do not say that he was put to death" uses the tree's working word "held". If wanted: "Justin does not say that he was put to death."
+3. `entry.topics`, Baptism: "The Teaching says" names the handbook without its plain sense, where the Sin and forgiveness note says "One community's manual". If wanted: "The Teaching, a church handbook, says: ...".
+
+## Weighed and left
+
+- `entry.intro` says "the household churches". It is the entry's own name, which stays unless Mark renames the entry.
+- Legacy paragraph 1 keeps "Almost every Christian tradition claims a root in these early gatherings", which no research row holds. Under `steps/card.md` it stays, and `Card_Edits.md`, Claims with no support found, could list it as not found.
+- The Church leaders note's "helpers" is a plain word, and in a note of one line it reads as an office beside overseer and elders.
+- The Didache's `secondReading` stays "same" (table above).
+
+## The validator
+
+`node tools/validate-census.mjs` on a copy of the census outside the repo, with the card's five fields set on the entry, the brief in `longDescription`, `briefParts` removed and the entry fields applied:
+
+- As the card stands: "631 movements, 738 edges, 10 eras — 2 errors, 4 warnings". The two errors are the missing `secondReading` on `quotationOriginals[0]` and `[2]`.
+- With fixes 1 to 7 applied: "631 movements, 738 edges, 10 eras — 0 errors, 4 warnings". The four warnings are other entries' short names, as on the census itself.
+
+The census was not edited.

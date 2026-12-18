@@ -1,64 +1,72 @@
-Below is a short audio brief on church history, as a listener hears it once, and the notes page a visitor can open. List only each sentence after which a listener would believe something false or lose the thread, and anything the notes show the record holds that the brief lacks. Quote each sentence and say why. Leave out wording you would only prefer.
+Below is a short audio brief on church history, as a listener hears it once, and the notes page a visitor can open. List each sentence after which a listener would believe something false or lose the thread, and anything the notes show the record holds that the brief lacks. Then list where a first-time listener would lose the story: too many names at once, an idea left unexplained, a part that reads as a list of witnesses rather than people acting, a line that sounds stock or machine-made, an ending that falls flat. Quote each sentence and say why.
 
-# Post-Apostolic Household-Church Christianity
+# The Scattered Households
 
-## Part 1: Above the bath of Timotheus
+## Part 1: The newly baptized
 
-At Rome, Rusticus, the prefect who governed the city, asked a Christian teacher named Justin where his people met. They did not all meet in one place, Justin said, because the God of the Christians is not bounded by a place. He lived, he said, above a man named Martinus, at the bath of Timotheus, and knew of no meeting but the one there.
+At Rome about 150, those who came to believe prayed and fasted for their past sins, with the church fasting beside them, and then were washed in water. The church called that washing enlightenment, and led the newly baptized to the gathered believers, who greeted one another with a kiss when the prayers ended. The one leading them gave thanks at length over bread and a cup of wine mixed with water. Helpers, called deacons, carried a share to those who were absent.
 
-Justin's church was one of many gatherings scattered through the Roman Empire's cities in the second century. Their letters called each one God's church living as a stranger in its city. They met on Sunday, the Lord's day, to give thanks over bread and a cup, at Rome in rooms like Justin's. They shared what they had with every brother and sister in need. Letters and their elders held the scattered churches together, and many would die rather than curse Christ.
+In the generations after the apostles, the churches' letters called each church like this one God's church, living as a stranger in its city. The believers gave thanks on the Lord's day, Sunday, the day they said Christ rose. They shared what they had with the widow, the orphan, the prisoner and the stranger, and urged one another to keep peace with their elders. Before the judge, many of them said, I am a Christian.
 
-An unknown Christian wrote of them to an outsider named Diognetus: "They live in their own homelands, but as resident foreigners."
+A letter to a man named Diognetus, its writer unknown, says of them: "They live in their own homelands, but as resident foreigners; they take part in everything as citizens, and endure everything as strangers." They prayed for their rulers and for those who persecuted them, and told the emperor and his governors that they paid their taxes.
 
-One community, whose place and writer are unknown, kept a handbook called the Teaching of the Twelve Apostles. Every Lord's day its members were to break bread and give thanks after confessing their wrongs, so that their sacrifice would be pure. Anyone at odds with a neighbor had to make peace first. They were to share everything with a brother in need and call nothing their own. If they shared in what does not die, the handbook reasoned, how much more should they share what does.
+Under the emperor Trajan, early in the second century, Pliny was the Roman governor of Bithynia, in today's northern Turkey. He found many accused there, men and women of every age and rank. Hostile to them, he questioned under torture two slave women who were called servers, and wrote that he found only a twisted, excessive superstition.
 
-Rome's church wrote that it knew many of its people who had gone to prison to ransom others, and many who had sold themselves as slaves to feed others with the price. It wrote that letter, now known as First Clement, to Corinth, where a few rash, headstrong people, as Rome saw it, had led the church to put out its elders. The apostles, Rome wrote, had foreseen strife over the office and arranged for tested men to succeed them, and such elders could not rightly be removed. Eusebius of Caesarea, early in the fourth century, said many churches still read it aloud.
+The Christians' own writings differ on how the churches were led. On his way to Rome in chains, Ignatius, overseer, or bishop, of Antioch, told the believers at Smyrna to do nothing that belonged to the church without their overseer. Where the overseer is, he said, there let the people be, as where Jesus Christ is, there is the whole church. Polycarp, overseer of Smyrna, wrote to Philippi together with the elders beside him.
 
-Under the emperor Trajan, Pliny, Roman governor of Bithynia in Asia Minor, found Christians of every age and rank in its towns and countryside. Some said they had left the faith years before, and these cursed Christ. Pliny ordered those who held firm led away to death, for their stubbornness, he wrote, deserved punishment.
+A handbook called the Teaching of the Twelve Apostles told its readers to choose their own overseers and helpers, gentle men who did not love money. No one knows who wrote it, or where, or when. Before they gave thanks, it said, believers were to confess their wrongs, so that their offering would be pure. Anyone at odds with a neighbor was to make peace first, so as not to defile it.
 
-Ignatius, the overseer who led the church at Antioch, wrote to the believers of Asia as soldiers took him in chains to Rome. Do nothing in the church without the overseer, he told Smyrna. He warned against teachers who denied that Christ truly suffered, and who kept away from the thanksgiving and cared nothing for widows or prisoners. He asked Polycarp, Smyrna's overseer, to call a council and send a messenger to Syria. Polycarp and the elders with him later sent Ignatius's letters on to Philippi.
+Aristides of Athens told an emperor that when Christians had little to spare, they fasted two or three days to feed a poor believer. They took a stranger home and rejoiced over him as a brother, he said. Out of love they persuaded their slaves to believe, and then called them brothers without distinction.
 
-Their church wrote down the answers of Justin's companions, among the few ordinary believers, women and slaves among them, whose own words survive beside their leaders' letters. Euelpistus, a slave of Caesar, said he too was a Christian, set free by Christ. A woman named Charito said she was a Christian by the gift of God.
+At Rome, in his visions, a believer named Hermas was shown helpers who robbed widows and orphans of their living and grew rich from their service. His book, the Shepherd, named for the one who taught him, also says: "Instead of fields, then, buy souls in trouble, each as you are able, and visit widows and orphans, and do not overlook them."
 
-Rusticus sentenced them to death. They went out to the usual place and were beheaded, and some believers secretly took their bodies and laid them in a fitting place.
+When Polycarp was an old man, he died at Smyrna as a witness, the word they used for one who died rather than deny Christ. His church gathered his bones as more precious than jewels, and laid them where it would meet to keep the day of his death.
 
-## Part 2: The newly washed
+Leaders and teachers wrote most of the long works, and the largest share comes from Rome. Ordinary believers, women and slaves speak in their own words almost only at their trials. At Lyon in Gaul, about 177, a slave named Blandina kept saying under torture that she was a Christian, and that they did nothing wicked. Many there who had denied Christ came back and confessed him, to their church's great joy. At Carthage in North Africa, a woman named Vestia, brought with others before the Roman governor Saturninus, answered that she was a Christian.
 
-Whenever a new believer came up from the water at Rome, the church led the newly baptized to the place where the believers were assembled. They prayed together, and when the prayers ended they greeted one another with a kiss. Justin, a Christian teacher in the city, described this to the emperor Antoninus Pius about 150, in his First Apology, a defence of the Christians.
+Victor began to lead Rome's church about 189. In his time the churches of Asia, in today's western Turkey, ended the fast before Easter on the day of the Jewish Passover. Churches elsewhere ended it only on a Sunday, their day of the resurrection.
 
-Those who came to believe, he wrote, had first prayed and fasted for the forgiveness of their past sins, and the church had prayed and fasted with them.
+Asia kept its day from an older tradition, says Eusebius of Caesarea, a historian writing more than a century later. Victor tried to cut Asia's churches off from fellowship with the rest, and other overseers begged him to think of peace.
 
-Then a loaf and a cup of wine mixed with water were brought to the one presiding. He gave thanks at length, and all the people answered Amen. The helpers, called deacons, gave each a share and carried some to those who were absent. Only the baptized who lived as Christ taught could share it. They had been taught, Justin wrote, that this food was the flesh and blood of the Jesus who was made flesh.
+One copyist after another handed on Smyrna's account of Polycarp's death. In 367 Athanasius, bishop of Alexandria, named the Teaching and the Shepherd among the books for newcomers to the faith. The Teaching gives a prayer over the bread: "As this broken bread was scattered over the hills, and was gathered together and became one, so let your church be gathered from the ends of the earth into your kingdom."
 
-Another community, its place unknown, prayed over the broken bread in words kept in a manual, the Teaching of the Twelve Apostles: "As this broken bread was scattered over the hills, and was gathered together and became one, so let your church be gathered from the ends of the earth into your kingdom." Its members fasted on Wednesdays and Fridays, not, the manual said, on the days the hypocrites kept, and prayed the Lord's Prayer three times a day.
+## Part 2: The young against the old
 
-At Rome, Justin gave the reason for gathering on Sunday: on that first day God made the world, and on the same day Jesus Christ rose from the dead. Believers from the town and the country came to one place. The memoirs of the apostles, which they called Gospels, were read aloud, or the writings of the prophets.
+At Corinth in Greece, people of no standing rose against the respected, and the young against the old. Rome's church described the quarrel that way, back at the start, in the time of Clement. Irenaeus, a later bishop of Lyon, counts Clement the third after the apostles to lead the church at Rome. Corinth's church had put some of its elders out of office, and only Rome's side of the quarrel survives.
 
-Those who had means gave what each chose, and the one presiding used it for orphans and widows, the sick, prisoners and strangers. Once they had valued wealth above everything, Justin wrote; now they put what they had into a common fund for anyone in need, and prayed for their enemies. When Christians had little to spare, Aristides of Athens told an emperor, they would fast two or three days to feed a poor brother.
+The church of God living as a stranger at Rome wrote to the church of God living as a stranger at Corinth. Sudden troubles, one after another, had struck Rome, the letter said, and its answer came late. A few rash, headstrong people, it said, had stirred the quarrel to madness. Because of one or two of them the church had risen against its elders, and when outsiders heard of it, the Lord's name was insulted and the Corinthians put themselves in danger.
 
-Polycarp, overseer of Smyrna, asked the elders at Philippi to visit all the sick, bring back those who strayed, and never neglect the widow, the orphan or the poor. He asked the believers there to pray for kings and rulers, and for those who persecuted and hated them.
+In the letter's telling, God sent Christ, and Christ sent the apostles. They tested their first converts by the Spirit and appointed them overseers, or bishops, and helpers, to serve those who would believe later. Knowing there would be strife over the office, they arranged for other tested men to take up the service after them.
 
-Hermas, a Christian of Rome, set down his visions in a book called the Shepherd. In them he was shown overseers who gladly took God's servants into their homes and sheltered widows and the needy. He was also shown deacons who robbed widows and orphans of their living and grew rich from their service. "Instead of fields, then, buy souls in trouble, each as you are able," he wrote, and he meant: visit widows and orphans, and do not overlook them.
+Such men, the letter held, could not rightly be put out if they had been appointed with the whole church's consent and had served without blame. In its eyes, Corinth had put out some good men.
 
-Ignatius, the overseer from Antioch, wrote in chains to Smyrna and greeted its households by name: the house of Tavias, and the wife of Epitropus with all her household and children. Masters, Aristides wrote, persuaded their slaves to believe because they loved them, and once they believed called them brothers without distinction.
+The letter called on whoever among them was noble-minded, compassionate and full of love. If strife, discord and splits had come about because of him, it said, let him declare that he would leave, go wherever they wished and do whatever the people commanded. He was to ask only that Christ's flock live at peace with the elders set over it. As examples of such self-giving, the letter told of believers who had gone to prison to free others, and of many who had sold themselves as slaves and fed others with the price.
 
-## Part 3: Shut out at Lyon
+Rome's church sent the letter with three men who, it said, had lived among its people without blame from youth to old age: Claudius Ephebus, Valerius Bito and Fortunatus.
 
-At Vienne and Lyon in Gaul, about 177, the Christians were shut out of houses, baths and markets, and forbidden to be seen anywhere at all. Calling themselves Christ's servants in those two cities, they told what followed in a letter to the brothers in Asia and Phrygia. That letter survives because Eusebius of Caesarea copied it into his history more than a century later.
+Later, while Soter led Rome's church, Dionysius, overseer of Corinth, wrote to the Romans. From the beginning, he said, the Romans had sent gifts to many churches in every city, and supplies to believers sent to the mines. Soter had kept the custom and added to it.
 
-Their own pagan slaves, frightened and urged on by soldiers, accused them of eating children and of incest.
+On Sunday, the Lord's day, Dionysius wrote, Corinth had read a new letter from the Romans. They would draw advice from it whenever they read it, as from the earlier letter written to them through Clement.
 
-Celsus, a pagan philosopher who wrote against the Christians, mocked the wool-workers, leather-workers and fullers, cleaners of new cloth, who he said drew children away from their fathers to the women's rooms and the workshops. At Rome, Justin wrote, the household slaves of Christians, children or frail women, were tortured until they admitted to what he called fables.
+## Part 3: Before the prefects of Rome
 
-Pothinus, who had been entrusted with the oversight of the church at Lyon, was dragged to the judgment seat, though he was over ninety and frail.
+At Rome, a woman who had once lived for drink and pleasure learned Christ's teaching, gave up her old ways, and urged her husband to do the same. It was the time when Justin, a Christian teacher, lived there, and Urbicus, the prefect, governed the city. When her husband would not change, she wished to divorce him. Friends urged her to stay in the hope that he would, and against her own feeling she stayed.
 
-Those who stood firm the letter calls witnesses, the word for those who held to Christ to the end. Blandina was a slave, and her mistress, herself one of the witnesses, feared she was too weak in body to confess boldly. She was tortured from morning till evening, and through it all she kept saying that she was a Christian, and that they did nothing wicked.
+When he went to Alexandria and was said to be behaving worse than ever, she divorced him, so as not to share in his wrongs. He then accused her of being a Christian. She asked the emperor for time to set her affairs in order before she answered the charge, and he granted it.
 
-About ten of them fell away at the start and denied Christ. One of those who had denied, a woman named Biblias, was brought back to torture to make her speak against the believers. Under the pain she came to herself, and asked how people could eat children who thought it wrong even to taste the blood of animals. From then on she said she was a Christian, and she was counted among the witnesses.
+No longer able to prosecute her, her former husband turned on Ptolemaeus, who had taught her. Asked only whether he was a Christian, Ptolemaeus said he was, and Urbicus had him led away to punishment. Justin told of it in a plea for the Christians known as his Second Apology. He wrote too that Christians' household servants, children or frail women, were dragged to torture and forced by terrible torments to admit the made-up crimes charged against their masters.
 
-Alcibiades, one of those in prison, had lived on nothing but bread and water. The letter says it was revealed to Attalus, another of the prisoners, that he did wrong to refuse what God had made, and set a stumbling block before others. Alcibiades obeyed, and ate everything freely, giving thanks to God.
+Later Justin and his companions stood before Rusticus, another prefect of the city. Asked where they met, Justin said that each met wherever he chose and was able, for the God of the Christians is not bounded by a place. He lived above a man named Martinus, he said, and in all his time at Rome he had known no meeting but the one there.
 
-The witnesses, the letter says, defended everyone and accused no one; they released everyone from guilt, and held no one bound. Through their influence, it says, many who had denied were restored and learned to confess. The church, which the letter calls a virgin mother, had great joy in receiving back alive those she had borne as dead.
+Euelpistus, a slave of Caesar, the emperor, said that he too was a Christian, set free by Christ. Paeon said they had received this good confession from their parents. A woman named Charito said she was a Christian by the gift of God.
+
+They had refused to sacrifice to the gods and obey the emperor's command, and Rusticus sentenced them to be whipped and put to death. They were led out to the usual place and beheaded, and some of the believers secretly took their bodies and laid them in a fitting place.
+
+Under the emperor Commodus, says the historian Eusebius, the churches everywhere had peace, by the grace of God. Even then, at Rome, Apollonius, a believer known for learning and philosophy, was brought to judgment when one of his own servants accused him. A royal decree forbade such informers to live, Eusebius says, so the judge Perennius had the servant's legs broken at once.
+
+Apollonius defended his faith before the Senate, and was beheaded as if by its decree. He died under an old law that would not set free anyone brought to judgment who refused to take back their confession.
+
+In those same years, by Eusebius's account, many at Rome of great wealth and family turned, with their whole households and kin, to their salvation.
 
 # Sources and notes
 
@@ -66,76 +74,75 @@ The witnesses, the letter says, defended everyone and accused no one; they relea
 
 | Work and author, with its source id | Where and when it was written | Whose voice | What the brief takes from it |
 |---|---|---|---|
-| S1: the letter of the church of Rome to the church at Corinth (1 Clement) | Rome, in the time of Clement; no year in the letter | their own: the church of Rome | living as strangers; those who ransomed and fed others; the elders put out at Corinth, and Rome's reason |
-| S2: the Teaching of the Twelve Apostles | writer, place and date unknown | their own: an unnamed community's handbook | the Lord's day gathering, sharing, the prayer over the bread |
-| S3: Ignatius, overseer of Antioch, his letters | on the road from Syria to Rome, a prisoner | their own: an overseer writing to churches | the overseer; the teachers he warned against; the council and messenger; the households of Smyrna |
-| S4: Polycarp and the elders, letter to Philippi | Smyrna, soon after Ignatius passed | their own | the elders send Ignatius's letters on; the elders' care; prayer for rulers and persecutors |
-| S6: Hermas, the Shepherd | Rome | their own: a Roman Christian's visions | overseers who welcome; giving; deacons who robbed widows |
-| S7: Justin, First Apology | Rome, about 150, to Antoninus Pius | their own: a Christian teacher | baptism, the thanksgiving, Sunday, the common fund |
-| S8: Justin, Second Apology | Rome, after the trials under Urbicus | their own | the household slaves of Christians tortured (part three) |
-| S9: the trial of Justin and his companions | Rome, before the prefect Rusticus; writer unknown | their own: a Christian record of the trial | where they met; the companions' answers; the deaths and burial |
-| S11: the Letter to Diognetus | writer, place and date unknown | their own | living as resident foreigners |
-| S12: Aristides of Athens, Apology | to an emperor; no place given for what it describes | their own | fasting to feed the poor; slaves called brothers |
-| S15: Irenaeus, Against Heresies III.3 | Lyon, while Eleutherius led Rome's church | their own: an overseer | Rome's letter written in Clement's time |
-| S18: the letter of the churches of Vienne and Lyon | Gaul, about 177; kept by Eusebius | their own: the churches of Vienne and Lyon | the whole of part three |
-| S19: Pliny, letter to Trajan | Bithynia, under Trajan | an outsider: a hostile Roman governor | who the Christians were; those who cursed Christ and those who held firm |
-| S21: Eusebius, Church History | Caesarea, early fourth century | a later writer | Rome's letter still read; Ignatius under guard |
-| S26: Celsus, The True Word, in Origen's answer | Celsus's own day; no place named | an opponent | his scorn of the workshops and women's rooms |
+| S1: The letter of the church of Rome to the church of Corinth (1 Clement), English by Roberts and Donaldson; the fuller text with chapters 59-65 by Crombie | Rome, to Corinth; the letter gives no year. Irenaeus places it in the time of Clement, third after the apostles at Rome. Written at the time of the quarrel it answers | own: the church of Rome in its own name | Corinth's quarrel, Rome's answer, the apostles' order, the call to peace, the messengers, the prayer for rulers (R1, R2, R6, R8, R9, R10, R11, R12, R13, R15, R16) |
+| S2: The Teaching of the Twelve Apostles (the Didache), English by Hall and Napier | Writer, place and date unknown. Known from one manuscript found in 1873 | own: an unnamed community's handbook | confession and peace before the thanksgiving, prayer for enemies, the overseers and helpers, the prayer over the bread (R21, R28, R33, R34) |
+| S3: Ignatius, bishop of Antioch: the seven letters, shorter Greek form (the left-hand text where ANF prints two forms) | Written on the road from Syria to Rome as a prisoner, from Smyrna and Troas; the letters give no year | own: a bishop writing to churches | Ignatius in chains, the Lord's day, nothing without the overseer, the plea to heed the overseer and elders (R42, R43, R46, R50, R160) |
+| S4: Polycarp and the elders with him, letter to the church at Philippi | Smyrna, to Philippi; written soon after Ignatius passed through, before Polycarp knew how he died | own: Polycarp and the elders of Smyrna | Polycarp writing with his elders to the church living as a stranger at Philippi; prayer for kings and persecutors (R56, R61) |
+| S5: The letter of the church of Smyrna to the church at Philomelium (the Martyrdom of Polycarp), English; Greek in Gebhardt's edition | Smyrna; written within the year after Polycarp's death, by his own church, who say they saw it | own: the church of Smyrna, Evarestus writing | the bones of Polycarp gathered, and the account copied from hand to hand (R65, R70, R74, R164) |
+| S6: Hermas, The Shepherd, English by Crombie | Rome; Hermas names Rome and Clement; no year in the book | own: a Roman Christian writing down his visions | the call to visit widows and orphans, and the helpers who robbed them (R82, R168) |
+| S7: Justin, First Apology, English by Dods and Reith; Greek ed. Rauschen | Rome, addressed to the emperor Antoninus Pius and his sons; Justin says Christ was born 150 years before | own: a Christian teacher at Rome, for those of every nation who are hated | the newly baptized at Rome, the thanksgiving, the giving, the Sunday, prayer for enemies, the taxes paid (R88, R89, R91, R92, R95, R96) |
+| S8: Justin, Second Apology, English; Greek ed. Rauschen | Rome, after the trials under the prefect Urbicus that it tells of | own: the same teacher | the woman, her husband and Ptolemaeus; household servants tortured (R97, R98, R174) |
+| S9: The Martyrdom (trial record) of Justin and his companions, English by Dods; Greek in Gebhardt's edition | Rome, before the prefect Rusticus; writer unknown, close to the trial in form | own: an unnamed Christian record of the trial | Justin and his companions before Rusticus, and their burial (R99, R100, R101, R144) |
+| S11: The Letter to Diognetus, English; Greek ed. Lake | Writer, place and date unknown | own: an unnamed Christian writing to an outsider | who they said they were: foreigners in their own homelands (R106) |
+| S12: Aristides of Athens, Apology, English from the Syriac by Harris | Addressed to an emperor; the Syriac heading names Hadrian Antoninus | own: a Christian writer of Athens | fasting to feed the poor, the stranger taken home, slaves called brothers (R108, R109) |
+| S13: Dionysius, bishop of Corinth, his letters, in the words Eusebius keeps | Corinth, while Soter was bishop of Rome; quoted by Eusebius about a century and a half later | own: a bishop writing to other churches | Rome's gifts, and Corinth reading Rome's letters on the Lord's day (R17, R111) |
+| S15: Irenaeus, Against Heresies III.3, English | Lyon in Gaul, while Eleutherius was bishop of Rome | own: a bishop who as a boy had seen Polycarp | the letter set in Clement's time, and Clement's place among Rome's leaders (R18, R114) |
+| S18: The letter of the servants of Christ at Vienne and Lyons to the brothers in Asia and Phrygia, in the words Eusebius keeps | Gaul; Eusebius sets the persecution in the seventeenth year of the emperor he calls Antoninus Verus | own: the churches of Vienne and Lyons | Blandina's confession at Lyon; the fallen who came back (R129, R130) |
+| S19: Pliny, governor of Bithynia, letter to the emperor Trajan, and Trajan's reply (Letters 10.96-97), Latin in Mirbt; English in a note to Eusebius | Bithynia in Asia Minor, under Trajan | outsider: a hostile Roman governor | many accused in Bithynia, and two slave women questioned under torture (R39, R40) |
+| S21: Eusebius of Caesarea, Church History, English by McGiffert | Caesarea in Palestine, early fourth century | later writer: he quotes the second-century letters he had in hand | Victor's start, the Easter fast and Victor; the peace under Commodus, Apollonius, the households (R121, R122, R126, R145, R146) |
+| S23: Athanasius, bishop of Alexandria, Festal Letter 39 | Alexandria, the Easter letter of 367 | later writer | the Teaching and the Shepherd set for newcomers at Alexandria in 367 (R125) |
+| S30: The Acts of the Scillitan Martyrs, Latin, ed. Robinson (with a Greek version and later Latin forms) | Carthage, dated by the consuls Praesens (for the second time) and Claudianus; writer unknown, in the form of the court record | own: an unnamed Christian record of the trial | Vestia's answer at Carthage; Speratus on the tax (R149, R150, R184) |
 
 ## The quotes
 
 | Quote as it stands in the brief | Whose words, and the work that keeps them | Rendered from |
 |---|---|---|
-| "They live in their own homelands, but as resident foreigners." | An unknown Christian, the Letter to Diognetus | Greek |
-| "As this broken bread was scattered over the hills, and was gathered together and became one, so let your church be gathered from the ends of the earth into your kingdom." | An unknown community, the Teaching of the Twelve Apostles | the printed English |
-| "Instead of fields, then, buy souls in trouble, each as you are able." | Hermas of Rome, the Shepherd | the printed English |
+| "They live in their own homelands, but as resident foreigners; they take part in everything as citizens, and endure everything as strangers." | An unknown Christian, in the Letter to Diognetus, chapter 5 | Greek |
+| "Instead of fields, then, buy souls in trouble, each as you are able, and visit widows and orphans, and do not overlook them." | Hermas, the Shepherd, Similitude 1 | the printed English |
+| "As this broken bread was scattered over the hills, and was gathered together and became one, so let your church be gathered from the ends of the earth into your kingdom." | The Teaching of the Twelve Apostles (the Didache), chapter 9 | the printed English |
 
 ## What the sources leave open
 
-- The sources differ on who led each church. Ignatius urges one overseer with elders and helpers; Rome's letter, Hermas and Polycarp speak of elders who lead; the Teaching tells a church to choose its own overseers and helpers.
-- Only Rome's side of the quarrel at Corinth survives.
-- The old sources give no year for Rome's letter, for Ignatius's journey or for Polycarp's death.
-- Pliny calls two slave women ministrae, servers. Whether that was a title is not known.
-- The Teaching of the Twelve Apostles survives in one manuscript, found at Constantinople in 1873. No one knows who wrote it, or where, or when.
-- Eusebius kept the letter of Vienne and Lyon, and most of what we have of Dionysius, Irenaeus and Polycrates, more than a century after they wrote.
-- Celsus's charges survive only as Origen quotes them in his answer.
+- Rome's letter to Corinth bears the name of Rome's church, not of Clement. Dionysius of Corinth says it was written through Clement, Irenaeus sets it in Clement's time, and Eusebius says Clement wrote it in the church's name.
+- Only Rome's side of the quarrel at Corinth survives. The reasons the brief gives for it, envy and one or two people, are Rome's.
+- At Rome the believers gave a second reason for meeting on Sunday: on the first day God made the world (R96). The brief gives only the day Christ rose.
+- The sources do not agree on how the churches were led. The brief gives Ignatius, the Teaching and Polycarp side by side; Rome's letter and Hermas speak of elders who lead.
+- Ignatius's words about the Sabbath are said of those raised in the old ways who came to a new hope (R50). The brief uses his letter only for the Lord's day.
+- Polycarp's age is not given. He said at his trial that he had served Christ eighty-six years.
+- Aristides addressed an emperor whom the Syriac heading calls Hadrian Antoninus; which emperor is meant is not settled.
+- Justin does not say the household servants tortured at Rome were Christians. He says they were made to admit the crimes falsely charged against the Christians.
+- Eusebius says a demon stirred up Apollonius's servant to accuse him, and that the peace under Commodus came by God's grace. Both are his own judgment.
+- Victor's attempt to cut off Asia's churches is told as Eusebius tells it. The old sources do not say how the quarrel ended.
+- At Rome the woman whose divorce led to Ptolemaeus's death had first stayed with her husband at her friends' urging; Justin gives the whole account, which the brief tells in short.
+- Lucius, a Christian who protested Ptolemaeus's sentence, and Hierax, one of Justin's companions, are named in the sources and left out of the brief.
 
 ## Rough dates in the brief
 
 | The brief says | Their own reckoning | How it is reached |
 |---|---|---|
-| in the second century | Pliny writes to Trajan; Justin writes to Antoninus Pius | Trajan's reign is widely accepted; Justin says Christ was born 150 years before |
-| about 150 | Justin: Christ born 150 years before; addressed to Antoninus Pius | worked out from Justin's own count |
-| about 177 | Eusebius: the seventeenth year of the emperor Antoninus Verus | worked out from Eusebius's reckoning |
-| under the emperor Trajan | Pliny writes to Trajan as emperor | the letter's own address |
-| early in the fourth century | Eusebius's own day | widely accepted |
+| about 150 | Justin says Christ was born 150 years before he wrote; his plea is addressed to Antoninus Pius and his sons | worked out by counting |
+| under the emperor Trajan, early in the second century | Pliny writes to Trajan as emperor | Trajan's reign, 98 to 117, is widely accepted |
+| when Polycarp was an old man | "on the great Sabbath, at the eighth hour ... Statius Quadratus being proconsul"; Eusebius sets it under Marcus Aurelius and his brother Lucius; Jerome beside Lucius's triumph over the Parthians | no agreed year in the old sources |
+| about 177 | Eusebius: "in the seventeenth year of the Emperor Antoninus Verus" | worked out by counting |
+| (no year) Carthage | "Praesente bis et Claudiano consulibus, xvI Kalendas Augustas" | the consuls' year, 180, is worked out; the brief gives none |
+| in Victor's time as leader of Rome's church | Eusebius: Victor became bishop in the tenth year of Commodus | the quarrel itself is not dated |
+| in the time of Clement, the third after the apostles to lead the church at Rome | Irenaeus: in the time of Clement, third from the apostles | Irenaeus's count of Rome's leaders |
+| while Soter led Rome's church | Dionysius writes while Soter is bishop | no year |
+| under Urbicus, the prefect who governed the city | Justin's Second Apology | no year |
+| before Rusticus, another prefect of the city | the trial record | no year |
+| under the emperor Commodus | Eusebius: "in the reign of Commodus" | no year |
+| in 367 | Athanasius's 39th Festal Letter | fixed |
 
 ## Told elsewhere
 
-| A piece of the record | Its one home |
+| A piece of the record | Where it is told |
 |---|---|
-| Polycarp's arrest, his answer in the stadium, his death and its year; the crowd; his word to Marcion | polycarp-of-smyrna |
-| Smyrna's letter on its witnesses: Quintus, the gathered bones, the letter sent on | polycarp-of-smyrna |
-| Ignatius's letter to Rome, and his quarrel at Philadelphia | ignatius-of-antioch |
-| Justin's own turn to the Christians, and his fear of Crescens; the woman, Ptolemaeus and Lucius under Urbicus | justin-martyr |
-| Hermas's own life and household, his rules on marriage and repentance, the prophet tested, and his book's later reading | hermas |
-| Pliny's letter in full, and Trajan's reply | pliny-the-younger |
-| The quarrel over the Easter fast under Victor, with Polycarp and Anicetus, Polycrates and Irenaeus | waiting list (a story brief), or polycrates-of-ephesus and irenaeus-of-lyon as now |
-| The New Prophecy put out by the churches of Asia | montanism-the-new-prophecy |
-| Octavius's answer, Caecilius's charges citing Fronto | latin-apologists |
-| Rome's line of overseers, its gifts to other churches, and its converted households under Commodus | roman-church-third-century |
-| The witnesses of Vienne and Lyon one by one: the deaths of Blandina, Sanctus and Pothinus, Attalus, the arena | waiting list (a story brief, Gaul, about 177); this brief tells the shutting out, the charges, the fall and the return |
-| The witnesses of Pergamum: Carpus, Papylus, Agathonice | waiting list (a story brief) |
-| Rome's martyrs of the apostles' generation | waiting list (an apostolic-era entry) |
-| The Scillitan martyrs of Carthage | waiting list (Latin Africa before Tertullian) |
-| The grandsons of Jude, farmers who led churches | waiting list (the churches of Palestine) |
-| Christ as God, in an old sermon | the teaching segment |
-| The rest of Rome's letter: Corinth's good past, the quarrel's course, rich and poor, the closing prayer, and the three messengers who carried it | the card |
-| The rest of the Teaching: the Two Ways, baptism, travellers and prophets, leaders, correction | the card |
-| Polycarp's counsel to Philippi and Valens's fall | the card |
-| Justin on prayer, taxes and newborns | the card |
-| Rome's letter read at Corinth; Dionysius's letters, Athens, Pinytus; Hegesippus at Corinth | the card |
-| Melito's petition for the plundered Christians of Asia | the card |
-| An old sermon on conduct and giving; Diognetus on persecution | the card |
-| Lucian on Peregrine; Celsus's charge of secret associations | the card |
-| Athanasius sets the Teaching and the Shepherd for newcomers; the Teaching found in 1873 | the card |
+| Ignatius of Antioch: his journey in chains, his letters to the churches of Asia and to Polycarp, his warnings against false teachers | Ignatius of Antioch |
+| Polycarp of Smyrna: his letter to Philippi, his arrest and death, the witnesses of Smyrna, his visit to Rome | Polycarp of Smyrna |
+| Pliny and Trajan: the trials in Bithynia, the former Christians, the meeting before dawn, Trajan's reply | Pliny the Younger |
+| Hermas: his household, his visions, repentance after baptism, the overseers who welcome guests, the Shepherd's later readers | Hermas |
+| Justin: his plea to the emperor, his own turn to the faith, the Sunday reading, Bar Kokhba, his fear of Crescens | Justin Martyr |
+| Melito's petition to the emperor for the plundered Christians of Asia | The Second-Century Greek Apologists |
+| The meetings of the faithful of Asia against the New Prophecy | Montanism (the New Prophecy) |
+| Celsus's charges against their household meetings | Origen |
+| Caecilius's charges, citing Fronto, and Octavius's answer | The Latin Apologists |

@@ -9353,3 +9353,35 @@ Drafted on Sonnet; Opus reviewed. Every line was checked against its page. Censu
 **Mark:** asked whether to make (A) a named change order so `Build/tools/generate_docstory_narration.mjs` records the Documented Stories of entries that have compiled worlds, or (B) no recording: "b" (2026-12-17, relayed by the production coordinator).
 
 The tool is not changed and no recording run is made for the grandsons of Jude, Pergamum's witnesses, Vienne and Lyon, the Scillitan martyrs, the Easter quarrel and Potamiaena and Basilides. The six stories stay live as text. The Scattered Households re-plan after Friday's allowance reset stands.
+
+## 2026-12-17 — The Scattered Households redo: part one stays long (Mark)
+
+**Mark (2026-12-17, relayed by the coordinator).** "Go ahead with scattered redo", then, for the redo: "if we are doing a full story brief then we do less in the tradition brief". The five happenings with their own story briefs, and the Ignatius and Polycarp lives, are named in the tradition brief and not retold.
+
+Asked whether part one of the redone brief, at 829 words (about 5:30) against about 525 for a part, stays as it is (1) or is planned again near 525 (2), Mark answered: "1". The checked text stands, and the outside review goes ahead on it (`Tradition-Briefs/post-apostolic-house-church/Open-Questions.md`). The earlier four-part version is kept in `Tradition-Briefs/post-apostolic-house-church-four-parts/`.
+
+## 2026-12-17 — The Scattered Households redo: one file, as a trial on this brief only (Mark)
+
+**Mark (2026-12-17, relayed by the coordinator).** With the outside review: "maybe we should keep it as one file that tells the story and stop trying to make it parts". Asked whether to mend this brief alone as one continuous file, as a trial, with a change order for the part rule and the site's player to follow only if he likes how it sounds (1), or to keep three parts (2), Mark answered: "1, one-file trial".
+
+The outside mend tells the brief as one story in time order, in one file, with no part files and no part titles. `Length.md`, `standard/telling.md` and the site's player are not changed. The 15 era 10 tradition cards and the era 7–9 traditions keep the present part rule until Mark rules on a change order.
+
+## 2026-12-18 — The Scattered Households: a fourth mend, judged by the tradition and its people (Mark)
+
+**Mark (2026-12-18, relayed by the coordinator).** Asked whether the one-file brief gets one more mend on the five spots most of the six listener seats stumbled on (the middle run of one writer per paragraph; the aside on who wrote the surviving texts inside Justin's trial; elders, overseers and helpers; "servers"; the ending through the copyists and Athanasius), or is released as it stands, Mark answered: "The focus should be the tradition and the people in it, do the leave with an understanding of traditions story and beliefs".
+
+The brief gets a fourth mend on those five spots. Its test is Mark's: the brief keeps to the tradition and the people in it, and a listener leaves understanding the tradition's story and its beliefs. The mended sentences are checked against their sources, heard again, and the six seats hear the brief once more, each also answering Mark's test. The release waits for Mark.
+
+**Mark (2026-12-18, relayed by the coordinator), adding to that ruling.** "Who they were, what they believed and how the lived it out over the life of the tradition".
+
+## 2026-12-18 — The Scattered Households: a fifth mend on two gaps (Mark)
+
+**Mark (2026-12-18, relayed by the coordinator).** After the fourth mend, the six seats found two gaps against his test: what the people believed comes through mostly in what they did, with little on who Christ was to them; and the change over the tradition's life is in the facts but never said as change. Asked whether to release the brief as it stands or mend those two first, Mark answered: "Mend those two first".
+
+The brief gets a fifth mend on those two gaps only, held to the rows already in the research. The mended sentences are checked against their sources and heard again, and the six seats hear it once more with his test. This mend was ordered by Mark's ruling at the cap. The release waits for Mark.
+
+## 2026-12-18 — The Scattered Households: a sixth mend on the second outside review (Mark)
+
+**Mark (2026-12-18, relayed by the coordinator).** After the fifth mend, Mark ran a second outside review (ChatGPT), saved word for word as `Tradition-Briefs/post-apostolic-house-church/Outside-Review-2.md`, and asked "is this helpful". The coordinator named five structural changes from it, matching where the six seats stumbled: open by placing these churches in the generation after the apostles; keep the Corinth quarrel together; join the middle writers by shared experience rather than one source to a paragraph; keep Justin's defense and his own trial together, moving Polycarp's death from between them; say no one knows how Victor's quarrel ended, before the closing prayer. It also named the review's accuracy points, each to be checked at source. Asked whether to send it for a sixth mend, Mark answered: "Yes, sixth mend".
+
+The brief gets a sixth mend on those five changes and the accuracy points, under `steps/outside-review.md`, The mend: every point is weighed, none applied by rote, and every wording checked at source before use. Mark's test stands: who they were, what they believed and how they lived it out over the life of the tradition. The mended sentences are checked against their sources and heard again, and the six seats hear it once more. This mend was ordered by Mark's ruling at the cap. The release waits for Mark.

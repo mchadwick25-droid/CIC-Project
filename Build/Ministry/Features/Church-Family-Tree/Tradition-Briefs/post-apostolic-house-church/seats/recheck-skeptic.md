@@ -5,43 +5,43 @@ part_one: whole
 talks_down: no
 witness: kept
 match: yes
+once_in_order: yes
 
-## Part one, question 1 (written before opening part two)
+# Recheck, skeptic seat: The Scattered Households (post-apostolic-house-church)
 
-This was the scattered churches of the second-century Roman Empire: small gatherings in city rooms, like Justin's above a bath at Rome, each calling itself God's church living as a stranger where it was. They met on the Lord's day to give thanks over bread and a cup. A handbook made them confess their wrongs and make peace first, and share everything with a brother in need. Rome's church told of members who went to prison or sold themselves into slavery to feed others. It also wrote to Corinth, where some had put out the elders, saying elders the apostles' order put in place could not rightly be removed. Letters and elders held the churches together. Ignatius, in chains, told Smyrna to do nothing without the overseer. Pliny killed those who would not curse Christ. Justin and his companions, a slave and a woman among them, said plainly they were Christians and were beheaded at Rome. Why it matters: these were the households the later church grew out of, held together by letters, shared goods and a willingness to die.
+## Part one, heard alone
 
-Part one gave the whole picture: the center (scattered gatherings, Sunday thanksgiving, sharing, letters and elders, dying rather than curse Christ) comes in the second paragraph, and the rest fills it in across several places, framed by Justin's trial.
+**Question 1, retold from part one only.** This was the churches of the generations after the apostles, in the second century: small gatherings in cities across the empire, each calling itself God's church living as a stranger in its city. It opens at Rome about 150 with a baptism, the kiss of peace and the thanksgiving over bread and mixed wine, carried by deacons to the absent. They kept Sunday as the day Christ rose, shared with widows, orphans, prisoners and strangers, prayed for rulers and paid taxes. Outsiders such as Pliny saw a superstition and tortured two slave women who served the church. They differed on leadership: Ignatius wanted nothing done without the overseer, Polycarp wrote with his elders, the Teaching had churches choose their own overseers and helpers. Aristides and Hermas show the care for the poor, and its abuse. They died as witnesses: Polycarp at Smyrna, Blandina at Lyon about 177, Vestia at Carthage. Under Victor about 189, Rome and Asia split over when to end the Easter fast. Their writings came down through copyists, and the Teaching and the Shepherd were still read in 367. The connection: these households carried the faith from the apostles' time into the church that came after.
 
-## 1. Retell it (whole brief)
+**Whole or episode:** whole. Part one gives the whole span, from worship to leadership, care for the poor, trials and the Easter quarrel, and ends on how it came down.
 
-Who: the second-century Christian households scattered through the Empire's cities, each a church living as a stranger in its city. What happened: they met on Sunday, the day of creation and of the resurrection, in rooms like Justin's at Rome. They baptized after prayer and fasting, kissed in greeting, and gave thanks over bread and a mixed cup that deacons carried to the absent, believing it the flesh and blood of Jesus. They read the apostles' memoirs and the prophets, gave into a common fund for widows, orphans, prisoners and strangers, and fasted to feed the poor. Letters and overseers, Ignatius, Polycarp, Rome to Corinth, held them together; Hermas saw good overseers and thieving deacons. Outsiders charged them with eating children and incest. At Lyon and Vienne about 177 they were shut out of public life; Pothinus, over ninety, was dragged to judgment; the slave Blandina kept saying she was a Christian under torture; Biblias, who had denied, came back to confess; and the witnesses restored the fallen. Why it matters: this is the church before buildings and empire, held by shared bread, shared goods, letters and a readiness to die.
+## The rest, heard once (parts two and three)
 
-## 2. Story or list
+**1. Retell it.** The Scattered Households were the city churches of the second century, each God's church living as a stranger where it was. Part one gives the whole: baptism and thanksgiving at Rome about 150, Sunday worship, sharing with the poor, prayer for rulers, a dispute over how far the overseer governs, Pliny's torture of two slave women, the deaths of Polycarp, Blandina and Vestia, the Easter quarrel under Victor, and how their writings came down. Part two goes back to the start: Corinth put some elders out of office, and Rome's church wrote, through Clement's time, that men appointed with the whole church's consent and blameless should not be removed. It asked whoever had caused the split to leave for the flock's peace, sent three trusted men, and decades later Corinth still read that letter on Sunday beside a new one under Soter. Part three is Rome before its prefects: a woman divorces a husband who would not change, he accuses her, then turns on her teacher Ptolemaeus, who is executed; Justin and his companions confess before Rusticus, saying they meet wherever they can, and are beheaded; under Commodus, in a time of peace, Apollonius is betrayed by his own servant and beheaded, while many wealthy households at Rome turn to the faith. Why it matters: these households carried the apostles' faith across the first generations after them, keeping peace with their elders and confessing under trial.
 
-Story. Parts one and three run on people acting: Justin before Rusticus, Charito and Euelpistus, Blandina, Biblias, Alcibiades. Part two comes closest to a list: from its fifth paragraph on, each paragraph hangs on a different source (Justin, the Teaching, Justin again, Aristides, Polycarp, Hermas, Ignatius and Aristides). But each still tells what people did, not just what a book says, so I do not call it a list.
+**2. Story or list?** Story. Part one moves fast and leans on short episodes, but each one has people acting. Part two is told largely through the letter's argument, yet the quarrel, the letter, the messengers and Corinth's later reading carry it.
 
-## 3. Whose story
+**3. Whose story?** The people's. Two places step toward the recorders (part one's paragraph on who wrote the long writings, and its closing lines on copyists and the 367 list), but they are short and the paragraphs around them are about believers acting.
 
-The people's. Part two leans on "Justin wrote", "Aristides told", "Hermas set down", but the sentences carry the believers' own acts. Part one's paragraphs on First Clement, Pliny and Ignatius also run one source to a paragraph; I heard them as the churches' life, not as a tour of the writers. Near the line, not over it.
+**4. Did it talk down?** No. Sentences are linked, and ideas such as consent to an elder's appointment or meeting wherever one can are given whole.
 
-## 4. Talks down
+**5. Did the narrator stay a witness?** Kept. Pliny's "twisted, excessive superstition", Eusebius's "by the grace of God" and "to their salvation", and the letter's view of Corinth's elders are each put in their speaker's mouth. Part two says plainly that only Rome's side of the quarrel survives. Belief is told as belief ("the day they said Christ rose").
 
-No. Sentences are linked and adult; the one stack of short summary sentences (part one, paragraph 3) states the center rather than telling acts one by one.
+**6. Center.** Match: yes. My retelling holds each clause of the center: strangers in their homelands, thanks over bread and cup on the Lord's day, sharing with widow, orphan, prisoner and stranger, the flock at peace with its elders (the whole of part two), and "I am a Christian" before the judge (Blandina, Vestia, Ptolemaeus, Justin's companions). Part one tells it plainly in its second paragraph.
 
-## 5. Witness
-
-Kept. Judgments stay with their owners: "as Rome saw it", "for their stubbornness, he wrote", "what he called fables", "the days the hypocrites kept" (the manual's word), "the letter says" for the witnesses' virtue and the virgin mother. The belief about the bread is given as what they "had been taught".
-
-## 6. Match with Center.txt
-
-Yes. All five parts of the center (strangers in each city; Lord's day thanksgiving in houses; sharing with all in need; letters and elders; dying rather than curse Christ) are in my retelling. "Christ who saved them" is less explicit in the brief, but Euelpistus's "set free by Christ" carries it.
+**7. Twice, or a step back I could not follow?** No event or person told twice. Part two's "back at the start, in the time of Clement" is spoken, and part three's opening dates itself by Justin and Urbicus, so both steps back were easy to follow. The one slide is noted below (Pliny, part one).
 
 | Bar | Sentence | What you heard |
 |---|---|---|
-| 13 | Part 2: "Those who came to believe, he wrote, had first prayed and fasted for the forgiveness of their past sins..." | A jump back: the part opens at the water, then steps back to before baptism. |
-| 20 | Part 3: "Celsus, a pagan philosopher who wrote against the Christians, mocked the wool-workers..." and the Justin-at-Rome sentence after it | Leaves Lyon for Celsus and Rome just as the Lyon story starts; I lost where we were until Pothinus. |
-| 20 | Part 1: "Rome's church wrote that it knew many of its people who had gone to prison to ransom others..." | The paragraph begins with generosity and turns into the Corinth dispute about elders; two subjects in one paragraph. |
-| 17 | Part 1: "Their church wrote down the answers of Justin's companions, among the few ordinary believers, women and slaves among them, whose own words survive beside their leaders' letters." | Reads as a how-we-know sentence; "Their church" is unclear (Justin's? Rome's?). |
-| 17 | Part 1: "Eusebius of Caesarea, early in the fourth century, said many churches still read it aloud." and Part 3: "That letter survives because Eusebius of Caesarea copied it into his history more than a century later." | Two how-we-know lines about the same later writer; the second also sits in the part's opening. |
-| 12 | Part 2 opening: "Justin, a Christian teacher in the city, described this to the emperor Antoninus Pius about 150, in his First Apology..." | Third sentence of the opening is about the source, not the moment; Justin was already introduced in part one as a Christian teacher. |
-| 21 | Part 1: "Ignatius, the overseer who led the church at Antioch..." | "Overseer" is glossed by role but the word "bishop" never comes; fine for me, flag only if the Words to explain list wants it. |
+| 13, 20 | Part 1: "Under the emperor Trajan, early in the second century, Pliny was the Roman governor of Bithynia..." | After the scene at Rome about 150, a step back some forty years with no spoken turn. The date let me follow it, but it is the one place the order slid. |
+| 17 | Part 1: "Leaders and teachers wrote most of the long writings, and the largest share comes from Rome. Ordinary believers, women and slaves speak in their own words almost only at their trials." | A how-we-know aside: the narrator steps out to report on the record. It sets up ordinary believers at trial, then the next sentence is Polycarp, an overseer, so the link it promises does not land until Blandina. |
+| 17 | Part 1: "Before the judge, many of them said, I am a Christian." then Blandina, Vestia, and in part 3 Ptolemaeus, Euelpistus, Charito | The record's own words, rightly kept, but by the fifth time I heard it as a refrain the brief sets. Note only. |
+| 20 | Part 1, last paragraph: "One copyist after another copied Smyrna's account... In 367 Athanasius... The Teaching gives a prayer over the bread:" | Three sentences on three subjects. I lost why the copyists and the 367 list come just before the prayer; the ending lands only on the quote. |
+| 12, 20 | Part 2: "Irenaeus, a later bishop of Lyon, counts Clement the third after the apostles to lead the church at Rome." | Falls inside the opening, between the quarrel and what Corinth actually did. A later writer's count in the third sentence pulled me off the quarrel. |
+| 17 | Part 2: "In the letter's telling..." / "the letter held" / "In its eyes" / "it said" | The frames come close together; for a stretch I heard the attribution more than the people. Witness holds. |
+| 20 | Part 3: "Christians' household servants, children or frail women, were dragged to torture" | I could not tell whether these were three groups or servants who were children or women. |
+| 20 | Part 3: "They had refused to sacrifice to the gods and obey the emperor's command" | We never heard them asked to sacrifice; the refusal arrives in the past perfect after the confessions, and I was unsure when it happened. |
+| 21 | Part 3: "A royal decree forbade such informers to live" | "Royal" for a Roman emperor's decree jarred; I heard a king. |
+| 20 | Part 3: "and was beheaded as if by its decree. An old law would not set free anyone brought to judgment who refused to take back their confession." | I did not catch whose decree or why "as if"; the law that explains it comes after the act. |
+
+Outside the hearing: the first line of `post-apostolic-house-church.titles.txt` reads `plan-test-1`, above the three part titles. It may be a stray.
