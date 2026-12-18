@@ -56,7 +56,11 @@
     "mend-fourth": 320402,
     "lastcheck-fourth": 249630,
     "listen-fourth": 200838,
-    "seats-fourth": 938662
+    "seats-fourth": 938662,
+    "mend-fifth-first": 386146,
+    "research-belief": 1048893,
+    "research-check-belief": 612154,
+    "research-fixes": 317941
   },
   "reported": {
     "author": 349407,
@@ -90,7 +94,11 @@
     "mend-fourth": 320402,
     "lastcheck-fourth": 249630,
     "listen-fourth": 200838,
-    "seats-fourth": 938662
+    "seats-fourth": 938662,
+    "mend-fifth-first": 386146,
+    "research-belief": 1048893,
+    "research-check-belief": 612154,
+    "research-fixes": 317941
   },
   "settled": [
     "outside",
