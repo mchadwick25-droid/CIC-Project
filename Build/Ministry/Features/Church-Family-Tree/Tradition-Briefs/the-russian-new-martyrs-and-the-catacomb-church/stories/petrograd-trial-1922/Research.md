@@ -347,6 +347,8 @@ Where the surviving record is lopsided, and why: almost all of the trial as told
 | The Petrograd Soviet wanted a peaceful seizure. | The account nearest the event thought so ("it seems"); give it as its view. | R98 |
 | A stone thrown at a false metropolitan led to his arrest. | Only Maklakoff, five years on, says so; the account nearest the event puts the arrest after the ultimatum. | R20-R22, R131 |
 | He was the patriarch's deputy. | One professor abroad wrote that he was named one of the patriarch's substitutes and was not allowed to act; say it so, or leave it out. | R130 |
+| One man on the defence side wrote the notes; he says the shorthand was hidden. | S1 calls its writer only "one of the prominent participants in the trial": his sex and his part in it are not given. Say "one unnamed participant in the trial". The hidden shorthand is in the sketch's opening lines, whose speaker is not named: "the account says". | R1 |
+| His letter was printed abroad in 1926. | The held lines give only the 1926 number of Tserkovnye Vedomosti, not where it was printed. Say "printed in 1926". | R80 |
 
 ## Not for the brief
 

@@ -1,6 +1,6 @@
 {
   "kind": "story",
-  "parts": null,
+  "parts": 1,
   "rounds": [
     {
       "stage": "plan",
@@ -13,6 +13,10 @@
     {
       "stage": "plan",
       "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "REPLAN"
     }
   ],
   "outcome": "",
@@ -26,7 +30,11 @@
     "seats-plan-2": 311115,
     "author-plan-3": 264558,
     "seats-plan-3": 309965,
-    "writer": 288713
+    "writer": 288713,
+    "source-check": 344842,
+    "claims-check": 203131,
+    "seats-brief": 989851,
+    "story-editor": 201959
   },
   "reported": {
     "research": 273200,
@@ -38,6 +46,15 @@
     "seats-plan-2": 311115,
     "author-plan-3": 264558,
     "seats-plan-3": 309965,
-    "writer": 288713
-  }
+    "writer": 288713,
+    "source-check": 344842,
+    "claims-check": 203131,
+    "seats-brief": 989851,
+    "story-editor": 201959
+  },
+  "again": {
+    "plan": 1,
+    "brief": 1
+  },
+  "replans": 1
 }
