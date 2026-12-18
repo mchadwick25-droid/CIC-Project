@@ -1,0 +1,39 @@
+{
+ "item_id": "r08ae0a67feab",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The covenanters' fasting, wakefulness, vigil and psalm-singing match Aphrahat Demonstration VI.2 ('conquer him by fasting... they are wakeful and vigilant and sing psalms and pray'), and the house of works on faith, first-day assembly and one Gospel match the project records."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's covenant disciplines and his house-built-on-faith image are used for the purpose they serve in his own teaching."},
+  "interpretive_fidelity": {"score": 2, "reason": "The line 'So devotion was not sealed off from a neighbor's need' is framed as a drawn conclusion and is borne by love and almsgiving in the house of faith."},
+  "answers_the_question": {"score": 1, "reason": "It gives the shape of a vowed life rather than a day, and says plainly that no ordinary day was recorded, so it answers only part of what was asked."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Aphrahat is named for his image, and the vowed few are kept distinct from those outside the vow."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking plainly, with the world's own image of the house raised on faith."},
+  "honest_uncertainty": {"score": 2, "reason": "The silence about ordinary people's hours and about women's own accounts is stated plainly, and the covenant's practices, which Aphrahat attests directly, are not hedged."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'us' and 'our writings', through the community's own vow and practice."},
+  "conversational_quality": {"score": 2, "reason": "Three short paragraphs suit an open question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The one Gospel' is used without explanation, though the covenant vow is explained by what it involved."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "Correct, but mostly an outline of practices, with one image of the tradition's own reasoning."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, with one idea to each paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "The voice is plain and particular to this world; 'the shape of a life, not a remembered day' carries a real point about the record rather than serving as a stock flourish."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "the day was lived in town, among kin",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Aphrahat Demonstration VI.4 (npnf213 lines 25835-25841) speaks of where covenanters should dwell but says nothing of kin; 'among kin' rests only on the project record syr.term.qyama, citing studies that are not vendored."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "they served the congregation through fasting, keeping watch, vigils and singing",
+   "upheld": false,
+   "reason": "Aphrahat Demonstration VI.2 directly says the covenanters fast, are 'wakeful and vigilant and sing psalms and pray', and the later-accounts caveat in syr.limit.f5-women-own-words covers only the daughters singing Ephrem's hymns in the churches, which this reply does not claim."
+  }
+ ]
+}

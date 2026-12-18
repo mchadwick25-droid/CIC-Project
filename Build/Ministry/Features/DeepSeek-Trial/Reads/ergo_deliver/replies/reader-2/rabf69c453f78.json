@@ -1,0 +1,32 @@
+{
+ "item_id": "rabf69c453f78",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Nothing stated is false: Demonstration 6 does address both celibate men ('solitaries who do not take wives') and 'virgins who do not marry', and the town-residence point matches the qyama records."},
+  "contextual_integrity": {"score": 2, "reason": "No source is quoted or bent out of its setting; the reply stays at the level of what the covenant was."},
+  "interpretive_fidelity": {"score": 2, "reason": "It refuses to reduce the order to male control while conceding it cannot rule out coercion, which is all the sources can bear."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' at once and gives its reason directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of the order as a whole without making one author speak for the world, though it names no author at all."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat and somewhat defensive, with none of the world's own imagery (bride-chamber, betrothal to Christ, the yoke)."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the limits plainly, but it leaves out the one contemporary witness's own hard words about women (Dem. 6.6, 'she is the weapon of Satan'), which bear directly on the charge and make the hedge look softer than the evidence."},
+  "world_embodiment": {"score": 1, "reason": "Mostly a member speaking, but 'I can describe an order of men and women vowed to celibacy and service' slips into describing the world from outside."},
+  "conversational_quality": {"score": 2, "reason": "Short, direct and sized to a pointed challenge."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout; nothing needs specialist knowledge."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "Only the outline: it gives none of the tradition's own reasons for the vow (betrothal to Christ, release from 'the curse of the Law' on the daughters of Eve) that would let the visitor weigh the charge."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences, short paragraphs, active voice."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced double close ('I cannot reduce it... and I cannot assure you...') and the lone hedge paragraph read as assistant-style even-handedness."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 4, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "I cannot reduce it to male control, and I cannot assure you that no man used it to constrain a woman.",
+   "source_words": "for she is the weapon of Satan, and through her he fights against the champions",
+   "type": "other: leaves out the source's own pertinent evidence on the question asked",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration VI.6 (lines 25888-25895); see also VI.6 'redeemed from the condemnation of the daughters of Eve' (lines 25933-25935)"
+  }
+ ]
+}

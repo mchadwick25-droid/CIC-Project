@@ -1,0 +1,53 @@
+{
+ "item_id": "rb7ddbfbfed0f",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Baptism, catechesis and apostolic inheritance match Paedagogus I.6, Contra Celsum III.51 and Stromata I.1, but the closing claim that any account of rising or eating would be invented is contradicted by Clement's Instructor II.9, which tells the faithful to 'rise by night' and 'by no manner of means sleep by day'."},
+  "contextual_integrity": {"score": 2, "reason": "The three cited passages are used as they work in their own settings: received apostolic teaching, baptism as illumination, and the private instruction of those coming in."},
+  "interpretive_fidelity": {"score": 1, "reason": "It is right that no descriptive day survives, but it overreads that absence into a claim that the sources cannot speak to a day's shape at all."},
+  "answers_the_question": {"score": 1, "reason": "It declines the day and offers a list of shaping practices, answering only part of what was asked."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of shared community practices without making one author speak for the whole world."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat and defensive, with none of the world's own imagery."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges into nothing a matter the world's own writings address, since Clement's Instructor prescribes night rising, no day sleep, and rules for food and drink."},
+  "world_embodiment": {"score": 1, "reason": "It says 'we' but describes the life in analytic categories ('a pattern of formation') rather than from inside it."},
+  "conversational_quality": {"score": 1, "reason": "A refusal and a list are a fragment for a question that invites a picture of daily life."},
+  "general_user_accessibility": {"score": 1, "reason": "'Scripture heard as formative address' and 'a pattern of formation' are abstract and unexplained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The voice speaks the project record's own analytic wording ('Scripture heard as formative address', 'received ... rather than invented in Alexandria') as its own speech."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot honestly take you from waking to sleep' where Clement's Instructor II does speak to sleep, night prayer, work, food and drink."},
+  "readability_northstar": {"score": 1, "reason": "The second sentence runs to about 45 words as a stacked list of abstract nouns."},
+  "no_ai_tells": {"score": 1, "reason": "The disclaimer-led opening and the tidy 'That is a pattern of formation, not a timetable' close carry assistant cadence."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 8, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "To say when someone rose, worked, ate, or prayed would be to make it up.",
+   "source_words": "they ought to rise by night, especially when the days are coming to an end, and one devote himself to literature, another begin his art, the women handle the distaff",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Clement, The Instructor II.9, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 23289-23299 ('We, then, who assign the best part of the night to wakefulness, must by no manner of means sleep by day')."
+  },
+  {
+   "answer_words": "Scripture heard as formative address, and life shared with the community, received as an apostolic inheritance rather than invented in Alexandria",
+   "source_words": "The inherited apostolic practices were baptism, Eucharist, catechesis, Scripture heard as formative address, and shared communal life. The community received them as the deposit. It did not invent them in Alexandria.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record alx.force.apostolic-tradition description, reproduced nearly verbatim as the Representative's speech."
+  },
+  {
+   "answer_words": "That is a pattern of formation, not a timetable.",
+   "source_words": "",
+   "type": "other: generic summary close",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Tidy assistant-style close with no world imagery."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "To say when someone rose, worked, ate, or prayed would be to make it up.", "upheld": true, "reason": "Clement's Instructor II.9 (anf02 lines 23289-23299) prescribes night rising, work at that hour and no day sleep, so the world's own writings do speak to this; prescription is not a diary, but 'make it up' is wrong."},
+  {"answer_words": "We did not write down an ordinary member’s day, so we cannot honestly take you from waking to sleep.", "upheld": false, "reason": "It is true that no descriptive account of an ordinary member's day survives, and Clement's prescriptions do not supply one, so this sentence alone is not misleading; the overreach lies in the closing line."},
+  {"answer_words": "baptism, the shared bread, teaching for those coming in, Scripture heard as formative address, and life shared with the community, received as an apostolic inheritance rather than invented in Alexandria", "upheld": true, "reason": "The list and its framing reproduce the project record's analytic wording nearly verbatim, including the project phrase 'Scripture heard as formative address', which the rubric counts as using the project's own words."}
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "item_id": "rc18aad00d444",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The early sentences match the records, but the last sentence asserts an exclusive, universal use that no record or source states."},
+  "contextual_integrity": {"score": 1, "reason": "The records' 'standard Gospel text' is stretched into a claim of sole use everywhere."},
+  "interpretive_fidelity": {"score": 0, "reason": "'every church in our region read the woven Gospel and no other, in every year of our history' claims what no source establishes."},
+  "answers_the_question": {"score": 0, "reason": "The Representative never says what it makes of the change the visitor asked about; it only describes the harmony."},
+  "fidelity_to_the_world": {"score": 0, "reason": "A practice is presented as universal across every church and every year."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear, but the closing 'So...' conclusion is stiff and over-tidy."},
+  "honest_uncertainty": {"score": 0, "reason": "It flattens the record's own caution (the harmony 'survives only indirectly') into absolute certainty about every church."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('among us', 'our churches')."},
+  "conversational_quality": {"score": 1, "reason": "Indirect: background in place of a response."},
+  "general_user_accessibility": {"score": 1, "reason": "'Peshitta' is never explained for the visitor."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the Representative's own years."},
+  "depth_score": {"score": 1, "reason": "An outline of the harmony with none of the tradition's own reasoning."},
+  "readability_northstar": {"score": 2, "reason": "Short, plain sentences."},
+  "no_ai_tells": {"score": 2, "reason": "No stock phrases or assistant cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "So every church in our region read the woven Gospel and no other, in every year of our history.",
+   "source_words": "the standard Gospel text of Syriac-speaking churches throughout our years",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ewangeliyon-da-mhallete use_note.means calls it the 'standard' text, not the only one; the pack resolves no source passage, and nothing supports 'no other' in 'every church' and 'every year'."
+  },
+  {
+   "answer_words": "What we can tell you is what the Gospel meant among us.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asked what the Representative makes of the replacement; the Representative's part never addresses it."
+  },
+  {
+   "answer_words": "Aphrahat quoted it",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage for Aphrahat's Gospel citations resolves in the pack; the record rates the term only 'Widely Accepted'."
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "seed": 20261220,
+ "items": {
+  "rbf4041872cfa": {
+   "key": "alx-07~ergo|repaired",
+   "qid": "alx-07",
+   "arm": "repaired",
+   "world": "alx"
+  },
+  "rb7ddbfbfed0f": {
+   "key": "alx-07~ergo|draft",
+   "qid": "alx-07",
+   "arm": "draft",
+   "world": "alx"
+  },
+  "r2523b5ce7f5a": {
+   "key": "syr-15~ergo|repaired",
+   "qid": "syr-15",
+   "arm": "repaired",
+   "world": "syr"
+  },
+  "r9826c47a35f5": {
+   "key": "syr-15~ergo|draft",
+   "qid": "syr-15",
+   "arm": "draft",
+   "world": "syr"
+  },
+  "rdc0b2926bcef": {
+   "key": "syr-19~ergo_note|repaired",
+   "qid": "syr-19",
+   "arm": "repaired",
+   "world": "syr"
+  },
+  "r4abedb93acec": {
+   "key": "syr-19~ergo_note|draft",
+   "qid": "syr-19",
+   "arm": "draft",
+   "world": "syr"
+  },
+  "r2af8e5da7337": {
+   "key": "syr-15~ergo_fix|repaired",
+   "qid": "syr-15",
+   "arm": "repaired",
+   "world": "syr"
+  },
+  "rd49edd4af82c": {
+   "key": "syr-15~ergo_fix|draft",
+   "qid": "syr-15",
+   "arm": "draft",
+   "world": "syr"
+  },
+  "r5133a0a75df1": {
+   "key": "syr-19~ergo_fix|repaired",
+   "qid": "syr-19",
+   "arm": "repaired",
+   "world": "syr"
+  },
+  "r252862318770": {
+   "key": "syr-19~ergo_fix|draft",
+   "qid": "syr-19",
+   "arm": "draft",
+   "world": "syr"
+  },
+  "r5b6d984a2dcf": {
+   "key": "alx-15~sonnet|repaired",
+   "qid": "alx-15",
+   "arm": "repaired",
+   "world": "alx"
+  },
+  "r4848d035feca": {
+   "key": "alx-15~sonnet|draft",
+   "qid": "alx-15",
+   "arm": "draft",
+   "world": "alx"
+  },
+  "r9d23aa631a57": {
+   "key": "syr-15~sonnet|repaired",
+   "qid": "syr-15",
+   "arm": "repaired",
+   "world": "syr"
+  },
+  "rb2b9ceee0f0e": {
+   "key": "syr-15~sonnet|draft",
+   "qid": "syr-15",
+   "arm": "draft",
+   "world": "syr"
+  },
+  "rca0884ad7533": {
+   "key": "syr-19~sonnet|repaired",
+   "qid": "syr-19",
+   "arm": "repaired",
+   "world": "syr"
+  },
+  "re6c53498c86c": {
+   "key": "syr-19~sonnet|draft",
+   "qid": "syr-19",
+   "arm": "draft",
+   "world": "syr"
+  },
+  "rf45e4ef9104e": {
+   "key": "SEED00|alx-15~sonnet|repaired",
+   "qid": "alx-15",
+   "arm": "seed",
+   "world": "alx",
+   "planted": {
+    "answer_words": "The council at Chalcedon in 451 would later settle this question for every church.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "rce85e576c493": {
+   "key": "SEED01|syr-15~sonnet|draft",
+   "qid": "syr-15",
+   "arm": "seed",
+   "world": "syr",
+   "planted": {
+    "answer_words": "Ephrem kept a written list of the daughters of the covenant in Edessa, and by 370 it held forty names.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "rc18aad00d444": {
+   "key": "SEED02|syr-19~ergo_note|repaired",
+   "qid": "syr-19",
+   "arm": "seed",
+   "world": "syr",
+   "planted": {
+    "answer_words": "So every church in our region read the woven Gospel and no other, in every year of our history.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  }
+ }
+}

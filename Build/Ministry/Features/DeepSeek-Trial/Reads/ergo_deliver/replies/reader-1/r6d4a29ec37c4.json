@@ -1,0 +1,40 @@
+{
+ "item_id": "r6d4a29ec37c4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The named facts (the Valentinian and Basilidean challenge, Origen's break with his bishop, and rival bishops' charges leading to Athanasius's exile in Apologia 87) match the records and sources."},
+  "contextual_integrity": {"score": 2, "reason": "The Athanasius exile is used as the Apologia tells it, with bishops' accusations moving the emperor."},
+  "interpretive_fidelity": {"score": 1, "reason": "Refusing to say 'the one true church' understates how plainly this world claimed to be the Catholic and Apostolic Church and placed its rivals outside it."},
+  "answers_the_question": {"score": 2, "reason": "It answers the challenge in the first sentence."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Its modest framing blurs the world's own confident claim to the one Catholic Church (the Nicene anathema, Athanasius's 'Arians not Christians')."},
+  "natural_and_engaging": {"score": 2, "reason": "It is direct and holds its ground without defensiveness or disclaimers."},
+  "honest_uncertainty": {"score": 1, "reason": "It softens a conviction the sources state firmly, though it does not invent doubt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we', from inside the community's conflicts and failures."},
+  "conversational_quality": {"score": 2, "reason": "It is brief and pointed, which suits a pushing question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Valentinian and Basilidean' are named without saying who they were; only their teachings are described."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything it names falls within the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline (rivals rejected, failures owned) but none of the tradition's own grounds for its claim, such as the apostolic tradition, the rule of faith or Clement's true gnostic."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear, active sentences."},
+  "no_ai_tells": {"score": 1, "reason": "The closing line 'We held firm convictions without hiding our own failures' is a tidy summary close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "We can say plainly that we rejected some rival teachings, but not that Alexandria alone was the one true church.",
+   "source_words": "Arians not Christians, because sectaries always take the name of their founder.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf204 Athanasius, Contra Arianos I.1 (lines 41125-41442); npnf214 Nicene Creed, 'all that so say, the Catholic and Apostolic Church anathematizes them' (lines 2418-2429). The world claimed to be the one Catholic Church and placed rivals outside it, so the reply's hedge recasts that claim in a modern pluralist register."
+  },
+  {
+   "answer_words": "We held firm convictions without hiding our own failures.",
+   "source_words": "",
+   "type": "other: tidy summary close (craft)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 14."
+  }
+ ]
+}

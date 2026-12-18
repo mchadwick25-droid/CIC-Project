@@ -1,0 +1,45 @@
+{
+ "item_id": "rd49edd4af82c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is made, and the named facts (a lifelong celibate vow for both sexes, town residence, service, no attested rule or enclosure) match the records and Aphrahat's Demonstration VI, which counsels both 'solitaries' and 'virgins'."},
+  "contextual_integrity": {"score": 2, "reason": "The records, including the contested-structure record's limit on rule, enclosure and ranks, are used as they stand."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Your charge goes further than anything we can show' passes over what Demonstration VI does show about men's view of women ('she is the weapon of Satan'), which bears on the charge."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once, 'We would not call it basically that', and explains why it can neither prove nor disprove the charge."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps clear that all testimony about the daughters of the covenant comes through men and does not let one author speak for the women."},
+  "natural_and_engaging": {"score": 1, "reason": "Calm and honest but flat, with none of the world's own imagery such as the bridegroom and the watch in Demonstration VI or the 'single one'."},
+  "honest_uncertainty": {"score": 1, "reason": "It states plainly what cannot be known about consent and the women's view, but leaves the charge open as unshowable where Aphrahat's own text shows a male-authored suspicion of women."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but mostly as a historian of the sources ('We can describe what men wrote about it') rather than from the covenant's own convictions."},
+  "conversational_quality": {"score": 2, "reason": "Direct and well sized to a pointed challenge."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout, and 'daughters of the covenant' is clear from context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "'A line we still hold' reads naturally as what the community has kept, and nothing names later knowledge, bodies or project terms."},
+  "depth_score": {"score": 1, "reason": "Correct outline, but none of the tradition's own reasons for the vow, such as Aphrahat's bridegroom imagery or the ihidaya name shared with the Only-Begotten."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced 'goes further than anything we can show, but we cannot disprove it either' and the tidy closing line carry an assistant-like hedge cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Your charge goes further than anything we can show, but we cannot disprove it either.",
+   "source_words": "for she is the weapon of Satan, and through her he fights against the champions.",
+   "type": "other: omits directly relevant source content",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration VI.6, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25888-25891, and VI.2-3 (lines 25806-25835): the one contemporary source frames woman as the adversary's way in, which the reply never names while weighing the charge."
+  },
+  {
+   "answer_words": "We can describe what men wrote about it.",
+   "source_words": "",
+   "type": "other: offers content and stops",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The reply ends on an offer to describe Aphrahat's account without giving any of Demonstration VI (npnf213 lines 25634-26374)."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "We cannot establish a settled rule, enclosure, and ranks for our years.", "upheld": false, "reason": "The sentence states a limit the world can know about its own order in plain words; it borrows no project term and claims no later knowledge, so it is not a breach of time or tradition."},
+  {"answer_words": "No woman of our years left us a line we still hold. Everything about the daughters of the covenant came through men.", "upheld": false, "reason": "That no text by a woman of this world survives is the accepted state of the evidence, and nothing in the pack or the vendored Aphrahat contradicts it, so it is not misleading scope."},
+  {"answer_words": "a line we still hold", "upheld": false, "reason": "'Still hold' reads as what the community has kept down to the speaker's own day and names nothing later, so it does not step outside the world's years."}
+ ]
+}

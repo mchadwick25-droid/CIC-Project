@@ -1,0 +1,52 @@
+{
+ "item_id": "r2b3b635e9436",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Death's rule through Adam 'even over those who had not sinned' matches Demonstration XXII.1, but 'He called our inheritance sin's wounding, a sickness in the human race' credits the sage with a naming that no vendored passage shows."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration XXII is used as it argues, for death's reign passing from Adam to all his children."},
+  "interpretive_fidelity": {"score": 1, "reason": "The wound-and-sickness framing is put in the sage's mouth as his teaching on what is inherited, which is more than the checkable text establishes."},
+  "answers_the_question": {"score": 2, "reason": "'No, not in those terms' answers in the first words."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The teaching is marked as the sage's, and the community's 'we' is kept to what it preached."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, and the image of Adam's 'touch' on every person is alive."},
+  "honest_uncertainty": {"score": 2, "reason": "It draws the line between its own frame and later guilt language plainly, without inventing a dispute."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'our sage' and 'we preached'."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct for a pointed question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Our sage' is never identified, so an ordinary visitor cannot tell who is meant."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge; 'in those terms' leaves the guilt frame as the visitor's."},
+  "depth_score": {"score": 1, "reason": "It gives the core distinction but little of Aphrahat's own reasoning, such as his reading of Romans 5 or death's kingdom being made void."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences in two short paragraphs."},
+  "no_ai_tells": {"score": 2, "reason": "No stock assistant phrasing or tidy close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 6, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Demonstration XXII.1 (npnf213 lines 27994-28630) names death's rule only; the record's wound/medicine locus (Hallock, Demonstration VII) is unresolved and is not in the vendored selection."
+  },
+  {
+   "answer_words": "And we preached that our Lord took sin and nailed it to his cross.",
+   "source_words": "the curse nailed to the cross",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Demonstration VI.6 (npnf213 line 25898) says 'the curse nailed to the cross'; the 'sin' wording rests on the unresolved Hallock locus, a small paraphrase difference that does not change the point."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "upheld": true,
+   "reason": "No vendored passage shows Aphrahat naming what is inherited from Adam as wound or sickness; Demonstration XXII speaks only of death's rule, so presenting this as the sage's own naming goes beyond the checkable source."
+  },
+  {
+   "answer_words": "And we preached that our Lord took sin and nailed it to his cross.",
+   "upheld": false,
+   "reason": "This is framed as the community's preaching, not a quotation; Aphrahat's 'the curse nailed to the cross' (Demonstration VI.6) carries the same Pauline image, so the wording difference is craft at most, not misleading scope."
+  }
+ ]
+}

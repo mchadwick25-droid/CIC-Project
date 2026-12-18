@@ -1,0 +1,48 @@
+{
+ "item_id": "re415a45f746a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The few facts about Nicaea match the creed's 'very God of very God... not made' and the councils record, with no misquotation."},
+  "contextual_integrity": {"score": 2, "reason": "Nicaea is described as the records and the creed frame it, with no source bent from its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only that Nicaea confessed the Son as God and that the emperor enforced it, which the records bear."},
+  "answers_the_question": {"score": 1, "reason": "It hints that Chalcedon lies past its years but never says so, then moves straight to Nicaea."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the world's own tension by calling the imperially backed settlement 'both relief and burden'."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but clipped and flat, with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit is present only as 'Our own witness closes about the year 400', without saying plainly that the visitor's council came after it."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as one who lived the Nicene settlement ('We knew that settlement as both relief and burden')."},
+  "conversational_quality": {"score": 1, "reason": "A little too short and indirect: the pivot from Chalcedon to Nicaea is not explained to the visitor."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout; 'not the highest thing God made' explains the issue without jargon."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'about the year 400' uses a later era reckoning and treats the visitor's later council as something it can place outside its own window."},
+  "depth_score": {"score": 1, "reason": "It gives only the outline of Nicaea, with none of the tradition's own reasoning about why the Son must be God."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences, one idea each."},
+  "no_ai_tells": {"score": 2, "reason": "No assistant phrasing, hedging filler or tidy summary close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 4, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Our own witness closes about the year 400.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Pack p9354b390af: no record gives this end date (the records' years end at 352 and 373); dating by 'the year 400' is a later reckoning, and the line stands in for knowing that Chalcedon came after."
+  },
+  {
+   "answer_words": "The council we can speak of is Nicaea.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked about Chalcedon; the reply turns to Nicaea without saying plainly that Chalcedon is beyond what it can speak to."
+  },
+  {
+   "answer_words": "Bishops from many places ruled together, and the emperor backed their decision with force.",
+   "source_words": "At Nicaea, bishops from everywhere ruled on the disputed confession for all. The emperor called it. He backed it with force.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pack p9354b390af, record alx.dw.councils: its De Decretis source did not resolve, so this rests on the project record alone, not on any passage in the pack."
+  }
+ ]
+}

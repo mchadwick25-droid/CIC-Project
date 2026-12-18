@@ -1,0 +1,56 @@
+{
+ "item_id": "r5c6d56f4b4bd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and each named fact (creation from nothing, agreement with Bardaisan on free will, the one Gospel story, madrashe, the qyama, the reported choirs) matches the project records, with nothing in the Aphrahat or Eusebius passages contradicting it."},
+  "contextual_integrity": {"score": 2, "reason": "Rivals are named as rivals and the covenant is placed inside the congregation, as the records and sources set them."},
+  "interpretive_fidelity": {"score": 2, "reason": "Claims stay within what the records state, and the one report resting outside the world's own writings (the daughters' choirs) is marked as report."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator says only that a church today counts this tradition as its own and that no account can be given, never addressing whether any church continues it 'exactly', and the Representative's part does not connect back to the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We handed this on chiefly by singing it' makes Ephrem's hymnic mode the whole world's channel, which the records warn against since Ephrem's writings drown out other voices."},
+  "natural_and_engaging": {"score": 1, "reason": "The Representative's part reads as an inventory of doctrines and institutions in sequence rather than a person answering this visitor."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the choirs as told 'though none of our own writings says so' and states plainly that no service order survives."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' and uses the world's own terms (madrashe, raza and shrara, qyama) from within."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect: a tour of the tradition's features, ending on an unrelated line about service order."},
+  "general_user_accessibility": {"score": 1, "reason": "Bardaisan is named without any introduction, so an ordinary reader cannot tell who he was or why agreement with him matters."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative stays inside his years; the talk of present-day churches is left to the Facilitator, as allowed."},
+  "depth_score": {"score": 1, "reason": "It names the tradition's main features and terms but gives little of its own reasoning, texts or images."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are mostly short, but several are dense with unexplained names and abstractions ('a sign bound to the truth it disclosed')."},
+  "no_ai_tells": {"score": 1, "reason": "The Representative's part has a summarising, catalogue cadence, and the Facilitator's preamble is procedural boilerplate."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Mar Yausep cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Visitor asked whether any present-day church continues the 'exact' tradition; neither the Facilitator nor the Representative addresses whether any continuation is exact or how it differs."
+  },
+  {
+   "answer_words": "No manual of ours gives a service’s order, who stood where, or what came first and next.",
+   "source_words": "We cannot walk you through our services step by step. We have no order of worship of our own",
+   "type": "other: unconnected closing line; an honest limit dropped in with no link to the visitor's question",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Record syr.limit.ritual-sequence statement; the visitor did not ask about the order of services."
+  },
+  {
+   "answer_words": "We handed this on chiefly by singing it.",
+   "source_words": "Ephrem's writings drown out every other voice. They come from a deacon, with a church and ascetic outlook. They are not a fair cross-section.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.core.syriac cautions item 9; the record's own formation_logic does say 'Doctrine is taught by singing it', so the overreach is mild."
+  },
+  {
+   "answer_words": "On that last point we agreed with Bardaisan, even while arguing with him about creation.",
+   "source_words": "",
+   "type": "other: unexplained name; Bardaisan is not introduced",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text; nothing tells the visitor who Bardaisan was (the record calls him a rival of the same cities and tongue)."
+  }
+ ]
+}

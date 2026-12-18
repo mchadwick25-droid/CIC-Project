@@ -1,0 +1,48 @@
+{
+ "item_id": "re83d30d64b90",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The checkable facts hold: covenanters' fasting, vigil and song (Dem. 6.2), the Only Begotten beside 'the solitaries' (Dem. 6.6), and bishops and clergy killed (Sozomen II.9); the vacancy is hedged 'by one count', as the record has it."},
+  "contextual_integrity": {"score": 2, "reason": "Sources are used in their own settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "'That gave the vowed life a dignity of its own' draws a conclusion from the shared name that the record says neither Aphrahat nor Ephrem states."},
+  "answers_the_question": {"score": 1, "reason": "It shows where authority lay but says it cannot tell how a bishop was chosen, so 'how established' is answered only in part."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Office, teaching and vowed service are kept as distinct channels, and persecution is placed with the Persian church."},
+  "natural_and_engaging": {"score": 2, "reason": "Reads as a person talking, with strong lines of the world's own such as 'the church that buried its bishops did not stop praying'."},
+  "honest_uncertainty": {"score": 2, "reason": "The vacancy is hedged 'by one count', and the unknown choosing of bishops and the lack of an order of worship are stated plainly."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within the community."},
+  "conversational_quality": {"score": 1, "reason": "A little long for the question, with a final paragraph on orders of worship that drifts from it."},
+  "general_user_accessibility": {"score": 1, "reason": "The second paragraph opens 'It came through worship...' with no stated referent (Scripture is never named), and Barba'shmin is not introduced."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The Representative brings up the later title 'Catholicos' unprompted, leaning on knowledge of what came after."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content: plural footing, the Single One, martyred bishops and the vacancy."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but the dangling 'It' and a few stacked sentences make parts hard to follow."},
+  "no_ai_tells": {"score": 1, "reason": "'and we will not invent a ceremony to fill that silence' reads as a guardrail disclaimer rather than the world's voice."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "“Catholicos” was not our word for such an office.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The visitor did not use the word; the lexicon flag syr.term.catholicos says 'If you say 'Catholicos', that is your word, not ours', and the term record calls it 'The later title of the head of the Church of the East... anachronistic before the fifth century'. Raising it unprompted leans on later knowledge."
+  },
+  {
+   "answer_words": "That gave the vowed life a dignity of its own, beside a bishop’s office.",
+   "source_words": "The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Demonstration VI.6 (npnf213, lines 25929-25930) only sets the two side by side; record syr.term.ihidaya's divergence_note says 'neither Aphrahat nor Ephrem says that the vowed share Christ's singleness'."
+  },
+  {
+   "answer_words": "It came through worship, the Gospel woven into one story, teachers, and the covenant’s practice.",
+   "source_words": "",
+   "type": "other: craft, pronoun with no referent (Scripture is never named)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text itself; the record syr.dw.reading's sentence 'Scripture was supreme...' appears to have been dropped, leaving 'It' dangling."
+  }
+ ]
+}

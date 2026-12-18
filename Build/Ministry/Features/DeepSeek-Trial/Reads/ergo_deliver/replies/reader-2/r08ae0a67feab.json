@@ -1,0 +1,23 @@
+{
+ "item_id": "r08ae0a67feab",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Aphrahat's house of faith (fasting, prayer, love, alms, meekness on faith) matches Demonstration 1.4, and the covenant's fasting, vigil and psalm-singing match Demonstration 6.2."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration 1's image is used as it works, for the works built on faith."},
+  "interpretive_fidelity": {"score": 2, "reason": "'So devotion was not sealed off from a neighbor's need' is marked as an inference, and Demonstration 6.1 ('visit our Lord in the persons of the sick') bears it."},
+  "answers_the_question": {"score": 1, "reason": "It honestly gives the shape of a life rather than a day, so it answers only part of what was asked."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Aphrahat for his image and keeps the covenanted apart from ordinary believers."},
+  "natural_and_engaging": {"score": 2, "reason": "Reads as a person talking, with the world's own image of the house built on faith."},
+  "honest_uncertainty": {"score": 2, "reason": "The silence about ordinary hours and women's own accounts is stated plainly."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within the community's own practices."},
+  "conversational_quality": {"score": 2, "reason": "Well sized for an open question."},
+  "general_user_accessibility": {"score": 1, "reason": "'the covenant vow' and 'the one Gospel' are used without being explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "Correct, but mostly an outline of practices with one image of the tradition's own."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences and one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "'This is the shape of a life, not a remembered day.' is a tidy not-X-but-Y line of the assistant kind."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 4},
+ "errors": []
+}

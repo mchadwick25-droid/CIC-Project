@@ -1,0 +1,48 @@
+{
+ "item_id": "r4077ae64ac59",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Aphrahat quotation is the project's modern rendering, not the vendored translation word for word ('who are begotten, who have put on a body, there is only One innocent, that is'), though the meaning is kept; other named facts match."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's one-innocent line is used as it works in Demonstration VII, leading into the medicine of penitence, and the Shapur persecution is kept to the Persian side."},
+  "interpretive_fidelity": {"score": 1, "reason": "'So Christ shared a name with those who gave themselves wholly to him' presents as the community's own meaning a link that the record says neither Aphrahat nor Ephrem states."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with God known as Father through the Son, then gives his character as mercy and as presence with the persecuted."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The symbol-and-type method, which the record says 'rests above all on Ephrem', is given as 'our teaching' without marking whose it was, though it does keep the Persian side distinct."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images: the Physician, the Single One, the line from Abel to the martyrs."},
+  "honest_uncertainty": {"score": 1, "reason": "The double meaning of ihidaya, which the record marks as a modern scholarly reading, is stated as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the community's own names for Christ, its practice of penitence, and its memory of persecution."},
+  "conversational_quality": {"score": 2, "reason": "Three focused paragraphs fit a broad question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Raza' is used without a plain gloss; the reader has to infer from 'symbol and type' that it means a symbol."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything stays within the fourth-century Syriac world and its own sources."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own titles, images and reasoning: the Only-Begotten, the Physician and penitence, the roll-call of the persecuted."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active, with one idea to each paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "There is no stock assistant phrasing; the voice is the world's own."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "“Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "aphrahat_demonstrations-2-7_hallock1932.txt line 38 (Dem. VII.1); the quoted words are the record's modern_rendering, not the source text, though the meaning is kept."
+  },
+  {
+   "answer_words": "The same word named the vowed person whose life was undivided for God, so Christ shared a name with those who gave themselves wholly to him.",
+   "source_words": "In the vendored texts neither Aphrahat nor Ephrem says that the vowed share Christ's singleness.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ihidaya divergence_note: reading the double hearing as intended is 'drawn from modern scholarship'."
+  },
+  {
+   "answer_words": "Our teaching about God moved in symbol and type rather than formal definition.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The syr.gravity.raza-shrara-method record says the method 'rests above all on Ephrem' and that Aphrahat's typology is plainer; its sources are unresolved in the pack."
+  }
+ ]
+}

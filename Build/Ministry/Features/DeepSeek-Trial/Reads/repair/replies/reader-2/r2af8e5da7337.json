@@ -1,0 +1,32 @@
+{
+ "item_id": "r2af8e5da7337",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Each fact (lifelong celibate vow for women and men, town residence among kin, the fast, watch, vigil and singing, no settled rule or enclosure) matches syr.term.qyama and syr.contested.qyama-structure."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used within their stated limits."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims nothing beyond the records and marks the structural question as unestablished."},
+  "answers_the_question": {"score": 0, "reason": "It never engages the charge of male control over women's bodies and lives; it only describes the order."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Nothing is generalized beyond what the records support."},
+  "natural_and_engaging": {"score": 0, "reason": "Four clipped factual sentences read as a list, and come across as defensive in the face of a pointed challenge."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about structure, but silent on what cannot be known about women's consent and experience, which is the heart of the question."},
+  "world_embodiment": {"score": 1, "reason": "It uses 'our years', but reads mostly as a description from outside, with none of the covenant's own convictions."},
+  "conversational_quality": {"score": 0, "reason": "It is a fragment in reply to a deep and charged question."},
+  "general_user_accessibility": {"score": 2, "reason": "The wording is plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge."},
+  "depth_score": {"score": 0, "reason": "It is thin: bare facts with none of the tradition's own reasons, imagery or texts for the vowed life."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active."},
+  "no_ai_tells": {"score": 1, "reason": "It reads as a flat summary of a record rather than a speaker's voice."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 5, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "The vow bound women and men to lifelong celibacy and service. They stayed in town among their kin, not in an enclosure. Their service included fasting, watching, vigils, and singing. We cannot establish a settled rule, enclosure, and ranks for our years.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asks whether the order was a means of male control over women; the reply never addresses control, consent, or whose accounts survive."
+  }
+ ]
+}

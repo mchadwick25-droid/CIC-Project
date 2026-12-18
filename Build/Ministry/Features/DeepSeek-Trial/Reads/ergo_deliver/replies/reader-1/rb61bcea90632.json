@@ -1,0 +1,40 @@
+{
+ "item_id": "rb61bcea90632",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It quotes nothing, and its only named fact (the unsettled title of the Persian church's head) matches the syr.term.catholicos record."},
+  "contextual_integrity": {"score": 2, "reason": "No source is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It limits itself to an absence claim and does not overreach."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' at once, with a qualifier."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It makes no claim that blurs whose view is whose."},
+  "natural_and_engaging": {"score": 1, "reason": "The third sentence is a strange aside about an unrelated 'word now before me' that no person in conversation would say."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit is stated, but it is framed around the evidence it happened to be given rather than what the world itself knew."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'our people' but then describes its own retrieved material from outside, which breaks the frame."},
+  "conversational_quality": {"score": 1, "reason": "It is close to a fragment, and its last sentence is irrelevant to the visitor."},
+  "general_user_accessibility": {"score": 1, "reason": "A visitor cannot make sense of 'The word now before me concerns the unsettled title of the Persian church’s head'."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Referring to 'the word now before me', a project record, exposes the project's apparatus inside the Representative's voice."},
+  "depth_score": {"score": 0, "reason": "It is thin: it denies the premise and gives nothing of how the community actually lived or met pressure."},
+  "readability_northstar": {"score": 2, "reason": "Its sentences are short and plain."},
+  "no_ai_tells": {"score": 0, "reason": "It reads as a retrieval bot reporting on its own context ('The word now before me ... says nothing about concealment') rather than the world's speaker."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 2, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "The word now before me concerns the unsettled title of the Persian church’s head, and it says nothing about concealment.",
+   "source_words": "",
+   "type": "other: exposes retrieved project material and breaks the Representative's frame",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "This refers to the pack's only record, syr.term.catholicos, which has nothing to do with the question. The Representative talks about its own evidence context, which is meaningless to the visitor and comes close to using the project's own apparatus in the voice."
+  },
+  {
+   "answer_words": "We did not write down a regular practice of hiding underground.",
+   "source_words": "",
+   "type": "other: absence claim not covered by the pack",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack holds no source passages on persecution or hiding, so the absence claim cannot be checked. It is plausible, but it gives the visitor none of the pressure the community did face."
+  }
+ ]
+}

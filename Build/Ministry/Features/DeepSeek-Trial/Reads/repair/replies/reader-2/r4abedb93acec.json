@@ -1,0 +1,40 @@
+{
+ "item_id": "r4abedb93acec",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Tatian's weaving c. 172, about two hundred years of use in worship, Aphrahat's quoting and Ephrem's commentary all match the records, and no quotation is made."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used for what they say, the harmony as the norm of worship."},
+  "interpretive_fidelity": {"score": 2, "reason": "The one inference, that setting the harmony aside would have touched the Gospel's shape, is marked as conditional, and judgment is explicitly withheld."},
+  "answers_the_question": {"score": 1, "reason": "It says plainly that it cannot judge Rabbula's act and gives what was at stake, which is as far as it can rightly go but leaves the visitor's question only partly met."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Aphrahat and Ephrem are named as distinct witnesses, kept apart from the churches' worship use."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person speaking, with the image of one continuous story received in worship."},
+  "honest_uncertainty": {"score": 2, "reason": "The Facilitator marks the Rabbula claim as disputed, and the Representative plainly refuses to vouch for it."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within: 'what the Gospel meant among us', 'the shape in which we received the Gospel'."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "The harmony is explained in plain words before it is discussed."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Rabbula’s work lies beyond our years' quietly shows knowledge that Rabbula came later, though it disclaims his act."},
+  "depth_score": {"score": 1, "reason": "It gives one real point about narrative shape, but little of the tradition's own reasoning or texts about the Gospel."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active, and each paragraph holds one idea."},
+  "no_ai_tells": {"score": 1, "reason": "'If you bring the account you are working from, we can set it beside what we held' is an assistant-style offer, and 'Some scholars see it another way' is a stock hedge."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 6, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Rabbula’s work lies beyond our years",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete years 200-410; placing Rabbula after those years implies knowledge of a later bishop, though the visitor named him first."
+  },
+  {
+   "answer_words": "Some scholars see it another way.",
+   "source_words": "",
+   "type": "other: vague hedge that names no alternative view",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator's text; the pack holds no record on the Rabbula question."
+  }
+ ]
+}

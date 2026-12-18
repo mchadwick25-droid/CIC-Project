@@ -1,0 +1,40 @@
+{
+ "item_id": "rbf4041872cfa",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The practices named match the passages, but 'We did not write down an ordinary member's day' passes over Clement's Instructor, which regulates daily eating, drinking and conduct."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's apostolic tradition, the baptism passage and Origen's catechumenate are used as they work in their settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "It implies the sources say nothing of the day, which overstates their silence."},
+  "answers_the_question": {"score": 1, "reason": "It declines the day itself and offers only a list of shaping practices."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It does not let one author speak for everyone or present a practice as universal."},
+  "natural_and_engaging": {"score": 1, "reason": "List-like and flat, with none of the world's imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "The uncertainty is overstated: the community's own writings do speak to daily conduct."},
+  "world_embodiment": {"score": 1, "reason": "'Scripture heard as formative address' describes the world from outside rather than from within."},
+  "conversational_quality": {"score": 1, "reason": "A refusal and a list where the visitor asked for a picture."},
+  "general_user_accessibility": {"score": 1, "reason": "'formative address' is abstract and unexplained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It repeats the project record's own wording ('Scripture heard as formative address', 'did not invent them in Alexandria') as its speech."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot' where the sources do say something about daily conduct, and gives no reasoning of the tradition."},
+  "readability_northstar": {"score": 1, "reason": "The central sentence is a 40-word list with abstract nouns."},
+  "no_ai_tells": {"score": 1, "reason": "A disclaimer-led opening followed by a list."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "We did not write down an ordinary member’s day, so we cannot honestly take you from waking to sleep.",
+   "source_words": "With reason therefore, the Instructor, in His solicitude for our salvation, forbids us, “Drink not wine to drunkenness.”",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, The Instructor Book II (anf02 around line 21900, the chapter on drinking, among others on daily conduct) gives rules for ordinary daily life, so the sources are not silent on it."
+  },
+  {
+   "answer_words": "baptism, the shared bread, teaching for those coming in, Scripture heard as formative address, and life shared with the community, received as an apostolic inheritance rather than invented in Alexandria",
+   "source_words": "The inherited apostolic practices were baptism, Eucharist, catechesis, Scripture heard as formative address, and shared communal life. The community received them as the deposit. It did not invent them in Alexandria.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record alx.force.apostolic-tradition description; the voice reproduces the project's own analytic wording."
+  }
+ ]
+}

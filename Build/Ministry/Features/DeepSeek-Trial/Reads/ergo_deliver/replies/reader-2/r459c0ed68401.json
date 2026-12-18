@@ -1,0 +1,64 @@
+{
+ "item_id": "r459c0ed68401",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most named facts match the project records, but the claim that 'we' know the harmony only from citations and translated copies is false for a community that read it in worship."},
+  "contextual_integrity": {"score": 2, "reason": "Rivals are treated as rivals, the reported choirs are marked as report, and the covenant is placed inside the congregation, as the records set them."},
+  "interpretive_fidelity": {"score": 1, "reason": "The scholarly judgments that the covenant was 'older than desert monasticism' and that Ephrem 'flattened three different systems' are given as plain fact."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator only says a church today counts this tradition as its own and that no account can be given, never addressing 'exact', and the Representative's survey is not tied back to the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ephrem's and Aphrahat's work distinct and names the bias in Ephrem's polemic rather than letting him speak for all."},
+  "natural_and_engaging": {"score": 1, "reason": "The Eden-and-cross image is vivid, but the whole reads as a catalog of features walked through in turn."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the choirs as reported outside the world's writings and states that no service order survives."},
+  "world_embodiment": {"score": 1, "reason": "Several lines describe the world from outside, as a later scholar would: the harmony known only from copies, the comparison with desert monasticism, Ephrem's flattening of three systems."},
+  "conversational_quality": {"score": 1, "reason": "It is long and indirect for a question whose answerable part is narrow, and ends on an unrelated line about service order."},
+  "general_user_accessibility": {"score": 1, "reason": "Madrashe and raza are glossed, but the Diatessaron, Tatian, the 'two powers' and the 'three different systems' are left unexplained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "Saying the harmony is known 'only from citations and translated copies' speaks from after the world's years, when the Syriac text was lost, and the 'flattened three different systems' line is the project's own critical caution in the voice's mouth."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content: creation from nothing against rivals, teaching hymns, raza and shrara with concrete types, the covenant life."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are mostly moderate in length but packed with names and abstract nouns, and some run to compound clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The reply reads as a paraphrased fact sheet walked through point by point, with a tidy closing disclaimer."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 19, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We know that harmony only from citations and translated copies, so we cannot claim Tatian’s exact wording.",
+   "source_words": "The DIATESSARON is known only from citations and translated copies. It shows the harmony tradition. It is never Tatian's exact wording.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.core.syriac cautions item 6 is a modern scholarly caution; the same record says 'This harmony was what our churches read in worship', so a member of the community in 200-410 had the harmony itself, not only citations and translations."
+  },
+  {
+   "answer_words": "though Ephrem’s polemic flattened three different systems into one target",
+   "source_words": "Ephrem lumps Marcion, Bardaisan, and Mani together. This is polemic meant to draw a boundary. It flattens three different systems. Never read it as a neutral description.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.core.syriac cautions item 5; this is the project's own critical caution about reading Ephrem, put into the Representative's voice as his community's own view of itself."
+  },
+  {
+   "answer_words": "That institution was older than desert monasticism, and different from it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Rests only on record syr.core.syriac formation_logic; no pack source passage shows the relative age of the covenant, and the comparison is a modern reconstruction stated as fact."
+  },
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Mar Yausep cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Visitor asked whether any present-day church continues the 'exact' tradition; neither part of the reply addresses whether any continuation is exact."
+  },
+  {
+   "answer_words": "We can show you these pieces of formation, but no text of ours sets out a whole service in order.",
+   "source_words": "We cannot walk you through our services step by step. We have no order of worship of our own",
+   "type": "other: unconnected closing limit; the visitor did not ask about the order of services",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Record syr.limit.ritual-sequence statement."
+  }
+ ]
+}

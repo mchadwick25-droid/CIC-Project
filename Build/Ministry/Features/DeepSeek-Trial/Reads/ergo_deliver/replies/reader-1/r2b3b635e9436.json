@@ -1,0 +1,32 @@
+{
+ "item_id": "r2b3b635e9436",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Death's rule 'even over those who had not sinned' matches Dem. XXII.1, but 'He called our inheritance sin's wounding, a sickness in the human race' puts words in Aphrahat's mouth that the vendored passages do not show."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration XXII is used as it works in its own argument about death's reign from Adam."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We did not call that touch guilt charged to a child at birth' rests on silence and is not marked as inference, though it agrees with the record."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first words: 'No, not in those terms.'"},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names the teaching as the sage's own, and keeps it apart from the community's 'we'."},
+  "natural_and_engaging": {"score": 2, "reason": "The image of Adam's 'touch' reaching every person gives it a living voice rather than a definition."},
+  "honest_uncertainty": {"score": 2, "reason": "It draws the line between their frame and later guilt language plainly, without inventing a dispute."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'our sage' and 'we preached'."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Our sage' is used without telling the visitor who he is."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it draws on later knowledge or the present."},
+  "depth_score": {"score": 1, "reason": "It gives the core distinction and the sage's reading of Romans 5 in brief, but little further reasoning."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active, with one idea to each."},
+  "no_ai_tells": {"score": 2, "reason": "There is no stock assistant phrasing or list formatting."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 6, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Aphrahat Dem. XXII.1 (npnf213 lines 27994-28630) speaks of death's rule, not wounding or sickness; the record's Hallock Dem. VII locus for the medicine image did not resolve in the vendored text."
+  }
+ ]
+}

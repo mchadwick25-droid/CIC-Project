@@ -1,0 +1,48 @@
+{
+ "item_id": "r2bf4ff9b6698",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "There are no quotations, but 'more a wound than a debt owed' drops the record's 'only', and so goes further than the record in setting aside the debt side of sin."},
+  "contextual_integrity": {"score": 1, "reason": "The healing frame fits Clement's curative Instructor, but it is applied to a question the source does not take up."},
+  "interpretive_fidelity": {"score": 1, "reason": "It lets the reader infer that no sin is beyond healing without saying so or marking it as inference, and the claim that the image is never destroyed rests on a record whose source did not resolve."},
+  "answers_the_question": {"score": 1, "reason": "'That is where our answer rests' points toward an answer, but it never says plainly whether any sin is unforgivable, or deals with the Gospel saying about the Spirit."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We understood' gives one reading of sin as the whole world's, with no sign that the teachers differed."},
+  "natural_and_engaging": {"score": 1, "reason": "The doctor image is the world's own, but the reply is compressed and record-like."},
+  "honest_uncertainty": {"score": 1, "reason": "It gives no plain position and no plain statement of what was open, such as Origen's hope for restoration."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's own convictions and terms."},
+  "conversational_quality": {"score": 1, "reason": "It is short and leaves the visitor to supply the answer."},
+  "general_user_accessibility": {"score": 2, "reason": "'Hamartia' is glossed at once, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's own years."},
+  "depth_score": {"score": 1, "reason": "It gives an outline of sin as a wound and God as healer, but none of the tradition's reasoning on whether any sin is beyond forgiveness."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and clear."},
+  "no_ai_tells": {"score": 1, "reason": "'That is where our answer rests' is a tidy summary close that stands in for an actual answer."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "That is where our answer rests.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Question: 'Is there a sin that God will never forgive?' The reply never states yes or no."
+  },
+  {
+   "answer_words": "more a wound than a debt owed or a law broken",
+   "source_words": "more a wound than only a debt owed or a law broken",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.hamartia plain_meaning and use_note.means; its translational sense says 'The penalty of death was real'."
+  },
+  {
+   "answer_words": "Sin can damage the image of God in a person, but it can never destroy it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "This rests only on the project record alx.term.eikon; its Athanasius De Incarnatione 3-5 source is unresolved, and the Stromateis II.19 passage shown (anf02 33981-34099) does not say it."
+  }
+ ]
+}

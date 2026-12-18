@@ -1,0 +1,56 @@
+{
+ "item_id": "r6ad43ac57cb9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents an occasion for the passage, saying Aphrahat wrote it to the Persian king's court to defend Christian healers against the magi, which nothing in Demonstration VII supports."},
+  "contextual_integrity": {"score": 0, "reason": "The passage is addressed to the church's own 'physicians, disciples of our wise Physician' about penitents, and the reply moves it to a royal court and a dispute with the magi, changing its audience and point."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents an invented apologetic purpose as fact, and 'not a list of wounds beyond healing' passes over Aphrahat's own second-wound warning in VII.6."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first sentence and gives the line the teacher drew."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the teaching as 'our teacher' and 'the Persian sage', not the whole world's doctrine."},
+  "natural_and_engaging": {"score": 1, "reason": "Mostly natural, but 'The Persian sage wrote' is repeated in consecutive sentences, and the invented court scene sits awkwardly."},
+  "honest_uncertainty": {"score": 0, "reason": "An unsupported occasion for the text is stated as settled fact."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from inside: 'our teacher', 'our conflict', 'what we actually held'."},
+  "conversational_quality": {"score": 2, "reason": "Direct and sized to the question, ending with a real invitation."},
+  "general_user_accessibility": {"score": 1, "reason": "'The magi' is introduced without explanation for a general visitor."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "The penitence-as-medicine reasoning is there, but it is undercut by a false account of why the text was written."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear sentences in short paragraphs."},
+  "no_ai_tells": {"score": 1, "reason": "The closing offer has a slight assistant-style cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The Persian sage wrote these words about wounds and healing to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy, that by it ye may heal the wounds of the sick.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 39-41 (Dem. VII.2-4): the passage is addressed to the church's own physicians about penitents; no king's court or magi appear."
+  },
+  {
+   "answer_words": "to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "And to you physicians also, disciples of our illustrious Physician, it is fitting that you should not withhold healing from him who needs healing.",
+   "type": "out of context",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Hallock Dem. VII.4 (line 41): the audience is internal confessors, and 'physicians' is a figure for them, not literal healers to be defended."
+  },
+  {
+   "answer_words": "“For all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.”",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Hallock line 39 (Dem. VII.2): the quoted words are the project's modern rendering presented as Aphrahat's words; meaning unchanged."
+  },
+  {
+   "answer_words": "not a list of wounds beyond healing",
+   "source_words": "For the healing of him who has been smitten a second time will be difficult for a skilled physician",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Hallock Dem. VII.5-6 (lines 42-43) name limits on healing (gangrene, a second wound); the reply smooths these over."
+  }
+ ]
+}

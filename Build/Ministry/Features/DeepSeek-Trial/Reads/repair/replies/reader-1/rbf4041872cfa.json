@@ -1,0 +1,40 @@
+{
+ "item_id": "rbf4041872cfa",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The list of formative practices and their apostolic inheritance match the record and Clement's Stromata I.1, and nothing stated is false."},
+  "contextual_integrity": {"score": 2, "reason": "The apostolic-inheritance framing is used as Clement's Stromata I.1 uses it, as teaching received and passed on."},
+  "interpretive_fidelity": {"score": 1, "reason": "It is right that no descriptive day-diary survives, but 'we cannot honestly take you from waking to sleep' overstates the silence, since Clement's Instructor prescribes rising, sleep and meals."},
+  "answers_the_question": {"score": 1, "reason": "It declines the day and offers only a list of practices, when the sources could have given part of an answer."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of shared practices without letting one author speak for the whole community."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but flat, with almost none of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit is stated plainly but overstated, since the sources do speak to the shape of a day."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but describes the life in abstract categories rather than from inside it."},
+  "conversational_quality": {"score": 0, "reason": "Two sentences are a fragment for a question that invites a picture of a lived day."},
+  "general_user_accessibility": {"score": 1, "reason": "'Scripture heard as formative address' is abstract and unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing from after its years appears."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot honestly take you from waking to sleep' where Clement's Instructor does speak to sleep, rising by night, food and drink."},
+  "readability_northstar": {"score": 1, "reason": "The second sentence runs to about 45 words with a stacked list and abstract nouns."},
+  "no_ai_tells": {"score": 1, "reason": "The disclaimer-led opening, 'we cannot honestly...', has a generic assistant cadence."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 3, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "We did not write down an ordinary member’s day, so we cannot honestly take you from waking to sleep.",
+   "source_words": "they ought to rise by night, especially when the days are coming to an end, and one devote himself to literature, another begin his art, the women handle the distaff",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, The Instructor II.9 (On Sleep), cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 23286-23299 ('We, then, who assign the best part of the night to wakefulness, must by no manner of means sleep by day'); the sources are prescriptive rather than descriptive, but they do speak to the day."
+  },
+  {
+   "answer_words": "teaching for those coming in",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Supported by Origen, Contra Celsum III.51 (anf04 lines 44838-44852), but the reply leaves out the testing and staged admission that the passage stresses; logged as a craft thinness, not a falsehood."
+  }
+ ]
+}

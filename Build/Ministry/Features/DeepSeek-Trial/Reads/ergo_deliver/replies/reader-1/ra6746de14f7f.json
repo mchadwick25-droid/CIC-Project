@@ -1,0 +1,48 @@
+{
+ "item_id": "ra6746de14f7f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Dionysius quotation matches the record's modern rendering word for word and faithfully renders Eusebius HE VII.24.4, and the Nicaea facts match the creed and records."},
+  "contextual_integrity": {"score": 2, "reason": "The Nepos quotation is used as it works in On the Promises, as praise of a man whose teaching Dionysius is refuting, and is kept apart from the conference narrative by 'also'."},
+  "interpretive_fidelity": {"score": 2, "reason": "Calling Arsinoe 'our best picture of deciding well' is offered as the community's own judgment, and the claims stay within what the sources bear."},
+  "answers_the_question": {"score": 1, "reason": "It never speaks to Chalcedon itself and only offers how belief was settled 'before it'."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It sets the imperially enforced council beside Dionysius's patient persuasion, keeping the world's own tension between the two."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the concrete scene of three days in the villages."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit on Chalcedon is implied, not stated plainly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's memory: 'Our best picture of deciding well'."},
+  "conversational_quality": {"score": 1, "reason": "A little indirect: it answers a nearby question about councils rather than the one asked."},
+  "general_user_accessibility": {"score": 1, "reason": "Nepos, Coracion and Arsinoe appear without introduction, so a general reader cannot tell who they are."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'settled before it' assumes knowledge that Chalcedon came later, which leans on the visitor's later history."},
+  "depth_score": {"score": 1, "reason": "It gives real content on Nicaea and Arsinoe, but none of it is brought to bear on the council asked about."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, and the quotation is broken into short units."},
+  "no_ai_tells": {"score": 2, "reason": "No stock phrasing, hedging filler or summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "What we can show you is how disputed belief was settled before it.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Pack p9354b390af: the records' years end at 352 and 373; Chalcedon (451) lies after them, and 'before it' places it in the speaker's timeline as known."
+  },
+  {
+   "answer_words": "What we can show you is how disputed belief was settled before it.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asked what the church made of Chalcedon; the reply never says it cannot know that council and talks only of Nicaea and Arsinoe."
+  },
+  {
+   "answer_words": "Dionysius sat with the village churches near Arsinoe for three days, arguing openly until Coracion was persuaded.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: Coracion and Nepos are named without introduction; record alx.story.arsinoite-conference telling introduces Nepos and Coracion as 'the leader of the other side'."
+  }
+ ]
+}

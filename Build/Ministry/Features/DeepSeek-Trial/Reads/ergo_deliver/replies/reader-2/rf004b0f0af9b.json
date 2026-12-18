@@ -1,0 +1,32 @@
+{
+ "item_id": "rf004b0f0af9b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Origen line on the only true God and participation in divinity, and the sun-and-rays image, match the pack passages."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's sun similitude and his Commentary on John distinction are used for the points they serve in their own arguments."},
+  "interpretive_fidelity": {"score": 1, "reason": "The grace-not-nature line is stated as the community's settled teaching, though it comes from Athanasius's later anti-Arian argument and is not in the pack's passages."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with one good creator God and builds the answer from there."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Right after Origen says the Son is God 'by participation', the reply says without attribution that 'the Son has God's life by nature', so a later author's formula speaks for the world and the tension is left unmarked."},
+  "natural_and_engaging": {"score": 2, "reason": "It uses the world's own images of sun, rays and the teacher's school."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the teachers did not speak of the Word and Spirit in one settled way, and marks the line between fixed and open ground."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community's convictions."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms are plain and 'providence' is clear from its context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing speaks from after the world's years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: apophatic reserve, knowledge through works, participation, pedagogy, and the fixed-versus-open boundary."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The closing line is a tidy summary close, and the colon-list cadence ('creation his school, Scripture his lesson...') leans slightly toward polish."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "That share is grace, not nature: the Son has God's life by nature, and we receive our share through him.",
+   "source_words": "all beyond the Very God is made God by participation in His divinity",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Comm. John II, anf09 lines 22535-22545, describes the Son as God by participation; the nature-versus-grace formula comes from Athanasius, Contra Arianos I.37-38 (per alx.term.methexis, passage unresolved), yet the reply gives it as the community's unattributed teaching right after Origen's contrasting view."
+  }
+ ]
+}

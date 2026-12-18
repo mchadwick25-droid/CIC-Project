@@ -1,0 +1,48 @@
+{
+ "item_id": "r50fdf436f3f2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The sun-and-rays image, Origen's 'only true God' and participation line, and Athanasius's 'made man that we might be made God' are all rendered faithfully to the pack passages, with no quotation marks misused."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's sun similitude and his Commentary on John distinction are used for the same point they serve in their own argument."},
+  "interpretive_fidelity": {"score": 1, "reason": "The plague passage is turned into a theological claim that 'God was present in' the nurses, which the Dionysius letter does not state, and the death paragraph leans on a record rather than any shown passage."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with God as one, creator, good, beyond image yet knowable."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Origen and Athanasius separately and says the teachers did not state the mystery in one agreed form."},
+  "natural_and_engaging": {"score": 2, "reason": "It speaks with the world's own images of sun, school and physician."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the teachers differed on the Word and Spirit and that particular griefs were not explained."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community's convictions and practice."},
+  "conversational_quality": {"score": 1, "reason": "The final paragraph on thanatos drifts from the question about God's character and lengthens the reply."},
+  "general_user_accessibility": {"score": 1, "reason": "'Thanatos' is dropped in untranslated before its meaning is given, and 'providence' is not explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing speaks from after the world's years or from outside its tradition."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: apophatic reserve with knowledge through works, participation, the nature-grace line, and pedagogy."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active, one idea to a paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as a speaker of this world with no stock assistant phrasing or summary close."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 11},
+ "errors": [
+  {
+   "answer_words": "we said God was present in the brothers and sisters who stayed with the plague-sick",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VII.22 (npnf201 lines 41021-41147) gives Dionysius's account of the plague; the shown passage does not frame the nurses as God's presence, a framing that comes from the project record alx.dw.suffering."
+  },
+  {
+   "answer_words": "In suffering, Origen said God's hand is a physician's, never injuring sufferers but working their good.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Cited source Philocalia XXVII did not resolve in the vendored text (source_passages_unresolved); the attribution rests on the project record only."
+  },
+  {
+   "answer_words": "We did not picture death chiefly as a penalty imposed from outside by a judge.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "De Incarnatione 3-8 (cited by alx.term.thanatos) did not resolve in the pack; Athanasius there also speaks of the threatened sentence of death for transgression, so the negation may overstate."
+  }
+ ]
+}

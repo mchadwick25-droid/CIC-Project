@@ -1,0 +1,56 @@
+{
+ "item_id": "r97716002c28e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (no talk of guilt at birth, a fall each soul ratifies, Origen's descent held as inquiry) match the project record, with nothing in the Clement passage contradicting them."},
+  "contextual_integrity": {"score": 1, "reason": "The only resolved source, Clement's Instructor I.1, presents the Word as healing the passions in a teaching frame; it is not about the fall, so leaning on it for a fall-as-wound account is slightly loose."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing claim that doctor imagery 'outweighed' the courtroom's is a comparative judgment no source passage makes, and it is not marked as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "It opens with a direct 'No' and a one-line answer to the visitor's question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It separates Origen's speculation from the common teaching, but the flat 'we did not speak of guilt at birth' covers the whole world without noting Origen's talk of a defilement at birth tied to infant baptism."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct in outline but clipped, and 'also' and 'that fall' point back to something the reply never said, so it reads like a trimmed summary."},
+  "honest_uncertainty": {"score": 1, "reason": "Origen's inquiry is marked as open, but the opening 'No' is stated with more finality than the world's own mixed witness bears."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' and 'our teachers', but the last line describes the world's imagery from outside rather than using it."},
+  "conversational_quality": {"score": 1, "reason": "It is direct but close to a fragment for a deep question, with the middle step (what the fall is) missing."},
+  "general_user_accessibility": {"score": 1, "reason": "'That fall' and 'the soul's own descent' are used without explanation, so an ordinary reader cannot tell what fall or descent is meant."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or names anything after the Representative's years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline (universal wound, personal ratification, medical rather than legal frame) but none of the tradition's own texts or reasoning."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are short, but abstract phrasing ('inherited in its effects', 'the doctor's imagery outweighed the courtroom's') and a missing referent make it harder for a B2 reader."},
+  "no_ai_tells": {"score": 1, "reason": "The neat antithetical close ('the doctor's imagery outweighed the courtroom's') reads as a tidy summary line rather than the speaker's own voice."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Our teachers also said each soul makes that fall its own in its living.",
+   "source_words": "",
+   "type": "other: dangling reference; 'also' and 'that fall' refer to a fall the reply never introduced",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text: the first paragraph mentions only guilt at birth, never a fall; compare record alx.dw.original-sin text, which first says 'Adam's fall cast its shadow over every soul'."
+  },
+  {
+   "answer_words": "No. We did not speak of guilt at birth.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source passage speaks to this; the record's not_for notes infant baptism, and Origen (whose passage did not resolve) is known to tie infant baptism to defilement present from birth, so the flat world-wide 'No' overstates how settled this was."
+  },
+  {
+   "answer_words": "the doctor's imagery outweighed the courtroom's",
+   "source_words": "being at once curative and preceptive, following in His own steps, He makes what had been prescribed the subject of persuasion, promising the cure of the passions within us",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, The Instructor I.1 (anf02 lines 18661-18731) shows the Word as curative but makes no comparison with judicial imagery and does not discuss the fall."
+  },
+  {
+   "answer_words": "Origen wondered about the soul’s own descent, but as open inquiry, not doctrine.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The Origen De Principiis passage is listed as unresolved in the pack; the claim rests only on the project record, so it cannot be checked against a source."
+  }
+ ]
+}

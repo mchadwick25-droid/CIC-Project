@@ -1,0 +1,40 @@
+{
+ "item_id": "r3c746b34e0d8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The famine scene matches Palladius ch. XL (Ephrem nursing the famine-stricken in the porticoes) and the rest matches the records, but singing is given as covenant service without the records' caution that only later accounts report it."},
+  "contextual_integrity": {"score": 2, "reason": "The famine is kept in its setting as an exceptional year at the end of Ephrem's life, as Palladius tells it."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks its own limits clearly: 'That tells you what formed a day, rather than how its working hours were divided.'"},
+  "answers_the_question": {"score": 1, "reason": "It gives the shape of a covenant member's life and says plainly that no ordinary day was recorded, so it answers only part of what was asked."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our teacher' leaves Aphrahat unnamed, and the vowed covenant comes first as the model of 'someone in your community'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with the house raised on Christ and the famine porches as concrete images."},
+  "honest_uncertainty": {"score": 1, "reason": "The gaps for ordinary people, enslaved people and the famine's organization are named plainly, but the singing is given as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'our covenanted' and 'our teacher'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well to an open question in three paragraphs."},
+  "general_user_accessibility": {"score": 1, "reason": "'Our covenanted' and 'the one Gospel' are used without explanation for an ordinary visitor."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it draws on later knowledge or the present."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own image of the house built on faith, the covenant pattern and a remembered scene, each with its limits."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active, with one idea to each paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as this world's speaker, with no stock assistant phrasing."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "the service was the fast, the watch, the vigil and the singing",
+   "source_words": "Their singing in the churches is reported only by later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "record syr.limit.f5-women-own-words, divergence_note and why_sources_cannot_answer"
+  },
+  {
+   "answer_words": "we are not told how the work was organized",
+   "source_words": "and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants",
+   "type": "other: slight understatement; Palladius does give some detail of the work (beds in partitioned porticoes, burial, daily provision from entrusted funds)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Palladius, Lausiac History ch. XL.3, cic/texts/palladius_lausiac-history_clarke1918.txt line 471"
+  }
+ ]
+}

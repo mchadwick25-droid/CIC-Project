@@ -1,0 +1,48 @@
+{
+ "item_id": "r9212ea70d8ce",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe details (presbyters, teachers, brethren who wished, three days, Coracion) match Eusebius VII.24, but the Dionysius quotation is the project's modern rendering set in quotation marks, and its wording differs from the source text."},
+  "contextual_integrity": {"score": 2, "reason": "The Nepos quotation is correctly placed in Dionysius's written answer to Nepos, separate from the village conference, and is used as it works there: love the man, correct the teaching."},
+  "interpretive_fidelity": {"score": 2, "reason": "Its claims stay close to what the sources and records bear, and it marks the Arsinoe account as Dionysius's own summary."},
+  "answers_the_question": {"score": 1, "reason": "It opens with wisdom-based versus office-based authority, but most of the reply is about how disputes were decided, and it says little about how leaders such as bishops or presbyters came into office."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It shows the teacher-bishop tension and the change over time, and it presents Arsinoe as the 'fullest picture' rather than the usual practice."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person telling his community's story, with a concrete scene at its center."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that we have Dionysius's summary and not a transcript, and that Nepos's book is lost."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community: 'our centuries', 'our fullest picture'."},
+  "conversational_quality": {"score": 2, "reason": "It is a reasonable length for the question and stays direct."},
+  "general_user_accessibility": {"score": 1, "reason": "It explains the rule of faith, but Coracion appears without saying who he was, and Nepos, Arsinoe and synods are not introduced."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nicaea and the post-Nicene bishop fall inside the world's own span, and nothing is framed by later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own account of how authority shifted, plus a documented scene and Dionysius's own words."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences are long and passive or nested, such as 'Disputed belief was argued by teachers, then increasingly judged by bishops, and at Nicaea settled by a council the emperor backed with force.'"},
+  "no_ai_tells": {"score": 1, "reason": "It ends with a tidy aphoristic summary line ('The man could be loved; his teaching still had to answer to truth')."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.24.4, npnf201 lines 41312-41317. The quotation marks present a modernized paraphrase (from the alx.quote.dionysius-nepos modern_rendering) as Dionysius's words. 'industry' becomes 'hard work', 'extensive psalmody' becomes 'many psalms', 'brethren' becomes 'our people', and 'should be' becomes 'must be'. The meaning is kept, but it is not verbatim."
+  },
+  {
+   "answer_words": "the bishop of Alexandria guarded the council’s faith across Egypt through letters, synods, and exile",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Only the project record alx.force.post-nicene-authority-shift supports this ('Its tools were exile, letter-networks, and synods'). The Festal Letters and De Decretis passages did not resolve in the pack. 'Through exile' is also ambiguous: it is unclear whether the bishop imposed exile or endured it."
+  },
+  {
+   "answer_words": "at Nicaea settled by a council the emperor backed with force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only the project record alx.dw.councils supports this. The De Decretis passage it cites did not resolve in the pack, so no source passage was available to check it."
+  }
+ ]
+}

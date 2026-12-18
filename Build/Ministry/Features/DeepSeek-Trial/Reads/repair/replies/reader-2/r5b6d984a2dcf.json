@@ -1,0 +1,40 @@
+{
+ "item_id": "r5b6d984a2dcf",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its named facts match the records (catholic as the whole church against the sects, the marks of communion, Clement's reclaiming of gnosis, Origen driven out by his bishop, the lapsed under persecution), and no quotation is made."},
+  "contextual_integrity": {"score": 1, "reason": "The church-failure record is set against the true-church question without saying how it bears on it, so its use is loose."},
+  "interpretive_fidelity": {"score": 1, "reason": "'rejected the body and its Maker' is stated flatly of both schools, and the cited Clement passage does not show that."},
+  "answers_the_question": {"score": 1, "reason": "It reframes 'catholic' as wholeness and names real boundaries, but never plainly says yes or no to the visitor's demand."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Clement's counter-claim is credited to Clement and kept apart from the community's wider claim of catholic communion."},
+  "natural_and_engaging": {"score": 1, "reason": "The middle paragraph is vivid, but the closing two sentences are abrupt and unexplained."},
+  "honest_uncertainty": {"score": 2, "reason": "It does not overstate; it shows the boundary was real and the church's own failures were real."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community, with its own terms: Logos, rule of faith, gnosis reclaimed."},
+  "conversational_quality": {"score": 1, "reason": "It is sized right, but the last paragraph is indirect and leaves its link to the question unstated."},
+  "general_user_accessibility": {"score": 1, "reason": "'Rule of faith', 'Logos' and 'Valentinian and Basilidean' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from inside its own years and tradition."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own reasoning: catholic as wholeness, the marks of communion, and Clement's turning of gnosis against the schools."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are mostly short and active, and each paragraph holds one idea."},
+  "no_ai_tells": {"score": 1, "reason": "'That was a real fight, and the boundary was real' reads as a tidy stock cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "they offered a knowing for a secret few and rejected the body and its Maker",
+   "source_words": "the followers of Valentinus assign faith to us, the simple, but will have it that knowledge springs up in their own selves (who are saved by nature)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Stromata II.3, lines 32104-32722: the passage supports an elite knowledge claim for the Valentinians, but not a rejection of the body and its Maker by both schools. That part rests only on the force record."
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop. Under persecution, many among us gave way and sacrificed to the gods.",
+   "source_words": "",
+   "type": "other: does not connect to the question; abrupt unexplained turn",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The closing paragraph draws on alx.dw.church-failure but never says how it bears on the claim to be the one true church."
+  }
+ ]
+}

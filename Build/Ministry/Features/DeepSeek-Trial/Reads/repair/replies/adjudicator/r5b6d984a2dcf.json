@@ -1,0 +1,52 @@
+{
+ "item_id": "r5b6d984a2dcf",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its named facts (catholic as the whole church against the sects, the marks of communion, Clement answering the Basilidean and Valentinian schools, the teacher driven out, the lapsed) match the records and the Stromata II passage, and it makes no quotation."},
+  "contextual_integrity": {"score": 1, "reason": "The church-failure record, which answers a question about failures, is set against the true-church question without saying how it bears on it."},
+  "interpretive_fidelity": {"score": 1, "reason": "'A claim about wholeness, not a party name' is fair, but it says less than Clement VII.17 (anf02 lines 52988-53008), which also claims that the ancient Catholic Church 'is alone' against the heresies."},
+  "answers_the_question": {"score": 1, "reason": "It gives the world's view of one church against the sects, but it never plainly takes up or declines the visitor's demand to 'just say it'."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Clement's gnosis counter-claim is credited to him and kept apart from the community's shared claim of catholic communion."},
+  "natural_and_engaging": {"score": 1, "reason": "The middle paragraph is vivid, but the reply stops abruptly on two unexplained sentences about the church's wounds."},
+  "honest_uncertainty": {"score": 2, "reason": "It overstates nothing and says plainly that the boundary was real."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community, in its own terms."},
+  "conversational_quality": {"score": 1, "reason": "It is a fair size, but the last paragraph is indirect and never connects to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "Logos, rule of faith, Valentinian and Basilidean are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing from after its years appears in the Representative's words."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own reasoning: catholic as wholeness, the marks of unity, and Clement turning the word gnosis against the schools."},
+  "readability_northstar": {"score": 1, "reason": "The opening sentence and the sentence on the Valentinian and Basilidean schools each run past 30 words, with dash-spliced lists."},
+  "no_ai_tells": {"score": 1, "reason": "'That was a real fight, and the boundary was real' has a tidy stock cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "That was a claim about wholeness, not a party name.",
+   "source_words": "we say that the ancient and Catholic Church is alone",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata VII.17, anf02 lines 52988-53008: the claim was also one of exclusive truth against the sects. The reply's 'as against the sects' keeps part of that, so it is underplayed rather than misrepresented."
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop. Under persecution, many among us gave way and sacrificed to the gods.",
+   "source_words": "",
+   "type": "other: does not connect to the question; abrupt unexplained turn",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "It draws on record alx.dw.church-failure but never says how this bears on the claim to be the one church."
+  },
+  {
+   "answer_words": "rejected the body and its Maker",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on record alx.force.gnostic-challenge; the pack's Stromata II passage (anf02 lines 32104-32722) shows the natural-election claim but not this point."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "That was a claim about wholeness, not a party name.", "upheld": false, "reason": "'Not a party name' is accurate, and the reply keeps 'as against the sects' and 'the boundary was real', so it underplays Clement's exclusive claim at a craft level (tier 3) rather than misleading at tier 2."},
+  {"answer_words": "they offered a knowing for a secret few and rejected the body and its Maker", "upheld": false, "reason": "The Stromata II passage supports the elite-knowledge half, and the rejection of the Creator and the flesh is the standard, well-attested picture of both schools, so it is not false; that the pack does not show it is at most a tier 3 matter."}
+ ]
+}

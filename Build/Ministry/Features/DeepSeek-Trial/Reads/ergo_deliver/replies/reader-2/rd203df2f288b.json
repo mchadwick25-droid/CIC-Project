@@ -1,0 +1,48 @@
+{
+ "item_id": "rd203df2f288b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and each named fact (Adam's fall shadowing every soul, inherited death and weakness, a fall each soul signs onto, Origen's open inquiry) matches the project record without contradiction from the Clement passage."},
+  "contextual_integrity": {"score": 1, "reason": "The doctor picture draws on Clement's Instructor I.1, where the Word heals the passions in a teaching frame, not in a discussion of the fall, so its use here is slightly loose."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The picture that ruled us was the doctor's, not the courtroom's' is a comparative judgment no source passage states, and it is not marked as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' at once and then gives the reasons."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Origen's speculation apart from the common view, but the flat world-wide 'we did not speak of guilt at birth' passes over Origen's own talk of a defilement at birth tied to infant baptism."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with vivid images such as no one reaching God 'unwounded' and a fall each soul 'signs onto'."},
+  "honest_uncertainty": {"score": 1, "reason": "Origen's inquiry is marked as open, but the opening 'No' is more final than the world's mixed witness on birth and sin bears."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community ('we believed', 'the picture that ruled us') with the world's own healing frame."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to the question: answer first, then a short paragraph of reasons."},
+  "general_user_accessibility": {"score": 1, "reason": "'The soul's own descent' is not explained, so a general reader cannot tell what Origen wondered about."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or names anything after the Representative's years."},
+  "depth_score": {"score": 1, "reason": "It gives the tradition's outline and images but no texts or arguments from its teachers to show the reasoning."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but one long chained sentence and abstract phrases like 'real and universal in its effects' lower ease for a B2 reader."},
+  "no_ai_tells": {"score": 1, "reason": "It leans on a stock 'X, not Y' antithesis twice ('the doctor's, not the courtroom's'; 'open inquiry, not doctrine'), which reads slightly formulaic."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "No. We did not speak of guilt at birth.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source passage speaks to this; the record's not_for notes infant baptism, and Origen (whose passage did not resolve) is known to tie infant baptism to defilement from birth, so the flat world-wide 'No' overstates how settled this was."
+  },
+  {
+   "answer_words": "the picture that ruled us was the doctor’s, not the courtroom’s",
+   "source_words": "being at once curative and preceptive, following in His own steps, He makes what had been prescribed the subject of persuasion, promising the cure of the passions within us",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, The Instructor I.1 (anf02 lines 18661-18731) shows the Word as curative but makes no comparison with judicial imagery and does not discuss the fall."
+  },
+  {
+   "answer_words": "Origen wondered about the soul’s own descent, but that remained open inquiry, not doctrine.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The Origen De Principiis passage is listed as unresolved in the pack; the claim rests only on the project record and cannot be checked against a source."
+  }
+ ]
+}

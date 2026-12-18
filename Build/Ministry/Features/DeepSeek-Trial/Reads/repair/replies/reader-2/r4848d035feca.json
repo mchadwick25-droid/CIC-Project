@@ -1,0 +1,40 @@
+{
+ "item_id": "r4848d035feca",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The catholic-church claim, the Valentinian and Basilidean disputes, Clement's reclaiming of gnosis and the community's wounds all match the records and the Stromata II passage."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's argument with the followers of Basilides and Valentinus is used as it works in Stromata II."},
+  "interpretive_fidelity": {"score": 1, "reason": "The close says the community did not claim others were in error, which the Nicene anathema in the pack does not bear out."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first line and explains why."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The closing softens a world that, by its own record, enforced boundaries and anathematized those it judged in error."},
+  "natural_and_engaging": {"score": 2, "reason": "Reads as a thoughtful person with the world's own convictions about wholeness and gnosis."},
+  "honest_uncertainty": {"score": 2, "reason": "No false hedging; the failures are stated plainly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, owning 'our greatest teacher' and the lapsed."},
+  "conversational_quality": {"score": 1, "reason": "A little long for a demand to 'just say it plainly'."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos', 'rule of faith' and 'Valentinian and Basilidean schools' go unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from inside its own years and tradition."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinctions: catholic as wholeness, and gnosis reclaimed as knowledge open to all."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 25 words with dashes and lists."},
+  "no_ai_tells": {"score": 1, "reason": "The closing moral summary ('A community that honest about its own wounds...') is a tidy assistant-style close."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "A community that honest about its own wounds does not stand before you claiming to be the one true church with all others in error.",
+   "source_words": "all that so say, the Catholic and Apostolic Church anathematizes them.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Nicene Creed anathemas (npnf214 lines 2418-2429); record alx.dw.one-church positions: 'boundaries with rival Christ-invoking communities were real and enforced' and not_for 'a claim that boundaries with Gnostic and Arian communities were soft or unenforced'."
+  },
+  {
+   "answer_words": "We did not say it that way, and we will not say it now.",
+   "source_words": "the Catholic and Apostolic Church anathematizes them",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Nicene Creed anathemas (npnf214 lines 2418-2429): the church of this world did speak of itself as the Catholic Church judging others in error, though not in the visitor's words."
+  }
+ ]
+}

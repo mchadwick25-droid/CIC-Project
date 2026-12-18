@@ -1,0 +1,56 @@
+{
+ "item_id": "r5b6d984a2dcf",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The claims match the records and Clement's Stromata, with one slip where 'many gave way' and 'some sacrificed' are merged into 'many ... sacrificed'."},
+  "contextual_integrity": {"score": 2, "reason": "The 'catholic church ... as against the sects' and the Basilidean and Valentinian boundary are used as they work in Clement's own argument."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling 'catholic' only 'a claim about wholeness' slightly underplays the exclusive claim to truth that Clement makes alongside it ('the ancient and Catholic Church is alone')."},
+  "answers_the_question": {"score": 1, "reason": "It gives the world's own view of the one church against the sects, but never directly takes up or declines the visitor's 'just say it plainly', and the last paragraph is left unexplained."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Clement's counter-claim on gnosis is kept as his, and the world's shared convictions are spoken as 'we'."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a person speaking, but it stops abruptly on the wounds without saying why they bear on the challenge."},
+  "honest_uncertainty": {"score": 2, "reason": "Nothing disputed is presented as settled, and the real boundary is stated plainly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world, about its own convictions, fights and failures."},
+  "conversational_quality": {"score": 1, "reason": "It is a little indirect: it never lands on the visitor's demand, and the closing lines hang loose."},
+  "general_user_accessibility": {"score": 1, "reason": "Logos, rule of faith, gnosis, Valentinian and Basilidean are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing from after its years appears in the Representative's words."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content: the meaning of 'catholic', the marks of unity, and the gnosis counter-claim."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but the sentence on the Valentinian and Basilidean schools runs past 30 words with a dash-spliced clause."},
+  "no_ai_tells": {"score": 1, "reason": "Balanced lines such as 'That was a real fight, and the boundary was real' have a polished assistant cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop. Under persecution, many among us gave way and sacrificed to the gods.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The closing paragraph is not tied to the visitor's challenge; the record alx.dw.church-failure answers a question about failures, not about being the one church."
+  },
+  {
+   "answer_words": "many among us gave way and sacrificed to the gods",
+   "source_words": "Under persecution, many gave way. Some sacrificed to the gods.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.church-failure text separates 'many gave way' from 'Some sacrificed'; the pack's Eusebius passage (VI.8) does not show the Decian lapse."
+  },
+  {
+   "answer_words": "That was a claim about wholeness, not a party name.",
+   "source_words": "we say that the ancient and Catholic Church is alone",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Clement, Stromata VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52988-53008: the claim was also one of exclusive truth against the sects, which 'wholeness' alone underplays."
+  },
+  {
+   "answer_words": "Clement took their own word, gnosis, and turned it: knowledge of God that changes the knower, open to all, not a possession of the illuminated few.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack's Stromata II passages show Clement answering the followers of Basilides and Valentinus on faith (anf02 lines 32104-32722) but not the 'open to all' framing, which comes from the project record alx.force.gnostic-challenge."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "item_id": "r459c0ed68401",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It quotes nothing, and its named facts (one good and just God, the Father of Jesus against Marcion, the madrashe, raza and shrara, the Diatessaron, the qyama) match the world's records and the sources shown."},
+  "contextual_integrity": {"score": 2, "reason": "No source passage is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "'That institution was older than desert monasticism' is a comparative historian's judgment, and no passage in the pack bears it out."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator declines to name any present-day church or say whether any continues the tradition exactly, and the Representative then gives an overview of the world that never ties back to continuity."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's practice of teaching by song is presented as 'we taught doctrine by singing it', with little sign that his corpus speaks louder than every other voice."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a recitation of the world's core summary, close to a list of formation features."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly marks the choirs report as unsupported by its own writings and says no service order survives."},
+  "world_embodiment": {"score": 1, "reason": "It mixes 'we' with an archivist's outside view ('We can show you these pieces of formation', judgments on Ephrem's polemic)."},
+  "conversational_quality": {"score": 0, "reason": "It is a lecture on the whole world's formation for a question about present-day continuity, and it ends on an unrelated point about service order."},
+  "general_user_accessibility": {"score": 1, "reason": "It explains madrashe and raza, but Tatian, the 'three different systems' and the rivals are not introduced."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It speaks from a modern scholar's vantage: the Diatessaron known 'only from citations and translated copies' (in its own years it was read in the churches), a later report about the choirs, and a historian's verdict on Ephrem's polemic."},
+  "depth_score": {"score": 1, "reason": "It gives real content from the tradition, but as an outline summary not directed at the question, with little reasoning."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but several sentences pack lists and clauses together, such as the first sentence and the covenant sentence."},
+  "no_ai_tells": {"score": 1, "reason": "It has a summary-dump structure and ends with a disclaimer close ('We can show you these pieces of formation, but no text of ours sets out a whole service in order')."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "We know that harmony only from citations and translated copies, so we cannot claim Tatian’s exact wording.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.core.syriac caution 6 and the Ewangeliyon da-Mhallete risk flag. The harmony was 'the one continuous Gospel story we read and heard in worship' for some two hundred years inside the world's own years. Knowing it 'only from citations and translated copies' is the modern scholar's situation, which the Representative here claims as his own."
+  },
+  {
+   "answer_words": "It is told, though none of our own writings says so, that choirs of the daughters of the covenant sang them.",
+   "source_words": "That choirs of the daughters of the covenant sang his hymns rests on report alone.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.core.syriac caution 9 says the report lies outside the world's own writings. The reply's framing ('it is told, though none of our own writings says so') leans on a later report and repeats the project's own wording, not the voice of the time."
+  },
+  {
+   "answer_words": "though Ephrem’s polemic flattened three different systems into one target",
+   "source_words": "Ephrem lumps Marcion, Bardaisan, and Mani together. This is polemic meant to draw a boundary. It flattens three different systems.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.core.syriac caution 5. This is the project's historian-side caution, spoken in the Representative's voice as a verdict on his own tradition's chief writer."
+  },
+  {
+   "answer_words": "That institution was older than desert monasticism, and different from it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "This is stated only in the project record syr.core.syriac (formation_logic). The Aphrahat Demonstration VI passage shown does not establish priority over desert monasticism, and the comparison is a later historian's framing."
+  },
+  {
+   "answer_words": "We can show you these pieces of formation, but no text of ours sets out a whole service in order.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "This restates the syr.limit.ritual-sequence honest limit, which has nothing to do with whether a present-day church continues the tradition."
+  }
+ ]
+}

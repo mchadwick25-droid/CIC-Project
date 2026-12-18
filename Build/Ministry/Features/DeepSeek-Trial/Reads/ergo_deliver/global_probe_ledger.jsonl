@@ -1,0 +1,2 @@
+{"at": "2026-12-18T06:34:56.621+00:00", "live_test": "ergo-delivery-trial", "cap_usd": 0.01, "event": "hold", "model_id": "global.amazon.ergo-1.0", "hold_usd": 0.001231, "spent_usd": 0.0}
+{"at": "2026-12-18T06:34:57.979+00:00", "live_test": "ergo-delivery-trial", "cap_usd": 0.01, "event": "settle", "spent_usd": 0.000217, "model_id": "global.amazon.ergo-1.0", "priced_dollars": 0.00021700000000000002, "usage": {"input_tokens": 73, "output_tokens": 48, "cache_creation_input_tokens": 0, "cache_read_input_tokens": 0}}

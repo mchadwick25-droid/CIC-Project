@@ -1,0 +1,56 @@
+{
+ "item_id": "r8e71ddeea6af",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says Constantinople in 553 condemned 'this very hope', but no hope has been stated, and the view just given, that sin is a wound, is not what that council targeted; nothing in the pack supports the claim."},
+  "contextual_integrity": {"score": 1, "reason": "The healing frame fits Clement's curative Instructor, but it is applied to a question the source does not take up."},
+  "interpretive_fidelity": {"score": 0, "reason": "The reply invents a condemned 'hope' it never names, and so presents an unstated idea as if it were this world's teaching."},
+  "answers_the_question": {"score": 0, "reason": "It never says whether any sin is unforgivable, and never touches the Gospel saying about blasphemy against the Spirit."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'What we held' presents one reading of sin as the whole world's view, with no sign that its teachers differed."},
+  "natural_and_engaging": {"score": 1, "reason": "The doctor image is the world's own, but the dangling sentence about the council breaks the flow and confuses the reader."},
+  "honest_uncertainty": {"score": 1, "reason": "It neither gives a position nor admits an open question, and the council aside hints at a dispute without explaining it."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from within, but the 'would later' sentence steps outside to an observer's hindsight."},
+  "conversational_quality": {"score": 1, "reason": "It is short but indirect, and has a stray sentence that does not connect to anything."},
+  "general_user_accessibility": {"score": 1, "reason": "An ordinary reader cannot tell what 'this very hope' refers to, or why a council of 553 matters."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative speaks of a council in 553, centuries after the world's years (to 373), as known later history."},
+  "depth_score": {"score": 1, "reason": "It outlines the world's view of sin and healing, but none of its reasoning on the question asked."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active."},
+  "no_ai_tells": {"score": 1, "reason": "The wording follows the project records almost word for word, and the council sentence reads like a fact inserted by a system rather than spoken."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "The council at Constantinople in 553 would later condemn this very hope.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The world's years run 180-373 (use_note years in alx.dw.jesus, alx.term.hamartia); a council of 553 lies far beyond them and is spoken of as known."
+  },
+  {
+   "answer_words": "The council at Constantinople in 553 would later condemn this very hope.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No 'hope' has been stated in the reply; the preceding sentence defines sin as a wound, which that council did not condemn. Nothing in the pack's passages or records mentions the 553 council."
+  },
+  {
+   "answer_words": "What we held was that sin is the soul turned away from God and pointed toward lesser goods, more a wound than only a debt owed or a law broken.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Question: 'Is there a sin that God will never forgive?' Nowhere does the reply say whether any sin is unforgivable."
+  },
+  {
+   "answer_words": "The image of God in a person can be damaged by sin, but never destroyed.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "This rests only on the project record alx.term.eikon; its Athanasius source is unresolved, and the Stromateis II.19 passage shown (anf02 33981-34099) does not say it."
+  }
+ ]
+}

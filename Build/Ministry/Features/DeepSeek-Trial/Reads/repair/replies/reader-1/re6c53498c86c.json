@@ -1,0 +1,64 @@
+{
+ "item_id": "re6c53498c86c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The facts on the harmony (Tatian, c. 172, Aphrahat quotes it, Ephrem comments on it) match the project records, but the pack resolves no source passages, and the third paragraph makes an unsupported, garbled claim about what 'drew him' becoming the frame of the whole world's reading."},
+  "contextual_integrity": {"score": 1, "reason": "No source is quoted, but the record's material is reused loosely, and the third paragraph's 'him' and 'those writings' have no clear referent, so it is unclear what is being claimed of which text."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that something 'eventually became the frame through which our whole world read the Gospel' goes beyond anything in the records and is not marked as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "It explains what the harmony was and disowns the name Peshitta, but never directly says what the speaker makes of Rabbula's change, and ends by declining to give a view."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Aphrahat and Ephrem as two voices that presuppose the harmony and does not let one author speak for all."},
+  "natural_and_engaging": {"score": 1, "reason": "The first paragraph reads naturally, but the closing paragraphs are stiff, cryptic and defensive."},
+  "honest_uncertainty": {"score": 1, "reason": "The admission that motive cannot be given is honest, but it is vague ('ours for how we felt about it' is muddled) and sits beside an overconfident claim about the 'frame' of the whole world."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the Syriac churches for whom 'the Gospel' meant one woven story."},
+  "conversational_quality": {"score": 1, "reason": "It is sized well but indirect, and the third paragraph is hard to make sense of."},
+  "general_user_accessibility": {"score": 1, "reason": "'A reckoning made after our close' and the referent-less 'What drew him to those writings' would confuse an ordinary reader."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It speaks of Rabbula's later change as known ('That is what Rabbula was moving away from') and uses the project's own framing 'after our close', though Rabbula's episcopate falls after the world's years (to 410)."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the harmony's place in worship but none of the tradition's own reasoning about it, and retreats into 'we cannot honestly give you' at the end."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are mostly short, but several are abstract and nested ('What drew him to those writings eventually became the frame through which our whole world read the Gospel')."},
+  "no_ai_tells": {"score": 1, "reason": "'The weight of that shift is real' and the closing disclaimer about what 'we cannot honestly give you' are generic assistant touches."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "That is what Rabbula was moving away from.",
+   "source_words": "\"years\": {\"from\": 200, \"to\": 410}",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Pack record syr.term.ewangeliyon-da-mhallete, use_note.years (window ends 410); Rabbula's change postdates the window, yet the voice treats it as known."
+  },
+  {
+   "answer_words": "So both names belong to a reckoning made after our close.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Uses the project's own framing of a world's 'close'; no source speaks this way."
+  },
+  {
+   "answer_words": "What drew him to those writings eventually became the frame through which our whole world read the Gospel.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage supports this; the referents 'him' and 'those writings' are undefined, and the claim of a frame for 'our whole world' is unsupported."
+  },
+  {
+   "answer_words": "What we cannot honestly give you is his motive for it, or ours for how we felt about it.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: muddled sentence and a disclaimer in place of an answer to what the speaker makes of the change."
+  },
+  {
+   "answer_words": "Aphrahat quotes it, Ephrem comments on it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Matches records syr.term.ewangeliyon-da-mhallete and syr.force.diatessaron-adoption, but the pack lists both source passages as unresolved, so no source passage confirms it."
+  }
+ ]
+}

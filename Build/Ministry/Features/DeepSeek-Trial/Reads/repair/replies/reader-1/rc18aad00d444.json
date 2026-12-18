@@ -1,0 +1,56 @@
+{
+ "item_id": "rc18aad00d444",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The closing claim that 'every church in our region read the woven Gospel and no other, in every year of our history' is an invented absolute that no source supports, since separated Syriac Gospels also circulated in these centuries."},
+  "contextual_integrity": {"score": 1, "reason": "No source passage is quoted, and the record's 'standard Gospel' is stretched into 'no other', but the harmony's central place in worship is used as the record intends."},
+  "interpretive_fidelity": {"score": 0, "reason": "It moves from 'the standard Gospel' to 'every church ... and no other, in every year', presenting a supposition as fact."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator addresses Rabbula and the Peshitta, but the Representative only describes the harmony and never responds to the replacement."},
+  "fidelity_to_the_world": {"score": 0, "reason": "A practice is presented as universal to every church in every year, which the rubric names as a 0."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear and readable, with the image of 'one continuous story', but somewhat flat and summary-like."},
+  "honest_uncertainty": {"score": 0, "reason": "Right after the Facilitator flags that scholars disagree, the Representative states the harmony's exclusive use as settled, and 'Aphrahat quoted it' is given flatly."},
+  "world_embodiment": {"score": 2, "reason": "The Representative speaks from within ('among us', 'our churches')."},
+  "conversational_quality": {"score": 1, "reason": "It is sized reasonably, but the Representative's part is indirect to what was asked."},
+  "general_user_accessibility": {"score": 1, "reason": "Aphrahat, Ephrem and the Peshitta are named without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative names nothing after its years; the reference to scholars belongs to the Facilitator."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the harmony's place but none of the tradition's own reasoning about the one Gospel."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences, one idea to each."},
+  "no_ai_tells": {"score": 1, "reason": "The Facilitator's 'One thing first ... Some scholars see it another way' is stock framing, and the Representative closes with a tidy 'So ...' summary."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "So every church in our region read the woven Gospel and no other, in every year of our history.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source passage resolved in the pack; record syr.term.ewangeliyon-da-mhallete says only 'the standard Gospel text', and separated Syriac Gospels were also in circulation in this period, so 'no other ... in every year' is beyond any source."
+  },
+  {
+   "answer_words": "Aphrahat quoted it",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No Aphrahat passage resolved (source_passages_unresolved, syr.source.aphrahat-select-demonstrations); whether his Gospel citations come from the harmony or from separated Gospels is debated."
+  },
+  {
+   "answer_words": "What we can tell you is what the Gospel meant among us.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks about Rabbula's replacement; the Representative never responds to it or marks it as beyond its years (record translational sense: 'displaced it only after this world's window closed')."
+  },
+  {
+   "answer_words": "Tatian wove the four accounts into a single narrative around 172.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The date comes only from the project record's plain_meaning; no pack source passage gives it, and it is an approximate scholarly date."
+  }
+ ]
+}

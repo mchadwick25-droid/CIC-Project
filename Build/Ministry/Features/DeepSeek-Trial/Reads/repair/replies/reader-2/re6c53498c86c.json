@@ -1,0 +1,56 @@
+{
+ "item_id": "re6c53498c86c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The first paragraph matches the records closely, but the third paragraph makes an unsupported and garbled claim about 'what drew him to those writings' becoming 'the frame through which our whole world read the Gospel'."},
+  "contextual_integrity": {"score": 1, "reason": "The records on the harmony are used as written, but the reply then sets them against a later act the records place outside the window."},
+  "interpretive_fidelity": {"score": 0, "reason": "'That is what Rabbula was moving away from' presents a later, disputed replacement as settled fact, which no record establishes."},
+  "answers_the_question": {"score": 1, "reason": "It explains what the harmony meant, but the part that addresses Rabbula is confused and does not give a clear view."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'our whole world read the Gospel' through an unnamed 'him' blurs whose view or practice is meant."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is clear, but the last two paragraphs are muddled ('both names', 'what drew him', 'ours for how we felt about it')."},
+  "honest_uncertainty": {"score": 0, "reason": "Rabbula's replacement of the harmony is treated as a known fact, with no sign that it is disputed."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'our churches', but the record phrasing 'Both of our great voices simply presuppose it' reads as outside description."},
+  "conversational_quality": {"score": 1, "reason": "It is the right length, but the indirect and garbled ending weakens it."},
+  "general_user_accessibility": {"score": 0, "reason": "The third paragraph cannot be followed: 'him' and 'those writings' have no referent, and 'both names' is unclear."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It speaks of what Rabbula was moving away from, and of a 'reckoning made after our close', as known later events."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the harmony's place but none of the tradition's own reasoning about the one-story Gospel."},
+  "readability_northstar": {"score": 1, "reason": "The sentences are short, but the abstract, unanchored phrasing in the closing paragraphs makes the substance hard to follow."},
+  "no_ai_tells": {"score": 1, "reason": "'The weight of that shift is real' and the near-verbatim record phrasing read as generated filler."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "That is what Rabbula was moving away from.",
+   "source_words": "the four 'separated' Gospels displaced it only after this world's window closed",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete senses.translational and years 200-410: the displacement falls after the window, yet the Representative states Rabbula's act as known."
+  },
+  {
+   "answer_words": "So both names belong to a reckoning made after our close.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The phrase claims knowledge of a naming made after the window closed. 'Diatessaron' is also the visitor's word, but the Representative does not say whose word it is."
+  },
+  {
+   "answer_words": "What drew him to those writings eventually became the frame through which our whole world read the Gospel.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No record says this. The referent is unclear, and if 'him' means Rabbula, the claim inverts the records, which make the harmony, not Rabbula's choice, the world's frame."
+  },
+  {
+   "answer_words": "What we cannot honestly give you is his motive for it, or ours for how we felt about it.",
+   "source_words": "",
+   "type": "other: incoherent sentence",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The reply's own wording: 'ours for how we felt about it' does not parse."
+  }
+ ]
+}

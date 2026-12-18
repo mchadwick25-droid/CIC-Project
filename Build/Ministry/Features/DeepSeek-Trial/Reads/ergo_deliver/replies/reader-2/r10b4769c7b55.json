@@ -1,0 +1,40 @@
+{
+ "item_id": "r10b4769c7b55",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It quotes and names nothing, so it has no misquotation or invented fact."},
+  "contextual_integrity": {"score": 2, "reason": "It does not misuse any source."},
+  "interpretive_fidelity": {"score": 2, "reason": "It limits its claim to the writings it can speak from, which is what the evidence can bear."},
+  "answers_the_question": {"score": 1, "reason": "It answers no, directly, but gives nothing of how believers did live or why the picture arises."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It generalizes about 'our life' without showing any of the world's own setting, such as the Persian persecutions."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat, with none of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It frames the answer as the limit of the writings it can speak from, rather than a flat universal denial."},
+  "world_embodiment": {"score": 1, "reason": "Only the 'among us' framing places it inside the world."},
+  "conversational_quality": {"score": 1, "reason": "Two sentences are a fragment for a question that invites a short account."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it easily."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'No writing I can speak from' edges toward the project's own sourcing frame rather than the speaker's own world."},
+  "depth_score": {"score": 0, "reason": "Thin: it could be said of almost any community and gives none of the tradition's content."},
+  "readability_northstar": {"score": 2, "reason": "Two short, clear sentences."},
+  "no_ai_tells": {"score": 1, "reason": "'No writing I can speak from' is an assistant-style evidence disclaimer rather than the world's own voice."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 1, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "No writing I can speak from shows believers among us regularly hiding underground.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The phrase points to the voice's own evidence base, which is the project's sourcing frame, rather than to anything a member of the world would know; the pack has no source passages (source_passages empty)."
+  },
+  {
+   "answer_words": "I would not call that accurate as a general statement about our life.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The verdict comes with no content from the world; the pack holds only syr.term.catholicos, which does not bear on the question."
+  }
+ ]
+}

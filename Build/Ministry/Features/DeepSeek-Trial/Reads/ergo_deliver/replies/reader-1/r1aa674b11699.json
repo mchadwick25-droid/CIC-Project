@@ -1,0 +1,48 @@
+{
+ "item_id": "r1aa674b11699",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Aphrahat quotation matches the record's modern rendering word for word and faithfully renders Demonstration XVII.2 in the vendored text."},
+  "contextual_integrity": {"score": 1, "reason": "The 'sure thing with us' confession is lifted out of its setting as a reply to Jewish objections, though that setting would not overturn the point that Aphrahat calls Jesus God."},
+  "interpretive_fidelity": {"score": 1, "reason": "The opening 'God the Son' leans toward a later creedal formula that the record warns must not be silently laid over Aphrahat's naming idiom."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly who Jesus was for the community."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It attributes the confession to 'the Persian sage' and keeps the community's shared practices apart from his words."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the image of one long promise and Sheol giving back its dead."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that there were no living eyewitnesses and that more than a century separated them from the events."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, through the harmony read in worship and trust in received preaching."},
+  "conversational_quality": {"score": 2, "reason": "Three short paragraphs, well sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage' is never named or explained, and 'Sheol' is used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words reaches past its own years or tradition."},
+  "depth_score": {"score": 1, "reason": "The quotation carries most of the substance; the tradition's own reasoning about the titles and the mystery is only sketched."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, one idea each, and the quotation is broken into short units."},
+  "no_ai_tells": {"score": 1, "reason": "The lowercase 'the Persian sage says' after a full stop reads as a stitched-in block rather than speech."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "the Persian sage says: “It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son.",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration XVII.1-2, lines 27115-27119; the record syr.quote.aphrahat-sure-thing not_for warns against 'a confession detached from its setting in a polemical reply to Jewish objections'."
+  },
+  {
+   "answer_words": "For us, Jesus was God the Son",
+   "source_words": "his register must not be silently upgraded to later creedal formulas",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Pack p0cbb23a1c1, record syr.dw.was-jesus-god tensions; Aphrahat XVII.2 says 'God, the Son of God', not 'God the Son'."
+  },
+  {
+   "answer_words": "the Persian sage says:",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the sentence starts lowercase, and the speaker is never named for the visitor."
+  }
+ ]
+}

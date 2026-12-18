@@ -1,0 +1,40 @@
+{
+ "item_id": "r2b3b635e9436",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The death-from-Adam teaching matches Demonstration 22, but 'He called our inheritance sin's wounding' gives the sage words that the checkable text does not show, and 'took sin and nailed it' differs from the vendored 'the curse nailed to the cross'."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration 22 is used as it argues, about death ruling through Adam's transgression."},
+  "interpretive_fidelity": {"score": 1, "reason": "Attributing an 'inheritance' named 'sin's wounding, a sickness in the human race' to the sage claims more than the pack's passage establishes."},
+  "answers_the_question": {"score": 2, "reason": "'No, not in those terms' answers at once."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the teaching as 'Our sage taught', keeping one teacher's voice distinct."},
+  "natural_and_engaging": {"score": 2, "reason": "Reads as a person talking, and the image of Adam's 'touch' is vivid."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the difference from a guilt frame plainly without hedging."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within the world's own frame of death's rule and the cross."},
+  "conversational_quality": {"score": 2, "reason": "Short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words; 'our sage' is clear enough from context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "No later knowledge is claimed."},
+  "depth_score": {"score": 1, "reason": "An outline only: little of Aphrahat's own reasoning from Romans 5 or the voiding of death's kingdom."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences, active voice, two short paragraphs."},
+  "no_ai_tells": {"score": 2, "reason": "No stock assistant phrasing."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Demonstration XXII.1 (pack passage, lines 27994-28630) speaks of death's rule only; the wound/sickness language rests on the Hallock Demonstration VII locus, unresolved in the pack, and is here put in the sage's mouth as his own naming."
+  },
+  {
+   "answer_words": "And we preached that our Lord took sin and nailed it to his cross.",
+   "source_words": "the curse nailed to the cross",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration VI.6 (line 25898); the record's Hallock VII locus is unresolved."
+  }
+ ]
+}

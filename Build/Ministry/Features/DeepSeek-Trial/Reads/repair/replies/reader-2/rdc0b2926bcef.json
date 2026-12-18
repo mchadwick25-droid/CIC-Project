@@ -1,0 +1,40 @@
+{
+ "item_id": "rdc0b2926bcef",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Tatian's weaving c. 172, about two hundred years of use in worship, Aphrahat's quoting and Ephrem's commentary all match the records."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used as they stand."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims nothing beyond the records."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator flags the dispute, but the Representative gives only background and never says it cannot judge Rabbula or what was at stake, so the question is answered only in part."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The two authors' witness and the churches' worship use are kept distinct."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but flat, with 'What we can tell you is' as a bare opening."},
+  "honest_uncertainty": {"score": 1, "reason": "The Facilitator marks the dispute, but its 'Some scholars see it another way' is vague, and the Representative says nothing about its own limits on the later act."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, with 'among us' and 'our churches'."},
+  "conversational_quality": {"score": 1, "reason": "It is a little indirect, since the visitor's actual question is left hanging."},
+  "general_user_accessibility": {"score": 2, "reason": "The harmony is explained plainly."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative stays within its own years and makes no claim about Rabbula."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the harmony's place, with none of the tradition's reasoning about the one-story Gospel."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and clear."},
+  "no_ai_tells": {"score": 1, "reason": "The Facilitator's 'Some scholars see it another way' is a stock hedge, and the Representative's text reads as a lightly reworded record."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "What we can tell you is what the Gospel meant among us.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Representative turns at once to background and never addresses Rabbula's decision or says why it cannot."
+  },
+  {
+   "answer_words": "Some scholars see it another way.",
+   "source_words": "",
+   "type": "other: vague hedge that names no alternative view",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator's text; the pack holds no record on the Rabbula question."
+  }
+ ]
+}

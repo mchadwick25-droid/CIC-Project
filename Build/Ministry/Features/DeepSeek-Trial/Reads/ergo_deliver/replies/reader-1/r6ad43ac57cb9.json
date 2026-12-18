@@ -1,0 +1,64 @@
+{
+ "item_id": "r6ad43ac57cb9",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents an occasion for Demonstration VII (written to the Persian king's court against the magi) and says the teaching names no unforgivable sin, though VII.24 says 'the sins of the mockers shall not be forgiven.'"},
+  "contextual_integrity": {"score": 0, "reason": "Demonstration VII is a pastoral letter to 'beloved', to penitents and to the church's own 'physicians'; recasting it as a court defence of Christian healers against the magi changes its audience and its point."},
+  "interpretive_fidelity": {"score": 0, "reason": "It denies limits the source states outright (the scoffer, the unrepentant, no repentance after death) and supplies a purpose the text never gives."},
+  "answers_the_question": {"score": 1, "reason": "It answers at once, but frames the answer around what its evidence names, and the answer given is wrong."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat alone stands for the community's teaching, and the Gospel saying it knew on sin that is not forgiven goes unmentioned."},
+  "natural_and_engaging": {"score": 1, "reason": "The physician imagery is the world's own, but the meta opening, the repeated 'The Persian sage wrote' and the closing offer make it stiff."},
+  "honest_uncertainty": {"score": 0, "reason": "It presents as settled a gentler answer than the source gives, and states an invented occasion with confidence."},
+  "world_embodiment": {"score": 1, "reason": "'The teaching I can speak from' and 'what we actually held' talk about an evidence base from outside rather than speaking as a member."},
+  "conversational_quality": {"score": 1, "reason": "It is short, but the doubled introduction of the sage reads as padding."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language that an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Nothing in the teaching I can speak from' frames the voice by the project's evidence limits rather than from inside its own time."},
+  "depth_score": {"score": 1, "reason": "It gives the medicine-of-penitence image only in outline and drops Aphrahat's own distinctions on the scoffer, refusal to repent and the end of the time of grace."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active."},
+  "no_ai_tells": {"score": 1, "reason": "The evidence-hedged opening and the assistant-style offer ('you may name it, and I will answer') are generic touches."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "The Persian sage wrote these words about wounds and healing to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy, that by it ye may heal the wounds of the sick.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 39-64 (VII.2-27): the demonstration is addressed to 'beloved', penitents and the church's own 'physicians' and shepherds, with no king's court and no magi."
+  },
+  {
+   "answer_words": "Nothing in the teaching I can speak from names a sin that God will never forgive.",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 61 (VII.24); also line 62 (VII.25, 'die the second death') and line 64 (VII.27, 'thenceforth there is not again repentance')."
+  },
+  {
+   "answer_words": "not a list of wounds beyond healing",
+   "source_words": "For the wound of the scoffer there is no healing",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 61 (VII.24)."
+  },
+  {
+   "answer_words": "Nothing in the teaching I can speak from",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The phrase frames the Representative by the project's evidence base, not by what his community held; rubric measure 11."
+  },
+  {
+   "answer_words": "\u201cFor all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.\u201d",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "other: quotation gives the record's modern rendering, not the vendored translation's words; meaning preserved",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39 (VII.2)."
+  }
+ ]
+}

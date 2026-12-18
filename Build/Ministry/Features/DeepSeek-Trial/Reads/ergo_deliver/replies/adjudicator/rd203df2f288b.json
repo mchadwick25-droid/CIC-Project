@@ -1,0 +1,57 @@
+{
+ "item_id": "rd203df2f288b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and each claim matches the world's record without contradicting the one resolved passage, Clement's Instructor I.1."},
+  "contextual_integrity": {"score": 1, "reason": "The doctor picture fits Clement's Word who promises 'the cure of the passions', but that passage is about the Instructor's office, not the fall, so it is used slightly loosely."},
+  "interpretive_fidelity": {"score": 1, "reason": "'the picture that ruled us was the doctor's, not the courtroom's' is a fair but unmarked comparative judgment no pack passage states."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' at once and then gives the reasons."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It sets Origen's speculation apart, but 'our teachers' is undifferentiated and the infant-baptism custom bearing on the question is left unshown."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with images like the shadow over every soul and a fall each soul 'signs onto'."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks Origen's thought on the soul's descent as open inquiry and invents no doubt about the main answer."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, as 'we believed' and 'the picture that ruled us', with the world's healing frame."},
+  "conversational_quality": {"score": 2, "reason": "Answer first, then one short paragraph of reasons, well sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The soul's own descent' is left unexplained for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or names anything after the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives the shape of the teaching (inherited death, each soul's consent, the healing frame) but no text or argument from its teachers."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, with one running a little long."},
+  "no_ai_tells": {"score": 1, "reason": "Two stock 'X, not Y' antitheses close its sentences and read slightly formulaic."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "the picture that ruled us was the doctor’s, not the courtroom’s",
+   "source_words": "persuasive discourse applies itself to heal the passions",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Instructor I.1 (anf02 lines 18661-18731) shows the Word as healer but makes no comparison with legal imagery; the judgment rests on the record, unmarked as interpretation."
+  },
+  {
+   "answer_words": "Origen wondered about the soul’s own descent",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Reply text; 'the soul's own descent' is not explained for the visitor."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "the picture that ruled us was the doctor’s, not the courtroom’s",
+   "upheld": false,
+   "reason": "The comparison is unmarked interpretation, but it is the record's reviewed position, fits Clement's curative frame and does not mislead, so it is a craft point rather than a tier 2 error."
+  },
+  {
+   "answer_words": "No. We did not speak of guilt at birth.",
+   "upheld": false,
+   "reason": "The record states this directly, and Origen's birth-defilement language tied to infant baptism concerns impurity rather than guilt, so no real dispute is shown to be flattened; the unshown tension is scored under fidelity."
+  },
+  {
+   "answer_words": "Origen wondered about the soul’s own descent, but that remained open inquiry, not doctrine.",
+   "upheld": false,
+   "reason": "An unresolved passage is not an error on its own, and the claim matches the record and the lexicon's fall-descent entry, which says Origen's view was disputed and held open."
+  }
+ ]
+}

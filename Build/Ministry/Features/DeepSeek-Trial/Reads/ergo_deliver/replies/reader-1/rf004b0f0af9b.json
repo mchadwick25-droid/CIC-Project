@@ -1,0 +1,40 @@
+{
+ "item_id": "rf004b0f0af9b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Origen attributions (the Father as the only true God, the Son as God by participation, the sun and its rays as the works of providence) match Commentary on John II and De Principiis I.1.6, and no quotation is misworded."},
+  "contextual_integrity": {"score": 2, "reason": "The sun image and the John commentary are used as they work in Origen's own arguments about knowing an incomprehensible God and about the Logos's divinity."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing line, that the Son has God's life by nature while we share it by grace, is an Athanasian distinction that no passage in the pack supports, and it sits uneasily beside the Origen line that the Son is God by participation."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with one good creator God and goes on to describe his nature and character."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Origen's view distinct and says the teachers differed, but then states the grace-versus-nature line as the community's settled view without marking it as a later teacher's framing."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking and uses the world's own images: the sun's rays and God as a patient teacher with creation as his school."},
+  "honest_uncertainty": {"score": 1, "reason": "It says the teachers did not speak in one settled way, but then treats the Son's divinity by nature as settled, which undercuts that."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community's convictions and images."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized to a deep question and stays direct."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and the images carry the abstract ideas."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The phrasing that the Son has God's life by nature and we have ours by grace leans on a post-Nicene Athanasian formulation, outside the 180-254 window of the main witness."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: apophatic knowledge through God's works, Origen's view of divinity by participation, the teaching God, and the line between apostolic teaching and open inquiry."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and clear, with one idea to each paragraph and active verbs."},
+  "no_ai_tells": {"score": 2, "reason": "It reads in the world's own voice, with its own imagery and no stock assistant phrasing."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "That share is grace, not nature: the Son has God’s life by nature, and we receive our share through him.",
+   "source_words": "God on the one hand is Very God (Autotheos, God of Himself); and so the Saviour says in His prayer to the Father, John xvii. 3 . “That they may know Thee the only true God;” but that all beyond the Very God is made God by participation in His divinity",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Commentary on John II, anf09 lines 22535-22545, has the Son made God by participation, which differs from 'the Son has God's life by nature'. The grace/nature qualifier comes from Athanasius, Contra Arianos I.37-38 (per the alx.term.methexis record; the passage is unresolved in the pack), which is post-Nicene. The reply states it as settled community teaching just after saying the teachers did not agree."
+  },
+  {
+   "answer_words": "the Son has God’s life by nature",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The alx.dw.god record limits its use to the years 180-254, and its not_for excludes 'a claim that the Word's and Spirit's divinity was stated in one agreed form in these years'. If the Representative's own years are pre-Nicene, this Athanasian formulation (Contra Arianos, c. 339) speaks from after his time."
+  }
+ ]
+}

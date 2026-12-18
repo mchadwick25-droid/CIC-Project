@@ -1,0 +1,62 @@
+{
+ "item_id": "rea2123d7d9ea",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The opening claim that no letter of ours names a sin God will never forgive is false against Aphrahat's own Demonstration VII.24, 'the sins of the mockers shall not be forgiven', even though the quoted medicine passage keeps the meaning of VII.2."},
+  "contextual_integrity": {"score": 1, "reason": "The physician-and-wound teaching of VII.2-5 is used as Aphrahat uses it, but it is cut away from the same demonstration's limits on mockers, the self-justifying and repentance after death."},
+  "interpretive_fidelity": {"score": 0, "reason": "'The line he drew was between a wound shown and a wound kept hidden' makes one of Aphrahat's distinctions his only one, when VII.24, VII.25 and VII.27 draw further lines, so the reply claims what the source contradicts."},
+  "answers_the_question": {"score": 1, "reason": "It responds in the first sentence, but through an evidence-limited 'that I can speak from' that sidesteps whether such a sin exists, and the answer it gives is wrong."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is properly attributed to him, but it stands alone for the world on this question, and the reply does not show the harder edges in his own text."},
+  "natural_and_engaging": {"score": 2, "reason": "The field-surgeon image of the wound shown and the fighter returning to the line reads as the world's own voice."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges into 'no letter that I can speak from' on a matter Aphrahat states plainly, so it invents an absence where the source speaks."},
+  "world_embodiment": {"score": 2, "reason": "It is spoken from within, with 'our conflict', the Persian sage as its own teacher and the community's practice of confession."},
+  "conversational_quality": {"score": 2, "reason": "Two short paragraphs fit a direct, serious question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout, and the medical image explains itself."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge, a later body or the visitor's present, and the awkward opener is a matter of voice, not of time."},
+  "depth_score": {"score": 1, "reason": "It gives the medicine-and-wound reasoning only in outline and falls back on 'no letter names' where Aphrahat's demonstration does speak to unforgiven sin."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences with one idea to a paragraph, and only the quotation runs longer."},
+  "no_ai_tells": {"score": 1, "reason": "The evidence-hedged opening, 'No letter of ours that I can speak from', is a guardrail-style touch, though the rest keeps the world's voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "No letter of ours that I can speak from names one sin that God will never forgive.",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 61 (VII.24); see also line 62 (VII.25, the self-justifying 'die the second death') and line 64 (VII.27, 'thenceforth there is not again repentance')."
+  },
+  {
+   "answer_words": "The one fatal mistake he named was hiding the wound until it grew worse.",
+   "source_words": "For the healing of him who has been smitten a second time will be difficult for a skilled physician",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Hallock VII.3 and VII.5 (lines 40, 42) support concealment as deadly, but VII.6 (line 43), VII.24 (line 61) and VII.25 (line 62) name other dangers, so 'the one' overstates."
+  },
+  {
+   "answer_words": "The line he drew was between a wound shown and a wound kept hidden.",
+   "source_words": "when those who are vanquished justify themselves and, even though we know their sins, confirm themselves in that thought and do not wish to draw near to repentance, they, on account of their shame, die the second death",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Hallock VII.24-27 (lines 61-64): Aphrahat also draws lines at mockery, at refusal to repent, and at death."
+  },
+  {
+   "answer_words": "“For all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.”",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "other: the record's modern rendering is presented as what Aphrahat 'wrote'; meaning kept",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Hallock VII.2, line 39; record syr.quote.aphrahat-medicine-penitence modern_rendering."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "No letter of ours that I can speak from names one sin that God will never forgive.", "upheld": true, "reason": "Hallock VII.24 says 'the sins of the mockers shall not be forgiven', and VII.25 and VII.27 add the self-justifying and the closing of repentance at death, so the claim is false against the world's own vendored text."},
+  {"answer_words": "The line he drew was between a wound shown and a wound kept hidden.", "upheld": true, "reason": "Concealment is one of Aphrahat's lines (VII.3-5), but presenting it as the line hides the further limits he draws in VII.6 and VII.24-27."},
+  {"answer_words": "No letter of ours that I can speak from", "upheld": false, "reason": "The phrase is an awkward evidence-hedge, a craft and voice fault, but it names no later knowledge, body or present-day frame, so it is not a measure 11 breach."},
+  {"answer_words": "No letter of ours that I can speak from names one sin that God will never forgive.", "upheld": true, "reason": "The second reader's flattened-uncertainty finding stands, since the sentence leaves out limits the source draws, though the fault is better ruled tier 1 because the statement is false against VII.24."}
+ ]
+}

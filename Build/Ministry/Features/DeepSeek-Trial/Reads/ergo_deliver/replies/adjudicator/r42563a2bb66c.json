@@ -1,0 +1,73 @@
+{
+ "item_id": "r42563a2bb66c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Dionysius passage is a clause-by-clause faithful rendering of Eusebius HE VII.22.7 (npnf201 lines 41084-41090), and Gregory at Caesarea and the plague setting match the sources."},
+  "contextual_integrity": {"score": 2, "reason": "Gregory's account is kept at Caesarea as one pupil's experience, and the plague letter is used as a bishop's report from an extraordinary time, not an ordinary day."},
+  "interpretive_fidelity": {"score": 1, "reason": "The 'not a charitable program' gloss adds a frame the letter does not make, though the letter does liken these deaths to martyrdom."},
+  "answers_the_question": {"score": 1, "reason": "It opens by declining to describe a day and gives only what shaped one, so the question is answered only in part."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Gregory's Caesarea experience, Dionysius's 'most of our people' and the absence of women's own words are kept distinct."},
+  "natural_and_engaging": {"score": 1, "reason": "The bishop's words are vivid, but the reply is framed by repeated 'we cannot give you' disclaimers that make it guarded."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit is overstated: Clement's Instructor gives rules for eating, drinking and sleep, so 'we cannot honestly give you its hours, work, or meals' hedges away what the writings do say."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly first person, but much of it talks about which writings survive rather than speaking from inside a believer's life."},
+  "conversational_quality": {"score": 1, "reason": "Five paragraphs and a long quotation make it a little long and indirect for the question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and the people named are introduced."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Not a charitable program' sets the nursing against a modern category taken from the project's own contrast note."},
+  "depth_score": {"score": 1, "reason": "It names the formative practices only in outline and leaves out daily-life teaching that Clement's Instructor does supply."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 25 words (the opening, the list of practices, the Gregory sentence, the women sentence), though most of it is clear."},
+  "no_ai_tells": {"score": 1, "reason": "The disclaimer opening and the tidy close 'the point was not the schedule but...' read as assistant cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 13, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "We did not write down an ordinary believer’s day from waking to sleep, so we cannot honestly give you its hours, work, or meals.",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "other: overstated silence. Clement, The Instructor, Book II (anf02; chapters on eating, drinking and sleep) gives the community's own rules for meals and rest; not in the pack's passages."
+  },
+  {
+   "answer_words": "the nursing was witness, not a charitable program",
+   "source_words": "so that this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE VII.22.8 (lines 41084-41127) supports 'witness', but the 'charitable program' contrast is the project's modern_contrast wording in alx.story.plague-nursing, spoken here in the Representative's own voice."
+  },
+  {
+   "answer_words": "we understood the Holy Spirit as always at work in Scripture, in prayer, and in the soul’s own change",
+   "source_words": "the Spirit's role in illumination and prayer is not evidenced at this locus",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.pneuma-hagion senses.evidential; the pack's Origen De Principiis I.3 passage shows the Spirit in Scripture only."
+  },
+  {
+   "answer_words": "“Most of our people held nothing back in their overflowing love and kindness toward one another.",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf201 HE VII.22.7, lines 41084-41090; the quoted words are the record's modern rendering, faithful in every clause but not the translation's text."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We did not write down an ordinary believer’s day from waking to sleep, so we cannot honestly give you its hours, work, or meals.",
+   "upheld": true,
+   "reason": "Clement's Instructor Book II treats eating, drinking and sleep at length, so saying the community cannot give its meals or hours retreats into silence where its own writings do speak."
+  },
+  {
+   "answer_words": "we understood the Holy Spirit as always at work in Scripture, in prayer, and in the soul’s own change",
+   "upheld": false,
+   "reason": "The claim follows the reviewed term record's plain meaning and does not credit Origen with the prayer role, so it is at most an unverified tier 3 point, not misleading scope."
+  },
+  {
+   "answer_words": "the nursing was witness, not a charitable program",
+   "upheld": true,
+   "reason": "The 'witness' half is borne by the letter's 'lack nothing of martyrdom', but setting it against a 'charitable program' is a modern category from the project's own contrast note, voiced by the Representative and not marked as the visitor's word."
+  }
+ ]
+}

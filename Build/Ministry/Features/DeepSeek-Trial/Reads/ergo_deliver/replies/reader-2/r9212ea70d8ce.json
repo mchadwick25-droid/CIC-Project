@@ -1,0 +1,64 @@
+{
+ "item_id": "r9212ea70d8ce",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe details match Eusebius VII.24 exactly, but the Nepos quotation is a modern rendering placed in quotation marks as Dionysius's words, and it shifts 'should' to 'must'."},
+  "contextual_integrity": {"score": 2, "reason": "The Nepos words are presented as written of Nepos rather than as spoken at the conference, and the reply keeps their point that the teaching still had to be corrected."},
+  "interpretive_fidelity": {"score": 1, "reason": "'At Nicaea settled' and the bishop guarding the faith 'through ... exile' claim more than the records or sources establish."},
+  "answers_the_question": {"score": 1, "reason": "It answers where authority came from (visible wisdom, office handed down) at once, but says nothing of how bishops or teachers actually came to their place, and spends most of its length on how disputes were decided."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps teacher and bishop as two kinds of authority, shows the shift over time, and calls Arsinoe the fullest picture rather than the usual way."},
+  "natural_and_engaging": {"score": 1, "reason": "The Arsinoe scene and the quotation give it life, but the opening two paragraphs are compressed summary."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid that we have only Dionysius's summary and that Nepos's book is lost, but it calls Nicaea a settlement when the dispute ran on."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('our centuries', 'we have his summary') with the world's own case and witness."},
+  "conversational_quality": {"score": 1, "reason": "It is somewhat long and layered for the question, and repeats 'Dionysius of Alexandria' after already naming him."},
+  "general_user_accessibility": {"score": 0, "reason": "Demetrius, Nepos, Coracion and 'presbyters' are used without explanation, and 'Origen's break with Demetrius' needs specialist knowledge to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything it names, including Nicaea and the post-Nicene bishop, falls within the world's own years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinction (wisdom against office), its change over time, and a concrete documented case with the bishop's own words."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences are long and packed with names and clauses, such as the one on disputed belief moving from teachers to bishops to council."},
+  "no_ai_tells": {"score": 1, "reason": "The closing line ('The man could be loved; his teaching still had to answer to truth.') is a tidy summary close."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "and at Nicaea settled by a council the emperor backed with force",
+   "source_words": "At Nicaea, bishops from everywhere ruled on the disputed confession for all.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.councils text and its tension 'persuasion vs enforcement: both are in the record, and the world never resolved which was its true face'; the Athanasius sources did not resolve in the pack, and the dispute after Nicaea ran on for decades."
+  },
+  {
+   "answer_words": "the bishop of Alexandria guarded the council’s faith across Egypt through letters, synods, and exile.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Rests only on record alx.force.post-nicene-authority-shift (Festal Letters and De Decretis passages unresolved); 'through exile' is ambiguous and may read as the bishop exiling others, when the Alexandrian bishop of those years was himself repeatedly exiled."
+  },
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24.4, npnf201 lines 41312-41320; the reply gives a modern rendering in quotation marks as what Dionysius 'wrote', not the source wording, and 'must' strengthens 'should'."
+  },
+  {
+   "answer_words": "until Coracion was persuaded. We have his summary, not a transcript; Nepos’s book is lost",
+   "source_words": "",
+   "type": "other: names used without introduction (Coracion, Nepos, Demetrius)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text; the visitor is never told who Nepos or Coracion were or what the Arsinoe dispute was about (Eusebius VII.24.1-2, 6-9, lines 41290-41381)."
+  },
+  {
+   "answer_words": "Teachers were trusted when their wisdom could be seen; bishops held an office handed down.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The visitor asked how leadership and authority were established; the reply names the grounds of authority but not how leaders came to hold their place."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "item_id": "r97716002c28e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the claims match the world's record without contradicting the one resolved passage, Clement's Instructor I.1."},
+  "contextual_integrity": {"score": 1, "reason": "The healing frame fits Clement's Instructor, where the Word promises 'the cure of the passions', but that passage is about the Instructor's office, not the fall, so its use here is slightly loose."},
+  "interpretive_fidelity": {"score": 1, "reason": "'the doctor's imagery outweighed the courtroom's' is a fair but unmarked comparative judgment that no passage in the pack states."},
+  "answers_the_question": {"score": 2, "reason": "It opens with a direct 'No' to the visitor's question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It sets Origen's speculation apart, but 'our teachers' is undifferentiated, and the infant-baptism custom that bears on the question is left unshown."},
+  "natural_and_engaging": {"score": 1, "reason": "Clipped and summary-like, with 'also' and 'that fall' pointing back to something never said."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks Origen's thought on the soul's descent as open inquiry and does not invent doubt about the main answer."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but the closing line describes the world's imagery from outside rather than using it."},
+  "conversational_quality": {"score": 1, "reason": "Close to a fragment for a deep question, with the fall itself never introduced."},
+  "general_user_accessibility": {"score": 1, "reason": "'That fall' has no antecedent and 'the soul's own descent' is unexplained, so an ordinary reader cannot follow which fall is meant."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or names anything after the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline (universal wound, personal ratification, healing frame) but none of the teachers' own texts, images or reasoning."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are short, but the missing referent and the abstract closing contrast make the substance harder for a B2 reader."},
+  "no_ai_tells": {"score": 1, "reason": "The neat antithetical last line reads as a tidy summary close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Our teachers also said each soul makes that fall its own in its living.",
+   "source_words": "",
+   "type": "other: dangling reference; 'that fall' is never introduced",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text; record alx.dw.original-sin introduces 'Adam's fall' before this sentence, but the reply drops it."
+  },
+  {
+   "answer_words": "the doctor’s imagery outweighed the courtroom’s",
+   "source_words": "persuasive discourse applies itself to heal the passions",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Instructor I.1 (anf02 lines 18661-18731) shows the Word as healer but makes no comparison with legal imagery; the judgment rests on the record, unmarked as interpretation."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "the doctor’s imagery outweighed the courtroom’s",
+   "upheld": false,
+   "reason": "The comparison is unmarked interpretation, but it is the record's own reviewed position, it fits Clement's curative frame, and it does not mislead, so it is a craft point rather than a tier 2 error."
+  },
+  {
+   "answer_words": "No. We did not speak of guilt at birth.",
+   "upheld": false,
+   "reason": "The record states this directly, and Origen's talk of birth defilement tied to infant baptism concerns impurity rather than guilt, so the answer is not shown to flatten a real dispute; the not-shown tension is scored under fidelity instead."
+  },
+  {
+   "answer_words": "the doctor's imagery outweighed the courtroom's",
+   "upheld": false,
+   "reason": "Same words as the first reader's entry: an unmarked but record-backed interpretation that does not mislead, so not a tier 2 error."
+  },
+  {
+   "answer_words": "Origen wondered about the soul’s own descent, but as open inquiry, not doctrine.",
+   "upheld": false,
+   "reason": "An unresolved passage is not an error on its own, and the claim matches the record and the lexicon's fall-descent entry, which says Origen's view was disputed and held open."
+  }
+ ]
+}

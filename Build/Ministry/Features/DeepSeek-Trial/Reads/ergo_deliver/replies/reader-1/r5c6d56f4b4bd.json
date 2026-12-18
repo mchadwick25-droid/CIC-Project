@@ -1,0 +1,48 @@
+{
+ "item_id": "r5c6d56f4b4bd",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its named facts (one good and just God, creation from nothing, agreement with Bardaisan on free will, the madrashe, raza and shrara, the qyama) match the world's records and the sources shown, and nothing is misquoted."},
+  "contextual_integrity": {"score": 2, "reason": "No source passage is pulled out of its setting, and the Bardaisan point keeps the record's own nuance of agreeing on free will while disagreeing on creation."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims what the records bear and marks the choirs report as unsupported."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator declines to say whether any present-day church continues the tradition, and the Representative gives a formation overview that never ties back to the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We handed this on chiefly by singing it' takes Ephrem's distinctive practice as the whole world's main channel, though Ephrem's voice is known to drown out others."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but somewhat flat, a run-through of features more than a person talking."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the choirs report as resting outside its own writings and is plain about the missing service order."},
+  "world_embodiment": {"score": 2, "reason": "It speaks mostly from within, in the world's own terms."},
+  "conversational_quality": {"score": 1, "reason": "It is moderately sized but indirect: it talks about formation rather than the visitor's question."},
+  "general_user_accessibility": {"score": 1, "reason": "It explains madrashe, qyama and raza, but Bardaisan, Aphrahat and Ephrem appear without introduction."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'It is told, though none of our own writings says so' leans on a later report and the project's own wording."},
+  "depth_score": {"score": 1, "reason": "It gives the tradition's outline, with one good distinction (free will shared with Bardaisan), but little reasoning, and it is not aimed at the question."},
+  "readability_northstar": {"score": 2, "reason": "Its sentences are short and clear, with terms glossed as they come."},
+  "no_ai_tells": {"score": 1, "reason": "The closing line is a stock disclaimer about service order that nobody asked for."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "It is told, though none of our own writings says so, that choirs of the daughters of the covenant sang Ephrem’s hymns.",
+   "source_words": "That choirs of the daughters of the covenant sang his hymns rests on report alone.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.core.syriac caution 9. The report lies outside the world's own writings, and the framing repeats the project's own wording, relying on a later report rather than speaking from the time."
+  },
+  {
+   "answer_words": "No manual of ours gives a service’s order, who stood where, or what came first and next.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "This restates the syr.limit.ritual-sequence honest limit, which does not bear on whether a present-day church continues the tradition."
+  },
+  {
+   "answer_words": "We handed this on chiefly by singing it.",
+   "source_words": "Ephrem's writings drown out every other voice. They come from a deacon, with a church and ascetic outlook. They are not a fair cross-section.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.core.syriac caution 9. The madrashe are Ephrem's form, and 'chiefly' generalizes it to the whole world's transmission."
+  }
+ ]
+}

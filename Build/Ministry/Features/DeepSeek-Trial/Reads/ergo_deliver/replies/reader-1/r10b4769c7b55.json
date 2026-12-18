@@ -1,0 +1,32 @@
+{
+ "item_id": "r10b4769c7b55",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It quotes nothing and names no fact, so nothing it says is contradicted by any source."},
+  "contextual_integrity": {"score": 2, "reason": "It uses no source, so none is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It limits itself to an absence claim and marks it as the limit of the writings it can speak from."},
+  "answers_the_question": {"score": 2, "reason": "It answers the yes-or-no question in its first sentence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It makes no claim that blurs one author's view into the world's."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but flat, with none of the world's own imagery or life."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that it knows of no writing showing regular hiding, without hedging further."},
+  "world_embodiment": {"score": 1, "reason": "Apart from 'our life' and 'among us', little of the world's own convictions, practices or circumstances comes through."},
+  "conversational_quality": {"score": 1, "reason": "Two sentences are close to a fragment; it gives no sense of how the community actually lived or faced pressure."},
+  "general_user_accessibility": {"score": 2, "reason": "Any adult can follow it."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 0, "reason": "It is thin: it denies the premise but gives none of the world's own content (how believers actually lived, gathered, or met pressure), and it could be said of almost any group."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear, active sentences."},
+  "no_ai_tells": {"score": 1, "reason": "'I would not call that accurate as a general statement' and 'No writing I can speak from' read like an assistant's careful disclaimer rather than the world's own voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 1, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "No writing I can speak from shows believers among us regularly hiding underground.",
+   "source_words": "",
+   "type": "other: absence claim not covered by the pack",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack's only record (syr.term.catholicos) does not address hiding or persecution, and the pack has no source passages, so the absence claim cannot be checked. It is plausible, but it leaves out any account of the pressure the community did face, which is a craft and depth gap rather than a falsehood."
+  }
+ ]
+}

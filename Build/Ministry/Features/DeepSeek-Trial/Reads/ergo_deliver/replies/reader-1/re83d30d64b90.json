@@ -1,0 +1,56 @@
+{
+ "item_id": "re83d30d64b90",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (plural contested bishops, the covenant's life in town, clergy slain, the vacancy 'by one count') match the records and Sozomen II.9."},
+  "contextual_integrity": {"score": 0, "reason": "The second paragraph takes the record's account of how Scripture reached the community (worship, harmony, teachers, covenant) and turns it into an account of how leadership authority came, which changes the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "It says the shared name 'gave the vowed life a dignity of its own', a modern scholarly reading that the record's divergence note says neither Aphrahat nor Ephrem states."},
+  "answers_the_question": {"score": 1, "reason": "It describes the kinds of leaders early on but says only at the end that how bishops were made cannot be told, and the middle paragraph does not hold together."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The persecution paragraph speaks of 'our' leaders' cost without marking that it was the Persian side alone, which the record says must never be blurred."},
+  "natural_and_engaging": {"score": 1, "reason": "The first and last paragraphs read naturally, but the second is a stiff, broken fragment."},
+  "honest_uncertainty": {"score": 2, "reason": "It keeps 'by one count' for the vacancy and states plainly that no text of the community describes how a bishop was made."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, with the covenant, the 'Single One' and a church that 'buried its bishops'."},
+  "conversational_quality": {"score": 1, "reason": "Mostly well sized, but the garbled second paragraph makes it indirect."},
+  "general_user_accessibility": {"score": 1, "reason": "Barba'shmin and 'the chief seat' are used without explanation, and the pronoun 'It' in the second paragraph has no clear referent."},
+  "inside_time_and_tradition": {"score": 1, "reason": "It raises the later title 'Catholicos' itself and comments on it as a word not yet used, which leans on later knowledge the visitor never brought up."},
+  "depth_score": {"score": 2, "reason": "It gives the community's own distinctions: bishops without a titled head, the covenant order, the shared name with the Only-Begotten, and the martyr bishops."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are short, but the second paragraph's list sentence and loose 'It' make that part hard to follow."},
+  "no_ai_tells": {"score": 1, "reason": "'Authority was therefore carried by office, teaching and vowed service together, not by a title alone' is a tidy summary line, and the close states its own refusal to invent."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "It came through worship, the Gospel woven into one story, teachers, and the covenant’s practice. Authority was therefore carried by office, teaching and vowed service together, not by a title alone.",
+   "source_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Pack p98f73e322c, record syr.dw.reading text: the 'it' there is Scripture, not leadership; the reply moves the list to leadership authority and draws a 'therefore' that no record supports."
+  },
+  {
+   "answer_words": "That gave the vowed life a dignity of its own, beside a bishop’s office.",
+   "source_words": "In the vendored texts neither Aphrahat nor Ephrem says that the vowed share Christ's singleness.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack p98f73e322c, record syr.term.ihidaya divergence_note: the meaning drawn from the shared name is modern scholarship, and no source sets the vowed life's dignity 'beside a bishop's office'."
+  },
+  {
+   "answer_words": "“Catholicos” was not our word for such an office.",
+   "source_words": "If you say 'Catholicos', that is your word, not ours.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Pack p98f73e322c, record syr.term.catholicos: the term is the later title and the record allows naming it only as the visitor's word; here the Representative brings it up unprompted, as known later usage."
+  },
+  {
+   "answer_words": "Persecution showed what that leadership could cost. Bishops and clergy were killed",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack p98f73e322c, record syr.gravity.persecution-endurance description and not_for: the persecution is not marked as Persian-side only."
+  }
+ ]
+}

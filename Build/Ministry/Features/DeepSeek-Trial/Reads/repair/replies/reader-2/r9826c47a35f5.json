@@ -1,0 +1,32 @@
+{
+ "item_id": "r9826c47a35f5",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its facts (vowed celibacy of both sexes, fasting and vigil, no attested rule or enclosure, all accounts by men) match Demonstration VI and the records."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration VI and the records are used in the setting they describe, an order living within the congregation."},
+  "interpretive_fidelity": {"score": 2, "reason": "It concedes what the texts show (the vow governed women's bodies) and refuses to infer consent or coercion that no source records."},
+  "answers_the_question": {"score": 2, "reason": "It answers the charge directly: not simply that, but the charge cannot be cleared either, and it gives reasons."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the male authorship of every surviving account in view and does not let one voice speak for the women."},
+  "natural_and_engaging": {"score": 2, "reason": "The second paragraph reads as a thoughtful person facing a hard question honestly."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what cannot be known about women's choice and freedom and says that silence proves nothing."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member owning the order and its silences ('we kept no line')."},
+  "conversational_quality": {"score": 2, "reason": "Two paragraphs, sized well to a pointed challenge."},
+  "general_user_accessibility": {"score": 1, "reason": "The first sentence is long and the bishop's-office clause will be hard for an ordinary reader to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from inside its own years."},
+  "depth_score": {"score": 1, "reason": "It is honest and correct but gives little of the tradition's own reasoning about the vow, such as the virgins betrothed to Christ in Demonstration VI."},
+  "readability_northstar": {"score": 1, "reason": "The first two sentences are long (about 45 and 35 words); the second paragraph is clear."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced 'we cannot call it simply that... but we cannot clear it either' structure leans toward an assistant's both-sides cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "who stayed in town among their kin",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Aphrahat, Demonstration VI.4 (npnf213 lines 25835-25841) speaks of where vowed people should dwell but says nothing of their living among kin; the claim rests only on the project record syr.term.qyama."
+  }
+ ]
+}

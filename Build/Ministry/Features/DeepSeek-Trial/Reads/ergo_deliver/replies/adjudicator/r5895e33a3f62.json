@@ -1,0 +1,61 @@
+{
+ "item_id": "r5895e33a3f62",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The quotation matches the record's verified modern rendering word for word and keeps every title of Demonstration XVII.2 in order, and the attribution to the Persian sage is right."},
+  "contextual_integrity": {"score": 1, "reason": "The confession is lifted from Demonstration XVII's reply to Jewish objections, which also grants 'that He is man', though that setting does not overturn the point that Aphrahat calls Jesus God."},
+  "interpretive_fidelity": {"score": 2, "reason": "It keeps Aphrahat's idiom of naming by Scripture's titles and does not upgrade it to later creedal language."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence says directly who Jesus was for the community."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's Roman-side baptismal hymns and the stance against prying are folded into one 'we' with the Persian sage, without saying whose voice is whose."},
+  "natural_and_engaging": {"score": 1, "reason": "The second paragraph moves point to point like a summary, and the spliced 'the Persian sage says:' makes the opening stiff."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no living eyewitnesses were claimed and that the resurrection rested on received preaching."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside through the world's own channels: Scripture's names, the one woven Gospel, the font and praise over dissection."},
+  "conversational_quality": {"score": 2, "reason": "Two paragraphs suit an open question about who Jesus was."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage' is never named and 'Sheol' is not explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing the Representative says leans on knowledge after its own years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own titles, its harmony Gospel, its baptismal faith and its distinction between naming and defining, singing and dissecting."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are short, but the sentence joining the woven Gospel and the Law and the Prophets runs to about thirty words with nested clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The lower-case 'the Persian sage says:' after a full stop reads as a mechanical insertion rather than the speaker's voice."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 11, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "It is a sure thing with us that Jesus our Lord is God, the Son of God",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XVII.1-2, npnf213 lines 27096-27119; record syr.quote.aphrahat-sure-thing not_for bars 'a confession detached from its setting in a polemical reply to Jewish objections'."
+  },
+  {
+   "answer_words": "Our faith came to us at the font too, where our baptismal hymns set Father, Son, and Spirit together over the baptized.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.was-jesus-god cites Ephrem's Epiphany hymns, which did not resolve; one poet's Roman-side cycle is given as the whole community's."
+  },
+  {
+   "answer_words": "the Persian sage says:",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: craft; lower-case sentence start after a full stop, and the speaker is never named for the visitor."
+  },
+  {
+   "answer_words": "the pledge that Sheol would give back its dead",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained term; 'Sheol' is not glossed for a general reader."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "the Persian sage says: “It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son.", "upheld": true, "reason": "The confession is presented without its setting as a reply to Jewish objections, which the quote record's not_for explicitly bars, though the point it supports stands."},
+  {"answer_words": "It is a sure thing with us that Jesus our Lord is God, the Son of God", "upheld": true, "reason": "Same detachment from Demonstration XVII's polemical frame and its concession 'that He is man'; misleading in context though not overturning the point."},
+  {"answer_words": "We guarded the mystery from prying scrutiny; for us, what God is was better sung than dissected.", "upheld": false, "reason": "The record assigns the stance to 'our teachers' in the plural, the reply's 'for us' does not single out one author, and nothing in the pack shows it false, so at most it is a craft point."}
+ ]
+}

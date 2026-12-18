@@ -1,0 +1,52 @@
+{
+ "item_id": "r5133a0a75df1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (Tatian's harmony c. 172, its use in worship, Aphrahat quoting it, Ephrem's commentary) match the records and the accepted account, though the pack resolves no source passage to confirm them."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used as they are framed, to describe the Gospel's shape within the world's own years."},
+  "interpretive_fidelity": {"score": 2, "reason": "The effect of a move away from the harmony is put as a conditional ('would have touched'), and Rabbula's intent is left open."},
+  "answers_the_question": {"score": 2, "reason": "The Facilitator corrects the premise first, and the Representative's short reply comes to what the change would have meant and declines to guess at intent."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'our churches heard it read in worship' presents the harmony as uniform practice, though separated Syriac Gospels also existed inside the window."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking about how his own people heard 'the Lord's life' as one story."},
+  "honest_uncertainty": {"score": 2, "reason": "The Facilitator states the dispute over Rabbula plainly, and the Representative says plainly that his intent is unknown."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world ('what we knew', 'our people')."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "Peshitta, Aphrahat and Ephrem appear without a gloss for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative names Rabbula only as the visitor's subject and claims no knowledge of what he did."},
+  "depth_score": {"score": 1, "reason": "It gives one real point, that the shape of hearing the Lord's life mattered as well as the wording, but otherwise only an outline."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short, active and plain, one idea at a time."},
+  "no_ai_tells": {"score": 1, "reason": "The Facilitator's 'Some scholars see it another way' is a stock hedge that names no view, though the Representative's words read as the world's own."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "our churches heard it read in worship",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.ewangeliyon-da-mhallete calls it 'the standard Gospel text'; the unqualified wording leaves out the separated Syriac Gospels, and no source passage resolved."
+  },
+  {
+   "answer_words": "Aphrahat quoted it, and Ephrem commented on it; both took that single-story Gospel as the norm.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Matches record syr.force.diatessaron-adoption, but the Aphrahat passage is unresolved in the pack."
+  },
+  {
+   "answer_words": "Some scholars see it another way.",
+   "source_words": "",
+   "type": "other: vague hedge that names no alternative view",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Facilitator text; no record in the pack covers the Rabbula question."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "What Rabbula intended, we cannot say.", "upheld": false, "reason": "The voice takes Rabbula's name from the visitor and explicitly claims no knowledge of him, which is not telling what came after its years."},
+  {"answer_words": "Aphrahat quoted it", "upheld": false, "reason": "A Documented project record supports the claim, and the mainstream view holds that Aphrahat's Gospel citations show the harmony; the flat wording is at most a tier 3 matter, not a tier 2 flattening."}
+ ]
+}

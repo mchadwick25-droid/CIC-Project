@@ -1,0 +1,56 @@
+{
+ "item_id": "rca0884ad7533",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "No source passage in the pack resolves, so none of the claims can be checked against a text, and the flat 'Aphrahat quotes it' is stated more firmly than the mixed evidence of his Gospel citations allows."},
+  "contextual_integrity": {"score": 1, "reason": "No source is quoted or used in its setting; the reply rests on project records alone, so contextual use cannot be confirmed."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying the harmony was simply 'the standard Gospel' and that 'the Gospel' meant 'not four separate books' overreaches, because separated Syriac Gospels also existed in these years."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked about Rabbula's replacement of the harmony with the Peshitta, and the reply never mentions Rabbula, the Peshitta or the replacement, and does not say that it lies beyond the speaker's years."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It presents the harmony as universal to 'our churches' without showing that separated Gospels were also known and used."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own image of 'one unfolding story'."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the harmony's sole standing and Aphrahat's use of it as settled, where the records themselves note that the text survives only indirectly and some matters are unresolved."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our churches', 'among us', 'our great voices')."},
+  "conversational_quality": {"score": 1, "reason": "It is well sized but indirect, giving background and never reaching what was asked."},
+  "general_user_accessibility": {"score": 1, "reason": "Aphrahat and Ephrem are named without any word on who they are, beyond 'our great voices'."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative says nothing that leans on knowledge after its years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the harmony's place but none of the tradition's own reasoning, and nothing on the question's actual subject."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short to moderate and clear, one idea to a sentence, active voice."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's own speaker with no stock phrasing, hedging or list formatting."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "The harmony — the one continuous Gospel story Tatian wove from the four accounts around 172 — was the standard Gospel of our churches throughout our years. Both of our great voices simply presuppose it: Aphrahat quotes it, Ephrem comments on it. For some two hundred years, 'the Gospel' among us meant that one unfolding story, not four separate books.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Request question names Rabbula and the Peshitta; the reply addresses neither and does not mark the replacement as beyond its years (record syr.term.ewangeliyon-da-mhallete, translational sense: 'the four separated Gospels displaced it only after this world's window closed')."
+  },
+  {
+   "answer_words": "Aphrahat quotes it",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No Aphrahat passage resolved in the pack (source_passages_unresolved, syr.source.aphrahat-select-demonstrations); whether Aphrahat's Gospel citations come from the harmony or from separated Gospels is a debated point, and the reply states it flatly."
+  },
+  {
+   "answer_words": "'the Gospel' among us meant that one unfolding story, not four separate books",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source passage supports the claim (all passages unresolved); the separated Syriac Gospels were also in circulation in these centuries, so the exclusive claim is more certain than the evidence bears."
+  },
+  {
+   "answer_words": "Tatian wove from the four accounts around 172",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The date c. 172 appears only in the project record's plain_meaning; no source passage in the pack gives it, and the date is an approximate scholarly reconstruction."
+  }
+ ]
+}

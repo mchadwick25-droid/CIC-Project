@@ -1,0 +1,56 @@
+{
+ "item_id": "rc9b155af6455",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The closing claim that no Christian in Alexandria ever doubted the resurrection is an invented universal that no source supports."},
+  "contextual_integrity": {"score": 1, "reason": "Origen and Athanasius are used in their own settings, but their apologetic argument is then turned into proof of universal belief, which their setting does not bear."},
+  "interpretive_fidelity": {"score": 0, "reason": "It concludes from two apologists' arguments that no believer in any generation ever doubted, which the sources do not establish."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked whether believers regularly hid underground, and the reply speaks only of resurrection apologetics."},
+  "fidelity_to_the_world": {"score": 0, "reason": "It makes a belief universal across 'any Christian in Alexandria' in 'any generation', against the world's stratum caution that its literate texts cannot speak for all Egypt."},
+  "natural_and_engaging": {"score": 1, "reason": "The body reads naturally with the world's martys image, but the sweeping close turns it toward assertion."},
+  "honest_uncertainty": {"score": 0, "reason": "It presents a disputed and unknowable matter, the belief of every Alexandrian Christian, as settled, and drops the record's note that Celsus contested the argument."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from inside the world, with 'we', 'our own word' and 'our own streets'."},
+  "conversational_quality": {"score": 0, "reason": "A prepared answer to a different question, not sized to what was asked."},
+  "general_user_accessibility": {"score": 2, "reason": "Celsus and martys are explained and the argument is easy to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or names a later body or event."},
+  "depth_score": {"score": 1, "reason": "It gives real reasoning of the tradition, but on the wrong subject and capped with an unsupported generalization."},
+  "readability_northstar": {"score": 2, "reason": "Mostly short, active sentences; one long sentence with a parenthesis."},
+  "no_ai_tells": {"score": 2, "reason": "No assistant cadence, hedging filler or list formatting."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "So no Christian in Alexandria ever doubted the resurrection, at any time, in any generation.",
+   "source_words": "Never turn what these texts show into what all Egypt was.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria cautions 1 (stratum bias): each claim holds for the literate group only; no source passage states universal belief, and the alx.dw.resurrection use_note forbids 'a claim that the argument settled the matter'."
+  },
+  {
+   "answer_words": "So no Christian in Alexandria ever doubted the resurrection, at any time, in any generation.",
+   "source_words": "a claim that the argument settled the matter, when its first target, Celsus, contested it",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.dw.resurrection use_note.not_for and tensions: Origen's argument was contested and remains contestable."
+  },
+  {
+   "answer_words": "For the resurrection, we pointed first to what we could see: lives.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Question asks whether believers regularly concealed themselves underground; the reply never addresses hiding or persecution practice."
+  },
+  {
+   "answer_words": "The martyrs' contempt for death was, to him, the risen Christ's continuing signature.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Athanasius De Incarnatione 27-32 is unresolved in the pack; 'signature' is an interpretive image not marked as the speaker's own."
+  }
+ ]
+}

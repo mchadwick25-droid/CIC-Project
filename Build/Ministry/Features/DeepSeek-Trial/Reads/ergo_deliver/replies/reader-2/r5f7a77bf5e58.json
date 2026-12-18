@@ -1,0 +1,72 @@
+{
+ "item_id": "r5f7a77bf5e58",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe account matches Eusebius VII.24, but the Nepos quotation is a modern rendering in quotation marks with 'must' for 'should', and 'Demetrius condemned Origen' goes beyond the source's 'accused him bitterly'."},
+  "contextual_integrity": {"score": 2, "reason": "The Nepos words are framed as written about the man whose book Dionysius answered, which fits their setting in On the Promises."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several lines go beyond the sources: Dionysius 'did not begin with a verdict' when he says he came to correct the book, and the bishop 'used ... exile' as a tool."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence names the two grounds on which leadership rested, and the rest traces how they changed."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps teacher and bishop distinct, shows change over time, and sets the gentle Arsinoe picture against the harsher ones rather than letting one stand for all."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as someone telling his community's story, with a concrete scene and the bishop's own words."},
+  "honest_uncertainty": {"score": 2, "reason": "It says the villagers are heard only through Dionysius and shows that persuasion and force both belong to the record."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('among us', 'our clearest picture') with the world's own case and figures."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long for the question, running five paragraphs with a full quotation."},
+  "general_user_accessibility": {"score": 1, "reason": "Nepos and Dionysius are introduced, but Coracion, Demetrius, Origen and 'presbyters' are left unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything it names, Nicaea and the post-Nicene bishop included, falls within the world's own years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinction between wisdom and office, the school's view of learning as formation, a documented case and its harder counter-examples."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are clear, but several are long and abstract, such as the one on the council's confession becoming the boundary the office had to guard."},
+  "no_ai_tells": {"score": 1, "reason": "The pivot 'That was authority at its best among us ... But it was not always so gentle.' has a stock, balanced assistant cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 19, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Demetrius condemned Origen after bishops in Palestine ordained him.",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VI.8.4-5, npnf201 lines 33217-33233; Eusebius reports an accusation, and the synodal condemnation comes from later witnesses cited in McGiffert's note, per record alx.dw.councils."
+  },
+  {
+   "answer_words": "Dionysius did not begin with a verdict.",
+   "source_words": "sitting with them from morning till evening for three successive days, I endeavored to correct what was written in it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VII.24.6-7, npnf201 lines 41343-41359; Dionysius says he came to correct the book, so he began with a settled view, though he met the villages by public examination rather than by decree."
+  },
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24.4, npnf201 lines 41312-41320; a modern rendering is given in quotation marks as what Dionysius 'wrote', and 'must' strengthens 'should'."
+  },
+  {
+   "answer_words": "In the later years, the bishop of Alexandria used letters, synods, and exile to guard that confession across Egypt.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Rests only on record alx.force.post-nicene-authority-shift (its Festal Letters and De Decretis sources did not resolve); presenting exile as the bishop's own tool is doubtful when the Alexandrian bishop of those years was himself repeatedly sent into exile."
+  },
+  {
+   "answer_words": "and the emperor backed their settlement with force",
+   "source_words": "At Nicaea, bishops from everywhere ruled on the disputed confession for all. The emperor called it. He backed it with force.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.councils text; 'settlement' implies the dispute ended at Nicaea, which the record does not claim."
+  },
+  {
+   "answer_words": "and Coracion was finally persuaded",
+   "source_words": "",
+   "type": "other: name used without introduction",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text; Coracion, named in Eusebius HE VII.24.9 (line 41375) as 'the author and mover of this teaching', is never identified for the visitor; Demetrius and Origen are also unintroduced."
+  }
+ ]
+}

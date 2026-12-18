@@ -1,0 +1,48 @@
+{
+ "item_id": "r42563a2bb66c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Dionysius passage is a faithful modern rendering of HE VII.22.7, and Gregory, Caesarea and the plague setting match the sources."},
+  "contextual_integrity": {"score": 2, "reason": "Gregory's account is kept as one pupil's experience at Caesarea, and the plague letter is presented as an extraordinary time, not an ordinary day."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks what the sources cannot give (the hours, meals, women's own words) and does not stretch what they do give."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that no ordinary day was written down, then gives what shaped daily life."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Gregory's experience, the bishop's letter and the community's common practice distinct, and says Dionysius spoke of 'most', not all."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking, using the bishop's own vivid words."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the gaps plainly (no recorded day, no women's own words) without hedging the rest away."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's practices and convictions."},
+  "conversational_quality": {"score": 1, "reason": "The long quotation and five paragraphs make it a little long for the question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and the people named are introduced."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing speaks from after the world's years."},
+  "depth_score": {"score": 1, "reason": "It names what shaped daily life but gives little of the tradition's own reasoning about it, such as the staged catechumenate."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and clear, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The closing line 'the point was not the schedule but...' is a tidy summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "we understood the Holy Spirit as always at work in Scripture, in prayer, and in the soul's own change",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack's Clement Stromateis IV and Origen De Principiis I.3 passages speak of Scripture inspired by the Spirit but not of the Spirit in prayer; the alx.term.pneuma-hagion record itself notes that the prayer role is not evidenced at the Origen locus."
+  },
+  {
+   "answer_words": "Dionysius, bishop of Alexandria, wrote while the plague still raged: \u201cMost of our people held nothing back in their overflowing love and kindness toward one another.",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness.",
+   "type": "other: modern rendering given in quotation marks as the bishop's own words without marking it as a rendering",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VII.22.7, npnf201 lines 41084-41090; the wording is the project's modern_rendering in alx.quote.dionysius-plague, faithful in sense but not the translation's text."
+  },
+  {
+   "answer_words": "the nursing was witness, not a charitable program",
+   "source_words": "this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VII.22.8, npnf201 lines 41084-41127; the contrast with a 'charitable program' is the project's modern_contrast framing, not the letter's own words, though the letter does tie it to martyrdom."
+  }
+ ]
+}

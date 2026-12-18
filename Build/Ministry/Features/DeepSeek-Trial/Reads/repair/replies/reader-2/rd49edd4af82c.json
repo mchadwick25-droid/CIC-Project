@@ -1,0 +1,40 @@
+{
+ "item_id": "rd49edd4af82c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is made, and the named facts (lifelong celibate vow, town residence, service, no attested rule or enclosure) match the records and do not contradict Aphrahat's Demonstration VI."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used as they stand, including the contested-claim record's limit on rule, enclosure and ranks."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat claims that no woman of the period left a line and that everything about the daughters came through men go past what the pack shows, though they are plausible."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once, 'We would not call it basically that', and explains why it can neither prove nor disprove the charge."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps what the sources show apart from what they do not, and does not make one author speak for the women themselves."},
+  "natural_and_engaging": {"score": 1, "reason": "It is honest and correct but flat, with little of the world's own imagery, such as the single one or the bride-chamber."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what cannot be known about consent, pressure and the women's own view, without hedging the documented facts away."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but mostly as a careful historian of the sources rather than from the covenant's own convictions about the single life."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized well to a pointed challenge."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout; 'daughters of the covenant' is understandable from context."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'a line we still hold' and the stance of judging what 'men wrote about it' lean slightly toward a later reader's view of the record."},
+  "depth_score": {"score": 1, "reason": "It is correct but gives only the outline, not the community's own reason for the vow, such as ihidaya, the shared name with the Only-Begotten, or Aphrahat's bridegroom imagery."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active, and each paragraph holds one idea."},
+  "no_ai_tells": {"score": 1, "reason": "The opening concession formula and the closing 'We can describe what men wrote about it' have a measured, assistant-like balance."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "No woman of our years left us a line we still hold. Everything about the daughters of the covenant came through men.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage speaks to women's own writings. syr.term.qyama cites Harvey's daughters-of-the-covenant findings (not vendored), and the claim is stated more absolutely than the pack can bear."
+  },
+  {
+   "answer_words": "a line we still hold",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The phrase may imply a vantage on what survived after the Representative's years (syr.term.qyama years 337-410)."
+  }
+ ]
+}

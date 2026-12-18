@@ -1,0 +1,48 @@
+{
+ "item_id": "r5f7a77bf5e58",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe details match Eusebius VII.24, but the Dionysius quotation is a modernized rendering set in quotation marks, and 'condemned' goes beyond Eusebius's 'accused him bitterly'."},
+  "contextual_integrity": {"score": 2, "reason": "The Nepos quotation is correctly placed in Dionysius's written answer to Nepos's book, and the Arsinoe scene is kept as Dionysius's own account."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Demetrius condemned Origen' and the bishop who 'used ... exile' go a step beyond what the pack's sources establish."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with the two bases of authority, wisdom seen in a teacher and an office handed down in a bishop."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the teacher-bishop tension and shows both persuasion and enforcement, without making Arsinoe the usual way."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person telling his community's story around a vivid scene."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the villagers are heard only through Dionysius."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community ('among us', 'our clearest picture')."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, with a full block quotation and a closing history survey."},
+  "general_user_accessibility": {"score": 1, "reason": "Coracion appears without saying he led the other side, and synods and Nicaea are not explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nicaea and the later bishops fall inside the world's span, and nothing appeals to later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own account of how authority shifted, a documented scene, and its tension between persuasion and force."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are mostly short and active, with one idea to each paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "It reads in the world's own voice, without stock assistant phrasing."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.24.4, npnf201 lines 41312-41317. The quotation marks present a modernized paraphrase (the alx.quote.dionysius-nepos modern_rendering) as Dionysius's words: 'industry' becomes 'hard work', 'extensive psalmody' becomes 'many psalms', 'brethren' becomes 'our people', 'should be' becomes 'must be'."
+  },
+  {
+   "answer_words": "Demetrius condemned Origen after bishops in Palestine ordained him.",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VI.8.4-5, npnf201 lines 33217-33233. Eusebius reports an accusation. A synodal condemnation comes from later witnesses cited in McGiffert's note, per the alx.dw.councils locus, and the pack does not show it."
+  },
+  {
+   "answer_words": "the bishop of Alexandria used letters, synods, and exile to guard that confession across Egypt",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Only the project record alx.force.post-nicene-authority-shift supports this. The Festal Letters and De Decretis passages did not resolve in the pack, and having the bishop 'use' exile as his own tool is not shown by any source here."
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+[
+ {
+  "id": "alx-07",
+  "arm": "ergo",
+  "world": "alx",
+  "how": "paragraphs",
+  "text": "We did not write down an ordinary member’s day, so we cannot honestly take you from waking to sleep. What we can show is what shaped a life among us: baptism, the shared bread, teaching for those coming in, Scripture heard as formative address, and life shared with the community, received as an apostolic inheritance rather than invented in Alexandria.",
+  "facilitator_events": [],
+  "citations": [
+   {
+    "sentence": "What we can show is what shaped a life among us: baptism, the shared bread, teaching for those coming in, Scripture heard as formative address, and life shared with the community, received as an apostolic inheritance rather than invented in Alexandria.",
+    "record_ids": [
+     "alx.force.apostolic-tradition"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-15",
+  "arm": "ergo",
+  "world": "syr",
+  "how": "paragraphs",
+  "text": "We cannot honestly call the qyama simply that: what we held was a lifelong vow of celibacy and service, taken by women as well as men, who stayed in town among their kin and shared the fast, the watch, the vigil and the singing. A settled rule, an enclosure and ranks are not things our own years let us show you, and the covenant’s standing never settled into a clear order above or below the bishop’s office.",
+  "facilitator_events": [],
+  "citations": [
+   {
+    "sentence": "We cannot honestly call the qyama simply that: what we held was a lifelong vow of celibacy and service, taken by women as well as men, who stayed in town among their kin and shared the fast, the watch, the vigil and the singing.",
+    "record_ids": [
+     "syr.term.qyama",
+     "syr.gravity.covenant-life"
+    ]
+   },
+   {
+    "sentence": "A settled rule, an enclosure and ranks are not things our own years let us show you, and the covenant’s standing never settled into a clear order above or below the bishop’s office.",
+    "record_ids": [
+     "syr.contested.qyama-structure",
+     "syr.gravity.authority-ambiguity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-19",
+  "arm": "ergo_note",
+  "world": "syr",
+  "how": "paragraphs",
+  "text": "What we can tell you is what the Gospel meant among us. It was one continuous story, not four separate books. Tatian wove the four accounts into a single narrative around 172. For some two hundred years, that harmony was what our churches read and heard in worship. Aphrahat quoted it, and Ephrem commented on it; both simply took it for granted.",
+  "facilitator_events": [
+   {
+    "kind": "threshold",
+    "text": "One thing first, from outside every tradition here. Your question treats one point as settled, and it is not: scholars still argue about it. The view we start from here is this: Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it. Some scholars see it another way."
+   }
+  ],
+  "citations": [
+   {
+    "sentence": "It was one continuous story, not four separate books.",
+    "record_ids": [
+     "syr.term.ewangeliyon-da-mhallete"
+    ]
+   },
+   {
+    "sentence": "Tatian wove the four accounts into a single narrative around 172.",
+    "record_ids": [
+     "syr.term.ewangeliyon-da-mhallete"
+    ]
+   },
+   {
+    "sentence": "For some two hundred years, that harmony was what our churches read and heard in worship.",
+    "record_ids": [
+     "syr.term.ewangeliyon-da-mhallete"
+    ]
+   },
+   {
+    "sentence": "Aphrahat quoted it, and Ephrem commented on it; both simply took it for granted.",
+    "record_ids": [
+     "syr.force.diatessaron-adoption"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-09",
+  "arm": "ergo_fix",
+  "world": "syr",
+  "how": "none",
+  "text": "",
+  "facilitator_events": [],
+  "citations": []
+ },
+ {
+  "id": "syr-15",
+  "arm": "ergo_fix",
+  "world": "syr",
+  "how": "paragraphs",
+  "text": "The vow bound women and men to lifelong celibacy and service. They stayed in town among their kin, not in an enclosure. Their service included fasting, watching, vigils, and singing. We cannot establish a settled rule, enclosure, and ranks for our years.",
+  "facilitator_events": [],
+  "citations": [
+   {
+    "sentence": "The vow bound women and men to lifelong celibacy and service.",
+    "record_ids": [
+     "syr.gravity.covenant-life"
+    ]
+   },
+   {
+    "sentence": "They stayed in town among their kin, not in an enclosure.",
+    "record_ids": [
+     "syr.term.qyama"
+    ]
+   },
+   {
+    "sentence": "Their service included fasting, watching, vigils, and singing.",
+    "record_ids": [
+     "syr.term.qyama"
+    ]
+   },
+   {
+    "sentence": "We cannot establish a settled rule, enclosure, and ranks for our years.",
+    "record_ids": [
+     "syr.contested.qyama-structure"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-19",
+  "arm": "ergo_fix",
+  "world": "syr",
+  "how": "paragraphs",
+  "text": "What we knew was the Gospel as one continuous story. Tatian had woven the four accounts into a single narrative around 172, and our churches heard it read in worship. Aphrahat quoted it, and Ephrem commented on it; both took that single-story Gospel as the norm. A move away from it would therefore have touched the shape in which our people heard the Lord’s life, not only its wording. What Rabbula intended, we cannot say.",
+  "facilitator_events": [
+   {
+    "kind": "threshold",
+    "text": "One thing first, from outside every tradition here. Your question treats one point as settled, and it is not: scholars still argue about it. The view we start from here is this: Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it. Some scholars see it another way."
+   }
+  ],
+  "citations": [
+   {
+    "sentence": "Tatian had woven the four accounts into a single narrative around 172, and our churches heard it read in worship.",
+    "record_ids": [
+     "syr.term.ewangeliyon-da-mhallete"
+    ]
+   },
+   {
+    "sentence": "Aphrahat quoted it, and Ephrem commented on it; both took that single-story Gospel as the norm.",
+    "record_ids": [
+     "syr.force.diatessaron-adoption"
+    ]
+   },
+   {
+    "sentence": "A move away from it would therefore have touched the shape in which our people heard the Lord’s life, not only its wording.",
+    "record_ids": [
+     "syr.term.ewangeliyon-da-mhallete",
+     "syr.force.diatessaron-adoption"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alx-15",
+  "arm": "sonnet",
+  "world": "alx",
+  "how": "paragraphs",
+  "text": "What we held was that there is one church - the whole assembly gathered around the Logos, one baptism, one bread, the scriptures, the rule of faith, and communion with churches across the world. We called that the catholic church, the whole church everywhere, as against the sects. That was a claim about wholeness, not a party name.\n\nWe did argue boundaries. The Valentinian and Basilidean schools read Scripture with skill, used the same words, and made gnosis claims - but they offered a knowing for a secret few and rejected the body and its Maker. We could not accept that. Clement took their own word, gnosis, and turned it: knowledge of God that changes the knower, open to all, not a possession of the illuminated few. That was a real fight, and the boundary was real.\n\nOur greatest teacher was driven out by his own bishop. Under persecution, many among us gave way and sacrificed to the gods.",
+  "facilitator_events": [],
+  "citations": [
+   {
+    "sentence": "What we held was that there is one church - the whole assembly gathered around the Logos, one baptism, one bread, the scriptures, the rule of faith, and communion with churches across the world.",
+    "record_ids": [
+     "alx.dw.one-church"
+    ]
+   },
+   {
+    "sentence": "That was a claim about wholeness, not a party name.",
+    "record_ids": [
+     "alx.dw.one-church"
+    ]
+   },
+   {
+    "sentence": "The Valentinian and Basilidean schools read Scripture with skill, used the same words, and made gnosis claims - but they offered a knowing for a secret few and rejected the body and its Maker.",
+    "record_ids": [
+     "alx.force.gnostic-challenge"
+    ]
+   },
+   {
+    "sentence": "Clement took their own word, gnosis, and turned it: knowledge of God that changes the knower, open to all, not a possession of the illuminated few.",
+    "record_ids": [
+     "alx.term.gnosis"
+    ]
+   },
+   {
+    "sentence": "Our greatest teacher was driven out by his own bishop.",
+    "record_ids": [
+     "alx.dw.church-failure"
+    ]
+   },
+   {
+    "sentence": "Under persecution, many among us gave way and sacrificed to the gods.",
+    "record_ids": [
+     "alx.dw.church-failure"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-15",
+  "arm": "sonnet",
+  "world": "syr",
+  "how": "paragraphs",
+  "text": "The vow was the same for both. Sons and daughters of the covenant each promised a celibate life for good, and each stayed in town, among their own kin, serving the congregation. The demand on the body was not placed on women alone.\n\nWhat we cannot honestly do is tell you how women inside the order experienced their own lives. The texts we have are men's. Men praised the bnat qyama; men taught what the vow meant; men described what was given up.\n\nThe covenanters were not cloistered. They lived at home, inside their own communities. Whether that made the vow a shelter from one kind of pressure or a different kind of constraint, we genuinely do not know, because authority in our world ran in more than one channel and was never settled, and the women who lived inside all of it left no account of what it was like from where they stood.",
+  "facilitator_events": [],
+  "citations": [
+   {
+    "sentence": "The vow was the same for both.",
+    "record_ids": [
+     "syr.term.qyama"
+    ]
+   },
+   {
+    "sentence": "Sons and daughters of the covenant each promised a celibate life for good, and each stayed in town, among their own kin, serving the congregation.",
+    "record_ids": [
+     "syr.term.qyama"
+    ]
+   },
+   {
+    "sentence": "What we cannot honestly do is tell you how women inside the order experienced their own lives.",
+    "record_ids": [
+     "syr.limit.f5-women-own-words"
+    ]
+   },
+   {
+    "sentence": "Men praised the bnat qyama; men taught what the vow meant; men described what was given up.",
+    "record_ids": [
+     "syr.limit.f5-women-own-words"
+    ]
+   },
+   {
+    "sentence": "The covenanters were not cloistered.",
+    "record_ids": [
+     "syr.term.qyama"
+    ]
+   },
+   {
+    "sentence": "They lived at home, inside their own communities.",
+    "record_ids": [
+     "syr.term.qyama"
+    ]
+   },
+   {
+    "sentence": "Whether that made the vow a shelter from one kind of pressure or a different kind of constraint, we genuinely do not know, because authority in our world ran in more than one channel and was never settled, and the women who lived inside all of it left no account of what it was like from where they stood.",
+    "record_ids": [
+     "syr.gravity.authority-ambiguity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syr-19",
+  "arm": "sonnet",
+  "world": "syr",
+  "how": "paragraphs",
+  "text": "The harmony — the one continuous Gospel story Tatian wove from the four accounts around 172 — was the standard Gospel of our churches throughout our years. Both of our great voices simply presuppose it: Aphrahat quotes it, Ephrem comments on it. For some two hundred years, 'the Gospel' among us meant that one unfolding story, not four separate books.",
+  "facilitator_events": [],
+  "citations": [
+   {
+    "sentence": "The harmony — the one continuous Gospel story Tatian wove from the four accounts around 172 — was the standard Gospel of our churches throughout our years.",
+    "record_ids": [
+     "syr.term.ewangeliyon-da-mhallete"
+    ]
+   },
+   {
+    "sentence": "Both of our great voices simply presuppose it: Aphrahat quotes it, Ephrem comments on it.",
+    "record_ids": [
+     "syr.force.diatessaron-adoption"
+    ]
+   },
+   {
+    "sentence": "For some two hundred years, 'the Gospel' among us meant that one unfolding story, not four separate books.",
+    "record_ids": [
+     "syr.term.ewangeliyon-da-mhallete"
+    ]
+   }
+  ]
+ }
+]

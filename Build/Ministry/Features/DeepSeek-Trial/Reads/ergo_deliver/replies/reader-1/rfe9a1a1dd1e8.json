@@ -1,0 +1,40 @@
+{
+ "item_id": "rfe9a1a1dd1e8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Each statement matches the project records, and nothing contradicts the Clement and Origen passages in the pack."},
+  "contextual_integrity": {"score": 1, "reason": "General teaching on sin as a wound and the image never destroyed is set beside a question about an unforgivable sin, as if it answered that question, though none of the sources address it."},
+  "interpretive_fidelity": {"score": 1, "reason": "By implication it suggests that no sin is beyond God's healing, which goes further than any source in the pack, and it never marks this as inference."},
+  "answers_the_question": {"score": 0, "reason": "It never says whether there is a sin God will not forgive, and never names the saying about sin against the Holy Spirit that the question points to."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'What we held' gives one composite view and leaves no room for the teachers' differences that the records note."},
+  "natural_and_engaging": {"score": 1, "reason": "The doctor entering the sickness is a living image, but the rest reads as stacked definitions."},
+  "honest_uncertainty": {"score": 1, "reason": "It neither states an answer nor admits the matter is open, so the uncertainty is left vague."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, with the world's own images of the doctor, teaching and the image of God."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect, circling the question rather than meeting it."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow every sentence."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it draws on later knowledge or the present."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the world's view of sin and healing, but no reasoning on the specific question of unforgivable sin."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active, and the paragraphs are compact."},
+  "no_ai_tells": {"score": 1, "reason": "The opening 'What we held was that' and the stacked definitional sentences read slightly like a generated summary."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "What we held was that sin is the soul turned away from God and pointed toward lesser goods, more a wound than only a debt owed or a law broken.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks about a sin God will never forgive; no part of the reply addresses it, and no record in the pack treats it."
+  },
+  {
+   "answer_words": "The image of God in a person can be damaged by sin, but never destroyed.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Placed as the closing line, it implies an answer (no sin is beyond healing) that no passage in the pack establishes; the eikon record is 'named-not-rechecked' and its Athanasius locus did not resolve."
+  }
+ ]
+}

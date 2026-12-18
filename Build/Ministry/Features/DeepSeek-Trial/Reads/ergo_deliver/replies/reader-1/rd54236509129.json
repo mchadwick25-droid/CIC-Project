@@ -1,0 +1,40 @@
+{
+ "item_id": "rd54236509129",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The practices, the plague nursing (HE VII.22.7) and the absence of women's own words all match the sources and records, and no quotation is misrendered."},
+  "contextual_integrity": {"score": 2, "reason": "The plague nursing is kept to plague time, not made ordinary, and no source is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It names the Spirit's work in prayer, which the record itself says the cited locus does not show."},
+  "answers_the_question": {"score": 1, "reason": "It replaces the day the visitor asked about with a list of formative practices, so the question is answered only obliquely."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the whole-community channel distinct from any school and marks the women's absence honestly."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but compressed and list-like, with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "'What we can show is the life that shaped it' implies the day cannot be described, though Clement's Instructor gives much detail on eating, drinking and sleep."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' throughout."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect, giving a catalogue of practices in place of a day."},
+  "general_user_accessibility": {"score": 2, "reason": "No specialist terms; an ordinary adult can follow it."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or frames by the present."},
+  "depth_score": {"score": 1, "reason": "It gives practices only in outline, with none of the daily rule the tradition's own writings do supply."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences pack lists and clauses together, and the paragraph runs many ideas into one block."},
+  "no_ai_tells": {"score": 1, "reason": "The run of five-item and three-item lists gives a summarizing cadence rather than a speaker's."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "What we can show is the life that shaped it",
+   "source_words": "",
+   "type": "other: retreats from daily-life detail that the community's own writings do supply (Clement's Instructor on eating, drinking and sleep)",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Clement, The Instructor, Book II; not in the pack's passages."
+  },
+  {
+   "answer_words": "we knew the Spirit as at work in Scripture, prayer, and the soul\u2019s slow change",
+   "source_words": "the Spirit's role in illumination and prayer is not evidenced at this locus",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.pneuma-hagion, senses.evidential (named-not-rechecked); Origen De Principiis I.3 passage speaks of Scripture inspired by the Spirit, not of prayer."
+  }
+ ]
+}

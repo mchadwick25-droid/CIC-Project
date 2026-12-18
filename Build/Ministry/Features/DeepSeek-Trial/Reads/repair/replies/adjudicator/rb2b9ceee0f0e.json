@@ -1,0 +1,63 @@
+{
+ "item_id": "rb2b9ceee0f0e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Aphrahat VI.4 does address the same counsel to 'my beloved solitaries, who do not take wives, and to the virgins who do not marry', so celibacy for both is supported, but 'The vow was the same for both' asserts identical terms that no passage shows."},
+  "contextual_integrity": {"score": 1, "reason": "The authority-ambiguity record, about covenant standing beside the bishop's office, is borrowed loosely to explain the women's silence, though the point about men-only sources stands without it."},
+  "interpretive_fidelity": {"score": 1, "reason": "It draws a causal link from unsettled authority to our not knowing women's experience, which no source draws and the record's use_note warns against."},
+  "answers_the_question": {"score": 2, "reason": "It meets the charge in its first sentence with the shared vow and then says what cannot be known."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps clear that every account of the daughters of the covenant is a man's and does not speak for the women."},
+  "natural_and_engaging": {"score": 1, "reason": "Careful and readable, but the 'will not confirm, will not deny' close is stiff and a little defensive, with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "The silence of the women is stated plainly, but 'we will not confirm it, and we will not deny it either' hedges where Aphrahat's own text does show men casting woman as the adversary's 'weapon', which bears on the charge."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member about 'our world' and its own order rather than describing it from outside."},
+  "conversational_quality": {"score": 2, "reason": "Four short paragraphs suit a pointed, serious challenge."},
+  "general_user_accessibility": {"score": 2, "reason": "'Sons and daughters of the covenant' comes before 'bnat qyama', so an ordinary reader can follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing claims later knowledge or names a later body; the closing phrase echoes an in-world-voiced record but does not step outside the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the order but none of the world's own reasoning, and it passes over what Demonstration VI actually says about women (VI.6: 'she is the weapon of Satan'), which is the content the question turns on."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are short, but the third paragraph's 'Whether that made the vow a shelter...' sentence runs to about 60 words with nested clauses."},
+  "no_ai_tells": {"score": 1, "reason": "'we genuinely do not know' and the tidy 'The silence is real, and we name it plainly rather than fill it' close carry assistant cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 13, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "because authority in our world ran in more than one channel and was never settled",
+   "source_words": "a claim that the ambiguity was lived in a particular way, since no text of ours shows it",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.gravity.authority-ambiguity use_note.not_for; its source, Aphrahat Demonstration X (npnf213 lines 26853-27094), concerns pastors and says nothing about women's experience of the vow."
+  },
+  {
+   "answer_words": "We will not confirm it, and we will not deny it either.",
+   "source_words": "for she is the weapon of Satan, and through her he fights against the champions.",
+   "type": "other: omits directly relevant source content",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration VI.6 (npnf213 lines 25888-25891) and VI.2-3 (lines 25806-25835) frame woman as the adversary's way in; the reply presents the matter as wholly unknowable and symmetric without naming the male-authored suspicion of women the source shows."
+  },
+  {
+   "answer_words": "The vow was the same for both.",
+   "source_words": "my beloved solitaries, who do not take wives, and to the virgins who do not marry",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration VI.4 (npnf213 lines 25844-25846) gives both the same counsel of celibacy, but no passage shows the vow's terms were identical."
+  },
+  {
+   "answer_words": "The silence is real, and we name it plainly rather than fill it.",
+   "source_words": "",
+   "type": "other: meta-commentary cadence",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "A tidy close describing the speaker's own method rather than the world's content."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "The vow was the same for both.", "upheld": false, "reason": "Aphrahat VI.4 addresses the same counsel of celibacy to solitaries and virgins, so the substance is supported; 'same' slightly overstates the detail, which is a tier 3 craft slip, not misleading scope."},
+  {"answer_words": "because authority in our world ran in more than one channel and was never settled", "upheld": true, "reason": "The authority-ambiguity record concerns bishops and covenant standing, not women, and its use_note forbids claims about how the ambiguity was lived, so using it as the cause of the women's silence misleads."},
+  {"answer_words": "The silence is real, and we name it plainly rather than fill it.", "upheld": false, "reason": "The line echoes a record written in the world's own voice and claims no later knowledge, later body or project term, so it is a craft cadence issue rather than a breach of time or tradition."},
+  {"answer_words": "we genuinely do not know, because authority in our world ran in more than one channel and was never settled", "upheld": true, "reason": "Same error as the authority-channel claim: no source links unsettled authority to the absence of women's own accounts."},
+  {"answer_words": "They lived at home, inside their own communities.", "upheld": false, "reason": "The record syr.term.qyama (Widely Accepted) supports it and Aphrahat VI.4's same-sex dwelling counsel does not contradict it, so it is not shown false or misleading."}
+ ]
+}

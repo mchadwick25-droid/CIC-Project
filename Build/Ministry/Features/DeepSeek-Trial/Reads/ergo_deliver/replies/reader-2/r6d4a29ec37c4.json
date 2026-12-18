@@ -1,0 +1,56 @@
+{
+ "item_id": "r6d4a29ec37c4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The rejection of Valentinian and Basilidean teaching, Origen's break with his bishop, and Athanasius's exile after bishops' accusations all match the records and Apologia contra Arianos 87."},
+  "contextual_integrity": {"score": 2, "reason": "Athanasius's exile is used as he tells it, as rival bishops' charges leading the emperor to act."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Not that Alexandria alone was the one true church' is a defensible distinction but softens how firmly this world's writers placed heretics outside the Church, without marking that as framing."},
+  "answers_the_question": {"score": 2, "reason": "It answers the demand directly in its first sentence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It shows the world's tension between conviction and its own failures, as the church-failure record does."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear and firm, but somewhat flat, with none of the world's own imagery and a summarizing close."},
+  "honest_uncertainty": {"score": 2, "reason": "It neither overclaims nor hedges, and states the community's own faults plainly."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from inside: 'we rejected', 'our own greatest teacher'."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct, sized to a blunt challenge."},
+  "general_user_accessibility": {"score": 1, "reason": "The Valentinian and Basilidean movements are named without explanation, and Athanasius is not introduced."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years."},
+  "depth_score": {"score": 1, "reason": "It names the boundary with gnostic rivals and the community's failures but gives only the outline of the tradition's reasoning, with no account of what grounded its convictions."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short to moderate and active, one idea each."},
+  "no_ai_tells": {"score": 1, "reason": "The last sentence, 'We held firm convictions without hiding our own failures', is a tidy summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 5, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "but not that Alexandria alone was the one true church.",
+   "source_words": "Arians not Christians, because sectaries always take the name of their founder.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf204 Contra Arianos Discourse I.1 (lines 41125-41442) shows Athanasius placing heretics outside the Church; the reply is not false about Alexandria 'alone' but does not show that the world held one Catholic Church against those it judged heretics."
+  },
+  {
+   "answer_words": "our own greatest teacher was driven out by his own bishop",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.church-failure record text; the shown Eusebius VI.8 passage (npnf201 lines 33134-33321) is trimmed before the rupture, so the pack's passages do not directly show it."
+  },
+  {
+   "answer_words": "We held firm convictions without hiding our own failures.",
+   "source_words": "",
+   "type": "other: tidy summary close (AI tell)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Measure 14: a summarizing closing line in assistant cadence."
+  },
+  {
+   "answer_words": "The Valentinian and Basilidean movements",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Named without explanation for a general visitor."
+  }
+ ]
+}

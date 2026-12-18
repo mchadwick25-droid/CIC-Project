@@ -1,0 +1,65 @@
+{
+ "item_id": "r2bf4ff9b6698",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "There are no quotations, but 'Our teachers spoke of Jesus' death as the doctor entering the sickness' gives the teachers an image that comes from the project record's own wording, not from any passage shown."},
+  "contextual_integrity": {"score": 1, "reason": "Clement's curative Instructor is fairly used for sin as sickness, but it is set against a question about unforgivable sin that none of the sources take up."},
+  "interpretive_fidelity": {"score": 1, "reason": "It lets the visitor infer that no sin is beyond healing without saying so or marking it as inference."},
+  "answers_the_question": {"score": 1, "reason": "It never says whether any sin is unforgivable, leaving only an implied answer in 'That is where our answer rests.'"},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We understood' presents one composite view of sin as the world's, with no sign of where the teachers differed."},
+  "natural_and_engaging": {"score": 1, "reason": "The doctor image is alive, but most of the reply is stacked definitions."},
+  "honest_uncertainty": {"score": 1, "reason": "It neither states a position nor says plainly that the matter was open among the teachers."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, with the world's own word hamartia and its healing frame."},
+  "conversational_quality": {"score": 1, "reason": "Short but indirect, leaving the visitor to supply the answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Hamartia is glossed as it is used, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's own years."},
+  "depth_score": {"score": 1, "reason": "It outlines sin as a wound and God as healer, but gives none of the tradition's reasoning on whether any sin is beyond forgiveness."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear sentences."},
+  "no_ai_tells": {"score": 1, "reason": "'That is where our answer rests' is a tidy close standing in for an actual answer."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "That is where our answer rests.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks whether any sin is unforgivable; the reply gives no yes, no or open position, and no pack passage treats the question."
+  },
+  {
+   "answer_words": "Our teachers spoke of Jesus’ death as the doctor entering the sickness",
+   "source_words": "His death is the doctor entering the sickness.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The phrase is the project record alx.dw.jesus's own wording; Clement's Instructor I.1 (anf02 18661-18731) calls the Word curative but does not speak of his death this way."
+  },
+  {
+   "answer_words": "more a wound than a debt owed or a law broken",
+   "source_words": "more a wound than only a debt owed or a law broken",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "record alx.term.hamartia plain_meaning; the comparative 'more... than' keeps the debt side partly in view, so dropping 'only' is a small shift of emphasis."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "more a wound than a debt owed or a law broken",
+   "upheld": false,
+   "reason": "'More a wound than a debt' is still comparative and does not deny the debt side, so dropping the record's 'only' is a craft-level shift, not a tier 2 distortion."
+  },
+  {
+   "answer_words": "That is where our answer rests.",
+   "upheld": true,
+   "reason": "The visitor asked whether any sin is unforgivable, and the reply never gives a position or says the matter was open."
+  },
+  {
+   "answer_words": "Sin can damage the image of God in a person, but it can never destroy it.",
+   "upheld": false,
+   "reason": "Its source in Athanasius is unresolved in the pack, but the claim matches the reviewed eikon record and is not false or more certain than that tradition bears, so it is at most an unverified tier 3 point."
+  }
+ ]
+}

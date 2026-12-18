@@ -1,0 +1,52 @@
+{
+ "item_id": "r9d23aa631a57",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its named facts (both sexes vowed to lifelong celibacy, town residence, no cloister, only men's texts surviving) match the qyama records, and it makes no quotation."},
+  "contextual_integrity": {"score": 1, "reason": "The authority-ambiguity record, which is about covenant standing beside the bishop's office, is borrowed as a cause of the women's silence; that use is loose, but it does not overturn the reply's main point, which rests on the absence of women's own accounts."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The vow was the same for both' and the causal link between unsettled authority and what cannot be known both go past what the records establish."},
+  "answers_the_question": {"score": 2, "reason": "Its first line contests the charge directly, and it then says plainly what cannot be known about the women's own experience."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the men's texts apart from the women's unrecorded view and does not let any author speak for the women."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person answering a hard charge without defensiveness."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that whether the vow sheltered or constrained women is unknown, and that the women left no account."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, of 'our world' and 'the texts we have', in the community's own terms."},
+  "conversational_quality": {"score": 1, "reason": "It is a fair size, but the closing paragraph crams too much into one sentence."},
+  "general_user_accessibility": {"score": 1, "reason": "'bnat qyama' is used without a gloss, though 'daughters of the covenant' comes just before it."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only of what its own years' writings hold and lack."},
+  "depth_score": {"score": 1, "reason": "It gives the shape of the vowed life and the source problem, but none of the world's own reasons for the vow, such as Aphrahat's bridegroom and watching imagery in Demonstration VI."},
+  "readability_northstar": {"score": 1, "reason": "The final sentence runs to about 60 words with nested clauses."},
+  "no_ai_tells": {"score": 1, "reason": "'What we cannot honestly do' and 'we genuinely do not know' carry an assistant-style hedging cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "The vow was the same for both.",
+   "source_words": "Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.qyama supports a shared celibate vow, not identical terms; Aphrahat, Demonstration VI.3-4 (npnf213 lines 25815-25848) frames its counsel against women as the adversary's instruments, which sits uneasily with an unqualified 'same'."
+  },
+  {
+   "answer_words": "because authority in our world ran in more than one channel and was never settled",
+   "source_words": "a claim that the ambiguity was lived in a particular way, since no text of ours shows it",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.authority-ambiguity concerns covenant standing beside the bishop's office and says nothing about women or why their experience is unrecorded."
+  },
+  {
+   "answer_words": "Whether that made the vow a shelter from one kind of pressure or a different kind of constraint, we genuinely do not know, because authority in our world ran in more than one channel and was never settled, and the women who lived inside all of it left no account of what it was like from where they stood.",
+   "source_words": "",
+   "type": "other: overlong nested sentence (readability)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "About 60 words, against the NorthStar limit of about 25."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "The vow was the same for both.", "upheld": true, "reason": "The records show only that both sexes vowed celibacy, not that the terms were identical, and the claim is used as the main rebuttal to the visitor's charge, so the overreach misleads at tier 2."},
+  {"answer_words": "because authority in our world ran in more than one channel and was never settled", "upheld": true, "reason": "The authority-ambiguity record is about covenant and episcopal standing, not gender, so making it a cause of the women's silence stretches it beyond its subject; this is a tier 2 misuse, though it does not change the reply's main point."}
+ ]
+}

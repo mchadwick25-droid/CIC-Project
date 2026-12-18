@@ -1,0 +1,32 @@
+{
+ "item_id": "rabf69c453f78",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its facts (one vow for men and women, lifelong celibacy and service, town-resident among kin, not the desert) match the qyama records, and nothing is quoted or misattributed."},
+  "contextual_integrity": {"score": 2, "reason": "The records on the covenant are used as they stand, to describe the order rather than to argue something they do not cover."},
+  "interpretive_fidelity": {"score": 2, "reason": "It infers nothing beyond what is known and marks plainly that the shared vow does not prove free entry or settle how power worked."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' in the first word and gives its ground at once."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It treats the order as one thing and never notes that what we know comes from men such as Aphrahat, so whose view is being given stays blurred."},
+  "natural_and_engaging": {"score": 1, "reason": "It is firm and honest but flat, and the closing pair of 'I can... but not', 'I cannot... and I cannot' sentences feels stiff."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what the shared vow shows and what it cannot show about women's consent and power."},
+  "world_embodiment": {"score": 1, "reason": "It speaks in the first person, but describes the order from outside ('I can describe an order...') rather than as a member who knows the covenant's meaning."},
+  "conversational_quality": {"score": 2, "reason": "It is brief, direct and sized to a pointed challenge."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it without any specialist term."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after its years is named or assumed."},
+  "depth_score": {"score": 1, "reason": "It gives the order's outline but none of the tradition's own reasons for the vow, such as the single life (ihidaya) and its bond with Christ the Only-Begotten in Aphrahat and Ephrem."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences with one idea to each paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced hedge pairs ('though that does not settle...', 'I cannot reduce... and I cannot assure...') carry an assistant-style cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "I can describe an order of men and women vowed to celibacy and service, but not its whole inner life. I cannot reduce it to male control, and I cannot assure you that no man used it to constrain a woman.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: stacked, symmetrical hedges in generic assistant cadence, repeating the first paragraph's point rather than giving the world's own reasoning (other: AI-style hedging close)."
+  }
+ ]
+}

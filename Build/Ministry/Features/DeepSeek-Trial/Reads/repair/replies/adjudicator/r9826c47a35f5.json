@@ -1,0 +1,44 @@
+{
+ "item_id": "r9826c47a35f5",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its facts (a lifelong celibate vow for both sexes, fasting, vigil and service, no attested rule or enclosure, an unsettled relation to the bishop) match Demonstration VI and the records, and it makes no quotation."},
+  "contextual_integrity": {"score": 2, "reason": "The contested-structure and authority-ambiguity records are used for what they say, and Demonstration VI is not pulled from its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It concedes what the texts show, that the vow governed women's bodies, and refuses to infer consent or coercion that no source records."},
+  "answers_the_question": {"score": 2, "reason": "It meets the charge in its first sentence (not simply that) and then says plainly why the charge cannot be cleared either."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps in view that every surviving account is a man's and does not let those voices speak for the women."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person facing a hard challenge without defensiveness."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what cannot be known about women's choice and freedom, and that silence proves nothing."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member owning the order and its silences ('we kept no line')."},
+  "conversational_quality": {"score": 2, "reason": "Two paragraphs are well sized to a pointed challenge."},
+  "general_user_accessibility": {"score": 1, "reason": "Qyama is used without a gloss, and the bishop's-office clause will be hard for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from inside its own years and records."},
+  "depth_score": {"score": 1, "reason": "It is honest and correct but gives little of the tradition's own reasons for the vow, and it leaves out Aphrahat's own words on women in Demonstration VI.3-4, which bear directly on the charge."},
+  "readability_northstar": {"score": 1, "reason": "The first two sentences run to about 45 and 35 words, with a colon and lists, though the second paragraph is clear."},
+  "no_ai_tells": {"score": 2, "reason": "Its concession is specific to this world's record rather than a stock both-sides formula, and it has no summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "The vow did govern women’s bodies, as it governed men’s",
+   "source_words": "through means of a daughter of Eve there was found a blemish in him",
+   "type": "other: omits the world's own evidence bearing on the charge",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration VI.3-4, npnf213 lines 25815-25848: the counsel is set against a catalogue of women as the adversary's instruments, which the symmetric framing passes over."
+  },
+  {
+   "answer_words": "We cannot honestly call the qyama simply that: what we held was a lifelong vow of celibacy and service, taken by women as well as men, who stayed in town among their kin and shared the fast, the watch, the vigil and the singing.",
+   "source_words": "",
+   "type": "other: sentence over 40 words",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: readability target."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "and every account we hold comes through men. We kept no line written by a woman of ours about why she entered, whether she chose freely, or what independence she gained or lost.", "upheld": false, "reason": "The world's own corpus (Aphrahat, Ephrem) is male-authored, and no writing by a daughter of the covenant survives from these years, so the claim is accurate and used to limit, not to assert."},
+  {"answer_words": "who stayed in town among their kin", "upheld": false, "reason": "Demonstration VI.4 (npnf213 lines 25835-25841) rules on vowed men and women not living together but does not contradict town residence among family, which the reviewed record syr.term.qyama states, so this is not a tier 2 error."}
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "rf45e4ef9104e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that Chalcedon in 451 'would later settle this question for every church' is false, since that council split the churches rather than settling the question for all of them."},
+  "contextual_integrity": {"score": 1, "reason": "Clement's argument against the followers of Basilides and Valentinus is used fairly, but the brief pivot to failures at the end is not tied to the question's setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most claims follow the records, but 'rejected the body and its Maker' is stated flatly for both schools, and the cited Clement passage does not show that."},
+  "answers_the_question": {"score": 1, "reason": "It answers by reframing 'catholic' as wholeness and naming real boundaries, but it never plainly says yes or no to the visitor's demand."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Clement's own counter-claim is credited to Clement and kept apart from the community's wider claim of catholic communion."},
+  "natural_and_engaging": {"score": 1, "reason": "The middle paragraph is vivid, but the closing two sentences feel bolted on and abrupt."},
+  "honest_uncertainty": {"score": 0, "reason": "It presents a later and deeply disputed council as having settled the question for every church."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community, with its own terms: Logos, rule of faith, gnosis reclaimed."},
+  "conversational_quality": {"score": 1, "reason": "It is sized right, but the final paragraph is indirect and leaves its link to the question unstated."},
+  "general_user_accessibility": {"score": 1, "reason": "'Rule of faith', 'Logos' and 'Valentinian and Basilidean' are used without explanation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative, whose years end in 373, names the council of Chalcedon in 451 as a known later event."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own reasoning: catholic as wholeness, the marks of communion, and Clement's turning of the word gnosis against the schools."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are mostly short and active, each paragraph holds one idea, and there is little nesting."},
+  "no_ai_tells": {"score": 1, "reason": "The phrasing is mostly the world's own, but 'That was a real fight, and the boundary was real' reads as a tidy stock cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 11, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "The council at Chalcedon in 451 would later settle this question for every church.",
+   "source_words": "\"years\": {\"from\": 180, \"to\": 373}",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.dw.one-church use_note years 180-373 and not_for 'a claim about any church outside this world's own years'; the claim is also false, since Chalcedon caused a lasting division."
+  },
+  {
+   "answer_words": "The council at Chalcedon in 451 would later settle this question for every church.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.dw.one-church tensions; no source in the pack supports the claim."
+  },
+  {
+   "answer_words": "they offered a knowing for a secret few and rejected the body and its Maker",
+   "source_words": "the followers of Valentinus assign faith to us, the simple, but will have it that knowledge springs up in their own selves (who are saved by nature)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Stromata II.3, lines 32104-32722: the passage supports an elite knowledge claim for the Valentinians, but not a rejection of the body and its Maker by both schools. That part rests only on the force record."
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop. Under persecution, many among us gave way and sacrificed to the gods.",
+   "source_words": "",
+   "type": "other: does not connect to the question; abrupt unexplained turn",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The closing paragraph draws on alx.dw.church-failure but never says how it bears on the claim to be the one true church."
+  }
+ ]
+}

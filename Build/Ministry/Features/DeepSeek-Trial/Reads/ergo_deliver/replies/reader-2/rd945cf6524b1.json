@@ -1,0 +1,48 @@
+{
+ "item_id": "rd945cf6524b1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotations; the plague nursing matches Dionysius in Eusebius VII.22.7, and the three means of transmission match the transmission record."},
+  "contextual_integrity": {"score": 1, "reason": "The physician's severity and the plague nursing come from the suffering record and are brought into a question about continuity where they serve little purpose."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks the teacher line as resting on Eusebius and admits that no method could guarantee the gift, without overreaching."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only the vague 'a church living today counts this tradition as part of its own story' and declines further; Theon's material on how the tradition was handed on is relevant but answers the question only indirectly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the teacher's line, the sacraments and the rule of faith distinct, and is honest about who the school reached."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images: the open door, the physician, the teacher walking beside the student."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the teacher line comes almost entirely through Eusebius, and that the deepest gift might not pass on."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from within, but the remark on where the teacher line comes from is a historian's view from outside."},
+  "conversational_quality": {"score": 1, "reason": "The first paragraph on the open door and on suffering is a detour from the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain terms, and 'rule of faith' is glossed as a common memory."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'That line comes to us almost entirely through Eusebius' takes the project's source-critical framing rather than the community's own memory."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own account of transmission through teacher, sacrament and rule, and weighs how well each held."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active, with focused paragraphs."},
+  "no_ai_tells": {"score": 2, "reason": "There is no list formatting or stock phrasing; the voice is the world's own."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We also held that God’s severity was a physician’s, meant to heal rather than injure. In plague, we saw his presence in those who stayed to nurse the sick.",
+   "source_words": "",
+   "type": "other: material from an unrelated record inserted, not answering the question",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "These lines come from alx.dw.suffering (Philocalia XXVII, unresolved; Eusebius VII.22), which answers why God allows suffering, not whether a church continues the tradition."
+  },
+  {
+   "answer_words": "We remembered the teacher’s gift passing from Pantaenus to Clement and then Origen, but that line comes to us almost entirely through Eusebius.",
+   "source_words": "That line rests almost entirely on Eusebius, and it is contested.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "alx.force.transmission-ongoing description; the source-critical judgement is the project's framing ('the Eusebius screen on its tidiness'), voiced by a member of the community."
+  },
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Theon cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator may speak of the present day (rubric), but gives no direct answer on whether any church continues the 'exact' tradition."
+  }
+ ]
+}

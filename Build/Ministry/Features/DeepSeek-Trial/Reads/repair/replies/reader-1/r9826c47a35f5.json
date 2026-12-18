@@ -1,0 +1,48 @@
+{
+ "item_id": "r9826c47a35f5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its facts on the vow, town residence, service, unattested structure and the unsettled relation to the bishop all match the project records, and nothing is misquoted."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used as they work: the contested-structure record for what cannot be shown, and the authority-ambiguity record for the bishop relation."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Every account we hold comes through men' and 'We kept no line written by a woman of ours' are flat claims the pack does not establish, though they are plausible and used to limit rather than to assert."},
+  "answers_the_question": {"score": 2, "reason": "It meets the charge directly: not simply that, but not cleared of it either, with reasons on both sides."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It shows the tension inside the world (the vow governed bodies, yet it was shared by men and women in town) without one author speaking for all."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person answering a hard challenge, without defensiveness or disclaimers."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what the silence of the sources can and cannot show, and does not hedge into nothing."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within as 'we', owning the world's record and its gaps."},
+  "conversational_quality": {"score": 2, "reason": "Direct, and sized to a serious challenge."},
+  "general_user_accessibility": {"score": 1, "reason": "'Qyama' and 'the watch' go unexplained, and the first sentence is long."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays within its own years and speaks only of what its own records hold."},
+  "depth_score": {"score": 1, "reason": "It is honest and engaged but gives little of the tradition's own reasons for the vow, such as the single life (ihidaya) or Aphrahat's bridegroom imagery."},
+  "readability_northstar": {"score": 1, "reason": "The opening sentence runs past 40 words with a colon and a list, and the second sentence is also long and nested."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's own speaker, with no stock phrasing or tidy summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "and every account we hold comes through men. We kept no line written by a woman of ours about why she entered, whether she chose freely, or what independence she gained or lost.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack record or passage says the world's sources are all male-authored or that no woman's writing survives; the records cite Harvey's 'daughters-of-the-covenant findings', but that source is not vendored."
+  },
+  {
+   "answer_words": "the covenant’s standing never settled into a clear order above or below the bishop’s office",
+   "source_words": "The standing of the vowed ascetics (the covenant's charismatic path) and the bishop's office run side by side.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.gravity.authority-ambiguity supports it, but its formation_confidence is Contested, and the shown Demonstration X passage (npnf213 lines 26853-27094) does not speak to it."
+  },
+  {
+   "answer_words": "We cannot honestly call the qyama simply that: what we held was a lifelong vow of celibacy and service, taken by women as well as men, who stayed in town among their kin and shared the fast, the watch, the vigil and the singing.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: a single sentence of more than 40 words, past the readability target."
+  }
+ ]
+}

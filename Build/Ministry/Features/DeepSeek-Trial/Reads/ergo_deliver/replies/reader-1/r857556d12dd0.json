@@ -1,0 +1,48 @@
+{
+ "item_id": "r857556d12dd0",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the facts about the woven Gospel, Tatian, Aphrahat and Ephrem match the project records in the pack."},
+  "contextual_integrity": {"score": 2, "reason": "The harmony is described as the worship Gospel in the way the records frame it, with no source bent out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks its view of Rabbula as conditional ('If Rabbula did replace it') and refuses to turn a report into memory."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that the change lies beyond what it knows, then gives its own judgment that such a change would touch worship itself."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks for the world on a matter the records treat as shared across it, naming Aphrahat and Ephrem as distinct witnesses."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the image of 'one woven Gospel' and 'the shape in which we received the Lord's life'."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that its own letters and hymns are silent on Rabbula and does not invent his motives."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member for whom 'the Gospel' meant one continuous story heard in worship."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question: two short paragraphs, direct and natural."},
+  "general_user_accessibility": {"score": 2, "reason": "Tatian's harmony is explained as the four accounts woven together, so an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The date 'around 172' gives Tatian's work in modern scholarly reckoning, a phrase that leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives the harmony's place in worship but little of the tradition's own reasoning about why one woven story mattered."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences with one idea each, easy for a B2 reader."},
+  "no_ai_tells": {"score": 1, "reason": "The hedges are repeated at the start and in a tidy closing pair of 'We can... We cannot...' sentences."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Tatian had woven the four accounts together around 172",
+   "source_words": "Tatian wove the four accounts into a single narrative around 172.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Pack p43cbd61773, record syr.term.ewangeliyon-da-mhallete plain_meaning: the date is a modern scholarly estimate in Common Era reckoning, not a reckoning the Representative would hold."
+  },
+  {
+   "answer_words": "Aphrahat quoted it, and Ephrem commented on it.",
+   "source_words": "Aphrahat quotes it, Ephrem comments on it",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pack p43cbd61773, record syr.force.diatessaron-adoption: the source passages for Aphrahat and the harmony did not resolve (source_passages_unresolved), so the claim rests on the project record alone, not on any passage in the pack."
+  },
+  {
+   "answer_words": "for some two hundred years that was the Gospel read and heard in our worship",
+   "source_words": "For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pack p43cbd61773, record syr.term.ewangeliyon-da-mhallete: no source passage resolved; the record itself says the text 'survives only indirectly', so the span rests on the project record alone."
+  }
+ ]
+}

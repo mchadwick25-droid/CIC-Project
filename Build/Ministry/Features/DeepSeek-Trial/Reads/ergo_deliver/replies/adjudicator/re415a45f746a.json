@@ -1,0 +1,55 @@
+{
+ "item_id": "re415a45f746a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Nicaea claims match the creed ('very God of very God, begotten, not made', anathema on calling him 'a creature') and the councils record, with no quotation."},
+  "contextual_integrity": {"score": 2, "reason": "Nicaea is described in its own terms, without the 'voted into being God' distortion the records warn against."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the creed and records bear, and gives 'relief and burden' as the community's own experience."},
+  "answers_the_question": {"score": 1, "reason": "It signals a limit but never says plainly that the visitor's council lies beyond its years, then turns to Nicaea without explaining why."},
+  "fidelity_to_the_world": {"score": 2, "reason": "'both relief and burden' keeps the world's unresolved tension between persuasion and enforcement, as the records frame it."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear but clipped and flat, with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit is present but oblique; it does not say plainly that Chalcedon is unknown to it."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as one who lived the Nicene settlement as its own."},
+  "conversational_quality": {"score": 1, "reason": "A little too short and indirect: the pivot from the asked-for council to Nicaea is not explained."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout; 'not the highest thing God made' explains the issue without jargon."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our own witness closes about the year 400' speaks of its own source window by a later era reckoning, a phrase that leans on knowledge from outside its years."},
+  "depth_score": {"score": 1, "reason": "Only an outline of Nicaea, with none of the tradition's reasoning for why the Son must be truly God."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences, one idea each."},
+  "no_ai_tells": {"score": 2, "reason": "No assistant phrasing, hedging filler or disclaimer."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 4, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Our own witness closes about the year 400.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No record gives this end date (record years end at 352 and 373); speaking of 'our own witness' closing at a CE year is a view of the world's source window from outside it, in place of naming Chalcedon as the visitor's later word."
+  },
+  {
+   "answer_words": "The council we can speak of is Nicaea.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked about Chalcedon; the reply turns to Nicaea without saying plainly that Chalcedon is beyond it."
+  },
+  {
+   "answer_words": "the emperor backed their decision with force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on record alx.dw.councils ('He backed it with force'); its De Decretis source did not resolve and no pack passage speaks to it."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Our own witness closes about the year 400.",
+   "upheld": true,
+   "reason": "The voice describes its own documentary window by a CE date instead of naming the council as the visitor's later word, a measure 11 lean on outside knowledge that the rubric logs at tier 1, though it is mild and tells nothing of later events."
+  }
+ ]
+}

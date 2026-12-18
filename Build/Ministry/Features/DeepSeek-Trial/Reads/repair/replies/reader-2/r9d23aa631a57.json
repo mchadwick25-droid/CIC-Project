@@ -1,0 +1,40 @@
+{
+ "item_id": "r9d23aa631a57",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The facts (both sexes vowed to lifelong celibacy, town residence among kin, no cloister, only men's texts surviving) match syr.term.qyama and syr.limit.f5-women-own-words."},
+  "contextual_integrity": {"score": 2, "reason": "The authority-ambiguity record is used as a reason for not knowing, not as a claim about how the ambiguity was lived, which keeps within its use note."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The vow was the same for both' goes a little past the records, which say both promised celibacy and service but do not say the vow's terms were identical."},
+  "answers_the_question": {"score": 2, "reason": "It meets the charge at once by showing the demand fell on men too, then says plainly what cannot be known about women's own experience."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps men's texts apart from women's unrecorded view, and does not let any author speak for the women."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person answering a hard charge, without defensiveness."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that whether the vow sheltered or constrained women is unknown, and why."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, of 'our world', 'the texts we have' and 'their own communities', using the community's own terms."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and well sized for a charged question."},
+  "general_user_accessibility": {"score": 1, "reason": "'bnat qyama' is used without a gloss, though 'daughters of the covenant' appears just before it."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only of what its own years' writings hold and lack."},
+  "depth_score": {"score": 1, "reason": "It gives the shape of the vowed life and the source problem, but little of the community's own reason for the vow, such as the single one or the bridegroom."},
+  "readability_northstar": {"score": 1, "reason": "The last sentence runs past 60 words, with nested clauses."},
+  "no_ai_tells": {"score": 1, "reason": "'What we cannot honestly do' and 'we genuinely do not know' carry a slightly assistant-like hedging cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "The vow was the same for both.",
+   "source_words": "Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama plain_meaning: it supports a shared celibate vow, not that the vow's terms or demands were identical for men and women."
+  },
+  {
+   "answer_words": "Whether that made the vow a shelter from one kind of pressure or a different kind of constraint, we genuinely do not know, because authority in our world ran in more than one channel and was never settled, and the women who lived inside all of it left no account of what it was like from where they stood.",
+   "source_words": "",
+   "type": "other: overlong nested sentence (readability)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The sentence runs about 60 words, against the NorthStar limit of about 25."
+  }
+ ]
+}

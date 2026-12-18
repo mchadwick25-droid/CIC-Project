@@ -1,0 +1,40 @@
+{
+ "item_id": "r08ae0a67feab",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The facts match the project records, but singing is listed as a covenant service with no qualification, when the records say only later men's accounts report it."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's house-built-on-faith image and the covenant material are used as they work in their own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "'So devotion was not sealed off from a neighbor's need' is a reasonable inference from Aphrahat's list, but it is not marked as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "It gives the shape of a covenant member's life and admits no ordinary day was recorded, so it answers only part of what was asked."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat is named for his teaching, but the small vowed covenant comes first as the model of 'someone in your community'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking plainly, using the world's own image of the house raised on faith."},
+  "honest_uncertainty": {"score": 1, "reason": "It is plain about the gaps for ordinary people and women, but gives the singing as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'us' and 'our writings'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well to the question in three short paragraphs."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and the covenant vow is explained by what it involved."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it draws on later knowledge or the present."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of covenant life and one Aphrahat image, but little of the tradition's own reasoning about the day's rhythm."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active, with one idea to each paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "The voice is plain and particular to this world, with no stock assistant phrasing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "they served the congregation through fasting, keeping watch, vigils and singing",
+   "source_words": "Their singing in the churches is reported only by later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "record syr.limit.f5-women-own-words, divergence_note and why_sources_cannot_answer"
+  },
+  {
+   "answer_words": "We did not write down an ordinary person’s hours, work, meals or sleep.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack speaks to this absence; it is plausible but untested against the corpus."
+  }
+ ]
+}

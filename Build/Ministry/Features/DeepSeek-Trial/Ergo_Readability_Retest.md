@@ -147,3 +147,95 @@ These are not decisions; they are Mark's.
    - grounding set-asides in both arms;
    - its cost, which still rests on usage counts that only the AWS invoice can confirm.
 3. **The true-limits wording did not change behaviour.** False denials of the sources need a different remedy than a line in a prompt.
+
+## Third run: delivering every answer
+
+Mark asked how the engine could deliver every answer at today's quality for less, then said "follow your recommendations". Live test `ergo-delivery-trial`, $2.00 cap, run 18 December 2026. It changed nothing in the live engine.
+
+### What was built (Sandbox, behind a trial arm)
+
+- **A. Empty-answer resend.** A draft with no text gets one resend with a 16,384-token budget (`ergo_fix.py`, `EMPTY_RETRY_MAX_TOKENS`).
+- **B. Paragraph repair** (`delivery.py`). Where the citation rule would set an answer aside, the engine:
+  - keeps the paragraphs that carry a verified citation and ships them;
+  - with none left, ships the world's answer record;
+  - with neither, lets the set-aside stand.
+- **C. A tag-every-paragraph line in the writing note** (`DELIVERY_NOTE`): every paragraph carries at least one tag, and a limit or a one-word answer never stands alone.
+
+Arm `ergo_deliver` is the writing note with its true-limits line, plus A, B and C.
+
+### Paragraph repair, checked first offline (no AWS spend)
+
+Replayed on the 9 answers the earlier runs had set aside (Sonnet 4.6, Ergo and its variants), the repair delivers 8; the ninth has nothing citable left. Two blind readers then read each repaired answer beside the full draft production would ship (the citation rule is off there). Both caught 3 of 3 planted errors, and a third reader settled 11 items.
+
+| 8 answers | Full draft | Repaired | Difference [95% range] |
+|---|---|---|---|
+| False or invented statements per answer | 0.75 | 0.13 | −0.63 [−1.13, −0.13] |
+| Rigor (0–2) | 1.29 | 1.53 | +0.24 [+0.08, +0.42] |
+| Answers the question (0–2) | 1.63 | 0.88 | −0.75 [−1.19, −0.31] |
+
+The repair trades directness for accuracy. The paragraphs it drops hold most of the time slips, and also the direct answer.
+
+### The live run (20 questions, today's packages)
+
+| | Note arm (second run) | Delivery arm |
+|---|---|---|
+| Answers delivered | 18 of 20 (1 set aside, 1 empty) | **20 of 20** |
+| Citation redrafts | 3 | **0** |
+| Empty resends used | — | 0 |
+| Repairs used | — | 0 |
+| Grade level, median | 7.5 | 7.6 |
+| Answers meeting the reading target | 15 of 18 | **19 of 20** |
+| Words, median | 128 | 147 |
+| Voice calls per answer | 1.15 | **1.0** |
+| Voice cost per answer, as Ergo reports usage | $0.0183 | **$0.0173** |
+
+Line C did the work. With every paragraph tagged, no answer tripped the citation rule, so there were no redrafts, no set-asides and no repairs. A and B were never called on in this run; they remain safety nets.
+
+### Quality (blind reading, the delivery arm against the note arm, same packages and routing)
+
+Two blind Opus readers read the 40 answers, with six planted errors, three in each arm. Both caught 6 of 6. A third reader settled 21 items.
+
+| Per answer, 20 questions | Note arm | Delivery arm | Difference [95% range] |
+|---|---|---|---|
+| False or invented statements (tier 1) | 0.40 | 0.40 | 0.00 [−0.30, +0.30] |
+| … of which invented facts | 0 | 0 | 0 |
+| All serious errors (tiers 1 and 2) | 1.40 | 1.70 | +0.30 [−0.10, +0.70] |
+| Rigor | 1.50 | 1.46 | −0.05 [−0.15, +0.06] |
+| Depth | 1.13 | 1.13 | 0.00 |
+| Answers the question | 1.20 | 1.38 | +0.18 [−0.15, +0.55] |
+| Readability, as read | 1.58 | 1.80 | +0.23 [0.00, +0.50] |
+| Natural and engaging | 1.18 | 1.45 | +0.28 [−0.05, +0.60] |
+
+On accuracy and depth the fixes cost nothing that the reading can detect. Readability and natural voice rose a little.
+
+### Global endpoint
+
+Mark accepted that requests may be processed outside the US in return for the lower price. One tiny call confirmed that this account can reach `global.amazon.ergo-1.0`, priced at the global list rate ($1.00 input, $3.00 output per million). On these figures that makes an answer about 9% cheaper. Moving the live engine to it would go through Mark's promotion.
+
+### Cost per hour of use
+
+Each question also pays about $0.006 for the safety and reader calls. "Brisk" means about 28 questions an hour for Ergo and 21 for Sonnet.
+
+| | Per question | At 12 an hour (the engine's convention) | Brisk |
+|---|---|---|---|
+| Ergo, delivery arm (us. route) | about $0.023 | about $0.28 | about $0.64 |
+| Ergo, delivery arm (global route) | about $0.021 | about $0.26 | about $0.60 |
+| Sonnet 4.5 or 4.6 on today's engine, as measured | about $0.042 | about $0.50 | about $0.88 |
+
+- Ergo's saving is all on input. It writes about six times Sonnet's output tokens because it reasons first, so its output costs slightly more. Its input, as Ergo reports usage, costs almost nothing. Whether AWS bills that input as reported is still to be checked in Cost Explorer.
+- The October Sonnet 4.5 figure of about $0.015 per answer came from the older, lighter engine. Sonnet 4.5 and 4.6 are priced the same per token on Bedrock.
+
+### Spend
+
+| | Dollars |
+|---|---|
+| Live run | $0.35 |
+| Global access probe | under $0.001 |
+| Offline repair check | $0.00 |
+| **Cap** | $2.00 |
+
+`ergo-readability-trial` total: $1.34. `ergo-delivery-trial` total: $0.35.
+
+### Data handling
+
+Three stored files had a reader reason that quoted a sealed question: one per-item table and two reader replies. Those sentences are withheld in the repository copies. Scores were computed before the redaction, and it changes none of them.

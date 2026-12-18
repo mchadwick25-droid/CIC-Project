@@ -1,0 +1,32 @@
+{
+ "item_id": "rca0884ad7533",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Tatian's harmony of c. 172, Aphrahat's quoting, Ephrem's commentary and the roughly two hundred years of use all match the records."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used as they stand."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims nothing beyond what the records hold."},
+  "answers_the_question": {"score": 0, "reason": "It never mentions Rabbula, the replacement, or why it cannot speak to it, so it talks around the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The churches' use and the two authors' witness are kept distinct."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but flat, reading close to the record's own wording."},
+  "honest_uncertainty": {"score": 1, "reason": "It is silent on the disputed Rabbula claim and on its own inability to judge a later act, so the visitor's framing goes unexamined."},
+  "world_embodiment": {"score": 1, "reason": "'Both of our great voices simply presuppose it' is the language of outside description, though 'among us' keeps some inside voice."},
+  "conversational_quality": {"score": 1, "reason": "It is short, but indirect, since it answers a question nobody asked."},
+  "general_user_accessibility": {"score": 2, "reason": "The harmony is explained before use, and the wording is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays within its own years and makes no claim about Rabbula."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the harmony's place, with none of the tradition's own reasoning about the one-story Gospel."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are clear and moderate in length, with one idea per paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "It reads as a lightly reworded record summary rather than a speaker's own voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "For some two hundred years, 'the Gospel' among us meant that one unfolding story, not four separate books.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asks about Rabbula's replacement of the Diatessaron; the reply ends without addressing it or saying it lies outside the speaker's knowledge."
+  }
+ ]
+}

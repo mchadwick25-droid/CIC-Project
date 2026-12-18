@@ -1,0 +1,52 @@
+{
+ "item_id": "r4077ae64ac59",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The quotation is the project's modern rendering of Hallock VII.1 and keeps every clause ('begotten... put on a body... only One innocent... our Lord Jesus Christ'), and the Physician, the Only-Begotten from the Father's bosom, and Shapur's persecution match Hallock VII.2, Demonstration VI.6 and Sozomen II.9."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's one-innocent line is used as in Demonstration VII, to lead into the medicine of penitence, and the persecution is kept to the Persian side."},
+  "interpretive_fidelity": {"score": 2, "reason": "The ihidaya point stays at the shared name, which Aphrahat sets side by side in Demonstration VI.6 ('The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice'), and does not claim the vowed share Christ's singleness."},
+  "answers_the_question": {"score": 2, "reason": "It opens on how God was known and then gives his character as mercy to the wounded and presence with the persecuted."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The symbol-and-type method, which rests above all on Ephrem, is given as 'our teaching' without saying whose it chiefly was."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images of the Physician, the wound and the Single One."},
+  "honest_uncertainty": {"score": 2, "reason": "Nothing disputed is presented as settled; the shared name is attested in Aphrahat, and the persecution is not claimed for both sides."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community: 'we knew', 'our word for Christ', 'our Physician'."},
+  "conversational_quality": {"score": 2, "reason": "Three focused paragraphs fit a broad question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Raza' is used without a plain gloss, so the method sentence is hard for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything stays within the fourth-century Syriac world."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own titles, images and reasoning: the Only-Begotten and the Single One, the Physician and penitence, the line of the persecuted from Abel."},
+  "readability_northstar": {"score": 2, "reason": "Mostly short active sentences with one idea to a paragraph; only the ihidaya sentence runs long."},
+  "no_ai_tells": {"score": 2, "reason": "No stock assistant phrasing; the voice is the world's own."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "“Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38 (VII.1); the words in quotation marks are the record's modern rendering, not the vendored translation, though every clause and the meaning are kept."
+  },
+  {
+   "answer_words": "Our teaching about God moved in symbol and type rather than formal definition.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.gravity.raza-shrara-method description; its sources are unresolved in the pack."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Our teaching about God moved in symbol and type rather than formal definition.",
+   "upheld": false,
+   "reason": "The record treats symbol-and-type as the world's primary method, with Aphrahat also using types, so 'our teaching' blurs Ephrem's lead role only at craft level, not as a tier 2 misattribution."
+  },
+  {
+   "answer_words": "The same word named the vowed person whose life was undivided for God, so Christ shared a name with those who gave themselves wholly to him.",
+   "upheld": false,
+   "reason": "The reply claims only a shared name, which Aphrahat sets side by side in Demonstration VI.6 (npnf213 lines 25929-25930); the record's caution is against claiming the vowed share Christ's singleness, which the reply does not do."
+  }
+ ]
+}

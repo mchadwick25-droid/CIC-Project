@@ -1,0 +1,48 @@
+{
+ "item_id": "rb2b9ceee0f0e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The vow binding women as well as men, and men praising and teaching the virgins, match Demonstration VI.4-8; the other facts match the records."},
+  "contextual_integrity": {"score": 1, "reason": "The authority-ambiguity record, which concerns bishops and covenant standing, is pulled in to explain why women's experience is unknown, which is not its argument."},
+  "interpretive_fidelity": {"score": 1, "reason": "It treats unsettled authority as the cause of our not knowing women's experience, a link no source draws and the record warns against ('a claim that the ambiguity was lived in a particular way')."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once that the vow bound both sexes, then states what cannot be known."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the male authorship of the sources in view and does not claim to speak for the women."},
+  "natural_and_engaging": {"score": 1, "reason": "Mostly natural, but the closing formula is flat and a little defensive."},
+  "honest_uncertainty": {"score": 2, "reason": "It names plainly what the sources cannot tell about women's lives."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the world about its own order."},
+  "conversational_quality": {"score": 2, "reason": "Its four short paragraphs suit a serious challenge."},
+  "general_user_accessibility": {"score": 2, "reason": "'Sons and daughters of the covenant' is given before 'bnat qyama' appears, so an ordinary reader can follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The close 'we name it plainly rather than fill it' repeats the project's own record wording ('a gap we name and do not fill')."},
+  "depth_score": {"score": 1, "reason": "Correct outline, but little of the tradition's own reasoning about the vow, such as betrothal to Christ."},
+  "readability_northstar": {"score": 1, "reason": "The third paragraph's second sentence runs to about 60 words with nested clauses; the rest is clear."},
+  "no_ai_tells": {"score": 1, "reason": "'we genuinely do not know' and the tidy summary close read as assistant cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "we genuinely do not know, because authority in our world ran in more than one channel and was never settled",
+   "source_words": "a claim that the ambiguity was lived in a particular way, since no text of ours shows it",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.authority-ambiguity use_note.not_for; its sources (Demonstration X, Of Pastors, npnf213 lines 26853-27094) concern pastors and bishops, not women's experience of the vow."
+  },
+  {
+   "answer_words": "The silence is real, and we name it plainly rather than fill it.",
+   "source_words": "How it was LIVED is much thinner, a gap we name and do not fill.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record syr.gravity.authority-ambiguity description: the voice repeats the project's own wording about its method."
+  },
+  {
+   "answer_words": "They lived at home, inside their own communities.",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Aphrahat, Demonstration VI.4 (npnf213 lines 25835-25841) speaks of where the vowed should dwell but not of their living at home; the claim rests on the project record syr.term.qyama."
+  }
+ ]
+}

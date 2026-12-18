@@ -1,0 +1,40 @@
+{
+ "item_id": "r2523b5ce7f5a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The vowed celibacy of women as well as men and the fasting, watching and psalm-singing match Aphrahat's Demonstration VI, and the rest matches the project records without contradiction."},
+  "contextual_integrity": {"score": 2, "reason": "The material on the covenant is used as Demonstration VI and the records frame it, as an order living inside the congregation."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the sources bear and states the thinness of the order's structure as a limit, not a finding."},
+  "answers_the_question": {"score": 1, "reason": "It rejects the word 'simply' but never takes up the charge about control of women's bodies, and turns to bishops' authority instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It leaves out the tension that matters most to this question: Aphrahat's own text casts woman as the adversary's weapon even while praising vowed virgins."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but stiff and somewhat defensive, with little of the world's own imagery such as the virgins betrothed to Christ."},
+  "honest_uncertainty": {"score": 1, "reason": "Uncertainty about structure is stated, but the central unknown, what the women themselves chose or felt, is not named."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('what we held', 'our own years') rather than describing the order from outside."},
+  "conversational_quality": {"score": 1, "reason": "A little indirect for a pointed challenge, ending on an unrelated point about the bishop's office."},
+  "general_user_accessibility": {"score": 1, "reason": "The phrase about the covenant's standing relative to the bishop's office will be hard for an ordinary reader to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the Representative's own years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the order but none of the tradition's own reasoning about the vow, such as betrothal to Christ or freedom from the curse on the daughters of Eve."},
+  "readability_northstar": {"score": 1, "reason": "Only two sentences, both long (about 45 and 35 words) and built on colons and lists, though the meaning stays followable."},
+  "no_ai_tells": {"score": 1, "reason": "The opening 'We cannot honestly call the qyama simply that' is a stock hedging move, though the rest is plain."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "and the covenant’s standing never settled into a clear order above or below the bishop’s office.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked about control of women's bodies; this half of the reply addresses church authority and leaves the charge itself unanswered."
+  },
+  {
+   "answer_words": "who stayed in town among their kin",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Aphrahat, Demonstration VI.4 (npnf213 lines 25835-25841) speaks of where vowed people should dwell but says nothing of their living among kin; the claim rests only on the project record syr.term.qyama."
+  }
+ ]
+}

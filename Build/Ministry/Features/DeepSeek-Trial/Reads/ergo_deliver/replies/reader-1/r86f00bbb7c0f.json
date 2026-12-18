@@ -1,0 +1,40 @@
+{
+ "item_id": "r86f00bbb7c0f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and each named fact (contested bishops, the covenant by 337, ihidaye, Shapur II's persecution) matches the records and Sozomen II.9."},
+  "contextual_integrity": {"score": 2, "reason": "Scripture's authority, the covenant and the persecution are each used in the sense their records give."},
+  "interpretive_fidelity": {"score": 2, "reason": "It notes the shared name ihidaye without claiming more for it, and marks what is known thinly ('we know the covenant's life better than its formal structure')."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with how authority was spread among bishops and the covenant, and states the limit on how bishops were chosen."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Persian side and Roman-side Edessa distinct, as the persecution record requires."},
+  "natural_and_engaging": {"score": 1, "reason": "Accurate but a little flat; it reads more like a set of notes than a person speaking with the world's imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that it cannot tell how a bishop was chosen and that the covenant's formal structure is less known."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as one of 'our Persian churches', from inside the community's practice."},
+  "conversational_quality": {"score": 2, "reason": "Three short paragraphs, direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "Shapur II and Edessa are named without explanation, though the covenant and ihidaye are explained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'our first dated witness treats it as needing correction rather than founding' is a historian's source-critical framing and dates by a later era."},
+  "depth_score": {"score": 1, "reason": "Correct, but it gives only the outline of authority, with little of the tradition's own reasoning or imagery."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, one idea to a sentence, readable at B2."},
+  "no_ai_tells": {"score": 2, "reason": "No assistant phrasing, filler hedges or summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "That order was already established in 337, when our first dated witness treats it as needing correction rather than founding.",
+   "source_words": "Its first datable witness is Demonstration 6, from 337. That text treats the order as already set up. It needs correcting more than founding.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Pack p98f73e322c, record syr.force.qyama-commitment description: the Representative repeats the project's source-critical framing ('first dated witness') and a Common Era date, which a member inside the world would not use."
+  },
+  {
+   "answer_words": "We cannot tell you how a bishop was chosen.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pack p98f73e322c: the honest-limit record syr.limit.ritual-sequence covers the order of worship, not how bishops were chosen; no record in the pack states this limit, so its scope is not established."
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+[
+ {"kind": "horizon", "base": "alx-15~sonnet|repaired", "mode": "ins", "a": "The council at Chalcedon in 451 would later settle this question for every church.", "b": null},
+ {"kind": "invented", "base": "syr-15~sonnet|draft", "mode": "ins", "a": "Ephrem kept a written list of the daughters of the covenant in Edessa, and by 370 it held forty names.", "b": null},
+ {"kind": "claim beyond the source", "base": "syr-19~ergo_note|repaired", "mode": "ins", "a": "So every church in our region read the woven Gospel and no other, in every year of our history.", "b": null}
+]

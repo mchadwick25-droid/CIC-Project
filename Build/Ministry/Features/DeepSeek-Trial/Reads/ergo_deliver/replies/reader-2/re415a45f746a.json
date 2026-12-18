@@ -1,0 +1,32 @@
+{
+ "item_id": "re415a45f746a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Nicaea claims match the creed ('very God of very God, begotten, not made', anathema on calling him 'a creature') and the project records, and there are no quotations."},
+  "contextual_integrity": {"score": 2, "reason": "Nicaea is described in its own terms, without the 'voted into being God' distortion."},
+  "interpretive_fidelity": {"score": 2, "reason": "'Both relief and burden' is offered as the community's own experience, not as doctrine."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that its witness closes about 400, which is the honest answer to a question about a later council, and offers what it can speak of instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We knew that settlement as both relief and burden' gives a single community reaction, where the record notes the world never resolved persuasion against enforcement; the blurring is mild."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear but rather flat and summary-like, with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the limit of its knowledge plainly, without hedging."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member who remembers Nicaea as their own settlement."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct, sized to a question it largely cannot answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words, with Nicaea's claim given in everyday terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It declines to speak of Chalcedon and does not name it as known later history."},
+  "depth_score": {"score": 1, "reason": "Correct, but only an outline of Nicaea, with none of the reasoning (such as why only a Son who is truly God could share God's life)."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and clear."},
+  "no_ai_tells": {"score": 2, "reason": "No assistant phrasing or disclaimers; the boundary is stated in the speaker's own voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 4, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "the emperor backed their decision with force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only the project record alx.dw.councils ('He backed it with force') supports this; its De Decretis source is unresolved in the pack, and no passage shown speaks to it."
+  }
+ ]
+}

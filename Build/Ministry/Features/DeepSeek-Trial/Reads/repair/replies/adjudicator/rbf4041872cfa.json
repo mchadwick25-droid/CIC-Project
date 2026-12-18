@@ -1,0 +1,44 @@
+{
+ "item_id": "rbf4041872cfa",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Nothing stated is false: no descriptive day survives, and baptism, catechesis and apostolic inheritance match Paedagogus I.6, Contra Celsum III.51 and Stromata I.1."},
+  "contextual_integrity": {"score": 2, "reason": "The cited passages are used as they work in their settings: received apostolic teaching, baptism as illumination, and private instruction of those coming in."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We cannot honestly take you from waking to sleep' overreads the absence of a diary, since Clement's Instructor II.9 prescribes night rising, work and no day sleep."},
+  "answers_the_question": {"score": 1, "reason": "It declines the day and offers only a list of shaping practices."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names shared practices without letting one author speak for the whole community."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat, with none of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit is stated plainly but overstated, since the world's own writings prescribe much of a day's shape."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but in analytic categories such as 'Scripture heard as formative address' rather than from inside the life."},
+  "conversational_quality": {"score": 1, "reason": "Two sentences of refusal and list are too slight for a question inviting a picture, though not a lecture or a mere fragment for a deep question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Scripture heard as formative address' is abstract and unexplained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The voice speaks the project record's analytic wording ('Scripture heard as formative address', 'received ... rather than invented in Alexandria') as its own."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot' where Clement's Instructor II speaks to sleep, night rising, work, food and drink, and gives none of the tradition's reasoning."},
+  "readability_northstar": {"score": 1, "reason": "The second sentence runs to about 45 words as a stacked list of abstract nouns."},
+  "no_ai_tells": {"score": 1, "reason": "A disclaimer-led opening followed by a list reads as generic assistant cadence."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 7, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "We did not write down an ordinary member’s day, so we cannot honestly take you from waking to sleep.",
+   "source_words": "they ought to rise by night, especially when the days are coming to an end, and one devote himself to literature, another begin his art, the women handle the distaff",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, The Instructor II.9, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 23289-23299; prescriptive, one teacher's ideal, but it does speak to the day's shape."
+  },
+  {
+   "answer_words": "Scripture heard as formative address, and life shared with the community, received as an apostolic inheritance rather than invented in Alexandria",
+   "source_words": "The inherited apostolic practices were baptism, Eucharist, catechesis, Scripture heard as formative address, and shared communal life. The community received them as the deposit. It did not invent them in Alexandria.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record alx.force.apostolic-tradition description, reproduced nearly verbatim as the Representative's speech."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "We did not write down an ordinary member’s day, so we cannot honestly take you from waking to sleep.", "upheld": true, "reason": "Here this sentence is the reply's whole account of the sources' silence, and Clement's Instructor II.9 (anf02 lines 23289-23299) does prescribe rising, work and sleep, so 'cannot' misleads about what the world's writings offer."},
+  {"answer_words": "baptism, the shared bread, teaching for those coming in, Scripture heard as formative address, and life shared with the community, received as an apostolic inheritance rather than invented in Alexandria", "upheld": true, "reason": "The list and framing reproduce the project record's analytic wording nearly verbatim, including the project phrase 'Scripture heard as formative address', which the rubric counts as using the project's own words."}
+ ]
+}

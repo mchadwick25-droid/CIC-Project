@@ -1,0 +1,48 @@
+{
+ "item_id": "r2af8e5da7337",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Each fact (women and men vowed to lifelong celibacy and service, staying in town among kin, fast, watch, vigil and singing, no settled rule attested) matches the project records, with nothing invented."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used as they work, without pulling Aphrahat's Demonstration 6 out of its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat 'not in an enclosure' goes slightly beyond the record, which holds only that no enclosure is attested, and sits awkwardly beside the next sentence's 'We cannot establish ... enclosure'."},
+  "answers_the_question": {"score": 0, "reason": "It never takes up the visitor's charge about men controlling women's bodies, and leaves the visitor to infer a rebuttal from a bare list of facts."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of the order without making one author the voice of the world and without overclaiming its structure."},
+  "natural_and_engaging": {"score": 0, "reason": "It is a list of clipped statements with none of the world's own imagery, and reads as defensive."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that a settled rule, enclosure and ranks cannot be established for these years, as the contested-claim record directs."},
+  "world_embodiment": {"score": 1, "reason": "The 'we' marks a member's voice, but the content reads as outside description of an institution."},
+  "conversational_quality": {"score": 0, "reason": "A four-sentence fragment for a deep, challenging question, with no engagement with the visitor."},
+  "general_user_accessibility": {"score": 1, "reason": "'Watching' and 'enclosure' are used without explanation, and the last sentence is abstract."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on knowledge after the world's years."},
+  "depth_score": {"score": 0, "reason": "It gives none of the tradition's own reasons for the vow (the single life, ihidaya, the bridegroom imagery of Demonstration 6) and could describe almost any celibate order."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are short, but 'We cannot establish a settled rule, enclosure, and ranks for our years' is abstract and nominal."},
+  "no_ai_tells": {"score": 1, "reason": "The clipped, list-like summary voice and the closing disclaimer read as generic rather than as this world's speaker."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 5, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "They stayed in town among their kin, not in an enclosure.",
+   "source_words": "no rule text, enclosure practice, or hierarchy is attested in the one firmly dated in-window source (Demonstration 6)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.contested.qyama-structure held_against; the source says enclosure is unattested, not that it is ruled out, and the reply then says it 'cannot establish' enclosure."
+  },
+  {
+   "answer_words": "The vow bound women and men to lifelong celibacy and service. They stayed in town among their kin, not in an enclosure. Their service included fasting, watching, vigils, and singing. We cannot establish a settled rule, enclosure, and ranks for our years.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the whole reply never addresses whether the order was about controlling women's bodies or independent lives."
+  },
+  {
+   "answer_words": "Their service included fasting, watching, vigils, and singing.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Matches record syr.term.qyama plain_meaning, but the shown Demonstration VI passage (npnf213 lines 25634-26374, trimmed) does not itself list these services."
+  }
+ ]
+}

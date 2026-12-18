@@ -1,0 +1,40 @@
+{
+ "item_id": "rd203df2f288b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is offered, and each claim matches the project record and does not contradict the Clement passage."},
+  "contextual_integrity": {"score": 2, "reason": "The physician picture fits how Clement's Instructor presents the Word as curing the passions, and Origen's speculation is kept as inquiry."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The picture that ruled us was the doctor's, not the courtroom's' is an interpretive verdict stated as fact; the vendored passage shows Clement's healing language but makes no such comparison."},
+  "answers_the_question": {"score": 2, "reason": "It opens with a direct 'No' and then explains."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our teachers spoke of' merges several teachers into one view without saying who held which part, though Origen is set apart."},
+  "natural_and_engaging": {"score": 2, "reason": "The shadow over every soul and the fall each soul 'signs onto' give it the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks Origen's view of the soul's descent as open inquiry, not doctrine."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within as 'we believed' and 'our teachers'."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and well sized for the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The soul's own descent' is left unexplained, which an ordinary reader will not follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it draws on later knowledge or the present."},
+  "depth_score": {"score": 1, "reason": "It gives the shape of the teaching (inherited death, consent of each soul, the healing frame), but cites no text or argument of the teachers themselves."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, with only one running a little long."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's own speaker with no stock assistant phrasing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "the picture that ruled us was the doctor’s, not the courtroom’s",
+   "source_words": "persuasive discourse applies itself to heal the passions",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Instructor I.1 (anf02 lines 18661-18731) shows healing language for the Word's work, but makes no comparison with juridical imagery about inherited sin."
+  },
+  {
+   "answer_words": "Origen wondered about the soul’s own descent",
+   "source_words": "",
+   "type": "other: unexplained term; 'the soul's own descent' is not explained for the visitor",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Reply text; the De Principiis passage behind it did not resolve in the vendored text."
+  }
+ ]
+}

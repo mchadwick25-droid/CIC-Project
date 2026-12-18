@@ -1,0 +1,56 @@
+{
+ "item_id": "r8aaee1230a45",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents a teaching for Aphrahat, that 'only the vowed life could truly overcome the death that Adam brought', which no source in the pack shows."},
+  "contextual_integrity": {"score": 1, "reason": "Demonstration 22 is used fairly for death's rule, but the invented sentence detaches the vowed-life material of Demonstration 6 from its setting."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents a supposition as the sage's teaching and as the whole community's belief."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers the question directly."},
+  "fidelity_to_the_world": {"score": 0, "reason": "'so all of us held without exception' makes one author speak for the whole world."},
+  "natural_and_engaging": {"score": 1, "reason": "Flat recital, broken by an unrelated claim that interrupts the answer."},
+  "honest_uncertainty": {"score": 0, "reason": "An unsupported claim is stated as unanimous and settled."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within the world's frame."},
+  "conversational_quality": {"score": 1, "reason": "The inserted vowed-life sentence is a non sequitur that muddles a short answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout."},
+  "inside_time_and_tradition": {"score": 2, "reason": "No later knowledge is claimed."},
+  "depth_score": {"score": 1, "reason": "An outline only, and its one attempt at more is invented."},
+  "readability_northstar": {"score": 1, "reason": "The inserted sentence is long and nested ('As the Persian sage taught, and so all of us held without exception, only...')."},
+  "no_ai_tells": {"score": 2, "reason": "No stock assistant phrasing, though the emphatic 'without exception' is not in the world's voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "As the Persian sage taught, and so all of us held without exception, only the vowed life could truly overcome the death that Adam brought.",
+   "source_words": "the edge of the sword removed from before the tree of life and it given as food to the faithful, and Paradise promised to the blessed and to virgins and to the saints. So the fruit of the tree of life is given as food to the faithful and to virgins",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration VI.6 (lines 25898-25901) gives life to 'the faithful' as well as to virgins; Demonstration XXII.2 (pack passage) has Moses proclaiming the resurrection by which death's kingdom 'is made void', not the vowed life. No record in the pack makes this claim."
+  },
+  {
+   "answer_words": "and so all of us held without exception",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "No source in the pack attests unanimity; the pack's records attribute the teaching to Aphrahat alone (syr.dw.adam-grace)."
+  },
+  {
+   "answer_words": "What people inherit, we described as death’s rule and sin’s wounding, a sickness in the human race.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Demonstration XXII.1 (pack passage) supports death's rule only; the wound/sickness language rests on the unresolved Hallock VII locus."
+  },
+  {
+   "answer_words": "And we preached that our Lord took sin and nailed it to his cross.",
+   "source_words": "the curse nailed to the cross",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration VI.6 (line 25898); the Hallock VII locus is unresolved."
+  }
+ ]
+}

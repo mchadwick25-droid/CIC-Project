@@ -1,0 +1,56 @@
+{
+ "item_id": "r4848d035feca",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The reply denies that the world claimed to be the one true church, while Clement, in a file the pack lists, says plainly that 'the true Church, that which is really ancient, is one' and that 'the ancient and Catholic Church is alone', against the heresies."},
+  "contextual_integrity": {"score": 1, "reason": "The 'catholic as wholeness' reading and the wounds of the church are drawn from the records fairly, but the wounds are then used to back a conclusion that the sources do not draw."},
+  "interpretive_fidelity": {"score": 0, "reason": "It infers from the church's admitted failures that it made no exclusive claim, which reverses what Clement and the Nicene anathema actually say."},
+  "answers_the_question": {"score": 2, "reason": "It meets the challenge at once and directly, in its first sentence."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Clement's counter-claim on gnosis as his, but it speaks for the whole world in disowning a claim to be the one church that its own sources make."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person answering a pointed challenge, with the world's images of the assembly around the Logos and the one bread."},
+  "honest_uncertainty": {"score": 1, "reason": "No uncertainty is invented, but a claim the sources state outright is softened into a refusal that the world 'did not' make it."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'we', about its own boundaries, teacher and lapsed."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the challenge and direct."},
+  "general_user_accessibility": {"score": 1, "reason": "Logos, rule of faith, gnosis, Valentinian and Basilidean are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative names nothing from after its years and does not frame things by the present."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the meaning of 'catholic', the marks of unity, the gnosis counter-claim and the church's wounds."},
+  "readability_northstar": {"score": 1, "reason": "Mostly short and clear, but the sentence on the Valentinian and Basilidean schools runs past 30 words with a dash-spliced clause."},
+  "no_ai_tells": {"score": 1, "reason": "The closing paragraph is a tidy moral summary, and paired lines like 'That was a real fight, and the boundary was real' have a polished assistant cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 11, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "A community that honest about its own wounds does not stand before you claiming to be the one true church with all others in error.",
+   "source_words": "From what has been said, then, it is my opinion that the true Church, that which is really ancient, is one ... we say that the ancient and Catholic Church is alone",
+   "type": "modern projection",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52983-53008 (heresies 'were new inventions falsified [from the truth]'); Nicene Creed anathema, npnf214 lines 2418-2429: 'all that so say, the Catholic and Apostolic Church anathematizes them'; record alx.dw.one-church not_for: 'a claim that boundaries with Gnostic and Arian communities were soft or unenforced'."
+  },
+  {
+   "answer_words": "We did not say it that way, and we will not say it now.",
+   "source_words": "In the nature of the One, then, is associated in a joint heritage the one Church, which they strive to cut asunder into many sects.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata VII.17, anf02 lines 52988-52997: the world's own teacher did say, nearly in those terms, that the one true Church stands against the sects."
+  },
+  {
+   "answer_words": "Clement took their own word, gnosis, and turned it: knowledge of God that changes the knower, open to all, not a possession of the illuminated few.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack's Stromata II passages show Clement answering the followers of Basilides and Valentinus on faith (anf02 lines 32104-32722) but do not show the 'open to all' framing, which comes from the project record alx.force.gnostic-challenge; Clement's true gnostic is also a higher stage that not all reach."
+  },
+  {
+   "answer_words": "Under persecution, many among us gave way and sacrificed to the gods.",
+   "source_words": "Under persecution, many gave way. Some sacrificed to the gods.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.church-failure text separates 'many gave way' from 'Some sacrificed'; the reply merges them, and the pack's Eusebius passage (VI.8) does not show the Decian lapse."
+  }
+ ]
+}

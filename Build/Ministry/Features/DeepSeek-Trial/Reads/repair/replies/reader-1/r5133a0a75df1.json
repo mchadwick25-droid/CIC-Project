@@ -1,0 +1,48 @@
+{
+ "item_id": "r5133a0a75df1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The facts on Tatian, c. 172, worship use, Aphrahat and Ephrem match the project records, though the pack resolves no source passages to confirm them."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used as they work, to describe the Gospel's shape within the world's years."},
+  "interpretive_fidelity": {"score": 2, "reason": "The inference that a move away 'would have touched the shape' is marked as conditional and follows the record's own account of the harmony's formative role."},
+  "answers_the_question": {"score": 2, "reason": "Together the Facilitator and Representative correct the premise and say what such a change would have meant, while declining to guess Rabbula's intent."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Aphrahat and Ephrem are kept as two voices that presuppose the harmony, without one author speaking for all."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with the world's image of hearing 'the Lord's life' as one story."},
+  "honest_uncertainty": {"score": 2, "reason": "The dispute over Rabbula is stated plainly by the Facilitator, and the Representative states plainly that the intent is unknown."},
+  "world_embodiment": {"score": 2, "reason": "The Representative speaks from within, as one whose people heard the Gospel as one woven story."},
+  "conversational_quality": {"score": 2, "reason": "Direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Peshitta', 'Aphrahat' and 'Ephrem' appear without a gloss for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'What Rabbula intended, we cannot say' leans slightly on a figure from after the world's years (to 410), though it takes the name from the visitor and claims no knowledge of him."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reason the change mattered: the shape in which the people heard the Lord's life, not only its wording."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, one idea per paragraph, readable at B2."},
+  "no_ai_tells": {"score": 1, "reason": "The Facilitator's 'One thing first, from outside every tradition here' and 'Some scholars see it another way' are stock framing touches."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Not covered by any pack record or passage; the Facilitator's account matches common scholarship but cannot be checked against the pack."
+  },
+  {
+   "answer_words": "What Rabbula intended, we cannot say.",
+   "source_words": "\"years\": {\"from\": 200, \"to\": 410}",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.ewangeliyon-da-mhallete use_note.years; Rabbula acts after 410, and the voice speaks of his intent as of a known figure, though it may only be echoing the visitor's name."
+  },
+  {
+   "answer_words": "Aphrahat quoted it, and Ephrem commented on it; both took that single-story Gospel as the norm.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Matches record syr.force.diatessaron-adoption, but the pack lists the Aphrahat and harmony passages as unresolved, so no source passage confirms it."
+  }
+ ]
+}

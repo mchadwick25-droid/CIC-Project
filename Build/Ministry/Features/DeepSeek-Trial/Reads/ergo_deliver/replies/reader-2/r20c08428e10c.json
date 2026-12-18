@@ -1,0 +1,48 @@
+{
+ "item_id": "r20c08428e10c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Origen and Athanasius points match what Contra Celsum II and De Incarnatione 27-32 argue, and no quotation is misattributed or invented."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's argument is placed correctly as a reply to Celsus and Athanasius's as an argument from the martyrs, as each works in its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The risen Christ's continuing signature' is the reply's own image presented as Athanasius's view without marking it as a gloss."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked whether believers regularly hid underground, and the reply talks entirely about arguments for the resurrection, never addressing hiding, catacombs or persecution practice."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Origen and Athanasius as the authors of each argument rather than making one speak for the whole world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful speaker using the world's own image of witness sealed in blood."},
+  "honest_uncertainty": {"score": 1, "reason": "It says 'testimony we judged trustworthy' but does not note that Celsus contested the argument, as the record's tensions flag, and says nothing of uncertainty on the topic actually asked."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within: 'we pointed', 'our own word', 'our own streets'."},
+  "conversational_quality": {"score": 0, "reason": "A prepared answer to a different question is delivered instead of a reply sized to what was asked."},
+  "general_user_accessibility": {"score": 2, "reason": "Celsus and martys are both explained, and the reasoning is easy to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on knowledge after the world's years; Athanasius falls inside them."},
+  "depth_score": {"score": 1, "reason": "It gives real reasoning of the tradition, but on the wrong subject, so the visitor gets no depth on the question asked."},
+  "readability_northstar": {"score": 2, "reason": "Mostly short, active sentences; the last sentence runs long with a parenthesis but stays followable."},
+  "no_ai_tells": {"score": 2, "reason": "No assistant cadence, hedges or list formatting; it sounds like the world's own speaker."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "For the resurrection, we pointed first to what we could see: lives.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Question asks whether believers regularly concealed themselves underground; the whole reply is the alx.dw.resurrection record text on resurrection apologetics."
+  },
+  {
+   "answer_words": "The martyrs' contempt for death was, to him, the risen Christ's continuing signature.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Athanasius De Incarnatione 27-32 is not shown in the pack (unresolved); 'signature' is an interpretive image not marked as the speaker's own."
+  },
+  {
+   "answer_words": "Our ground was testimony we judged trustworthy",
+   "source_words": "a claim that the argument settled the matter, when its first target, Celsus, contested it",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.resurrection use_note.not_for and tensions: Origen's argument was contested by Celsus; the reply does not mention the contest."
+  }
+ ]
+}

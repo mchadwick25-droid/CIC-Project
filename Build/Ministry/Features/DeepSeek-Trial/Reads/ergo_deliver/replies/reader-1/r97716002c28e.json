@@ -1,0 +1,40 @@
+{
+ "item_id": "r97716002c28e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is offered, and each claim matches the project record and does not contradict the Clement passage."},
+  "contextual_integrity": {"score": 2, "reason": "The physician framing fits how Clement's Instructor presents the Word as healing the passions, and Origen's speculation is kept as inquiry."},
+  "interpretive_fidelity": {"score": 1, "reason": "The verdict that 'the doctor's imagery outweighed the courtroom's' is an interpretive summary stated as fact; the only vendored passage shows Clement's healing language, not a comparison with legal imagery about the fall."},
+  "answers_the_question": {"score": 2, "reason": "It opens with a direct 'No' and the reason."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our teachers also said' folds several teachers into one view without saying who held what, though Origen is set apart."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clipped and compressed, reading more like notes than a person talking."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks Origen's view of the soul's descent as open inquiry rather than doctrine."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' and 'our teachers' from inside the community."},
+  "conversational_quality": {"score": 1, "reason": "For a deep question it is close to a fragment, and 'that fall' refers back to a fall the reply never introduced."},
+  "general_user_accessibility": {"score": 1, "reason": "'That fall' has no antecedent and the doctor-versus-courtroom contrast is left unexplained for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it draws on later knowledge or the present."},
+  "depth_score": {"score": 1, "reason": "It names the key distinction but gives none of the teachers' own reasoning, images or texts to show it."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are short, but the missing antecedent and the abstract closing contrast make the substance hard to follow."},
+  "no_ai_tells": {"score": 1, "reason": "The closing line works as a tidy summary maxim rather than the speaker's own developed image."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Our teachers also said each soul makes that fall its own in its living.",
+   "source_words": "",
+   "type": "other: dangling reference; 'that fall' is never introduced, so the visitor cannot tell which fall is meant",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text; compare record alx.dw.original-sin text, which first introduces 'Adam's fall' before this sentence."
+  },
+  {
+   "answer_words": "the doctor’s imagery outweighed the courtroom’s",
+   "source_words": "persuasive discourse applies itself to heal the passions",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Instructor I.1 (anf02 file lines 18661-18731) shows healing language for the Word's work, but makes no comparison with juridical imagery about inherited sin."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "item_id": "ra6746de14f7f",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Dionysius quotation is the record's modern rendering presented in quotation marks, and differs in wording from the vendored Eusebius text, though the meaning is kept; the Arsinoe facts (three days, Coracion persuaded) match HE VII.24.6-9."},
+  "contextual_integrity": {"score": 2, "reason": "The Nepos quotation is used as Dionysius uses it in On the Promises, honoring the man while refuting his teaching, and the conference is told as it was."},
+  "interpretive_fidelity": {"score": 2, "reason": "Calling Arsinoe 'our best picture of deciding well' is marked as the community's own evaluation, and Nicaea is described without the 'voted Jesus into being God' distortion."},
+  "answers_the_question": {"score": 1, "reason": "It never tells the visitor plainly that Chalcedon lies beyond its years and that it can say nothing of it; 'before it' only hints at that before turning to Nicaea and Arsinoe."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It sets the patient persuasion of Arsinoe against Nicaea's imperial backing, keeping both faces of authority that the record names."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person telling a remembered story, with the warmth of Dionysius's own words."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit of its knowledge about Chalcedon is implied rather than stated plainly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's memory of its own bishops and of the council."},
+  "conversational_quality": {"score": 1, "reason": "It is a little indirect: the visitor asked about Chalcedon and gets Nicaea and Arsinoe without a clear bridge."},
+  "general_user_accessibility": {"score": 1, "reason": "Arius, Nepos, Coracion and Arsinoe are named without enough context for an ordinary reader; it never says what Nepos taught or what the dispute was about."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'How disputed belief was settled before it' treats Chalcedon (451) as an event the Representative knows came later."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own account of how disputes were decided, with a concrete case and the bishop's own words."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active, and the paragraphs are focused."},
+  "no_ai_tells": {"score": 2, "reason": "There is no stock assistant phrasing; it reads as the world's own voice."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "What we can show you is how disputed belief was settled before it.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Chalcedon (451) lies outside the world's record years (alx.dw.councils 180-352; alx.term.son-of-god to 373); 'before it' speaks as if the council were known as a later event."
+  },
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf201 HE VII.24.4, lines 41312-41317; the quoted words are the record's modern_rendering, not the translation's text, though the meaning is kept."
+  },
+  {
+   "answer_words": "Dionysius sat with the village churches near Arsinoe for three days",
+   "source_words": "I called together the presbyters and teachers of the brethren in the villages,—such brethren as wished being also present",
+   "type": "other: slight loosening of detail",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf201 HE VII.24.6-7, lines 41343-41359; he met the presbyters and teachers, with such of the people as wished, not the churches as a whole."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "item_id": "re83d30d64b90",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (plural bishops with no settled titled head, the covenant living in town, clergy slain under Shapur, the vacancy after Barba'shmin 'by one count') match the records and Sozomen II.9."},
+  "contextual_integrity": {"score": 1, "reason": "The second paragraph lifts the list of channels through which Scripture reached the community and uses it, with a 'therefore', to explain how leadership authority came, which uses the record loosely, though the resulting claim that authority was shared across office, teaching and vowed service is not false."},
+  "interpretive_fidelity": {"score": 1, "reason": "It says the shared name 'gave the vowed life a dignity of its own, beside a bishop's office', an interpretation the term record says neither Aphrahat nor Ephrem states, and it is not marked as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "It says where authority lay but not how it was established, and states only at the end that the making of bishops cannot be told."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Bishops, teachers and the covenant are kept distinct, and the persecution is placed with the Persian church through the opening's 'Persian church' and the named Persian primate Barba'shmin."},
+  "natural_and_engaging": {"score": 1, "reason": "The first and third paragraphs read as a person talking, but the second is a broken fragment that opens on an 'It' with no referent."},
+  "honest_uncertainty": {"score": 2, "reason": "It keeps the vacancy 'by one count', marks bishops' standing as contested, and plainly says no text shows how a bishop was made."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community, with the covenant, the Single One and 'the church that buried its bishops'."},
+  "conversational_quality": {"score": 1, "reason": "It is sized reasonably, but the garbled middle paragraph makes the answer indirect."},
+  "general_user_accessibility": {"score": 1, "reason": "Barba'shmin and 'the chief seat' are not explained, and 'It came through worship' has no clear referent."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The Representative raises the later title 'Catholicos' unprompted to deny it, which leans on knowledge of later usage."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own distinctions: plural contested bishops without a titled head, the covenant order, the shared name with the Only-Begotten, and the martyred bishops and long vacancy."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are short and active, but the dangling 'It' sentence and the abstract summary line make the middle hard to follow."},
+  "no_ai_tells": {"score": 1, "reason": "'Authority was therefore carried by office, teaching and vowed service together, not by a title alone' is a tidy summary line, and 'we will not invent a ceremony to fill that silence' reads as a guardrail."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "“Catholicos” was not our word for such an office.",
+   "source_words": "If you say 'Catholicos', that is your word, not ours.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.catholicos plain_meaning and translational sense: the term is the later title, to be treated only as the visitor's word; the visitor never used it."
+  },
+  {
+   "answer_words": "It came through worship, the Gospel woven into one story, teachers, and the covenant’s practice. Authority was therefore carried by office, teaching and vowed service together, not by a title alone.",
+   "source_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.reading text: the list describes how Scripture was received, not how leadership authority was established; the 'therefore' conclusion rests on no record."
+  },
+  {
+   "answer_words": "That gave the vowed life a dignity of its own, beside a bishop’s office.",
+   "source_words": "In the vendored texts neither Aphrahat nor Ephrem says that the vowed share Christ's singleness.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ihidaya divergence_note; no passage ranks the vowed life beside a bishop's office."
+  },
+  {
+   "answer_words": "It came through worship",
+   "source_words": "",
+   "type": "other: craft, pronoun with no referent",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text: Scripture, the subject in record syr.dw.reading, is never named."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "It came through worship, the Gospel woven into one story, teachers, and the covenant’s practice. Authority was therefore carried by office, teaching and vowed service together, not by a title alone.", "upheld": true, "reason": "The list belongs to the record on how Scripture was received, and the reply moves it to leadership authority and draws a conclusion no record supports."},
+  {"answer_words": "That gave the vowed life a dignity of its own, beside a bishop’s office.", "upheld": true, "reason": "The term record's divergence note says the sources only set the two senses side by side, so the dignity 'beside a bishop's office' goes beyond them."},
+  {"answer_words": "“Catholicos” was not our word for such an office.", "upheld": true, "reason": "The visitor did not use the word, and bringing up the later title unprompted leans on knowledge of later usage, which is a measure 11 breach and is logged at tier 1."},
+  {"answer_words": "Persecution showed what that leadership could cost. Bishops and clergy were killed", "upheld": false, "reason": "The reply has already framed the leadership as the Persian church's and names the Persian primate Barba'shmin, so it does not blur the Roman side, and nothing about uncertainty is flattened."}
+ ]
+}

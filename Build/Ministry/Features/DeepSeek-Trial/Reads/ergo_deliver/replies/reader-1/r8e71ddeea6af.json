@@ -1,0 +1,48 @@
+{
+ "item_id": "r8e71ddeea6af",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says the council of 553 condemned 'this very hope', but no hope has been named, and the sin-as-wound teaching it points back to was not what that council condemned; nothing in the pack supports it."},
+  "contextual_integrity": {"score": 0, "reason": "It ties a sixth-century condemnation, which concerned Origenist speculation such as the restoration of all things, to a plain definition of sin, so the point changes."},
+  "interpretive_fidelity": {"score": 0, "reason": "It claims a link between the world's teaching on sin and a later conciliar condemnation that no source here establishes."},
+  "answers_the_question": {"score": 0, "reason": "It never says whether any sin is unforgivable, and talks around the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'What we held' gives one composite view and does not show the teachers' differences the records note."},
+  "natural_and_engaging": {"score": 1, "reason": "The doctor image is alive, but the reply is mostly stacked definitions, broken by an out-of-place historical aside."},
+  "honest_uncertainty": {"score": 1, "reason": "It neither states an answer nor says the matter is open, and gives the later condemnation as plain fact."},
+  "world_embodiment": {"score": 1, "reason": "It mostly speaks from within, but the aside about what a council 'would later' do steps outside the world to describe it."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect and includes an irrelevant aside."},
+  "general_user_accessibility": {"score": 1, "reason": "'This very hope' points to nothing the visitor has been told, which makes the second sentence hard to follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It names the council at Constantinople in 553, an event centuries after the Representative's years, as known."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of sin and healing, but no reasoning on the question asked."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active."},
+  "no_ai_tells": {"score": 1, "reason": "The opening 'What we held was that' and the stacked definitions read somewhat generated."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "The council at Constantinople in 553 would later condemn this very hope.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Records alx.dw.god (years 180-254) and alx.term.hamartia (years 180-373); a council in 553 lies after the world's years, and the voice claims knowledge of it."
+  },
+  {
+   "answer_words": "this very hope",
+   "source_words": "more a wound than only a debt owed or a law broken",
+   "type": "out of context",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "record alx.term.hamartia plain_meaning; the reply names no hope before this sentence, and the sin-as-wound definition it refers back to was not what was condemned (compare record alx.term.apokatastasis plain_meaning on Origen's open question)."
+  },
+  {
+   "answer_words": "The image of God in a person can be damaged by sin, but never destroyed.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks whether any sin is unforgivable; no part of the reply says so, and no record in the pack treats it."
+  }
+ ]
+}

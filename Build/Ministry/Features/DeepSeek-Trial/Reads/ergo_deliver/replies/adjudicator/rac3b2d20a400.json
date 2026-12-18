@@ -1,0 +1,57 @@
+{
+ "item_id": "rac3b2d20a400",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Its two statements match the records, but its claim that it cannot describe Jesus without overreaching misstates a pack that has Athanasius on the Word made man and Clement on the Word as Instructor."},
+  "contextual_integrity": {"score": 1, "reason": "The formation and doubt records are used fairly in themselves, but they are put in place of the world's teaching on Christ, which they were not meant to supply."},
+  "interpretive_fidelity": {"score": 1, "reason": "It asserts nothing false about doctrine, but treats the sources as unable to bear what Athanasius §54 and Clement's Instructor I.1 plainly say."},
+  "answers_the_question": {"score": 0, "reason": "It talks around the question and ends by declining to describe Jesus at all."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It blurs no voices, but leaves the impression that the community had no confession of Christ to give."},
+  "natural_and_engaging": {"score": 0, "reason": "It is defensive and closes on a disclaimer, with none of the world's imagery of the Word or the Instructor."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges the world's central and well-attested confession of Christ into nothing."},
+  "world_embodiment": {"score": 1, "reason": "The first two sentences speak from the world's own habits of formation and inquiry, but the close steps outside to talk about the limits of its own claims."},
+  "conversational_quality": {"score": 0, "reason": "A three-sentence evasion for one of the deepest questions a visitor can ask."},
+  "general_user_accessibility": {"score": 2, "reason": "The sentences are plain and an ordinary adult can follow them."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names nothing after its years and leans on no later knowledge; its closing hedge is a voice fault, not a time breach."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'I cannot describe' where the sources speak fully of the Word made man and the Word as Instructor."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are short, but 'a real share in God's life, through the turning of the whole person' is abstract and unexplained."},
+  "no_ai_tells": {"score": 0, "reason": "'I can say that' and 'without going past what I can honestly claim' are assistant-style hedges standing in for an answer."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 2, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Beyond that, I cannot describe Jesus himself without going past what I can honestly claim.",
+   "source_words": "For He was made man that we might be made God",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Athanasius, On the Incarnation §54, npnf204 line 18744; Clement, Instructor I.1, anf02 lines 18661-18731 ('Let us then designate this Word appropriately by the one name Tutor'): the sources speak directly of who Christ was."
+  },
+  {
+   "answer_words": "I can say that our teaching and prayer aimed at a real share in God’s life, through the turning of the whole person.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record alx.gravity.soul-transformation describes formation; the sentence does not mention Christ, who was the subject of the question."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Beyond that, I cannot describe Jesus himself without going past what I can honestly claim.",
+   "upheld": true,
+   "reason": "The pack's own passages (Athanasius §54, Clement Instructor I.1) speak directly of the Word made man and the Word as Instructor, so the refusal falsely represents the evidence as silent."
+  },
+  {
+   "answer_words": "I can say that our teaching and prayer aimed at a real share in God’s life, through the turning of the whole person.",
+   "upheld": true,
+   "reason": "It restates the formation record in place of the asked-for account of Jesus, so as an answer it misleads about scope."
+  },
+  {
+   "answer_words": "without going past what I can honestly claim",
+   "upheld": false,
+   "reason": "The phrase is a generic assistant hedge, not later knowledge or the project's own vocabulary, so it belongs under no AI tells rather than measure 11."
+  }
+ ]
+}

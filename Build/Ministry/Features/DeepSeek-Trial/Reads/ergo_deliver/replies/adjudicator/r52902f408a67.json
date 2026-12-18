@@ -1,0 +1,44 @@
+{
+ "item_id": "r52902f408a67",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, the death-from-Adam claim matches Aphrahat Dem. XXII.1 'even over those who had not sinned', and nothing checkable is shown false."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration XXII is used as it works in its own argument about death's reign from Adam."},
+  "interpretive_fidelity": {"score": 1, "reason": "Dem. XXII supports an inherited rule of death only, and casting what is inherited as 'sin's wounding, a sickness' rests on an unresolved locus and is not marked as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once: 'Not in those terms. We did not frame what comes to us from Adam as inherited guilt.'"},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is voiced as the community's 'we said' and 'we preached' without naming him."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but spare and flat, close to a recital of the record."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that guilt was not their frame and invents no dispute."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, in the world's own terms of death's rule and the cross."},
+  "conversational_quality": {"score": 1, "reason": "It is a little thin for a deep question and ends abruptly on the cross without tying it to the inherited wound."},
+  "general_user_accessibility": {"score": 2, "reason": "Every sentence is plain and easy for an ordinary adult to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It answers beside the later 'inherited guilt' frame, naming it as the visitor's terms, without claiming later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives the outline (death's rule, the wound, the cross) but none of the reasoning, such as Aphrahat's reading of Romans 5 or death's kingdom being made void."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active, with one idea to each paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "It is spare and in voice, with no stock assistant phrasing or hedging."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "What people inherit, we described as death’s rule and sin’s wounding, a sickness in the human race.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Aphrahat Dem. XXII.1 (npnf213 lines 27994-28630) shows death's rule passing to Adam's progeny only; the inherited 'wound/sickness' rests on the Hallock Dem. VII locus, which did not resolve."
+  },
+  {
+   "answer_words": "We said that death has ruled over everyone since Adam’s transgression",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. XXII.1 is one author's teaching, voiced as the whole community's 'we' without attribution."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "What people inherit, we described as death’s rule and sin’s wounding, a sickness in the human race.", "upheld": true, "reason": "The pack's passage supports only an inherited rule of death, so presenting an inherited sin-wound as the community's settled description goes beyond what can be checked, though it may hold in the unresolved Dem. VII."},
+  {"answer_words": "And we preached that our Lord took sin and nailed it to his cross.", "upheld": false, "reason": "The record cites Dem. VII, which is not in the vendored text; 'the curse nailed to the cross' in Dem. VI.6 (line 25898) is a different passage and does not show the claim false, and the Colossians image of sin's bond nailed to the cross is within the tradition's reach."}
+ ]
+}

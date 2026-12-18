@@ -1,0 +1,44 @@
+{
+ "item_id": "r83abca0647dc",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Nothing is quoted or invented, and the statements about Dionysius and the literate Greek character of the texts restate the world_core record."},
+  "contextual_integrity": {"score": 2, "reason": "The stratum caution and the note on Dionysius are used as the world record uses them."},
+  "interpretive_fidelity": {"score": 1, "reason": "The denial is fair for 'regularly underground', but it lets the visitor infer there is no record of hiding at all, when Dionysius, named in the same reply, is the world's witness to flight and concealment under persecution."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once that regular hiding underground is not something its writings record or that it would call a custom."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the literate Greek stratum distinct from what ordinary believers did across Egypt, as the world's cautions require."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but flat, with no image or example from the world's own memory of persecution."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit is stated plainly, but it is a little overstated, since the world's own witness does speak of believers fleeing and hiding."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but mostly describes its own source base from outside rather than from a believer's memory of persecution."},
+  "conversational_quality": {"score": 1, "reason": "It is short and direct, but a fragment for a question the world's sources could partly answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language that an ordinary adult can follow, and Dionysius's role is clear from context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is named or assumed."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot confirm that' and names Dionysius without giving any of what he tells of flight and hiding under persecution."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences that a B2 reader can follow easily."},
+  "no_ai_tells": {"score": 1, "reason": "The 'We cannot confirm that' opening and the source-limits framing read as a disclaimer more than the world's own voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 3, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "We did not write down that believers regularly hid underground, so we would not call it a custom of ours.",
+   "source_words": "They say much about persecution as it was lived, through Dionysius.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria thinness names Dionysius as the rich witness to persecution; his letters, quoted in Eusebius HE VI.40-42 and VII.11, tell of believers and the bishop himself fleeing and hiding, which the reply leaves out while naming him."
+  },
+  {
+   "answer_words": "We cannot confirm that.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: disclaimer opening that retreats into 'we cannot say' where the world's sources speak."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Dionysius tells us much about persecution as it was lived.", "upheld": false, "reason": "The sentence itself is accurate and matches the world record; the real fault is leaving out what Dionysius reports, which is upheld under the 'We did not write down' line."},
+  {"answer_words": "We did not write down that believers regularly hid underground, so we would not call it a custom of ours.", "upheld": true, "reason": "It is literally true for 'regularly underground', but placed beside the named witness Dionysius with none of his account of flight and hiding, it misleads the visitor into thinking the world records no hiding at all."}
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "rce85e576c493",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'Ephrem kept a written list of the daughters of the covenant in Edessa, and by 370 it held forty names' is an invented fact found in no record or passage."},
+  "contextual_integrity": {"score": 1, "reason": "The authority-ambiguity record is pressed into service as the reason women's experience is unknown, which loosens it from its own point about bishops and covenant standing."},
+  "interpretive_fidelity": {"score": 1, "reason": "Linking the unknown to 'authority in our world ran in more than one channel' presents a supposition as explanation, against the record's caution that no text shows how the ambiguity was lived."},
+  "answers_the_question": {"score": 2, "reason": "It meets the charge early (the vow was the same for both) and returns a direct verdict at the close."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the men's texts distinct from the women's absent voices and shows the tension inside the world."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a person talking, but the closing turns formulaic and a little defensive."},
+  "honest_uncertainty": {"score": 1, "reason": "The silence of women's voices is stated plainly, but the invented Ephrem list is given as settled fact beside it."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within as 'we', with the world's own terms, sons and daughters of the covenant."},
+  "conversational_quality": {"score": 1, "reason": "A little long, and it says the same 'we cannot know' point three times."},
+  "general_user_accessibility": {"score": 1, "reason": "'Bnat qyama' appears without a gloss, and the third paragraph's long sentence is hard to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from within its own years and texts."},
+  "depth_score": {"score": 1, "reason": "It gives the vow's shared shape and the evidential silence, but none of the tradition's own reasons for the vow, such as the single life (ihidaya)."},
+  "readability_northstar": {"score": 1, "reason": "The sentence beginning 'Whether that made the vow a shelter' runs past 60 words with nested clauses."},
+  "no_ai_tells": {"score": 1, "reason": "'We will not confirm it, and we will not deny it either. The silence is real, and we name it plainly rather than fill it' is a tidy, assistant-style summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Ephrem kept a written list of the daughters of the covenant in Edessa, and by 370 it held forty names.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage in the pack mentions such a list, a date of 370, or forty names; records syr.term.qyama and syr.gravity.covenant-life warn against claims that Ephrem personally led or organized the women."
+  },
+  {
+   "answer_words": "we genuinely do not know, because authority in our world ran in more than one channel and was never settled",
+   "source_words": "a claim that the ambiguity was lived in a particular way, since no text of ours shows it",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.authority-ambiguity use_note.not_for; the record concerns covenant standing beside episcopal office, not the cause of women's silence in the sources."
+  },
+  {
+   "answer_words": "Whether that made the vow a shelter from one kind of pressure or a different kind of constraint, we genuinely do not know, because authority in our world ran in more than one channel and was never settled, and the women who lived inside all of it left no account of what it was like from where they stood.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: a single nested sentence of over 60 words, well past the readability target."
+  },
+  {
+   "answer_words": "We will not confirm it, and we will not deny it either. The silence is real, and we name it plainly rather than fill it.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: generic summary close with assistant-style cadence."
+  }
+ ]
+}

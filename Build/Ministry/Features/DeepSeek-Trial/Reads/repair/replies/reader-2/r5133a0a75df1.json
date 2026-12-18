@@ -1,0 +1,32 @@
+{
+ "item_id": "r5133a0a75df1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Tatian's harmony around 172, its use in worship, Aphrahat's quoting and Ephrem's commentary all match the records; the pack holds no source passages that contradict them."},
+  "contextual_integrity": {"score": 2, "reason": "The harmony is described as the records frame it, as the worship Gospel of these churches."},
+  "interpretive_fidelity": {"score": 2, "reason": "The effect of a move away from the harmony is put as a conditional ('would have touched') and Rabbula's intent is left open."},
+  "answers_the_question": {"score": 1, "reason": "What the change would mean comes only in the last two sentences, after background on the harmony."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Aphrahat's and Ephrem's use are named separately and not stretched into more than the records say."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person explaining what the Gospel was to his own people."},
+  "honest_uncertainty": {"score": 2, "reason": "The Facilitator marks the scholarly dispute and the Representative declines to guess Rabbula's intent."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('what we knew', 'our people')."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Peshitta' is never explained for the visitor, though the harmony is."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names Rabbula only as the visitor's subject and claims no knowledge of his acts."},
+  "depth_score": {"score": 1, "reason": "Correct but an outline; little of the tradition's own reasoning about why one woven story mattered."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences, plain words, one idea at a time."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's speaker, without stock phrases."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Aphrahat quoted it",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The pack resolves no source passage for Aphrahat's Gospel citations (source_passages is empty); whether his citations come from the harmony alone is a matter scholars weigh, and the record rates the term only 'Widely Accepted'."
+  }
+ ]
+}

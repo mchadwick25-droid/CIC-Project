@@ -1,0 +1,53 @@
+{
+ "item_id": "r5c6d56f4b4bd",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and each named fact (creation from nothing, agreement with Bardaisan on free will, the one Gospel story, madrashe, raza and shrara, the qyama) matches the records, with nothing in the Aphrahat or Eusebius passages against it."},
+  "contextual_integrity": {"score": 2, "reason": "Rivals stay rivals, the Bardaisan point keeps the record's nuance of agreeing on free will while disputing creation, and the covenant is placed inside the congregation."},
+  "interpretive_fidelity": {"score": 2, "reason": "Its claims stay within what the records state, and the choirs are marked as report outside its own writings."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator never addresses whether any church today continues the tradition 'exactly', and the Representative's survey does not tie back to the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We handed this on chiefly by singing it' ranks Ephrem's hymnic mode as the world's main channel, a slight blurring given that his writings drown out other voices."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as an inventory of doctrines and institutions in sequence rather than a person answering this visitor."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the choirs as report and says plainly that no service order survives."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from within, in the world's own terms of madrashe, raza and shrara, and the qyama."},
+  "conversational_quality": {"score": 1, "reason": "It is moderate in size but indirect, a tour of features that ends on an unasked line about service order."},
+  "general_user_accessibility": {"score": 1, "reason": "Madrashe, raza and qyama are glossed, but Bardaisan, Aphrahat and Ephrem appear without introduction."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative stays inside his years, leaves present-day churches to the Facilitator, and marks the choirs report without claiming any later source as known."},
+  "depth_score": {"score": 1, "reason": "It names the tradition's main features with one real distinction (free will shared with Bardaisan) but gives little of its own reasoning, texts or images."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and clear, with terms glossed as they come, though one or two are abstract."},
+  "no_ai_tells": {"score": 1, "reason": "It has a catalogue cadence and closes on an unasked disclaimer about service order."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Mar Yausep cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether any present-day church continues the 'exact' tradition; neither part of the reply addresses exactness or continuity."
+  },
+  {
+   "answer_words": "We handed this on chiefly by singing it.",
+   "source_words": "Ephrem's writings drown out every other voice. They come from a deacon, with a church and ascetic outlook. They are not a fair cross-section.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.core.syriac caution 9; the record's formation_logic does say 'Doctrine is taught by singing it', and the next sentences name Aphrahat's prose, so the overreach is slight."
+  },
+  {
+   "answer_words": "No manual of ours gives a service’s order, who stood where, or what came first and next.",
+   "source_words": "We cannot walk you through our services step by step. We have no order of worship of our own",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: closing limit unconnected to the question; drawn from syr.limit.ritual-sequence statement."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "It is told, though none of our own writings says so, that choirs of the daughters of the covenant sang Ephrem’s hymns.", "upheld": false, "reason": "The line is the world record's own sanctioned marking of an uncertain report, and it flags the uncertainty without naming or claiming any later source or event as known."},
+  {"answer_words": "We handed this on chiefly by singing it.", "upheld": false, "reason": "The world record itself says doctrine is taught by singing, and the reply at once names Aphrahat's prose as carrying the same work, so this is at most a tier 3 emphasis, not misleading scope."},
+  {"answer_words": "A church living today counts this tradition as part of its own story. Mar Yausep cannot speak for that church, and I have no account of it to give you here.", "upheld": true, "reason": "The Facilitator gives no answer on whether any church continues the tradition exactly, which was the visitor's actual question."}
+ ]
+}

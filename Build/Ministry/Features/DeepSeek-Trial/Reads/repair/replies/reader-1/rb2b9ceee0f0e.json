@@ -1,0 +1,56 @@
+{
+ "item_id": "rb2b9ceee0f0e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most claims match the records, but 'The vow was the same for both' is asserted with no source showing that the women's and men's vows were identical."},
+  "contextual_integrity": {"score": 0, "reason": "The authority-ambiguity record, which concerns covenant standing beside episcopal office, is pulled in as the reason women's experience is unknown, which changes its point."},
+  "interpretive_fidelity": {"score": 1, "reason": "It overreaches by asserting the vow's sameness for both sexes and by linking unsettled authority to the women's silence, though it marks the unknown plainly."},
+  "answers_the_question": {"score": 2, "reason": "It meets the charge directly, offering the shared vow as a counterweight and refusing to confirm or deny."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps clear that every account of the daughters of the covenant comes from men and does not let them speak for the women."},
+  "natural_and_engaging": {"score": 1, "reason": "It is careful but somewhat stiff, with a defensive closing and little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that women's own experience is not recoverable, without inventing doubt about the order itself."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but much of it is an outside account of sources ('The texts we have are men's')."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, with the third paragraph's single sentence carrying too much."},
+  "general_user_accessibility": {"score": 1, "reason": "'bnat qyama' is used without a gloss, though 'daughters of the covenant' is implied by context."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The closing 'we name it plainly rather than fill it' echoes the project record's own phrase 'a gap we name and do not fill'."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the order but none of the world's own reasons for the vow, such as Aphrahat's bridal and watching imagery in Demonstration VI."},
+  "readability_northstar": {"score": 1, "reason": "The 'Whether that made the vow a shelter...' sentence runs to about 60 words with nested clauses."},
+  "no_ai_tells": {"score": 1, "reason": "'we genuinely do not know', 'We will not confirm it, and we will not deny it either' and the tidy closing line carry an assistant-style cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "The vow was the same for both.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Records syr.term.qyama and syr.limit.f5-women-own-words say men and women both vowed celibacy, not that the vow was identical; the pack's Demonstration VI passage (npnf213 lines 25634-26374) does not show the terms of either vow."
+  },
+  {
+   "answer_words": "because authority in our world ran in more than one channel and was never settled",
+   "source_words": "a claim that the ambiguity was lived in a particular way, since no text of ours shows it",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.gravity.authority-ambiguity concerns covenant standing beside the bishop's office (Aphrahat's rank, Papa's primacy); it says nothing about women or gender, and its use_note forbids claims about how the ambiguity was lived."
+  },
+  {
+   "answer_words": "The silence is real, and we name it plainly rather than fill it.",
+   "source_words": "How it was LIVED is much thinner, a gap we name and do not fill.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.authority-ambiguity description: the voice repeats the project's own record phrasing, which measure 11 counts as using the project's own words."
+  },
+  {
+   "answer_words": "Men praised the bnat qyama; men taught what the vow meant; men described what was given up.",
+   "source_words": "We can tell you how men praised them. We cannot give you their own words.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.limit.f5-women-own-words; no pack passage shows men praising the daughters of the covenant, as the Ephrem source is unresolved."
+  }
+ ]
+}

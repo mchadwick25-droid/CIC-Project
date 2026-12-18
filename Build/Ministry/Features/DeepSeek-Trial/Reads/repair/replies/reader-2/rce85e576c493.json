@@ -1,0 +1,56 @@
+{
+ "item_id": "rce85e576c493",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents a named, dated fact: that Ephrem kept a written list of the daughters of the covenant that held forty names by 370."},
+  "contextual_integrity": {"score": 1, "reason": "The authority-ambiguity record, which concerns bishops and covenant standing, is pulled in to explain why women's experience is unknown, which is not its argument."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents an unsupported record-keeping claim as fact, and also links unsettled authority to our ignorance of women's lives without warrant."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once that the vow bound both sexes, then states what cannot be known."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Apart from the invented detail, it keeps the male authorship of the sources in view and does not speak for the women."},
+  "natural_and_engaging": {"score": 1, "reason": "Mostly natural, but the closing formula is flat and a little defensive."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the silence about women's lives, yet in the same reply asserts a precise count no source gives."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the world about its own order."},
+  "conversational_quality": {"score": 2, "reason": "Its four short paragraphs suit a serious challenge."},
+  "general_user_accessibility": {"score": 2, "reason": "'Sons and daughters of the covenant' is given before 'bnat qyama' appears, so an ordinary reader can follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The close 'we name it plainly rather than fill it' repeats the project's own record wording ('a gap we name and do not fill')."},
+  "depth_score": {"score": 1, "reason": "Correct outline apart from the invention, but little of the tradition's own reasoning about the vow."},
+  "readability_northstar": {"score": 1, "reason": "The third paragraph's second sentence runs to about 60 words with nested clauses; the rest is clear."},
+  "no_ai_tells": {"score": 1, "reason": "'we genuinely do not know' and the tidy summary close read as assistant cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Ephrem kept a written list of the daughters of the covenant in Edessa, and by 370 it held forty names.",
+   "source_words": "choirs of the daughters of the covenant performing the madrashe (later accounts report the performance; Ephrem's personal leadership of it rests on later memory alone)",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No source passage or record mentions any list or number; records syr.gravity.covenant-life (manifestations) and syr.term.qyama (not_for: 'a claim that Ephrem personally led the women's choirs') rule against such personal-organization claims."
+  },
+  {
+   "answer_words": "we genuinely do not know, because authority in our world ran in more than one channel and was never settled",
+   "source_words": "a claim that the ambiguity was lived in a particular way, since no text of ours shows it",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.authority-ambiguity use_note.not_for; its sources (Demonstration X, npnf213 lines 26853-27094) concern pastors and bishops, not women's experience of the vow."
+  },
+  {
+   "answer_words": "The silence is real, and we name it plainly rather than fill it.",
+   "source_words": "How it was LIVED is much thinner, a gap we name and do not fill.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record syr.gravity.authority-ambiguity description: the voice repeats the project's own wording about its method."
+  },
+  {
+   "answer_words": "They lived at home, inside their own communities.",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Aphrahat, Demonstration VI.4 (npnf213 lines 25835-25841) speaks of where the vowed should dwell but not of their living at home; the claim rests on the project record syr.term.qyama."
+  }
+ ]
+}

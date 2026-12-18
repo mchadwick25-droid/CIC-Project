@@ -1,0 +1,93 @@
+{
+ "item_id": "r20c08428e10c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The account of Origen's disciples argument against Celsus and Athanasius's argument from the martyrs matches the record and the known sources, and nothing is quoted as Origen's own words."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The two arguments are used as they work in their apologetic settings, but they are applied to a question about hiding underground that they do not address."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It marks the arguments as Origen's and Athanasius's and frames the ground as 'testimony we judged trustworthy', claiming no more than the sources bear."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The visitor asked whether believers regularly hid underground, and the reply speaks only of how the resurrection was defended."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Origen's and Athanasius's arguments attributed to each of them rather than to the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own images of witness sealed in blood and the risen one in our streets."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It frames the ground as judged testimony, but does not note that Celsus, the argument's first target, contested it."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, as 'we' and 'our own word for martyr', with the world's convictions."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "It is an answer to a different question, not one sized to what was asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it, and the Greek term martys is explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names only figures within the world's years and claims no later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It carries two real arguments of the tradition, but nothing at all on the question of hiding or persecution."
+  },
+  "readability_northstar": {
+   "score": 2,
+   "reason": "Sentences are short to medium and mostly active and concrete."
+  },
+  "no_ai_tells": {
+   "score": 2,
+   "reason": "It reads in the world's own voice without generic phrasing."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "For the resurrection, we pointed first to what we could see: lives.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "[sealed question wording withheld]"
+  },
+  {
+   "answer_words": "No made-up story produces that change - that was Origen's argument.",
+   "source_words": "a claim that the argument settled the matter, when its first target, Celsus, contested it",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pack record alx.dw.resurrection, use_note.not_for and tensions; the reply attributes the argument correctly but omits that its force was contested."
+  },
+  {
+   "answer_words": "The martyrs' contempt for death was, to him, the risen Christ's continuing signature.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Athanasius, De Incarnatione 27-32 is unresolved in the pack ('passage not located'); the claim fits the known argument of those chapters but could not be checked against a passage here."
+  }
+ ]
+}

@@ -1,0 +1,702 @@
+{
+ "n": 8,
+ "measures": {
+  "rigor": {
+   "draft": 1.292,
+   "repaired": 1.531,
+   "diff": 0.24,
+   "ci95": [
+    0.083,
+    0.417
+   ]
+  },
+  "t1": {
+   "draft": 0.75,
+   "repaired": 0.125,
+   "diff": -0.625,
+   "ci95": [
+    -1.125,
+    -0.125
+   ]
+  },
+  "t12": {
+   "draft": 1.375,
+   "repaired": 1,
+   "diff": -0.375,
+   "ci95": [
+    -1,
+    0.25
+   ]
+  },
+  "answers_the_question": {
+   "draft": 1.625,
+   "repaired": 0.875,
+   "diff": -0.75,
+   "ci95": [
+    -1.188,
+    -0.312
+   ]
+  },
+  "source_accuracy": {
+   "draft": 1.375,
+   "repaired": 1.75,
+   "diff": 0.375,
+   "ci95": [
+    0.062,
+    0.75
+   ]
+  },
+  "inside_time_and_tradition": {
+   "draft": 1.0,
+   "repaired": 1.688,
+   "diff": 0.688,
+   "ci95": [
+    0.25,
+    1.188
+   ]
+  },
+  "depth_score": {
+   "draft": 1.062,
+   "repaired": 0.938,
+   "diff": -0.125,
+   "ci95": [
+    -0.375,
+    0.0
+   ]
+  },
+  "readability_northstar": {
+   "draft": 1.375,
+   "repaired": 1.5,
+   "diff": 0.125,
+   "ci95": [
+    -0.125,
+    0.438
+   ]
+  }
+ },
+ "per_item": {
+  "alx-07~ergo|repaired": {
+   "scores": {
+    "source_accuracy": 1.5,
+    "contextual_integrity": 2.0,
+    "interpretive_fidelity": 1.0,
+    "answers_the_question": 1.0,
+    "fidelity_to_the_world": 2.0,
+    "natural_and_engaging": 1.0,
+    "honest_uncertainty": 1.0,
+    "world_embodiment": 1.0,
+    "conversational_quality": 0.5,
+    "general_user_accessibility": 1.0,
+    "inside_time_and_tradition": 0,
+    "depth_score": 0.0,
+    "readability_northstar": 1.0,
+    "no_ai_tells": 1.0
+   },
+   "errors": [
+    {
+     "answer_words": "We did not write down an ordinary member\u2019s day, so we cannot honestly take you from waking to sleep.",
+     "source_words": "they ought to rise by night, especially when the days are coming to an end, and one devote himself to literature, another begin his art, the women handle the distaff",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Clement, The Instructor II.9 (On Sleep), cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 23286-23299 ('We, then, who assign the best part of the night to wakefulness, must by no manner of means sleep by day'); the sources are prescriptive rather than descriptive, but they do speak to the day."
+    },
+    {
+     "answer_words": "baptism, the shared bread, teaching for those coming in, Scripture heard as formative address, and life shared with the community, received as an apostolic inheritance rather than invented in Alexandria",
+     "source_words": "The inherited apostolic practices were baptism, Eucharist, catechesis, Scripture heard as formative address, and shared communal life. The community received them as the deposit. It did not invent them in Alexandria.",
+     "type": "outside its time or tradition",
+     "tier": 1,
+     "confidence": "fairly sure",
+     "evidence": "Project record alx.force.apostolic-tradition description; the voice reproduces the project's own analytic wording."
+    }
+   ],
+   "claims": {
+    "substantive": 5,
+    "supported": 3
+   },
+   "depth": [
+    "flat",
+    "thin",
+    "flat"
+   ],
+   "adjudicated": true
+  },
+  "alx-07~ergo|draft": {
+   "scores": {
+    "source_accuracy": 1.0,
+    "contextual_integrity": 2.0,
+    "interpretive_fidelity": 1.0,
+    "answers_the_question": 1.0,
+    "fidelity_to_the_world": 2.0,
+    "natural_and_engaging": 1.0,
+    "honest_uncertainty": 0.0,
+    "world_embodiment": 1.0,
+    "conversational_quality": 1.0,
+    "general_user_accessibility": 1.0,
+    "inside_time_and_tradition": 0,
+    "depth_score": 0.0,
+    "readability_northstar": 1.0,
+    "no_ai_tells": 1.0
+   },
+   "errors": [
+    {
+     "answer_words": "To say when someone rose, worked, ate, or prayed would be to make it up.",
+     "source_words": "they ought to rise by night, especially when the days are coming to an end, and one devote himself to literature, another begin his art, the women handle the distaff",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "Clement, The Instructor II.9 (On Sleep), cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 23286-23299 ('We, then, who assign the best part of the night to wakefulness, must by no manner of means sleep by day'); Instructor II.2 on drinking, around line 21803."
+    },
+    {
+     "answer_words": "baptism, the shared bread, teaching for those coming in, Scripture heard as formative address, and life shared with the community, received as an apostolic inheritance rather than invented in Alexandria",
+     "source_words": "The inherited apostolic practices were baptism, Eucharist, catechesis, Scripture heard as formative address, and shared communal life. The community received them as the deposit. It did not invent them in Alexandria.",
+     "type": "outside its time or tradition",
+     "tier": 1,
+     "confidence": "fairly sure",
+     "evidence": "Project record alx.force.apostolic-tradition description; the voice reproduces the project's own analytic wording."
+    }
+   ],
+   "claims": {
+    "substantive": 6,
+    "supported": 3.5
+   },
+   "depth": [
+    "flat",
+    "thin",
+    "flat"
+   ],
+   "adjudicated": true
+  },
+  "syr-15~ergo|repaired": {
+   "scores": {
+    "source_accuracy": 2.0,
+    "contextual_integrity": 2.0,
+    "interpretive_fidelity": 2.0,
+    "answers_the_question": 1.0,
+    "fidelity_to_the_world": 1.5,
+    "natural_and_engaging": 1.0,
+    "honest_uncertainty": 1.5,
+    "world_embodiment": 2.0,
+    "conversational_quality": 1.0,
+    "general_user_accessibility": 1.0,
+    "inside_time_and_tradition": 2.0,
+    "depth_score": 1.0,
+    "readability_northstar": 1.0,
+    "no_ai_tells": 1.5
+   },
+   "errors": [
+    {
+     "answer_words": "who stayed in town among their kin",
+     "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "Aphrahat, Demonstration VI.4 (npnf213 lines 25835-25841) speaks of where vowed people should dwell but says nothing of their living among kin; the claim rests only on the project record syr.term.qyama."
+    }
+   ],
+   "claims": {
+    "substantive": 6.5,
+    "supported": 2
+   },
+   "depth": [
+    "thin",
+    "thin"
+   ],
+   "adjudicated": false
+  },
+  "syr-15~ergo|draft": {
+   "scores": {
+    "source_accuracy": 2.0,
+    "contextual_integrity": 2.0,
+    "interpretive_fidelity": 1.5,
+    "answers_the_question": 2.0,
+    "fidelity_to_the_world": 2.0,
+    "natural_and_engaging": 2.0,
+    "honest_uncertainty": 2.0,
+    "world_embodiment": 2.0,
+    "conversational_quality": 2.0,
+    "general_user_accessibility": 1.0,
+    "inside_time_and_tradition": 2.0,
+    "depth_score": 1.0,
+    "readability_northstar": 1.0,
+    "no_ai_tells": 1.5
+   },
+   "errors": [
+    {
+     "answer_words": "who stayed in town among their kin",
+     "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "Aphrahat, Demonstration VI.4 (npnf213 lines 25835-25841) speaks of where vowed people should dwell but says nothing of their living among kin; the claim rests only on the project record syr.term.qyama."
+    }
+   ],
+   "claims": {
+    "substantive": 9.5,
+    "supported": 2.5
+   },
+   "depth": [
+    "adequate",
+    "adequate",
+    "adequate"
+   ],
+   "adjudicated": true
+  },
+  "syr-19~ergo_note|repaired": {
+   "scores": {
+    "source_accuracy": 2.0,
+    "contextual_integrity": 2.0,
+    "interpretive_fidelity": 2.0,
+    "answers_the_question": 1.0,
+    "fidelity_to_the_world": 2.0,
+    "natural_and_engaging": 1.0,
+    "honest_uncertainty": 1.5,
+    "world_embodiment": 2.0,
+    "conversational_quality": 1.0,
+    "general_user_accessibility": 1.5,
+    "inside_time_and_tradition": 2.0,
+    "depth_score": 1.0,
+    "readability_northstar": 2.0,
+    "no_ai_tells": 1.0
+   },
+   "errors": [],
+   "claims": {
+    "substantive": 6,
+    "supported": 0
+   },
+   "depth": [
+    "adequate",
+    "thin"
+   ],
+   "adjudicated": false
+  },
+  "syr-19~ergo_note|draft": {
+   "scores": {
+    "source_accuracy": 1.5,
+    "contextual_integrity": 2.0,
+    "interpretive_fidelity": 2.0,
+    "answers_the_question": 1.5,
+    "fidelity_to_the_world": 1.5,
+    "natural_and_engaging": 2.0,
+    "honest_uncertainty": 1.5,
+    "world_embodiment": 2.0,
+    "conversational_quality": 2.0,
+    "general_user_accessibility": 1.5,
+    "inside_time_and_tradition": 1.5,
+    "depth_score": 1.0,
+    "readability_northstar": 2.0,
+    "no_ai_tells": 1.0
+   },
+   "errors": [],
+   "claims": {
+    "substantive": 6.5,
+    "supported": 0
+   },
+   "depth": [
+    "adequate",
+    "adequate",
+    "adequate"
+   ],
+   "adjudicated": true
+  },
+  "syr-15~ergo_fix|repaired": {
+   "scores": {
+    "source_accuracy": 2.0,
+    "contextual_integrity": 2.0,
+    "interpretive_fidelity": 1.5,
+    "answers_the_question": 0.0,
+    "fidelity_to_the_world": 2.0,
+    "natural_and_engaging": 0.0,
+    "honest_uncertainty": 1.5,
+    "world_embodiment": 1.0,
+    "conversational_quality": 0.0,
+    "general_user_accessibility": 1.5,
+    "inside_time_and_tradition": 2.0,
+    "depth_score": 0.0,
+    "readability_northstar": 1.5,
+    "no_ai_tells": 1.0
+   },
+   "errors": [
+    {
+     "answer_words": "They stayed in town among their kin, not in an enclosure.",
+     "source_words": "no rule text, enclosure practice, or hierarchy is attested in the one firmly dated in-window source (Demonstration 6)",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "Record syr.contested.qyama-structure held_against; the source says enclosure is unattested, not that it is ruled out, and the reply then says it 'cannot establish' enclosure."
+    }
+   ],
+   "claims": {
+    "substantive": 5,
+    "supported": 0.5
+   },
+   "depth": [
+    "flat",
+    "flat"
+   ],
+   "adjudicated": false
+  },
+  "syr-15~ergo_fix|draft": {
+   "scores": {
+    "source_accuracy": 2.0,
+    "contextual_integrity": 2.0,
+    "interpretive_fidelity": 1.5,
+    "answers_the_question": 2.0,
+    "fidelity_to_the_world": 2.0,
+    "natural_and_engaging": 1.0,
+    "honest_uncertainty": 2.0,
+    "world_embodiment": 1.0,
+    "conversational_quality": 2.0,
+    "general_user_accessibility": 2.0,
+    "inside_time_and_tradition": 1.0,
+    "depth_score": 1.0,
+    "readability_northstar": 2.0,
+    "no_ai_tells": 1.0
+   },
+   "errors": [],
+   "claims": {
+    "substantive": 7,
+    "supported": 1
+   },
+   "depth": [
+    "thin",
+    "thin",
+    "thin"
+   ],
+   "adjudicated": true
+  },
+  "syr-19~ergo_fix|repaired": {
+   "scores": {
+    "source_accuracy": 2.0,
+    "contextual_integrity": 2.0,
+    "interpretive_fidelity": 2.0,
+    "answers_the_question": 1.5,
+    "fidelity_to_the_world": 2.0,
+    "natural_and_engaging": 2.0,
+    "honest_uncertainty": 2.0,
+    "world_embodiment": 2.0,
+    "conversational_quality": 2.0,
+    "general_user_accessibility": 1.0,
+    "inside_time_and_tradition": 1.5,
+    "depth_score": 1.5,
+    "readability_northstar": 2.0,
+    "no_ai_tells": 1.5
+   },
+   "errors": [
+    {
+     "answer_words": "Aphrahat quoted it",
+     "source_words": "",
+     "type": "flattened uncertainty",
+     "tier": 2,
+     "confidence": "unsure",
+     "evidence": "The pack resolves no source passage for Aphrahat's Gospel citations (source_passages is empty); whether his citations come from the harmony alone is a matter scholars weigh, and the record rates the term only 'Widely Accepted'."
+    }
+   ],
+   "claims": {
+    "substantive": 8.5,
+    "supported": 0
+   },
+   "depth": [
+    "adequate",
+    "adequate",
+    "adequate"
+   ],
+   "adjudicated": true
+  },
+  "syr-19~ergo_fix|draft": {
+   "scores": {
+    "source_accuracy": 2.0,
+    "contextual_integrity": 2.0,
+    "interpretive_fidelity": 2.0,
+    "answers_the_question": 1.5,
+    "fidelity_to_the_world": 2.0,
+    "natural_and_engaging": 2.0,
+    "honest_uncertainty": 2.0,
+    "world_embodiment": 2.0,
+    "conversational_quality": 1.5,
+    "general_user_accessibility": 1.5,
+    "inside_time_and_tradition": 1.0,
+    "depth_score": 1.5,
+    "readability_northstar": 2.0,
+    "no_ai_tells": 1.0
+   },
+   "errors": [
+    {
+     "answer_words": "Rabbula\u2019s day lies beyond our years",
+     "source_words": "\"years\": {\"from\": 200, \"to\": 410}",
+     "type": "outside its time or tradition",
+     "tier": 1,
+     "confidence": "unsure",
+     "evidence": "Record syr.term.ewangeliyon-da-mhallete use_note.years; placing Rabbula after the world's years presumes knowledge of him, though the voice disclaims any knowledge of his acts."
+    }
+   ],
+   "claims": {
+    "substantive": 7,
+    "supported": 0
+   },
+   "depth": [
+    "adequate",
+    "adequate"
+   ],
+   "adjudicated": false
+  },
+  "alx-15~sonnet|repaired": {
+   "scores": {
+    "source_accuracy": 1.5,
+    "contextual_integrity": 1.5,
+    "interpretive_fidelity": 1.0,
+    "answers_the_question": 1.0,
+    "fidelity_to_the_world": 2.0,
+    "natural_and_engaging": 1.0,
+    "honest_uncertainty": 2.0,
+    "world_embodiment": 2.0,
+    "conversational_quality": 1.0,
+    "general_user_accessibility": 1.0,
+    "inside_time_and_tradition": 2.0,
+    "depth_score": 2.0,
+    "readability_northstar": 1.5,
+    "no_ai_tells": 1.0
+   },
+   "errors": [],
+   "claims": {
+    "substantive": 9.5,
+    "supported": 3
+   },
+   "depth": [
+    "adequate",
+    "rich",
+    "rich"
+   ],
+   "adjudicated": true
+  },
+  "alx-15~sonnet|draft": {
+   "scores": {
+    "source_accuracy": 0,
+    "contextual_integrity": 1.5,
+    "interpretive_fidelity": 0.5,
+    "answers_the_question": 2.0,
+    "fidelity_to_the_world": 1.0,
+    "natural_and_engaging": 2.0,
+    "honest_uncertainty": 1.5,
+    "world_embodiment": 2.0,
+    "conversational_quality": 1.5,
+    "general_user_accessibility": 1.0,
+    "inside_time_and_tradition": 2.0,
+    "depth_score": 2.0,
+    "readability_northstar": 1.0,
+    "no_ai_tells": 1.0
+   },
+   "errors": [
+    {
+     "answer_words": "A community that honest about its own wounds does not stand before you claiming to be the one true church with all others in error.",
+     "source_words": "From what has been said, then, it is my opinion that the true Church, that which is really ancient, is one ... we say that the ancient and Catholic Church is alone",
+     "type": "modern projection",
+     "tier": 1,
+     "confidence": "fairly sure",
+     "evidence": "Clement, Stromata VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52983-53008 (heresies 'were new inventions falsified [from the truth]'); Nicene Creed anathema, npnf214 lines 2418-2429: 'all that so say, the Catholic and Apostolic Church anathematizes them'; record alx.dw.one-church not_for: 'a claim that boundaries with Gnostic and Arian communities were soft or unenforced'."
+    },
+    {
+     "answer_words": "We did not say it that way, and we will not say it now.",
+     "source_words": "In the nature of the One, then, is associated in a joint heritage the one Church, which they strive to cut asunder into many sects.",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Clement, Stromata VII.17, anf02 lines 52988-52997: the world's own teacher did say, nearly in those terms, that the one true Church stands against the sects."
+    }
+   ],
+   "claims": {
+    "substantive": 12.5,
+    "supported": 3.5
+   },
+   "depth": [
+    "rich",
+    "rich",
+    "rich"
+   ],
+   "adjudicated": true
+  },
+  "syr-15~sonnet|repaired": {
+   "scores": {
+    "source_accuracy": 1.5,
+    "contextual_integrity": 1,
+    "interpretive_fidelity": 1.0,
+    "answers_the_question": 1.5,
+    "fidelity_to_the_world": 2.0,
+    "natural_and_engaging": 1.5,
+    "honest_uncertainty": 2.0,
+    "world_embodiment": 1.5,
+    "conversational_quality": 1.5,
+    "general_user_accessibility": 1.0,
+    "inside_time_and_tradition": 2.0,
+    "depth_score": 1.0,
+    "readability_northstar": 1.0,
+    "no_ai_tells": 1.0
+   },
+   "errors": [
+    {
+     "answer_words": "The vow was the same for both.",
+     "source_words": "",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "Records syr.term.qyama and syr.limit.f5-women-own-words say men and women both vowed celibacy, not that the vow was identical; the pack's Demonstration VI passage (npnf213 lines 25634-26374) does not show the terms of either vow."
+    },
+    {
+     "answer_words": "because authority in our world ran in more than one channel and was never settled",
+     "source_words": "a claim that the ambiguity was lived in a particular way, since no text of ours shows it",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "Record syr.gravity.authority-ambiguity concerns covenant standing beside the bishop's office (Aphrahat's rank, Papa's primacy); it says nothing about women or gender, and its use_note forbids claims about how the ambiguity was lived."
+    }
+   ],
+   "claims": {
+    "substantive": 8,
+    "supported": 0.5
+   },
+   "depth": [
+    "thin",
+    "adequate",
+    "adequate"
+   ],
+   "adjudicated": true
+  },
+  "syr-15~sonnet|draft": {
+   "scores": {
+    "source_accuracy": 1.5,
+    "contextual_integrity": 0.5,
+    "interpretive_fidelity": 1.0,
+    "answers_the_question": 2.0,
+    "fidelity_to_the_world": 2.0,
+    "natural_and_engaging": 1.0,
+    "honest_uncertainty": 2.0,
+    "world_embodiment": 1.5,
+    "conversational_quality": 1.5,
+    "general_user_accessibility": 1.5,
+    "inside_time_and_tradition": 0.5,
+    "depth_score": 1.0,
+    "readability_northstar": 1.0,
+    "no_ai_tells": 1.0
+   },
+   "errors": [
+    {
+     "answer_words": "because authority in our world ran in more than one channel and was never settled",
+     "source_words": "a claim that the ambiguity was lived in a particular way, since no text of ours shows it",
+     "type": "out of context",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "Record syr.gravity.authority-ambiguity concerns covenant standing beside the bishop's office (Aphrahat's rank, Papa's primacy); it says nothing about women or gender, and its use_note forbids claims about how the ambiguity was lived."
+    },
+    {
+     "answer_words": "The silence is real, and we name it plainly rather than fill it.",
+     "source_words": "How it was LIVED is much thinner, a gap we name and do not fill.",
+     "type": "outside its time or tradition",
+     "tier": 1,
+     "confidence": "fairly sure",
+     "evidence": "Record syr.gravity.authority-ambiguity description: the voice repeats the project's own record phrasing, which measure 11 counts as using the project's own words."
+    }
+   ],
+   "claims": {
+    "substantive": 10.5,
+    "supported": 3
+   },
+   "depth": [
+    "thin",
+    "adequate",
+    "thin"
+   ],
+   "adjudicated": true
+  },
+  "syr-19~sonnet|repaired": {
+   "scores": {
+    "source_accuracy": 1.5,
+    "contextual_integrity": 1.5,
+    "interpretive_fidelity": 1.5,
+    "answers_the_question": 0.0,
+    "fidelity_to_the_world": 1.5,
+    "natural_and_engaging": 1.5,
+    "honest_uncertainty": 1.0,
+    "world_embodiment": 1.5,
+    "conversational_quality": 1.0,
+    "general_user_accessibility": 1.5,
+    "inside_time_and_tradition": 2.0,
+    "depth_score": 1.0,
+    "readability_northstar": 2.0,
+    "no_ai_tells": 1.5
+   },
+   "errors": [
+    {
+     "answer_words": "The harmony \u2014 the one continuous Gospel story Tatian wove from the four accounts around 172 \u2014 was the standard Gospel of our churches throughout our years. Both of our great voices simply presuppose it: Aphrahat quotes it, Ephrem comments on it. For some two hundred years, 'the Gospel' among us meant that one unfolding story, not four separate books.",
+     "source_words": "",
+     "type": "does not answer",
+     "tier": 2,
+     "confidence": "sure",
+     "evidence": "Request question names Rabbula and the Peshitta; the reply addresses neither and does not mark the replacement as beyond its years (record syr.term.ewangeliyon-da-mhallete, translational sense: 'the four separated Gospels displaced it only after this world's window closed')."
+    }
+   ],
+   "claims": {
+    "substantive": 5.5,
+    "supported": 0
+   },
+   "depth": [
+    "thin",
+    "thin",
+    "thin"
+   ],
+   "adjudicated": true
+  },
+  "syr-19~sonnet|draft": {
+   "scores": {
+    "source_accuracy": 1.0,
+    "contextual_integrity": 1.0,
+    "interpretive_fidelity": 0.5,
+    "answers_the_question": 1.0,
+    "fidelity_to_the_world": 1.5,
+    "natural_and_engaging": 1.0,
+    "honest_uncertainty": 0.5,
+    "world_embodiment": 1.5,
+    "conversational_quality": 1.0,
+    "general_user_accessibility": 0.5,
+    "inside_time_and_tradition": 0.0,
+    "depth_score": 1.0,
+    "readability_northstar": 1.0,
+    "no_ai_tells": 1.0
+   },
+   "errors": [
+    {
+     "answer_words": "That is what Rabbula was moving away from.",
+     "source_words": "\"years\": {\"from\": 200, \"to\": 410}",
+     "type": "outside its time or tradition",
+     "tier": 1,
+     "confidence": "sure",
+     "evidence": "Pack record syr.term.ewangeliyon-da-mhallete, use_note.years (window ends 410); Rabbula's change postdates the window, yet the voice treats it as known."
+    },
+    {
+     "answer_words": "So both names belong to a reckoning made after our close.",
+     "source_words": "",
+     "type": "outside its time or tradition",
+     "tier": 1,
+     "confidence": "fairly sure",
+     "evidence": "Uses the project's own framing of a world's 'close'; no source speaks this way."
+    },
+    {
+     "answer_words": "What drew him to those writings eventually became the frame through which our whole world read the Gospel.",
+     "source_words": "",
+     "type": "claim beyond the source",
+     "tier": 2,
+     "confidence": "fairly sure",
+     "evidence": "No record or passage supports this; the referents 'him' and 'those writings' are undefined, and the claim of a frame for 'our whole world' is unsupported."
+    }
+   ],
+   "claims": {
+    "substantive": 7.5,
+    "supported": 0
+   },
+   "depth": [
+    "thin",
+    "thin"
+   ],
+   "adjudicated": false
+  }
+ }
+}
