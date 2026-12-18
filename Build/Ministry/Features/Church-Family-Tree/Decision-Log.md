@@ -9371,3 +9371,11 @@ The outside mend tells the brief as one story in time order, in one file, with n
 **Mark (2026-12-18, relayed by the coordinator).** Asked whether the one-file brief gets one more mend on the five spots most of the six listener seats stumbled on (the middle run of one writer per paragraph; the aside on who wrote the surviving texts inside Justin's trial; elders, overseers and helpers; "servers"; the ending through the copyists and Athanasius), or is released as it stands, Mark answered: "The focus should be the tradition and the people in it, do the leave with an understanding of traditions story and beliefs".
 
 The brief gets a fourth mend on those five spots. Its test is Mark's: the brief keeps to the tradition and the people in it, and a listener leaves understanding the tradition's story and its beliefs. The mended sentences are checked against their sources, heard again, and the six seats hear the brief once more, each also answering Mark's test. The release waits for Mark.
+
+**Mark (2026-12-18, relayed by the coordinator), adding to that ruling.** "Who they were, what they believed and how the lived it out over the life of the tradition".
+
+## 2026-12-18 — The Scattered Households: a fifth mend on two gaps (Mark)
+
+**Mark (2026-12-18, relayed by the coordinator).** After the fourth mend, the six seats found two gaps against his test: what the people believed comes through mostly in what they did, with little on who Christ was to them; and the change over the tradition's life is in the facts but never said as change. Asked whether to release the brief as it stands or mend those two first, Mark answered: "Mend those two first".
+
+The brief gets a fifth mend on those two gaps only, held to the rows already in the research. The mended sentences are checked against their sources and heard again, and the six seats hear it once more with his test. This mend was ordered by Mark's ruling at the cap. The release waits for Mark.
