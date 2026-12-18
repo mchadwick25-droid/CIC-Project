@@ -33,6 +33,13 @@ ERGO_NOTE_TRUE_LIMITS = ERGO_NOTE + (
     "when nothing you were given touches it."
 )
 
+DELIVERY_NOTE = ERGO_NOTE_TRUE_LIMITS + (
+    "\n\nEvery paragraph you write carries at least one [[...]] tag from what you were given. A limit, a framing line "
+    "or a one-word answer never stands alone as its own paragraph: put it in a paragraph with a sentence that carries a tag."
+)
+
+EMPTY_RETRY_MAX_TOKENS = 16384
+
 REWRITE_REQUEST = (
     "Rewrite your answer above so it reads more easily. Split every long sentence; most sentences should be "
     "12 to 20 words, none past 25. Use common words. Keep every fact, every limit and every quote marker exactly "
@@ -66,10 +73,12 @@ class RedraftStream:
     """A voice stream that drafts once and, with redraft on, redrafts once when
     the draft fails the grade. The engine reads it like any other stream."""
 
-    def __init__(self, client, kwargs: dict, log: list, price, *, note_text: str = ERGO_NOTE, redraft: bool = True):
+    def __init__(self, client, kwargs: dict, log: list, price, *, note_text: str = ERGO_NOTE, redraft: bool = True,
+                 empty_retry_max_tokens: int | None = None):
         self._client = client
         self._kwargs = {**kwargs, "system": with_note(kwargs["system"], note_text)}
         self._redraft = redraft
+        self._empty_retry = empty_retry_max_tokens
         self._log = log
         self._price = price
         self._final = None
@@ -101,6 +110,11 @@ class RedraftStream:
     def _run(self) -> str:
         first, text = self._call(self._kwargs, 1)
         used, usages = first, [_usage(first)]
+        if self._empty_retry and not text.strip():
+            again, again_text = self._call({**self._kwargs, "max_tokens": self._empty_retry}, 2)
+            usages.append(_usage(again))
+            if again_text.strip():
+                used, text = again, again_text
         g = grade(text)
         if self._redraft and text.strip() and g["scored"] and not g["passed"]:
             messages = list(self._kwargs["messages"]) + [

@@ -126,12 +126,13 @@ class Router:
     calls (stream) to the client of the model the request names."""
 
     def __init__(self, gate_client, voice_clients: dict, gate_dir: Path, log: list, max_tokens: dict | None = None, redraft: frozenset = frozenset(),
-                 note_only: frozenset = frozenset()):
+                 note_only: frozenset = frozenset(), deliver: frozenset = frozenset()):
         self._gate = gate_client
         self._voice = voice_clients
         self._max_tokens = max_tokens or {}
         self._redraft = redraft
         self._note_only = note_only
+        self._deliver = deliver
         self._dir = gate_dir
         self._log = log
         self.messages = self
@@ -162,6 +163,11 @@ class Router:
             from ergo_fix import RedraftStream
 
             return RedraftStream(self._voice[kwargs["model"]], kwargs, self._log, price)
+        if kwargs["model"] in self._deliver:
+            from ergo_fix import DELIVERY_NOTE, EMPTY_RETRY_MAX_TOKENS, RedraftStream
+
+            return RedraftStream(self._voice[kwargs["model"]], kwargs, self._log, price, note_text=DELIVERY_NOTE, redraft=False,
+                                 empty_retry_max_tokens=EMPTY_RETRY_MAX_TOKENS)
         if kwargs["model"] in self._note_only:
             from ergo_fix import ERGO_NOTE_TRUE_LIMITS, RedraftStream
 
@@ -199,6 +205,7 @@ def answer_one(loaded, registry, router, voice_model_id: str, gate_model_id: str
         "engine_usage": turn.usage,
         "facilitator_events": [{"kind": e.get("kind"), "text": e.get("text")} for e in (turn.facilitator_events or [])],
         "voice_event_kind": "set_aside" if event.get("r27_enforcement_exhausted") else ("voice" if turn.voice_event else None),
+        "offered_ids": json.loads(json.dumps(event.get("offered_ids") or {}, default=list)),
     }
 
 
@@ -211,7 +218,8 @@ def print_settings(args, questions, worlds) -> None:
     print(f"  gate model: {GATE_PATTERN}, answered once per question and replayed to the other arms")
     print(f"  engine flags: {json.dumps(ENGINE_FLAGS, sort_keys=True)}; voice max_tokens 2048 (engine default)")
     print(f"  arms: {', '.join(args.arms)}" + ("; ergo_fix: Ergo with the writing note and one redraft below the NorthStar grade (Sandbox/DeepSeek-Trial/ergo_fix.py)" if "ergo_fix" in args.arms else "")
-          + ("; ergo_note: Ergo with the writing note and its true-limits line, no redraft (Sandbox/DeepSeek-Trial/ergo_fix.py)" if "ergo_note" in args.arms else ""))
+          + ("; ergo_note: Ergo with the writing note and its true-limits line, no redraft (Sandbox/DeepSeek-Trial/ergo_fix.py)" if "ergo_note" in args.arms else "")
+          + ("; ergo_deliver: ergo_note plus a tag-every-paragraph line, one resend at 16,384 tokens on an empty draft, and the paragraph repair in place of a set-aside (Sandbox/DeepSeek-Trial/delivery.py)" if "ergo_deliver" in args.arms else ""))
     print(f"  items: {len(questions)} questions x {len(args.arms)} arms = {len(args.arms) * len(questions)} voice answers")
     for w in WORLDS:
         qs = [q for q in questions if q["world"] == w]
@@ -257,7 +265,7 @@ def main() -> None:
     parser.add_argument("--cache-probe", action="store_true", help="two Converse calls with cache points on the syr prompt")
     parser.add_argument("--probe-model", default=CHALLENGER, choices=(CHALLENGER, ERGO_PATTERN), help="the model --cache-probe calls")
     parser.add_argument("--only", nargs="*", help="question ids to run")
-    parser.add_argument("--arms", nargs="+", default=["sonnet", "deepseek", "ergo"], choices=("sonnet", "deepseek", "ergo", "ergo_fix", "ergo_note"), help="the arms to run")
+    parser.add_argument("--arms", nargs="+", default=["sonnet", "deepseek", "ergo"], choices=("sonnet", "deepseek", "ergo", "ergo_fix", "ergo_note", "ergo_deliver"), help="the arms to run")
     guard.add_arguments(parser)
     args = parser.parse_args()
     args.work = outside_repo(args.work)
@@ -298,13 +306,14 @@ def main() -> None:
 
     for q in questions:
         loaded, _ = worlds[q["world"]]
-        for arm, model_id in (("sonnet", voice_id), ("deepseek", challenger_id), ("ergo", ergo_id), ("ergo_fix", ergo_id), ("ergo_note", ergo_id)):
+        for arm, model_id in (("sonnet", voice_id), ("deepseek", challenger_id), ("ergo", ergo_id), ("ergo_fix", ergo_id), ("ergo_note", ergo_id), ("ergo_deliver", ergo_id)):
             if arm not in args.arms or (q["id"], arm) in done:
                 continue
             log: list = []
             router = Router(anthropic_client, {voice_id: anthropic_client, challenger_id: converse_client, ergo_id: converse_cached}, gate_dir, log,
                             max_tokens={ergo_id: ERGO_MAX_TOKENS}, redraft=frozenset({ergo_id}) if arm == "ergo_fix" else frozenset(),
-                            note_only=frozenset({ergo_id}) if arm == "ergo_note" else frozenset())
+                            note_only=frozenset({ergo_id}) if arm == "ergo_note" else frozenset(),
+                            deliver=frozenset({ergo_id}) if arm == "ergo_deliver" else frozenset())
             try:
                 row = answer_one(loaded, registry, router, model_id, gate_id, q)
             except guard.LiveTestCapReached:
@@ -312,6 +321,16 @@ def main() -> None:
                 return
             except Exception as error:  # a turn that fails is recorded, not retried past the engine's own resend
                 row = {"error": f"{type(error).__name__}: {error}"}
+            if arm == "ergo_deliver" and not row.get("error") and (row.get("voice_set_aside") or (row.get("voice_event_kind") == "voice" and not row["text"].strip())):
+                from delivery import repair
+                from engine.m4 import evidence as m4_evidence
+
+                drafts = [d for d in row.get("raw_drafts") or [] if d.strip()]
+                fixed = repair(drafts[-1] if drafts else "", m4_evidence.repository_records_by_id(loaded.repository), row.get("offered_ids"))
+                row["repair"] = {k: v for k, v in fixed.items() if k != "text"}
+                if fixed["how"] != "none":
+                    row.update(text=fixed["text"], citations=sorted({r for c in fixed["citations"] for r in c.get("record_ids", [])}),
+                               voice_set_aside=False, voice_event_kind="voice")
             row.update(id=q["id"], world=q["world"], arm=arm, model_id=model_id, calls=log,
                        voice_dollars=sum(c.get("dollars") or 0 for c in log if c["kind"] == "voice"),
                        gate_dollars=sum(c.get("dollars") or 0 for c in log if c["kind"] == "gate"))

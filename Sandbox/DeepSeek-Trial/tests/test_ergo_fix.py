@@ -102,3 +102,22 @@ def test_the_note_only_arm_sends_the_true_limits_note_and_never_redrafts():
     assert client.calls[0]["system"][-1]["text"] == ergo_fix.ERGO_NOTE_TRUE_LIMITS
     assert "A limit you state must be true" in ergo_fix.ERGO_NOTE_TRUE_LIMITS
     assert [e["draft"] for e in log] == [1] and not log[0]["grade"]["passed"]
+
+
+def test_an_empty_draft_is_drawn_again_with_the_larger_budget():
+    client, log = FakeClient(["", EASY]), []
+    kwargs = {"model": "ergo", "max_tokens": 8192, "messages": [{"role": "user", "content": "q"}], "system": "s"}
+    with ergo_fix.RedraftStream(client, kwargs, log, lambda m, u: 0.01, note_text=ergo_fix.DELIVERY_NOTE, redraft=False,
+                                empty_retry_max_tokens=ergo_fix.EMPTY_RETRY_MAX_TOKENS) as stream:
+        text = "".join(stream.text_stream)
+    assert text == EASY and len(client.calls) == 2
+    assert client.calls[1]["max_tokens"] == ergo_fix.EMPTY_RETRY_MAX_TOKENS
+    assert "Every paragraph you write carries" in client.calls[0]["system"][-1]["text"]
+
+
+def test_a_drawn_draft_is_not_drawn_again():
+    client, log = FakeClient([HARD]), []
+    kwargs = {"model": "ergo", "max_tokens": 8192, "messages": [{"role": "user", "content": "q"}], "system": "s"}
+    with ergo_fix.RedraftStream(client, kwargs, log, lambda m, u: 0.01, redraft=False, empty_retry_max_tokens=16384) as stream:
+        text = "".join(stream.text_stream)
+    assert text == HARD and len(client.calls) == 1
