@@ -782,3 +782,13 @@ Sentences are numbered as in the sentence table above. "Was" gives the number in
 | Listen note: "place" repeating at 39-43 | Not applied. Each is its source's own word: Justin's "one place" and "bounded by a place" in his answer (`anf01` 29302-29312), the record's "usual place" and "fitting place" (29393-29406), Smyrna's "deposited them" (4219-4225). The listener found that none trips the ear; a change would move off the sources' wording, so it is not clearly better. |
 | Listen note: baptism and the meal heard twice (the Teaching, then Justin) | No change of its own: Listen-Sixth 7 lets Justin be heard as a second witness, as the note says. |
 | Outside-Check-2 note 1 (Polycarp told after Justin) | For Mark, not a worded fix: the order is his ruling by shared experience, qualified in `Card-Handover.md`. |
+
+## Seats after the sixth mend (2026-12-18)
+
+Six seats heard the brief (seats/sixth-*.md). None blocked: all six heard a story about people, one part, center matched, witness kept, once in order. All six said the brief met Mark's test on who they were, what they believed and how they lived it out. What they still named:
+
+- Change over the tradition's life is shown by the order of events, and named only at Rome's giving and Victor. The move from elders to one overseer is not said, as before: the sources leave open when or how it came (Do not say; fourth listen L1).
+- The middle (the Teaching, Aristides, Hermas, the old sermon) still opens paragraph by paragraph on a writing, with no time markers until Justin.
+- Polycarp's death is now heard after Justin's; the old record (Eusebius) tells it before. Neither year is held in the brief.
+- The two sentences that say what is missing ("No old source tells…", "The old record does not say…") are heard as a pattern.
+- Small stumbles, not mended: the Irenaeus dating sentence in the opening, the record aside, "he was to say, he would leave", "ministrae, or servers", "the way of fasting as well as the day", the two provenance phrases, the closing return to the Teaching.
