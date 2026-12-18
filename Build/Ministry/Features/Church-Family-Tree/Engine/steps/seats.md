@@ -24,7 +24,7 @@ match: <yes|partly|no>
 
 ## On a brief
 
-Where the brief has parts, open `<slug>.part1.txt` alone. Answer question 1 for it, and say whether it gave you the whole picture or an episode: write both into `seats/brief-<seat>.md` before you open part two. Then read the rest. The report opens with:
+Where the brief has parts, read part one alone; for a tradition told whole, its first 150 words. Answer question 1 for it, and say whether it gave the whole picture or an episode, in `seats/brief-<seat>.md`, before reading on. The report opens with:
 
 ```
 seat: <seat>

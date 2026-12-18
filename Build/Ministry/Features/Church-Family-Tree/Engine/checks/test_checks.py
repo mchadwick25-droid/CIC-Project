@@ -473,14 +473,28 @@ def plan_folder(tmp_path):
     return tally, folder
 
 
-def test_a_plan_is_heard_by_two_seats_and_tested_twice_at_most(tmp_path):
+def test_a_plan_is_heard_by_two_seats_and_a_third_test_is_one_of_the_three_rounds(tmp_path):
     tally, folder = plan_folder(tmp_path)
     assert tally.judge(folder, "plan")[0] == "PASS"
     (folder / "seats" / "plan-skeptic.md").write_text(LIST_SEAT.format(seat="skeptic"), encoding="utf-8")
     assert tally.main(["tally", str(folder), "plan"]) == 1
-    assert tally.main(["tally", str(folder), "plan"]) == 0
-    assert [r["result"] for r in json.loads((folder / "Record.json").read_text())["rounds"]] == ["PLAN", "PASS"]
     assert tally.main(["tally", str(folder), "plan"]) == 1
+    record = json.loads((folder / "Record.json").read_text())
+    assert [r["result"] for r in record["rounds"]] == ["PLAN", "PLAN"] and tally.rounds_left(record) == 3
+    assert tally.main(["tally", str(folder), "plan"]) == 1
+    record = json.loads((folder / "Record.json").read_text())
+    assert [r["result"] for r in record["rounds"]] == ["PLAN", "PLAN", "MARK"] and tally.rounds_left(record) == 2
+    assert tally.main(["tally", str(folder), "plan"]) == 1
+
+
+def test_a_third_plan_that_passes_leaves_two_rounds(tmp_path):
+    tally, folder = plan_folder(tmp_path)
+    (folder / "seats" / "plan-skeptic.md").write_text(LIST_SEAT.format(seat="skeptic"), encoding="utf-8")
+    tally.main(["tally", str(folder), "plan"])
+    tally.main(["tally", str(folder), "plan"])
+    (folder / "seats" / "plan-skeptic.md").write_text(CLEAN_SEAT.format(seat="skeptic"), encoding="utf-8")
+    assert tally.main(["tally", str(folder), "plan"]) == 0
+    assert tally.rounds_left(json.loads((folder / "Record.json").read_text())) == 2
 
 
 def test_a_tradition_part_told_past_its_flag_passes_with_a_note(tmp_path):
@@ -495,7 +509,7 @@ def test_a_story_tells_longer_in_one_part_and_past_its_flag_is_a_note(tmp_path):
     record = json.loads((folder / "Record.json").read_text())
     (folder / "Record.json").write_text(json.dumps({**record, "kind": "story"}), encoding="utf-8")
     (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 145, encoding="utf-8")
-    assert not tally.telling_faults(folder) and not tally.telling_notes(folder)
+    assert not tally.telling_notes(folder)
     (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 146, encoding="utf-8")
     word, lines = tally.judge(folder, "plan")
     assert word == "PASS" and any(line.startswith("note: part 1 of the short telling has 146 words, past the flag of about 145") for line in lines)
@@ -511,10 +525,10 @@ def test_a_person_council_era_or_river_told_past_its_flag_passes_with_a_note(tmp
         assert word == "PASS" and lines == [line for line in lines if line.startswith("note: ")]
         assert any("part 2 of the short telling has 160 words, past the flag of about 110" in line for line in lines)
     (folder / "Plan.md").write_text(PLAN + "word " * 1200, encoding="utf-8")
-    assert tally.judge(folder, "plan")[0] == "PLAN"
+    assert tally.judge(folder, "plan")[0] == "PASS"
 
 
-def test_a_long_part_is_a_flag_for_a_person_and_a_look_for_a_tradition(tmp_path):
+def test_a_long_part_is_a_flag_for_a_person_and_a_tradition_is_told_whole(tmp_path):
     check = load("check_brief")
     folder = tmp_path / "a-life"
     folder.mkdir()
@@ -523,17 +537,31 @@ def test_a_long_part_is_a_flag_for_a_person_and_a_look_for_a_tradition(tmp_path)
     failed, lines = check.run(folder)
     assert not failed and any("past the flag of about 525: each part shows it earns its place, and nothing is cut to fit" in line for line in lines)
     (folder / "Record.json").write_text(json.dumps({"kind": "tradition"}), encoding="utf-8")
+    lines = check.run(folder)[1]
+    assert any("a tradition told whole, its length a flag that follows the record" in line for line in lines)
+    assert not any("525" in line for line in lines)
+    (folder / "a-life.part2.txt").write_text(PLAIN * 60, encoding="utf-8")
     assert any("(a part runs up to about 525)" in line for line in check.run(folder)[1])
 
 
-def test_a_plan_that_retells_its_rows_fails(tmp_path):
+def test_a_plan_past_its_flag_passes_with_a_note(tmp_path):
     tally, folder = plan_folder(tmp_path)
     padding = 1200 - tally.words_in(PLAN)
     (folder / "Plan.md").write_text(PLAN + "word " * padding, encoding="utf-8")
-    assert tally.judge(folder, "plan")[0] == "PASS"
+    assert tally.judge(folder, "plan") == ("PASS", [])
     (folder / "Plan.md").write_text(PLAN + "word " * (padding + 1), encoding="utf-8")
     word, lines = tally.judge(folder, "plan")
-    assert word == "PLAN" and any("Plan.md has 1201 words" in line for line in lines)
+    assert word == "PASS" and any(line.startswith("note: Plan.md has 1201 words, past the flag of about 1,200") for line in lines)
+
+
+def test_a_tradition_told_whole_flags_its_short_telling_by_its_length(tmp_path):
+    tally, folder = plan_folder(tmp_path)
+    (folder / "Plan.md").write_text("Kind: tradition · Parts: 1 of a top of 1 · Length: about 2,100 words\n\n" + PLAN, encoding="utf-8")
+    (folder / "Short-Telling.txt").write_text("Part 1: The whole\n\n" + "word " * 440, encoding="utf-8")
+    assert tally.judge(folder, "plan") == ("PASS", [])
+    (folder / "Short-Telling.txt").write_text("Part 1: The whole\n\n" + "word " * 441, encoding="utf-8")
+    word, lines = tally.judge(folder, "plan")
+    assert word == "PASS" and any(line.startswith("note: part 1 of the short telling has 441 words, past the flag of about 440") for line in lines)
 
 
 def test_what_came_of_them_is_gathered_weighed_and_told_in_part_one(tmp_path):
