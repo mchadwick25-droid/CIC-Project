@@ -9,6 +9,10 @@
     {
       "stage": "plan",
       "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
     }
   ],
   "outcome": "",
@@ -19,7 +23,9 @@
     "author": 270906,
     "seats-plan": 311611,
     "author-replan": 262751,
-    "seats-plan-2": 311115
+    "seats-plan-2": 311115,
+    "author-plan-3": 264558,
+    "seats-plan-3": 309965
   },
   "reported": {
     "research": 273200,
@@ -28,6 +34,8 @@
     "author": 270906,
     "seats-plan": 311611,
     "author-replan": 262751,
-    "seats-plan-2": 311115
+    "seats-plan-2": 311115,
+    "author-plan-3": 264558,
+    "seats-plan-3": 309965
   }
 }

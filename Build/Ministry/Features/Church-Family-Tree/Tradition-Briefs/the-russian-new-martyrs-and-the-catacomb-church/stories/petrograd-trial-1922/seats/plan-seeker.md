@@ -3,16 +3,10 @@ story_or_list: story
 stay: yes
 match: yes
 
-1. **Whose story is this?** Benjamin's: the chief bishop of Petrograd in 1922. His people are in it too, at the start and at the end.
+1. **Whose story is this?** Benjamin's, the chief bishop of Petrograd, in 1922.
 
-2. **What is the central story?** People were starving in 1922. Benjamin offered all the church's silver and gold to feed them, even the Communion vessels, if people could give it freely and see where it went. The state took it by force instead. He would not bless that, but he told his people not to fight it. He also would not accept a new church leadership that some priests set up with the state's help. He was put on trial with many others. When they pushed him to name who helped write his statements, he said he wrote them alone. He said he would thank God for any sentence, life or death. He and three others were shot. People loyal to the patriarch called the four martyrs, and his people would not believe he was dead.
+2. **What is the central story?** In a famine, Benjamin offered the state all the church's silver, even the Communion vessels, to feed the hungry, if believers could give it freely and see where it went. The state took it by force instead. He would not bless that, but he asked his people not to fight. Then priests working with the state made a new church leadership to replace Patriarch Tikhon. Benjamin refused it. He was put on trial with many others. He could have saved himself by naming who helped write his statement, but he named no one and said he wrote it alone. He told the judges he would thank God whether he lived or died. He and three others were shot. People loyal to the patriarch called them martyrs, and his people would not believe he was dead.
 
-3. **Story or list? Would you stay?** A story. One man, one year, things happen in order: an offer, a refusal, a trial, his words, the shooting. I would stay. His offer is generous and his words in court are strong, so I wanted to know what happened to him.
+3. **Is it a story or a list? Would you stay?** A story. A person acts at each step: he offers, he refuses, he protects others, he dies. I would stay; I wanted to know if he would name the others. One phrase was harder for me in a second language: "he was given to understand" (I had to guess it means someone told him, not quite openly). It did not lose me.
 
-   Where I slowed down, hearing it once:
-   - "the patriarch" comes twice with no word on who that is. I guessed he is the head of the whole church, above Benjamin.
-   - "chief bishop of Petrograd" was clear. "the state's famine commission" and "seizure" I understood, but only just.
-   - The sentence about the new church leadership ("priests who worked with the state set up a new church leadership in place of the patriarch") was the hardest. I followed that Benjamin said no, but not why it mattered to his trial.
-   - "Tried with dozens of others for resisting the seizure" — I was not sure if this was because of the silver, the new leadership, or both. I took it as the silver.
-
-4. **Center.txt.** My answers to 1 and 2 match it: the offer of silver and gold with the vessels, no blessing for force, no to the new leadership, alone with his statements, glory to God for life or death, shot with three others, held as martyrs, his people not believing he was dead. The one point I held loosely was why the new leadership belongs in the story, but it is there in my answer as in the center.
+4. **Do answers 1 and 2 match Center.txt?** Yes. Benjamin is the person; the silver offered freely, no blessing on force or on the new leadership, the trial with dozens, naming no one, thanks to God for life or death, four shot, called martyrs, his people not believing he was dead are all in my retelling. One small difference: the telling says "his statement," the center says "his statements."
