@@ -13,11 +13,24 @@
     {
       "stage": "brief",
       "result": "MARK"
+    },
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "MARK"
+    },
+    {
+      "stage": "plan",
+      "result": "MARK",
+      "note": "third write from Discovery.md per steps/plan.md; judged by tally.judge and logged by hand (tally had closed the planning at plan 4 of 4)"
     }
   ],
   "outcome": "",
   "usage": {
-    "author": 535592,
+    "author": 886668,
     "seat-seeker-plan": 146208,
     "seat-skeptic-plan": 146447,
     "seat-seeker-plan2": 145930,
@@ -30,10 +43,16 @@
     "seat-reassessing": 158898,
     "seat-seeker": 159661,
     "seat-skeptic": 162037,
-    "story-editor": 214442
+    "story-editor": 214442,
+    "seat-seeker-plan3": 147071,
+    "seat-skeptic-plan3": 146955,
+    "seat-seeker-plan4": 146960,
+    "seat-skeptic-plan4": 147152,
+    "seat-seeker-plan5": 147908,
+    "seat-skeptic-plan5": 148006
   },
   "reported": {
-    "author": 193676,
+    "author": 263725,
     "seat-seeker-plan": 146208,
     "seat-skeptic-plan": 146447,
     "seat-seeker-plan2": 145930,
@@ -46,6 +65,18 @@
     "seat-reassessing": 158898,
     "seat-seeker": 159661,
     "seat-skeptic": 162037,
-    "story-editor": 214442
-  }
+    "story-editor": 214442,
+    "seat-seeker-plan3": 147071,
+    "seat-skeptic-plan3": 146955,
+    "seat-seeker-plan4": 146960,
+    "seat-skeptic-plan4": 147152,
+    "seat-seeker-plan5": 147908,
+    "seat-skeptic-plan5": 148006
+  },
+  "again": {
+    "plan": 1,
+    "brief": 1
+  },
+  "replans": 1,
+  "extra": 3
 }
