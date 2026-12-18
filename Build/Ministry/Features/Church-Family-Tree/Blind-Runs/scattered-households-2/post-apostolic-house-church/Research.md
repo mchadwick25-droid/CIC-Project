@@ -462,6 +462,12 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | "They met in one another's houses" (as a habit everywhere), or "small gatherings" | At Rome Justin knew no meeting but the one at Martinus's, where he lived; Justin's Apology says all from town and country gathered in one place; Celsus, an opponent, speaks of private houses. No old source gives their size | R94, R99, R135 |
 | "elders chosen by the church" (Rome's letter) | Rome's letter says men appointed by the apostles, or afterwards by other eminent men, with the whole church's consent | R8, R9, R10 |
 | "Christian slaves tortured", or "made to confess to crimes charged against them" (Justin) | Justin says the persecutors dragged "our" household slaves, children or frail women, to torture, to make them admit the made-up crimes charged against the Christians; he does not say the slaves were Christians | R174 |
+| "Christians everywhere greeted one another as strangers", or that greeting set "until late in the second century" | Rome's letter, Polycarp's letter to Philippi and Smyrna's letter on his death greet other churches as living as strangers; no later letter held uses it | R1, R56, R65, R127 |
+| "gather his scattered church into one" (the Teaching's bread prayer) | As the bread scattered over the hills became one, so let your church be gathered from the ends of the earth into your kingdom | R28 |
+| "At Corinth the young rose against the old" (as fact) | Rome wrote that the young rose against the old, in a list after "then was fulfilled that which is written"; only Rome's side survives | R2, R6 |
+| "Many of Rome's own people sold themselves as slaves" | Rome's letter says "many among ourselves", beside examples from the heathen; it names no place | R13 |
+| "After Ignatius passed", or any wording heard as his death, for Polycarp's sending of his letters | After Ignatius passed through Smyrna; Polycarp wrote before he knew how Ignatius died | R62 |
+| "Dionysius answered in his own name" | Dionysius, Corinth's bishop, answered; he writes "we" | R17 |
 
 ## Not for the brief
 
