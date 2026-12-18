@@ -128,16 +128,16 @@ look  core row R184 is not told: weigh its leaving (bar 27, 28)
 
 ## tally.py judge plan
 PLAN
-seeker match is partly (bar 10)
 Research.md lists nothing under What came of them: what later witnesses carried on and used, heaviest first (Focus.md)
+seeker match is partly (bar 10)
 
 ## tally.py judge brief
 MEND
 Source-Check.md: not_held 7
 Source-Check.md: findings 14
 Claims-Check.md: findings 8
-skeptic hears a list (bar 14)
 check_record.py: came  Research.md lists nothing under What came of them: what later witnesses carried on and used, heaviest first (Focus.md)
+guides the mend: skeptic hears a list (bar 14)
 
 ## tally.py judge recheck
 OPEN

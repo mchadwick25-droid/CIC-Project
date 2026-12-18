@@ -9477,3 +9477,29 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **Kept:** the plan test itself (two seats, one hearing), every ruling (144/144), the bar and the standard.
 
 **What follows:** runs 2 and 3 are running on cff53e7. Run 4 is the Scattered Households again, blind, on the new head, to see whether the shape and the plan test hold.
+
+## 2026-12-18 — Change orders M38 and M39: a split plan test goes to a draft, and only rigor stops a brief (Mark)
+
+**Decided.** Mark, 2026-12-18, both relayed by the project coordinator. "Yes, go to a draft": when the two plan-test seats disagree, the plan goes on to a draft with their objections kept, unless a source fault or a broken shape makes it unworkable (`Engine/Rulings.md` M38). "Yes, split them", to the question whether findings should be split in two: one kind stops a draft (invented events, unsupported quotes, wrong attribution, real date errors, or a claim stated as fact when the evidence does not support it); the other only guides the next mend, such as how engaging the opening is, a section that feels like a list, or a weak transition (`Engine/Rulings.md` M39). Both answer an outside comparative review of refining run 1 that Mark pasted on 2026-12-18, which was taken as input, not as a ruling.
+
+**How M39 is read.** The stopping kind is the rigor lines of `Engine/Bar.md` (1 to 9) and a false belief (22); the five examples in Mark's question are all among them. Every other line guides the one mend, structural findings and every seat's answer included. The hard limits of `checks/check_brief.py` and a record fault from `checks/check_record.py` still stop a brief, as before; they are checks, not findings.
+
+**What follows from it, named.** A structural finding on a draft no longer sends it back to the plan on its own: the author changes the plan where the finding touches, then the text, in the one mend. This replaces M36's "a structural fault goes back to the plan" for a brief already written. Mark can still order a re-plan with `ruling replan`, beyond the three rounds. The seats no longer hear the mended text again, since what they answer now guides and does not stop. The recheck rules only on a dispute of a finding that stops; a dispute of one that guides stands with its reason. After the outside review, only a stopping finding goes to Mark.
+
+**What changed.**
+- `Engine/checks/tally.py`: the plan test passes with the objections kept for the writer where one seat faults the plan, and fails where both do or the shape is broken. Findings are sorted into those that stop (bars 1 to 9 and 22, a finding not held, or a finding with no bar) and those that guide. The full check gives MEND where any finding stands, MARK only for a stop the plan sent to Mark; REPLAN is no longer printed. The recheck gives OPEN only for a stopping finding; the outside check gives MARK only for one.
+- `Engine/checks/test_checks.py`: the plan, seat, recheck and outside tests rewritten for both rulings; 79 pass.
+- `Engine/Bar.md`, How findings are given: rigor and a false belief stop a brief until mended; every other line guides the one mend, and the author may keep the text with a reason.
+- `Engine/steps/plan.md` and `Engine/templates/Plan.md`: where the seats disagree, the plan goes on to a draft. The plan's out-list became "Where each find goes": each find in `Discovery.md` is told here, given its own story or person, or sent to the card (the outside review's selection stage, carried by the plan the writer already makes). The four hand-over questions point to `Bar.md`, lines 25 to 27.
+- `Engine/steps/write.md`, Mend: rigor and a false belief must be settled, the rest guide; a structural finding changes the plan where it touches, then the text; a kept sentence is listed under Disputed with its reason. The writer weighs each objection the plan test kept.
+- `Engine/steps/seats.md`, `Engine/steps/recheck.md`, `Engine/steps/story-edit.md`, `Engine/steps/outside-review.md`, `Engine/steps/coordinator.md` and `Engine/steps/discover.md`: brought in line; REPLAN removed, `ruling replan` kept.
+
+**Hand changes under the M37 loop, from the same outside review (no bar, check or limit):**
+- `Engine/standard/witness-aloud.md`: a claim only one witness makes, or a judgment of theirs, stays in their voice, credited in the sentence that tells it (bar 6). The review found source claims becoming the narrator's.
+- `Engine/standard/accessibility.md`, Today's English: our own sentences never borrow a translation's phrasing; it stays inside the quote (bars 17 and 21). The review found translated word order in the narrator's lines.
+- `Engine/kinds/tradition.md`, The telling: the whole picture is told through people acting, never a sentence that lists what they held. The review found engineered summary paragraphs.
+- Wording shortened in `Engine/Bar.md` (item 13 points to `standard/telling.md`, which holds those rules; item 30 condensed), `Engine/steps/plan.md` and `Engine/steps/write.md` to keep each page within its limit, their sense unchanged.
+
+**Kept:** every other ruling (146 rows hold their line); the bar's lines; every page's word limit; the standard in `Trial.md`; the three rounds.
+
+**What follows:** runs 2, 3 and 4 stopped at the weekly usage limit before their folders landed, and are to be run again blind on the new head.

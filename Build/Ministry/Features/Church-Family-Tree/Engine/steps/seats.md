@@ -47,7 +47,7 @@ once_in_order: <yes|no>
 
 Then one row for each line you stumbled on, under `| Bar | Sentence | What you heard |`. Listen for bar lines 11 to 13, 16, 17 and 19 to 21 (`Bar.md`). The rows are notes for the author and do not block.
 
-A "list" is bar 14, "no" to once in order bar 13, "yes" to talking down bar 23, "no" to staying bar 20, and "partly" or "no" bar 10: one seat's answer blocks. "Writers" is bar 26, "broken" bar 24 and "episode" bar 10. These three block only when three seats or more give them.
+Answers as bars: from one seat, "list" 14, "no" to once in order 13, "yes" to talking down 23, "no" to staying 20, "partly" or "no" to match 10; from three, "writers" 26, "broken" 24, "episode" 10. On a brief each guides the mend (`Bar.md`, How findings are given); a plan fails as `steps/plan.md` says.
 
 ## The batch, heard in a row
 

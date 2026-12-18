@@ -34,9 +34,9 @@ Past about 1,200 words a plan is flagged. It names rows by number and does not r
 
 **Ending** (in a line, with row numbers):
 
-**Out, and where it goes**
+**Where each find goes**
 
-| A piece of the record (a few words, with row numbers) | Its one home | Home exists? |
+| A find in `Discovery.md` (a few words, with row numbers) | Told here, its own story or person, or the card | Home exists? |
 |---|---|---|
 
 **To the card** (a few words each, with row numbers):

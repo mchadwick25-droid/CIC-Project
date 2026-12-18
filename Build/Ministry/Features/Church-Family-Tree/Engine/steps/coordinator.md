@@ -34,9 +34,8 @@ Running the thread: `steps/thread.md`.
 
 - **PASS.** The work goes on to its next step.
 - **PLAN.** The plan test fails, and the plan is written again (`steps/plan.md`, The plan test).
-- **MEND.** The full check has a finding, or a seat's answer blocks. Every sentence finding goes to the author in the checker's or the seat's own words.
-- **REPLAN.** A structural finding stands (`steps/story-edit.md`). It goes back to discovery (`steps/discover.md`, On a re-plan). A re-plan is one of the three rounds of checking.
-- **MARK.** The work goes to Mark with its reports, as a short list of what is open: the recheck's seats or the outside check did not pass, three seats hear a list or the writers' story, or a structural finding has no round left.
+- **MEND.** The full check has a finding. Each goes to the author in the checker's or the seat's own words: rigor and a false belief to settle, the rest to guide (`Bar.md`, How findings are given).
+- **MARK.** The work goes to Mark with its reports, as a short list of what is open: a stop for him, a plan that failed its last test, or a finding that stops a brief still standing after the outside check.
 
 Mark may order one more: `python checks/tally.py <folder> ruling recheck`, `outside` or `replan`.
 

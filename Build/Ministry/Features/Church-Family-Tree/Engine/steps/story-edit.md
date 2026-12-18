@@ -15,11 +15,13 @@ Before opening any report, hear the brief once, at speaking pace, never going ba
 Then read every finding in the reports, and give each one of two kinds.
 
 - **Structural:** a fault in the story's shape that changing a few sentences cannot settle. The central story, whose story it is, the order, the proportions, the opening or the ending, a part's job, or a run of documents or witnesses in place of the story.
-- **Sentence:** anything a change inside the sentences it names can settle. It goes to the one mend (`steps/write.md`, Mend).
+- **Sentence:** anything a change inside the sentences it names can settle.
+
+Both kinds go to the one mend (`steps/write.md`, Mend). Only rigor and a false belief stop a brief (`Bar.md`, How findings are given).
 
 A tell, a count or a preference is a note (`Bar.md`, How findings are given). Your own answers to 2 and 3 are findings where the brief fails them: a listener lost (bar 20), or a brief that sounds machine-made heard whole (bar 17). Each is structural where no sentence mend would settle it.
 
-Write no fix and no new wording: the author mends, or plans again.
+Write no fix and no new wording: the author mends.
 
 ## The report
 
@@ -36,4 +38,4 @@ bars: <each bar number of your own findings, with commas>
 
 ## At the outside review
 
-The same two kinds hold for each point of the outside review, of `AI-Skeptic.md` and of Mark's. The author lists a structural point and does not mend it (`steps/outside-review.md`). The outside check rules on it with the rest, and adds to its opening lines `structural: <n>`, counting the structural points that stand.
+The same two kinds hold for each point of the outside review, of `AI-Skeptic.md` and of Mark's. The author mends a structural point as in the one mend (`steps/outside-review.md`). The outside check adds to its opening lines `structural: <n>`, counting those that stand; they guide, and stop nothing.

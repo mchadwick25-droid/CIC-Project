@@ -21,4 +21,4 @@ Then tell **the central story** in two or three sentences, as you would to a fri
 
 ## On a re-plan
 
-When the brief comes back for its structure (`steps/coordinator.md`, REPLAN), read each structural row in `Story-Edit.md` or `Outside-Check.md`. Answer again each question it touches, tell the central story again where it changes, and write the plan again whole. Nothing in the old brief is kept for its own sake.
+When Mark orders a re-plan (`steps/coordinator.md`), read each structural row in `Story-Edit.md` or `Outside-Check.md`. Answer again each question it touches, tell the central story again where it changes, and write the plan again whole. Nothing in the old brief is kept for its own sake.

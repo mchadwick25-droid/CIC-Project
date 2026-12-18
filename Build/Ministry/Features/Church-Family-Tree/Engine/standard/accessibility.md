@@ -8,7 +8,7 @@ In our own English say "the Jewish people" or "Jewish" (Jewish forces, a Jewish 
 
 ## Today's English
 
-The narrator and every quote the listener hears are in the English an educated adult speaks today. A source in another language, or in English printed before 1931, is rendered into modern English: every clause, nothing added. What a quote is rendered from is set in `standard/rigor.md`, Quotes. Its printed wording stays on the card.
+The narrator and every quote the listener hears are in the English an educated adult speaks today. A source in another language, or in English printed before 1931, is rendered into modern English: every clause, nothing added. Our own sentences never borrow a translation's phrasing; it stays inside the quote. What a quote is rendered from is set in `standard/rigor.md`, Quotes. Its printed wording stays on the card.
 
 Nothing heroic, wise-sounding or old-sounding: no old word order or linking words, no grand verb for a plain act, no sentence shaped to sound like a saying.
 

@@ -1,6 +1,6 @@
 # The bar
 
-The one list of what blocks. A rule not on the list is not a finding. Only Mark changes it, by named change order.
+The one list of findings. A rule not on the list is not a finding. Only Mark changes it, by named change order.
 
 ## Rigor
 
@@ -19,7 +19,7 @@ The one list of what blocks. A rule not on the list is not a finding. Only Mark 
 10. **The test.** A line of the test the listener cannot fill after one hearing; a retelling that does not match the plan's center; or, in a tradition, a first minute that gives an episode and not the whole picture.
 11. **Center.** The center not told plainly within the first minute.
 12. **Opening.** An opening that is not one moment, image or line from the record, that holds the name back as a reveal, that does not pull the listener in, or that gives who, where or when later than `standard/telling.md` sets them.
-13. **Once, in order.** An event told twice; a person introduced twice; a jump back in time, other than, in a brief told in parts, part two's spoken return to the start or a part's spoken step back to where its own story begins; or the ending told and then back.
+13. **Once, in order.** An event told twice; a person introduced twice; a jump back in time `standard/telling.md` does not allow; or the ending told and then back.
 14. **A story.** A summary of facts, offices or books in place of people acting; a report about the record; or quotations linked by commentary.
 15. **Explain it.** A thing named, or an act of conflict or punishment, with no plain word on what it was or why it happened where the old sources give it; "his ideas" or "his reforms" alone; or a reason added where they give only the act. A why the old sources never give is not a finding.
 16. **Its own voice.** A vivid, specific line of the record flattened into phrasing that could be about anyone.
@@ -48,8 +48,8 @@ The one list of what blocks. A rule not on the list is not a finding. Only Mark 
 
 ## The card
 
-30. **Card.** An edit or field its evidence does not hold; a change `Card_Edits.md` does not list; an item the plan sent to the card left off; a timeline line or headline its source does not hold; or a census rule of `steps/card.md` broken.
+30. **Card.** An edit, field, timeline line or headline its evidence does not hold; a change `Card_Edits.md` does not list; an item the plan sent to the card left off; or a census rule of `steps/card.md` broken.
 
 ## How findings are given
 
-Rigor (1 to 9) blocks on any sentence; the rest, as the brief is heard whole. A one-line tell or a count is a note unless it misleads or loses the listener. A brief is judged against its kind's models. A scene or row the plan sent to the card is no finding. A check that holds a listener would be misled without it gives it as a stop, for Mark to rule. A check may give notes, never blocking: "could be stronger"; a preferred wording or order; an accurate citation that could be dropped.
+Rigor (1 to 9) and a false belief (22) stop a brief until mended. Every other line, judged as the brief is heard whole, guides the one mend, structural ones too: the author weighs each, and may keep the text with a reason. A one-line tell or a count is a note unless it misleads or loses the listener. A brief is judged against its kind's models. A scene or row the plan sent to the card is no finding. A check that holds a listener would be misled without it gives it as a stop, for Mark to rule. A check may give notes, never blocking: "could be stronger"; a preferred wording or order; an accurate citation that could be dropped.

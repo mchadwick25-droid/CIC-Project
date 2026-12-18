@@ -10,13 +10,14 @@
     python checks/tally.py --lessons <the Church Family Tree folder>
     python checks/tally.py --waiting <the Church Family Tree folder>
 
-`plan` records a plan test and prints PASS or PLAN; a third test is one of the three rounds, and a plan that fails it
-prints MARK. `brief` records the one
-full check and prints PASS, MEND, REPLAN or MARK; REPLAN when the story editor finds a structural fault
-(steps/story-edit.md) and a round of the three is left for the brief written again. `recheck` records the one narrow recheck
-of the mend and prints PASS, OPEN or MARK. `outside` records the outside review and the
+`plan` records a plan test and prints PASS or PLAN: PLAN when both seats fault the plan or the script finds a broken
+shape; where one seat faults it, PASS, its objection kept for the writer. A third test is one of the three rounds, and
+a plan that fails it prints MARK. `brief` records the one
+full check and prints PASS, MEND or MARK. A finding that stops (Bar.md, How findings are given) must be mended;
+every other finding, structural ones too, guides the one mend and never stops the brief. `recheck` records the one
+narrow recheck of the mend and prints PASS, OPEN or MARK. `outside` records the outside review and the
 check of its mend, after a recheck that printed PASS or OPEN or whose MARK Mark settled, and
-prints PASS, REPLAN or MARK (steps/outside-review.md). `brief` and `recheck` keep the brief and its
+prints PASS or MARK (steps/outside-review.md). `brief` and `recheck` keep the brief and its
 `Evidence.md`, as checked, in `checked/`. `settled` records that Mark chose on each line
 still open at the last MARK. Each prints the tokens spent so far, for the final
 report; spend never stops a step. `ruling` records one more plan
@@ -47,6 +48,7 @@ ROUNDS = 3
 STORY_EDIT = "Story-Edit.md"
 SOURCE_REPORTS = ("Source-Check.md", "Claims-Check.md")
 SEVERAL = 3
+STOP = frozenset(range(1, 10)) | {22}
 TELLING = 110
 STORY_TELLING = 145
 PLAN_WORDS = 1200
@@ -122,10 +124,30 @@ def source_faults(path: Path) -> tuple[list[str], set[int]]:
 
 
 def structural(folder: Path, name: str) -> list[str]:
-    """The structural findings a report counts: the brief goes back to its plan (steps/story-edit.md)."""
+    """The structural findings a report counts: they guide the mend, the plan changed first where they touch it (steps/write.md, Mend)."""
     path = folder / name
     count = header(path).get("structural", "0") if path.exists() else "0"
-    return [] if count == "0" else [f"{name}: structural {count}: the brief goes back to discovery and its plan (steps/discover.md, On a re-plan)"]
+    return [] if count == "0" else [f"{name}: structural {count}: the plan is changed where it touches, then the text (steps/write.md, Mend)"]
+
+
+def stopping(path: Path) -> bool:
+    """A report stops the brief when a finding it gives is rigor (1 to 9) or a false belief (22), or names no bar (Bar.md, How findings are given)."""
+    head = header(path)
+    cited = bars(head.get("bars", ""))
+    return head.get("not_held", "0") != "0" or bool(cited & STOP) or (head.get("findings", "0") != "0" and not cited)
+
+
+def sorted_faults(folder: Path, names: tuple[str, ...]) -> tuple[list[str], list[str]]:
+    """Return (the reports' findings that stop the brief, those that guide the mend)."""
+    stop, guide = report_faults(folder, names)[0], []
+    for name in names:
+        if not stopping(folder / name):
+            guide += [line for line in stop if line.startswith(f"{name}:")]
+    return [line for line in stop if line not in guide], guide
+
+
+def guiding(lines: list[str]) -> list[str]:
+    return [f"guides the mend: {line}" for line in lines]
 
 
 def stops(folder: Path, names: tuple[str, ...]) -> list[str]:
@@ -154,12 +176,6 @@ def needed(folder: Path, stage: str, seats: tuple[str, ...]) -> dict[str, Path]:
     return {seat: reports[seat] for seat in seats}
 
 
-def objectors(folder: Path) -> tuple[str, ...]:
-    """The seats whose own answer blocked the brief: they hear the mend (steps/recheck.md)."""
-    reports = seat_reports(folder, "brief")
-    return tuple(seat for seat in SEATS if seat in reports and seat_faults({seat: reports[seat]})[0])
-
-
 def script_faults(folder: Path) -> tuple[list[str], list[str]]:
     """What the two scripts find: a broken limit, and a record out of step with its brief (checks/check_record.py)."""
     broken, counted = check_brief.run(folder)
@@ -174,56 +190,46 @@ def beside_seats(alarms: list[str], reports: dict[str, Path]) -> list[str]:
     return [f"{alarm} (talks down: {down} of {len(reports)} seats)" for alarm in alarms]
 
 
-def latest_hearing(folder: Path) -> dict[str, Path]:
-    """Each seat's last hearing of the brief: its recheck report where it heard the mend, else its full check."""
-    return {**seat_reports(folder, "brief"), **seat_reports(folder, "recheck")}
-
-
 def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
     """Return (PASS, PLAN, MEND, OPEN or MARK, the lines behind it) for a plan test, the full check, the recheck or the outside review."""
     if stage == "plan":
-        lines = seat_faults(needed(folder, "plan", PLAN_SEATS))[0] + came_of_them_faults(folder)
-        return ("PLAN" if lines else "PASS"), lines + telling_notes(folder)
+        faults = {seat: seat_faults({seat: path})[0] for seat, path in needed(folder, "plan", PLAN_SEATS).items()}
+        heard = [line for lines in faults.values() for line in lines]
+        shape = came_of_them_faults(folder)
+        if shape or all(faults.values()):
+            return "PLAN", shape + heard + telling_notes(folder)
+        return "PASS", [f"kept for the writer: {line}" for line in heard] + telling_notes(folder)
     if stage == "brief":
         edited = (STORY_EDIT,) if (folder / STORY_EDIT).exists() else ()
-        lines, _ = report_faults(folder, SOURCE_REPORTS + edited)
+        lines, guide = sorted_faults(folder, SOURCE_REPORTS + edited)
         reports = needed(folder, "brief", SEATS)
-        seat_lines, seat_bars = seat_faults(reports)
         broken, alarms = script_faults(folder)
         alarms = beside_seats(alarms, reports)
-        lines += seat_lines + broken
-        lists = sum(1 for line in seat_lines if line.endswith("hears a list (bar 14)"))
+        lines += broken
+        guide = guiding(structural(folder, STORY_EDIT) + guide + seat_faults(reports)[0])
         held = stops(folder, SOURCE_REPORTS)
         if held:
-            return "MARK", held + lines + alarms
-        replan = structural(folder, STORY_EDIT)
-        if replan:
-            return "REPLAN", replan + lines + alarms
-        if not lines:
-            return "PASS", alarms
-        return ("MARK" if 26 in seat_bars or lists >= SEVERAL else "MEND"), lines + alarms
+            return "MARK", held + lines + guide + alarms
+        return ("MEND" if lines or guide else "PASS"), lines + guide + alarms
     if stage == "outside":
         if not (folder / "Outside-Review.md").exists():
             raise SystemExit("Outside-Review.md is not written: Mark pastes the review there (steps/outside-review.md)")
         answered = check_record.table_after((folder / "Evidence.md").read_text(encoding="utf-8"), "The outside review")[1:]
-        lines = report_faults(folder, ("Outside-Check.md",))[0] if answered else []
+        name = "Outside-Check.md"
+        lines, guide = sorted_faults(folder, (name,)) if answered else ([], [])
+        guide = structural(folder, name) + guide if answered else guide
     else:
-        lines, _ = report_faults(folder, ("Recheck.md",))
+        name = "Recheck.md"
+        lines, guide = sorted_faults(folder, (name,))
     held = stops(folder, ("Recheck.md", "Outside-Check.md"))
     broken, alarms = script_faults(folder)
-    alarms = beside_seats(alarms, latest_hearing(folder))
     lines += broken
-    if stage == "outside":
-        replan = structural(folder, "Outside-Check.md")
-        if replan and not held:
-            return "REPLAN", replan + lines + alarms
-        return ("MARK" if lines or held else "PASS"), held + lines + alarms
-    seats = seat_faults(needed(folder, "recheck", objectors(folder)))[0]
+    guide = guiding(guide)
     if held:
-        return "MARK", held + seats + lines + alarms
-    if seats:
-        return "MARK", seats + lines + alarms
-    return ("OPEN" if lines else "PASS"), lines + alarms
+        return "MARK", held + lines + guide + alarms
+    if stage == "outside":
+        return ("MARK" if lines else "PASS"), lines + guide + alarms
+    return ("OPEN" if lines else "PASS"), lines + guide + alarms
 
 
 def words_in(text: str) -> int:
@@ -356,7 +362,7 @@ def open_replan(record: dict) -> None:
 
 
 def round_of(folder: Path, stage: str) -> int:
-    """A plan is tested, and tested once more if written again; a brief has three rounds of checking: one full check, one recheck and one outside review, or a re-plan in place of one."""
+    """A plan is tested, and tested once more if written again; a brief has three rounds of checking: one full check, one recheck and one outside review, or a re-plan Mark orders in place of one."""
     record = read_record(folder)
     if stage == "outside" and not after_recheck(record):
         print("the outside review runs only after a recheck that printed PASS or OPEN, or whose MARK Mark settled (steps/outside-review.md)")
@@ -375,17 +381,12 @@ def round_of(folder: Path, stage: str) -> int:
         print(f"MARK: the brief has had its three rounds of checking. Mark may order one more: ruling {stage}.")
         return 1
     word, lines = judge(folder, stage)
-    if word == "REPLAN" and (record.get("replans", 0) >= 1 or rounds_left(record) < 2):
-        word = "MARK"
-        lines.append("a structural finding, and no re-plan or round is left for it: Mark may order a re-plan (ruling replan)")
     if word == "PLAN" and done + 1 >= limit:
         word = "MARK"
         lines.append("the plan failed its last test: Mark rules on it, and no brief is written from it (steps/plan.md)")
     elif word == "PLAN" and done + 2 == limit:
         lines.append("the plan failed twice: write it a third time from Discovery.md; its test is one of the three rounds (steps/plan.md)")
     record["rounds"].append({"stage": stage, "result": word})
-    if word == "REPLAN":
-        open_replan(record)
     if stage != "plan":
         record["parts"] = len(check_brief.parts_of(folder)[1])
     if stage in ("brief", "recheck"):
