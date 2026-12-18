@@ -1,0 +1,25 @@
+{
+  "kind": "tradition",
+  "parts": null,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
+    }
+  ],
+  "outcome": "",
+  "usage": {
+    "author": 834440,
+    "seat-plan-seeker": 314602,
+    "seat-plan-skeptic": 316536
+  },
+  "reported": {
+    "author": 215667,
+    "seat-plan-seeker": 157135,
+    "seat-plan-skeptic": 158720
+  }
+}
