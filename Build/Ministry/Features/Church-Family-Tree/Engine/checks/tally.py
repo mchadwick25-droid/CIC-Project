@@ -238,27 +238,17 @@ def told_short(folder: Path) -> list[int]:
 
 
 def telling_faults(folder: Path) -> list[str]:
-    """A tradition's part told past TELLING words will not fit its length; a plan past PLAN_WORDS retells its rows (steps/plan.md).
+    """A plan past PLAN_WORDS retells its rows (steps/plan.md).
 
-    For a person, story, council, era or river the count is a flag: telling_notes lists it, and it never fails the plan (Length.md).
+    The short telling's count is a flag for every kind: telling_notes lists it, and it never fails the plan (steps/plan.md, The fit).
     """
-    counts = told_short(folder)
     plan = words_in((folder / "Plan.md").read_text(encoding="utf-8")) if (folder / "Plan.md").exists() else 0
-    long_plan = [f"Plan.md has {plan} words ({PLAN_WORDS} at most): it retells its rows (steps/plan.md)"] if plan > PLAN_WORDS else []
-    if read_record(folder).get("kind") in check_brief.SCOPED:
-        return long_plan
-    return long_plan + [
-        f"part {n} of the short telling has {words} words ({TELLING} at most): the part will not fit (Length.md)"
-        for n, words in enumerate(counts, 1)
-        if words > TELLING
-    ]
+    return [f"Plan.md has {plan} words ({PLAN_WORDS} at most): it retells its rows (steps/plan.md)"] if plan > PLAN_WORDS else []
 
 
 def telling_notes(folder: Path) -> list[str]:
-    """For a person, story, council, era or river, each part told past TELLING words (a story, STORY_TELLING), as a note (Length.md)."""
+    """Each part told past TELLING words (a story, STORY_TELLING), as a note (steps/plan.md, The fit)."""
     kind = read_record(folder).get("kind")
-    if kind not in check_brief.SCOPED:
-        return []
     top = STORY_TELLING if kind == "story" else TELLING
     return [
         f"note: part {n} of the short telling has {words} words, past the flag of about {top}: each piece shows it earns its place, and nothing is cut to fit (Length.md)"

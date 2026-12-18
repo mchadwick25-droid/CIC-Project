@@ -11,7 +11,7 @@
 5. Fill `Evidence.md` as you write, and keep it in step through every mend: `python checks/check_record.py <folder>` must find a row for each sentence.
 6. Run `python checks/check_brief.py <folder>`. Fix a broken hard limit. Weigh each long sentence it lists (`standard/telling.md`, Sentences), and each tell (`standard/craft.md`, Nothing machine-made).
 7. Re-read your work for the three faults (`standard/rigor.md`), then against each line of `Bar.md`.
-8. **Tighten,** for any kind but a tradition. Cut about a tenth to a fifth of the words, and only wandering and repetition. Never cut the center, a main thing its kind page names, or a row the plan lists under a part. Past a flag (`Length.md`), each part shows it earns its place, and nothing is cut to fit. Keep `Evidence.md` in step, and run both scripts again.
+8. **Tighten,** for any kind but a tradition. Cut only wandering and repetition. Never cut the center, a main thing its kind page names, or a row the plan lists under a part. Past a flag (`Length.md`), each part shows it earns its place, and nothing is cut to fit. Keep `Evidence.md` in step, and run both scripts again.
 9. Fill `Card-Handover.md`. Under Told elsewhere, list every piece the plan sends out. Point to another home only where it brings clarity or rigor (`Length.md`).
 
 ## Mend
@@ -19,7 +19,7 @@
 You mend once, after the full check: its sentence findings (`steps/story-edit.md`).
 
 1. Take every finding. Each cites a bar number.
-2. Change the fewest words that settle it, keeping the sentence's source and its craft (`Foundation.md`).
+2. Change what settles it, so that it reads smoothly with the text around it, keeping the sentence's source and its craft (`Foundation.md`).
 3. You may not set a finding aside. Where you think one is wrong, leave the sentence, and list the finding under Disputed in `Evidence.md` with your reason and the lines. The recheck rules on it.
 4. List every sentence you changed or added under Changed in the mend, with its rows.
 5. Run the script again.

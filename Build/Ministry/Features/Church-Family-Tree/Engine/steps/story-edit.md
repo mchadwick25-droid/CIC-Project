@@ -15,7 +15,7 @@ Before opening any report, hear the brief once, at speaking pace, never going ba
 Then read every finding in the reports, and give each one of two kinds.
 
 - **Structural:** a fault in the story's shape that changing a few sentences cannot settle. The central story, whose story it is, the order, the proportions, the opening or the ending, a part's job, or a run of documents or witnesses in place of the story.
-- **Sentence:** anything the fewest words can settle. It goes to the one mend (`steps/write.md`, Mend).
+- **Sentence:** anything a change inside the sentences it names can settle. It goes to the one mend (`steps/write.md`, Mend).
 
 A tell, a count or a preference is a note (`Bar.md`, How findings are given). Your own answers to 2 and 3 are findings where the brief fails them: a listener lost (bar 20), or a brief that sounds machine-made heard whole (bar 17). Each is structural where no sentence mend would settle it.
 

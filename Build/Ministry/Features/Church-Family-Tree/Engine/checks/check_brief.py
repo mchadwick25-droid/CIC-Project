@@ -7,8 +7,8 @@ A folder named for its slug holds `<slug>.brief.txt`, or `<slug>.part1.txt`,
 
 Exit 1 when a hard limit is broken: reading grade past 10 or reading ease
 under 60, names left out (standard/accessibility.md, Reading level). Each
-sentence past 25 words is listed for the source checker (standard/telling.md,
-Sentences). Each likely tell (standard/craft.md, Nothing machine-made) is listed
+sentence past 25 words is listed; it is a finding only where it loses the listener
+(standard/telling.md, Sentences). Each likely tell (standard/craft.md, Nothing machine-made) is listed
 for the claims check to rule on (steps/claims-check.md). A grade under 8 or an
 average sentence under 12 words is an alarm (standard/accessibility.md, The floor). Each word on the
 research file's Words to explain that a part uses with no plain word near its first use there is

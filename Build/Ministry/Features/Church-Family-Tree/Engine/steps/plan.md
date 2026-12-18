@@ -9,7 +9,7 @@ The plan is the brief told short, in 1,200 words at most. It names rows by numbe
 3. **Whose record this is,** and where the brief says so.
 4. **The parts.** How many the weighted story needs, and the story and years each later part covers, in order of where each starts (`standard/telling.md`, Parts). Each happening and each person is listed under the one part where it is told. More than the kind's top goes to Mark.
 5. **Tell each part short,** in about 110 words (a story, 145), the people as the subject, as you would tell it aloud. List no sources or scenes.
-6. **The fit.** A tradition's part past 110 will not fit: send the lightest pieces home or add a part inside the top, never squeezing the telling. Other kinds: past it, each piece earns its place; none is cut to fit.
+6. **The fit.** Past about 110 words (a story, 145), each piece earns its place, and none is cut to fit. A tradition's part that will not fit its length sends its lightest pieces home or adds a part inside the top, never squeezing the telling.
 7. **Under each part, the rows** it stands on, by number, and its quotes, each with its job. Each row listed under a part is told in that part.
 8. **The opening and the ending,** each from the record, with rows.
 9. **What is out, and where it goes.** Each piece with its one home (`kinds/home.md`). A home not yet made goes on the waiting list.

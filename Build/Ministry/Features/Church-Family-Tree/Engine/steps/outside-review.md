@@ -14,7 +14,7 @@ One reading from outside the engine, before the card and any recording: the thir
 **Run by** the author. **Reads** this page, `Bar.md`, `Outside-Review.md`, `AI-Skeptic.md`, the open findings in `Recheck.md`, the research file and the Library, and never another brief's words.
 
 1. Every point is evaluated: the review's, each row of `AI-Skeptic.md`, and any still open. Name its bar line where one applies; story or clarity needs none.
-2. Where right, change the fewest words that settle it. A structural point is listed, not mended (`steps/story-edit.md`). A point on the notes page is mended in `Card-Handover.md`.
+2. Where right, change what settles it, smoothly in its place. A structural point is listed, not mended (`steps/story-edit.md`). A point on the notes page is mended in `Card-Handover.md`.
 3. Where it is wrong, leave it under Disputed, with a reason from the record or from how a listener hears it. "No bar" is no reason.
 4. List every point under The outside review in `Evidence.md`. Keep the record in step and run both scripts again (`steps/write.md`, Write).
 

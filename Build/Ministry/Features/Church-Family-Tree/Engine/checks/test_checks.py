@@ -483,11 +483,11 @@ def test_a_plan_is_heard_by_two_seats_and_tested_twice_at_most(tmp_path):
     assert tally.main(["tally", str(folder), "plan"]) == 1
 
 
-def test_a_part_told_too_long_fails_the_plan(tmp_path):
+def test_a_tradition_part_told_past_its_flag_passes_with_a_note(tmp_path):
     tally, folder = plan_folder(tmp_path)
     (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 100 + "\n\nPart 2: Dusk\n\n" + "word " * 111, encoding="utf-8")
     word, lines = tally.judge(folder, "plan")
-    assert word == "PLAN" and any("part 2 of the short telling has 111 words" in line for line in lines)
+    assert word == "PASS" and any(line.startswith("note: part 2 of the short telling has 111 words") for line in lines)
 
 
 def test_a_story_tells_longer_in_one_part_and_past_its_flag_is_a_note(tmp_path):

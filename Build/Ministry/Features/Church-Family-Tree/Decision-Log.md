@@ -9376,3 +9376,20 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **Kept as it was.** Rigor, bars 1 to 9, is unchanged. The reading-level hard limits stay blocking, as the program's readability target requires, and so does a chain (M34). The Brief Kit's own era, river and tradition pages are not edited (Mark, 2026-11-26). Their rules that name historians aloud or tell Dominant Modern Reconstruction claims plainly were not carried over, since bars 3 and 5 and Focus's Eras and rivers already rule otherwise. The one-file trial on Scattered Households is untouched: `Length.md` and `standard/telling.md` did not change.
 
 **What follows.** A re-planned brief uses one of its three rounds, so it reaches Mark before its outside review, and he may order it (`ruling outside`). The judged set was run again with the scripts and reaches the same verdicts as before; no sitting holds the new questions, so discovery, the story editor and the stay question are first tested in the trial. The replay of both standards is unchanged. The trial waits for Mark to start it. The change merges after the Scattered Households redo (#2043) lands.
+
+## 2026-12-18 — M36 trimmed: limits on the hands removed (Mark)
+
+**Decided.** Mark, 2026-12-18: "remove any unnessessary rules or agent limitations" (relayed by the project coordinator). It is carried as part of M36, and the M36 row in `Engine/Rulings.md` now quotes it.
+
+**Removed.**
+- The cap of three notes for a check (`Engine/Bar.md`).
+- The cap of six quotes offered by research (`Engine/steps/research.md`).
+- The tightening pass's quota of a tenth to a fifth of the words. The pass itself stays, cutting only wandering and repetition (Mark, M15).
+- "The fewest words" in every mend (`steps/write.md`, `steps/listen.md`, `steps/outside-review.md`, `steps/story-edit.md`). A mend now changes what settles the point, so that it reads smoothly in its place (Mark, M24).
+- Part one's opening "in about three sentences", and the rule that a later part opens on its own moment and gives who, where and when by its third sentence (`standard/telling.md`; bar 12 now names one opening; `steps/claims-check.md` item 7).
+- The source checker's ruling on each sentence past 25 words and each long paragraph. The script still lists them, and one is a finding only where it loses the listener (bar 20).
+- The plan test's failure of a tradition whose short telling runs past 110 words a part. It is now a note for every kind, as it already was for the others. The plan's 1,200 words (Mark, C60) and the parts' top still hold.
+
+**Kept.** Rigor (bars 1 to 9, `standard/rigor.md`, `standard/witness-aloud.md`) and every source check. The reading-level hard limits (the program's readability target). Every rule that carries Mark's own words in `Rulings.md`, including the tells, the names, the opening, telling once and in order, the part lengths, the plan's 1,200 words, three rounds, the models and the 200,000-token handover. A hand that only reads and writes files runs with only those tools; a listening hand hears once without going back; a checker that tests the listener's hearing opens no source; the coordinator judges no text; the outside mend reads no other brief's words.
+
+**Checked.** The judged set reaches the same verdicts as before the trim (seats-opus 1 of 8, seats-sonnet 3 of 12), and both standards replay as locked.

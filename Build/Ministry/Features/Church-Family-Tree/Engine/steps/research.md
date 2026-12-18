@@ -8,7 +8,7 @@
 4. **Say who tells each source,** in the columns of Sources held.
 5. **Old sources only.** List apart, not for the brief: what only a modern work claims, and each row rated Dominant Modern Reconstruction or Inferential-Thin.
 6. **Word each date** as the brief may say it (`standard/rigor.md`, Dates).
-7. **Offer up to six quotes,** in the template's columns. Render each from its original in the Library where held (`standard/rigor.md`, Quotes).
+7. **Offer the quotes the telling needs,** in the template's columns. Render each from its original in the Library where held (`standard/rigor.md`, Quotes).
 8. **Weigh their own record.** Count the rows from their own sources, theme by theme. Say where it is lopsided, and why.
 9. **Give every row its one home** (`Length.md`). Search the census by its names, and note each other entry or story that already tells it.
 10. **List the connections:** what passed between this subject and another entry, with rows.
