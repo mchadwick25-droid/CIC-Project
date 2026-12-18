@@ -545,3 +545,13 @@ Read: `Last-Check-Fifth.md` (6 breaks, one not worded) and `Listen-Fifth.md` (10
 
 Weighed and left: the last check's break it did not word, the run of writings in paragraphs 15-20 (bar 26). Its options were to keep it, to move 15.1 before the closing prayer, or to fold the sermon into one sentence. Each moves or cuts what the fifth mend brought in under Mark's ruling; left as it stands and named in the report to Mark. Record notes from the last check: 10.1 is also held by R286 (Polycarp's office); the Aristides commands line, which the checker recalls from memory may read as Christ's commands in the Greek form, could not be checked at a line in the held scan and is left to a research check before any card note.
 
+
+## Seats after the fifth mend (2026-12-18)
+
+Six seats heard the brief (seats/fifth-*.md). None blocked: all six heard a story about people, one part, center matched, witness kept, once in order. All six said the belief half of Mark's test was met. What they still named:
+
+- The run of writings in paragraphs 15-20 (the Teaching, Aristides, Hermas, the old sermon) is the hardest stretch; Justin fills about a third of the brief.
+- The change in leadership (elders at Corinth, an overseer with elders at Smyrna) is shown but not said as change. Left as it stands: the sources leave open when or how one overseer came to lead a church (Do not say, R8, R34, R45, R56, R78, R265, R277, R284, R285; fourth listen L1). Change is named where the sources name it: Corinth's later overseer, Rome's giving, Victor.
+- Only Justin's room above Martinus says they met in homes.
+- The Spirit and Scripture are named more than described.
+- Small stumbles, not mended: "No old source tells whether Corinth took its elders back", the aside on who wrote the long writings, "ministrae, servers", why believers were in the mines, the long sentence at 4.1, the closing return to the Teaching.
