@@ -1,16 +1,33 @@
 {
   "kind": "story",
   "parts": null,
-  "rounds": [],
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    }
+  ],
   "outcome": "",
   "usage": {
     "research": 273200,
     "research-check": 329658,
-    "research-additions": 344142
+    "research-additions": 344142,
+    "author": 270906,
+    "seats-plan": 311611,
+    "author-replan": 262751,
+    "seats-plan-2": 311115
   },
   "reported": {
     "research": 273200,
     "research-check": 329658,
-    "research-additions": 344142
+    "research-additions": 344142,
+    "author": 270906,
+    "seats-plan": 311611,
+    "author-replan": 262751,
+    "seats-plan-2": 311115
   }
 }
