@@ -28,7 +28,7 @@ Belief is gathered as its own sweep (`steps/research.md`), so the weights see it
 
 ## The telling
 
-One story, in order, told through the people, with the tensions their own testimony holds (`steps/discover.md`). Never a run of documents or witnesses (`Bar.md`, line 26).
+One story, told through the people, with the tensions their own testimony holds (`steps/discover.md`). The opening moment leads into the whole picture. The middle is built from what they lived through together, such as meeting and the meal, giving, leading, quarrels and trials. Each is told once, at its fullest witness, through people acting, and another witness joins it in a clause. Time runs through it, and a change is named where it happens. A document or a writer is never the unit: never a run of documents or witnesses (`Bar.md`, line 26).
 
 ## Length
 
@@ -36,4 +36,4 @@ As `Length.md` sets for a tradition.
 
 ## Traps
 
-A list of practices with no story. A tour of documents. A list of beliefs with no people in it. Only the leaders and none of the ordinary believers. One quarrel told as the whole tradition. A person's own story told here.
+A list of practices with no story. A tour of documents. The same practice told again from each witness. A list of beliefs with no people in it. Only the leaders and none of the ordinary believers. One quarrel told as the whole tradition. A person's own story told here.

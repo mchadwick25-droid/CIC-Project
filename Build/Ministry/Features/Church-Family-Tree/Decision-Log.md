@@ -9427,3 +9427,27 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **Checked.** The judged set reaches the same verdicts as before (seats-opus 1 of 8, seats-sonnet 3 of 12). Both standards replay as locked. 144 of 144 rulings hold their line. No page is over its limit.
 
 **What follows.** The engine is refined on blind runs against the standard: Scattered Households, then one era 10 story and one person, until two first drafts in a row meet it, or after four runs. Each run is recorded in `Trial.md`, Refining runs.
+
+## 2026-12-18 — Refining run 1 (Scattered Households, blind) scored, and the hands changed (M37 loop)
+
+**Ruling:** Mark's "Yes, go ahead" (M37) to the refinement loop: score each blind first draft against the standard in `Trial.md`, and change how the hands work, not the bar, until two first drafts in a row meet it or four runs are done.
+
+**Run 1.** The blind Scattered Households first draft, on the trimmed engine (6473484, before M37), scored from the copy of its folder the blind run thread shared.
+
+- Rigor: 6 of 155 sentences not held (Source-Check), 22 sentences heard in the narrator's voice where a source spoke (Claims-Check), and one stop: Clement as "the third to lead Rome's church after the apostles", Irenaeus's count. All are sentence findings, and the checks found on the first pass several of the faults the two outside reviews found by hand (Clement's count, "hostile" Pliny, the "servers", Hermas's repentance).
+- Seats: all six retell the plan's center; five hear the middle as a tour of books or the writers' story; several would not stay to the end.
+- Reading: grade 8.1, ease 72; no talking down; no tell.
+- First time: no. The story editor found three structural faults, the same three the outside reviews led the six-round version to mend: the middle follows the documents (Ignatius, Polycarp, the Teaching, Hermas, Justin); the opening leaves the letter for a general picture and the center lands at about 1:40; and the draft runs 3,072 words against a plan of 1,500 to 1,600, the care list told about six times and the thanksgiving from five witnesses.
+- Tokens: 2,843,543 to the story edit (2,501,627 reported), past the 2.5M set for a tradition before any mend.
+- Met: no.
+
+**Why it fell short.** The plan listed its rows in the order of the documents, so the middle became a tour of them; the tradition page said "one story, in order", and the documents are the dated anchors. Each witness to the same practice got its own telling, so the length doubled, and the write step followed the plan's parts but not its length. The opening fault falls under M37's whole picture in the first minute, which the draft was written before.
+
+**What changed (the hands only; no bar, check or limit):**
+- `Engine/kinds/tradition.md`, The telling: the middle is built from what they lived through together (meeting and the meal, giving, leading, quarrels, trials); each told once at its fullest witness, through people acting, another witness joining in a clause; time runs through it and a change is named where it happens; a document or writer is never the unit. Traps: the same practice told again from each witness.
+- `Engine/steps/write.md`, step 2: the writer follows the plan's length as well as its center, weights and parts, and stops if the plan is wrong.
+- `Engine/templates/Plan.md`: a tradition's rows are grouped by what they lived through, only the rows each group tells.
+
+**Kept:** every ruling (144/144); the bar; the checks; the standard.
+
+**What follows:** run 2 is an era 10 story, run 3 a person, each blind on the new head. The Scattered Households re-plan already under way finishes on 1debe4a and is reported by its own thread.
