@@ -1,0 +1,12 @@
+seat: skeptic
+story_or_list: story
+stay: yes
+match: partly
+
+1. **Whose story is this?** The believers after the apostles: small households of believers, slave and free, scattered across Rome, Greece, Asia, Bithynia, Syria and Gaul, from Clement's time to Victor's. It is their story, not one writer's.
+
+2. **What is the central story?** These scattered churches held together by letters and visitors. They worshipped one God and a Christ who truly suffered and rose, met on the Lord's day over bread and cup, and gave to the poor. They also quarrelled, over leaders, over Christ's suffering, over taking back the fallen and over Easter, and some were killed. Over time, leadership moved from elders and travelling prophets to overseers in each city who counted back to the apostles. It opens with Rome sending men to a Corinth that had put out its elders. It closes with Victor trying to cut off Asia over Easter, and Irenaeus pointing back to a time when Rome shared the thanksgiving across that difference.
+
+3. **Story or list? Would I stay?** A story, though only just. The opening is one real moment, and the close answers it: a quarrel over leaders at the start, a quarrel over Easter at the end, and a change in how the churches were led between them. The middle runs as a catalogue: what they believed, then what they did, then a four-item sentence of quarrels. Heard once, that stretch sounds like summary, not people acting. I would stay, because the first scene and the last are concrete and the change over time gives it a direction. As a skeptic of machine writing, I heard no stock phrasing. Two things I could not place on one hearing: "living as a stranger" sounded like an odd greeting, not the point; and Irenaeus arrives at the end with no word on who he was. "Shared the thanksgiving" took me a beat to hear as the bread and cup.
+
+4. **Against Center.txt.** Whose story matches: the churches, in their own voice. The central story matches only partly. The center is who they were: God's church living as strangers in every city, giving thanks over bread and cup to a Christ who truly suffered and rose, sharing with widow, orphan and prisoner, keeping peace with their leaders, and confessing his name to death. I heard worship, giving, suffering and the leadership quarrels. But I took "living as a stranger" for a formula in the opening line, not the identity the center puts first. And I heard the change in leadership as the spine, where the center makes "keep peace with those who lead us" one part of a shared life.

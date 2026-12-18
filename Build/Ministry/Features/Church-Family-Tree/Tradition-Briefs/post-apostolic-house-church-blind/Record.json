@@ -1,0 +1,51 @@
+{
+  "kind": "tradition",
+  "parts": 1,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MARK"
+    }
+  ],
+  "outcome": "",
+  "usage": {
+    "author": 535592,
+    "seat-seeker-plan": 146208,
+    "seat-skeptic-plan": 146447,
+    "seat-seeker-plan2": 145930,
+    "seat-skeptic-plan2": 145964,
+    "source-check": 332905,
+    "claims-check": 210623,
+    "seat-scholar": 164687,
+    "seat-pastor": 158516,
+    "seat-teacher": 161633,
+    "seat-reassessing": 158898,
+    "seat-seeker": 159661,
+    "seat-skeptic": 162037,
+    "story-editor": 214442
+  },
+  "reported": {
+    "author": 193676,
+    "seat-seeker-plan": 146208,
+    "seat-skeptic-plan": 146447,
+    "seat-seeker-plan2": 145930,
+    "seat-skeptic-plan2": 145964,
+    "source-check": 332905,
+    "claims-check": 210623,
+    "seat-scholar": 164687,
+    "seat-pastor": 158516,
+    "seat-teacher": 161633,
+    "seat-reassessing": 158898,
+    "seat-seeker": 159661,
+    "seat-skeptic": 162037,
+    "story-editor": 214442
+  }
+}
