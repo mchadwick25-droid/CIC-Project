@@ -9393,3 +9393,37 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **Kept.** Rigor (bars 1 to 9, `standard/rigor.md`, `standard/witness-aloud.md`) and every source check. The reading-level hard limits (the program's readability target). Every rule that carries Mark's own words in `Rulings.md`, including the tells, the names, the opening, telling once and in order, the part lengths, the plan's 1,200 words, three rounds, the models and the 200,000-token handover. A hand that only reads and writes files runs with only those tools; a listening hand hears once without going back; a checker that tests the listener's hearing opens no source; the coordinator judges no text; the outside mend reads no other brief's words.
 
 **Checked.** The judged set reaches the same verdicts as before the trim (seats-opus 1 of 8, seats-sonnet 3 of 12), and both standards replay as locked.
+
+## 2026-12-18 — Brief engine change order M37: the standard, and ten rulings lifted or loosened (Mark)
+
+**What came to Mark.** He asked what would get briefs generated with the rigor, craft and accessibility his audience needs, at the quality and cost he is working toward, and asked for the engine to be refined "until we get the standard we are striving for, not perfection but scholorly appreciation". The engine thread set out the standard and recommended lifting or loosening ten of his 144 rulings, all of form or process, keeping every rigor ruling, on the page "Brief engine: the standard and what to lift".
+
+**Decided.** Mark, 2026-12-18: "Yes, go ahead" (relayed by the project coordinator), to the ten changes and the standard. `Engine/Rulings.md` M37.
+
+**The standard.** A first draft meets it when all of these hold:
+1. A fresh reader with the sources and none of the engine's pages finds no rigor fault (bars 1 to 9). Every quote matches its vendored source, checked by two methods. Contested claims are told as contested, each witness credited. A tradition meets Mark's test: who they were, what they believed across its full range, Christ included, how they lived it out, and how that changed over the tradition's life.
+2. At least five of the six seats retell the center the plan names. No seat hears a list, a tour of documents or the writers' story, gets lost, or would stop listening. Each fills the test's lines after one hearing.
+3. Reading grade 8 to 10 and ease 60 or more; no talking down; no tell the checks or seats find.
+4. It passes within the three rounds, with no structural mend and no round with Mark. His outside review asks for no change of structure. Side by side, it reads as good as or better than the six-round Scattered Households.
+5. About 2,000,000 tokens for a story or person, 2,500,000 for a tradition (Mark's figures of 2026-12-05). Since M21 a measure, never a reason to stop.
+
+**Lifted or loosened.**
+- C58, C59 (a part of about 525 words; what does not fit gets another part): a tradition or cross-church movement is told whole, in one file (`Engine/Length.md`). They still hold for a person, council, era and river.
+- C39 (part one is the whole picture): a tradition's first minute gives the whole picture (`Engine/standard/telling.md`, The whole picture; bars 10 and 11; the seats stop after a tradition's first 150 words to say whether it gave the whole picture or an episode).
+- M35 (part two goes back to the start): it holds only for a brief told in parts (`standard/telling.md`, Parts; bar 13).
+- M7 (a word explained in each part): a brief told whole explains it once (`standard/accessibility.md`).
+- C60 (a plan of 1,200 words at most): a flag. `checks/tally.py` gives it as a note and the plan passes.
+- M9 (a plan that fails twice is written from anyway): lifted. A plan that fails twice is written a third time from `Discovery.md`; that test is one of the brief's three rounds; a third failure goes to Mark; no brief is written from a failed plan (`steps/plan.md`, `checks/tally.py`). The M9 row leaves `Rulings.md`.
+- C90 (who and where by the third sentence): in the opening, at no set sentence.
+- C35 (a clause at a time): a guide where it reads naturally, not a count.
+- M34 (a chain of one-act sentences blocks): a chain is a finding only where it talks down (bar 23); otherwise a note (`steps/claims-check.md`). Its grade alarm and the claims check's page limit stand.
+
+**The player.** A one-file tradition needs no new player code: the tree's player plays an entry with no `briefParts` as one brief, and the census check accepts it. `steps/release.md` now removes `briefParts` when a brief of one part replaces one told in parts.
+
+**Also changed.** `templates/Plan.md` (a tradition's length; part two not for a story or a tradition); `steps/plan.md` (a tradition's short telling about 110 words for each 525 of its length, the same proportion as before); `checks/check_brief.py` (a tradition told whole gets a length look, not the 525-word part flag); `checks/test_checks.py`. No page limit changed.
+
+**Kept.** All 53 rulings marked rigor or part rigor; three rounds (C76); the models; no AI tells; the reading-level hard limits and the floor; the lock and change orders; the card, notes page and release rulings; every word count a flag.
+
+**Checked.** The judged set reaches the same verdicts as before (seats-opus 1 of 8, seats-sonnet 3 of 12). Both standards replay as locked. 144 of 144 rulings hold their line. No page is over its limit.
+
+**What follows.** The engine is refined on blind runs against the standard: Scattered Households, then one era 10 story and one person, until two first drafts in a row meet it, or after four runs. Each run is recorded in `Trial.md`, Refining runs.

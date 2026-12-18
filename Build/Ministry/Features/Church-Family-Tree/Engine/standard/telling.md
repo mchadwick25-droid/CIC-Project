@@ -2,18 +2,20 @@
 
 ## The story
 
-- Open part one on one moment, image or line from the record. Bring the name in where the moment allows, never as a held-back reveal. The first words need not be a time or a place: an act, a voice or a thing may come first.
-- Then say the plan's center plainly. Both come within the first minute. Give who and where by the third sentence, and when by the end of the center.
+- Open on one moment, image or line from the record. Bring the name in where the moment allows, never as a held-back reveal. The first words need not be a time or a place: an act, a voice or a thing may come first.
+- Then say the plan's center plainly. Both come within the first minute. Give who and where in the opening, and when by the end of the center: never so late that the listener is lost, and never at a set sentence.
 - Tell it once, in order: never the same event twice, and never the ending and then back. An event in the opening is told once: the opening shows the moment, and the brief picks it up from there.
-- Let time, place and tradition come in a clause at a time. Name the tradition in the plain words a narrator would say aloud, never by the tree's own label ("the church the tree calls…").
+- Let time, place and tradition come in a clause at a time, where that reads naturally: a guide, not a count. Name the tradition in the plain words a narrator would say aloud, never by the tree's own label ("the church the tree calls…").
 - Give the connection room to become clear, through what people did: what they left the church and what they defended. One clause may say who keeps them today, where a held source says so, beside what came of them, never as the close and never as a moral.
 - End on the subject itself: a scene, its own words, a death or an end, or the opening image again. End on a later writer only when that is the story's point.
 
+## The whole picture
+
+A tradition or a cross-church movement is told whole, in one file. Its first minute gives the whole picture: who they were across their whole time, what they gave themselves to, how they lived, what pressed on them and what came of them. A listener who stops there has the tradition. Then the story is told once, in order, from its start to its end, each happening in full where it falls in time.
+
 ## Parts
 
-Part one stands alone. In a tradition or a cross-church movement, part one is the whole picture: who they were across their whole time, what they gave themselves to, how they lived, what pressed on them and what came of them. A listener who stops there has the tradition. It names the main happenings and tells none of them in full. Each is told once, later, where it falls in time.
-
-The later parts tell the story once, in time order, from its start to its end. Part two goes back to the start, once, and says so aloud. Each later part tells one story through to its end. Where the next story began before that end, the next part steps back to its own start and says when aloud. The parts go in order of where each starts: none steps back to before the one before it began. Each happening is told in full in the one part where it falls. A person is introduced once; a later part may recall who they are in a few words, never introduce them again. Each later part can be started by itself.
+Where a brief has more than one part, part one stands alone. The later parts tell the story once, in time order, from its start to its end. Part two goes back to the start, once, and says so aloud. Each later part tells one story through to its end. Where the next story began before that end, the next part steps back to its own start and says when aloud. The parts go in order of where each starts: none steps back to before the one before it began. Each happening is told in full in the one part where it falls. A person is introduced once; a later part may recall who they are in a few words, never introduce them again. Each later part can be started by itself.
 
 - Each part has a title from the subject's own story: a place, a time or an act.
 - No sentence only promises what comes next.

@@ -10,7 +10,8 @@
     python checks/tally.py --lessons <the Church Family Tree folder>
     python checks/tally.py --waiting <the Church Family Tree folder>
 
-`plan` records a plan test and prints PASS or PLAN; at its last test, PASS with notes. `brief` records the one
+`plan` records a plan test and prints PASS or PLAN; a third test is one of the three rounds, and a plan that fails it
+prints MARK. `brief` records the one
 full check and prints PASS, MEND, REPLAN or MARK; REPLAN when the story editor finds a structural fault
 (steps/story-edit.md) and a round of the three is left for the brief written again. `recheck` records the one narrow recheck
 of the mend and prints PASS, OPEN or MARK. `outside` records the outside review and the
@@ -39,7 +40,8 @@ import check_record  # noqa: E402
 
 SEATS = ("scholar", "pastor", "teacher", "reassessing", "seeker", "skeptic")
 PLAN_SEATS = ("seeker", "skeptic")
-LIMIT = {"plan": 2, "brief": 1, "recheck": 1, "outside": 1}
+LIMIT = {"plan": 3, "brief": 1, "recheck": 1, "outside": 1}
+PLAN_FREE = 2
 CHECKS = ("brief", "recheck", "outside")
 ROUNDS = 3
 STORY_EDIT = "Story-Edit.md"
@@ -180,7 +182,7 @@ def latest_hearing(folder: Path) -> dict[str, Path]:
 def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
     """Return (PASS, PLAN, MEND, OPEN or MARK, the lines behind it) for a plan test, the full check, the recheck or the outside review."""
     if stage == "plan":
-        lines = seat_faults(needed(folder, "plan", PLAN_SEATS))[0] + telling_faults(folder) + came_of_them_faults(folder)
+        lines = seat_faults(needed(folder, "plan", PLAN_SEATS))[0] + came_of_them_faults(folder)
         return ("PLAN" if lines else "PASS"), lines + telling_notes(folder)
     if stage == "brief":
         edited = (STORY_EDIT,) if (folder / STORY_EDIT).exists() else ()
@@ -237,22 +239,33 @@ def told_short(folder: Path) -> list[int]:
     return [words_in(part) for part in parts]
 
 
-def telling_faults(folder: Path) -> list[str]:
-    """A plan past PLAN_WORDS retells its rows (steps/plan.md).
-
-    The short telling's count is a flag for every kind: telling_notes lists it, and it never fails the plan (steps/plan.md, The fit).
-    """
-    plan = words_in((folder / "Plan.md").read_text(encoding="utf-8")) if (folder / "Plan.md").exists() else 0
-    return [f"Plan.md has {plan} words ({PLAN_WORDS} at most): it retells its rows (steps/plan.md)"] if plan > PLAN_WORDS else []
+def plan_length(folder: Path) -> int | None:
+    """The length a tradition's plan gives its brief (templates/Plan.md, Length: about <n> words), or None."""
+    path = folder / "Plan.md"
+    found = re.search(r"Length:\s*about\s*([\d,]+)\s*words", path.read_text(encoding="utf-8")) if path.exists() else None
+    return int(found.group(1).replace(",", "")) if found else None
 
 
 def telling_notes(folder: Path) -> list[str]:
-    """Each part told past TELLING words (a story, STORY_TELLING), as a note (steps/plan.md, The fit)."""
+    """Every count in the plan is a flag, given as a note (steps/plan.md, The fit; Length.md).
+
+    The plan past PLAN_WORDS; each part told past TELLING words (a story, STORY_TELLING; a tradition told whole,
+    TELLING for each PART_WORDS of the length its plan gives).
+    """
+    plan = words_in((folder / "Plan.md").read_text(encoding="utf-8")) if (folder / "Plan.md").exists() else 0
+    notes = [f"note: Plan.md has {plan} words, past the flag of about {PLAN_WORDS:,}: the plan shows it needs the room (steps/plan.md)"] if plan > PLAN_WORDS else []
     kind = read_record(folder).get("kind")
-    top = STORY_TELLING if kind == "story" else TELLING
-    return [
+    tellings = told_short(folder)
+    length = plan_length(folder)
+    if kind == "story":
+        top = STORY_TELLING
+    elif kind == "tradition" and len(tellings) == 1 and length:
+        top = round(TELLING * length / check_brief.PART_WORDS)
+    else:
+        top = TELLING
+    return notes + [
         f"note: part {n} of the short telling has {words} words, past the flag of about {top}: each piece shows it earns its place, and nothing is cut to fit (Length.md)"
-        for n, words in enumerate(told_short(folder), 1)
+        for n, words in enumerate(tellings, 1)
         if words > top
     ]
 
@@ -313,8 +326,14 @@ def limit_of(record: dict, stage: str) -> int:
 
 
 def rounds_left(record: dict) -> int:
-    """Of the three rounds of checking, and any Mark ordered beyond them, how many are left; a re-plan's full check is one of them."""
-    return ROUNDS + record.get("extra", 0) - sum(1 for r in record["rounds"] if r["stage"] in CHECKS)
+    """Of the three rounds of checking, and any Mark ordered beyond them, how many are left.
+
+    A re-plan's full check is one of them, and so is each plan test past PLAN_FREE in one planning (steps/plan.md).
+    """
+    checks = sum(1 for r in record["rounds"] if r["stage"] in CHECKS)
+    plans = sum(1 for r in record["rounds"] if r["stage"] == "plan")
+    free = PLAN_FREE * (1 + record.get("replans", 0)) + record.get("ordered", {}).get("plan", 0)
+    return ROUNDS + record.get("extra", 0) - checks - max(0, plans - free)
 
 
 def open_replan(record: dict) -> None:
@@ -343,7 +362,7 @@ def round_of(folder: Path, stage: str) -> int:
     if done >= limit:
         print(f"MARK: the {stage} has had its {limit}. No further one is tried.")
         return 1
-    if stage in CHECKS and rounds_left(record) < 1:
+    if (stage in CHECKS or done >= PLAN_FREE) and rounds_left(record) < 1:
         print(f"MARK: the brief has had its three rounds of checking. Mark may order one more: ruling {stage}.")
         return 1
     word, lines = judge(folder, stage)
@@ -351,8 +370,8 @@ def round_of(folder: Path, stage: str) -> int:
         word = "MARK"
         lines.append("a structural finding, and no re-plan or round is left for it: Mark may order a re-plan (ruling replan)")
     if word == "PLAN" and done + 1 >= limit:
-        word = "PASS"
-        lines = [line if line.startswith("note: ") else f"note: {line}" for line in lines] + ["the author writes from this plan, with these lines as notes, and the full check tests the brief (steps/plan.md)"]
+        word = "MARK"
+        lines.append("the plan failed its last test: Mark rules on it, and no brief is written from it (steps/plan.md)")
     record["rounds"].append({"stage": stage, "result": word})
     if word == "REPLAN":
         open_replan(record)

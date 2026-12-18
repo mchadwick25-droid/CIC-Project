@@ -15,7 +15,7 @@ For each sentence in the narrator's own voice, ask:
 5. **Does it use a wording the Do not say list bars?** (bar 9).
 6. **Does a pointer fail the test in `Length.md`, Pointing, or does any sentence speak of the site?** (bar 29).
 7. **Is it a tell?** Rule on each tell `python checks/check_brief.py <folder>` lists, and find any other (bar 17; `Bar.md`, How findings are given). A list its rows (`Evidence.md`) give is none.
-8. **Is it part of a chain?** Three sentences or more that each tell the next act, with nothing an adult storyteller would give to join them, no cause, feeling, picture or turn, so it sounds like "then this happened, then this happened". Length does not decide it, and quoted answers in a hearing are no chain. A chain blocks (bar 23).
+8. **Is it part of a chain?** Three sentences or more that each tell the next act, with nothing an adult storyteller would give to join them, no cause, feeling, picture or turn, so it sounds like "then this happened, then this happened". Length does not decide it, and quoted answers in a hearing are no chain. A chain is a finding only where it talks down (bar 23); else, a note.
 
 Open the report with these lines, then one row for each finding: the sentence in full, its bar number, the witness or table row it rests on, and what a listener would wrongly take or hear.
 

@@ -2,15 +2,15 @@
 
 **Run by** the author, a fresh Opus hand. **Reads** this page, `Foundation.md`, `Focus.md`, `Length.md`, the pages in `standard/`, its kind's page in `kinds/`, if any, the models in `models/<kind>/` where held, `Research.md`, `Discovery.md` and `templates/Plan.md`. **Makes** `Plan.md`, `Center.txt` and `Short-Telling.txt`.
 
-The plan is the brief told short, in 1,200 words at most. It names rows by number and never retells one.
+The plan is the brief told short; about 1,200 words is a flag. It names rows by number and never retells one.
 
 1. **The center.** One line: the central story in `Discovery.md`, as they would say it, never fame.
 2. **The weights.** What their own record spends its words on, heaviest first, with the share the brief gives each. Say once where it is lopsided.
 3. **Whose record this is,** and where the brief says so.
-4. **The parts.** How many the weighted story needs, and the story and years each later part covers, in order of where each starts (`standard/telling.md`, Parts). Each happening and each person is listed under the one part where it is told. More than the kind's top goes to Mark.
-5. **Tell each part short,** in about 110 words (a story, 145), the people as the subject, as you would tell it aloud. List no sources or scenes.
-6. **The fit.** Past about 110 words (a story, 145), each piece earns its place, and none is cut to fit. A tradition's part that will not fit its length sends its lightest pieces home or adds a part inside the top, never squeezing the telling.
-7. **Under each part, the rows** it stands on, by number, and its quotes, each with its job. Each row listed under a part is told in that part.
+4. **The parts.** A tradition is told whole: give its length and what its first minute gives. Another kind: how many parts, and the story and years each later part covers, in order of where each starts (`standard/telling.md`). Each happening and person sits under its one part. More than the kind's top goes to Mark.
+5. **Tell each part short,** in about 110 words (a story, 145; a tradition, 110 for each 525 of its length), the people as the subject, told aloud. List no sources or scenes.
+6. **The fit.** Past those words, each piece earns its place; none is cut to fit, and a light piece goes home.
+7. **Under each part, the rows** it stands on, by number, and its quotes with their jobs; each is told in that part.
 8. **The opening and the ending,** each from the record, with rows.
 9. **What is out, and where it goes.** Each piece with its one home (`kinds/home.md`). A home not yet made goes on the waiting list.
 10. **To the card:** the debates, fine points and qualifications left out.
@@ -26,4 +26,4 @@ Copy the center, alone, into `Center.txt`, and the short tellings into `Short-Te
 
 ## The plan test
 
-Two seats hear the short telling (`steps/seats.md`), and the script counts the fit. A plan that fails is written again whole and tested once more. If it fails again, the author writes from it, with the seats' lines as notes.
+Two seats hear the short telling (`steps/seats.md`), and the script counts the fit. A failed plan is written again whole and tested once more. If it fails again, it is written a third time from `Discovery.md`, a test that is one of the three rounds. A third failure goes to Mark; no brief is written from a failed plan.
