@@ -130,5 +130,5 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `steps/write.md` | 6150ce658537551b | M39 |
 | `templates/Card-Handover.md` | ab6f35d507d8c863 | M19 |
 | `templates/Evidence.md` | b21ae0c85d1e16a5 | V1 |
-| `templates/Plan.md` | 00706c84f4d40209 | M38 |
+| `templates/Plan.md` | f8bf3cc650a7a441 | M37 |
 | `templates/Research.md` | 0be00e927841da2a | V1 |

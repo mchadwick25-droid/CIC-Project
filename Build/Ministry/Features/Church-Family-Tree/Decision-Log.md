@@ -9503,3 +9503,22 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **Kept:** every other ruling (146 rows hold their line); the bar's lines; every page's word limit; the standard in `Trial.md`; the three rounds.
 
 **What follows:** runs 2, 3 and 4 stopped at the weekly usage limit before their folders landed, and are to be run again blind on the new head.
+
+## 2026-12-18 — Refining run 4 (Scattered Households, blind, again) scored, and the plan marks each scene's fullest witness (M37 loop)
+
+**Ruling:** M37 ("Yes, go ahead"): score each blind first draft against the standard in `Trial.md`, and change how the hands work, not the bar.
+
+**Run 4.** The Scattered Households again, blind, on caa44b9: after M37's tradition shape, before M38, M39 and the hand changes at 3e80c153. Its plan failed its test once (a list) and passed when written again. The draft is 2,390 words against a plan of about 2,100; grade 8.5, ease 70.8. All six seats retold the plan's center and answered "story". The source check held all but 5 of 112 sentences; the claims check found 15, 14 of them a witness's claim or verdict told in the narrator's voice. The story edit found 2 structural faults: the middle runs writer by writer, and time follows the documents. It did not meet the standard (rigor, the seats and right the first time); reading met it; it cost 3.93M tokens, 0.67M of them seats run again after the usage limit.
+
+**Why it fell short.** The plan was built by what they lived through (the meeting and the meal, the shared purse, hated for the name), as M37 asks. But each scene's rows were listed source by source, with four or five witnesses in a scene and none named its fullest. The writer told each witness as its own paragraph, opening on a new writer or book, so the plan's shape came out a tour of documents again, and a scene's witnesses ran in the order they were listed, not in time. `kinds/tradition.md` already says each experience is told once, at its fullest witness, with another witness joining it in a clause; the plan gave the writer no way to see which was which.
+
+**The stop for Mark, settled at source.** The claims check stopped on "Their churches were households of husbands and wives, children, widows and slaves", asking whether a listener hears house churches everywhere. The source check held the sentence (Ignatius greets Smyrna's households, wives and children; Polycarp writes to Philippi's wives and widows; a slave of Caesar stands trial at Rome), and it does not say where they met. Saying "made up of households" settles any doubt in the one mend. It needs no ruling from Mark. Under M39 such a point guides or is mended; it does not send a brief to Mark.
+
+**What changed (the hands only; no bar, check or limit):**
+- `Engine/templates/Plan.md`, Rows: for a tradition, each group's rows run in time order, its fullest witness is marked, and every other row is marked as joining it in a clause.
+
+**Already changed at 3e80c153, after this run started:** a claim only one witness makes stays in their voice (`Engine/standard/witness-aloud.md`), which answers 14 of the claims check's 15; structural findings guide the one mend rather than sending the brief back to the plan (M39).
+
+**Kept:** every ruling (146 rows hold their line), the bar, the checks and the standard.
+
+**What follows:** runs 2 (Petrograd, 1922) and 3 (Charles de Foucauld) are scored as their folders land. A later run uses the new head.

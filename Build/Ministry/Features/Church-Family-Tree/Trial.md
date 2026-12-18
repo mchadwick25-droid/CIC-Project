@@ -24,6 +24,7 @@ Blind runs before the trial, each on the engine's head at the time. The loop end
 | Run | Subject | Kind | Engine head | Rigor | Seats | Reading | First time | Tokens | Met |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | Scattered Households | tradition | 6473484 | 6 of 155 not held, 22 voice, one stop: all sentence | 6 of 6 same center; 5 heard a tour of books | grade 8.1, ease 72 | no: 3 structural | 2.84M to the story edit; 4.08M with three failed re-plans | no |
+| 4 | Scattered Households | tradition | caa44b9 | 5 of 112 not held; 15 claims, 14 of them a source's view in the narrator's voice; one stop, a sentence the source check held | 6 of 6 same center and "story", but all six heard the middle as a run of writers; 5 heard a step back in time | grade 8.5, ease 70.8 | no: 2 structural | 3.93M, 0.67M of it seats rerun after the usage limit | no |
 
 ## Lessons
 
