@@ -9461,3 +9461,19 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **What changed.** `Engine/checks/tally.py`: a re-plan opens a whole planning's tests (three); each planning's first two tests are free and the third spends a round, counted planning by planning; a second failure prints the step to write the plan again from Discovery. A new test in `Engine/checks/test_checks.py` covers it. A record opened before this change is counted as before.
 
 **Kept:** every ruling (144/144), the bar, the standard and the judged set (1 of 8, 3 of 12).
+
+## 2026-12-18 — Refining run 1's re-plan: the plan test, and what came of a tradition (M37 loop)
+
+**Ruling:** M37 ("Yes, go ahead"): the refinement loop changes how the hands work, not the bar.
+
+**What happened.** Run 1's re-plan, on 1debe4a (before the tradition telling changed at cff53e7), was written three times and failed its plan test each time, so no second draft was written (4.08M tokens in all). Each time one of the two seats heard a list or a partial match, and a seat that passed one version failed the next. A fresh reader of the blind first draft beside the six-round brief, both blind as A and B: the blind draft is stronger on who they were, what they believed and change over time; the six-round is stronger on story, voice, crediting and ending; the blind draft told five one-sided claims as fact and slips into how the record came down (the 1873 find, the book list of 367, the copyists).
+
+**Read of the plan test.** The flips are not noise. Each seat's notes, passing or failing, named the same shape: a middle built one writer or document to a paragraph, or the practices told once in a summary that no scene then shows. The verdict sits on a borderline shape, and each rewrite answered only the last two reports, so it moved between the two faults. The shape is what cff53e7 changes; the re-plan was written before it.
+
+**What changed (the hands only; no bar, check or limit):**
+- `Engine/steps/plan.md`, The plan test: a plan written again settles every plan-test report so far, not only the last. Two sentences were shortened to keep the page within its limit, their sense unchanged.
+- `Engine/kinds/tradition.md`, What came of them: told as what people did with it; how the record came down, its copies, finds and book lists, goes to the card (`Bar.md`, line 29).
+
+**Kept:** the plan test itself (two seats, one hearing), every ruling (144/144), the bar and the standard.
+
+**What follows:** runs 2 and 3 are running on cff53e7. Run 4 is the Scattered Households again, blind, on the new head, to see whether the shape and the plan test hold.

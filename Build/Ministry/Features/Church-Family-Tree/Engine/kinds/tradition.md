@@ -20,7 +20,7 @@ The community (`Focus.md`). Its people speak and act in it as its voices.
 - **What they believed:** the full range their own sources hold, each belief in their own words with the reasons they give. About God, about Christ and who he was to them, about the Spirit, the scriptures, baptism and the meal, the church, how to live and what they hoped for, as far as their sources speak of each. Never only that they believed.
 - **How they lived it out:** worship, prayer, care for one another and the poor, discipline, work and daily life, and what their way cost them.
 - **Over the life of the tradition:** what changed and what stayed, told as change, in order.
-- **What came of them:** what later witnesses carried on and used (`Focus.md`).
+- **What came of them:** what later witnesses carried on and used (`Focus.md`), told as what people did with it. How the record came down, its copies, finds and book lists, goes to the card (`Bar.md`, line 29).
 
 ## Belief in the research
 

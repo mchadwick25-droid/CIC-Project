@@ -23,7 +23,7 @@ Blind runs before the trial, each on the engine's head at the time. The loop end
 
 | Run | Subject | Kind | Engine head | Rigor | Seats | Reading | First time | Tokens | Met |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Scattered Households | tradition | 6473484 | 6 of 155 not held, 22 voice, one stop: all sentence | 6 of 6 same center; 5 heard a tour of books | grade 8.1, ease 72 | no: 3 structural | 2.84M to the story edit | no |
+| 1 | Scattered Households | tradition | 6473484 | 6 of 155 not held, 22 voice, one stop: all sentence | 6 of 6 same center; 5 heard a tour of books | grade 8.1, ease 72 | no: 3 structural | 2.84M to the story edit; 4.08M with three failed re-plans | no |
 
 ## Lessons
 

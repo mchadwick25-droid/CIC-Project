@@ -100,7 +100,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `checks/tally.py` | 819764242067d66e | M37 |
 | `checks/test_checks.py` | 557440ab348de211 | M37 |
 | `kinds/home.md` | 54cbe85ae749ee5b | M31 |
-| `kinds/tradition.md` | c2d67d5eb8f8112d | M37 |
+| `kinds/tradition.md` | 85459ad234e7ffaf | M37 |
 | `standard/accessibility.md` | b2d25c37f2a99761 | M37 |
 | `standard/craft.md` | ecb038aab74bdd54 | M26 |
 | `standard/rigor.md` | 18ff15c867b65b26 | V1 |
@@ -117,7 +117,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `steps/judged-set.md` | f00e1954b785eff7 | V1 |
 | `steps/listen.md` | f25f057eb6f29728 | M36 |
 | `steps/outside-review.md` | 9ebe63af92359342 | M36 |
-| `steps/plan.md` | 5eee63257fa986d6 | M37 |
+| `steps/plan.md` | 09cde0a77ad7cccf | M37 |
 | `steps/recheck.md` | 3b79b3b179540e8a | M12 |
 | `steps/release.md` | f0398149e1ce1993 | M37 |
 | `steps/research-check.md` | 7547a77e3562588b | M12 |
