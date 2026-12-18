@@ -9451,3 +9451,13 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **Kept:** every ruling (144/144); the bar; the checks; the standard.
 
 **What follows:** run 2 is an era 10 story, run 3 a person, each blind on the new head. The Scattered Households re-plan already under way finishes on 1debe4a and is reported by its own thread.
+
+## 2026-12-18 — The tally gives a re-plan a whole planning (M37, steps/plan.md)
+
+**Ruling:** M37 ("Yes, go ahead"): a plan that fails twice is written a third time from `Discovery.md`, a test that is one of the three rounds (`Engine/steps/plan.md`).
+
+**What was wrong.** The Scattered Households blind run found that after a re-plan the tally opened only one more plan test, so a re-plan's second failure printed MARK, where `steps/plan.md` gives it a third test written from Discovery.
+
+**What changed.** `Engine/checks/tally.py`: a re-plan opens a whole planning's tests (three); each planning's first two tests are free and the third spends a round, counted planning by planning; a second failure prints the step to write the plan again from Discovery. A new test in `Engine/checks/test_checks.py` covers it. A record opened before this change is counted as before.
+
+**Kept:** every ruling (144/144), the bar, the standard and the judged set (1 of 8, 3 of 12).

@@ -497,6 +497,21 @@ def test_a_third_plan_that_passes_leaves_two_rounds(tmp_path):
     assert tally.rounds_left(json.loads((folder / "Record.json").read_text())) == 2
 
 
+def test_a_replan_gets_a_whole_planning_and_its_third_test_is_one_of_the_three_rounds(tmp_path):
+    """Mark's ordered re-plan adds three rounds; the re-plan's third plan test spends one of them."""
+    tally, folder = plan_folder(tmp_path)
+    assert tally.main(["tally", str(folder), "plan"]) == 0
+    assert tally.main(["tally", str(folder), "ruling", "replan"]) == 0
+    (folder / "seats" / "plan-skeptic.md").write_text(LIST_SEAT.format(seat="skeptic"), encoding="utf-8")
+    assert tally.main(["tally", str(folder), "plan"]) == 1
+    assert tally.main(["tally", str(folder), "plan"]) == 1
+    record = json.loads((folder / "Record.json").read_text())
+    assert [r["result"] for r in record["rounds"]] == ["PASS", "PLAN", "PLAN"] and tally.rounds_left(record) == 6
+    assert tally.main(["tally", str(folder), "plan"]) == 1
+    record = json.loads((folder / "Record.json").read_text())
+    assert [r["result"] for r in record["rounds"]] == ["PASS", "PLAN", "PLAN", "MARK"] and tally.rounds_left(record) == 5
+
+
 def test_a_tradition_part_told_past_its_flag_passes_with_a_note(tmp_path):
     tally, folder = plan_folder(tmp_path)
     (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 100 + "\n\nPart 2: Dusk\n\n" + "word " * 111, encoding="utf-8")

@@ -331,19 +331,28 @@ def rounds_left(record: dict) -> int:
     A re-plan's full check is one of them, and so is each plan test past PLAN_FREE in one planning (steps/plan.md).
     """
     checks = sum(1 for r in record["rounds"] if r["stage"] in CHECKS)
-    plans = sum(1 for r in record["rounds"] if r["stage"] == "plan")
-    free = PLAN_FREE * (1 + record.get("replans", 0)) + record.get("ordered", {}).get("plan", 0)
-    return ROUNDS + record.get("extra", 0) - checks - max(0, plans - free)
+    ordered = record.get("ordered", {}).get("plan", 0)
+    marks = record.get("replan_at")
+    if marks is None:
+        plans = sum(1 for r in record["rounds"] if r["stage"] == "plan")
+        past = max(0, plans - PLAN_FREE * (1 + record.get("replans", 0)) - ordered)
+    else:
+        bounds = [0, *marks, len(record["rounds"])]
+        tests = [sum(1 for r in record["rounds"][a:b] if r["stage"] == "plan") for a, b in zip(bounds, bounds[1:])]
+        past = max(0, sum(max(0, n - PLAN_FREE) for n in tests) - ordered)
+    return ROUNDS + record.get("extra", 0) - checks - past
 
 
 def open_replan(record: dict) -> None:
-    """Open one more of each stage already run, so the brief is planned, tested, written and checked again (steps/discover.md)."""
+    """Open one more of each stage already run, and a whole planning's tests, so the brief is planned, tested, written and checked again (steps/discover.md, steps/plan.md)."""
     again = record.setdefault("again", {})
     for stage in LIMIT:
-        need = sum(1 for r in record["rounds"] if r["stage"] == stage) + 1 - limit_of(record, stage)
+        fresh = LIMIT["plan"] if stage == "plan" else 1
+        need = sum(1 for r in record["rounds"] if r["stage"] == stage) + fresh - limit_of(record, stage)
         if need > 0:
             again[stage] = again.get(stage, 0) + need
     record["replans"] = record.get("replans", 0) + 1
+    record.setdefault("replan_at", []).append(len(record["rounds"]))
 
 
 def round_of(folder: Path, stage: str) -> int:
@@ -372,6 +381,8 @@ def round_of(folder: Path, stage: str) -> int:
     if word == "PLAN" and done + 1 >= limit:
         word = "MARK"
         lines.append("the plan failed its last test: Mark rules on it, and no brief is written from it (steps/plan.md)")
+    elif word == "PLAN" and done + 2 == limit:
+        lines.append("the plan failed twice: write it a third time from Discovery.md; its test is one of the three rounds (steps/plan.md)")
     record["rounds"].append({"stage": stage, "result": word})
     if word == "REPLAN":
         open_replan(record)

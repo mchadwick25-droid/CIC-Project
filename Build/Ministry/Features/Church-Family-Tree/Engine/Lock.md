@@ -97,8 +97,8 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `checks/replay/standards/syriac-edessa-nisibis/syriac-edessa-nisibis.titles.txt` | 94a2d5633e730d01 | V1 |
 | `checks/replay/syriac-edessa-nisibis.txt` | d07d8ced766cd5a6 | M26 |
 | `checks/replay.py` | 159601f5590fa992 | V1 |
-| `checks/tally.py` | dd5f58f9ce123b9b | M37 |
-| `checks/test_checks.py` | a83a926ca28ea96c | M37 |
+| `checks/tally.py` | 819764242067d66e | M37 |
+| `checks/test_checks.py` | 557440ab348de211 | M37 |
 | `kinds/home.md` | 54cbe85ae749ee5b | M31 |
 | `kinds/tradition.md` | c2d67d5eb8f8112d | M37 |
 | `standard/accessibility.md` | b2d25c37f2a99761 | M37 |
