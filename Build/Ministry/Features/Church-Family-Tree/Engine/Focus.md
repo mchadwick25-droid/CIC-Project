@@ -9,7 +9,7 @@ The sentences are about the people, not about the writers who recorded them. A b
 ## Their own weight, in their own words
 
 - The research notes what the subject's own sources spend their words on.
-- The center is that, in one line, as they would say it.
+- The center is the central story found in discovery (`steps/discover.md`), in one line, as they would say it.
 - The brief gives each thing about the room their own record gives it.
 - Some things will be like their neighbors and some will be theirs alone. Nothing is added to look unique, and nothing shared is dropped to look different.
 - Give their own reasons for what they believed and did, in their own words. Add no reason the old sources do not give.
@@ -26,7 +26,7 @@ Leave out neither side of the record. What it holds on faith, generosity and dai
 
 | Kind | Whose story | Their own record | The center, in one line |
 |---|---|---|---|
-| Tradition | The community | What its own people wrote, prayed and told each other to do | What they gave themselves to, and why, as they said it |
+| Tradition | The community | What its own people wrote, prayed and told each other to do | Its test (`kinds/tradition.md`), as they said it |
 | Person | The person | Their own words and writings first, then those who knew them | What they gave their life to, what they taught or wrote, what their life's events did to them, and what they did for the church |
 | Outside witness | The writer outside the church | What they saw or heard, in their own words | Exactly what they saw or heard, and what those words can and cannot tell us |
 | Council | The churches that met | Its own acts and letters, and those present on every side | What called it, the issue at its heart as each side saw it, its other business, what they decided, and what came of it |

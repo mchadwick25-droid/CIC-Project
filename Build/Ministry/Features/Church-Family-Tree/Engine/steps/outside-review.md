@@ -6,7 +6,7 @@ One reading from outside the engine, before the card and any recording: the thir
 
 **Run by** Mark, in an outside chat (ChatGPT or Perplexity), spending no tokens here.
 
-1. When the recheck prints PASS or OPEN, or Mark has settled its lines, the coordinator runs `python checks/build_notes.py --paste <folder>/For-Outside-Review.md <folder>`. The file holds a fixed request, the brief as heard and its notes page. Mark gets that one file.
+1. When the recheck prints PASS or OPEN, or Mark has settled its lines, the coordinator runs `python checks/build_notes.py --paste <folder>/For-Outside-Review.md <folder>`. Mark gets that one file.
 2. Mark pastes back the review. The coordinator saves it, word for word, as `Outside-Review.md`.
 
 ## The mend
@@ -14,7 +14,7 @@ One reading from outside the engine, before the card and any recording: the thir
 **Run by** the author. **Reads** this page, `Bar.md`, `Outside-Review.md`, `AI-Skeptic.md`, the open findings in `Recheck.md`, the research file and the Library, and never another brief's words.
 
 1. Every point is evaluated: the review's, each row of `AI-Skeptic.md`, and any still open. Name its bar line where one applies; story or clarity needs none.
-2. Where right, change the fewest words that settle it. A point on the notes page is mended in `Card-Handover.md`.
+2. Where right, change the fewest words that settle it. A structural point is listed, not mended (`steps/story-edit.md`). A point on the notes page is mended in `Card-Handover.md`.
 3. Where it is wrong, leave it under Disputed, with a reason from the record or from how a listener hears it. "No bar" is no reason.
 4. List every point under The outside review in `Evidence.md`. Keep the record in step and run both scripts again (`steps/write.md`, Write).
 
@@ -34,4 +34,5 @@ Where the author listed nothing, no check runs.
 The coordinator runs `python checks/tally.py <folder> outside`, once.
 
 - **PASS.** The brief goes on to the notes page and the card.
+- **REPLAN.** As `steps/coordinator.md` says.
 - **MARK.** A point that stands goes to Mark. He chooses, line by line: the sentence as it stands, or the checker's words. He writes nothing. An Opus hand applies his choice. Then `python checks/tally.py <folder> settled`.

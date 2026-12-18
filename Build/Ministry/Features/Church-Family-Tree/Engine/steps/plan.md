@@ -1,10 +1,10 @@
 # Step: the plan
 
-**Run by** the author, a fresh Opus hand. **Reads** this page, `Foundation.md`, `Focus.md`, `Length.md`, the pages in `standard/`, its kind's page in `kinds/`, if any, the models in `models/<kind>/` where held, `Research.md` and `templates/Plan.md`. **Makes** `Plan.md`, `Center.txt` and `Short-Telling.txt`.
+**Run by** the author, a fresh Opus hand. **Reads** this page, `Foundation.md`, `Focus.md`, `Length.md`, the pages in `standard/`, its kind's page in `kinds/`, if any, the models in `models/<kind>/` where held, `Research.md`, `Discovery.md` and `templates/Plan.md`. **Makes** `Plan.md`, `Center.txt` and `Short-Telling.txt`.
 
 The plan is the brief told short, in 1,200 words at most. It names rows by number and never retells one.
 
-1. **The center.** One line: what their own record dwells on, as they would say it. Take it from the research's weights, not fame.
+1. **The center.** One line: the central story in `Discovery.md`, as they would say it, never fame.
 2. **The weights.** What their own record spends its words on, heaviest first, with the share the brief gives each. Say once where it is lopsided.
 3. **Whose record this is,** and where the brief says so.
 4. **The parts.** How many the weighted story needs, and the story and years each later part covers, in order of where each starts (`standard/telling.md`, Parts). Each happening and each person is listed under the one part where it is told. More than the kind's top goes to Mark.

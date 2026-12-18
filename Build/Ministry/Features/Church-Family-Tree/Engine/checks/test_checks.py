@@ -9,6 +9,7 @@ sys.path.insert(0, str(HERE))
 PLAIN = "The church met at dawn and sang a hymn in turns before the working day began for them. "
 SEATS = ("scholar", "pastor", "teacher", "reassessing", "seeker", "skeptic")
 CLEAN_SEAT = "seat: {seat}\nstory_or_list: story\nwhose: people\ntalks_down: no\nwitness: kept\nmatch: yes\n\n1. They met at dawn.\n"
+CLEAN_EDIT = "structural: 0\nfindings: 0\nstops: 0\nbars:\n"
 CLEAN_SOURCE = "sentences: 20\nnot_held: 0\nfindings: 0\nbars:\n\n| # | Sentence | Held |\n|---|---|---|\n| 1 | The church met | held |\n"
 
 
@@ -33,6 +34,7 @@ def brief_folder(tmp_path, seats=None, source=CLEAN_SOURCE):
     (folder / "a-church.brief.txt").write_text(PLAIN * 20, encoding="utf-8")
     (folder / "Source-Check.md").write_text(source, encoding="utf-8")
     (folder / "Claims-Check.md").write_text(CLEAN_SOURCE, encoding="utf-8")
+    (folder / "Story-Edit.md").write_text(CLEAN_EDIT, encoding="utf-8")
     (folder / "Research.md").write_text(RESEARCH, encoding="utf-8")
     (folder / "Evidence.md").write_text(EVIDENCE, encoding="utf-8")
     (folder / "seats").mkdir()
@@ -467,6 +469,7 @@ def plan_folder(tmp_path):
         (folder / "seats" / f"plan-{seat}.md").write_text(CLEAN_SEAT.format(seat=seat), encoding="utf-8")
     (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 100 + "\n\nPart 2: Dusk\n\n" + "word " * 100, encoding="utf-8")
     (folder / "Plan.md").write_text(PLAN, encoding="utf-8")
+    (folder / "Discovery.md").write_text("1. The church at dawn (R1).\n", encoding="utf-8")
     return tally, folder
 
 
@@ -826,3 +829,81 @@ def test_brief_folders_are_found_in_each_library_and_nowhere_else(tmp_path):
         (tmp_path / rel / "Record.json").write_text("{}", encoding="utf-8")
     found = [p.relative_to(tmp_path).as_posix() for p in brief.briefs_under(tmp_path, "Record.json")]
     assert found == ["Council-Briefs/rome-251", "Gap-Stories/abercius", "Tradition-Briefs/syriac", "Tradition-Briefs/syriac/stories/flood"]
+
+
+STRUCTURAL = CLEAN_EDIT.replace("structural: 0", "structural: 1")
+
+
+def rounds(folder):
+    return [(r["stage"], r["result"]) for r in json.loads((folder / "Record.json").read_text())["rounds"]]
+
+
+def test_the_plan_and_the_full_check_wait_for_discovery_and_the_story_editor(tmp_path, capsys):
+    tally, folder = plan_folder(tmp_path)
+    (folder / "Discovery.md").unlink()
+    (folder / "Story-Edit.md").unlink()
+    assert tally.main(["tally", str(folder), "plan"]) == 1
+    assert tally.main(["tally", str(folder), "brief"]) == 1
+    assert "Discovery.md is not written" in capsys.readouterr().out
+    assert rounds(folder) == []
+
+
+def test_a_plan_seat_that_would_not_stay_fails_the_plan(tmp_path):
+    tally, folder = plan_folder(tmp_path)
+    (folder / "seats" / "plan-seeker.md").write_text(CLEAN_SEAT.format(seat="seeker").replace("match: yes", "stay: no\nmatch: yes"), encoding="utf-8")
+    word, lines = tally.judge(folder, "plan")
+    assert word == "PLAN" and any("would not stay (bar 20)" in line for line in lines)
+
+
+def test_the_story_editors_own_sentence_finding_is_mended(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    (folder / "Story-Edit.md").write_text(CLEAN_EDIT.replace("findings: 0\nstops: 0\nbars:", "findings: 1\nstops: 0\nbars: 20"), encoding="utf-8")
+    assert tally.judge(folder, "brief")[0] == "MEND"
+
+
+def test_a_structural_finding_sends_the_brief_back_to_its_plan_once(tmp_path):
+    tally, folder = plan_folder(tmp_path)
+    assert tally.main(["tally", str(folder), "plan"]) == 0
+    (folder / "Story-Edit.md").write_text(STRUCTURAL, encoding="utf-8")
+    assert tally.main(["tally", str(folder), "brief"]) == 1
+    record = json.loads((folder / "Record.json").read_text())
+    assert rounds(folder)[-1] == ("brief", "REPLAN") and record["replans"] == 1
+    assert tally.main(["tally", str(folder), "plan"]) == 0
+    assert tally.main(["tally", str(folder), "brief"]) == 1
+    assert rounds(folder)[-1] == ("brief", "MARK")
+
+
+def test_a_replan_is_one_of_the_three_rounds(tmp_path, capsys):
+    tally, folder = plan_folder(tmp_path)
+    (folder / "Story-Edit.md").write_text(STRUCTURAL, encoding="utf-8")
+    tally.main(["tally", str(folder), "brief"])
+    (folder / "Story-Edit.md").write_text(CLEAN_EDIT, encoding="utf-8")
+    (folder / "Source-Check.md").write_text(FOUND_SOURCE, encoding="utf-8")
+    assert tally.main(["tally", str(folder), "brief"]) == 1
+    (folder / "Recheck.md").write_text(CLEAN_SOURCE, encoding="utf-8")
+    assert tally.main(["tally", str(folder), "recheck"]) == 0
+    (folder / "Outside-Review.md").write_text("Nothing would mislead a listener.\n", encoding="utf-8")
+    assert tally.main(["tally", str(folder), "outside"]) == 1
+    assert "three rounds of checking" in capsys.readouterr().out
+    assert tally.main(["tally", str(folder), "ruling", "outside"]) == 0
+    assert tally.main(["tally", str(folder), "outside"]) == 0
+    assert rounds(folder) == [("brief", "REPLAN"), ("brief", "MEND"), ("recheck", "PASS"), ("outside", "PASS")]
+
+
+def test_a_structural_point_at_the_outside_review_goes_to_mark_who_may_order_a_replan(tmp_path):
+    tally, folder = plan_folder(tmp_path)
+    tally.main(["tally", str(folder), "plan"])
+    (folder / "Source-Check.md").write_text(FOUND_SOURCE, encoding="utf-8")
+    tally.main(["tally", str(folder), "brief"])
+    (folder / "Recheck.md").write_text(CLEAN_SOURCE, encoding="utf-8")
+    tally.main(["tally", str(folder), "recheck"])
+    (folder / "Outside-Review.md").write_text("1. The middle is a tour of documents.\n", encoding="utf-8")
+    (folder / "Evidence.md").write_text(EVIDENCE + OUTSIDE, encoding="utf-8")
+    (folder / "Outside-Check.md").write_text(CLEAN_SOURCE.replace("sentences: 20", "sentences: 20\nstructural: 1"), encoding="utf-8")
+    assert tally.judge(folder, "outside")[0] == "REPLAN"
+    assert tally.main(["tally", str(folder), "outside"]) == 1
+    assert rounds(folder)[-1] == ("outside", "MARK")
+    assert tally.main(["tally", str(folder), "ruling", "replan"]) == 0
+    (folder / "Source-Check.md").write_text(CLEAN_SOURCE, encoding="utf-8")
+    assert tally.main(["tally", str(folder), "plan"]) == 0
+    assert tally.main(["tally", str(folder), "brief"]) == 0

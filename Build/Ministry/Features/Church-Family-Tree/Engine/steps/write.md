@@ -16,7 +16,7 @@
 
 ## Mend
 
-You mend once, after the full check.
+You mend once, after the full check: its sentence findings (`steps/story-edit.md`).
 
 1. Take every finding. Each cites a bar number.
 2. Change the fewest words that settle it, keeping the sentence's source and its craft (`Foundation.md`).
