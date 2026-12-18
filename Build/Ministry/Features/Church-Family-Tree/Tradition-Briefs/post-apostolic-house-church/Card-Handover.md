@@ -46,6 +46,12 @@ Mark's scope: the five structural changes of the second outside review, and its 
 - R111, the second half: Soter kept Rome's custom of giving and added to it. Cut for length; Rome's giving from the beginning stays in the brief.
 - In: R400 (Rome's letter on the apostles' deaths in its own generation) and R401 (Irenaeus: many the apostles had taught still living in Clement's time), for the opening's time; R58 (Polycarp's elders to visit the sick and care for widows, orphans and the poor); R20 (the Teaching's two ways), from the card's Teaching row; R402 and R403 (Irenaeus kept the feast on Sunday, and said the dispute was over the way of fasting as well as the day); R404 (the servants dragged to torture by evil men, after false charges).
 
+## Moved by the last check after the sixth mend (2026-12-18)
+
+One detail leaves the brief for the card; no row comes in.
+
+- R111, the gifts to "the brethren in the mines": Dionysius says the Romans' gifts from the beginning made provision for believers in the mines (`npnf201_eusebius-church-history-life-of-constantine.xml` 25101-25103). His words do not say why they were there, and heard aloud "believers in the mines" can be taken as believers who worked as miners, so the brief keeps only the gifts to many churches in every city. The card may give his words as he wrote them, without saying how they came to the mines.
+
 ## Told elsewhere
 
 Every piece the brief leaves out, with its one home. The brief does not point to these: the card does.
