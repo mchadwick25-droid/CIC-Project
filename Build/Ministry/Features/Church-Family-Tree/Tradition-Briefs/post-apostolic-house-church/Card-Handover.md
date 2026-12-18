@@ -16,6 +16,13 @@ Three sections are printed on the visitor's notes page exactly as written (`chec
 - Lucian of Samosata, a satirist hostile to them, says the Christians of Palestine first raised up the wanderer Peregrine and then put him out (R132, R153, R154).
 - Census leads the sources do not hold are listed at the end.
 
+## Sent to the card by the fourth mend (Mark, 2026-12-18)
+
+Mark's ruling: the brief keeps to the tradition and the people in it, and ends on their belief. These two pieces, which tell what later hands did with their writings, left the brief's ending for the card:
+
+- Smyrna's account of Polycarp's death was copied from hand to hand: Caius copied it from the copy of Irenaeus, a disciple of Polycarp; Socrates copied it at Corinth from Caius's copy; and Pionius wrote it again from the earlier copy (R164).
+- In 367 Athanasius, bishop of Alexandria, named the Teaching and the Shepherd among the books the Fathers set to be read by newcomers to the faith (R125).
+
 ## Told elsewhere
 
 Every piece the brief leaves out, with its one home. The brief does not point to these: the card does.
@@ -38,7 +45,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Caecilius's charges, citing Fronto, and Octavius's answer | R137, R138, R139, R140 | latin-apologists | yes |
 | Teaching on Christ: Ignatius against those who denied he truly suffered; the old sermon on Christ as God | R48, R102 | the teaching segment | yes |
 | Rome's martyrs of the apostles' time, women among them | R7 | an apostolic-era entry (Waiting-List.md) | no: waiting list |
-| Every other row of the research: Corinth's good past, the closing prayer of Rome's letter and its prayer for rulers, the messengers who carried it, the Teaching's Two Ways, baptism, fasting and travelling teachers, the old sermon, Diognetus on their sufferings, Dionysius's other letters, Hegesippus at Corinth, Lucian, the peace under Commodus, Apollonius and the households that turned at Rome, and the later lists and copies | R3, R4, R5, R14, R15, R16, R19, R20, R22, R23, R25, R26, R27, R29, R30, R31, R32, R35, R103, R104, R105, R107, R110, R112, R113, R132, R134, R145, R146, R153, R154, R155, R156, R157, R158, R175, R176, R187, R190, R191 | the card | yes |
+| Every other row of the research: Corinth's good past, the closing prayer of Rome's letter and its prayer for rulers, the messengers who carried it, the Teaching's Two Ways, baptism, fasting and travelling teachers, the old sermon, Diognetus on their sufferings, Dionysius's other letters, Hegesippus at Corinth, Lucian, the peace under Commodus, Apollonius and the households that turned at Rome, and the later lists and copies, among them the copyists of Smyrna's account and Athanasius's list of 367 | R3, R4, R5, R14, R15, R16, R19, R20, R22, R23, R25, R26, R27, R29, R30, R31, R32, R35, R103, R104, R105, R107, R110, R112, R113, R125, R132, R134, R145, R146, R153, R154, R155, R156, R157, R158, R164, R175, R176, R187, R190, R191 | the card | yes |
 
 ## Sources this brief stands on
 
@@ -48,7 +55,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S2: The Teaching of the Twelve Apostles (the Didache), English by Hall and Napier | Writer, place and date unknown. Known from one manuscript found in 1873 | own: an unnamed community's handbook | confession and peace before the thanksgiving, prayer for enemies, masters and slaves, the overseers and helpers, the prayer over the bread (R21, R24, R28, R33, R34) | `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 12695-13170 |
 | S3: Ignatius, bishop of Antioch: the seven letters, shorter Greek form (the left-hand text where ANF prints two forms) | Written on the road from Syria to Rome as a prisoner, from Smyrna and Troas; the letters give no year | own: a bishop writing to churches | Ignatius in chains, the Lord's day, nothing without the overseer, the plea to heed the overseer and elders (R42, R43, R46, R50, R160) | `anf01_apostolic-fathers-justin-irenaeus.xml` 4658-8902 |
 | S4: Polycarp and the elders with him, letter to the church at Philippi | Smyrna, to Philippi; written soon after Ignatius passed through, before Polycarp knew how he died | own: Polycarp and the elders of Smyrna | Polycarp writing with his elders to the church living as a stranger at Philippi (R56) | `anf01_apostolic-fathers-justin-irenaeus.xml` 3219-3650 |
-| S5: The letter of the church of Smyrna to the church at Philomelium (the Martyrdom of Polycarp), English; Greek in Gebhardt's edition | Smyrna; written within the year after Polycarp's death, by his own church, who say they saw it | own: the church of Smyrna, Evarestus writing | Polycarp's death, his bones taken up, and the account copied from hand to hand (R70, R74, R164) | `anf01_apostolic-fathers-justin-irenaeus.xml` 3740-4352; `acta-martyrum-selecta_gebhardt1902.txt` 540-1000 |
+| S5: The letter of the church of Smyrna to the church at Philomelium (the Martyrdom of Polycarp), English; Greek in Gebhardt's edition | Smyrna; written within the year after Polycarp's death, by his own church, who say they saw it | own: the church of Smyrna, Evarestus writing | Polycarp's death and his bones taken up (R70, R74) | `anf01_apostolic-fathers-justin-irenaeus.xml` 3740-4352; `acta-martyrum-selecta_gebhardt1902.txt` 540-1000 |
 | S6: Hermas, The Shepherd, English by Crombie | Rome; Hermas names Rome and Clement; no year in the book | own: a Roman Christian writing down his visions | the call to visit widows and orphans, and the helpers who robbed them (R82, R168) | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 640-5420 |
 | S7: Justin, First Apology, English by Dods and Reith; Greek ed. Rauschen | Rome, addressed to the emperor Antoninus Pius and his sons; Justin says Christ was born 150 years before | own: a Christian teacher at Rome, for those of every nation who are hated | how newcomers joined at Rome, the washing called enlightenment, the thanksgiving, the giving, the two reasons for Sunday, the taxes paid (R89, R91, R92, R95, R96) | `anf01_apostolic-fathers-justin-irenaeus.xml` 13949-16722; `justin-martyr_first-apology-grc_rauschen1911.txt` 60-1800 |
 | S8: Justin, Second Apology, English; Greek ed. Rauschen | Rome, after the trials under the prefect Urbicus that it tells of | own: the same teacher | the woman, her husband and Ptolemaeus; household servants tortured (R97, R98, R174) | `anf01_apostolic-fathers-justin-irenaeus.xml` 16723-17303; `justin-martyr_second-apology-grc_rauschen1911.txt` 90-700 |
@@ -60,7 +67,6 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S18: The letter of the servants of Christ at Vienne and Lyons to the brothers in Asia and Phrygia, in the words Eusebius keeps | Gaul; Eusebius sets the persecution in the seventeenth year of the emperor he calls Antoninus Verus | own: the churches of Vienne and Lyons | Blandina's confession at Lyon (R129) | `npnf201_eusebius-church-history-life-of-constantine.xml` 26860-27660 |
 | S19: Pliny, governor of Bithynia, letter to the emperor Trajan, and Trajan's reply (Letters 10.96-97), Latin in Mirbt; English in a note to Eusebius | Bithynia in Asia Minor, under Trajan | outsider: a hostile Roman governor | many accused in Bithynia, and two slave women questioned under torture (R39, R40) | `mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt` 2765-2822; `npnf201_eusebius-church-history-life-of-constantine.xml` 19455-19535 |
 | S21: Eusebius of Caesarea, Church History, English by McGiffert | Caesarea in Palestine, early fourth century | later writer: he quotes the second-century letters he had in hand | Victor's start, the Easter fast and Victor (R121, R122, R126) | `npnf201_eusebius-church-history-life-of-constantine.xml` |
-| S23: Athanasius, bishop of Alexandria, Festal Letter 39 | Alexandria, the Easter letter of 367 | later writer | the Teaching and the Shepherd set for newcomers at Alexandria in 367 (R125) | `npnf204_athanasius-select-works-letters.xml` 68714-68830 |
 | S30: The Acts of the Scillitan Martyrs, Latin, ed. Robinson (with a Greek version and later Latin forms) | Carthage, dated by the consuls Praesens (for the second time) and Claudianus; writer unknown, in the form of the court record | own: an unnamed Christian record of the trial | Vestia's answer at Carthage (R149, R150) | `perpetua-scillitan-martyrs-lat-grc_robinson1891.txt` 7370-7665 |
 
 ## Qualifications and disputes the brief left out
@@ -96,7 +102,6 @@ One plain sentence or two for each, as a list.
 | long after the quarrel at Corinth, while Soter led Rome's church | Irenaeus counts Clement third and Soter eleventh after the apostles | Irenaeus's count of Rome's leaders; no year | R114, R17, R111 |
 | in the years when Urbicus governed the city as its prefect | Justin's Second Apology | no year | R97, R98 |
 | before Rusticus, another prefect of the city | the trial record | no year | R99-R101 |
-| in 367 | Athanasius's 39th Festal Letter | fixed | R125 |
 
 ## Census leads the sources do not hold
 
