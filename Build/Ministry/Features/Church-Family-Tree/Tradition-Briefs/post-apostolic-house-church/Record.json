@@ -51,7 +51,8 @@
     "listen-outside": 198854,
     "hearing-mend": 292684,
     "card": 348431,
-    "card-check": 340437
+    "card-check": 340437,
+    "seats-one-file": 937978
   },
   "reported": {
     "author": 349407,
@@ -80,7 +81,8 @@
     "listen-outside": 198854,
     "hearing-mend": 292684,
     "card": 348431,
-    "card-check": 340437
+    "card-check": 340437,
+    "seats-one-file": 937978
   },
   "settled": [
     "outside",
