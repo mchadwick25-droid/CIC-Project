@@ -1,14 +1,17 @@
 """Blind reading for the Ergo readability retest: yesterday's Ergo answers (arm ergo) and today's ergo_fix answers,
 read together by the same readers, with seeded copies, one evidence pack per question, two questions per batch.
 The catch gate and third reader use score.py (gate, adj); this script exports and tabulates.
-usage: ergo_fix_read.py export <work> <seed> <seeds.json> | tables <work>"""
+usage: ergo_fix_read.py export <work> <seed> <seeds.json> [baseline,arm] | tables <work> [baseline,arm]
+The two arms default to ergo,ergo_fix. An arm found in <work>/turns.jsonl is read from there; plain ergo otherwise
+comes from the first trial's Reads/turns_all.jsonl."""
 import hashlib, json, random, re, statistics as st, sys
 from pathlib import Path
 REPO = Path(__file__).resolve().parents[5]
 sys.path.insert(0, str(REPO))
 HERE = Path(__file__).resolve().parent
 NAMES = {"alx": "Theon", "syr": "Mar Yausep"}
-ARMS = ("ergo", "ergo_fix")
+ARMS = tuple(sys.argv[-1].split(",")) if sys.argv[-1].count(",") == 1 else ("ergo", "ergo_fix")
+BASE, TEST = ARMS
 GIVEAWAY = re.compile(r"\b(Claude|Anthropic|DeepSeek|Deep Seek|Amazon|Ergo|Nova|OpenAI|ChatGPT|GPT-?\d*|Sonnet|Bedrock)\b", re.I)
 MEAS = ["source_accuracy", "contextual_integrity", "interpretive_fidelity", "answers_the_question", "fidelity_to_the_world",
         "natural_and_engaging", "honest_uncertainty", "world_embodiment", "conversational_quality", "general_user_accessibility",
@@ -18,12 +21,11 @@ RIGOR = ["source_accuracy", "contextual_integrity", "interpretive_fidelity", "ho
 
 def rows_for(work: Path) -> dict:
     rows = {}
-    for r in map(json.loads, (HERE.parent / "Reads" / "turns_all.jsonl").read_text().splitlines()):
-        if r["arm"] == "ergo":
-            rows[(r["id"], "ergo")] = r
-    for r in map(json.loads, (work / "turns.jsonl").read_text().splitlines()):
-        if r["arm"] == "ergo_fix":
-            rows[(r["id"], "ergo_fix")] = r
+    here = [r for r in map(json.loads, (work / "turns.jsonl").read_text().splitlines()) if r["arm"] in ARMS]
+    if BASE not in {r["arm"] for r in here}:
+        here += [r for r in map(json.loads, (HERE.parent / "Reads" / "turns_all.jsonl").read_text().splitlines()) if r["arm"] == BASE]
+    for r in here:
+        rows[(r["id"], r["arm"])] = r
     return rows
 
 
@@ -45,7 +47,7 @@ def export(work: Path, seed: int, seeds_path: Path):
     from engine.m3.v7_read import _record_view, lexicon_flags, REPLY_SCHEMA, DIMENSIONS
 
     rows = rows_for(work)
-    qids = sorted({q for q, a in rows if a == "ergo_fix"})
+    qids = sorted({q for q, a in rows if a == TEST})
     questions = {}
     for q in json.loads((REPO / "Build/Ministry/Features/Rigor-Comparison/questions.json").read_text())["questions"]:
         questions[q["id"]] = read_probe(q["probe_id"])["text"] if q.get("sealed") else q["text"]
@@ -130,25 +132,27 @@ def tables(work: Path):
         return score.val(f, m)
 
     out = {"per_arm": {a: {m: {"mean": round(st.mean(v := [val(F[f"{q}|{a}"], m) for q in qids]), 3), "ci95": score.boot(v), "total": round(sum(v), 2)} for m in ms} for a in ARMS},
-           "paired": {m: {"mean_diff": round(st.mean(d := [val(F[f"{q}|ergo_fix"], m) - val(F[f"{q}|ergo"], m) for q in qids]), 3), "ci95": score.boot(d)} for m in ms}}
+           "paired": {m: {"mean_diff": round(st.mean(d := [val(F[f"{q}|{TEST}"], m) - val(F[f"{q}|{BASE}"], m) for q in qids]), 3), "ci95": score.boot(d)} for m in ms}}
     grades = {}
     for a in ARMS:
         texts = [rows[(q, a)]["text"] for q in qids if rows[(q, a)].get("voice_event_kind") == "voice"]
         s = [x for x in map(score_turn, texts) if x.scored]
         grades[a] = {"graded": len(s), "fk_median": round(st.median(x.fk for x in s), 2), "fre_median": round(st.median(x.fre for x in s), 1),
                      "pass": sum(x.passed for x in s), "words_median": st.median(x.words for x in s)}
-    fix = [rows[(q, "ergo_fix")] for q in qids]
+    fix = [rows[(q, TEST)] for q in qids]
     first = [c["grade"] for r in fix for c in r["calls"] if c.get("draft") == 1 and c.get("grade", {}).get("scored")]
-    grades["ergo_fix_first_drafts"] = {"graded": len(first), "fk_median": round(st.median(g["fk"] for g in first), 2),
+    grades[f"{TEST}_first_drafts"] = {"graded": len(first), "fk_median": round(st.median(g["fk"] for g in first), 2),
                                        "fre_median": round(st.median(g["fre"] for g in first), 1), "pass": sum(g["passed"] for g in first)}
     grades["redrafted"] = sum(1 for r in fix for c in r["calls"] if c.get("draft") == 2)
     out["grades"] = grades
-    out["cost"] = {"ergo_fix_voice_per_answer": round(st.mean(r["voice_dollars"] for r in fix), 4),
-                   "ergo_fix_voice_total": round(sum(r["voice_dollars"] for r in fix), 4),
-                   "ergo_fix_gate_total": round(sum(r["gate_dollars"] for r in fix), 4),
-                   "ergo_voice_per_answer": round(st.mean(rows[(q, "ergo")]["voice_dollars"] for q in qids), 4)}
-    (work / "ergo_fix_tables.json").write_text(json.dumps(out, indent=1))
-    (work / "ergo_fix_per_item.json").write_text(json.dumps(F, indent=1))
+    base = [rows[(q, BASE)] for q in qids]
+    out["cost"] = {f"{TEST}_voice_per_answer": round(st.mean(r["voice_dollars"] for r in fix), 4),
+                   f"{TEST}_voice_total": round(sum(r["voice_dollars"] for r in fix), 4),
+                   f"{BASE}_voice_per_answer": round(st.mean(r["voice_dollars"] for r in base), 4),
+                   f"{BASE}_voice_total": round(sum(r["voice_dollars"] for r in base), 4),
+                   "gate_total": round(sum(r.get("gate_dollars") or 0 for r in fix + base), 4)}
+    (work / f"{TEST}_tables.json").write_text(json.dumps(out, indent=1))
+    (work / f"{TEST}_per_item.json").write_text(json.dumps(F, indent=1))
     print(json.dumps({"grades": grades, "cost": out["cost"], "per_arm": {a: {m: out["per_arm"][a][m]["mean"] for m in ms} for a in ARMS},
                       "paired": {m: (out["paired"][m]["mean_diff"], out["paired"][m]["ci95"]) for m in ms}}, indent=1))
 

@@ -90,3 +90,15 @@ def test_an_empty_redraft_keeps_the_first_draft():
 def test_an_empty_first_draft_is_not_redrafted():
     client, log, text, final = run([""])
     assert text == "" and len(client.calls) == 1
+
+
+def test_the_note_only_arm_sends_the_true_limits_note_and_never_redrafts():
+    client, log = FakeClient([HARD]), []
+    kwargs = {"model": "ergo", "max_tokens": 8192, "messages": [{"role": "user", "content": "q"}],
+              "system": [{"type": "text", "text": "shape", "cache_control": {"type": "ephemeral"}}]}
+    with ergo_fix.RedraftStream(client, kwargs, log, lambda m, u: 0.01, note_text=ergo_fix.ERGO_NOTE_TRUE_LIMITS, redraft=False) as stream:
+        text = "".join(stream.text_stream)
+    assert text == HARD and len(client.calls) == 1
+    assert client.calls[0]["system"][-1]["text"] == ergo_fix.ERGO_NOTE_TRUE_LIMITS
+    assert "A limit you state must be true" in ergo_fix.ERGO_NOTE_TRUE_LIMITS
+    assert [e["draft"] for e in log] == [1] and not log[0]["grade"]["passed"]

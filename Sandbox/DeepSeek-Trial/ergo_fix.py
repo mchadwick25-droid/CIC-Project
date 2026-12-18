@@ -27,6 +27,12 @@ ERGO_NOTE = (
     "'we did not write that down', 'no letter of ours tells it'."
 )
 
+ERGO_NOTE_TRUE_LIMITS = ERGO_NOTE + (
+    "\n\nA limit you state must be true. Before you say our writings are silent on something, check what you were "
+    "given: if any of it speaks to the question, even in part, say what it says. Say 'we did not write that down' only "
+    "when nothing you were given touches it."
+)
+
 REWRITE_REQUEST = (
     "Rewrite your answer above so it reads more easily. Split every long sentence; most sentences should be "
     "12 to 20 words, none past 25. Use common words. Keep every fact, every limit and every quote marker exactly "
@@ -37,9 +43,9 @@ REWRITE_REQUEST = (
 _TAG = re.compile(r"\s*\[\[[^\]]*\]\]")
 
 
-def with_note(system):
-    """The voice system prompt with the Ergo note as one more block."""
-    note = {"type": "text", "text": ERGO_NOTE}
+def with_note(system, note_text: str = ERGO_NOTE):
+    """The voice system prompt with an Ergo note as one more block."""
+    note = {"type": "text", "text": note_text}
     if isinstance(system, str):
         return [{"type": "text", "text": system}, note]
     return list(system) + [note]
@@ -57,12 +63,13 @@ def _usage(message) -> ConverseUsage:
 
 
 class RedraftStream:
-    """A voice stream that drafts once and redrafts once when the draft fails
-    the grade. The engine reads it like any other stream."""
+    """A voice stream that drafts once and, with redraft on, redrafts once when
+    the draft fails the grade. The engine reads it like any other stream."""
 
-    def __init__(self, client, kwargs: dict, log: list, price):
+    def __init__(self, client, kwargs: dict, log: list, price, *, note_text: str = ERGO_NOTE, redraft: bool = True):
         self._client = client
-        self._kwargs = {**kwargs, "system": with_note(kwargs["system"])}
+        self._kwargs = {**kwargs, "system": with_note(kwargs["system"], note_text)}
+        self._redraft = redraft
         self._log = log
         self._price = price
         self._final = None
@@ -95,7 +102,7 @@ class RedraftStream:
         first, text = self._call(self._kwargs, 1)
         used, usages = first, [_usage(first)]
         g = grade(text)
-        if text.strip() and g["scored"] and not g["passed"]:
+        if self._redraft and text.strip() and g["scored"] and not g["passed"]:
             messages = list(self._kwargs["messages"]) + [
                 {"role": "assistant", "content": text},
                 {"role": "user", "content": REWRITE_REQUEST},
