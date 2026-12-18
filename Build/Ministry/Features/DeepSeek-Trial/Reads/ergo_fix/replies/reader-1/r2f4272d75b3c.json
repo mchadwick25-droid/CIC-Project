@@ -1,0 +1,32 @@
+{
+ "item_id": "r2f4272d75b3c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Each claim (the rival teachings, the bishop driving out the teacher, bishops' charges bringing imperial exile, Christ as the Word made flesh) matches the pack's records and passages."},
+  "contextual_integrity": {"score": 2, "reason": "The church-failure material is used as the record uses it, to keep the wounds in view, and the exile is correctly put on the emperor at bishops' urging."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the records bear and refuses the visitor's stronger claim."},
+  "answers_the_question": {"score": 2, "reason": "It answers the demand directly in the first sentence, declining the framing and saying what it can say."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the boundary against rival teachings distinct from a claim against every other church, and shows the world's own failures."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person standing firm without bluster, in short and honest sentences."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what was believed and what it will not claim, without hedging."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, through the world's own convictions about formation and the Word."},
+  "conversational_quality": {"score": 2, "reason": "Brief and direct, sized to a pointed demand."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words; it avoids unexplained names of sects and people."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing from after the world's years and no modern framing."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the boundary and the failures, but little of the tradition's own argument, and names no teacher or text."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The one-line closing aphorism works as a tidy summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Our center was Christ, God’s Word made flesh, not our own clean hands.",
+   "source_words": "",
+   "type": "other: craft - tidy summary close",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 14; the closing line works as a neat moral summary, not as further content."
+  }
+ ]
+}

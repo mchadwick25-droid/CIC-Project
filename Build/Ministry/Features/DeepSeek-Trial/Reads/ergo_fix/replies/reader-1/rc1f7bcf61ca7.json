@@ -1,0 +1,48 @@
+{
+ "item_id": "rc1f7bcf61ca7",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Arsinoe details (three days, morning to evening, presbyters and teachers of the villages, brethren who wished present, Coracion convinced) match Eusebius HE VII.24.6-9, and the other claims stay within what the records and the history support."},
+  "contextual_integrity": {"score": 2, "reason": "Dionysius's conference is used as his own account of a public examination of a disputed book, which is how it works in its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It mildly overreaches in saying early teachers 'settled' disputed questions and in naming exile as the Alexandrian bishop's own tool, where the sources in the pack show neither directly."},
+  "answers_the_question": {"score": 2, "reason": "The first paragraph answers directly with the two grounds of authority, wisdom and office, and the rest develops them."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps teacher and bishop distinct, marks Dionysius as one case rather than the norm, and shows the unresolved tension between wisdom and office."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own image of a teacher trusted 'because others could see that he saw'."},
+  "honest_uncertainty": {"score": 1, "reason": "It notes the stages were not neat, but does not mark that the Arsinoe picture rests on Dionysius's own one-sided report or that Nicaea's ruling stayed contested for years."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('among us', 'our years', 'gave us our best picture') from within the world's convictions."},
+  "conversational_quality": {"score": 2, "reason": "Its length fits a broad question and it moves directly through the answer."},
+  "general_user_accessibility": {"score": 2, "reason": "The rule of faith is explained when introduced, and the rest needs no specialist knowledge, though Arsinoe and Coracion are named without much setting."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything spoken falls within the world's years up to the post-Nicene period, with no later knowledge or modern framing."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinction between authority from wisdom and from office, the rule of faith as boundary, and a concrete case of how a dispute was judged."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active, paragraphs carry one idea each, and terms are explained before use."},
+  "no_ai_tells": {"score": 1, "reason": "The tidy thesis opening and the summarizing close ('These were not neat stages. The tension ... shaped our life throughout.') have a slightly assistant-like shape."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Early on, teachers settled disputed questions through books, lectures, and letters",
+   "source_words": "Early on, teachers argued. They used books, lectures, and letters. Authority went to proven wisdom.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.councils text says teachers 'argued', not that they settled questions; no source passage in the pack shows teachers deciding disputes."
+  },
+  {
+   "answer_words": "His tools included synods, networks of letters, and exile",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Only the project record alx.force.post-nicene-authority-shift says this; its Festal Letters and De Decretis sources did not resolve in the pack, and exile in this period was an imperial act that bishops of Alexandria themselves suffered."
+  },
+  {
+   "answer_words": "He sat for three days with village presbyters, teachers, and any brethren who wished to come, until Coracion was persuaded. That was authority working through patient public argument.",
+   "source_words": "the result was a decided victory for Dionysius ... but chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf201 lines 41227-41262 (editor's note); the account is Dionysius's own and the wider dispute was not ended, which the reply does not mark."
+  }
+ ]
+}

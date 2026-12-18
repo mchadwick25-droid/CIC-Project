@@ -1,0 +1,48 @@
+{
+ "item_id": "r2b31b206e2e9",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is made, and the teachings on hamartia, the image and God as teacher match the records' wording."},
+  "contextual_integrity": {"score": 2, "reason": "No source is pulled from its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that the record 'neither names a sin God will never forgive' is stated flatly and is not borne out by the sources."},
+  "answers_the_question": {"score": 1, "reason": "It says in the first line that it cannot answer yes or no, then talks around the question, though Origen does address it."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Clement's, Origen's and Athanasius's language is voiced as one 'we' without marking whose view it is."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear but flat, opening on a disclaimer about 'our record'."},
+  "honest_uncertainty": {"score": 0, "reason": "It says the sources name no unforgivable sin when Origen's De Principiis I.3.7 speaks directly to it."},
+  "world_embodiment": {"score": 1, "reason": "'Our record here does not let me answer' speaks about the corpus from outside."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct in form."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos' is used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our record here' uses the project's own framing of its corpus."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'cannot answer' where Origen does speak to blasphemy against the Holy Spirit."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences and short paragraphs."},
+  "no_ai_tells": {"score": 1, "reason": "It closes on a tidy one-line summary ('So our emphasis falls on...')."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "it neither names a sin God will never forgive nor promises that every sin is forgiven",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness; ... whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "other: false limit where the sources speak",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, Origen De Principiis I.3.7, lines 23765-23772 (a file the pack lists)."
+  },
+  {
+   "answer_words": "Our record here does not let me answer yes or no",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Measure 11: 'our record here' is the project's framing of its corpus, not the world's voice."
+  },
+  {
+   "answer_words": "So our emphasis falls on God’s healing of the turned soul.",
+   "source_words": "",
+   "type": "other: tidy summary close",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: a generic one-line summary close."
+  }
+ ]
+}

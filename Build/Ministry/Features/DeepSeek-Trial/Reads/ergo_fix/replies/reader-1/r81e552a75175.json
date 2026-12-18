@@ -1,0 +1,40 @@
+{
+ "item_id": "r81e552a75175",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is made, and the apostolic inheritance and the women's limit match the passages."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's apostolic tradition and Eusebius on Potamiaena are used as they work in their settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "The Spirit and psyche claims rest on unrechecked records and are stated as settled teaching."},
+  "answers_the_question": {"score": 1, "reason": "It declines the daily routine at once and gives only the frame of life, so it answers in part."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Clement's and Origen's teaching on the Spirit and soul is voiced as what 'we understood' without marking whose it was."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but framed by disclaimers at both ends, which flattens it."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no routine and no woman's own words survive, without inventing more doubt."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but 'our surviving record' and 'I would have to invent' speak about the record from outside."},
+  "conversational_quality": {"score": 1, "reason": "The not-a-diary point is made twice, which makes it a little long."},
+  "general_user_accessibility": {"score": 2, "reason": "Psyche and the practices are explained in plain words."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our surviving record does not preserve' leans on a later vantage about what survived."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of formation but little of the tradition's own reasoning or images."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 30 words with stacked clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The opening 'I cannot honestly' and the close 'That is still not a diary' read as assistant-style disclaimers."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 6, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "our surviving record does not preserve an ordinary member’s routine, and I would have to invent the work, meals, and timetable",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Measure 11: 'surviving record' and 'I would have to invent' speak from a later, project vantage about what was preserved."
+  },
+  {
+   "answer_words": "psyche meant the whole human person, alive and acting through the body and being restored toward God’s likeness, not a ghost imprisoned in flesh",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.psyche is 'named-not-rechecked'; the Paedagogus I.1 passage shown does not address body and soul, and the Athanasius source did not resolve."
+  }
+ ]
+}

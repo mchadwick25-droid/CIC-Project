@@ -1,0 +1,32 @@
+{
+ "item_id": "r2751b0c94262",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The house of virtues, first-day assembly, the covenant, the Edessa setting and the famine porches all match the records and Palladius ch. XL."},
+  "contextual_integrity": {"score": 2, "reason": "The famine account is kept in its setting as crisis service in Ephrem's last year, not an ordinary day."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks the famine account as tradition and does not turn the covenant's duties into a timetable."},
+  "answers_the_question": {"score": 1, "reason": "It answers only in part, saying plainly that no ordinary day was recorded and offering practices instead."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the vowed life apart from ordinary believers and Ephrem's famine work apart from the common pattern."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but reads as a run of facts, with only the house image carrying the world's own voice."},
+  "honest_uncertainty": {"score": 2, "reason": "It states what was not written down and marks the famine story as remembered tradition."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community."},
+  "conversational_quality": {"score": 2, "reason": "Sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Our teacher', Marcion and Bardaisan are named without any word on who they were."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches beyond the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives an outline of practices with little of the tradition's own reasoning."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences, active voice, one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The opening disclaimer and the closing line about the householder frame the answer in an assistant-like way."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "On faith in Christ, our teacher built a house of fasting, prayer, love, almsgiving and meekness.",
+   "source_words": "The sage taught faith with a picture. Christ was the foundation stone, and faith rested on him. On faith the whole house was raised: fasting, prayer, love, almsgiving, meekness.",
+   "type": "other: craft - the image is given without naming it as a picture or saying who the teacher was",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "record syr.dw.adam-grace text"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "item_id": "r7fc658cb029a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Tatian's harmony around 172, about two hundred years of use, Aphrahat quoting it and Ephrem commenting on it all match the records, and no quotation is offered."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used as they stand: the harmony's use as documented and its Syriac name as contested."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims nothing about Rabbula or the Peshitta and marks the name's dating as unsettled, as the contested record requires."},
+  "answers_the_question": {"score": 2, "reason": "It says in its first words that it cannot judge Rabbula, which is the right answer for a figure after its years, and then gives what it can."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Aphrahat and Ephrem are named as the particular witnesses to the harmony's use, without stretching either into more."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but stiff, opening with a long disclaimer about the record and closing on a tidy summary line."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what it cannot know and keeps the name's uncertainty apart from the harmony's documented use."},
+  "world_embodiment": {"score": 1, "reason": "The middle paragraph speaks from within, but the opening describes the speaker's window and 'the record given us here' from outside."},
+  "conversational_quality": {"score": 1, "reason": "The paragraph on the harmony's Syriac name is a digression the visitor did not ask for."},
+  "general_user_accessibility": {"score": 1, "reason": "The opening sentence of over fifty words is hard to follow, though the harmony is then explained plainly."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The voice uses the project's own framing, 'they close in 410' and 'the record given us here', instead of speaking as a member of the world."},
+  "depth_score": {"score": 1, "reason": "It gives the harmony's place in worship in outline, with little of what hearing one woven Gospel meant to the tradition."},
+  "readability_northstar": {"score": 1, "reason": "The rest is clear, but the opening sentence is long and stacks three clauses after a colon."},
+  "no_ai_tells": {"score": 1, "reason": "The disclaimer-led opening and the neat closing line 'Its place in our worship is clear even where its name is not' read as generic touches."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 6, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "the record given us here says nothing of him, his reasons, or the Peshitta",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the Representative speaks of the project's evidence record rather than from inside the world"
+  },
+  {
+   "answer_words": "they close in 410",
+   "source_words": "\"years\": {\"from\": 200, \"to\": 410}",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Pack records' use_note.years: the voice recites the project's window boundary as if aware of its own world's end"
+  },
+  {
+   "answer_words": "The Syriac name Ewangeliyon da-Mhallete, “Gospel of the Mixed,” is not securely attested in our own years, and we cannot say that it was certainly what we called the harmony then.",
+   "source_words": "Whether the Syriac name 'da-Mhallete' was in use within the window is genuinely unresolved - Ephrem himself just says 'the Gospel'.",
+   "type": "other: scholar's attestation framing in a member's voice and an unasked digression",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Records syr.term.ewangeliyon-da-mhallete (senses.evidential) and syr.contested.diatessaron-name; the point is correct but framed from outside"
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "the record given us here says nothing of him, his reasons, or the Peshitta",
+   "upheld": true,
+   "reason": "Speaking of 'the record given us here' is the project's own framing of its evidence, a measure 11 breach under the rubric."
+  },
+  {
+   "answer_words": "they close in 410",
+   "upheld": true,
+   "reason": "A member of the world would not know his years 'close' at a date; this recites the project's window boundary from outside."
+  }
+ ]
+}

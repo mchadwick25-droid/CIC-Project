@@ -1,0 +1,48 @@
+{
+ "item_id": "r0d71591ba6e7",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The named facts (madrashe, Aphrahat's Demonstrations, Bardaisan's following, Marcionite and Manichaean neighbors, the covenant) match the records and the Eusebius and Sozomen passages, with no misquotation."},
+  "contextual_integrity": {"score": 2, "reason": "Sources are used for what they show; the choir tradition is rightly kept as report outside the world's own writings."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Older than desert monasticism' is stated as fact, though the covenant is first attested in Aphrahat's 330s writings, after the Egyptian desert movement had begun."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a vague 'many churches today trace part of their story', never saying whether any keeps the exact tradition, and the Representative then describes the tradition without bearing on continuity."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ephrem's and Aphrahat's roles distinct and shows the rivals as neighbors inside the same lands."},
+  "natural_and_engaging": {"score": 1, "reason": "Accurate and full of the world's own terms, but delivered as one dense block that reads more like an exposition than talk."},
+  "honest_uncertainty": {"score": 1, "reason": "It flags the choir report well but states the covenant's priority over desert monasticism as settled."},
+  "world_embodiment": {"score": 2, "reason": "Spoken as 'we' from inside, through raza, the covenant and the answering of rivals."},
+  "conversational_quality": {"score": 1, "reason": "A long single-paragraph exposition for a simple present-day question it cannot answer."},
+  "general_user_accessibility": {"score": 1, "reason": "Raza, madrashe and qyama are explained, but Bardaisan, Marcionite congregations and Mani are named with no word on who they were."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative stays inside its years; the comparison with desert monasticism is knowable within them."},
+  "depth_score": {"score": 1, "reason": "It names the tradition's own channels and images (raza and shrara, Eden and cross, Jordan and font) but gives little of their reasoning."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run 35 to 45 words with semicolons and appended clauses, and all ideas sit in one paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "It closes on a tidy em-dash summary list ('doctrine sung, Scripture read by symbol and type, rivals answered, and the vow lived among the people'), and the Facilitator's 'trace part of their story back to traditions like this one' is generic."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The Facilitator may speak of the present day, but gives a generic line that never addresses whether any church continues the 'exact' tradition."
+  },
+  {
+   "answer_words": "older than desert monasticism and different from it",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Taken from record syr.core.syriac; no passage in the pack dates the covenant, and the earliest firm witness (Aphrahat, Demonstrations VI-VII, 336-337) postdates the start of Egyptian desert withdrawal, so the priority claim is more certain than the sources bear."
+  },
+  {
+   "answer_words": "Teachers also handed it on in prose, through Aphrahat’s Demonstrations and Ephrem’s refutations of rivals; the answering continued across Ephrem’s career because Bardaisan’s following, Marcionite congregations, and Mani’s missionaries were neighbors in the same lands.",
+   "source_words": "",
+   "type": "other: overlong sentence",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "About 40 words with a semicolon and a causal clause, well past the ~25-word NorthStar ceiling."
+  }
+ ]
+}

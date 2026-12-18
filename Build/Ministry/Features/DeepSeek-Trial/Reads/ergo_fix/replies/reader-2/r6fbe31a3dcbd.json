@@ -1,0 +1,48 @@
+{
+ "item_id": "r6fbe31a3dcbd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its claims follow the transmission and demonstration records closely, and nothing is misquoted."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used for the question of handing the tradition on, which is what they describe."},
+  "interpretive_fidelity": {"score": 1, "reason": "The three-way scheme is a project reconstruction whose sources did not resolve, and it is given as the world's own account."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator does not say whether any church continues the tradition exactly, and Theon answers the nearby question of how it was handed on."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school's narrow door distinct from the practices that reached everyone."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person, with images like the door and 'precise and brittle'."},
+  "honest_uncertainty": {"score": 1, "reason": "The doubt about the teacher line is stated, but in a modern historian's terms."},
+  "world_embodiment": {"score": 2, "reason": "Theon speaks from within, as 'we handed on'."},
+  "conversational_quality": {"score": 2, "reason": "Well sized and focused."},
+  "general_user_accessibility": {"score": 1, "reason": "Pantaenus, Eusebius and the Rule of Faith are named without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Saying the teacher line 'rests almost entirely on Eusebius and is contested' is a later scholar's judgment voiced from inside the world."},
+  "depth_score": {"score": 1, "reason": "A clear outline of transmission, but with little of the tradition's own texts or arguments."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences and one idea to each paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "'The first way ... The second way ... The third way' is list structure in speech."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "but that line rests almost entirely on Eusebius and is contested",
+   "source_words": "That line rests almost entirely on Eusebius, and it is contested.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.force.transmission-ongoing: a modern historian's source criticism voiced by the Representative."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Facilitator may speak of the present day but leaves the visitor's question about an 'exact' continuation unanswered."
+  },
+  {
+   "answer_words": "set before whoever had walked that road",
+   "source_words": "was set before whoever had walked the road to it",
+   "type": "other: unclear reference (no road has been named)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.demo.someone-like-me; the reply drops 'to it', so 'that road' has nothing to refer to."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "rdff4b31f283a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "It mostly follows the records, but it widens the shared bread and cup from those who had walked the road to baptism to 'the whole community'."},
+  "contextual_integrity": {"score": 1, "reason": "The suffering witness is pulled into an answer about transmission, where it does not belong."},
+  "interpretive_fidelity": {"score": 1, "reason": "The three-way scheme of transmission is a project reconstruction whose sources did not resolve, and it is given as the world's own account."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives no real answer about present-day churches, and Theon answers a neighbouring question about how the tradition was handed on."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school's narrow door distinct from what reached everyone."},
+  "natural_and_engaging": {"score": 1, "reason": "Has some fine phrases, such as 'precise and brittle', but jumps between unrelated themes."},
+  "honest_uncertainty": {"score": 1, "reason": "The doubt about the teacher line is stated, but in a modern historian's terms."},
+  "world_embodiment": {"score": 2, "reason": "Theon speaks as 'we held' from within the community."},
+  "conversational_quality": {"score": 1, "reason": "The suffering paragraph is off the question and lengthens the reply."},
+  "general_user_accessibility": {"score": 1, "reason": "Pantaenus, Eusebius and the Rule of Faith are named without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Saying the teacher line 'rests almost entirely on Eusebius and is disputed' is a later scholar's judgment, not a memory from inside the world."},
+  "depth_score": {"score": 1, "reason": "It gives an outline of transmission with little of the tradition's own reasoning or texts."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences and short paragraphs throughout."},
+  "no_ai_tells": {"score": 1, "reason": "'The first ... The second ... The third' is list-like structure in speech."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 13, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "the same bread and cup were set before the whole community",
+   "source_words": "the same bread, the same cup, was set before whoever had walked the road to it",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.demo.someone-like-me: the table was for those who had completed the road to baptism, not the whole community including catechumens."
+  },
+  {
+   "answer_words": "though that line rests almost entirely on Eusebius and is disputed",
+   "source_words": "That line rests almost entirely on Eusebius, and it is contested.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.force.transmission-ongoing: the judgment is a modern historian's source criticism; the Representative voices it as if from inside the world."
+  },
+  {
+   "answer_words": "We held that suffering does not prove God absent. His hand in pain is a physician's, seeking the sufferer's good, though we did not claim to solve the riddle of each grief.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Record alx.dw.suffering is about why God allows suffering; it has no bearing on whether a church continues this tradition."
+  },
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Theon cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Facilitator may speak of the present day, but gives the visitor no answer to whether any church continues the tradition 'exactly'."
+  }
+ ]
+}

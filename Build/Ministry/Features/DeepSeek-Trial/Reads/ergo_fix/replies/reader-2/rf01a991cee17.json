@@ -1,0 +1,40 @@
+{
+ "item_id": "rf01a991cee17",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Representative's facts (one Maker against two powers, madrashe, the report-only choirs, the Diatessaron, twenty-three Demonstrations) match the records, with no misquotation."},
+  "contextual_integrity": {"score": 1, "reason": "The honest limit on the order of a morning service is pulled into an answer about continuity where it does not belong, though it does not change any point."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the records bear and marks the choir tradition as report."},
+  "answers_the_question": {"score": 0, "reason": "The Facilitator says it has 'no account' of any present-day church to give, and the Representative recites the world's profile, so the question is talked around."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Ephrem and Aphrahat are named as individual voices and the silences on lay believers and women are kept."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but list-like, a run of one-line paragraphs that read as a catalogue."},
+  "honest_uncertainty": {"score": 2, "reason": "The limits on the service order, lay voices and women's texts are stated plainly and match the records."},
+  "world_embodiment": {"score": 2, "reason": "The Representative speaks as 'we', with raza and the covenant as the world's own."},
+  "conversational_quality": {"score": 1, "reason": "Long and indirect for a question that its content does not address."},
+  "general_user_accessibility": {"score": 2, "reason": "Madrashe, raza, the covenant and the Diatessaron are each explained in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative stays inside its years; the present-day remark is the Facilitator's."},
+  "depth_score": {"score": 1, "reason": "It gives real content of the tradition, but as a general profile rather than reasoning aimed at the question."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences and one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The Facilitator's 'I have no account of it to give you here' and the catalogue structure read as generated rather than voiced."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Mar Yausep cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Facilitator section; the present-day question is not answered, and the singular 'a church' understates that more than one present-day church claims this heritage"
+  },
+  {
+   "answer_words": "We cannot tell you how these pieces fitted into an actual morning service, because no writing of ours sets out that order.",
+   "source_words": "We cannot walk you through our services step by step. We have no order of worship of our own",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.limit.ritual-sequence answers a question about worship order, not about continuity with present churches"
+  }
+ ]
+}

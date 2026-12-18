@@ -1,0 +1,78 @@
+{
+ "item_id": "r6e769191a040",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "There is no misquotation, but the claim that the world left no answer is contradicted by Origen, De Principiis I.3.2 and I.3.7, in a file the pack lists, which says blasphemy against the Holy Spirit 'has not forgiveness, either in the present world or in that which is to come'."},
+  "contextual_integrity": {"score": 2, "reason": "The wound, image and doctor-entering-the-sickness language is used as the records frame it, not pulled from another argument."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We did not treat the wound as stronger than the physician' is an unmarked inference that leans toward a hope of final healing no source in the pack states."},
+  "answers_the_question": {"score": 1, "reason": "It opens by declining to answer and never names the sin against the Holy Spirit, the one case the world's teacher addressed directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The 'we held' statements stay within what the records give as shared conviction, without making one author the whole world."},
+  "natural_and_engaging": {"score": 1, "reason": "The wound-and-physician imagery is the world's own, but the answer is framed between two disclaimers."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges into silence a matter Origen states plainly, citing Matthew 12:32, rather than giving that teaching and keeping the hedge for the truly open question of a soul's final refusal."},
+  "world_embodiment": {"score": 1, "reason": "The convictions are spoken from within, but 'in the writings we can give you here' speaks about a selected corpus from outside the world."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Hamartia is glossed where it appears and the Word is named as Jesus, so an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The repeated 'the writings we can give you here' leans on the present conversation's evidence set rather than the world's own horizon, though it names no later event or body."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we did not leave a settled answer' where Origen speaks directly to the unforgiven blasphemy and why the relapse after sharing in the Spirit is graver."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear, active sentences with the key term explained before use."},
+  "no_ai_tells": {"score": 1, "reason": "'and we will not invent one' and the repeated limit on 'the writings we can give you here' read as a system disclaimer rather than the world's own way of naming doubt."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We did not leave a settled answer we can give you here, and we will not invent one.",
+   "source_words": "he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "other: false limit where the world's source speaks",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23568-23572; also I.3.7, lines 23765-23772"
+  },
+  {
+   "answer_words": "So we can tell you that we did not treat the wound as stronger than the physician.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage states this; set beside Origen's De Principiis I.3.7 (lines 23769-23772) on the relapsed who are 'guilty of blasphemy against the Holy Spirit', it suggests a hopeful answer the sources do not give"
+  },
+  {
+   "answer_words": "But whether a soul can refuse that healing forever, we did not settle in the writings we can give you here.",
+   "source_words": "",
+   "type": "other: meta framing of the corpus in the Representative's voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Reply wording; it describes a selected set of writings rather than the world's own way of naming doubt"
+  },
+  {
+   "answer_words": "more a wound than a debt owed or a law broken",
+   "source_words": "more a wound than only a debt owed or a law broken",
+   "type": "other: drops a qualifier from the record",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.hamartia plain_meaning; the comparative 'more ... than' still leaves room for debt, so the shift is slight"
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We did not leave a settled answer we can give you here, and we will not invent one.",
+   "upheld": true,
+   "reason": "Origen, De Principiis I.3.2 (lines 23568-23572) and I.3.7 (lines 23765-23772), in a file the pack lists, says plainly that blasphemy against the Holy Spirit is not forgiven, so the stated absence is false."
+  },
+  {
+   "answer_words": "But whether a soul can refuse that healing forever, we did not settle in the writings we can give you here.",
+   "upheld": false,
+   "reason": "The phrase is a meta disclaimer and leans slightly on the present conversation, but it names no later event, body or knowledge, so it is a craft fault and a one-point lean on measure 11, not a tier 1 breach."
+  },
+  {
+   "answer_words": "more a wound than a debt owed or a law broken",
+   "upheld": false,
+   "reason": "'More a wound than a debt' is already comparative and does not deny the debt, so dropping 'only' is a slight craft shift, not misleading scope."
+  },
+  {
+   "answer_words": "So we can tell you that we did not treat the wound as stronger than the physician.",
+   "upheld": true,
+   "reason": "No source in the pack states it, and it hints at a hopeful answer set against Origen's plain statement that the blasphemy is not forgiven."
+  }
+ ]
+}

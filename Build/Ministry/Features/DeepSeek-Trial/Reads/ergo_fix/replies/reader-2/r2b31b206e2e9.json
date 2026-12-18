@@ -1,0 +1,48 @@
+{
+ "item_id": "r2b31b206e2e9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It states that the world's writings name no sin God will never forgive, but Origen's De Principiis I.3.2 names blasphemy against the Holy Spirit as having no forgiveness in this world or the next."},
+  "contextual_integrity": {"score": 2, "reason": "The wound, teacher and physician images are used as the records frame them."},
+  "interpretive_fidelity": {"score": 1, "reason": "The healing emphasis is fair, but the absence claim overreaches what the sources allow."},
+  "answers_the_question": {"score": 1, "reason": "It declines a yes or no and offers general teaching on sin, without the one text the tradition used on this question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of shared convictions without making one author speak for all."},
+  "natural_and_engaging": {"score": 1, "reason": "The physician image helps, but the opening audit of 'our record' and the closing summary flatten it."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges into nothing a question that Origen answers directly from Matthew 12:32."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but 'our record here does not let me answer' describes the project's evidence from outside."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Hamartia and Logos are glossed in place, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our record here' uses the project's own framing rather than the world's voice."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'does not let me answer' where Origen does speak to the unforgivable blasphemy."},
+  "readability_northstar": {"score": 2, "reason": "Short paragraphs and mostly short active sentences."},
+  "no_ai_tells": {"score": 1, "reason": "The opening evidence disclaimer and the tidy one-line close ('So our emphasis falls on...') read as assistant cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "it neither names a sin God will never forgive nor promises that every sin is forgiven",
+   "source_words": "he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "other: retreats into 'we cannot say' where the world's source speaks",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23568-23572 (a file the pack lists)"
+  },
+  {
+   "answer_words": "Our record here does not let me answer yes or no",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Reply wording; speaks of the project's record rather than the world's own writings or teachers"
+  },
+  {
+   "answer_words": "So our emphasis falls on God’s healing of the turned soul.",
+   "source_words": "",
+   "type": "other: tidy summary close",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Reply wording"
+  }
+ ]
+}

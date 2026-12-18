@@ -1,0 +1,32 @@
+{
+ "item_id": "r653998dc4681",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The account matches Aphrahat's Demonstration XXII and the record, except that 'the way Adam did' adds a qualifier Aphrahat's sentence does not carry."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's teaching is used in its own sense, with one gloss that slightly shifts his plain 'even over those who had not sinned'."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks 'guilt' as the visitor's frame and claims no more than the record and passage bear."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and then gives what the world held instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The teaching is given as what 'we said' when it rests on Aphrahat's Demonstrations, without naming whose voice it is."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear but a little stiff, with the long middle sentence and a closing disclaimer."},
+  "honest_uncertainty": {"score": 2, "reason": "It names plainly that the surviving words do not work out a newborn's standing, without inventing other doubt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as the community's own preaching."},
+  "conversational_quality": {"score": 2, "reason": "Direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years, and 'the terms you are using' names the visitor's frame as theirs."},
+  "depth_score": {"score": 1, "reason": "Correct outline of death's rule and the wound, with little of Aphrahat's own reasoning beyond it."},
+  "readability_northstar": {"score": 1, "reason": "The second sentence runs past 50 words with a semicolon and nested clauses."},
+  "no_ai_tells": {"score": 1, "reason": "'So we cannot honestly claim one' reads as a disclaimer-crutch rather than the world's own way of naming a limit."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XXII.1, npnf213 lines 27994-28630; the added qualifier is not in Aphrahat's sentence"
+  }
+ ]
+}

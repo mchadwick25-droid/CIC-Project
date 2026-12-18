@@ -1,0 +1,48 @@
+{
+ "item_id": "r81e552a75175",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named practices, the view of the soul and the absence of women's words match the records and passages."},
+  "contextual_integrity": {"score": 2, "reason": "The apostolic-tradition and women's-words records are used as they stand."},
+  "interpretive_fidelity": {"score": 1, "reason": "The Spirit's role in prayer is stated as the community's understanding though the cited source supports only Scripture's inspiration."},
+  "answers_the_question": {"score": 1, "reason": "It declines a day-by-day account at once and honestly, but gives only the frame of a life, not what a day held."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of shared practice and keeps the limits on women's voices plain, without one author speaking for all."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but defensive, with disclaimers framing both the start and the end."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what the record does not hold and refuses to invent a timetable."},
+  "world_embodiment": {"score": 1, "reason": "The middle paragraph speaks as 'we', but 'our surviving record' and the definitional glosses describe the world from outside."},
+  "conversational_quality": {"score": 1, "reason": "Its length fits, but it is indirect, spending much of its space on what it cannot say."},
+  "general_user_accessibility": {"score": 1, "reason": "'Psyche' is explained, but 'Scripture heard as formative address' is abstract jargon a general reader will not follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It frames the world through 'our surviving record' as if looking back on it, and uses the project's own record phrasing ('Scripture heard as formative address', 'before any school and without one')."},
+  "depth_score": {"score": 1, "reason": "It gives only the outline of formation and leaves out what the sources do show, such as Origen's tested, staged catechumenate."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run long with semicolons and stacked clauses, and the phrasing is abstract in places."},
+  "no_ai_tells": {"score": 1, "reason": "The opening and closing disclaimers and the record-like glosses give it an assistant cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "our surviving record does not preserve an ordinary member’s routine",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the speaker frames its own world through what 'survives', a view from after its years, instead of speaking from within them."
+  },
+  {
+   "answer_words": "Scripture heard as formative address, and shared communal life as an apostolic inheritance; these formed people before any school and without one",
+   "source_words": "The inherited apostolic practices were baptism, Eucharist, catechesis, Scripture heard as formative address, and shared communal life. ... They do so before any school, and without one.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Pack record alx.force.apostolic-tradition, description: the voice reproduces the project's own analytic wording, which rubric measure 11 names as a breach."
+  },
+  {
+   "answer_words": "We understood the Holy Spirit as always at work in Scripture, prayer, and the soul’s own change",
+   "source_words": "the Spirit's role in illumination and prayer is not evidenced at this locus",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack record alx.term.pneuma-hagion, senses.evidential and use_note.not_for; De Principiis I.3 (anf04 lines 23515-23867) speaks of Scripture's inspiration, not prayer."
+  }
+ ]
+}

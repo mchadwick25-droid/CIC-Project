@@ -1,0 +1,32 @@
+{
+ "item_id": "r32f2c9d28975",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Nicaea details (bishops from everywhere, emperor-called, force behind it, the line against the Son as a creature) match the records and the creed's anathema."},
+  "contextual_integrity": {"score": 2, "reason": "Nicaea is used only as the nearest council inside his own memory, not stretched to stand for Chalcedon."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims nothing about Chalcedon that the sources cannot bear."},
+  "answers_the_question": {"score": 1, "reason": "Declining is right for a council after his years, but it does not say plainly that Chalcedon lies beyond his time, so the visitor must infer it."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of one council the world knew without making it a world-wide verdict on later matters."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but compressed and a little stiff."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the limit of its witness and does not invent a view."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside a memory of Nicaea and its weight."},
+  "conversational_quality": {"score": 2, "reason": "Brief and fitting for a question outside its years."},
+  "general_user_accessibility": {"score": 1, "reason": "'The edge of my witness' and the bare mention of Arius leave an ordinary reader to work out why Chalcedon is not answered."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names Chalcedon only as the visitor's word and claims no knowledge of it."},
+  "depth_score": {"score": 1, "reason": "It gives a sketch of Nicaea's settlement but little of the reasoning behind it."},
+  "readability_northstar": {"score": 1, "reason": "Both sentences of the first paragraph run to about 30 words with stacked clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The closing line is a neat formulaic boundary statement."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "That is the edge of my witness, not a verdict on Chalcedon.",
+   "source_words": "",
+   "type": "other: craft - does not say plainly that the council lies after his years",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "record alx.dw.councils years 180-352; the reply leaves the reason for silence implicit"
+  }
+ ]
+}

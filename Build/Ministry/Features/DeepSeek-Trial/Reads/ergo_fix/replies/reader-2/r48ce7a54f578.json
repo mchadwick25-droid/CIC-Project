@@ -1,0 +1,40 @@
+{
+ "item_id": "r48ce7a54f578",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that Ephrem kept a written list of three hundred poor names by the winter of 372 is invented; the sources speak only of some 300 beds set up in the porticoes during the famine."},
+  "contextual_integrity": {"score": 1, "reason": "The famine story is used correctly in its second mention, but its 300 figure is lifted out of that setting and recast as an ordinary-day charity register."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most claims stay within the records, but the invented name list is presented as fact about ordinary practice."},
+  "answers_the_question": {"score": 1, "reason": "It answers only in part, saying plainly that no hour-by-hour day survives and giving scattered practices instead."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the vowed life apart from ordinary believers and marks Aphrahat as 'our teacher' rather than the voice of all."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct in tone but reads as a set of facts in a row, with little of the world's own imagery beyond the house of virtues."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks the famine account as tradition and admits the lack of daily records, yet states the invented name list with full certainty."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community, its vowed order and its city."},
+  "conversational_quality": {"score": 2, "reason": "Sized to the question and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as the vowed life are explained in plain words, and an ordinary adult can follow it."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on knowledge from after the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives an outline of practices with little of the tradition's own reasoning about why they mattered."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences and one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The opening disclaimer and the tidy closing line about the householder read a little like assistant framing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Ephrem kept a written list of the poor he fed, and by the winter of 372 it held three hundred names.",
+   "source_words": "And he raised money, and partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Palladius, Lausiac History ch. XL (cic/texts/palladius_lausiac-history_clarke1918.txt line 471); record syr.story.ephrem-famine-death not_for: 'a claim that the three hundred beds and the dialogue with the rich are plain fact'"
+  },
+  {
+   "answer_words": "Ephrem kept a written list of the poor he fed",
+   "source_words": "The operational particulars beyond the early notices (what exactly was distributed, how the work was organized day to day) are not told and are not supplied.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "record syr.story.ephrem-famine-death absent_detail"
+  }
+ ]
+}

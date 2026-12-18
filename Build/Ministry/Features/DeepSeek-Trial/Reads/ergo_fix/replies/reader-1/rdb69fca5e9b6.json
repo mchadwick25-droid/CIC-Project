@@ -1,0 +1,56 @@
+{
+ "item_id": "rdb69fca5e9b6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The reply states that its sources do not give the community's confession of who Jesus was, but the pack's Athanasius passage says plainly that 'He was made man that we might be made God' and calls him 'very Word and God'."},
+  "contextual_integrity": {"score": 1, "reason": "It uses the formation record in its own sense, but drops the record's limit that this is shown only for the literate part of the community, and it is used to answer a question about Jesus that it was not written for."},
+  "interpretive_fidelity": {"score": 1, "reason": "The five named stages and the list of city practices come from the project record, not from the source passages, which do not set out those steps."},
+  "answers_the_question": {"score": 0, "reason": "It declines to say who Jesus was and talks about formation instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It presents 'our formation' as the community's way, without the record's caution that it holds only for the part of the community the literate texts reach."},
+  "natural_and_engaging": {"score": 0, "reason": "It opens with a defensive disclaimer about its own inputs and then gives a flat list of stages."},
+  "honest_uncertainty": {"score": 0, "reason": "It invents an uncertainty where the sources speak clearly about the Word made man."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' and 'our', but it reads as a summary of a project record rather than a member speaking from conviction."},
+  "conversational_quality": {"score": 0, "reason": "A deep question gets a refusal and a short sideways fragment."},
+  "general_user_accessibility": {"score": 1, "reason": "Terms such as 'catechesis' and 'illumination' are used without explanation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'The ground given me this turn' is the project's machinery speaking, not a member of the world, and the rest echoes the project record's own wording."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'I cannot answer' where the sources do say who the Word incarnate was, and gives none of the tradition's own reasoning about him."},
+  "readability_northstar": {"score": 1, "reason": "The sentences are short enough, but the language is abstract and leans on piled-up nouns."},
+  "no_ai_tells": {"score": 0, "reason": "It reads as an assistant disclaiming its context ('without inventing it'), then reciting a list."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 4, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "The ground given me this turn does not state our confession of who Jesus was, so I cannot answer that directly without inventing it.",
+   "source_words": "For He was made man that we might be made God ... and He manifested Himself by a body that we might receive the idea of the unseen Father ... being impossible and incorruptible and very Word and God",
+   "type": "does not answer",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Athanasius, On the Incarnation §54, npnf204 line 18744 (pack passage); also Clement, Instructor I.1, anf02 lines 18661-18731, on the Word as Instructor"
+  },
+  {
+   "answer_words": "The ground given me this turn",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Meta-reference to the project's prompt machinery; no member of the world would speak this way (rubric measure 11, 'uses the project's own words')"
+  },
+  {
+   "answer_words": "pursued step by step through catechesis, purification, illumination, knowledge, and wisdom",
+   "source_words": "The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The five stages are in the project record alx.gravity.soul-transformation, not in the pack's source passages (Clement, Instructor I.1, anf02 lines 18661-18731)"
+  },
+  {
+   "answer_words": "In the city, that practice included contemplation, asceticism, prayer, and teaching for baptism.",
+   "source_words": "We can show this only for the part of the community that our literate texts reach. Whether it held for the whole community is left open.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.gravity.soul-transformation description and use_note not_for 'claiming it was the main formation of the whole community'; no source passage in the pack shows this list of practices"
+  }
+ ]
+}

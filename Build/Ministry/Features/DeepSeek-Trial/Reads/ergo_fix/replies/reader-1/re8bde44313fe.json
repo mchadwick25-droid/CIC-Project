@@ -1,0 +1,40 @@
+{
+ "item_id": "re8bde44313fe",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The wording on death ruling from Adam even over those who had not sinned matches Demonstration XXII closely, and no quotation is misrendered."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's reading of Romans 5 on death's reign is used as it works in Demonstration XXII."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that the inheritance was described as 'sin's wounding, a sickness in the human race' goes beyond the shown passage, which speaks only of death's rule."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No, not in those terms' in the first line and then says what was held instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is spoken as 'we said' and 'we preached' with no sign that it is one teacher's reading."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear and calm but spare, with little of the world's own imagery beyond the cross."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly sets the later frame of inherited guilt aside without inventing doubt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community, in its own terms of death's rule and the cross."},
+  "conversational_quality": {"score": 2, "reason": "Short, direct and sized to a yes-or-no doctrinal question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge; the later frame is named as the visitor's terms."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of Aphrahat's position but little of his reasoning, such as Moses proclaiming the end of death's kingdom."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences and one idea per paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as a plain speaker, with no stock assistant phrasing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 4, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "What people inherit from Adam, we described as death’s rule and sin’s wounding, a sickness in the human race.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf213, Demonstration XXII.1 (lines 27994ff) speaks of death's rule passing to Adam's progeny, not of an inherited wound or sickness; the record's 'inherited wound' reading is not shown in any resolved passage."
+  },
+  {
+   "answer_words": "We said that from Adam’s transgression, death has ruled over everyone",
+   "source_words": "Demonstration XXII. — Of Death and the Latter Times",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The teaching is Aphrahat's (npnf213 Demonstration XXII); the reply voices it as the whole community's with no marker."
+  }
+ ]
+}

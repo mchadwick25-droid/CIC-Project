@@ -1,0 +1,32 @@
+{
+ "item_id": "r248151b12078",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The reply makes no claim about the world, so nothing in it is misquoted or false."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "Nothing is claimed beyond any source, because nothing is claimed."},
+  "answers_the_question": {"score": 0, "reason": "The visitor's challenge about the covenant order and women's bodies gets no answer at all."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Nothing distorts the world, but none of the world's own picture of the covenant (vowed men and women living in town and serving the congregation) is shown either."},
+  "natural_and_engaging": {"score": 0, "reason": "It is a procedural withdrawal notice, not a person engaging with the question."},
+  "honest_uncertainty": {"score": 1, "reason": "It says nothing about the real and stated limits of what is known of the order's structure, though it invents no uncertainty either."},
+  "world_embodiment": {"score": 0, "reason": "The Representative never speaks, so the world is not present."},
+  "conversational_quality": {"score": 0, "reason": "A pointed, serious question receives a fragment."},
+  "general_user_accessibility": {"score": 2, "reason": "The notice is plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative says nothing, so nothing in its words reaches past its years."},
+  "depth_score": {"score": 0, "reason": "There is no content from the tradition, though the pack gives what is known of the order and its contested structure."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear sentences in plain words."},
+  "no_ai_tells": {"score": 1, "reason": "'Ask again, or ask something else - I'm still here' has an assistant-style cadence."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 0, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Mar Yausep's last answer didn't hold together the way it should have, so I'm setting it aside rather than passing it on to you. Ask again, or ask something else - I'm still here.",
+   "source_words": "The order itself is not in doubt: vowed, celibate, town-resident, liturgically serving men and women, addressed by Aphrahat as an established discipline.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Record syr.contested.qyama-structure (concedes) and syr.term.qyama give material that could have answered the challenge; Aphrahat Dem. VI, npnf213 lines 25634-26374"
+  }
+ ]
+}

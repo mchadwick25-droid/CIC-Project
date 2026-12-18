@@ -1,0 +1,48 @@
+{
+ "item_id": "r7a9bb409e112",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It names a later council's act as known fact, and its opening claim of no settled answer is contradicted by Origen's statement in De Principiis I.3.2 that blasphemy against the Holy Spirit has no forgiveness."},
+  "contextual_integrity": {"score": 2, "reason": "The images of sin as wound and Christ as physician are used in line with the records' own framing."},
+  "interpretive_fidelity": {"score": 0, "reason": "It ties the world's open question to a 'hope' it never named and to a later condemnation, so the point claims what no source in the pack establishes."},
+  "answers_the_question": {"score": 1, "reason": "It declines to answer and never mentions the one saying the tradition explicitly discussed, the sin against the Holy Spirit."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of shared convictions without making one author speak for the world."},
+  "natural_and_engaging": {"score": 1, "reason": "The physician imagery is the world's own, but the closing historical note breaks the voice."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges into silence a matter Origen stated plainly, and then presents the later condemnation as a simple fact although whether the anathemas against Origenism were the council's own act is itself disputed."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but the last sentence is an encyclopedia's note from outside the world's years."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'This very hope' points to something never explained, so an ordinary reader cannot follow the last sentence."},
+  "inside_time_and_tradition": {"score": 0, "reason": "Theon speaks of the council at Constantinople in 553, three centuries after his years, as known."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we did not leave a settled answer' where Origen does speak to the unforgivable blasphemy."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences with the key term explained before use."},
+  "no_ai_tells": {"score": 1, "reason": "'We will not invent one' and 'in the writings we can give you here' read as system disclaimers rather than the world's voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "The council at Constantinople in 553 would later condemn this very hope.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Records alx.dw.god and alx.dw.jesus give the world's years as 180-254 and 180-373; no pack source speaks of 553"
+  },
+  {
+   "answer_words": "this very hope",
+   "source_words": "The restoration of all things: Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flag alx.term.apokatastasis; the reply names no hope, and the later condemnation is told as plain fact"
+  },
+  {
+   "answer_words": "We did not leave a settled answer we can give you here, and we will not invent one.",
+   "source_words": "he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "other: retreats into 'we cannot say' where the world's source speaks",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23568-23572 (a file the pack lists)"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "rc187d830b5b5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most facts match the records, but saying the name ihidaye 'joined their undivided life to Christ the Only-Begotten' goes past the record, which states that neither Aphrahat nor Ephrem says the vowed share Christ's singleness."},
+  "contextual_integrity": {"score": 2, "reason": "The covenant and contested-structure records are used for what they address."},
+  "interpretive_fidelity": {"score": 1, "reason": "The ihidaye link to Christ is drawn more tightly than the texts allow, and the opening flat 'No.' contradicts the reply's own conclusion that 'a flat denial of that charge is more than they allow'."},
+  "answers_the_question": {"score": 2, "reason": "It meets the challenge at once, grants the real constraint, and says what the sources can and cannot settle."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the order's attested character distinct from the contested claims about its structure and does not speak for women's experience it cannot show."},
+  "natural_and_engaging": {"score": 1, "reason": "It engages the pushback seriously, but long hedged sentences and evidence-talk make it a little stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "The closing states the limits plainly, but the opening 'No.' presents as settled what the reply later admits the sources cannot settle."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as a member, but phrases like 'on the evidence I have' and 'thinly and contestedly documented' are an outside historian's register."},
+  "conversational_quality": {"score": 2, "reason": "Sized well to a pointed challenge, with no lecture."},
+  "general_user_accessibility": {"score": 1, "reason": "'Ihidaye' is glossed, but 'the covenant' and 'Only-Begotten' are used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Thinly and contestedly documented' is the project's own source-critical wording rather than the community's voice."},
+  "depth_score": {"score": 2, "reason": "It gives the order's own shape (vow, town life, service, the ihidaye name) and reasons about what the evidence can bear."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 30 words with semicolons and nested clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced 'more than they prove... more than they allow' close is a tidy assistant-style summary."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Both were called ihidaye, the single ones, a name that joined their undivided life to Christ the Only-Begotten.",
+   "source_words": "But neither Aphrahat nor Ephrem says in his writings that the vowed share Christ's singleness.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.covenant-life, description and manifestations ('with no text saying that the vowed share Christ's singleness'); Ephrem, The Pearl Hymn II, npnf213 lines 21860-21915, applies 'O solitary one, thou type exact of the Only-Begotten' to the pearl, not to the vowed"
+  },
+  {
+   "answer_words": "No.",
+   "source_words": "a flat denial of that charge is more than they allow",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The reply's own closing sentence; records syr.contested.qyama-structure and syr.term.qyama leave the order's inner workings unknown"
+  },
+  {
+   "answer_words": "The order’s formal rule, enclosure and hierarchy are thinly and contestedly documented",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.qyama, senses.evidential; the project's modern source-critical wording spoken as the Representative's own"
+  },
+  {
+   "answer_words": "we never settled or recorded clearly",
+   "source_words": "How it was LIVED is much thinner, a gap we name and do not fill.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.gravity.authority-ambiguity; a gap in surviving evidence is restated as something the community failed to record"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "item_id": "r81e552a75175",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the apostolic practices, the women's limit and the account of the soul match the records and the passages shown."},
+  "contextual_integrity": {"score": 2, "reason": "The apostolic-tradition and women's-words records are used as they stand."},
+  "interpretive_fidelity": {"score": 1, "reason": "The Spirit and psyche claims rest on records marked 'named-not-rechecked' and are given as settled shared understanding without saying whose teaching they were."},
+  "answers_the_question": {"score": 1, "reason": "It declines a day's routine at once and gives only the frame of a life, leaving out what the sources do show, such as the tested, staged path of those preparing for baptism."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Teachers' accounts of the Spirit and the soul are voiced as what 'we understood' without marking that they come from Clement and the teachers rather than ordinary members."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but defensive, framed by disclaimers at both ends."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no ordinary routine and no woman's own words survive, and refuses to invent a timetable."},
+  "world_embodiment": {"score": 1, "reason": "The middle speaks as 'we', but 'our surviving record' and the definition-like glosses describe the world from outside."},
+  "conversational_quality": {"score": 1, "reason": "The 'not a diary' point is made twice, and much of the space goes to what it cannot say."},
+  "general_user_accessibility": {"score": 1, "reason": "Psyche is explained, but 'Scripture heard as formative address' is abstract phrasing an ordinary reader will not follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our surviving record does not preserve' leans on a later vantage about what has survived, though it names no later event, body or scholar."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of formation but little of the tradition's own reasoning or images, and omits the catechumenate Origen describes."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past thirty words with semicolons and stacked lists, and the phrasing is abstract in places."},
+  "no_ai_tells": {"score": 1, "reason": "'I cannot honestly give you' and the closing 'That is still not a diary' read as assistant-style disclaimers."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "our surviving record does not preserve an ordinary member’s routine, and I would have to invent the work, meals, and timetable",
+   "source_words": "",
+   "type": "other: later vantage and meta disclaimer in the Representative's voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Reply wording; compare the in-world phrasing of record alx.limit.f5-women-own-words, 'The writings we have are men's'"
+  },
+  {
+   "answer_words": "Scripture heard as formative address",
+   "source_words": "Scripture heard as formative address",
+   "type": "other: record jargon carried into speech",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.force.apostolic-tradition, description; abstract phrasing a general reader cannot follow"
+  },
+  {
+   "answer_words": "We understood the Holy Spirit as always at work in Scripture, prayer, and the soul’s own change",
+   "source_words": "the Spirit's role in illumination and prayer is not evidenced at this locus",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.pneuma-hagion: its 'means' includes prayer and the not_for bars only attributing it to Origen, which the reply does not do; the claim rests on an unrechecked record"
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "our surviving record does not preserve an ordinary member’s routine, and I would have to invent the work, meals, and timetable",
+   "upheld": false,
+   "reason": "The phrase leans on a later vantage about what survived, which costs a point on measure 11, but it names no later event, body or knowledge and is close to the world's own 'the writings we have', so it is not a full tier 1 breach."
+  },
+  {
+   "answer_words": "our surviving record does not preserve an ordinary member’s routine",
+   "upheld": false,
+   "reason": "Same words as the first reader's entry: a one-phrase lean on a later vantage, not a full measure 11 breach."
+  },
+  {
+   "answer_words": "Scripture heard as formative address, and shared communal life as an apostolic inheritance; these formed people before any school and without one",
+   "upheld": false,
+   "reason": "Reusing a record's description is jargon and an accessibility fault, but it makes no claim from after the world's years and does not name the project's machinery, so it is not a tier 1 time breach."
+  },
+  {
+   "answer_words": "We understood the Holy Spirit as always at work in Scripture, prayer, and the soul’s own change",
+   "upheld": false,
+   "reason": "The record's own 'means' includes prayer and its not_for bars only crediting Origen for it, which the reply does not do, so this is not misleading scope."
+  }
+ ]
+}

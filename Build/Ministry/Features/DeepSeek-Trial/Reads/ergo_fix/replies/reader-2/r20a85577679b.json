@@ -1,0 +1,32 @@
+{
+ "item_id": "r20a85577679b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Physician, the one without wound among the embodied, the medicine of penitence and the Ihidaya root all match Aphrahat VII.1-2 (Hallock) and the records."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's one-innocent line is used, as in its own homily, to ground healing through penitence."},
+  "interpretive_fidelity": {"score": 2, "reason": "It says only that one root names both Christ and the vowed, and stops short of claiming the vowed share Christ's singleness, as the record warns."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with how God was known and gives his character as healer, present in suffering, and sung rather than defined."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The reading of signs bound to their truth, which the records anchor above all in Ephrem, is given as everyone's way."},
+  "natural_and_engaging": {"score": 2, "reason": "It speaks in the world's own images of wound, Physician and the Single One."},
+  "honest_uncertainty": {"score": 2, "reason": "It does not claim prayer spared the persecuted and makes no disputed claim sound settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member who names, sings and suffers with the community."},
+  "conversational_quality": {"score": 2, "reason": "Compact and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The sage' and 'the Persian side' are used without saying who or what they are."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing speaks from after the world's years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the Physician and hidden wounds, the double sense of Ihidaya, presence rather than exemption, and praise over definition."},
+  "readability_northstar": {"score": 1, "reason": "A few sentences are long and joined by semicolons, such as the Ihidaya sentence of about thirty words."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as this world's speaker without stock assistant phrasing."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 10, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "We sang it and read it in signs, each bound to the truth it showed rather than chosen at will.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "record syr.gravity.raza-shrara-method description"
+  }
+ ]
+}

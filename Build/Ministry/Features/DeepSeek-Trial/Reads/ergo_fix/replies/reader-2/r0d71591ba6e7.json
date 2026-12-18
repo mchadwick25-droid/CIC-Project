@@ -1,0 +1,48 @@
+{
+ "item_id": "r0d71591ba6e7",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The named facts (madrashe, Aphrahat's Demonstrations, the covenant, Bardaisan's and Marcion's neighbors, the report-only choirs) match the records and the passages on Bardaisan and the Syrian choirs."},
+  "contextual_integrity": {"score": 2, "reason": "The rival movements and the covenant are used as the records and sources frame them."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that the covenant was 'older than desert monasticism' is stated flatly, though the pack's passages do not establish the comparison."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a vague 'many churches trace part of their story' without saying whether any church continues the tradition, and the Representative then recites the world's profile rather than an answer."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the choir report marked as report and names Ephrem and Aphrahat as individual voices."},
+  "natural_and_engaging": {"score": 1, "reason": "Accurate but reads as a recited summary, ending in a four-item list of the pattern."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the choir tradition as told outside the world's own writings and does not invent other doubt."},
+  "world_embodiment": {"score": 2, "reason": "The Representative speaks as 'we' from inside, with raza, shrara and the covenant as its own terms."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long and indirect for a question that the Representative's part does not really address."},
+  "general_user_accessibility": {"score": 1, "reason": "Madrashe and 'Gospel harmony' sense are used without a plain gloss, though raza, shrara and qyama are explained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Older than desert monasticism and different from it' frames the covenant by a later historian's comparison."},
+  "depth_score": {"score": 1, "reason": "It carries real content of the tradition, but it is a general profile, not reasoning aimed at the question asked."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 30 words with nested clauses, such as the one on the answering of rivals."},
+  "no_ai_tells": {"score": 1, "reason": "The Facilitator's 'each tells that story in its own way' is a stock hedge, and the closing dash-led summary list is a tidy generated close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Facilitator section; the present-day part of the question is deflected without naming or denying any continuity"
+  },
+  {
+   "answer_words": "older than desert monasticism and different from it",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Stated in record syr.core.syriac; no pack passage establishes the dating comparison, and the framing is a later comparative one"
+  },
+  {
+   "answer_words": "What we can show is the pattern itself—doctrine sung, Scripture read by symbol and type, rivals answered, and the vow lived among the people.",
+   "source_words": "",
+   "type": "other: tidy summary close",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Reply wording"
+  }
+ ]
+}

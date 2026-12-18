@@ -1,0 +1,40 @@
+{
+ "item_id": "r7d682085eac1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The covenant, first-day assembly, the one Gospel and the plural Edessa setting all match the records, with no misquotation or invented fact."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used within their own scope and years."},
+  "interpretive_fidelity": {"score": 1, "reason": "It promises 'the daily pattern I can actually show' but gives only standing obligations, and the line that the teachers mention householders 'chiefly as people to be taught' rests on no source in the pack."},
+  "answers_the_question": {"score": 1, "reason": "It answers in part, with obligations and setting rather than a day, and says so."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the vowed life apart from the ordinary householder and refuses to make the covenant's rhythm everyone's."},
+  "natural_and_engaging": {"score": 1, "reason": "The reply is framed by disclaimers at both ends, which makes it a little defensive."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what is not recorded and does not fill the gap."},
+  "world_embodiment": {"score": 1, "reason": "The Edessa paragraph reads as outside description of the city rather than a member's view of it."},
+  "conversational_quality": {"score": 2, "reason": "Sized to the question and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "The covenant is explained in plain words before it is used."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on knowledge from after the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of practices with little of the tradition's own reasons for them."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear sentences with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The closing 'I can give you... I cannot... and I will not...' has assistant-style cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "my teachers mention them chiefly as people to be taught",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or passage in pack p7388c0b795 speaks to how the teachers treat married householders."
+  },
+  {
+   "answer_words": "The daily pattern I can actually show belongs to someone vowed to the covenant.",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented - existence and character are solid, structural detail is not.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "record syr.term.qyama senses.evidential; the sources give the covenant's duties, not a daily pattern"
+  }
+ ]
+}

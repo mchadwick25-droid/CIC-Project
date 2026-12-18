@@ -1,0 +1,40 @@
+{
+ "item_id": "raf368bca18ba",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Arsinoe details match Eusebius VII.24, and the Nepos quotation is a faithful modern rendering of lines 41312-41317."},
+  "contextual_integrity": {"score": 1, "reason": "The Nepos passage comes from Dionysius's written refutation, but it is framed as explaining the spirit of the village conference."},
+  "interpretive_fidelity": {"score": 1, "reason": "The three-stage shift and the bishop's 'exile' are stated as fact on project records whose sources did not resolve."},
+  "answers_the_question": {"score": 2, "reason": "It names the two grounds of authority in its first sentence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps teacher and bishop apart and marks that only the literate side is shown."},
+  "natural_and_engaging": {"score": 1, "reason": "Good content and a vivid quotation, but the first paragraph is crammed and stiff."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the villagers reach us only through Dionysius's report."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'us' and 'our years'."},
+  "conversational_quality": {"score": 1, "reason": "A little dense; the first paragraph packs the whole history into two sentences."},
+  "general_user_accessibility": {"score": 1, "reason": "Dionysius, Coracion and the Arsinoite villagers appear before they are explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past AD 400."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own distinction and Dionysius's own words on loving the man and the truth."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 40 words with colons and semicolons stacked."},
+  "no_ai_tells": {"score": 2, "reason": "It sounds like a member of the world quoting his own bishop."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Dionysius of Alexandria explained the spirit of that labor when he wrote:",
+   "source_words": "it is necessary that we should dispute with our brother Nepos as if he were present.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius VII.24.4-5, npnf201 lines 41312-41341: the words come from On the Promises, Dionysius's written answer to Nepos's book, not from his account of the Arsinoe meeting (lines 41343-41381); record alx.quote.dionysius-nepos not_for 'the conference in the Arsinoite villages itself'."
+  },
+  {
+   "answer_words": "guarding it through meetings of bishops, networks of letters and exile",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.force.post-nicene-authority-shift; its sources are unresolved in the pack, and exile was an imperial act, often suffered by the bishop of Alexandria himself."
+  }
+ ]
+}

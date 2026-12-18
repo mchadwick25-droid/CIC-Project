@@ -1,0 +1,40 @@
+{
+ "item_id": "rc1f7bcf61ca7",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Arsinoe details (three days, presbyters, teachers, any brethren who wished, Coracion persuaded) match Eusebius VII.24 exactly."},
+  "contextual_integrity": {"score": 2, "reason": "Dionysius at Arsinoe is presented as the best picture, not the usual way, as the source and record allow."},
+  "interpretive_fidelity": {"score": 1, "reason": "The three-stage shift and the bishop's use of 'exile' come from project records whose sources did not resolve, and are stated as settled fact."},
+  "answers_the_question": {"score": 2, "reason": "It names the two grounds of authority in the first sentence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps teacher and bishop distinct and shows the tension that ran through the world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful member speaking, with the image of the teacher who 'saw'."},
+  "honest_uncertainty": {"score": 1, "reason": "'These were not neat stages' helps, but it does not say the Arsinoe account is Dionysius's own report or that the stages are a reconstruction."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'us' and 'our years'."},
+  "conversational_quality": {"score": 2, "reason": "A fair length for a broad question."},
+  "general_user_accessibility": {"score": 1, "reason": "Arsinoe, presbyters and Coracion appear without a word of explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays inside AD 150-400, and Nicaea falls within those years."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own distinction between wisdom and office and a concrete case."},
+  "readability_northstar": {"score": 1, "reason": "Mostly short sentences, but the post-Nicaea sentences are long and abstract."},
+  "no_ai_tells": {"score": 1, "reason": "The neat early/middle/end structure and the tidy closing summary feel slightly generated."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "His tools included synods, networks of letters, and exile",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.force.post-nicene-authority-shift; its Festal Letters and De Decretis sources are unresolved in the pack. Exile was imposed by emperors, and the bishop of Alexandria in these years was often its object; calling it the bishop's tool goes beyond any passage shown."
+  },
+  {
+   "answer_words": "Early on, teachers settled disputed questions through books, lectures, and letters",
+   "source_words": "Early on, teachers argued. They used books, lectures, and letters.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.councils text: the record says teachers argued, not that they settled questions."
+  }
+ ]
+}

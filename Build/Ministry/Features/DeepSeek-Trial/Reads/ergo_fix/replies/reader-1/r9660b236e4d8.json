@@ -1,0 +1,48 @@
+{
+ "item_id": "r9660b236e4d8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "No quotation is misquoted, but the reply says the teachers 'called this inherited death and weakness' as if that were their own term, which no passage in the pack shows."},
+  "contextual_integrity": {"score": 2, "reason": "The only resolved passage, Clement's Instructor I.1 on the Word as curative of the passions, is used for the physician image it actually carries."},
+  "interpretive_fidelity": {"score": 1, "reason": "The physician-over-judge contrast is a fair reading of Clement, but the flat denial that anyone spoke of a birth-stain is more than the pack's sources establish, and the Origen material is unresolved in the pack."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers the question directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks for the whole world with 'We did not speak of' without showing that Origen himself linked birth to a defilement needing baptism, so one strand is blurred into a uniform view."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking and closes on the world's own image of the physician and the wound."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks Origen's speculation as open inquiry well, but states the absence of any birth-guilt language as settled where the wider Alexandrian record is mixed."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our teachers', 'governed us') rather than describing from outside."},
+  "conversational_quality": {"score": 2, "reason": "Five sentences, sized well to a direct doctrinal question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout; Adam's fall and the soul's descent need no specialist knowledge to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge; it avoids the later phrase 'original sin' altogether."},
+  "depth_score": {"score": 1, "reason": "It gives the shape of the tradition's view (universal wound, personal ratification, medical frame) but none of its own texts or arguments."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences averaging about 15 words, active voice, one idea per sentence."},
+  "no_ai_tells": {"score": 2, "reason": "No hedging filler, lists or stock phrases; the close uses the world's own image rather than a generic summary."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We did not speak of a person entering the world already guilty.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Not in the pack (Origen source unresolved); Origen elsewhere speaks of every soul born in flesh as stained and grounds infant baptism in this (Homilies on Leviticus 8.3; Commentary on Romans 5.9), so the flat denial for the whole community is more certain than the sources bear."
+  },
+  {
+   "answer_words": "Our teachers called this inherited death and weakness",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The phrase comes from the project record alx.dw.original-sin ('Our teachers spoke of inherited death and weakness'); no source passage in the pack shows the teachers using this as their own term."
+  },
+  {
+   "answer_words": "Origen wondered about the soul's own descent, but that was open inquiry, not settled doctrine.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Origen De Principiis passage is listed under source_passages_unresolved, so the claim rests only on the project record and the lexicon entry alx.term.fall-descent; it is consistent with them but unchecked against text."
+  }
+ ]
+}

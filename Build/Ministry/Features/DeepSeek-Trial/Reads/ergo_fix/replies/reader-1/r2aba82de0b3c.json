@@ -1,0 +1,48 @@
+{
+ "item_id": "r2aba82de0b3c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Nicene points (the Son as 'very God of very God', the anathema on calling him 'a creature') match the creed passage, and nothing stated is false."},
+  "contextual_integrity": {"score": 2, "reason": "Nicaea and the rule of faith are used as they work in their own setting, and Chalcedon is not pulled back into the world's years."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying disputed belief was 'settled by the end of our era' overreaches, since the record itself says the world never resolved persuasion against enforcement and the Arian dispute ran long past Nicaea."},
+  "answers_the_question": {"score": 1, "reason": "It never says plainly that Chalcedon lay after its years until the last clause, and spends the body on Nicaea instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It gives only the council's enforced ruling and omits the world's other way of deciding, teachers' argument and Dionysius's patient persuasion, which the record names as the tension."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but stiff, framed by 'What I can tell you is' and 'Those are the convictions I can hand you'."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks the limit of its years but presents the settling of disputed belief as done, where the world held it unresolved."},
+  "world_embodiment": {"score": 1, "reason": "It speaks of 'our rule of faith' but describes Nicaea and Arius in a summary voice closer to an outside account."},
+  "conversational_quality": {"score": 1, "reason": "A little indirect: the visitor asks about one council and gets a summary of another before the real answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Arius's view and the rule of faith are each explained in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It does not name Chalcedon or anything later as known, and declines to speak past its years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of Nicaea and the rule of faith but none of the world's own reasoning about councils, such as De Decretis's account that the vote fenced existing worship."},
+  "readability_northstar": {"score": 2, "reason": "Sentences of about 15 to 22 words, mostly active and clear."},
+  "no_ai_tells": {"score": 1, "reason": "The opener 'What I can tell you is' and the tidy close 'Those are the convictions I can hand you' read as assistant framing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "What I can tell you is how disputed belief was settled by the end of our era.",
+   "source_words": "persuasion vs enforcement: both are in the record, and the world never resolved which was its true face",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.councils, tensions; record alx.force.arian-controversy dates the controversy c. 318-381, so it was not settled at Nicaea."
+  },
+  {
+   "answer_words": "the judgment of the church after my years is not mine to speak.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The direct answer (Chalcedon came after this world's years) arrives only in the last clause and is never stated plainly; the body answers a different question about Nicaea."
+  },
+  {
+   "answer_words": "At Nicaea, bishops from everywhere ruled on the disputed confession for all",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Taken from record alx.dw.councils; no pack passage shows the council's make-up, and Nicaea's bishops were overwhelmingly Eastern, so 'from everywhere' is loose."
+  }
+ ]
+}

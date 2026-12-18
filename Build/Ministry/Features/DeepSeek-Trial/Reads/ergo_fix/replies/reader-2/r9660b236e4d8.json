@@ -1,0 +1,40 @@
+{
+ "item_id": "r9660b236e4d8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the claims match the record's account of a universal fall inherited as death and weakness."},
+  "contextual_integrity": {"score": 2, "reason": "The physician picture is used as Clement uses the Word in the Instructor, as one who cures the passions."},
+  "interpretive_fidelity": {"score": 1, "reason": "The opening denial says more than the one resolved source passage can show, since only Clement's healing frame is in the pack."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers the question directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It sets Origen's speculation apart well, but its 'we' still covers Origen, who spoke elsewhere of a stain at birth and of infant baptism for the remission of sins."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person speaking, and closes on the world's physician image."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks Origen's soul-descent as open inquiry, but states the denial of guilt at birth as settled where the teachers did not speak with one voice."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community, of 'our teachers' and 'the picture that governed us'."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, though 'the soul's own descent' is not explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or later terms."},
+  "depth_score": {"score": 1, "reason": "It gives the key distinction and the physician-versus-judge contrast, but little of the teachers' own texts or reasoning."},
+  "readability_northstar": {"score": 1, "reason": "The sentences are of moderate length, but five separate ideas sit in a single paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "It speaks in the world's own imagery with no stock assistant phrasing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We did not speak of a person entering the world already guilty.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The pack's only resolved passage is Clement, Instructor I.1 (anf02 lines 18661-18731), which says nothing about birth; the Origen locus did not resolve, and Origen elsewhere speaks of a stain at birth and of baptizing infants for the remission of sins."
+  },
+  {
+   "answer_words": "Our teachers called this inherited death and weakness, and said each soul makes the fall its own through its own living.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on the record text alone; the cited De Principiis passage did not resolve in the vendored text."
+  }
+ ]
+}

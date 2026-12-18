@@ -1,0 +1,56 @@
+{
+ "item_id": "rc187d830b5b5",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most facts match the records, but saying the name ihidaye 'joined their undivided life to Christ the Only-Begotten' asserts a link the covenant-life record says neither Aphrahat nor Ephrem states."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration VI and the records are used for what they are, instruction to an established vowed order."},
+  "interpretive_fidelity": {"score": 1, "reason": "The Christ-singleness link and the flat 'rather than living in an enclosure' go beyond the sources, which the reply itself later calls thin and contested on enclosure."},
+  "answers_the_question": {"score": 2, "reason": "It answers the challenge in the first word and engages it directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the tension between covenant standing and episcopal office and admits that the women's own voice is missing."},
+  "natural_and_engaging": {"score": 1, "reason": "It is careful but stiff in places, with balanced evidential clauses more than a person's voice."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the gaps plainly, but its opening flat 'No' contradicts its own close that 'a flat denial of that charge is more than they allow'."},
+  "world_embodiment": {"score": 1, "reason": "The second paragraph slips into describing the order's documentation from outside, as a scholar would."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, and its sentences are dense for a conversational reply."},
+  "general_user_accessibility": {"score": 1, "reason": "Most of it is clear, and ihidaye is glossed, but several long evidential sentences are hard going."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'thinly and contestedly documented' and 'what our sources attest' are the project's and modern scholarship's framing, not a fourth-century member's speech."},
+  "depth_score": {"score": 2, "reason": "It gives real content: the shared lifelong vow, town residence, the congregational service, the ihidaye name and the authority question."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 30 words with semicolons and nested clauses, though the substance stays followable."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced closing formula ('is what our sources attest; ... is more than they prove, and ... is more than they allow') is a tidy assistant-style summary."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Both were called ihidaye, the single ones, a name that joined their undivided life to Christ the Only-Begotten.",
+   "source_words": "But neither Aphrahat nor Ephrem says in his writings that the vowed share Christ's singleness.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.covenant-life, description and manifestations ('with no text saying that the vowed share Christ's singleness'); Ephrem, Pearl Hymn II (npnf213 lines 21860-21915) applies 'solitary one' to the pearl, not to the vowed"
+  },
+  {
+   "answer_words": "No.",
+   "source_words": "",
+   "type": "other: self-contradiction — the opening flat denial conflicts with the reply's own close, 'a flat denial of that charge is more than they allow'",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Internal to the reply; record syr.contested.qyama-structure concedes that the inner constitution 'we mostly cannot see'"
+  },
+  {
+   "answer_words": "rather than living in an enclosure",
+   "source_words": "no rule text, enclosure practice, or hierarchy is attested in the one firmly dated in-window source (Demonstration 6)",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.qyama-structure held_against: enclosure is not attested, which is not the same as attested absent; the reply later calls it 'thinly and contestedly documented'"
+  },
+  {
+   "answer_words": "The order’s formal rule, enclosure and hierarchy are thinly and contestedly documented",
+   "source_words": "the institution's formal organizational structure is thinly and contestedly documented",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.qyama-structure held_against — the Representative speaks the project's own scholarly wording about the documentation of its own order, an outside, later frame"
+  }
+ ]
+}

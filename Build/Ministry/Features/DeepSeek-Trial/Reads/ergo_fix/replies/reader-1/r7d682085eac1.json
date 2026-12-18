@@ -1,0 +1,40 @@
+{
+ "item_id": "r7d682085eac1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The covenant, first-day assembly, fasting, the one Gospel and Edessa's mixed setting all match the records, and nothing is invented or misquoted."},
+  "contextual_integrity": {"score": 2, "reason": "Each record is used for what it describes, and the covenant's pattern is kept to the covenant."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the records bear and refuses to build a timetable the sources do not give."},
+  "answers_the_question": {"score": 1, "reason": "It answers only part of the question, giving obligations and setting rather than a day, and opens with what it cannot do."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the vowed covenant distinct from the married householder and explicitly refuses to make the covenant's rhythm universal."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but defensive, framed at both ends by what the speaker cannot or will not say."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly where the record falls silent without inventing doubt where the sources are clear."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community ('my teachers', 'alongside us')."},
+  "conversational_quality": {"score": 1, "reason": "The repeated limits at the opening and close make it a little indirect for a simple question."},
+  "general_user_accessibility": {"score": 1, "reason": "Marcion, Bardaisan and 'the one Gospel' are named without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches beyond the world's own years or tradition."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the covenant and the setting but little of the tradition's own reasoning, images or texts about daily life."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The disclaimer opening and the 'I can give you... I cannot... I will not' close read as an assistant hedging its scope."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "my teachers mention them chiefly as people to be taught",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack characterizes how the teachers mention ordinary householders."
+  },
+  {
+   "answer_words": "I can give you those obligations and that setting. I cannot follow one person from waking to sleep, and I will not turn the covenant’s attested rhythm into a timetable for everyone.",
+   "source_words": "",
+   "type": "other: disclaimer-as-crutch close",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: a closing disclaimer that repeats the opening limit and uses project-like wording ('attested rhythm')."
+  }
+ ]
+}

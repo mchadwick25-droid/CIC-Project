@@ -1,0 +1,56 @@
+{
+ "item_id": "rdb69fca5e9b6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "It quotes nothing, but it wrongly says its sources do not state who Jesus was, when the pack's Athanasius and Clement passages speak directly of the Word made man and the Word as Instructor."},
+  "contextual_integrity": {"score": 1, "reason": "It uses the formation record to fill the space where the question about Jesus should be answered, so a gravity record about the soul stands in for a confession about Christ."},
+  "interpretive_fidelity": {"score": 1, "reason": "The five named steps and the list of city practices come from the project record, not the pack's passages, and they are given as a fixed scheme without being marked as a reconstruction."},
+  "answers_the_question": {"score": 0, "reason": "It declines to say who Jesus was and talks about the shape of formation instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It says 'our formation' without the record's own limit that this is shown only for the literate part of the community."},
+  "natural_and_engaging": {"score": 0, "reason": "It opens with a defensive disclaimer about what it was 'given' and then offers a list of abstract nouns."},
+  "honest_uncertainty": {"score": 0, "reason": "It invents an absence of evidence and retreats into 'cannot answer' where the sources do speak."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but describes formation from outside, like a summary of a record."},
+  "conversational_quality": {"score": 0, "reason": "A deep personal question gets a refusal and a fragment on a different subject."},
+  "general_user_accessibility": {"score": 1, "reason": "Terms like catechesis, purification and illumination are listed without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'The ground given me this turn' is the project's own operating language, not a voice from inside the world."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot say' where the sources say the Word became man so that we might be made God."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are short enough, but the long noun list and abstract phrasing make it hard to follow."},
+  "no_ai_tells": {"score": 0, "reason": "It reads as a chatbot explaining the limits of its input, with a disclaimer up front."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 5, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "The ground given me this turn does not state our confession of who Jesus was, so I cannot answer that directly without inventing it.",
+   "source_words": "For He was made man that we might be made God ... and He manifested Himself by a body that we might receive the idea of the unseen Father; and He endured the insolence of men that we might inherit immortality.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Athanasius, On the Incarnation 54, npnf204 line 18744 (in pack); also Clement, Instructor I.1, anf02 lines 18661-18731: 'the heavenly guide, the Word ... Let us then designate this Word appropriately by the one name Tutor'."
+  },
+  {
+   "answer_words": "The ground given me this turn",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the voice uses the project's own words (system/turn language) instead of speaking from inside the world."
+  },
+  {
+   "answer_words": "pursued step by step through catechesis, purification, illumination, knowledge, and wisdom",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Only the record alx.gravity.soul-transformation gives this sequence; its Stromateis and Gregory sources are not in the pack's passages, and the Clement Instructor I.1 passage speaks of exhortation, precept and persuasion, not these five steps."
+  },
+  {
+   "answer_words": "What it does show is the shape of our formation",
+   "source_words": "We can show this only for the part of the community that our literate texts reach. Whether it held for the whole community is left open.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.gravity.soul-transformation, description and use_note not_for 'claiming it was the main formation of the whole community'."
+  }
+ ]
+}

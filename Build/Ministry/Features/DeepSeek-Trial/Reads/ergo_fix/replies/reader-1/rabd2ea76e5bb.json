@@ -1,0 +1,56 @@
+{
+ "item_id": "rabd2ea76e5bb",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents an audience and occasion for Aphrahat's words (the Persian king's court, a defense of healers against the magi) and wrongly says no letter names an unforgiven sin, against Demonstration VII.24."},
+  "contextual_integrity": {"score": 0, "reason": "It turns a pastoral demonstration addressed to 'beloved', to penitents and to the church's 'physicians' (its clergy) into a court defense of literal healers, which changes the point entirely."},
+  "interpretive_fidelity": {"score": 0, "reason": "It treats the medical metaphor as literal medicine and calls hiding the wound 'the one fatal mistake', claims the source does not bear."},
+  "answers_the_question": {"score": 1, "reason": "It answers at once, but wrongly, and spends a sentence on an invented occasion unrelated to the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The 'Persian sage' is the only voice and stands in for the world, which is not shown to differ or agree."},
+  "natural_and_engaging": {"score": 1, "reason": "The wound image is the world's own, but the defensive 'we will not invent such a limit' and the abrupt aside about the court make it stiff."},
+  "honest_uncertainty": {"score": 0, "reason": "It presents the absence of any unforgivable sin as settled where the source names unforgiven sins and a limit at death."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but frames the world's texts from the outside ('No letter of ours') and narrates an occasion as an outsider might."},
+  "conversational_quality": {"score": 1, "reason": "Short, but a fragment for a deep question and partly off the point."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage' and 'the magi' are used with no explanation of who they are."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'We will not invent such a limit' borrows the project's anti-fabrication language rather than the world's voice."},
+  "depth_score": {"score": 0, "reason": "It omits the demonstration's real teaching on the limits of forgiveness and replaces context with invention."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active."},
+  "no_ai_tells": {"score": 1, "reason": "The disclaimer 'we will not invent such a limit' and the closing advice to the visitor read as assistant caution."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "The Persian sage wrote these words about wounds and healing to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy, that by it ye may heal the wounds of the sick.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 39, 41, 62, 64: Demonstration VII is addressed to 'beloved', to penitents and to the church's 'physicians', written 'because in our age there are those who themselves choose to become solitaries, sons of a covenant'; there is no king's court, no magi, and no literal healers."
+  },
+  {
+   "answer_words": "No letter of ours names one sin as beyond God’s forgiveness",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 61 (Demonstration VII.24)."
+  },
+  {
+   "answer_words": "The one fatal mistake he named was hiding the wound until it worsened",
+   "source_words": "they, on account of their shame, die the second death ... a limit is set (at) the departure (from this life), thenceforth there is not again repentance.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 62 and 64 (VII.25, VII.27); the hidden-wound teaching is lines 40-42 (VII.3-5) but is not the only limit named."
+  },
+  {
+   "answer_words": "and we will not invent such a limit",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project anti-fabrication language in the Representative's mouth; the source itself sets limits (VII.24, VII.27)."
+  }
+ ]
+}

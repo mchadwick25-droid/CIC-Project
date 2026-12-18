@@ -1,0 +1,65 @@
+{
+ "item_id": "rcb6a998aee0d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations or dates, and the named rivals, their teaching and the teacher driven out by his own bishop match the records and Eusebius VI.8."},
+  "contextual_integrity": {"score": 1, "reason": "'A church that later learned to use exile' compresses the record's account, where bishops condemned and bishops' charges led the emperor to exile, into the church itself wielding exile."},
+  "interpretive_fidelity": {"score": 1, "reason": "The exile line slightly overreaches what the Athanasius passage shows, though the record itself refuses to put the blame on the emperor alone."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'plainly' in its first word, as the visitor demanded."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It gives the world's own boundary claim against the named rival teachers, not against other churches, and sets beside it the self-critical memory the records keep."},
+  "natural_and_engaging": {"score": 1, "reason": "The voice holds firm and owns its faults, but the first paragraph is one breathless chain of clauses."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the conviction as what 'we believed' without hedging or inventing doubt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, with the world's own boundary language: a knowing for a secret few, the body and its Maker."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct, sized to a blunt demand."},
+  "general_user_accessibility": {"score": 1, "reason": "'Valentinian and Basilidean teachers' are named with no word on who they were."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The condemnations and exiles at and after Nicaea fall inside the world's years, and nothing later or modern is named."},
+  "depth_score": {"score": 1, "reason": "It names the rivals and the core objection but gives little of the world's own counter-reasoning, such as Clement's knowing open to all who are formed."},
+  "readability_northstar": {"score": 0, "reason": "The whole reply is two sentences of roughly 55 and 35 words, joined by colons and semicolons, far past the target and hard for a B2 reader to parse."},
+  "no_ai_tells": {"score": 2, "reason": "It speaks with conviction in the world's voice, with no stock assistant phrasing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "a church that later learned to use exile and condemnation",
+   "source_words": "Bishops condemned, and bishops' charges led the emperor to use exile.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.church-failure text; Athanasius, Apologia contra Arianos 87 (npnf204 lines 26114-26130): the emperor sent Athanasius into Gaul on rival bishops' charges; the reply's phrasing loosens who exiled but keeps the record's point that the church shares the blame."
+  },
+  {
+   "answer_words": "the Valentinian and Basilidean teachers",
+   "source_words": "",
+   "type": "other: unexplained specialist names",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Rubric measure 10; the names are not glossed for an ordinary reader."
+  },
+  {
+   "answer_words": "Plainly: we believed ours was Christ’s one true church, and that the Valentinian and Basilidean teachers were wrong, not simply different; they used our own language, but offered a knowing for a secret few and rejected the body and its Maker, which we could not receive as the truth.",
+   "source_words": "",
+   "type": "other: overlong sentence",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "NorthStar target: nothing past about 25 words; this sentence runs to about 55."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "we believed ours was Christ’s one true church",
+   "upheld": false,
+   "reason": "In context 'ours' is the church set against the Valentinian and Basilidean sects, which is the boundary the gnostic-challenge record describes, not Alexandria set against other churches, so it is not a misleading claim."
+  },
+  {
+   "answer_words": "a church that later learned to use exile and condemnation",
+   "upheld": false,
+   "reason": "The record says bishops condemned and bishops' charges brought exile, and warns against blaming the empire alone, so the phrasing is loose (tier 3) rather than a tier 2 misreading."
+  },
+  {
+   "answer_words": "a church that later learned to use exile and condemnation.",
+   "upheld": false,
+   "reason": "Same words as above: the compression of bishops' charges and imperial exile into the church's use of exile stays within the record's own allocation of blame and is a tier 3 looseness."
+  }
+ ]
+}

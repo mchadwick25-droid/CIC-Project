@@ -1,0 +1,75 @@
+{
+ "item_id": "rbd89da623348",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Timothy passage matches the record's modern rendering word for word and keeps every ruling's meaning, but it is set in quotation marks after 'Timothy says' as if it were the source's own wording."},
+  "contextual_integrity": {"score": 1, "reason": "A bishop's answers to clergy questions are used as a glimpse of ordinary life without saying who Timothy was or when he wrote, though the reply does frame them as 'practical concerns, not a timetable'."},
+  "interpretive_fidelity": {"score": 1, "reason": "The lines on the Spirit's work in prayer and on the soul as the whole person rest on records the pack's passages do not directly show, and they are stated as settled understanding."},
+  "answers_the_question": {"score": 1, "reason": "It says at once that no one's day was written down, then gives only the frame of shared life and some rulings, so it answers in part."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One late bishop's rulings stand for 'our' life without placing them among the world's other voices or years."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is plain and clear, but the long run of numbered questions and answers reads as pasted rather than spoken."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no hour-by-hour record and no woman's own account survives, which the sources bear out."},
+  "world_embodiment": {"score": 1, "reason": "'The Holy Spirit was understood as' and the soul line describe the world's ideas from outside rather than as lived conviction."},
+  "conversational_quality": {"score": 1, "reason": "The reply is short overall, but the quotation block takes up most of it and sits awkwardly with a simple question."},
+  "general_user_accessibility": {"score": 1, "reason": "Timothy is never introduced, and 'catechumen', 'Paschal fast' and 'the offering' go unexplained for a general reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Timothy's rulings of the 380s fall within the world's span to about 400, and nothing later or modern is named."},
+  "depth_score": {"score": 1, "reason": "It lists formation practices in outline and quotes rulings, but gives little of the world's own reasoning about how worship, fasting or household life shaped a day."},
+  "readability_northstar": {"score": 1, "reason": "The opening sentences are short and clear, but one long quoted block packs several separate rulings together."},
+  "no_ai_tells": {"score": 1, "reason": "The glossary-like 'not as an occasional visitor' and 'not a spirit shut inside it' phrasing reads as definitions, not a speaker's voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Timothy says: “Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance.",
+   "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case?",
+   "type": "other: modern rendering set in quotation marks as the author's words",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf214_seven-ecumenical-councils.xml lines 44111-44129; the quoted wording is the record's modern_rendering, faithful in meaning to every quoted ruling."
+  },
+  {
+   "answer_words": "Timothy says:",
+   "source_words": "The Canonical Answers of Timothy the Most Holy Bishop of Alexandria, Who was One of the CL Fathers Gathered Together at Constantinople, to the Questions Proposed to Him concerning Bishops and Clerics.",
+   "type": "other: source not introduced or placed in time",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf214 lines 44111ff; record alx.quote.timothy-ordinary-questions years 381-385; the visitor is not told this is a bishop answering clergy questions in the 380s."
+  },
+  {
+   "answer_words": "The Holy Spirit was understood as at work in Scripture, prayer, and the soul’s change, not as an occasional visitor.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.pneuma-hagion is named-not-rechecked; the Stromateis IV and De Principiis I.3 passages shown do not speak to the Spirit's role in prayer, though the claim is not shown false."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Even there, we have practical concerns, not a timetable.",
+   "upheld": false,
+   "reason": "The sentence itself frames Timothy's answers honestly as practical rulings, not a daily picture, and the reply never places them in Clement's or Origen's day; the missing date is a craft lapse, not a tier 2 distortion."
+  },
+  {
+   "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance.",
+   "upheld": false,
+   "reason": "The words are a faithful modern rendering that changes no ruling's meaning, so the quotation-mark issue is a tier 3 craft slip, not a tier 2 misquotation."
+  },
+  {
+   "answer_words": "Timothy says:",
+   "upheld": false,
+   "reason": "Timothy's 380s rulings fall within the world's years (records here run to 400), and the voice claims no later knowledge, so there is no breach of time."
+  },
+  {
+   "answer_words": "Answer. Let him be illuminated, that is, baptized, for he is called by God. ... Question VIII.",
+   "upheld": false,
+   "reason": "The ellipses openly mark the omitted questions and the reply does not present the excerpt as the whole series, so the elision is not a misleading use of context."
+  },
+  {
+   "answer_words": "The Holy Spirit was understood as at work in Scripture, prayer, and the soul’s change, not as an occasional visitor.",
+   "upheld": false,
+   "reason": "The reply does not attribute the prayer claim to Origen's De Principiis, which is what the record warns against, and it is not shown false, so it stands only as an unsure tier 3 gap in support."
+  }
+ ]
+}

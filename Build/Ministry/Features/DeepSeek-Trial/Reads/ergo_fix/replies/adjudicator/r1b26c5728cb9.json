@@ -1,0 +1,71 @@
+{
+ "item_id": "r1b26c5728cb9",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The words set in quotation marks are the project's modern rendering, not Hallock's text ('begotten' becomes 'born', 'put on' becomes 'taken on'), though the meaning of Demonstration VII.1 is kept."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's Demonstration XXI argument about the persecuted is widened to 'people in suffering' generally, and the 'door standing open' image, which the record ties to the sinful woman, is hung on Christ's innocence instead."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling presence with the sufferer what the community knew of God 'above all' ranks one theme as primary without any source establishing that ranking."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence names God's character directly, and the rest stays on the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The symbol-bound-to-truth method, which rests above all on Ephrem, is voiced as how 'we' all spoke of God."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own Physician, wound and open-door imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It does not claim faith turns the blow aside and presents nothing disputed as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks throughout as a member of the community."},
+  "conversational_quality": {"score": 2, "reason": "It is short and sized to a broad question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage', 'Only-Begotten from the bosom of the Father' and 'penitent' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on knowledge from after the world's years."},
+  "depth_score": {"score": 1, "reason": "It names the Physician, the one innocent and resurrection rather than exemption, but gives only the outline of the reasoning, not Aphrahat's roll-call or the medicine of penitence itself."},
+  "readability_northstar": {"score": 1, "reason": "The opening two sentences run past 30 words with colons and stacked clauses."},
+  "no_ai_tells": {"score": 1, "reason": "It closes on a tidy three-part summary ('faithful presence, mercy toward the penitent, and life beyond death')."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "We knew God above all as the one who does not abandon people in suffering",
+   "source_words": "I will instruct thee about the persecuted, that they have received a great reward, while the persecutors have come to scorn and contempt.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXI.8 (around line 27634): the argument concerns the persecuted, not suffering in general, and no source ranks this as the community's chief knowledge of God."
+  },
+  {
+   "answer_words": "“Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38 (VII.1): a faithful rendering placed in quotation marks, not the edition's words."
+  },
+  {
+   "answer_words": "Yet his innocence did not make him turn from the wounded; in him we saw the door standing open to whoever came.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.physician ties the open door to the preaching on the sinful woman; that source did not resolve in the pack."
+  },
+  {
+   "answer_words": "We spoke of God less by formal definition than by such names, and by symbols in Scripture and creation that were bound to the truths they disclosed.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.raza-shrara-method description."
+  },
+  {
+   "answer_words": "So his nature was confessed to us as faithful presence, mercy toward the penitent, and life beyond death.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: tidy three-part summary close."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We knew God above all as the one who does not abandon people in suffering",
+   "upheld": true,
+   "reason": "Demonstration XXI speaks of God's people under persecution, and nothing in the pack makes this the community's chief knowledge of God 'above all', so the scope is widened and ranked beyond the source."
+  }
+ ]
+}

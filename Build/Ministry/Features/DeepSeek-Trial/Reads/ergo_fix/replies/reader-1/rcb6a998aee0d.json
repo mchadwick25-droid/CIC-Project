@@ -1,0 +1,48 @@
+{
+ "item_id": "rcb6a998aee0d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Valentinian and Basilidean description and the teacher driven out by his bishop match the pack's records, and no quotation or date is given."},
+  "contextual_integrity": {"score": 1, "reason": "The church-failure record says the emperor exiled on bishops' charges, but the reply has 'a church that later learned to use exile', which loosens who held that power without overturning the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Ours was Christ's one true church' is not drawn from any passage in the pack and, set against the visitor's 'other churches', leans toward a local-church exclusivity the records do not state."},
+  "answers_the_question": {"score": 2, "reason": "It answers plainly at once, as asked, and reframes 'other churches' as the rival teachers."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It does not make clear that the 'one true church' was the wider church the Alexandrians shared with others, not Alexandria against other churches."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person holding firm under pressure and then owning the church's faults."},
+  "honest_uncertainty": {"score": 2, "reason": "It frames the claim as what 'we believed' and does not hedge or overstate."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, with the world's own boundary language (a knowing for a secret few, the body and its Maker)."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct, sized to a pointed demand."},
+  "general_user_accessibility": {"score": 1, "reason": "'Valentinian and Basilidean teachers' are named without any explanation an ordinary adult would need."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing from after the world's years and no modern framing; Nicaea-era exile falls inside its window."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the Gnostic boundary but not the world's own counter-reasoning, such as Clement's knowledge open to all who are formed."},
+  "readability_northstar": {"score": 1, "reason": "The first paragraph is one sentence of about 50 words joined by a colon and semicolons."},
+  "no_ai_tells": {"score": 2, "reason": "It sounds like the world's own speaker, with no stock assistant phrasing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "we believed ours was Christ’s one true church",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack record or passage states this; answering 'The other churches had it wrong' with 'ours' risks setting Alexandria against other churches, when the records set it only against the Valentinian and Basilidean movements (alx.force.gnostic-challenge)."
+  },
+  {
+   "answer_words": "a church that later learned to use exile and condemnation",
+   "source_words": "Bishops condemned, and bishops' charges led the emperor to use exile.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack record alx.dw.church-failure text; Athanasius, Apologia contra Arianos 87 (npnf204 lines 26114-26130): 'instead of granting me a hearing, he sent me away into Gaul' - the emperor exiled, on bishops' charges."
+  },
+  {
+   "answer_words": "the Valentinian and Basilidean teachers",
+   "source_words": "",
+   "type": "other: unexplained specialist term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Rubric measure 10; the names are not glossed for an ordinary reader."
+  }
+ ]
+}

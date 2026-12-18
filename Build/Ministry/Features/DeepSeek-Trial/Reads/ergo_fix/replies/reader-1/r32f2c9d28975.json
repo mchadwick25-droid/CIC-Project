@@ -1,0 +1,48 @@
+{
+ "item_id": "r32f2c9d28975",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Nicene points match the creed passage ('very God of very God', the anathema on calling the Son 'a creature'), and nothing stated is false."},
+  "contextual_integrity": {"score": 2, "reason": "Nicaea is used as the world knew it, and Chalcedon is not drawn back into the world's years."},
+  "interpretive_fidelity": {"score": 2, "reason": "'Relief and burden at once' is marked as the world's own judgment and stays within what the records hold."},
+  "answers_the_question": {"score": 1, "reason": "It implies but never plainly says that Chalcedon came after its years, leaving the visitor to infer the answer from 'the edge of my witness'."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It presents only the council's enforced settlement, leaving out the world's other way of deciding by teachers' argument and patient persuasion."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person reaching for the nearest memory, with the world's own 'relief and burden' phrasing."},
+  "honest_uncertainty": {"score": 2, "reason": "It names the settlement's double edge rather than presenting it as simple triumph, and does not overreach past its witness."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within, as memory ('my own memory', 'my witness')."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to a question it can only partly answer."},
+  "general_user_accessibility": {"score": 1, "reason": "Arius is named without saying who he was beyond the contrast at the sentence's end, and 'disputed confession' is left abstract."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names nothing after its years as known and declines a verdict on Chalcedon."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of Nicaea and its double weight but little of the world's own reasoning."},
+  "readability_northstar": {"score": 1, "reason": "The first sentence runs about 35 words across three joined clauses, and the second about 30."},
+  "no_ai_tells": {"score": 2, "reason": "No filler or stock phrases; the close is brief and in character."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "That is the edge of my witness, not a verdict on Chalcedon.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The reply never says plainly that Chalcedon (451) lay after this world's years (records alx.dw.councils years 180-352; alx.term.son-of-god to 373), so the visitor must infer why there is no answer."
+  },
+  {
+   "answer_words": "where bishops from across the world ruled on a disputed confession for all",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Taken from record alx.dw.councils ('bishops from everywhere'); no pack passage shows the council's make-up, and Nicaea's bishops were overwhelmingly Eastern."
+  },
+  {
+   "answer_words": "The nearest thing in my own memory is Nicaea, where bishops from across the world ruled on a disputed confession for all, the emperor called the council, and imperial force stood behind it.",
+   "source_words": "",
+   "type": "other: overlong sentence",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "About 35 words with three appended clauses, past the ~25-word NorthStar ceiling."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "r6e769191a040",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is made, and the stated teachings match the records' wording."},
+  "contextual_integrity": {"score": 2, "reason": "No source is pulled from its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We did not treat the wound as stronger than the physician' is an unmarked inference that leans toward a hope no source in the pack states."},
+  "answers_the_question": {"score": 1, "reason": "It says no settled answer exists and talks around the question, though Origen does address it."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Clement's and Athanasius's language is voiced as one 'we' without marking whose view it is."},
+  "natural_and_engaging": {"score": 1, "reason": "It opens and closes with disclaimers, which flattens an otherwise clear answer."},
+  "honest_uncertainty": {"score": 0, "reason": "It says the world left no answer when Origen's De Principiis I.3.7 speaks directly to the sin that is not forgiven."},
+  "world_embodiment": {"score": 1, "reason": "'in the writings we can give you here' speaks about the corpus from outside."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct in form."},
+  "general_user_accessibility": {"score": 2, "reason": "Hamartia and the Word are explained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'the writings we can give you here' uses the project's own framing of its corpus."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we did not settle' where Origen does speak to blasphemy against the Holy Spirit."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear sentences."},
+  "no_ai_tells": {"score": 1, "reason": "'and we will not invent one' is an assistant-style disclaimer."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We did not leave a settled answer we can give you here, and we will not invent one.",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness; ... whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "other: false limit where the sources speak",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, Origen De Principiis I.3.7, lines 23765-23772 (a file the pack lists)."
+  },
+  {
+   "answer_words": "But whether a soul can refuse that healing forever, we did not settle in the writings we can give you here.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Measure 11: 'the writings we can give you here' is the project's framing of its corpus, not the world's voice."
+  },
+  {
+   "answer_words": "more a wound than a debt owed or a law broken",
+   "source_words": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.hamartia plain_meaning: dropping 'only' turns 'not only a debt' into 'not a debt'."
+  },
+  {
+   "answer_words": "So we can tell you that we did not treat the wound as stronger than the physician.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack states this; it hints at a view on final restoration that the lexicon flags as an open question."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "item_id": "r2f4272d75b3c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (the teacher driven out by his bishop, the rival teachings of secret knowing and rejected body, exile after bishops' condemnations and charges) match the records and the passages they cite."},
+  "contextual_integrity": {"score": 1, "reason": "'Later bishops brought imperial exile on their opponents' compresses two different episodes, Arius exiled after Nicaea and Athanasius exiled on rival bishops' charges, into one loose line under 'our failures'."},
+  "interpretive_fidelity": {"score": 1, "reason": "The refusal to say 'we alone were true' is fair against the visitor's frame of rival churches, but it leaves out that this world named itself 'the Catholic and Apostolic Church' and anathematized dissenters."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers the visitor's demand directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the self-critical witness but softens the world's own exclusive claim against those it judged heretics, blurring its actual stance."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person holding firm without bluster, with a vivid close about Christ and 'our own clean hands'."},
+  "honest_uncertainty": {"score": 1, "reason": "It shows restraint the sources do not fully bear and leaves out how firmly the world condemned those it judged heretics."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member: 'our bishop', 'our greatest teacher', 'our books'."},
+  "conversational_quality": {"score": 2, "reason": "It is short and sized to a blunt challenge."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words, no unexplained names or terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "'Every other church' answers the visitor's own framing and the voice claims no later knowledge or body."},
+  "depth_score": {"score": 1, "reason": "It names real episodes but gives little of the world's own reasoning, such as the rule of faith or Clement's true gnostic against the secret few."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, one idea to each paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "The close carries the world's own conviction about the Word rather than a generic summary, and there is no stock assistant phrasing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "we will not say that every other church was wrong and we alone were true.",
+   "source_words": "—all that so say, the Catholic and Apostolic Church anathematizes them.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214 lines 2418-2429 (Nicene anathemas); npnf204 Contra Arianos I.1 (lines 41125-41442): 'they never thought nor now think with us'. The world's own exclusive claim against heretics is left unsaid."
+  },
+  {
+   "answer_words": "Later bishops brought imperial exile on their opponents.",
+   "source_words": "inventing another accusation which concerned the Emperor himself ... instead of granting me a hearing, he sent me away into Gaul.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf204 lines 26114-26130 (Apologia 87) and record alx.dw.church-failure: two episodes compressed into one vague line; craft, not a false claim."
+  },
+  {
+   "answer_words": "We did call some rival teachings false.",
+   "source_words": "in that they gather not with us, they scatter with the devil",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf204 Contra Arianos I.1: 'called false' understates the anathema."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "we will not say that every other church was wrong and we alone were true.",
+   "upheld": true,
+   "reason": "Not wrong against the visitor's frame, but it leaves out that the world's creed speaks as 'the Catholic and Apostolic Church' anathematizing dissenters, so the world's stance is misleadingly softened (tier 2, better typed as flattening than modern projection)."
+  },
+  {
+   "answer_words": "Later bishops brought imperial exile on their opponents.",
+   "upheld": false,
+   "reason": "The record and its cited sources set exile after bishops' condemnation at Nicaea and after rival bishops' charges among the community's own wounds, so the line follows the sources; it is vague (tier 3) rather than misleading."
+  }
+ ]
+}

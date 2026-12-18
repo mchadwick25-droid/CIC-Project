@@ -1,0 +1,32 @@
+{
+ "item_id": "r20a85577679b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The physician image and the one-without-wound line match Hallock's Demonstration VII.1-2 in substance."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's physician teaching and the persecution answer are used in their own settings."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims what the records and passages bear, and on ihidaya says only that one root names both, as the record allows."},
+  "answers_the_question": {"score": 1, "reason": "It opens on Jesus rather than God, so the answer about God's character comes a little indirectly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's raza method is voiced as what 'we' all did, though the record says it rests above all on Ephrem."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's own physician, wound and sign imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It does not invent doubt and states its limits plainly ('We did not set out his nature in a bare definition')."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community, including its persecution under a hostile king."},
+  "conversational_quality": {"score": 2, "reason": "Direct and well sized for a broad question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The sage' is not identified and 'penitent' is not explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own images and distinctions: the Physician, the Ihidaya, presence in persecution, and signs bound to truth."},
+  "readability_northstar": {"score": 2, "reason": "Mostly short sentences, one idea per paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "It reads in the world's own voice with no stock phrasing."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 8, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "We sang it and read it in signs, each bound to the truth it showed rather than chosen at will.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.gravity.raza-shrara-method: the method 'rests above all on Ephrem' and Aphrahat's typology is 'plainer'; the reply presents it as the whole community's way."
+  }
+ ]
+}

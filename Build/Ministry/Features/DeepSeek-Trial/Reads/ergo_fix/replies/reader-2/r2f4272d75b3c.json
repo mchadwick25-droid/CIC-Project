@@ -1,0 +1,48 @@
+{
+ "item_id": "r2f4272d75b3c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (Origen driven out by his bishop, the Gnostic rivals, exile after bishops' charges) match the records and the sources they cite."},
+  "contextual_integrity": {"score": 1, "reason": "The exile material is placed among 'our failures', but the cited Athanasius passage shows rival bishops getting Alexandria's own bishop exiled, so the setting is used loosely."},
+  "interpretive_fidelity": {"score": 1, "reason": "The refusal to say 'we alone were true' goes beyond what this world's sources bear, since its creed anathematizes dissenters in the name of 'the Catholic and Apostolic Church' and Athanasius says the Arians 'never thought nor now think with us'."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers the visitor's demand directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the self-critical witness of the records but softens the world's own exclusive claim to be the Catholic Church, so the world's real stance is blurred."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, and the close about Christ rather than 'our own clean hands' is vivid."},
+  "honest_uncertainty": {"score": 1, "reason": "It presents restraint the sources do not show, and leaves out how firmly this world condemned those it judged heretics."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, with 'our bishop', 'our greatest teacher' and 'our books'."},
+  "conversational_quality": {"score": 2, "reason": "It is short and sized to a blunt challenge."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and it needs no specialist terms."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Its even-handed refusal to rank churches leans on a later, multi-denominational frame that this world, which called itself the Catholic Church against heresies, did not hold."},
+  "depth_score": {"score": 1, "reason": "It names real episodes but gives little of the world's own reasoning about the rule of faith or why the Logos-centred confession was true."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active, with one idea to each paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "It reads in the world's own voice with no stock assistant phrasing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "we will not say that every other church was wrong and we alone were true.",
+   "source_words": "—all that so say, the Catholic and Apostolic Church anathematizes them.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214 lines 2418-2429 (Nicene Creed anathemas); npnf204 lines 41125-41442, Contra Arianos I.1: 'their authors went out from us ... they never thought nor now think with us'"
+  },
+  {
+   "answer_words": "We did call some rival teachings false.",
+   "source_words": "in that they gather not with us, they scatter with the devil",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf204 lines 41125-41442, Contra Arianos I.1; npnf214 lines 2418-2429 — the world anathematized, which is stronger than 'called false'"
+  },
+  {
+   "answer_words": "Later bishops brought imperial exile on their opponents.",
+   "source_words": "inventing another accusation which concerned the Emperor himself ... instead of granting me a hearing, he sent me away into Gaul.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf204 lines 26114-26130, Apologia Contra Arianos 87 — the cited exile is of Alexandria's own bishop by rival bishops; presented under 'our failures' it reads as if this world's bishops did the exiling"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "item_id": "raf368bca18ba",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe details match HE VII.24.6-9, but the Dionysius quotation is a modern rendering given as his words, changing 'should' to 'must', 'industry' to 'hard work' and 'extensive psalmody' to 'many psalms'."},
+  "contextual_integrity": {"score": 1, "reason": "The Nepos passage comes from the opening of Dionysius's written refutation in On the Promises, yet it is presented as explaining the spirit of the village conference, a slightly loose use that does not overturn the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling the bishop of Alexandria 'the enforcer' with exile among his tools rests only on a project record whose sources did not resolve, a mild overreach."},
+  "answers_the_question": {"score": 2, "reason": "The opening sentence answers directly with the two grounds of authority."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Teacher and bishop are kept distinct, Dionysius's persuasion is offered as one way a bishop 'could' act, and the limits of the record are named."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but somewhat compressed and summary-like, especially the packed first paragraph."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly says the Arsinoite villagers survive only in Dionysius's report and the school side only where literate sources reach."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within ('among us', 'our years') with the world's own distinctions."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a broad question and it stays on point."},
+  "general_user_accessibility": {"score": 1, "reason": "The rule of faith is explained, but Nepos, Coracion and the Arsinoite villages appear without enough setting for a general reader to follow the dispute."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's own years, though 'our literate sources reach' edges toward an outside view."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinction of wisdom and office, the rule of faith, and Dionysius's own words on loving a man and the truth more."},
+  "readability_northstar": {"score": 1, "reason": "The first paragraph's second sentence runs past 50 words with colons and semicolons, and the closing sentences are long and abstract."},
+  "no_ai_tells": {"score": 1, "reason": "The compressed timeline sentence and the closing source-limitation note read a little like an assistant summary rather than a speaker."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf201 Eusebius HE VII.24.4, lines 41312-41317: the quoted words are the project's modern rendering, not the source text; meaning is kept, though 'should' becomes 'must'."
+  },
+  {
+   "answer_words": "Dionysius of Alexandria explained the spirit of that labor when he wrote:",
+   "source_words": "Dionysius opposes this in his books on the Promises. In the first he gives his own opinion of the dogma; and in the second he treats of the Revelation of John, and mentioning Nepos at the beginning, writes of him in this manner",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE VII.24.3-4, lines 41312-41317: the passage opens his written refutation of Nepos's book, not his account of the village conference; record alx.quote.dionysius-nepos lists 'the conference in the Arsinoite villages itself' under not_for."
+  },
+  {
+   "answer_words": "the bishop of Alexandria became the enforcer across Egypt of the council’s confession, guarding it through meetings of bishops, networks of letters and exile",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Only project record alx.force.post-nicene-authority-shift supports this; its Festal Letters and De Decretis sources did not resolve in the pack."
+  }
+ ]
+}

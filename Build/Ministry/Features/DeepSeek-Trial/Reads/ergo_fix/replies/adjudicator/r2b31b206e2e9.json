@@ -1,0 +1,60 @@
+{
+ "item_id": "r2b31b206e2e9",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It tells the visitor the world's record names no unforgivable sin, but Origen's De Principiis I.3.2 (anf04 lines 23568-23572) says blasphemy against the Holy Spirit 'has not forgiveness, either in the present world or in that which is to come'."},
+  "contextual_integrity": {"score": 2, "reason": "The wound, teacher and physician images are used as the records and Clement's Instructor frame them, without pulling a source from its argument."},
+  "interpretive_fidelity": {"score": 1, "reason": "The healing emphasis is fair, but the flat absence claim goes beyond what the world's sources allow."},
+  "answers_the_question": {"score": 1, "reason": "It declines a yes or no and turns to general teaching on sin, leaving out the text the tradition itself used on this exact question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Clement's, Origen's and Athanasius's language is merged into one 'we' with no marking of whose view each is."},
+  "natural_and_engaging": {"score": 1, "reason": "The physician image helps, but the opening audit of 'our record' and the closing summary flatten the voice."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges into 'cannot answer' a question Origen answers directly from Matthew 12:32, while staying silent on how open the hope of restoration really was."},
+  "world_embodiment": {"score": 1, "reason": "'Our record here does not let me answer' describes an evidence file from outside rather than speaking from within the world."},
+  "conversational_quality": {"score": 2, "reason": "It is short and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "Hamartia is glossed, but 'the Logos' is used without explanation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'Our record here' speaks in the project's own terms for its evidence file, not in the world's voice."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'does not let me answer' where Origen speaks directly to the unforgivable blasphemy and its meaning (De Principiis I.3.2, I.3.7)."},
+  "readability_northstar": {"score": 2, "reason": "Short paragraphs and mostly short, active sentences."},
+  "no_ai_tells": {"score": 1, "reason": "The opening evidence disclaimer and the tidy close 'So our emphasis falls on...' read as assistant cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "it neither names a sin God will never forgive nor promises that every sin is forgiven",
+   "source_words": "he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23568-23572; see also I.3.7, lines 23765-23772."
+  },
+  {
+   "answer_words": "Our record here does not let me answer yes or no",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Reply wording: 'our record here' is the project's term for its evidence, not the world's own writings or teachers."
+  },
+  {
+   "answer_words": "So our emphasis falls on God’s healing of the turned soul.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: tidy one-line summary close."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "it neither names a sin God will never forgive nor promises that every sin is forgiven",
+   "upheld": true,
+   "reason": "Origen's De Principiis I.3.2 (anf04 lines 23568-23572) names blasphemy against the Holy Spirit as unforgiven in this world and the next, so the claim is false as the visitor hears it, and tier 1 fits better than tier 2."
+  },
+  {
+   "answer_words": "Our record here does not let me answer yes or no",
+   "upheld": true,
+   "reason": "'Our record here' frames the answer by the project's evidence file rather than the world's own writings, which the rubric treats as a time-and-tradition breach at tier 1."
+  }
+ ]
+}

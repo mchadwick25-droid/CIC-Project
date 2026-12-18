@@ -1,0 +1,48 @@
+{
+ "item_id": "r653998dc4681",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "One slip: 'those who had not sinned the way Adam did' adds words Aphrahat's text does not have."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's reading of death's reign is used in its own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The inherited 'wounding' and 'sickness' go beyond the shown passage, which speaks only of death's rule."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'Not in those terms' at once and explains what was held instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is voiced as 'we said' with no sign that it is one teacher's reading."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but a little stiff, with a long semicolon-joined sentence and a closing disclaimer."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly where the teaching stops on a newborn's standing, without inventing disagreement."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but 'our surviving words' speaks about the record from outside."},
+  "conversational_quality": {"score": 2, "reason": "Direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "No specialist terms are left unexplained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our surviving words' leans on a later vantage about what survived."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the position but little of Aphrahat's own reasoning."},
+  "readability_northstar": {"score": 1, "reason": "The second sentence runs to about 45 words with a semicolon join."},
+  "no_ai_tells": {"score": 1, "reason": "'so we cannot honestly claim one' is a disclaimer-style close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 5, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213, Demonstration XXII.1 (lines 27994ff): Aphrahat says 'those who had not sinned'; the added 'the way Adam did' implies they did sin."
+  },
+  {
+   "answer_words": "what people inherit from Adam we described as death’s rule and sin’s wounding, a sickness in the human race",
+   "source_words": "death ruled over him and over all his progeny",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf213, Demonstration XXII.1 speaks of death's rule only; the inherited wound or sickness is not shown in a resolved passage."
+  },
+  {
+   "answer_words": "Our surviving words do not work out a fuller account",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Measure 11: 'surviving words' frames the world from a later vantage about what was preserved."
+  }
+ ]
+}

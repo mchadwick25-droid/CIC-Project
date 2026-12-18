@@ -1,0 +1,40 @@
+{
+ "item_id": "r6a92b125b6c4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The covenant's 337 witness, the contested headship, the martyred clergy and the vacancy 'by one count' all match the records and the Sozomen passage."},
+  "contextual_integrity": {"score": 1, "reason": "The record on how Scripture reached the community is reused as evidence of teaching authority, a slightly loose use that does not overturn the point."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims what the records bear and states plainly what they do not show."},
+  "answers_the_question": {"score": 1, "reason": "It names the forms of authority early, but the 'how established' part is answered only by the closing admission that it was not written down."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Persian side marked, notes contested headship, and does not make one author speak for all."},
+  "natural_and_engaging": {"score": 2, "reason": "Reads as a person explaining, with concrete detail of the covenant's fasting, vigils and singing."},
+  "honest_uncertainty": {"score": 2, "reason": "The vacancy is given 'by one count' with longer counts noted, and the unknowns on selection and ranking are stated plainly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, with 'our' and 'your word, not ours'."},
+  "conversational_quality": {"score": 2, "reason": "Sized to an 'explain' question, without lecturing."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Gospel harmony', Barba'shmin and 'Demonstration' appear without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays inside its years and names 'Catholicos' as the visitor's word rather than its own."},
+  "depth_score": {"score": 1, "reason": "A correct and well-ordered outline, with little of the tradition's own reasoning about why bishops, covenant or teachers held authority."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, one topic to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The pre-emptive '“Catholicos” would be your word, not ours' answers a word the visitor never used, a scripted touch."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "“Catholicos” would be your word, not ours.",
+   "source_words": "",
+   "type": "other: answers a term the visitor did not use",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor's question does not contain 'Catholicos'; the line is lifted from record syr.term.catholicos"
+  },
+  {
+   "answer_words": "Teaching also carried authority, and Scripture was supreme without coming to people as a bare book. It reached them through worship, the Gospel harmony, teachers, and covenant practice.",
+   "source_words": "Scripture was supreme and everywhere: sung, quoted, woven into every argument. But it always reached us through others",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.reading speaks of how Scripture was received, not of the community's structure of authority"
+  }
+ ]
+}

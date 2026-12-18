@@ -1,0 +1,48 @@
+{
+ "item_id": "rbd89da623348",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Timothy passage is the project's modern rendering set in quotation marks as Timothy's words, not the source wording, though the meaning holds."},
+  "contextual_integrity": {"score": 1, "reason": "A bishop's 380s rulings on clergy questions are offered as a window on 'our' ordinary life with no date or setting given."},
+  "interpretive_fidelity": {"score": 1, "reason": "The Spirit and psyche claims rest on unrechecked records and are stated as settled teaching."},
+  "answers_the_question": {"score": 1, "reason": "It says early that no daily timetable survives, then offers only the frame of life, so it answers in part."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Timothy's late rulings are folded into 'our shared life' without marking whose practice or which years."},
+  "natural_and_engaging": {"score": 1, "reason": "The long pasted run of numbered questions and answers is stiff in speech."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that no one's day was written down and no woman's account was saved."},
+  "world_embodiment": {"score": 1, "reason": "'The Holy Spirit was understood as' and similar lines describe the world from outside."},
+  "conversational_quality": {"score": 1, "reason": "The long quotation block makes it indirect for the question."},
+  "general_user_accessibility": {"score": 1, "reason": "Timothy is not introduced, and 'catechumen', 'Paschal fast' and 'the offering' are left unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing names later events or speaks from the present."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of formation practices and one bishop's rulings but little of the tradition's own reasoning about daily life."},
+  "readability_northstar": {"score": 1, "reason": "The single long paragraph mixes several ideas and a long embedded quotation."},
+  "no_ai_tells": {"score": 1, "reason": "The opening hedge and the dropped-in quotation block feel assembled rather than spoken."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Timothy says: “Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance.",
+   "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case?",
+   "type": "other: modern rendering quoted as the author's own words",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf214, Canonical Answers of Timothy, lines 44111-44129: the quoted words are the project's modern_rendering, not the vendored text; the meaning is kept."
+  },
+  {
+   "answer_words": "Even there, we have practical concerns, not a timetable.",
+   "source_words": "The Canonical Answers of Timothy the Most Holy Bishop of Alexandria, Who was One of the CL Fathers Gathered Together at Constantinople, to the Questions Proposed to Him concerning Bishops and Clerics.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214 lines 44111ff: these are rulings to clergy from the 380s; the record's not_for warns against using them for practice in Clement's or Origen's day, and the reply gives neither date nor setting."
+  },
+  {
+   "answer_words": "This formation concerned the whole living person, made for God and alive through the body, not a spirit shut inside it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.psyche is 'named-not-rechecked'; the Paedagogus I.1 passage shown does not address body and soul, and the Athanasius source did not resolve."
+  }
+ ]
+}

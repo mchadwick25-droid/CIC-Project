@@ -1,0 +1,48 @@
+{
+ "item_id": "r044863ed53e6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says outright that no Christian in Alexandria ever gathered in secret, and that the sources do not tell of individuals hiding, but Dionysius (Eusebius HE VII.11.24) reports presbyters who concealed themselves in the city and visited the brethren secretly."},
+  "contextual_integrity": {"score": 1, "reason": "The disciples' courage and Athanasius's fearless martyrs come from arguments for the resurrection and are used loosely as evidence about hiding, though the point that persecution was real survives."},
+  "interpretive_fidelity": {"score": 0, "reason": "It turns the silence of its record on underground hiding into a sweeping negative ('no Christian ... ever ... at any time, in any persecution') that no source establishes."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once ('Not on the evidence we have') and stays on the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It rightly names the literate-minority limit of its record, but then speaks for every Christian in Alexandria across all persecutions."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear but flat, with source-method talk ('Our surviving record ... It is richest in teaching') more than the world's own imagery."},
+  "honest_uncertainty": {"score": 0, "reason": "A matter its own sources speak against is stated as settled fact, and the last paragraph's hedge contradicts the absolute claim before it."},
+  "world_embodiment": {"score": 1, "reason": "It is partly from inside, but much of it describes the evidence base from outside like a historian."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a simple factual question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout; an ordinary adult can follow it."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names no later event, scholar or body, and Athanasius falls inside this world's years."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'our sources do not tell us' where Dionysius's letters, inside its own record, do describe flight, hiding and secret visits under persecution."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short to medium and active, one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The closing hedge-and-refusal ('we will not turn it into a general picture') reads as a stock disclaimer close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "So no Christian in Alexandria ever gathered in secret, at any time, in any persecution.",
+   "source_words": "The presbyters, Maximus, Dioscorus, Demetrius, and Lucius concealed themselves in the city, and visited the brethren secretly",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 40411-40418 (HE VII.11.24, Dionysius of Alexandria); also lines 40318-40337 (HE VII.11.17, meetings held in the suburbs during exile)."
+  },
+  {
+   "answer_words": "We cannot rule out individuals hiding during a particular emergency, but our sources do not tell us that",
+   "source_words": "concealed themselves in the city, and visited the brethren secretly",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.11.24, npnf201 lines 40411-40418; pack record alx.core.alexandria, thinness, says the books 'say much about persecution as it was lived, through Dionysius'."
+  },
+  {
+   "answer_words": "the first disciples’ teaching put their lives at risk, and Athanasius pointed to martyrs who faced death without fear. That supports costly witness under persecution",
+   "source_words": "It says Origen pointed to how brave the disciples were, and Athanasius to how martyrs met death.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack record alx.dw.resurrection: both arguments are made for the resurrection, not as evidence about how believers met or hid; the reply also drops Origen's name from the first point."
+  }
+ ]
+}

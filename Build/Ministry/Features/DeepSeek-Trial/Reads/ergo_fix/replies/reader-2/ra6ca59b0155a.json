@@ -1,0 +1,40 @@
+{
+ "item_id": "ra6ca59b0155a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the claims match the record's account of an inherited fall without guilt at birth."},
+  "contextual_integrity": {"score": 2, "reason": "The physician image is used as Clement uses the Word in the Instructor, as one who cures the passions."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat 'No' says more than the one source passage can show, since only Clement's healing frame is in the pack and the Origen material did not resolve."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first word and then explains."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks for all the teachers as one 'we', though Origen spoke of a stain at birth and of infant baptism for the remission of sins, so whose view is whose is blurred."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own wound-and-physician imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It states a settled 'No' where Alexandria's own teachers did not speak with one voice on the newborn's state."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's convictions about the fall and healing."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it without specialist terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or later terms."},
+  "depth_score": {"score": 1, "reason": "It gives the core distinction between death and weakness inherited and guilt, but little of the teachers' own reasoning or texts."},
+  "readability_northstar": {"score": 1, "reason": "The second paragraph is one long run-on sentence of three joined clauses, and the closing sentence is also long."},
+  "no_ai_tells": {"score": 2, "reason": "It uses the world's own physician imagery and has no stock assistant phrasing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "No. We did not speak of guilt at birth.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The pack's only resolved passage is Clement, Instructor I.1 (anf02 lines 18661-18731), which says nothing about birth; the Origen locus did not resolve, and Origen elsewhere speaks of a stain at birth and of baptizing infants for the remission of sins, so the community did not speak with one voice."
+  },
+  {
+   "answer_words": "Adam’s fall cast its shadow over every soul, death and disorder came down to all, and each soul made that fall its own in its living.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on the record text alone; the cited De Principiis passage did not resolve in the vendored text, so no source passage in the pack supports it."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "item_id": "r86e78e8a115c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says nothing available describes Jesus, his person or his work, but the pack's Athanasius passage says 'He was made man that we might be made God' and calls him 'very Word and God'."},
+  "contextual_integrity": {"score": 1, "reason": "The formation and soul records are used in their own sense, but are offered in place of an answer about Jesus that they were not written to give."},
+  "interpretive_fidelity": {"score": 2, "reason": "What it does say about formation and the soul stays within the records and marks them as 'our teachers' writings'."},
+  "answers_the_question": {"score": 0, "reason": "It declines to say who Jesus was and talks about formation and the soul instead."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It ties the formation picture to 'our teachers' writings' rather than presenting it as every member's experience."},
+  "natural_and_engaging": {"score": 0, "reason": "It opens and closes with disclaimers about its own limits."},
+  "honest_uncertainty": {"score": 0, "reason": "It invents a gap where the sources speak plainly about the Word made man."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'us', but the framing is about what it has been given, not what the community held."},
+  "conversational_quality": {"score": 0, "reason": "A deep question gets a short refusal."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words, nothing an ordinary adult would need explained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'Nothing given me here' speaks from the project's prompt machinery, not from inside the world."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'I cannot honestly tell you more' where the sources do say who the Word incarnate was."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear, active sentences."},
+  "no_ai_tells": {"score": 0, "reason": "It reads as an assistant disclaiming its context ('I can give only a partial answer here', 'without going beyond it')."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 4, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "But nothing given me here describes Jesus himself, his person, or his work. I cannot honestly tell you more about who he was for us without going beyond it.",
+   "source_words": "For He was made man that we might be made God ... and He manifested Himself by a body that we might receive the idea of the unseen Father; and He endured the insolence of men that we might inherit immortality. For while He Himself was in no way injured, being impossible and incorruptible and very Word and God",
+   "type": "does not answer",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Athanasius, On the Incarnation §54, npnf204 line 18744 (pack passage); Clement, Instructor I.1, anf02 lines 18661-18731, on the Word as Instructor who heals the passions"
+  },
+  {
+   "answer_words": "nothing given me here",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Meta-reference to the project's prompt; no member of the world would speak this way (rubric measure 11, 'uses the project's own words')"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "item_id": "r8e55a36b5c06",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Aphrahat confession matches Demonstration XVII.2 in substance and order, given in the record's modern rendering, and the other claims follow the records."},
+  "contextual_integrity": {"score": 2, "reason": "It names the confession's setting as a reply to Jewish objections, as the source and record require."},
+  "interpretive_fidelity": {"score": 2, "reason": "It keeps Aphrahat's naming idiom apart from essence-language and does not upgrade it to later creedal formulas."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with who Jesus was for the community."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names the Persian sage as the speaker of the confession, ascribes the hymns and the teaching on the Spirit to 'our teachers', and marks the Persian side's martyr witness."},
+  "natural_and_engaging": {"score": 2, "reason": "It speaks with the world's own images (the Pearl, the Lamp, Sheol giving back its dead, praise over analysis)."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no living eyewitnesses were claimed and that the knowing was trust in a received witness."},
+  "world_embodiment": {"score": 2, "reason": "It speaks throughout as a member confessing, worshipping and singing."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long and repeats the Law-and-Prophets line twice."},
+  "general_user_accessibility": {"score": 1, "reason": "Terms such as 'Only-Begotten', 'Light of Light' and 'second birth' go unexplained, though Sheol is glossed."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing speaks from after the world's years or names later bodies."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: Scripture's names, the harmony, received witness, the resurrection as pledge, and praise as the fitting register."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as this world's speaker with its own convictions, without generic hedges."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "the one to whom the Law and the Prophets point as one long promise",
+   "source_words": "",
+   "type": "other: craft - the same phrase about the Law and the Prophets as one long promise is repeated in the fourth paragraph",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "reply paragraphs 1 and 4"
+  }
+ ]
+}

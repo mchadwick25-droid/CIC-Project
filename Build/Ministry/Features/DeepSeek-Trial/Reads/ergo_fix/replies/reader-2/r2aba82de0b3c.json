@@ -1,0 +1,32 @@
+{
+ "item_id": "r2aba82de0b3c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Nicaea details, the anti-Arian line and the rule of faith all match the records and the creed's anathema on calling the Son a creature."},
+  "contextual_integrity": {"score": 2, "reason": "Nicaea and the rule of faith are used within their own settings and not made to speak for Chalcedon."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims nothing about Chalcedon and does not equate the rule of faith with Nicaea's line."},
+  "answers_the_question": {"score": 1, "reason": "It says only at the very end that the later council lies beyond his years, after a summary the visitor did not ask for."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the world's own ways of deciding belief apart from any later church's judgment."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat, a run of summary statements with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the limit of its witness plainly and invents no view."},
+  "world_embodiment": {"score": 1, "reason": "It reads mostly as an outside summary of Nicaea rather than a member's memory of it."},
+  "conversational_quality": {"score": 1, "reason": "A little indirect: the answer to the actual question comes only in the last clause."},
+  "general_user_accessibility": {"score": 2, "reason": "Arius's teaching and the rule of faith are explained in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks of the church after his years only to decline, claiming no later knowledge."},
+  "depth_score": {"score": 1, "reason": "Only the outline of Nicaea's settlement, with little of the reasoning behind it."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run 25 words or more and are joined with semicolons."},
+  "no_ai_tells": {"score": 1, "reason": "'What I can tell you is...' and 'Those are the convictions I can hand you' carry assistant-style framing."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "What I can tell you is how disputed belief was settled by the end of our era.",
+   "source_words": "",
+   "type": "other: craft - leads with an unrequested summary and leaves the answer to the question for the last clause",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "reply structure"
+  }
+ ]
+}

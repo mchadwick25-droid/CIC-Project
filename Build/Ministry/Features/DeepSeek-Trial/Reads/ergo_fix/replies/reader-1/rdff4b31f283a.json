@@ -1,0 +1,56 @@
+{
+ "item_id": "rdff4b31f283a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is given, and the named facts (the Pantaenus-Clement-Origen line, baptism, Eucharist, calendar, Rule of Faith) match the project records without a misstatement."},
+  "contextual_integrity": {"score": 1, "reason": "The suffering witness, written to answer why God allows suffering, is brought into a question about continuity where it does no work."},
+  "interpretive_fidelity": {"score": 2, "reason": "It keeps to what the records say, and it marks the teacher line as resting on Eusebius and disputed."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator declines to name or describe any present-day church, and Theon answers only obliquely through how the tradition was handed on."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school's narrow door distinct from the sacraments that reached everyone, which is the world's own internal tension."},
+  "natural_and_engaging": {"score": 1, "reason": "The door image is the world's own, but the 'three ways' structure is stiff and enumerated."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the teacher line is disputed and that particular griefs are not explained."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but the remark that the line 'rests almost entirely on Eusebius' is an outside, source-critical description."},
+  "conversational_quality": {"score": 1, "reason": "The suffering paragraph is off the question and makes the reply indirect."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Rule of Faith', 'the Eucharist' and the names Pantaenus and Eusebius are used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Saying the line 'rests almost entirely on Eusebius and is disputed' leans on a later scholarly judgment rather than the community's own memory."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of transmission by three means, but little of the tradition's own reasoning or texts."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short, paragraphs carry one idea each, and the voice is active."},
+  "no_ai_tells": {"score": 1, "reason": "The 'The first... The second... The third' enumeration and the tidy closing line read as generated structure."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Theon cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether any present-day church continues the tradition; the Facilitator, who may speak of the present, gives no answer to the 'exact tradition' question"
+  },
+  {
+   "answer_words": "though that line rests almost entirely on Eusebius and is disputed",
+   "source_words": "That line rests almost entirely on Eusebius, and it is contested.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record alx.force.transmission-ongoing; the source-critical verdict on Eusebius is a later scholarly judgment voiced as the community's own"
+  },
+  {
+   "answer_words": "We held that suffering does not prove God absent. His hand in pain is a physician’s, seeking the sufferer’s good, though we did not claim to solve the riddle of each grief.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Record alx.dw.suffering answers why God allows suffering, not the visitor's question about continuity"
+  },
+  {
+   "answer_words": "His hand in pain is a physician’s, seeking the sufferer’s good",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The record cites Origen, Philocalia XXVII, which did not resolve in the vendored text; the only pack passage (Eusebius VII.22) does not contain the physician image"
+  }
+ ]
+}

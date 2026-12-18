@@ -1,0 +1,83 @@
+{
+ "item_id": "rdb69fca5e9b6",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Its few claims about formation follow the record, but it wrongly says its material does not state who Jesus was, when the pack's Athanasius passage says 'He was made man that we might be made God' and calls him 'very Word and God'."},
+  "contextual_integrity": {"score": 1, "reason": "A record about the soul's formation is made to stand in for a confession about Christ, a use it was not written for."},
+  "interpretive_fidelity": {"score": 1, "reason": "The five-step scheme and the list of city practices come from the project record, not the pack's passages, and are given as a fixed scheme without being marked as a reading."},
+  "answers_the_question": {"score": 0, "reason": "It declines to say who Jesus was and talks about formation instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It calls this 'our formation' without the record's limit that it is shown only for the part of the community the literate texts reach."},
+  "natural_and_engaging": {"score": 0, "reason": "It opens with a defensive disclaimer about its own inputs and then lists abstract nouns."},
+  "honest_uncertainty": {"score": 0, "reason": "It invents an absence of evidence where the sources speak plainly of the Word made man."},
+  "world_embodiment": {"score": 1, "reason": "It says 'we' and 'our', but reads as a summary of a record rather than a member speaking from conviction."},
+  "conversational_quality": {"score": 0, "reason": "A deep question gets a refusal and a short sideways fragment."},
+  "general_user_accessibility": {"score": 1, "reason": "'Catechesis', 'purification' and 'illumination' are listed without explanation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'The ground given me this turn' is the project's own machinery speaking, not a member of the world."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'I cannot answer' where the sources say who the Word incarnate was, and gives none of the tradition's own reasoning about him."},
+  "readability_northstar": {"score": 1, "reason": "The sentences are of moderate length, but the piled-up abstract nouns make the substance hard to grasp."},
+  "no_ai_tells": {"score": 0, "reason": "It reads as an assistant explaining the limits of its context ('without inventing it') before reciting a list."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 4, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "The ground given me this turn does not state our confession of who Jesus was, so I cannot answer that directly without inventing it.",
+   "source_words": "For He was made man that we might be made God ... being impossible and incorruptible and very Word and God",
+   "type": "does not answer",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Athanasius, On the Incarnation 54, npnf204 line 18744 (pack passage); Clement, Instructor I.1, anf02 lines 18661-18731, on the Word as the heavenly guide and Instructor."
+  },
+  {
+   "answer_words": "The ground given me this turn",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the voice speaks of the project's prompt machinery rather than from inside the world."
+  },
+  {
+   "answer_words": "What it does show is the shape of our formation",
+   "source_words": "We can show this only for the part of the community that our literate texts reach. Whether it held for the whole community is left open.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.gravity.soul-transformation description and use_note not_for 'claiming it was the main formation of the whole community'."
+  },
+  {
+   "answer_words": "pursued step by step through catechesis, purification, illumination, knowledge, and wisdom",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The sequence appears only in record alx.gravity.soul-transformation; the pack's Instructor I.1 passage speaks of exhortation, precept and persuasion, not these five steps, though the claim is not shown false."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The ground given me this turn does not state our confession of who Jesus was, so I cannot answer that directly without inventing it.",
+   "upheld": true,
+   "reason": "The pack's own Athanasius passage states that the Word 'was made man that we might be made God' and is 'very Word and God', so the claim of no material is false and the question goes unanswered."
+  },
+  {
+   "answer_words": "The ground given me this turn",
+   "upheld": true,
+   "reason": "This is the project's prompt machinery spoken aloud by the Representative, a clear breach of speaking from inside the world."
+  },
+  {
+   "answer_words": "pursued step by step through catechesis, purification, illumination, knowledge, and wisdom",
+   "upheld": false,
+   "reason": "The scheme rests on a reviewed record and is not shown false by any passage, so per the rubric it is at most an unsure tier 3 gap in support, not a tier 2 error."
+  },
+  {
+   "answer_words": "In the city, that practice included contemplation, asceticism, prayer, and teaching for baptism.",
+   "upheld": false,
+   "reason": "This sentence itself limits the practice to 'the city' as the record does; the dropped literate-only caveat is carried by the earlier 'shape of our formation' sentence, which is upheld separately."
+  },
+  {
+   "answer_words": "What it does show is the shape of our formation",
+   "upheld": true,
+   "reason": "It presents the formation as the community's own without the record's stated limit to the literate part of the community, which the use note forbids."
+  }
+ ]
+}

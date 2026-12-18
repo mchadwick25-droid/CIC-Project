@@ -1,0 +1,40 @@
+{
+ "item_id": "r1b26c5728cb9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Aphrahat quotation is a faithful modern rendering of Hallock's Demonstration VII.1, and the Physician name matches 'our wise Physician' in the same passage."},
+  "contextual_integrity": {"score": 2, "reason": "The one-innocent line is used, as in Demonstration VII, to lead into the Physician who heals the wounded through penitence."},
+  "interpretive_fidelity": {"score": 1, "reason": "It turns a record that answers why God allows suffering into what the community knew of God 'above all', which no source establishes."},
+  "answers_the_question": {"score": 1, "reason": "It answers mostly through Christ the Physician and says little directly about God's own nature as the community understood it."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's symbol-and-truth method of reading is given as how 'we' all spoke of God, though the record anchors it above all in Ephrem."},
+  "natural_and_engaging": {"score": 2, "reason": "It uses the world's own images: the Physician unscandalised by wounds and the open door."},
+  "honest_uncertainty": {"score": 2, "reason": "It makes no disputed claim sound settled and keeps resurrection, not exemption, as the promise."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community throughout."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage' and 'Only-Begotten from the bosom of the Father' go unexplained for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing speaks from after the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives the Physician and the resurrection promise but only touches on the roll-call of the persecuted and the symbol method that carry the reasoning."},
+  "readability_northstar": {"score": 1, "reason": "The two opening sentences run past 30 words each, with stacked clauses joined by colons and semicolons."},
+  "no_ai_tells": {"score": 1, "reason": "The closing 'So his nature was confessed to us as...' is a tidy three-part summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "We knew God above all as the one who does not abandon people in suffering",
+   "source_words": "We answered why God allows suffering with Aphrahat's roll-call of the persecuted from Abel through Jesus to the martyrs, holding that God's answer was presence and resurrection rather than exemption.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "record syr.dw.suffering use_note.means; the record answers the question of suffering under persecution, not what the community held to be God's character above all"
+  },
+  {
+   "answer_words": "We spoke of God less by formal definition than by such names, and by symbols in Scripture and creation that were bound to the truths they disclosed.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "record syr.gravity.raza-shrara-method description"
+  }
+ ]
+}

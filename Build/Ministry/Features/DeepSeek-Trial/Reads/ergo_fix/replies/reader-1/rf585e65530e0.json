@@ -1,0 +1,48 @@
+{
+ "item_id": "rf585e65530e0",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The quotation says 'the medicine of fasting' where Aphrahat's text says 'the medicine of penitence', a misquotation that changes the meaning."},
+  "contextual_integrity": {"score": 1, "reason": "The hidden-wound teaching is used in its own sense, but the reply leaves out the same demonstration's statements on sins not forgiven, which bear directly on the question."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing limit to 'anyone who seeks mercy' is fair to VII's 'God does not reject the penitent', but the reply implies the teaching sets no limit at all, which VII.24-27 does not bear."},
+  "answers_the_question": {"score": 1, "reason": "It opens with a quotation and only reaches an indirect answer in the last sentence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Aphrahat as the source and speaks of 'our teachers' for the shared idiom without making one man the whole world."},
+  "natural_and_engaging": {"score": 1, "reason": "The field-surgeon image is the world's own, but the long semicolon-chained sentences and the 'I cannot turn it into a verdict' close are stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It avoids overclaiming in one direction but silently drops the source's own named limits (the mockers' sins, the end of repentance at death)."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, through the world's own medicine-of-penitence imagery."},
+  "conversational_quality": {"score": 1, "reason": "Somewhat indirect: a block quotation and a dense summary before a hedged answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain vocabulary; Aphrahat is identified as 'the Persian sage'."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the tradition's central image and reasoning about confession, but not its actual teaching on what is not forgiven."},
+  "readability_northstar": {"score": 1, "reason": "The second paragraph's first sentence runs about 50 words across semicolons, and the last sentence about 40."},
+  "no_ai_tells": {"score": 1, "reason": "'I cannot turn it into a verdict that...' reads as an assistant-style refusal rather than the world's own voice."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 5, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "there is the medicine of fasting",
+   "source_words": "And for those who have been smitten in our conflict there is the medicine of penitence",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39 (Demonstration VII.2); record syr.quote.aphrahat-medicine-penitence."
+  },
+  {
+   "answer_words": "“For all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict,",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39; the reply presents the project's modern rendering inside quotation marks as Aphrahat's words, not the verbatim translation."
+  },
+  {
+   "answer_words": "I cannot turn it into a verdict that anyone who seeks mercy has passed beyond God’s forgiveness.",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 61, 62, 64 (VII.24, VII.25, VII.27): the demonstration does name unforgiven sins, a 'second death' for those who refuse repentance, and no repentance after death; the reply omits all of these."
+  }
+ ]
+}

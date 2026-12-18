@@ -1,0 +1,56 @@
+{
+ "item_id": "rbd89da623348",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Timothy quotation is the project's modern rendering set in quotation marks rather than the source's wording, though the rulings themselves are reported correctly."},
+  "contextual_integrity": {"score": 1, "reason": "A bishop's rulings for clergy from the 380s are offered as a window on ordinary daily life, which the record says they are not for, though the reply partly concedes they are 'practical concerns, not a timetable'."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no daily timetable and does not over-read the rulings."},
+  "answers_the_question": {"score": 1, "reason": "It says plainly there is no record of a day, then gives only a list of practices and a block of canon rulings instead of the nearest real picture."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Timothy's late rulings stand in for the community's life without saying whose rulings or when, and the elided questions hide the rulings on women's bodies."},
+  "natural_and_engaging": {"score": 0, "reason": "It reads as a list of record glosses followed by a long pasted quotation, not a person describing life."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that no hour-by-hour account and no woman's own account survives."},
+  "world_embodiment": {"score": 1, "reason": "The sentences on the Spirit and the soul read as definitions given from outside rather than lived conviction."},
+  "conversational_quality": {"score": 0, "reason": "A large block quotation of numbered canon questions overwhelms a simple question about daily life."},
+  "general_user_accessibility": {"score": 1, "reason": "'Timothy' is never identified, and 'catechumen', 'the offering' and 'Paschal fast' are not explained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Timothy's rulings come from the 380s, which the record marks as not for practice in Clement's or Origen's day, and they are quoted in the present tense without placing them."},
+  "depth_score": {"score": 1, "reason": "It names practices in outline but gives little of how prayer, worship, work or fasting actually shaped a day, though Clement's Instructor and Origen's account of the catechumenate offer more."},
+  "readability_northstar": {"score": 1, "reason": "The opening sentences are clear, but one paragraph packs four ideas and a long quoted block."},
+  "no_ai_tells": {"score": 1, "reason": "The definitional cadence ('not as an occasional visitor', 'not a spirit shut inside it') echoes glossary phrasing rather than a speaker's voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance.",
+   "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case?",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "npnf214_seven-ecumenical-councils.xml lines 44111-44129: the reply presents the project's modern rendering in quotation marks as Timothy's words; the wording differs throughout though the rulings match."
+  },
+  {
+   "answer_words": "Timothy says:",
+   "source_words": "practice in Clement's or Origen's day, when Timothy answered in the 380s",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Pack record alx.quote.timothy-ordinary-questions, use_note.not_for and years 381-385; the speaker's other records here run 180-254, so the bishop's rulings may lie past the speaker's own years and are given without date."
+  },
+  {
+   "answer_words": "Answer. Let him be illuminated, that is, baptized, for he is called by God. ... Question VIII.",
+   "source_words": "Question VI. The day appointed for the baptism of a woman; on that day it happened that the custom of women was upon her; ought she then to be baptized? Answer . No, not till she be clean. Question VII. Can a menstruous woman communicate? Answer . Not until she be clean.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214 lines 44111-44129 and record use_note.not_for 'a picture of the whole series, which omits other questions including rulings on women's bodies': the elisions give a gentler picture of the series than it holds, with no word said of what was left out."
+  },
+  {
+   "answer_words": "The Holy Spirit was understood as at work in Scripture, prayer, and the soul’s change, not as an occasional visitor.",
+   "source_words": "the Spirit's role in illumination and prayer is not evidenced at this locus",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack record alx.term.pneuma-hagion, senses.evidential; De Principiis I.3 passage (anf04 lines 23515-23867) supports Scripture's inspiration, not the Spirit's role in prayer."
+  }
+ ]
+}

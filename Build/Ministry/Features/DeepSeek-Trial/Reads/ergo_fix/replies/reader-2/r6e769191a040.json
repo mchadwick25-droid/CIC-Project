@@ -1,0 +1,40 @@
+{
+ "item_id": "r6e769191a040",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "No quotation is misquoted, but the opening claim that the world left no settled answer is contradicted by Origen's own statement in De Principiis I.3.2 that blasphemy against the Holy Spirit has no forgiveness."},
+  "contextual_integrity": {"score": 2, "reason": "The images of sin as wound and Christ as physician are used in line with the records' own framing and are not pulled from another argument."},
+  "interpretive_fidelity": {"score": 1, "reason": "The sin-as-wound reading is fair, but presenting the question as unaddressed overstates the silence of sources that do address it."},
+  "answers_the_question": {"score": 1, "reason": "It opens by declining to answer and never mentions the one saying the tradition explicitly discussed, the sin against the Holy Spirit, so it answers only around the edges."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of 'we' held views drawn from the world's shared vocabulary without making one author speak for all."},
+  "natural_and_engaging": {"score": 2, "reason": "The doctor entering the sickness and the wound-and-physician contrast give it the world's own imagery in a calm voice."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges into silence a matter the world's own teacher stated plainly, citing Matthew 12:32, while the genuinely open question (final refusal) is the only one that deserved the hedge."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, with hamartia, the image, and the healing Word as the community's own convictions."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Hamartia is glossed in place and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the present day."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we did not leave a settled answer' where Origen does speak to the unforgivable blasphemy, leaving only general healing language."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, one idea each, with the key term explained before use."},
+  "no_ai_tells": {"score": 1, "reason": "The opening 'we will not invent one' and the repeated 'in the writings we can give you here' read as a system disclaimer rather than the world's own voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We did not leave a settled answer we can give you here, and we will not invent one.",
+   "source_words": "he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "other: retreats into 'we cannot say' where the world's source speaks",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23568-23572 (a file the pack lists)"
+  },
+  {
+   "answer_words": "we will not invent one",
+   "source_words": "",
+   "type": "other: disclaimer-as-crutch in the Representative's voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Reply wording; meta-statement about invention rather than the world's own way of naming uncertainty"
+  }
+ ]
+}

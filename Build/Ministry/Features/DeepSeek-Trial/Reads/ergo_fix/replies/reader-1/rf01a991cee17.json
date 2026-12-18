@@ -1,0 +1,40 @@
+{
+ "item_id": "rf01a991cee17",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every named fact (twenty-three Demonstrations, madrashe, the Diatessaron, the covenant, the reported choirs) matches the records and nothing contradicts the passages."},
+  "contextual_integrity": {"score": 2, "reason": "No source is quoted or bent; the choir report is correctly kept outside the world's own writings, as the core record directs."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the records hold and marks the choir tradition as report, not fact."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator, who may speak of the present, gives only a vague 'a church living today' and declines the rest, and the Representative then surveys the tradition rather than addressing continuity of an 'exact' tradition."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ephrem's and Aphrahat's contributions distinct and states the world's silences on lay believers and women plainly."},
+  "natural_and_engaging": {"score": 1, "reason": "The Representative's part is an orderly inventory of four channels, correct but somewhat list-like rather than a person talking."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the choirs rest on report, that no order of service survives, and that no woman's own text was kept."},
+  "world_embodiment": {"score": 2, "reason": "The Representative speaks as 'we' from inside, using raza and the covenant as its own ways of seeing."},
+  "conversational_quality": {"score": 1, "reason": "A simple yes-or-no question about the present gets a long survey that sits only loosely on what was asked."},
+  "general_user_accessibility": {"score": 2, "reason": "Madrashe, raza and the Diatessaron are each explained in place, though 'daughters of the covenant' appears a sentence before the covenant is explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative stays inside AD 200 to 410 and leaves the present-day part to the Facilitator."},
+  "depth_score": {"score": 1, "reason": "It names the tradition's own channels and images but gives little of their reasoning, and none of it bears on continuity."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, one idea per paragraph, terms explained in place."},
+  "no_ai_tells": {"score": 1, "reason": "The Facilitator's procedural framing ('I'll put to Mar Yausep the part of your question that those years can answer') and the Representative's enumerate-then-expand structure read slightly assistant-like."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Mar Yausep cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The rubric allows the Facilitator to speak of the present day; the question asks about present-day continuity, and the reply gives a singular, unnamed 'a church' (several present churches claim this Syriac heritage) and then declines, so the direct question is left largely unanswered."
+  },
+  {
+   "answer_words": "We held one God, maker of all things, good and just.",
+   "source_words": "",
+   "type": "other: off-question survey",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Representative's whole part summarizes doctrine and formation channels (records syr.dw.god, syr.core.syriac) without tying them to the visitor's question about an 'exact tradition' continuing; accurate but sized and aimed poorly."
+  }
+ ]
+}

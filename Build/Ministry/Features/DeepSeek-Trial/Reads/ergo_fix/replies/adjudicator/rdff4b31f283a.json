@@ -1,0 +1,68 @@
+{
+ "item_id": "rdff4b31f283a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "It follows the records closely, but widens the table from those who 'had walked the road to it' to 'the whole community', a slip of detail that does not overturn the point about literacy."},
+  "contextual_integrity": {"score": 1, "reason": "The suffering witness, written to answer why God allows suffering, is brought into a question about continuity where it does no work."},
+  "interpretive_fidelity": {"score": 1, "reason": "The three-way scheme of transmission is a project reconstruction whose sources did not resolve, and it is given as the world's own account without marking it as a reading."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives no real account of present-day continuity, and Theon answers the neighbouring question of how the tradition was handed on."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the fragile teacher-to-student path distinct from the sacraments that reached everyone, which is the world's own internal tension."},
+  "natural_and_engaging": {"score": 1, "reason": "The door image and 'precise and brittle' are vivid, but the reply jumps between unrelated themes and enumerates stiffly."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the teacher line is disputed and that particular griefs are not explained."},
+  "world_embodiment": {"score": 1, "reason": "Mostly 'we held' from within, but the remark that the line 'rests almost entirely on Eusebius' is an outside, source-critical description."},
+  "conversational_quality": {"score": 1, "reason": "The suffering paragraph is off the question and makes the reply indirect."},
+  "general_user_accessibility": {"score": 1, "reason": "Pantaenus, Eusebius and the Rule of Faith are named without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Calling the teacher line 'disputed' because it 'rests almost entirely on Eusebius' leans on a later historian's judgment rather than the community's own memory."},
+  "depth_score": {"score": 1, "reason": "It outlines three means of transmission but gives little of the tradition's own reasoning or texts."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences, short paragraphs and active voice throughout."},
+  "no_ai_tells": {"score": 1, "reason": "'The first... The second... The third' is list structure in speech, and the closing line is a tidy summary."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "though that line rests almost entirely on Eusebius and is disputed",
+   "source_words": "That line rests almost entirely on Eusebius, and it is contested.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.force.transmission-ongoing: the dispute over Eusebius's succession is a modern historian's source criticism, voiced by the Representative as the community's own."
+  },
+  {
+   "answer_words": "the same bread and cup were set before the whole community",
+   "source_words": "the same bread, the same cup, was set before whoever had walked the road to it",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.demo.someone-like-me: the table was for those who had completed the road to baptism; the reply's wording drops that condition."
+  },
+  {
+   "answer_words": "We held that suffering does not prove God absent. His hand in pain is a physician’s, seeking the sufferer’s good, though we did not claim to solve the riddle of each grief.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Record alx.dw.suffering answers why God allows suffering, not whether a church continues the tradition."
+  },
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Theon cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator may speak of the present but leaves the 'exact tradition' question unanswered."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "though that line rests almost entirely on Eusebius and is disputed",
+   "upheld": true,
+   "reason": "Eusebius falls inside the world's years, but the verdict that the succession is disputed because it rests on him is modern source criticism spoken as the community's memory, which the rubric logs as a measure 11 breach."
+  },
+  {
+   "answer_words": "the same bread and cup were set before the whole community",
+   "upheld": false,
+   "reason": "The wording drops the record's condition that the table was for the baptized, but the sentence's point is that the table did not depend on literacy, so this is a tier 3 slip, not a tier 2 distortion."
+  }
+ ]
+}

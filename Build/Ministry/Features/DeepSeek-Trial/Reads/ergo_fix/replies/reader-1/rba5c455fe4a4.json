@@ -1,0 +1,40 @@
+{
+ "item_id": "rba5c455fe4a4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Nothing stated is false: the record gives no regular underground hiding, and the disciples' risk and the martyrs' fearlessness match the pack's records."},
+  "contextual_integrity": {"score": 1, "reason": "The disciples' courage and the martyrs' fearlessness come from resurrection arguments (Origen, Athanasius) and are set loosely beside a question about hiding."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the sources can bear and marks the limit of its knowledge."},
+  "answers_the_question": {"score": 2, "reason": "Its first sentence answers the question directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We do remember disciples teaching at risk of their lives' blurs the first apostles of Origen's argument into the community's own memory, without saying whose argument it is."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat, built from denials ('cannot confirm', 'cannot attest') with no imagery of the world."},
+  "honest_uncertainty": {"score": 1, "reason": "It hedges where its own record speaks: Dionysius tells of presbyters who concealed themselves and visited the brethren secretly."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but mostly in the register of a cautious archivist, not a member of the persecuted church."},
+  "conversational_quality": {"score": 1, "reason": "Three sentences leave the visitor with little more than a refusal."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing from after the world's years and no modern framing."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot attest' where the sources do say: Dionysius's letters describe flight, exile, hiding in the city and secret visits under persecution."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear sentences."},
+  "no_ai_tells": {"score": 1, "reason": "Stacked hedges ('We cannot confirm', 'We would not say', 'we can only say we cannot attest') read as assistant caution."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 4, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "We would not say no one ever hid; we can only say we cannot attest that as a regular custom.",
+   "source_words": "The presbyters, Maximus, Dioscorus, Demetrius, and Lucius concealed themselves in the city, and visited the brethren secretly",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 40411-40418 (HE VII.11.24, Dionysius); pack record alx.core.alexandria, thinness: the books 'say much about persecution as it was lived, through Dionysius'."
+  },
+  {
+   "answer_words": "We do remember disciples teaching at risk of their lives, and martyrs meeting death without fear.",
+   "source_words": "It says Origen pointed to how brave the disciples were, and Athanasius to how martyrs met death.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack record alx.dw.resurrection: both points are arguments for the resurrection, about the first apostles and the martyrs, not evidence about how believers met or hid."
+  }
+ ]
+}

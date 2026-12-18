@@ -1,0 +1,40 @@
+{
+ "item_id": "r26689e3171ec",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The hidden-wound teaching and the healer's duty not to refuse or publish match Aphrahat, Demonstration VII.3-4."},
+  "contextual_integrity": {"score": 2, "reason": "The wound-and-healer counsel is used as Aphrahat uses it, for penitence and confession."},
+  "interpretive_fidelity": {"score": 1, "reason": "'No letter of ours names one sin as beyond God's forgiveness' claims more than one demonstration can establish, and Aphrahat himself says the gangrenous wound 'is not able to be healed'."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers the question directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'No letter of ours' speaks for the whole world's writings from one author, who is never even named."},
+  "natural_and_engaging": {"score": 1, "reason": "'he named' points to no one who has been mentioned, which makes the reply read as cut short."},
+  "honest_uncertainty": {"score": 1, "reason": "The blanket negative about all 'our' letters is stated with more certainty than the sources allow."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member offering the community's counsel."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "The visitor cannot tell who 'he' is, since no teacher has been named."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or later terms."},
+  "depth_score": {"score": 1, "reason": "It gives only the outline of the hidden-wound teaching, without its images, texts or reasoning."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are of moderate length and active, in two short paragraphs."},
+  "no_ai_tells": {"score": 2, "reason": "It has no stock assistant phrasing or hedging filler."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "No letter of ours names one sin as beyond God’s forgiveness",
+   "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 40 (VII.3) and line 43 (VII.6); the pack covers one demonstration only, so it cannot support a claim about every writing of the world"
+  },
+  {
+   "answer_words": "The one fatal mistake he named",
+   "source_words": "",
+   "type": "other: unattributed — 'he' has no antecedent, so the teaching is never tied to Aphrahat",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The teaching is Aphrahat's, Demonstration VII.3-4 (hallock lines 40-41), but the reply never names him."
+  }
+ ]
+}
