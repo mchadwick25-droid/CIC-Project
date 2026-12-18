@@ -25,6 +25,7 @@ Blind runs before the trial, each on the engine's head at the time. The loop end
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | Scattered Households | tradition | 6473484 | 6 of 155 not held, 22 voice, one stop: all sentence | 6 of 6 same center; 5 heard a tour of books | grade 8.1, ease 72 | no: 3 structural | 2.84M to the story edit; 4.08M with three failed re-plans | no |
 | 2 | Petrograd trial, 1922 | story | cff53e7 | 3 of 85 not held; 4 claims (bars 4, 6) | 6 of 6 same center and "story"; 6 of 6 heard the ending told early and again at the close | grade 8.2, ease 70.5 | no: 1 structural; 1,720 words against a plan of about 1,100 | 4.71M to the story edit | no |
+| 3 | Charles de Foucauld | person | cff53e7 | 4 of 100 not held, one of them blocking (the force at Timiaouin laid on the wrong troop); 7 claims | 6 of 6 same center; 5 heard a story, the skeptic a list with a repeat | grade 7.3 and 8.4, ease 76.5 and 70.7: part one below grade 8 | no: 1 structural; 997 and 1,019 words against a plan of about 750 and 700 | 5.48M to the story edit | no |
 | 4 | Scattered Households | tradition | caa44b9 | 5 of 112 not held; 15 claims, 14 of them a source's view in the narrator's voice; one stop, a sentence the source check held | 6 of 6 same center and "story", but all six heard the middle as a run of writers; 5 heard a step back in time | grade 8.5, ease 70.8 | no: 2 structural | 3.93M, 0.67M of it seats rerun after the usage limit | no |
 
 ## Lessons

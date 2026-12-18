@@ -9537,3 +9537,18 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **The run's re-plan.** On cff53e7 the tally sent the brief back to discovery for a re-plan. Under M39 a structural finding guides the one mend instead, and the loop scores first drafts. The re-plan on the old engine would spend more of the week's allowance on a draft the loop does not score.
 
 **Kept:** every ruling (146 rows hold their line), the bar, the checks and the standard.
+
+## 2026-12-18 — Refining run 3 (Charles de Foucauld, blind) scored; the loop ends at four runs (M37 loop)
+
+**Ruling:** M37 ("Yes, go ahead"): score each blind first draft against the standard in `Trial.md`, and change how the hands work, not the bar, until two first drafts in a row meet it or four runs are done.
+
+**Run 3.** A person in two parts, blind, on cff53e7. Its plan failed its test once and passed the second time. The parts are 997 and 1,019 words against a plan of about 750 and 700; grade 7.3 and 8.4, ease 76.5 and 70.7. The source check held all but 4 of 100 sentences, one of them blocking: the force used at Timiaouin in April 1904 is laid on the column Foucauld rode with, where his diary lays it on the officers of the troop from the Niger. The claims check found 7. All six seats retold the center; five heard a story and the skeptic a list with a repeat. The story edit found 1 structural fault: part two, from 1907 on, walks his letters and diary year by year, one position to a sentence. It did not meet the standard (rigor, the seats, reading in part one, right the first time and the cost). It cost 5.48M tokens to the story edit.
+
+**Why it fell short.** `kinds/person.md` shows a teaching through a moment or the person's own words only under the teacher's shape. This plan chose the monk's shape, so part two, the teaching, had no such line, and its back half became a dated run of sayings.
+
+**What changed (the hands only; no bar, check or limit):**
+- `Engine/kinds/person.md`, Length: part two is the teaching, each idea shown through a moment or their own words, whatever the shape. The teacher's trap keeps "a list of books"; "inside the scope" leaves the length sentence, which the Scope section already sets. The page stays within its limit.
+
+**The loop ends.** Four runs are done and none met the standard, so the loop stops here, as M37 set. The changes made after runs 2, 3 and 4 have not yet been tested on a first draft.
+
+**Kept:** every ruling (146 rows hold their line), the bar, the checks and the standard.
