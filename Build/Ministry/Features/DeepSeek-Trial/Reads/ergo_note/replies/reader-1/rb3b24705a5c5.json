@@ -1,0 +1,48 @@
+{
+ "item_id": "rb3b24705a5c5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Dionysius quotation and the Arsinoe details match Eusebius VII.24, but 'Demetrius condemned Origen' sharpens Eusebius's 'accused him bitterly'."},
+  "contextual_integrity": {"score": 2, "reason": "Dionysius's words are given as his written judgment on Nepos's book, and the conference is told as Dionysius's own account."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that the Alexandrian bishop used exile as one of his own tools rests only on a project record whose sources did not resolve, and is stated without qualification."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence names the two grounds of authority directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the teacher's wisdom and the bishop's office distinct, and sets Dionysius's persuasion against Demetrius and the imperially backed council rather than making one the whole."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person telling a real story, with the world's own case at its heart."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the villagers are heard only through Dionysius, and that authority was 'not always so gentle'."},
+  "world_embodiment": {"score": 1, "reason": "Mostly a member's voice, but some lines describe periods from outside ('That pattern weakened late')."},
+  "conversational_quality": {"score": 1, "reason": "It is somewhat long for the question at five paragraphs."},
+  "general_user_accessibility": {"score": 1, "reason": "Nicaea, Origen, Demetrius and Coracion appear without explanation, though the rule of faith is explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Every event named falls within the years 150 to 400, and nothing leans on later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinctions and a fully told case, with Dionysius's own words."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, and each paragraph carries one idea."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's own speaker; the 'authority at its best' line turns at once to harder cases rather than closing tidily."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 18, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Demetrius condemned Origen after bishops in Palestine ordained him.",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VI.8.5, npnf201 lines 33217-33233; record alx.dw.councils also says 'accused Origen bitterly'. A formal condemnation comes only from later witnesses cited in McGiffert's note."
+  },
+  {
+   "answer_words": "In the later years, the bishop of Alexandria used letters, synods, and exile to guard that confession across Egypt.",
+   "source_words": "Its tools were exile, letter-networks, and synods.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Only project record alx.force.post-nicene-authority-shift supports this, and its Athanasius sources did not resolve in the pack; no passage shows the bishop wielding exile himself."
+  },
+  {
+   "answer_words": "Dionysius, a teacher who had become bishop",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Asserted in record alx.dw.councils; not in the pack's passages, though not contradicted."
+  }
+ ]
+}

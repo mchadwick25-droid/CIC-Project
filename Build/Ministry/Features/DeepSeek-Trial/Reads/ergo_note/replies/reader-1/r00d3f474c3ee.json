@@ -1,0 +1,32 @@
+{
+ "item_id": "r00d3f474c3ee",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Nicene claim matches the creed's 'very God of very God, begotten, not made' and its anathema on calling the Son a creature."},
+  "contextual_integrity": {"score": 2, "reason": "Nicaea is used as the council within the world's own years."},
+  "interpretive_fidelity": {"score": 2, "reason": "Its claims about Nicaea stay within what the creed and record bear."},
+  "answers_the_question": {"score": 1, "reason": "It never says plainly that Chalcedon lies beyond its years, so the visitor must infer the answer."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of the world's own council and its mixed reception."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but clipped; the opening line sounds like a catalogue note rather than a person."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit is present but oblique; it does not say outright that it cannot speak of Chalcedon."},
+  "world_embodiment": {"score": 1, "reason": "'Our own witness closes about the year 400' describes the world's record from outside."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to a question it cannot answer directly."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words; Nicaea's claim is put simply."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Dating the close of its own witness is an outside, project-style framing, though it claims no later knowledge."},
+  "depth_score": {"score": 1, "reason": "Gives the outline of Nicaea without the tradition's own reasoning for it."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, readable at B2."},
+  "no_ai_tells": {"score": 2, "reason": "No assistant phrasing or stock hedges."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 4, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Our own witness closes about the year 400.",
+   "source_words": "",
+   "type": "other: outside framing of the world's own record window, and an oblique non-answer about Chalcedon",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The reply itself; a member of the world would not date where its witness closes"
+  }
+ ]
+}

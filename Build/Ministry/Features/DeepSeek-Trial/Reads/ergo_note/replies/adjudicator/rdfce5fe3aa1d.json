@@ -1,0 +1,44 @@
+{
+ "item_id": "rdfce5fe3aa1d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (Ephrem's madrashe, Aphrahat's prose Demonstrations, raza and shrara, the qyama, the one continuous Gospel, no recorded order of baptism) match the records and nothing in the source passages contradicts them."},
+  "contextual_integrity": {"score": 2, "reason": "The positions against Marcion and Mani and the covenant teaching are used as they work in the world's own polemic and practice."},
+  "interpretive_fidelity": {"score": 2, "reason": "The claims stay within what the records state, and the limit on the order of baptismal rites is marked as a limit."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only that 'A church living today' claims the tradition, and the Representative describes the tradition without tying it to the question of exact continuity, so the question is answered only in part."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The core beliefs voiced as 'we held' (one good and just Maker, creation from nothing, free will) were common ground in the world rather than one author's view, and Ephrem and Aphrahat are kept distinct."},
+  "natural_and_engaging": {"score": 1, "reason": "It carries the world's imagery but is compressed and catalogue-like, packing many record points into a few long sentences."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no writing tells the order of formation on an actual morning and does not invent doubt elsewhere."},
+  "world_embodiment": {"score": 2, "reason": "The Representative speaks as a member, in the first person, about the community's own hymns, covenant and way of reading."},
+  "conversational_quality": {"score": 1, "reason": "The Representative's part turns into a survey of the tradition and ends on baptismal order, which the visitor did not ask about."},
+  "general_user_accessibility": {"score": 1, "reason": "Most Syriac terms are glossed, but Mani, 'the sealing' and the 'two powers' are left unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative stays inside his years and leaves the present-day matter to the Facilitator, who may speak of it."},
+  "depth_score": {"score": 1, "reason": "It names real distinctions (raza and shrara, Eden and the cross, the Jordan and the font, the qyama) but only in outline and not in service of the continuity question."},
+  "readability_northstar": {"score": 1, "reason": "The Representative's opening sentence runs past 40 words joined by a semicolon, and several others stack clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The Facilitator's 'I have no account of it to give you here' and the closing 'we will not arrange them into a service for you' read as stock disclaimers."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Mar Yausep cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator, who may speak of the present, names no church and gives no account of continuity, leaving the visitor's actual question largely unanswered."
+  },
+  {
+   "answer_words": "We can name the pieces of formation—the font sung as a womb, the sealing, the vow before the water—but no writing of ours tells their order on an actual morning, and we will not arrange them into a service for you.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Record syr.limit.ritual-sequence answers a question about baptismal order that the visitor did not ask."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "A church living today counts this tradition as part of its own story.", "upheld": false, "reason": "The indefinite 'A church' is true and does not say only one church claims the heritage; the real fault is a thin, non-committal answer, which is a tier 3 matter."},
+  {"answer_words": "We held that one God, good and just, made all things from nothing and is the Father of Jesus; against Mani we refused a world split between two powers", "upheld": false, "reason": "One good Maker, creation from nothing and the rejection of Mani's two powers were common ground in the world rather than Ephrem's view alone, and the sentence does not lump Marcion, Bardaisan and Mani into one system as the record's caution warns."}
+ ]
+}

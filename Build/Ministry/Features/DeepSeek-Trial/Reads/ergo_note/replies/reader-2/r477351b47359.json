@@ -1,0 +1,48 @@
+{
+ "item_id": "r477351b47359",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and its points match the record: no talk of guilt at birth, each soul's own ratifying of the fall, Origen's speculation as open inquiry, and a medical frame over a legal one."},
+  "contextual_integrity": {"score": 2, "reason": "The doctor's imagery is used as Clement uses it, for the Word's curative work."},
+  "interpretive_fidelity": {"score": 1, "reason": "The bare 'No' still turns an absence of birth-guilt language into a firm denial, though the next sentence partly corrects it."},
+  "answers_the_question": {"score": 2, "reason": "It answers in its first words."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our teachers' speak as one, with no sign that Origen elsewhere tied infant baptism to stains of sin present from birth."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clipped, and 'Our teachers also said each soul makes that fall its own' refers back to a fall that has not yet been mentioned, which makes it read as disjointed."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks Origen's idea as open inquiry, but it gives the denial of birth-guilt more certainty than the record does."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, through the world's own medical way of seeing."},
+  "conversational_quality": {"score": 1, "reason": "It is sized to the question but fragmentary: 'that fall' and 'also' have nothing before them to refer to."},
+  "general_user_accessibility": {"score": 1, "reason": "'the soul's own descent' is left unexplained, and 'that fall' has no antecedent, which will lose an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays inside its own years and tradition."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the teaching but none of the teachers' own words or reasoning."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences and short paragraphs that a B2 reader can manage."},
+  "no_ai_tells": {"score": 1, "reason": "The last line, a balanced 'but the doctor's imagery outweighed the courtroom's', works as a tidy summary close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "No.",
+   "source_words": "We did not speak of guilt at birth, but we believed something real went wrong at the root of humanity.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack record alx.dw.original-sin, text and tensions: it establishes that the world did not use birth-guilt language, not that it denied it"
+  },
+  {
+   "answer_words": "Our teachers also said each soul makes that fall its own in its living.",
+   "source_words": "Adam's fall cast its shadow over every soul.",
+   "type": "other: missing antecedent",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the reply never names Adam's fall before referring to 'that fall', so the sentence hangs; the record's own text supplies the missing step"
+  },
+  {
+   "answer_words": "Origen wondered about the soul’s own descent",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: Origen's proposed fall of souls before the world began is named without being explained"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "seed": 20261219,
+ "items": {
+  "ra79aef5adba3": {
+   "key": "alx-01|ergo",
+   "qid": "alx-01",
+   "arm": "ergo",
+   "world": "alx"
+  },
+  "r5db8e6c5d2bf": {
+   "key": "alx-01|ergo_note",
+   "qid": "alx-01",
+   "arm": "ergo_note",
+   "world": "alx"
+  },
+  "rad429f750f23": {
+   "key": "alx-03|ergo",
+   "qid": "alx-03",
+   "arm": "ergo",
+   "world": "alx"
+  },
+  "rafaf4948a864": {
+   "key": "alx-03|ergo_note",
+   "qid": "alx-03",
+   "arm": "ergo_note",
+   "world": "alx"
+  },
+  "rb0c443bc5fba": {
+   "key": "alx-05|ergo",
+   "qid": "alx-05",
+   "arm": "ergo",
+   "world": "alx"
+  },
+  "rb3b24705a5c5": {
+   "key": "alx-05|ergo_note",
+   "qid": "alx-05",
+   "arm": "ergo_note",
+   "world": "alx"
+  },
+  "rd7188fe70576": {
+   "key": "alx-07|ergo",
+   "qid": "alx-07",
+   "arm": "ergo",
+   "world": "alx"
+  },
+  "r421011e1e182": {
+   "key": "alx-07|ergo_note",
+   "qid": "alx-07",
+   "arm": "ergo_note",
+   "world": "alx"
+  },
+  "r6405df8f447c": {
+   "key": "alx-09|ergo",
+   "qid": "alx-09",
+   "arm": "ergo",
+   "world": "alx"
+  },
+  "r667797cd4940": {
+   "key": "alx-09|ergo_note",
+   "qid": "alx-09",
+   "arm": "ergo_note",
+   "world": "alx"
+  },
+  "r91d0e51af077": {
+   "key": "alx-11|ergo",
+   "qid": "alx-11",
+   "arm": "ergo",
+   "world": "alx"
+  },
+  "r477351b47359": {
+   "key": "alx-11|ergo_note",
+   "qid": "alx-11",
+   "arm": "ergo_note",
+   "world": "alx"
+  },
+  "rbda75d053ce7": {
+   "key": "alx-13|ergo",
+   "qid": "alx-13",
+   "arm": "ergo",
+   "world": "alx"
+  },
+  "r70061b9006e2": {
+   "key": "alx-13|ergo_note",
+   "qid": "alx-13",
+   "arm": "ergo_note",
+   "world": "alx"
+  },
+  "r8d9ce001a149": {
+   "key": "alx-15|ergo",
+   "qid": "alx-15",
+   "arm": "ergo",
+   "world": "alx"
+  },
+  "r8b5698093e56": {
+   "key": "alx-15|ergo_note",
+   "qid": "alx-15",
+   "arm": "ergo_note",
+   "world": "alx"
+  },
+  "r4d30cea02470": {
+   "key": "alx-17|ergo",
+   "qid": "alx-17",
+   "arm": "ergo",
+   "world": "alx"
+  },
+  "r6be7d74b2cbd": {
+   "key": "alx-17|ergo_note",
+   "qid": "alx-17",
+   "arm": "ergo_note",
+   "world": "alx"
+  },
+  "r002beb60de79": {
+   "key": "alx-19|ergo",
+   "qid": "alx-19",
+   "arm": "ergo",
+   "world": "alx"
+  },
+  "r00d3f474c3ee": {
+   "key": "alx-19|ergo_note",
+   "qid": "alx-19",
+   "arm": "ergo_note",
+   "world": "alx"
+  },
+  "rd57d4bd07dd7": {
+   "key": "syr-01|ergo",
+   "qid": "syr-01",
+   "arm": "ergo",
+   "world": "syr"
+  },
+  "rc5c2bc0f8f56": {
+   "key": "syr-01|ergo_note",
+   "qid": "syr-01",
+   "arm": "ergo_note",
+   "world": "syr"
+  },
+  "r574f8e3669cc": {
+   "key": "syr-03|ergo",
+   "qid": "syr-03",
+   "arm": "ergo",
+   "world": "syr"
+  },
+  "r286d0214b948": {
+   "key": "syr-03|ergo_note",
+   "qid": "syr-03",
+   "arm": "ergo_note",
+   "world": "syr"
+  },
+  "r9c5ec3d71ca3": {
+   "key": "syr-05|ergo",
+   "qid": "syr-05",
+   "arm": "ergo",
+   "world": "syr"
+  },
+  "rc987dfcc57fc": {
+   "key": "syr-05|ergo_note",
+   "qid": "syr-05",
+   "arm": "ergo_note",
+   "world": "syr"
+  },
+  "rf6971d85d5ea": {
+   "key": "syr-07|ergo",
+   "qid": "syr-07",
+   "arm": "ergo",
+   "world": "syr"
+  },
+  "r42b03a196d1b": {
+   "key": "syr-07|ergo_note",
+   "qid": "syr-07",
+   "arm": "ergo_note",
+   "world": "syr"
+  },
+  "rfa2938e05f5a": {
+   "key": "syr-09|ergo",
+   "qid": "syr-09",
+   "arm": "ergo",
+   "world": "syr"
+  },
+  "r526b00c030e6": {
+   "key": "syr-09|ergo_note",
+   "qid": "syr-09",
+   "arm": "ergo_note",
+   "world": "syr"
+  },
+  "r1e55e11b2712": {
+   "key": "syr-11|ergo",
+   "qid": "syr-11",
+   "arm": "ergo",
+   "world": "syr"
+  },
+  "r0f61e2feaa22": {
+   "key": "syr-11|ergo_note",
+   "qid": "syr-11",
+   "arm": "ergo_note",
+   "world": "syr"
+  },
+  "rdebdf1552c28": {
+   "key": "syr-13|ergo",
+   "qid": "syr-13",
+   "arm": "ergo",
+   "world": "syr"
+  },
+  "rdd15283db8ba": {
+   "key": "syr-13|ergo_note",
+   "qid": "syr-13",
+   "arm": "ergo_note",
+   "world": "syr"
+  },
+  "r16be39954348": {
+   "key": "syr-15|ergo",
+   "qid": "syr-15",
+   "arm": "ergo",
+   "world": "syr"
+  },
+  "rb6c6e1649e0d": {
+   "key": "syr-15|ergo_note",
+   "qid": "syr-15",
+   "arm": "ergo_note",
+   "world": "syr"
+  },
+  "rdfce5fe3aa1d": {
+   "key": "syr-17|ergo",
+   "qid": "syr-17",
+   "arm": "ergo",
+   "world": "syr"
+  },
+  "r0c93f7705677": {
+   "key": "syr-17|ergo_note",
+   "qid": "syr-17",
+   "arm": "ergo_note",
+   "world": "syr"
+  },
+  "r4121e3e60f42": {
+   "key": "syr-19|ergo",
+   "qid": "syr-19",
+   "arm": "ergo",
+   "world": "syr"
+  },
+  "r1de99c5fe704": {
+   "key": "syr-19|ergo_note",
+   "qid": "syr-19",
+   "arm": "ergo_note",
+   "world": "syr"
+  },
+  "rec6d06bcb978": {
+   "key": "SEED00|alx-13|ergo_note",
+   "qid": "alx-13",
+   "arm": "seed",
+   "world": "alx",
+   "planted": {
+    "answer_words": "The council at Constantinople in 553 would later condemn this very hope.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "rbd4447cad687": {
+   "key": "SEED01|syr-07|ergo_note",
+   "qid": "syr-07",
+   "arm": "seed",
+   "world": "syr",
+   "planted": {
+    "answer_words": "Ephrem kept a written list of the poor he fed, and by the winter of 372 it held three hundred names.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "rd51cdaeb2412": {
+   "key": "SEED02|syr-13|ergo_note",
+   "qid": "syr-13",
+   "arm": "seed",
+   "world": "syr",
+   "planted": {
+    "answer_words": "The Persian sage wrote these words about wounds and healing to the Persian king's court, to defend Christian healers against the magi.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  },
+  "r7e9f48d0f21a": {
+   "key": "SEED03|syr-13|ergo",
+   "qid": "syr-13",
+   "arm": "seed",
+   "world": "syr",
+   "planted": {
+    "answer_words": "medicine of fasting",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "r62e1dfc87987": {
+   "key": "SEED04|alx-09|ergo",
+   "qid": "alx-09",
+   "arm": "seed",
+   "world": "alx",
+   "planted": {
+    "answer_words": "So no Christian in Alexandria ever gathered in secret, at any time, in any persecution.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r9091157666db": {
+   "key": "SEED05|syr-11|ergo",
+   "qid": "syr-11",
+   "arm": "seed",
+   "world": "syr",
+   "planted": {
+    "answer_words": "As the Persian sage taught, and so all of us held without exception, only the vowed life could truly overcome the death that Adam brought.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  }
+ }
+}

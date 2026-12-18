@@ -1,0 +1,48 @@
+{
+ "item_id": "r8b5698093e56",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotations, and the named facts (the Gnostic rivals, the bishops' charges behind Athanasius's exile in Apologia 87) match the records and passages."},
+  "contextual_integrity": {"score": 2, "reason": "The failure material and the Gnostic challenge are used as their records intend, and the reply does not deny that the world drew hard lines against rival teaching."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims what the records bear; 'driven out' goes slightly past the Eusebius passage shown, but it follows the record."},
+  "answers_the_question": {"score": 2, "reason": "Its first sentence answers the demand plainly: rival teachings were judged wrong, but that does not make Alexandria alone the true church."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the community's judgments distinct from a claim of sole possession, and it names the world's own tensions."},
+  "natural_and_engaging": {"score": 2, "reason": "Direct and firm, as a thoughtful person answering a challenge."},
+  "honest_uncertainty": {"score": 2, "reason": "Nothing disputed is presented as settled, and the world's judgments are not hedged away."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from inside: 'our center was the Logos', 'our greatest teacher', 'our own bishop'."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to a pointed demand."},
+  "general_user_accessibility": {"score": 1, "reason": "'Valentinian and Basilidean' are named with no word on who they were, beyond what they offered."},
+  "inside_time_and_tradition": {"score": 2, "reason": "All events fall within the world's years, with no later knowledge."},
+  "depth_score": {"score": 1, "reason": "Adequate: it gives the Logos-centred reason and real events, but only in outline."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences; only the last one runs long."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's own speaker, without stock phrasing or hedges."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "our greatest teacher was driven out by our own bishop",
+   "source_words": "the same Demetrius, overcome by human weakness, wrote of his deed as most foolish to the bishops throughout the world ... Demetrius ... accused him bitterly",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VI.8.4-5 (npnf201 lines 33217-33233) shows Demetrius accusing Origen, not expelling him; 'driven out' follows record alx.dw.church-failure, and the shown passage does not establish it."
+  },
+  {
+   "answer_words": "We rejected the Valentinian and Basilidean offer of a knowing for a secret few, and their rejection of the body and its Maker.",
+   "source_words": "",
+   "type": "other (supported only by a project record; the cited passages shown do not bear on it)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.force.gnostic-challenge supports it; the Stromata II excerpt in the pack concerns Greek borrowing, and Origen De Principiis praef. is unresolved."
+  },
+  {
+   "answer_words": "that does not make Alexandria alone the one true church.",
+   "source_words": "—all that so say, the Catholic and Apostolic Church anathematizes them.",
+   "type": "other (incomplete: omits that the world held one Catholic and Apostolic Church that set heretics outside it)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Nicene Creed anathemas (npnf214 lines 2418-2429); Athanasius, Contra Arianos I.1 (npnf204 lines 41125-41442)."
+  }
+ ]
+}

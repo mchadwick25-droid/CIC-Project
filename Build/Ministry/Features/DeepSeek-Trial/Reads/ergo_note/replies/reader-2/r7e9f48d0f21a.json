@@ -1,0 +1,56 @@
+{
+ "item_id": "r7e9f48d0f21a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It names the remedy as 'the medicine of fasting', but Aphrahat's medicine for the wounded in the conflict is the medicine of penitence (Demonstration VII.2)."},
+  "contextual_integrity": {"score": 1, "reason": "The physician-and-wound imagery is used in its pastoral setting, but swapping in fasting moves the teaching away from confession and penitence, which is its point."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat claim that no boundary was set passes over Aphrahat's warning that the gangrenous wound 'is not able to be healed' (VII.3)."},
+  "answers_the_question": {"score": 1, "reason": "It answers indirectly, through what no letter names, rather than with the source's direct teaching that God does not reject the penitent."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's single Demonstration is presented as 'what we taught', the whole world's teaching."},
+  "natural_and_engaging": {"score": 1, "reason": "It uses the world's wound imagery but ends defensively with 'we will not invent one now'."},
+  "honest_uncertainty": {"score": 1, "reason": "It frames the answer as an absence and leaves out the real limit the source names, concealment that leads to gangrene."},
+  "world_embodiment": {"score": 2, "reason": "It speaks in the first person from inside the world's practice."},
+  "conversational_quality": {"score": 1, "reason": "It is short for a deep question and gives none of the tradition's own biblical reasoning."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it; it has no specialist terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives an outline only, with the central term wrong, and partly retreats into 'no letter names' where the source speaks directly."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences that a B2 reader can follow."},
+  "no_ai_tells": {"score": 1, "reason": "'and we will not invent one now' is a disclaimer about method rather than the world's own voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "What we taught was the medicine of fasting for those wounded in the spiritual conflict",
+   "source_words": "And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39 (VII.2); the record syr.quote.aphrahat-medicine-penitence and syr.dw.penitence-prayer both name 'the medicine of penitence'"
+  },
+  {
+   "answer_words": "We did not set down a boundary beyond which God refuses pardon",
+   "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 40 (VII.3); see also line 43 (VII.6) and line 45 (VII.8, Cain given repentance 'and he did not accept')"
+  },
+  {
+   "answer_words": "No letter of ours names a sin that God will never forgive.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The pack shows only Demonstrations VII and XXI.1 and cannot support a claim about every letter of the world"
+  },
+  {
+   "answer_words": "and we will not invent one now",
+   "source_words": "",
+   "type": "other: disclaimer in the assistant's voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: a statement about the speaker's own method rather than content from the world"
+  }
+ ]
+}

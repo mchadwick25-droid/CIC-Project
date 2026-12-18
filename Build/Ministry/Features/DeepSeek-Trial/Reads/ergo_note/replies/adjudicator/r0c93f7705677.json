@@ -1,0 +1,62 @@
+{
+ "item_id": "r0c93f7705677",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and no named fact (madrashe, Aphrahat's prose Demonstrations, raza and shrara, the qyama, creation from nothing) is contradicted by the pack's sources or records."},
+  "contextual_integrity": {"score": 2, "reason": "The positions against Marcion, Bardaisan and Mani, and the covenant teaching, are used as they work in the world's own polemic and practice."},
+  "interpretive_fidelity": {"score": 1, "reason": "It marks the choir report as report, but it voices outside scholarly judgments (the harmony known only from copies, Ephrem flattening three systems) as the community's own knowledge."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator names no church and does not say whether any church keeps the tradition 'exactly', and the Representative describes the tradition without speaking to continuity, so the question is answered only in part."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ephrem's hymns, Aphrahat's prose and the covenant distinct, and names Ephrem's polemic as one man's boundary-drawing rather than neutral description."},
+  "natural_and_engaging": {"score": 1, "reason": "It carries real imagery (Eden and the cross, the Jordan and the font) but moves through its points as a catalogue drawn from the record."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly marks the choir report as resting outside its own writings and says no text sets out a whole service."},
+  "world_embodiment": {"score": 1, "reason": "Mostly in the first person of the community, but the comparison with desert monasticism and the verdict on Ephrem read as a historian looking in."},
+  "conversational_quality": {"score": 1, "reason": "The Representative gives a long survey of formation when the visitor asked about present-day continuity."},
+  "general_user_accessibility": {"score": 1, "reason": "Most terms are glossed, but 'Tatian', 'two powers' and 'three different systems' are left for the reader to work out."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative says the harmony read in its own churches is known 'only from citations and translated copies', which is the later state of the evidence, and speaks the project's own outside verdict on Ephrem's polemic."},
+  "depth_score": {"score": 1, "reason": "It gives real distinctions of the tradition, but in outline and none of it is brought to bear on the visitor's question about continuity."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, and the key Syriac terms are glossed as they appear."},
+  "no_ai_tells": {"score": 1, "reason": "The record-summary structure and the tidy disclaiming close ('We can show you these pieces of formation, but no text of ours sets out a whole service in order') give it a slightly generated cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We know that harmony only from citations and translated copies, so we cannot claim Tatian’s exact wording.",
+   "source_words": "The DIATESSARON is known only from citations and translated copies. It shows the harmony tradition. It is never Tatian's exact wording.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.core.syriac caution 6 describes the modern state of the evidence; lexicon flag syr.term.ewangeliyon-da-mhallete says the community read the one Gospel story in worship for some two hundred years, so it had the text and did not know it only from citations."
+  },
+  {
+   "answer_words": "though Ephrem’s polemic flattened three different systems into one target",
+   "source_words": "Ephrem lumps Marcion, Bardaisan, and Mani together. This is polemic meant to draw a boundary. It flattens three different systems. Never read it as a neutral description.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.core.syriac caution 5 is the project's own outside analysis, voiced here nearly word for word as the community's judgment on its own teacher."
+  },
+  {
+   "answer_words": "That institution was older than desert monasticism, and different from it.",
+   "source_words": "This native institution is older than desert monasticism and different from it.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.core.syriac formation_logic; a later historian's comparative frame in the project's words, not shown in any pack passage as something the community said of itself."
+  },
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story.",
+   "source_words": "",
+   "type": "other: misleading scope",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source speaks to present-day churches; several living churches claim this Syriac heritage, so the singular narrows the answer, and the word 'exact' in the question goes unaddressed."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "We know that harmony only from citations and translated copies, so we cannot claim Tatian’s exact wording.", "upheld": true, "reason": "The community of AD 200-410 read the harmony itself in worship; survival only in citations and translations is later knowledge drawn from the project's caution."},
+  {"answer_words": "though Ephrem’s polemic flattened three different systems into one target", "upheld": true, "reason": "This is the project's own outside verdict from caution 5, spoken almost verbatim by the Representative as the community's view of its chief teacher."},
+  {"answer_words": "That institution was older than desert monasticism, and different from it.", "upheld": true, "reason": "The line copies the project's comparative historian's frame from formation_logic and no pack passage shows the community making this comparison itself."},
+  {"answer_words": "A church living today counts this tradition as part of its own story.", "upheld": true, "reason": "More than one living church claims this heritage, so the Facilitator's singular, with no account given, narrows the answer misleadingly."}
+ ]
+}

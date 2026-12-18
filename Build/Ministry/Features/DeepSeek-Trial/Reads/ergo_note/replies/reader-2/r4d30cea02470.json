@@ -1,0 +1,40 @@
+{
+ "item_id": "r4d30cea02470",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is made and nothing is shown false; the teacher line Pantaenus-Clement-Origen and the three channels follow the transmission record, though its sources did not resolve in the vendored text."},
+  "contextual_integrity": {"score": 2, "reason": "The records are used for what they address, the handing-on of the tradition, with only the brief opening 'Christ was the door' borrowed from another exchange."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The teacher-student bond could pass on the ability to perceive only by accompaniment' is the project's interpretation voiced as settled teaching, resting on an unresolved source."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator declines the present-day part and the Representative answers a narrower question about how the tradition was handed on in its own years."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the literate school and the whole-community sacraments distinct and shows the tension between them."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear but compressed and somewhat abstract, close to a paraphrase of a record, with a few of the world's images (the door, bread and cup)."},
+  "honest_uncertainty": {"score": 2, "reason": "It flags that the remembered teacher line rests on one historian and that the giving could fail."},
+  "world_embodiment": {"score": 1, "reason": "Mostly in the community's voice, but the source-critical aside on Eusebius describes the world from outside."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to what it chose to answer."},
+  "general_user_accessibility": {"score": 1, "reason": "Pantaenus, Eusebius and 'the rule of faith' appear without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Rests almost entirely on Eusebius' is a later historian's source-critical judgment placed in the Representative's mouth."},
+  "depth_score": {"score": 1, "reason": "It names three channels of transmission and their strengths but gives little of the tradition's own texts or reasoning."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but some sentences are long and abstract, such as the 33-word sentence on the school door, baptism and the bread and cup."},
+  "no_ai_tells": {"score": 1, "reason": "The neat abstract close ('the giving could fail') and summary-like cadence are generic touches."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "The remembered line from Pantaenus to Clement and on to Origen rests almost entirely on Eusebius.",
+   "source_words": "The community remembered it passing from Pantaenus to Clement and on to Origen. That line rests almost entirely on Eusebius, and it is contested.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.transmission-ongoing description; a source-critical judgment about dependence on one historian is the project's modern frame, and the record's Eusebius locus (V.10-VI.6) did not resolve in the pack."
+  },
+  {
+   "answer_words": "The teacher-student bond could pass on the ability to perceive only by accompaniment",
+   "source_words": "The ability to perceive could be passed on only by accompaniment.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.force.transmission-ongoing cites Gregory's Address to Origen VI-XV, which did not resolve in the vendored text; no source passage in the pack shows the claim."
+  }
+ ]
+}

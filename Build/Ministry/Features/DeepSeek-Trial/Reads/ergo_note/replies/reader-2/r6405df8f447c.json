@@ -1,0 +1,40 @@
+{
+ "item_id": "r6405df8f447c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The plague-letter paraphrase matches Dionysius as quoted in HE VII.22.7-8, and nothing stated is false."},
+  "contextual_integrity": {"score": 1, "reason": "The plague letter is used fairly as evidence of public care, though it speaks to a plague, not to persecution or hiding, so it bears only loosely on the question."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the sources bear and frames the absence of evidence as an absence, not a denial."},
+  "answers_the_question": {"score": 2, "reason": "Its first sentence answers directly that this cannot be confirmed as a regular practice."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the literate texts distinct from every town and village, as the world's own caution requires."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with a concrete image of the plague nursing."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what cannot be confirmed and why, without hedging into nothing."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, with 'our letters', 'our books' and 'the brethren'."},
+  "conversational_quality": {"score": 2, "reason": "It is short and direct, which suits the question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, though Dionysius is named without saying he was the bishop."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It is correct but leaves out what the world's own sources do say about persecution as lived, such as flight and meeting where they could."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are clear and active, of moderate length."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's own speaker, with no stock phrases or tidy close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 5, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "the scriptures were read aloud to anyone who came",
+   "source_words": "The scriptures were read aloud to anyone who came.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Rests only on project record alx.dw.record text; no source passage in the pack shows it."
+  },
+  {
+   "answer_words": "No letter of ours tells of believers concealing themselves underground",
+   "source_words": "They say much about persecution as it was lived, through Dionysius.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.core.alexandria thinness; the pack does not include Dionysius's persecution letters (Eusebius HE VI-VII), so this broad negative cannot be checked from the passages given."
+  }
+ ]
+}

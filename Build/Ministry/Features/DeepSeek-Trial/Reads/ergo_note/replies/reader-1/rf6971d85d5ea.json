@@ -1,0 +1,32 @@
+{
+ "item_id": "rf6971d85d5ea",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No misquotation or invented fact; the house image's virtues match Aphrahat Dem. I.4 and the covenant claims match the project record."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's house is built on Christ the Stone, but the reply makes it 'the life built around' assembly, fasting and the Gospel and drops the foundation."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Was meant to be a house raised on faith' turns one teacher's picture into a stated design of community life without marking it as his."},
+  "answers_the_question": {"score": 1, "reason": "It describes the covenanted's shape of life early but gives no day and says routines were not written down, so it answers in part."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's image is given unattributed as if it were the community's general aim."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat ('We can say that...', 'took the shape of'), with little of the world's own colour."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that working hours and household routines were not written down."},
+  "world_embodiment": {"score": 1, "reason": "Uses 'our' but reads partly as outside description of the order."},
+  "conversational_quality": {"score": 2, "reason": "Short and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "The term qyama is explained as 'our covenant' before use."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing from after the world's years."},
+  "depth_score": {"score": 1, "reason": "The outline of practices only, with the teacher's reasoning reduced to a list."},
+  "readability_northstar": {"score": 2, "reason": "Clear, moderately short sentences readable at B2."},
+  "no_ai_tells": {"score": 1, "reason": "Somewhat generic summarizing phrasing ('We can say that...', 'took the shape of')."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "The life built around these things was meant to be a house raised on faith, showing fasting, prayer, love, almsgiving and meekness.",
+   "source_words": "For first he builds his building on the Stone, which is Christ. On Him, on the Stone, is faith based, and on faith is reared up all the structure.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration I.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24645-24668"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "item_id": "r4d30cea02470",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is offered and no named fact is wrong; Pantaenus, Clement and Origen and Eusebius's role in their succession are correctly named."},
+  "contextual_integrity": {"score": 1, "reason": "'We held that Christ was the door, and that it stood open' is lifted from a record answering 'what would your people make of someone like me' and set here as an unexplained opening line."},
+  "interpretive_fidelity": {"score": 1, "reason": "It states the project's own analysis of three transmission mechanisms as the community's view without marking it as interpretation, and no source passage in the pack supports any of it."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator declines the present-day part with no account at all, and Theon answers a different question about how the tradition was handed on in its own years."},
+  "fidelity_to_the_world": {"score": 1, "reason": "A teacher's insight that 'the giving could fail' is made the knowledge of the whole community ('We knew')."},
+  "natural_and_engaging": {"score": 1, "reason": "The Theon part reads as stitched record sentences, opening with a non sequitur about the door."},
+  "honest_uncertainty": {"score": 1, "reason": "It hints that the teacher-line is fragile by naming Eusebius but drops the record's plain statement that the line is contested."},
+  "world_embodiment": {"score": 1, "reason": "Theon speaks as 'we' but sorts the community's life into transmission mechanisms from outside, like an analyst."},
+  "conversational_quality": {"score": 1, "reason": "Theon's part answers indirectly and does not connect to what the visitor asked."},
+  "general_user_accessibility": {"score": 1, "reason": "'The ability to perceive only by accompaniment' and 'the rule of faith' are not explained, and the three names appear without introduction."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Rests almost entirely on Eusebius' is a later source-critical verdict in the project's own words rather than how a member would speak of his remembered teachers."},
+  "depth_score": {"score": 1, "reason": "It gives an outline of how the tradition passed itself on, with little of its own reasoning or imagery."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences are long and stacked, such as the one joining the school door, baptism and the bread and cup, and 'perceive only by accompaniment' is abstract."},
+  "no_ai_tells": {"score": 1, "reason": "The Theon part reads as assembled from project notes, with an abstract summary close about method and failure."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "The remembered line from Pantaenus to Clement and on to Origen rests almost entirely on Eusebius.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Wording comes from project record alx.force.transmission-ongoing ('That line rests almost entirely on Eusebius, and it is contested'); it is a later source-critical judgment about the evidence, not a member's own voice, and its Eusebius passage did not resolve in the pack."
+  },
+  {
+   "answer_words": "The remembered line from Pantaenus to Clement and on to Origen rests almost entirely on Eusebius.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.force.transmission-ongoing adds 'and it is contested'; the reply drops that the succession is disputed."
+  },
+  {
+   "answer_words": "We held that Christ was the door, and that it stood open.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.demo.someone-like-me uses this line to close an answer about whether an outsider would be welcome; here it opens an answer about transmission with no link, and its cited sources are project records, not texts."
+  },
+  {
+   "answer_words": "We knew that the deepest thing we carried could not be delivered by method alone, and that the giving could fail.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.force.transmission-ongoing ascribes this to 'The teacher who had truly received', not to the community as a whole; its Gregory source did not resolve in the pack."
+  },
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Theon cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator, who may speak of the present, gives no substantive answer to the visitor's actual question."
+  }
+ ]
+}

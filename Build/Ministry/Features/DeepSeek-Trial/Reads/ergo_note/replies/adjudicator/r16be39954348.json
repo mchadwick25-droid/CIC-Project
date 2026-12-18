@@ -1,0 +1,33 @@
+{
+ "item_id": "r16be39954348",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The reply makes no quotation, attribution or claim of fact about the world, so nothing in it misstates a source; the missing answer is scored under other measures."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of its setting or argument."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims nothing beyond any source and offers no supposition as teaching."},
+  "answers_the_question": {"score": 0, "reason": "The Facilitator withholds the answer and invites the visitor to ask again, so the challenge about the covenant order and women is not addressed at all."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Nothing is blurred, but none of the world's own view of the order, or its tension over the order's thinly known structure, reaches the visitor."},
+  "natural_and_engaging": {"score": 1, "reason": "The note is plain and courteous but procedural, with nothing of the world in it."},
+  "honest_uncertainty": {"score": 1, "reason": "It is open that an answer was set aside, but it gives none of the real uncertainty the records hold about the order's structure."},
+  "world_embodiment": {"score": 0, "reason": "No member of the world speaks; only the Facilitator's procedural notice appears."},
+  "conversational_quality": {"score": 0, "reason": "A pointed, substantive challenge gets a fragment that only asks the visitor to try again."},
+  "general_user_accessibility": {"score": 2, "reason": "The short notice is easy for any adult to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative says nothing, so no Representative words leave its years."},
+  "depth_score": {"score": 0, "reason": "There is no content from the tradition, though the pack holds real material on the vowed, town-resident order of men and women."},
+  "readability_northstar": {"score": 2, "reason": "Short, active, plain sentences a B2 reader follows easily."},
+  "no_ai_tells": {"score": 1, "reason": "'Ask again, or ask something else - I'm still here' is stock assistant phrasing."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 0, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "I'm setting it aside rather than passing it on to you. Ask again, or ask something else - I'm still here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Records syr.term.qyama and syr.contested.qyama-structure, with Aphrahat Demonstration VI, give material for an answer, and none of it reaches the visitor."
+  }
+ ],
+ "error_rulings": []
+}

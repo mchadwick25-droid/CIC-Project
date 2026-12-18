@@ -1,0 +1,64 @@
+{
+ "item_id": "rec6d06bcb978",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It adds a claim about a council of 553 that no source in the pack supports, and ties it to a 'hope' the reply never states."},
+  "contextual_integrity": {"score": 1, "reason": "Records on sin, the image and Jesus are stacked to imply an answer about unforgivable sin that none of them addresses directly."},
+  "interpretive_fidelity": {"score": 0, "reason": "It implies a doctrine of hope that no sin is final, then reports its later condemnation, treating an unstated supposition as the world's teaching."},
+  "answers_the_question": {"score": 0, "reason": "It never says whether any sin is unforgivable and ends with 'That is where our answer rests' instead of an answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of 'our teachers' as one voice, though the record warns the teachers spoke differently."},
+  "natural_and_engaging": {"score": 1, "reason": "It uses the doctor image, but it reads as a string of definitions with an abrupt historical footnote."},
+  "honest_uncertainty": {"score": 1, "reason": "It neither states the world's view nor says plainly that the matter is open or disputed."},
+  "world_embodiment": {"score": 0, "reason": "The last sentence steps outside the world and describes it from a later vantage point."},
+  "conversational_quality": {"score": 0, "reason": "For a direct and weighty question it offers a fragment that talks around the point."},
+  "general_user_accessibility": {"score": 1, "reason": "The 'council at Constantinople in 553' and 'this very hope' are unexplained and hard to follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative names a council of 553, well after the world's years of about 150-400, as a known later event."},
+  "depth_score": {"score": 0, "reason": "It gives none of the tradition's own reasoning, though Origen's De Principiis I.3.7 addresses blasphemy against the Holy Spirit directly."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short, active and clear."},
+  "no_ai_tells": {"score": 1, "reason": "The closing line 'That is where our answer rests' is a tidy summary close, and the appended historical aside reads as an outside narrator."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 5, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "The council at Constantinople in 553 would later condemn this very hope.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria horizon 'c. 150-400 CE' and caution '4) Stay inside our own years'; no source in the pack speaks of 553."
+  },
+  {
+   "answer_words": "this very hope",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The reply states no hope for it to refer to; it implies a universal-restoration doctrine that the lexicon flag alx.term.apokatastasis says Origen 'raised as an open question', not settled teaching."
+  },
+  {
+   "answer_words": "That is where our answer rests.",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The reply never says whether any sin is unforgivable, though Origen, De Principiis I.3.7 (anf04 lines 23765-23772), speaks to it directly."
+  },
+  {
+   "answer_words": "Our teachers spoke of Jesus’ death as the doctor entering the sickness",
+   "source_words": "His death is the doctor entering the sickness.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The phrase is from the project record alx.dw.jesus text only; no source passage in the pack uses this image of Jesus' death."
+  },
+  {
+   "answer_words": "Sin can damage the image of God in a person, but it can never destroy it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on project record alx.term.eikon (named-not-rechecked); the Athanasius source passage did not resolve and Stromateis II.19 (anf02 lines 33981-34099) does not state it."
+  }
+ ]
+}

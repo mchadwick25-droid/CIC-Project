@@ -1,0 +1,40 @@
+{
+ "item_id": "r8b5698093e56",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The named facts match the records and, for the exile on bishops' charges, Athanasius's Apologia 87."},
+  "contextual_integrity": {"score": 2, "reason": "Each record is used as it works: the Gnostic challenge as a boundary, the Logos as the center, the failures as kept in view."},
+  "interpretive_fidelity": {"score": 1, "reason": "It is careful, but it passes over how firmly the world's texts spoke of the one Catholic Church against those who went out from it, without saying so."},
+  "answers_the_question": {"score": 2, "reason": "Its first sentence answers the demand directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Alexandria distinct from the Church as a whole and names the world's own tensions and failures."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person standing firm under pushback, with the world's own image of the Logos as center."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the failures plainly but does not voice the real exclusivity the world held toward heresy, so the picture is a little softened."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, of 'our center', 'our books' and 'our own bishop'."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Valentinian and Basilidean' and 'the Logos' are named without explanation for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Every event named falls within the world's years, and nothing later is invoked."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the boundary against secret knowledge and contempt for the body, and the Logos rather than the community as center."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short to moderate and active."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's own speaker, with no stock phrases or tidy close."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 6, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We did judge some rival teachings wrong; that does not make Alexandria alone the one true church.",
+   "source_words": "all that so say, the Catholic and Apostolic Church anathematizes them.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Nicene Creed anathemas, npnf214 lines 2418-2429; Athanasius, Contra Arianos I.1, npnf204 lines 41125-41442. The statement is true as worded, but leaves out the world's claim to the one Catholic Church."
+  },
+  {
+   "answer_words": "our greatest teacher was driven out by our own bishop",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on project record alx.dw.church-failure; the pack's Eusebius VI.8 passage (npnf201 lines 33134-33321, trimmed) does not show the rupture."
+  }
+ ]
+}

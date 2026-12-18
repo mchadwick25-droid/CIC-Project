@@ -1,0 +1,56 @@
+{
+ "item_id": "rbd4447cad687",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that Ephrem kept a written list that held three hundred names by the winter of 372 is invented: the source tells of some 300 beds in the porticoes, not a list of names, and gives no such date."},
+  "contextual_integrity": {"score": 1, "reason": "The famine story is used as the exceptional event it was, but its three hundred beds are recast as a running list of the poor, which shifts it toward ordinary daily practice."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most claims stay within what the records say, but the name list turns a remembered tradition into a documented fact."},
+  "answers_the_question": {"score": 1, "reason": "It answers in part, giving the shape of a covenanter's service and the first-day assembly, and says plainly that no hour-by-hour day survives."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the covenanted apart from the ordinary believer and Ephrem's famine work apart from the normal round."},
+  "natural_and_engaging": {"score": 1, "reason": "It uses the world's own images, but it moves in short jumps and leans heavily on what is not known."},
+  "honest_uncertainty": {"score": 1, "reason": "The silences are named plainly, but the invented name list is stated with false certainty."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within: 'our covenanted', 'our teacher', the one Gospel, the first day."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits the question and it stays direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'Covenanted', 'the watch' and 'the one Gospel' are used without explanation for a general reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it relies on knowledge from after the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the covenant's service and Aphrahat's house image, but little of how a day actually ran or why."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear sentences in active voice that a B2 reader can follow."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's own speaker without stock assistant phrasing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Ephrem kept a written list of the poor he fed, and by the winter of 372 it held three hundred names.",
+   "source_words": "And he raised money, and partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/palladius_lausiac-history_clarke1918.txt line 471 (Lausiac History XL): 300 beds, no written list of names and no date; the pack's story record says the three hundred beds are remembered tradition, not plain fact."
+  },
+  {
+   "answer_words": "by the winter of 372",
+   "source_words": "A great famine having come upon the city of Edessa ... So when the year was completed and prosperity returned",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Palladius line 471 gives no season or year; the record's years (372-373) do not supply a winter count."
+  },
+  {
+   "answer_words": "That was an exceptional year, and we are not told how the work was organized.",
+   "source_words": "out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants",
+   "type": "other: slightly understates the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Palladius line 471 gives some organizing detail (partitioned porticoes, beds, burial, daily provision), though not a full account."
+  },
+  {
+   "answer_words": "the day was lived in town, among our own kin, not apart in the desert. The vow was celibacy for life; the service was the fast, the watch, the vigil and the singing.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.qyama rests this on Aphrahat Dem. VI and in-copyright studies; the pack's Dem. VI passage (trimmed) does not show these details."
+  }
+ ]
+}

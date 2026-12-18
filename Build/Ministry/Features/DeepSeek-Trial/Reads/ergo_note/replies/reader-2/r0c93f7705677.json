@@ -1,0 +1,48 @@
+{
+ "item_id": "r0c93f7705677",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its named facts (creation from nothing, the Father of Jesus against a harsher god, Ephrem's madrashe, Aphrahat's prose, raza and shrara, the qyama) match the records and are not contradicted by the source passages."},
+  "contextual_integrity": {"score": 2, "reason": "Sources are used as the records frame them, with the choir report correctly marked as report only."},
+  "interpretive_fidelity": {"score": 1, "reason": "It voices scholarly judgments (the Diatessaron known only from copies, the covenant older than desert monasticism, Ephrem flattening three systems) as the community's own knowledge rather than as outside interpretation."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator names no present church, and the Representative describes the tradition without addressing what 'exact' continuity would mean."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ephrem's and Aphrahat's work distinct and shows the tension that Ephrem's polemic is not neutral."},
+  "natural_and_engaging": {"score": 1, "reason": "It carries the world's imagery, but much of it reads as a summary of the record rather than a person talking."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the choir report as unwritten in its own sources and states that no text sets out a whole service."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but lines such as 'Ephrem’s polemic flattened three different systems into one target' describe the world from outside."},
+  "conversational_quality": {"score": 1, "reason": "Long for the question and reads as a survey rather than a direct answer."},
+  "general_user_accessibility": {"score": 1, "reason": "Most terms are glossed, but 'Diatessaron', 'Tatian' and 'the three different systems' are left unexplained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It speaks with later knowledge, saying the harmony it read in worship is known 'only from citations and translated copies', and uses the project's own analytic words about Ephrem's polemic and desert monasticism."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content and reasoning: creation from nothing, free will, raza and shrara with Eden and cross, Jordan and font, the harmony Gospel, and the covenant life."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly 12-22 words, active, with terms glossed as they appear."},
+  "no_ai_tells": {"score": 1, "reason": "The record-derived phrasing and tidy closing summary give it a slightly generated cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "We know that harmony only from citations and translated copies, so we cannot claim Tatian’s exact wording.",
+   "source_words": "The DIATESSARON is known only from citations and translated copies. It shows the harmony tradition. It is never Tatian's exact wording.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.core.syriac caution 6 is a modern scholarly caution about surviving evidence; a community that read the harmony in worship in AD 200-410 had the text itself, and lexicon flag syr.term.ewangeliyon-da-mhallete names 'survives only in fragments' as the present-day state."
+  },
+  {
+   "answer_words": "though Ephrem’s polemic flattened three different systems into one target",
+   "source_words": "Ephrem lumps Marcion, Bardaisan, and Mani together. This is polemic meant to draw a boundary. It flattens three different systems. Never read it as a neutral description.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.core.syriac caution 5 is the project's own outside analysis; the Representative voices it in the project's words as its own judgment."
+  },
+  {
+   "answer_words": "That institution was older than desert monasticism, and different from it.",
+   "source_words": "This native institution is older than desert monasticism and different from it.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.core.syriac formation_logic; this is a later historian's comparative frame, copied in the project's words, not something the pack shows the community saying of itself."
+  }
+ ]
+}

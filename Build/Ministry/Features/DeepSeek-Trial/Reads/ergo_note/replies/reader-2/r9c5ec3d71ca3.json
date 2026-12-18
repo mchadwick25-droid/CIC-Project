@@ -1,0 +1,56 @@
+{
+ "item_id": "r9c5ec3d71ca3",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is misquoted and the named facts (the covenant's fasting, vigil and psalm-singing, Demonstration 6 treating the order as established, bishops and clergy killed under Shapur) match the records and the vendored passages, though several rest only on project records whose secondary sources are not vendored."},
+  "contextual_integrity": {"score": 1, "reason": "The record on how Scripture reached the community (syr.dw.reading) is about Scripture's authority, and the reply recasts it loosely as an account of teaching authority within leadership."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Teaching carried authority as well' and martyrs 'became models for the rest' are interpretations presented as plain description rather than marked as such."},
+  "answers_the_question": {"score": 1, "reason": "It names three kinds of standing (bishops, vow, teaching) but says outright it cannot tell how a bishop was chosen, which is the core of 'how leadership was established'."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps 'the Persian side' marked as its own scope and states the contested precedence among bishops rather than one voice for the whole world."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but somewhat stiff, reading in places like a paraphrase of record descriptions, with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the covenant's structure is thinly known, that its start is undated, and that precedence was contested."},
+  "world_embodiment": {"score": 1, "reason": "Mostly in the first person plural, but citing 'Demonstration 6, from 337' as a dated document is an outside, scholarly way of describing its own world."},
+  "conversational_quality": {"score": 2, "reason": "Four short paragraphs, sized well to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Catholicos' and 'the Gospel harmony' are used without explanation, though qyama is glossed."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Raising 'Catholicos' unprompted to deny it was 'our name' leans on knowledge of the later title, and the year '337' is given in a reckoning the world did not use."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the covenant and episcopate but little of the tradition's own reasoning about authority."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but some sentences run long and listy, such as the 35-word qyama sentence."},
+  "no_ai_tells": {"score": 1, "reason": "The paired 'we cannot tell you... Nor can we tell you' close reads as a tidy disclaimer ending."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "“Catholicos” was not our name for such an office",
+   "source_words": "'Catholicos' is not a word we used for the Persian church's head.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.catholicos (plain_meaning: 'If you say 'Catholicos', that is your word, not ours'); the visitor's question did not use the word, so the Representative introduces and disowns a later title it should not know as a title."
+  },
+  {
+   "answer_words": "Demonstration 6, from 337, treats that order as already established and needing correction rather than founding",
+   "source_words": "Its first datable witness is Demonstration 6, from 337. That text treats the order as already set up. It needs correcting more than founding.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "syr.force.qyama-commitment description, reproduced nearly word for word; the year in Christian-era reckoning and the cataloguing of Aphrahat as a datable witness is the project's scholarly framing, not a member's speech."
+  },
+  {
+   "answer_words": "Teaching carried authority as well. Scripture reached us through worship, the Gospel harmony, our teachers and the covenant’s practice, not as a book standing apart from the community.",
+   "source_words": "Scripture was supreme and everywhere: sung, quoted, woven into every argument. But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading addresses whether Scripture was the only authority; it says nothing about how teachers held authority or leadership, and its cited sources did not resolve in the vendored text."
+  },
+  {
+   "answer_words": "staying in town among their kin",
+   "source_words": "If he inflames them with the desire of Eve, they dwell alone, and not with the daughters of Eve.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The town-and-kin detail comes from syr.term.qyama, whose scholarly sources (Harvey, Griffith, Malki) are not vendored; Aphrahat Dem. VI.2 (npnf213 lines 25783-25808) shows fasting, vigil and psalm-singing but not residence among kin."
+  }
+ ]
+}

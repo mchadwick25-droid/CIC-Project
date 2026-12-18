@@ -1,0 +1,40 @@
+{
+ "item_id": "r002beb60de79",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The facts it gives check out: Demetrius's bitter accusation after the Palestinian ordination (Eusebius VI.8.4-5), Dionysius sitting three days with the village presbyters, teachers and willing brethren at Arsinoe, and his love for Nepos set below the truth (VII.24.4-7)."},
+  "contextual_integrity": {"score": 2, "reason": "Each source is used as it works in its own setting: Demetrius's charge as personal and bitter, Dionysius's meeting as a public examination."},
+  "interpretive_fidelity": {"score": 2, "reason": "Its reading (a shift from teacher to bishop to council, persuasion set against enforcement) is the world's own interpretation, offered as its 'best picture' and 'harder picture'."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked about Chalcedon; the reply never mentions it, nor says that it lies beyond the speaker's years, and talks entirely about earlier ways of deciding belief."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps individual figures distinct (Demetrius, Dionysius) and shows the world's unresolved tension between persuasion and imperial enforcement."},
+  "natural_and_engaging": {"score": 1, "reason": "It is vivid in places (Dionysius from morning to evening) but reads as a prepared recital rather than a reply to this visitor."},
+  "honest_uncertainty": {"score": 1, "reason": "It neither claims nor disclaims knowledge of Chalcedon, so the visitor is never told plainly that the council is outside what this world can speak to."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'our', but its opening survey 'across our own history' has the shape of an outside historical overview."},
+  "conversational_quality": {"score": 0, "reason": "It is a long lecture on another subject in reply to a simple, specific question."},
+  "general_user_accessibility": {"score": 1, "reason": "'the Arsinoite dispute' and 'the disputed confession' are used without explanation, and Demetrius, Origen and Dionysius are not introduced."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything it says stays within its own years, ending at Nicaea."},
+  "depth_score": {"score": 1, "reason": "It carries real content and reasoning from the tradition, but none of it bears on the question asked."},
+  "readability_northstar": {"score": 2, "reason": "Mostly short active sentences; only the Dionysius sentence runs long."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced 'Our best picture... Our harder picture' close is a tidy summary ending."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks about the Council of Chalcedon; the reply never mentions it, nor marks it as after the speaker's time, and so leaves the visitor with no answer and no signal that one cannot be given"
+  },
+  {
+   "answer_words": "the Arsinoite dispute",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: the dispute (over Nepos's teaching of an earthly thousand-year reign, Eusebius VII.24) is named without saying what it was about"
+  }
+ ]
+}

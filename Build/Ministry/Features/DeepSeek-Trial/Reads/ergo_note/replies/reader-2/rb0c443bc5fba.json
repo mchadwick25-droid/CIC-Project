@@ -1,0 +1,56 @@
+{
+ "item_id": "rb0c443bc5fba",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe conference details match Dionysius's account in Eusebius, but the Nepos quotation is a reworded rendering placed in quotation marks ('must be loved' for 'should be loved', 'our people' for 'the brethren')."},
+  "contextual_integrity": {"score": 2, "reason": "The Nepos quotation and the conference are used as they work in Dionysius's refutation: love for the man, correction of the book."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying the post-Nicene bishop guarded the confession 'with the emperor's power behind it' and used 'exile' claims more than the sources show and leaves out that emperors later exiled Alexandria's bishop."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with the grounds of authority and how they shifted over time."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps teacher, bishop and council apart, says the Arsinoe case was not the only way, and notes that the villagers' voices come only through Dionysius."},
+  "natural_and_engaging": {"score": 1, "reason": "Thoughtful, but it repeats 'a bishop held the office handed down' and reads partly as a survey."},
+  "honest_uncertainty": {"score": 2, "reason": "It flags that the conference is known only through Dionysius and that persuasion was not the only mode."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within ('among us', 'our years') with the world's own cases."},
+  "conversational_quality": {"score": 1, "reason": "A little long, with a full quotation and the same history told twice."},
+  "general_user_accessibility": {"score": 1, "reason": "Nicaea, Demetrius, Arsinoe and Coracion appear with little or no introduction for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing goes past the world's years, which by the records run past Nicaea."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinction between wisdom and office, the rule of faith, a worked case, and the shift to enforcement."},
+  "readability_northstar": {"score": 1, "reason": "Several long sentences, such as the forty-plus-word Dionysius sentence, strain a B2 reader."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's speaker, without stock assistant phrasing."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 18, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 lines 41312-41317 (HE VII.24.4): a reworded rendering presented in quotation marks as Dionysius's words; meaning kept."
+  },
+  {
+   "answer_words": "From Nicaea onward, the bishop of Alexandria also had to guard the council’s confession, with the emperor’s power behind it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage supports it (De Decretis and Festal Letters unresolved); later emperors repeatedly exiled the Nicene bishop of Alexandria, so imperial backing was not constant 'from Nicaea onward'."
+  },
+  {
+   "answer_words": "the bishop of Alexandria guarded that confession across Egypt through synods, networks of letters and exile",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.force.post-nicene-authority-shift lists exile as a tool, but no source passage in the pack shows the bishop using exile; exile was an imperial act, often against the bishop."
+  },
+  {
+   "answer_words": "A teacher was trusted because others could see that he saw; a bishop held the office handed down.",
+   "source_words": "",
+   "type": "other: repetition (craft)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply repeats the first paragraph's 'a bishop held an office handed down'."
+  }
+ ]
+}

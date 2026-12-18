@@ -1,0 +1,56 @@
+{
+ "item_id": "r8d9ce001a149",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (rival bishops' charges leading to Athanasius's exile, the lapsed, the rupture with the bishop) match the record and the passages, with the Athanasius point shown directly in Apologia 87."},
+  "contextual_integrity": {"score": 1, "reason": "The failure material is used as the record intends, but 'no text of ours says that every other church was wrong' sets aside how Athanasius and the Nicene anathemas do place heretics outside 'the Catholic and Apostolic Church'."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing line, that 'we did not believe we possessed it without error', turns a record of moral failures by church leaders into a claim of doctrinal humility that the sources do not establish."},
+  "answers_the_question": {"score": 2, "reason": "It opens with a direct 'No' and gives its reasons straight away."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks well for the community as a whole but softens the world's real exclusivity toward heretics; Athanasius writes that the Arians 'never thought nor now think with us'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person pushing back, with concrete memories of the community's own wounds."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the wounds plainly, but it presents the world's stance on other churches as more open than the anathemas show, without marking that as a matter of reading."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside: 'our greatest teacher', 'our own books', 'we believed we had received the truth'."},
+  "conversational_quality": {"score": 2, "reason": "Sized well to a pointed challenge: direct refusal, reasons, examples, close."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language; Athanasius is named without explanation, but the context makes his role clear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything named (Origen's rupture, the lapsed, Athanasius's exile) falls within the world's years, and nothing leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "Adequate: it names real events and the anti-gnostic boundary but gives little of the tradition's own reasoning, such as the rule of faith or the claim of received apostolic teaching."},
+  "readability_northstar": {"score": 2, "reason": "Mostly short active sentences; one list sentence runs long but stays easy to follow."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced closing antithesis ('We believed we had received the truth; we did not believe we possessed it without error') reads as a tidy summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 6, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "But no text of ours says that every other church was wrong, or that Alexandria alone was the one true church.",
+   "source_words": "—all that so say, the Catholic and Apostolic Church anathematizes them.; their authors went out from us, it plainly follows, as the blessed John has written, that they never thought nor now think with us.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214 Nicene Creed lines 2418-2429; npnf204 Contra Arianos I.1 lines 41125-41442. Strictly the words about Alexandria 'alone' hold, but the reply's 'No' hides that the world held one Catholic and Apostolic Church and set heretical bodies outside it."
+  },
+  {
+   "answer_words": "we did not believe we possessed it without error.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.church-failure speaks of leaders' conduct ('did not always choose well'), not of doubt about the truth held; the passages shown (Nicene anathemas, Contra Arianos I) speak of doctrine with full confidence."
+  },
+  {
+   "answer_words": "our greatest teacher driven out by his own bishop",
+   "source_words": "the same Demetrius, overcome by human weakness, wrote of his deed as most foolish to the bishops throughout the world ... Demetrius ... accused him bitterly",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VI.8.4-5 (npnf201 lines 33217-33233) shows Demetrius accusing Origen, not expelling him; 'driven out' follows record alx.dw.church-failure, and the shown passage does not establish it."
+  },
+  {
+   "answer_words": "and we opposed the schools that offered a knowing reserved for a few and rejected the body and its Maker.",
+   "source_words": "",
+   "type": "other (supported only by a project record; the cited passage shown does not bear on it)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.force.gnostic-challenge supports it; the Stromata II excerpt in the pack is about Greek borrowing, and Origen De Principiis is unresolved."
+  }
+ ]
+}

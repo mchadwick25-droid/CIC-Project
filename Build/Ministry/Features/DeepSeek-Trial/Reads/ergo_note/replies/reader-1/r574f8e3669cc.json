@@ -1,0 +1,32 @@
+{
+ "item_id": "r574f8e3669cc",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The facts match the sources, and the reported saying of Aphrahat matches Demonstration VI (\"The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice\") in substance."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's line about the Only Begotten is a promise about the kingdom after the resurrection, and the reply gives it without that setting, though this does not overturn the point."},
+  "interpretive_fidelity": {"score": 2, "reason": "It keeps to what the sources bear, including not claiming that prayer turned the killing aside, and does not claim that the vowed share Christ's singleness."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with how the community knew God and stays on that question throughout."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It limits the endurance under Shapur to \"the Persian side\" and credits the Only-Begotten saying to Aphrahat by name."},
+  "natural_and_engaging": {"score": 2, "reason": "It speaks in the world's own images of the Physician, the wound, the buried bishops and the Single One."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that faith and prayer were not claimed to stop the killing, without hedging elsewhere."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community, from inside its suffering, its names for Christ and its way of reading."},
+  "conversational_quality": {"score": 2, "reason": "Three paragraphs are well sized for a broad question."},
+  "general_user_accessibility": {"score": 1, "reason": "Ihidaya, raza and shrara are glossed, but \"type\" in \"hymn and type carried our theology\" is left unexplained for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on knowledge after the Representative's years."},
+  "depth_score": {"score": 1, "reason": "It gives real images and reasons for God's presence and mercy, but says nothing of God as the one good and just Maker of all things, which is central to the world's own teaching."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 30 words with colons and semicolons, such as the opening sentence and the sentence on Shapur."},
+  "no_ai_tells": {"score": 1, "reason": "The closing paragraph on method is a tidy summary close, slightly expository in tone, though the rest reads in the world's own voice."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Aphrahat said that the Only Begotten, from the Father’s bosom, would make all who live undivided for God rejoice.",
+   "source_words": "The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25919-25931 (Dem. VI.6): the saying sits in a scene of the resurrection and judgment (\"There is no repentance in that place\"); the reply drops that setting and replaces \"solitaries\" with its own gloss \"all who live undivided for God\"."
+  }
+ ]
+}

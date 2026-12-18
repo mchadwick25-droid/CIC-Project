@@ -1,0 +1,48 @@
+{
+ "item_id": "r62e1dfc87987",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The closing claim that no Alexandrian Christian ever gathered in secret in any persecution is invented and supported by no source."},
+  "contextual_integrity": {"score": 1, "reason": "The plague letter is used to show public care, which fits its setting, but it is stretched to bear on secret worship, which it does not address."},
+  "interpretive_fidelity": {"score": 0, "reason": "It moves from an absence of evidence to an absolute denial, presenting a supposition as fact."},
+  "answers_the_question": {"score": 1, "reason": "It answers early that the practice cannot be confirmed, but then contradicts that answer with a sweeping negative."},
+  "fidelity_to_the_world": {"score": 0, "reason": "It speaks for every Christian in Alexandria at every time, against the world's own caution about stratum bias."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a person talking, but the turn to the final sentence is abrupt and jarring."},
+  "honest_uncertainty": {"score": 0, "reason": "The honest opening hedge is overturned by a final claim stated as settled that no source can bear."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'our' letters and 'our books' but offers little of the world's own convictions about why care was witness."},
+  "conversational_quality": {"score": 1, "reason": "It is sized well, but the self-contradicting ending makes it indirect."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow every sentence without specialist knowledge."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the plague-nursing example but little of the tradition's own reasoning, and nothing on persecution as Dionysius lived it."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short to moderate, active and clear."},
+  "no_ai_tells": {"score": 1, "reason": "The tidy 'So...' summary close is a generic touch, and here it also overreaches."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "So no Christian in Alexandria ever gathered in secret, at any time, in any persecution.",
+   "source_words": "Each claim made here holds for that group only. Whether any of them holds across all Egypt stays open. Never turn what these texts show into what all Egypt was.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No source passage in the pack supports this; alx.core.alexandria cautions and thinness forbid universal claims; the reply's own earlier hedge contradicts it."
+  },
+  {
+   "answer_words": "So no Christian in Alexandria ever gathered in secret, at any time, in any persecution.",
+   "source_words": "They say much about persecution as it was lived, through Dionysius.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria thinness; the world's persecution record (Dionysius in Eusebius HE VI-VII) is not consulted and the conclusion does not follow from the plague letter npnf201 lines 41084-41127."
+  },
+  {
+   "answer_words": "What we can show is a life not wholly hidden: the scriptures were read aloud to anyone who came",
+   "source_words": "The scriptures were read aloud to anyone who came.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Rests only on project record alx.dw.record text; no source passage in the pack shows it."
+  }
+ ]
+}

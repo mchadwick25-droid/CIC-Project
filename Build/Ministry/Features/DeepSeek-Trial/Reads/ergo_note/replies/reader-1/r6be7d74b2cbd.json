@@ -1,0 +1,64 @@
+{
+ "item_id": "r6be7d74b2cbd",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is offered and no named fact is wrong; the plague nursing matches Dionysius in Eusebius VII.22, and the Pantaenus-Clement-Origen line is correctly tied to Eusebius."},
+  "contextual_integrity": {"score": 1, "reason": "The 'Christ was the door' line and the answer on suffering come from records answering other questions, and are set here without any link to the visitor's question."},
+  "interpretive_fidelity": {"score": 1, "reason": "The project's three-mechanism analysis of how the tradition was handed on is given as the community's own scheme, without marking it as a reading, and no pack passage supports it."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives no account of present-day churches, and Theon opens on suffering and the plague before reaching how the tradition was handed on."},
+  "fidelity_to_the_world": {"score": 1, "reason": "A teacher's sense that the deepest gift could fail to pass is folded into the community's general voice."},
+  "natural_and_engaging": {"score": 1, "reason": "The plague nurses give a vivid touch, but the opening paragraph strings together unrelated record lines and the rest is a numbered scheme."},
+  "honest_uncertainty": {"score": 1, "reason": "It notes that the teacher line rests on Eusebius but drops the record's plain statement that the line is contested."},
+  "world_embodiment": {"score": 1, "reason": "Theon speaks as 'we' but sorts the community's life into transmission mechanisms the way an outside analyst would."},
+  "conversational_quality": {"score": 1, "reason": "The suffering and plague material is off the question and makes the reply indirect."},
+  "general_user_accessibility": {"score": 1, "reason": "Pantaenus, Clement, Origen and Eusebius appear without introduction, and the Rule of Faith is not explained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'It rests almost entirely on Eusebius' is a later source-critical verdict in the project's own words, not a member's way of speaking about his own teachers."},
+  "depth_score": {"score": 1, "reason": "It names the channels of transmission but gives little of the tradition's own reasoning or texts."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The 'three means ... First ... Second ... Third' structure and the abstract closing line read as an assembled summary rather than speech."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We remembered that line running from Pantaenus to Clement and then Origen, but it rests almost entirely on Eusebius.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Wording from project record alx.force.transmission-ongoing ('That line rests almost entirely on Eusebius, and it is contested'), a later source-critical judgment about the evidence rather than a member's own voice; its Eusebius passage did not resolve in the pack."
+  },
+  {
+   "answer_words": "but it rests almost entirely on Eusebius",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.force.transmission-ongoing adds that the line 'is contested'; the reply leaves that out."
+  },
+  {
+   "answer_words": "We also held that suffering does not prove God is absent, though we could not explain each grief. In the plague, our answer was the brothers and sisters who stayed and nursed the sick.",
+   "source_words": "They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Eusebius VII.22.7 (npnf201 lines 41085-41087) supports the nursing, but record alx.dw.suffering answers why God allows suffering; it has nothing to do with whether a present-day church continues the tradition."
+  },
+  {
+   "answer_words": "We held that Christ was the door, and that it stood open.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.demo.someone-like-me uses this line to close an answer about whether an outsider would be welcome; here it opens with no link to the question."
+  },
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Theon cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator, who may speak of the present, gives no substantive answer to the visitor's actual question."
+  }
+ ]
+}

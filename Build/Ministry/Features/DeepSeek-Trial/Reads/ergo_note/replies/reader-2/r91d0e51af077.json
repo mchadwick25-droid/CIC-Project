@@ -1,0 +1,40 @@
+{
+ "item_id": "r91d0e51af077",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and its points (inherited death and weakness, a fall each soul ratifies, Origen's speculation as open inquiry, a healing frame) match the record and Clement's curative framing of the Word."},
+  "contextual_integrity": {"score": 2, "reason": "The physician frame is used as Clement uses it, for the Word's curative work on the passions."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat 'No' turns the record's 'we did not speak of guilt at birth', an absence of that language, into a positive denial that the sources do not establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers in its first word and then explains."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our teachers' are treated as one voice, though Origen elsewhere linked infant baptism to stains of sin present from birth, a tension inside the world that the reply does not show."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, and the doctor-and-courtroom image is the world's own."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks Origen's descent idea as open inquiry, but it presents the denial of birth-guilt as more settled than the record, which only says the phrase was not used."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, from the world's own medical way of seeing."},
+  "conversational_quality": {"score": 1, "reason": "It is very compressed for a deep question: three dense ideas packed into two sentences."},
+  "general_user_accessibility": {"score": 1, "reason": "'the soul's own descent' is used without explanation, and an ordinary reader will not know what Origen proposed."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from inside its own years and tradition."},
+  "depth_score": {"score": 1, "reason": "It gives the outline (inherited weakness, personal ratification, a medical frame) but none of the teachers' own words or arguments."},
+  "readability_northstar": {"score": 1, "reason": "The second sentence runs to about 30 words, with a semicolon and nested clauses."},
+  "no_ai_tells": {"score": 2, "reason": "It is in the world's own voice, without stock phrasing or hedging filler."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "No.",
+   "source_words": "We did not speak of guilt at birth, but we believed something real went wrong at the root of humanity.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack record alx.dw.original-sin, text and tensions ('original sin' is not a phrase this world used; the question is answered from what its teachers said about the fall); the record establishes an absence of birth-guilt language, not a denial, and the reply's 'No' overstates it"
+  },
+  {
+   "answer_words": "Origen wondered about the soul’s own descent",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: Origen's proposed fall of souls before the world began is named without being explained"
+  }
+ ]
+}

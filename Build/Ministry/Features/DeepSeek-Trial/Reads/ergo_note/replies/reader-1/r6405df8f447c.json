@@ -1,0 +1,77 @@
+{
+ "item_id": "r6405df8f447c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The plague-nursing account matches Dionysius's letter in HE VII.22 ('The most of our brethren ... visited the sick fearlessly ... And many who cared for the sick ... died themselves')."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The plague letter is used as evidence of a public, not hidden, life, which fits its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims only that it cannot confirm the practice and offers evidence of open life, without overreach."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first sentence."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Reads as a thoughtful person, grounded in a concrete episode."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limit is stated plainly, but it does not mention that its own bishop's letters do record believers hiding under persecution."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks from within, through 'our books' and 'the brethren'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and sized to a simple question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the present day."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Correct, with one concrete witness, but little of how persecution and hiding were actually lived."
+  },
+  "readability_northstar": {
+   "score": 2,
+   "reason": "Three clear sentences of moderate length."
+  },
+  "no_ai_tells": {
+   "score": 2,
+   "reason": "No stock phrases or summary close."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks that the books are the literate few's and cannot speak for every town and village."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 4,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "the scriptures were read aloud to anyone who came",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Stated in record alx.dw.record only; none of the pack's source passages (Contra Celsum I preface, HE VII.25) shows it"
+  }
+ ]
+}

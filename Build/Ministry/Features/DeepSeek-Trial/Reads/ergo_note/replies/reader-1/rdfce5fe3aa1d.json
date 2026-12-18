@@ -1,0 +1,48 @@
+{
+ "item_id": "rdfce5fe3aa1d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is used and the named facts (madrashe, Demonstrations, raza and shrara, qyama, the one continuous Gospel) match the pack's records, with nothing contradicted by the source passages."},
+  "contextual_integrity": {"score": 2, "reason": "The anti-Marcion and anti-Mani positions and the covenant teaching are used as they work in the world's own polemic and practice."},
+  "interpretive_fidelity": {"score": 2, "reason": "The Representative's claims stay within what the records state, and the closing limit on the order of baptism is marked as a limit."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator says only that \"A church living today\" counts the tradition as its own and gives no account of it, and the Representative then describes the tradition without touching continuity, so the visitor's question is answered only in part."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The boundary against Marcion and Mani is given as \"we held\" with no note that, by the world's own record, it is largely Ephrem's polemical achievement and flattens three distinct systems."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but list-like, a catalogue of doctrines and terms more than a person talking."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that no writing tells the order of baptism on an actual morning, and does not invent doubt elsewhere."},
+  "world_embodiment": {"score": 2, "reason": "The Representative speaks as a member in the first person about the community's own hymns, covenant and way of reading."},
+  "conversational_quality": {"score": 1, "reason": "The Representative's part turns into a survey of the tradition, ending on baptismal order that the visitor did not ask about."},
+  "general_user_accessibility": {"score": 1, "reason": "Several Syriac terms are glossed, but Mani and the \"two powers\" are named with no explanation an ordinary adult could follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative stays inside his years; the present-day matter is left to the Facilitator, who may speak of it."},
+  "depth_score": {"score": 1, "reason": "It names real distinctions such as raza and shrara and the qyama, but in outline only and not in service of the question asked."},
+  "readability_northstar": {"score": 1, "reason": "The Representative's opening sentence runs past 40 words, joined by semicolons, and several others are long and stacked with clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The unprompted close \"and we will not arrange them into a service for you\" reads as a defensive disclaimer, and the Facilitator's line \"I have no account of it to give you here\" is assistant-style."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story.",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source speaks to present-day churches; in general knowledge several living churches (Syriac Orthodox, the Church of the East and others) claim this heritage, so the singular \"A church\" narrows the answer misleadingly."
+  },
+  {
+   "answer_words": "We held that one God, good and just, made all things from nothing and is the Father of Jesus; against Mani we refused a world split between two powers",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack record syr.dw.god, tensions; syr.core.syriac caution 5 (Ephrem lumps Marcion, Bardaisan and Mani together). The supporting Ephrem refutation passages did not resolve in the vendored texts."
+  },
+  {
+   "answer_words": "We can name the pieces of formation—the font sung as a womb, the sealing, the vow before the water—but no writing of ours tells their order on an actual morning, and we will not arrange them into a service for you.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asks about present-day continuity; the baptismal-order limit (syr.limit.ritual-sequence) answers a question the visitor did not ask."
+  }
+ ]
+}

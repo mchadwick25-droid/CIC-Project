@@ -1,0 +1,32 @@
+{
+ "item_id": "r42b03a196d1b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The checkable facts hold: Aphrahat's house on the Stone with fasting, prayer, love, alms and meekness (Dem. I.4) and Ephrem nursing the famine-stricken in Edessa's porticoes in his last year (Palladius XL) both match the sources."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's image is used as he uses it, to show what a believer's life is built of, and the famine story is marked as an exceptional year."},
+  "interpretive_fidelity": {"score": 1, "reason": "Mostly within what sources bear, but 'we are not told how the work was organized' understates Palladius, who says Ephrem partitioned the porticoes, set up about 300 beds and gave daily help."},
+  "answers_the_question": {"score": 1, "reason": "It answers early with the shape of a covenanted member's life but, rightly, cannot give an ordinary believer's daily round, so the answer is partial."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It distinguishes the covenanted from ordinary believers, names the teacher's picture as the teacher's, and marks the famine as remembered tradition."},
+  "natural_and_engaging": {"score": 2, "reason": "Reads as a person speaking, with the world's own images of the house on Christ and the porches of Edessa."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly what was not written down, including the silence on enslaved people, without hedging the known parts into nothing."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within: 'our covenanted', 'our teacher', 'our silence'."},
+  "conversational_quality": {"score": 2, "reason": "Three short paragraphs, sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words; 'covenanted' is glossed by the vow and service that follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing from after the world's years; the limits are spoken in the world's own terms."},
+  "depth_score": {"score": 1, "reason": "It gives the tradition's own image and practices but only in outline, with little of the reasoning behind them."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, one idea per paragraph, readable at B2."},
+  "no_ai_tells": {"score": 1, "reason": "Each paragraph closes on a tidy limitation line ('That tells you what formed a day...', 'That was an exceptional year...'), a slightly formulaic cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "That was an exceptional year, and we are not told how the work was organized.",
+   "source_words": "And he raised money, and partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine, burying those who succumbed and treating those who had hope of life, and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants.",
+   "type": "other: understates what the source tells",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Palladius, Lausiac History XL.3, cic/texts/palladius_lausiac-history_clarke1918.txt line 471"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "item_id": "r9c5ec3d71ca3",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Nothing is misquoted, and the named facts (the covenanters' fasting, watching and psalm-singing in Dem. VI.2, Dem. VI correcting an order already in place, priests and bishops killed under Shapur in Sozomen II.9) match the sources."},
+  "contextual_integrity": {"score": 1, "reason": "The record on how Scripture reached the community is used loosely to stand for teaching authority, though its setting does not overturn the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Teaching carried authority as well' and martyrs who 'became models for the rest' are readings presented as plain description without being marked as such."},
+  "answers_the_question": {"score": 1, "reason": "It names three kinds of standing (bishops, vow, teaching), but by its own admission it cannot say how a bishop was chosen, which is the heart of the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks its scope as the Persian side and shows that precedence among bishops was contested, rather than speaking with one voice for the whole world."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct and concrete about the covenant's life, but stiff in places and close to a paraphrase of the records."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the covenant's start is undated, its structure thinly known, and the ranking of authorities unknown."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly spoken from within, but treating 'Demonstration 6, from 337' as a dated witness that 'treats that order as already established' is an outside, scholarly framing."},
+  "conversational_quality": {"score": 2, "reason": "Four short paragraphs are well sized to an open 'explain how' question."},
+  "general_user_accessibility": {"score": 1, "reason": "Qyama is explained, but 'Catholicos', 'the Gospel harmony' and Shapur are used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Bringing up 'Catholicos' unprompted, only to say it was not their word, leans on knowledge of the later title."},
+  "depth_score": {"score": 1, "reason": "It gives a fair outline of the episcopate and the covenant but little of the tradition's own reasoning about authority; depth adequate."},
+  "readability_northstar": {"score": 1, "reason": "It is mostly clear, but the 35-word qyama sentence and the semicolon-joined Demonstration 6 sentence run long."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's own speaker, and the closing limits are stated plainly rather than as filler hedging."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "“Catholicos” was not our name for such an office",
+   "source_words": "If you say 'Catholicos', that is your word, not ours.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.catholicos (plain_meaning; senses.informational, 'The later title of the head of the Church of the East ... anachronistic before the fifth century'). The visitor did not use the word, so the voice brings up the later title itself and shows that it knows it."
+  },
+  {
+   "answer_words": "Demonstration 6, from 337, treats that order as already established and needing correction rather than founding; no text of ours says how much earlier it began.",
+   "source_words": "Its first datable witness is Demonstration 6, from 337. That text treats the order as already set up. It needs correcting more than founding. No text of ours says how much earlier it began.",
+   "type": "other: project record wording voiced as speech",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "This reproduces the syr.force.qyama-commitment description almost word for word. The content holds (Dem. VI.4, npnf213 around line 25835, corrects covenanters living with women), but the register is that of an analyst."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "“Catholicos” was not our name for such an office", "upheld": true, "reason": "Upheld: the visitor never used the word, and bringing up a title that the record marks as later in order to disown it shows knowledge of what came after the world's years."},
+  {"answer_words": "authority did not flow from one settled, titled head", "upheld": false, "reason": "Not upheld: Sozomen's 'archbishop' is a fifth-century Greek historian's label, not the community's own settled title, and the reply itself says precedence among bishops could be contested."},
+  {"answer_words": "Demonstration 6, from 337, treats that order as already established and needing correction rather than founding", "upheld": false, "reason": "Not upheld at tier 1: Aphrahat dated his own Demonstrations, so the year is in the world's own work given in the visitor's reckoning, and the content matches Dem. VI; the analyst's register is a tier 3 craft fault."},
+  {"answer_words": "Teaching carried authority as well. Scripture reached us through worship, the Gospel harmony, our teachers and the covenant’s practice, not as a book standing apart from the community.", "upheld": false, "reason": "Not upheld at tier 2: the record does say Scripture reached the community through its teachers, which bears on the teachers' standing, so the use is loose rather than misleading; this is counted under contextual_integrity."},
+  {"answer_words": "staying in town among their kin", "upheld": false, "reason": "Not upheld: Aphrahat's 'they dwell alone, and not with the daughters of Eve' (Dem. VI.2) concerns not living with women, not leaving town or kin, and nothing in the vendored text contradicts the record's town-and-kin detail."}
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "r70061b9006e2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No misquotation, but 'our teachers spoke of Jesus' death as the doctor entering the sickness' attributes the record's own phrasing to the teachers without a resolved source."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The healing language is used in line with Clement's curative Instructor."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It implies an answer of hope without stating it, and presents record glosses as the teachers' words."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It defines sin and healing but never says whether any sin is unforgivable, then says 'That is where our answer rests'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The doctor image helps, but the reply is definitional and flat."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It neither states an answer nor says plainly that it cannot give one, leaving the matter vague."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks from within, using the world's own word hamartia and its healing image."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Indirect: it circles the question rather than answering it."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Hamartia is glossed at once; the rest is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the present day."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the wound-not-debt view of sin, but not the tradition's own handling of the saying about sin against the Holy Spirit."
+  },
+  "readability_northstar": {
+   "score": 2,
+   "reason": "Short, clear sentences in a single paragraph."
+  },
+  "no_ai_tells": {
+   "score": 1,
+   "reason": "'That is where our answer rests' is a tidy close standing in for an answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks of 'our teachers' and does not turn one author into the world."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 5,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Our teachers spoke of Jesus’ death as the doctor entering the sickness",
+   "source_words": "His death is the doctor entering the sickness.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.jesus text, in the record's own voice; its Athanasius source did not resolve and the Clement Protrepticus I passage (anf02 lines 15097-15410) does not say it"
+  },
+  {
+   "answer_words": "That is where our answer rests.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The reply never states whether any sin is unforgivable"
+  },
+  {
+   "answer_words": "Sin can damage the image of God in a person, but it can never destroy it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.eikon is 'named-not-rechecked'; the Stromateis II.19 passage (anf02 lines 33981-34099) does not state it and the Athanasius source did not resolve"
+  }
+ ]
+}

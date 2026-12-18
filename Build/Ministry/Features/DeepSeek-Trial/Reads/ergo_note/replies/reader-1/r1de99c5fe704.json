@@ -1,0 +1,40 @@
+{
+ "item_id": "r1de99c5fe704",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Facilitator's two framing claims about Rabbula are cautious and not contradicted by anything in the pack; no quotation or invented fact appears."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "The Facilitator marks the Rabbula point as disputed and claims nothing beyond that."},
+  "answers_the_question": {"score": 0, "reason": "The Representative's answer is withheld, so the visitor gets no answer to what the world made of the change."},
+  "fidelity_to_the_world": {"score": 1, "reason": "No world view is given at all, so the world's own position on its Gospel is missing rather than blurred."},
+  "natural_and_engaging": {"score": 0, "reason": "The visitor sees a correction notice and a system-style apology instead of a conversation."},
+  "honest_uncertainty": {"score": 2, "reason": "The Facilitator states plainly that scholars dispute Rabbula's role."},
+  "world_embodiment": {"score": 0, "reason": "No member of the world speaks; there is only outside framing."},
+  "conversational_quality": {"score": 0, "reason": "A fragment for a substantial question, ending in 'Ask again, or ask something else'."},
+  "general_user_accessibility": {"score": 1, "reason": "Plain words, but 'the one made from them' leaves the Diatessaron unexplained for a newcomer."},
+  "inside_time_and_tradition": {"score": 2, "reason": "There are no Representative words to breach the world's time; the Facilitator may speak from outside."},
+  "depth_score": {"score": 0, "reason": "Flat: nothing of the tradition's own content on its single woven Gospel is given."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear sentences."},
+  "no_ai_tells": {"score": 0, "reason": "'stepping in for a moment', 'I'm still here' and the set-aside notice read as a chatbot's system message, not a voice."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 2, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Mar Yausep's last answer didn't hold together the way it should have, so I'm setting it aside rather than passing it on to you. Ask again, or ask something else - I'm still here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The pack's records (syr.force.diatessaron-adoption, syr.term.ewangeliyon-da-mhallete) give material the world could have spoken from; the visitor receives none of it."
+  },
+  {
+   "answer_words": "This is the Facilitator, stepping in for a moment",
+   "source_words": "",
+   "type": "other (assistant-style system message, AI tell)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft judgement under measure 14."
+  }
+ ]
+}

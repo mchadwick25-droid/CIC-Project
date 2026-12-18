@@ -1,0 +1,35 @@
+{
+ "item_id": "r421011e1e182",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The checkable claims hold: private teaching of candidates (Contra Celsum III.51), baptism (Instructor I.6), and plague nursing in which 'many who cared for the sick ... died themselves' (Eusebius HE VII.22.7)."},
+  "contextual_integrity": {"score": 2, "reason": "Dionysius's plague letter is used as care in a crisis without sharpening its pagan contrast, and the women's-words limit is used as its record intends."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the records bear, marks the plague as an exceptional time and says the practices were not all daily."},
+  "answers_the_question": {"score": 1, "reason": "It gives the practices that shaped a life rather than a day, and never says plainly that the shape of an ordinary day cannot be recovered."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It notes the practices were not all daily, that they reached people without any school, and that the writings are men's, so no one voice stands for all."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but list-like, moving from practices to the Spirit to the soul with little connection and little lived imagery beyond the plague."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that these were not all daily acts and that women's own words were not saved."},
+  "world_embodiment": {"score": 1, "reason": "Spoken as 'we', but much of it describes formation channels abstractly ('What we can show is the life that shaped it') rather than as lived."},
+  "conversational_quality": {"score": 1, "reason": "A little indirect: the visitor asked for a day and gets a catalogue that drifts into the nature of the soul."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout; nothing needs specialist knowledge."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing from after the world's years is named or assumed."},
+  "depth_score": {"score": 1, "reason": "It names the practices but gives only the outline, with little of the tradition's own reasoning or texts."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are short, but one paragraph carries six separate ideas and opens with a five-item list."},
+  "no_ai_tells": {"score": 1, "reason": "The stitched, summary-like cadence and the pre-emptive 'If you mean a woman' caveat read slightly generated."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "What we can show is the life that shaped it: teaching for those coming in, Scripture heard as God’s address, baptism, the shared bread, and life together. These were not all daily acts",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks for a typical day; the reply gives formation practices and does not say plainly that a daily rhythm cannot be recovered."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "we knew the Spirit as at work in Scripture, prayer, and the soul’s slow change", "upheld": false, "reason": "The record's own meaning names Scripture, prayer and the soul's change, and its not_for bars only attributing the prayer point to Origen, which the reply does not do, so this is not a misleading overreach."}
+ ]
+}

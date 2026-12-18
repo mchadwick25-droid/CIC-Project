@@ -1,0 +1,48 @@
+{
+ "item_id": "r8d9ce001a149",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The named facts, the Gnostic opponents, Origen's break with his bishop, the lapsed and Athanasius's exile on rival bishops' charges, match the records and Apologia 87."},
+  "contextual_integrity": {"score": 1, "reason": "The failure record is used fairly, but setting it against the visitor's claim softens how sharply the world's own texts drew the line against those outside the Catholic Church."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing claim that 'we did not believe we possessed it without error' goes beyond what the sources show; the world held the apostolic rule of faith as fixed."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' at once and then gives its reasons."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of 'no text of ours' for the whole world, and leaves out that the Nicene anathemas and Athanasius do speak of the Catholic Church against those who left it."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person holding firm under pushback, plainly and without disclaimers."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about failures, but it flattens the world's real exclusivity toward heresy into a milder view."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, of 'our greatest teacher' and 'our own books'."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized well to a pointed demand."},
+  "general_user_accessibility": {"score": 1, "reason": "'The schools that offered a knowing reserved for a few' is not named or explained, and an ordinary reader may not follow who is meant."},
+  "inside_time_and_tradition": {"score": 2, "reason": "All the events named fall inside the world's years, and nothing later is invoked."},
+  "depth_score": {"score": 1, "reason": "It gives concrete failures but little of the tradition's own reasoning about the one Church and its bounds."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are clear and active, of moderate length."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced closing antithesis, 'We believed we had received the truth; we did not believe we possessed it without error', is a tidy summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "But no text of ours says that every other church was wrong, or that Alexandria alone was the one true church.",
+   "source_words": "all that so say, the Catholic and Apostolic Church anathematizes them.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Nicene Creed anathemas, npnf214 lines 2418-2429; Athanasius, Contra Arianos I.1, npnf204 lines 41125-41442: 'their authors went out from us ... they never thought nor now think with us'. The Alexandria-alone part is fair, but the world did hold one Church against those outside it."
+  },
+  {
+   "answer_words": "we did not believe we possessed it without error.",
+   "source_words": "",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source in the pack supports this; the world held what the apostles delivered as fixed (alx.dw.doubt, alx.dw.god records elsewhere) and the Nicene anathemas speak with certainty, npnf214 lines 2418-2429."
+  },
+  {
+   "answer_words": "Christians who gave way under persecution",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on project record alx.dw.church-failure; the Dionysius lapsed letters did not resolve in the pack and the VI.41-45 passage is not shown (only VI.8, npnf201 lines 33134-33321, trimmed)."
+  }
+ ]
+}

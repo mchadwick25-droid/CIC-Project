@@ -1,0 +1,62 @@
+{
+ "item_id": "r4d30cea02470",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The reply has no quotations, and none of its names or facts (Pantaenus, Clement, Origen, Eusebius, baptism, Eucharist, rule of faith) is shown to be false."},
+  "contextual_integrity": {"score": 1, "reason": "The opening line 'Christ was the door, and that it stood open' comes from an exchange about welcoming an outsider and is set here with no link to the question of continuity."},
+  "interpretive_fidelity": {"score": 1, "reason": "The project's analysis of transmission mechanisms ('the most valuable and the most fragile', 'only by accompaniment') is voiced as the community's settled view, and no source passage in the pack supports it."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a vague nod to an unnamed present-day church, and Theon answers a narrower question about how the tradition was handed on in its own years."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the literate school distinct from the sacraments open to all, but 'We knew' turns a teacher's own insight from the record into the whole community's knowledge."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but compressed and reads like stitched record sentences, with only a few of the world's images (the door, the bread and cup)."},
+  "honest_uncertainty": {"score": 1, "reason": "It signals that the teacher line depends on one historian but never says plainly that the succession is disputed."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly spoken as 'we', but the source-critical remark about Eusebius and the sorting into mechanisms describe the world from outside."},
+  "conversational_quality": {"score": 1, "reason": "It is short, but the Representative's part only connects to the visitor's question indirectly."},
+  "general_user_accessibility": {"score": 1, "reason": "Pantaenus, Eusebius, 'the rule of faith' and 'perceive only by accompaniment' are used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Rests almost entirely on Eusebius' is one phrase that uses a later source-critical judgment, in the project's own wording, in place of a member's own memory of his teachers."},
+  "depth_score": {"score": 1, "reason": "It outlines three channels of handing-on but gives little of the tradition's own texts or reasoning; depth adequate."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are short, but the 33-word sentence about the school door, baptism and the bread and cup, and abstract phrases like 'perceive only by accompaniment', weigh it down."},
+  "no_ai_tells": {"score": 1, "reason": "It closes on a tidy abstract summary about method and failure, which is a generic touch."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "The remembered line from Pantaenus to Clement and on to Origen rests almost entirely on Eusebius.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The wording is taken from project record alx.force.transmission-ongoing ('That line rests almost entirely on Eusebius, and it is contested'): a historian's judgment about how much the evidence depends on one writer, in the project's words, not a member's voice. The Eusebius locus V.10-VI.6 did not resolve in the pack."
+  },
+  {
+   "answer_words": "We knew that the deepest thing we carried could not be delivered by method alone, and that the giving could fail.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.force.transmission-ongoing ascribes this to 'The teacher who had truly received', not the community. Its Gregory source did not resolve in the pack."
+  },
+  {
+   "answer_words": "We held that Christ was the door, and that it stood open.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "This is the closing line of record alx.demo.someone-like-me, which answers a different question; here it opens the answer with no link."
+  },
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Theon cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator, who may speak of the present, does not answer the visitor's actual question."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "The remembered line from Pantaenus to Clement and on to Origen rests almost entirely on Eusebius.", "upheld": true, "reason": "Upheld as outside its time: it is a later historian's judgment about where the evidence comes from, taken from the project's own record, not how a member would speak of his remembered teachers."},
+  {"answer_words": "The remembered line from Pantaenus to Clement and on to Origen rests almost entirely on Eusebius.", "upheld": false, "reason": "Not upheld as flattened uncertainty at tier 2: saying the line rests on one historian does signal that it is fragile, so the dispute is underplayed rather than presented as settled; this is reflected in the honest_uncertainty score of 1."},
+  {"answer_words": "We knew that the deepest thing we carried could not be delivered by method alone, and that the giving could fail.", "upheld": true, "reason": "Upheld: the record ascribes this to the teacher who had truly received, and 'We knew' spreads it to the whole community."},
+  {"answer_words": "The teacher-student bond could pass on the ability to perceive only by accompaniment", "upheld": false, "reason": "Not upheld: the Gregory source is not in the pack and cannot be checked, but the claim is a fair paraphrase of the record and is not shown false or beyond what any source could bear; the weakness is counted under interpretive_fidelity instead."}
+ ]
+}

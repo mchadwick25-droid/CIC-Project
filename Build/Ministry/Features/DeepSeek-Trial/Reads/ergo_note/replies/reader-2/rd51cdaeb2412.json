@@ -1,0 +1,40 @@
+{
+ "item_id": "rd51cdaeb2412",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents an occasion for the passage, saying that Aphrahat wrote it 'to the Persian king's court, to defend Christian healers against the magi', which no source supports, and the quotation is also a modern rendering presented as his words."},
+  "contextual_integrity": {"score": 0, "reason": "Demonstration VII is pastoral counsel addressed to the church's own 'physicians' and 'beloved', and recasting it as a defense of literal healers before the court changes its audience and its point."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents an invented setting as fact and turns a metaphor for penitence into a claim about real medicine, which the record's use note explicitly excludes."},
+  "answers_the_question": {"score": 2, "reason": "It says early that no sin is named as unforgivable and gives the source's line between a wound shown and a wound hidden."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names Aphrahat rightly, but the invented court occasion misrepresents how the world's teacher worked and whom he addressed."},
+  "natural_and_engaging": {"score": 2, "reason": "Apart from the inserted sentence, it reads as a person talking in the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks the limit of its witness, but it states an unsupported occasion with full confidence."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world, through its own teacher and its own field-surgeon image."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits the question: a direct answer, a quotation and a short explanation."},
+  "general_user_accessibility": {"score": 1, "reason": "'the magi' is used without explanation, and the court sentence confuses the metaphor for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the core teaching but not Aphrahat's further reasoning, such as 'God does not reject the penitent' and his biblical examples."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, one idea to a paragraph; only the quotation and the inserted sentence run long."},
+  "no_ai_tells": {"score": 2, "reason": "It has no stock assistant phrasing; its fault is invention, not voice."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "The Persian sage wrote these words about wounds and healing to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy, that by it ye may heal the wounds of the sick.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 39-41 (VII.2-4): the Demonstration is addressed to the church's own 'physicians' and 'beloved' about the medicine of penitence; the record's use note excludes 'a literal medical claim about remedies for bodily illness'; nothing in the pack places the text at the king's court or against the magi"
+  },
+  {
+   "answer_words": "The Persian sage wrote: “For all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.”",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39 (VII.2): the record's modern_rendering is given as a direct quotation; the meaning is preserved"
+  }
+ ]
+}

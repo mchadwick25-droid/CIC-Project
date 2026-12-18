@@ -1,0 +1,40 @@
+{
+ "item_id": "r421011e1e182",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The checkable facts (teaching of those coming in, baptism, nursing in the plague and many nurses dying, women's words not surviving) match Origen CC III.51, Clement Paed. I.6, Eusebius HE VII.22 and the honest-limit record."},
+  "contextual_integrity": {"score": 2, "reason": "The plague letter is used without sharpening its pagan contrast, and the women's-words limit is used as its record intends."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying the Spirit was known 'at work in... prayer' goes past what the cited loci show; the term record itself notes prayer is not evidenced at its locus and is only 'named-not-rechecked'."},
+  "answers_the_question": {"score": 1, "reason": "It replaces a typical day with a list of formative practices and never says plainly that a day's shape cannot be recovered, so the question is answered only obliquely."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks that the practices reached people without any school and keeps the men's-writings limit, avoiding one author speaking for all."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat, reading as a sequence of record summaries with little lived imagery beyond the plague."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that these were not all daily acts and that women's own words were not saved."},
+  "world_embodiment": {"score": 1, "reason": "Spoken as 'we', but much of it describes the community's formation channels abstractly rather than as lived."},
+  "conversational_quality": {"score": 1, "reason": "A little indirect: the visitor asked for a day and gets a catalogue of practices and doctrines."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout; nothing requires specialist knowledge."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing from after the world's years is named or assumed."},
+  "depth_score": {"score": 1, "reason": "It names the practices but gives only the outline, with little of the tradition's own reasoning or texts."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences that a B2 reader can follow."},
+  "no_ai_tells": {"score": 1, "reason": "The stitched, summary-like cadence and the pre-emptive 'If you mean a woman' caveat read as generated rather than as one speaker's voice."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "What we can show is the life that shaped it: teaching for those coming in, Scripture heard as God’s address, baptism, the shared bread, and life together. These were not all daily acts",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Question asks for a typical day; the reply gives no daily rhythm and does not state that one cannot be recovered."
+  },
+  {
+   "answer_words": "we knew the Spirit as at work in Scripture, prayer, and the soul’s slow change",
+   "source_words": "the Spirit's role in illumination and prayer is not evidenced at this locus, since Origen's prayer-focused treatise, On Prayer, is not vendored as an English text anywhere in this corpus",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.term.pneuma-hagion senses.evidential and verification_state 'named-not-rechecked'; the vendored De Principiis I.3 passage (anf04 lines 23515ff.) addresses Scripture, not prayer."
+  }
+ ]
+}

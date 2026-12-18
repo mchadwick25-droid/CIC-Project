@@ -1,0 +1,53 @@
+{
+ "item_id": "rd57d4bd07dd7",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Aphrahat words are the reviewed modern rendering of Demonstration XVII.2 with every title present and in order, and no attribution or named fact is wrong."},
+  "contextual_integrity": {"score": 1, "reason": "The 'sure thing with us' confession is quoted without its setting as a reply to Jewish objections, a loose use, though that setting would not overturn the point that the community confessed Jesus as God."},
+  "interpretive_fidelity": {"score": 2, "reason": "It stays inside what Aphrahat's titles and the records bear and does not upgrade his naming into later essence language."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence says directly who Jesus was for the community: Lord and God, Son of God, Only-Begotten, risen Lord."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Aphrahat is marked as one voice ('the Persian sage says') and the Persian side's testing by death is kept as its own."},
+  "natural_and_engaging": {"score": 1, "reason": "It uses the world's own images (the woven Gospel, Sheol giving back its dead, the Door, the Pearl, the Lamp), but the bare lower-case 'the Persian sage says:' splice is stiff."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the community claimed no eyewitnesses and held its faith on received preaching, without inventing doubt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's worship, baptismal praise and guarding of the mystery."},
+  "conversational_quality": {"score": 2, "reason": "Three paragraphs suit a deep question, and the turn to how the community knew him serves the answer."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage' is never named and 'the Only-Begotten who was with Deity' is left unglossed, though Sheol is explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is named or assumed, and 'archives' fits the world's own Abgar archive story rather than a modern frame."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content: Aphrahat's chain of scriptural titles, the one woven Gospel, the Law and Prophets as promise, the resurrection as pledge, and praise over dissection."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but the opening sentences run long and stacked with titles and clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The abrupt lower-case quotation splice reads as assembled rather than spoken."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "the Persian sage says: “It is a sure thing with us that Jesus our Lord is God",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27096-27119 (Dem. XVII.1-2): the polemical setting is omitted, but the confession's meaning for the community is unchanged."
+  },
+  {
+   "answer_words": "the Persian sage says:",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: a lower-case, unexplained attribution spliced in before the quotation."
+  },
+  {
+   "answer_words": "the Only-Begotten who was with Deity and came to dwell among us",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.was-jesus-god cites Ephrem, On Our Lord, but the pack lists that passage as unresolved."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "We did not know him by claiming living eyewitnesses, still less by an argument from archives.", "upheld": false, "reason": "The world's own Abgar story turns on documents from the Edessa archive, so disclaiming knowledge 'from archives' answers an in-world claim, not a modern historical-critical frame."},
+  {"answer_words": "the Persian sage says: “It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son.", "upheld": false, "reason": "Omitting the anti-Jewish polemical setting of Demonstration XVII is a loose use, but the confession means the same inside that setting, so it does not mislead on who Jesus was for the community; it is a tier 3 matter."},
+  {"answer_words": "the Persian sage says: “It is a sure thing with us that Jesus our Lord is God", "upheld": false, "reason": "Same entry as above: the setting is omitted, but it would not change the point the reply draws from the confession."}
+ ]
+}

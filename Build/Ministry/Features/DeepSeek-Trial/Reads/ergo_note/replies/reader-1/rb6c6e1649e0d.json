@@ -1,0 +1,40 @@
+{
+ "item_id": "rb6c6e1649e0d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There is no quotation, and the facts given (a lifelong celibate vow of men and women, lived in town, structure thinly known) match the pack's records and contradict no source passage."},
+  "contextual_integrity": {"score": 2, "reason": "The covenant material is used as the records frame it, as an order whose existence is solid and whose inner structure is unclear."},
+  "interpretive_fidelity": {"score": 1, "reason": "\"Its standing ran beside the bishop’s office, not beneath a settled rank\" is stated as fact, though the record behind it is rated Contested."},
+  "answers_the_question": {"score": 1, "reason": "The first paragraph turns to the order's formal structure instead of the challenge, and only the second paragraph meets the charge about women's bodies and independence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It refuses to let men's texts stand in for the women of the covenant and does not claim one author's view as the women's own."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but stiff, with opening phrasing like \"The reason we gave was a lifelong vow\" that does not read as a person talking."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about the women's missing voice and the order's thin structure, but it presents the contested picture of authority as settled."},
+  "world_embodiment": {"score": 1, "reason": "Much of it speaks about the record (\"No text of ours shows\") rather than from inside the covenant's own convictions about why one took the vow."},
+  "conversational_quality": {"score": 1, "reason": "It is short enough, but a little indirect, opening on structure before meeting the visitor's charge."},
+  "general_user_accessibility": {"score": 1, "reason": "\"Enclosure\" and \"ranks\" are used without explanation and assume the reader knows later monastic forms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 0, "reason": "It gives none of the tradition's own reasons for the vow, such as Aphrahat's watchfulness for the bridegroom and being \"strangers to the world\" in Demonstration VI, and so leaves the visitor's charge without the world's own answer."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short and active and each paragraph keeps to one idea."},
+  "no_ai_tells": {"score": 1, "reason": "Corpus-speak like \"No text of ours shows\" and the tidy close \"We will not make men’s account stand in for her voice\" carry an assistant-style cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Its standing ran beside the bishop’s office, not beneath a settled rank.",
+   "source_words": "\"formation_confidence\": \"Contested\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack record syr.force.authority-ambiguity-condition, confidence block (formation_confidence Contested, evidentiary_weight contested); the Demonstration X passage cited for it speaks of pastors only and says nothing of the covenant's standing."
+  },
+  {
+   "answer_words": "The reason we gave was a lifelong vow of celibacy and service, made by women and men, who stayed in town among their kin and served the congregation.",
+   "source_words": "Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374 (Dem. VI.1); the sentence names the vow as \"the reason\" but gives no reason, though Demonstration VI offers the world's own grounds."
+  }
+ ]
+}

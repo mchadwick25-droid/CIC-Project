@@ -1,0 +1,77 @@
+{
+ "item_id": "rc987dfcc57fc",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The 337 date, the covenant's character, the ihidaye name and the Persian martyrs match the records and the Ephrem and Sozomen passages."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Demonstration 6 and the Shapur persecution are used as they work in their own settings."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It marks what is not known, such as how a bishop was chosen, and does not overreach."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It names sources of standing but says little of how authority was established, and admits it cannot say how bishops were chosen."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Reads as a person speaking, with the world's own terms and concrete detail."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Contested episcopal standing and the unknown selection process are stated plainly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks from within the Persian churches, through the covenant and the martyrs."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, and the Edessa contrast drifts from the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ihidaye is glossed and the covenant is explained by what its members did."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the present day."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of several kinds of standing but little of the tradition's own reasoning about authority."
+  },
+  "readability_northstar": {
+   "score": 1,
+   "reason": "Sentences are short, but the first paragraph carries several ideas (bishops, covenant, date, name)."
+  },
+  "no_ai_tells": {
+   "score": 2,
+   "reason": "No stock phrases, headings or summary close."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Persian and Roman-side Edessene experiences distinct."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "authority did not gather under one settled titled head",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "type": "other: tension with a pack source not acknowledged",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28868-29198; the reply's claim rests on syr.term.catholicos, a Contested record whose GEDSH source is not vendored"
+  }
+ ]
+}

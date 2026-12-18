@@ -1,0 +1,40 @@
+{
+ "item_id": "r42b03a196d1b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The famine scene matches Palladius (Ephrem nursing the starving in the porticoes in his last year), and the other facts match the records with nothing invented."},
+  "contextual_integrity": {"score": 2, "reason": "The famine story is marked as an exceptional year, not an ordinary day, as its setting requires."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only the shape of the life and marks what is not recorded."},
+  "answers_the_question": {"score": 1, "reason": "It gives the shape of a covenanter's service and the community's rhythms, and says plainly that no hour-by-hour day survives."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It separates the covenanted, the ordinary believer and the unrecorded enslaved, and marks Ephrem's famine work as exceptional."},
+  "natural_and_engaging": {"score": 1, "reason": "It uses the world's own images but jumps between short points and leans heavily on silence."},
+  "honest_uncertainty": {"score": 2, "reason": "The gaps in the record, including the silence of the enslaved, are stated plainly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within: 'our covenanted', 'our teacher', 'we gathered'."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits the question and it is direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'Covenanted', 'the watch' and 'the one Gospel' are left unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing relies on knowledge from after the world's years."},
+  "depth_score": {"score": 1, "reason": "Correct outline of the covenant's service and Aphrahat's house image, with little of how a day actually ran."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear, active sentences a B2 reader can follow."},
+  "no_ai_tells": {"score": 2, "reason": "No assistant cadence or stock phrasing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "That was an exceptional year, and we are not told how the work was organized.",
+   "source_words": "partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine, burying those who succumbed and treating those who had hope of life, and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants",
+   "type": "other: slightly understates the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "cic/texts/palladius_lausiac-history_clarke1918.txt line 471 (Lausiac History XL.3) gives some organizing detail, though not a full account."
+  },
+  {
+   "answer_words": "the one Gospel was already our standard when our writings begin",
+   "source_words": "",
+   "type": "other: unexplained term (craft)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Pack term syr.term.ewangeliyon-da-mhallete; the reply does not explain what 'the one Gospel' is."
+  }
+ ]
+}

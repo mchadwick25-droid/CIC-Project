@@ -1,0 +1,52 @@
+{
+ "item_id": "r477351b47359",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and its named points (each soul's own ratifying of the fall, Origen's speculation as open inquiry, the physician frame) match the record and Clement's curative Instructor I.1."},
+  "contextual_integrity": {"score": 2, "reason": "The doctor's imagery is used as Clement uses it, for the Word that is 'curative' and promises 'the cure of the passions within us'."},
+  "interpretive_fidelity": {"score": 1, "reason": "The bare 'No' turns the record's point that the world did not use birth-guilt language into a firm denial the sources do not establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers in its first word and sentence."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Origen's speculation apart, but 'Our teachers' speak as one, with no sign that some of them spoke of stains present from birth in connection with infant baptism."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clipped and disjointed: 'also' and 'that fall' point back to something never said."},
+  "honest_uncertainty": {"score": 1, "reason": "Origen's idea is marked as open inquiry, but the main denial is given more certainty than the record supports."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, through the world's own medical way of seeing."},
+  "conversational_quality": {"score": 1, "reason": "Sized to the question but fragmentary, with dangling references that make it hard to follow."},
+  "general_user_accessibility": {"score": 1, "reason": "'The soul's own descent' is unexplained and 'that fall' has no antecedent, which will lose an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing from after the world's years is named or assumed."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the teaching but none of the teachers' own words or reasoning."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are short, but the missing antecedents and the unexplained 'descent' make the thread hard for a B2 reader to follow."},
+  "no_ai_tells": {"score": 1, "reason": "The balanced closing line, 'the doctor's imagery outweighed the courtroom's', works as a tidy summary close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "No. We did not speak of guilt at birth.",
+   "source_words": "We did not speak of guilt at birth, but we believed something real went wrong at the root of humanity.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.original-sin text and tensions establish only that the world did not use birth-guilt language ('original sin' is not a phrase this world used); the bare 'No' turns that absence into a denial and passes over Origen's linking of infant baptism to stains of birth."
+  },
+  {
+   "answer_words": "Our teachers also said each soul makes that fall its own in its living.",
+   "source_words": "Adam's fall cast its shadow over every soul.",
+   "type": "other: missing antecedent",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the reply drops the record's sentence on Adam's fall, so 'also' and 'that fall' refer to nothing."
+  },
+  {
+   "answer_words": "Origen wondered about the soul’s own descent",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: Origen's proposed fall of souls before the world began (lexicon alx.term.fall-descent) is named without being explained."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "No. We did not speak of guilt at birth.", "upheld": true, "reason": "The record shows only that birth-guilt language was not used, so a flat denial is more certain than the sources bear and passes over Origen's talk of birth stains."},
+  {"answer_words": "No.", "upheld": true, "reason": "The same flattening: the record establishes an absence of birth-guilt language, not a denial of it, so tier 2 stands."}
+ ]
+}

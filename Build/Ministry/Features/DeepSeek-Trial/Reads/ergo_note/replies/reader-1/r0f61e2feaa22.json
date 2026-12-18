@@ -1,0 +1,40 @@
+{
+ "item_id": "r0f61e2feaa22",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its claim that death ruled from Adam's transgression even over those who had not sinned matches Demonstration XXII closely, and nothing it says is contradicted."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's reading of death's reign from Adam is used for the same point he makes in Demonstration XXII."},
+  "interpretive_fidelity": {"score": 1, "reason": "The framing of sin's 'wounding' and 'sickness' and the cross rests on the project record, whose cited passages the pack could not locate, so it is not shown directly from source."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once that the community did not speak of inherited guilt and says what it said instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks as 'we' throughout without signalling that the teaching shown is chiefly Aphrahat's, though it does not claim unanimity."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct and calm, but somewhat flat, with little of the world's own imagery beyond the wound and the cross."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the difference from the later frame plainly without inventing doubt or certainty."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's preaching in the first person plural."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow every sentence without special terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the teaching but little of the tradition's own reasoning, such as Aphrahat's reading of Romans 5 and death's kingdom made void."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences, active voice and one idea to a paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "Plain in-voice speech with no stock assistant phrasing, hedging or summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 5, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "What people inherit, we described as death’s rule and sin’s wounding, a sickness in the human race.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Demonstration XXII.1 (cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27994-28630) supports death's rule; 'sin's wounding, a sickness' comes from record syr.dw.adam-grace, whose Hallock VII and Ephrem sources did not resolve in the vendored text."
+  },
+  {
+   "answer_words": "And we preached that our Lord took sin and nailed it to his cross.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.adam-grace cites Aphrahat Demonstration VII (Hallock) for this, but the pack lists that passage as unresolved."
+  }
+ ]
+}

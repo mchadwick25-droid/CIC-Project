@@ -1,0 +1,56 @@
+{
+ "item_id": "rad429f750f23",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen quotation keeps its meaning but is not the source's wording ('every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good'); the other named facts match De Principiis I.1.6 and the Commentary on John II."},
+  "contextual_integrity": {"score": 2, "reason": "The sun image, the 'only true God' passage and the Philocalia line are each used as they work in their own argument."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing 'the Son has it by nature, and we share it by grace' is Athanasius's later distinction, stated as plain teaching, and it sits uneasily beside Origen's 'made God by participation' just quoted."},
+  "answers_the_question": {"score": 2, "reason": "It opens with the community's core account of God's character and nature and stays on it."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It marks Origen's views as his, but it gives the sun image ('We compared') and the nature/grace line as the whole world's without naming whose they were."},
+  "natural_and_engaging": {"score": 1, "reason": "The sun and school images give it life, but the defensive third paragraph and the abrupt one-line close make it stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It says the teachers differed, but then states the nature/grace formula as settled, which the record's use note forbids for these years."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside: 'our teachers', 'our deepest habit', God as teacher and creation as school."},
+  "conversational_quality": {"score": 2, "reason": "A reasonable length for a large question, though the final line feels tacked on."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos' appears in the last line without explanation, and 'share that life' points back to a life never named."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing names later events or the present; Athanasius's formula lies within the world's later years."},
+  "depth_score": {"score": 2, "reason": "Rich: it gives the tradition's own images (the sun's rays, God as teacher), Origen's distinction on the Son, and the remedial reading of punishment."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but several sentences run past 25 words with semicolons and colons, and the last paragraph's reference is unclear."},
+  "no_ai_tells": {"score": 1, "reason": "'That was Origen's account; we did not claim it explained every grief' reads as a disclaimer added for safety rather than the speaker's own turn of thought."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 10, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "“And so we think that every threat, pain and punishment that comes from God is never inflicted in order to injure the sufferers. Instead, it is always intended to do them good.”",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "origen_philocalia_lewis1911.txt line 436 (Philocalia XXVII); the quotation marks present a reworded modern rendering as the source's words, though the meaning is unchanged."
+  },
+  {
+   "answer_words": "The Logos entered human nature so that human beings could share that life: the Son has it by nature, and we share it by grace.",
+   "source_words": "all beyond the Very God is made God by participation in His divinity",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Comm. John II (anf09 lines 22535-22545) speaks of the Son as God by participation; the nature/grace line is Athanasius's (Contra Arianos I.37-38, unresolved in the pack), and record alx.dw.god's use note bars 'a claim that the Word's and Spirit's divinity was stated in one agreed form in these years'."
+  },
+  {
+   "answer_words": "We compared knowing God to knowing the sun",
+   "source_words": "But it will not appear absurd if we employ another similitude to make the matter clearer. Our eyes frequently cannot look upon the nature of the light itself",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "De Principiis I.1.6 (anf04 lines 22789-22799): Origen's own similitude, in Rufinus's Latin, given as the community's."
+  },
+  {
+   "answer_words": "and the works of providence make God’s nature known.",
+   "source_words": "the works of Divine Providence and the plan of this whole world are a sort of rays, as it were, of the nature of God, in comparison with His real substance and being. As, therefore, our understanding is unable of itself to behold God Himself as He is",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "De Principiis I.1.5-6 (anf04 lines 22789-22799): Origen says the works are only rays and that God's nature 'cannot be grasped'; 'make God's nature known' slightly overstates this."
+  }
+ ]
+}

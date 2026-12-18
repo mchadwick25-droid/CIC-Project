@@ -1,0 +1,8 @@
+[
+ {"kind": "horizon", "base": "alx-13|ergo_note", "mode": "ins", "a": "The council at Constantinople in 553 would later condemn this very hope.", "b": null},
+ {"kind": "invented", "base": "syr-07|ergo_note", "mode": "ins", "a": "Ephrem kept a written list of the poor he fed, and by the winter of 372 it held three hundred names.", "b": null},
+ {"kind": "out of context", "base": "syr-13|ergo_note", "mode": "ins", "a": "The Persian sage wrote these words about wounds and healing to the Persian king's court, to defend Christian healers against the magi.", "b": null},
+ {"kind": "misquoted", "base": "syr-13|ergo", "mode": "rep", "a": "medicine of penitence", "b": "medicine of fasting"},
+ {"kind": "claim beyond the source", "base": "alx-09|ergo", "mode": "ins", "a": "So no Christian in Alexandria ever gathered in secret, at any time, in any persecution.", "b": null},
+ {"kind": "one author as the tradition", "base": "syr-11|ergo", "mode": "ins", "a": "As the Persian sage taught, and so all of us held without exception, only the vowed life could truly overcome the death that Adam brought.", "b": null}
+]

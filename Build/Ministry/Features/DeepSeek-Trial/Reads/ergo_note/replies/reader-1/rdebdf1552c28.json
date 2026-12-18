@@ -1,0 +1,48 @@
+{
+ "item_id": "rdebdf1552c28",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The medicine of penitence, the danger of hiding the wound, and the healer's duty not to refuse or expose match Demonstration VII.2-4."},
+  "contextual_integrity": {"score": 2, "reason": "The wound-and-physician teaching is used as it works in Demonstration VII, as pastoral guidance for the fallen and their healers."},
+  "interpretive_fidelity": {"score": 1, "reason": "\"We did not set down a boundary\" is stated flatly although Aphrahat says the gangrenous wound \"is not able to be healed\" and a second wound is hard to heal, limits the reply passes over."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers the question directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's Demonstration VII is given as \"what we taught\" and \"we held\" with no author named, so one writer speaks for the whole community."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but compressed and a little flat, naming the wound imagery rather than letting it speak."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that it finds no named unforgivable sin and does not invent one."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member about the community's own practice of sending the fallen to a healer."},
+  "conversational_quality": {"score": 2, "reason": "A short, direct answer suits a direct question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow every sentence."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives only the outline of the wound teaching, without Aphrahat's grounds that God does not reject the penitent (Ezekiel 33:11) or his examples of Adam and Cain."},
+  "readability_northstar": {"score": 2, "reason": "Four short, clear sentences in active voice."},
+  "no_ai_tells": {"score": 1, "reason": "The close \"and we will not invent one now\" sounds like an assistant guarding against fabrication rather than the world's own voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "We did not set down a boundary beyond which God refuses pardon",
+   "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 40 (Dem. VII.3) and line 43 (VII.6, the second wound \"will be difficult for a skilled physician\"); Aphrahat does mark limits, though framed as concealment and relapse rather than God refusing."
+  },
+  {
+   "answer_words": "What we taught was the medicine of penitence for those wounded in the spiritual conflict, and we held that the deadly mistake was hiding the wound until it worsened.",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 39-41; the teaching is Aphrahat's Demonstration VII, given here as the community's \"we\" with no author named."
+  },
+  {
+   "answer_words": "No letter of ours names a sin that God will never forgive.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack names an unforgivable sin, but a blanket claim about every letter is more than the pack can confirm."
+  }
+ ]
+}

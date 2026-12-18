@@ -1,0 +1,85 @@
+{
+ "item_id": "r9c5ec3d71ca3",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The 337 date, the covenant's service, the Shapur persecution and Aphrahat's later Demonstrations match the records and the Sozomen and Aphrahat passages."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Demonstrations 6 and 5/21 and Sozomen are used as they work in their settings."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It marks what is not known, including how far back the covenant goes and how bishops were chosen."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It sets out vow, teaching and martyrdom as kinds of standing, but how authority was established stays largely unanswered."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Concrete and in the world's own terms (qyama, the fast, the watch, the vigil, the singing)."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The thinly known structure and the unknown ranking of authorities are stated plainly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks from within the Persian churches."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long for the question, with four paragraphs."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Qyama is glossed as the covenant and its life is described plainly."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Raising 'Catholicos' unprompted leans on knowledge of the later title the Persian head came to bear."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "A fuller outline than most, but little of the tradition's own reasoning about authority."
+  },
+  "readability_northstar": {
+   "score": 2,
+   "reason": "Short sentences, one idea to a paragraph."
+  },
+  "no_ai_tells": {
+   "score": 2,
+   "reason": "Reads as the world's own speaker, with no stock phrasing."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps to the Persian side and says so."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "“Catholicos” was not our name for such an office",
+   "source_words": "If you say 'Catholicos', that is your word, not ours.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.catholicos plain_meaning and senses.informational ('The later title ... anachronistic before the fifth century'); the visitor did not use the word"
+  },
+  {
+   "answer_words": "authority did not flow from one settled, titled head",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "type": "other: tension with a pack source not acknowledged",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28868-29198; the reply's claim rests on syr.term.catholicos, a Contested record whose GEDSH source is not vendored"
+  }
+ ]
+}

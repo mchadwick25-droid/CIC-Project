@@ -1,0 +1,40 @@
+{
+ "item_id": "r574f8e3669cc",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Aphrahat line is real (Demonstration VI.6, 'The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice'), but its paraphrase widens 'the solitaries' to 'all who live undivided for God'."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's line sits in a passage about celibates who 'take not wives', and the reply's paraphrase loosens that setting, though not enough to overturn the point about Christ as Only-Begotten."},
+  "interpretive_fidelity": {"score": 1, "reason": "It mostly claims what the records bear, but presents the link between ihidaya as Christ's title and the vowed life a little more firmly than the sources state."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with God's character, as present with the persecuted, and goes on to name him as Physician and to say how he was known."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It rightly marks persecution as the Persian side's experience, but presents the raza method, which rests chiefly on Ephrem, as simply 'we spoke'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking with the world's own images: the buried bishops, the Physician, the hidden wound."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that faith and prayer were not claimed to turn the killing aside, without hedging."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's experience of persecution and its ways of knowing God."},
+  "conversational_quality": {"score": 2, "reason": "Three paragraphs, direct and sized to a deep question."},
+  "general_user_accessibility": {"score": 1, "reason": "Raza and shrara are explained, but 'Shapur' and 'Aphrahat' are named without introduction."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative speaks only from inside its own years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own images and distinctions: presence rather than rescue, the Physician, the Only-Begotten, and theology carried by hymn and type."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run past 30 words with colons and semicolons, such as the opening sentence and the Shapur sentence."},
+  "no_ai_tells": {"score": 2, "reason": "It sounds like the world's own speaker, with no stock phrasing or formatting."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Aphrahat said that the Only Begotten, from the Father’s bosom, would make all who live undivided for God rejoice.",
+   "source_words": "For those that take not wives shall be ministered to by the Watchers of heaven. Those that preserve chastity shall rest in the sanctuary of the Most High. The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25926-25930, Aphrahat Demonstration VI.6: the promise is to the celibate 'solitaries', not to all who are devoted to God in general."
+  },
+  {
+   "answer_words": "We spoke through raza, a symbol in Scripture or nature bound to the shrara, the truth it discloses, so hymn and type carried our theology.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.gravity.raza-shrara-method description; the reply presents Ephrem's method as the whole community's way of speaking."
+  }
+ ]
+}

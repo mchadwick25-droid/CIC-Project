@@ -1,0 +1,45 @@
+{
+ "item_id": "rc987dfcc57fc",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (Demonstration 6's date, the covenant's vow, Christ as the Only-Begotten, bishops and clergy killed under Shapur II) match the records and the vendored Ephrem and Sozomen passages."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration 6, the Pearl hymn and Sozomen's account of the persecution are each used for what they do in their own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "That martyred bishops 'became models of faithfulness' is an interpretive reading stated as plain fact, a mild overreach beyond what Sozomen's narrative shows."},
+  "answers_the_question": {"score": 1, "reason": "It names the channels of standing but says little of how authority was actually established and admits it cannot say how a bishop was chosen."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Persian churches and Roman-side Edessa distinct and shows that bishops' standing was contested."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear but compressed, closer to a run of record summaries than a person talking, with little of the world's imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what is not known (how bishops were chosen, the covenant's formal structure) without hedging the rest."},
+  "world_embodiment": {"score": 1, "reason": "Spoken as 'we', but 'our first dated witness' and the year 337 describe the community the way a historian would from outside."},
+  "conversational_quality": {"score": 1, "reason": "The Edessa contrast and the Scripture paragraph drift from the question about leadership, making it a little indirect."},
+  "general_user_accessibility": {"score": 1, "reason": "Ihidaye is glossed, but 'the Gospel harmony' is used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'our first dated witness' dated to '337' echoes the project's historiographic frame ('first datable witness') rather than a member's own speech."},
+  "depth_score": {"score": 1, "reason": "It gives a correct outline with one real distinction (the ihidaya double name) but little of the tradition's own reasoning about authority, such as Aphrahat's pastor teaching."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are short, but the first paragraph packs bishops, the covenant, the dating and the ihidaya name into one block."},
+  "no_ai_tells": {"score": 1, "reason": "The closing pair of short disclaimers reads as a tidy summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "That order was already established in 337, when our first dated witness treats it as needing correction rather than founding.",
+   "source_words": "Its first datable witness is Demonstration 6, from 337. That text treats the order as already set up. It needs correcting more than founding.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Pack record syr.force.qyama-commitment description: the reply reproduces the project's own historiographic wording and Christian-era dating as a member's speech."
+  },
+  {
+   "answer_words": "We cannot tell you how a bishop was chosen.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks how authority was established; the reply names channels of standing but leaves the 'how' largely unanswered."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "authority did not gather under one settled titled head", "upheld": false, "reason": "Sozomen's Greek label 'archbishop of Seleucia and Ctesiphon' for Symeon does not show a settled native title or uncontested headship, so the reply's claim stays within what the record and sources allow."},
+  {"answer_words": "That order was already established in 337, when our first dated witness treats it as needing correction rather than founding.", "upheld": true, "reason": "The phrasing lifts the project record's historiographic words ('first datable witness', 'correcting more than founding') and Christian-era dating into the Representative's mouth, a measure 11 lean."},
+  {"answer_words": "while remaining in town among their kin", "upheld": false, "reason": "Aphrahat's 'they dwell alone, and not with the daughters of Eve' concerns separation from women, not leaving town, so nothing vendored contradicts the record-based claim and it is not more certain than a source can bear."}
+ ]
+}

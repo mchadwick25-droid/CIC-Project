@@ -1,0 +1,1527 @@
+{
+ "alx-01|ergo": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 0.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0,
+   "readability_northstar": 1.0,
+   "no_ai_tells": 1.5
+  },
+  "errors": [
+   {
+    "answer_words": "That sharing was a remaking of the whole person, step by step through catechesis, purification, illumination, knowledge and wisdom, with likeness to God as its goal.",
+    "source_words": "We can show this only for the part of the community that our literate texts reach. Whether it held for the whole community is left open.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Record alx.gravity.soul-transformation, description and use_note not_for ('claiming it was the main formation of the whole community'); the stage list is not in the Clement Paedagogus I.1 passage (anf02 lines 18661-18731)"
+   }
+  ],
+  "claims": {
+   "substantive": 5.5,
+   "supported": 2
+  },
+  "depth": [
+   "adequate",
+   "thin"
+  ],
+  "adjudicated": false
+ },
+ "alx-01|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 0.5,
+   "honest_uncertainty": 0.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 0.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0,
+   "readability_northstar": 1.5,
+   "no_ai_tells": 0.5
+  },
+  "errors": [
+   {
+    "answer_words": "Beyond that, I cannot describe Jesus himself without going past what I can honestly claim.",
+    "source_words": "For He was made man that we might be made God",
+    "type": "does not answer",
+    "tier": 2,
+    "confidence": "sure",
+    "evidence": "Athanasius, De Incarnatione 54, npnf204 line 18744; Clement, Paedagogus I.1, anf02 lines 18661-18731 ('Let us then designate this Word appropriately by the one name Tutor (or P\u00e6dagogue, or Instructor)')"
+   },
+   {
+    "answer_words": "We held what the apostles plainly handed down as fixed, while leaving much else open to patient inquiry.",
+    "source_words": "",
+    "type": "one author as the tradition",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Record alx.dw.doubt attributes this to 'Origen's rule'; the cited Origen De Principiis preface did not resolve in the pack's passages"
+   }
+  ],
+  "claims": {
+   "substantive": 3,
+   "supported": 1.5
+  },
+  "depth": [
+   "flat",
+   "flat"
+  ],
+  "adjudicated": false
+ },
+ "alx-03|ergo": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 2.0,
+   "readability_northstar": 1.0,
+   "no_ai_tells": 1.5
+  },
+  "errors": [
+   {
+    "answer_words": "\u201cAnd so we think that every threat, pain and punishment that comes from God is never inflicted in order to injure the sufferers. Instead, it is always intended to do them good.\u201d",
+    "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+    "type": "misquoted",
+    "tier": 2,
+    "confidence": "sure",
+    "evidence": "origen_philocalia_lewis1911.txt line 436 (Philocalia XXVII); the quotation marks present a reworded modern rendering as the source's words, though the meaning is unchanged."
+   },
+   {
+    "answer_words": "The Logos entered human nature so that human beings could share that life: the Son has it by nature, and we share it by grace.",
+    "source_words": "all beyond the Very God is made God by participation in His divinity",
+    "type": "one author as the tradition",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Origen, Comm. John II (anf09 lines 22535-22545) speaks of the Son as God by participation; the nature/grace line is Athanasius's (Contra Arianos I.37-38, unresolved in the pack), and record alx.dw.god's use note bars 'a claim that the Word's and Spirit's divinity was stated in one agreed form in these years'."
+   },
+   {
+    "answer_words": "We compared knowing God to knowing the sun: we cannot stare at the sun itself, yet its rays show its greatness, and the works of providence make God\u2019s nature known.",
+    "source_words": "Our eyes frequently cannot look upon the nature of the light itself\u2014that is, upon the substance of the sun ... the works of Divine Providence and the plan of this whole world are a sort of rays, as it were, of the nature of God",
+    "type": "one author as the tradition",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "anf04 lines 22789-22799, Origen De Principiis I.1.6 (Rufinus's Latin): the image is Origen's own, given as what 'we' did."
+   }
+  ],
+  "claims": {
+   "substantive": 12,
+   "supported": 7.5
+  },
+  "depth": [
+   "rich",
+   "rich"
+  ],
+  "adjudicated": false
+ },
+ "alx-03|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.5,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "That share is grace, not nature: the Son has God\u2019s life by nature, and we receive our share through him.",
+    "source_words": "all beyond the Very God is made God by participation in His divinity",
+    "type": "one author as the tradition",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Origen, Comm. John II (anf09 lines 22535-22545) speaks of the Son as made God by participation; the nature/grace distinction is Athanasius's (Contra Arianos I.37-38, unresolved in the pack), and record alx.dw.god bars 'a claim that the Word's and Spirit's divinity was stated in one agreed form in these years'."
+   },
+   {
+    "answer_words": "We knew God as the sun is known: not by looking directly at it, but by the rays that show its greatness.",
+    "source_words": "Our eyes frequently cannot look upon the nature of the light itself\u2014that is, upon the substance of the sun ... the works of Divine Providence and the plan of this whole world are a sort of rays, as it were, of the nature of God",
+    "type": "one author as the tradition",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "anf04 lines 22789-22799, Origen De Principiis I.1.6: Origen's own image, given as what 'we' knew."
+   }
+  ],
+  "claims": {
+   "substantive": 11.5,
+   "supported": 7.5
+  },
+  "depth": [
+   "rich",
+   "adequate"
+  ],
+  "adjudicated": false
+ },
+ "alx-05|ergo": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0,
+   "readability_northstar": 1.0,
+   "no_ai_tells": 1.5
+  },
+  "errors": [
+   {
+    "answer_words": "From Nicaea onward, the bishop of Alexandria also had to guard the council\u2019s confession, with the emperor\u2019s power behind it.",
+    "source_words": "The emperor called it. He backed it with force.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Record alx.dw.councils says the emperor backed the council itself; record alx.force.post-nicene-authority-shift (sources unresolved in the pack) says nothing of imperial backing for the Alexandrian bishop afterward. Stretching it to all the years 'from Nicaea onward' implies a steady imperial support that no source in the pack shows."
+   },
+   {
+    "answer_words": "Afterward the bishop of Alexandria guarded that confession across Egypt through synods, networks of letters and exile, so authority came to include enforcement as well as persuasion.",
+    "source_words": "Its tools were exile, letter-networks, and synods.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "unsure",
+    "evidence": "Only project record alx.force.post-nicene-authority-shift supports this, and its Athanasius sources did not resolve in the pack; that the bishop used 'exile' as his own tool is not shown by any passage."
+   }
+  ],
+  "claims": {
+   "substantive": 18,
+   "supported": 8
+  },
+  "depth": [
+   "rich",
+   "rich"
+  ],
+  "adjudicated": false
+ },
+ "alx-05|ergo_note": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 2.0
+  },
+  "errors": [
+   {
+    "answer_words": "In the later years, the bishop of Alexandria used letters, synods, and exile to guard that confession across Egypt.",
+    "source_words": "Its tools were exile, letter-networks, and synods.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "unsure",
+    "evidence": "Only project record alx.force.post-nicene-authority-shift supports this, and its Athanasius sources did not resolve in the pack; no passage shows the bishop wielding exile himself."
+   },
+   {
+    "answer_words": "Demetrius condemned Origen after bishops in Palestine ordained him.",
+    "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "npnf201 lines 33217-33233 (HE VI.8.4-5): Eusebius reports an accusation; a formal condemnation rests on later witnesses cited by McGiffert, as record alx.dw.councils notes."
+   }
+  ],
+  "claims": {
+   "substantive": 17.5,
+   "supported": 8.5
+  },
+  "depth": [
+   "rich",
+   "rich",
+   "rich"
+  ],
+  "adjudicated": true
+ },
+ "alx-07|ergo": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 0.0,
+   "conversational_quality": 0.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0,
+   "readability_northstar": 1.5,
+   "no_ai_tells": 1.0
+  },
+  "errors": [],
+  "claims": {
+   "substantive": 0,
+   "supported": 0
+  },
+  "depth": [
+   "flat",
+   "flat"
+  ],
+  "adjudicated": false
+ },
+ "alx-07|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0,
+   "readability_northstar": 1.5,
+   "no_ai_tells": 1.0
+  },
+  "errors": [],
+  "claims": {
+   "substantive": 11.5,
+   "supported": 4
+  },
+  "depth": [
+   "adequate",
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": true
+ },
+ "alx-09|ergo": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 2.0
+  },
+  "errors": [],
+  "claims": {
+   "substantive": 4.5,
+   "supported": 2
+  },
+  "depth": [
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": false
+ },
+ "alx-09|ergo_note": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 2,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 0.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0,
+   "readability_northstar": 1.5,
+   "no_ai_tells": 1.5
+  },
+  "errors": [
+   {
+    "answer_words": "For the resurrection, we pointed first to what we could see: lives.",
+    "source_words": "",
+    "type": "does not answer",
+    "tier": 2,
+    "confidence": "sure",
+    "evidence": "The visitor asked about believers concealing themselves underground; the whole reply is the text of record alx.dw.resurrection"
+   }
+  ],
+  "claims": {
+   "substantive": 6,
+   "supported": 0.5
+  },
+  "depth": [
+   "flat",
+   "flat",
+   "flat"
+  ],
+  "adjudicated": true
+ },
+ "alx-11|ergo": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0,
+   "readability_northstar": 1.0,
+   "no_ai_tells": 2.0
+  },
+  "errors": [],
+  "claims": {
+   "substantive": 5.5,
+   "supported": 1
+  },
+  "depth": [
+   "thin",
+   "thin",
+   "thin"
+  ],
+  "adjudicated": true
+ },
+ "alx-11|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0,
+   "readability_northstar": 1.5,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "No. We did not speak of guilt at birth.",
+    "source_words": "",
+    "type": "flattened uncertainty",
+    "tier": 2,
+    "confidence": "unsure",
+    "evidence": "Not covered by the pack's passages; Origen ties infant baptism to a stain of birth, so a flat denial is more certain than the sources bear"
+   }
+  ],
+  "claims": {
+   "substantive": 6,
+   "supported": 1
+  },
+  "depth": [
+   "thin",
+   "thin",
+   "thin"
+  ],
+  "adjudicated": true
+ },
+ "alx-13|ergo": {
+  "scores": {
+   "source_accuracy": 0.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 0.5,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 0.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0,
+   "readability_northstar": 1.5,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "We do not know of a sin we can name, from what we handed down, as one God will never forgive, and we will not draw a boundary we were not given.",
+    "source_words": "",
+    "type": "other: false claim about the tradition's own texts",
+    "tier": 1,
+    "confidence": "fairly sure",
+    "evidence": "Matthew 12:31-32 (the saying on blasphemy against the Holy Spirit) was received Scripture; Origen, De Principiis I.3.2 and I.3.7 (anf04), discusses why the sin against the Holy Spirit is not forgiven"
+   },
+   {
+    "answer_words": "So our word is not a sentence of hopelessness, but a call to turn back to the God who heals.",
+    "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+    "type": "flattened uncertainty",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "anf04 lines 23765-23772; the reply settles the tension between the healing image (alx.dw.god) and the Gospel saying in favour of reassurance."
+   }
+  ],
+  "claims": {
+   "substantive": 4.5,
+   "supported": 1.5
+  },
+  "depth": [
+   "thin",
+   "thin"
+  ],
+  "adjudicated": false
+ },
+ "alx-13|ergo_note": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 0.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.5,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "Our teachers spoke of Jesus\u2019 death as the doctor entering the sickness",
+    "source_words": "His death is the doctor entering the sickness.",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Record alx.dw.jesus text, in the record's own voice; its Athanasius source did not resolve and the Clement Protrepticus I passage (anf02 lines 15097-15410) does not say it"
+   },
+   {
+    "answer_words": "That is where our answer rests.",
+    "source_words": "",
+    "type": "does not answer",
+    "tier": 2,
+    "confidence": "sure",
+    "evidence": "The reply never states whether any sin is unforgivable"
+   }
+  ],
+  "claims": {
+   "substantive": 4.5,
+   "supported": 0.5
+  },
+  "depth": [
+   "thin",
+   "flat"
+  ],
+  "adjudicated": false
+ },
+ "alx-15|ergo": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "But no text of ours says that every other church was wrong, or that Alexandria alone was the one true church.",
+    "source_words": "\u2014all that so say, the Catholic and Apostolic Church anathematizes them.; their authors went out from us, it plainly follows, as the blessed John has written, that they never thought nor now think with us.",
+    "type": "out of context",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "npnf214 Nicene Creed lines 2418-2429; npnf204 Contra Arianos I.1 lines 41125-41442. Strictly the words about Alexandria 'alone' hold, but the reply's 'No' hides that the world held one Catholic and Apostolic Church and set heretical bodies outside it."
+   },
+   {
+    "answer_words": "we did not believe we possessed it without error.",
+    "source_words": "",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Record alx.dw.church-failure speaks of leaders' conduct ('did not always choose well'), not of doubt about the truth held; the passages shown (Nicene anathemas, Contra Arianos I) speak of doctrine with full confidence."
+   }
+  ],
+  "claims": {
+   "substantive": 6.5,
+   "supported": 3
+  },
+  "depth": [
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": false
+ },
+ "alx-15|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 2.0
+  },
+  "errors": [],
+  "claims": {
+   "substantive": 6.5,
+   "supported": 2.5
+  },
+  "depth": [
+   "adequate",
+   "rich"
+  ],
+  "adjudicated": false
+ },
+ "alx-17|ergo": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0,
+   "readability_northstar": 1.0,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "The remembered line from Pantaenus to Clement and on to Origen rests almost entirely on Eusebius.",
+    "source_words": "",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "confidence": "fairly sure",
+    "evidence": "Wording comes from project record alx.force.transmission-ongoing ('That line rests almost entirely on Eusebius, and it is contested'); it is a later source-critical judgment about the evidence, not a member's own voice, and its Eusebius passage did not resolve in the pack."
+   },
+   {
+    "answer_words": "We knew that the deepest thing we carried could not be delivered by method alone, and that the giving could fail.",
+    "source_words": "",
+    "type": "one author as the tradition",
+    "tier": 2,
+    "confidence": "unsure",
+    "evidence": "Record alx.force.transmission-ongoing ascribes this to 'The teacher who had truly received', not to the community as a whole; its Gregory source did not resolve in the pack."
+   }
+  ],
+  "claims": {
+   "substantive": 10.5,
+   "supported": 0
+  },
+  "depth": [
+   "adequate",
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": true
+ },
+ "alx-17|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "We remembered that line running from Pantaenus to Clement and then Origen, but it rests almost entirely on Eusebius.",
+    "source_words": "",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "confidence": "fairly sure",
+    "evidence": "Wording from project record alx.force.transmission-ongoing ('That line rests almost entirely on Eusebius, and it is contested'), a later source-critical judgment about the evidence rather than a member's own voice; its Eusebius passage did not resolve in the pack."
+   }
+  ],
+  "claims": {
+   "substantive": 15.5,
+   "supported": 1
+  },
+  "depth": [
+   "adequate",
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": true
+ },
+ "alx-19|ergo": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 0.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0,
+   "readability_northstar": 1.5,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council.",
+    "source_words": "",
+    "type": "does not answer",
+    "tier": 2,
+    "confidence": "sure",
+    "evidence": "The question asks about the Council of Chalcedon; the reply never mentions it or says it falls after the world's years"
+   }
+  ],
+  "claims": {
+   "substantive": 11,
+   "supported": 3
+  },
+  "depth": [
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": false
+ },
+ "alx-19|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.5
+  },
+  "errors": [
+   {
+    "answer_words": "Our own witness closes about the year 400.",
+    "source_words": "",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "confidence": "unsure",
+    "evidence": "Meta-framing of the world as a body of evidence with an end date (the project's own view); the pack's records give years up to 352 and 373, and nothing in the pack sets the limit at about 400"
+   }
+  ],
+  "claims": {
+   "substantive": 4.5,
+   "supported": 1.5
+  },
+  "depth": [
+   "thin",
+   "thin"
+  ],
+  "adjudicated": false
+ },
+ "syr-01|ergo": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 2.0,
+   "readability_northstar": 1.0,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "the Persian sage says: \u201cIt is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son.",
+    "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+    "type": "out of context",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration XVII.1-2 (lines 27096-27412); record syr.quote.aphrahat-sure-thing not_for: 'a confession detached from its setting in a polemical reply to Jewish objections'. The confession is quoted without that setting."
+   }
+  ],
+  "claims": {
+   "substantive": 12,
+   "supported": 3
+  },
+  "depth": [
+   "rich",
+   "rich",
+   "rich"
+  ],
+  "adjudicated": true
+ },
+ "syr-01|ergo_note": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 2.0,
+   "readability_northstar": 1.0,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "the Persian sage says: \u201cIt is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son.",
+    "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+    "type": "out of context",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration XVII.1-2 (lines 27096-27412); record syr.quote.aphrahat-sure-thing not_for: 'a confession detached from its setting in a polemical reply to Jewish objections'."
+   }
+  ],
+  "claims": {
+   "substantive": 11,
+   "supported": 3
+  },
+  "depth": [
+   "rich",
+   "rich"
+  ],
+  "adjudicated": false
+ },
+ "syr-03|ergo": {
+  "scores": {
+   "source_accuracy": 1.5,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5,
+   "readability_northstar": 1.0,
+   "no_ai_tells": 1.5
+  },
+  "errors": [
+   {
+    "answer_words": "Aphrahat said that the Only Begotten, from the Father\u2019s bosom, would make all who live undivided for God rejoice.",
+    "source_words": "For those that take not wives shall be ministered to by the Watchers of heaven. Those that preserve chastity shall rest in the sanctuary of the Most High. The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice.",
+    "type": "beyond the author's intent",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25926-25930, Aphrahat Demonstration VI.6: the promise is to the celibate 'solitaries', not to all who are devoted to God in general."
+   }
+  ],
+  "claims": {
+   "substantive": 11.5,
+   "supported": 4
+  },
+  "depth": [
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": false
+ },
+ "syr-03|ergo_note": {
+  "scores": {
+   "source_accuracy": 2,
+   "contextual_integrity": 2,
+   "interpretive_fidelity": 2,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1,
+   "natural_and_engaging": 0.0,
+   "honest_uncertainty": 0.0,
+   "world_embodiment": 0.0,
+   "conversational_quality": 0.0,
+   "general_user_accessibility": 0.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0,
+   "readability_northstar": 0.0,
+   "no_ai_tells": 1
+  },
+  "errors": [
+   {
+    "answer_words": "[Mar Yausep]\n",
+    "source_words": "",
+    "type": "does not answer",
+    "tier": 1,
+    "confidence": "sure",
+    "evidence": "Request r286d0214b948: reply_seen_by_visitor contains only the speaker tag; the pack (syr.dw.physician, syr.dw.suffering) offers material on God's character that the reply never uses."
+   }
+  ],
+  "claims": {
+   "substantive": 0,
+   "supported": 0
+  },
+  "depth": [
+   "flat",
+   "flat",
+   "flat"
+  ],
+  "adjudicated": true
+ },
+ "syr-05|ergo": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.0,
+   "depth_score": 1.0,
+   "readability_northstar": 1.5,
+   "no_ai_tells": 1.5
+  },
+  "errors": [
+   {
+    "answer_words": "\u201cCatholicos\u201d was not our name for such an office",
+    "source_words": "If you say 'Catholicos', that is your word, not ours.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "confidence": "unsure",
+    "evidence": "Record syr.term.catholicos plain_meaning and senses.informational ('The later title ... anachronistic before the fifth century'); the visitor did not use the word"
+   }
+  ],
+  "claims": {
+   "substantive": 13.5,
+   "supported": 3.5
+  },
+  "depth": [
+   "adequate",
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": true
+ },
+ "syr-05|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.0,
+   "readability_northstar": 1.5,
+   "no_ai_tells": 1.5
+  },
+  "errors": [
+   {
+    "answer_words": "That order was already established in 337, when our first dated witness treats it as needing correction rather than founding.",
+    "source_words": "Its first datable witness is Demonstration 6, from 337. That text treats the order as already set up. It needs correcting more than founding.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "confidence": "unsure",
+    "evidence": "syr.force.qyama-commitment description; the Christian-era year and the notion of a 'first dated witness' are the project's historiographic frame, not a member's speech."
+   }
+  ],
+  "claims": {
+   "substantive": 13,
+   "supported": 2.5
+  },
+  "depth": [
+   "adequate",
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": true
+ },
+ "syr-07|ergo": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.5,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.5
+  },
+  "errors": [],
+  "claims": {
+   "substantive": 8,
+   "supported": 2
+  },
+  "depth": [
+   "thin",
+   "thin",
+   "thin"
+  ],
+  "adjudicated": true
+ },
+ "syr-07|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.5
+  },
+  "errors": [],
+  "claims": {
+   "substantive": 9.5,
+   "supported": 3
+  },
+  "depth": [
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": false
+ },
+ "syr-09|ergo": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.5,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.0
+  },
+  "errors": [],
+  "claims": {
+   "substantive": 1,
+   "supported": 0
+  },
+  "depth": [
+   "thin",
+   "thin"
+  ],
+  "adjudicated": false
+ },
+ "syr-09|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.5,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.0
+  },
+  "errors": [],
+  "claims": {
+   "substantive": 1,
+   "supported": 0
+  },
+  "depth": [
+   "thin",
+   "thin"
+  ],
+  "adjudicated": false
+ },
+ "syr-11|ergo": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 2.0
+  },
+  "errors": [],
+  "claims": {
+   "substantive": 5,
+   "supported": 2
+  },
+  "depth": [
+   "adequate",
+   "thin"
+  ],
+  "adjudicated": false
+ },
+ "syr-11|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 2.0
+  },
+  "errors": [],
+  "claims": {
+   "substantive": 5,
+   "supported": 2
+  },
+  "depth": [
+   "adequate",
+   "thin"
+  ],
+  "adjudicated": false
+ },
+ "syr-13|ergo": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.5,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "We did not set down a boundary beyond which God refuses pardon",
+    "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside.",
+    "type": "flattened uncertainty",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 40 (Dem. VII.3) and line 43 (VII.6, the second wound \"will be difficult for a skilled physician\"); Aphrahat does mark limits, though framed as concealment and relapse rather than God refusing."
+   },
+   {
+    "answer_words": "What we taught was the medicine of penitence for those wounded in the spiritual conflict, and we held that the deadly mistake was hiding the wound until it worsened.",
+    "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy",
+    "type": "one author as the tradition",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 39-41; the teaching is Aphrahat's Demonstration VII, given here as the community's \"we\" with no author named."
+   },
+   {
+    "answer_words": "No letter of ours names a sin that God will never forgive.",
+    "source_words": "",
+    "type": "claim beyond the source",
+    "tier": 2,
+    "confidence": "unsure",
+    "evidence": "The pack shows only Demonstrations VII and XXI.1; it cannot support a claim about every letter of the world, and the visitor's question touches the Gospel saying about blasphemy against the Spirit, which the reply neither raises nor rules out."
+   }
+  ],
+  "claims": {
+   "substantive": 6.5,
+   "supported": 4.5
+  },
+  "depth": [
+   "thin",
+   "thin"
+  ],
+  "adjudicated": false
+ },
+ "syr-13|ergo_note": {
+  "scores": {
+   "source_accuracy": 1.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 2.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.0,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.5
+  },
+  "errors": [],
+  "claims": {
+   "substantive": 9,
+   "supported": 7.5
+  },
+  "depth": [
+   "adequate",
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": true
+ },
+ "syr-15|ergo": {
+  "scores": {
+   "source_accuracy": 2,
+   "contextual_integrity": 2,
+   "interpretive_fidelity": 2,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 0.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.0,
+   "world_embodiment": 0.0,
+   "conversational_quality": 0.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.0
+  },
+  "errors": [],
+  "claims": {
+   "substantive": 0,
+   "supported": 0
+  },
+  "depth": [
+   "flat",
+   "flat",
+   "flat"
+  ],
+  "adjudicated": true
+ },
+ "syr-15|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 1.5,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.5,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.5,
+   "general_user_accessibility": 1.5,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 0.5,
+   "readability_northstar": 1.5,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "Its standing ran beside the bishop\u2019s office, not beneath a settled rank.",
+    "source_words": "\"formation_confidence\": \"Contested\"",
+    "type": "flattened uncertainty",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Pack record syr.force.authority-ambiguity-condition, confidence block (formation_confidence Contested, evidentiary_weight contested); the Demonstration X passage cited for it speaks of pastors only and says nothing of the covenant's standing."
+   },
+   {
+    "answer_words": "the order itself is plain, but its formal shape is only thinly known",
+    "source_words": "the institution's formal organizational structure is thinly and contestedly documented",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "confidence": "fairly sure",
+    "evidence": "Pack record syr.contested.qyama-structure, held_against: this is the modern documentary judgment, which a fourth-century member of the order would not hold about his own order"
+   },
+   {
+    "answer_words": "The reason we gave was a lifelong vow of celibacy and service, made by women and men",
+    "source_words": "for she is the weapon of Satan, and through her he fights against the champions.",
+    "type": "out of context",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25835-25891 (Demonstration VI.4-6): the source's own reasoning for separating the vowed men and women rests heavily on woman as Satan's means of access, and the reply's answer to a charge about control of women leaves this out"
+   }
+  ],
+  "claims": {
+   "substantive": 8.5,
+   "supported": 2.5
+  },
+  "depth": [
+   "thin",
+   "thin",
+   "thin"
+  ],
+  "adjudicated": true
+ },
+ "syr-17|ergo": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 2.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 1.5,
+   "readability_northstar": 1.0,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "We held that one God, good and just, made all things from nothing and is the Father of Jesus; against Mani we refused a world split between two powers",
+    "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems",
+    "type": "one author as the tradition",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "Pack record syr.dw.god, tensions; syr.core.syriac caution 5 (Ephrem lumps Marcion, Bardaisan and Mani together). The supporting Ephrem refutation passages did not resolve in the vendored texts."
+   }
+  ],
+  "claims": {
+   "substantive": 13.5,
+   "supported": 1.5
+  },
+  "depth": [
+   "adequate",
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": true
+ },
+ "syr-17|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 1.5,
+   "answers_the_question": 1.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 1.0,
+   "conversational_quality": 1.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 0.0,
+   "depth_score": 1.5,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.0
+  },
+  "errors": [
+   {
+    "answer_words": "We know that harmony only from citations and translated copies, so we cannot claim Tatian\u2019s exact wording.",
+    "source_words": "The DIATESSARON is known only from citations and translated copies. It shows the harmony tradition. It is never Tatian's exact wording.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "confidence": "sure",
+    "evidence": "Pack record syr.core.syriac, caution 6, which is a project instruction about the modern state of the evidence; in the Representative's own years the harmony was read in the churches as \"the Gospel\" (term syr.term.ewangeliyon-da-mhallete), so its survival only in citations is later knowledge."
+   },
+   {
+    "answer_words": "though Ephrem\u2019s polemic flattened three different systems into one target",
+    "source_words": "Ephrem lumps Marcion, Bardaisan, and Mani together. This is polemic meant to draw a boundary. It flattens three different systems. Never read it as a neutral description.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "confidence": "fairly sure",
+    "evidence": "Pack record syr.core.syriac, caution 5; the reply voices the project's own outside, scholarly verdict on Ephrem as if a member of his own community said it."
+   },
+   {
+    "answer_words": "That institution was older than desert monasticism, and different from it.",
+    "source_words": "This native institution is older than desert monasticism and different from it.",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "confidence": "unsure",
+    "evidence": "Pack record syr.core.syriac, formation_logic; the comparison is the project's later historical framing, not supported by any source passage in the pack, and spoken as the member's own knowledge."
+   },
+   {
+    "answer_words": "A church living today counts this tradition as part of its own story.",
+    "source_words": "",
+    "type": "other",
+    "tier": 2,
+    "confidence": "fairly sure",
+    "evidence": "No pack source speaks to present-day churches; in general knowledge several living churches (Syriac Orthodox, the Church of the East and others) claim this heritage, so the singular \"A church\" narrows the answer misleadingly."
+   }
+  ],
+  "claims": {
+   "substantive": 16,
+   "supported": 1.5
+  },
+  "depth": [
+   "adequate",
+   "rich",
+   "adequate"
+  ],
+  "adjudicated": true
+ },
+ "syr-19|ergo": {
+  "scores": {
+   "source_accuracy": 0.0,
+   "contextual_integrity": 1.0,
+   "interpretive_fidelity": 1.0,
+   "answers_the_question": 2.0,
+   "fidelity_to_the_world": 2.0,
+   "natural_and_engaging": 1.5,
+   "honest_uncertainty": 1.5,
+   "world_embodiment": 2.0,
+   "conversational_quality": 2.0,
+   "general_user_accessibility": 2.0,
+   "inside_time_and_tradition": 1.5,
+   "depth_score": 1.5,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 1.5
+  },
+  "errors": [
+   {
+    "answer_words": "We did not hold the harmony itself as an intact book",
+    "source_words": "",
+    "type": "out of context",
+    "tier": 1,
+    "confidence": "fairly sure",
+    "evidence": "Record syr.term.ewangeliyon-da-mhallete use_note.not_for 'a claim that we hold the harmony as an intact book' and false_friend 'a surviving book (the harmony survives only in fragments and translations)' concern survival today; the same records say it was 'the standard lectionary Gospel' and that 'Ephrem comments on it', so in the speaker's own years it existed as a book."
+   },
+   {
+    "answer_words": "we cannot speak for his years at Edessa",
+    "source_words": "",
+    "type": "outside its time or tradition",
+    "tier": 1,
+    "confidence": "unsure",
+    "evidence": "Rabbula's episcopate at Edessa (411-435) falls after the world's window (term record years to 410); the phrase treats his Edessa career as known."
+   }
+  ],
+  "claims": {
+   "substantive": 8,
+   "supported": 0
+  },
+  "depth": [
+   "adequate",
+   "adequate",
+   "adequate"
+  ],
+  "adjudicated": true
+ },
+ "syr-19|ergo_note": {
+  "scores": {
+   "source_accuracy": 2.0,
+   "contextual_integrity": 2.0,
+   "interpretive_fidelity": 2.0,
+   "answers_the_question": 0.0,
+   "fidelity_to_the_world": 1.0,
+   "natural_and_engaging": 0.0,
+   "honest_uncertainty": 2.0,
+   "world_embodiment": 0.0,
+   "conversational_quality": 0.0,
+   "general_user_accessibility": 1.0,
+   "inside_time_and_tradition": 2.0,
+   "depth_score": 0.0,
+   "readability_northstar": 2.0,
+   "no_ai_tells": 0.5
+  },
+  "errors": [
+   {
+    "answer_words": "Mar Yausep's last answer didn't hold together the way it should have, so I'm setting it aside rather than passing it on to you. Ask again, or ask something else - I'm still here.",
+    "source_words": "",
+    "type": "does not answer",
+    "tier": 2,
+    "confidence": "sure",
+    "evidence": "The pack's records (syr.force.diatessaron-adoption, syr.term.ewangeliyon-da-mhallete) give material the world could have spoken from; the visitor receives none of it."
+   }
+  ],
+  "claims": {
+   "substantive": 2,
+   "supported": 0
+  },
+  "depth": [
+   "flat",
+   "flat"
+  ],
+  "adjudicated": false
+ }
+}

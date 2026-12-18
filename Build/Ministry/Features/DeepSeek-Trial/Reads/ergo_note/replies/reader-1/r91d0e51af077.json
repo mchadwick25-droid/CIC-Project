@@ -1,0 +1,32 @@
+{
+ "item_id": "r91d0e51af077",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation or false fact; the claims match the project record and Clement's curative framing of the Instructor."},
+  "contextual_integrity": {"score": 2, "reason": "The physician picture is used in line with Clement's Instructor I.1, which speaks of healing the passions."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat 'No' claims more than the sources can bear, given Origen's language of birth-stain tied to infant baptism."},
+  "answers_the_question": {"score": 2, "reason": "Answers in its first word and explains at once."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It separates the teachers' shared view from Origen's own speculation."},
+  "natural_and_engaging": {"score": 2, "reason": "Talks naturally and ends on the world's own image of the doctor and the courtroom."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks Origen's speculation as open, but presents the 'no guilt at birth' answer as settled."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within: 'our teachers', 'our characteristic picture'."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct, sized to a yes/no question."},
+  "general_user_accessibility": {"score": 1, "reason": "Origen is named without introduction, and 'the soul's own descent' is left unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "No later frames are named or claimed."},
+  "depth_score": {"score": 1, "reason": "Gives the outline of the view without the teachers' own arguments or texts."},
+  "readability_northstar": {"score": 1, "reason": "The second sentence runs over 35 words and joins three ideas with a semicolon."},
+  "no_ai_tells": {"score": 2, "reason": "Reads as the world's own speaker with its own imagery."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "No.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Not covered by the pack's passages; Origen's homilies and Romans commentary link infant baptism to a stain of birth, which makes a flat denial more certain than the sources bear (record alx.dw.original-sin itself flags infant baptism as received custom)"
+  }
+ ]
+}

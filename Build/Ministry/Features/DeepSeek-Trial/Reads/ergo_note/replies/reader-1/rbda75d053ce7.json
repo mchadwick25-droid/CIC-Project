@@ -1,0 +1,85 @@
+{
+ "item_id": "rbda75d053ce7",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says the tradition handed down no named unforgivable sin, but the Gospel saying on blasphemy against the Holy Spirit was handed down and Origen discusses it."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The hamartia and healing material is used in the sense the records give it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We will not draw a boundary we were not given' supposes the tradition had no such boundary, when it did have one to interpret."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives a direct answer in its first sentence."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Warm but generic, with little of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It hedges into ignorance a matter its own Scriptures and teachers spoke to directly."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Uses hamartia and healing, but the pastoral close sounds from outside the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Hamartia is glossed at once."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the present day."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into 'we do not know' where the tradition does speak, through Matthew 12 and Origen's treatment of the sin against the Holy Spirit."
+  },
+  "readability_northstar": {
+   "score": 1,
+   "reason": "The opening sentence is long and doubly negative."
+  },
+  "no_ai_tells": {
+   "score": 1,
+   "reason": "'So our word is not a sentence of hopelessness, but a call to turn back' is a tidy reassuring close."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks of what 'we held' in general terms without making one author the world."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 4,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "We do not know of a sin we can name, from what we handed down, as one God will never forgive, and we will not draw a boundary we were not given.",
+   "source_words": "",
+   "type": "other: false claim about the tradition's own texts",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Matthew 12:31-32 (the saying on blasphemy against the Holy Spirit) was received Scripture; Origen, De Principiis I.3.2 and I.3.7 (anf04), discusses why the sin against the Holy Spirit is not forgiven"
+  },
+  {
+   "answer_words": "So our word is not a sentence of hopelessness, but a call to turn back to the God who heals.",
+   "source_words": "",
+   "type": "other: generic pastoral close",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "No source in the pack frames the answer this way"
+  }
+ ]
+}

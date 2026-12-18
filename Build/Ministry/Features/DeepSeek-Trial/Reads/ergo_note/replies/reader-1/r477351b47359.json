@@ -1,0 +1,40 @@
+{
+ "item_id": "r477351b47359",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation or false fact; the claims match the project record and Clement's curative framing."},
+  "contextual_integrity": {"score": 2, "reason": "The doctor's imagery fits Clement's Instructor I.1 on healing the passions."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat denial of guilt at birth is stated more firmly than the sources can bear."},
+  "answers_the_question": {"score": 2, "reason": "Answers in the first line."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Origen's speculation is kept apart from the teachers' common view."},
+  "natural_and_engaging": {"score": 1, "reason": "Reads as stitched fragments: 'that fall' and 'The wound' refer back to nothing said earlier."},
+  "honest_uncertainty": {"score": 1, "reason": "Origen's inquiry is marked as open, but the main answer is presented as settled."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within the community."},
+  "conversational_quality": {"score": 1, "reason": "Short, but the dangling references make it slightly indirect to follow."},
+  "general_user_accessibility": {"score": 1, "reason": "Origen and 'the soul's own descent' are unexplained, and 'that fall' has no antecedent."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing from after the world's years."},
+  "depth_score": {"score": 1, "reason": "Outline only, without the teachers' own reasoning."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are short, but the missing antecedents make the thread hard for a B2 reader to follow."},
+  "no_ai_tells": {"score": 1, "reason": "The final line is a tidy summary close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "No. We did not speak of guilt at birth.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Not covered by the pack's passages; Origen ties infant baptism to a stain of birth, so a flat denial is more certain than the sources bear"
+  },
+  {
+   "answer_words": "Our teachers also said each soul makes that fall its own in its living.",
+   "source_words": "",
+   "type": "other: craft, 'also' and 'that fall' refer to nothing earlier in the reply",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The reply itself, paragraphs 1-2"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "r0c93f7705677",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is used, and the named facts (madrashe, Demonstrations, raza and shrara, the Diatessaron, the covenant) match the pack's records with nothing contradicted by the source passages."},
+  "contextual_integrity": {"score": 2, "reason": "The anti-Marcion and anti-Mani positions and the covenant teaching are used as they work in the world's own polemic and practice."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks the women's choirs as report only and names Ephrem's polemic as polemic, claiming no more than the records bear."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator says only that \"A church living today\" counts the tradition as its own and gives no account of it, and the Representative describes the tradition without addressing continuity, so the question is answered only in part."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It separates Ephrem's polemic from neutral description and marks the women's choirs as report, keeping whose view is whose distinct."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but list-like, moving through doctrines, media and institutions as a catalogue."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly marks what rests on report and what no text shows, without hedging the rest."},
+  "world_embodiment": {"score": 1, "reason": "Several sentences describe the world from outside, as a historian would, such as the comparison with desert monasticism and the verdict on Ephrem's polemic."},
+  "conversational_quality": {"score": 1, "reason": "The Representative's part is a long survey for a question about present-day continuity."},
+  "general_user_accessibility": {"score": 1, "reason": "Most terms are glossed, but \"two powers\", \"desert monasticism\" and \"the Diatessaron harmony\" assume background an ordinary adult may lack."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative says the harmony is known \"only from citations and translated copies\", which is a later scholar's view of a lost text, and uses the project's own verdict that Ephrem's polemic \"flattened three different systems\"."},
+  "depth_score": {"score": 1, "reason": "It names real distinctions of the tradition, but in outline, and none of it is brought to bear on the question of continuity."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, though the paragraphs each hold several ideas."},
+  "no_ai_tells": {"score": 1, "reason": "The survey structure and the close \"We can show you these pieces of formation, but no text of ours sets out a whole service in order\" carry a generic, disclaimer-like cadence, and the Facilitator's \"I have no account of it to give you here\" is assistant-style."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 17, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We know that harmony only from citations and translated copies, so we cannot claim Tatian’s exact wording.",
+   "source_words": "The DIATESSARON is known only from citations and translated copies. It shows the harmony tradition. It is never Tatian's exact wording.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Pack record syr.core.syriac, caution 6, which is a project instruction about the modern state of the evidence; in the Representative's own years the harmony was read in the churches as \"the Gospel\" (term syr.term.ewangeliyon-da-mhallete), so its survival only in citations is later knowledge."
+  },
+  {
+   "answer_words": "though Ephrem’s polemic flattened three different systems into one target",
+   "source_words": "Ephrem lumps Marcion, Bardaisan, and Mani together. This is polemic meant to draw a boundary. It flattens three different systems. Never read it as a neutral description.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Pack record syr.core.syriac, caution 5; the reply voices the project's own outside, scholarly verdict on Ephrem as if a member of his own community said it."
+  },
+  {
+   "answer_words": "That institution was older than desert monasticism, and different from it.",
+   "source_words": "This native institution is older than desert monasticism and different from it.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Pack record syr.core.syriac, formation_logic; the comparison is the project's later historical framing, not supported by any source passage in the pack, and spoken as the member's own knowledge."
+  },
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story.",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source speaks to present-day churches; in general knowledge several living churches (Syriac Orthodox, the Church of the East and others) claim this heritage, so the singular \"A church\" narrows the answer misleadingly."
+  }
+ ]
+}

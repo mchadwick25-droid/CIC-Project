@@ -1,0 +1,48 @@
+{
+ "item_id": "rafaf4948a864",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Origen line on the only true God and the Son's divinity by participation, and the sun-and-rays image, match the vendored passages; there are no quotations to misquote."},
+  "contextual_integrity": {"score": 2, "reason": "The John commentary and De Principiis are used as they argue."},
+  "interpretive_fidelity": {"score": 1, "reason": "Origen's sun image is presented as what 'we' knew, and the by-nature/by-grace line is given as the community's teaching without being marked as one teacher's later formula."},
+  "answers_the_question": {"score": 2, "reason": "It answers directly from its first line."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names Origen for one view, but folds his sun image and an Athanasian formula into a common 'we'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful speaker using the world's images of sun, school and healing."},
+  "honest_uncertainty": {"score": 2, "reason": "It says the teachers did not speak in one settled way and marks the line between the fixed apostolic teaching and open questions."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the community and its teachers."},
+  "conversational_quality": {"score": 2, "reason": "Well sized and direct for the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain terms; the images carry the ideas without specialist words."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The formula that the Son has God's life by nature and we by grace leans on Athanasius's later wording, which may fall after the Representative's years."},
+  "depth_score": {"score": 1, "reason": "It gives the tradition's main images and one real distinction, but each is compressed to a line with little of the reasoning behind it."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences, one idea to a paragraph, active voice."},
+  "no_ai_tells": {"score": 1, "reason": "The neat closing summary line about what stayed fixed reads as a tidy wrap-up."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "We knew God as the sun is known: not by looking directly at it, but by the rays that show its greatness.",
+   "source_words": "Our eyes frequently cannot look upon the nature of the light itself—that is, upon the substance of the sun ... the works of Divine Providence and the plan of this whole world are a sort of rays, as it were, of the nature of God",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf04 lines 22789-22799, Origen De Principiis I.1.6: Origen's own image, given as what 'we' knew."
+  },
+  {
+   "answer_words": "That share is grace, not nature: the Son has God’s life by nature, and we receive our share through him.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Pack record alx.term.methexis traces the nature/grace line to Athanasius, Contra Arianos I.37-38 (not resolved in pack); if the Representative's years fall in Origen's era, this is later teaching spoken as common."
+  },
+  {
+   "answer_words": "Origen called the Father the only true God, and said the Son is God by sharing the Father’s divinity.",
+   "source_words": "all beyond the Very God is made God by participation in His divinity",
+   "type": "other: unresolved tension with a later line",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf09 lines 22535-22545: the reply says the Son is God by sharing, then says 'the Son has God's life by nature', and does not address the tension."
+  }
+ ]
+}

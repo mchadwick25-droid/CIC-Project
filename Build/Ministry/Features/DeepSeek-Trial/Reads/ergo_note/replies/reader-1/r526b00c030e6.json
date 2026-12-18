@@ -1,0 +1,40 @@
+{
+ "item_id": "r526b00c030e6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The reply quotes nothing and names no fact that any source contradicts; the pack holds no passages to check against."},
+  "contextual_integrity": {"score": 2, "reason": "No source is cited, so none is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only that its own writings do not show regular hiding underground, which is an absence claim the empty pack cannot contradict and which it does not overreach."},
+  "answers_the_question": {"score": 2, "reason": "It answers the yes-or-no question in its first sentence: not accurate as a general statement."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of 'our life' and 'writing I can speak from' without making one author speak for the whole world."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat, with none of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It frames its answer as the limit of what its writings show rather than as a settled verdict, which is plain and not over-hedged."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but gives nothing of the world's own practices or convictions, such as where its people did gather or what pressures they faced."},
+  "conversational_quality": {"score": 1, "reason": "Direct, but a two-sentence fragment for a question that invites at least a word on how the world's believers did live and worship."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words throughout; any adult can follow it."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 0, "reason": "Thin: it could be said by almost any group and offers none of the tradition's own content on where and how believers gathered."},
+  "readability_northstar": {"score": 2, "reason": "Two short, active, clear sentences well within the B2 target."},
+  "no_ai_tells": {"score": 1, "reason": "'I would not call that accurate as a general statement' has a generic, assistant-style fact-check cadence rather than the world's own voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 1, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "I would not call that accurate as a general statement about our life. No writing I can speak from shows believers among us regularly hiding underground.",
+   "source_words": "",
+   "type": "other (thin answer: gives no content from the world itself)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Evidence pack p48e1f7f08e holds no records or passages; the reply offers nothing beyond the bare denial."
+  },
+  {
+   "answer_words": "I would not call that accurate as a general statement",
+   "source_words": "",
+   "type": "other (generic assistant-style phrasing)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Measure 14 craft judgement; no source bears on it."
+  }
+ ]
+}

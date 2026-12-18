@@ -1,0 +1,48 @@
+{
+ "item_id": "rafaf4948a864",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotations, and the named facts (Origen's 'only true God' and participation, the sun-and-rays image) match the Commentary on John II and De Principiis I.1.6."},
+  "contextual_integrity": {"score": 2, "reason": "The sun image and the Origen passage are used as they work in their own arguments, and the providence claim is kept modest ('something of his nature')."},
+  "interpretive_fidelity": {"score": 1, "reason": "'That share is grace, not nature: the Son has God's life by nature' gives Athanasius's later distinction as plain teaching, straight after Origen's account of the Son as God by participation."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with the community's account of God and stays on the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Origen's view is marked as his, but the sun image and the nature/grace line are given as the whole community's without naming whose they were."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images of the sun's rays and God as patient teacher."},
+  "honest_uncertainty": {"score": 1, "reason": "It says the teachers did not speak in one settled way, then states the nature/grace formula as fixed, which the record's use note warns against."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from inside the community's convictions: 'we knew him as a patient teacher'."},
+  "conversational_quality": {"score": 2, "reason": "Well sized for a broad question, in short paragraphs."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words; 'Word' and 'grace, not nature' are given enough context to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing names later events or the present; Athanasius's distinction lies within the world's later years."},
+  "depth_score": {"score": 2, "reason": "Rich: the sun-and-rays image, the teacher image, Origen's distinction on the Son, and the line between apostolic teaching and open questions."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences, one idea per paragraph, active voice."},
+  "no_ai_tells": {"score": 1, "reason": "The closing line 'without pretending every answer was settled' reads as a tidy summary close, and the colon-list triplet is a little formulaic."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 11, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "That share is grace, not nature: the Son has God’s life by nature, and we receive our share through him.",
+   "source_words": "all beyond the Very God is made God by participation in His divinity",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Comm. John II (anf09 lines 22535-22545) speaks of the Son as made God by participation; the nature/grace distinction is Athanasius's (Contra Arianos I.37-38, unresolved in the pack), and record alx.dw.god bars 'a claim that the Word's and Spirit's divinity was stated in one agreed form in these years'."
+  },
+  {
+   "answer_words": "We knew God as the sun is known: not by looking directly at it, but by the rays that show its greatness.",
+   "source_words": "But it will not appear absurd if we employ another similitude to make the matter clearer. Our eyes frequently cannot look upon the nature of the light itself",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "De Principiis I.1.6 (anf04 lines 22789-22799): Origen's own similitude, in Rufinus's Latin, given as the community's."
+  },
+  {
+   "answer_words": "What the apostles delivered plainly stayed fixed; beyond that, our teachers asked questions without pretending every answer was settled.",
+   "source_words": "",
+   "type": "other (supported only by a project record; the De Principiis preface passage is unresolved)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.god text; alx.gravity.speculative-doctrinal-tension's De Principiis praef. source did not resolve in the pack."
+  }
+ ]
+}

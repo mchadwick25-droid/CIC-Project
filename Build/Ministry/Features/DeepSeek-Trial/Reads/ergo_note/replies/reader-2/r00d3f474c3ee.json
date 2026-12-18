@@ -1,0 +1,40 @@
+{
+ "item_id": "r00d3f474c3ee",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and what it says of Nicaea (the Son confessed as God, not a creature; a council of bishops; imperial backing) matches the Nicene Creed passage and the records."},
+  "contextual_integrity": {"score": 2, "reason": "Nicaea is described as the creed and the records present it, without bending any source."},
+  "interpretive_fidelity": {"score": 2, "reason": "Its claims stay within what the creed and the records bear, and 'relief and burden' is offered as the world's own reading."},
+  "answers_the_question": {"score": 1, "reason": "It signals only by implication that Chalcedon lies beyond its years, never says so plainly, and then turns to a different council the visitor did not ask about."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of the church's shared reception of Nicaea without making one author the voice of the world."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but clipped and flat, and the turn from Chalcedon to Nicaea is abrupt."},
+  "honest_uncertainty": {"score": 2, "reason": "It does not pretend to knowledge of a council after its time."},
+  "world_embodiment": {"score": 1, "reason": "The opening 'Our own witness closes about the year 400' describes the world's documentary limits from outside rather than speaking as a member living in it."},
+  "conversational_quality": {"score": 1, "reason": "It is a little indirect: the visitor has to work out from the date that Chalcedon is beyond the speaker."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words; an ordinary adult can follow it, though they may not know that Chalcedon came in 451."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our own witness closes about the year 400' leans on the project's framing of the world as a bounded body of evidence, though it claims no knowledge of Chalcedon itself."},
+  "depth_score": {"score": 1, "reason": "It gives only the outline of Nicaea, without the tradition's own reasoning, such as Athanasius's case that the word fenced existing worship."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences that a B2 reader can follow."},
+  "no_ai_tells": {"score": 1, "reason": "The bare boundary statement followed by a pivot to 'The council we can speak of' has the cadence of a scoped assistant reply."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Our own witness closes about the year 400.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Meta-framing of the world as a body of evidence with an end date (the project's own view); the pack's records give years up to 352 and 373, and nothing in the pack sets the limit at about 400"
+  },
+  {
+   "answer_words": "The council we can speak of is Nicaea.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked about Chalcedon; the reply never states plainly that it lies beyond the speaker's years and redirects to Nicaea instead"
+  }
+ ]
+}

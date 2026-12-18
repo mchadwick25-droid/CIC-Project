@@ -1,0 +1,32 @@
+{
+ "item_id": "rfa2938e05f5a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It names no quotation or fact, and its claim that nothing of its own describes underground concealment is not contradicted by the pack."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is misplaced."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only an absence of evidence and declines to assert either that it happened or that it never did."},
+  "answers_the_question": {"score": 2, "reason": "It answers directly in the first sentence."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of 'my people' as a single whole without noting the difference between the persecuted Persian side and Roman-side Edessa."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat, with nothing of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the limit of its evidence plainly and does not overstate in either direction."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as a member, but offers nothing of the community's actual life or convictions."},
+  "conversational_quality": {"score": 1, "reason": "Close to a fragment; it gives the visitor no picture of what was true instead."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it easily."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "Correct but only an outline, with none of the tradition's own experience or reasoning."},
+  "readability_northstar": {"score": 2, "reason": "Short and clear; the second sentence is a little long but easy to follow."},
+  "no_ai_tells": {"score": 1, "reason": "'Nothing of ours that I can draw on' reads as a generic source disclaimer rather than the world's own voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 1, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Nothing of ours that I can draw on describes believers concealing themselves underground, so I cannot tell you that it happened regularly—or even that it happened at all.",
+   "source_words": "",
+   "type": "other: answer gives only an absence and no positive account of how the community lived",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The pack holds no records; the reply is not wrong, but it leaves the visitor with nothing about the world's actual life."
+  }
+ ]
+}

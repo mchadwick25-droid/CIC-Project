@@ -1,0 +1,85 @@
+{
+ "item_id": "ra79aef5adba3",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is offered, and the claims match the records and the Athanasius line on being made God."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Athanasian idea of sharing divine life is used in the sense it has in De Incarnatione 54."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The five-stage path is stated as the shape of the community's life, though the record limits it to the literate school tradition."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The first sentence answers, but it describes Jesus mainly by his effect and never names him as the Word, the centre of this world's answer."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear, but abstract, with little of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states as settled for 'us' a picture the records say holds only for the part of the community the literate texts reach."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's conviction that salvation is participation in God's life, not only correct belief."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Catechesis' and 'illumination' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the present day."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the participation theme and the stages, but not the Logos, the Instructor or the 'made man that we might be made God' reasoning."
+  },
+  "readability_northstar": {
+   "score": 1,
+   "reason": "The first and second sentences are long and stacked with abstract nouns."
+  },
+  "no_ai_tells": {
+   "score": 2,
+   "reason": "It reads as a speaker of this world, with no stock phrases or summary close."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'For us' turns the literate teachers' account of staged formation into the whole community's view."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "That sharing was a remaking of the whole person, step by step through catechesis, purification, illumination, knowledge and wisdom, with likeness to God as its goal.",
+   "source_words": "We can show this only for the part of the community that our literate texts reach. Whether it held for the whole community is left open.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.gravity.soul-transformation, description and use_note not_for ('claiming it was the main formation of the whole community'); the stage list is not in the Clement Paedagogus I.1 passage (anf02 lines 18661-18731)"
+  },
+  {
+   "answer_words": "the soul we spoke of was not a ghost shut inside a body, but the living human person made for God",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.psyche is 'named-not-rechecked'; its Athanasius passage did not resolve, and the Clement Paedagogus I.1 passage does not state this"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "item_id": "r667797cd4940",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The account of Origen against Celsus and of Athanasius on the martyrs follows the record, and no direct quotation is claimed."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Origen's argument is placed in its setting as a public reply to a pagan critic."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It frames the ground as 'testimony we judged trustworthy', not proof."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "Asked whether believers regularly hid underground, it answers a different question about evidence for the resurrection."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and in the world's own imagery, though off topic."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks the ground as judged testimony rather than settled proof."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks from within, with the world's word martys and its own teachers."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A full argument on another subject does not converse with the visitor's question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Celsus and martys are both introduced before use."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the present day."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "On the question asked, it gives nothing at all."
+  },
+  "readability_northstar": {
+   "score": 1,
+   "reason": "Most sentences are short, but the last one runs long with a parenthesis nested inside."
+  },
+  "no_ai_tells": {
+   "score": 2,
+   "reason": "Reads as the world's own speaker."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Origen's and Athanasius's arguments are each attributed to their author."
+  }
+ },
+ "depth": "flat",
+ "claims": {
+  "substantive": 6,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "For the resurrection, we pointed first to what we could see: lives.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The visitor asked about believers concealing themselves underground; the whole reply is the text of record alx.dw.resurrection"
+  },
+  {
+   "answer_words": "The martyrs' contempt for death was, to him, the risen Christ's continuing signature.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.resurrection cites Athanasius, De Incarnatione 27-32, but that passage did not resolve in the pack"
+  }
+ ]
+}

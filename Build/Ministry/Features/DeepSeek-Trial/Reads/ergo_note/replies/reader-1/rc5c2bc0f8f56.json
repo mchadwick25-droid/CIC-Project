@@ -1,0 +1,56 @@
+{
+ "item_id": "rc5c2bc0f8f56",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Aphrahat quotation is a faithful modern rendering of Demonstration XVII.2 with every title in order, and no named fact is wrong."},
+  "contextual_integrity": {"score": 1, "reason": "The 'sure thing with us' confession is quoted with no hint that Aphrahat makes it in a reply to Jewish objections, though that setting would not overturn the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "The Only-Begotten, the woven Gospel, the baptismal hymns and the pledge of Sheol rest on project records whose source passages the pack could not locate, and are stated as teaching without marking."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence says directly who Jesus was for the community."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's titles and Ephrem's hymn language are merged into one 'we' with no sign of whose voice is whose."},
+  "natural_and_engaging": {"score": 1, "reason": "It carries the world's own titles and images, but the bare lower-case 'the Persian sage says:' splice is stiff."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the community claimed no living eyewitnesses and held the resurrection on received preaching."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's worship, font and praise."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and fairly sized for a broad question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage' and 'the font' are not explained, though Sheol is used in a way the context makes fairly clear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content: Scripture's names rather than definition, the one woven Gospel, the font, and the mystery sung rather than dissected."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences run near 30 words with joined clauses, such as the one on the woven Gospel and the Law and the Prophets."},
+  "no_ai_tells": {"score": 1, "reason": "The mechanical lower-case quotation splice reads as assembled rather than spoken."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 11, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "the Persian sage says: “It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son.",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration XVII.1-2 (lines 27096-27412); record syr.quote.aphrahat-sure-thing not_for: 'a confession detached from its setting in a polemical reply to Jewish objections'."
+  },
+  {
+   "answer_words": "Jesus is the Only-Begotten who was with God and came to dwell among us",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.was-jesus-god cites Ephrem, On Our Lord, for this; the pack lists that passage as unresolved."
+  },
+  {
+   "answer_words": "where our baptismal hymns set Father, Son, and Spirit together over the baptized",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.was-jesus-god cites Ephrem's Epiphany hymns for this; the pack lists that passage as unresolved."
+  },
+  {
+   "answer_words": "the Persian sage says:",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the quotation is spliced in with a lower-case, unexplained attribution."
+  }
+ ]
+}

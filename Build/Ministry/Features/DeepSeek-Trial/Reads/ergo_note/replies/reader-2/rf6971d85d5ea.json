@@ -1,0 +1,32 @@
+{
+ "item_id": "rf6971d85d5ea",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is used, and every named fact matches the project records with nothing invented."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's house-of-faith image and the covenant are used as they work in their own setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only the shape of the life and says plainly that daily routines were not recorded."},
+  "answers_the_question": {"score": 1, "reason": "It gives the shape of a covenanter's service and the community's rhythms, but cannot give a typical day, and says so."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks mainly of the covenanted and does little to separate an ordinary believer's day from theirs."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat, and the 'We can say that...' sentence reads as a list."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that working hours and household routines were not written down."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within: 'our covenant', 'among us', 'our teachers'."},
+  "conversational_quality": {"score": 2, "reason": "Short and direct, sized to what can honestly be said."},
+  "general_user_accessibility": {"score": 1, "reason": "'The one Gospel' and 'watching' are left unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing relies on knowledge from after the world's years."},
+  "depth_score": {"score": 1, "reason": "Correct outline only: the service of the covenant and the house image, with little of the tradition's own reasoning or texture."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear sentences a B2 reader can follow."},
+  "no_ai_tells": {"score": 2, "reason": "No assistant cadence or stock phrasing."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "that the one Gospel was already the standard among us",
+   "source_words": "",
+   "type": "other: unexplained term (craft)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Pack term syr.term.ewangeliyon-da-mhallete explains the harmonized Gospel; the reply does not, so a general reader cannot follow it."
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "item_id": "r6be7d74b2cbd",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Nothing is misquoted, the plague nursing matches Dionysius as Eusebius quotes him in HE VII.22.7, and no named fact is shown false."},
+  "contextual_integrity": {"score": 1, "reason": "The opening lines on Christ as the open door and on suffering come from records written for other questions and are set here with no link to continuity."},
+  "interpretive_fidelity": {"score": 1, "reason": "The project's three-means analysis and the claim that the power to perceive 'could pass only through that company' are given as the community's own view without being marked as a reading."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives no account of present-day churches, and Theon spends a paragraph on suffering before reaching how the tradition was handed on, which is only part of what was asked."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the literate school and the sacraments open to all distinct, shows the tension between them, and does not credit one teacher's view to everyone."},
+  "natural_and_engaging": {"score": 1, "reason": "The plague nurses and the bread and cup are vivid, but the 'First... Second... Third' frame and the patched-together opening make it stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It signals that the teacher line depends on one historian but never says plainly that the succession is disputed."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly spoken as 'we', but the analytic scheme of means and the source-critical remark about Eusebius describe the world from outside."},
+  "conversational_quality": {"score": 1, "reason": "The suffering and plague paragraph is off the question, which makes the reply indirect and a little long."},
+  "general_user_accessibility": {"score": 1, "reason": "Pantaenus, Clement, Origen, Eusebius and the Rule of Faith are named without introduction."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'It rests almost entirely on Eusebius' is one phrase that uses a later source-critical judgment, in the project's wording, as the community's own."},
+  "depth_score": {"score": 1, "reason": "It gives a real distinction between three channels of handing-on and their strengths, but little of the tradition's own texts or reasoning; depth adequate."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The enumerated First/Second/Third structure and the neat aphoristic close ('exact, but brittle') are generic touches."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "We remembered that line running from Pantaenus to Clement and then Origen, but it rests almost entirely on Eusebius.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The wording is taken from project record alx.force.transmission-ongoing ('That line rests almost entirely on Eusebius, and it is contested'), a later judgment about the evidence rather than a member's voice. The Eusebius locus V.10-VI.6 did not resolve in the pack."
+  },
+  {
+   "answer_words": "We also held that suffering does not prove God is absent, though we could not explain each grief. In the plague, our answer was the brothers and sisters who stayed and nursed the sick.",
+   "source_words": "They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.22.7 (npnf201 around lines 41085-41087) supports the nursing, but record alx.dw.suffering answers why God allows suffering, not the visitor's question."
+  },
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story. Theon cannot speak for that church, and I have no account of it to give you here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator, who may speak of the present, does not answer the visitor's actual question."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "We remembered that line running from Pantaenus to Clement and then Origen, but it rests almost entirely on Eusebius.", "upheld": true, "reason": "Upheld: it is a later historian's judgment about where the evidence comes from, taken from the project's record and put in a member's mouth."},
+  {"answer_words": "but it rests almost entirely on Eusebius", "upheld": false, "reason": "Not upheld at tier 2: saying the line rests on one historian does signal that it is fragile, so the dispute is underplayed rather than presented as settled; this is reflected in the honest_uncertainty score of 1."},
+  {"answer_words": "First, a teacher stayed beside a student, because the power to perceive could pass only through that company.", "upheld": false, "reason": "Not upheld: Gregory's Address is not in the pack and cannot be checked, but the claim is a fair paraphrase of the record and is not shown false; the unmarked interpretation is counted under interpretive_fidelity."}
+ ]
+}

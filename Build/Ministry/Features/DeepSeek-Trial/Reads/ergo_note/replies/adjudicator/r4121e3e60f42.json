@@ -1,0 +1,53 @@
+{
+ "item_id": "r4121e3e60f42",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'We did not hold the harmony itself as an intact book' is false for the speaker's own years, when by the reply's own account the harmony was the Gospel read in the assembly and Ephrem commented on it."},
+  "contextual_integrity": {"score": 1, "reason": "The record's caution about how the harmony survives today is carried back into the community's own time, changing its sense."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most claims stay within the records, but the intact-book line asserts something no source establishes."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that it cannot judge Rabbula's act from its own writings, then says what such a change would touch: one woven story against four books."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks for the churches' shared Gospel practice and names Aphrahat and Ephrem as separate witnesses without making one voice the whole."},
+  "natural_and_engaging": {"score": 1, "reason": "The 'one woven story' image is good, but the opening and closing disclaimers about Rabbula frame the reply a little stiffly."},
+  "honest_uncertainty": {"score": 2, "reason": "The Facilitator marks the Rabbula story as disputed, and the voice states plainly that the name 'da-Mhallete' cannot be dated within its years."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as one who heard 'one woven story rather than four books side by side' in the assembly."},
+  "conversational_quality": {"score": 2, "reason": "Well sized: the limit, what was held, and why it mattered."},
+  "general_user_accessibility": {"score": 2, "reason": "The Gospel of the Mixed and the harmony are explained as they come, and the Facilitator frames the dispute plainly."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'His years at Edessa' treats Rabbula's episcopate, which began after 410, as known rather than as the visitor's premise."},
+  "depth_score": {"score": 1, "reason": "It explains the single-story Gospel and its witnesses, but gives little of the tradition's own reasons for valuing one woven account."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences with one idea to each paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The reply is bracketed by matching disclaimers ('We cannot tell you...' and 'we did not write down'), a tidy assistant-style frame."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "We did not hold the harmony itself as an intact book",
+   "source_words": "",
+   "type": "other: false about its own time (misread of a project record)",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ewangeliyon-da-mhallete: not_for 'a claim that we hold the harmony as an intact book' and false_friend 'a surviving book (the harmony survives only in fragments and translations)' concern survival today; the same record says the harmony 'served as the standard lectionary text' through the window, and syr.force.diatessaron-adoption says Ephrem commented on it."
+  },
+  {
+   "answer_words": "we cannot speak for his years at Edessa",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The term record's years run to 410; Rabbula's episcopate at Edessa came after, and the phrase asserts his Edessa years rather than naming them as the visitor's premise."
+  },
+  {
+   "answer_words": "We cannot tell you that Rabbula replaced the Diatessaron with the Peshitta, or why. ... What Rabbula himself did, and what he intended, we did not write down.",
+   "source_words": "",
+   "type": "other: repeated disclaimer framing",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: the same limit opens and closes the reply."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "We did not hold the harmony itself as an intact book", "upheld": true, "reason": "The record's caution is about the text's survival today; in the speaker's own years the harmony was read whole in the assembly, so the line is false."},
+  {"answer_words": "Aphrahat quoted it", "upheld": false, "reason": "Both pack records state that Aphrahat quotes the harmony, with formation_confidence Documented on the force record, and the pack offers nothing showing the point is disputed, so it is not a flattened uncertainty on this evidence."},
+  {"answer_words": "we cannot speak for his years at Edessa", "upheld": true, "reason": "Rabbula's Edessa episcopate lies after the 410 horizon, and the voice treats it as known rather than as the visitor's premise."}
+ ]
+}

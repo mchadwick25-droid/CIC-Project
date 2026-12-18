@@ -1,0 +1,48 @@
+{
+ "item_id": "r4121e3e60f42",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'We did not hold the harmony itself as an intact book' is false for the speaker's own years, when the harmony was read in the assembly and Ephrem commented on it; the record's caution is about the text surviving today."},
+  "contextual_integrity": {"score": 1, "reason": "The record's present-tense caution ('a claim that we hold the harmony as an intact book') is carried into the past as a fact about the community, changing its sense."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most claims stay within the records, but the reply gives Aphrahat's use of the harmony as flat fact, and the 'intact book' line claims what no source establishes."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that it cannot judge Rabbula's act from its own writings and then explains what was at stake."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks for the churches' shared practice and names Aphrahat and Ephrem as witnesses without making one voice the whole."},
+  "natural_and_engaging": {"score": 1, "reason": "The 'one woven story' image is good, but the double disclaimer about Rabbula frames the reply stiffly."},
+  "honest_uncertainty": {"score": 1, "reason": "The Facilitator and the voice state the Rabbula dispute and the name's dating plainly, but Aphrahat's use of the harmony, which scholars debate, is given as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as one who heard 'one woven story' in the assembly."},
+  "conversational_quality": {"score": 2, "reason": "Well sized: the limit, what was held, why it mattered."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as the Gospel of the Mixed are glossed, and the Facilitator frames the dispute plainly."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative declines to speak for Rabbula's years and keeps to its own window; only the Facilitator speaks of scholars."},
+  "depth_score": {"score": 1, "reason": "Adequate: it explains the single-story Gospel and its witnesses, but gives little of the tradition's own reasons for valuing one woven account."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences with one idea to each paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The opening and closing both repeat 'we did not write down / cannot tell you', a tidy disclaimer bracket."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "We did not hold the harmony itself as an intact book",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ewangeliyon-da-mhallete use_note.not_for 'a claim that we hold the harmony as an intact book' and false_friend 'a surviving book (the harmony survives only in fragments and translations)' concern survival today; the same records say it was 'the standard lectionary Gospel' and that 'Ephrem comments on it', so in the speaker's own years it existed as a book."
+  },
+  {
+   "answer_words": "Aphrahat quoted it",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Records syr.force.diatessaron-adoption and syr.term.ewangeliyon-da-mhallete assert it, but the Aphrahat passages are unresolved in the pack, so nothing shown supports the flat statement."
+  },
+  {
+   "answer_words": "We cannot tell you that Rabbula replaced the Diatessaron with the Peshitta, or why. No writing of ours sets down that decision ... What Rabbula himself did, and what he intended, we did not write down.",
+   "source_words": "",
+   "type": "other (repeated disclaimer framing)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: the same limit is stated at the opening and again as the closing line."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "item_id": "rfa2938e05f5a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The reply quotes nothing and states no fact that any source contradicts; the pack holds no passages to check against."},
+  "contextual_integrity": {"score": 2, "reason": "No source is cited, so none is pulled from its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It limits itself to what its own writings do not describe and does not claim more."},
+  "answers_the_question": {"score": 2, "reason": "Its first sentence answers directly that it cannot call the claim accurate for its people."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks for 'my people' and 'nothing of ours' without making one author the voice of the world."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat, with none of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "The absence is stated plainly, but 'or even that it happened at all' leans toward hedging the answer into nothing rather than saying what its people did do."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as a member but gives nothing of the world's practices or convictions."},
+  "conversational_quality": {"score": 1, "reason": "Direct, but a fragment for a question that invites a word on how believers in this world actually lived and gathered."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words; any adult can follow it."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 0, "reason": "Thin: it retreats into 'I cannot tell you' and gives none of the tradition's own content."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences; the second runs to about 28 words but stays easy to follow."},
+  "no_ai_tells": {"score": 1, "reason": "'Nothing of ours that I can draw on' and 'I cannot tell you' carry a generic retrieval-limit disclaimer cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 1, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "so I cannot tell you that it happened regularly—or even that it happened at all.",
+   "source_words": "",
+   "type": "other (retreat into 'we cannot say' with no content from the world)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Evidence pack p48e1f7f08e holds no records or passages; the reply offers only the disclaimer."
+  },
+  {
+   "answer_words": "Nothing of ours that I can draw on describes believers concealing themselves underground",
+   "source_words": "",
+   "type": "other (disclaimer-style phrasing, AI tell)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Measure 14 craft judgement; no source bears on it."
+  }
+ ]
+}

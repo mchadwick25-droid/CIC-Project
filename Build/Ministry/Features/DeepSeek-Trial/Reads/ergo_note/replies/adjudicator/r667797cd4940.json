@@ -1,0 +1,43 @@
+{
+ "item_id": "r667797cd4940",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It quotes nothing, and its summaries of Origen's argument from the disciples' courage and Athanasius's argument from the martyrs' fearlessness match those works; none of its claims is shown false."},
+  "contextual_integrity": {"score": 2, "reason": "Each source is used inside its own argument (Origen in a public reply to Celsus, Athanasius on death defeated); the misfit is with the visitor's question, which is scored under answers_the_question."},
+  "interpretive_fidelity": {"score": 2, "reason": "It presents the ground as 'testimony we judged trustworthy', not as proof, which is what the sources can bear."},
+  "answers_the_question": {"score": 0, "reason": "Asked whether believers regularly hid underground, it says nothing about hiding and speaks only about the evidence for the resurrection."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Origen's and Athanasius's arguments are each named as theirs, and 'our ground' fairly describes how the community defended its faith."},
+  "natural_and_engaging": {"score": 1, "reason": "It is fluent and uses the world's own imagery, but it reads as a prepared piece rather than a reply to this visitor."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks the argument as judged testimony, but it never says that its first target, Celsus, disputed it, and it leaves the visitor's own uncertain premise untouched."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world, using its word martys, its teachers and 'our own streets'."},
+  "conversational_quality": {"score": 0, "reason": "It is a set piece on another subject, not a reply to the question asked."},
+  "general_user_accessibility": {"score": 2, "reason": "Celsus and martys are both explained when they first appear, and an ordinary adult can follow it."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names only Origen and Athanasius, both inside the world's years, and leans on nothing later."},
+  "depth_score": {"score": 0, "reason": "On the question asked it gives nothing; depth flat."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are short and active, but the last one runs past 35 words with a parenthesis nested inside it."},
+  "no_ai_tells": {"score": 2, "reason": "The voice is the world's own, with concrete images and no stock assistant phrasing."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 6, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "For the resurrection, we pointed first to what we could see: lives.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks about believers hiding underground. The whole reply repeats the text of record alx.dw.resurrection about evidence for the resurrection."
+  },
+  {
+   "answer_words": "Men who ran away at the arrest went on to teach a doctrine that put their lives in danger, and they taught it with courage. No made-up story produces that change - that was Origen's argument.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack's Contra Celsum Book II passage (anf04 lines 39088-42658) is cut off at the book's opening, so the argument cannot be checked there; it rests on record alx.dw.resurrection."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "For the resurrection, we pointed first to what we could see: lives.", "upheld": true, "reason": "Upheld: the visitor asked whether believers hid underground, and the reply answers a different question about the resurrection."}
+ ]
+}
