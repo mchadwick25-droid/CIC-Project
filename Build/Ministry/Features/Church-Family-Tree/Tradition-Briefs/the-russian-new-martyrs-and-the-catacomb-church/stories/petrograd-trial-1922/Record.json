@@ -1,0 +1,16 @@
+{
+  "kind": "story",
+  "parts": null,
+  "rounds": [],
+  "outcome": "",
+  "usage": {
+    "research": 273200,
+    "research-check": 329658,
+    "research-additions": 344142
+  },
+  "reported": {
+    "research": 273200,
+    "research-check": 329658,
+    "research-additions": 344142
+  }
+}
