@@ -104,7 +104,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `standard/accessibility.md` | 1b719311286c3bc8 | M39 |
 | `standard/craft.md` | ecb038aab74bdd54 | M26 |
 | `standard/rigor.md` | 18ff15c867b65b26 | V1 |
-| `standard/telling.md` | 51c246b003eb5b89 | M37 |
+| `standard/telling.md` | 1e63a84addff1826 | M37 |
 | `standard/witness-aloud.md` | 8f68607b592b148c | M39 |
 | `steps/ai-skeptic.md` | 98e0577db6a7c7bf | M36 |
 | `steps/batch.md` | 6f9cfa101bacb0e8 | M24 |

@@ -9522,3 +9522,18 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **Kept:** every ruling (146 rows hold their line), the bar, the checks and the standard.
 
 **What follows:** runs 2 (Petrograd, 1922) and 3 (Charles de Foucauld) are scored as their folders land. A later run uses the new head.
+
+## 2026-12-18 — Refining run 2 (Petrograd trial, 1922, blind) scored, and the center in the first minute stops at its turn (M37 loop)
+
+**Ruling:** M37 ("Yes, go ahead"): score each blind first draft against the standard in `Trial.md`, and change how the hands work, not the bar.
+
+**Run 2.** A story, blind, on cff53e7. Its plan failed its test twice and passed the third time. The draft is 1,720 words against a plan of about 1,100; the writer said the plan's rows would not fit. Grade 8.2, ease 70.5. The source check held all but 3 of 85 sentences; the claims check found 4 (bars 4 and 6). All six seats retold the center and answered "story", and all six said it is not told once in order. The story edit found 1 structural fault. It did not meet the standard (rigor, the seats, right the first time and the cost); reading met it. It cost 4.71M tokens to the story edit.
+
+**Why it fell short.** `standard/telling.md` asks for the plan's center plainly within the first minute, and for the story told once, never the ending and then back. The plan's center, as the center usually is, ran to the end: he named no one, four were shot, they were called martyrs, his people would not believe he was dead. Said plainly in paragraph 2, it told the ending; the brief then went back to March and told each piece again, and closed on the same image. The two lines of the page pulled against each other, and the writer kept the first.
+
+**What changed (the hands only; no bar, check or limit):**
+- `Engine/standard/telling.md`, The story: the plan's center is said plainly up to its turn, and how it ends is told once, where it falls. Bar 11 still holds: the center is told plainly in the first minute, and its end is heard where it happens.
+
+**The run's re-plan.** On cff53e7 the tally sent the brief back to discovery for a re-plan. Under M39 a structural finding guides the one mend instead, and the loop scores first drafts. The re-plan on the old engine would spend more of the week's allowance on a draft the loop does not score.
+
+**Kept:** every ruling (146 rows hold their line), the bar, the checks and the standard.
