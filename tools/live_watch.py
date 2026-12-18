@@ -53,11 +53,19 @@ def fetch_health(engine_url: str, attempts: int = HEALTH_ATTEMPTS, wait: float =
 
 def fetch_deep_health(engine_url: str, attempts: int = HEALTH_ATTEMPTS, wait: float = HEALTH_RETRY_SECONDS) -> dict | None:
     """The /health/deep body, which the engine sends with status 503 when
-    something fails. {} means this build has no such route (404); None means
+    something fails. {} means this build has no such route: a 404, or the
+    front end's index.html, which the SPA catch-all in engine/api/app.py
+    serves with status 200 for any path the build does not route. None means
     no usable answer."""
+    url = f"{engine_url.rstrip('/')}/health/deep"
     for attempt in range(attempts):
         try:
-            return fetch_json(f"{engine_url.rstrip('/')}/health/deep")
+            request = urllib.request.Request(url, headers={"User-Agent": "cic-live-watch"})
+            with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:
+                content_type = (response.headers.get("Content-Type") or "") if response.headers else ""
+                if content_type.lower().startswith("text/html"):
+                    return {}  # the SPA catch-all: a build from before the route existed
+                return json.loads(response.read().decode("utf-8"))
         except urllib.error.HTTPError as err:
             if err.code == 404:
                 return {}
