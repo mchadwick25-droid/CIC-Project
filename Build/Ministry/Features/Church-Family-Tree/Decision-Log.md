@@ -9365,3 +9365,9 @@ Asked whether part one of the redone brief, at 829 words (about 5:30) against ab
 **Mark (2026-12-17, relayed by the coordinator).** With the outside review: "maybe we should keep it as one file that tells the story and stop trying to make it parts". Asked whether to mend this brief alone as one continuous file, as a trial, with a change order for the part rule and the site's player to follow only if he likes how it sounds (1), or to keep three parts (2), Mark answered: "1, one-file trial".
 
 The outside mend tells the brief as one story in time order, in one file, with no part files and no part titles. `Length.md`, `standard/telling.md` and the site's player are not changed. The 15 era 10 tradition cards and the era 7–9 traditions keep the present part rule until Mark rules on a change order.
+
+## 2026-12-18 — The Scattered Households: a fourth mend, judged by the tradition and its people (Mark)
+
+**Mark (2026-12-18, relayed by the coordinator).** Asked whether the one-file brief gets one more mend on the five spots most of the six listener seats stumbled on (the middle run of one writer per paragraph; the aside on who wrote the surviving texts inside Justin's trial; elders, overseers and helpers; "servers"; the ending through the copyists and Athanasius), or is released as it stands, Mark answered: "The focus should be the tradition and the people in it, do the leave with an understanding of traditions story and beliefs".
+
+The brief gets a fourth mend on those five spots. Its test is Mark's: the brief keeps to the tradition and the people in it, and a listener leaves understanding the tradition's story and its beliefs. The mended sentences are checked against their sources, heard again, and the six seats hear the brief once more, each also answering Mark's test. The release waits for Mark.
