@@ -1,0 +1,28 @@
+{
+  "kind": "person",
+  "parts": null,
+  "rounds": [],
+  "outcome": "",
+  "usage": {
+    "research-A": 254775,
+    "research-B": 224402,
+    "research-C": 352641,
+    "research-D": 221113,
+    "research-E": 154601,
+    "research-F": 292699,
+    "research-assembler": 330141,
+    "research-check": 154948,
+    "research-fix": 267333
+  },
+  "reported": {
+    "research-A": 254775,
+    "research-B": 224402,
+    "research-C": 352641,
+    "research-D": 221113,
+    "research-E": 154601,
+    "research-F": 292699,
+    "research-assembler": 330141,
+    "research-check": 154948,
+    "research-fix": 267333
+  }
+}
