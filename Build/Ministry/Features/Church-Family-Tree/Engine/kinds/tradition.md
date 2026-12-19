@@ -22,13 +22,13 @@ The community (`Focus.md`). Its people speak and act in it as its voices.
 - **Over the life of the tradition:** what changed and what stayed, told as change, in order.
 - **What came of them:** what later witnesses carried on and used (`Focus.md`), told as what people did with it. How the record came down, its copies, finds and book lists, goes to the card (`Bar.md`, line 29).
 
-## Belief in the research
+## In the research
 
-Belief is gathered as its own sweep (`steps/research.md`), so the weights see it.
+Belief is gathered as its own sweep (`steps/research.md`), so the weights see it. Its one table of rows runs by what they lived through, named in the Theme column, each group in time order, its source in its column.
 
 ## The telling
 
-One story, told through the people, with the tensions their own testimony holds (`steps/discover.md`). The opening moment leads into the whole picture, told through people acting, never a sentence that lists what they held. The middle is built from what they lived through together, such as meeting and the meal, giving, leading, quarrels and trials. Each is told once, at its fullest witness, through people acting, and another witness joins it in a clause. Time runs through it, and a change is named where it happens. A document or a writer is never the unit: never a run of documents or witnesses (`Bar.md`, line 26).
+One story, told through the people, with the tensions their own testimony holds (`steps/discover.md`). The opening moment leads into the whole picture, told through people acting, never a sentence that lists what they held. The middle is built from what they lived through together, such as meeting and the meal, giving, leading, quarrels and trials. Each is told once, from its main witness, through people acting; at most two others join it, each in a clause, never a paragraph of its own, and the rest go to the card. Time runs through it, and a change is named where it happens. A document or a writer is never the unit: never a run of documents or witnesses (`Bar.md`, line 26).
 
 ## Length
 

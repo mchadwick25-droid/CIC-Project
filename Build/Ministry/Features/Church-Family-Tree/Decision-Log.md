@@ -9572,3 +9572,23 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **What the two tests show.** The plan used the new marks, but it marked nearly every row in most groups as a fullest witness, so the marks did not change the order the writer met the rows in. The line keeping a single witness's claim in their voice did not stop the claims check finding twelve such sentences. Across six blind first drafts none met the standard. Every run matched the center (six of six seats each time), and reading met it in most parts. Every tradition's middle ran writer by writer (runs 1, 4 and 5), every story told its events twice (runs 2 and 6), and every run had a source's view in the narrator's voice and cost 2.8M to 5.5M tokens against 2M to 2.5M.
 
 **Kept:** every ruling, the bar, the checks and the standard. No engine change is made for this run; what comes next goes to Mark.
+
+## 2026-12-19 — Brief engine change order M40: a tradition's material by what they lived through, and a story told in order from its opening (Mark)
+
+**What came to Mark.** After six blind first drafts missed the standard (runs 1 to 6, `Trial.md`), the engine thread set out change order M40 on the page "Change order M40: material by what they lived through, and a story's first minute". Part 1 changes how a tradition's material reaches the writer. Part 2 offered two ways to settle a pull between two of his rulings: "what is important has to be mentioned in the first minute" (C33) and "tell it once, in order" (C31).
+
+**Decided.** Mark, 2026-12-19, both relayed by the project coordinator: "Write up M40", then, asked "Do you approve M40, with 'mention, not tell' for stories?": "Drop my important in first minute, to tell it in order". Read as: M40 approved, with Part 2 replaced by his answer. C33 is lifted; C31 stands. `Engine/Rulings.md` M40; the C33 row leaves it.
+
+**Part 1, a tradition's material.**
+- `Engine/kinds/tradition.md`, In the research: its one table of rows runs by what they lived through, named in the Theme column, each group in time order, its source in its column. The Telling: each experience is told once, from its main witness; at most two others join it, each in a clause, never a paragraph of its own, and the rest go to the card. "At most two" is a new limit, named on the page Mark approved.
+- `Engine/templates/Research.md`, Rows: a tradition orders its one table that way. It stays one table, so `checks/check_record.py` and `checks/tally.py` still read every row.
+- `Engine/templates/Plan.md`, Rows: each group gives its main witness, then at most two others joining in a clause; its other rows go to the card or to their home. This replaces the marks added after run 4, which run 5's plan put on nearly every row.
+
+**Part 2, a story's opening.**
+- `Engine/standard/telling.md`, The story: the line asking for the plan's center within the first minute (C33's home, and the "up to its turn" wording added after run 2) gives way to: tell it on from the opening; who and where in the opening, when soon after, never so late that the listener is lost. Tell it once, in order (C31) stands.
+- `Engine/Bar.md`: bar 10 keeps the test's lines and the retelling that matches the center. Bar 11 is now the whole picture: in a tradition, a first minute that gives an episode and not the whole picture (C39, which still holds). The center is no longer looked for in the first minute.
+- `Engine/checks/tally.py` and `Engine/steps/seats.md`: a seat's "episode" now counts as bar 11. `Engine/checks/test_checks.py` follows.
+
+**Kept:** every other ruling (146 rows hold their line), the bar's other lines, every page's word limit, the standard and the three rounds. A tradition still opens with the whole picture (C39). The judged set reaches the same verdicts (seats-opus 1 of 8, seats-sonnet 3 of 12); both standards replay as locked; 79 checks pass.
+
+**What follows:** the two fresh blind first drafts the page set out, one tradition and one story, scored against the standard.

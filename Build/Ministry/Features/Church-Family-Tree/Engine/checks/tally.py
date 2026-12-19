@@ -107,7 +107,7 @@ def seat_faults(reports: dict[str, Path], needs_match: bool = True) -> tuple[lis
                 cited.add(bar)
         points = [26] if head.get("whose") == "writers" else []
         points += [24] if head.get("witness") == "broken" else []
-        points += [10] if head.get("part_one") == "episode" else []
+        points += [11] if head.get("part_one") == "episode" else []
         for bar in points:
             shared.setdefault(bar, set()).add(seat)
     for bar, seats in sorted(shared.items()):

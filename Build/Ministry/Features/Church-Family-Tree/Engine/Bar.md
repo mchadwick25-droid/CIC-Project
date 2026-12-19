@@ -16,8 +16,8 @@ The one list of findings. A rule not on the list is not a finding. Only Mark cha
 
 ## Craft
 
-10. **The test.** A line of the test the listener cannot fill after one hearing; a retelling that does not match the plan's center; or, in a tradition, a first minute that gives an episode and not the whole picture.
-11. **Center.** The center not told plainly within the first minute.
+10. **The test.** A line of the test the listener cannot fill after one hearing; or a retelling that does not match the plan's center.
+11. **The whole picture.** In a tradition, a first minute that gives an episode and not the whole picture.
 12. **Opening.** An opening that is not one moment, image or line from the record, that holds the name back as a reveal, that does not pull the listener in, or that gives who, where or when later than `standard/telling.md` sets them.
 13. **Once, in order.** An event told twice; a person introduced twice; a jump back in time `standard/telling.md` does not allow; or the ending told and then back.
 14. **A story.** A summary of facts, offices or books in place of people acting; a report about the record; or quotations linked by commentary.

@@ -242,7 +242,7 @@ def test_a_part_one_that_three_seats_hear_as_an_episode_guides_the_mend(tmp_path
     episode = CLEAN_SEAT.replace("whose: people", "whose: people\npart_one: episode")
     tally, folder = brief_folder(tmp_path, {"teacher": episode, "seeker": episode, "pastor": episode})
     word, lines = tally.judge(folder, "brief")
-    assert word == "MEND" and lines[0].startswith("guides the mend: bar 10 is heard by 3 seats")
+    assert word == "MEND" and lines[0].startswith("guides the mend: bar 11 is heard by 3 seats")
 
 
 def test_the_lessons_list_holds_a_bar_line_cited_in_two_briefs(tmp_path, capsys):

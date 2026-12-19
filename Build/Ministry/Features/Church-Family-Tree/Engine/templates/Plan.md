@@ -18,7 +18,7 @@ Past about 1,200 words a plan is flagged. It names rows by number and does not r
 
 **Told short** (about 110 words, a story 145, a tradition about 110 for each 525 words of its length; the people as the subject):
 
-**Rows** (numbers only; for a tradition, grouped by what they lived through, each group's rows together in time order, only the rows it tells; in each group, its fullest witness marked, and every other row marked as joining it in a clause):
+**Rows** (numbers only; for a tradition, grouped by what they lived through, in time order: each group's main witness, then at most two others that join it in a clause; the group's other rows go under To the card or Where each find goes):
 
 ## Part 2 (not for a story or a tradition)
 
