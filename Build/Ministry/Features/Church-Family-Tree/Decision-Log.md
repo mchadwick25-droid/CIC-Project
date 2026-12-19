@@ -9647,3 +9647,15 @@ All six seats heard a story told once and in order, where under the old first mi
 **Decided.** Mark, 2026-12-19, relayed by the project coordinator, asked "Should the standard judge a tradition after its one mend, with that test on run 9?": "Yes, test the mend". `Trial.md`, The standard: a tradition is judged after its one mend, its structural findings mended in it. A story or person is still judged on its first draft. No engine page changes: under M39 every finding already goes to the one mend.
 
 **The test.** Run 9's own thread makes the one mend (`Engine/steps/write.md`, Mend) from its full check, then the recheck (`Engine/steps/recheck.md`), then six fresh seats hear the mended brief once. The seats' second hearing is for this test only; the engine does not call for it. No new draft and no paid calls.
+
+## 2026-12-19 — Run 9 after its one mend scored: the mend did not reshape the middle
+
+**Ruling:** Mark, 2026-12-19, "Yes, test the mend": a tradition is judged after its one mend; tested on run 9.
+
+**What was done.** Run 9's own thread made the one mend from every finding, its nine structural findings included, then a fresh recheck, then six fresh seats heard the mended brief once. The first draft is kept as `first-draft.brief.txt` in the run's folder.
+
+**Result.** The mended brief is 3,694 words (the first draft was 3,836, the plan about 2,700); grade 8.2, ease 72.3. The recheck left 3 stops of 133 sentences. All six seats retold the center and heard it once and in order, where two had not before. Four heard a list and five the writers' story, where four and four had before. It did not meet the standard (rigor, the seats and the cost); reading met it. With the mend, the recheck and the second hearing it cost 5.46M tokens.
+
+**What it shows.** The mend settled sentences (credit, belief told as theirs, a gloss, a line in their voice) and the order of time, but it kept the middle one writer or document to a paragraph: Hermas, Aristides, Justin with Trypho, the Teaching, Diognetus, Hegesippus, Athenagoras, Tertullian. The pieces the story edit sent to their own briefs were shortened little. One mend did not do what the six-round brief's six rounds, two of them after an outside review, did.
+
+**Kept:** every ruling, the bar, the checks and the standard. No engine change is made; what comes next goes to Mark.
