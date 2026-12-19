@@ -1,6 +1,6 @@
 # Step: the AI-skeptic reading
 
-**Run by** a fresh Opus hand that can only read and write files, once, when the recheck prints PASS or OPEN, or Mark has settled its lines. **Reads** this page, `Bar.md` lines 12 and 17, `standard/craft.md` (Nothing machine-made), and the brief's part files with their titles. It opens nothing else. **Makes** `AI-Skeptic.md`.
+**Run by** a fresh Opus hand that can only read and write files, once, when the recheck prints PASS or OPEN, or Mark has settled its lines. **Reads** this page, `Bar.md` lines 12 and 17 and How findings are given, `standard/craft.md` (Nothing machine-made), and the brief's part files with their titles. It opens nothing else. **Makes** `AI-Skeptic.md`.
 
 The scripts find patterns. This reader hears what a pattern cannot: an abstract line with nothing in it, a rhythm too even, a line that sounds machine-made.
 
@@ -23,4 +23,4 @@ Then one row for each sentence, under `| Part.Paragraph | The sentence, quoted e
 
 ## What follows
 
-`AI-Skeptic.md` goes to the author with the outside review (`steps/outside-review.md`, The mend). Each row is a point. It is a finding only where it breaks bar 12 or 17 as `standard/craft.md` defines them; a list the sentence's rows give is none.
+`AI-Skeptic.md` goes to the author with the outside review (`steps/outside-review.md`, The mend). Each row is a point. It is a finding only where it breaks bar 12, where a tell misleads or loses the listener, or where the brief heard whole sounds machine-made (bar 17). A list the sentence's rows give is none.

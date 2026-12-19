@@ -31,7 +31,7 @@ Every person brief makes clear what they taught: their major teachings, what in 
 The plan names one. The record decides the order, not the shape.
 
 - **Martyr:** a life that comes to a stand, and what the stand cost. Trap: the death swallows the life.
-- **Teacher or thinker:** the question they tried to answer, what they taught, who learned it. Trap: a list of books. Show one idea through a moment or their own words.
+- **Teacher or thinker:** the question they tried to answer, what they taught, who learned it. Trap: a list of books.
 - **Monk or ascetic:** the turn away, the life chosen instead, the others drawn after. Trap: a pile of wonder stories.
 - **Founder or leader:** what they built, how it ran, whom it served. Trap: titles and offices in place of acts.
 - **Missionary or translator:** the journey, the people met, the bridge built. Trap: only the sender's side.
@@ -42,7 +42,7 @@ Open on a moment, image or line from their own record. Their own voice leads. En
 
 ## Length
 
-One part, or two. Where part one cannot hold the life and the teaching both, there are two: part one is the life with the teaching named, and part two is the teaching. Each runs as long as the record holds inside the scope; past about 525 words, a part shows it earns its place (`Length.md`).
+One part, or two. Where part one cannot hold the life and the teaching both, there are two: part one is the life with the teaching named, and part two is the teaching, each idea shown through a moment or their own words. Each runs as long as the record holds; past about 525 words, a part shows it earns its place (`Length.md`).
 
 ## Traps
 

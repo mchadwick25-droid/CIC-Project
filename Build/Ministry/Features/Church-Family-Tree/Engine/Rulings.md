@@ -36,13 +36,12 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | C30 | 2026-12-05 | "modern english is what is written that the review must allow for that and test the meaning, not literal word for word" | Bar.md | that a listener would understand differently from its original |
 | C31 | 2026-11-18 | "1" (one line through the life) | standard/telling.md | Tell it once, in order |
 | C32 | 2026-11-18 | "yes, write the proposed change"; "1" (hook, essence, ending) | standard/telling.md | End on the subject itself |
-| C33 | 2026-11-18 | "what is important has to be mentioned in the first minute" | standard/telling.md | Both come within the first minute |
 | C34 | 2026-11-19 | "make changes without loosing quality…" (the name in the hook, no reveal) | standard/telling.md | never as a held-back reveal |
-| C35 | 2026-11-17 | "yes, go with those and test the check" | standard/telling.md | Let time, place and tradition come in a clause at a time |
+| C35 | 2026-11-17; 2026-12-18 | "yes, go with those and test the check"; M37, 2026-12-18: "Yes, go ahead" (a guide, not a count) | standard/telling.md | Let time, place and tradition come in a clause at a time, where that reads naturally |
 | C36 | 2026-11-15 | "i think we should mention the tradition they are a part of if they are" | standard/telling.md | place and tradition |
 | C37 | 2026-11-16 | "it more about them being wordy than the time, they feel like they wander and say things not important to the story" | Bar.md | a brief they would not stay with to the end |
 | C38 | 2026-11-18; 2026-11-30 | "Craft above time"; "yes the kit should pressure not cap" | Length.md | Nothing is ever cut for length |
-| C39 | 2026-12-05 | "a" (part one is the whole picture) | standard/telling.md | part one is the whole picture |
+| C39 | 2026-12-05; 2026-12-18 | "a" (part one is the whole picture); M37, 2026-12-18: "Yes, go ahead" (a tradition told whole: its first minute) | standard/telling.md | Its first minute gives the whole picture |
 | C40 | 2026-11-18 | "i like them but there are a lot of old church words, they need an explantion" | standard/accessibility.md | are not glossed |
 | C41 | 2026-12-04 | Item 1 (signed "yes") | standard/telling.md | Sentences average 12 to 20 words |
 | C42 | 2026-12-04 | Item 2 | standard/telling.md | One idea to a paragraph |
@@ -63,7 +62,7 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | C57 | 2026-12-04 | "1, as voices of the community" | Focus.md | people appear as voices of the community |
 | C58 | 2026-12-04 | S2, S3, S4 ("Converged, auto mode") | Length.md | A part runs up to about 3:30 |
 | C59 | 2026-12-04 | "we move people to stories and people briefs if we need to, but still tell the story" | Length.md | it gets another part |
-| C60 | 2026-12-05 | "a" (a plan must fit its parts); "A" (the plan is small) | steps/plan.md | in 1,200 words at most |
+| C60 | 2026-12-05; 2026-12-18 | "a" (a plan must fit its parts); "A" (the plan is small); M37, 2026-12-18: "Yes, go ahead" (a flag, not a block) | steps/plan.md | about 1,200 words is a flag |
 | C61 | 2026-12-05 | "no, i don't want a minimun either, lets go with when it brings clairity or rigor"; "we do not talk system inside the brief" | Length.md | The brief never speaks of the site |
 | C62 | 2026-12-05 | The lean order ("converged, auto mode") | steps/coordinator.md | After each hand reports, record its tokens |
 | C63 | 2026-12-05 | "a" (the seats' rows are notes) | steps/seats.md | The rows are notes for the author and do not block |
@@ -92,16 +91,15 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | C87 | 2026-11-15 | "lets not loose the craft, rigor and access to what we talked about, it need all" | Foundation.md | None is traded for another |
 | C88 | 2026-11-25 | "why do we say trust before craft, they are both equal one without the other fails" | Foundation.md | Rigor and craft are two gates of equal force |
 | C89 | 2026-11-16 | "non accademic feel not rigor" | standard/craft.md | never a report about the record |
-| C90 | 2026-11-16 | "add the century and a stronger opening and ending" | standard/telling.md | Give who and where by the third sentence |
+| C90 | 2026-11-16; 2026-12-18 | "add the century and a stronger opening and ending"; M37, 2026-12-18: "Yes, go ahead" (in the opening, at no set sentence) | standard/telling.md | Give who and where in the opening |
 | C91 | 2026-11-11 | "i want the brief to be both perosonal (their story) and theological" | Focus.md | What they gave their life to, what they taught or wrote |
 | C92 | 2026-11-16 | "Two kinds, kept apart (Recommended)" | steps/card-check.md | Set each quote's `secondReading` |
 | C93 | 2026-11-17 | "yes, make that change" | steps/card.md | A claim with no support found stays, listed as not found |
 | C94 | 2026-11-25 | "a, and yes to the scans and guess as F" | standard/rigor.md | A date that rests only on one editor's guess |
 | M1 | 2026-12-06 | "1" (to "Name what the record names"); "we do need to not speak in vagueness"; "it says a bishop and ... but no names" | standard/craft.md | Where the record names a person, the brief names them, with their role the first time |
 | M2 | 2026-12-06 | "2" (what came of them is weighed by what later witnesses carried on and used) | Focus.md | What came of them is weighed by what later witnesses carried on and used, heaviest first |
-| M7 | 2026-12-06 | "yes, add the checks and per-part glossing to the PR" (each part can be played alone) | standard/accessibility.md | a word is explained the first time it comes in each part |
+| M7 | 2026-12-06; 2026-12-18 | "yes, add the checks and per-part glossing to the PR" (each part can be played alone); M37, 2026-12-18: "Yes, go ahead" (a brief told whole, once) | standard/accessibility.md | a word is explained the first time it comes in each part |
 | M8 | 2026-12-06 | "yes, add the checks and per-part glossing to the PR" (what came of them is gathered and checked) | templates/Research.md | What later witnesses carried on and used, heaviest first |
-| M9 | 2026-12-07 | "as i review the process i dont think my input is needed for the first stop, we should be able to auto the recomondation and move on without my clicking the button." | steps/plan.md | the author writes from it, with the seats' lines as notes |
 | M10 | 2026-12-07 | "the parts are for traditions, maybe a person if the biography supports two pards, stories are one story maybe a little longer to tell well"; "a" (up to about 700 words) | Length.md | A story is never split: it may run to about 700 words |
 | M11 | 2026-12-07 | "before we do anything we need to lock in and protect the tradition engine. it is working great and i do not want to jepordize that."; "a" (lock it, with a guard) | Lock.md | A change to any of them passes only with a change order Mark names |
 | M12 | 2026-12-07 | "yes move them out and ultimatly they should be in the traditions library of briefs"; "b then a inside the tradition, so the tradition folder has the 3 or more parts of the brief and the card, and sub folders for each"; "i think counsils, eras and rivers are their own file as they are not a part of a tradition, we also will need a gap stories folder" | steps/thread.md | Its people and stories sit inside it |
@@ -126,8 +124,15 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | M31 | 2026-12-10 | "how is this a Christian story if the heart is he moved the workshops"; "It must be about Christians in it, not just a mention, yes" | kinds/home.md | A story is about the Christians in it |
 | M32 | 2026-12-11 | "Can opus reach this level with the example, or will fable be that much better"; "Yes" (a blind test on the Scillitan martyrs); "A reads smoother" (A was Fable); "Yes" (Fable writes the rest of the stories, with Opus doing the fixes) | steps/write.md | for a story, a fresh Fable hand |
 | M33 | 2026-12-14 | "All six recommended" (item 5: a plan's choice of scenes binds the checks); "Approve both" (the wording, and `Bar.md` at 1,140) | Bar.md | gives it as a stop, for Mark to rule |
-| M34 | 2026-12-14 | "All six recommended" (item 6: a blocking check for runs of one-act sentences; a grade under 8.0 stays an alarm); "Approve both" (the wording, and the claims check at 460) | steps/claims-check.md | A chain blocks (bar 23) |
+| M34 | 2026-12-14; 2026-12-18 | "All six recommended" (item 6: a blocking check for runs of one-act sentences; a grade under 8.0 stays an alarm); "Approve both" (the wording, and the claims check at 460); M37, 2026-12-18: "Yes, go ahead" (a chain blocks only where it talks down) | steps/claims-check.md | A chain is a finding only where it talks down (bar 23) |
 | M35 | 2026-12-17 | "A" (one timeline); "A" (a short whole-picture part one, then the timeline); "Approve M35"; "Raise the limits"; "It should be able to complete a story and come back a little to start the next, story if the overlap"; "Yes" (the wording); "Yes" (the limits again) | standard/telling.md | Part two goes back to the start, once, and says so aloud |
+| M36 | 2026-12-18 | "a now we are duete we can do more" (a discovery step before the plan); "follow all your recomondtion" (a structural fault goes back to the plan; three levels of authority; attribution once; the tradition, era and river pages with belief as its own sweep; the rule freeze; the trial); "remove any unnessessary rules or agent limitations" | steps/discover.md | find the story the record holds |
+| M37 | 2026-12-18 | "so what do you recomend to get the stories generated with the rigor, craft, accessability for our aduience with the quality and cost we are working toward, can you keep refining until we get the standard we are striving for, not perfection but scholorly appreciation"; "Yes, go ahead" (the standard, and ten rulings lifted or loosened: a tradition told whole; the plan flag; no brief from a failed plan; the opening; the chain) | standard/telling.md | A tradition or a cross-church movement is told whole, in one file |
+| M38 | 2026-12-18 | "Yes, go to a draft" (when the two plan-test seats disagree, the plan goes on to a draft with their objections kept, unless a source fault or a broken shape makes it unworkable) | steps/plan.md | Where the seats disagree, the plan goes on to a draft |
+| M39 | 2026-12-18 | "Yes, split them" (a finding that stops a draft: invented events, unsupported quotes, wrong attribution, real date errors, or a claim stated as fact when the evidence doesn't support it; every other finding guides the mend) | Bar.md | guides the one mend, structural ones too |
+| M40 | 2026-12-19 | "Write up M40"; "Drop my important in first minute, to tell it in order" (C33 lifted; a tradition's material by what they lived through, each scene from one main witness) | standard/telling.md | Then tell it on from there |
+| M41 | 2026-12-19 | "I don’t mind an intro summary and then a more detailed progression, that is not repeating"; "Send it" | standard/telling.md | never repeating the summary or introducing again what it named |
+| M42 | 2026-12-19 | "So we have three levels, introduction, time flow of tradition and separate story and profile stories."; "Pass it on"; "Yes, M42 and test" | kinds/tradition.md | The middle is the time flow |
 | N1 | 2026-11-18 | "1 but the warning is 6 not 8 but not a cap" | standard/craft.md | a warning, not a cap |
 | N2 | 2026-11-15 | "Make the small improvements but we are checking the hundreds against the eight" (approved item 4) | standard/witness-aloud.md | give their leaning in a few words |
 | N3 | 2026-11-11 | "if a name is common we need to clarify from where"; "dont forget the newer ones like name full or place of common names like we did for socratise"; "socrates from constantinopel" | standard/craft.md | Socrates of Constantinople |

@@ -4486,3 +4486,10 @@ Open:
 - (e) The two new "continued as" edges (VIII.60 and VIII.55) are graded Inferential-Thin, on the evidence opened in this pass, although both churches are held alive today. Whether a grade rates the claim or the evidence opened is Mark's call.
 - (f) E-59 rests on a mirror of the Murphy report. The US reports of 2002, the Ryan report and the Ferns report are not opened. Its map year, 2009, rests on the mirror's file path, as its note says.
 - (g) The E-30 contested_claim record holds four sides, all from the one REMHI report.
+
+561. **Brief engine change order M36 is in; the trial and the shared evidence store wait (2026-12-18).** Mark ruled on the eight decisions of "Story engine at scale" (Decision-Log, "Brief engine change order M36", 2026-12-18).
+
+Open:
+- (a) The trial (`Engine/steps/trial.md`) has not started. Its first twelve subjects are not yet named, and it starts on Mark's word. Owner: Mark.
+- (b) One evidence store shared by the Church Family Tree and Church in Conversation is parked, as Mark ruled. Owner: Mark, when he takes it up.
+- (c) Discovery, the story editor and the plan seats' stay question are not in any judged sitting, so the trial is their first test.

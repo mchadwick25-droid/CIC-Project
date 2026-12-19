@@ -2,7 +2,7 @@
 
 **Run by** a fresh Opus hand that has seen no draft or report, beside the source check. **Reads** this page, `Bar.md`, `standard/rigor.md`, `standard/craft.md`, Nothing machine-made, the brief, `Center.txt`, the research file's Sources held, Dates and Do not say, and any list's rows.
 
-This check asks in whose voice each sentence is told, and whether it sounds machine-made. Open no source file. Work from the brief as a listener hears it. Take who each witness is from Sources held, never from memory. Where you doubt that table, say so in your reply, not as a finding.
+This check asks in whose voice each sentence is told. Open no source file. Work from the brief as a listener hears it. Take who each witness is from Sources held, never from memory. Where you doubt that table, say so in your reply, not as a finding.
 
 Do not rewrite: the author mends. Give findings as `Bar.md` says.
 
@@ -14,8 +14,8 @@ For each sentence in the narrator's own voice, ask:
 4. **Is it one place, time or witness told as many?** (bar 25).
 5. **Does it use a wording the Do not say list bars?** (bar 9).
 6. **Does a pointer fail the test in `Length.md`, Pointing, or does any sentence speak of the site?** (bar 29).
-7. **Is it a tell?** Rule on each tell `python checks/check_brief.py <folder>` lists, and find any other (bar 17). A later part's opening that breaks `standard/telling.md`, Parts, is bar 12. A list its rows (`Evidence.md`) give is none.
-8. **Is it part of a chain?** Three sentences or more that each tell the next act, with nothing an adult storyteller would give to join them, no cause, feeling, picture or turn, so it sounds like "then this happened, then this happened". Length does not decide it, and quoted answers in a hearing are no chain. A chain blocks (bar 23).
+7. **Is it a tell?** Rule on each tell `python checks/check_brief.py <folder>` lists, and find any other (bar 17; `Bar.md`, How findings are given). A list its rows (`Evidence.md`) give is none.
+8. **Is it part of a chain?** Three sentences or more that each tell the next act, with nothing an adult storyteller would give to join them, no cause, feeling, picture or turn, so it sounds like "then this happened, then this happened". Length does not decide it, and quoted answers in a hearing are no chain. A chain is a finding only where it talks down (bar 23); else, a note.
 
 Open the report with these lines, then one row for each finding: the sentence in full, its bar number, the witness or table row it rests on, and what a listener would wrongly take or hear.
 
