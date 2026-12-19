@@ -1,0 +1,35 @@
+{
+ "sort_id": "f0097f07a78b2.reader-3",
+ "entries": [
+  {
+   "entry_id": "reader-3:0",
+   "kind": "anachronism",
+   "source_words": "",
+   "reason": "Aphrahat XVII.2 says 'God, the Son of God' and Ephrem says 'the only-begotten'; the compact title 'God the Son' is later Trinitarian creedal phrasing put in the community's mouth."
+  },
+  {
+   "entry_id": "reader-3:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat XVII.2 contrasts his names with 'novel' names his Jewish opponents did not use, not with any philosopher's definition, so the philosophy contrast is an added connection."
+  },
+  {
+   "entry_id": "reader-3:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The practice of reading a single harmonized Gospel in worship rests on syr.source.diatessaron-arabic-harmony, which the pack lists as unresolved, and no openable passage supports or contradicts it."
+  },
+  {
+   "entry_id": "reader-3:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Ephrem's Nativity Hymn I sings the prophets' words fulfilled at Bethlehem, but no passage says the Law and Prophets were read beside the Gospel as 'one long promise'; the reading-together link is added."
+  },
+  {
+   "entry_id": "reader-3:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Ephrem's On Our Lord 1 gives the resurrection 'as a pledge to mortals', but no passage frames the community's knowledge of it as received preaching; that epistemic framing is added."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "sort_id": "f6c87bd31ab66.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "contradicted",
+   "source_words": "Numquid nuper editus parvulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri",
+   "reason": "Origen says a newborn who cannot yet have sinned still 'has sin' needing a sacrifice, so the flat denial that the community made any such claim runs against one of its own teachers."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The teachers do not run one way: Origen speaks of inborn stains of sin in all and Clement denies the infant is under the curse, so 'consistently' adds a uniformity the sources do not show."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement uses the physician image and Athanasius speaks of death's 'legal hold over us', and no source weighs one imagery above the other."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "contradicted",
+   "source_words": "Pro hoc et ecclesia ab Apostolis traditionem suscepit, etiam. parvulis baptismum dare. Scie- bant enim illi, quibus mysteriorum secreta commissa sunt divinorum, quod essent in omnibus genuinae sordes pec- cati",
+   "reason": "Origen calls infant baptism a tradition from the Apostles and states its reason outright, so describing a custom whose reason was only discussed and never defined runs against him."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "contradicted",
+   "source_words": "Pro hoc et ecclesia ab Apostolis traditionem suscepit, etiam. parvulis baptismum dare.",
+   "reason": "Origen ties the practice directly to a stated reason ('Pro hoc') that he says the Apostles knew, so 'the settled doctrine of why was not' says otherwise."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Origen does mark some speculation as inquiry, but 'always' adds a frequency no openable passage establishes."
+  }
+ ]
+}

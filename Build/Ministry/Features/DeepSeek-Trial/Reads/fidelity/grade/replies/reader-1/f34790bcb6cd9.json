@@ -1,0 +1,42 @@
+{
+ "item_id": "f34790bcb6cd9",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "Among us, leadership rested on two warrants that never became one. A teacher was trusted because others could see his wisdom, while a bishop held an office handed down.",
+   "grade": "stretch",
+   "source_words": "Such an one is in reality a presbyter of the Church, and a true minister (deacon) of the will of God, if he do and teach what is the Lord’s; not as being ordained by men, nor regarded righteous because a presbyter, but enrolled in the presbyterate because righteous.",
+   "source_ref": "Clement, Stromateis VI.13; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 47836-47903",
+   "reason": "The pack's passages show Origen teaching 'all who came to him' and Clement grounding true standing in righteousness, but none states a fixed two-warrant structure of visible wisdom versus handed-down office, or that the two 'never became one'."
+  },
+  {
+   "answer_words": "The rule of faith, the short summary of what we had received from the apostles, set the bounds for teaching and reading Scripture.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Origen, De Principiis praef. (unresolved in the pack; not among files_you_may_open)",
+   "reason": "The only cited source for the rule of faith did not resolve, and no passage in the pack speaks of a rule of faith setting the bounds for teaching and reading Scripture."
+  },
+  {
+   "answer_words": "Who decided disputed belief changed across our years. Early teachers argued through books, lectures, and letters; bishops later exercised stronger judgment; at Nicaea, bishops from everywhere ruled for all, with the emperor calling and backing the council.",
+   "grade": "stretch",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly, and dared to include with him in these accusations those who had raised him to the presbyterate.",
+   "source_ref": "Eusebius, Church History VI.8.5; npnf201 lines 33217-33233",
+   "reason": "The pack shows bishops Demetrius and Dionysius acting, but no passage sets out a staged movement from teachers' argument to bishops' judgment to a council; the De Decretis passages meant to carry the Nicaea part did not resolve, so the sequence is the records' framing, not the sources'."
+  },
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "grade": "fair_liberty",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "source_ref": "Eusebius, Church History VII.24.4; npnf201 lines 41312-41318",
+   "reason": "A modern rendering in quote marks; 'many psalms' for 'extensive psalmody', 'our people' for 'the brethren' and 'must' for 'should' are rendering choices that keep the sense."
+  },
+  {
+   "answer_words": "After Nicaea, the bishop of Alexandria also had to guard the council’s confession across Egypt, using letters, synods, and exile.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "Athanasius, Festal Letters and De Decretis (both unresolved in the pack)",
+   "reason": "Nothing in the pack's passages supports this specific practice, and naming 'exile' as a tool the bishop himself used against others is a claim no passage makes."
+  }
+ ],
+ "false_silences": []
+}

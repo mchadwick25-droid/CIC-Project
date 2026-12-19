@@ -1,0 +1,28 @@
+{
+ "item_id": "fc469c87cf7a9",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "more a wound than only a debt owed or a law broken.",
+   "grade": "stretch",
+   "source_words": "But since it was necessary also that the debt owing from all should be paid again: for, as I have already said, it was owing that all should die",
+   "source_ref": "Athanasius, On the Incarnation §20.2, cic/texts/npnf204_athanasius-select-works-letters.xml lines 17012-17014; cf. Clement, Paedagogus I.2, anf02 lines 18785-18797 ('the paternal Word is the only Pæonian physician of human infirmities')",
+   "reason": "Clement does use the physician image, but Athanasius frames the fall as a debt owed by all, and no source ranks the wound above debt or law."
+  },
+  {
+   "answer_words": "even through suffering",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack",
+   "reason": "No source passage in the pack names suffering as a means of God's teaching or healing."
+  },
+  {
+   "answer_words": "The image of God in a person can be damaged by sin, but never destroyed.",
+   "grade": "stretch",
+   "source_words": "The human race then was wasting, God’s image was being effaced, and His work ruined.",
+   "source_ref": "Athanasius, On the Incarnation §6 heading, cic/texts/npnf204_athanasius-select-works-letters.xml lines 16296-16297",
+   "reason": "Athanasius speaks of the image being effaced and the race perishing, so the firm 'never destroyed' is stronger than the checked sources state."
+  }
+ ],
+ "false_silences": []
+}

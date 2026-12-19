@@ -1,0 +1,35 @@
+{
+ "item_id": "f7af404c941b5",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "What we have from our own years is not hiding in catacombs but living in households and gathering in them.",
+   "grade": "stretch",
+   "source_words": "but he removed from house to house and was driven in every direction because of the multitude who attended upon the divine instruction which he gave.",
+   "source_ref": "Eusebius, Church History VI.3.6; npnf201 lines 32778-32782",
+   "reason": "The passages show Origen teaching from house to house under threat, but no passage shows the community's gatherings regularly held in households."
+  },
+  {
+   "answer_words": "teachers' fathers were beheaded",
+   "grade": "stretch",
+   "source_words": "But when his father ended his life in martyrdom, he was left with his mother and six younger brothers when he was not quite seventeen years old.",
+   "source_ref": "Eusebius, Church History VI.2.12; npnf201 lines 32607-32609",
+   "reason": "The sources give one case, Origen's father Leonides; the plural turns a single instance into a pattern."
+  },
+  {
+   "answer_words": "The community's whole-community channel - baptism, the bread and cup, the Paschal calendar - required people to gather",
+   "grade": "stretch",
+   "source_words": "First, they drove us out; and when alone, and persecuted, and put to death by all, even then we kept the feast. And every place of affliction was to us a place of festival: field, desert, ship, inn, prison",
+   "source_ref": "Dionysius in Eusebius, Church History VII.22.4; npnf201 lines 41021-41147 and 41084-41090",
+   "reason": "'Whole-community channel' is a modern analytic label, not the community's own word, and Dionysius shows the feast kept even 'alone' and scattered, which is not the same as a rule that worship required gathering."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "Whether anything like it touched Alexandria or Egypt, our record does not say.",
+   "source_words": "Thus day by day the persecution burned against him, so that the whole city could no longer contain him; but he removed from house to house and was driven in every direction because of the multitude who attended upon the divine instruction which he gave.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32778-32782 (Eusebius VI.3.6); also lines 32670-32674 (VI.3.1: 'all were driven away by the threat of persecution')",
+   "reason": "The record does say how believers in Alexandria behaved under persecution: they fled, moved from house to house and kept the feast wherever they were, which answers whether anything like hiding touched Alexandria."
+  }
+ ]
+}

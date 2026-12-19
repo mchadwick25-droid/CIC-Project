@@ -1,0 +1,28 @@
+{
+ "item_id": "f0b79488073fb",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "No.",
+   "grade": "stretch",
+   "source_words": "Numquid nuper editus parvulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri",
+   "source_ref": "Origen, Comm. in Rom. V.9 (Rufinus), cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt lines 24215-24217",
+   "reason": "Clement (Strom. III.16) denies the newborn is under Adam's curse, but Origen says the newborn who cannot yet sin still 'has sin', so a flat community-wide 'No' overstates a divided witness."
+  },
+  {
+   "answer_words": "but the picture that ruled us was the doctor’s, not the courtroom’s.",
+   "grade": "stretch",
+   "source_words": "For death, as I said above, gained from that time forth a legal hold over us, and it was impossible to evade the law",
+   "source_ref": "Athanasius, On the Incarnation §6.2, cic/texts/npnf204_athanasius-select-works-letters.xml lines 16308-16311; cf. §4.4 'received the condemnation of death' (lines 16222-16223), §20.2 'the debt owing from all' (lines 17012-17014)",
+   "reason": "Clement uses the physician image, but Athanasius frames the fall in legal terms of condemnation, law and debt, and no source says the medical picture ruled over the legal one."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We did not speak of guilt at birth.",
+   "source_words": "Numquid nuper editus parvulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri; ἃ quo mundus negatur quis esse, et!!) si unius diei fuerit vita ejus.",
+   "source_ref": "cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt lines 24215-24218 (Origen, Comm. in Rom. V.9)",
+   "reason": "Origen does speak of sin present in the newborn, from which no one is clean even if one day old, and ties infant baptism to 'genuinae sordes peccati' in all (lines 24222-24226)."
+  }
+ ]
+}

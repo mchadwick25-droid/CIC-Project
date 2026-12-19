@@ -1,0 +1,29 @@
+{
+ "sort_id": "fe5b7f8bda4c6.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "contradicted",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "reason": "Aphrahat says plainly 'those who had not sinned', and the added 'the way Adam did' implies they sinned in another way, which his sentence does not say."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "contradicted",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "reason": "Aphrahat says a sentence of death was passed on Adam's progeny, so 'not a verdict already written against a newborn' runs against his wording."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The source speaks of 'the sentence of judgment' by which death rules over all, so a blanket denial of condemnation goes past it and leans against it."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The cross saying and 'medicine' as the community's exact word rest on the record's Hallock Demonstration VII source, which the pack lists as unresolved, and no openable passage shows them."
+  }
+ ]
+}

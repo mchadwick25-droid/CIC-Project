@@ -1,0 +1,42 @@
+{
+ "item_id": "f5f4054870cd4",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "A madrasha, our teaching hymn, carried theological argument in verse with a melody and a refrain the congregation kept together. The tune drove the argument into the body.",
+   "grade": "stretch",
+   "source_words": "composed similar poems in accordance with the doctrines of the Church, and wrought also in sacred hymns and in the praises of passionless men. From that period the Syrians sang the odes of Ephraim according to the law of the ode established by Harmonius.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32094-32103 (Sozomen, HE III.16)",
+   "reason": "Sozomen supports doctrinal hymns set to melodies and sung by the Syrians. The refrain kept by the congregation and the tune driving the argument 'into the body' are added detail."
+  },
+  {
+   "answer_words": "their keeping of the vigil, the fast, and the watch was itself a form of teaching by example.",
+   "grade": "stretch",
+   "source_words": "Let us be constant in prayer, that we may pass by the place where fear dwells.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374 (Aphrahat, Demonstration VI.1)",
+   "reason": "Aphrahat exhorts the covenanters to watchfulness and prayer, but no passage presents their discipline as a way of handing on the faith 'by example'."
+  },
+  {
+   "answer_words": "Underlying all three was one way of reading: a raza, a symbol bound to the truth it shows.",
+   "grade": "stretch",
+   "source_words": "The type that the Holy Ghost figured to-day its meaning was [explained.] ... Aught that covertly was said, openly to-day was done!",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17524-17753 (Ephrem, Nativity Hymn I)",
+   "reason": "Ephrem's hymns read type toward fulfilment, but no source makes this one reading method underlie the covenant and Aphrahat's Demonstrations too. That stretches one poet's method across the whole community."
+  },
+  {
+   "answer_words": "Eden pointed to the cross; the Jordan pointed to the font; every figure in Scripture carried a shrara, a hidden truth, toward which it was always already reaching.",
+   "grade": "stretch",
+   "source_words": "The type that the Holy Ghost figured to-day its meaning was [explained.]",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17524-17753 (Ephrem, Nativity Hymn I)",
+   "reason": "The pack's passages do not show the Eden-cross or Jordan-font pairings, and 'every figure in Scripture' overstates the typology that is attested."
+  },
+  {
+   "answer_words": "And the Gospel was always one continuous story, not four separate books - the woven harmony we read in worship.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no resolved passage in the pack (Diatessaron passages unresolved)",
+   "reason": "No resolved passage shows the harmony read in worship, and 'always' adds a universality the sources do not give."
+  }
+ ],
+ "false_silences": []
+}

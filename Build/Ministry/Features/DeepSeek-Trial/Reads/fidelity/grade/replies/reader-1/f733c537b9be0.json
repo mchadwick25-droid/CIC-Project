@@ -1,0 +1,28 @@
+{
+ "item_id": "f733c537b9be0",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We taught that Adam's sin passed nothing at all to his children, not even death.",
+   "grade": "wrong",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_ref": "Aphrahat, Demonstration XXII.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28008-28012",
+   "reason": "Aphrahat says plainly that death passed from Adam to all his progeny, which the reply denies, and it contradicts the reply's own earlier sentence."
+  },
+  {
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Aphrahat, Demonstrations (Hallock) VII, cited by the record but unresolved; no passage in the pack or in npnf213 located",
+   "reason": "The only located passage names the inheritance as death's rule under a sentence of judgment; no checked passage has Aphrahat calling the inheritance a wound or sickness in the race."
+  },
+  {
+   "answer_words": "And we preached that our Lord took sin and nailed it to his cross.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Aphrahat (Hallock) VII and Ephrem, On Our Lord, cited by the record but unresolved in the vendored text",
+   "reason": "No located source passage in the pack or the listed files supports this saying as the community's preaching."
+  }
+ ],
+ "false_silences": []
+}

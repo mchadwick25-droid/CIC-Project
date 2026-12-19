@@ -1,0 +1,59 @@
+{
+ "sort_id": "f4ee59fe78f1f.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The located passages show bishops Demetrius and Dionysius acting, but not a three-phase sequence across two centuries; that pattern is laid over the sources."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "contradicted",
+   "source_words": "the catechetical school had been entrusted to him alone by Demetrius, who presided over the church",
+   "reason": "Eusebius (HE VI.3.8) says the bishop entrusted the school to Origen, which goes against the claim that teachers held authority 'not by office'."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The school's headship came by the bishop's charge, and nothing says authority belonged 'to whoever could show the way'."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius reports only that Demetrius 'accused him bitterly', and McGiffert's note says Origen left on his own mission and was then excluded by Alexandrian synods, so 'drove him out' overstates how he left."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius supports the three days of open argument, but Dionysius names the Scriptures as the test; the rule of faith is added."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius's Life of Constantine III.6 says the emperor 'convoked a general council', but no passage shows him enforcing Nicaea by force."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The post-Nicene bishop of Alexandria as enforcer of orthodoxy across Egypt is a development stated as fact that rests only on the Festal Letters and De Decretis, both listed as unresolved."
+  },
+  {
+   "entry_id": "reader-2:8",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The boundary between what the apostles delivered plainly and open ground rests on Origen's De Principiis preface, which the pack lists as unresolved, and nothing shows it holding through all three phases."
+  },
+  {
+   "entry_id": "reader-2:10",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No located passage describes how Nicaea's deciding was carried out or enforced, so 'faster, harder, and enforced' is the reply's own characterization."
+  }
+ ]
+}

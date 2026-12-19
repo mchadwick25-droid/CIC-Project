@@ -1,0 +1,29 @@
+{
+ "sort_id": "f319e2cde31a1.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Ephrem's Pearl hymns read by type and mystery, but that is one poet's method, and the reply makes it the whole community's way of reading (the project's own record says not every teacher read so)."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Typology is attested in Ephrem's Nativity hymn, but the specific Eden-cross and Jordan-font pairings appear in no openable passage; the sources behind them are unresolved or not vendored."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Eusebius says only that the Diatessaron 'is still in the hands of some'; that this community's Gospel was the one harmony rests on unresolved Diatessaron and Aphrahat sources."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Dem. VI supports vowed celibacy and rules that 'Woman then ought to dwell with woman, and man to dwell with man', but no passage says the vowed stayed among their kin in the ordinary congregation."
+  }
+ ]
+}

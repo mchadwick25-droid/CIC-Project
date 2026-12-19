@@ -1,0 +1,53 @@
+{
+ "sort_id": "f090ce850be3a.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The 'intermittently' pattern comes from McGiffert's note on Severus's reign, and no open passage carries it across 'three centuries before Constantine'."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "contradicted",
+   "source_words": "there was no one at Alexandria to give instruction in the faith, as all were driven away by the threat of persecution",
+   "reason": "Eusebius says the teachers were driven away, not arrested; the arrest he reports is of Leonides."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "contradicted",
+   "source_words": "he was left with his mother and six younger brothers when he was not quite seventeen years old.",
+   "reason": "Eusebius makes Origen not quite seventeen, so 'seventeen' misstates the age."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Dionysius says 'the most of our brethren' visited the sick; 'our people' drops the 'most', and the streets appear only where the heathen cast out their sick."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Origen teaching 'from house to house' under pressure does not support the claim that homes were where 'most formation happened'."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Dionysius writes 'first they drove us away', meaning the believers themselves; 'our buildings' adds church property the letter does not mention."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The passages show 'the multitude' coming to Origen, not students 'from across the world', and the formal school itself is contested."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Celsus attacked 'the Christians' and Origen answered him; no passage shows pagan critics arguing against Clement or Origen, so the reply reverses who answered whom."
+  }
+ ]
+}

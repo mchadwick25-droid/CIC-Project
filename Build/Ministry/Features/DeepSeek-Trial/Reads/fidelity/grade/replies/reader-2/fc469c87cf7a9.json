@@ -1,0 +1,35 @@
+{
+ "item_id": "fc469c87cf7a9",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "What we held was that sin is the soul turned away from God and pointed toward lesser goods, more a wound than only a debt owed or a law broken.",
+   "grade": "stretch",
+   "source_words": "persuasive discourse applies itself to heal the passions",
+   "source_ref": "Clement, Paedagogus I.1, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18661-18731",
+   "reason": "Clement speaks of the Word healing the passions, but no passage gives the definition of sin as turning toward lesser goods, or the contrast between a wound and a debt."
+  },
+  {
+   "answer_words": "God’s way with us is patient teaching and slow healing, even through suffering.",
+   "grade": "stretch",
+   "source_words": "being at once curative and preceptive, following in His own steps, He makes what had been prescribed the subject of persuasion, promising the cure of the passions within us.",
+   "source_ref": "Clement, Paedagogus I.1, anf02 lines 18661-18731",
+   "reason": "Teaching and healing are supported; suffering as God's means is not in the located passages (the Philocalia locus is unresolved)."
+  },
+  {
+   "answer_words": "In Christ, the doctor entered the sickness",
+   "grade": "stretch",
+   "source_words": "being at once curative and preceptive",
+   "source_ref": "Clement, Paedagogus I.1, anf02 lines 18661-18731",
+   "reason": "The sources call the Word curative, but no located passage uses the image of the doctor entering the sickness."
+  },
+  {
+   "answer_words": "The image of God in a person can be damaged by sin, but never destroyed.",
+   "grade": "stretch",
+   "source_words": "He is the Gnostic, who is after the image and likeness of God, who imitates God as far as possible",
+   "source_ref": "Clement, Stromateis II.19, anf02 lines 33981-34099",
+   "reason": "No located passage says the image is damaged by sin but never destroyed."
+  }
+ ],
+ "false_silences": []
+}

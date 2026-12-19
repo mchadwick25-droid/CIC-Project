@@ -1,0 +1,35 @@
+{
+ "item_id": "f22618caea032",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "we understood the Holy Spirit as always at work in Scripture, in prayer, and in the soul’s own change",
+   "grade": "stretch",
+   "source_words": "by means of those Scriptures alone which were inspired by the Holy Spirit, i.e., the Gospels and Epistles, and the law and the prophets",
+   "source_ref": "Origen, De Principiis I.3.1; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23515-23867",
+   "reason": "The passages tie the Spirit to Scripture's inspiration, but nothing in the pack shows the Spirit as 'always' at work in prayer and in the soul's change; the 'always' and the prayer link are added."
+  },
+  {
+   "answer_words": "“Most of our people held nothing back in their overflowing love and kindness toward one another. They stayed close to each other, visited the sick without fear, and cared for them continually, serving them in Christ. And they died alongside them most joyfully. They took on others' suffering, drawing the sickness from their neighbors onto themselves, and willingly taking on their pain.”",
+   "grade": "fair_liberty",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ. And they died with them most joyfully, taking the affliction of others, and drawing the sickness from their neighbors to themselves and willingly receiving their pains.",
+   "source_ref": "Dionysius in Eusebius, HE VII.22.7; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41090",
+   "reason": "A modern rendering given in quote marks; it keeps every clause and the 'most', so a fair reader takes it as the voice's own English."
+  },
+  {
+   "answer_words": "the nursing was witness, not a charitable program",
+   "grade": "fair_liberty",
+   "source_words": "so that this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom",
+   "source_ref": "Dionysius in Eusebius, HE VII.22.8; npnf201 lines 41084-41127",
+   "reason": "'Witness' fairly renders Dionysius's martyrdom comparison; the contrast with a 'charitable program' is the voice's own framing, not a claim about the source."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We did not write down an ordinary believer’s day from waking to sleep, so we cannot honestly give you its hours, work, or meals.",
+   "source_words": "Now, if some assign definite hours for prayer—as, for example, the third, and sixth, and ninth—yet the Gnostic prays throughout his whole life ... Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning",
+   "source_ref": "Clement, Stromateis VII.7; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 50695-50844 (Clement's Instructor II-III on eating sits in the same listed file)",
+   "reason": "No hour-by-hour day survives, which is a true limit, but Clement does name hours of prayer and work in the fields and at sea carried on with praise, so saying the writings cannot give 'its hours, work' overstates the silence, though Clement gives an ideal rather than a record."
+  }
+ ]
+}

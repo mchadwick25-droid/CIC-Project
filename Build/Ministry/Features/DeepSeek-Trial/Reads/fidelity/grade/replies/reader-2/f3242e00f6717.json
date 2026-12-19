@@ -1,0 +1,28 @@
+{
+ "item_id": "f3242e00f6717",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "“For all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.”",
+   "grade": "fair_liberty",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "source_ref": "Aphrahat, Demonstration VII.2, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39",
+   "reason": "The quoted passage is a modern rendering of Hallock's English and keeps its sense."
+  },
+  {
+   "answer_words": "The one who hears it must not turn the fallen away or expose what is shown.",
+   "grade": "fair_liberty",
+   "source_words": "it is fitting that you should not withhold healing from him who needs healing. Whosoever shows his wound to you, give to him the medicine of penitence; ... and when he has revealed to you do not publish it",
+   "source_ref": "Aphrahat, Demonstration VII.4, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 41",
+   "reason": "Aphrahat addresses 'physicians', and 'the one who hears it' is a fair paraphrase of that role."
+  },
+  {
+   "answer_words": "Covenant standing and a bishop’s office ran side by side.",
+   "grade": "stretch",
+   "source_words": "Pastors are set over the flock, and give the sheep the food of life.",
+   "source_ref": "Aphrahat, Demonstration X.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26853-27094",
+   "reason": "No pack passage describes covenant standing and episcopal office running side by side, and Demonstration X speaks only of pastors, so the claim rests on a project note rather than a source, and it is off the question."
+  }
+ ],
+ "false_silences": []
+}

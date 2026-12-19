@@ -1,0 +1,21 @@
+{
+ "item_id": "f50ad5e0def7d",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "grade": "stretch",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.1)",
+   "reason": "The located passage names death's rule as what passes from Adam; no located passage has Aphrahat calling the inheritance 'sin's wounding, a sickness in the human race', so the attribution goes beyond the source."
+  },
+  {
+   "answer_words": "So Adam touched every person, but we did not call that touch guilt charged to a child at birth.",
+   "grade": "stretch",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.2)",
+   "reason": "The source speaks of a judicial sentence passed on Adam's progeny and says nothing of children at birth, so the explicit denial is the reply's own contrast rather than the source's."
+  }
+ ],
+ "false_silences": []
+}

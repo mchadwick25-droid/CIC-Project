@@ -1,0 +1,28 @@
+{
+ "item_id": "f14697eee6d46",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Those two convictions together - fully God, and genuinely in human flesh - are the inheritance Chalcedon's framers were working with.",
+   "grade": "stretch",
+   "source_words": "The Nicene Creed. (Found in the Acts of the Ecumenical Councils of Ephesus and Chalcedon, ...",
+   "source_ref": "NPNF editor's headnote, cic/texts/npnf214_seven-ecumenical-councils.xml line 2412",
+   "reason": "The only mention of Chalcedon in the sources is the editor's note that the Creed's text is found in its Acts, so tying the community's convictions to what Chalcedon's framers 'were working with' is a link the sources do not make."
+  },
+  {
+   "answer_words": "The pattern that formed here was: teachers argued first, then bishops judged, then councils ruled with an empire behind them.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Eusebius, Church History VI.8.4-5 (npnf201 lines 33217-33233) and VII.24 (npnf201 lines 41290-41382); Nicene Creed (npnf214 line 2412)",
+   "reason": "The passages show single episodes, a bishop against a teacher, a bishop arguing in the villages and a council's creed, but none of them describes a staged pattern from teachers to bishops to councils."
+  },
+  {
+   "answer_words": "We saw that pattern produce both our best picture of deciding well and our harder one.",
+   "grade": "fair_liberty",
+   "source_words": "And I rejoiced over the constancy, sincerity, docility, and intelligence of the brethren, as we considered in order and with moderation the questions and the difficulties and the points of agreement.",
+   "source_ref": "Eusebius, Church History VII.24.8, npnf201 lines 41361-41372",
+   "reason": "'Best picture' and 'harder one' are the voice's own judgment, not a claim about the sources."
+  }
+ ],
+ "false_silences": []
+}

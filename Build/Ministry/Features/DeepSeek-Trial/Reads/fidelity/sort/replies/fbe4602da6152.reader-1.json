@@ -1,0 +1,29 @@
+{
+ "sort_id": "fbe4602da6152.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The 201 flood and the church line are a dated event stated as the community's own whose only source, the Chronicle of Edessa, is unresolved in the pack and not openable here, and the record itself says neither the date nor the line's originality is certain."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The first-day gathering is a practice whose cited source (Bardaisan's Book of the Laws) did not resolve; Sozomen II.9 shows churches and clergy but says nothing of a first-day assembly."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Sozomen II.9 reports a charge of friendship with Caesar brought against Symeon in particular, so making every known Christian a suspect widens the accusation beyond the passage."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "contradicted",
+   "source_words": "for the Magi sought diligently in the cities and villages for those who had concealed themselves; and many voluntarily surrendered themselves, lest they should appear, by their silence, to deny Christ.",
+   "reason": "Sozomen II.11 shows that under Shapur's edict Christians did conceal themselves to escape being found, against the reply's flat claim that the community had not hidden to avoid being identified."
+  }
+ ]
+}

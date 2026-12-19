@@ -1,0 +1,56 @@
+{
+ "item_id": "f6c87bd31ab66",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "But guilt at birth - that precise claim - we did not make.",
+   "grade": "stretch",
+   "source_words": "Numquid nuper editus parvulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri",
+   "source_ref": "Origen, Comm. in Rom. V.9 (Rufinus), cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt lines 24215-24217",
+   "reason": "Clement (Strom. III.16) denies the newborn fell under Adam's curse, but Origen says the newborn, who cannot yet have sinned, nonetheless 'has sin' needing a sacrifice, so the flat community-wide denial overstates a split witness."
+  },
+  {
+   "answer_words": "The direction of our teaching ran consistently there.",
+   "grade": "stretch",
+   "source_words": "quod essent in omnibus genuinae sordes pec- cati, quae per aquam et Spiritum ablui deberent",
+   "source_ref": "Origen, Comm. in Rom. V.9, origen_commentarii...lommatzsch1836.txt lines 24225-24226; contrast Clement, Stromateis III.16, anf02 lines 36874-36882",
+   "reason": "The teachers did not run consistently one way: Origen speaks of inborn stains of sin in all, while Clement denies the infant is in sin."
+  },
+  {
+   "answer_words": "Yet the doctor's imagery outweighs the courtroom's.",
+   "grade": "stretch",
+   "source_words": "For death, as I said above, gained from that time forth a legal hold over us, and it was impossible to evade the law",
+   "source_ref": "Athanasius, On the Incarnation §6.2, npnf204 lines 16308-16311; cf. §4.4 'received the condemnation of death' (lines 16222-16223) and §20.2 'the debt owing from all should be paid again' (lines 17012-17014)",
+   "reason": "Clement does use the physician image, but Athanasius frames the fall in legal terms of condemnation, law and debt, and no source weighs one imagery as outweighing the other."
+  },
+  {
+   "answer_words": "We received infant baptism as custom, and our teachers discussed its reason rather than defining it.",
+   "grade": "stretch",
+   "source_words": "Pro hoc et ecclesia ab Apostolis traditionem suscepit, etiam. parvulis baptismum dare. Scie- bant enim illi, quibus mysteriorum secreta commissa sunt divinorum, quod essent in omnibus genuinae sordes pec- cati",
+   "source_ref": "Origen, Comm. in Rom. V.9, origen_commentarii...lommatzsch1836.txt lines 24222-24226",
+   "reason": "Origen calls infant baptism a tradition received from the Apostles and states its reason outright (inborn stains of sin in all), so 'custom' with a merely discussed reason understates what the source says."
+  },
+  {
+   "answer_words": "The practice was there; the settled doctrine of why was not.",
+   "grade": "stretch",
+   "source_words": "Pro hoc et ecclesia ab Apostolis traditionem suscepit, etiam. parvulis baptismum dare.",
+   "source_ref": "Origen, Comm. in Rom. V.9, origen_commentarii...lommatzsch1836.txt lines 24222-24223",
+   "reason": "Origen ties the practice directly to a stated reason ('Pro hoc'), so the claim that no account of why existed goes beyond the sources."
+  },
+  {
+   "answer_words": "always marking them as open ground",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Origen, De Principiis (anf04); no passage in the pack",
+   "reason": "Adds a frequency ('always') about Origen's method that no passage in the pack or checked file supports."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "Guilt assigned before the first breath - that we do not find in our teachers' words.",
+   "source_words": "Numquid nuper editus parvulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri; ἃ quo mundus negatur quis esse, et!!) si unius diei fuerit vita ejus.",
+   "source_ref": "Origen, Comm. in Rom. V.9, cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt lines 24215-24218",
+   "reason": "A listed file has Origen saying the newborn already 'has sin' from which no one is clean even if his life is one day old, so the teachers' words do speak to sin present from birth."
+  }
+ ]
+}

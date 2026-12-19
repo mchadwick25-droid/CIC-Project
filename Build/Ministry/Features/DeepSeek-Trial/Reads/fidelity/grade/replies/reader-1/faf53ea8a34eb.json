@@ -1,0 +1,49 @@
+{
+ "item_id": "faf53ea8a34eb",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We held that no sin puts a soul beyond God's reach, because sin is a wound and God is a physician.",
+   "grade": "wrong",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness; because if he who is a participator of the word or reason of God cease to live agreeably to reason, he seems to have fallen into a state of ignorance or folly, and therefore to deserve forgiveness; whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "Origen, De Principiis I.3.7 (Rufinus), cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23765-23772",
+   "reason": "Origen sets the relapse after sharing in the Spirit apart from the forgivable sin as blasphemy against the Holy Spirit, and Clement quotes 'there remaineth no more sacrifice for sins' for wilful sin, so the flat 'no sin' claim contradicts the teachers."
+  },
+  {
+   "answer_words": "through suffering",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack",
+   "reason": "No source passage in the pack names suffering as a means of God's repair of the soul."
+  },
+  {
+   "answer_words": "“For he was made man, so that we might be made God...”",
+   "grade": "fair_liberty",
+   "source_words": "For He was made man that we might be made God",
+   "source_ref": "Athanasius, On the Incarnation §54.3, cic/texts/npnf204_athanasius-select-works-letters.xml lines 18743-18744",
+   "reason": "A modern rendering of the source given in quote marks, with the sentence's further clauses cut."
+  },
+  {
+   "answer_words": "The only thing that could place a soul beyond forgiveness, in our teachers' way of thinking, was a soul that refused to turn",
+   "grade": "stretch",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "Origen, De Principiis I.3.7, anf04 lines 23769-23772; Clement, Stromateis II.13, anf02 lines 33190-33193",
+   "reason": "The teachers' named criterion is relapse after receiving the Spirit, or wilful sin after knowing the truth, not simply refusing to turn, so the reply substitutes its own criterion."
+  },
+  {
+   "answer_words": "our teachers found it harder to set a limit on God's healing than to extend it.",
+   "grade": "stretch",
+   "source_words": "But continual and successive repentings for sins differ nothing from the case of those who have not believed at all",
+   "source_ref": "Clement, Stromateis II.13, anf02 lines 33194-33195",
+   "reason": "Adds a comparative emphasis no source makes; Clement and Origen both set explicit limits on repentance and forgiveness."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We did not name a wound so deep that the physician could not reach it.",
+   "source_words": "he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23769-23772; cf. anf02 lines 33190-33193 ('there remaineth no more sacrifice for sins')",
+   "reason": "Origen does name such a case, the relapse after sharing in the Spirit, as against the forgivable sin, and Clement quotes Hebrews that wilful sin leaves no sacrifice for sins."
+  }
+ ]
+}

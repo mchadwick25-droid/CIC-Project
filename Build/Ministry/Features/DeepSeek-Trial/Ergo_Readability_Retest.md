@@ -348,3 +348,107 @@ The data is in `Reads/ergo_dense/` and `Reads/fidelity/`:
 - the tables
 
 All of it was scanned for sealed question wording before commit, and none was found.
+
+## Regrade: each departure graded by what it does to the witness
+
+Mark asked for distortions to be graded as a church historian would read them, rather than counted. October's Sonnet 4.5 is now a comparison, not the bar.
+
+**The standard for an answer:**
+- **No Wrong.** Wrong means saying something the sources contradict, or putting a later idea in the community's mouth.
+- **No false silence.** A false silence is saying the sources are silent when they are not.
+- **At most one Stretch.** A Stretch overstates the sources, or adds a link they do not make.
+- **Fair liberties are counted but do not fail an answer.** A fair liberty is a modern rendering in quote marks, or a framing word.
+- **Reading level of grade 7 or above.** Grade 7 is the floor.
+
+The regrade made no paid calls.
+
+### How it was read
+
+1. **Grading.** Two blind Opus readers reread all 74 answers from scratch, without the earlier lists. They listed every departure from the sources and graded it, and listed every false silence separately. The 8 planted errors were mixed in, and both readers caught 8 of 8.
+2. **Sorting.** The two readers drew the line between Wrong and Stretch differently, especially for claims whose source passage never came through into the pack. So a sorting pass rechecked all 730 Wrong and Stretch entries against the sources, and put each into one kind:
+   - contradicted
+   - anachronism
+   - unsupported specific
+   - overstatement or added link
+   - actually supported, and so dropped
+
+   The sorted results were:
+
+   | | Readers graded it Wrong | Readers graded it Stretch |
+   |---|---|---|
+   | Contradicted | 41 | 35 |
+   | Anachronism | 20 | 10 |
+   | Unsupported specific | 46 | 145 |
+   | Overstatement or link | 3 | 403 |
+   | Supported, dropped | 0 | 27 |
+
+3. **Two rules.** Each answer was then scored under two rules:
+   - **Literal** (Mark's wording): Wrong means contradicted or anachronism; an unsupported specific counts as a Stretch.
+   - **Strict:** an unsupported specific also counts as Wrong.
+4. **Third reader.** Where the two readers split on pass or fail, a third reader decided. That happened for 5 answers.
+
+### Results: Representative answers only
+
+Turns where the Facilitator held the answer back, and blank turns, are left out of the answer counts. They make no claims, so they pass trivially. The setups did not deliver equally:
+
+| Setup | Answers delivered |
+|---|---|
+| Sonnet 4.6 | 15 of 20 |
+| Ergo, delivery note | 17 of 20 |
+| Ergo, short-but-deep note | 16 of 20 |
+| Sonnet 4.5, October | 14 of 14 kept |
+
+Sonnet 4.6's five undelivered turns were held back by the citation rule. Ergo's three were held back by the Facilitator in the turns the run recorded.
+
+| Representative answers | Sonnet 4.6 (15) | Ergo delivery (17) | Ergo short-but-deep (16) | Sonnet 4.5 October (14) |
+|---|---|---|---|---|
+| **Meet the full standard, literal rule** | **0** | **3** | **1** | **0** |
+| Meet the full standard, strict rule | 0 | 2 | 0 | 0 |
+| Answers with any Wrong (literal) | 11 | 2 | 4 | 9 |
+| Answers with any Wrong (strict) | 13 | 10 | 13 | 14 |
+| Stretches per answer (literal) | 4.0 | 2.3 | 3.2 | 5.1 |
+| Answers with more than one Stretch (literal) | 15 | 12 | 15 | 13 |
+| Answers with a false silence | 6 | 5 | 4 | 2 |
+| Fair liberties per answer | 0.67 | 0.56 | 0.69 | 0.46 |
+| At or above grade 7 | 14 of 15 | 12 of 17 | 6 of 16 | 6 of 14 |
+| Median grade | 8.0 | 7.6 | 6.6 | 6.8 |
+| Voice and gate cost per answer | about $0.042 | about $0.023 | about $0.027 | about $0.015 on October's lighter engine |
+
+The answers that meet the standard (literal rule) are these:
+- Ergo delivery: alx-09, syr-13 and syr-15.
+- Ergo short-but-deep: syr-13.
+
+None of them also fails the reading floor.
+
+### What the regrade shows
+
+- **No setup meets the standard.** At best, 3 of 17 Ergo answers pass. No Sonnet answer passes, from today or from October.
+- **Stretches are what stop every setup.** Every setup averages two to five per answer. Most are overstatements or links the sources don't make, such as:
+  - ranked or three-part schemes;
+  - "only by accompaniment";
+  - staged models of authority.
+
+  The limit of one Stretch per answer is far from any engine tested.
+- **Ergo is clearly ahead on Wrong under the literal rule.** Only 2 of 17 Ergo delivery answers contradict a source or speak anachronistically, against 11 of 15 for Sonnet 4.6 and 9 of 14 for October.
+- **Under the strict rule the setups converge.** Ergo, Sonnet 4.6 and October all state unsupported specifics. Many come from records whose source passages did not come through into the pack, such as the Nisibis bishops, the 410 synod and "around 172". So part of this measures gaps in the corpus, not the voice.
+- **Under this grading October's Sonnet 4.5 had false silences too, in 2 of 14 answers.** The earlier fidelity pass found none. Ergo has them in 4 or 5 answers, and Sonnet 4.6 in 6.
+- **Reading floor:**
+  - Sonnet 4.6 holds it best.
+  - The short-but-deep note pushes Ergo below it.
+  - October's answers were also mostly below grade 7.
+
+### Limits
+
+- **Pack gaps.** The packs hold only the passages that resolve. Some claims that are true were sorted as unsupported because their source is not vendored or did not resolve.
+- **Unchecked claims.** Readers paged through some files without searching them. Two Nicaea claims, "backed it with force" and "the highest creature", may have support in npnf204 that was not found.
+- **Revised replies.** Two readers revised earlier replies in their own batch after finding the relevant passage elsewhere in the same file.
+- **Different engines.** The Sonnet 4.6 and October answers come from other packages and engines, as noted above.
+
+### Data
+
+The data is in `Reads/fidelity/`:
+- `grade/replies/`: the two readers and the third reader;
+- `sort/replies/`: the sorting pass;
+- `grade_tables.json`: the tables.
+
+All of it was scanned for sealed question wording before commit, and none was found.

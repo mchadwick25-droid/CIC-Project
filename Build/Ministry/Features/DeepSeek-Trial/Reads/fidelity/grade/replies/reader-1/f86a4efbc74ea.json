@@ -1,0 +1,56 @@
+{
+ "item_id": "f86a4efbc74ea",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "Authority among us was established in three different ways across our history, and they did not replace one another cleanly.",
+   "grade": "stretch",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly, and dared to include with him in these accusations those who had raised him to the presbyterate.",
+   "source_ref": "Eusebius, Church History VI.8.5; npnf201 lines 33217-33233",
+   "reason": "The passages show bishops acting in particular cases, but none sets out three ways of establishing authority across the community's history."
+  },
+  {
+   "answer_words": "In the early years, authority went to proven wisdom. A teacher - a didaskalos - was trusted because others could see that he saw. The community watched, and trust followed what it saw. No appointment made him; the visible quality of his understanding did.",
+   "grade": "wrong",
+   "source_words": "the catechetical school had been entrusted to him alone by Demetrius, who presided over the church",
+   "source_ref": "Eusebius, Church History VI.3.8; npnf201 lines 32796-32799",
+   "reason": "Eusebius says the bishop entrusted the school to Origen, which contradicts 'No appointment made him'; the 'see that he saw' account of a teacher's standing is the records' wording, with no source passage behind it."
+  },
+  {
+   "answer_words": "The bishop was the guardian of the community's formation and of the rule of faith.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Athanasius, Festal Letters and De Decretis; Origen, De Principiis praef. (all unresolved in the pack)",
+   "reason": "No resolved passage describes the bishop as guardian of formation or of the rule of faith."
+  },
+  {
+   "answer_words": "When Demetrius condemned Origen's ordination, that tension broke into the open, and Origen left the city.",
+   "grade": "stretch",
+   "source_words": "the same Demetrius, overcome by human weakness, wrote of his deed as most foolish to the bishops throughout the world.",
+   "source_ref": "Eusebius, Church History VI.8.4; npnf201 lines 33217-33233; compare McGiffert's note, npnf201 lines 52007-52015 ('Origen set out upon his mission, leaving Heraclas in charge of his school ... and there was ordained a presbyter')",
+   "reason": "Eusebius puts Demetrius's turn down to 'human weakness', not a teacher-versus-office tension, and the editor says Origen had already left on a mission before the ordination, so his leaving was not a result of the condemnation."
+  },
+  {
+   "answer_words": "At Nicaea, bishops from across the world ruled on the disputed confession for all, the emperor called them, and the conclusion was backed with imperial force.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Athanasius, De Decretis (unresolved in the pack)",
+   "reason": "No passage in the pack speaks of Nicaea, and 'backed with imperial force' asserts coercion that no passage here supports."
+  },
+  {
+   "answer_words": "The bishop of Alexandria became, in those years, the enforcer of the agreed faith across Egypt, with exile, letter-networks, and synods as his tools.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "Athanasius, Festal Letters and De Decretis (both unresolved in the pack)",
+   "reason": "This specific practice has no support in any passage in the pack, and it names exile as a tool the bishop himself used."
+  },
+  {
+   "answer_words": "The teacher's kind of standing gave way before the drawn confession that the office now had to guard.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack",
+   "reason": "No passage describes the teacher's standing giving way after Nicaea."
+  }
+ ],
+ "false_silences": []
+}

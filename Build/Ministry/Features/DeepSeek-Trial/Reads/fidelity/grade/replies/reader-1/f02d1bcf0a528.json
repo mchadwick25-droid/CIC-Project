@@ -1,0 +1,21 @@
+{
+ "item_id": "f02d1bcf0a528",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "Baptism, the shared bread, teaching for those coming in, Scripture heard as God’s address, and common life were received as one inheritance. They formed people before any school, and without one.",
+   "grade": "stretch",
+   "source_words": "they preserving the tradition of the blessed doctrine derived directly from the holy apostles, Peter, James, John, and Paul, the sons receiving it from the father",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27497-27502 (Clement, Stromateis I.1)",
+   "reason": "Clement speaks of doctrine received from the apostles through his teachers; he does not bundle these practices into 'one inheritance' or say they formed people 'before any school, and without one'."
+  },
+  {
+   "answer_words": "Psyche, the soul, meant the whole living person, alive and acting through the body, not a ghost shut inside flesh.",
+   "grade": "stretch",
+   "source_words": "The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach, and to train it up to a virtuous, not to an intellectual life.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18661-18731 (Clement, Paedagogus I.1)",
+   "reason": "The pack's Clement passage speaks of improving the soul but gives no definition of psyche as the whole person acting through the body; that account comes from a project record, and the Athanasius passages behind it did not resolve."
+  }
+ ],
+ "false_silences": []
+}

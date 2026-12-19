@@ -1,0 +1,56 @@
+{
+ "item_id": "f0097f07a78b2",
+ "reader": "reader-3",
+ "departures": [
+  {
+   "answer_words": "For us, Jesus was God the Son",
+   "grade": "stretch",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119 (Aphrahat XVII.2)",
+   "reason": "The sources say 'God, the Son of God' and 'the only-begotten'; the compact title 'God the Son' tilts the confession toward later creedal phrasing the passages do not use."
+  },
+  {
+   "answer_words": "the Only-Begotten who came to dwell among us",
+   "grade": "fair_liberty",
+   "source_words": "the only-begotten departed from [being] with Deity and took up His abode in the Virgin; that by a common manner of birth, though only-begotten, He might become the brother of many",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22306-22309 (Ephrem, On Our Lord 1)",
+   "reason": "Ephrem has him take up his abode in the Virgin and become brother of many; 'dwell among us' is a fair rendering of that, though it echoes John rather than Ephrem's own image."
+  },
+  {
+   "answer_words": "“It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor. He is Guide, the Way, Redeemer, and Shepherd. He is Gatherer, the Door, the Pearl, and the Lamp.”",
+   "grade": "fair_liberty",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119 (Aphrahat XVII.2)",
+   "reason": "A modern rendering in quote marks that keeps every title, though it drops the frame that this confession answers Jewish objections."
+  },
+  {
+   "answer_words": "He named Jesus through Scripture, not through a philosopher’s definition.",
+   "grade": "stretch",
+   "source_words": "yet it is not in any novel fashion, that we have so called Him, nor that we have applied to Him a novel name, which they themselves did not employ",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119 (Aphrahat XVII.2)",
+   "reason": "Aphrahat contrasts his names with 'novel' names his Jewish opponents would reject, not with philosophy; the philosopher contrast is added."
+  },
+  {
+   "answer_words": "We met that Jesus in one continuous Gospel story, read in our worship.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "pack source_passages_unresolved: syr.source.diatessaron-arabic-harmony; no listed file located",
+   "reason": "A specific practice (a harmony read in worship) given as the community's own when no located passage or listed file supports it; the harmony source did not resolve."
+  },
+  {
+   "answer_words": "Beside it stood the Law and the Prophets, read as one long promise pointing to him.",
+   "grade": "stretch",
+   "source_words": "This is the day that gladdened them, the Prophets, Kings, and Priests, for in it were their words fulfilled",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17524-17753 (Ephrem, Nativity Hymn I)",
+   "reason": "Ephrem sings the prophets fulfilled at Bethlehem, but no passage says the Law and Prophets were read in worship beside the Gospel as 'one long promise'."
+  },
+  {
+   "answer_words": "We received the preaching that he had risen",
+   "grade": "stretch",
+   "source_words": "For our Lord gave His resurrection as a pledge to mortals, that He would remove them from Sheol",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22311-22313 (Ephrem, On Our Lord 1)",
+   "reason": "The passages affirm the resurrection as a pledge, but none frames the community's knowledge of it as 'received preaching'; that epistemic framing comes from the project record."
+  }
+ ],
+ "false_silences": []
+}

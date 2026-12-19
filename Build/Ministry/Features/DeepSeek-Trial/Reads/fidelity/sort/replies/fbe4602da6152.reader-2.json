@@ -1,0 +1,29 @@
+{
+ "sort_id": "fbe4602da6152.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The 201 flood and the church line are a dated event stated as the community's own whose only source, the Chronicle of Edessa, is unresolved in the pack and not openable here, and the record itself says neither the date nor the line's originality is certain."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The first-day gathering is a practice whose cited source (Bardaisan's Book of the Laws) did not resolve; Sozomen II.9 shows churches and clergy but no first-day assembly."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Sozomen II.9 supports the taxes and later killings, but the suspicion he reports is a charge against Symeon in particular, so making every known Christian a suspect generalizes beyond the passage."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "supported",
+   "source_words": "",
+   "reason": "Sozomen II.9-10 has the priests and conductors of worship slain and Symeon executed with a hundred others, 'Amongst these victims were bishops, presbyters, and other clergy', before the general edict of the following year (II.11), so clergy including bishops did die first."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "item_id": "f090ce850be3a",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "Persecution was real - it came in waves, not continuously, across three centuries before Constantine.",
+   "grade": "stretch",
+   "source_words": "Our principal authorities for these persecutions (which went on intermittently, during the rest of Severus’ reign)",
+   "source_ref": "McGiffert's note to Eusebius, Church History VI.1; npnf201 lines 32388-32663",
+   "reason": "The pack's passages show intermittent persecution under Severus and in Dionysius's time; 'three centuries before Constantine' extends this past what the passages cover."
+  },
+  {
+   "answer_words": "Teachers were arrested.",
+   "grade": "stretch",
+   "source_words": "there was no one at Alexandria to give instruction in the faith, as all were driven away by the threat of persecution",
+   "source_ref": "Eusebius, Church History VI.3.1; npnf201 lines 32670-32674",
+   "reason": "Eusebius says the teachers were driven away, not arrested; it is Origen's pupils and Leonides, not teachers, whom the passages show seized."
+  },
+  {
+   "answer_words": "Origen's own father, Leonides, was beheaded when the boy was seventeen.",
+   "grade": "stretch",
+   "source_words": "But when his father ended his life in martyrdom, he was left with his mother and six younger brothers when he was not quite seventeen years old.",
+   "source_ref": "Eusebius, Church History VI.2.12; npnf201 lines 32607-32609",
+   "reason": "Eusebius says Origen was 'not quite seventeen', so 'seventeen' rounds up his age."
+  },
+  {
+   "answer_words": "During the great plague under Bishop Dionysius, our people stayed in the streets to nurse the sick while others ran",
+   "grade": "stretch",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "source_ref": "Eusebius, Church History VII.22.7; npnf201 lines 41084-41090",
+   "reason": "Dionysius says 'the most of our brethren' visited the sick; it is the heathen who cast the sick 'out into the streets', so 'stayed in the streets' adds a setting, and 'our people' drops his 'most'."
+  },
+  {
+   "answer_words": "We met in houses, yes - the ordinary homes where most formation happened.",
+   "grade": "stretch",
+   "source_words": "but he removed from house to house and was driven in every direction because of the multitude who attended upon the divine instruction which he gave.",
+   "source_ref": "Eusebius, Church History VI.3.6; npnf201 lines 32778-32782",
+   "reason": "The passages show Origen teaching from house to house under threat, but nothing says homes were where 'most formation happened'."
+  },
+  {
+   "answer_words": "We were sometimes driven out of our buildings.",
+   "grade": "stretch",
+   "source_words": "First, they drove us out; and when alone, and persecuted, and put to death by all, even then we kept the feast.",
+   "source_ref": "Dionysius in Eusebius, Church History VII.22.4; npnf201 lines 41021-41147",
+   "reason": "Dionysius says the believers themselves were driven out, not out of 'our buildings'; the buildings are added."
+  },
+  {
+   "answer_words": "and ran a school that drew students from across the world.",
+   "grade": "stretch",
+   "source_words": "But at this time Origen continued fearlessly the instruction in divine things at Alexandria by day and night to all who came to him",
+   "source_ref": "Eusebius, Church History VI.8.6; npnf201 lines 33217-33233",
+   "reason": "The passages show many coming to Origen, but none says students came 'from across the world'."
+  },
+  {
+   "answer_words": "Clement and Origen taught openly enough that pagan critics knew exactly where to find them and what to argue against.",
+   "grade": "stretch",
+   "source_words": "why you wished me to write a reply to the false charges brought by Celsus against the Christians, and to his accusations directed against the faith of the Churches in his treatise",
+   "source_ref": "Origen, Against Celsus, Preface 1; anf04 lines 35870ff",
+   "reason": "Celsus attacked 'the Christians' and 'the faith of the Churches', and Origen answered him, not the reverse; no passage shows pagan critics arguing against Clement or Origen, though soldiers did surround Origen's house (VI.3.5)."
+  }
+ ],
+ "false_silences": []
+}

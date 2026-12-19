@@ -1,0 +1,35 @@
+{
+ "sort_id": "fd38c537e77e7.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Bardesanes at Edessa's court is attested in the Eusebius I.13 note, but the 'large Jewish community' and the city's mixed tongues and devotions are stated as fact. They rest on unvendored modern works, and no located passage gives them."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Concrete daily details of a lay believer's work and household are stated as fact, but no located passage supplies them."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "First-day assembly and the harmony read in worship are claimed as what 'our record does show', but the Book of Laws and Diatessaron sources are listed as unresolved. The record notes that no text of the period firmly gives the name 'Ewangeliyon da-Mhallete'."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Demonstration VI urges watchfulness and shows celibate vows, but it never gives a lifelong vow, life among kin in town or service to the congregation through singing; the reply makes a settled pattern of it."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "contradicted",
+   "source_words": "So when the year was completed and prosperity returned and all went home, no longer having anything to do he entered his own cell and died after a month",
+   "reason": "Palladius says the relief work ended when the famine year was over and Ephraim died a month later in his cell, not that he nursed until his death."
+  }
+ ]
+}

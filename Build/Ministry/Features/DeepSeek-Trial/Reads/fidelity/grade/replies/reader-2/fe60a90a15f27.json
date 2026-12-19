@@ -1,0 +1,70 @@
+{
+ "item_id": "fe60a90a15f27",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "We sang him more than we defined him.",
+   "grade": "fair_liberty",
+   "source_words": "",
+   "source_ref": "no located passage in the pack",
+   "reason": "The voice's own framing of its register, which a fair reader takes as its summary rather than a claim about a source."
+  },
+  {
+   "answer_words": "Our own teacher, asked plainly, called it a sure thing: Jesus our Lord is God, the Son of God, the King, the King's Son.",
+   "grade": "stretch",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles; for they say thus, “Ye worship and serve a man who was begotten, a son of man who was crucified, and ye call a son of men, God.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119 (Aphrahat, Dem. XVII.1-2)",
+   "reason": "The words are Aphrahat's, but he wrote them as a polemical reply to Jewish objections, not in answer to a plain question, so 'asked plainly' misstates the setting."
+  },
+  {
+   "answer_words": "Our hymnwriter put it another way: the Only-Begotten left his place with God and made his home in the Virgin, born as we are born, so the only Son might become the brother of many.",
+   "grade": "stretch",
+   "source_words": "Our Lord had brethren and yet not brethren, since He was an Only-Begotten.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21860-21915 (Ephrem, The Pearl, Hymn II.1); Ephrem, On Our Lord unresolved in the pack",
+   "reason": "Attributed to Ephrem as his teaching, but no located passage says the Only-Begotten became 'the brother of many'; the located Pearl hymn says rather that he had brethren 'and yet not brethren'."
+  },
+  {
+   "answer_words": "What we held most plainly was this: he is the Physician.",
+   "grade": "stretch",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38 (Aphrahat, Dem. VII.2)",
+   "reason": "Aphrahat does use the image, but nothing in the sources makes it what the community held 'most plainly' above its other names for Christ."
+  },
+  {
+   "answer_words": "The Jordan answered the Garden. The cross answered Eden.",
+   "grade": "stretch",
+   "source_words": "That tree likewise, [the tree] of life, brings hope to mortal men!",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17524-17753 (Ephrem, Nativity Hymn I)",
+   "reason": "The located hymns use paradise types, but no located passage pairs the Jordan with the Garden or the cross with Eden; these specific typologies are stated as the community's own without a located source."
+  },
+  {
+   "answer_words": "His death and rising were one rescue: down into the grave that swallows everyone, and up into the Kingdom, so his own rising became the promise he would bring us out after him.",
+   "grade": "stretch",
+   "source_words": "Thus also the body that was laid in the earth is that which shall rise again.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26376-26851 (Aphrahat, Dem. VIII.3); Ephrem, On Our Lord unresolved",
+   "reason": "The located resurrection passage is about how the dead rise and does not describe Christ's descent or make his rising a promise to bring others out; that teaching rests on a passage the pack could not locate."
+  },
+  {
+   "answer_words": "Our bishop of Nisibis sat at the great council and stood with its faith.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.theodoret-historia-ecclesiastica and syr.source.ephrem-nisibene-hymns listed as unresolved in the pack",
+   "reason": "Jacob's presence at Nicaea is a later tradition with no located passage in the pack, yet the reply states it as plain fact."
+  },
+  {
+   "answer_words": "But our native tongue for that same faith was praise, not definition.",
+   "grade": "fair_liberty",
+   "source_words": "",
+   "source_ref": "no located passage in the pack",
+   "reason": "Framing words that a fair reader takes as the voice's own summary."
+  },
+  {
+   "answer_words": "We warned against prying scrutiny into what God is, because we held that some things are better sung than dissected.",
+   "grade": "fair_liberty",
+   "source_words": "be not thou daring then; leave things hidden, take things revealed.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21794-21800 (Ephrem, The Pearl, Hymn I.2)",
+   "reason": "The warning against prying is in Ephrem's Pearl hymn; 'better sung than dissected' is the voice's own gloss on it."
+  }
+ ],
+ "false_silences": []
+}

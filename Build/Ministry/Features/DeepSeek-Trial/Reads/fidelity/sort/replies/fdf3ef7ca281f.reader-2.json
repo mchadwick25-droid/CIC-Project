@@ -1,0 +1,41 @@
+{
+ "sort_id": "fdf3ef7ca281f.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Dionysius treats affliction as 'an exercise and probation' and Clement calls God's rebuke 'the medicine of the divine love to man', but neither says God was present in the nurses, so that link is added."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement values teaching soul to soul but in the same passage defends written compositions 'for the many', so 'only by accompaniment' is an exclusivity he does not make."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "anachronism",
+   "source_words": "",
+   "reason": "A voice inside AD 150-400 cites a modern scholarly doubt about Eusebius's reliability on the Pantaenus-Clement-Origen line, and no listed source of the period records that line as disputed."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Beyond the unsourced 'sturdier' comparison, the claims that baptism needed no literacy and that bread and cup were set before whoever had walked the road are practices resting only on project records the pack lists as unresolved."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No available passage presents the rule of faith or the Creed as a formal memory that was 'precise, but brittle'; the De Principiis locus did not resolve."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement presents teaching as a real begetting of the learner, and no source says the deepest thing could not be handed over by any method."
+  }
+ ]
+}

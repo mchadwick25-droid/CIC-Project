@@ -1,0 +1,49 @@
+{
+ "item_id": "f4ca2718aecb2",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "It was more a wound than only a debt owed or a law broken.",
+   "grade": "stretch",
+   "source_words": "But since it was necessary also that the debt owing from all should be paid again: for, as I have already said, it was owing that all should die",
+   "source_ref": "Athanasius, On the Incarnation §20.2, cic/texts/npnf204_athanasius-select-works-letters.xml lines 17012-17014",
+   "reason": "Clement uses the physician image, but Athanasius frames the fall as a debt owed by all, and no source ranks the wound above debt or law."
+  },
+  {
+   "answer_words": "That is why our teachers could picture Jesus’s death as the doctor entering the sickness.",
+   "grade": "stretch",
+   "source_words": "the paternal Word is the only Pæonian physician of human infirmities, and the holy charmer of the sick soul.",
+   "source_ref": "Clement, Paedagogus I.2, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18785-18797",
+   "reason": "Clement calls the Word a physician, but no checked passage pictures Jesus's death as the doctor entering the sickness."
+  },
+  {
+   "answer_words": "We also believed that God’s image in every person can be damaged, but never destroyed.",
+   "grade": "stretch",
+   "source_words": "The human race then was wasting, God’s image was being effaced, and His work ruined.",
+   "source_ref": "Athanasius, On the Incarnation §6 heading, npnf204 lines 16296-16297",
+   "reason": "Athanasius speaks of the image being effaced and the race perishing, so the firm 'never destroyed' is stronger than the checked sources state."
+  },
+  {
+   "answer_words": "and even through suffering",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack",
+   "reason": "No source passage in the pack names suffering as a means of God's teaching."
+  },
+  {
+   "answer_words": "What we can say is that no wound makes a living person beyond the doctor’s care",
+   "grade": "stretch",
+   "source_words": "“For if we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins, but a certain fearful looking for of judgment and fiery indignation, which shall devour the adversaries.”",
+   "source_ref": "Clement, Stromateis II.13, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 33190-33193; Origen, De Principiis I.3.7, anf04 lines 23769-23772",
+   "reason": "Clement's open door to the truly repentant supports hope, but he also quotes Hebrews on wilful sin and Origen names blasphemy against the Spirit, so the sweeping assurance overstates the sources."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We cannot honestly name such a sin. We did not set down a rule that marks one act as beyond God’s forgiveness.",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness; because if he who is a participator of the word or reason of God cease to live agreeably to reason, he seems to have fallen into a state of ignorance or folly, and therefore to deserve forgiveness; whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23765-23772 (Origen, De Principiis I.3.7)",
+   "reason": "Origen does name one case, relapse after sharing in the Holy Spirit, as blasphemy against the Spirit set against the forgivable sin."
+  }
+ ]
+}

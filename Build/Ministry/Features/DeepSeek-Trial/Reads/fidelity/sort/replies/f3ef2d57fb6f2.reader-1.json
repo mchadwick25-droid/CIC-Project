@@ -1,0 +1,53 @@
+{
+ "sort_id": "f3ef2d57fb6f2.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Sozomen attests Persian bishops, but the quarrel over precedence is a specific event resting only on GEDSH, which is not vendored, and no listed passage records it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat addresses and counsels the vowed in Demonstration VI, but no passage gives them a standing or authority of their own beside office, so the reply adds that emphasis."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Sozomen lists monks and holy virgins among those 'who served the churches' and Aphrahat addresses celibate solitaries and virgins, but no passage calls the vow lifelong or says the vowed stayed in town, so the reply goes past what the sources show."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Ephrem calls the pearl 'O solitary one, thou type exact of the Only-Begotten', and Aphrahat says the Only Begotten 'shall cause all the solitaries to rejoice', but no passage says the name binds the vowed life to Christ."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The sage writing to bishops in a synod's name is a specific event resting on Demonstration XIV (Parisot), which the pack lists as unresolved and which is not among the listed files."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat speaks only of pastors chosen after learning a pastor's care; no passage makes the vow or long-proven trust a route to authority."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No located passage presents office, vow and teaching as parallel authorities or says their ranking was left unsettled; the frame rests on unresolved hymns and unvendored GEDSH."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The royal synod that gave the Persian church one head is a specific event resting on the unresolved Bar Hebraeus entry, and the located Socrates chapter names no synod."
+  }
+ ]
+}

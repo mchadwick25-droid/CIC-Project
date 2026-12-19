@@ -1,0 +1,53 @@
+{
+ "sort_id": "f5f4054870cd4.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Aphrahat's creed (Dem. I.19) supports God as maker of all, but 'good' and 'from nothing' rest on Ephrem's anti-Bardaisan refutations, which the pack lists as unresolved."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat reports 'this people, which is gathered together out of all nations', but the frame of one people across two empires gathered around 'that name' is added (the 'one name' line sits in Bardaisan's unresolved dialogue)."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No openable passage argues from a good creation to a good Maker; the reply adds the reasoning."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Sozomen attests that the Syrians sang Ephrem's odes, but nothing ranks song as the first way the faith was handed on."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Sozomen supports doctrinal poems set to Harmonius's meters and melodies, but a refrain kept by the congregation is a specific practice no openable passage gives (the Nisibene hymns are unresolved)."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Dem. VI asks the vowed for fasting and prayer, but that they stayed inside the ordinary congregation and taught by example rests on unvendored qyama studies, not any openable passage."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Ephrem's hymns read types toward Christ, but making raza the method underlying all three channels and saying every figure in Scripture carried a shrara stretch one poet's attested typology; the Eden-cross and Jordan-font pairings are in no openable passage."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Eusebius says only that the Diatessaron 'is still in the hands of some'; that this community always read the harmony in worship rests on unresolved sources."
+  }
+ ]
+}

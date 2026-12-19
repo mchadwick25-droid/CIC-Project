@@ -1,0 +1,47 @@
+{
+ "sort_id": "f898b47198986.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The 'good and just' Maker confession, held out loud against neighbors, rests on the unresolved Prose Refutations. No located passage gives it, and Aphrahat I.2 names Christ the Stone as faith's foundation rather than this confession."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat argues about God at length in prose Demonstrations (e.g. XVII.2, 'I will instruct thee about them'), so 'not chiefly argued' adds an emphasis the sources do not support."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Ephrem reads types, but hymns sung 'over the font and the dying' is a specific practice no located passage shows, and the raza definition rests on unvendored modern scholarship."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The hymns show God coming near in the flesh, but 'above everything' adds a ranking the sources do not make."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat VII.1 speaks of Christ taking sin and nailing it to the cross; turning that into God 'taking the wound from the inside' is a theological link he does not draw."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "kind": "contradicted",
+   "source_words": "And also in our days these things happened to us also on account of our sins; but also that what is written might be fulfilled",
+   "reason": "Aphrahat, Demonstration XXI.23, names sin and the fulfilment of Scripture as causes, so 'not with a reason' says the opposite."
+  },
+  {
+   "entry_id": "reader-2:8",
+   "kind": "supported",
+   "source_words": "",
+   "reason": "Aphrahat confesses that 'Jesus our Lord is God' (XVII.2) and puts Jesus in the line of the persecuted ('Great and excellent is the martyrdom of Jesus', XXI.23), so 'a line God himself walked' follows from his own words."
+  }
+ ]
+}

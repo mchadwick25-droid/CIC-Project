@@ -1,0 +1,35 @@
+{
+ "item_id": "f46ae7fcf8732",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We knew God as the one who stays with suffering people and promises them resurrection, not as one who spares them suffering.",
+   "grade": "stretch",
+   "source_words": "And also in our days these things happened to us also on account of our sins; but also that what is written might be fulfilled",
+   "source_ref": "Aphrahat, Demonstration XXI.23, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27988-27990",
+   "reason": "God's presence with the persecuted is in Demonstration XXI, but the located passages do not make a promise of resurrection God's answer to their suffering."
+  },
+  {
+   "answer_words": "“Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "grade": "fair_liberty",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "source_ref": "Aphrahat, Demonstration VII.1, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "A faithful modern rendering given in quote marks, not the source's exact words."
+  },
+  {
+   "answer_words": "God was with them as with his Son, and his answer was presence and resurrection.",
+   "grade": "stretch",
+   "source_words": "Great and excellent is the martyrdom of Jesus. He surpassed in affliction and in confession all who were before or after.",
+   "source_ref": "Aphrahat, Demonstration XXI.23, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27977-27979",
+   "reason": "Jesus stands in the line of the persecuted, but the located text does not give resurrection as God's answer to their suffering."
+  },
+  {
+   "answer_words": "A raza is a symbol in Scripture or nature that discloses the shrara, the truth it shows, not a meaning a reader invents.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage; Brock and Murray are not vendored",
+   "reason": "The raza/shrara pair as a stated definition comes from modern scholarship on Ephrem; no passage in the pack states it."
+  }
+ ],
+ "false_silences": []
+}

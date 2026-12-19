@@ -1,0 +1,70 @@
+{
+ "item_id": "f898b47198986",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "One God, maker of everything, good and just in the same person - that was the first thing we held, and we held it out loud against neighbors who taught otherwise.",
+   "grade": "stretch",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith.",
+   "source_ref": "Aphrahat, Demonstration I.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24584-25016",
+   "reason": "No located passage states the one good-and-just Maker doctrine (the Prose Refutations are unresolved), and calling it 'the first thing we held' sits awkwardly with Aphrahat, who names Christ the Stone as the foundation of faith."
+  },
+  {
+   "answer_words": "But the character of God was not chiefly argued among us - it was sung.",
+   "grade": "stretch",
+   "source_words": "Concerning these things, my beloved, so far as I, in my insignificance, can comprehend, I will instruct thee about them",
+   "source_ref": "Aphrahat, Demonstration XVII.2, npnf213 lines 27096-27412",
+   "reason": "Overstates the point: Aphrahat argues about God at length in prose Demonstrations, so 'not chiefly argued' adds an emphasis the sources do not make."
+  },
+  {
+   "answer_words": "Our native tongue was the raza, the symbol bound to the truth it carries, and God's character came through in how we read Scripture's types and in what we sang over the font and the dying.",
+   "grade": "stretch",
+   "source_words": "Do thou, that art a type, reproach the Jewish women that have thee hung upon them.",
+   "source_ref": "Ephrem, The Pearl, Hymn II.1, npnf213 lines 21860-21915",
+   "reason": "Ephrem does read types, but the raza/shrara definition comes from modern scholarship that is not vendored, and no located passage shows hymns sung 'over the font and the dying' disclosing God's character."
+  },
+  {
+   "answer_words": "What those hymns and types disclosed, above everything, was a God who does not stand away from the wound.",
+   "grade": "stretch",
+   "source_words": "For a wonder it is that God as a Babe should show Himself.",
+   "source_ref": "Ephrem, Hymns on the Nativity I, npnf213 lines 17524-17753",
+   "reason": "The hymns show God coming near, but 'above everything' adds a ranking the sources do not make."
+  },
+  {
+   "answer_words": "the Persian sage says: “Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "grade": "fair_liberty",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "source_ref": "Aphrahat, Demonstration VII.1, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "A faithful modern rendering of Hallock's English, given in quote marks."
+  },
+  {
+   "answer_words": "A God whose only innocent one enters the flesh as we enter it is a God who takes the wound from the inside.",
+   "grade": "stretch",
+   "source_words": "And how did He make Himself sin? if not because of His taking sin, when He Himself had not committed it, and His nailing it on His cross.",
+   "source_ref": "Aphrahat, Demonstration VII.1, aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "Aphrahat speaks of Christ taking sin and nailing it to the cross; the reply turns his statement about innocence into a claim about God's character ('takes the wound from the inside') that he does not draw."
+  },
+  {
+   "answer_words": "The name carries a whole theology: a physician is not scandalized by wounds, he exists for them.",
+   "grade": "fair_liberty",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy",
+   "source_ref": "Aphrahat, Demonstration VII.2, aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "The voice's own gloss on Aphrahat's Physician image, offered as interpretation."
+  },
+  {
+   "answer_words": "Taunted that our prayers had not stopped the killing on the Persian side, our sage answered not with a reason but with a roll-call.",
+   "grade": "wrong",
+   "source_words": "And also in our days these things happened to us also on account of our sins; but also that what is written might be fulfilled",
+   "source_ref": "Aphrahat, Demonstration XXI.2 and XXI.23, npnf213 lines 27414-27992 (27988-27990)",
+   "reason": "Aphrahat does give reasons: he argues from Isaiah against his Jewish questioner, and he names the community's sins and the fulfilment of Scripture as causes. 'Not with a reason' contradicts him."
+  },
+  {
+   "answer_words": "They stood in a long line God himself walked.",
+   "grade": "stretch",
+   "source_words": "Great and excellent is the martyrdom of Jesus. He surpassed in affliction and in confession all who were before or after.",
+   "source_ref": "Aphrahat, Demonstration XXI.23, npnf213 lines 27977-27979",
+   "reason": "The litany places Jesus in the line of the persecuted; 'God himself walked' it is the reply's own theological gloss, which the litany does not state."
+  }
+ ],
+ "false_silences": []
+}

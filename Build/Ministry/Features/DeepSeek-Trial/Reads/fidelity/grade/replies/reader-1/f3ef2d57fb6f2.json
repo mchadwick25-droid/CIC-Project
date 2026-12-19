@@ -1,0 +1,63 @@
+{
+ "item_id": "f3ef2d57fb6f2",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "The Persian church had bishops too, enough of them to quarrel over precedence.",
+   "grade": "stretch",
+   "source_words": "The following are the names of the bishops, so far as I have been able to ascertain: Barbasymes, Paulus, Gaddiabes",
+   "source_ref": "Sozomen, HE II.13, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29146-29149",
+   "reason": "Many Persian bishops are attested, but no located passage shows any quarrel over precedence; that rests only on the unvendored GEDSH."
+  },
+  {
+   "answer_words": "The covenant's vowed men and women carried a standing of their own.",
+   "grade": "stretch",
+   "source_words": "my beloved solitaries, who do not take wives, and to the virgins who do not marry",
+   "source_ref": "Aphrahat, Dem. VI.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25844-25846",
+   "reason": "Demonstration VI addresses the vowed but says nothing of their standing or authority beside office."
+  },
+  {
+   "answer_words": "who promised a celibate life for good and stayed in town to serve the congregation.",
+   "grade": "stretch",
+   "source_words": "Whosoever adopts the likeness of angels, let him be a stranger to men.",
+   "source_ref": "Aphrahat, Dem. VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25730-25731; cf. Sozomen, HE II.13, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29143-29145",
+   "reason": "No source calls the vow lifelong or places the vowed in town serving a congregation; Sozomen, from outside, only lists monks and holy virgins among those 'who served the churches', and Aphrahat urges the vowed to be strangers to men."
+  },
+  {
+   "answer_words": "They were also called ihidaye, the Single Ones, a name that bound their undivided life to Christ the Only-Begotten himself.",
+   "grade": "stretch",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten!",
+   "source_ref": "Ephrem, The Pearl, Hymn II.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21860-21915",
+   "reason": "Ephrem applies 'solitary one' to the pearl as a type of the Only-Begotten, but no located passage says the name binds the vowed life to Christ."
+  },
+  {
+   "answer_words": "And a teacher whose word held - like our own sage, whose exact rank was never recorded - could write to bishops in a synod's own name.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "Aphrahat Dem. XIV (Parisot) unresolved; not in the files listed",
+   "reason": "The reply states a specific event, the sage writing in a synod's name, and no located passage or listed file supports it."
+  },
+  {
+   "answer_words": "By being made a bishop, by taking the vow, or by being found trustworthy over time.",
+   "grade": "stretch",
+   "source_words": "And when they had learned the manners of pastors, they were chosen for the pastoral office.",
+   "source_ref": "Aphrahat, Dem. X.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26853-27094",
+   "reason": "Aphrahat describes pastors chosen after learning a pastor's care; no located passage makes taking the vow or long-proven trust into paths to authority."
+  },
+  {
+   "answer_words": "Which of these finally outranked the others, we never settled while we lived. Office, vow, and teaching ran side by side for as long as our own record runs.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.dw.authority-lived / syr.dw.unsettled sources (Nisibene hymns, GEDSH) unresolved or not vendored",
+   "reason": "No located passage describes office, vow and teaching as rival paths of authority, or the question of rank between them as left open."
+  },
+  {
+   "answer_words": "Only a royal synod - not anything we ourselves settled - finally gave the Persian church one head, and that was after our own years closed.",
+   "grade": "wrong",
+   "source_words": "The king discovering great piety in the man treated him with great honor, and gave heed to him as one who was indeed beloved of God.",
+   "source_ref": "Socrates, HE VII.8, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 19126-19205",
+   "reason": "The reply states a specific event, a royal synod giving one head, but the located Socrates chapter names no synod, and the Bar Hebraeus entry did not resolve."
+  }
+ ],
+ "false_silences": []
+}

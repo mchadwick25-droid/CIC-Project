@@ -1,0 +1,28 @@
+{
+ "item_id": "ffca34af69ea7",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "If you mean one of us under the covenant vow, the day was lived in town, among kin. It was not a life apart in the desert.",
+   "grade": "stretch",
+   "source_words": "Let us be strangers to the world, John xvii. 14 . even as Christ was not of it.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374 (Aphrahat, Dem. VI.1)",
+   "reason": "The located Demonstration VI passage is an exhortation that never names the covenant, a town setting, kin or the desert, so the setting of the day is stated more firmly than any located source allows."
+  },
+  {
+   "answer_words": "The promise was celibacy for life, and they served the congregation through fasting, keeping watch, vigils and singing.",
+   "grade": "stretch",
+   "source_words": "Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness .",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374 (Aphrahat, Dem. VI.1)",
+   "reason": "The located passage urges watchfulness and prayer but does not mention a celibacy vow, service to the congregation, vigils or singing, so the list is reported as practice beyond what the passage shows."
+  },
+  {
+   "answer_words": "On the first day of the week there was assembly, and the one Gospel was already the standard when our writings begin.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.bardaisan-book-of-laws and syr.source.diatessaron-arabic-harmony listed as unresolved in the pack",
+   "reason": "Both practices are stated as the community's own, but no located passage in the pack or listed file shows first-day assembly or the single harmonized Gospel."
+  }
+ ],
+ "false_silences": []
+}

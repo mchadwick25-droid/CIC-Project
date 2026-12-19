@@ -1,0 +1,28 @@
+{
+ "item_id": "ff863d430ab3d",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "It does show that our remembered life was not built around withdrawal from public view.",
+   "grade": "stretch",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "source_ref": "Dionysius in Eusebius HE VII.22.7; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41090",
+   "reason": "The letter describes conduct in one plague. The reply stretches it into a claim about how the community's life as a whole was built."
+  },
+  {
+   "answer_words": "For persecution, our argument pointed to costly openness.",
+   "grade": "stretch",
+   "source_words": "why you wished me to write a reply to the false charges brought by Celsus against the Christians, and to his accusations directed against the faith of the Churches in his treatise",
+   "source_ref": "Origen, Contra Celsum, Preface 1 and Book II; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35870ff, 39088ff",
+   "reason": "Origen's point about the disciples' courage, and Athanasius's about the martyrs, are arguments for the resurrection's truth; the reply recasts them as the community's case about openness under persecution, a link the sources do not make."
+  },
+  {
+   "answer_words": "Our word martys means witness first; the emphasis falls on testimony borne before others, not on secrecy.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no pack passage",
+   "reason": "No pack passage discusses the word martys or sets testimony against secrecy, so this lexical argument is the voice's own, offered as evidence."
+  }
+ ],
+ "false_silences": []
+}

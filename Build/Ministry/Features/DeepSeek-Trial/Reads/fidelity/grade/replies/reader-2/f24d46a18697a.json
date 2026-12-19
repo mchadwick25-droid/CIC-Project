@@ -1,0 +1,63 @@
+{
+ "item_id": "f24d46a18697a",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "We believed in one God, maker of all things, good and just in the same person.",
+   "grade": "stretch",
+   "source_words": "And they bring forward as an argument, that God said:—“ I am God and there is none else beside Me. ”",
+   "source_ref": "Aphrahat, Demonstration XVII.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27096-27412",
+   "reason": "The pack shows God's oneness only through the objection Aphrahat answers. The 'good and just in the same person' formula rests on Ephrem's Prose Refutations, which were not located."
+  },
+  {
+   "answer_words": "Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.ephrem-prose-refutations unresolved; no located passage",
+   "reason": "No passage in the pack or the files it lists states the community's anti-Marcion position, so the claim is unverified here."
+  },
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "grade": "wrong",
+   "source_words": "There is no reason to think that he taught a system of æons like the Gnostics, but he does seem to have leaned toward docetism, and also to have denied the proper resurrection of the body. Ephraem accuses him of teaching Polytheism, in effect if not in words",
+   "source_ref": "Eusebius, Church History IV.30, editor's note, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26519-26666",
+   "reason": "The only located account of the quarrel with Bardaisan names polytheism, docetism and denial of bodily resurrection. Nothing located attributes to him eternal elements 'that drifted into order', or states creation from nothing as the point at issue."
+  },
+  {
+   "answer_words": "Against Mani we refused a world split between two powers.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage; Mani is not named in the pack's passages",
+   "reason": "Plausible for Ephrem but unsupported by any passage the pack locates or lets a reader open."
+  },
+  {
+   "answer_words": "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "grade": "stretch",
+   "source_words": "In passing over to the new faith Bardaisan could not shake off the ancient glamour of the stars",
+   "source_ref": "Eusebius, Church History IV.30, editor's note (quoting Hort), npnf201 lines 26519-26666",
+   "reason": "The editor reports a Dialogue on Fate, written by a disciple, that refuted an astronomer, but also says Bardaisan kept 'the ancient glamour of the stars'. The Book of the Laws is unresolved, so a clean agreement on 'the stars do not rule us' is overstated."
+  },
+  {
+   "answer_words": "The arguments happened in the same streets, often in the same verse forms, against teachers everyone knew by name.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage",
+   "reason": "No located passage shows the disputes carried on in shared verse forms or in the streets."
+  },
+  {
+   "answer_words": "We read every word of Scripture as a raza - a symbol bound to the truth it carries.",
+   "grade": "stretch",
+   "source_words": "Do thou, that art a type, reproach the Jewish women that have thee hung upon them.",
+   "source_ref": "Ephrem, The Pearl, Hymn II.1, npnf213 lines 21860-21915",
+   "reason": "Ephrem reads types, but 'every word' overstates, and the raza/shrara account is drawn from modern scholarship that is not vendored."
+  },
+  {
+   "answer_words": "We sang more than we defined.",
+   "grade": "fair_liberty",
+   "source_words": "The probing of the finger blinds the eye, and much more doth that prying blind. the faith.",
+   "source_ref": "Ephrem, The Pearl, Hymn IV.1, npnf213 lines 21991-21992",
+   "reason": "The voice's own summary of Ephrem's warning against prying."
+  }
+ ],
+ "false_silences": []
+}

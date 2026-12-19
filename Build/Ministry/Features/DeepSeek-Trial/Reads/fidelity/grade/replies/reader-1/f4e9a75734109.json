@@ -1,0 +1,35 @@
+{
+ "item_id": "f4e9a75734109",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "Authority passed from tested teachers to bishops, and then to councils.",
+   "grade": "stretch",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "source_ref": "Eusebius HE VI.8.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33217-33233",
+   "reason": "The sources show separate episodes (Demetrius against Origen, Dionysius at Arsinoe, the Nicene creed) but no source draws them into a sequence of authority passing from teachers to bishops to councils."
+  },
+  {
+   "answer_words": "the emperor called the council and backed it with force",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "alx.source.athanasius-de-decretis (unresolved in pack); no located passage",
+   "reason": "No passage in the pack shows imperial enforcement of Nicaea, so 'backed it with force' rests on a project record rather than a located source."
+  },
+  {
+   "answer_words": "Arius had taught the Son as the highest creature.",
+   "grade": "stretch",
+   "source_words": "or that he is a creature, or subject to change or conversion —all that so say, the Catholic and Apostolic Church anathematizes them.",
+   "source_ref": "Nicene Creed, cic/texts/npnf214_seven-ecumenical-councils.xml line 2412",
+   "reason": "The creed condemns calling the Son 'a creature' but does not name Arius or speak of the 'highest' creature, so the attribution and wording go beyond the located source."
+  },
+  {
+   "answer_words": "That patience stood beside a harder fact: once an empire backed a council, persuasion and coercion could serve the same settlement.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage",
+   "reason": "No source in the pack describes coercion serving the Nicene settlement; this is an interpretive conclusion presented as a fact of the record."
+  }
+ ],
+ "false_silences": []
+}

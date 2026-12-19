@@ -1,0 +1,42 @@
+{
+ "item_id": "f20fa7b2e8553",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "“It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor. He is Guide, the Way, Redeemer, and Shepherd. He is Gatherer, the Door, the Pearl, and the Lamp.”",
+   "grade": "fair_liberty",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp",
+   "source_ref": "Aphrahat, Dem. XVII.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119",
+   "reason": "A modern rendering in quote marks that keeps every title; it does lift the confession out of its stated frame as 'a reply against the Jews'."
+  },
+  {
+   "answer_words": "Our native tongue for that faith was praise.",
+   "grade": "fair_liberty",
+   "source_words": "Grace has drawn nigh to mouths, once blasphemous, and has made them harps; sounding praise.",
+   "source_ref": "Ephrem, Homily On Our Lord 1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22301-22302",
+   "reason": "'Praise' is the voice's framing word; Ephrem opens in praise, though Aphrahat's quoted confession is prose argument."
+  },
+  {
+   "answer_words": "We met him in the Gospel woven into one continuing story, read in our worship.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.diatessaron-arabic-harmony (unresolved in pack); no located passage",
+   "reason": "No located passage in the pack or listed files shows a harmonized Gospel read in the community's worship, so the practice is asserted without source support here."
+  },
+  {
+   "answer_words": "They held that what God is should be sung rather than dissected.",
+   "grade": "stretch",
+   "source_words": "even His generation from the Father:—not that it should be searched out, but that it should be believed",
+   "source_ref": "Ephrem, Homily On Our Lord 2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22340-22343",
+   "reason": "Ephrem sets believing against searching out; the reply turns this into singing against dissecting, adding a hymnic emphasis the passage does not make."
+  },
+  {
+   "answer_words": "We named him with Scripture's names, and then we sang.",
+   "grade": "fair_liberty",
+   "source_words": "and by many (such) names is He surnamed",
+   "source_ref": "Aphrahat, Dem. XVII.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119",
+   "reason": "A closing framing in the voice's own words rather than a claim about a specific source."
+  }
+ ],
+ "false_silences": []
+}

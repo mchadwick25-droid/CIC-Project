@@ -1,0 +1,35 @@
+{
+ "item_id": "f54f1d5473970",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "On the first day of the week we assembled, and the one Gospel was already our standard when our writings begin.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.bardaisan-book-of-laws and syr.source.diatessaron-arabic-harmony listed as unresolved in the pack",
+   "reason": "Both practices are stated as the community's own, but no located passage in the pack or listed file shows first-day assembly or the single harmonized Gospel."
+  },
+  {
+   "answer_words": "The sons and daughters of the covenant did not leave for the desert. They stayed in town among their kin, serving the congregation through the fast, the watch, the vigil and the singing.",
+   "grade": "stretch",
+   "source_words": "Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness .",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374 (Aphrahat, Dem. VI.1)",
+   "reason": "The located Demonstration VI passage urges watchfulness but never names the covenant, life among kin in town rather than the desert, or service through singing."
+  },
+  {
+   "answer_words": "“In the same way the true Stone, our Lord Jesus Christ, is the foundation of all our faith. On him, on this Stone, faith is laid; and resting on faith, the whole structure rises until it is complete.”",
+   "grade": "fair_liberty",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24606-24610 (Aphrahat, Dem. I.2)",
+   "reason": "A faithful modern rendering given in quote marks."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We do not know how that work was organized day to day.",
+   "source_words": "And he raised money, and partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine, burying those who succumbed and treating those who had hope of life, and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants.",
+   "source_ref": "cic/texts/palladius_lausiac-history_clarke1918.txt line 471 (Palladius, Lausiac History XL.3)",
+   "reason": "Palladius tells how the relief was set up and run: money raised from the rich, porticoes partitioned, some 300 beds, the dying buried and the hopeful treated, with hospitality given day by day from the entrusted funds."
+  }
+ ]
+}

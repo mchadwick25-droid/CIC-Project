@@ -1,0 +1,41 @@
+{
+ "sort_id": "f898b47198986.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "One God is in the pack, but the 'good and just in the same person' confession and its public polemic against neighbors rest on Ephrem's Prose Refutations, which the pack lists as unresolved."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Typological reading is in the Pearl hymns, but hymns sung 'over the font and the dying' is a specific practice no located passage shows, and the Epiphany-hymn and raza sources are unresolved or not vendored."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The Nativity hymn shows God coming near in the flesh, but nothing ranks this 'above everything' the hymns and types disclose."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat VII.2 ties the Physician's healing to 'the medicine of penitence' that the wounded apply, so the gloss that a physician simply 'exists for' wounds drops the condition and adds an emphasis of its own."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "contradicted",
+   "source_words": "And also in our days these things happened to us also on account of our sins; but also that what is written might be fulfilled",
+   "reason": "Aphrahat, Demonstration XXI.23, does give reasons for the persecution (sin and the fulfilment of Scripture), so 'not with a reason but with a roll-call' says the opposite."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The raza/shrara pair as a stated method is a modern scholarly synthesis (Brock, Murray, not vendored) presented as the community's own conviction, which goes beyond the typological passages located."
+  }
+ ]
+}

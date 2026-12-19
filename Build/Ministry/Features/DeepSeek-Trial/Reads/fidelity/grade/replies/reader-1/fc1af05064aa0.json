@@ -1,0 +1,49 @@
+{
+ "item_id": "fc1af05064aa0",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "Teachers were trusted when their wisdom could be seen; bishops held an office handed down.",
+   "grade": "stretch",
+   "source_words": "the catechetical school had been entrusted to him alone by Demetrius, who presided over the church",
+   "source_ref": "Eusebius, Church History VI.3.8; npnf201 lines 32796-32799",
+   "reason": "No passage grounds teachers' standing in visible wisdom as against office, and Eusebius shows the bishop entrusting the school to its teacher."
+  },
+  {
+   "answer_words": "The rule of faith, the short summary of what the apostles handed down, bounded inquiry into Scripture.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Origen, De Principiis praef. (unresolved in the pack; not among files_you_may_open)",
+   "reason": "The cited source for the rule of faith did not resolve, and no pack passage says a rule of faith bounded inquiry into Scripture."
+  },
+  {
+   "answer_words": "Disputed belief was argued by teachers, then increasingly judged by bishops, and at Nicaea settled by a council the emperor backed with force.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Athanasius, De Decretis (unresolved in the pack); Eusebius VI.8.4-5 and VII.24 show only individual bishops acting",
+   "reason": "The pack shows Demetrius and Dionysius acting as bishops but no staged movement from teachers to bishops to council, and nothing on Nicaea or imperial force."
+  },
+  {
+   "answer_words": "After Origen’s break with Demetrius, and especially after Nicaea, the bishop’s teaching carried more of formation’s weight.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack",
+   "reason": "No passage says formation's weight shifted toward the bishop's teaching after the break or after Nicaea."
+  },
+  {
+   "answer_words": "In those later years, the bishop of Alexandria guarded the council’s faith across Egypt through letters, synods, and exile.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "Athanasius, Festal Letters and De Decretis (both unresolved in the pack)",
+   "reason": "This specific practice, including exile as the bishop's own tool, has no support in any passage in the pack."
+  },
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "grade": "fair_liberty",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "source_ref": "Eusebius, Church History VII.24.4; npnf201 lines 41312-41318",
+   "reason": "A modern rendering in quote marks that keeps the sense; 'must' for 'should' and 'our people' for 'the brethren' are rendering choices."
+  }
+ ],
+ "false_silences": []
+}

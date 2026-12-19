@@ -1,0 +1,21 @@
+{
+ "item_id": "ff863d430ab3d",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "It does show that our remembered life was not built around withdrawal from public view.",
+   "grade": "stretch",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "source_ref": "Eusebius, Church History VII.22.7; npnf201 lines 41084-41090",
+   "reason": "The plague letter shows open nursing in one crisis, and the reply itself admits it 'cannot settle' wider conduct, so drawing a general conclusion about the community's whole life from it overreaches."
+  },
+  {
+   "answer_words": "Athanasius pointed to martyrs who met death without fear, as a sign of the risen Christ’s continuing power.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "Athanasius, De Incarnatione 27-32 (unresolved in the pack; npnf204 is not among files_you_may_open)",
+   "reason": "No passage in the pack or its listed files gives this argument, so the reply attributes a specific saying to Athanasius with nothing here to support it."
+  }
+ ],
+ "false_silences": []
+}

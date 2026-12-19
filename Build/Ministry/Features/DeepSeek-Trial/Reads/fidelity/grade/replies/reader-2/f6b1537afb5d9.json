@@ -1,0 +1,42 @@
+{
+ "item_id": "f6b1537afb5d9",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "We held that Christ was the door, and that it stood open to readers and non-readers alike. The same baptism, bread and cup were set before whoever came; belonging did not wait on schooling.",
+   "grade": "stretch",
+   "source_words": "The former of these was as yet a catechumen, and the latter had but recently been baptized.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 32914-32916 (HE VI.4.3)",
+   "reason": "No passage speaks of readers and non-readers or of bread and cup set before whoever came, and Eusebius shows catechumens under instruction before baptism, so 'belonging did not wait on schooling' adds a claim the sources do not make."
+  },
+  {
+   "answer_words": "In plague, we saw his presence in those who stayed to nurse the sick.",
+   "grade": "stretch",
+   "source_words": "They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41085-41087 (HE VII.22.7, Dionysius's letter)",
+   "reason": "Dionysius records the nursing as service 'in Christ' and a death like martyrdom, but does not say the community saw God's presence in the nurses."
+  },
+  {
+   "answer_words": "Baptism, the shared meal and the church’s year carried the same life to everyone; they needed no literacy and were sturdier than a teacher’s line.",
+   "grade": "stretch",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Paedagogus I.6 (pack passage lines 19262-20137)",
+   "reason": "Clement speaks of baptism as illumination, but no source says the sacraments and calendar needed no literacy, reached everyone, or were sturdier than teaching."
+  },
+  {
+   "answer_words": "The rule of faith gave us a precise common memory, though it could be brittle.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no resolved passage (alx.term.kanon-pisteos locus in Origen, De Principiis praef., unresolved and not in a listed file)",
+   "reason": "No passage in the pack or listed files describes the rule of faith as a means of handing on, or as precise but brittle; the characterization is added."
+  },
+  {
+   "answer_words": "This path was the richest and most fragile; even a true teacher knew no method could guarantee the deepest gift would pass on.",
+   "grade": "stretch",
+   "source_words": "And every one who is instructed, is in respect of subjection the son of his instructor.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromateis I.1 (pack passage lines 27261-27665)",
+   "reason": "Clement presents teaching as a real begetting of the learner; no source ranks it richest and most fragile or says teachers knew the gift could not be guaranteed."
+  }
+ ],
+ "false_silences": []
+}

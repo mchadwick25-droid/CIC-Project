@@ -1,0 +1,28 @@
+{
+ "item_id": "f0097f07a78b2",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "“It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor. He is Guide, the Way, Redeemer, and Shepherd. He is Gatherer, the Door, the Pearl, and the Lamp.”",
+   "grade": "fair_liberty",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119 (Aphrahat, Dem. XVII.2)",
+   "reason": "A modern rendering in quote marks that keeps every title but splits the one sentence into four."
+  },
+  {
+   "answer_words": "We met that Jesus in one continuous Gospel story, read in our worship.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.diatessaron-arabic-harmony listed as unresolved in the pack",
+   "reason": "The harmony read in worship is stated as the community's practice, but no located passage in the pack shows it."
+  },
+  {
+   "answer_words": "We received the preaching that he had risen, and trusted him as the pledge that Sheol would give back its dead.",
+   "grade": "stretch",
+   "source_words": "Thus also the body that was laid in the earth is that which shall rise again.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26376-26851 (Aphrahat, Dem. VIII.3); Ephrem, On Our Lord unresolved",
+   "reason": "The located resurrection passage concerns how the dead rise and does not make Christ's rising a pledge or mention Sheol; that image rests on a passage the pack could not locate."
+  }
+ ],
+ "false_silences": []
+}

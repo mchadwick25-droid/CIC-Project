@@ -1,0 +1,21 @@
+{
+ "item_id": "f65a6d04efc6e",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "The same vow bound men and women to lifelong celibacy and service.",
+   "grade": "stretch",
+   "source_words": "this counsel is becoming and right and good, that I give to myself and you, my beloved solitaries, who do not take wives, and to the virgins who do not marry, and to those who have loved holiness.",
+   "source_ref": "Aphrahat, Dem. VI.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25843-25846",
+   "reason": "Demonstration VI shows the vow binding men and women alike, but it does not call the vow lifelong and it allows the vowed to 'marry openly' instead (VI.4, lines 25836-25840)."
+  },
+  {
+   "answer_words": "They stayed in town among their kin and served the congregation, rather than leaving for the desert.",
+   "grade": "stretch",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "source_ref": "Aphrahat, Dem. VI.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25840-25841; cf. Sozomen, HE II.12, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29077-29081",
+   "reason": "Aphrahat rules only on who the vowed may live with and says nothing of town residence, kin or serving a congregation; only Sozomen, from outside, shows a holy virgin living beside her sister, so the reply states a settled pattern on thin evidence."
+  }
+ ],
+ "false_silences": []
+}

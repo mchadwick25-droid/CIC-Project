@@ -1,0 +1,77 @@
+{
+ "item_id": "f4bc6d7169b11",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "his Word and his Spirit are his own - not lesser gods, and not created things.",
+   "grade": "wrong",
+   "source_words": "all beyond the Very God is made God by participation in His divinity, and is not to be called simply God (with the article), but rather God (without article). And thus the first-born of all creation, who is the first to be with God, and to attract to Himself divinity, is a being of more exalted rank than the other gods beside Him",
+   "source_ref": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 22535-22545 (Origen, Comm. John II)",
+   "reason": "Origen ranks the Son below 'the only true God' as God by participation. The flat denial puts the later Nicene settlement ('begotten, not made') in the community's mouth and contradicts its own teacher."
+  },
+  {
+   "answer_words": "God is known the way light is known. You do not stare at the sun; you see everything else by it.",
+   "grade": "stretch",
+   "source_words": "the works of Divine Providence and the plan of this whole world are a sort of rays, as it were, of the nature of God, in comparison with His real substance and being. As, therefore, our understanding is unable of itself to behold God Himself as He is, it knows the Father of the world from the beauty of His works",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22789-22799 (De Principiis I.1.6); compare I.1.1 at lines 22643ff: 'Because He is called light, shall He be supposed to have any resemblance to the light of the sun?'",
+   "reason": "Origen's sun image is about knowing God from his works, as the sun from its rays. The reply turns it into God as the light by which everything is seen, against Origen's warning not to liken God to the sun's light."
+  },
+  {
+   "answer_words": "Our deepest habit was to speak of God as a teacher.",
+   "grade": "stretch",
+   "source_words": "Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ).",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18661-18731 (Paedagogus I.1)",
+   "reason": "The Instructor image is in Clement, but no source makes it the community's 'deepest habit'."
+  },
+  {
+   "answer_words": "The whole creation is his school. Scripture is his main lesson.",
+   "grade": "stretch",
+   "source_words": "it knows the Father of the world from the beauty of His works and the comeliness of His creatures.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22789-22799",
+   "reason": "No source calls creation a school or ranks Scripture as the main lesson."
+  },
+  {
+   "answer_words": "That last claim we did not make lightly. We lived through plagues and persecutions, and we answered from inside them, not from above.",
+   "grade": "stretch",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "source_ref": "cic/texts/origen_philocalia_lewis1911.txt line 436 (Philocalia XXVII)",
+   "reason": "Origen's remedial-punishment line comes from an exegesis of Pharaoh's hardening. The reply ties it to the community's experience of plague and persecution, a link no source makes."
+  },
+  {
+   "answer_words": "Suffering is the school's hardest classroom, not proof of abandonment.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack",
+   "reason": "No source says this. It also widens Origen's claim about God's punishments into a claim about all suffering."
+  },
+  {
+   "answer_words": "God's hand in creation is a physician's hand in a body that needs healing.",
+   "grade": "stretch",
+   "source_words": "The Word of God is a physician of the soul, and uses the most diverse, suitable, and seasonable methods of healing the sick",
+   "source_ref": "cic/texts/origen_philocalia_lewis1911.txt line 433",
+   "reason": "Origen calls the Word a physician of the soul. Widening this to God's hand in all of creation goes beyond the passage."
+  },
+  {
+   "answer_words": "The wound is real - the soul's separation from God, which sin causes, and which death only seals.",
+   "grade": "stretch",
+   "source_words": "men, having despised and rejected the contemplation of God, and devised and contrived evil for themselves ... received the condemnation of death with which they had been threatened",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml lines 16218-16223 (De Incarnatione 4.4)",
+   "reason": "Athanasius treats death both as the result of turning from God and as a threatened condemnation. 'Death only seals' a prior separation is a gloss the passage does not make."
+  },
+  {
+   "answer_words": "Not that we become gods, but that his life is opened to us and we are changed by contact with it.",
+   "grade": "wrong",
+   "source_words": "For He was made man that we might be made God",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml line 18744 (De Incarnatione 54.3); also anf09 lines 22535-22545: 'those who are formed after Him are gods, images, as it were, of Him the prototype'",
+   "reason": "Both Athanasius and Origen say outright that people are 'made God' or are 'gods', so the reply's denial contradicts the sources."
+  },
+  {
+   "answer_words": "We spoke of methexis - real participation in God's own being.",
+   "grade": "stretch",
+   "source_words": "all beyond the Very God is made God by participation in His divinity",
+   "source_ref": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 22535-22545",
+   "reason": "Origen speaks of participation in God's divinity, but no passage in the pack calls it participation in 'God's own being'. That overstates the sources, which keep a distinction between God and those who share in him."
+  }
+ ],
+ "false_silences": []
+}

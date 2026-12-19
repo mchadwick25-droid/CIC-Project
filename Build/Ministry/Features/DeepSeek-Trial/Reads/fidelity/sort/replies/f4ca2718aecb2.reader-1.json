@@ -1,0 +1,35 @@
+{
+ "sort_id": "f4ca2718aecb2.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The reply keeps debt ('more ... than only a debt'), but Athanasius builds his account on 'the debt owing from all' (On the Incarnation 20.2), and no passage ranks wound above debt or law."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement calls the Word 'the only Pæonian physician of human infirmities' (Paedagogus I.2), but no passage links that image to Jesus's death as the doctor entering the sickness, so the reply adds the connection."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Athanasius says 'God's image was being effaced' and that only the Image of the Father could 'create anew the likeness of God's image', so the firm 'never destroyed' is stronger than the sources state."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The openable passages show the Word teaching and healing the passions, but none names suffering as a means of God's teaching (the Philocalia source is unresolved), so the reply adds the link."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "contradicted",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "reason": "Origen sets this relapse apart from the forgivable sin, and Clement quotes 'there remaineth no more sacrifice for sins' for wilful sin, so the flat 'no wound' assurance runs against the teachers."
+  }
+ ]
+}

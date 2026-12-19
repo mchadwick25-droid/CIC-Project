@@ -1,0 +1,35 @@
+{
+ "item_id": "fd8d2a09ef2df",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "We also received the Gospel as one continuous story, not four separate books.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no resolved passage in the pack (Diatessaron passages unresolved)",
+   "reason": "No resolved passage shows this community receiving the Gospel only as a harmony instead of four books."
+  },
+  {
+   "answer_words": "We handed this on chiefly by singing it.",
+   "grade": "stretch",
+   "source_words": "From that period the Syrians sang the odes of Ephraim according to the law of the ode established by Harmonius.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32101-32103 (Sozomen, HE III.16)",
+   "reason": "Sozomen supports doctrine handed on in song, but nothing ranks song as the 'chief' way above Aphrahat's prose teaching."
+  },
+  {
+   "answer_words": "We taught people to read Scripture and creation through a sign bound to the truth it disclosed, our raza and shrara.",
+   "grade": "stretch",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten! ... It is by the mystery of truth that Leviathan is trodden down of mortals",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21860-21915 (Ephrem, The Pearl, Hymn II)",
+   "reason": "Ephrem reads by type and mystery, but no passage names raza and shrara as a pair or shows the community teaching this method to people at large."
+  },
+  {
+   "answer_words": "The covenant, or qyama, gave that teaching a lifelong form: celibate men and women served within the ordinary congregation rather than leaving for the desert.",
+   "grade": "stretch",
+   "source_words": "Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374 (Aphrahat, Demonstration VI)",
+   "reason": "Demonstration VI addresses vowed men and virgins, but it does not say they served within the congregation rather than in the desert, and it does not link their vow to embodying the sung teaching."
+  }
+ ],
+ "false_silences": []
+}

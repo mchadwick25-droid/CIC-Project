@@ -1,0 +1,47 @@
+{
+ "sort_id": "febd655ad2da6.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "No openable passage names Rabbula or the Peshitta; the only replacement of the harmony by the four Gospels in the sources is Theodoret's, reported in Eusebius's editor's note."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The sources record no scholarly argument about Rabbula or the Peshitta, so describing a live debate adds a characterization the passages do not give."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The Doctrine of Addai shows the Diatessaron read in worship, but nothing says 'the Gospel' meant only the harmony and never the four books, so the exclusive claim overstates."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "No passage dates the harmony; the Eusebius notes date only Tatian's break with the Church to 172 and say the work was written before it."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Only the modern editor's hedged note ('seems to have been publicly read at Edessa up to the fourth century') gives a span, so a firm two hundred years for the whole community overstates it."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Aphrahat's quoting of the harmony rests on a locus the pack lists as unresolved, and no openable passage shows it."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Addai shows the Gospel read among several books in the churches; making the harmony the single shape of the community's reception of Christ's life adds an emphasis the sources do not make."
+  }
+ ]
+}

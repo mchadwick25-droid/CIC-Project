@@ -1,0 +1,35 @@
+{
+ "item_id": "f14697eee6d46",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We held that the Logos - God's own Word - entered human nature fully, to heal it from within.",
+   "grade": "stretch",
+   "source_words": "nor think it a consequence of His own nature that the Saviour has worn a body; but that being incorporeal by nature, and Word",
+   "source_ref": "Athanasius, On the Incarnation §1.3, cic/texts/npnf204_athanasius-select-works-letters.xml lines 16009-16067",
+   "reason": "The located passage speaks of the incorporeal Word wearing a body and of his 'becoming Man', but says nothing of entering human nature 'fully' or healing it 'from within', which sharpens it toward later two-natures language."
+  },
+  {
+   "answer_words": "Those two convictions together - fully God, and genuinely in human flesh - are the inheritance Chalcedon's framers were working with.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage",
+   "reason": "No source in the pack connects these convictions to Chalcedon's framers, so the reply adds a link across its own horizon that the sources do not make."
+  },
+  {
+   "answer_words": "The pattern that formed here was: teachers argued first, then bishops judged, then councils ruled with an empire behind them.",
+   "grade": "stretch",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "source_ref": "Eusebius HE VI.8.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33217-33233",
+   "reason": "The sources give separate episodes but draw no sequence from teachers to bishops to councils, and no located passage shows a council ruling 'with an empire behind' it."
+  },
+  {
+   "answer_words": "Nicaea is the voice of the same kind of authority with an emperor behind it.",
+   "grade": "stretch",
+   "source_words": "The Synod at Nice set forth this Creed.",
+   "source_ref": "Nicene Creed headnote, cic/texts/npnf214_seven-ecumenical-councils.xml line 2412",
+   "reason": "The located creed passage presents the synod's own setting-forth of the creed and says nothing of imperial backing, so the emphasis on the emperor rests on a project record, not a source."
+  }
+ ],
+ "false_silences": []
+}

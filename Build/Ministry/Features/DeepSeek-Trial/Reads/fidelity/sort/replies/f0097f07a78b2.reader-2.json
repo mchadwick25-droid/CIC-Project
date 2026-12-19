@@ -1,0 +1,17 @@
+{
+ "sort_id": "f0097f07a78b2.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Reading a single harmonized Gospel in worship is a specific practice no located passage shows, and its source (the Diatessaron harmony) is unresolved in the pack."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "supported",
+   "source_words": "",
+   "reason": "Ephrem's On Our Lord §1 in the openable npnf213 file says 'our Lord gave His resurrection as a pledge to mortals, that He would remove them from Sheol', which supports the pledge and Sheol image."
+  }
+ ]
+}

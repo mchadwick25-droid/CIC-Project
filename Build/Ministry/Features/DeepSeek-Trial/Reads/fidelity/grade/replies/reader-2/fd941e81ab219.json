@@ -1,0 +1,63 @@
+{
+ "item_id": "fd941e81ab219",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it.",
+   "grade": "wrong",
+   "source_words": "Theodoret (Hær. Fab. I. 20) informs us that he found a great many copies of it in circulation in his diocese, and that, finding that it omitted the account of our Lord’s birth, he replaced it by the four Gospels",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26438-26442 (editor's endnote 1333)",
+   "reason": "No passage names Rabbula or the Peshitta; the only replacement of the harmony the sources record is credited to Theodoret, so the 'view we start from' is a specific claim with no source behind it."
+  },
+  {
+   "answer_words": "Your question treats one point as settled, and it is not: scholars still argue about it.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files",
+   "reason": "The sources record no scholarly dispute about Rabbula or the Peshitta at all, so describing a live debate on this point adds what the sources do not say."
+  },
+  {
+   "answer_words": "What I can tell you is that among us the Gospel was one continuous story, not four separate books.",
+   "grade": "stretch",
+   "source_words": "a large multitude of people assembled day by day and came to the prayer of the service, and to the reading of the Old and New Testament, of the Diatessaron",
+   "source_ref": "cic/texts/addai_doctrine-of-addai.txt, line 65",
+   "reason": "The Doctrine of Addai shows the Diatessaron read in worship, but no passage says the four separate books were not used, so the exclusive 'not four separate books' overstates the sources."
+  },
+  {
+   "answer_words": "For some two hundred years, that harmony was the Gospel read in our worship.",
+   "grade": "stretch",
+   "source_words": "was, as appears from sundry testimonies, in general use in the Syrian churches in the second century. It was a volume compiled from the Four Gospels, and seems to have been publicly read at Edessa up to the fourth century.",
+   "source_ref": "cic/texts/addai_doctrine-of-addai.txt, lines 219-221 (editor's note 62)",
+   "reason": "Only a modern editor's hedged note ('seems', Edessa) gives a span, and it names no 'two hundred years'; the reply states a firm duration for the whole community."
+  },
+  {
+   "answer_words": "Tatian had woven the four accounts into a single narrative around 172.",
+   "grade": "wrong",
+   "source_words": "Tatian, formed a certain combination and collection of the Gospels, I know not how, to which he gave the title Diatessaron",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26424-26433",
+   "reason": "No source gives the date 172 for the harmony; the specific year is unsupported."
+  },
+  {
+   "answer_words": "Aphrahat quoted it",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "pack source_passages_unresolved: syr.force.diatessaron-adoption / syr.source.aphrahat-select-demonstrations",
+   "reason": "No resolved passage or listed file shows Aphrahat quoting the Diatessaron; the pack itself marks the Aphrahat locus as not located, so this is a specific fact stated as the community's own with no source support."
+  },
+  {
+   "answer_words": "It was not one book among several that we happened to prefer; it shaped how the whole story of Christ reached our ears.",
+   "grade": "stretch",
+   "source_words": "But the Law, and the Prophets, and the Gospel, which ye read every day before the people, and the Epistles of Paul",
+   "source_ref": "cic/texts/addai_doctrine-of-addai.txt, line 79",
+   "reason": "The Doctrine of Addai lists the Diatessaron among several books read in worship; the claim that it alone shaped 'the whole story of Christ' adds an emphasis the sources do not make."
+  },
+  {
+   "answer_words": "It would touch the very shape in which a congregation heard Christ’s life, from his birth to his rising.",
+   "grade": "wrong",
+   "source_words": "finding that it omitted the account of our Lord’s birth, he replaced it by the four Gospels",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26440-26441 (editor's endnote 1333)",
+   "reason": "The reply implies the harmony carried Christ's life 'from his birth', but the only source on the replacement reports that the harmony omitted the birth account and that this omission was the reason for replacing it."
+  }
+ ],
+ "false_silences": []
+}

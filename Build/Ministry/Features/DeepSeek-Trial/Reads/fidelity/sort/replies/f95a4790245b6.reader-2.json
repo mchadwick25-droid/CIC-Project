@@ -1,0 +1,29 @@
+{
+ "sort_id": "f95a4790245b6.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "contradicted",
+   "source_words": "Numquid nuper editus par- vulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri",
+   "reason": "Origen says a newborn 'has sin' requiring an offering, so the flat 'No' runs against one of the community's own teachers."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Athanasius speaks of corruption prevailing 'over the whole race', but no openable passage says no one came to God unwounded, so the wound image and its universal claim are added."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement uses the physician image while Athanasius speaks of death's 'legal hold' and the law, and no source ranks one image above the other."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "contradicted",
+   "source_words": "But since it was necessary also that the debt owing from all should be paid again: for, as I have already said, it was owing that all should die",
+   "reason": "Athanasius speaks of a debt owing from all, that all should die, which the reply's denial of any such debt runs against."
+  }
+ ]
+}

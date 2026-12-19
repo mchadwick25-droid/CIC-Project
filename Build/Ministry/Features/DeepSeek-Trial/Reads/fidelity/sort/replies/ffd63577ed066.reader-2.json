@@ -1,0 +1,41 @@
+{
+ "sort_id": "ffd63577ed066.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "supported",
+   "source_words": "",
+   "reason": "Ephrem's On Our Lord §1 in the openable npnf213 file says 'the only-begotten departed from [being] with Deity and took up His abode in the Virgin; that by a common manner of birth, though only-begotten, He might become the brother of many'."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "supported",
+   "source_words": "",
+   "reason": "Ephrem's On Our Lord §1 says He 'descended to Sheol and ascended', that Sheol 'receives the departed without distinction', and that 'our Lord gave His resurrection as a pledge to mortals, that He would remove them from Sheol'."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat uses the Physician image, but nothing says it was the community's most frequent name for him, so 'most often' adds a frequency."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat says Christ alone is innocent, but the causal link that 'because of that, he does not turn away the wounded' is the reply's own."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "kind": "anachronism",
+   "source_words": "",
+   "reason": "No passage of the period uses the name 'Ewangeliyon da-Mhallete', and the pack's own record cannot say how early it was used, so a possibly later name is put in the community's mouth; the worship practice it describes also rests on an unresolved source."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No located passage ties belief in the resurrection to a witness 'tested' by how people lived or by martyrdom on the Persian side, so the link is the reply's own."
+  }
+ ]
+}

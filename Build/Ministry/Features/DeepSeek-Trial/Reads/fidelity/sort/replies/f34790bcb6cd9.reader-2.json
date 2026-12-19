@@ -1,0 +1,29 @@
+{
+ "sort_id": "f34790bcb6cd9.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius shows the catechetical school 'entrusted to him alone by Demetrius', and Dionysius was a teacher who became bishop, so 'two warrants that never became one' overstates the separation the sources show."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The rule of faith as a handed-down summary bounding teaching and reading rests on Origen's De Principiis preface, which the pack lists as unresolved, and no available passage defines or applies it."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The passages show bishops such as Demetrius and Dionysius acting, but not a staged shift from teachers to bishops to council; that sequence is the record's framing, and the Nicene material did not resolve."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The bishop of Alexandria guarding the confession across Egypt by letters, synods and exile is a practice resting on the Festal Letters and De Decretis, both listed as unresolved, and no located passage shows the bishop using exile rather than suffering it."
+  }
+ ]
+}

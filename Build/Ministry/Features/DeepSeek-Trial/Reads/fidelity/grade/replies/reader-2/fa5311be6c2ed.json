@@ -1,0 +1,49 @@
+{
+ "item_id": "fa5311be6c2ed",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "We had bishops, in the plural, and their standing could be disputed.",
+   "grade": "stretch",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "source_ref": "Sozomen, HE II.9; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-29198",
+   "reason": "The located passages name bishops but nowhere show their standing disputed; the contested-primacy claim rests on GEDSH, which is not vendored."
+  },
+  {
+   "answer_words": "We had no settled title for a head over the Persian church. If you say Catholicos, that is your word, not ours.",
+   "grade": "stretch",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon",
+   "source_ref": "Sozomen, HE II.9; npnf202 lines 28868-29198",
+   "reason": "No vendored passage says the community lacked a title for its head; the only located passage gives Symeon a title of precedence, 'archbishop', in an outsider's Greek, and the claim rests on an unvendored reference work."
+  },
+  {
+   "answer_words": "Authority also came through the covenant, our vowed order.",
+   "grade": "stretch",
+   "source_words": "this counsel is becoming and right and good, that I give to myself and you, my beloved solitaries, who do not take wives, and to the virgins who do not marry, and to those who have loved holiness.",
+   "source_ref": "Aphrahat, Demonstration VI.4; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25835-25853",
+   "reason": "Demonstration VI addresses vowed solitaries and virgins but says nothing of the order carrying authority or standing in the church."
+  },
+  {
+   "answer_words": "They stayed in town among their kin, serving through fasting, watching, vigils and singing.",
+   "grade": "stretch",
+   "source_words": "Whosoever adopts the likeness of angels, let him be a stranger to men. ... Woman then ought to dwell with woman, and man to dwell with man.",
+   "source_ref": "Aphrahat, Demonstration VI.1, VI.4; npnf213 lines 25730-25731, 25840-25841",
+   "reason": "Demonstration VI does name fasting, wakefulness, psalms and prayer, but it says nothing of covenanters living in town among their kin or serving a congregation, and it urges them to be 'strangers to men' and to dwell apart."
+  },
+  {
+   "answer_words": "Scripture reached us through worship, through teachers and through the covenant’s practice. We did not set the book against the community that sang it.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage; syr.dw.reading sources (Ephrem hymns, Diatessaron) did not resolve",
+   "reason": "No located passage speaks to the channels through which Scripture reached the community, or to its relation with the church, so this is offered as the community's own position without support."
+  },
+  {
+   "answer_words": "Under Shapur II, martyred bishops and clergy also became our examples.",
+   "grade": "stretch",
+   "source_words": "Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword.",
+   "source_ref": "Sozomen, HE II.9; npnf202 lines 28868-29198",
+   "reason": "Sozomen, an outside Greek historian, attests the killing of clergy. No located passage from within the community holds up martyred bishops as models, and Aphrahat's roll-call of the persecuted (Dem. XXI.22) names biblical figures."
+  }
+ ],
+ "false_silences": []
+}

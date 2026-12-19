@@ -1,0 +1,28 @@
+{
+ "item_id": "faf9862449c9a",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "The emperor called the council and backed it with force.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "alx.source.athanasius-de-decretis (unresolved in pack); no located passage",
+   "reason": "No passage in the pack shows the emperor enforcing Nicaea's ruling, so 'backed it with force' rests on a project record, not on a located source."
+  },
+  {
+   "answer_words": "Arius had taught the Son as the highest creature",
+   "grade": "stretch",
+   "source_words": "or that he is a creature, or subject to change or conversion —all that so say, the Catholic and Apostolic Church anathematizes them.",
+   "source_ref": "Nicene Creed, cic/texts/npnf214_seven-ecumenical-councils.xml line 2412",
+   "reason": "The creed condemns calling the Son 'a creature' but names no Arius and says nothing of 'the highest' creature, so the specific attribution and wording go beyond the located source."
+  },
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "grade": "fair_liberty",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "source_ref": "Dionysius, On the Promises, in Eusebius HE VII.24.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41312-41317",
+   "reason": "A faithful modern rendering of the translated passage given in quote marks."
+  }
+ ],
+ "false_silences": []
+}

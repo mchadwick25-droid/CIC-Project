@@ -1,0 +1,42 @@
+{
+ "item_id": "f0097f07a78b2",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "For us, Jesus was God the Son",
+   "grade": "stretch",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God",
+   "source_ref": "Aphrahat, Dem. XVII.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119",
+   "reason": "Aphrahat says 'God, the Son of God' as a list of scriptural names; compressing it to the creedal phrase 'God the Son' nudges the confession toward a later Trinitarian formula the source does not use."
+  },
+  {
+   "answer_words": "the Only-Begotten who came to dwell among us",
+   "grade": "fair_liberty",
+   "source_words": "the only-begotten departed from [being] with Deity and took up His abode in the Virgin; that by a common manner of birth, though only-begotten, He might become the brother of many",
+   "source_ref": "Ephrem, Homily On Our Lord 1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22304-22309",
+   "reason": "Ephrem speaks of the only-begotten taking up his abode in the Virgin; 'dwell among us' is a fair Johannine-sounding rendering of that, not a new claim."
+  },
+  {
+   "answer_words": "“It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor. He is Guide, the Way, Redeemer, and Shepherd. He is Gatherer, the Door, the Pearl, and the Lamp.”",
+   "grade": "fair_liberty",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp",
+   "source_ref": "Aphrahat, Dem. XVII.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119",
+   "reason": "A modern rendering in quote marks that keeps every title but re-punctuates the translation; it also lifts the confession out of its stated frame as 'a reply against the Jews'."
+  },
+  {
+   "answer_words": "We met that Jesus in one continuous Gospel story, read in our worship.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.diatessaron-arabic-harmony (unresolved in pack); no located passage",
+   "reason": "No located passage in the pack or the listed files shows the harmony Gospel being read in the community's worship, so the liturgical practice is asserted without support here."
+  },
+  {
+   "answer_words": "Beside it stood the Law and the Prophets, read as one long promise pointing to him.",
+   "grade": "stretch",
+   "source_words": "This is the day that gladdened them, the Prophets, Kings, and Priests, for in it were their words fulfilled",
+   "source_ref": "Ephrem, Nativity Hymn I, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17524-17753",
+   "reason": "Ephrem sings prophecy fulfilled at Bethlehem, but no passage says the Law and the Prophets were read in worship beside the Gospel, so the reading practice and its pairing are added."
+  }
+ ],
+ "false_silences": []
+}

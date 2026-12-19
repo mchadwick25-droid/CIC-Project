@@ -1,0 +1,29 @@
+{
+ "sort_id": "fe5b7f8bda4c6.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "contradicted",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "reason": "Aphrahat says death ruled over those who had not sinned at all, and the reply's 'the way Adam did' implies they sinned in some other way, which his sentence does not say."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "contradicted",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "reason": "Aphrahat says a sentence of death was passed on all Adam's progeny, so denying any verdict against the newborn runs against his wording, and the 'sickness' description rests only on unresolved sources."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The record's sources for this saying (Hallock Demonstration VII and Ephrem, On Our Lord) are listed as unresolved, and no openable passage supports or contradicts it."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The claim that 'medicine' was the community's exact word rests on the record's Hallock Demonstration VII source, which the pack lists as unresolved, and no openable passage shows it."
+  }
+ ]
+}

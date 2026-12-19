@@ -1,0 +1,55 @@
+{
+ "item_id": "f42f112902145",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "The day began before dawn, with prayer.",
+   "grade": "stretch",
+   "source_words": "In correspondence with the manner of the sun’s rising, prayers are made looking towards the sunrise in the east.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 50937-50942 (Clement, Stromateis VII.7)",
+   "reason": "Clement speaks of praying toward the sunrise and at night, as the mature Gnostic's practice, but he never says the day began before dawn with prayer for the community generally."
+  },
+  {
+   "answer_words": "The soul turned toward God before it turned toward anything else",
+   "grade": "stretch",
+   "source_words": "Prayer, then, may be uttered without the voice, by concentrating the whole spiritual nature within on expression by the mind, in un-distracted turning towards God.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 50933-50935 (Clement, Stromateis VII.7)",
+   "reason": "Clement describes prayer as an undistracted turning toward God, but he sets no daily order in which the soul turns to God first."
+  },
+  {
+   "answer_words": "Scripture would have been heard rather than read by most. The writings were read aloud in the assembly, and the community was formed by hearing them as the Logos speaking now, not as ancient records consulted.",
+   "grade": "stretch",
+   "source_words": "His sacrifices are prayers, and praises, and readings in the Scriptures before meals",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 51102-51103 (Clement, Stromateis VII.7)",
+   "reason": "No pack passage describes Scripture read aloud in the assembly or heard 'as the Logos speaking now'; that framing comes from a project record, not from the sources."
+  },
+  {
+   "answer_words": "“Most of our people held nothing back in their overflowing love and kindness toward one another. They stayed close to each other, visited the sick without fear, and cared for them continually, serving them in Christ. And they died alongside them most joyfully. They took on others' suffering, drawing the sickness from their neighbors onto themselves, and willingly taking on their pain.”",
+   "grade": "fair_liberty",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ. And they died with them most joyfully, taking the affliction of others, and drawing the sickness from their neighbors to themselves and willingly receiving their pains.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41084-41090 (Eusebius, HE VII.22.7)",
+   "reason": "A faithful modern rendering in quote marks."
+  },
+  {
+   "answer_words": "But it shows what the community believed a day required of it: the whole person, through the body, given over - which is what formation had been building toward all along.",
+   "grade": "stretch",
+   "source_words": "so that this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41084-41127 (Eusebius, HE VII.22.8)",
+   "reason": "Dionysius frames the plague deaths as close to martyrdom in an extraordinary time; he does not present them as what an ordinary day required, or as the goal that formation had been building toward."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "What filled the hours between we cannot recover with confidence. Our record is richest in teaching and argument, and thin on the texture of work and household.",
+   "source_words": "we cultivate our fields, praising; we sail the sea, hymning; in all the rest of our conversation we conduct ourselves according to rule. ... His sacrifices are prayers, and praises, and readings in the Scriptures before meals, and psalms and hymns during meals and before bed, and prayers also again during night.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 50695-51139 (Clement, Stromateis VII.7; meals passage at lines 51101-51105)",
+   "reason": "Clement's Stromateis VII.7, in the pack, speaks to the hours between: work in the fields and at sea, Scripture before meals, psalms at meals and before bed, and prayer in the night, though he gives it as the mature believer's practice."
+  },
+  {
+   "answer_words": "What the record does hold is crisis, not routine.",
+   "source_words": "Question VIII. Ought a woman in child-bed to keep the Paschal fast? Answer . No. ... Question X. Is a sick man obliged to keep the Paschal fast? Answer . No.",
+   "source_ref": "cic/texts/npnf214_seven-ecumenical-councils.xml, lines 44111-44129 (Timothy of Alexandria, Canonical Answers VIII, X); also anf02 lines 51101-51105 (Clement, Stromateis VII.7)",
+   "reason": "The pack holds routine as well as crisis: Clement's daily round of prayer and psalms, and Timothy's rulings on the ordinary Paschal fast and on communion."
+  }
+ ]
+}

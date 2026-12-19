@@ -1,0 +1,63 @@
+{
+ "item_id": "f6a0ff09133ff",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Athanasius taught that God’s Word became man so that we might share God’s own life.",
+   "grade": "fair_liberty",
+   "source_words": "For He was made man that we might be made God",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml line 18744 (De Incarnatione 54.3)",
+   "reason": "A fair plain-language rendering of Athanasius's 'made God' as sharing God's life, though it softens the source's stronger wording."
+  },
+  {
+   "answer_words": "Above all, we knew God as a patient teacher and healer.",
+   "grade": "stretch",
+   "source_words": "The Word of God is a physician of the soul, and uses the most diverse, suitable, and seasonable methods of healing the sick",
+   "source_ref": "cic/texts/origen_philocalia_lewis1911.txt line 433; anf02 lines 18661-18731 (Paedagogus I.1)",
+   "reason": "The sources use the teacher and healer images, but nothing ranks them 'above all' other ways the community knew God."
+  },
+  {
+   "answer_words": "Creation is his school, Scripture his main lesson, and a soul’s slow healing his method.",
+   "grade": "stretch",
+   "source_words": "Souls are more slowly healed, because, if they were soon rid of their sufferings, they would think little of falling a second time into the same evils.",
+   "source_ref": "cic/texts/origen_philocalia_lewis1911.txt line 433",
+   "reason": "Slow healing is in Origen, but no passage calls creation God's 'school' or Scripture his 'main lesson'. That ranking and metaphor come from the project's record, not the sources."
+  },
+  {
+   "answer_words": "In suffering, Origen said God’s hand is a physician’s, never injuring sufferers but working their good.",
+   "grade": "stretch",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "source_ref": "cic/texts/origen_philocalia_lewis1911.txt line 436",
+   "reason": "Origen speaks of threats, pains and punishments sent by God for sins, not of suffering in general. The reply widens his claim to cover all suffering."
+  },
+  {
+   "answer_words": "we said God was present in the brothers and sisters who stayed with the plague-sick.",
+   "grade": "stretch",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41090 (HE VII.22.7)",
+   "reason": "Dionysius praises the nurses for serving 'in Christ' but never says God was present in them. That theological claim is added."
+  },
+  {
+   "answer_words": "We did not claim to explain each grief;",
+   "grade": "stretch",
+   "source_words": "But to us this was not so, but no less than the other things was it an exercise and probation.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41090 (HE VII.22.6)",
+   "reason": "No source states this stance of refusing to explain, and Dionysius does give the plague a meaning for Christians, calling it 'an exercise and probation'."
+  },
+  {
+   "answer_words": "We did not picture death chiefly as a penalty imposed from outside by a judge.",
+   "grade": "stretch",
+   "source_words": "received the condemnation of death with which they had been threatened",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml lines 16218-16223 (De Incarnatione 4.4); also lines 16309-16312 (6.2): 'death ... gained from that time forth a legal hold over us, and it was impossible to evade the law, since it had been laid down by God because of the transgression'",
+   "reason": "Athanasius does describe death as a condemnation and a legal penalty that God laid down, alongside the account of natural corruption. Denying the penalty picture understates his framing."
+  },
+  {
+   "answer_words": "Bodily death is real, but it completes that deeper loss.",
+   "grade": "stretch",
+   "source_words": "when men were bereft of the knowledge of God and were turned back to what was not ... they should ... be everlastingly bereft even of being; in other words, that they should be disintegrated and abide in death and corruption.",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml lines 16232-16237 (De Incarnatione 4.5)",
+   "reason": "Athanasius links losing the knowledge of God to corruption and death, but he does not describe bodily death as 'completing' a prior inner loss. That framing is the record's."
+  }
+ ],
+ "false_silences": []
+}

@@ -1,0 +1,35 @@
+{
+ "item_id": "fafeeeec7bbec",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Not that we become gods - but that his own life is opened to us and shared.",
+   "grade": "stretch",
+   "source_words": "The true God, then, is “The God,” and those who are formed after Him are gods, images, as it were, of Him the prototype.",
+   "source_ref": "Origen, Commentary on John II; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 22535-22545",
+   "reason": "The flat denial follows the modern editor's preference for 'God' over 'gods' (npnf204 line 18744 note), but Origen, one of the community's own teachers, does speak of those formed after God as 'gods', so the reply sets aside a tension in the sources."
+  },
+  {
+   "answer_words": "Not to teach from outside, not to model a life we should copy - but to enter what sin had damaged and repair it from within.",
+   "grade": "wrong",
+   "source_words": "Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ). ... the one having for its purpose that we should choose and imitate the good",
+   "source_ref": "Clement, Paedagogus I.1; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18661-18731",
+   "reason": "Clement names the Word as Instructor, who trains by precept and by example so that we 'imitate the good', so the reply's denial contradicts what its own teacher says."
+  },
+  {
+   "answer_words": "His death was the doctor entering the sickness.",
+   "grade": "stretch",
+   "source_words": "But now, being at once curative and preceptive, following in His own steps, He makes what had been prescribed the subject of persuasion, promising the cure of the passions within us.",
+   "source_ref": "Clement, Paedagogus I.1; anf02 lines 18661-18731",
+   "reason": "Clement uses a healing image for the Word, but no pack passage ties the physician image to his death as an entry into the sickness."
+  },
+  {
+   "answer_words": "His resurrection - the anastasis - was unbreakable life let loose in what had been mortal.",
+   "grade": "stretch",
+   "source_words": "that by death immortality has reached to all",
+   "source_ref": "Athanasius, De Incarnatione 54.2; cic/texts/npnf204_athanasius-select-works-letters.xml line 18744",
+   "reason": "Athanasius says that immortality reached all through death. The vivid account of the resurrection is the voice's own, offered as the community's teaching, and no passage gives it."
+  }
+ ],
+ "false_silences": []
+}

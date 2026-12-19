@@ -1,0 +1,59 @@
+{
+ "sort_id": "f3ef2d57fb6f2.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The three bishops' names and the hymns' praise of them are specific facts resting on the Nisibene Hymns, which the pack lists as unresolved, and no listed passage supports them."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Sozomen attests Persian bishops such as Symeon, but the quarrel over precedence is a specific event resting only on unvendored GEDSH."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat counsels the vowed in Demonstration VI, but no passage gives them a standing or authority of their own in the community."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Sozomen lists monks and holy virgins among those 'who served the churches', but no passage calls the vow lifelong or says the vowed stayed in town, so the reply goes past what the sources show."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Ephrem calls the pearl a 'solitary one' and 'type exact of the Only-Begotten', and Aphrahat pairs the Only Begotten with 'all the solitaries', but no passage says the name binds the vowed life to Christ."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The letter written to bishops in a synod's name is a specific event resting on Demonstration XIV (Parisot), which the pack lists as unresolved and which is not in the listed files."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat speaks only of pastors chosen after learning a shepherd's care; no passage makes the vow or proven trust a path to authority."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No located passage describes three parallel authorities or an unsettled ranking among them; the frame rests on unvendored GEDSH and unresolved hymns."
+  },
+  {
+   "entry_id": "reader-2:8",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Socrates reports Maruthas honoured by the king but names no synod, and the royal synod giving one head rests on the Bar Hebraeus entry, which the pack lists as unresolved."
+  }
+ ]
+}

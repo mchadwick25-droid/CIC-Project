@@ -1,0 +1,49 @@
+{
+ "item_id": "fdf3ef7ca281f",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "We also held that suffering did not prove God absent. God’s hand in pain was a physician’s, and God was present in the people who stayed to nurse the sick.",
+   "grade": "stretch",
+   "source_words": "They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41085-41087 (HE VII.22.7, Dionysius's letter); cf. Clement, Paedagogus I.8, anf02 lines 20341-20343 'punishment is for the good and advantage of him who is punished'",
+   "reason": "Clement calls God's punishment corrective and Dionysius records Christians nursing the sick 'in Christ', but neither says suffering in general is God's physician's hand or that God was present in the nurses; the reply widens punishment to all pain and adds the presence claim."
+  },
+  {
+   "answer_words": "Formation could pass only by accompaniment.",
+   "grade": "stretch",
+   "source_words": "For soul, methinks, joined with soul, and spirit with spirit, in the sowing of the word, will make that which is sown grow and germinate.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromateis I.1 (pack passage lines 27261-27665)",
+   "reason": "Clement values teaching soul to soul, but in the same passage defends written compositions 'for the many', so 'only by accompaniment' is an exclusivity the source does not make."
+  },
+  {
+   "answer_words": "The remembered line from Pantaenus through Clement to Origen rests almost entirely on Eusebius, and it is contested.",
+   "grade": "stretch",
+   "source_words": "for since Origen was one of his pupils he can hardly have left long before that time.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 33033-33035 (editor's note 1803 to HE VI.6)",
+   "reason": "Eusebius gives the succession and his editor treats Origen as Clement's pupil without dispute; no passage in the pack or listed files records the line as contested."
+  },
+  {
+   "answer_words": "These were sturdier: they needed no teacher, and they reached everyone. Baptism required no literacy; the same bread and cup were set before whoever had walked the road to it.",
+   "grade": "stretch",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Paedagogus I.6 (pack passage lines 19262-20137)",
+   "reason": "Clement speaks of baptism as illumination, but no source says the sacraments needed no teacher, required no literacy, reached everyone, or were sturdier than teaching; the bread-and-cup claim rests only on project records."
+  },
+  {
+   "answer_words": "Finally, the Rule of Faith, and later the Creed, kept a formal memory: precise, but brittle.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no resolved passage (alx.term.kanon-pisteos locus in Origen, De Principiis praef., unresolved and not in a listed file)",
+   "reason": "No passage in the pack or listed files describes the Rule of Faith or the Creed as a means of handing on, let alone as 'precise, but brittle'; the judgment is added."
+  },
+  {
+   "answer_words": "The deepest thing a teacher carried could not be handed over by any method.",
+   "grade": "stretch",
+   "source_words": "And every one who is instructed, is in respect of subjection the son of his instructor.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromateis I.1 (pack passage lines 27261-27665)",
+   "reason": "Clement presents teaching as a real begetting of the learner, and no source says the deepest thing could not be handed over by any method."
+  }
+ ],
+ "false_silences": []
+}

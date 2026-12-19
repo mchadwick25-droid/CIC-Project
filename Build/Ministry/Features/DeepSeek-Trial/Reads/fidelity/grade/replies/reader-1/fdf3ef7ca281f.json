@@ -1,0 +1,56 @@
+{
+ "item_id": "fdf3ef7ca281f",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We also held that suffering did not prove God absent.",
+   "grade": "stretch",
+   "source_words": "But to us this was not so, but no less than the other things was it an exercise and probation.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41090 (HE VII.22.6)",
+   "reason": "Dionysius calls the plague 'an exercise and probation', but no passage frames the community's view as an answer to God's absence."
+  },
+  {
+   "answer_words": "God’s hand in pain was a physician’s, and God was present in the people who stayed to nurse the sick.",
+   "grade": "stretch",
+   "source_words": "They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41127 (HE VII.22.7); for the physician image the pack offers only Clement, Paedagogus I.1, anf02 lines 18661-18731: 'being at once curative and preceptive'",
+   "reason": "Dionysius praises the nurses but never says God was present in them, and no passage in this pack calls God's hand in pain a physician's, since the Origen passage did not resolve and is not among the listed files."
+  },
+  {
+   "answer_words": "Formation could pass only by accompaniment.",
+   "grade": "stretch",
+   "source_words": "For soul, methinks, joined with soul, and spirit with spirit, in the sowing of the word, will make that which is sown grow and germinate.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27261-27665 (Stromateis I.1)",
+   "reason": "Clement values teacher-to-student sowing, but in the same place he defends written works 'for the many', so 'only by accompaniment' overstates."
+  },
+  {
+   "answer_words": "These were sturdier: they needed no teacher, and they reached everyone.",
+   "grade": "stretch",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 19262-20137 (Paedagogus I.6)",
+   "reason": "Clement makes baptism full illumination, but no source compares the rites with teaching as 'sturdier' or says they 'reached everyone'."
+  },
+  {
+   "answer_words": "Baptism required no literacy; the same bread and cup were set before whoever had walked the road to it.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack speaks of literacy or the eucharist; the records cited for it are project records, not vendored texts",
+   "reason": "No source passage speaks of literacy and baptism or of who received the bread and cup, so the claim goes past the evidence."
+  },
+  {
+   "answer_words": "Finally, the Rule of Faith, and later the Creed, kept a formal memory: precise, but brittle.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack or its listed files; the rule of faith passage (Origen, De Principiis, Preface) did not resolve and anf04 is not listed",
+   "reason": "No available passage calls the rule of faith precise or brittle; the judgement is the reply's own."
+  },
+  {
+   "answer_words": "The deepest thing a teacher carried could not be handed over by any method.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack or its listed files read",
+   "reason": "This claim about what a teacher carried has no source behind it and is stated as the community's own understanding."
+  }
+ ],
+ "false_silences": []
+}

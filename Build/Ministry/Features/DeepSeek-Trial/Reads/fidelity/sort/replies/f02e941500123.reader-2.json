@@ -1,0 +1,29 @@
+{
+ "sort_id": "f02e941500123.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "contradicted",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "reason": "Aphrahat says plainly 'those who had not sinned', and the added 'the way Adam did' implies they sinned in another way, which his sentence does not say."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The located passage speaks of 'the sentence of death' passed on Adam's progeny, and putting 'sickness' above a verdict adds a ranking the sources do not make."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No passage measures the relative emphasis of the community's teaching, and the located Adam passage is framed in terms of judgment and death."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The Physician image rests on the record's Hallock Demonstration VII source, which the pack lists as unresolved, and no openable passage supports or contradicts it."
+  }
+ ]
+}

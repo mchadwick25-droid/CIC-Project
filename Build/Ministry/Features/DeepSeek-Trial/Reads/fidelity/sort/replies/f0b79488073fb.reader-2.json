@@ -1,0 +1,23 @@
+{
+ "sort_id": "f0b79488073fb.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "contradicted",
+   "source_words": "Numquid nuper editus parvulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri",
+   "reason": "Origen says a newborn 'has sin' that needs an offering, and the same passage speaks of 'genuinae sordes peccati' washed away in infant baptism, which runs against 'We did not speak of guilt at birth.'"
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Athanasius speaks of corruption prevailing 'over the whole race', but no openable passage says no one reached God unwounded, so the wound image and its universal claim are added."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement uses the physician image while Athanasius frames the fall in terms of death's 'legal hold' and the law, so saying the doctor's picture ruled adds an emphasis the sources do not make."
+  }
+ ]
+}

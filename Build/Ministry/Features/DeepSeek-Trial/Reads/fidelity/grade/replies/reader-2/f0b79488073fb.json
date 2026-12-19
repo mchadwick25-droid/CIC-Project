@@ -1,0 +1,28 @@
+{
+ "item_id": "f0b79488073fb",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "No. We did not speak of guilt at birth.",
+   "grade": "stretch",
+   "source_words": "Numquid nuper editus par- vulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri",
+   "source_ref": "cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt, lines 24215-24217 (Origen, Comm. Rom. V, Rufinus)",
+   "reason": "Clement denies that a newborn falls under Adam's curse, but Origen says a newborn 'has sin' requiring an offering and that infants are baptized for inborn stains of sin, so the flat 'No' overstates the sources' unanimity."
+  },
+  {
+   "answer_words": "so death and disorder came to us all, and no one reached God unwounded.",
+   "grade": "stretch",
+   "source_words": "men began to die, while corruption thence-forward prevailed against them, gaining even more than its natural power over the whole race",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16266-16268 (On the Incarnation §5.2)",
+   "reason": "Athanasius speaks of death and corruption over the whole race, but no source says no one reached God unwounded; the wound image and its universal claim are added."
+  },
+  {
+   "answer_words": "but the picture that ruled us was the doctor’s, not the courtroom’s.",
+   "grade": "stretch",
+   "source_words": "For death, as I said above, gained from that time forth a legal hold over us, and it was impossible to evade the law, since it had been laid down by God because of the transgression",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16308-16312 (On the Incarnation §6.2); cf. §20.2 'the debt owing from all', lines 17012-17013",
+   "reason": "Clement uses the physician image, but Athanasius frames the fall in legal and debt terms, and no source says the doctor's picture ruled over the courtroom's."
+  }
+ ],
+ "false_silences": []
+}

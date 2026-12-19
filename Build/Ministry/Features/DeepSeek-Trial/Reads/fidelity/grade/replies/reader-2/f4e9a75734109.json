@@ -1,0 +1,21 @@
+{
+ "item_id": "f4e9a75734109",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Authority passed from tested teachers to bishops, and then to councils.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Eusebius, Church History VI.8.4-5 (npnf201 lines 33217-33233) and VII.24 (npnf201 lines 41290-41382); Nicene Creed (npnf214 line 2412)",
+   "reason": "The passages show a bishop accusing a teacher, a bishop arguing in the villages, and a council issuing a creed, but none of them describes authority moving in stages from teachers to bishops to councils."
+  },
+  {
+   "answer_words": "Our best picture of deciding well was Dionysius, a teacher who became bishop.",
+   "grade": "fair_liberty",
+   "source_words": "And I rejoiced over the constancy, sincerity, docility, and intelligence of the brethren, as we considered in order and with moderation the questions and the difficulties and the points of agreement.",
+   "source_ref": "Eusebius, Church History VII.24.8, npnf201 lines 41361-41372",
+   "reason": "'Best picture' is the voice's own judgment, which Dionysius's account supports, not a claim about the sources."
+  }
+ ],
+ "false_silences": []
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "fd8d2a09ef2df",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We held that one God, good and just, made all things from nothing, and that this Maker is the Father of Jesus.",
+   "grade": "stretch",
+   "source_words": "Now thus is faith; when a man believes in God the Lord of all, Who made the heavens and the earth and the seas and all that is in them; and He made Adam in His image; and He gave the Law to Moses; He sent of His Spirit upon the prophets; He sent moreover His Christ into the world.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 24989-24993 (Aphrahat, Dem. I.19)",
+   "reason": "Aphrahat's creed supports God as maker of all who sent his Christ, but 'good and just' and 'from nothing' are added; the anti-Marcion and anti-Bardaisan passages they would rest on are not in the pack."
+  },
+  {
+   "answer_words": "We refused a world split between two powers,",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no pack passage or listed file (Ephrem's prose refutations unresolved)",
+   "reason": "No passage in the pack or the listed files shows the community rejecting a two-power dualism; it rests only on a project record."
+  },
+  {
+   "answer_words": "and held free will to be God’s gift, which cannot be compelled. On that last point we agreed with Bardaisan, even while arguing with him about creation.",
+   "grade": "stretch",
+   "source_words": "Among them there is also his most able dialogue On Fate, addressed to Antoninus",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26641-26644 (Eusebius, HE IV.30.2)",
+   "reason": "Eusebius names Bardaisan's dialogue On Fate but says nothing of free will as God's gift or of the community agreeing with him; the editor's note says Ephrem saw him as 'one of the most pernicious of heretics', so the agreement is a link the sources do not make."
+  },
+  {
+   "answer_words": "We also received the Gospel as one continuous story, not four separate books.",
+   "grade": "stretch",
+   "source_words": "Tatian, formed a certain combination and collection of the Gospels, I know not how, to which he gave the title Diatessaron, and which is still in the hands of some.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26424-26479 (Eusebius, HE IV.29.6)",
+   "reason": "Eusebius shows that the harmony existed and was 'in the hands of some', but no passage shows that this community received the Gospel only as one story rather than as four books."
+  },
+  {
+   "answer_words": "We handed this on chiefly by singing it.",
+   "grade": "stretch",
+   "source_words": "From that period the Syrians sang the odes of Ephraim according to the law of the ode established by Harmonius.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32101-32103 (Sozomen, HE III.16)",
+   "reason": "Sozomen attests that Ephrem's odes were sung, but nothing ranks song as the chief means of handing on teaching, and the reply itself goes on to name Aphrahat's prose."
+  },
+  {
+   "answer_words": "We taught people to read Scripture and creation through a sign bound to the truth it disclosed, our raza and shrara.",
+   "grade": "stretch",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten!",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Ephrem, The Pearl, Hymn II (lines 21860-21915)",
+   "reason": "Ephrem's hymns read things as types of Christ, but no passage names the raza/shrara pair or says the community taught this as its method; the 'sign bound to the truth' wording follows modern scholarship."
+  },
+  {
+   "answer_words": "celibate men and women served within the ordinary congregation rather than leaving for the desert.",
+   "grade": "stretch",
+   "source_words": "He also used to dwell amongst men, and preserved his virginity honourably, and received the Spirit of God.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25883-25885 (Aphrahat, Dem. VI)",
+   "reason": "Dem. VI addresses vowed virgins and solitaries, and it says of John that he lived among men, but it never sets the covenant against desert withdrawal and never describes the members' service in the congregation."
+  }
+ ],
+ "false_silences": []
+}

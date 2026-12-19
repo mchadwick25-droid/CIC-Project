@@ -1,0 +1,77 @@
+{
+ "item_id": "f24d46a18697a",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We believed in one God, maker of all things, good and just in the same person.",
+   "grade": "stretch",
+   "source_words": "And they bring forward as an argument, that God said:—“ I am God and there is none else beside Me. ”",
+   "source_ref": "Aphrahat, Demonstration XVII.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27096-27412",
+   "reason": "The pack's passages support one God, but nothing located gives the anti-Marcionite formula 'good and just in the same person' as the community's confession."
+  },
+  {
+   "answer_words": "Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "Ephrem's Prose Refutations, unresolved in the pack; no passage in the listed files",
+   "reason": "States a specific polemical position against a named teacher that no located passage supports; the only mention of anti-Marcionite writing in the pack credits Bardaisan himself with it."
+  },
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "grade": "wrong",
+   "source_words": "Ephraem accuses him of teaching Polytheism, in effect if not in words, but this charge seems to have arisen from a misunderstanding of his mythological forms; he apparently maintained always the supremacy of the one Christian God.",
+   "source_ref": "Eusebius, Church History IV.30, editor's note, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26556-26559",
+   "reason": "Nothing in the pack attributes eternal elements to Bardaisan or creation from nothing to the community; the only charge reported is polytheism, and a modern editor's note at that."
+  },
+  {
+   "answer_words": "Against Mani we refused a world split between two powers.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no located passage",
+   "reason": "Mani and a two-powers teaching appear nowhere in the pack's passages or listed files as read."
+  },
+  {
+   "answer_words": "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "grade": "stretch",
+   "source_words": "In passing over to the new faith Bardaisan could not shake off the ancient glamour of the stars, or abjure the Semitic love of clothing thoughts in mythological forms.",
+   "source_ref": "Eusebius, Church History IV.30, editor's note quoting Hort, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26550-26552",
+   "reason": "The Book of the Laws is unresolved, and the only pack text on Bardaisan and the stars points the other way, so a flat 'the stars do not rule us' as shared ground goes beyond the sources."
+  },
+  {
+   "answer_words": "What did we argue about among ourselves? Exactly these things: creation, freedom, the body's worth, the resurrection.",
+   "grade": "stretch",
+   "source_words": "but he does seem to have leaned toward docetism, and also to have denied the proper resurrection of the body.",
+   "source_ref": "Eusebius, Church History IV.30, editor's note, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26555-26556",
+   "reason": "Only the resurrection and the body touch the pack (in a modern note); the list of disputed topics as the community's own agenda is not in the sources."
+  },
+  {
+   "answer_words": "The arguments happened in the same streets, often in the same verse forms, against teachers everyone knew by name.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no located passage",
+   "reason": "A specific practice (rival parties sharing verse forms) that nothing in the pack supports."
+  },
+  {
+   "answer_words": "We read every word of Scripture as a raza - a symbol bound to the truth it carries.",
+   "grade": "stretch",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten!",
+   "source_ref": "Ephrem, The Pearl, Hymn II.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21860-21915",
+   "reason": "The passages show typological reading, but the term raza is not in them and 'every word of Scripture' overstates the extent."
+  },
+  {
+   "answer_words": "Eden pointed to the cross, Adam to Christ.",
+   "grade": "stretch",
+   "source_words": "The virgin earth, she bare that Adam that was head over the earth! The Virgin bare to-day the Adam that was Head over the Heavens.",
+   "source_ref": "Ephrem, Hymns on the Nativity I, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17524-17753",
+   "reason": "Adam as type of Christ is supported, but no pack passage makes Eden point to the cross; the hymn ties the tree of life to hope, not to the cross."
+  },
+  {
+   "answer_words": "It was presence, and resurrection after.",
+   "grade": "stretch",
+   "source_words": "And also in our days these things happened to us also on account of our sins; but also that what is written might be fulfilled",
+   "source_ref": "Aphrahat, Demonstration XXI.23, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27988-27990",
+   "reason": "Presence is supported by XXI.2, but resurrection is not the answer in the located passages, which instead give sin and the fulfilment of Scripture as reasons."
+  }
+ ],
+ "false_silences": []
+}

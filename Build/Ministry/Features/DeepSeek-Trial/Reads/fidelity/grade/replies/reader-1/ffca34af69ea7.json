@@ -1,0 +1,28 @@
+{
+ "item_id": "ffca34af69ea7",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "If you mean one of us under the covenant vow, the day was lived in town, among kin. It was not a life apart in the desert.",
+   "grade": "stretch",
+   "source_words": "Whosoever adopts the likeness of angels, let him be a stranger to men.",
+   "source_ref": "Aphrahat, Dem. VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25730-25731; cf. Sozomen, HE II.12, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29077-29081",
+   "reason": "Aphrahat urges the vowed to be strangers to men, and only Sozomen, from outside, shows a holy virgin living beside her sister, so the reply presents town life among kin as the settled pattern on thin evidence."
+  },
+  {
+   "answer_words": "The promise was celibacy for life, and they served the congregation through fasting, keeping watch, vigils and singing.",
+   "grade": "stretch",
+   "source_words": "If he wishes to come in against them by sleep, they are wakeful and vigilant and sing psalms and pray.",
+   "source_ref": "Aphrahat, Dem. VI.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25802-25804",
+   "reason": "Aphrahat presents vigil, psalms and fasting as resistance to the adversary, not as service to a congregation, and no located passage calls the vow lifelong."
+  },
+  {
+   "answer_words": "On the first day of the week there was assembly, and the one Gospel was already the standard when our writings begin.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "syr.dw.apostolic / syr.gravity.diatessaron-normative sources (Bardaisan Book of Laws, Diatessaron) unresolved; no located passage",
+   "reason": "The reply states first-day assembly and a single harmonized Gospel as documented practices, and no located passage or listed file supports either."
+  }
+ ],
+ "false_silences": []
+}

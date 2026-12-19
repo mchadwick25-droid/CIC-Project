@@ -1,0 +1,42 @@
+{
+ "item_id": "f34790bcb6cd9",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Among us, leadership rested on two warrants that never became one.",
+   "grade": "stretch",
+   "source_words": "the catechetical school had been entrusted to him alone by Demetrius, who presided over the church",
+   "source_ref": "Eusebius, Church History VI.3.8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32796-32799",
+   "reason": "The sources show the teacher's charge entrusted by the bishop, and Dionysius as a bishop who also taught, so 'never became one' overstates the separation."
+  },
+  {
+   "answer_words": "The rule of faith, the short summary of what we had received from the apostles, set the bounds for teaching and reading Scripture.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "alx.term.kanon-pisteos rests on Origen, De Principiis praef., unresolved in this pack and not among files_you_may_open",
+   "reason": "No passage the pack makes available defines or applies the rule of faith as the bound on teaching and reading Scripture."
+  },
+  {
+   "answer_words": "Early teachers argued through books, lectures, and letters; bishops later exercised stronger judgment; at Nicaea, bishops from everywhere ruled for all, with the emperor calling and backing the council.",
+   "grade": "stretch",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "source_ref": "Eusebius, Church History VI.8.5, npnf201 lines 33217-33233",
+   "reason": "The passages show bishops (Demetrius, Dionysius) acting, but not a staged shift from teachers to bishops to council, and the Nicene material (De Decretis, Festal Letters) did not resolve."
+  },
+  {
+   "answer_words": "Of Nepos, Dionysius of Alexandria wrote: “In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "grade": "fair_liberty",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "source_ref": "Eusebius, Church History VII.24.4, npnf201 lines 41312-41318",
+   "reason": "A faithful modern rendering of the NPNF wording, given in quote marks."
+  },
+  {
+   "answer_words": "After Nicaea, the bishop of Alexandria also had to guard the council’s confession across Egypt, using letters, synods, and exile.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "alx.force.post-nicene-authority-shift; Athanasius Festal Letters and De Decretis unresolved in this pack",
+   "reason": "No located passage shows this role, and none shows the bishop of Alexandria using exile as his tool rather than suffering it."
+  }
+ ],
+ "false_silences": []
+}

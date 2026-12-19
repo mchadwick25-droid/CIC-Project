@@ -1,0 +1,53 @@
+{
+ "sort_id": "f4a498a5e4b1f.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "contradicted",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "reason": "Origen sets this relapse apart from forgivable sin, so a flat 'no sin puts a soul beyond God's reach' runs against him."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement II.19 speaks only of the Gnostic being after the image and likeness of God, and Athanasius speaks of the image 'being effaced' and 'disappearing' until the Word restores it; neither says the image cannot be destroyed or draws the healing conclusion, which comes from the project's term record."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement's Instructor heals the passions and trains the soul, but 'God's whole way of working' and suffering as a means go beyond the openable passages (the Philocalia source is unresolved)."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "contradicted",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness; because if he who is a participator of the word or reason of God cease to live agreeably to reason, he seems to have fallen into a state of ignorance or folly, and therefore to deserve forgiveness; whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "reason": "Origen contrasts the forgivable sin with blasphemy against the Spirit, the opposite of teaching it is forgiven like any other sin."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The quotation matches On the Incarnation 54.3, but Athanasius says nothing there about forgiveness, so making it the centre of a 'no unforgivable sin' conviction adds a connection."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Reducing the question to the soul's willingness passes over Origen's distinction, which turns on the kind of sin and the relapse after receiving the Spirit."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Origen's named case is relapse after receiving the Spirit, not a general refusal to turn, so 'the only thing' recasts the teachers' criterion."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement (Quis Dives XL, Stromateis II.13) and Origen both state limits, and no passage shows the reluctance to set limits that the reply claims."
+  }
+ ]
+}

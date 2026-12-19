@@ -1,0 +1,35 @@
+{
+ "sort_id": "f1b03800d05a6.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement does hold that 'the ancient and Catholic Church is alone' and calls the heresies 'new inventions falsified', but not that Alexandria alone was the church, so the 'No' is defensible; still, 'some rival teachings' plays down the strength of his exclusive claim."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The located Stromateis VII.17 passage only names Basilides and Valentinus as later founders of heresies; the reply adds traits (knowing for a secret few, rejecting the body and its Maker) that come from a project record, not from that passage."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "contradicted",
+   "source_words": "Gnostics as to what is unknown and disbelieved by all, but believed and known by a few",
+   "reason": "Clement describes his own gnosis as known by a few and treats what is 'occult' in symbol and enigma as necessary, so the flat 'not holding secrets' runs against his words."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The account is Eusebius of Caesarea's, an outside writer who favored Origen, so calling it 'our own books' claims his history as Alexandria's own voice."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The located Apologia passage shows one exile to Gaul set off by the corn charge; the count of five exiles rests on the Festal Letters source, which is unresolved in the pack."
+  }
+ ]
+}

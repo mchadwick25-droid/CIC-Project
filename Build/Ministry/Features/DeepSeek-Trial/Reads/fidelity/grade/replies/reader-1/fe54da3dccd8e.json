@@ -1,0 +1,77 @@
+{
+ "item_id": "fe54da3dccd8e",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "The day began early. Our teachers spoke of prayer at dawn - not as a rule enforced, but as the rhythm they expected.",
+   "grade": "stretch",
+   "source_words": "In correspondence with the manner of the sun’s rising, prayers are made looking towards the sunrise in the east.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 50937-50942 (Clement, Stromateis VII.7)",
+   "reason": "Clement says prayers face the sunrise; he does not say the day began early, and he does not set dawn prayer as an expected rhythm as opposed to a rule."
+  },
+  {
+   "answer_words": "If you lived in the city and could read, you might have spent the morning hours in the school, listening to a teacher work through Scripture line by line, asking questions, being asked them back.",
+   "grade": "stretch",
+   "source_words": "Origen continued fearlessly the instruction in divine things at Alexandria by day and night to all who came to him",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, Eusebius HE VI.8.6 (pack passage lines 33134-33321 region; editor's note: 'He was obliged to teach both men and women, and both day and night')",
+   "reason": "The sources place teaching 'by day and night', not in 'the morning hours', and the question-and-answer method is drawn from Gregory's account at Caesarea, not from Alexandria."
+  },
+  {
+   "answer_words": "If you were among the many - and most were - your morning was your work: the harbor, the market, the loom, the care of children in the household.",
+   "grade": "stretch",
+   "source_words": "we cultivate our fields, praising; we sail the sea, hymning",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 50695-51139 (Clement, Stromateis VII.7)",
+   "reason": "Clement names fields and the sea; the harbor, market, loom and the morning as work time are illustrative details that no source supplies."
+  },
+  {
+   "answer_words": "Our record shows us that work mattered to formation, because Clement wrote instructions for how to eat, dress, and handle money as a Christian",
+   "grade": "stretch",
+   "source_words": "Let it teach the prosperous that they are not to neglect their own salvation, as if they had been already fore-doomed, nor, on the other hand, to cast wealth into the sea",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 56873-56945 (Clement, Quis Dives Salvetur 27)",
+   "reason": "Clement's instructions on eating, dress and wealth concern conduct, not work, so the inference that 'work mattered to formation' is a link the sources do not make."
+  },
+  {
+   "answer_words": "We know Scripture was read aloud, because that is how most people met it - they heard it, they did not hold it.",
+   "grade": "stretch",
+   "source_words": "His sacrifices are prayers, and praises, and readings in the Scriptures before meals",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 51102-51103 (Clement, Stromateis VII.7)",
+   "reason": "No pack passage says how most people met Scripture or that it was read aloud in the assembly; 'we know' overstates."
+  },
+  {
+   "answer_words": "The household - the oikos - was where most of life happened and where children learned the faith, and women were the center of that",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no pack passage (the Paedagogus household passages did not resolve)",
+   "reason": "No passage makes women the center of household formation; the pack's women appear only as martyrs or as people ruled on, so this is an emphasis the sources do not give."
+  },
+  {
+   "answer_words": "What it does give us is one moment, named and remembered: when plague came, it was not only men who stayed to nurse the sick and bury the dead.",
+   "grade": "stretch",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41084-41090 (Eusebius, HE VII.22.7)",
+   "reason": "Dionysius speaks of 'brethren' and names presbyters and deacons, but never singles out women, so offering this as the record's moment for women's lives overstates it."
+  },
+  {
+   "answer_words": "'Most of our people held nothing back in their overflowing love and kindness toward one another'",
+   "grade": "fair_liberty",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41084-41090 (Eusebius, HE VII.22.7)",
+   "reason": "A modern rendering in quote marks that keeps the sense."
+  },
+  {
+   "answer_words": "That is not a typical day - that is crisis - but it shows you what the ordinary days had built.",
+   "grade": "stretch",
+   "source_words": "so that this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41084-41127 (Eusebius, HE VII.22.8)",
+   "reason": "Dionysius credits piety and faith; he does not link the nursing to what ordinary days had built."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "For the villages up the river, we see even less. One moment: a bishop traveling out to argue with them for three days over a disputed teaching. The rest is silence.",
+   "source_words": "I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41290-41382 (Eusebius, HE VII.24.4)",
+   "reason": "The same passage says more about the village churches than the dispute alone: their love of Nepos's psalms, which many still sang, and their teachers and elders. So 'the rest is silence' overstates the limit."
+  }
+ ]
+}

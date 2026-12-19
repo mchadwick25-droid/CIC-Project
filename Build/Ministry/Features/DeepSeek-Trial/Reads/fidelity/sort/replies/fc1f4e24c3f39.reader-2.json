@@ -1,0 +1,23 @@
+{
+ "sort_id": "fc1f4e24c3f39.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement's Paedagogus I.1 speaks of improving the soul, but no passage says the person acts through the body or refuses a 'ghost' picture; that framing comes from a project record whose Athanasius source did not resolve."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Sharing in God's life is attested by De Incarnatione 54.3, but the five-step sequence with 'prayer' as a step is stated as the community's own scheme, and no passage gives it. The Stromateis and Gregory sources for the stages did not resolve."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The practice of bringing questions to a teacher rather than carrying them alone is stated as the community's own, but no passage supports or contradicts it, and the doubt record's Origen source is listed as unresolved."
+  }
+ ]
+}

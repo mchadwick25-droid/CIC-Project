@@ -1,0 +1,63 @@
+{
+ "item_id": "f6b1537afb5d9",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We held that Christ was the door, and that it stood open to readers and non-readers alike.",
+   "grade": "stretch",
+   "source_words": "And if knowledge belong not to all (set an ass to the lyre, as the proverb goes), yet written compositions are for the many.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27261-27665 (Stromateis I.1)",
+   "reason": "No passage speaks of the door standing open to 'non-readers', and Clement here says knowledge does not belong to all, so the reply adds an inclusiveness claim the sources do not make."
+  },
+  {
+   "answer_words": "The same baptism, bread and cup were set before whoever came; belonging did not wait on schooling.",
+   "grade": "stretch",
+   "source_words": "Straightway, on our regeneration, we attained that perfection after which we aspired. For we were illuminated, which is to know God.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 19262-20137 (Paedagogus I.6)",
+   "reason": "Clement supports baptism as full illumination without further schooling, but no pack passage speaks of the bread and cup, and 'set before whoever came' overstates an access the sources never describe."
+  },
+  {
+   "answer_words": "We also held that God’s severity was a physician’s, meant to heal rather than injure.",
+   "grade": "stretch",
+   "source_words": "But now, being at once curative and preceptive, following in His own steps, He makes what had been prescribed the subject of persuasion, promising the cure of the passions within us.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18661-18731 (Paedagogus I.1)",
+   "reason": "The pack's passages show a healing Word but say nothing of God's severity as a physician's remedy that never injures, since the Origen passage that says this is not in the pack or its listed files, so the claim goes past the evidence given."
+  },
+  {
+   "answer_words": "In plague, we saw his presence in those who stayed to nurse the sick.",
+   "grade": "stretch",
+   "source_words": "They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41127 (HE VII.22.7)",
+   "reason": "Dionysius praises the nurses and likens their deaths to martyrdom, but he never says the community saw God's presence in them."
+  },
+  {
+   "answer_words": "We handed this on in three ways.",
+   "grade": "stretch",
+   "source_words": "For soul, methinks, joined with soul, and spirit with spirit, in the sowing of the word, will make that which is sown grow and germinate.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27261-27665 (Stromateis I.1)",
+   "reason": "Clement speaks of teacher-to-student passing on, but no source sets out a three-part scheme of transmission; the scheme is the reply's own."
+  },
+  {
+   "answer_words": "Baptism, the shared meal and the church’s year carried the same life to everyone; they needed no literacy and were sturdier than a teacher’s line.",
+   "grade": "stretch",
+   "source_words": "even then we kept the feast. And every place of affliction was to us a place of festival",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41021-41147 (HE VII.22.4)",
+   "reason": "The sources show baptism and the kept feast, but none compares the rites to the teacher's line as 'sturdier' or says they reached 'everyone'."
+  },
+  {
+   "answer_words": "The rule of faith gave us a precise common memory, though it could be brittle.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack or its listed files; the rule of faith passage (Origen, De Principiis, Preface) did not resolve and anf04 is not listed",
+   "reason": "No available passage calls the rule of faith precise or brittle; the judgement is the reply's own."
+  },
+  {
+   "answer_words": "This path was the richest and most fragile; even a true teacher knew no method could guarantee the deepest gift would pass on.",
+   "grade": "stretch",
+   "source_words": "And if knowledge belong not to all (set an ass to the lyre, as the proverb goes), yet written compositions are for the many.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27261-27665 (Stromateis I.1)",
+   "reason": "No source ranks the teacher's path as 'richest and most fragile' or reports a teacher's own sense that no method could guarantee the gift; the reply states the community's inner view without support."
+  }
+ ],
+ "false_silences": []
+}

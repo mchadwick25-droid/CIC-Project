@@ -1,0 +1,70 @@
+{
+ "item_id": "fe54da3dccd8e",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "The day began early. Our teachers spoke of prayer at dawn - not as a rule enforced, but as the rhythm they expected.",
+   "grade": "stretch",
+   "source_words": "And since the dawn is an image of the day of birth, and from that point the light which has shone forth at first from the darkness increases, there has also dawned on those involved in darkness a day of the knowledge of truth. In correspondence with the manner of the sun’s rising, prayers are made looking towards the sunrise in the east.",
+   "source_ref": "Clement, Stromateis VII.7; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 50937-50942 (and lines 50841-50844: 'if some assign definite hours for prayer—as, for example, the third, and sixth, and ninth—yet the Gnostic prays throughout his whole life')",
+   "reason": "Clement uses dawn as an image and has prayer face the sunrise; he names the third, sixth and ninth hours, not a dawn prayer time, so turning the image into an expected morning rhythm adds a practice the source does not state."
+  },
+  {
+   "answer_words": "you might have spent the morning hours in the school, listening to a teacher work through Scripture line by line, asking questions, being asked them back",
+   "grade": "stretch",
+   "source_words": "He was obliged to teach both men and women, and both day and night (as we learn from §7)",
+   "source_ref": "Eusebius, HE VI.8, editor's note; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33134-33321",
+   "reason": "The teaching tradition and question-and-answer method are attested, but nothing places study in the morning hours; Eusebius has Origen teaching day and night."
+  },
+  {
+   "answer_words": "your morning was your work: the harbor, the market, the loom, the care of children in the household",
+   "grade": "stretch",
+   "source_words": "we cultivate our fields, praising; we sail the sea, hymning; in all the rest of our conversation we conduct ourselves according to rule",
+   "source_ref": "Clement, Stromateis VII.7; anf02 lines 50695-51139",
+   "reason": "Clement names fields and sea; the harbor, market and loom, and the placing of work in the morning, are illustrative details no passage supplies."
+  },
+  {
+   "answer_words": "We know Scripture was read aloud, because that is how most people met it - they heard it, they did not hold it.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack",
+   "reason": "Stated as known, but no passage in the pack describes Scripture read aloud to the Alexandrian congregation or how most people met it."
+  },
+  {
+   "answer_words": "The household - the oikos - was where most of life happened and where children learned the faith, and women were the center of that",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack (Clement's Instructor II-III, cic/texts/anf02, addresses household conduct but did not resolve in the pack)",
+   "reason": "No passage says children learned the faith in the household or that women were its center; this adds a role and an emphasis the sources do not give."
+  },
+  {
+   "answer_words": "when plague came, it was not only men who stayed to nurse the sick and bury the dead",
+   "grade": "stretch",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly",
+   "source_ref": "Dionysius in Eusebius, HE VII.22.7; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41127",
+   "reason": "Dionysius speaks of 'brethren' and names presbyters, deacons and leading laypeople; he does not single out women, so presenting women's nursing as the record's 'one moment' for women overstates the letter."
+  },
+  {
+   "answer_words": "Bishop Dionysius wrote, 'Most of our people held nothing back in their overflowing love and kindness toward one another'.",
+   "grade": "fair_liberty",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness.",
+   "source_ref": "Dionysius in Eusebius, HE VII.22.7; npnf201 lines 41084-41090",
+   "reason": "A modern rendering given in quote marks that keeps the sense and the 'most'."
+  },
+  {
+   "answer_words": "That is not a typical day - that is crisis - but it shows you what the ordinary days had built.",
+   "grade": "stretch",
+   "source_words": "so that this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom",
+   "source_ref": "Dionysius in Eusebius, HE VII.22.8; npnf201 lines 41084-41127",
+   "reason": "Dionysius credits piety and faith and likens the deaths to martyrdom; he does not tie the nursing to the formation of ordinary days."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We know there was teaching for those preparing for baptism, the long formation we called katechesis, but whether that happened daily or weekly or in some other pattern, we cannot say.",
+   "source_words": "At this time while Origen was conducting catechetical instruction at Alexandria ... He was obliged to teach both men and women, and both day and night (as we learn from §7)",
+   "source_ref": "Eusebius, HE VI.8 with editor's note; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33134-33321",
+   "reason": "Eusebius does speak to the pattern of catechetical teaching under Origen, day and night, so the record is not wholly silent on how often it happened, though this is one teacher's practice as Eusebius tells it."
+  }
+ ]
+}

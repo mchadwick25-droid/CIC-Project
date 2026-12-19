@@ -1,0 +1,35 @@
+{
+ "item_id": "f7af404c941b5",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "What we have from our own years is not hiding in catacombs but living in households and gathering in them.",
+   "grade": "stretch",
+   "source_words": "he removed from house to house and was driven in every direction because of the multitude who attended upon the divine instruction which he gave.",
+   "source_ref": "Eusebius HE VI.3.6; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32778-32782",
+   "reason": "The sources show Origen teaching from house to house under persecution, but no pack passage shows the community regularly gathering in households."
+  },
+  {
+   "answer_words": "teachers' fathers were beheaded",
+   "grade": "stretch",
+   "source_words": "But when his father ended his life in martyrdom, he was left with his mother and six younger brothers when he was not quite seventeen years old.",
+   "source_ref": "Eusebius HE VI.2.12; npnf201 lines 32607-32609",
+   "reason": "The sources give one case, Origen's father Leonides, and the reply turns it into a general pattern with the plural 'teachers' fathers'."
+  },
+  {
+   "answer_words": "The community's whole-community channel - baptism, the bread and cup, the Paschal calendar - required people to gather",
+   "grade": "stretch",
+   "source_words": "For first they drove us away; and though we were quite alone, and pursued by all, and in the way of being slain, we kept our festival, even at such a time. And every place that had been the scene of some of the successive sufferings which befell any of us, became a seat for our solemn assemblies",
+   "source_ref": "Dionysius, Epistle XII (HE VII.22); cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 11396-11545",
+   "reason": "Dionysius attests keeping the festival wherever believers were driven, but 'whole-community channel' is a modern analytic label set in the community's mouth, and no pack passage speaks of baptism or the eucharist requiring gathering."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "Whether anything like it touched Alexandria or Egypt, our record does not say.",
+   "source_words": "For first they drove us away; and though we were quite alone, and pursued by all, and in the way of being slain, we kept our festival, even at such a time. And every place that had been the scene of some of the successive sufferings which befell any of us, became a seat for our solemn assemblies",
+   "source_ref": "Dionysius, Epistle XII; cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 11396-11545; also npnf201 lines 32670-32674 ('all were driven away by the threat of persecution') and 32778-32782 ('he removed from house to house')",
+   "reason": "The Alexandrian record does speak to how believers there met and hid under persecution: they were driven out, kept the feast wherever they found themselves, and moved from house to house. That bears directly on whether anything like underground concealment touched Alexandria."
+  }
+ ]
+}

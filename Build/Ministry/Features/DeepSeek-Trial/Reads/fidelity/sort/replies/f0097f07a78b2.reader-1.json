@@ -1,0 +1,23 @@
+{
+ "sort_id": "f0097f07a78b2.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "anachronism",
+   "source_words": "",
+   "reason": "Aphrahat says 'God, the Son of God' as the head of a chain of scriptural names, and recasting it as the creedal title 'God the Son' puts a later Trinitarian formula in the community's mouth."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "That the community read a single harmonized Gospel in worship is a specific practice no located passage shows, and its source (the Diatessaron harmony) is unresolved in the pack."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Ephrem's Nativity Hymn I sings the prophets' words fulfilled at Bethlehem, but no passage pairs the Law and the Prophets with the Gospel as 'one long promise' read beside it, so the reply adds a connection the source does not make."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "fd38c537e77e7",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "Edessa was a city of mixed tongues and mixed devotions - pagans, a large Jewish community, Bardaisan's old circle, and among them our own.",
+   "grade": "stretch",
+   "source_words": "I am not ignorant that there were some very learned men who formerly flourished in Osroëne, as, for instance, Bardasanes, who devised a heresy designated by his name",
+   "source_ref": "Sozomen, HE III.16, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32040-32181",
+   "reason": "The listed files mention Bardaisan in Osroene and, in the Addai legend, Jews and pagan gods at Edessa, but nothing in them describes a 'large' Jewish community or the city's mix of peoples; that rests on the unvendored Millar and Griffith."
+  },
+  {
+   "answer_words": "A believer rose, went to a trade, raised children, cooked, carried water.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage",
+   "reason": "No located passage describes a lay believer's work or household, yet the reply sets out these everyday acts as a description of its people's days."
+  },
+  {
+   "answer_words": "What our record does show: the first day of the week they gathered.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "syr.dw.apostolic source (Bardaisan Book of Laws) unresolved; no located passage",
+   "reason": "The reply claims the record shows first-day assembly, a specific practice, and no located passage or listed file supports it."
+  },
+  {
+   "answer_words": "They heard the one woven Gospel read - the Ewangeliyon da-Mhallete, Tatian's single continuous story - as the standard text in worship.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "syr.term.ewangeliyon-da-mhallete / syr.gravity.diatessaron-normative sources (Diatessaron, Aphrahat citations, Petersen) unresolved or not vendored",
+   "reason": "No located passage shows the harmony read in worship, and the reply puts the name 'Ewangeliyon da-Mhallete' in the community's mouth although no text of the period is shown to use it."
+  },
+  {
+   "answer_words": "“In the same way the true Stone, our Lord Jesus Christ, is the foundation of all our faith. On him, on this Stone, faith is laid; and resting on faith, the whole structure rises until it is complete.”",
+   "grade": "fair_liberty",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed.",
+   "source_ref": "Aphrahat, Dem. I.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24606-24610",
+   "reason": "This is a modern rendering in quote marks that stays faithful to the NPNF text."
+  },
+  {
+   "answer_words": "They had promised celibacy for life and stayed in town - not out in a desert, but among their own kin - serving the congregation through the fast, the vigil, the watch, the singing.",
+   "grade": "stretch",
+   "source_words": "Whosoever adopts the likeness of angels, let him be a stranger to men.",
+   "source_ref": "Aphrahat, Dem. VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25730-25731; Dem. VI.2 lines 25802-25804; cf. Sozomen, HE II.12, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29077-29081",
+   "reason": "No located passage calls the vow lifelong or describes service to a congregation, Aphrahat urges the vowed to be strangers to men, and only Sozomen, from outside, shows a holy virgin living beside her sister."
+  },
+  {
+   "answer_words": "he is said to have nursed the starving in Edessa's public porches until he died.",
+   "grade": "wrong",
+   "source_words": "So when the year was completed and prosperity returned and all went home, no longer having anything to do he entered his own cell and died after a month",
+   "source_ref": "Palladius, Lausiac History XL.4, cic/texts/palladius_lausiac-history_clarke1918.txt line 471",
+   "reason": "Palladius says Ephrem's nursing ended when the famine passed, and that he went back to his cell and died a month later, not that he nursed until his death."
+  }
+ ],
+ "false_silences": []
+}

@@ -1,0 +1,42 @@
+{
+ "item_id": "f6f0a39c9aab5",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "Our word for Christ was Ihidaya, the Single One.",
+   "grade": "stretch",
+   "source_words": "Our Lord had brethren and yet not brethren, since He was an Only-Begotten. O solitary one, thou type exact of the Only-Begotten!",
+   "source_ref": "Ephrem, The Pearl, Hymn II.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21860-21915",
+   "reason": "The passages call Christ the Only-Begotten, but they do not make Ihidaya 'our word for Christ' as if it were the community's chief name for him."
+  },
+  {
+   "answer_words": "The same word named the vowed person whose life was undivided for God, so Christ shared a name with those who gave themselves wholly to him.",
+   "grade": "stretch",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten!",
+   "source_ref": "Ephrem, The Pearl, Hymn II.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21860-21915",
+   "reason": "Ephrem applies 'solitary' to the pearl as a type of the Only-Begotten, not to vowed persons; the link that the vowed share Christ's name and singleness is modern scholarship that no located passage makes."
+  },
+  {
+   "answer_words": "A raza was bound to the truth it showed; it was not a picture we invented for ourselves.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage; Brock and Murray are not vendored",
+   "reason": "The pack's passages show types and mysteries, but the raza bound to its truth, as a stated doctrine, comes from modern scholarship on Ephrem, not from the sources."
+  },
+  {
+   "answer_words": "“Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "grade": "fair_liberty",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "source_ref": "Aphrahat, Demonstration VII.1, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "A faithful modern rendering given in quote marks, not the source's exact words."
+  },
+  {
+   "answer_words": "His answer was presence and promised resurrection, not escape.",
+   "grade": "stretch",
+   "source_words": "And also in our days these things happened to us also on account of our sins; but also that what is written might be fulfilled",
+   "source_ref": "Aphrahat, Demonstration XXI.23, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27988-27990",
+   "reason": "Presence is in Demonstration XXI, but the located passages do not give promised resurrection as God's answer; they name sin and the fulfilment of Scripture."
+  }
+ ],
+ "false_silences": []
+}

@@ -1,0 +1,21 @@
+{
+ "item_id": "f3242e00f6717",
+ "reader": "reader-3",
+ "departures": [
+  {
+   "answer_words": "“For all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.”",
+   "grade": "fair_liberty",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39 (Dem. VII.2)",
+   "reason": "A modern rendering in quote marks ('wounded' for 'smitten', present for future tense) that keeps the sense of the passage."
+  },
+  {
+   "answer_words": "Covenant standing and a bishop’s office ran side by side.",
+   "grade": "stretch",
+   "source_words": "Pastors are set over the flock, and give the sheep the food of life.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26853-27094 (Aphrahat X.1)",
+   "reason": "No pack passage or listed file sets covenant standing beside episcopal office as parallel authorities; Demonstration X speaks only of pastors, and Demonstration VII of physicians and 'ye who hold the keys', so this structural claim adds a connection the sources do not make."
+  }
+ ],
+ "false_silences": []
+}

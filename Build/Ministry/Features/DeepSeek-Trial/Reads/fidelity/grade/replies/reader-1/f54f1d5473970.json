@@ -1,0 +1,49 @@
+{
+ "item_id": "f54f1d5473970",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "On the first day of the week we assembled, and the one Gospel was already our standard when our writings begin.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "syr.dw.apostolic / syr.gravity.diatessaron-normative sources (Bardaisan Book of Laws, Diatessaron) unresolved; no located passage",
+   "reason": "The reply states first-day assembly and a single harmonized Gospel as the community's own documented practices, and no located passage or listed file supports either."
+  },
+  {
+   "answer_words": "For the vowed among us, the covenant made that pattern lifelong.",
+   "grade": "stretch",
+   "source_words": "my beloved solitaries, who do not take wives, and to the virgins who do not marry",
+   "source_ref": "Aphrahat, Dem. VI.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25844-25846",
+   "reason": "Demonstration VI addresses vowed celibates but does not call the vow lifelong or tie it to the Demonstration I pattern of works."
+  },
+  {
+   "answer_words": "The sons and daughters of the covenant did not leave for the desert. They stayed in town among their kin, serving the congregation through the fast, the watch, the vigil and the singing.",
+   "grade": "stretch",
+   "source_words": "If he wishes to come in against them by sleep, they are wakeful and vigilant and sing psalms and pray.",
+   "source_ref": "Aphrahat, Dem. VI.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25802-25804; Dem. VI.1 lines 25730-25731; cf. Sozomen, HE II.12, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29077-29081",
+   "reason": "Aphrahat's vigil, psalms and fasting are ways of resisting the adversary, not service to a congregation, and he urges the vowed to be 'a stranger to men'; only Sozomen, writing from outside, shows a holy virgin living beside her kin, so the reply makes a settled pattern out of thin evidence."
+  },
+  {
+   "answer_words": "That service could turn toward the street in crisis.",
+   "grade": "stretch",
+   "source_words": "So having always practised the quiet life and for many years continuing to edify his visitors, at last he left his cell, for the following reason.",
+   "source_ref": "Palladius, Lausiac History XL.1, cic/texts/palladius_lausiac-history_clarke1918.txt line 471",
+   "reason": "Palladius tells of one man, a deacon leaving his cell once, and nothing in it ties his famine relief to the covenant's service."
+  },
+  {
+   "answer_words": "“In the same way the true Stone, our Lord Jesus Christ, is the foundation of all our faith. On him, on this Stone, faith is laid; and resting on faith, the whole structure rises until it is complete.”",
+   "grade": "fair_liberty",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed.",
+   "source_ref": "Aphrahat, Dem. I.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24606-24610",
+   "reason": "This is a modern rendering in quote marks that stays faithful to the NPNF text."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We do not know how that work was organized day to day.",
+   "source_words": "And he raised money, and partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine, burying those who succumbed and treating those who had hope of life, and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants.",
+   "source_ref": "Palladius, Lausiac History XL.3, cic/texts/palladius_lausiac-history_clarke1918.txt line 471",
+   "reason": "Palladius does describe how the relief was organized: money raised from the rich, porticoes partitioned, about 300 beds, nursing and burial, and assistance given 'day by day'."
+  }
+ ]
+}

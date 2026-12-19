@@ -1,0 +1,35 @@
+{
+ "sort_id": "f5f4054870cd4.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Sozomen supports doctrinal hymns set to melodies and sung by the Syrians, but a refrain kept together by the congregation is a specific practice no openable passage gives (the Nisibene hymns are unresolved)."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat exhorts the covenanters to watchfulness, prayer and fasting, but no passage presents their discipline as a way of handing on the faith by example."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Ephrem's hymns read type toward fulfilment, but no source makes that one poet's method underlie the covenant and Aphrahat's Demonstrations too."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The Eden-cross and Jordan-font pairings and the shrara term appear in no openable passage (their sources are unresolved or not vendored), and 'every figure in Scripture' goes beyond the typology attested."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "That the harmony was always the Gospel read in worship rests on unresolved Diatessaron sources; Eusebius says only that it 'is still in the hands of some'."
+  }
+ ]
+}

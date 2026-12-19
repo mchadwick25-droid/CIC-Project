@@ -1,0 +1,65 @@
+{
+ "sort_id": "f86e1900c6331.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "That the Persian church had no settled title for its head is a specific claim resting only on unvendored GEDSH; Sozomen's outside Greek label 'archbishop' for Symeon neither confirms nor overturns it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Sozomen lists many bishops, but contested episcopal standing (the Papa dispute) is a specific event resting only on unvendored GEDSH, and no listed passage records it."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Demonstration VI shows a vowed order existed, but no passage sets it beside the bishops as a footing of leadership."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat urges the vowed to fasting, prayer and wakeful psalm-singing, and Sozomen lists monks and holy virgins among those 'who served the churches', but no passage calls the vow lifelong or makes living in town among kin the pattern."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "supported",
+   "source_words": "",
+   "reason": "Aphrahat, Demonstration VI.6 (npnf213 lines 25929-25930), sets the two side by side, 'The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice', and Ephrem's pearl hymn joins 'solitary one' with 'the Only-Begotten', so a shared name is attested in what these texts say."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No passage draws from the shared name a dignity for the vowed set beside a bishop's office, and the pack's own records note that neither author says the vowed share Christ's singleness."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Reception of Scripture through the harmonized Gospel and these other channels is a practice stated as the community's own that rests on the Diatessaron and Ephrem loci the pack lists as unresolved."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No located passage presents teaching and vowed service as carrying authority together with office, so the 'therefore' adds a conclusion the sources do not draw."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Sozomen names Barbasymes among martyred bishops but says nothing of a vacant chief seat, and the twenty-year figure rests on the Bar Hebraeus note the pack lists as unresolved."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Sozomen records martyrdoms and Acepsimas's secret burial by Armenian hostages, but no passage says the martyrs became the community's models or that its prayer went on."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "item_id": "f95a9f9460d42",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We can say plainly that we rejected some rival teachings, but not that Alexandria alone was the one true church.",
+   "grade": "stretch",
+   "source_words": "From what has been said, then, it is my opinion that the true Church, that which is really ancient, is one, and that in it those who according to God’s purpose are just, are enrolled. ... Therefore in substance and idea, in origin, in pre-eminence, we say that the ancient and Catholic Church is alone",
+   "source_ref": "Clement, Stromateis VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52988-53003",
+   "reason": "Narrowing the claim to 'Alexandria alone' is defensible, but the reply plays down the community's own teacher, who plainly says the ancient Catholic Church is one and alone and that the heresies were new inventions; 'some rival teachings' understates that."
+  },
+  {
+   "answer_words": "The Valentinian and Basilidean movements offered a knowing for a secret few and rejected the body and its Maker; we could not accept that.",
+   "grade": "stretch",
+   "source_words": "It was later, in the times of Adrian the king, that those who invented the heresies arose; and they extended to the age of Antoninus the elder, as, for instance, Basilides",
+   "source_ref": "Clement, Stromateis VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52955-52960",
+   "reason": "The sources reject Basilides and Valentinus as later inventors of heresy, but no passage in the pack states what the reply says they taught (secret knowledge for a few, rejecting the body and its Maker)."
+  },
+  {
+   "answer_words": "our own greatest teacher",
+   "grade": "fair_liberty",
+   "source_words": "Thereupon his fame increased greatly, and his name became renowned everywhere, and he obtained no small reputation for virtue and wisdom.",
+   "source_ref": "Eusebius, Church History VI.8.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33217-33231",
+   "reason": "'Greatest' is the voice's own judgment of Origen, which a fair reader takes as framing, not a claim the sources make."
+  }
+ ],
+ "false_silences": []
+}

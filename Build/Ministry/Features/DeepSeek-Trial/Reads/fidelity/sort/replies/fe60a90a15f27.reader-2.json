@@ -1,0 +1,41 @@
+{
+ "sort_id": "fe60a90a15f27.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "kind": "contradicted",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles; for they say thus, “Ye worship and serve a man who was begotten, a son of man who was crucified, and ye call a son of men, God.",
+   "reason": "The words are Aphrahat's, but he states they answer a hostile objection, not a plain question."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "supported",
+   "source_words": "",
+   "reason": "Ephrem's On Our Lord §1 in the openable npnf213 file says 'the only-begotten departed from [being] with Deity and took up His abode in the Virgin; that by a common manner of birth, though only-begotten, He might become the brother of many'."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat uses the Physician image, but nothing in the sources makes it what the community held 'most plainly' above its other names for Christ."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Ephrem's Nativity hymn speaks of the tree of life bringing hope, but no located passage pairs the Jordan with the Garden or the cross with Eden, so these typologies are stated without support."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "supported",
+   "source_words": "",
+   "reason": "Ephrem's On Our Lord §1 says He 'descended to Sheol and ascended', went from 'Sheol which oppresses all, to the Kingdom', and 'gave His resurrection as a pledge to mortals, that He would remove them from Sheol'."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Jacob's presence at Nicaea rests on sources unresolved in the pack, and the record itself calls it a later tradition, yet the reply states it as plain fact."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "item_id": "f02e941500123",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "grade": "stretch",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_ref": "Aphrahat, Demonstration XXII.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28010-28012",
+   "reason": "Aphrahat says death ruled over those who had not sinned at all; the reply narrows it to those who had not sinned 'the way Adam did', a qualification his text does not make."
+  },
+  {
+   "answer_words": "What people inherit from Adam, we described as death's rule and sin's wounding. A sickness in the human race, more than a courtroom verdict passed on infants.",
+   "grade": "stretch",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "source_ref": "Aphrahat, Demonstration XXII.2, npnf213 lines 28019-28020; cf. XXII.1 'by the sentence of judgment death has held sway' (lines 28001-28002)",
+   "reason": "Aphrahat frames the inheritance as a sentence of death passed on Adam's progeny, and no checked passage calls it sin's wounding or sickness, so the ranking of sickness over verdict is not in the sources."
+  },
+  {
+   "answer_words": "We preached that our Lord took sin and nailed it to his cross.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Aphrahat (Hallock) VII and Ephrem, On Our Lord, cited by the record but unresolved in the vendored text",
+   "reason": "No located source passage in the pack or the listed files supports this saying as the community's preaching."
+  },
+  {
+   "answer_words": "The emphasis in our own teaching fell on healing more than on guilt.",
+   "grade": "stretch",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "source_ref": "Aphrahat, Demonstration XXII.1, npnf213 lines 28001-28002",
+   "reason": "The located passage speaks in judicial terms of a sentence of judgment, and no checked passage supports an emphasis on healing over guilt."
+  },
+  {
+   "answer_words": "The Physician came for the wounded, and everyone born into this world was born already needing him.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack or npnf213 located",
+   "reason": "No checked passage names Christ as the Physician in this connection; the image is added to the community's teaching."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "No writing of ours says what passed from Adam to his descendants.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28008-28012 (Aphrahat, Demonstration XXII.1)",
+   "reason": "Aphrahat says outright that death, under a sentence passed on his progeny, passed from Adam to all his descendants."
+  }
+ ]
+}

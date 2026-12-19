@@ -1,0 +1,47 @@
+{
+ "sort_id": "fd8d2a09ef2df.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Aphrahat's creed (Dem. I.19) supports God as maker of all who sent his Christ, but 'good and just' and 'from nothing' rest on Ephrem's anti-Marcion and anti-Bardaisan refutations, which the pack lists as unresolved."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The rejection of a two-power world (against Mani) appears in no openable passage; its source, Ephrem's prose refutations, is unresolved."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius names Bardaisan's dialogue On Fate and the editor reports Ephrem's hostility, but no passage says the community agreed with him on free will, so the agreement is a link the sources do not make."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Eusebius says only that the Diatessaron 'is still in the hands of some'; that this community received the Gospel as one story rests on unresolved Diatessaron and Aphrahat sources."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Sozomen attests that the Syrians sang Ephrem's odes, but nothing ranks song as the chief means of handing on teaching."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Ephrem's Pearl hymns read by type and 'mystery', but the paired terms raza and shrara and their taught method come from unvendored scholarship (Brock, Murray), not any openable passage."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Dem. VI addresses vowed solitaries and virgins, but that they served within the ordinary congregation rather than leaving for the desert rests on unvendored qyama studies, not any openable passage."
+  }
+ ]
+}

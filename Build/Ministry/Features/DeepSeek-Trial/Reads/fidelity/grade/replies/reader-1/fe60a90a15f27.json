@@ -1,0 +1,77 @@
+{
+ "item_id": "fe60a90a15f27",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We sang him more than we defined him.",
+   "grade": "stretch",
+   "source_words": "Concerning these things, my beloved, so far as I, in my insignificance, can comprehend, I will instruct thee about them",
+   "source_ref": "Aphrahat, Dem. XVII.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119",
+   "reason": "The reply's own central witness, Aphrahat's 'sure thing', is a prose argument in a Demonstration, not a hymn, so setting singing over definition as the community's way adds an emphasis the sources do not give."
+  },
+  {
+   "answer_words": "Our own teacher, asked plainly, called it a sure thing",
+   "grade": "stretch",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles; for they say thus, “Ye worship and serve a man who was begotten, a son of man who was crucified, and ye call a son of men, God.",
+   "source_ref": "Aphrahat, Dem. XVII.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119",
+   "reason": "Aphrahat's confession answers a polemical objection, not a plain question, and 'asked plainly' smooths away the disputational frame the source states."
+  },
+  {
+   "answer_words": "Scripture's own names strung together like beads on a thread",
+   "grade": "fair_liberty",
+   "source_words": "and by many (such) names is He surnamed",
+   "source_ref": "Aphrahat, Dem. XVII.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119",
+   "reason": "The bead image is the voice's own picture of Aphrahat's chain of titles, not a claim about the source."
+  },
+  {
+   "answer_words": "What we held most plainly was this: he is the Physician.",
+   "grade": "stretch",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy",
+   "source_ref": "Aphrahat, Dem. VII.2, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "The sources use the Physician image, but nothing ranks it as what the community held 'most plainly'."
+  },
+  {
+   "answer_words": "A physician exists for wounds, not for the well.",
+   "grade": "fair_liberty",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them.",
+   "source_ref": "Aphrahat, Dem. VII.2, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "An aphoristic gloss in the voice's own words on Aphrahat's physician image rather than a claim about what he wrote."
+  },
+  {
+   "answer_words": "We read him through raza - through symbol and its truth bound together.",
+   "grade": "stretch",
+   "source_words": "The type that the Holy Ghost figured to-day its meaning was [explained.]",
+   "source_ref": "Ephrem, Nativity Hymn I, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17524-17753",
+   "reason": "Ephrem reads types and their fulfilment, but no located passage names raza or states the symbol-and-truth-bound-together theory, which the cited records trace to modern scholarship that is not vendored."
+  },
+  {
+   "answer_words": "The Jordan answered the Garden.",
+   "grade": "stretch",
+   "source_words": "In the mysteries whose type thou art, women are clothed with Light in Eden.",
+   "source_ref": "Ephrem, The Pearl, Hymn III.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21923-21928",
+   "reason": "Ephrem links the mysteries to Eden, but no located passage sets the Jordan against the Garden as a type answering its antitype."
+  },
+  {
+   "answer_words": "Our bishop of Nisibis sat at the great council and stood with its faith.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "syr.source.theodoret-historia-ecclesiastica and syr.source.ephrem-nisibene-hymns (both unresolved); no located passage",
+   "reason": "No located passage places the bishop of Nisibis at Nicaea, and the reply states as settled fact what rests at most on later tradition and reconstructed lists."
+  },
+  {
+   "answer_words": "But our native tongue for that same faith was praise, not definition.",
+   "grade": "fair_liberty",
+   "source_words": "Grace has drawn nigh to mouths, once blasphemous, and has made them harps; sounding praise.",
+   "source_ref": "Ephrem, Homily On Our Lord 1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22301-22302",
+   "reason": "'Praise' is the voice's framing word, which Ephrem's own opening supports in spirit."
+  },
+  {
+   "answer_words": "What we offer you is not a formula. It is what we sang.",
+   "grade": "stretch",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God",
+   "source_ref": "Aphrahat, Dem. XVII.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119",
+   "reason": "The reply's first witness is Aphrahat's prose confession, so presenting all of it as 'what we sang' overstates the hymnic character of the sources."
+  }
+ ],
+ "false_silences": []
+}

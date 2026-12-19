@@ -1,0 +1,49 @@
+{
+ "item_id": "f95a4790245b6",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "No.",
+   "grade": "stretch",
+   "source_words": "Numquid nuper editus parvulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri",
+   "source_ref": "Origen, Comm. in Rom. V.9 (Rufinus), cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt lines 24215-24217",
+   "reason": "Clement (Strom. III.16) denies the newborn is under Adam's curse, but Origen says the newborn who cannot yet sin still 'has sin', so a flat community-wide 'No' overstates a divided witness."
+  },
+  {
+   "answer_words": "We spoke of inherited death and weakness, not a courtroom sentence passed on a newborn.",
+   "grade": "stretch",
+   "source_words": "received the condemnation of death with which they had been threatened",
+   "source_ref": "Athanasius, On the Incarnation §4.4, cic/texts/npnf204_athanasius-select-works-letters.xml lines 16222-16223; cf. §6.2 'a legal hold over us' (lines 16308-16311)",
+   "reason": "Athanasius does speak of the race under a condemnation of death and a legal hold, so setting the inheritance against any courtroom sentence overstates the sources."
+  },
+  {
+   "answer_words": "The doctor’s imagery outweighed the courtroom’s.",
+   "grade": "stretch",
+   "source_words": "For death, as I said above, gained from that time forth a legal hold over us, and it was impossible to evade the law",
+   "source_ref": "Athanasius, On the Incarnation §6.2, npnf204 lines 16308-16311",
+   "reason": "Clement uses the physician image, but Athanasius frames the fall in legal terms, and no source weighs one imagery as outweighing the other."
+  },
+  {
+   "answer_words": "“Now, if the sign of the cross and faith in Christ trample death down, this must be plain before the court of truth. It is Christ himself, and no one else, who has displayed trophies and triumphs over death. He has stripped death of all its strength. Death was once strong, and for that reason terrible. But now, after the Savior's stay among us, and after the death and resurrection of his body, death is despised. If so, this too must be plain: death has been brought to nothing. It has been conquered by the very Christ who went up on the cross.”",
+   "grade": "fair_liberty",
+   "source_words": "Now if by the sign of the Cross, and by faith in Christ, death is trampled down, it must be evident before the tribunal of truth that it is none other than Christ Himself that has displayed trophies and triumphs over death, and made him lose all his strength. 2. And if, while previously death was strong, and for that reason terrible, now after the sojourn of the Saviour and the death and Resurrection of His body it is despised, it must be evident that death has been brought to nought and conquered by the very Christ that ascended the Cross.",
+   "source_ref": "Athanasius, On the Incarnation §29.1-2, cic/texts/npnf204_athanasius-select-works-letters.xml lines 17442-17450",
+   "reason": "A faithful modern rendering of the source given in quote marks."
+  },
+  {
+   "answer_words": "So we did not confess a debt owed before a person’s first choice.",
+   "grade": "wrong",
+   "source_words": "But since it was necessary also that the debt owing from all should be paid again: for, as I have already said, it was owing that all should die",
+   "source_ref": "Athanasius, On the Incarnation §20.2, cic/texts/npnf204_athanasius-select-works-letters.xml lines 17012-17014",
+   "reason": "Athanasius names a debt owing from all, that all should die, which the reply denies the community confessed."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We did not speak of guilt at birth, and we will not put that phrase into our teachers’ mouths.",
+   "source_words": "Numquid nuper editus parvulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri; ἃ quo mundus negatur quis esse, et!!) si unius diei fuerit vita ejus.",
+   "source_ref": "cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt lines 24215-24218 (Origen, Comm. in Rom. V.9)",
+   "reason": "Origen does speak of sin present in the newborn, from which no one is clean even if one day old, and ties infant baptism to 'genuinae sordes peccati' in all (lines 24222-24226)."
+  }
+ ]
+}

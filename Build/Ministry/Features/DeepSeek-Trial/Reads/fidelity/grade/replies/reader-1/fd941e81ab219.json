@@ -1,0 +1,56 @@
+{
+ "item_id": "fd941e81ab219",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it.",
+   "grade": "stretch",
+   "source_words": "Theodoret (Hær. Fab. I. 20) informs us that he found a great many copies of it in circulation in his diocese, and that, finding that it omitted the account of our Lord’s birth, he replaced it by the four Gospels, fearing the mischief which must result from the use of such a mutilated Gospel.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26438-26443 (editor's endnote 1333 to HE IV.29.6)",
+   "reason": "The only passage on replacing the Diatessaron with the four Gospels names Theodoret, not Rabbula, and nothing in the pack or listed files mentions Rabbula or the Peshitta."
+  },
+  {
+   "answer_words": "What I can tell you is that among us the Gospel was one continuous story, not four separate books.",
+   "grade": "stretch",
+   "source_words": "But their original founder, Tatian, formed a certain combination and collection of the Gospels, I know not how, to which he gave the title Diatessaron, and which is still in the hands of some.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26424-26433, 26478-26479 (Eusebius, HE IV.29.6)",
+   "reason": "The pack shows the harmony existed and circulated, but no passage says the community's Gospel was the harmony rather than the four books."
+  },
+  {
+   "answer_words": "For some two hundred years, that harmony was the Gospel read in our worship.",
+   "grade": "stretch",
+   "source_words": "he found a great many copies of it in circulation in his diocese",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26438-26441 (editor's endnote 1333)",
+   "reason": "The note shows copies circulating widely in one diocese; no passage says the harmony was read in worship, or for 'some two hundred years'."
+  },
+  {
+   "answer_words": "Tatian had woven the four accounts into a single narrative around 172.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files gives a date",
+   "reason": "The date 'around 172' is a specific number that no source passage supplies."
+  },
+  {
+   "answer_words": "Aphrahat quoted it",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "Aphrahat, Demonstrations, 'Gospel citations passim' (unresolved in the pack)",
+   "reason": "No resolved passage shows Aphrahat quoting the Diatessaron, so this specific claim has no source support here."
+  },
+  {
+   "answer_words": "It was not one book among several that we happened to prefer; it shaped how the whole story of Christ reached our ears.",
+   "grade": "stretch",
+   "source_words": "which is still in the hands of some",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26478-26479 (Eusebius, HE IV.29.6)",
+   "reason": "No passage says the harmony was the exclusive form of the Gospel or that it shaped how the community heard the whole story."
+  },
+  {
+   "answer_words": "It would touch the very shape in which a congregation heard Christ’s life, from his birth to his rising.",
+   "grade": "wrong",
+   "source_words": "finding that it omitted the account of our Lord’s birth, he replaced it by the four Gospels",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26440-26441 (editor's endnote 1333, reporting Theodoret)",
+   "reason": "The only source on the harmony's contents says it left out the account of Christ's birth, which contradicts the picture of it telling his life 'from his birth to his rising'."
+  }
+ ],
+ "false_silences": []
+}

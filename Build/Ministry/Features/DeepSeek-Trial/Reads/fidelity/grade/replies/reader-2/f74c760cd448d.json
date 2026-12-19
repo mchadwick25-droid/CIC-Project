@@ -1,0 +1,49 @@
+{
+ "item_id": "f74c760cd448d",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "No present-day church continues our exact tradition - we say that plainly, and with two reasons behind it.",
+   "grade": "wrong",
+   "source_words": "From what has been said, then, it is my opinion that the true Church, that which is really ancient, is one",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 52988-52990 (Clement, Stromateis VII.17)",
+   "reason": "No source written between about 180 and 373 can judge any present-day church, so a flat verdict that none continues the tradition is a claim nothing in the sources supports, and it contradicts the reply's own closing limit."
+  },
+  {
+   "answer_words": "The great division between East and West came centuries after our last voice here, and the fractures inside the West came centuries after that.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files",
+   "reason": "This puts later events (the East-West schism and the Western divisions) in the community's mouth, which no source of its years could know."
+  },
+  {
+   "answer_words": "We knew one baptism, one bread, the scriptures, the rule of faith, and communion with churches across the whole world",
+   "grade": "stretch",
+   "source_words": "for as the teaching, so also the tradition of the apostles was one.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 53014-53018 (Clement, Stromateis VII.17)",
+   "reason": "Clement speaks of one Church and one apostolic tradition and of baptism, but the five-part formula, including the rule of faith and world-wide communion, rests on project records whose festal-letter and Dionysius passages did not resolve."
+  },
+  {
+   "answer_words": "the teacher-student depth formation for the literate few, and the baptism and bread and Paschal calendar that reached the whole community, including those who could not read.",
+   "grade": "stretch",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Paedagogus I.6 (pack passage lines 19262-20137)",
+   "reason": "No source divides the community into a literate few and a non-reading whole reached by sacraments and calendar; that sociological frame is added."
+  },
+  {
+   "answer_words": "No single tradition after us held all of that in one hand the way we did.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files",
+   "reason": "A judgment on every later tradition is beyond anything the sources of these years could say, and is stated as the community's own."
+  },
+  {
+   "answer_words": "the assembly gathered around the Logos, not a building or a members list.",
+   "grade": "stretch",
+   "source_words": "For it is not now the place, but the assemblage of the elect, that I call the Church.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromateis VII.5 (pack passage lines 50393-50468)",
+   "reason": "Clement says the Church is the assemblage of the elect, not the place; 'gathered around the Logos' and 'not a members list' are added."
+  }
+ ],
+ "false_silences": []
+}

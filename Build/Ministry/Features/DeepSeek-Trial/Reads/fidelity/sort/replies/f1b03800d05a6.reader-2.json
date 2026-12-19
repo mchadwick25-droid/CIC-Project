@@ -1,0 +1,29 @@
+{
+ "sort_id": "f1b03800d05a6.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement claims the one ancient Catholic Church is 'alone' and the heresies 'new inventions falsified'; denying Alexandria-alone is fair, but 'some rival teachings' softens the exclusive claim the source makes."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "contradicted",
+   "source_words": "Gnostics as to what is unknown and disbelieved by all, but believed and known by a few",
+   "reason": "Clement calls his own gnosis known by a few, so the reply's flat contrast 'not holding secrets' runs against his words."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The account is Eusebius of Caesarea's, an outside partisan of Origen, so calling it 'our own books' treats his history as Alexandria's own writing."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The located Apologia passage gives one exile to Gaul set off by the corn charge, and the count of five exiles rests on the Festal Letters source, which is unresolved in the pack."
+  }
+ ]
+}

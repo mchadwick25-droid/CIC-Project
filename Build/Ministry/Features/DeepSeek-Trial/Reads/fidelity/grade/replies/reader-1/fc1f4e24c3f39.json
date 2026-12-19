@@ -1,0 +1,35 @@
+{
+ "item_id": "fc1f4e24c3f39",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "What we can say is that we understood the human person as made for God, alive and acting through the body, not a ghost shut inside it.",
+   "grade": "stretch",
+   "source_words": "man,—who, composed of body and soul, is a universe in miniature",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 15232-15233 (Protrepticus I)",
+   "reason": "Clement calls man body and soul together, but no pack passage sets out the 'not a ghost shut inside it' teaching the reply states as the community's view."
+  },
+  {
+   "answer_words": "Our formation was a real turning of that whole person toward a share in God’s life, step by step, through teaching, purification, prayer, knowledge, and wisdom.",
+   "grade": "stretch",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 19262-20137 (Paedagogus I.6)",
+   "reason": "The sources give stages of a kind, but none gives this sequence of teaching, purification, prayer, knowledge and wisdom; the list is the reply's own scheme."
+  },
+  {
+   "answer_words": "Questions belonged to that growth. They were brought to a teacher and tested within the rule of faith, not carried alone.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack; the De Principiis preface passage for this claim did not resolve",
+   "reason": "No passage in the pack describes questions being brought to a teacher and tested within the rule of faith; this is stated as the community's practice without support."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We cannot tell you from what is before us who Jesus himself was to us.",
+   "source_words": "This Word, then, the Christ, the cause of both our being at first (for He was in God) and of our well-being, this very Word has now appeared as man, He alone being both, both God and man—the Author of all blessings to us",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 15279-15283 (Protrepticus I); also npnf204 line 18744 (De Incarnatione 54.3): 'For He was made man that we might be made God'; anf09 lines 22535-22545 (Origen, Commentary on John II)",
+   "reason": "The pack's passages speak directly to who Jesus was for the community: the Word made man, both God and man, made man that we might be made God."
+  }
+ ]
+}

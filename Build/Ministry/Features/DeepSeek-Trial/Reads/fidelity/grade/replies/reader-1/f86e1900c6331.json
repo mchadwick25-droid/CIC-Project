@@ -1,0 +1,84 @@
+{
+ "item_id": "f86e1900c6331",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We had bishops, but no settled title for a single head of the Persian church; “Catholicos” was not our word for such an office.",
+   "grade": "stretch",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "source_ref": "Sozomen, HE II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-29198",
+   "reason": "No located passage supports the claim that no title was settled, which rests only on the unvendored GEDSH, and the one located source names the see's holder with a title."
+  },
+  {
+   "answer_words": "Bishops stood in the plural, and their standing could be contested.",
+   "grade": "stretch",
+   "source_words": "The following are the names of the bishops, so far as I have been able to ascertain: Barbasymes, Paulus, Gaddiabes",
+   "source_ref": "Sozomen, HE II.13, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29146-29149",
+   "reason": "Many bishops are attested, but no located passage shows their standing being contested."
+  },
+  {
+   "answer_words": "Beside them stood the covenant.",
+   "grade": "stretch",
+   "source_words": "my beloved solitaries, who do not take wives, and to the virgins who do not marry",
+   "source_ref": "Aphrahat, Dem. VI.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25844-25846",
+   "reason": "Demonstration VI shows a vowed order existed but does not set it beside the bishops as a footing of leadership."
+  },
+  {
+   "answer_words": "Men and women vowed lifelong celibacy and service, yet remained in town among their kin. They served the congregation through fasting, watching, vigil and song.",
+   "grade": "stretch",
+   "source_words": "If he wishes to come in against them by sleep, they are wakeful and vigilant and sing psalms and pray.",
+   "source_ref": "Aphrahat, Dem. VI.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25802-25804; Dem. VI.1 lines 25730-25731; cf. Sozomen, HE II.12-13, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29077-29081, 29143-29145",
+   "reason": "Aphrahat's vigil, psalms and fasting are ways of resisting the adversary rather than service to a congregation, and he urges the vowed to be 'a stranger to men'; Sozomen, from outside, shows holy virgins beside their kin and serving the churches, but no source calls the vow lifelong or makes living among kin the settled pattern."
+  },
+  {
+   "answer_words": "We called such a vowed person a “Single One,” a name that also belonged to Christ the Only-Begotten.",
+   "grade": "stretch",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten!",
+   "source_ref": "Ephrem, The Pearl, Hymn II.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21860-21915",
+   "reason": "The located English calls the vowed 'solitaries' and calls the pearl a 'solitary one' typing the Only-Begotten, but no located passage shows the one name used for both the vowed and Christ; the Aphrahat ihidaya passage did not resolve."
+  },
+  {
+   "answer_words": "That gave the vowed life a dignity of its own, beside a bishop’s office.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage; Aphrahat VI.8 and Hallock VII.20 unresolved",
+   "reason": "No source draws dignity or standing for the vowed from the shared name, and the record itself notes that neither author says the vowed share Christ's singleness."
+  },
+  {
+   "answer_words": "It came through worship, the Gospel woven into one story, teachers, and the covenant’s practice.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "syr.dw.reading / syr.gravity.diatessaron-normative sources (Diatessaron, Pearl, Nativity hymns) unresolved",
+   "reason": "The reply states the harmonized Gospel and these channels of reception as fact, but no located passage supports them."
+  },
+  {
+   "answer_words": "Authority was therefore carried by office, teaching and vowed service together, not by a title alone.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.dw.authority-lived sources (Nisibene hymns, GEDSH) unresolved or not vendored",
+   "reason": "No located passage presents teaching and vowed service as paths of authority beside office."
+  },
+  {
+   "answer_words": "and after Barba’shmin the chief seat stood empty for about twenty years by one count.",
+   "grade": "wrong",
+   "source_words": "The following are the names of the bishops, so far as I have been able to ascertain: Barbasymes, Paulus, Gaddiabes",
+   "source_ref": "Sozomen, HE II.13, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29146-29149",
+   "reason": "Sozomen names Barbasymes among the martyred bishops but says nothing of a chief seat or a vacancy, and the twenty-year figure rests on an unresolved Bar Hebraeus note, so a specific number is stated without support."
+  },
+  {
+   "answer_words": "The martyred became our models, and the church that buried its bishops did not stop praying.",
+   "grade": "stretch",
+   "source_words": "Certain Armenians, whom the Persians retained as hostages, secretly carried away his body and buried it.",
+   "source_ref": "Sozomen, HE II.13, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29135-29137",
+   "reason": "Sozomen tells of a martyred bishop's burial, but no located passage says the martyrs became the community's models or that its prayer went on."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "How a man was chosen and made a bishop is not something we can tell you.",
+   "source_words": "Now, why, my beloved, did these pastors first feed the sheep, and were then chosen to be pastors of men? Clearly that they might learn how a pastor cares for his sheep, and is watchful and toils in behalf of his sheep. And when they had learned the manners of pastors, they were chosen for the pastoral office.",
+   "source_ref": "Aphrahat, Dem. X.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26853-27094",
+   "reason": "Aphrahat does speak to how pastors came to be chosen: a man first learned a pastor's care and was then chosen, though he gives no procedure, and Sozomen HE II.14 says Milles 'was ordained bishop over a Persian city'."
+  }
+ ]
+}

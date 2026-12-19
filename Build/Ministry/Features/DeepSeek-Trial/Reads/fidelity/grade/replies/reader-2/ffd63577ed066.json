@@ -1,0 +1,63 @@
+{
+ "item_id": "ffd63577ed066",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Jesus was, to us, the Only-Begotten of God who left his place with God and made his home in the Virgin, so that the one Son might become the brother of many.",
+   "grade": "stretch",
+   "source_words": "Our Lord had brethren and yet not brethren, since He was an Only-Begotten.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21860-21915 (Ephrem, The Pearl, Hymn II.1); Ephrem, On Our Lord unresolved in the pack",
+   "reason": "No located passage says the Only-Begotten became 'the brother of many'; the located Pearl hymn says rather that he had brethren 'and yet not brethren', and the homily the claim rests on could not be located."
+  },
+  {
+   "answer_words": "His death and rising were one rescue - he went down into Sheol, the country of the dead that swallows everyone without distinction, and came back out, so that his own rising became the pledge that he would bring the rest of us out after him.",
+   "grade": "stretch",
+   "source_words": "Thus also the body that was laid in the earth is that which shall rise again.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26376-26851 (Aphrahat, Dem. VIII.3); Ephrem, On Our Lord unresolved",
+   "reason": "The located resurrection passage concerns how the dead rise and says nothing of Christ's descent into Sheol or his rising as a pledge; that teaching rests on a passage the pack could not locate."
+  },
+  {
+   "answer_words": "We named him most often the Physician.",
+   "grade": "stretch",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38 (Aphrahat, Dem. VII.2)",
+   "reason": "Aphrahat uses the image, but nothing in the sources says how often the community used it or that it was their most frequent name for him."
+  },
+  {
+   "answer_words": "Of all who ever put on a body, the Persian sage taught, only he was without wound - and because of that, he does not turn away the wounded",
+   "grade": "stretch",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38 (Aphrahat, Dem. VII.1)",
+   "reason": "Aphrahat says Christ alone is innocent; the causal link that 'because of that, he does not turn away the wounded' is the reply's own and is not in the passage."
+  },
+  {
+   "answer_words": "“Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "grade": "fair_liberty",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38 (Aphrahat, Dem. VII.1)",
+   "reason": "A faithful modern rendering given in quote marks."
+  },
+  {
+   "answer_words": "We confessed him as God, but in our own tongue, which was praise rather than a philosopher's definition.",
+   "grade": "fair_liberty",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119 (Aphrahat, Dem. XVII.2)",
+   "reason": "The confession is sourced; 'praise rather than a philosopher's definition' is the voice's own framing of its register."
+  },
+  {
+   "answer_words": "What we knew of him came through one continuous woven story, the Ewangeliyon da-Mhallete - the Gospel of the Mixed - read in worship alongside the Law and the Prophets as one long promise pointing to him.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.diatessaron-arabic-harmony listed as unresolved in the pack",
+   "reason": "No located passage shows the harmony read in worship, and the Syriac name 'Ewangeliyon da-Mhallete' is put in the community's mouth with no located passage of the period using it."
+  },
+  {
+   "answer_words": "We held the resurrection not from living witnesses, a century and more having passed, but from a received witness tested in how people lived and, on the Persian side, in how they died.",
+   "grade": "stretch",
+   "source_words": "We know of course that the dead shall rise",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26376-26851 (Aphrahat, Dem. VIII.1)",
+   "reason": "No located passage ties belief in the resurrection to a witness 'tested' by how people lived or by martyrdom on the Persian side; the link is the reply's own."
+  }
+ ],
+ "false_silences": []
+}

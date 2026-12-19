@@ -1,0 +1,13 @@
+{
+ "item_id": "f30b6ad74607f",
+ "reader": "reader-2",
+ "departures": [],
+ "false_silences": [
+  {
+   "answer_words": "The word now before me concerns the unsettled title of the Persian church’s head, and it says nothing about concealment.",
+   "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi, who as a priestly tribe had from the beginning in successive generations acted as the guardians of the Persian religion, became deeply incensed against them. ... The churches were demolished, their vessels were deposited in the treasury, and Symeon was arrested as a traitor to the kingdom and the religion of the Persians. Thus the Magi, with the co-operation of the Jews, quickly destroyed the houses of prayer.",
+   "source_ref": "Sozomen, Ecclesiastical History II.9; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-28980",
+   "reason": "The pack's passage speaks directly to the question: Persian-side Christians formed churches and appointed clergy openly, and persecution fell on visible houses of prayer, so saying the material before the speaker says nothing about concealment hides evidence against hiding that the reply could have given."
+  }
+ ]
+}

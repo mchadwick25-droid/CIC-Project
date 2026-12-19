@@ -1,0 +1,53 @@
+{
+ "sort_id": "f090ce850be3a.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The passages show intermittent persecution only for Severus's reign and Dionysius's time; stretching that pattern across 'three centuries before Constantine' goes past what any open passage says."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "contradicted",
+   "source_words": "there was no one at Alexandria to give instruction in the faith, as all were driven away by the threat of persecution",
+   "reason": "Eusebius says the teachers were driven away, not arrested; those he shows seized are Leonides and Origen's pupils."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "contradicted",
+   "source_words": "he was left with his mother and six younger brothers when he was not quite seventeen years old.",
+   "reason": "Eusebius makes Origen not quite seventeen when his father died, so 'seventeen' misstates the age."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Dionysius says 'the most of our brethren' visited the sick and puts the streets only in his account of the heathen casting out their sick, so 'our people stayed in the streets' generalizes and adds a setting."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius shows Origen moving 'from house to house' under persecution, but no passage says homes were where 'most formation happened'."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Dionysius says 'they drove us away', meaning the believers themselves; 'our buildings' adds something the letter does not mention."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius speaks of 'the multitude who attended upon the divine instruction', not of students drawn 'from across the world', and the formal school is itself a contested claim."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Celsus wrote against 'the Christians' and Origen answered him; no passage has pagan critics arguing against Clement or Origen, so the reply turns that around and adds a link the sources do not make."
+  }
+ ]
+}

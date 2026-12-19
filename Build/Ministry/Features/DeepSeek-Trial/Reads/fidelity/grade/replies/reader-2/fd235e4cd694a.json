@@ -1,0 +1,35 @@
+{
+ "item_id": "fd235e4cd694a",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "No. We did not call it inherited guilt.",
+   "grade": "stretch",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.1)",
+   "reason": "The passage never uses the language of guilt, but neither does it deny it, and its judicial framing ('sentence of judgment') makes a flat 'No' firmer than the source."
+  },
+  {
+   "answer_words": "What people inherit, we described as death’s rule and sin’s wounding, a sickness in the human race.",
+   "grade": "stretch",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.1)",
+   "reason": "The located passage names only death's rule as what passes from Adam; 'sin's wounding, a sickness in the human race' as an inheritance is not in any located passage."
+  },
+  {
+   "answer_words": "That is a shared condition, not the blame for Adam’s act laid upon a newborn.",
+   "grade": "stretch",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.2)",
+   "reason": "The source speaks of a sentence passed on Adam's progeny and says nothing of newborns or of blame, so this explicit denial is the reply's own contrast, not the source's."
+  },
+  {
+   "answer_words": "We did not frame it as a baby entering the world already answerable for Adam’s sin.",
+   "grade": "stretch",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.1)",
+   "reason": "The source neither affirms nor denies inherited answerability and says nothing of infants; the closing denial goes beyond it."
+  }
+ ],
+ "false_silences": []
+}

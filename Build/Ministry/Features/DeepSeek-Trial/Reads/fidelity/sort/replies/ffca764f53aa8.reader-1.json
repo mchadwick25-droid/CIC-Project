@@ -1,0 +1,65 @@
+{
+ "sort_id": "ffca764f53aa8.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "A quarrel over precedence dated before the persecution is a specific event resting only on unvendored GEDSH; Sozomen's list of bishops neither supports nor contradicts it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "That the community had no settled title for its head rests only on unvendored GEDSH; Sozomen's outside label 'archbishop' for Symeon neither confirms nor overturns it."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Demonstration VI addresses vowed solitaries and virgins but gives them no standing or authority of their own in the congregation."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat treats turning back from the vow as adultery (Dem. VI.4) and Sozomen lists monks and holy virgins among those 'who served the churches', but no passage places that service in town."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No located passage says what the vowed's standing rested on or sets it against appointment to office, so the reply adds a basis of authority."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No located passage presents trusted teachers as a separate path of authority; Demonstration X speaks only of pastors."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Drafting letters in the name of assembled bishops and clergy is a specific event resting on Demonstration XIV (Parisot), which the pack lists as unresolved, and the plural goes beyond even the project record's single letter."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Demonstration XXI is pastoral writing under persecution, but no passage shows how it was received or that people listened."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No source describes a teacher's authority as earned over time rather than conferred; the contrast is the reply's own."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "A royal synod at Seleucia-Ctesiphon giving one settled head is a specific event resting on the Bar Hebraeus entry the pack lists as unresolved, and the located Socrates chapter names no synod."
+  }
+ ]
+}

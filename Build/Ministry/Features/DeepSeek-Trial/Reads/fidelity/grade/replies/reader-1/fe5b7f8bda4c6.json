@@ -1,0 +1,42 @@
+{
+ "item_id": "fe5b7f8bda4c6",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "grade": "stretch",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_ref": "Aphrahat, Demonstration XXII.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28010-28012",
+   "reason": "Aphrahat says death ruled over those who had not sinned at all; the reply narrows this to those who had not sinned 'the way Adam did', a qualification his text does not make."
+  },
+  {
+   "answer_words": "The inheritance we named was death's rule and sin's wounding — a sickness in the human race, not a verdict already written against a newborn.",
+   "grade": "wrong",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "source_ref": "Aphrahat, Demonstration XXII.2, npnf213 lines 28019-28020; cf. XXII.1 'by the sentence of judgment death has held sway' (lines 28001-28002)",
+   "reason": "Aphrahat names the inheritance as a sentence of death passed on Adam's progeny, so denying any verdict against the newborn contradicts his juridical wording, and no checked passage calls it sin's wounding or sickness."
+  },
+  {
+   "answer_words": "What our Lord did was take sin and nail it to his cross",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Aphrahat (Hallock) VII and Ephrem, On Our Lord, cited by the record but unresolved in the vendored text",
+   "reason": "No located source passage in the pack or the listed files supports this saying as the community's teaching."
+  },
+  {
+   "answer_words": "meeting the sickness with medicine, which is exactly the word we used for it.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Aphrahat (Hallock) VII.2, cited by the record but unresolved; not in npnf213",
+   "reason": "No checked passage uses 'medicine' for Christ's work on the cross, and the claim that it was 'exactly the word we used' adds a specific term the located sources do not show."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We did not say a person arrives condemned.",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28019-28020 (Aphrahat, Demonstration XXII.2)",
+   "reason": "Aphrahat does say a sentence of death was passed on all Adam's progeny, so the community's sage spoke directly to people arriving under a sentence."
+  }
+ ]
+}

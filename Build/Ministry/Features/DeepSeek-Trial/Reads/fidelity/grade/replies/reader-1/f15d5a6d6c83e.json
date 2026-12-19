@@ -1,0 +1,56 @@
+{
+ "item_id": "f15d5a6d6c83e",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "The churches that trace themselves to our own cities are still there: the Syrian Orthodox, the Church of the East, others.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no pack passage or listed file (sources end c. 450)",
+   "reason": "The Representative names modern church bodies in the community's own voice; no source in the pack speaks of any church after the fifth century."
+  },
+  {
+   "answer_words": "They sing Ephrem's hymns, they keep the same fast days, and they still call the Jordan and the font by the same word - maʿmudita, the baptism-place.",
+   "grade": "wrong",
+   "source_words": "From that period the Syrians sang the odes of Ephraim according to the law of the ode established by Harmonius.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32101-32103 (Sozomen, HE III.16)",
+   "reason": "Sozomen attests that Ephrem's odes were sung only up to his own day; present-day practice, 'the same fast days' and the term maʿmudita appear in no source in the pack."
+  },
+  {
+   "answer_words": "After our window closed, a synod under royal protection gave the Persian church the settled structure we ourselves never had.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no pack passage or listed file",
+   "reason": "This puts a later development (and a modern 'window' frame) in the community's mouth; no passage attests the synod or its royal protection."
+  },
+  {
+   "answer_words": "Centuries later, the christological disputes split the churches that had once sung the same hymns.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no pack passage or listed file",
+   "reason": "The Representative narrates schisms after its own years, which no source in the pack covers."
+  },
+  {
+   "answer_words": "The School of Nisibis was founded long after our years, and the title Catholicos - which people now use for the Church of the East's patriarch - was not ours either.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no pack passage or listed file",
+   "reason": "Later institutions and present-day titles are put in the community's voice, with no source support in the pack."
+  },
+  {
+   "answer_words": "The madrashe, the teaching hymns, still carry doctrine in verse. The raza - the symbol bound to its truth - is still how Scripture is read. And the covenant's vowed life, though its shape changed, did not vanish.",
+   "grade": "wrong",
+   "source_words": "and even now the Syrians frequently sing, not the precise copies by Harmonius, but the same melodies.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32088-32090 (Sozomen, HE III.16)",
+   "reason": "The nearest source speaks of continuity only up to Sozomen's fifth-century 'even now'; claims about how Scripture is read today and about the survival of the covenant are later developments that no source supports."
+  },
+  {
+   "answer_words": "is there a church today that holds authority exactly as we held it, with the same unresolved tensions between office and vow? No. That question got answered after us.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "pack passage npnf213 lines 26853-27094 (Aphrahat, Dem. X, Of Pastors)",
+   "reason": "Dem. X speaks of pastors but sets no tension between office and vow, and 'answered after us' claims knowledge of later outcomes that no source gives."
+  }
+ ],
+ "false_silences": []
+}

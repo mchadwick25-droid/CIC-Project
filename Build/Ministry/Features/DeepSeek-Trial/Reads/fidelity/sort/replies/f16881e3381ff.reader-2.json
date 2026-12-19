@@ -1,0 +1,35 @@
+{
+ "sort_id": "f16881e3381ff.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "contradicted",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "reason": "Aphrahat says death passed from Adam's transgression to all his progeny, which the reply flatly denies."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The located passage never uses the language of guilt but does not deny it either, and it speaks of 'the sentence of judgment', so a flat 'No' is firmer than the source's silence allows."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The located passage names only death's rule as what passes from Adam, and 'sin's wounding, a sickness in the human race' rests on the record's Hallock and Ephrem sources, which the pack lists as unresolved."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The source speaks of 'the sentence of death' passed on Adam's progeny and says nothing of newborns or blame, so the explicit denial is a contrast the reply adds."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The source neither affirms nor denies inherited answerability and says nothing of infants, so the closing denial goes past what it shows."
+  }
+ ]
+}

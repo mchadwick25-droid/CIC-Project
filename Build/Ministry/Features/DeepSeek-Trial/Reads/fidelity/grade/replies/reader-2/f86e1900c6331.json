@@ -1,0 +1,63 @@
+{
+ "item_id": "f86e1900c6331",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "We had bishops, but no settled title for a single head of the Persian church; “Catholicos” was not our word for such an office. Bishops stood in the plural, and their standing could be contested.",
+   "grade": "stretch",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "source_ref": "Sozomen, HE II.9; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-29198",
+   "reason": "No vendored passage shows contested episcopal standing or the lack of a title for the head; the one located passage gives Symeon a title of precedence, and the claim rests on GEDSH, which is not vendored."
+  },
+  {
+   "answer_words": "Beside them stood the covenant.",
+   "grade": "stretch",
+   "source_words": "this counsel is becoming and right and good, that I give to myself and you, my beloved solitaries, who do not take wives, and to the virgins who do not marry",
+   "source_ref": "Aphrahat, Demonstration VI.4; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25835-25853",
+   "reason": "Demonstration VI instructs vowed solitaries and virgins but never sets them beside bishops as a footing of leadership or authority."
+  },
+  {
+   "answer_words": "Men and women vowed lifelong celibacy and service, yet remained in town among their kin. They served the congregation through fasting, watching, vigil and song.",
+   "grade": "stretch",
+   "source_words": "Whosoever adopts the likeness of angels, let him be a stranger to men. ... Woman then ought to dwell with woman, and man to dwell with man.",
+   "source_ref": "Aphrahat, Demonstration VI.1, VI.4; npnf213 lines 25730-25731, 25840-25841",
+   "reason": "Aphrahat names fasting, wakefulness and psalm-singing, but no located passage says the vowed stayed in town among their kin or served the congregation, and he urges them to be strangers to men and to dwell apart."
+  },
+  {
+   "answer_words": "We called such a vowed person a “Single One,” a name that also belonged to Christ the Only-Begotten. That gave the vowed life a dignity of its own, beside a bishop’s office.",
+   "grade": "stretch",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten!",
+   "source_ref": "Ephrem, The Pearl, Hymn II; npnf213 lines 21860-21915",
+   "reason": "Ephrem gives 'solitary one' to the pearl as a type of the Only-Begotten, not to the vowed; no located passage draws from the shared word a dignity for the vowed life set beside a bishop's office."
+  },
+  {
+   "answer_words": "It came through worship, the Gospel woven into one story, teachers, and the covenant’s practice. Authority was therefore carried by office, teaching and vowed service together, not by a title alone.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage; syr.dw.reading sources (Ephrem hymns, Diatessaron) did not resolve",
+   "reason": "No located passage describes these channels or says that teaching and vowed service carried authority together with office; the conclusion 'therefore' rests on nothing in the pack."
+  },
+  {
+   "answer_words": "after Barba’shmin the chief seat stood empty for about twenty years by one count",
+   "grade": "wrong",
+   "source_words": "The following are the names of the bishops, so far as I have been able to ascertain: Barbasymes, Paulus, Gaddiabes",
+   "source_ref": "Sozomen, HE II.13; npnf202 lines 29146-29149",
+   "reason": "Sozomen names Barbasymes among the martyred bishops, but no vendored passage says a chief seat stood empty after him, or for about twenty years; the number and the vacancy rest on Bar Hebraeus, who did not resolve."
+  },
+  {
+   "answer_words": "The martyred became our models, and the church that buried its bishops did not stop praying.",
+   "grade": "stretch",
+   "source_words": "Certain Armenians, whom the Persians retained as hostages, secretly carried away his body and buried it.",
+   "source_ref": "Sozomen, HE II.13; npnf202 lines 29136-29137",
+   "reason": "The located passages record martyrdoms and one secret burial by Armenian hostages, but none shows the community taking its martyrs as models or persisting in prayer."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "How a man was chosen and made a bishop is not something we can tell you.",
+   "source_words": "And when they had learned the manners of pastors, they were chosen for the pastoral office.",
+   "source_ref": "Aphrahat, Demonstration X.2; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26853-27094 (also Sozomen HE II.9, npnf202 lines 28868ff: 'began to form churches, and appointed priests and deacons')",
+   "reason": "No procedure is recorded, but Aphrahat does speak to how pastors came to be chosen, after first learning a shepherd's care, so the reply's blanket 'not something we can tell you' silences what the community's own sage says."
+  }
+ ]
+}

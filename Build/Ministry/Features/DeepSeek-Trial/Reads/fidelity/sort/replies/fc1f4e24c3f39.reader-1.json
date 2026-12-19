@@ -1,0 +1,23 @@
+{
+ "sort_id": "fc1f4e24c3f39.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement speaks of man as body and soul and of improving the soul, but no passage sets out the refusal of a 'ghost shut inside' the body; that framing comes from a project record whose Athanasius source did not resolve."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The five-step sequence of teaching, purification, prayer, knowledge and wisdom is stated as the community's own scheme, but no passage gives it. Paedagogus I.6 gives a different chain, and the Stromateis and Gregory sources for the stages did not resolve."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The practice of bringing questions to a teacher and testing them within the rule of faith is stated as the community's own, but no passage supports or contradicts it, and the doubt record's De Principiis source is listed as unresolved."
+  }
+ ]
+}

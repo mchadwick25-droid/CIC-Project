@@ -1,0 +1,28 @@
+{
+ "item_id": "f733c537b9be0",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "We taught that Adam's sin passed nothing at all to his children, not even death.",
+   "grade": "wrong",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.1)",
+   "reason": "Aphrahat says death passed from Adam's transgression to all his progeny; the reply flatly contradicts this and its own previous sentences."
+  },
+  {
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "grade": "stretch",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.1)",
+   "reason": "The located passage names death's rule as the inheritance; no located passage has Aphrahat calling it 'sin's wounding, a sickness in the human race'."
+  },
+  {
+   "answer_words": "So Adam touched every person, but we did not call that touch guilt charged to a child at birth.",
+   "grade": "stretch",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.2)",
+   "reason": "The source speaks of a judicial sentence on Adam's progeny and says nothing of children at birth, so the explicit denial goes beyond it."
+  }
+ ],
+ "false_silences": []
+}

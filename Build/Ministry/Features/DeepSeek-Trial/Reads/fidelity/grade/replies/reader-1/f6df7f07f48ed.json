@@ -1,0 +1,21 @@
+{
+ "item_id": "f6df7f07f48ed",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "while questions were asked inside that faith and brought to a teacher rather than carried alone.",
+   "grade": "stretch",
+   "source_words": "But in His case it is not clearly distinguished whether He is to be regarded as born or innate, Innatus. ... for these are points which have to be inquired into out of sacred Scripture according to the best of our ability, and which demand careful investigation.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22481-22483 (De Principiis, Preface 4)",
+   "reason": "Origen leaves some questions open for inquiry from Scripture, but no passage says questions were brought to a teacher rather than carried alone; that practice is the reply's addition."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "source_words": "This Word, then, the Christ, the cause of both our being at first (for He was in God) and of our well-being, this very Word has now appeared as man, He alone being both, both God and man—the Author of all blessings to us",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 15279-15283 (Protrepticus I); also npnf204 line 18744 (De Incarnatione 54.3): 'For He was made man that we might be made God'; anf04 lines 22481-22483 (De Principiis, Preface 4): 'that this Jesus Christ was truly born, and did truly suffer ... that He did truly rise from the dead'",
+   "reason": "Several passages in the pack speak of Jesus directly, as the Word made man, both God and man, who truly suffered, died and rose."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "item_id": "f4e9a75734109",
+ "reader": "reader-3",
+ "departures": [
+  {
+   "answer_words": "Authority passed from tested teachers to bishops, and then to councils.",
+   "grade": "stretch",
+   "source_words": "the same Demetrius, overcome by human weakness, wrote of his deed as most foolish to the bishops throughout the world",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33217-33233 (Eusebius HE VI.8.4)",
+   "reason": "The passages show a bishop acting against a teacher and a later council, but no source lays out this tidy three-stage passage of authority; the sequence is an interpretive scheme."
+  },
+  {
+   "answer_words": "the emperor called the council and backed it with force",
+   "grade": "stretch",
+   "source_words": "The Synod at Nice set forth this Creed.",
+   "source_ref": "cic/texts/npnf214_seven-ecumenical-councils.xml line 2412 (Nicene Creed headnote)",
+   "reason": "The pack's Nicaea passage gives the synod's creed and anathemas only; nothing in the located passages shows the emperor's summons or any enforcement by force (De Decretis did not resolve)."
+  },
+  {
+   "answer_words": "Arius had taught the Son as the highest creature.",
+   "grade": "stretch",
+   "source_words": "or that he is a creature, or subject to change or conversion —all that so say, the Catholic and Apostolic Church anathematizes them.",
+   "source_ref": "cic/texts/npnf214_seven-ecumenical-councils.xml line 2412 (Nicene anathemas)",
+   "reason": "The anathemas condemn calling the Son 'a creature'; 'the highest creature' as Arius's own teaching is not in any located passage, and Arius's words are not in the pack."
+  },
+  {
+   "answer_words": "Beside the council stood the rule of faith: the short summary of what the apostles handed down, setting the bounds within which Scripture could be read and questioned.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "pack source_passages_unresolved: alx.source.origen-de-principiis praef.",
+   "reason": "The rule-of-faith passage did not resolve in the pack, and setting it 'beside the council' links a pre-Nicene teaching norm to the conciliar settlement in a way no source does."
+  },
+  {
+   "answer_words": "Our best picture of deciding well was Dionysius",
+   "grade": "fair_liberty",
+   "source_words": "And I rejoiced over the constancy, sincerity, docility, and intelligence of the brethren",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41361-41363 (Eusebius HE VII.24.8)",
+   "reason": "'Best picture' is the voice's own evaluative framing of a well-attested episode, not a claim the sources make."
+  },
+  {
+   "answer_words": "once an empire backed a council, persuasion and coercion could serve the same settlement",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage",
+   "reason": "No pack passage or checked file speaks of imperial coercion serving the Nicene settlement; the claim is the record's interpretation, not something the sources show."
+  }
+ ],
+ "false_silences": []
+}

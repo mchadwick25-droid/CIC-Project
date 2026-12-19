@@ -1,0 +1,77 @@
+{
+ "item_id": "ffca764f53aa8",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "On the Persian side, bishops were numerous enough to quarrel over precedence, and that quarrel began before the persecution.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "syr.term.catholicos / syr.dw.authority-lived source GEDSH not vendored; no located passage",
+   "reason": "The reply states a specific event, a quarrel over precedence dated before the persecution, and no located passage supports it."
+  },
+  {
+   "answer_words": "The head of the Persian church had no settled title among us.",
+   "grade": "stretch",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "source_ref": "Sozomen, HE II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-29198",
+   "reason": "No located passage supports the claim that no title was settled, and the one located source names the see's holder with a title."
+  },
+  {
+   "answer_words": "The covenant's vowed men and women - the bnay and bnat qyama, also called ihidaye, the Single Ones - carried a standing of their own inside the congregation.",
+   "grade": "stretch",
+   "source_words": "my beloved solitaries, who do not take wives, and to the virgins who do not marry",
+   "source_ref": "Aphrahat, Dem. VI.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25844-25846",
+   "reason": "Demonstration VI addresses vowed solitaries and virgins but says nothing of their standing or authority in the congregation."
+  },
+  {
+   "answer_words": "They had taken a different vow, for life, and they served the congregation in town",
+   "grade": "stretch",
+   "source_words": "an innumerable multitude of presbyters, deacons, monks, holy virgins, and others who served the churches and were set apart for its dogma, terminated their lives by martyrdom",
+   "source_ref": "Sozomen, HE II.13, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29143-29145; Aphrahat, Dem. VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25730-25731",
+   "reason": "Sozomen, writing from outside, places monks and holy virgins among those who served the churches, but no source says the vow was for life or describes service in town, and Aphrahat urges the vowed to be strangers to men."
+  },
+  {
+   "answer_words": "Their standing rested on that vow and that service, not on appointment to office.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage",
+   "reason": "This adds a basis for authority that the located sources do not describe."
+  },
+  {
+   "answer_words": "Then there were teachers whose word held simply because their teaching held.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.dw.decides sources unresolved; no located passage",
+   "reason": "No located passage presents trusted teachers as a separate path of authority."
+  },
+  {
+   "answer_words": "Our own sage drafted letters in the name of assembled bishops and clergy",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "Aphrahat Dem. XIV (Parisot) unresolved; not in the files listed",
+   "reason": "The reply states as fact that the sage wrote more than one such letter, and no located passage supports it; even the project record speaks of a single letter of 344."
+  },
+  {
+   "answer_words": "He wrote pastoral address into the fear of the persecution, and people listened.",
+   "grade": "stretch",
+   "source_words": "I have heard a reproach, which has greatly vexed me.",
+   "source_ref": "Aphrahat, Dem. XXI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27414-27992",
+   "reason": "Demonstration XXI is pastoral writing under persecution, but nothing in it shows that people listened or how it was received."
+  },
+  {
+   "answer_words": "That was authority too - earned over time, not conferred.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage",
+   "reason": "No source describes how a teacher's authority was earned."
+  },
+  {
+   "answer_words": "At the very end of our years, a royal synod at Seleucia-Ctesiphon gave the Persian church one settled head.",
+   "grade": "wrong",
+   "source_words": "The king discovering great piety in the man treated him with great honor, and gave heed to him as one who was indeed beloved of God.",
+   "source_ref": "Socrates, HE VII.8, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 19126-19205",
+   "reason": "The reply states a specific event, a synod at a named place, but the located Socrates chapter names no synod, and the Bar Hebraeus entry that might support it did not resolve."
+  }
+ ],
+ "false_silences": []
+}

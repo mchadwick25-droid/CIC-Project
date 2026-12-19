@@ -1,0 +1,84 @@
+{
+ "item_id": "f4ee59fe78f1f",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Authority among us moved across two centuries, and the movement shows three distinct ways of deciding rather than one continuous line.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "alx.dw.councils; the Nicene sources (De Decretis, Festal Letters) unresolved",
+   "reason": "The located passages show bishops Demetrius and Dionysius acting, but not a three-phase sequence."
+  },
+  {
+   "answer_words": "Early on, teachers held authority by proven wisdom, not by office.",
+   "grade": "stretch",
+   "source_words": "the catechetical school had been entrusted to him alone by Demetrius, who presided over the church",
+   "source_ref": "Eusebius, Church History VI.3.8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32796-32799",
+   "reason": "Eusebius praises Origen's life matching his doctrine, but also says the bishop entrusted the school to him, so 'not by office' overstates."
+  },
+  {
+   "answer_words": "The school was not a chain of command - it was a place where depth called to depth, and authority belonged to whoever could show the way.",
+   "grade": "stretch",
+   "source_words": "the catechetical school had been entrusted to him alone by Demetrius, who presided over the church",
+   "source_ref": "Eusebius, Church History VI.3.8, npnf201 lines 32796-32799",
+   "reason": "The school's headship came by the bishop's charge; 'whoever could show the way' goes beyond the sources."
+  },
+  {
+   "answer_words": "Demetrius, bishop here, condemned Origen's ordination elsewhere and drove him out.",
+   "grade": "stretch",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly, and dared to include with him in these accusations those who had raised him to the presbyterate.",
+   "source_ref": "Eusebius, Church History VI.8.5, npnf201 lines 33217-33233",
+   "reason": "Eusebius reports bitter accusation over the boyhood deed and those who ordained him. The located passage does not say Demetrius drove him out."
+  },
+  {
+   "answer_words": "He traveled to them, sat down, and argued it through for three days, in the open, testing their teaching against Scripture and the rule of faith.",
+   "grade": "stretch",
+   "source_words": "we accepted whatever was established by the proofs and teachings of the Holy Scriptures.",
+   "source_ref": "Eusebius, Church History VII.24.8, npnf201 lines 41361-41372",
+   "reason": "Dionysius names Scripture as the test; the 'rule of faith' is added."
+  },
+  {
+   "answer_words": "'In many other respects I approve of Nepos and love him,' he wrote of the teacher whose book had led them astray.",
+   "grade": "fair_liberty",
+   "source_words": "in many other respects I approve and love Nepos",
+   "source_ref": "Eusebius, Church History VII.24.4, npnf201 lines 41312-41318",
+   "reason": "A modern rendering of the NPNF wording, given in quote marks."
+  },
+  {
+   "answer_words": "The emperor called it and backed it with force.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage; De Decretis unresolved",
+   "reason": "No located passage shows the emperor enforcing Nicaea by force."
+  },
+  {
+   "answer_words": "After Nicaea, the bishop of Alexandria became, among other things, the enforcer of agreed orthodoxy across Egypt - a weight that had not been his before.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "alx.force.post-nicene-authority-shift; Athanasius Festal Letters and De Decretis unresolved",
+   "reason": "A reconstruction from the project's records that no located passage supports."
+  },
+  {
+   "answer_words": "The tradition held one careful boundary through all three phases: what the apostles delivered plainly stood fixed; everything else was open ground.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Origen, De Principiis praef. (record alx.term.kanon-pisteos); not located in this pack or its files",
+   "reason": "The pack gives no passage for this boundary, and 'through all three phases' adds a continuity the sources do not show."
+  },
+  {
+   "answer_words": "Inside that ground, asking questions was itself a way of loving God.",
+   "grade": "fair_liberty",
+   "source_words": "",
+   "source_ref": "no located passage",
+   "reason": "The voice's own framing, not presented as a source claim."
+  },
+  {
+   "answer_words": "The council at Nicaea shows what happened when the stakes rose and the empire arrived: deciding became faster, harder, and enforced.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage",
+   "reason": "No located passage describes how Nicaea's deciding was carried out or enforced."
+  }
+ ],
+ "false_silences": []
+}

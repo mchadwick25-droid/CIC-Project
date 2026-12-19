@@ -1,0 +1,23 @@
+{
+ "sort_id": "fafeeeec7bbec.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The sources confess the Word made man, but none calls this 'the whole of what we believed' or says everything else grew from it; Origen's Preface lists further articles, so the claim overstates."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "contradicted",
+   "source_words": "Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ).",
+   "reason": "Clement's Paedagogus I.1 names the Word as Instructor and says his example is meant so 'that we should choose and imitate the good', so denying that he came to teach or to model a life contradicts the community's own teacher."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Athanasius says 'by death immortality has reached to all' and Clement calls the Word 'curative', but no passage links the doctor image to his death; the reply joins the two."
+  }
+ ]
+}

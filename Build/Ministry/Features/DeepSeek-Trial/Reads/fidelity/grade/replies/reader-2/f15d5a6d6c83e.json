@@ -1,0 +1,70 @@
+{
+ "item_id": "f15d5a6d6c83e",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "The churches that trace themselves to our own cities are still there: the Syrian Orthodox, the Church of the East, others.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files",
+   "reason": "No source names or describes any church after the fifth century. The reply puts named modern churches in the community's mouth as known fact, without marking them as outside the sources."
+  },
+  {
+   "answer_words": "They sing Ephrem's hymns, they keep the same fast days, and they still call the Jordan and the font by the same word - maʿmudita, the baptism-place.",
+   "grade": "wrong",
+   "source_words": "From that period the Syrians sang the odes of Ephraim according to the law of the ode established by Harmonius.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32101-32103 (Sozomen, HE III.16)",
+   "reason": "Sozomen shows Ephrem's odes sung only up to his own fifth-century day. Nothing supports shared fast days today or the term maʿmudita for the Jordan and the font. These are specific practices and terms with no source."
+  },
+  {
+   "answer_words": "After our window closed, a synod under royal protection gave the Persian church the settled structure we ourselves never had.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files",
+   "reason": "No source passage tells of this synod or royal protection. The reply states a specific later event in the community's voice."
+  },
+  {
+   "answer_words": "Centuries later, the christological disputes split the churches that had once sung the same hymns.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files",
+   "reason": "A later development with no source. 'Centuries later' also misdates the fifth-century splits, which came within decades of these years."
+  },
+  {
+   "answer_words": "The School of Nisibis was founded long after our years,",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files",
+   "reason": "The School of Nisibis appears in no source passage. Naming its founding puts a later institution in the community's mouth."
+  },
+  {
+   "answer_words": "the title Catholicos - which people now use for the Church of the East's patriarch - was not ours either.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files",
+   "reason": "That no text of these years gives the Persian head a settled title is a fair limit. The claim about the title's modern use comes from no source."
+  },
+  {
+   "answer_words": "The madrashe, the teaching hymns, still carry doctrine in verse.",
+   "grade": "stretch",
+   "source_words": "these verses he delivered to the choirs, and even now the Syrians frequently sing, not the precise copies by Harmonius, but the same melodies.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32087-32090 (Sozomen, HE III.16)",
+   "reason": "Sozomen's 'even now' means the fifth century. The reply stretches it into an unsupported claim about the present day."
+  },
+  {
+   "answer_words": "The raza - the symbol bound to its truth - is still how Scripture is read.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files",
+   "reason": "No source says how any present-day church reads Scripture. The modern continuity is asserted as fact."
+  },
+  {
+   "answer_words": "And the covenant's vowed life, though its shape changed, did not vanish.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files",
+   "reason": "The sources show the covenant only within their own years (Aphrahat, Demonstration VI). Its survival and change afterward is a later development with no source."
+  }
+ ],
+ "false_silences": []
+}

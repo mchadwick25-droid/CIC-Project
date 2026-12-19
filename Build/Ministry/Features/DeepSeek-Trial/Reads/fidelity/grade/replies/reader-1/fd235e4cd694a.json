@@ -1,0 +1,21 @@
+{
+ "item_id": "fd235e4cd694a",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "What people inherit, we described as death’s rule and sin’s wounding, a sickness in the human race.",
+   "grade": "stretch",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "source_ref": "Aphrahat, Demonstration XXII.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28001-28002; the Hallock VII and Ephrem passages the record cites are unresolved",
+   "reason": "The located passage supports death's rule under a sentence of judgment, but no checked passage describes the inheritance as sin's wounding or a sickness in the race."
+  },
+  {
+   "answer_words": "And we preached that our Lord took sin and nailed it to his cross.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Aphrahat (Hallock) VII and Ephrem, On Our Lord, cited by the record but unresolved in the vendored text",
+   "reason": "No located source passage in the pack or the listed files supports this saying as the community's preaching."
+  }
+ ],
+ "false_silences": []
+}

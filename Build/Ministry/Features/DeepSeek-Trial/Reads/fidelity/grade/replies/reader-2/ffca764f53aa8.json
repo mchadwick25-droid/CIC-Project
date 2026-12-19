@@ -1,0 +1,56 @@
+{
+ "item_id": "ffca764f53aa8",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "On the Persian side, bishops were numerous enough to quarrel over precedence, and that quarrel began before the persecution.",
+   "grade": "wrong",
+   "source_words": "The following are the names of the bishops, so far as I have been able to ascertain: Barbasymes, Paulus, Gaddiabes, Sabinus, Mareas",
+   "source_ref": "Sozomen, HE II.13; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29146-29149",
+   "reason": "Sozomen attests many Persian bishops, but the quarrel over precedence and its dating before the persecution are a specific event no vendored passage supports (it rests on GEDSH, which is not vendored)."
+  },
+  {
+   "answer_words": "The head of the Persian church had no settled title among us.",
+   "grade": "stretch",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "source_ref": "Sozomen, HE II.9; npnf202 lines 28868-29198",
+   "reason": "No vendored passage speaks to the community's title for its head; the one located passage gives Symeon a title of precedence."
+  },
+  {
+   "answer_words": "The covenant's vowed men and women - the bnay and bnat qyama, also called ihidaye, the Single Ones - carried a standing of their own inside the congregation.",
+   "grade": "stretch",
+   "source_words": "this counsel is becoming and right and good, that I give to myself and you, my beloved solitaries, who do not take wives, and to the virgins who do not marry",
+   "source_ref": "Aphrahat, Demonstration VI.4; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25835-25853",
+   "reason": "Aphrahat addresses the vowed but no located passage gives them a standing of their own within the congregation."
+  },
+  {
+   "answer_words": "they served the congregation in town: the fast, the watch, the vigil, the singing. Their standing rested on that vow and that service, not on appointment to office.",
+   "grade": "stretch",
+   "source_words": "Whosoever adopts the likeness of angels, let him be a stranger to men.",
+   "source_ref": "Aphrahat, Demonstration VI.1; npnf213 lines 25730-25731",
+   "reason": "Aphrahat names fasting, wakefulness and psalm-singing, but nothing located places the vowed in town serving the congregation or says what their standing rested on."
+  },
+  {
+   "answer_words": "Our own sage drafted letters in the name of assembled bishops and clergy, and no writing of ours names his rank.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "Aphrahat, Demonstration XIV (Parisot) did not resolve; it is not among the Select Demonstrations in npnf213",
+   "reason": "Drafting a letter in the name of assembled bishops is a specific event that no vendored passage supports, and the plural 'letters' goes further still."
+  },
+  {
+   "answer_words": "He wrote pastoral address into the fear of the persecution, and people listened. That was authority too - earned over time, not conferred.",
+   "grade": "stretch",
+   "source_words": "I have heard a reproach, which has greatly vexed me. The unclean (the heathen) say, that this people, which is gathered together out of all nations, has no God.",
+   "source_ref": "Aphrahat, Demonstration XXI.1; npnf213 lines 27414-27992",
+   "reason": "Demonstration XXI does address the persecution, but no passage reports how it was received or that his authority was 'earned over time'."
+  },
+  {
+   "answer_words": "At the very end of our years, a royal synod at Seleucia-Ctesiphon gave the Persian church one settled head.",
+   "grade": "wrong",
+   "source_words": "The king discovering great piety in the man treated him with great honor, and gave heed to him as one who was indeed beloved of God.",
+   "source_ref": "Socrates, HE VII.8; npnf202 lines 19126-19205",
+   "reason": "Socrates reports royal favour to Maruthas but names no synod, and the synod at Seleucia-Ctesiphon with its settled head rests on Bar Hebraeus, which did not resolve."
+  }
+ ],
+ "false_silences": []
+}

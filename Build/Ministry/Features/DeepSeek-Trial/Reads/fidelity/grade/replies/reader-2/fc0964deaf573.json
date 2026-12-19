@@ -1,0 +1,21 @@
+{
+ "item_id": "fc0964deaf573",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "In Edessa, a church building stood early enough to be destroyed in the great flood - the city's own chronicle records it as plainly as it records palaces.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Chronicle of Edessa, year-513 entry: passage not located in the pack and not in any listed file",
+   "reason": "The chronicle line cannot be checked here, and 'as plainly as it records palaces' gives as plain fact a line whose originality and date are open, overstating its certainty."
+  },
+  {
+   "answer_words": "On the frontier, believers gathered openly on the first day of the week.",
+   "grade": "stretch",
+   "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons",
+   "source_ref": "Sozomen, Ecclesiastical History II.9; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-28980 (Bardaisan's Book of the Laws, the nearer source, did not resolve)",
+   "reason": "Sozomen shows open churches and clergy on the Persian side, but no located passage mentions first-day gatherings; the weekly-assembly detail rests on an unresolved source."
+  }
+ ],
+ "false_silences": []
+}

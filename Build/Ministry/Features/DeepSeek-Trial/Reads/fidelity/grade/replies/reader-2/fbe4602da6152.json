@@ -1,0 +1,35 @@
+{
+ "item_id": "fbe4602da6152",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "In Edessa, a church building stood openly enough to be destroyed in the great flood of 201, and the city's own chronicle records it plainly, the way it records palaces.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Chronicle of Edessa, year-513 entry: passage not located in the pack and not in any listed file",
+   "reason": "The chronicle line cannot be checked here, and the reply gives the date and the church line as plain fact when both are open, overstating their certainty."
+  },
+  {
+   "answer_words": "Believers gathered on the first day of the week, and that gathering was not hidden.",
+   "grade": "stretch",
+   "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons",
+   "source_ref": "Sozomen, Ecclesiastical History II.9; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-28980 (Bardaisan's Book of the Laws did not resolve)",
+   "reason": "Sozomen shows open churches and clergy, but no located passage mentions first-day gatherings; that detail rests on an unresolved source."
+  },
+  {
+   "answer_words": "being known as a Christian made you a suspect, then subject to tax, then hunted",
+   "grade": "stretch",
+   "source_words": "charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him. Sapor believed these accusations, and at first, ground the Christians with excessive taxes",
+   "source_ref": "Sozomen, Ecclesiastical History II.9; npnf202 lines 28868-28980",
+   "reason": "Sozomen reports a charge of treason brought against Symeon in particular, then taxes on Christians; turning that into every known Christian being made a suspect generalizes beyond the passage."
+  },
+  {
+   "answer_words": "Bishops died first.",
+   "grade": "stretch",
+   "source_words": "Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword.",
+   "source_ref": "Sozomen, Ecclesiastical History II.9; npnf202 lines 28868-28980",
+   "reason": "Sozomen puts the taxes first and then the killing of priests and leaders of worship; he does not say bishops died first."
+  }
+ ],
+ "false_silences": []
+}

@@ -1,0 +1,63 @@
+{
+ "item_id": "f090ce850be3a",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Persecution was real - it came in waves, not continuously, across three centuries before Constantine.",
+   "grade": "stretch",
+   "source_words": "the popular disfavor, which continued widespread and was continually venting itself in local persecutions ... (which went on intermittently, during the rest of Severus’ reign)",
+   "source_ref": "McGiffert's note to Eusebius HE VI.1; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32388-32463",
+   "reason": "The intermittent pattern is the modern editor's note for Severus's reign; the pack's sources do not speak for 'three centuries before Constantine'."
+  },
+  {
+   "answer_words": "Teachers were arrested.",
+   "grade": "stretch",
+   "source_words": "there was no one at Alexandria to give instruction in the faith, as all were driven away by the threat of persecution",
+   "source_ref": "Eusebius HE VI.3.1; npnf201 lines 32670-32674",
+   "reason": "The source says the teachers were driven away, not arrested; the arrest it reports is of Leonides, Origen's father."
+  },
+  {
+   "answer_words": "Origen's own father, Leonides, was beheaded when the boy was seventeen.",
+   "grade": "stretch",
+   "source_words": "he was left with his mother and six younger brothers when he was not quite seventeen years old.",
+   "source_ref": "Eusebius HE VI.2.12; npnf201 lines 32607-32609",
+   "reason": "Eusebius says Origen was not quite seventeen, so the reply rounds the age up."
+  },
+  {
+   "answer_words": "our people stayed in the streets to nurse the sick while others ran",
+   "grade": "stretch",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly",
+   "source_ref": "Dionysius in Eusebius HE VII.22.7; npnf201 lines 41084-41090",
+   "reason": "Dionysius says 'most of our brethren' visited the sick; nothing in the letter places them 'in the streets' (the streets are where he says the heathen cast out their sick), and 'our people' drops his 'most'."
+  },
+  {
+   "answer_words": "We met in houses, yes - the ordinary homes where most formation happened.",
+   "grade": "stretch",
+   "source_words": "he removed from house to house and was driven in every direction because of the multitude who attended upon the divine instruction which he gave.",
+   "source_ref": "Eusebius HE VI.3.6; npnf201 lines 32778-32782",
+   "reason": "The source shows Origen teaching from house to house under pressure, but no passage says homes were where 'most formation happened'."
+  },
+  {
+   "answer_words": "We were sometimes driven out of our buildings.",
+   "grade": "stretch",
+   "source_words": "For first they drove us away; and though we were quite alone, and pursued by all, and in the way of being slain, we kept our festival",
+   "source_ref": "Dionysius, Epistle XII; cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 11396-11545",
+   "reason": "Dionysius says the believers were driven away, not out of 'buildings'; the reply adds church buildings the passage does not mention."
+  },
+  {
+   "answer_words": "ran a school that drew students from across the world",
+   "grade": "stretch",
+   "source_words": "because of the multitude who attended upon the divine instruction which he gave",
+   "source_ref": "Eusebius HE VI.3.6; npnf201 lines 32778-32782",
+   "reason": "The pack's sources show many students coming to Origen, not students 'from across the world'. The existence of a formal school itself rests largely on Eusebius."
+  },
+  {
+   "answer_words": "Clement and Origen taught openly enough that pagan critics knew exactly where to find them and what to argue against.",
+   "grade": "wrong",
+   "source_words": "why you wished me to write a reply to the false charges brought by Celsus against the Christians, and to his accusations directed against the faith of the Churches in his treatise",
+   "source_ref": "Origen, Contra Celsum, Preface 1; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35870ff",
+   "reason": "No passage has pagan critics arguing against Clement or Origen. Celsus attacked the Christians in general, and Origen answered him, so the reply reverses who answered whom and invents a specific fact. The soldiers around Origen's house at VI.3.5 are persecutors, not critics."
+  }
+ ],
+ "false_silences": []
+}

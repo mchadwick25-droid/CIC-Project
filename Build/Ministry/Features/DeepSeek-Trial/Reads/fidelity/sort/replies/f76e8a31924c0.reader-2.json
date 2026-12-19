@@ -1,0 +1,35 @@
+{
+ "sort_id": "f76e8a31924c0.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "contradicted",
+   "source_words": "Numquid nuper editus par- vulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri",
+   "reason": "Origen says a newborn who cannot yet sin still 'has sin' requiring an offering, so the flat denial runs against one of the community's own teachers."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Athanasius speaks of corruption prevailing 'over the whole race', but the wound image and 'no one arrives unwounded' are added to what the sources say."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement calls the Word physician while Athanasius speaks of death's 'legal hold' and the law, and no source says the physician image dominated or speaks of 'the doctor entering the sickness'."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "On the Incarnation 29 speaks of death 'brought to nought' through the resurrection of Christ's body, and the claim that two kinds of death were both undone goes past the located passage."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Athanasius makes freeing men 'of their old trespass' the first purpose of the sacrifice, so 'governed everything' and setting aside a verdict-like answer overstate the healing frame."
+  }
+ ]
+}

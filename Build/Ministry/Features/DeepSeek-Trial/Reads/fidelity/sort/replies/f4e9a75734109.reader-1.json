@@ -1,0 +1,29 @@
+{
+ "sort_id": "f4e9a75734109.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The passages give separate episodes (Demetrius against Origen, Dionysius at Arsinoe, the Nicene creed), and the reply links them into a sequence of authority passing from teachers to bishops to councils that no source draws."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The claim that the emperor called Nicaea and enforced it with force is a specific event that no located passage supports, and its listed source (De Decretis) is unresolved in the pack."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The creed anathematizes calling the Son 'a creature' but names no Arius and no 'highest' creature, and the sources cited for Arius's teaching (Contra Arianos, De Decretis) are unresolved in the pack."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No passage describes coercion serving the Nicene settlement; the reply turns an interpretive contrast into a stated fact of the record."
+  }
+ ]
+}

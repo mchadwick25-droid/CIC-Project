@@ -1,0 +1,23 @@
+{
+ "sort_id": "f7af404c941b5.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius shows Origen moving 'from house to house' under persecution, but no passage makes households the community's regular place of gathering."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The sources give a single case, Origen's father Leonides, and the plural 'teachers' fathers' turns it into a pattern."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "anachronism",
+   "source_words": "",
+   "reason": "'Whole-community channel' is the project's modern analytic label from the world record's formation_logic, put in the community's own mouth, and no passage says baptism or the eucharist required gathering."
+  }
+ ]
+}

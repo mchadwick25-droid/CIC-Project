@@ -1,0 +1,23 @@
+{
+ "sort_id": "ffe5415261ec0.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "contradicted",
+   "source_words": "From what has been said, then, it is my opinion that the true Church, that which is really ancient, is one",
+   "reason": "Clement, the community's own teacher, writes almost exactly the words the reply says its teachers never wrote."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The sentence is literally true of Alexandria, but 'some rival teachings' shrinks Clement's plain claim that the ancient Catholic Church is 'alone' and the heresies 'new inventions falsified'."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius has Demetrius writing against Origen and accusing him bitterly, not driving him out of the city, and 'greatest teacher' adds a ranking the passage does not give."
+  }
+ ]
+}

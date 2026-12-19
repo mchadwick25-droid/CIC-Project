@@ -1,0 +1,23 @@
+{
+ "sort_id": "f42f112902145.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "No passage gives a pre-dawn opening prayer as the community's practice; Clement's set hours (third, sixth, ninth), prayer throughout life, and prayer facing the sunrise neither support nor contradict it, so it is not a contradiction."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Scripture read aloud in the Alexandrian assembly is stated as the community's practice, but no pack passage describes it: Origen's Philocalia speaks of levels of meaning for the simple and the advanced, not public reading, and the cited De Principiis preface did not resolve."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Dionysius frames the plague deaths as close to martyrdom in an exceptional time; presenting them as what a day required and what formation was building toward adds a connection the source does not make."
+  }
+ ]
+}

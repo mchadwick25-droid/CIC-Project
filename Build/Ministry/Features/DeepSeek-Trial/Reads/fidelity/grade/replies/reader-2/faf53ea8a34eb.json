@@ -1,0 +1,63 @@
+{
+ "item_id": "faf53ea8a34eb",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "We held that no sin puts a soul beyond God's reach, because sin is a wound and God is a physician.",
+   "grade": "wrong",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness; because if he who is a participator of the word or reason of God cease to live agreeably to reason, he seems to have fallen into a state of ignorance or folly, and therefore to deserve forgiveness; whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "Origen, De Principiis I.3.7 (Rufinus's Latin in English), cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23765-23772",
+   "reason": "Origen sets one sin, the relapse after sharing in the Spirit, apart from forgivable sin, so 'no sin' contradicts the community's chief teacher."
+  },
+  {
+   "answer_words": "The image of God in a person - the eikon - can be damaged, but we did not believe it could be destroyed, and what is not destroyed can be healed.",
+   "grade": "stretch",
+   "source_words": "He is the Gnostic, who is after the image and likeness of God, who imitates God as far as possible",
+   "source_ref": "Clement, Stromateis II.19, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 33981-34099",
+   "reason": "No located passage says the image can be damaged but never destroyed, or draws the healing conclusion from it."
+  },
+  {
+   "answer_words": "God's whole way of working is the slow repair of what has gone wrong, through teaching, through suffering, through the long road of formation.",
+   "grade": "stretch",
+   "source_words": "persuasive discourse applies itself to heal the passions",
+   "source_ref": "Clement, Paedagogus I.1, anf02 lines 18661-18731",
+   "reason": "Clement's Instructor heals and trains, but 'God's whole way of working' and suffering as his means go beyond the passages."
+  },
+  {
+   "answer_words": "Athanasius put the center of that conviction plainly: “For he was made man, so that we might be made God...”",
+   "grade": "stretch",
+   "source_words": "For He was made man that we might be made God",
+   "source_ref": "Athanasius, On the Incarnation 54.3, cic/texts/npnf204_athanasius-select-works-letters.xml line 18744",
+   "reason": "The quoted rendering is fair, but presenting it as the centre of a conviction that no sin is beyond forgiveness adds a link Athanasius does not make; his line is about the Incarnation's purpose, not about unforgivable sin."
+  },
+  {
+   "answer_words": "If that is what the Word entered human nature to do, then the question becomes not how great the wound is, but whether the soul is willing to be healed.",
+   "grade": "stretch",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "Origen, De Principiis I.3.7, anf04 lines 23769-23772",
+   "reason": "Reduces the question to willingness. That passes over Origen's distinction, which depends on the kind of sin: against the Son of man, or relapse after sharing in the Spirit."
+  },
+  {
+   "answer_words": "The only thing that could place a soul beyond forgiveness, in our teachers' way of thinking, was a soul that refused to turn",
+   "grade": "stretch",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "Origen, De Principiis I.3.7, anf04 lines 23769-23772",
+   "reason": "Origen's named case is a relapse after receiving the Spirit, not a general refusal to turn, so the reply recasts his criterion."
+  },
+  {
+   "answer_words": "But the direction it points is real: our teachers found it harder to set a limit on God's healing than to extend it.",
+   "grade": "stretch",
+   "source_words": "So that even in the case of one who has done the greatest good deeds in his life, but at the end has run headlong into wickedness, all his former pains are profitless",
+   "source_ref": "Clement, Quis Dives Salvetur XL, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 57202-57205",
+   "reason": "Both teachers did set limits: Origen's blasphemy against the Spirit, and Clement's warning about the end. The sources do not show the reluctance the reply claims."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We did not name a wound so deep that the physician could not reach it.",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "Origen, De Principiis I.3.7, anf04 lines 23769-23772",
+   "reason": "Origen does name such a sin, set against the forgivable sin against the Son of man."
+  }
+ ]
+}

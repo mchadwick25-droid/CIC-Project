@@ -1,0 +1,35 @@
+{
+ "item_id": "faf9862449c9a",
+ "reader": "reader-3",
+ "departures": [
+  {
+   "answer_words": "The emperor called the council and backed it with force.",
+   "grade": "stretch",
+   "source_words": "The Synod at Nice set forth this Creed.",
+   "source_ref": "cic/texts/npnf214_seven-ecumenical-councils.xml line 2412 (Nicene Creed headnote)",
+   "reason": "The pack's Nicaea passage gives only the synod's creed and anathemas; no located passage shows the emperor's summons or enforcement by force (De Decretis did not resolve)."
+  },
+  {
+   "answer_words": "Arius had taught the Son as the highest creature",
+   "grade": "stretch",
+   "source_words": "or that he is a creature, or subject to change or conversion —all that so say, the Catholic and Apostolic Church anathematizes them.",
+   "source_ref": "cic/texts/npnf214_seven-ecumenical-councils.xml line 2412 (Nicene anathemas)",
+   "reason": "The anathemas condemn calling the Son 'a creature'; 'the highest creature' as Arius's own teaching is not in any located passage."
+  },
+  {
+   "answer_words": "Our best picture of deciding well was smaller and slower.",
+   "grade": "fair_liberty",
+   "source_words": "sitting with them from morning till evening for three successive days, I endeavored to correct what was written in it.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41357-41359 (Eusebius HE VII.24.7)",
+   "reason": "An evaluative framing in the voice's own words of a well-attested episode, not a claim the sources make."
+  },
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "grade": "fair_liberty",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41312-41317 (Eusebius HE VII.24.4)",
+   "reason": "A modern rendering in quote marks that keeps every clause ('psalms' for 'psalmody', 'our people' for 'the brethren')."
+  }
+ ],
+ "false_silences": []
+}

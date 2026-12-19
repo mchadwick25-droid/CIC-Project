@@ -1,0 +1,63 @@
+{
+ "item_id": "f62a5c1590488",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "his Word and his Spirit are his own - not lesser gods, and not created things.",
+   "grade": "wrong",
+   "source_words": "all beyond the Very God is made God by participation in His divinity, and is not to be called simply God (with the article), but rather God (without article). And thus the first-born of all creation, who is the first to be with God, and to attract to Himself divinity, is a being of more exalted rank than the other gods beside Him",
+   "source_ref": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 22535-22545 (Origen, Commentary on John II); also anf04 lines 22481-22483 (Jerome on De Principiis, Preface): 'Origen declares the Holy Spirit to be third in dignity and honour after the Father and the Son; and although professing ignorance whether he were created or not (factus an infectus)'",
+   "reason": "Origen ranks the Word below 'the God' as God by participation, and he left open whether the Spirit was created, so the flat denial presents a later settled line as the community's own."
+  },
+  {
+   "answer_words": "We held that God has a body, like the bodies he made.",
+   "grade": "wrong",
+   "source_words": "God, therefore, is not to be thought of as being either a body or as existing in a body, but as an uncompounded intellectual nature",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22789-22799 (De Principiis I.1.6); also lines 22643ff (I.1.1-2), arguing against those who say 'God is a body'",
+   "reason": "Origen explicitly denies that God is a body, so the sentence turns the community's teaching upside down."
+  },
+  {
+   "answer_words": "God is known the way light is known. You do not stare at the sun; you see everything else by it.",
+   "grade": "stretch",
+   "source_words": "Our eyes frequently cannot look upon the nature of the light itself—that is, upon the substance of the sun; but when we behold his splendour or his rays pouring in, perhaps, through windows or some small openings to admit the light, we can reflect how great is the supply and source of the light of the body. So, in like manner. the works of Divine Providence and the plan of this whole world are a sort of rays, as it were, of the nature of God",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22789-22799 (De Principiis I.1.6)",
+   "reason": "Origen's image is that we learn the sun's greatness from its rays, that is God from his works; the reply changes it into God as the light we see everything else by."
+  },
+  {
+   "answer_words": "Our deepest habit was to speak of God as a teacher. The whole creation is his school. Scripture is his main lesson.",
+   "grade": "stretch",
+   "source_words": "Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ).",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18661-18731 (Paedagogus I.1)",
+   "reason": "Clement uses the Instructor title, but no source makes it the 'deepest habit', calls creation a school or ranks Scripture as the main lesson."
+  },
+  {
+   "answer_words": "Origen taught plainly that every threat and pain and punishment that comes from God is never inflicted to injure the sufferers but always to do them good.",
+   "grade": "stretch",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "source_ref": "cic/texts/origen_philocalia_lewis1911.txt line 436 (Philocalia XXVII.7)",
+   "reason": "The content matches, but Origen offers it as 'we think', and nearby he says only 'perhaps' and 'it may be', so 'taught plainly' overstates how firmly he put it."
+  },
+  {
+   "answer_words": "Suffering is the school's hardest classroom, not proof of abandonment.",
+   "grade": "stretch",
+   "source_words": "But to us this was not so, but no less than the other things was it an exercise and probation.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41090 (HE VII.22.6)",
+   "reason": "Dionysius calls the plague 'an exercise and probation', but the school-classroom image and the denial of abandonment are the reply's own additions."
+  },
+  {
+   "answer_words": "God's hand in creation is a physician's hand in a body that needs healing.",
+   "grade": "stretch",
+   "source_words": "The Word of God is a physician of the soul, and uses the most diverse, suitable, and seasonable methods of healing the sick",
+   "source_ref": "cic/texts/origen_philocalia_lewis1911.txt line 433 (Philocalia XXVII.4)",
+   "reason": "Origen calls the Word a physician of the soul, and the reply widens the image to God's whole work in creation."
+  },
+  {
+   "answer_words": "Not that we become gods, but that his life is opened to us and we are changed by contact with it.",
+   "grade": "wrong",
+   "source_words": "It was by the offices of the first-born that they became gods, for He drew from God in generous measure that they should be made gods",
+   "source_ref": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 22535-22545 (Origen, Commentary on John II); compare npnf204 line 18744 (De Incarnatione 54.3): 'For He was made man that we might be made God'",
+   "reason": "Origen says outright that those formed after God 'became gods' by participation, and Athanasius says 'made God', so the reply's denial contradicts the sources' own words."
+  }
+ ],
+ "false_silences": []
+}

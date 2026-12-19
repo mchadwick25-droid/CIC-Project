@@ -1,0 +1,41 @@
+{
+ "sort_id": "fd38c537e77e7.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Bardaisan in Osroene and Jews and pagan gods in the Addai legend can be found, but the 'large Jewish community' and the city's mix are stated as fact. They rest on Millar and Griffith, which are not vendored, and no passage that can be opened gives them."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Concrete daily acts of a lay believer (a trade, cooking, carrying water) are given as the community's days, but no located passage describes any lay believer's work or household."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "First-day assembly is claimed as what 'our record does show', but its source (Bardaisan's Book of Laws) is listed as unresolved, and no passage that can be opened shows it."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The harmony read in worship is stated as practice, but its sources are unresolved or not vendored. The record itself warns that the name 'Ewangeliyon da-Mhallete' is not firmly given by any text of the period."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Demonstration VI shows celibate vows, vigil, psalms and fasting, but not a lifelong vow or service to a congregation, and it urges 'let him be a stranger to men'; life among kin rests only on Sozomen's case of Tarbula."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "contradicted",
+   "source_words": "So when the year was completed and prosperity returned and all went home, no longer having anything to do he entered his own cell and died after a month",
+   "reason": "Palladius says the nursing ended when the famine year was over and Ephraim died a month later in his cell, not that he nursed the starving until he died."
+  }
+ ]
+}

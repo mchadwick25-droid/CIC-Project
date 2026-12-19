@@ -1,0 +1,56 @@
+{
+ "item_id": "f898b47198986",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "One God, maker of everything, good and just in the same person - that was the first thing we held, and we held it out loud against neighbors who taught otherwise.",
+   "grade": "stretch",
+   "source_words": "And they bring forward as an argument, that God said:—“ I am God and there is none else beside Me. ”",
+   "source_ref": "Aphrahat, Demonstration XVII.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27096-27412",
+   "reason": "One God is in the pack, but the 'good and just in the same person' formula, its place as 'the first thing we held', and the public polemic rest on Ephrem's Prose Refutations, which the pack could not locate."
+  },
+  {
+   "answer_words": "Our native tongue was the raza, the symbol bound to the truth it carries, and God's character came through in how we read Scripture's types and in what we sang over the font and the dying.",
+   "grade": "stretch",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten!",
+   "source_ref": "Ephrem, The Pearl, Hymn II.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21860-21915",
+   "reason": "Typological reading is in the passages, but the term raza is not, and no located passage shows hymns sung over the font or over the dying."
+  },
+  {
+   "answer_words": "What those hymns and types disclosed, above everything, was a God who does not stand away from the wound.",
+   "grade": "stretch",
+   "source_words": "For a wonder it is that God as a Babe should show Himself.",
+   "source_ref": "Ephrem, Hymns on the Nativity I, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17524-17753",
+   "reason": "The sources show God coming near in the flesh, but nothing ranks this 'above everything' the hymns disclose."
+  },
+  {
+   "answer_words": "“Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "grade": "fair_liberty",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "source_ref": "Aphrahat, Demonstration VII.1, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "A faithful modern rendering given in quote marks, not the source's exact words."
+  },
+  {
+   "answer_words": "The name carries a whole theology: a physician is not scandalized by wounds, he exists for them.",
+   "grade": "stretch",
+   "source_words": "And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "source_ref": "Aphrahat, Demonstration VII.2, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "Aphrahat ties the Physician's healing to the medicine of penitence that the wounded apply, and the reply's gloss drops that condition."
+  },
+  {
+   "answer_words": "Taunted that our prayers had not stopped the killing on the Persian side, our sage answered not with a reason but with a roll-call.",
+   "grade": "wrong",
+   "source_words": "And also in our days these things happened to us also on account of our sins; but also that what is written might be fulfilled, even as our Redeemer said:—These things are to be.",
+   "source_ref": "Aphrahat, Demonstration XXI.23, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27988-27990",
+   "reason": "Aphrahat does give reasons: he argues from Scripture first (XXI.2) and names sin and the fulfilment of Scripture as causes, so 'not with a reason' contradicts the text."
+  },
+  {
+   "answer_words": "the raza to its shrara",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage; Brock and Murray are not vendored",
+   "reason": "The raza/shrara pair as a stated method comes from modern scholarship on Ephrem, not from any passage in the pack."
+  }
+ ],
+ "false_silences": []
+}

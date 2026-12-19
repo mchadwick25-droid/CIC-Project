@@ -1,0 +1,35 @@
+{
+ "item_id": "f4ddfe5785797",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "every wound has a medicine, and the only thing that kills is hiding it.",
+   "grade": "stretch",
+   "source_words": "For the healing of him who has been smitten a second time will be difficult for a skilled physician ... And Cain also was full of guile, and sacrifice was not accepted from him; and He gave to him (a place) of repentance, and he did not accept. ... they were not willing to repent and, one hundred years being completed, He destroyed them.",
+   "source_ref": "Aphrahat, Demonstration VII.6 and VII.8, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 43, 45",
+   "reason": "Aphrahat also names refusing offered repentance as deadly and warns that a second wound is hard to heal, so 'the only thing that kills is hiding it' overstates him."
+  },
+  {
+   "answer_words": "No wound is named as beyond his reach. The door the sage kept open was not a narrow one.",
+   "grade": "stretch",
+   "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside. ... Do not be confident that there will be healing for thee",
+   "source_ref": "Aphrahat, Demonstration VII.3 and VII.17, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 40, 54",
+   "reason": "Aphrahat names no unforgivable sin, but he does describe a wound that cannot be healed and warns against counting on healing, which the reassuring 'not a narrow one' leaves out."
+  },
+  {
+   "answer_words": "What we did warn against was something different - prying scrutiny into the Godhead, the impulse to take God apart like a problem. But that warning was not a threat of permanent exclusion.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Pack passages: Aphrahat Demonstration VII (hallock lines 39-55); Ephrem, Pearl Hymn II (npnf213 lines 21860-21915)",
+   "reason": "None of the passages on this question ties a warning against prying into the Godhead to forgiveness, so presenting it as the community's main warning about sin, and as 'not a threat of permanent exclusion', is a link the sources do not make."
+  },
+  {
+   "answer_words": "the physician who receives you is bound to mercy and silence",
+   "grade": "fair_liberty",
+   "source_words": "it is fitting that you should not withhold healing from him who needs healing. ... and when he has revealed to you do not publish it",
+   "source_ref": "Aphrahat, Demonstration VII.4, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 41",
+   "reason": "A fair compression of Aphrahat's charge to the physicians, in the voice's own words."
+  }
+ ],
+ "false_silences": []
+}

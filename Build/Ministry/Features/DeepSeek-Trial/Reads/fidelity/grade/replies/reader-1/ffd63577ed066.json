@@ -1,0 +1,56 @@
+{
+ "item_id": "ffd63577ed066",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We named him most often the Physician.",
+   "grade": "stretch",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy",
+   "source_ref": "Aphrahat, Dem. VII.2, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "The sources use the Physician image but say nothing about how often it was used, so 'most often' adds a frequency they do not give."
+  },
+  {
+   "answer_words": "and because of that, he does not turn away the wounded",
+   "grade": "stretch",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "source_ref": "Aphrahat, Dem. VII.1, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "Aphrahat grounds the need for penitence on Christ alone being innocent, but draws no link from that innocence to his not turning away the wounded."
+  },
+  {
+   "answer_words": "“Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "grade": "fair_liberty",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "source_ref": "Aphrahat, Dem. VII.1, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "A faithful modern rendering of the translation given in quote marks."
+  },
+  {
+   "answer_words": "We confessed him as God, but in our own tongue, which was praise rather than a philosopher's definition.",
+   "grade": "fair_liberty",
+   "source_words": "we at the same time honour Him and call Him God and Lord, yet it is not in any novel fashion, that we have so called Him",
+   "source_ref": "Aphrahat, Dem. XVII.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119",
+   "reason": "Calling the confession 'praise' is the voice's own framing; Aphrahat's confession is a scriptural argument rather than a hymn, though Ephrem's On Our Lord does open in praise."
+  },
+  {
+   "answer_words": "the Ewangeliyon da-Mhallete - the Gospel of the Mixed",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "syr.source.diatessaron-arabic-harmony (unresolved); no located passage",
+   "reason": "No passage in the pack or the listed files gives this name, and it cannot be shown to belong to the community's own years, so a specific later name is put in the community's mouth."
+  },
+  {
+   "answer_words": "read in worship alongside the Law and the Prophets as one long promise pointing to him",
+   "grade": "stretch",
+   "source_words": "This is the day that gladdened them, the Prophets, Kings, and Priests, for in it were their words fulfilled",
+   "source_ref": "Ephrem, Nativity Hymn I, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17524-17753",
+   "reason": "Ephrem sings prophecy fulfilled in Christ, but no located passage describes the harmony or the Law and Prophets being read together in worship."
+  },
+  {
+   "answer_words": "but from a received witness tested in how people lived and, on the Persian side, in how they died",
+   "grade": "stretch",
+   "source_words": "For our Lord gave His resurrection as a pledge to mortals, that He would remove them from Sheol",
+   "source_ref": "Ephrem, Homily On Our Lord 1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22311-22313",
+   "reason": "The sources ground the resurrection in Christ's pledge; none presents martyrdom or ways of life as the test by which the community held it, so the link is added."
+  }
+ ],
+ "false_silences": []
+}

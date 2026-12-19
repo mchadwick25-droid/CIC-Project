@@ -1,0 +1,29 @@
+{
+ "sort_id": "fc1af05064aa0.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The rule of faith as a handed-down summary bounding inquiry into Scripture rests on Origen's De Principiis preface, which the pack lists as unresolved, and no available passage defines it."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The passages show bishops acting, and the Life of Constantine (III.6) has the emperor convoking Nicaea, but no passage sets out the staged movement or shows the emperor backing the council with force."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No located passage measures a shift in formation's weight toward the bishop's teaching; the claim is a project reconstruction."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The bishop of Alexandria guarding the faith through letters, synods and exile is a practice resting only on the Festal Letters and De Decretis, both listed as unresolved, and no located passage shows the bishop using exile."
+  }
+ ]
+}

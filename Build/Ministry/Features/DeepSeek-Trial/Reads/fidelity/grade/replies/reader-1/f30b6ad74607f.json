@@ -1,0 +1,13 @@
+{
+ "item_id": "f30b6ad74607f",
+ "reader": "reader-1",
+ "departures": [],
+ "false_silences": [
+  {
+   "answer_words": "The word now before me concerns the unsettled title of the Persian church’s head, and it says nothing about concealment.",
+   "source_words": "The churches were demolished, their vessels were deposited in the treasury, and Symeon was arrested as a traitor to the kingdom and the religion of the Persians. Thus the Magi, with the co-operation of the Jews, quickly destroyed the houses of prayer.",
+   "source_ref": "Sozomen, HE II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-28980; see also HE II.11, lines 29054-29058: \"for the Magi sought diligently in the cities and villages for those who had concealed themselves\"",
+   "reason": "The pack's Sozomen passage shows Persian Christians with visible churches that persecution demolished, and the listed file speaks directly of Christians who concealed themselves under Shapur's edict, so the evidence is neither limited to the title question nor silent on concealment."
+  }
+ ]
+}

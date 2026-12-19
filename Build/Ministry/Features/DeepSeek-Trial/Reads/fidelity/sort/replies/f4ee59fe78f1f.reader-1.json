@@ -1,0 +1,71 @@
+{
+ "sort_id": "f4ee59fe78f1f.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The passages show individual bishops such as Demetrius and Dionysius acting, but none sets out three distinct stages of authority across two centuries; that pattern is laid over the sources."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "contradicted",
+   "source_words": "the catechetical school had been entrusted to him alone by Demetrius, who presided over the church",
+   "reason": "Eusebius (HE VI.3.8) says the bishop entrusted the school to Origen, which goes against the claim that Origen's teaching authority came by proven wisdom 'not by office'."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius shows Origen teaching 'all who came to him', but nothing says authority belonged 'to whoever could show the way', and the school's headship came by the bishop's charge."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius says Demetrius 'accused him bitterly', and McGiffert's note says Origen left on his own mission and was then excluded from communion by Alexandrian synods, so 'drove him out' overstates how he left."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Dionysius names the Scriptures as the test ('the proofs and teachings of the Holy Scriptures'); the rule of faith is added to his account."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius's Life of Constantine III.6 (npnf201 lines 64281-64285) says the emperor 'convoked a general council' at Nicaea, but no passage says he backed it with force, so that part is added."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The post-Nicene bishop of Alexandria as enforcer of orthodoxy across Egypt is a development stated as the community's own that rests only on the Festal Letters and De Decretis, both listed as unresolved."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "This restates a three-stage scheme the sources do not set out, while Eusebius shows the bishop overseeing the school from early on."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The boundary between what the apostles delivered plainly and open ground rests on Origen's De Principiis preface, which the pack lists as unresolved, and nothing in the pack shows it holding 'through all three phases'."
+  },
+  {
+   "entry_id": "reader-1:10",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No passage makes asking questions a form of loving God; the link is the reply's own."
+  },
+  {
+   "entry_id": "reader-1:11",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No passage in the pack describes how Nicaea's deciding was carried out, so calling it faster, harder and enforced is the reply's own characterization."
+  }
+ ]
+}

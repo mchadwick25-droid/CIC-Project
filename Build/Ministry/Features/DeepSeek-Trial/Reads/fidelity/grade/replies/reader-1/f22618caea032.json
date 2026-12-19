@@ -1,0 +1,35 @@
+{
+ "item_id": "f22618caea032",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "we understood the Holy Spirit as always at work in Scripture, in prayer, and in the soul’s own change.",
+   "grade": "stretch",
+   "source_words": "by means of those Scriptures alone which were inspired by the Holy Spirit, i.e., the Gospels and Epistles, and the law and the prophets",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 23515-23867 (Origen, De Principiis I.3.1)",
+   "reason": "The passage ties the Spirit to Scripture's inspiration; 'always at work' in prayer and in the soul's change is a continuity and scope that the pack's passages do not state."
+  },
+  {
+   "answer_words": "“Most of our people held nothing back in their overflowing love and kindness toward one another. They stayed close to each other, visited the sick without fear, and cared for them continually, serving them in Christ. And they died alongside them most joyfully. They took on others' suffering, drawing the sickness from their neighbors onto themselves, and willingly taking on their pain.”",
+   "grade": "fair_liberty",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ. And they died with them most joyfully, taking the affliction of others, and drawing the sickness from their neighbors to themselves and willingly receiving their pains.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41084-41090 (Eusebius, HE VII.22.7)",
+   "reason": "A faithful modern rendering in quote marks; 'brethren' becomes 'our people' and the wording is modernized without a change of sense."
+  },
+  {
+   "answer_words": "For us, the point was not the schedule but the whole person being restored toward God’s likeness.",
+   "grade": "stretch",
+   "source_words": "His sacrifices are prayers, and praises, and readings in the Scriptures before meals, and psalms and hymns during meals and before bed, and prayers also again during night.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 51101-51105 (Clement, Stromateis VII.7)",
+   "reason": "Clement does set out a daily rhythm of prayer, Scripture and psalms around meals, bed and night, so setting 'the schedule' aside as beside the point plays down what the source actually gives."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We did not write down an ordinary believer’s day from waking to sleep, so we cannot honestly give you its hours, work, or meals.",
+   "source_words": "Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning; in all the rest of our conversation we conduct ourselves according to rule. ... His sacrifices are prayers, and praises, and readings in the Scriptures before meals, and psalms and hymns during meals and before bed, and prayers also again during night.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 50695-51139 (Clement, Stromateis VII.7; the meals passage at lines 51101-51105)",
+   "reason": "No hour-by-hour account exists, but Clement's Stromateis VII.7 (in the pack) speaks directly to work in the fields and at sea, Scripture before meals, psalms at meals and before bed, and prayer at night, and he calls himself one of the 'we' who do this, though he describes it as the mature believer's ideal."
+  }
+ ]
+}

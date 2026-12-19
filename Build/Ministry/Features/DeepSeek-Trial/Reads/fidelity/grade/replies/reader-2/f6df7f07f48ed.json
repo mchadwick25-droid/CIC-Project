@@ -1,0 +1,21 @@
+{
+ "item_id": "f6df7f07f48ed",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "questions were asked inside that faith and brought to a teacher rather than carried alone.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no pack passage; alx.dw.doubt sources (Clement Stromateis II, V; Origen De Principiis praef.) did not resolve or do not say this",
+   "reason": "No source passage says that believers' questions were brought to a teacher rather than carried alone; this generalizes a practice the sources do not show."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "source_words": "This Word, then, the Christ, the cause of both our being at first (for He was in God) and of our well-being, this very Word has now appeared as man, He alone being both, both God and man",
+   "source_ref": "Clement, Protrepticus I; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 15279-15284; also anf02 line 19255 ('God the Word—who became man for our sakes'); cic/texts/npnf204_athanasius-select-works-letters.xml line 18744 ('For He was made man that we might be made God'); cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22481-22483 ('that this Jesus Christ was truly born, and did truly suffer')",
+   "reason": "Several pack passages speak of Jesus directly, as the Word made man, both God and man, who truly suffered, died and rose."
+  }
+ ]
+}

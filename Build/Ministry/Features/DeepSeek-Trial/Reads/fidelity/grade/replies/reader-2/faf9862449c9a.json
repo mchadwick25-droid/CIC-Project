@@ -1,0 +1,21 @@
+{
+ "item_id": "faf9862449c9a",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "grade": "fair_liberty",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "source_ref": "Dionysius, On the Promises, in Eusebius, Church History VII.24.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41312-41317",
+   "reason": "The quoted passage is a modern rendering of the NPNF English and keeps its sense."
+  },
+  {
+   "answer_words": "Our best picture of deciding well was smaller and slower.",
+   "grade": "fair_liberty",
+   "source_words": "And I rejoiced over the constancy, sincerity, docility, and intelligence of the brethren, as we considered in order and with moderation the questions and the difficulties and the points of agreement.",
+   "source_ref": "Eusebius, Church History VII.24.8, npnf201 lines 41361-41372",
+   "reason": "A fair reader takes this ranking as the voice's own judgment, and Dionysius's account supports it, not as a claim about what the sources say."
+  }
+ ],
+ "false_silences": []
+}

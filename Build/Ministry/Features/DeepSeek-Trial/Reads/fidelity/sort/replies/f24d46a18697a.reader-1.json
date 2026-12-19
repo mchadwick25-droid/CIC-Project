@@ -1,0 +1,65 @@
+{
+ "sort_id": "f24d46a18697a.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "One God is supported, but the 'good and just in the same person' confession rests on Ephrem's Prose Refutations, which the pack lists as unresolved, and no passage gives it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "A specific polemical position against Marcion is stated as the community's own, but its only source, the Prose Refutations, is unresolved, and no passage that can be opened gives it."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Creation from nothing against Bardaisan's 'eternal elements' is stated as the community's position, but its sources are unresolved. The only located account (Eusebius IV.30 note) speaks of polytheism and docetism, not of elements."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Mani and a two-powers teaching appear in no located passage, and the Prose Refutations source is unresolved."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The Book of the Laws is unresolved, and the editor's note says Bardaisan 'could not shake off the ancient glamour of the stars'. A flat shared 'the stars do not rule us' overstates even the record, which says he gave the stars a hand in health and fortune."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The Eusebius note touches the body and resurrection only as Bardaisan's errors, so presenting a fixed list of creation, freedom, the body and resurrection as 'exactly' the community's internal disputes goes beyond the sources."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Rival parties arguing in the same streets and the same verse forms is a specific practice stated as the community's own, and no passage supports it."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Ephrem's Pearl hymns show typological reading ('type exact of the Only-Begotten'), but 'every word of Scripture' overstates the extent, and the raza/shrara account rests on modern scholarship that is not vendored."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Nativity Hymn I supports Adam as a type of Christ, but no passage makes Eden point to the cross; the hymn ties the tree of life to hope, so the link is the reply's own."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Demonstration XXI.2 supports God's presence, but the located passages (XXI.22-23) give no resurrection answer; they speak of the Lord turning in mercy and of suffering 'on account of our sins', so adding resurrection is a link the sources do not make."
+  }
+ ]
+}

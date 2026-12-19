@@ -1,0 +1,29 @@
+{
+ "sort_id": "f95a4790245b6.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "contradicted",
+   "source_words": "Numquid nuper editus parvulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri",
+   "reason": "Origen says a newborn who cannot yet sin still 'has sin' needing an offering, so a flat community-wide 'No' runs against one of the community's own teachers."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Athanasius speaks of the race receiving 'the condemnation of death' and of death's 'legal hold over us', so setting the inheritance against any courtroom sentence overstates the sources' distance from judicial language."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement uses the physician image and Athanasius speaks of death's 'legal hold over us', and no source weighs one imagery as outweighing the other."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "contradicted",
+   "source_words": "But since it was necessary also that the debt owing from all should be paid again: for, as I have already said, it was owing that all should die",
+   "reason": "Athanasius names a debt owing from all, that all should die, which the reply denies the community confessed."
+  }
+ ]
+}

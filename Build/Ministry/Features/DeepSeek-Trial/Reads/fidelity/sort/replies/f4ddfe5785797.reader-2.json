@@ -1,0 +1,23 @@
+{
+ "sort_id": "f4ddfe5785797.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "contradicted",
+   "source_words": "And Cain also was full of guile, and sacrifice was not accepted from him; and He gave to him (a place) of repentance, and he did not accept.",
+   "reason": "Aphrahat (VII.8) also names refusing offered repentance as deadly, with Cain and Noah's generation, who 'were not willing to repent' and were destroyed, and warns that a second wound is hard to heal, so 'the only thing that kills is hiding it' is contrary to his text."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "contradicted",
+   "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside.",
+   "reason": "Aphrahat does name a wound beyond healing, the gangrenous one, and warns 'Do not be confident that there will be healing for thee', so 'No wound is named as beyond his reach' and the 'not a narrow' door go against the passage."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "None of the passages on this question ties a warning against prying into the Godhead to forgiveness or says it was 'not a threat of permanent exclusion'; the Ephrem homily the record cites did not resolve, so this is an added link."
+  }
+ ]
+}

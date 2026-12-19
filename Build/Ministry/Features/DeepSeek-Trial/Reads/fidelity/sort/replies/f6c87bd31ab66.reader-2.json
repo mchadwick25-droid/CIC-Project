@@ -1,0 +1,47 @@
+{
+ "sort_id": "f6c87bd31ab66.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Athanasius speaks of corruption prevailing 'over the whole race', but no openable passage says no one reaches God unwounded, so the wound image and its universal claim are added."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "contradicted",
+   "source_words": "Numquid nuper editus par- vulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri",
+   "reason": "Origen says a newborn infant 'has sin' for which an offering is required, so the flat 'we did not make' runs against one of the community's own teachers."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement, Athanasius and Origen frame the matter differently, so claiming the teaching 'ran consistently' adds a uniformity the sources do not show."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement uses the physician image while Athanasius speaks of death's 'legal hold' and the law, and no source ranks one image above the other."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No source frames the inheritance as 'sickness passed down', and Origen's 'genuinae sordes peccati' in all leans the other way, so the comparison adds an emphasis the sources do not make."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "contradicted",
+   "source_words": "Pro hoc et ecclesia ab Apostolis traditionem suscepit, etiam. parvulis baptismum dare. Scie- bant enim illi, quibus mysteriorum secreta commissa sunt divinorum, quod essent in omnibus genuinae sordes pec- cati, quae per aquam et Spiritum ablui deberent",
+   "reason": "Origen calls infant baptism a tradition from the Apostles and gives a definite reason that he says they knew, which is not a custom with an unsettled why."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Origen marks his soul speculation as inquiry in De Principiis II.8.4, but 'always' and 'characteristic' add a frequency the sources do not establish."
+  }
+ ]
+}

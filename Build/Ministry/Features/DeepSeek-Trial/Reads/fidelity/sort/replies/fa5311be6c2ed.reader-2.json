@@ -1,0 +1,41 @@
+{
+ "sort_id": "fa5311be6c2ed.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The located passages name bishops, but disputed episcopal standing (the contested primacy) is a specific event resting only on unvendored GEDSH."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "That the community had no settled title for its head rests only on unvendored GEDSH; Sozomen's outside label 'archbishop' for Symeon neither confirms nor overturns it."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Demonstration VI addresses vowed solitaries and virgins but says nothing of the order carrying authority or standing in the church."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat names fasting, wakefulness and psalm-singing, and Sozomen shows one virgin living with her sister, but no passage makes living in town among kin the pattern or calls these acts service to a congregation."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No located passage speaks to the channels through which Scripture reached the community or to its relation with the church; the claim rests on a project record whose loci did not resolve."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Sozomen attests the killing of clergy under Shapur, but no located passage holds up martyred bishops as the community's models; Aphrahat's roll-call names biblical figures."
+  }
+ ]
+}

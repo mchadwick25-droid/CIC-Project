@@ -1,0 +1,77 @@
+{
+ "item_id": "f4407a6d586a1",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "his Word and his Spirit are his own - not lesser gods, not made things.",
+   "grade": "wrong",
+   "source_words": "all beyond the Very God is made God by participation in His divinity, and is not to be called simply God (with the article), but rather God (without article). And thus the first-born of all creation, who is the first to be with God, and to attract to Himself divinity, is a being of more exalted rank than the other gods beside Him",
+   "source_ref": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 22535-22545 (Origen, Comm. John II); also anf04 lines 22481-22483 (De Principiis, Preface 4): 'But in His case it is not clearly distinguished whether He is to be regarded as born or innate'",
+   "reason": "Origen ranks the Son below 'the only true God', and the Preface leaves open whether the Spirit is born or unborn. Flatly denying 'lesser gods' and 'made things' contradicts the community's own teacher and imports Nicaea's settlement."
+  },
+  {
+   "answer_words": "Before Nicaea, this was confessed in worship and in the baptismal formula without full philosophical precision; the sharper wording came with the council.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files was found for this",
+   "reason": "No source mentions worship or a baptismal formula confessing this. The sources also show real differences among the teachers, not just imprecise wording."
+  },
+  {
+   "answer_words": "Our deepest habit was to speak of God as a teacher.",
+   "grade": "stretch",
+   "source_words": "Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ).",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18661-18731 (Paedagogus I.1)",
+   "reason": "Clement names the Word the Instructor, but no source makes this the community's 'deepest habit'."
+  },
+  {
+   "answer_words": "The whole creation is his school, and Scripture is his main lesson.",
+   "grade": "stretch",
+   "source_words": "it knows the Father of the world from the beauty of His works and the comeliness of His creatures.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22789-22799 (De Principiis I.1.6)",
+   "reason": "God is known from his works, but no source calls creation a school or ranks Scripture as the main lesson."
+  },
+  {
+   "answer_words": "“And so we think that every threat, pain and punishment that comes from God is never inflicted in order to injure the sufferers. Instead, it is always intended to do them good.”",
+   "grade": "fair_liberty",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "source_ref": "cic/texts/origen_philocalia_lewis1911.txt line 436 (Philocalia XXVII)",
+   "reason": "A modern rendering in quote marks that keeps the sense of the translation."
+  },
+  {
+   "answer_words": "He is known the way light is known. You do not stare at the sun; you see everything else by it.",
+   "grade": "stretch",
+   "source_words": "Our eyes frequently cannot look upon the nature of the light itself—that is, upon the substance of the sun; but when we behold his splendour or his rays pouring in ... we can reflect how great is the supply and source of the light of the body. So, in like manner. the works of Divine Providence and the plan of this whole world are a sort of rays, as it were, of the nature of God",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22789-22799 (De Principiis I.1.6); compare I.1.1 (lines 22643ff): 'Because He is called light, shall He be supposed to have any resemblance to the light of the sun?'",
+   "reason": "Origen's image is that God is known from his works, as the sun from its rays. The reply turns it into God as the light by which all is seen, against Origen's warning."
+  },
+  {
+   "answer_words": "The soul grows toward him, but it never possesses him from outside.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack",
+   "reason": "No source passage makes this claim."
+  },
+  {
+   "answer_words": "not dissolving into him, not mere closeness, but becoming fully what a creature was made to be, because the Logos entered human nature.",
+   "grade": "stretch",
+   "source_words": "For He was made man that we might be made God",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml line 18744 (De Incarnatione 54.3)",
+   "reason": "Athanasius says 'made God'. Recasting this as 'becoming fully what a creature was made to be' reframes his claim beyond the passage."
+  },
+  {
+   "answer_words": "That is what drew the whole structure of formation: God as the one who forms, the soul as the one being formed, and the gap between them closed from God's side first.",
+   "grade": "stretch",
+   "source_words": "our transgression called forth the loving-kindness of the Word, that the Lord should both make haste to help us and appear among men.",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml lines 16212-16215 (De Incarnatione 4.2)",
+   "reason": "No source sets out a 'whole structure of formation' that this belief drives. That connection is the project's framing."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "Our teachers left no word on whether the God of the law is the same God as the Father of Jesus Christ.",
+   "source_words": "This just and good God, the Father of our Lord Jesus Christ, Himself gave the law and the prophets, and the Gospels, being also the God of the apostles and of the Old and New Testaments.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22465-22468 (Origen, De Principiis, Preface 4); also cic/texts/origen_philocalia_lewis1911.txt line 432: 'come from God the Creator, Who is to be regarded as one and the same with the Father of our Lord and Saviour'",
+   "reason": "Origen says outright, twice, that the God who gave the law is the Father of Jesus Christ, so the claim of silence is false."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "item_id": "f5f4054870cd4",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We held that one good God made everything from nothing,",
+   "grade": "stretch",
+   "source_words": "Now thus is faith; when a man believes in God the Lord of all, Who made the heavens and the earth and the seas and all that is in them",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 24989-24991 (Aphrahat, Dem. I.19)",
+   "reason": "Aphrahat's creed supports God as maker of all, but 'good' and 'from nothing' are added, and the anti-Bardaisan passages they would rest on are not in the pack."
+  },
+  {
+   "answer_words": "the community gathered around that name was one people across two empires.",
+   "grade": "stretch",
+   "source_words": "The unclean (the heathen) say, that this people, which is gathered together out of all nations, has no God.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27414-27992 (Aphrahat, Dem. XXI.1)",
+   "reason": "Aphrahat reports outsiders calling the people one gathered from all nations, but nothing in the pack frames it as one people 'across two empires' or gathered around 'that name' (the 'one name' line is from Bardaisan's unresolved dialogue)."
+  },
+  {
+   "answer_words": "creation is good, so its Maker is good.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no pack passage or listed file",
+   "reason": "No passage in the pack makes this argument from a good creation to a good Maker."
+  },
+  {
+   "answer_words": "The first way we handed anything on was by singing it.",
+   "grade": "stretch",
+   "source_words": "From that period the Syrians sang the odes of Ephraim according to the law of the ode established by Harmonius.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32101-32103 (Sozomen, HE III.16)",
+   "reason": "Sozomen attests that the odes were sung, but nothing makes song the first or chief way of handing on the faith."
+  },
+  {
+   "answer_words": "A madrasha, our teaching hymn, carried theological argument in verse with a melody and a refrain the congregation kept together. The tune drove the argument into the body.",
+   "grade": "stretch",
+   "source_words": "he applied himself to the understanding of the metres of Harmonius, and composed similar poems in accordance with the doctrines of the Church",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32097-32100 (Sozomen, HE III.16)",
+   "reason": "Sozomen supports doctrine set to meter and melody, but no passage mentions a refrain sung by the congregation together."
+  },
+  {
+   "answer_words": "Men and women bound to a celibate life stayed inside the ordinary congregation, not apart from it, and their keeping of the vigil, the fast, and the watch was itself a form of teaching by example.",
+   "grade": "stretch",
+   "source_words": "Before all things it beseems the man on whom the yoke is laid, that his faith should be firm; as I wrote to thee in the first epistle; that he should be zealous in fasting and prayer",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25962-25967 (Aphrahat, Dem. VI.8)",
+   "reason": "Dem. VI asks the vowed for fasting and prayer, but it does not say they stayed inside the ordinary congregation, and it does not call their practice teaching by example."
+  },
+  {
+   "answer_words": "Underlying all three was one way of reading: a raza, a symbol bound to the truth it shows. Eden pointed to the cross; the Jordan pointed to the font; every figure in Scripture carried a shrara, a hidden truth, toward which it was always already reaching.",
+   "grade": "stretch",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten!",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Ephrem, The Pearl, Hymn II (lines 21860-21915)",
+   "reason": "Ephrem reads types toward Christ, but no pack passage names the raza/shrara pair or says it underlay all teaching, and 'every figure in Scripture ... always already reaching' overstates the passages."
+  },
+  {
+   "answer_words": "And the Gospel was always one continuous story, not four separate books - the woven harmony we read in worship.",
+   "grade": "stretch",
+   "source_words": "Tatian, formed a certain combination and collection of the Gospels, I know not how, to which he gave the title Diatessaron, and which is still in the hands of some.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26424-26479 (Eusebius, HE IV.29.6)",
+   "reason": "Eusebius shows that the harmony existed and was 'in the hands of some', but no passage says that this community always had the Gospel as one story, or that it read the harmony in worship."
+  }
+ ],
+ "false_silences": []
+}

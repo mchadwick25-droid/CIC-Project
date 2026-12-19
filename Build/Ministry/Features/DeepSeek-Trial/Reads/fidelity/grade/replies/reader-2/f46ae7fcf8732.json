@@ -1,0 +1,28 @@
+{
+ "item_id": "f46ae7fcf8732",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "The Persian sage wrote: “Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "grade": "fair_liberty",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "source_ref": "Aphrahat, Demonstration VII.1, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "A faithful modern rendering of Hallock's English, given in quote marks."
+  },
+  {
+   "answer_words": "God was with them as with his Son, and his answer was presence and resurrection.",
+   "grade": "stretch",
+   "source_words": "Great and excellent is the martyrdom of Jesus. He surpassed in affliction and in confession all who were before or after.",
+   "source_ref": "Aphrahat, Demonstration XXI.23, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27977-27979",
+   "reason": "Aphrahat sets Jesus at the head of the martyrs and cites Isaiah's 'I will be with thee', but 'as with his Son' is the reply's own link."
+  },
+  {
+   "answer_words": "A raza is a symbol in Scripture or nature that discloses the shrara, the truth it shows, not a meaning a reader invents. So our theology belonged naturally to hymn and type.",
+   "grade": "stretch",
+   "source_words": "Do thou, that art a type, reproach the Jewish women that have thee hung upon them.",
+   "source_ref": "Ephrem, The Pearl, Hymn II.1, npnf213 lines 21860-21915",
+   "reason": "Ephrem's hymns read types, but the raza/shrara definition comes from modern scholarship that is not vendored, and the pack has no located passage that states it."
+  }
+ ],
+ "false_silences": []
+}

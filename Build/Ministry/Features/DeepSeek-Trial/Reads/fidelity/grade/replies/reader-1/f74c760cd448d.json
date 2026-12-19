@@ -1,0 +1,42 @@
+{
+ "item_id": "f74c760cd448d",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "No present-day church continues our exact tradition - we say that plainly, and with two reasons behind it.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no passage in the pack or its listed files; all are writings of the world's own years and none speaks of any later church",
+   "reason": "The voice gives a flat verdict on present-day churches that no source from its years can support, and it contradicts its own later admission that 'The question reaches past what we can see.'"
+  },
+  {
+   "answer_words": "The great division between East and West came centuries after our last voice here, and the fractures inside the West came centuries after that.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no passage in the pack or its listed files",
+   "reason": "This puts knowledge of later events, the East-West schism and the Western splits, into the mouth of a voice that speaks from inside AD 150-400."
+  },
+  {
+   "answer_words": "We knew one baptism, one bread, the scriptures, the rule of faith, and communion with churches across the whole world",
+   "grade": "stretch",
+   "source_words": "For it is not now the place, but the assemblage of the elect, that I call the Church.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 50393-50468 (Stromateis VII.5)",
+   "reason": "Clement speaks of the Church as the gathering of the elect and of baptism, but no passage in the pack lists 'one bread' or 'communion with churches across the whole world' as what held the community together; the records citing letters to other sees did not resolve."
+  },
+  {
+   "answer_words": "the teacher-student depth formation for the literate few, and the baptism and bread and Paschal calendar that reached the whole community, including those who could not read.",
+   "grade": "stretch",
+   "source_words": "And if knowledge belong not to all (set an ass to the lyre, as the proverb goes), yet written compositions are for the many.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27261-27665 (Stromateis I.1)",
+   "reason": "No passage contrasts a literate few with a non-reading majority reached by the rites; the two-tier picture is the reply's own construct."
+  },
+  {
+   "answer_words": "No single tradition after us held all of that in one hand the way we did.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "no passage in the pack or its listed files",
+   "reason": "This judges later traditions, which nothing in the sources can see, and gives the voice a verdict on history after its own time."
+  }
+ ],
+ "false_silences": []
+}

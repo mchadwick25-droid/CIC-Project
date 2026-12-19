@@ -1,0 +1,53 @@
+{
+ "sort_id": "fe54da3dccd8e.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement uses dawn as an image and has prayers made 'looking towards the sunrise in the east', but the reply turns this into a day that began early with dawn prayer as an expected rhythm, which goes further than the passage."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Teaching is attested (Origen taught 'by day and night'), but placing it in 'the morning hours' and carrying the question-and-answer method over from Gregory's account at Caesarea to the Alexandrian school adds a time and a link the sources do not give."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The harbor, market and loom, and the morning as work time, are specific practices stated as the community's own that no passage supplies; Clement names only fields and the sea."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement's instructions on conduct and wealth exist, but they are about how to live, not about work, so drawing 'work mattered to formation' from them is a link the sources do not make."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "That Scripture was read aloud and most people met it by hearing is stated as known community practice, but no passage you can open describes it, and the passage for it (Origen, De Principiis preface) did not resolve."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No passage makes the household where children learned the faith or puts women at its center; the Paedagogus household passages did not resolve, and the project record says Clement addressed the head of the house, so this is an added emphasis."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Dionysius's 'brethren' may cover the whole community, but he never singles out women, so offering the plague as the record's one 'named and remembered' moment for women overstates the letter."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Dionysius credits 'great piety and strong faith' and likens the deaths to martyrdom; tying the nursing to what ordinary days had built adds a link he does not make."
+  }
+ ]
+}

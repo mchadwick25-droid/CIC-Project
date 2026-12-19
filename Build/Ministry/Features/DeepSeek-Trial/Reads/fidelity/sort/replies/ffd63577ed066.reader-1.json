@@ -1,0 +1,35 @@
+{
+ "sort_id": "ffd63577ed066.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat uses the image of 'our wise Physician', but no source says how often the community used it, so 'most often' adds a frequency."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat grounds the need for penitence on Christ alone being innocent, but draws no causal link from that innocence to his not turning away the wounded."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "anachronism",
+   "source_words": "",
+   "reason": "No passage gives the name, and the pack's own record says it cannot say how early 'da-Mhallete' was used (Ephrem just says 'the Gospel'), so a possibly later name is put in the community's mouth."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Ephrem sings prophecy fulfilled at Bethlehem, but the worship practice of reading the harmony alongside the Law and the Prophets appears in no located passage and its source (the Diatessaron harmony) is unresolved."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The sources ground the resurrection in Christ's pledge, and none presents how people lived or died under Persia as the test by which it was held, so the link is added."
+  }
+ ]
+}

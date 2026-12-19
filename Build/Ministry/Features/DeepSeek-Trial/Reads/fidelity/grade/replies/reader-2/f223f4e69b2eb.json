@@ -1,0 +1,63 @@
+{
+ "item_id": "f223f4e69b2eb",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "every soul was made in God's image, capable of knowing him and being drawn back toward him.",
+   "grade": "stretch",
+   "source_words": "He is the Gnostic, who is after the image and likeness of God, who imitates God as far as possible",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromateis II.19 (pack passage lines 33981-34099)",
+   "reason": "The pack passage ties image and likeness to the Gnostic who imitates God, not to every soul as a capacity; the Athanasius locus for the universal claim did not resolve and is not in a listed file."
+  },
+  {
+   "answer_words": "What could be perceived could only be passed by accompaniment.",
+   "grade": "stretch",
+   "source_words": "For soul, methinks, joined with soul, and spirit with spirit, in the sowing of the word, will make that which is sown grow and germinate.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromateis I.1 (pack passage lines 27261-27665)",
+   "reason": "Clement values teaching soul to soul but also defends written compositions 'for the many', so 'only by accompaniment' is an exclusivity the source does not make."
+  },
+  {
+   "answer_words": "though that memory rests almost entirely on Eusebius and is contested.",
+   "grade": "stretch",
+   "source_words": "for since Origen was one of his pupils he can hardly have left long before that time.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 33033-33035 (editor's note 1803 to HE VI.6)",
+   "reason": "Eusebius gives the succession and his editor treats Origen as Clement's pupil without dispute; no passage in the pack or listed files records the line as contested."
+  },
+  {
+   "answer_words": "No method produced that. The teacher who had truly received also knew that the giving could fail.",
+   "grade": "stretch",
+   "source_words": "down without the power of movement, as it were, beside himself by his arts. Moreover, the stimulus of friendship was also brought to bear upon us",
+   "source_ref": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml, lines 3017-3018 (Address to Origen VI)",
+   "reason": "Gregory credits Origen's 'arts' and deliberate friendship for winning him, and no source says the teacher knew the giving could fail, so both sentences add what the sources do not say."
+  },
+  {
+   "answer_words": "The thanksgiving meal set the same bread and the same cup before whoever had walked the road to it.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files (rests on project records alx.term.eucharistia, unresolved)",
+   "reason": "No resolved source passage speaks of the Eucharist being set before all comers; the image comes from project records only."
+  },
+  {
+   "answer_words": "These practices carried the faith through plagues and persecutions when the school could not.",
+   "grade": "stretch",
+   "source_words": "First, they drove us out; and when alone, and persecuted, and put to death by all, even then we kept the feast.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, HE VII.22.4 (pack passage lines 41021-41147)",
+   "reason": "Dionysius says the feast was kept through persecution, but no source compares the sacraments with the school or says they carried the faith where the school could not."
+  },
+  {
+   "answer_words": "the rule of faith, the short summary of what the apostles had handed down, which set the bounds for all reading of Scripture. It was precise, and it was brittle.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no resolved passage (alx.term.kanon-pisteos locus in Origen, De Principiis praef., unresolved and not in a listed file)",
+   "reason": "No passage in the pack or listed files describes the rule of faith as bounding all reading of Scripture or as precise but brittle."
+  },
+  {
+   "answer_words": "The most irreplaceable thing a teacher carried was the very thing no method could guarantee to hand over.",
+   "grade": "stretch",
+   "source_words": "And every one who is instructed, is in respect of subjection the son of his instructor.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromateis I.1 (pack passage lines 27261-27665)",
+   "reason": "No source says the deepest thing a teacher carried could not be guaranteed to pass; Clement presents teaching as a real begetting of the learner."
+  }
+ ],
+ "false_silences": []
+}

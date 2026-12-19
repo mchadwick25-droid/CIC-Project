@@ -1,0 +1,17 @@
+{
+ "sort_id": "f3242e00f6717.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "That covenant standing and a bishop's office ran side by side is stated as a fact of the community's order, but the only located passage (Demonstration X, Of Pastors) speaks of pastors without naming either, and the record's other source (GEDSH) is listed as unresolved."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "anachronism",
+   "source_words": "",
+   "reason": "Not knowing whether Aphrahat held a bishop's rank is a modern scholarly uncertainty drawn from a project record, not something his own community would say of him, so it puts a later perspective in the community's mouth."
+  }
+ ]
+}

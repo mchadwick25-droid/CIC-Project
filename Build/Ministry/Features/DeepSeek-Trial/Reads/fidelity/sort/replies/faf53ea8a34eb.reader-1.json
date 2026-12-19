@@ -1,0 +1,29 @@
+{
+ "sort_id": "faf53ea8a34eb.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "contradicted",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "reason": "Origen (De Principiis I.3.7) sets this relapse apart from the forgivable sin against the Son of man, and Clement quotes 'there remaineth no more sacrifice for sins' for wilful sin, so a flat 'no sin' runs against the teachers."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The openable Paedagogus passage has the Word healing the passions by persuasion, but no passage names suffering as a means of God's repair (the Philocalia source is unresolved), so the reply adds a link the passages do not make."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The teachers' named cases are relapse after sharing in the Spirit (Origen) and wilful sin after knowing the truth (Clement), so making a general refusal to turn 'the only thing' recasts and narrows their criterion."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No passage shows a reluctance to set limits, and Clement and Origen both set explicit limits on repentance, so the comparative emphasis is the reply's own."
+  }
+ ]
+}

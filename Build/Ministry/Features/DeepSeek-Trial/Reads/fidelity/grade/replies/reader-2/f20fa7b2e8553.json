@@ -1,0 +1,42 @@
+{
+ "item_id": "f20fa7b2e8553",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "“It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor. He is Guide, the Way, Redeemer, and Shepherd. He is Gatherer, the Door, the Pearl, and the Lamp.”",
+   "grade": "fair_liberty",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119 (Aphrahat, Dem. XVII.2)",
+   "reason": "A modern rendering in quote marks that keeps every title but splits the one sentence into four."
+  },
+  {
+   "answer_words": "Our native tongue for that faith was praise.",
+   "grade": "fair_liberty",
+   "source_words": "",
+   "source_ref": "no located passage in the pack",
+   "reason": "The voice's own framing of its register; no located passage says this, so a fair reader takes it as the speaker's own summary."
+  },
+  {
+   "answer_words": "We met him in the Gospel woven into one continuing story, read in our worship.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.diatessaron-arabic-harmony listed as unresolved in the pack",
+   "reason": "The harmony read in worship is stated as the community's practice, but no located passage in the pack shows it."
+  },
+  {
+   "answer_words": "We also staked everything on him as the risen Lord. He was the pledge that Sheol, the land of the dead, would give back its captives.",
+   "grade": "stretch",
+   "source_words": "Thus also the body that was laid in the earth is that which shall rise again.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26376-26851 (Aphrahat, Dem. VIII.3); Ephrem, On Our Lord unresolved",
+   "reason": "The located resurrection passage is about how the dead rise and never names Christ's rising as a pledge or mentions Sheol; the Sheol image rests on an unlocated passage, and 'staked everything' adds emphasis."
+  },
+  {
+   "answer_words": "They held that what God is should be sung rather than dissected.",
+   "grade": "fair_liberty",
+   "source_words": "be not thou daring then; leave things hidden, take things revealed.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21794-21800 (Ephrem, The Pearl, Hymn I.2)",
+   "reason": "The warning against prying is in Ephrem's Pearl hymn; 'sung rather than dissected' is the voice's own gloss on it rather than a stated teaching."
+  }
+ ],
+ "false_silences": []
+}

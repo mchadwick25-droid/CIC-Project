@@ -1,0 +1,21 @@
+{
+ "item_id": "f95a9f9460d42",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "We can say plainly that we rejected some rival teachings, but not that Alexandria alone was the one true church.",
+   "grade": "stretch",
+   "source_words": "it is my opinion that the true Church, that which is really ancient, is one ... we say that the ancient and Catholic Church is alone",
+   "source_ref": "Clement, Stromateis VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52988-53003",
+   "reason": "The sentence is literally true about Alexandria, but it shrinks the community's stance to 'some rival teachings' and implies it made no one-true-church claim, when Clement plainly says the ancient Catholic Church is one and alone and calls the heresies 'new inventions'."
+  },
+  {
+   "answer_words": "our own greatest teacher was driven out by his own bishop",
+   "grade": "stretch",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly, and dared to include with him in these accusations those who had raised him to the presbyterate.",
+   "source_ref": "Eusebius, Church History VI.8.4-5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33217-33231",
+   "reason": "The cited passage has Demetrius accusing Origen bitterly and writing against him, not driving him out of the city, and 'greatest teacher' is a ranking the passage does not give."
+  }
+ ],
+ "false_silences": []
+}

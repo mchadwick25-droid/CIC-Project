@@ -1,0 +1,29 @@
+{
+ "sort_id": "f42f112902145.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "A pre-dawn opening prayer is stated as the community's practice, but no passage gives it: Clement (Stromateis VII.7) mentions prayer facing the sunrise and the third, sixth and ninth hours, which neither supports nor contradicts a day that began before dawn with prayer."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement speaks of prayer as an 'un-distracted turning towards God', but the reply adds an order of priority, the soul turning to God 'before it turned toward anything else', that the passage does not set."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Readings of Scripture aloud in the Alexandrian assembly, heard by most rather than read, are stated as the community's practice, but no pack passage describes them; the passage for that claim (Origen, De Principiis preface) did not resolve, and the 'Logos speaking now' framing comes from a project record, not a source."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Dionysius presents the plague nursing as an extraordinary time whose deaths 'seemed to lack nothing of martyrdom'; making it what a day required and the goal formation had been building toward adds a link the letter does not make."
+  }
+ ]
+}

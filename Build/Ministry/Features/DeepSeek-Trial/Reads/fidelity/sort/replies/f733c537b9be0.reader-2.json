@@ -1,0 +1,23 @@
+{
+ "sort_id": "f733c537b9be0.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "contradicted",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "reason": "Aphrahat says death passed from Adam's transgression to all his progeny, which the reply flatly denies."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The located passage names only death's rule as the inheritance, and the 'sin's wounding, a sickness' saying rests on the record's Hallock source, which the pack lists as unresolved."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The source speaks of 'the sentence of death' passed on Adam's progeny and says nothing of children at birth, so the explicit denial goes past it."
+  }
+ ]
+}

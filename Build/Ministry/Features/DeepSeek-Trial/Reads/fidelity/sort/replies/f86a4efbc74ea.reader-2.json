@@ -1,0 +1,41 @@
+{
+ "sort_id": "f86a4efbc74ea.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The located passages show bishops acting, but not three established modes of authority across the period; the scheme is the record's framing."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "contradicted",
+   "source_words": "the catechetical school had been entrusted to him alone by Demetrius, who presided over the church",
+   "reason": "Eusebius (HE VI.3.8) says the bishop entrusted the catechetical school to Origen, the chief teacher, which goes against 'No appointment made him'."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The bishop as guardian of formation and of the rule of faith rests only on Festal Letters, De Decretis and De Principiis loci, all listed as unresolved, and no located passage describes the office this way."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius's Life of Constantine III.6 says the emperor 'convoked a general council' of 'bishops from all quarters', but no passage shows the outcome enforced by imperial force."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The bishop of Alexandria enforcing the faith with exile, letter-networks and synods is a practice resting only on the Festal Letters and De Decretis, both listed as unresolved, and no located passage shows the bishop using exile."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No located passage shows the teacher's standing giving way before the confession; the claim comes from a project record."
+  }
+ ]
+}

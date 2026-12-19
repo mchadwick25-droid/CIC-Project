@@ -1,0 +1,49 @@
+{
+ "item_id": "f1b03800d05a6",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "No. We held the apostolic teaching to be true, and some rival teachings to be false.",
+   "grade": "wrong",
+   "source_words": "Therefore in substance and idea, in origin, in pre-eminence, we say that the ancient and Catholic Church is alone",
+   "source_ref": "Clement, Stromateis VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52999-53003",
+   "reason": "The flat 'No' denies a claim the community's own teacher makes outright: the ancient Catholic Church is one and alone, and the heresies are later inventions."
+  },
+  {
+   "answer_words": "Valentinian and Basilidean movements had teachers and read Scripture, much as we did. But they offered a knowing for a secret few, and rejected the body and its Maker.",
+   "grade": "stretch",
+   "source_words": "It was later, in the times of Adrian the king, that those who invented the heresies arose; and they extended to the age of Antoninus the elder, as, for instance, Basilides",
+   "source_ref": "Clement, Stromateis VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52955-52960",
+   "reason": "The pack's passages name Basilides and Valentinus as founders of later heresies, but nothing in them describes them as offering secret knowledge to a few or rejecting the body and its Maker."
+  },
+  {
+   "answer_words": "Clement took their word back: gnosis meant knowing God in a way that changes the knower, not holding secrets.",
+   "grade": "stretch",
+   "source_words": "We, then, are those who are believers in what is not believed, and who are Gnostics as to what is unknown; that is, Gnostics as to what is unknown and disbelieved by all, but believed and known by a few",
+   "source_ref": "Clement, Stromateis V.1, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 40876-44869",
+   "reason": "Clement does reclaim 'Gnostic', but in the pack he also calls it knowledge held by a few and values what is 'occult' in symbol and enigma, so 'not holding secrets' overstates the contrast."
+  },
+  {
+   "answer_words": "Our own books leave our wounds visible. Eusebius of Caesarea records",
+   "grade": "stretch",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "source_ref": "Eusebius, Church History VI.8.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33217-33231",
+   "reason": "The account is real, but it comes from Eusebius of Caesarea, an outsider partial to Origen, not from Alexandria's 'own books'."
+  },
+  {
+   "answer_words": "“But soon after, this same Demetrius saw that Origen was doing well and growing great and honored by all. Overcome by human weakness, he wrote to bishops all over the world and called Origen's deed most foolish.",
+   "grade": "fair_liberty",
+   "source_words": "But soon afterward, seeing that he was prospering, and becoming great and distinguished among all men, the same Demetrius, overcome by human weakness, wrote of his deed as most foolish to the bishops throughout the world.",
+   "source_ref": "Eusebius, Church History VI.8.4-5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33217-33231",
+   "reason": "The quotation is a faithful modern rendering of the NPNF text, not its exact words."
+  },
+  {
+   "answer_words": "After Nicaea, the empire backed the council, yet imperial politics also exiled Athanasius five times for defending its confession.",
+   "grade": "stretch",
+   "source_words": "inventing another accusation which concerned the Emperor himself, they declared before him, that Athanasius had threatened that he would cause the corn to be withheld ... and instead of granting me a hearing, he sent me away into Gaul.",
+   "source_ref": "Athanasius, Apologia contra Arianos 87, cic/texts/npnf204_athanasius-select-works-letters.xml lines 26114-26130",
+   "reason": "The pack's passages show one exile, on a political charge about the corn, and a later flight; the count of five, and 'for defending its confession' as the stated cause, are not in them."
+  }
+ ],
+ "false_silences": []
+}

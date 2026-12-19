@@ -1,0 +1,35 @@
+{
+ "item_id": "fe5b7f8bda4c6",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "grade": "stretch",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.1)",
+   "reason": "Aphrahat says plainly 'those who had not sinned'; the added 'the way Adam did' implies they sinned otherwise, a qualification his sentence does not make."
+  },
+  {
+   "answer_words": "The inheritance we named was death's rule and sin's wounding — a sickness in the human race, not a verdict already written against a newborn.",
+   "grade": "wrong",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.1-2)",
+   "reason": "Aphrahat frames death's rule as a 'sentence of judgment' passed on Adam's progeny, so denying any verdict contradicts him, and no located passage names 'sin's wounding' or a 'sickness' as the inheritance."
+  },
+  {
+   "answer_words": "We did not say a person arrives condemned.",
+   "grade": "stretch",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.1)",
+   "reason": "The source speaks of a judicial sentence of death on all, so a blanket denial of condemnation goes beyond and leans against it."
+  },
+  {
+   "answer_words": "What our Lord did was take sin and nail it to his cross — meeting the sickness with medicine, which is exactly the word we used for it.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.aphrahat-demonstrations-hallock (Dem. VII) listed as unresolved in this pack",
+   "reason": "No located passage in this pack ties the cross to 'medicine' for an inherited sickness, and 'exactly the word we used for it' asserts a fixed usage the sources do not show."
+  }
+ ],
+ "false_silences": []
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "febd655ad2da6",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it.",
+   "grade": "wrong",
+   "source_words": "Theodoret (Hær. Fab. I. 20) informs us that he found a great many copies of it in circulation in his diocese, and that, finding that it omitted the account of our Lord’s birth, he replaced it by the four Gospels",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26438-26442 (editor's endnote 1333)",
+   "reason": "No passage names Rabbula or the Peshitta; the only replacement of the harmony the sources record is credited to Theodoret, so the 'view we start from' is a specific claim with no source behind it."
+  },
+  {
+   "answer_words": "Your question treats one point as settled, and it is not: scholars still argue about it.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack or listed files",
+   "reason": "The sources record no scholarly dispute about Rabbula or the Peshitta, so describing a live debate on this point adds what the sources do not say."
+  },
+  {
+   "answer_words": "When we said the Gospel, we meant one continuous story, not four separate books.",
+   "grade": "stretch",
+   "source_words": "a large multitude of people assembled day by day and came to the prayer of the service, and to the reading of the Old and New Testament, of the Diatessaron",
+   "source_ref": "cic/texts/addai_doctrine-of-addai.txt, line 65",
+   "reason": "The Doctrine of Addai shows the Diatessaron read in worship, but nothing says 'the Gospel' meant only the harmony and never the four books, so the exclusive claim overstates the sources."
+  },
+  {
+   "answer_words": "Tatian had woven the four accounts together around 172",
+   "grade": "wrong",
+   "source_words": "Tatian, formed a certain combination and collection of the Gospels, I know not how, to which he gave the title Diatessaron",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26424-26433",
+   "reason": "No source gives the year 172 for the harmony; the specific date is unsupported."
+  },
+  {
+   "answer_words": "for some two hundred years that was the Gospel read and heard in our worship.",
+   "grade": "stretch",
+   "source_words": "was, as appears from sundry testimonies, in general use in the Syrian churches in the second century. It was a volume compiled from the Four Gospels, and seems to have been publicly read at Edessa up to the fourth century.",
+   "source_ref": "cic/texts/addai_doctrine-of-addai.txt, lines 219-221 (editor's note 62)",
+   "reason": "Only a modern editor's hedged note ('seems', at Edessa) gives a span; the reply turns it into a firm two-hundred-year rule for the whole community."
+  },
+  {
+   "answer_words": "Aphrahat quoted it",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "pack source_passages_unresolved: syr.force.diatessaron-adoption / syr.source.aphrahat-select-demonstrations",
+   "reason": "No resolved passage or listed file shows Aphrahat quoting the Diatessaron; the pack marks the Aphrahat locus as not located, so this specific fact has no source support."
+  },
+  {
+   "answer_words": "It was the shape in which we received the Lord’s life.",
+   "grade": "stretch",
+   "source_words": "But the Law, and the Prophets, and the Gospel, which ye read every day before the people, and the Epistles of Paul",
+   "source_ref": "cic/texts/addai_doctrine-of-addai.txt, line 79",
+   "reason": "The sources show the harmony read in worship among other books, but they do not make it the single defining shape of the community's reception of Christ's life."
+  }
+ ],
+ "false_silences": []
+}

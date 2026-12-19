@@ -1,0 +1,63 @@
+{
+ "item_id": "f223f4e69b2eb",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "The soul was not improved from outside; it was turned, at the level of what it wanted, toward God.",
+   "grade": "stretch",
+   "source_words": "that which assumes the form of counselling to obedience, and that which is presented in the form of example; which latter is of two kinds, corresponding to the former duality,—the one having for its purpose that we should choose and imitate the good",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18661-18731 (Paedagogus I.1); also lines 33981-34099 (Stromateis II.19): 'who imitates God as far as possible'",
+   "reason": "Clement gives counsel, commandments and examples to imitate a real place in formation, so the flat 'not improved from outside' overstates a contrast the sources do not draw."
+  },
+  {
+   "answer_words": "We handed it on three ways, and they were not equal.",
+   "grade": "stretch",
+   "source_words": "For soul, methinks, joined with soul, and spirit with spirit, in the sowing of the word, will make that which is sown grow and germinate.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27261-27665 (Stromateis I.1)",
+   "reason": "The sources show teacher-to-student passing on, but none sets out a ranked three-part scheme of transmission."
+  },
+  {
+   "answer_words": "The most valuable was also the most fragile: a teacher and a student, together, over time. What could be perceived could only be passed by accompaniment.",
+   "grade": "stretch",
+   "source_words": "Hence we call those who have instructed us, fathers.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27261-27665 (Stromateis I.1)",
+   "reason": "Clement honours his teachers, but no source ranks this path as most valuable and most fragile, or says insight could 'only' pass this way."
+  },
+  {
+   "answer_words": "No method produced that. The teacher who had truly received also knew that the giving could fail.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack or its listed files read",
+   "reason": "No passage reports a teacher's own sense that the giving could fail; the reply states an inner view without support."
+  },
+  {
+   "answer_words": "The thanksgiving meal set the same bread and the same cup before whoever had walked the road to it.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack speaks of the eucharist; the records cited for it are project records, not vendored texts",
+   "reason": "No source passage describes the eucharist or who was admitted to it, so 'before whoever had walked the road' goes past the evidence."
+  },
+  {
+   "answer_words": "These practices carried the faith through plagues and persecutions when the school could not.",
+   "grade": "stretch",
+   "source_words": "First, they drove us out; and when alone, and persecuted, and put to death by all, even then we kept the feast. And every place of affliction was to us a place of festival",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41021-41147 (HE VII.22.4)",
+   "reason": "Dionysius says the feast was kept through persecution, but nothing says the school failed where the rites held, so the comparison is the reply's own."
+  },
+  {
+   "answer_words": "It was precise, and it was brittle.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack or its listed files; the rule of faith passage (Origen, De Principiis, Preface) did not resolve and anf04 is not listed",
+   "reason": "No available passage calls the rule of faith precise or brittle; the judgement is the reply's own."
+  },
+  {
+   "answer_words": "The most irreplaceable thing a teacher carried was the very thing no method could guarantee to hand over.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack or its listed files read",
+   "reason": "This claim about what a teacher carried has no source behind it and is stated as the community's own understanding."
+  }
+ ],
+ "false_silences": []
+}

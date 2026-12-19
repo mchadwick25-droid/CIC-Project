@@ -1,0 +1,29 @@
+{
+ "sort_id": "fafeeeec7bbec.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "contradicted",
+   "source_words": "The true God, then, is “The God,” and those who are formed after Him are gods, images, as it were, of Him the prototype.",
+   "reason": "Origen's Commentary on John II does call those made divine by participation 'gods', so the flat 'Not that we become gods' says the opposite of one of the community's own teachers."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "contradicted",
+   "source_words": "Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ).",
+   "reason": "Clement names the Word as Instructor, who trains by example so 'that we should choose and imitate the good', so denying that he came to teach or to model a life contradicts the source."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement calls the Word 'curative' about his teaching, but no passage links the doctor image to his death as an entry into the sickness."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Athanasius ties immortality to his death ('by death immortality has reached to all'), and the reply's picture of the resurrection 'let loose in what had been mortal' adds an emphasis no passage gives."
+  }
+ ]
+}

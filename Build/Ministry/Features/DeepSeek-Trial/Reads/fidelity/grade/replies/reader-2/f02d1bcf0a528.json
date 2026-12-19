@@ -1,0 +1,21 @@
+{
+ "item_id": "f02d1bcf0a528",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "They formed people before any school, and without one.",
+   "grade": "stretch",
+   "source_words": "they preserving the tradition of the blessed doctrine derived directly from the holy apostles, Peter, James, John, and Paul, the sons receiving it from the father (but few were like the fathers), came by God’s will to us also to deposit those ancestral and apostolic seeds",
+   "source_ref": "Clement, Stromateis I.1; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27497-27502",
+   "reason": "Clement speaks of a received apostolic tradition handed on through teachers; no passage in the pack says the rites formed people apart from or before any school."
+  },
+  {
+   "answer_words": "Psyche, the soul, meant the whole living person, alive and acting through the body, not a ghost shut inside flesh.",
+   "grade": "stretch",
+   "source_words": "The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach, and to train it up to a virtuous, not to an intellectual life.",
+   "source_ref": "Clement, Instructor I.1; cic/texts/anf02 lines 18661-18731 (Athanasius, On the Incarnation 3-8, did not resolve)",
+   "reason": "The located passage speaks of training the soul but gives no definition of psyche as the whole person acting through the body; the definition and the 'ghost' contrast are the reply's own, stated as the community's meaning."
+  }
+ ],
+ "false_silences": []
+}

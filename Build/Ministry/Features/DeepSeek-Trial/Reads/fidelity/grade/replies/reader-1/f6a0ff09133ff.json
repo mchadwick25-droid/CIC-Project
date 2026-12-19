@@ -1,0 +1,49 @@
+{
+ "item_id": "f6a0ff09133ff",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "Athanasius taught that God’s Word became man so that we might share God’s own life.",
+   "grade": "fair_liberty",
+   "source_words": "For He was made man that we might be made God",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml line 18744 (De Incarnatione 54.3)",
+   "reason": "The reply restates Athanasius's 'be made God' in its own softer words as 'share God's own life', which reads as the voice's gloss, not as a quotation."
+  },
+  {
+   "answer_words": "Above all, we knew God as a patient teacher and healer.",
+   "grade": "stretch",
+   "source_words": "being at once curative and preceptive, following in His own steps, He makes what had been prescribed the subject of persuasion, promising the cure of the passions within us",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18661-18731 (Paedagogus I.1)",
+   "reason": "Clement and Origen use the healer and instructor images, but no passage ranks this 'above all' other ways of knowing God."
+  },
+  {
+   "answer_words": "Creation is his school, Scripture his main lesson, and a soul’s slow healing his method.",
+   "grade": "stretch",
+   "source_words": "both as we study the sacred Scriptures, and as we contemplate the magnitude of the forces at work in creation",
+   "source_ref": "cic/texts/origen_philocalia_lewis1911.txt line 432 (Philocalia XXVII.3); slow healing at line 433: 'Souls are more slowly healed'",
+   "reason": "Slow healing is in Origen, but no source calls creation a 'school' or ranks Scripture as the 'main lesson'; the reply builds a scheme the passages do not set out."
+  },
+  {
+   "answer_words": "In suffering, Origen said God’s hand is a physician’s, never injuring sufferers but working their good.",
+   "grade": "stretch",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "source_ref": "cic/texts/origen_philocalia_lewis1911.txt lines 433-436 (Philocalia XXVII.4-7)",
+   "reason": "Origen speaks of threats and punishments for sin, as in Pharaoh's hardening, and the reply widens this to suffering in general."
+  },
+  {
+   "answer_words": "we said God was present in the brothers and sisters who stayed with the plague-sick.",
+   "grade": "stretch",
+   "source_words": "They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41090 (HE VII.22.7)",
+   "reason": "Dionysius praises the nurses' love and calls their deaths close to martyrdom, and he calls the plague 'an exercise and probation', but he never says God was present in them."
+  },
+  {
+   "answer_words": "We did not picture death chiefly as a penalty imposed from outside by a judge.",
+   "grade": "stretch",
+   "source_words": "received the condemnation of death with which they had been threatened",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml lines 16218-16223 (De Incarnatione 4.4); also lines 16309-16312 (6.2): 'it was impossible to evade the law, since it had been laid down by God because of the transgression'",
+   "reason": "Athanasius sets a judicial frame of threatened condemnation and a God-given law of death right beside the turning from God and the loss of knowing him, so the reply's denial understates a frame the source holds."
+  }
+ ],
+ "false_silences": []
+}

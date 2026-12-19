@@ -1,0 +1,42 @@
+{
+ "item_id": "f0eba4c5cd99a",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "The covenant bound sons and daughters to the same lifelong celibacy and service.",
+   "grade": "stretch",
+   "source_words": "it would be better for him in that case to take (to wife) a woman openly and not be made wanton by lust. So also again the woman, if she be not separated from the solitary, it is better for her to marry openly.",
+   "source_ref": "Aphrahat, Dem. VI.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25836-25840",
+   "reason": "Demonstration VI binds men and women alike, but it never calls the vow lifelong, and it leaves both free to marry openly instead."
+  },
+  {
+   "answer_words": "They did not leave for a cloister. They stayed in town, among their kin, serving the congregation in fasting, vigil and song.",
+   "grade": "stretch",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "source_ref": "Aphrahat, Dem. VI.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25840-25841; Dem. VI.2 lines 25802-25804; cf. Sozomen, HE II.12, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29077-29081",
+   "reason": "Aphrahat rules on who the vowed may live with and treats vigil, psalms and fasting as resistance to the adversary, not service to a congregation; living in town among kin is shown only by Sozomen's outside report of one holy virgin with her sister."
+  },
+  {
+   "answer_words": "Aphrahat’s sixth Demonstration lets us see men and women called single ones.",
+   "grade": "stretch",
+   "source_words": "that I give to myself and you, my beloved solitaries, who do not take wives, and to the virgins who do not marry",
+   "source_ref": "Aphrahat, Dem. VI.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25844-25846",
+   "reason": "In the located text 'solitaries' are the men who do not take wives, while the women are called 'virgins', so the text does not show women given the same name."
+  },
+  {
+   "answer_words": "That name also belonged to Christ, the Only-Begotten,",
+   "grade": "stretch",
+   "source_words": "The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice.",
+   "source_ref": "Aphrahat, Dem. VI.6, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25929-25930",
+   "reason": "Aphrahat sets the Only Begotten beside the solitaries in one sentence, but the located English does not show that the two share one name; that rests on the unresolved ihidaya material."
+  },
+  {
+   "answer_words": "Still, authority among us ran through bishops, vowed people and trusted teachers, with no settled rank between them.",
+   "grade": "stretch",
+   "source_words": "Pastors are set over the flock, and give the sheep the food of life.",
+   "source_ref": "Aphrahat, Dem. X.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26853-27094",
+   "reason": "Demonstration X speaks only of pastors set over the flock; no located passage makes vowed people or teachers paths of authority, or says rank among them was unsettled."
+  }
+ ],
+ "false_silences": []
+}

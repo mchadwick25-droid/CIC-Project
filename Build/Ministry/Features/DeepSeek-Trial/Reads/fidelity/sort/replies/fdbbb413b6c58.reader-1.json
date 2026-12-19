@@ -1,0 +1,47 @@
+{
+ "sort_id": "fdbbb413b6c58.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "contradicted",
+   "source_words": "all beyond the Very God is made God by participation in His divinity, and is not to be called simply God (with the article), but rather God (without article). And thus the first-born of all creation, who is the first to be with God, and to attract to Himself divinity, is a being of more exalted rank than the other gods beside Him",
+   "reason": "Origen, the community's chief teacher, makes the Word God by participation and ranks him among 'the other gods' below 'the only true God', so the flat denial that the Word is a lesser god runs against him."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Confession of the Word and Spirit in worship and 'in the baptismal formula' is a specific practice stated as the community's own that no passage you can open mentions, and calling the pre-Nicene position imprecise hides Origen's worked-out account."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement does name the Word 'Tutor (or Pædagogue, or Instructor)', but no source makes speaking of God as teacher the community's 'deepest habit'; that ranking is an added emphasis."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Origen says God is known through Scripture and from 'the forces at work in creation', but no source calls creation his school or ranks Scripture as the main lesson; the metaphor and the ranking are added."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "supported",
+   "source_words": "",
+   "reason": "Origen says 'Our eyes frequently cannot look upon ... the substance of the sun' (I.1.6), and at I.1.1 calls God the light 'by which a man, being enlightened, either thoroughly sees the truth of all things'; his warning there is against treating God as bodily light, which the reply does not do."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement holds that philosophy came to the Greeks from God as a preparation for Christ (partly with a 'Perchance'), but the reply turns one teacher's view into what 'we believed' as a community, which the record warns was itself argued."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Athanasius ties the Incarnation to our being 'made God', but no passage makes it what 'drew the whole structure of formation'; that connection is the reply's own."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "item_id": "f86a4efbc74ea",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Authority among us was established in three different ways across our history, and they did not replace one another cleanly.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "alx.dw.councils; the Nicene sources (De Decretis, Festal Letters) unresolved",
+   "reason": "The located passages show bishops acting, but not three established modes across the period."
+  },
+  {
+   "answer_words": "No appointment made him; the visible quality of his understanding did.",
+   "grade": "wrong",
+   "source_words": "the catechetical school had been entrusted to him alone by Demetrius, who presided over the church",
+   "source_ref": "Eusebius, Church History VI.3.8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32796-32799",
+   "reason": "Eusebius says the bishop entrusted the catechetical school to Origen, the chief teacher; the editor speaks of 'Origen's appointment by Demetrius'. So 'no appointment' contradicts the source."
+  },
+  {
+   "answer_words": "The bishop was the guardian of the community's formation and of the rule of faith.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "alx.term.episkopos and alx.term.kanon-pisteos; Festal Letters, De Decretis and De Principiis praef. unresolved",
+   "reason": "No located passage describes the bishop's role in these terms."
+  },
+  {
+   "answer_words": "At Nicaea, bishops from across the world ruled on the disputed confession for all, the emperor called them, and the conclusion was backed with imperial force.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage; De Decretis unresolved",
+   "reason": "No located passage shows the outcome enforced by imperial force."
+  },
+  {
+   "answer_words": "The bishop of Alexandria became, in those years, the enforcer of the agreed faith across Egypt, with exile, letter-networks, and synods as his tools.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "alx.force.post-nicene-authority-shift; Athanasius Festal Letters and De Decretis unresolved",
+   "reason": "No located passage supports this, and none shows the bishop using exile as a tool rather than suffering it."
+  },
+  {
+   "answer_words": "The teacher's kind of standing gave way before the drawn confession that the office now had to guard.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "alx.force.post-nicene-authority-shift; no located passage",
+   "reason": "A reconstruction from the project's records that the located passages do not show."
+  }
+ ],
+ "false_silences": []
+}

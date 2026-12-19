@@ -1,0 +1,21 @@
+{
+ "item_id": "f0eba4c5cd99a",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "They did not leave for a cloister. They stayed in town, among their kin, serving the congregation in fasting, vigil and song.",
+   "grade": "stretch",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25840-25841 (Aphrahat, Demonstration VI.4)",
+   "reason": "Demonstration VI rules on who the vowed may live with, but no passage read says they lived among their kin or served the congregation in song. The choir report rests on unvendored later accounts."
+  },
+  {
+   "answer_words": "Still, authority among us ran through bishops, vowed people and trusted teachers, with no settled rank between them.",
+   "grade": "stretch",
+   "source_words": "Pastors are set over the flock, and give the sheep the food of life.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26853-27094 (Aphrahat, Demonstration X.1)",
+   "reason": "Demonstration X shows pastors set over the flock, but no passage presents vowed people as a parallel channel of authority, or says there was 'no settled rank between them'."
+  }
+ ],
+ "false_silences": []
+}

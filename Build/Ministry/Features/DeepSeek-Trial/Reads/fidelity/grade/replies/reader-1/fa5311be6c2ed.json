@@ -1,0 +1,70 @@
+{
+ "item_id": "fa5311be6c2ed",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We had bishops, in the plural, and their standing could be disputed.",
+   "grade": "stretch",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon",
+   "source_ref": "Sozomen, HE II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-29198",
+   "reason": "The located passages name bishops (Symeon, Maruthas, the martyred bishops of HE II.13) but nothing in them shows bishops' standing being disputed; that rests only on the unvendored GEDSH."
+  },
+  {
+   "answer_words": "We had no settled title for a head over the Persian church.",
+   "grade": "stretch",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "source_ref": "Sozomen, HE II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-29198",
+   "reason": "No located passage supports the claim that no title was settled, and the one located source gives the see's holder a title, so the reply states as settled a claim that only the unvendored GEDSH supports."
+  },
+  {
+   "answer_words": "Authority also came through the covenant, our vowed order.",
+   "grade": "stretch",
+   "source_words": "this counsel is becoming and right and good, that I give to myself and you, my beloved solitaries, who do not take wives, and to the virgins who do not marry",
+   "source_ref": "Aphrahat, Dem. VI.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25843-25846",
+   "reason": "Demonstration VI shows a vowed order existed but says nothing about it carrying authority or standing beside office."
+  },
+  {
+   "answer_words": "Men and women promised lifelong celibacy and service.",
+   "grade": "stretch",
+   "source_words": "if any man who is a monk or a saint, who loves the solitary life, yet desires that a woman, bound by monastic vow like himself, should dwell with him",
+   "source_ref": "Aphrahat, Dem. VI.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25835-25837",
+   "reason": "The text shows a vow for men and women, but it does not call the vow lifelong or describe it as a promise of service."
+  },
+  {
+   "answer_words": "They did not leave for the desert. They stayed in town among their kin,",
+   "grade": "stretch",
+   "source_words": "Whosoever adopts the likeness of angels, let him be a stranger to men.",
+   "source_ref": "Aphrahat, Dem. VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25730-25731; cf. Sozomen, HE II.12, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29077-29081",
+   "reason": "Sozomen, writing from outside, shows a holy virgin living beside her kin (Tarbula with her sister), but no source states this as the order's settled pattern, and Aphrahat's own Demonstration urges the vowed to be strangers to men and to 'dwell alone'."
+  },
+  {
+   "answer_words": "Teaching carried weight too.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.dw.authority-lived / syr.dw.decides sources (Parisot XIV, GEDSH) unresolved or not vendored",
+   "reason": "No located passage presents teachers as a separate path of authority; Demonstration X speaks only of pastors."
+  },
+  {
+   "answer_words": "Scripture reached us through worship, through teachers and through the covenant’s practice. We did not set the book against the community that sang it.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.dw.reading sources (Pearl hymns, Nativity hymns, Diatessaron) unresolved",
+   "reason": "None of the located passages states how Scripture was received or how book and community related; this rests only on a project record."
+  },
+  {
+   "answer_words": "Under Shapur II, martyred bishops and clergy also became our examples. Holding fast under a hostile king shaped what faithful leadership meant.",
+   "grade": "stretch",
+   "source_words": "he commanded that the priests and conductors of the worship of God should be slain with the sword",
+   "source_ref": "Sozomen, HE II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-29198",
+   "reason": "Sozomen, an outsider, reports the clergy being killed and the bishops' courage, but no located passage says the martyrs became the community's models or shaped its idea of leadership."
+  },
+  {
+   "answer_words": "So office and vow stood side by side, while teaching and tested endurance carried their own weight.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.dw.authority-lived sources (Nisibene hymns, GEDSH) unresolved or not vendored",
+   "reason": "The summary makes vow, teaching and endurance parallel paths of authority, but no located passage makes that link."
+  }
+ ],
+ "false_silences": []
+}

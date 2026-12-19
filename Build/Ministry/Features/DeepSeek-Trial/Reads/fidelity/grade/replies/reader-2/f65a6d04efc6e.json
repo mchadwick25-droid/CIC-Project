@@ -1,0 +1,14 @@
+{
+ "item_id": "f65a6d04efc6e",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "They stayed in town among their kin and served the congregation, rather than leaving for the desert.",
+   "grade": "stretch",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25840-25841 (Aphrahat, Demonstration VI.4)",
+   "reason": "Demonstration VI rules on who the vowed may live with, but no passage read says they stayed among their kin, served the congregation, or did not go to the desert. Those details come from the project's notes, not the source."
+  }
+ ],
+ "false_silences": []
+}

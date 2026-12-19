@@ -1,0 +1,28 @@
+{
+ "item_id": "f3242e00f6717",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "“For all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.”",
+   "grade": "fair_liberty",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 39 (Dem. VII.2)",
+   "reason": "A modern rendering in quote marks that changes tense and 'smitten' to 'wounded' without altering the sense."
+  },
+  {
+   "answer_words": "Covenant standing and a bishop’s office ran side by side.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "pack passage npnf213 lines 26853-27094 (Dem. X, Of Pastors); Hallock line 57 (Dem. VII.20)",
+   "reason": "The source passages speak of pastors and of 'the covenant of God' but never set covenant standing beside a bishop's office; the claim comes only from a project record, and it has no bearing on the question."
+  },
+  {
+   "answer_words": "We do not know whether the sage himself held a bishop’s rank.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no source passage; project record syr.gravity.authority-ambiguity",
+   "reason": "This puts a modern scholarly uncertainty about Aphrahat's rank into the community's own mouth, a framing no source passage supplies."
+  }
+ ],
+ "false_silences": []
+}

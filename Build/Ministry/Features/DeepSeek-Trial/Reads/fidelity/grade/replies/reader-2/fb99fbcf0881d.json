@@ -1,0 +1,56 @@
+{
+ "item_id": "fb99fbcf0881d",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "then the day began before dawn, with prayer. They rose for the watch, the vigil kept while the town still slept, and they gathered for the fast.",
+   "grade": "stretch",
+   "source_words": "Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness .",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374 (Aphrahat, Dem. VI.1)",
+   "reason": "Aphrahat urges wakefulness in general; no located passage gives a pre-dawn vigil, a time of day, or a gathering for a fast, so an exhortation is turned into a daily timetable."
+  },
+  {
+   "answer_words": "Then came the morning assembly, on the first day of the week, when the whole congregation came together.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.bardaisan-book-of-laws listed as unresolved in the pack",
+   "reason": "No located passage shows first-day assembly, and folding a weekly gathering into the sequence of one 'typical day' adds a link no source makes."
+  },
+  {
+   "answer_words": "The one Gospel was read - the continuous story we knew, the harmony that wove all four accounts into one telling.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.diatessaron-arabic-harmony listed as unresolved in the pack",
+   "reason": "The harmony read in the assembly is stated as practice, but no located passage in the pack shows it."
+  },
+  {
+   "answer_words": "Hymns were sung: teaching-songs, madrashe, performed by choirs that included the daughters of the covenant themselves.",
+   "grade": "stretch",
+   "source_words": "these verses he delivered to the choirs, and even now the Syrians frequently sing, not the precise copies by Harmonius, but the same melodies.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32040-32181 (Sozomen, HE III.16)",
+   "reason": "The located source mentions Syrian choirs singing melodies but says nothing of madrashe in a daily assembly or of the daughters of the covenant, which the reply states as plain fact."
+  },
+  {
+   "answer_words": "They visited the sick - our own teacher called it visiting the Lord himself in the person of the sick.",
+   "grade": "stretch",
+   "source_words": "Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25658-25659 (Aphrahat, Dem. VI.1)",
+   "reason": "Aphrahat urges this ('Let us'); the reply reports it as what the covenanters actually did each day."
+  },
+  {
+   "answer_words": "They kept the congregation's life running, quietly, the way vowed people do. And they stayed in town, among their own kin, not out in the desert.",
+   "grade": "stretch",
+   "source_words": "Let us be strangers to the world, John xvii. 14 . even as Christ was not of it.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374 (Aphrahat, Dem. VI.1)",
+   "reason": "No located passage describes the covenanters running congregational life or living among kin in town rather than the desert."
+  },
+  {
+   "answer_words": "Most of our people married and raised children, but the voices that survived to write things down were vowed celibates, and they wrote for others like themselves.",
+   "grade": "stretch",
+   "source_words": "And so, my beloved, as to that which thou hast asked of me, so far as my insignificance has apprehended, I will write to thee.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24606-24610 (Aphrahat, Dem. I.1)",
+   "reason": "No located passage says most believers married or that the surviving writers wrote only for fellow celibates; Aphrahat's Demonstration I answers an inquirer's letter, and the claim narrows the audience beyond what the sources show."
+  }
+ ],
+ "false_silences": []
+}

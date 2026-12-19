@@ -1,0 +1,42 @@
+{
+ "item_id": "f02e941500123",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "grade": "stretch",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.1)",
+   "reason": "Aphrahat says plainly 'those who had not sinned'; the added 'the way Adam did' implies they sinned otherwise, a qualification his sentence does not make."
+  },
+  {
+   "answer_words": "What people inherit from Adam, we described as death's rule and sin's wounding. A sickness in the human race, more than a courtroom verdict passed on infants.",
+   "grade": "stretch",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.1-2)",
+   "reason": "The located passage names death's rule under a 'sentence of judgment' on Adam's progeny; 'sin's wounding' and 'sickness' as the inheritance appear in no located passage, and setting them above a verdict plays down the source's judicial framing."
+  },
+  {
+   "answer_words": "The emphasis in our own teaching fell on healing more than on guilt.",
+   "grade": "stretch",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.1)",
+   "reason": "Claims a relative emphasis across the community's teaching that no located passage measures; the located passage on Adam is framed in terms of judgment and death, not healing."
+  },
+  {
+   "answer_words": "The Physician came for the wounded, and everyone born into this world was born already needing him.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.aphrahat-demonstrations-hallock (Dem. VII) listed as unresolved in this pack",
+   "reason": "No located passage in this pack names Christ the Physician or links him to a need everyone is born with; the link from birth to that need is the reply's own."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "No writing of ours says what passed from Adam to his descendants.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630 (Aphrahat, Dem. XXII.1)",
+   "reason": "Aphrahat says directly that death's rule passed from Adam to all his progeny, and that the sentence of death was passed upon them."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "item_id": "f6c87bd31ab66",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Death and disorder are inherited, and no one reaches God unwounded.",
+   "grade": "stretch",
+   "source_words": "men began to die, while corruption thence-forward prevailed against them, gaining even more than its natural power over the whole race",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16266-16268 (On the Incarnation §5.2)",
+   "reason": "Athanasius speaks of death and corruption over the whole race, but no source says no one reaches God unwounded; the wound image and its universal claim are added."
+  },
+  {
+   "answer_words": "But guilt at birth - that precise claim - we did not make.",
+   "grade": "stretch",
+   "source_words": "Numquid nuper editus par- vulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri",
+   "source_ref": "cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt, lines 24215-24217 (Origen, Comm. Rom. V, Rufinus)",
+   "reason": "Clement denies that a newborn falls under Adam's curse, but Origen says a newborn infant 'has sin' for which an offering is required, so the flat 'we did not make' claim smooths over a teacher who came close to it."
+  },
+  {
+   "answer_words": "The direction of our teaching ran consistently there.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage",
+   "reason": "The sources differ (Clement's newborn without curse, Athanasius's legal hold and debt, Origen's inborn stains of sin), so claiming the teaching ran consistently one way adds a uniformity the sources do not show."
+  },
+  {
+   "answer_words": "Yet the doctor's imagery outweighs the courtroom's.",
+   "grade": "stretch",
+   "source_words": "For death, as I said above, gained from that time forth a legal hold over us, and it was impossible to evade the law, since it had been laid down by God because of the transgression",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16308-16312 (On the Incarnation §6.2)",
+   "reason": "Clement uses the physician image, but Athanasius frames the fall in legal terms, and no source ranks one image above the other."
+  },
+  {
+   "answer_words": "We spoke more of sickness passed down than of a verdict written before the child draws breath.",
+   "grade": "stretch",
+   "source_words": "quod essent in omnibus genuinae sordes pec- cati, quae per aquam et Spiritum ablui deberent",
+   "source_ref": "cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt, lines 24224-24226 (Origen, Comm. Rom. V, Rufinus)",
+   "reason": "No source frames the inheritance as 'sickness passed down', and Origen speaks of inborn stains of sin in all that must be washed away, which is closer to the verdict the reply sets aside."
+  },
+  {
+   "answer_words": "We received infant baptism as custom, and our teachers discussed its reason rather than defining it. The practice was there; the settled doctrine of why was not.",
+   "grade": "stretch",
+   "source_words": "Pro hoc et ecclesia ab Apostolis traditionem suscepit, etiam. parvulis baptismum dare. Scie- bant enim illi, quibus mysteriorum secreta commissa sunt divinorum, quod essent in omnibus genuinae sordes pec- cati, quae per aquam et Spiritum ablui deberent",
+   "source_ref": "cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt, lines 24222-24226 (Origen, Comm. Rom. V, Rufinus)",
+   "reason": "Origen calls infant baptism a tradition received from the Apostles and gives a definite reason for it (inborn stains of sin in all), which is more than 'custom' with an unsettled why."
+  },
+  {
+   "answer_words": "That was his characteristic freedom - the questions the apostles left open, he walked through with care, always marking them as open ground.",
+   "grade": "stretch",
+   "source_words": "the reader must carefully consider and settle for himself, as these views are not be regarded as advanced by us in a dogmatic manner, but simply as opinions, treated in the style of investigation and discussion.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 26760-26764 (De Principiis II.8.4)",
+   "reason": "Origen does mark his soul speculation as inquiry here, but 'always' and 'characteristic' add a frequency the sources do not establish."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "Guilt assigned before the first breath - that we do not find in our teachers' words.",
+   "source_words": "Numquid nuper editus par- vulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri; ἃ quo mundus negatur quis esse, et!!) si unius diei fuerit vita ejus.",
+   "source_ref": "cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt, lines 24215-24218 (Origen, Comm. Rom. V, Rufinus)",
+   "reason": "A listed file has Origen saying a newborn who could not yet have sinned nonetheless 'has sin' requiring an offering, so the teachers' words do speak to sin assigned at birth, even if not in the word 'guilt'."
+  }
+ ]
+}

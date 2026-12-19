@@ -1,0 +1,56 @@
+{
+ "item_id": "f319e2cde31a1",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We held one God, maker of all things, good and just in the same person.",
+   "grade": "stretch",
+   "source_words": "Now thus is faith; when a man believes in God the Lord of all, Who made the heavens and the earth and the seas and all that is in them",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 24989-24991 (Aphrahat, Dem. I.19)",
+   "reason": "Aphrahat's creed supports one God as maker of all, but 'good and just in the same person' is an anti-Marcion formula that no pack passage carries."
+  },
+  {
+   "answer_words": "Against Bardaisan, as Ephrem reports him, we said God made all things from nothing.",
+   "grade": "stretch",
+   "source_words": "Ephraem accuses him of teaching Polytheism, in effect if not in words, but this charge seems to have arisen from a misunderstanding of his mythological forms",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26556-26559 (editor's note to Eusebius, HE IV.30)",
+   "reason": "The only report of Ephrem on Bardaisan in the listed files concerns a charge of polytheism; nothing shows a creation-from-nothing argument against him, because Ephrem's prose refutations did not resolve."
+  },
+  {
+   "answer_words": "Against Mani, we refused a world split between two powers.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no pack passage or listed file",
+   "reason": "No passage in the pack or the listed files shows the community answering Mani or rejecting two powers."
+  },
+  {
+   "answer_words": "Yet we agreed with Bardaisan that free will is God’s gift and cannot be compelled.",
+   "grade": "stretch",
+   "source_words": "Among them there is also his most able dialogue On Fate, addressed to Antoninus",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26641-26644 (Eusebius, HE IV.30.2)",
+   "reason": "Eusebius names Bardaisan's dialogue On Fate, but nothing says the community agreed with him on free will; the link is the record's, not the sources'."
+  },
+  {
+   "answer_words": "We read Scripture and creation through raza, a sign bound to the truth it shows. Eden answered the cross, and the Jordan answered the font.",
+   "grade": "stretch",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten!",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Ephrem, The Pearl, Hymn II (lines 21860-21915)",
+   "reason": "Ephrem reads types toward Christ, but no pack passage names raza as the community's method of reading or gives the Eden-cross and Jordan-font pairings."
+  },
+  {
+   "answer_words": "Our Gospel was one continuous story, not four separate books.",
+   "grade": "stretch",
+   "source_words": "Tatian, formed a certain combination and collection of the Gospels, I know not how, to which he gave the title Diatessaron, and which is still in the hands of some.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26424-26479 (Eusebius, HE IV.29.6)",
+   "reason": "Eusebius shows that the harmony existed among 'some', but no passage shows that this community held the Gospel only as one story."
+  },
+  {
+   "answer_words": "Men and women vowed celibacy and service, yet stayed among their kin in the ordinary congregation.",
+   "grade": "stretch",
+   "source_words": "He also used to dwell amongst men, and preserved his virginity honourably, and received the Spirit of God.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25883-25885 (Aphrahat, Dem. VI)",
+   "reason": "Dem. VI addresses vowed virgins and solitaries, and it says of John that he lived among men, but it never says the covenanters stayed among their kin in the ordinary congregation."
+  }
+ ],
+ "false_silences": []
+}

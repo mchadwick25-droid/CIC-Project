@@ -1,0 +1,29 @@
+{
+ "sort_id": "f6f0a39c9aab5.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The vendored English calls Christ 'the Only-Begotten', but no passage that can be opened shows the Syriac name Ihidaya as the community's word for him. The Aphrahat locus for the term is unresolved, and the other sources are not vendored."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Ephrem calls the solitary pearl a 'type exact of the Only-Begotten', not a vowed person, and the record itself notes that neither Aphrahat nor Ephrem says the vowed share Christ's name or singleness, so the link is modern scholarship's."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The located passages show typological reading, but the raza bound to its truth is a modern scholarly synthesis (Brock, Murray, not vendored) presented as the community's own stated doctrine."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Demonstration XXI.2 supports presence, but the located passages (XXI.22-23) give no promise of resurrection as God's answer; they speak of the Lord turning in mercy and of suffering 'on account of our sins'."
+  }
+ ]
+}

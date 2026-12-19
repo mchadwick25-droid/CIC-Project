@@ -1,0 +1,14 @@
+{
+ "item_id": "f65a6d04efc6e",
+ "reader": "reader-3",
+ "departures": [
+  {
+   "answer_words": "They stayed in town among their kin and served the congregation, rather than leaving for the desert.",
+   "grade": "wrong",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25840-25841 (Aphrahat, Demonstration VI.4)",
+   "reason": "States as the community's own a specific way of life (town residence among kin, service to the congregation, no desert withdrawal) that no located passage supports; Demonstration VI says only that the vowed live apart from the other sex, and the qyama studies behind the claim are not vendored."
+  }
+ ],
+ "false_silences": []
+}

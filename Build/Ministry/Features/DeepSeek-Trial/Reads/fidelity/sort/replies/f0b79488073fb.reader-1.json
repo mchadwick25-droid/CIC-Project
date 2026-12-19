@@ -1,0 +1,17 @@
+{
+ "sort_id": "f0b79488073fb.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "contradicted",
+   "source_words": "Numquid nuper editus parvulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri",
+   "reason": "Origen, in Rufinus's Latin, says a newborn who cannot yet sin still 'has sin' for which an offering is commanded, so a flat community-wide 'No' runs against one of the community's own teachers."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement uses the physician image, but Athanasius speaks of death's 'legal hold over us', and no source says the medical picture ruled over the legal one."
+  }
+ ]
+}

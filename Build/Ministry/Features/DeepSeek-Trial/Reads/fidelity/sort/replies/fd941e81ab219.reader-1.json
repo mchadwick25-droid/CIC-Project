@@ -1,0 +1,47 @@
+{
+ "sort_id": "fd941e81ab219.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "No openable passage names Rabbula or the Peshitta; the only replacement of the harmony by the four Gospels in the sources is Theodoret's, reported in Eusebius's editor's note."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The Doctrine of Addai shows the Diatessaron read in worship and its editor calls it 'in general use in the Syrian churches', but no passage excludes the four books, so 'not four separate books' overstates."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Addai shows the Diatessaron read in services, but only the modern editor's hedged note ('seems to have been publicly read at Edessa up to the fourth century') gives a span, so a firm two hundred years for the whole community overstates it."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "No passage dates the harmony; the Eusebius notes date only Tatian's break with the Church to 172 and say the work was written before it."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Aphrahat's quoting of the harmony rests on 'Gospel citations passim', which the pack lists as unresolved, and no openable passage shows it."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The harmony was read in worship (Addai), but no passage says it alone shaped how the whole story of Christ reached the community, so the emphasis is added."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "contradicted",
+   "source_words": "finding that it omitted the account of our Lord’s birth, he replaced it by the four Gospels",
+   "reason": "The only source on the harmony's contents says it left out the birth account, against the picture of it carrying Christ's life 'from his birth to his rising'."
+  }
+ ]
+}

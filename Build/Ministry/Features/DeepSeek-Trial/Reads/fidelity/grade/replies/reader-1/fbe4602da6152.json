@@ -1,0 +1,42 @@
+{
+ "item_id": "fbe4602da6152",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "In Edessa, a church building stood openly enough to be destroyed in the great flood of 201, and the city's own chronicle records it plainly, the way it records palaces.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.chronicle-of-edessa, year-513 entry (unresolved in pack; not in files_you_may_open)",
+   "reason": "The chronicle passage could not be located, and the reply states the date and the church line 'plainly' although whether that line stood in the first writing is uncertain, so certainty and emphasis are overstated."
+  },
+  {
+   "answer_words": "Believers gathered on the first day of the week, and that gathering was not hidden.",
+   "grade": "stretch",
+   "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons",
+   "source_ref": "Sozomen, HE II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-28980; syr.source.bardaisan-book-of-laws unresolved",
+   "reason": "The located passages show open churches and clergy but nothing about a first-day gathering, and the Bardaisan passage cited for it did not resolve."
+  },
+  {
+   "answer_words": "being known as a Christian made you a suspect",
+   "grade": "stretch",
+   "source_words": "They therefore brought accusations before Sapor, the reigning sovereign, against Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia, and charged him with being a friend of the Cæsar of the Romans",
+   "source_ref": "Sozomen, HE II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-28980",
+   "reason": "Sozomen reports a charge of disloyalty against the bishop Symeon, not a general suspicion falling on every known Christian, so the reply widens the accusation."
+  },
+  {
+   "answer_words": "That is state violence against an openly identified community, not a community that had gone underground to avoid being identified at all.",
+   "grade": "stretch",
+   "source_words": "for the Magi sought diligently in the cities and villages for those who had concealed themselves; and many voluntarily surrendered themselves, lest they should appear, by their silence, to deny Christ.",
+   "source_ref": "Sozomen, HE II.11, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29054-29058",
+   "reason": "The listed source records that under Shapur's general edict some Christians did conceal themselves, which the reply's flat contrast of an open community with no concealment passes over."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "What a family in a Persian town actually did when the hunting was at its height, we cannot say with any honesty. Our record does not reach that far.",
+   "source_words": "Sapor issued a most cruel edict throughout Persia, condemning to death all those who should confess themselves to be Christians. It is said that a greater number of Christians suffered by the sword; for the Magi sought diligently in the cities and villages for those who had concealed themselves; and many voluntarily surrendered themselves, lest they should appear, by their silence, to deny Christ.",
+   "source_ref": "Sozomen, HE II.11, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29052-29058",
+   "reason": "A listed file says what ordinary believers in cities and villages did at the height of the persecution, some hiding and many giving themselves up, so the record does reach that far in outline even though it gives no single family's own account."
+  }
+ ]
+}

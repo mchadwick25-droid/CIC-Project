@@ -1,0 +1,42 @@
+{
+ "item_id": "f1b03800d05a6",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "No. We held the apostolic teaching to be true, and some rival teachings to be false.",
+   "grade": "stretch",
+   "source_words": "it is my opinion that the true Church, that which is really ancient, is one ... we say that the ancient and Catholic Church is alone",
+   "source_ref": "Clement, Stromateis VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52988-53003",
+   "reason": "The flat 'No' and 'some rival teachings' play down a source that plainly claims the ancient Catholic Church is one and alone and calls the heresies 'new inventions falsified'."
+  },
+  {
+   "answer_words": "gnosis meant knowing God in a way that changes the knower, not holding secrets",
+   "grade": "stretch",
+   "source_words": "Gnostics as to what is unknown and disbelieved by all, but believed and known by a few; and Gnostics, not describing actions by speech, but Gnostics in the exercise of contemplation.",
+   "source_ref": "Clement, Stromateis V.1, anf02 lines 40876-44869 (pack passage)",
+   "reason": "Clement does reclaim the word, but he describes his own gnosis as 'known by a few', so the flat 'not holding secrets' overstates the contrast."
+  },
+  {
+   "answer_words": "Our own books leave our wounds visible. Eusebius of Caesarea records",
+   "grade": "stretch",
+   "source_words": "the same Demetrius, overcome by human weakness, wrote of his deed as most foolish to the bishops throughout the world.",
+   "source_ref": "Eusebius, Church History VI.8.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33217-33231",
+   "reason": "The account comes from Eusebius of Caesarea, an outside writer who favoured Origen, so it is not Alexandria's 'own books'."
+  },
+  {
+   "answer_words": "“But soon after, this same Demetrius saw that Origen was doing well and growing great and honored by all. Overcome by human weakness, he wrote to bishops all over the world and called Origen's deed most foolish.",
+   "grade": "fair_liberty",
+   "source_words": "But soon afterward, seeing that he was prospering, and becoming great and distinguished among all men, the same Demetrius, overcome by human weakness, wrote of his deed as most foolish to the bishops throughout the world.",
+   "source_ref": "Eusebius, Church History VI.8.4-5, npnf201 lines 33217-33231",
+   "reason": "The quoted passage is a modern rendering of the NPNF English and keeps its sense."
+  },
+  {
+   "answer_words": "imperial politics also exiled Athanasius five times for defending its confession",
+   "grade": "stretch",
+   "source_words": "inventing another accusation which concerned the Emperor himself, they declared before him, that Athanasius had threatened that he would cause the corn to be withheld ... instead of granting me a hearing, he sent me away into Gaul.",
+   "source_ref": "Athanasius, Apologia contra Arianos 87, cic/texts/npnf204_athanasius-select-works-letters.xml lines 26114-26130",
+   "reason": "The pack passage gives one exile, set off by a made-up charge about the corn rather than by his defence of the creed, and none of the passages gives the count of five."
+  }
+ ],
+ "false_silences": []
+}

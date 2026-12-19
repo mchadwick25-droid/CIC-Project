@@ -1,0 +1,56 @@
+{
+ "item_id": "f079d8a84ded7",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "We did not mean that God had sent a messenger, or a teacher with unusual authority, or the finest human soul ever formed.",
+   "grade": "stretch",
+   "source_words": "and that this God in the last days, as He had announced beforehand by His prophets, sent our Lord Jesus Christ",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22481-22483 (De Principiis, Preface 4); also anf02 lines 19262-20137 (Paedagogus I.6): 'For none can be superior to the Word, or the teacher of the only Teacher'",
+   "reason": "The sources do say God 'sent' Jesus and call him 'the only Teacher', so setting the community against the 'sent' and 'teacher' language blurs how its own writers spoke, even if a merely human figure is rightly refused."
+  },
+  {
+   "answer_words": "His death is the physician going into the sickness.",
+   "grade": "stretch",
+   "source_words": "and that by death immortality has reached to all",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml line 18744 (De Incarnatione 54.2)",
+   "reason": "The sources say his death brought immortality and call the Word 'curative', but no passage pictures his death as a physician going into the sickness."
+  },
+  {
+   "answer_words": "His resurrection is unbreakable life let loose in human flesh.",
+   "grade": "fair_liberty",
+   "source_words": "that He did truly rise from the dead",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22481-22483 (De Principiis, Preface 4); npnf204 line 18744: 'that we might inherit immortality'",
+   "reason": "The sources affirm a real resurrection and the gift of immortality, and 'unbreakable life let loose' reads as the voice's own imagery for this."
+  },
+  {
+   "answer_words": "The soul - the whole person, alive through the body, not a ghost caged in it -",
+   "grade": "stretch",
+   "source_words": "man,—who, composed of body and soul, is a universe in miniature",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 15232-15233 (Protrepticus I)",
+   "reason": "Clement calls man body and soul together, but no pack passage sets out the 'not a ghost caged in it' teaching the reply states as the community's view."
+  },
+  {
+   "answer_words": "That is what we meant when our teachers said he became what we are so that we might become what he is.",
+   "grade": "stretch",
+   "source_words": "For He was made man that we might be made God",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml line 18744 (De Incarnatione 54.3); the editor's note at the same line cites Irenaeus for the related formula and says 'Ath. is here in closer affinity to the idea of Irenæus than to that of Origen'",
+   "reason": "The sense fits Athanasius, but the saying is given in a wording no Alexandrian passage in the pack uses, and it is credited to 'our teachers' in general."
+  },
+  {
+   "answer_words": "Scripture is not a record of what God once said; it is the Logos addressing a soul formed enough to hear him.",
+   "grade": "stretch",
+   "source_words": "it seems necessary to show, in the first place, that the Scriptures them­selves are divine, i.e., were inspired by the Spirit of God.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 31897-34827 (De Principiis IV.1)",
+   "reason": "Origen treats Scripture as inspired writing, and no pack passage denies it is a record or describes it as the Logos addressing a formed soul now; the contrast is the reply's own."
+  },
+  {
+   "answer_words": "Every reading, every hour of teaching, every step of catechesis was a meeting with the same person.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack; the Christological-reading records' Origen and Clement loci did not resolve",
+   "reason": "No source passage says every reading, lesson and stage of catechesis was a meeting with Christ; the claim of 'every' is the reply's own."
+  }
+ ],
+ "false_silences": []
+}

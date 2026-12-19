@@ -1,0 +1,53 @@
+{
+ "sort_id": "f6b1537afb5d9.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No listed passage speaks of readers and non-readers; the open-door image comes only from a project demonstration record, and Clement's 'if knowledge belong not to all' does not deny it, so this adds an inclusiveness the sources never state."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Clement supports full illumination at baptism, but bread and cup 'set before whoever came' is a eucharistic practice resting only on the project record alx.term.eucharistia, which the pack lists as unresolved."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "supported",
+   "source_words": "",
+   "reason": "Clement, Paedagogus I.8 (anf02 lines 20341-20343, 20434-20439), says 'punishment is for the good and advantage of him who is punished' and calls rebuke 'the medicine of the divine love to man', wounding 'not mortally, but salutarily'."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Dionysius says the nurses served the sick 'in Christ' and that their deaths seemed like martyrdom, but he never says the community saw God's presence in them."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The sources show teaching, sacraments and a handed-on rule separately, but none sets them out as three channels of transmission; the scheme rests on a project record whose sources did not resolve."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement and Dionysius show baptism and the kept feast, but no source says these rites reached everyone, needed no literacy, or were sturdier than a teacher's line."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Calling the rule of faith 'precise' but 'brittle' is an evaluation no available passage makes; the De Principiis locus did not resolve."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No source ranks the teacher's path as 'richest and most fragile' or says a teacher knew no method could guarantee the gift; Clement presents teaching as a real begetting of the learner."
+  }
+ ]
+}

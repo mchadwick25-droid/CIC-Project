@@ -1,0 +1,29 @@
+{
+ "sort_id": "f54f1d5473970.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "First-day assembly and the one harmonized Gospel are stated as the community's own practices, but their sources (Bardaisan's Book of Laws, the Diatessaron and Aphrahat's Gospel citations) are listed as unresolved, and no passage that can be opened shows either."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Demonstration VI.4 addresses 'solitaries, who do not take wives, and... the virgins who do not marry', but no located passage calls the vow lifelong or ties it to the Demonstration I pattern of works."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat VI.2 gives vigil, psalms and fasting as ways of resisting the adversary, not as service to a congregation, and he urges 'let him be a stranger to men'; life among kin rests only on Sozomen's single case of Tarbula, so the settled pattern is overstated."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Palladius tells of Ephraim the deacon leaving his cell once for the famine; nothing ties that act to covenant service as a pattern that 'could turn toward the street'."
+  }
+ ]
+}

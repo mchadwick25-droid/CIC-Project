@@ -1,0 +1,49 @@
+{
+ "item_id": "fdf52c72228a4",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Our deepest picture of him was a teacher.",
+   "grade": "stretch",
+   "source_words": "Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ).",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18661-18731 (Paedagogus I.1)",
+   "reason": "Clement names the Word the Instructor, but no source makes teacher the community's 'deepest picture' of God."
+  },
+  {
+   "answer_words": "Creation was his school, Scripture his chief lesson, and a soul’s slow healing his patient work.",
+   "grade": "stretch",
+   "source_words": "Souls are more slowly healed, because, if they were soon rid of their sufferings, they would think little of falling a second time into the same evils.",
+   "source_ref": "cic/texts/origen_philocalia_lewis1911.txt line 433",
+   "reason": "Slow healing is Origen's, but no source calls creation God's school or Scripture his chief lesson."
+  },
+  {
+   "answer_words": "Origen carried that picture into suffering, calling God’s hand a physician’s:",
+   "grade": "stretch",
+   "source_words": "The Word of God is a physician of the soul, and uses the most diverse, suitable, and seasonable methods of healing the sick",
+   "source_ref": "cic/texts/origen_philocalia_lewis1911.txt lines 433-436 (Philocalia XXVII)",
+   "reason": "Origen's physician passage concerns God's punishments for sin (Pharaoh's hardening), not suffering in general."
+  },
+  {
+   "answer_words": "“And so we think that every threat, pain and punishment that comes from God is never inflicted in order to injure the sufferers. Instead, it is always intended to do them good.”",
+   "grade": "fair_liberty",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "source_ref": "cic/texts/origen_philocalia_lewis1911.txt line 436",
+   "reason": "A modern rendering in quote marks that keeps the sense of the translation."
+  },
+  {
+   "answer_words": "Yet we did not claim to explain every grief. We held that suffering did not prove God absent,",
+   "grade": "stretch",
+   "source_words": "But to us this was not so, but no less than the other things was it an exercise and probation.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41090 (HE VII.22.6)",
+   "reason": "No source states these positions. Dionysius in fact gives the plague a meaning for Christians ('an exercise and probation')."
+  },
+  {
+   "answer_words": "in the plague we saw him in those who stayed to nurse the sick.",
+   "grade": "stretch",
+   "source_words": "They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41090 (HE VII.22.7)",
+   "reason": "Dionysius praises the nurses as 'serving them in Christ' but does not say God was seen in them."
+  }
+ ],
+ "false_silences": []
+}

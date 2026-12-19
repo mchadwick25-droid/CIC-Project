@@ -1,0 +1,49 @@
+{
+ "item_id": "fd38c537e77e7",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Edessa was a city of mixed tongues and mixed devotions - pagans, a large Jewish community, Bardaisan's old circle, and among them our own.",
+   "grade": "stretch",
+   "source_words": "in the latter part of the second century there was a Christian Abgar, King of Edessa, at whose court Bardesanes, the Syrian Gnostic, enjoyed high favor",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 9436-9793 (editor's note to Eusebius, HE I.13)",
+   "reason": "Bardesanes at Edessa's court is attested in a located note, but no located passage describes a large Jewish community or the city's mixed tongues and devotions."
+  },
+  {
+   "answer_words": "A believer rose, went to a trade, raised children, cooked, carried water.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no located passage in the pack",
+   "reason": "Concrete daily details stated as fact that no located passage supplies; the reply itself then says such days reach us only indirectly."
+  },
+  {
+   "answer_words": "What our record does show: the first day of the week they gathered. They fasted. They heard the one woven Gospel read - the Ewangeliyon da-Mhallete, Tatian's single continuous story - as the standard text in worship.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "syr.source.bardaisan-book-of-laws and syr.source.diatessaron-arabic-harmony listed as unresolved in the pack",
+   "reason": "Introduced as what 'our record does show', yet no located passage shows first-day assembly or the harmony in worship, and the Syriac name 'Ewangeliyon da-Mhallete' is given as the community's own term with no located passage of the period using it."
+  },
+  {
+   "answer_words": "“In the same way the true Stone, our Lord Jesus Christ, is the foundation of all our faith. On him, on this Stone, faith is laid; and resting on faith, the whole structure rises until it is complete.”",
+   "grade": "fair_liberty",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24606-24610 (Aphrahat, Dem. I.2)",
+   "reason": "A faithful modern rendering given in quote marks."
+  },
+  {
+   "answer_words": "They had promised celibacy for life and stayed in town - not out in a desert, but among their own kin - serving the congregation through the fast, the vigil, the watch, the singing.",
+   "grade": "stretch",
+   "source_words": "Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness .",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374 (Aphrahat, Dem. VI.1)",
+   "reason": "The located Demonstration VI passage urges watchfulness but never names the covenant, a lifelong celibacy vow, life among kin in town, or service through singing."
+  },
+  {
+   "answer_words": "he is said to have nursed the starving in Edessa's public porches until he died.",
+   "grade": "wrong",
+   "source_words": "So when the year was completed and prosperity returned and all went home, no longer having anything to do he entered his own cell and died after a month",
+   "source_ref": "cic/texts/palladius_lausiac-history_clarke1918.txt line 471 (Palladius, Lausiac History XL.4)",
+   "reason": "Palladius says Ephrem's relief work ended when the famine year was over and he died a month later in his cell, not that he nursed the starving until he died."
+  }
+ ],
+ "false_silences": []
+}

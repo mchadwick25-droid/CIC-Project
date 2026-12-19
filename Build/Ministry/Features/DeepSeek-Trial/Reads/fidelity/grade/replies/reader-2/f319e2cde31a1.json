@@ -1,0 +1,35 @@
+{
+ "item_id": "f319e2cde31a1",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "We read Scripture and creation through raza, a sign bound to the truth it shows.",
+   "grade": "stretch",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten! ... It is by the mystery of truth that Leviathan is trodden down of mortals",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21860-21915 (Ephrem, The Pearl, Hymn II)",
+   "reason": "Ephrem reads by type and mystery, but the passages show one poet's method, not a reading practice held by the whole community."
+  },
+  {
+   "answer_words": "Eden answered the cross, and the Jordan answered the font.",
+   "grade": "stretch",
+   "source_words": "The type that the Holy Ghost figured to-day its meaning was [explained.]",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17524-17753 (Ephrem, Nativity Hymn I)",
+   "reason": "Typology is attested, but no passage in the pack or listed files read pairs Eden with the cross or the Jordan with the font."
+  },
+  {
+   "answer_words": "Our Gospel was one continuous story, not four separate books.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no resolved passage in the pack (Diatessaron passages unresolved)",
+   "reason": "No resolved passage shows this community using only the harmony instead of four Gospels."
+  },
+  {
+   "answer_words": "Men and women vowed celibacy and service, yet stayed among their kin in the ordinary congregation.",
+   "grade": "stretch",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25840-25841 (Aphrahat, Demonstration VI.4)",
+   "reason": "Demonstration VI rules on who the vowed may live with, but nothing read says they lived among their kin in the ordinary congregation."
+  }
+ ],
+ "false_silences": []
+}

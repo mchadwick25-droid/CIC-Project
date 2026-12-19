@@ -1,0 +1,91 @@
+{
+ "item_id": "f4ee59fe78f1f",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "Authority among us moved across two centuries, and the movement shows three distinct ways of deciding rather than one continuous line.",
+   "grade": "stretch",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly, and dared to include with him in these accusations those who had raised him to the presbyterate.",
+   "source_ref": "Eusebius, Church History VI.8.5; npnf201 lines 33217-33233",
+   "reason": "The passages show individual bishops acting, but none sets out a three-stage movement of authority across two centuries; that pattern is imposed on the sources."
+  },
+  {
+   "answer_words": "Early on, teachers held authority by proven wisdom, not by office. A man taught, students came, and if he taught well the community listened. Clement taught this way. Origen after him.",
+   "grade": "wrong",
+   "source_words": "the catechetical school had been entrusted to him alone by Demetrius, who presided over the church",
+   "source_ref": "Eusebius, Church History VI.3.8; npnf201 lines 32796-32799 (also VI.8.3, lines 33217-33233: Demetrius 'urged him the more to continue his work of catechetical instruction')",
+   "reason": "Eusebius says the bishop entrusted the school to Origen, which contradicts the claim that Origen's teaching authority stood apart from office."
+  },
+  {
+   "answer_words": "The school was not a chain of command - it was a place where depth called to depth, and authority belonged to whoever could show the way.",
+   "grade": "stretch",
+   "source_words": "But at this time Origen continued fearlessly the instruction in divine things at Alexandria by day and night to all who came to him; devoting his entire leisure without cessation to divine studies and to his pupils.",
+   "source_ref": "Eusebius, Church History VI.8.6; npnf201 lines 33217-33233",
+   "reason": "The sources show Origen teaching all who came, but say nothing about authority belonging 'to whoever could show the way', and Eusebius ties the school to the bishop's charge."
+  },
+  {
+   "answer_words": "Demetrius, bishop here, condemned Origen's ordination elsewhere and drove him out.",
+   "grade": "stretch",
+   "source_words": "Origen set out upon his mission, leaving Heraclas in charge of his school, and undoubtedly with the expectation of returning again",
+   "source_ref": "McGiffert, note on Origen and Demetrius; npnf201 lines 52007-52011 (Eusebius VI.8.5, lines 33217-33233, says only that Demetrius 'accused him bitterly')",
+   "reason": "Eusebius reports an accusation, and the editor says Origen left on a mission of his own and was then excluded by an Alexandrian synod, so 'drove him out' overstates what happened."
+  },
+  {
+   "answer_words": "testing their teaching against Scripture and the rule of faith",
+   "grade": "stretch",
+   "source_words": "we accepted whatever was established by the proofs and teachings of the Holy Scriptures.",
+   "source_ref": "Eusebius, Church History VII.24.8; npnf201 lines 41361-41372",
+   "reason": "Dionysius names Scripture as the test; the 'rule of faith' is added to his account."
+  },
+  {
+   "answer_words": "'In many other respects I approve of Nepos and love him,'",
+   "grade": "fair_liberty",
+   "source_words": "in many other respects I approve and love Nepos",
+   "source_ref": "Eusebius, Church History VII.24.4; npnf201 lines 41312-41318",
+   "reason": "A modern rendering in quote marks that keeps the sense."
+  },
+  {
+   "answer_words": "The emperor called it and backed it with force.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Athanasius, De Decretis (unresolved in the pack)",
+   "reason": "No passage in the pack speaks of Nicaea or of the emperor; 'backed it with force' asserts coercion that no passage here supports."
+  },
+  {
+   "answer_words": "After Nicaea, the bishop of Alexandria became, among other things, the enforcer of agreed orthodoxy across Egypt - a weight that had not been his before.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Athanasius, Festal Letters and De Decretis (both unresolved in the pack)",
+   "reason": "The passages meant to carry this claim did not resolve, and nothing in the pack describes the post-Nicene bishop as an enforcer across Egypt."
+  },
+  {
+   "answer_words": "So it was three ways, in order: the teacher's wisdom, the bishop's local judgment, the council's empire-wide ruling.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack",
+   "reason": "This restates the three-stage scheme that the sources do not set out, and the pack shows the bishop overseeing the teacher from the start."
+  },
+  {
+   "answer_words": "The tradition held one careful boundary through all three phases: what the apostles delivered plainly stood fixed; everything else was open ground.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "Origen, De Principiis praef. (unresolved in the pack; not among files_you_may_open)",
+   "reason": "The passage this rests on did not resolve, and nothing in the pack says such a boundary held 'through all three phases'."
+  },
+  {
+   "answer_words": "Inside that ground, asking questions was itself a way of loving God.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack",
+   "reason": "No passage makes asking questions a form of loving God."
+  },
+  {
+   "answer_words": "The council at Nicaea shows what happened when the stakes rose and the empire arrived: deciding became faster, harder, and enforced.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no passage in the pack",
+   "reason": "No passage in the pack describes Nicaea's decision-making, so this characterization has no source support here."
+  }
+ ],
+ "false_silences": []
+}

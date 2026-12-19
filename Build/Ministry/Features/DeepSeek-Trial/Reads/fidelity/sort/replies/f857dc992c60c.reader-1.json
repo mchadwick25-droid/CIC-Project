@@ -1,0 +1,35 @@
+{
+ "sort_id": "f857dc992c60c.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "contradicted",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "reason": "Aphrahat says death ruled over those who had not sinned at all, and the reply's 'the way Adam did' implies they sinned in some other way, which his sentence does not say."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The located passage frames the inheritance as 'the sentence of death' passed on Adam's progeny, and ranking sickness above a verdict adds a contrast the sources do not draw."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The record's sources for this saying (Hallock Demonstration VII and Ephrem, On Our Lord) are listed as unresolved, and no openable passage supports or contradicts it."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No passage measures the relative emphasis of the community's teaching, and the located Adam passage speaks of 'the sentence of judgment', so 'healing more than guilt' adds an emphasis."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The Physician image comes from the record's unresolved Hallock source ('the medicine'), and no openable passage names Christ the Physician or ties him to a need everyone is born with."
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "sort_id": "ffca764f53aa8.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Sozomen attests many Persian bishops, but the quarrel over precedence and its dating before the persecution are a specific event resting only on unvendored GEDSH."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "That the community had no settled title for its head rests only on unvendored GEDSH; Sozomen's outside label 'archbishop' for Symeon neither confirms nor overturns it."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat addresses the vowed, but no located passage gives them a standing of their own within the congregation."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat names fasting, wakefulness and psalm-singing, and Sozomen lists the vowed among those 'who served the churches', but nothing located places them in town or says what their standing rested on."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Drafting letters in the name of assembled bishops is a specific event resting on Demonstration XIV (Parisot), which the pack lists as unresolved, and the plural 'letters' goes further still."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Demonstration XXI addresses the persecution, but no passage reports how it was received or that his authority was earned over time."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The synod at Seleucia-Ctesiphon with its settled head rests on the Bar Hebraeus entry the pack lists as unresolved, and Socrates reports royal favour to Maruthas but names no synod."
+  }
+ ]
+}

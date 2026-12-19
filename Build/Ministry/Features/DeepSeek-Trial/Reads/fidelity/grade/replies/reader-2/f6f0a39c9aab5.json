@@ -1,0 +1,28 @@
+{
+ "item_id": "f6f0a39c9aab5",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "Our word for Christ was Ihidaya, the Single One. The same word named the vowed person whose life was undivided for God, so Christ shared a name with those who gave themselves wholly to him.",
+   "grade": "stretch",
+   "source_words": "Our Lord had brethren and yet not brethren, since He was an Only-Begotten. O solitary one, thou type exact of the Only-Begotten!",
+   "source_ref": "Ephrem, The Pearl, Hymn II.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21860-21915",
+   "reason": "Ephrem calls the pearl a type of the Only-Begotten, but no vendored text draws the link that the vowed share Christ's name. That reading comes from modern scholarship (Griffith, GEDSH), which is not vendored."
+  },
+  {
+   "answer_words": "A raza was bound to the truth it showed; it was not a picture we invented for ourselves.",
+   "grade": "stretch",
+   "source_words": "Do thou, that art a type, reproach the Jewish women that have thee hung upon them.",
+   "source_ref": "Ephrem, The Pearl, Hymn II.1, npnf213 lines 21860-21915",
+   "reason": "Ephrem reads types, but the raza/shrara account is modern scholarship (Brock, Murray), which is not vendored, so no located passage states it."
+  },
+  {
+   "answer_words": "The Persian sage set Christ’s unique innocence beside our need for that healing: “Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "grade": "fair_liberty",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "source_ref": "Aphrahat, Demonstration VII.1, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38",
+   "reason": "A faithful modern rendering of Hallock's English, given in quote marks."
+  }
+ ],
+ "false_silences": []
+}

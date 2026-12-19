@@ -1,0 +1,49 @@
+{
+ "item_id": "f42f112902145",
+ "reader": "reader-2",
+ "departures": [
+  {
+   "answer_words": "The day began before dawn, with prayer. The soul turned toward God before it turned toward anything else",
+   "grade": "wrong",
+   "source_words": "Now, if some assign definite hours for prayer—as, for example, the third, and sixth, and ninth—yet the Gnostic prays throughout his whole life, endeavouring by prayer to have fellowship with God.",
+   "source_ref": "Clement, Stromateis VII.7; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 50841-50844 (dawn appears at lines 50937-50942 only as an image and as the direction of prayer: 'prayers are made looking towards the sunrise in the east')",
+   "reason": "It states as the community's typical practice a pre-dawn opening prayer that no passage gives; Clement names the third, sixth and ninth hours and prayer facing the sunrise, not a day that began before dawn with prayer."
+  },
+  {
+   "answer_words": "not as a private devotion sealed off from the body, but as the whole person, the psyche, orienting itself",
+   "grade": "fair_liberty",
+   "source_words": "",
+   "source_ref": "no passage in the pack; the voice's own framing",
+   "reason": "This is the voice's own theological framing of prayer, not a claim that a source says it."
+  },
+  {
+   "answer_words": "Scripture would have been heard rather than read by most. The writings were read aloud in the assembly",
+   "grade": "stretch",
+   "source_words": "the simple may be edified by, as it were, the flesh of Scripture (for thus we designate the primary sense), the more advanced by its soul, and the perfect by the spiritual law",
+   "source_ref": "Origen, Philocalia I.11; cic/texts/origen_philocalia_lewis1911.txt line 76",
+   "reason": "The passages show Scripture reaching the simple and the advanced, but none in the pack describes readings aloud in the Alexandrian assembly; the second sentence states as fact what the first only infers."
+  },
+  {
+   "answer_words": "“Most of our people held nothing back in their overflowing love and kindness toward one another. They stayed close to each other, visited the sick without fear, and cared for them continually, serving them in Christ. And they died alongside them most joyfully. They took on others' suffering, drawing the sickness from their neighbors onto themselves, and willingly taking on their pain.”",
+   "grade": "fair_liberty",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ. And they died with them most joyfully, taking the affliction of others, and drawing the sickness from their neighbors to themselves and willingly receiving their pains.",
+   "source_ref": "Dionysius in Eusebius, HE VII.22.7; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41090",
+   "reason": "A modern rendering given in quote marks that keeps every clause and the 'most'."
+  },
+  {
+   "answer_words": "But it shows what the community believed a day required of it: the whole person, through the body, given over - which is what formation had been building toward all along.",
+   "grade": "stretch",
+   "source_words": "so that this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom",
+   "source_ref": "Dionysius in Eusebius, HE VII.22.8; npnf201 lines 41084-41127",
+   "reason": "Dionysius frames the nursing deaths as close to martyrdom in a time of plague; he does not make them the measure of what an ordinary day required, or the goal of formation."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "Our record is richest in teaching and argument, and thin on the texture of work and household.",
+   "source_words": "Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning; in all the rest of our conversation we conduct ourselves according to rule.",
+   "source_ref": "Clement, Stromateis VII.7; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 50695-51139; Clement's Instructor II-III on eating and household conduct is in the same listed file",
+   "reason": "Clement speaks directly to work carried on with praise, and his Instructor gives household rules at length, so calling the record thin on work and household understates what the listed file holds, though it is prescriptive rather than a record of lived days."
+  }
+ ]
+}

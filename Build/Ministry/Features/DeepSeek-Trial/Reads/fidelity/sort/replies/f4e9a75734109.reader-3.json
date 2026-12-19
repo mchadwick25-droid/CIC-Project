@@ -1,0 +1,35 @@
+{
+ "sort_id": "f4e9a75734109.reader-3",
+ "entries": [
+  {
+   "entry_id": "reader-3:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Eusebius HE VI.8.4-5 shows Demetrius writing 'to the bishops throughout the world' against Origen and VII.24 shows Dionysius settling a dispute, but no passage sets out a teacher-to-bishop-to-council sequence of authority; the staged scheme is an added link."
+  },
+  {
+   "entry_id": "reader-3:1",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The summons is supported by Eusebius, Life of Constantine III.6 ('he convoked a general council, and invited the speedy attendance of bishops from all quarters'), but no passage in the pack or the openable files I checked shows the emperor enforcing the council by force, and De Decretis did not resolve."
+  },
+  {
+   "entry_id": "reader-3:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The located Nicene anathema condemns saying the Son 'is a creature', and the reply sharpens this to 'the highest creature' as Arius's own teaching, which no located passage gives in Arius's words."
+  },
+  {
+   "entry_id": "reader-3:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Origen's De Principiis preface describes the apostles' plain teaching with other points left open to inquiry, which supports the gloss, but placing the rule of faith 'beside the council' ties a pre-Nicene teaching norm to the Nicene settlement in a way no source does."
+  },
+  {
+   "entry_id": "reader-3:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No located passage speaks of imperial coercion serving the Nicene settlement alongside persuasion; this is an interpretive connection the sources do not make."
+  }
+ ]
+}

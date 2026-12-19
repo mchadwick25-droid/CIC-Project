@@ -1,0 +1,35 @@
+{
+ "item_id": "f4ddfe5785797",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "every wound has a medicine, and the only thing that kills is hiding it.",
+   "grade": "stretch",
+   "source_words": "For the healing of him who has been smitten a second time will be difficult for a skilled physician ... And also to the generation in the days of Noah he gave one hundred and twenty years for repentance; and they were not willing to repent and, one hundred years being completed, He destroyed them.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 43 (Dem. VII.6) and line 45 (Dem. VII.8)",
+   "reason": "Aphrahat names hiding as fatal, but he also warns that a second wound is hard to heal and that those who refused repentance were destroyed, so 'the only thing that kills' overstates him."
+  },
+  {
+   "answer_words": "The door the sage kept open was not a narrow one.",
+   "grade": "stretch",
+   "source_words": "Do not be confident that there will be healing for thee, and give thyself the name of one who is humble, but be greater by means of repentance.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 54 (Dem. VII.17)",
+   "reason": "Aphrahat keeps the door open to the penitent, but he warns against presuming on healing and says the penitent 'is not equal to him who has kept himself far from sin'; the reply's emphasis softens that."
+  },
+  {
+   "answer_words": "What we did warn against was something different - prying scrutiny into the Godhead, the impulse to take God apart like a problem. But that warning was not a threat of permanent exclusion. It was a caution about a wrong direction, not a pronouncement on the person.",
+   "grade": "stretch",
+   "source_words": "",
+   "source_ref": "no pack passage on this question (the Ephrem warnings against scrutiny did not resolve)",
+   "reason": "No pack passage links the warning against prying scrutiny to the question of unforgivable sin, or says how serious that warning was."
+  },
+  {
+   "answer_words": "If your tradition has handed you a sin God will never forgive, that teaching did not come from us.",
+   "grade": "stretch",
+   "source_words": "For God does not reject the penitent",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 39 (Dem. VII.2)",
+   "reason": "The sources name no unforgivable sin, but they say nothing either way about other teaching on one, so this flat disclaimer of origin goes beyond them."
+  }
+ ],
+ "false_silences": []
+}

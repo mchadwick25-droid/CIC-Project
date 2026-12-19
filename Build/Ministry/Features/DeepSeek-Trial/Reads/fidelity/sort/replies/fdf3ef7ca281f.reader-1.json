@@ -1,0 +1,47 @@
+{
+ "sort_id": "fdf3ef7ca281f.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "supported",
+   "source_words": "",
+   "reason": "Dionysius (HE VII.22.4-6) says 'every place of affliction was to us a place of festival' and that the plague was to them 'an exercise and probation', which supports the claim that suffering did not prove God absent."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement (Paedagogus I.8) calls God's rebuke 'the medicine of the divine love to man', but Dionysius only says the nurses served the sick 'in Christ' and never says God was present in them, so the presence claim is added."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement values soul-to-soul sowing but in the same place defends written works 'for the many', so 'only by accompaniment' is an exclusivity he does not state."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement makes baptism full illumination, but no source ranks the rites as 'sturdier' than teaching or says they needed no teacher and reached everyone."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "That baptism needed no literacy and that bread and cup were set before whoever had walked the road are practices stated as the community's own, resting only on project records (alx.term.photismos, alx.term.eucharistia) the pack lists as unresolved."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No available passage calls the rule of faith a formal memory that was 'precise, but brittle'; the De Principiis locus did not resolve, so the judgement is the reply's own."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No passage says a teacher's deepest gift could not be handed on by any method; Clement treats teaching as a real begetting of the learner, so this is an emphasis the sources do not make."
+  }
+ ]
+}

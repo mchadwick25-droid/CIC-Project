@@ -1,0 +1,47 @@
+{
+ "sort_id": "fe60a90a15f27.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The reply's central witness is Aphrahat's prose Demonstration, so ranking singing over defining as the community's way adds an emphasis the sources do not give."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "contradicted",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles; for they say thus, “Ye worship and serve a man who was begotten, a son of man who was crucified, and ye call a son of men, God.",
+   "reason": "Aphrahat states that his confession is a reply to a hostile objection, not an answer to a plain question."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat uses the image of 'our wise Physician', but no source ranks it as what the community held 'most plainly'."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "No located or openable passage names raza or states the symbol-bound-to-truth method; the records rest it on non-vendored modern scholarship and an unresolved Pearl locus."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "No located passage pairs the Jordan with the Garden as type and antitype, so this specific typology is stated as the community's own without support."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "Jacob of Nisibis's presence at Nicaea rests on sources unresolved in the pack (Theodoret, the Nisibene hymns), and the record itself calls it a tradition no fourth-century document confirms, yet the reply states it as fact."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The reply's first witness is Aphrahat's prose confession, so calling all of it 'what we sang' overstates the hymnic character of the sources."
+  }
+ ]
+}

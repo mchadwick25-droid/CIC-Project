@@ -1,0 +1,77 @@
+{
+ "item_id": "fb99fbcf0881d",
+ "reader": "reader-1",
+ "departures": [
+  {
+   "answer_words": "What we can offer instead is the shape of a day as it would have gone, drawn from what our own record does hold about how we gathered and what we kept.",
+   "grade": "stretch",
+   "source_words": "Let us be constant in prayer, that we may pass by the place where fear dwells.",
+   "source_ref": "Aphrahat, Dem. VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25658-25659",
+   "reason": "The located record holds exhortation, not an account of how the community gathered, so a reconstructed day is presented as resting on what the record holds."
+  },
+  {
+   "answer_words": "our sons and daughters who took the lifelong vow",
+   "grade": "stretch",
+   "source_words": "a woman, bound by monastic vow like himself",
+   "source_ref": "Aphrahat, Dem. VI.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25835-25837",
+   "reason": "Demonstration VI shows a vow but does not say it was lifelong."
+  },
+  {
+   "answer_words": "then the day began before dawn, with prayer. They rose for the watch, the vigil kept while the town still slept, and they gathered for the fast.",
+   "grade": "stretch",
+   "source_words": "If he wishes to come in against them by sleep, they are wakeful and vigilant and sing psalms and pray.",
+   "source_ref": "Aphrahat, Dem. VI.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25802-25804",
+   "reason": "Aphrahat speaks of vigilance, prayer and fasting as resistance to the adversary, but he gives no pre-dawn timetable and no communal gathering for the fast."
+  },
+  {
+   "answer_words": "Then came the morning assembly, on the first day of the week, when the whole congregation came together.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "syr.dw.apostolic source (Bardaisan Book of Laws) unresolved; no located passage",
+   "reason": "The reply states a specific practice, first-day morning assembly, that no located passage supports, and it puts a weekly event into a daily timetable."
+  },
+  {
+   "answer_words": "The one Gospel was read - the continuous story we knew, the harmony that wove all four accounts into one telling.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "syr.gravity.diatessaron-normative sources (Diatessaron, Petersen) unresolved or not vendored",
+   "reason": "No located passage shows the harmony being read in the assembly, so a specific practice is stated without support."
+  },
+  {
+   "answer_words": "Hymns were sung: teaching-songs, madrashe, performed by choirs that included the daughters of the covenant themselves.",
+   "grade": "wrong",
+   "source_words": "these verses he delivered to the choirs, and even now the Syrians frequently sing, not the precise copies by Harmonius, but the same melodies.",
+   "source_ref": "Sozomen, HE III.16, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32040-32181",
+   "reason": "Sozomen reports Syrian choirs but says nothing of the daughters of the covenant, and the reply states their place in the choirs as the community's own fact, although no located passage supports it."
+  },
+  {
+   "answer_words": "They visited the sick - our own teacher called it visiting the Lord himself in the person of the sick.",
+   "grade": "stretch",
+   "source_words": "Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand.",
+   "source_ref": "Aphrahat, Dem. VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25658-25659",
+   "reason": "Aphrahat urges visiting the sick; the reply turns that exhortation into a report of what the vowed actually did each day."
+  },
+  {
+   "answer_words": "They kept the congregation's life running, quietly, the way vowed people do.",
+   "grade": "stretch",
+   "source_words": "monks, holy virgins, and others who served the churches and were set apart for its dogma",
+   "source_ref": "Sozomen, HE II.13, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29143-29145",
+   "reason": "Sozomen, writing from outside, says only that such people served the churches; the reply's picture of the vowed running the congregation's daily life goes beyond that."
+  },
+  {
+   "answer_words": "And they stayed in town, among their own kin, not out in the desert.",
+   "grade": "stretch",
+   "source_words": "Whosoever adopts the likeness of angels, let him be a stranger to men.",
+   "source_ref": "Aphrahat, Dem. VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25730-25731; cf. Sozomen, HE II.12, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29077-29081",
+   "reason": "Only Sozomen, writing from outside, shows a holy virgin living beside her kin, and Aphrahat urges the vowed to be strangers to men, so the reply makes a settled pattern out of thin evidence."
+  },
+  {
+   "answer_words": "Most of our people married and raised children, but the voices that survived to write things down were vowed celibates, and they wrote for others like themselves.",
+   "grade": "stretch",
+   "source_words": "I have received thy letter, my beloved, and when I read it, it greatly gladdened me that thou hast turned thy thoughts to these investigations.",
+   "source_ref": "Aphrahat, Dem. I.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24606-24610",
+   "reason": "No located passage gives the share of the community that married or establishes that the surviving writers were all vowed celibates writing for their own kind; Demonstration I answers an enquirer about faith in general."
+  }
+ ],
+ "false_silences": []
+}

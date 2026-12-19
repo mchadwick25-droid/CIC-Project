@@ -1,0 +1,29 @@
+{
+ "sort_id": "f4ddfe5785797.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "kind": "contradicted",
+   "source_words": "And also to the generation in the days of Noah he gave one hundred and twenty years for repentance; and they were not willing to repent and, one hundred years being completed, He destroyed them.",
+   "reason": "Aphrahat names hiding the wound as fatal, but in the same Demonstration (VII.8) he also names refusing offered repentance as deadly (Cain, Noah's generation) and warns that a second wound is hard to heal, so 'the only thing that kills is hiding it' is contrary to his text."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Aphrahat does say 'God does not reject the penitent', but he also warns 'Do not be confident that there will be healing for thee' and that the penitent 'is not equal to him who has kept himself far from sin', so the reassuring 'not a narrow one' sets an emphasis his text does not."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No passage on this question ties a warning against prying into the Godhead to forgiveness, or says it was 'not a threat of permanent exclusion'; the Ephrem homily the record cites did not resolve, so the link and the characterization are added."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "The sources name no unforgivable sin and say 'God does not reject the penitent', but they say nothing about where other teaching on such a sin came from, so the flat disclaimer goes beyond them."
+  }
+ ]
+}

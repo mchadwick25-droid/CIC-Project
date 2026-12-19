@@ -1,0 +1,53 @@
+{
+ "sort_id": "f223f4e69b2eb.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "kind": "supported",
+   "source_words": "",
+   "reason": "Clement's Exhortation X (anf02 lines 17943-17947) says 'the image of the Word is the true man, the mind which is in man, who is therefore said to have been made \"in the image and likeness of God\"', and in the same chapter calls all men to 'pass from ignorance to knowledge ... from godlessness to God', which supports the universal claim."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Clement prizes teaching 'soul ... joined with soul', but he also defends written compositions 'for the many', so 'only by accompaniment' adds an exclusivity the source does not make."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "kind": "anachronism",
+   "source_words": "",
+   "reason": "A voice inside AD 150-400 cites a modern scholarly doubt about Eusebius's reliability on the Pantaenus-Clement-Origen line, and no listed source of the period records that line as disputed."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Gregory credits Origen's 'arts' and friendship, together with 'a kind of divine power', and no passage gives the teacher's own sense that the giving could fail, so these sentences add an interpretation of their own."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "This states a eucharistic practice as the community's own, but it rests only on the project record alx.term.eucharistia, which the pack lists as unresolved, and no listed passage speaks of it."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Dionysius says the feast was kept through persecution, but no source compares the rites with the school or says they carried the faith where the school could not."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The account of the rule of faith as a summary bounding all reading of Scripture rests on the De Principiis preface, which the pack lists as unresolved, and 'precise' and 'brittle' have no source at all."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "No passage says that what a teacher most deeply carried could not be guaranteed to pass on; Clement presents teaching as a real begetting of the learner, so this is the reply's own emphasis."
+  }
+ ]
+}
