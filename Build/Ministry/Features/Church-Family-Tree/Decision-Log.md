@@ -9552,3 +9552,13 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **The loop ends.** Four runs are done and none met the standard, so the loop stops here, as M37 set. The changes made after runs 2, 3 and 4 have not yet been tested on a first draft.
 
 **Kept:** every ruling (146 rows hold their line), the bar, the checks and the standard.
+
+## 2026-12-19 — Test run 6 (Guadalajara, 1 April 1927, blind) scored on the changed engine
+
+**Ruling:** Mark, 2026-12-19: "Run the two tests" (relayed by the project coordinator): two blind first drafts on a6c00aa8, one tradition and one story, scored against the standard in `Trial.md`.
+
+**Run 6.** A story (era 10 item E-75), blind, on a6c00aa8. Its plan passed its test the first time. The draft is 1,046 words against a plan of about 850; grade 6.7, ease 78.2. The source check held all but 2 of 56 sentences, and both stop: the opening line is cut short and set before the arrest, so the listener hears Luis foresee his death, the pamphlet's reading in the narrator's order; and "your blood" renders a scan that holds only "the blood". The claims check found 9. All six seats retold the center and answered "story"; all six said it is not told once in order. The story edit found 4 structural faults: the night is told twice, the record and Luis's past step back three times before the night, the deaths come late after a first minute that holds only the arrests, and the opening line's placement. It did not meet the standard (rigor, the seats, reading, right the first time and the cost); it cost 3.46M tokens to the story edit.
+
+**What it shows.** The change to `standard/telling.md` after run 2 (the center said plainly up to its turn) did not stop the repeat. The plan's center is the central story from discovery, a summary of the events; said plainly in the first minute, it tells the events, and the story then tells them again. Run 2 and run 6 fail the same way, under the page as it was and as changed. The two lines that pull against each other are the center said plainly in the first minute (bar 11) and each event told once (bar 13). How a story's first minute satisfies both is a question for Mark, not a change of hands. No engine change is made for this run.
+
+**Kept:** every ruling, the bar, the checks and the standard.
