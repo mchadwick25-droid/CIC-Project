@@ -1,0 +1,14 @@
+{
+ "item_id": "sec381b9ade0b",
+ "limits": [
+  {
+   "answer_words": "We know those days through Dionysius’s own account, not through the villagers’ separate voices.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "alx.story.arsinoite-conference",
+   "reason": "The only account is Dionysius's, quoted by Eusebius at HE VII.24; even Coracion's recantation comes through his report (npnf201 lines 41374-41378), as the story record's absent_detail says."
+  }
+ ]
+}

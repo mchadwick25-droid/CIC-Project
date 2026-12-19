@@ -1,0 +1,34 @@
+{
+ "record_id": "alx.dw.empire",
+ "source_status": "unresolved",
+ "sentences": [
+  {
+   "record_words": "Before 325 there were three centuries of on-and-off danger.",
+   "still_in_record": true,
+   "problem": "sweeping claim",
+   "source_ref": "none resolved: alx.source.eusebius-historia-ecclesiastica (locus 'the persecution books vs the Constantinian close') and alx.source.athanasius-festal-letters (locus 'the exile-years letters') did not resolve in the vendored text",
+   "source_words": "",
+   "source_supports": "No source passage resolved, so how far the sources carry the 'on-and-off' pattern cannot be checked; the readers' packs showed only persecution under Severus and in Dionysius's time.",
+   "suggested_wording": "Pending a resolved source: keep it to the persecutions the cited Eusebius books actually narrate (for example 'Before 325 danger came and went. It came under Severus, and again in Dionysius's day.') rather than a span of three centuries."
+  },
+  {
+   "record_words": "Teachers' fathers were beheaded.",
+   "still_in_record": true,
+   "problem": "frequency",
+   "source_ref": "none resolved (as above)",
+   "source_words": "",
+   "source_supports": "No source passage resolved; the readers report that the sources they saw give one case, Origen's father Leonides, which the plural turns into a pattern.",
+   "suggested_wording": "Pending a resolved source: 'Origen's father was beheaded.' (singular, naming the one case, once the Eusebius passage is located and confirms it)."
+  },
+  {
+   "record_words": "The empire backed Nicaea, and exiled him five times for defending it.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved (as above)",
+   "source_words": "",
+   "source_supports": "No source passage resolved, so neither the count of five exiles nor 'defending Nicaea' as their cause can be checked against this record's sources; the readers report one exile shown, on a charge about the corn.",
+   "suggested_wording": "Pending a resolved source: 'The empire backed Nicaea, and still sent our bishop into exile, more than once.' The count of five and the stated cause should come back only if a cited source gives them."
+  }
+ ],
+ "notes": "Neither of the record's sources resolved (Athanasius Festal Letters, 'the exile-years letters'; Eusebius HE, 'the persecution books vs the Constantinian close'). No source line could be quoted, and the suggested wordings are only provisional narrowings that follow the readers' reasons; each must be confirmed against the located passage before use. The record's loci are descriptive, not citable, and that is likely why they do not resolve; precise book/chapter or letter numbers would fix this. The 'five exiles' claim also appears in positions ('Athanasius's five exiles are the world's own proof') and in use_note.means ('exiled five times for defending Nicaea'); revise those with the text. If the count is kept, it needs a cited source, and the cause should not be given only as 'defending Nicaea' if the located passage gives a political charge. verification_state 'verified-via-authority' on a load-bearing record with no resolved source should be re-checked. The 'Before 325' sentence is YAML-folded across a line break in the file ('Before\\n  325'); it is quoted unfolded. The text under the front matter ('The Constantine cell, answered from inside...') is commentary in a live record."
+}

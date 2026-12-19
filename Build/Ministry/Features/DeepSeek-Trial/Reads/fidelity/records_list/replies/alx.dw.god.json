@@ -1,0 +1,34 @@
+{
+ "record_id": "alx.dw.god",
+ "source_status": "resolved",
+ "sentences": [
+  {
+   "record_words": "Our deepest habit was to speak of God as a teacher.",
+   "still_in_record": true,
+   "problem": "ranking",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 40896-40901",
+   "source_words": "And the Son is the true teacher respecting the Father; and that we may believe in the Son, we must know the Father, with whom also is the Son. Again, in order that we may know the Father, we must believe in the Son, that it is the Son of God who teaches",
+   "source_supports": "Clement calls the Son the true teacher about the Father, which supports speaking of God's Son as teacher, but no resolved passage ranks this above the community's other ways of speaking of God.",
+   "suggested_wording": "Clement called the Son the true teacher of the Father. We come to know the Father because the Son of God teaches us."
+  },
+  {
+   "record_words": "The whole creation\n  is his school, and scripture is his main lesson. The slow healing of a\n  soul is his patient method.",
+   "still_in_record": true,
+   "problem": "added link",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22789-22799 (De Principiis I.1.6)",
+   "source_words": "the works of Divine Providence and the plan of this whole world are a sort of rays, as it were, of the nature of God, in comparison with His real substance and being. As, therefore, our understanding is unable of itself to behold God Himself as He is, it knows the Father of the world from the beauty of His works and the comeliness of His creatures.",
+   "source_supports": "Origen says our understanding knows the Father from the beauty of his works, so creation reveals God; no resolved passage calls creation a school, ranks scripture as the main lesson, or speaks of the slow healing of a soul as God's method.",
+   "suggested_wording": "We cannot see God as he is. But we come to know the Father of the world from the beauty of his works and the comeliness of his creatures."
+  },
+  {
+   "record_words": "his Word and his Spirit are his own - not lesser gods, and not created things.",
+   "still_in_record": false,
+   "problem": "other",
+   "source_ref": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 22535-22545 (Commentary on John II)",
+   "source_words": "all beyond the Very God is made God by participation in His divinity, and is not to be called simply God (with the article), but rather God (without article). And thus the first-born of all creation, who is the first to be with God, and to attract to Himself divinity, is a being of more exalted rank than the other gods beside Him",
+   "source_supports": "Origen calls the Word God by participation in the Very God's divinity and of higher rank than 'the other gods beside Him', which contradicts a flat 'not lesser gods'; current_record_text now reads only 'his Word and his Spirit are his own' and adds Origen's own wording.",
+   "suggested_wording": "No change needed: the current text ('And he is never alone: his Word and his Spirit are his own. Our teachers did not all speak of this in one way. Origen called the Father the only true God, and said the Son is God by sharing in the Father's divinity.') already stays within the source for the Word."
+  }
+ ],
+ "notes": "All three sources resolved. 'The slow healing of a soul': readers say it is in Origen, but it is not in the resolved passages, and no record source points to where. Either locate the passage and add the locus, or drop the clause. The same teacher scheme sits in positions ('God''s relation to the world is pedagogical: he teaches, through everything') and in use_note.means ('who teaches through his whole creation'); both are sweeping claims past Clement's 'the Son is the true teacher respecting the Father' and need the same revision. Other points not flagged by readers but worth checking: (1) 'The works of providence are rays of God's own nature' drops Origen's hedges 'a sort of rays, as it were' and 'in comparison with His real substance and being' (anf04 lines 22789-22799); a closer wording is 'The works of providence are like rays of God's nature.' (2) 'We know God as we know the sun' should keep Origen's own limit: in the resolved passage he says only that 'it will not appear absurd if we employ another similitude', and the record's locus notes that he first denies, at I.1.1, that God is light like the sun's. (3) 'his Spirit are his own': Clement's resolved passage supports 'Nor is the Father without the Son; for the Son is with the Father' (anf02 lines 40896-40897), but no resolved passage speaks of the Spirit as God's own. (4) The body note ('Also tagged F1-P: ...') is process commentary on a canonical record file."
+}

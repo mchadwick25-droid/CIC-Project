@@ -1,0 +1,14 @@
+{
+ "item_id": "s9b86dfceb508",
+ "limits": [
+  {
+   "answer_words": "Our own sage drafted letters in the name of assembled bishops and clergy, and no writing of ours names his rank.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.dw.authority-lived",
+   "reason": "No source passage in the pack gives Aphrahat a rank or office, and the record given says 'The sage himself did, and no writing of ours gives his rank.'"
+  }
+ ]
+}

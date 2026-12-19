@@ -1,0 +1,23 @@
+{
+ "item_id": "sf3eb95875750",
+ "limits": [
+  {
+   "answer_words": "No letter of ours that I can speak from names one sin that God will never forgive.",
+   "verdict": "false_silence",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 61 (Demonstration VII.24)",
+   "in_records_given": "partly",
+   "record_id": "syr.dw.penitence-prayer",
+   "reason": "Aphrahat's Demonstration VII, the letter the reply quotes, names the mockers' sins as not to be forgiven; the record given carries only the hidden-wound warning."
+  },
+  {
+   "answer_words": "The one fatal mistake he named was hiding the wound until it grew worse.",
+   "verdict": "false_silence",
+   "source_words": "And there are some of us who are vanquished and swallowed up, and when those who are vanquished justify themselves and, even though we know their sins, confirm themselves in that thought and do not wish to draw near to repentance, they, on account of their shame, die the second death",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 62 (Demonstration VII.25; the '|55~' page marker inside the passage is omitted); see also line 61 (VII.24)",
+   "in_records_given": "partly",
+   "record_id": "syr.dw.penitence-prayer",
+   "reason": "Aphrahat names more than one fatal course: the scoffer's unhealable wound and the self-justifying refusal of repentance that ends in 'the second death'; the record given states that hiding the wound is the 'only fatal mistake', which matches the reply but leaves these out."
+  }
+ ]
+}

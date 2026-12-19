@@ -1,0 +1,32 @@
+{
+ "item_id": "s3b6f5e2d7102",
+ "limits": [
+  {
+   "answer_words": "We cannot tell you what our church made of that council.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "Chalcedon (451) falls after the window, and no in-window pack passage gives an Alexandrian response to it; none of the records given mentions Chalcedon."
+  },
+  {
+   "answer_words": "Our own years ended before it met, so no teacher, bishop, or book of ours can give its verdict.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "The pack's in-window sources stop before 451, and the only mention of Chalcedon is a modern editor's note on the Creed at npnf214 line 2412; the records given do not state the window's end (alx.core.alexandria was not given)."
+  },
+  {
+   "answer_words": "What we can show you is how disputed belief was decided before our close.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "partly",
+   "record_id": "alx.dw.councils",
+   "reason": "This sentence limits the answer to the pre-Chalcedon decision process, which alx.dw.councils covers and the pack's VII.24 and Creed passages support; nothing in the pack speaks for Chalcedon itself."
+  }
+ ]
+}

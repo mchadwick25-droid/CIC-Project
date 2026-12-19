@@ -1,0 +1,23 @@
+{
+ "item_id": "s664b13bd315b",
+ "limits": [
+  {
+   "answer_words": "We cannot confirm that as a regular practice.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "No pack passage describes believers regularly concealing themselves underground, and no given record addresses it."
+  },
+  {
+   "answer_words": "No letter of ours tells of believers concealing themselves underground, and our books—written by the literate few—cannot speak for every town and village.",
+   "verdict": "true_limit",
+   "source_words": "For first they drove us away; and though we were quite alone, and pursued by all, and in the way of being slain, we kept our festival, even at such a time.",
+   "source_ref": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml, lines 11396-11545 (Epistle XII.2)",
+   "in_records_given": "partly",
+   "record_id": "alx.core.alexandria",
+   "reason": "Dionysius's letter tells of being driven out and hunted but not of hiding underground, so the first clause holds; the second clause matches alx.core.alexandria's caution that every text is literate and cannot speak for all Egypt."
+  }
+ ]
+}

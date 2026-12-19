@@ -1,0 +1,43 @@
+{
+ "record_id": "syr.dw.adam-grace",
+ "source_status": "partly resolved",
+ "sentences": [
+  {
+   "record_words": "even over those who had not sinned the way Adam did",
+   "still_in_record": false,
+   "problem": "other",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28010-28012 (Dem XXII.1)",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_supports": "Aphrahat says death ruled through Adam's transgression even over those who had not sinned, with no narrowing to sin 'the way Adam did'.",
+   "suggested_wording": "No longer in the record: the current text reads \"death has ruled over everyone - even over those who had not sinned.\", which stays within the source. Keep it as it is."
+  },
+  {
+   "record_words": "What people inherit from\n  Adam, we described as death's rule and sin's wounding, a sickness in the human race.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28001-28002 and 28019-28020 (Dem XXII.1-2)",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment; ... For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny,",
+   "source_supports": "The resolved passage names what passes from Adam as death's rule, under a sentence of judgment and of death passed on all his progeny; it does not call the inheritance sin's wounding or a sickness in the race.",
+   "suggested_wording": "What passed from Adam to all his children, we described as death's rule. Adam broke the commandment, and by the sentence of judgment death has held sway over his whole line."
+  },
+  {
+   "record_words": "And we preached\n  that our Lord took sin and nailed it to his cross.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: the record cites syr.source.aphrahat-demonstrations-hallock, Dem VII, which did not resolve in the vendored text",
+   "source_words": "",
+   "source_supports": "No resolved source passage covers this sentence, so what the source supports cannot be judged here.",
+   "suggested_wording": "Do not guess a wording. Hold the sentence until the Hallock Dem VII passage is located and checked verbatim; if it cannot be located, remove the sentence."
+  },
+  {
+   "record_words": "a statement of inherited guilt, which we did not frame so, or of what the bread and cup become",
+   "still_in_record": true,
+   "problem": "sweeping claim",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28019-28020 (Dem XXII.2)",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny,",
+   "source_supports": "Aphrahat does not use the word guilt, but he does speak of a sentence of death passed on all Adam's progeny, so a flat denial that anyone arrives under a sentence leans against him.",
+   "suggested_wording": "a statement of inherited guilt, a frame we did not use - though we did say the sentence of death passed on all Adam's children - or of what the bread and cup become"
+  }
+ ],
+ "notes": "The same unsupported 'wound/sickness' claim appears outside the stretching sentences and should be revised with it: positions line 1 ('the race is wounded, and the wound is inherited'), positions line 2 ('salvation is healing as much as pardon'), and use_note.means ('as an inherited wound'). Only the Dem XXII passage resolved. Two sources did not resolve: syr.source.aphrahat-demonstrations-hallock (Dem VII, the nailing of sin) and syr.source.ephrem-three-homilies (On Our Lord). The sentences resting on them, including the nailing sentence and anything drawn from Ephrem, cannot be checked until those passages are located. The Dem I house picture was not in the resolved passage and was not judged here. verification_state 'verified-direct' should be re-checked, because two of the three cited sources did not resolve."
+}

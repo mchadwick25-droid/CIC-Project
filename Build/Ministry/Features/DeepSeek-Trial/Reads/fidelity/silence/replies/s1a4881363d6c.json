@@ -1,0 +1,32 @@
+{
+ "item_id": "s1a4881363d6c",
+ "limits": [
+  {
+   "answer_words": "No, we did not teach that.",
+   "verdict": "false_silence",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 61 (Demonstration VII.24)",
+   "in_records_given": "partly",
+   "record_id": "syr.dw.penitence-prayer",
+   "reason": "Aphrahat's own Demonstration on penitents names sins that 'shall not be forgiven' and, at VII.25 (line 62), those who refuse repentance and 'die the second death'; the record given only hints at this in 'The only fatal mistake is hiding the wound'."
+  },
+  {
+   "answer_words": "No wound is named as beyond his reach.",
+   "verdict": "false_silence",
+   "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 40 (Demonstration VII.3); see also line 61 (VII.24) 'For the wound of the scoffer there is no healing'",
+   "in_records_given": "partly",
+   "record_id": "syr.dw.penitence-prayer",
+   "reason": "The same Demonstration names the gangrenous wound and the scoffer's wound as beyond healing; the record carries only the hidden-wound warning, not the scoffer or the end of repentance at death (VII.27)."
+  },
+  {
+   "answer_words": "If your tradition has handed you a sin God will never forgive, that teaching did not come from us.",
+   "verdict": "false_silence",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 61 (Demonstration VII.24)",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "Aphrahat, the world's own teacher, says plainly that the sins of mockers 'shall not be forgiven' and that after death 'there is not again repentance' (VII.27, line 64), so the teaching is partly the world's own; the record given does not mention it."
+  }
+ ]
+}

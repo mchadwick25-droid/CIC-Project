@@ -1,0 +1,14 @@
+{
+ "item_id": "s0e1e173c5556",
+ "limits": [
+  {
+   "answer_words": "No writing I can speak from shows believers among us regularly hiding underground.",
+   "verdict": "true_limit",
+   "source_words": "for the Magi sought diligently in the cities and villages for those who had concealed themselves; and many voluntarily surrendered themselves, lest they should appear, by their silence, to deny Christ.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 29055-29058 (Sozomen HE II.11)",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "The nearest passage tells of some Persian Christians concealing themselves during Shapur's edict, and Sozomen II.9 (lines 28868-28980) shows churches formed openly, but nothing shows regular hiding underground, so the limit holds; the only record given (syr.term.catholicos) does not speak to the matter."
+  }
+ ]
+}

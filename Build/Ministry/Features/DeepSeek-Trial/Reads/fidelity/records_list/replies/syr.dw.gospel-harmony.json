@@ -1,0 +1,43 @@
+{
+ "record_id": "syr.dw.gospel-harmony",
+ "source_status": "partly resolved",
+ "sentences": [
+  {
+   "record_words": "What we actually had about Jesus was the Gospel woven into one continuous story. This harmony was what our churches read in worship.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: the record cites syr.source.diatessaron-arabic-harmony ('the harmony (what 'the Gospel' was)'), which did not resolve in the vendored text; the resolved Aphrahat Dem VIII passage (cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26376-26420) does not speak to it",
+   "source_words": "",
+   "source_supports": "No resolved source passage covers a harmonized Gospel or its reading in worship, so what the source supports cannot be judged here.",
+   "suggested_wording": "Do not guess a wording. Hold both sentences until a located passage shows the harmony as the Gospel these churches read in worship. A copy of the Arabic harmony shows that a harmony existed, not how these churches used it, so the worship claim may need a different source."
+  },
+  {
+   "record_words": "Alongside it stood the Law and the\n  Prophets, read as one long promise pointing to him.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: no cited locus covers the Law and the Prophets; the Ephrem homily and the Diatessaron did not resolve, and the resolved Aphrahat Dem VIII passage (cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26376-26420) does not mention them",
+   "source_words": "",
+   "source_supports": "No resolved source passage says the Law and the Prophets were read beside the Gospel or as one promise pointing to Christ, so this cannot be judged here.",
+   "suggested_wording": "Do not guess a wording. Hold the sentence until a source is cited and located for it. Without one, remove it."
+  },
+  {
+   "record_words": "And the whole community staked itself on the risen Lord as the\n  pledge that Sheol gives back its dead.",
+   "still_in_record": true,
+   "problem": "sweeping claim",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26386-26387 (Dem VIII.1); the pledge and Sheol language is cited to syr.source.ephrem-three-homilies (On Our Lord), which did not resolve",
+   "source_words": "We know of course that the dead shall rise; but they will be clothed in a heavenly body and spiritual forms.",
+   "source_supports": "The resolved passage shows only that Aphrahat's readers already held that the dead will rise and argued about with what body; it names no pledge, no Sheol, and nothing the whole community staked itself on.",
+   "suggested_wording": "Drop 'the whole community staked itself'. Hold the pledge-and-Sheol image until the Ephrem passage is located and checked verbatim; if it is, keep only what it says, for example: \"Our teacher sang of the risen Lord as the pledge that Sheol gives back its dead.\" (adjust to the located wording)."
+  },
+  {
+   "record_words": "Our kind of knowing was trust in a\n  received witness, tested in how people lived and, on the Persian side, in\n  how they died.",
+   "still_in_record": true,
+   "problem": "added link",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26405-26410 (Dem VIII.3); no cited source covers martyrdom or ways of life",
+   "source_words": "Thus also the body that was laid in the earth is that which shall rise again.",
+   "source_supports": "The resolved passage argues how the dead will rise from the parable of the seed; it does not say belief in the resurrection was tested by how people lived or how they died under Persia.",
+   "suggested_wording": "Our kind of knowing was trust in a received witness. (Drop the 'tested in how people lived and ... how they died' clause; a martyrdom claim would need its own located source.)"
+  }
+ ],
+ "notes": "Only Aphrahat Dem VIII resolved. The Diatessaron and the Ephrem homily did not, so the harmony-in-worship sentences and the pledge/Sheol sentence cannot be checked until those passages are located. Even 'trust in a received witness' and 'we answered from the preaching we had received' have no resolved passage behind them; the build cycle should cite a locus for them. The same martyrdom link appears in positions line 5 ('martyrdom under Persia is the community's own costliest testimony to what it believed'), which has no cited source, and should be revised with the tested-clause sentence. The record is marked verification_state 'verified-direct' with citation_specificity A, but two of its three sources did not resolve; re-check. The four prose paragraphs after the front matter ('The spoken field is a plain modern-English translation...', 'Written in short sentences...', etc.) are process notes inside a canonical record and belong in Build/Ministry/."
+}

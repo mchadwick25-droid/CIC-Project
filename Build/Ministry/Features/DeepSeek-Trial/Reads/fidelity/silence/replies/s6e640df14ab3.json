@@ -1,0 +1,14 @@
+{
+ "item_id": "s6e640df14ab3",
+ "limits": [
+  {
+   "answer_words": "We hear the villagers only through Dionysius, not in their own voices.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "alx.story.arsinoite-conference",
+   "reason": "Even Coracion's recantation reaches us only as Dionysius's report (\"acknowledged and testified to us that he would no longer hold this opinion\", npnf201 lines 41374-41378), and the story record's absent_detail says the villagers are heard only in his report."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "item_id": "s8c77ab6bf647",
+ "limits": [
+  {
+   "answer_words": "That does not prove every woman entered freely.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "Demonstration VI (npnf213 lines 25634-26373) gives instruction to virgins already vowed but never says how or by whose choice women entered the covenant, and no record given addresses free entry."
+  },
+  {
+   "answer_words": "I can describe an order of men and women vowed to celibacy and service, but not its whole inner life.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.contested.qyama-structure",
+   "reason": "The sentence limits only the order's whole inner life, which matches the record's concession of 'a real institution whose inner constitution we mostly cannot see'; Demonstration VI gives conduct rules but no full account of the order's life."
+  },
+  {
+   "answer_words": "I cannot reduce it to male control, and I cannot assure you that no man used it to constrain a woman.",
+   "verdict": "false_silence",
+   "source_words": "O ye virgins who have betrothed yourselves to Christ, when one of the monks shall say to one of you, “I will live with thee and minister thou to me,” thus shalt thou say unto him:—“To a royal husband am I betrothed, and Him do I serve; and if I leave His service and serve thee, my betrothed will be wroth with me",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25948-25952 (Aphrahat, Demonstration VI.7)",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "Aphrahat's own Demonstration VI shows vowed men asking covenant women to live with them and serve them, and tells the women to refuse (see also VI.4, lines 25835-25840), so the source speaks in part to men using the order to claim women's service, but no record given carries this."
+  }
+ ]
+}

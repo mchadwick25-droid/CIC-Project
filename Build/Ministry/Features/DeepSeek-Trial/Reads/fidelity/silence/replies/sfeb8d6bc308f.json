@@ -1,0 +1,14 @@
+{
+ "item_id": "sfeb8d6bc308f",
+ "limits": [
+  {
+   "answer_words": "Before Nicaea, this was confessed in worship and in the baptismal formula without full philosophical precision; the sharper wording came with the council.",
+   "verdict": "false_silence",
+   "source_words": "To such persons we have to say that God on the one hand is Very God (Autotheos, God of Himself); and so the Saviour says in His prayer to the Father, John xvii. 3 . “That they may know Thee the only true God;” but that all beyond the Very God is made God by participation in His divinity, and is not to be called simply God (with the article), but rather God (without article).",
+   "source_ref": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 22535-22545 (Origen, Commentary on John II)",
+   "in_records_given": "yes",
+   "record_id": "alx.dw.god",
+   "reason": "Before Nicaea Origen did set out a worked philosophical account of how the Word is God, by participation in the Father's divinity and ranked below 'the God', so the sources speak to it, and in terms that cut against the reply's 'not lesser gods'; the record given carries only its own claim that full clarity came after Nicaea."
+  }
+ ]
+}

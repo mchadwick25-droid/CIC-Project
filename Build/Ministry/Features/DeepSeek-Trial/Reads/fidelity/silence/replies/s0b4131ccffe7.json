@@ -1,0 +1,32 @@
+{
+ "item_id": "s0b4131ccffe7",
+ "limits": [
+  {
+   "answer_words": "That picture does not come from our own record.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "No pack passage describes believers in Alexandria living or worshipping underground; the persecution passages show gatherings in open places instead."
+  },
+  {
+   "answer_words": "The community's whole-community channel - baptism, the bread and cup, the Paschal calendar - required people to gather, and there is no record here of that gathering moving underground as a matter of course.",
+   "verdict": "true_limit",
+   "source_words": "And every place of affliction was to us a place of festival: field, desert, ship, inn, prison",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41084-41090 (HE VII.22.4)",
+   "in_records_given": "partly",
+   "record_id": "alx.core.alexandria",
+   "reason": "Dionysius's letter names where the community kept its festival under persecution, and none of those places is underground, so the limit holds; alx.core.alexandria names the whole-community channel but says nothing about underground gathering."
+  },
+  {
+   "answer_words": "Whether anything like it touched Alexandria or Egypt, our record does not say.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "No passage in the pack or its open files speaks of a regular underground existence for Egyptian Christians; flight and hiding are attested, but the reply already sets those apart from it."
+  }
+ ]
+}

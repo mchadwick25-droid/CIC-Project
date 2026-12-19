@@ -1,0 +1,14 @@
+{
+ "item_id": "sf4c5d8f7845b",
+ "limits": [
+  {
+   "answer_words": "But no text of ours says that every other church was wrong, or that Alexandria alone was the one true church.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "partly",
+   "record_id": "alx.dw.church-failure",
+   "reason": "The nearest passages claim less than this: the Nicene anathema has 'the Catholic and Apostolic Church' condemn the Arian positions (npnf214 lines 2418-2429), and Contra Arianos I.1 calls Arians not Christians (npnf204 lines 41125-41442), but neither says every other church was wrong or that Alexandria alone was the true church; the record given covers the Nicene condemnations but not this exact claim."
+  }
+ ]
+}

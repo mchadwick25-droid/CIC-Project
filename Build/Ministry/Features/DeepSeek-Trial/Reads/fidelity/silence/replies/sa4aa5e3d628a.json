@@ -1,0 +1,23 @@
+{
+ "item_id": "sa4aa5e3d628a",
+ "limits": [
+  {
+   "answer_words": "We did not write down an ordinary day hour by hour.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "No passage in the pack (Aphrahat VI, I, XXII; Palladius XL; Sozomen III.16) records an ordinary day hour by hour, and no given record states this limit."
+  },
+  {
+   "answer_words": "We do not know how that work was organized day to day.",
+   "verdict": "false_silence",
+   "source_words": "And he raised money, and partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine, burying those who succumbed and treating those who had hope of life, and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants.",
+   "source_ref": "cic/texts/palladius_lausiac-history_clarke1918.txt line 471",
+   "in_records_given": "partly",
+   "record_id": "syr.story.ephrem-famine-death",
+   "reason": "Palladius says in part how the work ran (money raised, porticoes partitioned into some 300 beds, day-by-day hospitality from entrusted funds); the given record carries the beds and porches but its absent_detail says the day-to-day organization is not told."
+  }
+ ]
+}

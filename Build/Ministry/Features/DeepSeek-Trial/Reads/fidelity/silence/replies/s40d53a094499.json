@@ -1,0 +1,23 @@
+{
+ "item_id": "s40d53a094499",
+ "limits": [
+  {
+   "answer_words": "We did not write down an ordinary believer’s day from waking to sleep, so we cannot honestly give you its hours, work, or meals.",
+   "verdict": "false_silence",
+   "source_words": "Certainly the elect race justified by the precept says, “Seven times a day have I praised Thee.” [...] Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning; in all the rest of our conversation we conduct ourselves according to rule.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromata VII.7, lines 50695-51139",
+   "in_records_given": "partly",
+   "record_id": "alx.quote.timothy-ordinary-questions",
+   "reason": "No hour-by-hour account survives, but Clement does write about how the working day and its prayer were to be kept, so 'cannot give its hours, work' overstates the silence; among the records given, only Timothy's rulings on who keeps the Paschal fast touch meals, and only in part."
+  },
+  {
+   "answer_words": "Nor can we give you a woman’s own account of her day, because the writings we have are men’s, and women’s own words were not saved.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "alx.limit.f5-women-own-words",
+   "reason": "No passage in the pack is written by a woman; Potamiaena appears only in Eusebius's account, which matches the honest_limit given."
+  }
+ ]
+}

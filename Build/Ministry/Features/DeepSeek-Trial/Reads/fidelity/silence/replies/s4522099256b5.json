@@ -1,0 +1,14 @@
+{
+ "item_id": "s4522099256b5",
+ "limits": [
+  {
+   "answer_words": "Our teachers address such people, but their working hours and household routines were not written down for us.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "The pack's Aphrahat VI passage addresses the covenanters with exhortations ('Let us be constant in prayer') but gives no working hours or household routine, and no other passage does; no given record states this limit, though syr.term.qyama gives only the shape of their service."
+  }
+ ]
+}

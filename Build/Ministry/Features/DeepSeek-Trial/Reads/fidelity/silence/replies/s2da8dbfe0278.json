@@ -1,0 +1,23 @@
+{
+ "item_id": "s2da8dbfe0278",
+ "limits": [
+  {
+   "answer_words": "How a man was chosen and made a bishop is not something we can tell you.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "No pack passage or listed file describes how the community chose or ordained a bishop; Demonstration X's 'they were chosen for the pastoral office' (npnf213 lines 26853-27094) concerns biblical pastors as a model, and no record given addresses episcopal choice or ordination."
+  },
+  {
+   "answer_words": "We have no order of worship of our own that tells who stood where or what followed what, and we will not invent a ceremony to fill that silence.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.limit.ritual-sequence",
+   "reason": "The pack's Aphrahat and Ephrem passages are teaching and hymn with no order of service, and syr.limit.ritual-sequence states 'We have no order of worship of our own' and that no text tells 'who stood where, and what was said in what order.'"
+  }
+ ]
+}

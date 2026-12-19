@@ -1,0 +1,14 @@
+{
+ "item_id": "s13396b684997",
+ "limits": [
+  {
+   "answer_words": "Our sage never claimed that it had.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.dw.suffering",
+   "reason": "In the pack's Demonstration XXI passages Aphrahat answers the taunt that no Christian prayer makes the persecutors cease by counter-questioning and the roll-call of the persecuted, without claiming prayer had stopped the killing; the given record says he 'did not claim they had.'"
+  }
+ ]
+}

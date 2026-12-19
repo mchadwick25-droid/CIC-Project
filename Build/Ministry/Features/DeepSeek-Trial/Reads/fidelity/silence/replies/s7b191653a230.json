@@ -1,0 +1,41 @@
+{
+ "item_id": "s7b191653a230",
+ "limits": [
+  {
+   "answer_words": "What we can describe is the life that shaped a believer’s days.",
+   "verdict": "false_silence",
+   "source_words": "Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning; in all the rest of our conversation we conduct ourselves according to rule.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromata VII.7, lines 50695-51139",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "The sentence implies the days themselves cannot be described, but Clement does describe ordinary work and prayer through the day; this is only a partial picture, and none of the records given carry that daily-life material."
+  },
+  {
+   "answer_words": "So we must leave the picture incomplete.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "partly",
+   "record_id": "alx.limit.f5-women-own-words",
+   "reason": "The pack has no full account of an ordinary member's day, so the picture really is incomplete; among the records given, only the women honest_limit names a gap outright."
+  },
+  {
+   "answer_words": "We did not write down an ordinary member’s timetable.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "No pack passage gives an hour-by-hour schedule for an ordinary member; Clement's Stromata VII.7 gives a general rule of praying while working, not a timetable, and no record given addresses this."
+  },
+  {
+   "answer_words": "The women among us appear as taught, baptized, and remembered, but their own words were not saved.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "alx.limit.f5-women-own-words",
+   "reason": "No passage in the pack is written by a woman; Potamiaena appears only in Eusebius's account, which matches the honest_limit given."
+  }
+ ]
+}

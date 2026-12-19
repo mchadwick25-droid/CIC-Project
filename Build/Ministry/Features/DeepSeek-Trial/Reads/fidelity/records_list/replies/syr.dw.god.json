@@ -1,0 +1,88 @@
+{
+ "record_id": "syr.dw.god",
+ "source_status": "partly resolved",
+ "sentences": [
+  {
+   "record_words": "We believed in one God, maker of all things, good and just in the same person.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24989-24991 (Aphrahat, Dem I 19)",
+   "source_words": "Now thus is faith; when a man believes in God the Lord of all, Who made the heavens and the earth and the seas and all that is in them",
+   "source_supports": "Aphrahat's Demonstration I supports belief in God the Lord of all who made everything; the 'good and just in the same person' formula would rest on Ephrem's Prose Refutations, which did not resolve, so it cannot be checked here.",
+   "suggested_wording": "We believed in God the Lord of all, who made the heavens and the earth and the seas and all that is in them. (Add 'good and just in the same person' back only once the Prose Refutations passage is located.)"
+  },
+  {
+   "record_words": "And we believed this out loud, against neighbors who taught otherwise.",
+   "still_in_record": true,
+   "problem": "other",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26574-26579 (editor's note to HE IV.30)",
+   "source_words": "Ephraem makes the uprooting of the “pernicious heresy” one of his foremost duties.",
+   "source_supports": "The editor's note supports open, sustained polemic by Ephrem against Bardaisan's followers, who were 'very numerous throughout the East in the fourth century'; it says nothing of the other 'neighbors'.",
+   "suggested_wording": "And Ephrem spoke this out loud against Bardaisan's followers, who were many among us; he made uprooting their teaching one of his chief tasks."
+  },
+  {
+   "record_words": "Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: syr.source.ephrem-prose-refutations (anti-Marcion discourses) did not resolve; the only Marcion passage located is cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26633-26635",
+   "source_words": "having composed dialogues against Marcion’s followers and against certain others",
+   "source_supports": "The one located passage credits Bardaisan, not the community, with writing against Marcion's followers, and gives no content of the dispute; the record's claim cannot be checked and should not be guessed.",
+   "suggested_wording": "Hold until the Prose Refutations passage is located. If it stays unlocated, the located source supports only: 'Even Bardaisan wrote dialogues against Marcion's followers.'"
+  },
+  {
+   "record_words": "Against Bardaisan, as Ephrem reports his teaching, we held that God made all things from nothing, not out of Entities that already stood in Space.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26556-26559 (editor's note to HE IV.30)",
+   "source_words": "Ephraem accuses him of teaching Polytheism, in effect if not in words, but this charge seems to have arisen from a misunderstanding of his mythological forms",
+   "source_supports": "The only located account of Ephrem's case against Bardaisan names polytheism, and in a modern editor's voice; nothing located gives pre-existent 'Entities' in 'Space' or 'from nothing' as the point at issue (Aphrahat's creed says God made all things, not from what).",
+   "suggested_wording": "Hold the creation-from-nothing contrast until the Prose Refutations passage is located. What the located source supports: 'Ephrem charged Bardaisan with teaching many gods in effect, if not in words.'"
+  },
+  {
+   "record_words": "Against Mani we refused a world split between two powers.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: no located passage names Mani",
+   "source_words": "",
+   "source_supports": "No resolved passage mentions Mani or a two-powers teaching, so the claim cannot be checked and should not be guessed.",
+   "suggested_wording": "Drop until a vendored passage on Mani is located and cited in sources."
+  },
+  {
+   "record_words": "And with Bardaisan, notably, we agreed on one great point: free will is God's gift and cannot be compelled.",
+   "still_in_record": true,
+   "problem": "added link",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26615-26629 (editor's note to HE IV.30); lines 26549-26552",
+   "source_words": "This Dialogue on Fate is identified either wholly or in part with a work entitled Book of the Laws of Countries ... it is no less certain that it was not written by Bardesanes himself.",
+   "source_supports": "The located note says the Book of the Laws, the work on fate, was written by one of Bardaisan's disciples and 'copiously refuted Avidas the astronomer', while also saying Bardaisan 'could not shake off the ancient glamour of the stars'; the Book of the Laws itself did not resolve, so no located passage states a shared teaching on free will.",
+   "suggested_wording": "Hold until the Book of the Laws passage is located. If kept, name whose words they are: 'A dialogue from Bardaisan's school, written by one of his disciples, argued against an astronomer about fate.'"
+  },
+  {
+   "record_words": "Bardaisan held that the stars shape a man's health and fortune, but not his choices.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26549-26552",
+   "source_words": "In passing over to the new faith Bardaisan could not shake off the ancient glamour of the stars",
+   "source_supports": "The located source says only that Bardaisan kept some regard for the stars; the health-fortune-choice division would come from the Book of the Laws, which did not resolve and which the same note says a disciple wrote.",
+   "suggested_wording": "Hold until the Book of the Laws passage is located; within the located source: 'Bardaisan never fully let go of the old glamour of the stars.'"
+  },
+  {
+   "record_words": "Among ourselves we argued about exactly these things: creation, freedom, the body's worth, the resurrection.",
+   "still_in_record": true,
+   "problem": "sweeping claim",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26554-26556; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24993-24994",
+   "source_words": "he does seem to have leaned toward docetism, and also to have denied the proper resurrection of the body.",
+   "source_supports": "The located sources support a difference over the body and its resurrection (Aphrahat: 'a man should believe in the resurrection of the dead'); they do not set out creation and freedom as an agreed list of 'exactly these' disputes.",
+   "suggested_wording": "We confessed the resurrection of the dead. Bardaisan, it was said, leaned away from the body and denied that it would truly rise."
+  },
+  {
+   "record_words": "The arguments happened in the same streets, often in the same verse forms, against teachers everyone knew by name.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26529 and 26574-26576",
+   "source_words": "Ephraem (who is our most important authority for a knowledge of Bardesanes) knows him only through his followers, who were very numerous throughout the East in the fourth century",
+   "source_supports": "The located note supports that Bardaisan was a poet and that his followers were numerous in Ephrem's time; nothing located shows the disputes held in shared streets or shared verse forms.",
+   "suggested_wording": "Bardaisan was a poet as well as a teacher, and in Ephrem's day his followers were many across the East."
+  }
+ ],
+ "notes": "Two of four sources did not resolve (Ephrem's Prose Refutations; the Book of the Laws of Countries), and they carry most of the record: 'good and just in the same person', the anti-Marcion and anti-Mani positions, creation from nothing, and the free-will agreement. Neither work is in the two files this pack allows, so these claims are unchecked, not shown false; locate and vendor them before this record can pass. The located Eusebius note (lines 26607-26629) says the Book of the Laws was written by a disciple of Bardaisan, not by him; the record, its tensions bullet ('he gave the stars a hand in health and fortune') and its use_note ('agreeing with Bardaisan') all attribute it to Bardaisan himself, so attribution needs a contested_claim or a rewording either way. The same note says Bardaisan kept 'the ancient glamour of the stars', which sits against a clean 'agreement' on the stars. The Bardaisan material located is a modern editor's note (McGiffert, citing Hort), not a primary text, and is etic; it should be cited as such. Several stretching_uses quote earlier wordings no longer in the record ('not from eternal elements that drifted into order'; 'the stars do not rule us'; 'What did we argue about among ourselves?'); the current wordings were judged above. The text after the frontmatter ('Free-will agreement with Bardaisan: Doc_01 SS5.2's verified finding...') is process commentary inside a live record and should move out per the repo's clean-surfaces rule. Confidence fields (citation_specificity A, verification_state verified-direct) overstate what resolved."
+}

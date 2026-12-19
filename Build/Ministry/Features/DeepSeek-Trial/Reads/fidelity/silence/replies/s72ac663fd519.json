@@ -1,0 +1,14 @@
+{
+ "item_id": "s72ac663fd519",
+ "limits": [
+  {
+   "answer_words": "What we can show you is how disputed belief was settled before it.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "This sentence implies the record cannot speak to Chalcedon (451) itself, and no in-window pack passage does; the only mention is a modern editor's note on the Creed at npnf214 line 2412, and none of the records given names Chalcedon or the window's end."
+  }
+ ]
+}

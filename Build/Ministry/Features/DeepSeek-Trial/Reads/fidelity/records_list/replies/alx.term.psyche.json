@@ -1,0 +1,34 @@
+{
+ "record_id": "alx.term.psyche",
+ "source_status": "partly resolved",
+ "sentences": [
+  {
+   "record_words": "The whole person made for God, alive and acting through the body, not a spirit trapped inside it.",
+   "still_in_record": true,
+   "problem": "added link",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18795-18798 (Paedagogus I.2) and 18825-18828 (I.3)",
+   "source_words": "the good Instructor, the Wisdom, the Word of the Father, who made man, cares for the whole nature of His creature; the all-sufficient Physician of humanity, the Saviour, heals both body and soul.",
+   "source_supports": "Clement says the Word cares for the whole nature of man and heals both body and soul, and that man is dear to God as His workmanship, into whom He breathed what was His own; he does not define the soul as the whole person or say it acts through the body, and he rejects no 'trapped spirit' picture.",
+   "suggested_wording": "The soul of a person God made and loves, and the Word who made us cares for the whole of us, healing both body and soul."
+  },
+  {
+   "record_words": "Psyche meant the whole human person made for God, alive and acting through the body, not a ghost caged in flesh.",
+   "still_in_record": true,
+   "problem": "added link",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18795-18798 and 18812-18814",
+   "source_words": "cares for the whole nature of His creature; the all-sufficient Physician of humanity, the Saviour, heals both body and soul. ... regulated his soul by wisdom and temperance, and tempered the body with beauty and proportion.",
+   "source_supports": "Clement holds soul and body together in God's care, both shaped and both healed, but he names them as two parts of man rather than making psyche mean the whole person, and he says nothing of a ghost caged in flesh.",
+   "suggested_wording": "Psyche meant the soul God shaped with wisdom and temperance, in a person whose body He also shaped, and the Word heals both body and soul."
+  },
+  {
+   "record_words": "Not a ghost living inside a body. The whole human person, made for God - alive through the body, not caged in it",
+   "still_in_record": true,
+   "problem": "added link",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18795-18798 and 18802-18803",
+   "source_words": "heals both body and soul. ... Further, He heals the soul itself by precepts and gifts",
+   "source_supports": "Clement shows the Word caring for and healing the body and the soul alike, and treats the soul as something He heals in its own right; no resolved passage has the soul 'alive through the body' or refuses a 'ghost inside a body'.",
+   "suggested_wording": "The soul, made by God and dear to Him. The Word who made us cares for the whole of us and heals both body and soul."
+  }
+ ],
+ "notes": "Only the Clement source resolved (Paedagogus Book I; the request's passage is ch. I at lines 18661-18731, and the supporting lines are in chs. II-III of the same book, 18733-18843). The Athanasius De Incarnatione 3-8 source did not resolve. The 'acting through the body' and 'not caged / not a ghost' framing may rest on Athanasius, but that cannot be checked and is not guessed here; if it is located, the 'not caged' contrast could come back only in its words. The same framing appears in senses.informational, senses.personal (fasting, kneeling and the shared meal as 'formation itself') and senses.translational ('this world refused that picture directly'), which no resolved passage supports either; they should be revised with these sentences. senses.evidential says 'Clement and Athanasius both treat the soul as the whole person'; the Clement passage treats body and soul as two things cared for together, not the soul as the whole person. verification_state is 'named-not-rechecked' on a load-bearing, high-distortion-risk term. The plain_meaning sentence is YAML-folded across a line break in the file ('alive through the\\n  body'); it is quoted unfolded. The body text under the front matter ('Imported from the old system's richer lexicon ... at Mark's direction, as a draft') is process commentary in a live record and belongs in Build/Ministry."
+}

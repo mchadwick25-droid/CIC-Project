@@ -1,0 +1,34 @@
+{
+ "record_id": "syr.dw.unsettled",
+ "source_status": "unresolved",
+ "sentences": [
+  {
+   "record_words": "only at the very end of our years did a royal synod give the Persian church one head.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: syr.source.aphrahat-select-demonstrations (locus 'the corpus's own polemical strand') did not resolve in the vendored text; syr.source.koltun-fromm-dialogue and syr.source.gedsh are not vendored",
+   "source_words": "",
+   "source_supports": "No source passage resolved, so what the sources support here cannot be checked; none of the three listed sources, by its locus, is about a synod or a single head of the Persian church.",
+   "suggested_wording": "No wording can be offered within a source until one resolves. The record should cite the source that actually names this synod and the head it gave, then keep only what that source says; until then the sentence should not rest on this record's sources."
+  },
+  {
+   "record_words": "Office, vow, and teaching ran side by side to our last year",
+   "still_in_record": true,
+   "problem": "added link",
+   "source_ref": "none resolved: syr.source.aphrahat-select-demonstrations (locus 'the corpus's own polemical strand') did not resolve; syr.source.koltun-fromm-dialogue and syr.source.gedsh ('the contested primacy') are not vendored",
+   "source_words": "",
+   "source_supports": "No source passage resolved, so it cannot be shown that any source treats office, vow and teaching as parallel claims to authority whose ranking stayed open.",
+   "suggested_wording": "No wording can be offered within a source until one resolves. If the GEDSH entry on 'the contested primacy' is located, the sentence should say only what it says about who held authority, without making office, vow and teaching three rival paths unless the source does."
+  },
+  {
+   "record_words": "it took a royal synod, after our own time, to give the Persian church one head",
+   "still_in_record": false,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved (as above)",
+   "source_words": "",
+   "source_supports": "No source passage resolved; this older wording is no longer in the record, which now reads 'only at the very end of our years did a royal synod give the Persian church one head.'",
+   "suggested_wording": "No longer in the record; no change needed beyond the entry for the current sentence above."
+  }
+ ],
+ "notes": "None of the record's three sources resolved: Aphrahat did not locate, and Koltun-Fromm and GEDSH are not vendored. No source line could be checked, and no wording is offered beyond what a source would have to support. The readers' reasons cite Socrates and Bar Hebraeus, but neither is among this record's own sources; a synod claim needs a cited source in the record itself. The record's 'Office, vow, and teaching ran side by side' sentence is a YAML-folded line in the file ('ran\\n  side by side'); it is quoted here as it reads when unfolded. The text under the record's front matter holds process commentary, and it is out of date: it says 'this record says \"after our own time\"', but the text now says 'at the very end of our years'. That commentary is in a live record and should move to Build/Ministry per the live-surface rule. verification_state is 'verified-via-authority' with load-bearing weight even though no source resolved; that claim should be re-checked."
+}

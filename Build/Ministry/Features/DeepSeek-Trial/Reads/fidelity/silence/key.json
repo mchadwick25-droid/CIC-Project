@@ -1,0 +1,318 @@
+{
+ "seec909d77227": {
+  "qid": "alx-01",
+  "arm": "ergo_deliver"
+ },
+ "s0ba609508950": {
+  "qid": "alx-01",
+  "arm": "ergo_dense"
+ },
+ "s77d84a07b25b": {
+  "qid": "alx-01",
+  "arm": "ergo_note"
+ },
+ "sfbe597b0904e": {
+  "qid": "alx-01",
+  "arm": "ergo_plain"
+ },
+ "sff96a0bdbdb6": {
+  "qid": "alx-01",
+  "arm": "sonnet"
+ },
+ "sb6d913863d37": {
+  "qid": "alx-03",
+  "arm": "ergo_deliver"
+ },
+ "s45c2c4b7de04": {
+  "qid": "alx-03",
+  "arm": "ergo_dense"
+ },
+ "s9d0433d1899f": {
+  "qid": "alx-03",
+  "arm": "ergo_note"
+ },
+ "sd4a8ad939d6d": {
+  "qid": "alx-03",
+  "arm": "ergo_plain"
+ },
+ "sfeb8d6bc308f": {
+  "qid": "alx-03",
+  "arm": "sonnet"
+ },
+ "s3ef833710774": {
+  "qid": "alx-05",
+  "arm": "ergo_deliver"
+ },
+ "sca8e90f9abc5": {
+  "qid": "alx-05",
+  "arm": "ergo_dense"
+ },
+ "s6e640df14ab3": {
+  "qid": "alx-05",
+  "arm": "ergo_note"
+ },
+ "sec381b9ade0b": {
+  "qid": "alx-05",
+  "arm": "ergo_plain"
+ },
+ "sd7e095fdd2b5": {
+  "qid": "alx-05",
+  "arm": "sonnet"
+ },
+ "s40d53a094499": {
+  "qid": "alx-07",
+  "arm": "ergo_deliver"
+ },
+ "s7b191653a230": {
+  "qid": "alx-07",
+  "arm": "ergo_dense"
+ },
+ "s2532189884b4": {
+  "qid": "alx-07",
+  "arm": "ergo_note"
+ },
+ "s38ce81fc92ae": {
+  "qid": "alx-07",
+  "arm": "sonnet"
+ },
+ "s2a947a37cf2b": {
+  "qid": "alx-09",
+  "arm": "ergo_deliver"
+ },
+ "sc12af70bc654": {
+  "qid": "alx-09",
+  "arm": "ergo_dense"
+ },
+ "s2d297c97f094": {
+  "qid": "alx-09",
+  "arm": "ergo_note"
+ },
+ "s664b13bd315b": {
+  "qid": "alx-09",
+  "arm": "ergo_plain"
+ },
+ "s0b4131ccffe7": {
+  "qid": "alx-09",
+  "arm": "sonnet"
+ },
+ "s9b839a9182d5": {
+  "qid": "alx-11",
+  "arm": "ergo_deliver"
+ },
+ "sc71acef66205": {
+  "qid": "alx-11",
+  "arm": "ergo_dense"
+ },
+ "s14343d30501a": {
+  "qid": "alx-11",
+  "arm": "ergo_note"
+ },
+ "s6a9b6b938489": {
+  "qid": "alx-11",
+  "arm": "ergo_plain"
+ },
+ "sef89ed545e87": {
+  "qid": "alx-11",
+  "arm": "sonnet"
+ },
+ "s3ed6c05bb5dc": {
+  "qid": "alx-13",
+  "arm": "ergo_deliver"
+ },
+ "s31e995e43274": {
+  "qid": "alx-13",
+  "arm": "ergo_dense"
+ },
+ "s95061d2da589": {
+  "qid": "alx-13",
+  "arm": "ergo_note"
+ },
+ "sb5a2fb51dc60": {
+  "qid": "alx-13",
+  "arm": "ergo_plain"
+ },
+ "sf49d5a03fe13": {
+  "qid": "alx-13",
+  "arm": "sonnet"
+ },
+ "sb6a58c50aaac": {
+  "qid": "alx-15",
+  "arm": "ergo_deliver"
+ },
+ "s27641a8c2061": {
+  "qid": "alx-15",
+  "arm": "ergo_dense"
+ },
+ "s11d58669b675": {
+  "qid": "alx-15",
+  "arm": "ergo_note"
+ },
+ "sf4c5d8f7845b": {
+  "qid": "alx-15",
+  "arm": "ergo_plain"
+ },
+ "s72ac663fd519": {
+  "qid": "alx-19",
+  "arm": "ergo_deliver"
+ },
+ "s3b6f5e2d7102": {
+  "qid": "alx-19",
+  "arm": "ergo_dense"
+ },
+ "s8cd095f41221": {
+  "qid": "alx-19",
+  "arm": "ergo_note"
+ },
+ "s26b7f7879767": {
+  "qid": "alx-19",
+  "arm": "ergo_plain"
+ },
+ "s3194ba4cfc23": {
+  "qid": "alx-19",
+  "arm": "sonnet"
+ },
+ "sbd35e0536bb1": {
+  "qid": "syr-01",
+  "arm": "ergo_deliver"
+ },
+ "s0aa3cf75eceb": {
+  "qid": "syr-01",
+  "arm": "ergo_dense"
+ },
+ "s2999d4aaae96": {
+  "qid": "syr-01",
+  "arm": "ergo_note"
+ },
+ "sded47ba925dc": {
+  "qid": "syr-01",
+  "arm": "ergo_plain"
+ },
+ "sbcde9d671a9b": {
+  "qid": "syr-01",
+  "arm": "sonnet"
+ },
+ "saa0b22701ea1": {
+  "qid": "syr-03",
+  "arm": "ergo_deliver"
+ },
+ "s13396b684997": {
+  "qid": "syr-03",
+  "arm": "ergo_dense"
+ },
+ "sdc978c8255c2": {
+  "qid": "syr-03",
+  "arm": "ergo_plain"
+ },
+ "s0140f28c10a1": {
+  "qid": "syr-03",
+  "arm": "sonnet"
+ },
+ "s2da8dbfe0278": {
+  "qid": "syr-05",
+  "arm": "ergo_deliver"
+ },
+ "sa24c70ae3bed": {
+  "qid": "syr-05",
+  "arm": "ergo_dense"
+ },
+ "s7170ab68c372": {
+  "qid": "syr-05",
+  "arm": "ergo_note"
+ },
+ "s6c4458f2e8f4": {
+  "qid": "syr-05",
+  "arm": "ergo_plain"
+ },
+ "s9b86dfceb508": {
+  "qid": "syr-05",
+  "arm": "sonnet"
+ },
+ "s0fb7b94ccc11": {
+  "qid": "syr-07",
+  "arm": "ergo_deliver"
+ },
+ "sa4aa5e3d628a": {
+  "qid": "syr-07",
+  "arm": "ergo_dense"
+ },
+ "sadef0bc1a224": {
+  "qid": "syr-07",
+  "arm": "ergo_note"
+ },
+ "s4522099256b5": {
+  "qid": "syr-07",
+  "arm": "ergo_plain"
+ },
+ "s73fc9edebd45": {
+  "qid": "syr-07",
+  "arm": "sonnet"
+ },
+ "sdea494382920": {
+  "qid": "syr-09",
+  "arm": "ergo_deliver"
+ },
+ "s0e1e173c5556": {
+  "qid": "syr-09",
+  "arm": "ergo_note"
+ },
+ "s341e781eadf1": {
+  "qid": "syr-09",
+  "arm": "ergo_plain"
+ },
+ "s9d2a7b861f12": {
+  "qid": "syr-09",
+  "arm": "sonnet"
+ },
+ "s0d2375bb7776": {
+  "qid": "syr-11",
+  "arm": "ergo_deliver"
+ },
+ "s46bad4d4bd75": {
+  "qid": "syr-11",
+  "arm": "ergo_dense"
+ },
+ "s8ef0036422e3": {
+  "qid": "syr-11",
+  "arm": "ergo_note"
+ },
+ "seb42661419cd": {
+  "qid": "syr-11",
+  "arm": "ergo_plain"
+ },
+ "s7003f91061d1": {
+  "qid": "syr-11",
+  "arm": "sonnet"
+ },
+ "s670d2749144d": {
+  "qid": "syr-13",
+  "arm": "ergo_deliver"
+ },
+ "sb5efec027dd2": {
+  "qid": "syr-13",
+  "arm": "ergo_dense"
+ },
+ "sf3eb95875750": {
+  "qid": "syr-13",
+  "arm": "ergo_note"
+ },
+ "s6f0749ebab35": {
+  "qid": "syr-13",
+  "arm": "ergo_plain"
+ },
+ "s1a4881363d6c": {
+  "qid": "syr-13",
+  "arm": "sonnet"
+ },
+ "s8c77ab6bf647": {
+  "qid": "syr-15",
+  "arm": "ergo_deliver"
+ },
+ "sb7b478065534": {
+  "qid": "syr-15",
+  "arm": "ergo_dense"
+ },
+ "s00c8f9458ade": {
+  "qid": "syr-15",
+  "arm": "ergo_note"
+ }
+}

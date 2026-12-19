@@ -1,0 +1,23 @@
+{
+ "item_id": "s2532189884b4",
+ "limits": [
+  {
+   "answer_words": "What we can show is the life that shaped it: teaching for those coming in, Scripture heard as God’s address, baptism, the shared bread, and life together.",
+   "verdict": "false_silence",
+   "source_words": "Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning; in all the rest of our conversation we conduct ourselves according to rule.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromata VII.7, lines 50695-51139",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "The sentence implies the day itself cannot be shown, but Clement does describe how ordinary work and prayer filled the day; this is only a partial picture, and the records given hold no daily-life material beyond Timothy's fasting rulings."
+  },
+  {
+   "answer_words": "If you mean a woman, we cannot give you her day in her own words; our writings are men’s, and the women’s words were not saved.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "alx.limit.f5-women-own-words",
+   "reason": "No passage in the pack is written by a woman; women such as Potamiaena appear only in men's accounts, as the honest_limit given states."
+  }
+ ]
+}

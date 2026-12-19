@@ -1,0 +1,32 @@
+{
+ "item_id": "s9d2a7b861f12",
+ "limits": [
+  {
+   "answer_words": "Where our record goes silent is on the texture of ordinary believers' days during the worst of the persecution under Shapur II.",
+   "verdict": "false_silence",
+   "source_words": "It is said that a greater number of Christians suffered by the sword; for the Magi sought diligently in the cities and villages for those who had concealed themselves; and many voluntarily surrendered themselves, lest they should appear, by their silence, to deny Christ.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 29054-29058 (Sozomen HE II.11)",
+   "in_records_given": "partly",
+   "record_id": "syr.dw.cost-distance",
+   "reason": "Sozomen II.11, within the cost-distance record's cited locus II.9-14, does in part describe what ordinary Christians did under Shapur's edict (some hid in cities and villages, many gave themselves up), though not the texture of their days; the record gave only 'taxed, then hunted' and named ordinary members' costs as thin."
+  },
+  {
+   "answer_words": "What a family in a Persian town actually did when the hunting was at its height, we cannot say with any honesty.",
+   "verdict": "false_silence",
+   "source_words": "for the Magi sought diligently in the cities and villages for those who had concealed themselves; and many voluntarily surrendered themselves, lest they should appear, by their silence, to deny Christ.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 29055-29058 (Sozomen HE II.11)",
+   "in_records_given": "no",
+   "record_id": "syr.dw.cost-distance",
+   "reason": "The vendored Sozomen says what believers in cities and villages did at the height of the edict (they hid or surrendered), and it tells of Pusices's daughter arraigned with him, so the sources do speak in part; no record given carried this detail."
+  },
+  {
+   "answer_words": "Our record does not reach that far.",
+   "verdict": "false_silence",
+   "source_words": "for the Magi sought diligently in the cities and villages for those who had concealed themselves; and many voluntarily surrendered themselves, lest they should appear, by their silence, to deny Christ.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 29055-29058 (Sozomen HE II.11)",
+   "in_records_given": "no",
+   "record_id": "syr.dw.cost-distance",
+   "reason": "This restates the limit above, and Sozomen II.11 reaches at least part of the way to what ordinary believers did when the hunting was at its height."
+  }
+ ]
+}

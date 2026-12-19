@@ -1,0 +1,32 @@
+{
+ "item_id": "sb5efec027dd2",
+ "limits": [
+  {
+   "answer_words": "We did not name any sin as beyond God’s forgiveness in the teaching we can speak from.",
+   "verdict": "false_silence",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 61 (Demonstration VII.24)",
+   "in_records_given": "partly",
+   "record_id": "syr.dw.penitence-prayer",
+   "reason": "The seventh Demonstration the reply quotes names the mockers' sins as not forgiven and those who will not repent as dying 'the second death' (VII.25, line 62); the record given carries only the hidden-wound warning."
+  },
+  {
+   "answer_words": "We do not know whether the sage himself held a bishop’s rank.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.gravity.authority-ambiguity",
+   "reason": "The Demonstrations passages in the pack (VI, VII, X, XXI) never state Aphrahat's own rank, and the record says he 'may or may not have been a bishop himself'; the NPNF editor's introduction was not searched for a later-tradition claim."
+  },
+  {
+   "answer_words": "We did not write down a catalogue of sins that exhaust God’s mercy.",
+   "verdict": "false_silence",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 61 (Demonstration VII.24); see also line 64 (VII.27, 'thenceforth there is not again repentance')",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "There is no full catalogue, but Aphrahat does write down specific sins that will not be forgiven and a point after which repentance ends, so the source speaks to this in part; no record given mentions it."
+  }
+ ]
+}

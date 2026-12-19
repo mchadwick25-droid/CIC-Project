@@ -1,0 +1,41 @@
+{
+ "item_id": "sadef0bc1a224",
+ "limits": [
+  {
+   "answer_words": "We can name that shape, but we did not write down an ordinary day hour by hour.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "No passage in the pack (Aphrahat VI, I, XXII; Palladius XL; Sozomen III.16) records an ordinary day hour by hour, and no given record states this limit."
+  },
+  {
+   "answer_words": "That tells you what formed a day, rather than how its working hours were divided.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "Aphrahat I gives the house of faith built on the Stone but nothing on the division of working hours, and no given record speaks to working hours."
+  },
+  {
+   "answer_words": "That was an exceptional year, and we are not told how the work was organized.",
+   "verdict": "false_silence",
+   "source_words": "And he raised money, and partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine, burying those who succumbed and treating those who had hope of life, and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants.",
+   "source_ref": "cic/texts/palladius_lausiac-history_clarke1918.txt line 471",
+   "in_records_given": "partly",
+   "record_id": "syr.story.ephrem-famine-death",
+   "reason": "Palladius does say in part how the work was organized (money raised, porticoes partitioned, some 300 beds, day-by-day hospitality from entrusted funds), and the given record tells the beds and porches while its absent_detail says only the finer day-to-day particulars are not told."
+  },
+  {
+   "answer_words": "For an ordinary believer’s daily round, our silence is greater still; and no enslaved person among us left any account of a day.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "partly",
+   "record_id": "syr.limit.f5-enslaved",
+   "reason": "No pack passage gives an ordinary believer's daily round or any word from an enslaved person; the given record covers the enslaved half ('No enslaved person among us left a word that was kept') but no record speaks to the ordinary believer's round."
+  }
+ ]
+}

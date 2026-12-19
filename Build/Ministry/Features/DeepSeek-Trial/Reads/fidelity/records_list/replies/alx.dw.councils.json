@@ -1,0 +1,70 @@
+{
+ "record_id": "alx.dw.councils",
+ "source_status": "partly resolved",
+ "sentences": [
+  {
+   "record_words": "Who decided disputed belief changed across our own history: first the\n  teachers, then the bishop, and at the end the council.",
+   "still_in_record": true,
+   "problem": "staged scheme",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33210-33215",
+   "source_words": "When Demetrius, who presided over that parish, at last learned of this, he admired greatly the daring nature of the act, and as he perceived his zeal and the genuineness of his faith, he immediately exhorted him to courage, and urged him the more to continue his work of catechetical instruction.",
+   "source_supports": "The resolved passages show a bishop already overseeing the teacher in Origen's early years, and two bishops (Demetrius, Dionysius) acting in particular cases, but no passage sets out a sequence from teachers to bishop to council.",
+   "suggested_wording": "Two of our bishops show how hard questions were handled. Demetrius wrote against Origen to the bishops throughout the world. Dionysius called the village presbyters and teachers together and examined the question in public."
+  },
+  {
+   "record_words": "Early on,\n  teachers argued. They used books, lectures, and letters. Authority\n  went to proven wisdom. In the middle years, the bishop's judgment\n  grew.",
+   "still_in_record": true,
+   "problem": "staged scheme",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33210-33215 and 33224-33229",
+   "source_words": "urged him the more to continue his work of catechetical instruction. ... But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "source_supports": "Eusebius shows the bishop urging Origen to continue teaching and later accusing him over the boyhood deed alone, which supports a bishop who both backed and opposed a teacher, but not an early age of teacher authority followed by a growth of the bishop's judgment over disputed belief.",
+   "suggested_wording": "Our teachers argued and taught, and the bishop stood over the school. Demetrius first urged Origen to keep teaching. Later he accused him bitterly, though the only charge he could bring was a deed of Origen's youth."
+  },
+  {
+   "record_words": "Authority\n  went to proven wisdom.",
+   "still_in_record": true,
+   "problem": "other",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33213-33215",
+   "source_words": "he immediately exhorted him to courage, and urged him the more to continue his work of catechetical instruction.",
+   "source_supports": "Eusebius says Origen's fame brought him 'no small reputation for virtue and wisdom' (lines 33223-33224), but he also shows the bishop directing the catechetical work, so authority resting on wisdom apart from office is contradicted in part, not supported.",
+   "suggested_wording": "Origen's name grew for virtue and wisdom. But he taught with the bishop's blessing, and the bishop could turn against him."
+  },
+  {
+   "record_words": "At Nicaea, bishops from everywhere ruled on the\n  disputed confession for all. The emperor called it. He backed it with\n  force.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "no resolved passage: alx.source.athanasius-de-decretis (whole work) did not resolve in the vendored text",
+   "source_words": "none resolved",
+   "source_supports": "No resolved passage speaks of Nicaea, of the emperor calling the council, or of force behind its ruling, so nothing here can be confirmed or corrected against a source.",
+   "suggested_wording": "Hold until a De Decretis passage is located. If it supports only the council itself: 'At Nicaea the bishops met in council and ruled on the disputed confession.' Drop 'He backed it with force' unless a located passage shows coercion."
+  },
+  {
+   "record_words": "Our harder picture is the same power with an empire behind\n  it.",
+   "still_in_record": true,
+   "problem": "added link",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41349-41359 (Dionysius at Arsinoe); no resolved passage for Nicaea",
+   "source_words": "I called together the presbyters and teachers of the brethren in the villages,—such brethren as wished being also present,—and I exhorted them to make a public examination of this question. ... sitting with them from morning till evening for three successive days, I endeavored to correct what was written in it.",
+   "source_supports": "Dionysius's own words support the Arsinoe picture of patient public examination, but no resolved passage describes Nicaea's way of deciding, so calling it 'the same power with an empire behind it' links the two without a source.",
+   "suggested_wording": "Drop the sentence until a located Nicene passage supports it. Keep: 'Our best picture of deciding well is Dionysius at Arsinoe. He sat with the presbyters and teachers for three days, and the brethren were not ashamed to change their minds.'"
+  },
+  {
+   "record_words": "'decision migrated across our years: teacher''s argument, bishop''s judgment, council''s ruling'",
+   "still_in_record": true,
+   "problem": "staged scheme",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33210-33215",
+   "source_words": "urged him the more to continue his work of catechetical instruction.",
+   "source_supports": "The resolved passages show a bishop over the teacher from the start and bishops acting case by case; they set out no migration from argument to judgment to ruling (the stretching use quoted this as 'decision migrated across the window', which now reads 'across our years').",
+   "suggested_wording": "'bishops judged disputed matters case by case: Demetrius by accusation, Dionysius by public examination'"
+  },
+  {
+   "record_words": "own history shows three ways of deciding.",
+   "still_in_record": false,
+   "problem": "staged scheme",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33210-33215",
+   "source_words": "urged him the more to continue his work of catechetical instruction.",
+   "source_supports": "No resolved passage sets out three ways of deciding; these words are no longer in current_record_text, but the same scheme survives in the text's opening sentence, positions and use_note.means.",
+   "suggested_wording": "No new wording needed for these words; revise the surviving scheme as above."
+  }
+ ],
+ "notes": "Only Eusebius HE resolved; Athanasius De Decretis did not, so every Nicaea claim (the emperor calling the council, force, 'bishops from everywhere', and the tensions line answering 'voted Jesus into being God' from De Decretis) is unchecked here. Nothing is guessed about what it says. The Life of Constantine is in the same vendored file (npnf201). If the build wants 'the emperor called it', it could locate a passage there and add it as a source; this reader did not search it, and 'backed it with force' would still need its own located passage. The staged scheme also sits in use_note.means ('teachers' argument, then bishops' judgment like Demetrius's and Dionysius's, then Nicaea's imperially backed council') and needs the same revision. Using Demetrius as an example of a bishop judging disputed belief is itself an added link: Eusebius gives the boyhood deed as his only charge (lines 33224-33229), as the record's own not_for line says. The doctrinal ground is McGiffert's note, not Eusebius. 'Dionysius was a teacher who had become bishop' was not checked, because no resolved passage covers it. The Arsinoe sentence (presbyters, teachers, any brethren who wished, morning to evening for three days) is supported by lines 41349-41359. 'It loved the man, and it honored the truth more' is supported by lines 41313-41318 ('I approve and love Nepos ... But the truth should be loved and honored most of all'). The body line 'The councils cell, grounded in the world's own decision-practice range.' is process commentary on a canonical record file."
+}

@@ -1,0 +1,23 @@
+{
+ "item_id": "sb6d913863d37",
+ "limits": [
+  {
+   "answer_words": "We did not claim to explain each grief; we said God was present in the brothers and sisters who stayed with the plague-sick.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "alx.dw.suffering",
+   "reason": "Neither Origen's remedial line (Philocalia XXVII, line 436) nor Dionysius's plague letter (HE VII.22) explains particular griefs, which matches the record's 'honest silence: we do not claim to solve the riddle of each grief'."
+  },
+  {
+   "answer_words": "We did not picture death chiefly as a penalty imposed from outside by a judge.",
+   "verdict": "false_silence",
+   "source_words": "For death, as I said above, gained from that time forth a legal hold over us, and it was impossible to evade the law, since it had been laid down by God because of the transgression",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16309-16313 (De Incarnatione 6.2); see also lines 16222-16223 (De Inc. 4.4: 'received the condemnation of death with which they had been threatened')",
+   "in_records_given": "yes",
+   "record_id": "alx.term.thanatos",
+   "reason": "Athanasius, the thanatos record's own source (De Inc. 3-8), mainly frames death as the natural corruption that follows turning from God, but he also calls it a condemnation and a law God laid down because of the transgression, so the 'chiefly' denial understates the source in part; the record given lists 'a penalty imposed from outside by a judge' as a false friend and leaves this out."
+  }
+ ]
+}

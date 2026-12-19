@@ -1,0 +1,59 @@
+{
+ "item_id": "sb7b478065534",
+ "limits": [
+  {
+   "answer_words": "Nor can we answer the charge from women’s own mouths.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "No passage in the pack or the files it lists is written by a woman of the covenant, but no record given states this absence."
+  },
+  {
+   "answer_words": "No text of ours shows a settled rule, enclosure or hierarchy over that order in our years.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.contested.qyama-structure",
+   "reason": "Demonstration VI (npnf213 lines 25634-26373) gives counsel and conduct rules but no rule text, enclosure or ranks, as the record's held_against states."
+  },
+  {
+   "answer_words": "That name also belonged to Christ, the Only-Begotten, though neither Aphrahat nor Ephrem says the vowed shared Christ’s own singleness.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.gravity.covenant-life",
+   "reason": "The nearest lines only set the two side by side ('The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice', npnf213 lines 25929-25930; the pearl as 'type exact of the Only-Begotten', Hymn II) without saying the vowed share his singleness."
+  },
+  {
+   "answer_words": "No text tells how that worked day to day.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.force.authority-ambiguity-condition",
+   "reason": "Demonstrations VI and X in the pack teach and exhort but give no day-to-day account of how bishops, vowed people and teachers shared authority, as the record says."
+  },
+  {
+   "answer_words": "So we cannot tell you how freely each daughter entered, or what the vow cost her.",
+   "verdict": "false_silence",
+   "source_words": "And in place of a mortal husband, they are betrothed to Christ. And because they do not bear children, there is Given to them the name that is better than sons and daughters.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25937-25940 (Aphrahat, Demonstration VI.6; italics markup omitted); see also lines 25838-25840 (VI.4, the woman 'better for her to marry openly')",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "How freely each entered is truly unrecorded, but Aphrahat speaks in part, in a man's prescriptive voice, to what the vow meant for a woman (no mortal husband, no children) and to marrying openly as the other road; no record given carries this."
+  },
+  {
+   "answer_words": "We cannot prove that no man turned it toward control.",
+   "verdict": "false_silence",
+   "source_words": "O ye virgins who have betrothed yourselves to Christ, when one of the monks shall say to one of you, “I will live with thee and minister thou to me,” thus shalt thou say unto him:—“To a royal husband am I betrothed, and Him do I serve",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25948-25951 (Aphrahat, Demonstration VI.7)",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "Aphrahat's own text shows vowed men asking covenant women to live with and serve them, and tells the women to refuse, so the source speaks in part to men turning the order toward control; no record given carries it."
+  }
+ ]
+}

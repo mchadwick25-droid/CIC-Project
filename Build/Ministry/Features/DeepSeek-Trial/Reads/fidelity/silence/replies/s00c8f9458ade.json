@@ -1,0 +1,32 @@
+{
+ "item_id": "s00c8f9458ade",
+ "limits": [
+  {
+   "answer_words": "No text of ours shows a settled rule, enclosure or ranks; the order itself is plain, but its formal shape is only thinly known.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.contested.qyama-structure",
+   "reason": "Demonstration VI (npnf213 lines 25634-26373) gives counsel on conduct and on men and women not living together but no rule text, enclosure or ranks, as the record's held_against states."
+  },
+  {
+   "answer_words": "And no writing by a woman of our years was kept among us.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "None of the vendored passages or files listed is written by a woman of the community, but no record given states this absence."
+  },
+  {
+   "answer_words": "So we cannot tell you how she chose, what she refused, or what independence meant to her.",
+   "verdict": "false_silence",
+   "source_words": "O ye virgins who have betrothed yourselves to Christ, when one of the monks shall say to one of you, “I will live with thee and minister thou to me,” thus shalt thou say unto him:—“To a royal husband am I betrothed, and Him do I serve; and if I leave His service and serve thee, my betrothed will be wroth with me",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25948-25952 (Aphrahat, Demonstration VI.7); see also lines 25838-25840 (VI.4)",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "Aphrahat speaks in part, though in a man's prescriptive voice, to what a vowed woman refused and chose (refusing a monk's demand for her service, or marrying openly instead), and no record given carries this."
+  }
+ ]
+}

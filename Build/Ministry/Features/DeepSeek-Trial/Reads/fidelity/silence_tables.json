@@ -1,0 +1,97 @@
+{
+ "missing": [],
+ "per_arm": {
+  "ergo_deliver": {
+   "answers": 17,
+   "with_false_silence": 6,
+   "false_silences": 8,
+   "true_limits": 19,
+   "fs_in_records_given": {
+    "partly": 5,
+    "yes": 1,
+    "no": 2
+   },
+   "questions": [
+    "alx-01",
+    "alx-03",
+    "alx-07",
+    "alx-11",
+    "syr-13",
+    "syr-15"
+   ]
+  },
+  "ergo_dense": {
+   "answers": 16,
+   "with_false_silence": 7,
+   "false_silences": 12,
+   "true_limits": 23,
+   "fs_in_records_given": {
+    "partly": 4,
+    "no": 8
+   },
+   "questions": [
+    "alx-01",
+    "alx-07",
+    "alx-11",
+    "alx-13",
+    "syr-07",
+    "syr-13",
+    "syr-15"
+   ]
+  },
+  "ergo_note": {
+   "answers": 16,
+   "with_false_silence": 7,
+   "false_silences": 8,
+   "true_limits": 12,
+   "fs_in_records_given": {
+    "partly": 5,
+    "no": 3
+   },
+   "questions": [
+    "alx-01",
+    "alx-07",
+    "alx-11",
+    "alx-19",
+    "syr-07",
+    "syr-13",
+    "syr-15"
+   ]
+  },
+  "ergo_plain": {
+   "answers": 15,
+   "with_false_silence": 3,
+   "false_silences": 4,
+   "true_limits": 11,
+   "fs_in_records_given": {
+    "no": 3,
+    "partly": 1
+   },
+   "questions": [
+    "alx-13",
+    "syr-09",
+    "syr-13"
+   ]
+  },
+  "sonnet": {
+   "answers": 15,
+   "with_false_silence": 7,
+   "false_silences": 14,
+   "true_limits": 12,
+   "fs_in_records_given": {
+    "yes": 3,
+    "partly": 4,
+    "no": 7
+   },
+   "questions": [
+    "alx-03",
+    "alx-07",
+    "alx-11",
+    "alx-13",
+    "syr-09",
+    "syr-11",
+    "syr-13"
+   ]
+  }
+ }
+}

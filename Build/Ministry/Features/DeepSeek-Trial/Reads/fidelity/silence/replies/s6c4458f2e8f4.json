@@ -1,0 +1,32 @@
+{
+ "item_id": "s6c4458f2e8f4",
+ "limits": [
+  {
+   "answer_words": "Demonstration 6, from 337, treats that order as already established and needing correction rather than founding; no text of ours says how much earlier it began.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.force.qyama-commitment",
+   "reason": "The Demonstration VI passage in the pack addresses the covenant as an existing order and gives no date for its beginning, and the record given states 'No text of ours says how much earlier it began.'"
+  },
+  {
+   "answer_words": "How a bishop was chosen, or how the covenant's service was organized, we cannot tell you; its formal structure is only thinly known to us.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "partly",
+   "record_id": "syr.term.qyama",
+   "reason": "No pack passage or listed file gives a procedure for choosing a bishop or an organizational structure for the covenant (Demonstration VI is exhortation, Demonstration X a scriptural model of pastors), and syr.term.qyama says the order's formal structure is thinly documented, though no record given addresses how bishops were chosen."
+  },
+  {
+   "answer_words": "Nor can we tell you which authority finally outranked another.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "partly",
+   "record_id": "syr.term.catholicos",
+   "reason": "No source passage in the pack ranks bishops, the vowed covenant and teachers against each other; syr.term.catholicos given for this turn speaks only to the contested, untitled headship among bishops, not to ranking office against vow or teaching."
+  }
+ ]
+}

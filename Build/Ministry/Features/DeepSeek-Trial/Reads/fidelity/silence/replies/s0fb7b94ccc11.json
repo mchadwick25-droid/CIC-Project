@@ -1,0 +1,41 @@
+{
+ "item_id": "s0fb7b94ccc11",
+ "limits": [
+  {
+   "answer_words": "For someone outside the vow, we can say even less.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "partly",
+   "record_id": "syr.dw.apostolic",
+   "reason": "The source passages in the pack (Aphrahat VI, Palladius XL, Sozomen III.16) describe the covenant teaching and Ephrem's famine work, not the day of an ordinary believer; the given records offer only first-day assembly and fasting for the wider community."
+  },
+  {
+   "answer_words": "We did not write down an ordinary person’s hours, work, meals or sleep.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "No passage in the pack or its openable files located here describes an ordinary person's daily hours, work, meals or sleep, and no given record speaks to it."
+  },
+  {
+   "answer_words": "This is the shape of a life, not a remembered day.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "No source passage tells a specific remembered day; the pack's syr.story.qyama-morning (not among the given records) says 'No single morning like this was written down.'"
+  },
+  {
+   "answer_words": "And no woman of ours left her own account of one; the writings we have are men’s.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.limit.f5-women-own-words",
+   "reason": "No passage gives a text by a woman of this world, and the given honest_limit record states 'The writings we have are men's' and that not one line by one of them was kept."
+  }
+ ]
+}

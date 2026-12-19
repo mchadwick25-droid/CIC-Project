@@ -1,0 +1,52 @@
+{
+ "record_id": "alx.dw.original-sin",
+ "source_status": "partly resolved",
+ "sentences": [
+  {
+   "record_words": "We did not speak of guilt at birth, but we believed something real went wrong at the root of humanity.",
+   "still_in_record": true,
+   "problem": "sweeping claim",
+   "source_ref": "none resolved for this claim: alx.source.origen-de-principiis (I-III) did not resolve; the resolved Clement passage, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18661-18731, does not speak of birth, Adam or guilt",
+   "source_words": "",
+   "source_supports": "No resolved passage speaks either way on guilt at birth or on a fall at the root of humanity, so the community-wide denial cannot be checked here and should not be guessed; readers report Origen passages (a newborn that 'has sin'; infants baptized for 'inborn stains of sin') that would cut against it, and those need checking before this sentence stands.",
+   "suggested_wording": "Hold the flat denial until Origen is checked. A wording that does not claim agreement among the teachers: 'Our teachers believed something real went wrong at the root of humanity. How far that touched a newborn, they did not all say the same way.'"
+  },
+  {
+   "record_words": "What stayed constant was the direction.",
+   "still_in_record": true,
+   "problem": "sweeping claim",
+   "source_ref": "none resolved: no located passage compares the teachers or says they agreed",
+   "source_words": "",
+   "source_supports": "No resolved passage sets the teachers side by side or claims a constant line among them, so the uniformity is added by the record.",
+   "suggested_wording": "Drop this sentence."
+  },
+  {
+   "record_words": "The doctor's imagery outweighed the courtroom's.",
+   "still_in_record": true,
+   "problem": "ranking",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18722-18724 and 18785-18789; against it lines 18744-18745 and 18775-18776",
+   "source_words": "As, then, for those of us who are diseased in body a physician is required, so also those who are diseased in soul require a pædagogue to cure our maladies",
+   "source_supports": "Clement's Paedagogus I does call the Word the physician of the soul ('the paternal Word is the only Pæonian physician of human infirmities'), but in the same pages he also says 'He alone is judge, because He alone is sinless' and that 'the righteous judgment follows', so the source uses both images and weighs neither above the other.",
+   "suggested_wording": "Clement spoke of the Word as a physician who heals the soul's sickness, and also as the one judge, because he alone is without sin."
+  },
+  {
+   "record_words": "healing framed medicinally (the Word as physician) more than juridically",
+   "still_in_record": true,
+   "problem": "ranking",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18788-18789; lines 18744-18745",
+   "source_words": "the paternal Word is the only Pæonian physician of human infirmities",
+   "source_supports": "The source supports healing framed medicinally, with the Word as physician; it does not support 'more than juridically', since the same chapter calls him 'judge'.",
+   "suggested_wording": "healing framed medicinally: the Word as physician of the soul (alongside the Word as sole judge)"
+  },
+  {
+   "record_words": "They received infant baptism as custom, and they discussed its reason rather than defining it.",
+   "still_in_record": false,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: no located passage speaks of infant baptism; the trace that remains is use_note.not_for 'a defined theology of infant baptism, which they received as custom'",
+   "source_words": "",
+   "source_supports": "No resolved passage speaks of infant baptism, so 'received as custom' cannot be checked here; readers report an Origen passage calling it a tradition from the Apostles with a stated reason, which would cut against 'custom'.",
+   "suggested_wording": "In use_note.not_for, drop 'which they received as custom' and keep only: 'a defined theology of infant baptism'."
+  }
+ ],
+ "notes": "Only the Clement Paedagogus I passage resolved, and it is about the Word as Instructor and physician; it says nothing about Adam, the fall, inherited death, or birth. Origen De Principiis I-III, which carries the record's main claims, did not resolve, so these sentences are also unchecked and should not be guessed: 'Adam's fall cast its shadow over every soul.' 'Death and disorder came down to all of us, and no one reached God unwounded.' 'Our teachers spoke of inherited death and weakness.' 'They also spoke of a fall that each soul signs onto in its own living.' 'Origen wondered about the soul's own descent, but as open inquiry, not doctrine.' 'The wound was real, universal, and inherited in its effects.' The positions bullet 'Each soul's own consent is involved. The fall is ratified, not just suffered.' and use_note.means ('ratified by each soul, without speaking of guilt at birth') rest on the same unresolved source. The nearest located Clement text (lines 18749-18753) separates voluntary from involuntary sins; it does not describe a fall each soul ratifies. Readers cite Origen on infants, Clement Stromata III.16 on the newborn and Adam's curse, and Athanasius's legal framing; none of these is in this record's sources or in the file this pack lets me open, so they could not be checked here. The build cycle should locate them, because if they hold, the guilt-at-birth question is divided among the teachers and needs a contested_claim, not a flat denial. The text after the frontmatter ('The F1-T cell (original sin / bread-and-cup / faith-alone questions share the cell...') is build commentary in a live record and should move out. formation_confidence 'Widely Accepted' and verification_state 'verified-via-authority' overstate what resolved."
+}

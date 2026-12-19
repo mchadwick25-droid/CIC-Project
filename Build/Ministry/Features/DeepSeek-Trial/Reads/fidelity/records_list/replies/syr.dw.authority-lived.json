@@ -1,0 +1,79 @@
+{
+ "record_id": "syr.dw.authority-lived",
+ "source_status": "partly resolved",
+ "sentences": [
+  {
+   "record_words": "The Persian church had its bishops too, enough of them to quarrel over precedence.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: syr.source.gedsh (locus 'the Persian sees') is not vendored",
+   "source_words": "",
+   "source_supports": "No resolved passage speaks of the Persian church's bishops or of any quarrel over precedence, so this cannot be checked and should not be guessed.",
+   "suggested_wording": "Drop 'enough of them to quarrel over precedence' unless a vendored source is found; at most keep 'The Persian church had its bishops too.' with the GEDSH dependence tagged."
+  },
+  {
+   "record_words": "But office was not the only path a community's trust ran along.",
+   "still_in_record": true,
+   "problem": "added link",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26855-26857",
+   "source_words": "Pastors are set over the flock, and give the sheep the food of life.",
+   "source_supports": "Demonstration X speaks only of pastors set over the flock and how they are chosen; it names no second path of trust or authority beside office.",
+   "suggested_wording": "Drop this sentence; the cited sources speak of the shepherds' office and not of other paths beside it."
+  },
+  {
+   "record_words": "The covenant's vowed men and women carried a standing of their own.",
+   "still_in_record": true,
+   "problem": "sweeping claim",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27080-27082",
+   "source_words": "Read thou and learn thou and the brethren, the monks, and the faithful, they from whom mocking is far removed",
+   "source_supports": "The sage names the monks as one group among his readers, beside the brethren and the faithful, but says nothing of their standing or authority.",
+   "suggested_wording": "The sage counted the monks among those who should read and learn his books, beside the brethren and the faithful."
+  },
+  {
+   "record_words": "And a teacher whose word held could write to bishops in a synod's name.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27013-27017",
+   "source_words": "And in this discourse I have written to thee about the pastors, the guides of the flock.  These reminders I have written to thee, beloved, as thou didst ask of me in thy dear letter.",
+   "source_supports": "The cited Demonstration X shows the sage writing to one friend about pastors because the friend asked; it does not show him writing to bishops in a synod's name.",
+   "suggested_wording": "The sage wrote about the pastors, the guides of the flock, because a friend asked him to in a letter."
+  },
+  {
+   "record_words": "The sage himself did, and no writing of ours gives his rank.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27069-27072",
+   "source_words": "Ten treatises have I written unto thee, my beloved.  Whatsoever thou hast asked of me, I have explained to thee",
+   "source_supports": "The passage shows the sage writing treatises in answer to a friend's questions; it gives no rank for him and no synodal letter.",
+   "suggested_wording": "No writing of ours gives the sage's rank."
+  },
+  {
+   "record_words": "Anyone came to have authority by being made a bishop, by taking the vow, or by being found trustworthy over time.",
+   "still_in_record": true,
+   "problem": "staged scheme",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 15141-15144 (Nisibene Hymn XVII); lines 26970-26973 (Dem X 5)",
+   "source_words": "He chose him from the multitude of shepherds, because he had given trial of his stedfastness; the time tested him in the midst of the flock, and length of days proved him as a crucible",
+   "source_supports": "The sources make being proved over time the way a man came to be chosen as shepherd (Dem X: they 'first learned the ways of tending sheep and in that received trial of carefulness, and then were chosen for the office of guides'), not a separate path beside office, and neither makes the vow a path to authority.",
+   "suggested_wording": "A shepherd was chosen once he had been proved. Our hymns say length of days tested him in the flock before he was made head."
+  },
+  {
+   "record_words": "Which of these finally outranked the others, we never settled in our own years.",
+   "still_in_record": true,
+   "problem": "added link",
+   "source_ref": "none: no resolved passage sets the three 'paths' against each other",
+   "source_words": "",
+   "source_supports": "Because the sources do not set up bishops, the vow and proven trust as rival paths, no source speaks of an unsettled ranking among them.",
+   "suggested_wording": "Drop this sentence along with the three-path scheme; if an absence is to be marked, use: 'How the shepherds and the vowed stood toward each other, no writing of ours sets down.'"
+  },
+  {
+   "record_words": "Nisibis sang of its own, Jacob and Babu and Valgash, as the city's fathers and the ones who prayed for it.",
+   "still_in_record": true,
+   "problem": "other",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 15193-15194; 15105-15106; 14767-14768; 14780-14781",
+   "source_words": "Thou shalt be unto us a wall as Jacob, and full of tenderness as Babu, and a treasury of speech as Valgesh.",
+   "source_supports": "The Nisibene hymns name Jacob, Babu and Valgesh, call the city's shepherds 'fathers' ('weighed out and gave me fathers') and speak of their prayers ('the prayers of him that was last, repaired our breaches secretly'; 'that there should not be one to pray for her'), so this sentence stands on the source; readers flagged it only because the passage had not resolved.",
+   "suggested_wording": "Keep as is, but spell the third name as the vendored text does: 'Nisibis sang of its own, Jacob and Babu and Valgesh, as the city's fathers and the ones who prayed for it.'"
+  }
+ ],
+ "notes": "The Ephrem source did resolve on manual search: Nisibene Hymns XIII-XVII sit at lines 14690-15203 of cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml; the record's locus 'I-XXI (Jacob, Babu, Valgash remembered)' should be narrowed to XIII-XVII, and the vendored spelling is 'Valgesh'. GEDSH remains unvendored, so the 'quarrel over precedence' claim cannot be checked. The same unsupported scheme repeats outside the text field and must be revised with it: positions bullet 'the covenant order and received teachers were real authority pathways beside office', positions bullet 'who ranked above whom...stayed unsettled', and use_note.means ('parallel paths of authority'). The synod letter (Demonstration XIV) is not in the record's cited locus (Dem X) and was not found in the passages available; if it is to stay, it needs its own vendored source. Relevant to any rewrite: Nisibene Hymn XV lines 14958-14961 describes a bishop who was 'a solitary recluse from his early days' and 'became Head in his youth', which shows the vowed life and office joined in one man, not running as separate paths. Hymn XV lines 15002-15004 ('the degrees were set at naught one by another') concerns Nisibis's own people, not Persian bishops, and does not support the precedence claim. The record's frontmatter says formation_confidence 'Widely Accepted' and verification_state 'verified-via-authority'; after these cuts that should be re-checked against what is left."
+}

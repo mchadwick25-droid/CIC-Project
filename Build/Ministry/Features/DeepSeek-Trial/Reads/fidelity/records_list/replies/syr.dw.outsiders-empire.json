@@ -1,0 +1,34 @@
+{
+ "record_id": "syr.dw.outsiders-empire",
+ "source_status": "partly resolved",
+ "sentences": [
+  {
+   "record_words": "In Edessa, a\n  church building stood early enough to be destroyed in the great flood, and\n  the city's own chronicle tells of it as plainly as it tells of palaces.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: syr.source.chronicle-of-edessa (locus 'the civic record of churches') did not resolve in the vendored text",
+   "source_words": "",
+   "source_supports": "No passage of the Chronicle of Edessa resolved, so the church in the flood, its date, and the chronicle's manner of telling it cannot be checked here.",
+   "suggested_wording": "No wording suggested until the Chronicle passage is located. Note that the earlier form ('records it as plainly as it records palaces') is no longer in the record; the current 'tells of it as plainly as it tells of palaces' makes the same claim about the chronicle's manner and needs the same passage."
+  },
+  {
+   "record_words": "On the\n  frontier, believers gathered openly on the first day of the week.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: syr.source.bardaisan-book-of-laws (locus 'the first-day assembly noticed') did not resolve in the vendored text",
+   "source_words": "",
+   "source_supports": "No Bardaisan passage resolved, and the resolved Sozomen passage speaks of churches, priests and deacons but not of a first-day gathering.",
+   "suggested_wording": "No wording suggested until the Book of the Laws of Countries passage is located; if it cannot be, drop the sentence."
+  },
+  {
+   "record_words": "We were not hiding.",
+   "still_in_record": true,
+   "problem": "sweeping claim",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28873-28877 and 29053-29058",
+   "source_words": "the Christians increased in number, and began to form churches, and appointed priests and deacons (28873-28875); Sapor issued a most cruel edict throughout Persia, condemning to death all those who should confess themselves to be Christians. It is said that a greater number of Christians suffered by the sword; for the Magi sought diligently in the cities and villages for those who had concealed themselves (29053-29057)",
+   "source_supports": "Sozomen shows Persian Christians forming churches with priests and deacons in the open, but also says that under Shapur's later edict some concealed themselves and the Magi hunted for them.",
+   "suggested_wording": "We were not hiding. We built churches and had our priests and deacons. Only when Shapur's edict came did some of us hide, and the Magi searched the towns for them."
+  }
+ ],
+ "notes": "Two of the record's three sources did not resolve (Chronicle of Edessa, Bardaisan), so the Edessa flood sentence, the first-day sentence, and the use_note's 'a church recorded by 201' and years.from: 201 cannot be checked in this pass. The edict passage (Sozomen II.11) falls just after the record's years (to 344), so the fix to 'We were not hiding.' is a matter of not stating it without limit, not a flat contradiction. Not raised by readers but worth checking in the same revision: (1) 'When Rome's emperor became a Christian, the church on the PERSIAN side paid for it.' The resolved Sozomen II.9 gives only the charge that Symeon was 'a friend of the Cæsar of the Romans' (lines 28889-28890); it does not tie the persecution to the emperor's conversion. That link needs its own source or softer wording. (2) 'Being Christian began to sound like being the enemy's friend.' generalizes from the charge against one bishop. (3) 'Our tellers say' puts a Greek historian's account in the community's mouth; the editor's endnote (lines 28878-28880) says Sozomen's source 'must be some early translation of Acta Persarum, which the Syrians, especially those of Edessa, made', which supports a Syriac origin but is the editor's inference. (4) Sozomen names him 'archbishop of Seleucia and Ctesiphon' (line 28888); the record says 'bishop'. (5) 'PERSIAN' in capitals looks like leftover formatting. The record's Simeon wording ('a friend of the emperor of the Romans and passed the affairs of the Persians to him') is a fair paraphrase of lines 28889-28890."
+}

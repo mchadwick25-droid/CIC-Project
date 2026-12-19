@@ -1,0 +1,50 @@
+{
+ "item_id": "sc12af70bc654",
+ "limits": [
+  {
+   "answer_words": "We did not write down a custom of regularly concealing ourselves underground, so we cannot confirm that claim.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "No pack passage records a custom of hiding underground; the persecution passages show the community driven out and keeping its festival in open places."
+  },
+  {
+   "answer_words": "That was plague, not persecution, so it cannot settle what frightened people did in every emergency.",
+   "verdict": "true_limit",
+   "source_words": "But to us this was not so, but no less than the other things was it an exercise and probation.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41084-41090 (HE VII.22.6)",
+   "in_records_given": "partly",
+   "record_id": "alx.story.plague-nursing",
+   "reason": "The plague letter speaks only of conduct during the plague, so it does not settle conduct under persecution; the given record covers the plague and nothing more."
+  },
+  {
+   "answer_words": "Our books are public and open to checking, but they are thin in places.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "alx.dw.record",
+   "reason": "alx.dw.record says 'there are real thin places, and we name them', and alx.core.alexandria names the same thinness."
+  },
+  {
+   "answer_words": "We cannot describe every private choice made in fear.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "partly",
+   "record_id": "alx.core.alexandria",
+   "reason": "The pack's sources report public conduct by literate authors and give no full account of private choices; alx.core.alexandria's thinness note says ordinary believers are never heard from directly."
+  },
+  {
+   "answer_words": "We can say that regular underground concealment is not a practice we recorded.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "No pack passage or open file in the pack records regular underground concealment by Egyptian Christians."
+  }
+ ]
+}

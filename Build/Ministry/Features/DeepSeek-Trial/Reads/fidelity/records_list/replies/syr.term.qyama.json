@@ -1,0 +1,43 @@
+{
+ "record_id": "syr.term.qyama",
+ "source_status": "partly resolved",
+ "sentences": [
+  {
+   "record_words": "But they did not leave for the desert.",
+   "still_in_record": true,
+   "problem": "sweeping claim",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25730-25731 and 25807-25808",
+   "source_words": "Whosoever adopts the likeness of angels, let him be a stranger to men. ... they dwell alone, and not with the daughters of Eve.",
+   "source_supports": "Demonstration VI tells the vowed to dwell alone and be strangers to men, and it praises both John who 'used to dwell amongst men' (line 25884) and John who 'used to dwell in the wilderness' (lines 26129-26131), but it never says where the vowed lived or that they did not go to the desert.",
+   "suggested_wording": "Our teacher Aphrahat does not send them out to the desert, and he does not say where they lived. He tells them to dwell alone, apart from the daughters of Eve."
+  },
+  {
+   "record_words": "They stayed in\n  town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "still_in_record": true,
+   "problem": "added link",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25797-25804 and 25840",
+   "source_words": "they, like our Redeemer, conquer him by fasting. ... If he wishes to come in against them by sleep, they are wakeful and vigilant and sing psalms and pray. ... Woman then ought to dwell with woman, and man to dwell with man.",
+   "source_supports": "Aphrahat names fasting, wakefulness, psalm-singing and prayer as the ways the vowed resist the adversary, and rules that woman should dwell with woman and man with man; he says nothing of town, of kin, or of these practices as service to a congregation, and the service he names is to Christ ('Him do I serve', line 25951).",
+   "suggested_wording": "Aphrahat tells them how to live: woman with woman, man with man. Against the adversary they fast, keep watch, sing psalms and pray. Their service is to Christ, the royal bridegroom."
+  },
+  {
+   "record_words": "They stayed in town\n  and served the congregation, rather than leave for the desert.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25965-25966",
+   "source_words": "that he should be zealous in fasting and prayer",
+   "source_supports": "Demonstration VI supports a vowed life of celibacy, fasting and prayer, with rules on who may live together, but places it neither in town nor in the desert and does not describe service to a congregation.",
+   "suggested_wording": "The covenant: our vowed order of celibate men and women. They did not marry, and they gave themselves to fasting and prayer."
+  },
+  {
+   "record_words": "Its members - the sons and daughters of the\n  covenant - promised a celibate life for good.",
+   "still_in_record": true,
+   "problem": "other",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25769 and 25841-25843",
+   "source_words": "Whosoever shall draw back, his Lord has no pleasure in him. ... whatever man desires to continue in holiness, let not his spouse dwell with him, lest he turn back to his former condition",
+   "source_supports": "Aphrahat treats the yoke of holiness as a commitment not to be turned back from, and the virgins as betrothed to Christ (line 25948), but no resolved passage names a vow 'for life' or uses the phrase 'sons and daughters of the covenant'.",
+   "suggested_wording": "Its members took up the yoke of holiness and did not marry. Our teacher warned them not to turn back: whoever draws back, the Lord has no pleasure in him."
+  }
+ ],
+ "notes": "Only Aphrahat Demonstration VI resolved. Harvey (Voiced Silence), Griffith's qyama studies and Malki are not vendored, so nothing could be checked against them; this reply does not guess what they say. The town / kin / congregation-service picture may come from those secondary studies. If so, it belongs in syr.contested.qyama-structure or gets a Contested / Dominant Modern Reconstruction tag once a vendored or quotable passage is located. It should not be stated as plain fact in plain_meaning or quick_meaning. Readers cited Sozomen for a holy virgin living beside her sister, but Sozomen is not among this record's sources and was not opened here. The same unsupported claim recurs in other fields that the stretching_uses did not quote, and they need the same revision: senses.informational ('living inside the ordinary congregation and serving it'), senses.personal ('lived in the middle of town, among family and neighbors - refusal within the world, not flight from it'), senses.translational ('lived at home, in the congregation''s daily service'), and use_note.means ('serving the congregation in town'). The evidential sense ('later accounts say the daughters of the covenant were the choirs that performed Ephrem's hymns') and the body note ('choirs of the bnat qyama performed the madrashe') rest on no resolved source either. The record body also holds process commentary ('A Tier 1, CT-tagged entry...'), which the live-surface rule treats as corruption to remove. The '337 CE ... earliest firmly dated' date claim was not checked against any resolved passage."
+}

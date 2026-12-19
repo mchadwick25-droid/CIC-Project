@@ -1,0 +1,23 @@
+{
+ "item_id": "s8cd095f41221",
+ "limits": [
+  {
+   "answer_words": "Our own witness closes about the year 400.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "Chalcedon (451) falls after the world's window, and no pack passage gives an Alexandrian view of it from inside these years; the only mention is the modern editor's note that the Creed is 'Found in the Acts of the Ecumenical Councils of Ephesus and Chalcedon' (npnf214 line 2412), which is not the world's own witness."
+  },
+  {
+   "answer_words": "The council we can speak of is Nicaea.",
+   "verdict": "false_silence",
+   "source_words": "The Canonical Answers of Timothy the Most Holy Bishop of Alexandria, Who was One of the CL Fathers Gathered Together at Constantinople",
+   "source_ref": "cic/texts/npnf214_seven-ecumenical-councils.xml, lines 44104-44108",
+   "in_records_given": "partly",
+   "record_id": "alx.force.arian-controversy",
+   "reason": "The world's window also covers the Council of Constantinople in 381, where an Alexandrian bishop sat; the open files speak to it, and alx.force.arian-controversy dates the controversy 'c. 318-381', so Nicaea is not the only council the record can speak of, though neither council answers the Chalcedon question."
+  }
+ ]
+}

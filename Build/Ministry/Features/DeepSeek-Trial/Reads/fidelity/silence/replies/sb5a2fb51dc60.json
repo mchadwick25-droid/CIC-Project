@@ -1,0 +1,14 @@
+{
+ "item_id": "sb5a2fb51dc60",
+ "limits": [
+  {
+   "answer_words": "We do not know of a sin we can name, from what we handed down, as one God will never forgive, and we will not draw a boundary we were not given.",
+   "verdict": "false_silence",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness; because if he who is a participator of the word or reason of God cease to live agreeably to reason, he seems to have fallen into a state of ignorance or folly, and therefore to deserve forgiveness; whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, Origen, De Principiis I.3.7, lines 23765-23772",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "Origen does name and define the sin the Gospel sets apart, setting the forgivable sin against the Son of man beside blasphemy against the Holy Spirit (relapse after receiving the Spirit), so the tradition handed down a candidate; none of the records given touch it."
+  }
+ ]
+}

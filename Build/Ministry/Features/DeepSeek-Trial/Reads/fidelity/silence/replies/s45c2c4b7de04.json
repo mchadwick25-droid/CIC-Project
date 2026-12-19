@@ -1,0 +1,14 @@
+{
+ "item_id": "s45c2c4b7de04",
+ "limits": [
+  {
+   "answer_words": "Yet we did not claim to explain every grief.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "alx.dw.suffering",
+   "reason": "The source passages give Origen's remedial line (Philocalia XXVII, line 436) and Dionysius's plague letter (HE VII.22), and neither explains particular griefs, which matches the record's 'honest silence: we do not claim to solve the riddle of each grief'."
+  }
+ ]
+}

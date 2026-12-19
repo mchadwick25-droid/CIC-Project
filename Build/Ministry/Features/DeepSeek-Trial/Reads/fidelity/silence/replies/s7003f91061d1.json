@@ -1,0 +1,23 @@
+{
+ "item_id": "s7003f91061d1",
+ "limits": [
+  {
+   "answer_words": "The inheritance we named was death's rule and sin's wounding — a sickness in the human race, not a verdict already written against a newborn.",
+   "verdict": "false_silence",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27994-28630 (Dem. XXII.1)",
+   "in_records_given": "no",
+   "record_id": "syr.dw.adam-grace",
+   "reason": "Aphrahat does speak of a 'sentence of judgment' through which death rules all Adam's children, so the claim that no verdict stands against those born is contradicted in part, and the record given leaves the sentence language out."
+  },
+  {
+   "answer_words": "We did not say a person arrives condemned.",
+   "verdict": "false_silence",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny, Death hoped that he would bind fast all the sons of man and would be king over them for ever.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27994-28630 (Dem. XXII.2)",
+   "in_records_given": "no",
+   "record_id": "syr.dw.adam-grace",
+   "reason": "Aphrahat says the sentence of death was passed on Adam's progeny, which is a condemnation to death, though not a charge of guilt; the reply's flat denial goes past the source, and the record given does not carry the 'sentence' wording."
+  }
+ ]
+}

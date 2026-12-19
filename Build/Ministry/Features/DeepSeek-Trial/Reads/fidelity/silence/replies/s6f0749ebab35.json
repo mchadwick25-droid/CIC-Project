@@ -1,0 +1,23 @@
+{
+ "item_id": "s6f0749ebab35",
+ "limits": [
+  {
+   "answer_words": "No letter of ours names a sin that God will never forgive.",
+   "verdict": "false_silence",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 61 (Demonstration VII.24)",
+   "in_records_given": "partly",
+   "record_id": "syr.dw.penitence-prayer",
+   "reason": "Aphrahat's Demonstration on penitents, written as a letter ('All these things I have written unto thee, beloved', line 62), names the mockers' sins as not forgiven; the record given carries only the hidden-wound warning."
+  },
+  {
+   "answer_words": "We did not set down a boundary beyond which God refuses pardon, and we will not invent one now.",
+   "verdict": "false_silence",
+   "source_words": "And when the time of justice approaches grace is unwilling to receive penitents, because a limit is set (at) the departure (from this life), thenceforth there is not again repentance.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 64 (Demonstration VII.27); see also line 62 (VII.25, those who will not repent 'die the second death')",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "Aphrahat does set down a boundary, the end of this life, after which there is no repentance, and names refusers who 'die the second death'; no record given carries this."
+  }
+ ]
+}

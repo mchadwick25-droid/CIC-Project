@@ -1,0 +1,23 @@
+{
+ "item_id": "s7170ab68c372",
+ "limits": [
+  {
+   "answer_words": "We cannot tell you how a bishop was chosen.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "No passage in the pack or its listed files gives a procedure for choosing a bishop; Demonstration X's line that biblical pastors 'when they had learned the manners of pastors, they were chosen for the pastoral office' (npnf213 lines 26853-27094) is a scriptural model, not a record of the community's practice, and no record given addresses it."
+  },
+  {
+   "answer_words": "And we know the covenant's life better than its formal structure.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.term.qyama",
+   "reason": "The Demonstration VI passages in the pack are exhortation to the covenanters and set out no rule, enclosure or hierarchy, and syr.term.qyama says the order's formal internal structure is thinly and contestedly documented."
+  }
+ ]
+}

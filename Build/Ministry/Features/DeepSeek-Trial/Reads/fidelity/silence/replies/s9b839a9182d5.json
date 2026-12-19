@@ -1,0 +1,14 @@
+{
+ "item_id": "s9b839a9182d5",
+ "limits": [
+  {
+   "answer_words": "We did not speak of guilt at birth.",
+   "verdict": "false_silence",
+   "source_words": "Numquid nuper editus par- vulus peccare jam ?) potuit? Et tamen ! ?) habet peccatum, pro quo hostia jubetur offerri; ἃ quo mundus negatur quis esse, et!!) si unius diei fuerit vita ejus. [...] Pro hoc et ecclesia ab Apostolis traditionem suscepit, etiam. parvulis baptismum dare. Scie- bant enim illi, quibus mysteriorum secreta commissa sunt divinorum, quod essent in omnibus genuinae sordes pec- cati, quae per aquam et Spiritum ablui deberent",
+   "source_ref": "cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt, lines 24211-24226 (Comm. in Rom. V.9, Rufinus's Latin); see also lines 19994-19996 ('nemo mundus a sorde, etiamsi unius diei fue- rit vita ejus')",
+   "in_records_given": "no",
+   "record_id": "alx.dw.original-sin",
+   "reason": "Origen's Romans commentary, in a file the pack lists, says a newborn who could not yet sin 'nevertheless has sin' and that infants are baptized for inborn stains of sin, so a teacher of this world did speak to sin at birth, at least in part; the record given (alx.dw.original-sin) carries the same silence claim instead of this passage."
+  }
+ ]
+}

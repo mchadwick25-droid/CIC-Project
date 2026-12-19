@@ -1,0 +1,14 @@
+{
+ "item_id": "s3ef833710774",
+ "limits": [
+  {
+   "answer_words": "We have his summary, not a transcript; Nepos’s book is lost, and the villagers speak only through him.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "alx.story.arsinoite-conference",
+   "reason": "The editor notes that 'This work of Nepos has entirely perished' (npnf201 HE VII.24), the three days are only summarized by Dionysius, and even Coracion's recantation comes to us in his report (lines 41374-41378), which matches the story record's absent_detail."
+  }
+ ]
+}

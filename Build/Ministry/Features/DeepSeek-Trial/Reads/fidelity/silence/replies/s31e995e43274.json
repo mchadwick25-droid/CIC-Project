@@ -1,0 +1,32 @@
+{
+ "item_id": "s31e995e43274",
+ "limits": [
+  {
+   "answer_words": "We cannot honestly name such a sin.",
+   "verdict": "false_silence",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness; because if he who is a participator of the word or reason of God cease to live agreeably to reason, he seems to have fallen into a state of ignorance or folly, and therefore to deserve forgiveness; whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, Origen, De Principiis I.3.7, lines 23765-23772",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "Origen names the sin the Gospel sets apart, blasphemy against the Holy Spirit, and says which act counts as it (relapse after receiving the Spirit), so the teachers did name a candidate; none of the records given touch this."
+  },
+  {
+   "answer_words": "We did not set down a rule that marks one act as beyond God’s forgiveness.",
+   "verdict": "false_silence",
+   "source_words": "I think it follows that he who has committed a sin against the Son of man is deserving of forgiveness; [...] whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, Origen, De Principiis I.3.7, lines 23765-23772",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "Origen does set down a distinction between the forgivable sin and the one called blasphemy against the Spirit, though he states the forgivable side outright and leaves the other's consequence implicit, so the passage speaks to it at least in part."
+  },
+  {
+   "answer_words": "We did not write down whether a soul can refuse healing forever.",
+   "verdict": "false_silence",
+   "source_words": "But whether any of these orders who act under the government of the devil, and obey his wicked commands, will in a future world be converted to righteousness because of their possessing the faculty of freedom of will, or whether persistent and inveterate wickedness may be changed by the power of habit into nature, is a result which you yourself, reader, may approve of",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, Origen, De Principiis I.6.3, lines 24349-24357",
+   "in_records_given": "partly",
+   "record_id": "alx.dw.god",
+   "reason": "Origen did write the question down, asking whether wickedness can harden into nature beyond conversion, and left the answer to the reader; so the issue was written about but left open, not left unwritten, and alx.dw.god only says the teachers argued about 'the shape of the end'."
+  }
+ ]
+}

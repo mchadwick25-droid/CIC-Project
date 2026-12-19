@@ -1,0 +1,41 @@
+{
+ "item_id": "s3194ba4cfc23",
+ "limits": [
+  {
+   "answer_words": "Chalcedon falls outside our years.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "alx.core.alexandria",
+   "reason": "Chalcedon (451) falls after the world's window, which alx.core.alexandria sets at 150-400, and no pack passage from inside the window speaks to it."
+  },
+  {
+   "answer_words": "What it decided, and what the churches of Egypt made of it, we cannot report from inside our own time.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "alx.core.alexandria",
+   "reason": "No in-window passage reports Chalcedon's decisions or Egypt's response; the only mention is a modern editor's note on the Creed at npnf214 line 2412, and alx.core.alexandria's caution 4 says to stay inside the world's own years."
+  },
+  {
+   "answer_words": "How the wording should run, and where the line between right and wrong wording fell, belongs to a dispute our sources do not reach.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "partly",
+   "record_id": "alx.core.alexandria",
+   "reason": "No pack passage takes up the Chalcedonian dispute over wording; the in-window passages stop at Nicaea's Creed and Athanasius on the Incarnation, and alx.core.alexandria only sets the window."
+  },
+  {
+   "answer_words": "What came after is not.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "alx.core.alexandria",
+   "reason": "alx.core.alexandria's caution 4 says writings from after the window 'are not ours to cite', and no in-window passage speaks to later events."
+  }
+ ]
+}

@@ -641,3 +641,83 @@ The data is in `Reads/fidelity/`:
 - `grade_tables.json` and `trace_tables.json`, both with a `synthesis` rule.
 
 All of it was scanned for sealed question wording before commit, and none was found.
+
+## Follow-up: the records list and Ergo's false silences
+
+Both readings were done by Opus readers inside the session, with no paid calls.
+
+### (a) Records-revision list
+
+For each of the 15 records that carry the most Stretches, a reader saw:
+- the record as it stands now;
+- the sentences answers repeated from it;
+- the record's own source passages, resolved from the library.
+
+For each stretching sentence, the reader gave the source line it goes past, what that source supports, and a suggested wording within it.
+
+The list was rendered for review as an artifact, and the readers' replies are in `Reads/fidelity/records_list/replies/`. The suggested wordings are drafts for the build cycle, which revises records. No record was edited.
+
+| Record | Stretches | Sources | Main problems |
+|---|---|---|---|
+| `syr.term.qyama` | 11 | partly resolved (Aphrahat VI only) | "stayed in town… served the congregation", "did not leave for the desert", "for good": Aphrahat says "dwell alone", "be a stranger to men" |
+| `alx.dw.councils` | 8.5 | partly (De Decretis unresolved) | the staged "teachers, then bishop, then council" scheme; Nicaea claims unchecked |
+| `alx.dw.god` | 8.5 | resolved | "Our deepest habit" (a ranking); "creation is his school, scripture his main lesson"; "the slow healing of a soul" not found |
+| `syr.dw.authority-lived` | 8 | partly | "a standing of their own"; the three-path scheme; a synodal letter, the rank and the precedence quarrel unsourced |
+| `syr.dw.god` | 7.5 | partly (Prose Refutations, Laws of Countries unresolved) | most anti-Marcion, anti-Mani and Bardaisan claims unchecked |
+| `alx.dw.original-sin` | 6 | partly (De Principiis unresolved) | "The doctor's imagery outweighed the courtroom's"; "We did not speak of guilt at birth" (contradicted by Origen on Romans) |
+| `syr.dw.adam-grace` | 5.5 | partly | "sin's wounding, a sickness"; "nailed it to his cross" unsourced |
+| `alx.force.post-nicene-authority-shift` | 5 | none resolved | nothing checkable |
+| `syr.dw.gospel-harmony` | 4.5 | partly | harmony-in-worship and Sheol-pledge claims unchecked |
+| `syr.term.catholicos` | 4.5 | none (GEDSH not vendored) | nothing checkable |
+| `syr.dw.outsiders-empire` | 4 | partly | the Edessa flood and first-day claims unchecked; "We were not hiding" against Sozomen II.11 |
+| `syr.gravity.covenant-life` | 3.5 | partly | "ihidaya" naming both the vowed and Christ not shown in the vendored English |
+| `syr.dw.unsettled` | 3.5 | none resolved | nothing checkable |
+| `alx.term.psyche` | 3 | partly | "acting through the body" adds a link |
+| `alx.dw.empire` | 3 | none resolved | "exiled him five times" and "fathers were beheaded" unchecked |
+
+**Two cross-cutting findings**
+- **Four records have no source that resolves at all, and most of the others only partly resolve.** For those records the build cycle can't check the claims until the sources are vendored or the loci repaired. This is also why about a fifth of all Stretches rest on unresolved records.
+- **Readers found process commentary in the body of three records:** `syr.term.qyama`, `alx.dw.councils` and `alx.dw.god`. The project's rules treat that as corruption to remove. It is noted here for the records' owners, and not touched.
+
+### (b) Ergo's false silences
+
+**How it was read.** A reader looked at every Representative answer from five setups:
+- plain Ergo with no writing note;
+- Ergo with the writing note;
+- the delivery and dense arms;
+- Sonnet 4.6.
+
+It listed every sentence that states a limit of what the world's writings say, and judged each a true limit or a false silence against the evidence pack. It also said whether the records given to the voice spoke to the point.
+
+**About the setups.** Plain Ergo and the note arm ran on the same 17 Dec packages, with the same replayed gate, as the delivery arm. So their offered records are taken from the delivery arm's saved offer. Each answer was read once.
+
+| | Answers | Limit sentences | Answers with a false silence | False silences | In the records given: yes / partly / no |
+|---|---|---|---|---|---|
+| Ergo, no note | 15 | 15 | **3** | 4 | 0 / 1 / 3 |
+| Ergo, writing note (with the true-limits line) | 16 | 20 | **7** | 8 | 0 / 5 / 3 |
+| Ergo, delivery note | 17 | 27 | **6** | 8 | 1 / 5 / 2 |
+| Ergo, short-but-deep note | 16 | 35 | **7** | 12 | 0 / 4 / 8 |
+| Sonnet 4.6 | 15 | 26 | **7** | 14 | 3 / 4 / 7 |
+
+**What it shows**
+- **The writing note raises Ergo's false silences.**
+  - Without it, Ergo made 15 limit statements across 15 answers, and 3 answers had a false silence.
+  - With it, limit statements rose to 20, 27 and 35 as the note grew, and 6 or 7 answers had a false silence.
+  - The note itself models limit phrasing ("say a limit the way our own people would: 'we did not write that down'"). The short-but-deep note adds "say a limit in one short sentence".
+  - The "a limit you state must be true" line did not hold this back.
+  - The numbers are small (15 to 17 answers per setup), so the direction is clear but the size is not settled.
+- **Most false silences are about something the voice was not handed.**
+  - The passage that speaks is mostly in the library, not in the records offered on the turn: "no" or only "partly" in the records given, in 37 of 46 cases.
+  - So the voice states a limit of what it was given as though it were a limit of the world's writings.
+  - Examples: Origen on Romans on inborn sin, Sozomen II.11 on concealment in Persia, Palladius on Ephrem's famine work, and Constantinople 381.
+- **Some false silences start in the records themselves.**
+  - `alx.dw.original-sin` says "We did not speak of guilt at birth", and four answers repeated it.
+  - The Ephrem famine record's absent-detail note says the day-to-day organization is not told. Palladius tells part of it.
+  - The records most often named on false silences are `syr.dw.penitence-prayer`, `alx.dw.original-sin`, `alx.gravity.soul-transformation` and `syr.dw.cost-distance`.
+- **Sonnet 4.6 has as many as Ergo with the notes**, and in 3 cases the records it was given did speak.
+
+**What would fix it**
+- **The note.** Drop the modelled limit phrases, and limit-stating, from the Ergo note. Instead, say that what the voice was not given is not a silence of the world's writings: a limit is stated only when the records given say the matter is unknown. That is a note change for a trial arm.
+- **The records.** Correct the records whose own limit lines are false, starting with `alx.dw.original-sin` and the Ephrem famine record. That is records work.
+
+**Limits:** one reader per answer; readers could open but not search the large library files; the plain-Ergo and note arms' offered records are inferred from the delivery arm's.

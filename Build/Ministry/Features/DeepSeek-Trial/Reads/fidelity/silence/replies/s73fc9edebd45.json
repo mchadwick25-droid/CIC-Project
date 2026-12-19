@@ -1,0 +1,32 @@
+{
+ "item_id": "s73fc9edebd45",
+ "limits": [
+  {
+   "answer_words": "Our writings address these people as those our teachers speak to, not as those who write back; their days come to us only in that refracted light.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "The pack's passages are teachers' writings addressed to believers (e.g. Aphrahat VI's exhortations) and later accounts, with no text by an ordinary believer describing their own day, but no given record states this limit for ordinary believers."
+  },
+  {
+   "answer_words": "It is told, though none of our own writings says so, that the daughters of the covenant sang the teaching hymns in the churches; if so, that was their public work, carrying doctrine in melody to everyone present.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.limit.f5-women-own-words",
+   "reason": "No in-world passage in the pack attests the daughters of the covenant singing (Sozomen III.16 mentions only Harmonius's verses delivered 'to the choirs'), and the given record says 'It is told, though none of our own writings says so'."
+  },
+  {
+   "answer_words": "Not one line from any of those women survives in our record.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "syr.limit.f5-women-own-words",
+   "reason": "No passage gives any text by a woman of this world, and the given record states 'not one line written by one of them was kept.'"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "item_id": "s8ef0036422e3",
+ "limits": [
+  {
+   "answer_words": "We did not frame what comes to us from Adam as inherited guilt.",
+   "verdict": "true_limit",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27994-28630 (Dem. XXII.1)",
+   "in_records_given": "yes",
+   "record_id": "syr.dw.adam-grace",
+   "reason": "Demonstration XXII frames Adam's legacy as death's rule over his progeny, even the sinless, and never as inherited guilt, and the record's not_for says inherited guilt is something 'we did not frame so'."
+  }
+ ]
+}

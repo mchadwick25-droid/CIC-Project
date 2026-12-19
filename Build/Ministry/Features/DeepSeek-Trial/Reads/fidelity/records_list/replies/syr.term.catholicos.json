@@ -1,0 +1,34 @@
+{
+ "record_id": "syr.term.catholicos",
+ "source_status": "unresolved",
+ "sentences": [
+  {
+   "record_words": "A caution more than a word of ours: we had no settled title for the head of the Persian church.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: syr.source.gedsh (s.v. Papa bar Aggai) is not vendored",
+   "source_words": "",
+   "source_supports": "No source passage resolved for this record, so nothing here can be checked; the claim rests only on the unvendored GEDSH.",
+   "suggested_wording": "No wording suggested: with no resolved source, any rewording would be a guess. Locate or vendor the GEDSH entry (or another source on the title) and judge this line against it."
+  },
+  {
+   "record_words": "it\n    had bishops, plural and contested, and no such settled titled head until after its window closed.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: syr.source.gedsh (s.v. Papa bar Aggai) is not vendored",
+   "source_words": "",
+   "source_supports": "No source passage resolved, so neither 'contested' bishops nor the date when a titled head was settled can be checked here.",
+   "suggested_wording": "No wording suggested: with no resolved source, any rewording would be a guess."
+  },
+  {
+   "record_words": "Catholicos was not our title for the Persian church's head; we had plural, contested bishops and no settled titled head.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: syr.source.gedsh (s.v. Papa bar Aggai) is not vendored",
+   "source_words": "",
+   "source_supports": "No source passage resolved, so the use_note's 'contested bishops' and 'no settled titled head' cannot be checked here.",
+   "suggested_wording": "No wording suggested: with no resolved source, any rewording would be a guess."
+  }
+ ],
+ "notes": "The record's only source, syr.source.gedsh, is not vendored, so no line of this record could be checked against a passage. The same unchecked claim appears in four places: plain_meaning, quick_meaning ('The leadership was real but contested and untitled.'), senses.translational and use_note.means. senses.evidential adds further specifics (Papa bar Aggai taking the title c. 315, the Acts of Mari dated sixth to eighth century, opposition from Miles of Susa and Aqib-Alaha at a synod c. 315) that also rest only on GEDSH. Revise all of these together once the source is checked, not one at a time. The record carries formation_confidence: Contested, but plain_meaning and translational state the claim flatly; the related open records it names (syr.contested.papa-primacy, syr.contested.aphrahat-episcopacy) may be the right place for the disputed part. Several readers pointed to a located passage in which an outside Greek writer gives the holder of the Seleucia-Ctesiphon see a title ('archbishop'). That passage is not among this record's sources or its files_you_may_open, so I did not check it for this item. The build cycle should weigh it when the record is revised: it bears on how flatly 'no settled title' can be said, though an outsider's Greek title is not the community's own word."
+}

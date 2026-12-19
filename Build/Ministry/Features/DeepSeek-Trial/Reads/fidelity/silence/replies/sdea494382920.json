@@ -1,0 +1,23 @@
+{
+ "item_id": "sdea494382920",
+ "limits": [
+  {
+   "answer_words": "We did not write down a regular practice of hiding underground.",
+   "verdict": "true_limit",
+   "source_words": "for the Magi sought diligently in the cities and villages for those who had concealed themselves; and many voluntarily surrendered themselves, lest they should appear, by their silence, to deny Christ.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 29055-29058 (Sozomen HE II.11)",
+   "in_records_given": "no",
+   "record_id": "",
+   "reason": "The nearest passage tells of some Persian Christians hiding during one edict of Shapur, and Sozomen II.9 shows churches built openly, but nothing records a regular practice of hiding underground; the only record given (syr.term.catholicos) does not speak to it."
+  },
+  {
+   "answer_words": "The word now before me concerns the unsettled title of the Persian church’s head, and it says nothing about concealment.",
+   "verdict": "true_limit",
+   "source_words": "for the Magi sought diligently in the cities and villages for those who had concealed themselves",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 29055-29056 (Sozomen HE II.11)",
+   "in_records_given": "no",
+   "record_id": "syr.term.catholicos",
+   "reason": "Taken as scoped, the sentence is accurate, since the catholicos record says nothing about concealment; but the world's sources do mention Christians who concealed themselves under Shapur, so the sentence should not be heard as a silence of the sources as a whole."
+  }
+ ]
+}

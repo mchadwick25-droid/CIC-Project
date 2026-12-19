@@ -1,0 +1,52 @@
+{
+ "record_id": "syr.gravity.covenant-life",
+ "source_status": "partly resolved",
+ "sentences": [
+  {
+   "record_words": "also called ihidaye, 'single ones', a name that binds their undivided life to Christ the Only-Begotten",
+   "still_in_record": false,
+   "problem": "added link",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21860-21915 (Ephrem, Pearl Hymn II)",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten!",
+   "source_supports": "Ephrem calls the pearl a 'solitary one' and a type of the Only-Begotten; he says nothing about the vowed.",
+   "suggested_wording": "No longer in the record. The current description already says 'neither Aphrahat nor Ephrem says in his writings that the vowed share Christ''s singleness', which fixes this."
+  },
+  {
+   "record_words": "They are the bnay and bnat qyama, also called ihidaye, 'single ones'.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25844-25846 (Aphrahat, Demonstration VI.4)",
+   "source_words": "my beloved solitaries, who do not take wives, and to the virgins who do not marry",
+   "source_supports": "Aphrahat's English names men as 'solitaries' and women as 'virgins'; it shows neither the terms bnay/bnat qyama nor women called 'single ones'.",
+   "suggested_wording": "Aphrahat writes to the 'solitaries, who do not take wives,' and to 'the virgins who do not marry.' We call them sons and daughters of the covenant."
+  },
+  {
+   "record_words": "The same word is also a name of Christ, the Only-Begotten.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25929-25930 (Aphrahat, Demonstration VI.6)",
+   "source_words": "The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice.",
+   "source_supports": "Aphrahat sets the Only Begotten beside the solitaries in one sentence, but the English does not show that one Syriac word serves both; that rests on the unresolved Hallock VII.20 locus.",
+   "suggested_wording": "Aphrahat writes that 'the Only Begotten... shall cause all the solitaries to rejoice.' Ephrem calls the lone pearl a 'solitary one' and a 'type exact of the Only-Begotten.'"
+  },
+  {
+   "record_words": "choirs of the daughters of the covenant performing the madrashe (later accounts report the performance;\n  Ephrem's personal leadership of it rests on later memory alone)",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none of the record's listed sources (Aphrahat Demonstrations VI and VII.20, Ephrem Pearl Hymn II) speaks of choirs",
+   "source_words": "",
+   "source_supports": "No source this record lists mentions women's choirs or madrashe performance; the earlier wording ('the performance is attested') is no longer there, but the current 'later accounts report the performance' still cites no source.",
+   "suggested_wording": "Either add the later account as a listed source with its locus and date, or drop this manifestation."
+  },
+  {
+   "record_words": "covenant's charismatic standing is one of the two legitimation\npathways in C4",
+   "still_in_record": true,
+   "problem": "added link",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25962-25964 (Aphrahat, Demonstration VI.8)",
+   "source_words": "Hearken then, my beloved, unto that which I write unto thee, namely, whatsoever things become solitaries, monks, virgins, saints.",
+   "source_supports": "Demonstration VI instructs the solitaries and virgins on how to live; it never sets them beside bishops as a basis for authority.",
+   "suggested_wording": "Interaction: the covenant's place beside the bishops is an analytic reading (Doc_04 C4), not something Demonstration VI states; carry it in the association with syr.gravity.authority-ambiguity and do not voice it as the community's own claim."
+  }
+ ],
+ "notes": "The Hallock VII.20 source did not resolve, so the claim that one Syriac word (ihidaya) names both the vowed and Christ cannot be shown from the vendored English, which renders 'solitaries' and 'Only Begotten'. Vendor or locate that passage before the record states the shared word flatly. The use_note.means line repeats 'also called ihidaye' for men and women and should change with the description. Other lines to check in the same revision, not raised by readers: (1) 'who stay inside the town congregation': Demonstration VI in the vendored English does not say where they live; VI.4 says only 'Woman then ought to dwell with woman, and man to dwell with man' (line 25840). (2) 'lifelong celibacy and service': 'lifelong' is not stated in the located text. (3) 'Both of them give it in the ihidaya material' is unclear, and Ephrem's Pearl Hymn II says nothing about the covenant, so this sentence claims more than the Ephrem source gives. (4) The NPNF translation titles Demonstration VI 'Of Monks' and uses 'monks'; the record rightly warns against reading them as cloistered monks, but the English source's own word should be noted for whoever quotes it."
+}

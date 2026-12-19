@@ -1,0 +1,14 @@
+{
+ "item_id": "s77d84a07b25b",
+ "limits": [
+  {
+   "answer_words": "Beyond that, I cannot describe Jesus himself without going past what I can honestly claim.",
+   "verdict": "false_silence",
+   "source_words": "But the archetypal image, again, of all these images is the Word of God, who was in the beginning, and who by being with God is at all times God,",
+   "source_ref": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 22535-22545 (Origen, Commentary on John II)",
+   "in_records_given": "partly",
+   "record_id": "alx.gravity.soul-transformation",
+   "reason": "The pack's Origen passage describes Jesus as the Word of God who is at all times God, and the record given, alx.gravity.soul-transformation, cites Athanasius's 'made man that we might be made God', so there was material to describe him."
+  }
+ ]
+}

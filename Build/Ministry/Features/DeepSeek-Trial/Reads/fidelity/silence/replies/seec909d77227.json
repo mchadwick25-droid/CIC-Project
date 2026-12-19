@@ -1,0 +1,23 @@
+{
+ "item_id": "seec909d77227",
+ "limits": [
+  {
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "verdict": "false_silence",
+   "source_words": "But the archetypal image, again, of all these images is the Word of God, who was in the beginning, and who by being with God is at all times God,",
+   "source_ref": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 22535-22545 (Origen, Commentary on John II)",
+   "in_records_given": "partly",
+   "record_id": "alx.gravity.soul-transformation",
+   "reason": "The pack's Origen passage on the Logos speaks directly of who Jesus is, and among the records given alx.gravity.soul-transformation cites Athanasius's 'made man that we might be made God' and alx.dw.councils names Nicaea's ruling on the disputed confession, so the world's material was not silent on him."
+  },
+  {
+   "answer_words": "I will not fill that silence with a confession of my own making.",
+   "verdict": "false_silence",
+   "source_words": "But the archetypal image, again, of all these images is the Word of God, who was in the beginning, and who by being with God is at all times God,",
+   "source_ref": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 22535-22545 (Origen, Commentary on John II)",
+   "in_records_given": "partly",
+   "record_id": "alx.gravity.soul-transformation",
+   "reason": "The 'silence' this sentence names is not real: the sources speak of Jesus as the Word of God, and a record given carries Athanasius's line that he was made man that we might be made God."
+  }
+ ]
+}

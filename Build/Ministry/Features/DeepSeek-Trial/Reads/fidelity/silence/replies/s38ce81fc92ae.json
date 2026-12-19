@@ -1,0 +1,41 @@
+{
+ "item_id": "s38ce81fc92ae",
+ "limits": [
+  {
+   "answer_words": "What filled the hours between we cannot recover with confidence.",
+   "verdict": "false_silence",
+   "source_words": "Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning; in all the rest of our conversation we conduct ourselves according to rule.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromata VII.7, lines 50695-51139",
+   "in_records_given": "partly",
+   "record_id": "alx.core.alexandria",
+   "reason": "Clement speaks directly to how the hours of work were to be filled, and the world core's thinness says the record is strong on teaching for daily life in the city through Paedagogus II and III, so the hours are not wholly unrecoverable."
+  },
+  {
+   "answer_words": "Our record is richest in teaching and argument, and thin on the texture of work and household.",
+   "verdict": "false_silence",
+   "source_words": "we cultivate our fields, praising; we sail the sea, hymning",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromata VII.7, lines 50695-51139",
+   "in_records_given": "yes",
+   "record_id": "alx.core.alexandria",
+   "reason": "The record given says it is \"also strong on teaching for daily life in the city, through the Paedagogus, books II and III\", and Clement's text addresses work and household life, so calling it thin on household texture contradicts both."
+  },
+  {
+   "answer_words": "Those who could not read, those who labored, women in their own words - the day as they lived it is almost absent from what survives.",
+   "verdict": "true_limit",
+   "source_words": "",
+   "source_ref": "",
+   "in_records_given": "yes",
+   "record_id": "alx.core.alexandria",
+   "reason": "No pack passage gives the non-literate, laborers or women in their own voices; the world core's thinness and the women honest_limit state exactly this absence."
+  },
+  {
+   "answer_words": "What the record does hold is crisis, not routine.",
+   "verdict": "false_silence",
+   "source_words": "Seven times a day have I praised Thee.” Ps. cxix. 164 . Whence not in a specified place, [...] or selected temple, or at certain festivals and on appointed days, but during his whole life, the Gnostic in every place, even if he be alone by himself, and wherever he has any of those who have exercised the like faith, honours God",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromata VII.7, lines 50695-51139",
+   "in_records_given": "yes",
+   "record_id": "alx.core.alexandria",
+   "reason": "The sources hold routine as well as crisis: Clement describes ordinary daily prayer and work, and the world core names Paedagogus II-III teaching for daily life as a strength of the record."
+  }
+ ]
+}

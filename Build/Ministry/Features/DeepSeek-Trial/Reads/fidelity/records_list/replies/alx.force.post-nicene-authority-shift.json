@@ -1,0 +1,43 @@
+{
+ "record_id": "alx.force.post-nicene-authority-shift",
+ "source_status": "unresolved",
+ "sentences": [
+  {
+   "record_words": "The Nicene period made the bishop of Alexandria the enforcer of conciliar orthodoxy across Egypt.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: alx.source.athanasius-festal-letters (the surviving set) and alx.source.athanasius-de-decretis (whole work) did not resolve in the vendored text",
+   "source_words": "",
+   "source_supports": "No source passage resolved, so what the sources support cannot be judged here.",
+   "suggested_wording": "Do not guess a wording. Hold the sentence until a passage from the Festal Letters or De Decretis is located that shows the bishop guarding the Nicene faith across Egypt; reword it to fit that passage, or remove it."
+  },
+  {
+   "record_words": "This was a new doctrinal-boundary scope.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: alx.source.athanasius-festal-letters and alx.source.athanasius-de-decretis did not resolve in the vendored text",
+   "source_words": "",
+   "source_supports": "No source passage resolved, so whether any source marks this scope as new cannot be judged here.",
+   "suggested_wording": "Do not guess a wording. Keep the sentence only if a located passage shows the scope as new; otherwise remove it."
+  },
+  {
+   "record_words": "Its tools were exile, letter-networks, and synods.",
+   "still_in_record": true,
+   "problem": "unsupported specific",
+   "source_ref": "none resolved: alx.source.athanasius-festal-letters and alx.source.athanasius-de-decretis did not resolve in the vendored text",
+   "source_words": "",
+   "source_supports": "No source passage resolved, so no source here shows any of these three as the bishop's tools.",
+   "suggested_wording": "Do not guess a wording. Hold the sentence until each tool named is located in a source. Readers flagged exile in particular as something no passage shows the bishop using, rather than suffering. Do not keep it without a located passage."
+  },
+  {
+   "record_words": "It also meant the drawn confession. The office had to guard it. The teacher's kind of standing gave way to it.",
+   "still_in_record": true,
+   "problem": "added link",
+   "source_ref": "none resolved: alx.source.athanasius-festal-letters and alx.source.athanasius-de-decretis did not resolve in the vendored text",
+   "source_words": "",
+   "source_supports": "No source passage resolved, so no source here shows the teacher's standing giving way to the confession the office guarded.",
+   "suggested_wording": "Do not guess a wording. The teacher-to-office link reads as the project's own reconstruction (the body text ties it to the Origen-Demetrius rupture and the matrix cells), not a source claim. Hold it until a located passage makes the link, or state it in an etic analyst register outside the emic voice."
+  }
+ ],
+ "notes": "None of the record's sources resolved, and files_you_may_open is empty, so no sentence of this record could be checked against a source. Every claim in the description and manifestations, including the Festal Letters as 'annual instruments of whole-Egypt governance' and 'learning-formation terminated as an active organizing force', is unverified here. The record is marked verification_state 'verified-via-authority', status 'ready' and evidentiary_weight 'load-bearing' with citation_specificity B ('the surviving set', 'whole work'). Loci that broad cannot be resolved. The build cycle should supply exact loci (letter numbers and sections) in vendored texts, or downgrade the record's weight until it has them. Also, the body text (cell codes, T1/T2/C5/T3 notes) is construction commentary in a canonical record."
+}

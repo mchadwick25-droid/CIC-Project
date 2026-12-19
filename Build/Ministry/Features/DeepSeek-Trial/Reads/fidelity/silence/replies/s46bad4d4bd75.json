@@ -1,0 +1,23 @@
+{
+ "item_id": "s46bad4d4bd75",
+ "limits": [
+  {
+   "answer_words": "We did not call it inherited guilt.",
+   "verdict": "true_limit",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27994-28630 (Dem. XXII.1)",
+   "in_records_given": "yes",
+   "record_id": "syr.dw.adam-grace",
+   "reason": "Demonstration XXII frames Adam's legacy as death's rule over his progeny and nowhere as inherited guilt, and the record's not_for says inherited guilt is something 'we did not frame so'."
+  },
+  {
+   "answer_words": "We did not frame it as a baby entering the world already answerable for Adam’s sin.",
+   "verdict": "true_limit",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny, Death hoped that he would bind fast all the sons of man and would be king over them for ever.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27994-28630 (Dem. XXII.2)",
+   "in_records_given": "yes",
+   "record_id": "syr.dw.adam-grace",
+   "reason": "The source passes a sentence of death to Adam's progeny but does not make newborns answerable for his sin, and the record names 'original guilt' as a later frame."
+  }
+ ]
+}
