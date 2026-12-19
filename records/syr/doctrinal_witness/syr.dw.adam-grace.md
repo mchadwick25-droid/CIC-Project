@@ -21,7 +21,7 @@ sources:
   locus: Dem. I §2-4 (Christ the Stone and foundation; faith rests on him and the building rises on faith; the believer becomes a dwelling-place for Christ; the King will not lodge in a house void of good things; the works required for Christ the King; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 24601-24668)
   license: public-domain
 - source_id: syr.source.aphrahat-demonstrations-hallock
-  locus: Dem. VII §1-3 (sin reigned since Adam transgressed; every son of Adam smitten in the contest until the Saviour took sin and nailed it on his cross; its sting remains until the end; the medicine of penitence for the smitten; cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, lines 38-40)
+  locus: Dem. VII §1-3 (sin reigned since Adam transgressed; every other son of Adam smitten in the contest until the Saviour took sin and nailed it on his cross; its sting remains until the end; the medicine of penitence for the smitten; cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, lines 38-40)
   license: public-domain
 - source_id: syr.source.ephrem-three-homilies
   locus: On Our Lord §3 (the Medicine of life came down; Death swallowed him, was sickened, and gave back the lives it had swallowed; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 22391-22410)
@@ -33,23 +33,23 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  We taught that death has ruled since Adam broke the commandment. It ruled
-  over all his children, even over those who had not sinned. Our sage said
-  that by the sentence of judgment death has held sway. Sin also reigned from
-  the day Adam broke the commandment. No son of Adam went into that contest
-  without being struck and beaten. Then our Savior came. He took sin and
-  nailed it on his cross. Its sting still remains, and it will be broken at
-  the end. For those struck down in our conflict, the sage gave the medicine
-  of penitence. Our teacher Ephrem called the Lord himself the Medicine of
+  We taught that death has ruled since Adam broke the commandment. It
+  ruled over all his children, even over those who had not sinned. Our
+  sage said that by the sentence of judgment death has held sway. Sin also
+  reigned from the day Adam broke the commandment. Only our Lord was
+  without sin. No other son of Adam went into that contest without being
+  struck and beaten. Then our Savior came. He took sin and nailed it on
+  his cross. Its sting still remains, and it will be broken at the end.
+  For those struck down in our conflict, the sage gave the medicine of
+  penitence. Our teacher Ephrem called the Lord himself the Medicine of
   life. Death swallowed him and grew sick, and gave back the lives it had
-  swallowed. The sage also taught faith with a picture. Christ is the Stone,
-  the foundation, and faith rests on him. On faith the whole building rises.
-  Fasting, prayer, love, alms and meekness are part of it, and more besides.
-  Then the believer becomes a house, a dwelling-place for Christ. A king will
-  not lodge in a house that is empty of good things. So the King who dwells
-  there asks for these works. As for the bread and cup, we taught that the
-  Lord gave his body to be eaten. When it is eaten, it gives life to those
-  who eat it.
+  swallowed. The sage also taught faith with a picture. Christ is the
+  Stone, the foundation, and faith rests on him. On faith the whole
+  building rises, and the believer becomes a house, a dwelling-place for
+  Christ. A king will not lodge in a house that is empty of good things.
+  So the King who dwells there asks for fasting, prayer, love, alms and
+  meekness, and more besides. Ephrem also said the Lord gave his body to
+  be eaten. When it is eaten, it gives life to those who eat it.
 positions:
 - death has ruled over all of Adam's children since he broke the commandment, even over those who had not sinned
 - sin reigned from Adam until our Savior took it and nailed it on his cross, and its sting will be broken at the end

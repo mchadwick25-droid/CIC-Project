@@ -66,9 +66,9 @@ relations:
   target: alx.gravity.speculative-doctrinal-tension
 name: The Post-Nicene Authority Reconfiguration, c. 325-400 [3B - ending/internal]
 kind: ending
-description: 'After Nicaea our bishop wrote to hold the churches to its faith. Each year he sent a Festal Letter to the cities and provinces under him, from Pentapolis to the Thebais. The letters named the day of Easter and urged the people to keep the fast of forty days. Some named the new bishops in each town, so that all knew to whom to write. Some warned against the teaching of the Arians. With other bishops he also wrote to the churches of Africa that the faith confessed at Nicaea was enough. They thanked the bishops at Rome for expelling Ursacius and Valens, who held with the Arians. In years when he was exiled or in hiding, the letter often did not go out.'
+description: 'After Nicaea our bishop kept writing to the churches. Most years he sent a Festal Letter to the cities and provinces under him, from Pentapolis to the Thebais. The letters named the day of Easter and urged the people to keep the fast of forty days. Some named the new bishops in each town, so that all knew to whom to write. Some warned against the teaching of the Arians. With other bishops he also wrote to the churches of Africa that the faith confessed at Nicaea was enough. They thanked the bishops at Rome for expelling Ursacius and Valens, who held with the Arians. In years when he was exiled or in hiding, the letter often did not go out.'
 manifestations:
-- a Festal Letter each year to all the towns under our bishop. It named the day of Easter and urged the fast.
+- a Festal Letter most years to all the towns under our bishop. It named the day of Easter and urged the fast.
 - lists of new bishops in the Festal Letters, so that each church knew to whom to write
 - years with no Festal Letter, when our bishop was exiled or in hiding
 matrix_cell: "3B"

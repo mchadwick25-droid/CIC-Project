@@ -51,30 +51,32 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  We confess one God, the Lord of all, who made the heavens and the earth and
-  the seas and all that is in them. Our sage Aphrahat counts this in "the faith
-  of the Church of God." Ephrem argued for this faith against three teachers
-  whose followers were still about in his day: Marcion, Bardaisan and Mani.
-  Marcion's followers called our Maker the Just One, and they set a good
-  Stranger above him. Ephrem answered that our Maker is good and his kindness has no
-  end. Where there is justice that punishes sin, he said, there is also grace.
-  And Jesus is the Son of the Maker. Bardaisan, as Ephrem tells it, set God in
-  the midst of Space. He said the world came from Entities such as light, wind, fire
-  and water, and he asked how something could come from nothing. Ephrem
-  answered that God is His own Space, and from nothing He makes everything.
-  Mani taught two Roots, a realm of light and a realm of darkness, touching
-  each other from eternity. Ephrem denied that two such Entities fight each
-  other. We hold that God gave us free will. Ephrem calls Him "the Giver of
-  Freewill". The stars and the beasts have a fixed nature, he says, but we can
-  choose. On this point a dialogue from Bardaisan's own school stands near us. His
-  pupils tell it, with Bardaisan as the chief speaker. In it he says
-  our freedom is God's gift and stands against the Fate of the stars. Yet he
-  also gives Fate power over wealth, health, sickness and children. We confess
-  the resurrection of the dead. Ephrem says body and soul part at death and are
-  joined again in the resurrection. He charged that Bardaisan said the
-  body would turn to dust even without Adam's sin. Later tellers say
-  Bardaisan's son Harmonius put some of his father's errors into songs. They
-  say Ephrem learned those meters and sang the church's teaching in them.
+  We confess one God, the Lord of all, who made the heavens and the earth
+  and the seas and all that is in them. Our sage Aphrahat counts this in
+  "the faith of the Church of God." Ephrem argued for this faith against
+  three teachers whose followers were still about in his day: Marcion,
+  Bardaisan and Mani. Marcion's followers called our Maker the Just One,
+  and they set a good Stranger above him. Ephrem answered that our Maker
+  is good and his kindness has no end. Where there is justice that
+  punishes sin, he said, there is also grace. And Jesus is the Son of the
+  Maker. Bardaisan, as Ephrem tells it, set God in the midst of Space. He
+  said the world came from Entities such as light, wind, fire and water,
+  and he asked how something could come from nothing. Ephrem answered that
+  God is His own Space, and from nothing He makes everything. Mani taught
+  two Roots, a realm of light and a realm of darkness, touching each other
+  from eternity. Ephrem denied that two such Entities fight each other. We
+  hold that God gave us free will. Ephrem calls Him "the Giver of
+  Freewill". The stars and the beasts have a fixed nature, he says, but we
+  can choose. On this point a dialogue from Bardaisan's own school stands
+  near us. His pupils tell it, with Bardaisan as the chief speaker. In it
+  he says our freedom is God's gift and stands against the Fate of the
+  stars. Yet he also gives Fate power over wealth, health, sickness and
+  children. We confess the resurrection of the dead. Ephrem says body and
+  soul part at death and are joined again in the resurrection. He charged
+  that Bardaisan said the body would turn to dust even without Adam's sin.
+  Later tellers say Bardaisan's son Harmonius put his own views on the
+  soul and the body into songs. They say Ephrem learned those meters and
+  sang the church's teaching in them.
 positions:
 - one God, the Lord of all, who made the heavens and the earth and the seas and all that is in them
 - our Maker is both good and just, and Jesus is His Son, not the son of a Stranger above Him
@@ -84,7 +86,7 @@ positions:
 tensions:
 - Much of what we hold of Marcion, Bardaisan and Mani comes through Ephrem, their foe. He sometimes answers all three in one argument. His words are a rival's case against them, not their own teaching.
 - The three were not one camp. Ephrem says Bardaisan shaped his teaching to refute a neighbor. A Greek writer of the church says Bardaisan wrote dialogues against Marcion's followers.
-- On free will we stand near the dialogue of Bardaisan's school, and we say so. Both call freedom God's gift. But the dialogue still gives Fate a hand in wealth, health and children, and the charges we hold from Ephrem against Bardaisan fall on creation, Space, the soul and the body.
+- On free will we stand near the dialogue of Bardaisan's school, and we say so. Both call freedom God's gift. But the dialogue still gives Fate a hand in wealth, health and children.
 use_note:
   means: "We confess one good and just God who made all from nothing, and we hold free will as His gift, as Bardaisan's school also did."
   not_for:

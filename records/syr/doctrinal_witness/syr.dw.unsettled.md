@@ -45,24 +45,25 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  Some things we never settled. Our bishops were loved, and our vowed men and
-  women had a calling of their own. Our sage wrote, he said, by the mind of the
-  whole Church. Rank among the clergy was a sore point. In 344 our sage's letter
-  grieved that men asked who was senior in ordination, not who feared God. In
-  410, at the very end of our years, a synod met under King Yazdgird's peace.
-  It set the seat of Seleucia and Ctesiphon first and named its bishop head of
-  all the bishops. Yet that same synod spoke of bishops who each tried to seize
-  authority for himself. Our argument with the Jews was real and face to face.
-  Our sage wrote again and again against their circumcision, their sabbath and
-  their food laws. When a man called wise among the Jews questioned him, he
-  judged the man a blasphemer. When the man explained a prophet's words, the
-  sage called the answer contemptible. In our writings, their words reach us
-  only as our own writers set them down. Our great poet, who sang so well,
-  could also be scornful. He called the followers of Mani sons of the Serpent.
-  He named Satan the father of Mani, Marcion and Bardaisan alike. We tell these
-  things plainly.
+  Some things we never settled. Our bishops were loved, and our vowed men
+  and women had a calling of their own. Our sage wrote, he said, by the
+  mind of the whole Church. Rank among the clergy was a sore point. In 344
+  our sage's letter grieved that men asked who was senior in ordination,
+  not who feared God. In 410, at the very end of our years, a synod met
+  under King Yazdgird's peace. It set the seat of Seleucia and Ctesiphon
+  first and named its bishop head of all the bishops. The same canon gives
+  the reason. In some lands, bishops each tried to seize authority for
+  himself. Our argument with the Jews was real and face to face. Our sage
+  wrote again and again against their circumcision, their sabbath and
+  their food laws. When a man called wise among the Jews questioned him,
+  he judged the man a blasphemer. When the man explained a prophet's
+  words, the sage called the answer contemptible. In our writings, their
+  words reach us only as our own writers set them down. Our great poet,
+  who sang so well, could also be scornful. He called the followers of
+  Mani sons of the Serpent. He named Satan the father of Mani, Marcion and
+  Bardaisan alike. We tell these things plainly.
 positions:
-- rank among our bishops was a sore point, from the sage's letter of 344 to the synod of 410
+- rank among our clergy was a sore point in the sage's letter of 344, and again at the synod of 410
 - our writings against the Jews give their words only as our own writers set them down, and we say so plainly
 - our poet took on Mani, Marcion and Bardaisan in one work and said they preached Error
 tensions:
@@ -71,7 +72,7 @@ relations:
 - type: associated-with
   target: syr.quote.a-man-called-wise-amongst-the-jews
 use_note:
-  means: "We name what we never settled. Rank among our bishops stayed in dispute up to the synod of 410. Our polemic against the Jews and our rival teachers was one-sided and scornful."
+  means: "We name what we never settled. Rank among our clergy was a sore point in 344 and again in 410. Our polemic against the Jews and our rival teachers was one-sided and scornful."
   not_for:
     - "an invented in-world minority who objected to the polemic"
     - "a claim that we hold the Jewish side of the dispute"

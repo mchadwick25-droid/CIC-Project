@@ -46,7 +46,7 @@ sources:
   locus: 'Nisibene Hymn XXI.5 (to bishop Abraham: be a wall to the consecrated virgins; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 15491-15494)'
   license: public-domain
 - source_id: syr.source.ephrem-nisibene-hymns
-  locus: 'Nisibene Hymn VI.26 (the stricken land cries for my virgins with their fasts; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 14365-14368)'
+  locus: 'Nisibene Hymn VI.26 (the daughters of the city cry to God, my virgins with their fasts; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 14365-14368)'
   license: public-domain
 - source_id: syr.source.sozomen-historia-ecclesiastica
   locus: 'HE II.13 (a later account: presbyters, deacons, monks, holy virgins and others who served the churches died under Sapor; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 29143-29145)'
@@ -72,27 +72,23 @@ relations:
 plain_meaning: 'The covenant. Our teacher Aphrahat writes of those who "choose to become solitaries, sons
   of a covenant, and religious." The men took no wives, and the virgins did not marry. They were bound
   by a vow. They fasted, kept watch, sang psalms and prayed.'
-world_word: qyama (bnay qyama / bnat qyama)
+world_word: qyama (bnay qyama)
 false_friend:
 - monk or nun (read as desert withdrawal or a cloister)
 - covenant (a legal contract between parties)
 senses:
   informational: 'A vowed way of life inside our church. Aphrahat writes to "my beloved solitaries, who
     do not take wives," and to "the virgins who do not marry." He tells them that woman should dwell with
-    woman, and man with man. He warns them not to turn back. The preachers of the church spoke to those
-    who chose this life before baptism. Ephrem asks our bishop to be "a wall to the consecrated virgins."'
+    woman, and man with man. He warns them not to turn back. Before baptism, the preachers of the church warned those who chose this life. Ephrem asks our bishop to be "a wall to the consecrated virgins."'
   evidential: 'Aphrahat wrote of them in his sixth book. He calls it the Demonstration concerning Solitaries.
     He says he wrote his first ten books in the year 648 of Alexander, about 337. He writes to people already
-    living this way. There he names them sons of the covenant, with solitaries, virgins and saints. Our later
-    tellers count monks and holy virgins among those "who served the churches" and died under Sapor.'
+    living this way. There he names them sons of the covenant, with solitaries, virgins and saints. A later Greek history counts monks and holy virgins among those "who served the churches" and died under Sapor.'
   personal: 'For someone who feels this call: Aphrahat asks for a free choice. Whoever begins to build
     a tower should count the cost and then finish it. The virgin answers a man who would live with her:
     "To a royal husband am I betrothed, and Him do I serve."'
   translational: 'Were they monks and nuns? Those words can mislead. Aphrahat calls them solitaries, virgins
-    and sons of a covenant. He names no monastery for them and sends them to no desert. In Ephrem''s lament
-    the stricken land cries for "my virgins with their fasts."'
-quick_meaning: 'The covenant: men and women of our church who chose not to marry. They were bound by
-  a vow to fasting and prayer.'
+    and sons of a covenant. He names no monastery for them and sends them to no desert. In Ephrem''s lament the stricken city says that "my virgins with their fasts" cry out to God.'
+quick_meaning: 'The covenant: men and women of our church who chose not to marry. They kept a vow, and gave themselves to fasting and prayer.'
 distortion_risk: high
 use_note:
   means: "The qyama, or covenant: men and women of our church who chose not to marry. They were bound by a vow, as Aphrahat tells it."

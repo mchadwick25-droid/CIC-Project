@@ -14,9 +14,9 @@ confidence:
   formation_confidence: Widely Accepted
   divergence_note: >-
     The count of five rests on the Festal Index, a later Alexandrian compiler's yearly headnotes to
-    the letters, not Athanasius's own hand; it calls only the first an exile and the others flights
-    or withdrawals. The emperor's summons of Nicaea, Arius's exile and Gregory's armed escort rest on
-    Socrates (c. 439), voiced as later tellers.
+    the letters, not Athanasius's own hand; it names only the first an exile outright; the others it tells as flights or
+    withdrawals, though it counts his return in 362 among the pardon of those in exile. The emperor's
+    summons of Nicaea and Arius's exile rest on Socrates (c. 439), voiced as later tellers.
 sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
   locus: >-
@@ -41,9 +41,10 @@ sources:
   license: public-domain
 - source_id: alx.source.socrates-historia-ecclesiastica
   locus: >-
-    I.8 and II.11 (a later account: the emperor summons the bishops to Nicaea and exiles Arius by
-    edict; soldiers conduct Gregory to Alexandria; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml,
-    lines 2682-2690, 2962-2966, 6125-6128)
+    I.8 and I.13 (a later account: the emperor summons the bishops to Nicaea and exiles Arius by
+    edict; the synod dated 20 May in the consulate of Paulinus and Julian, which the editor gives as
+    325; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml,
+    lines 2682-2690, 2962-2966, 3911-3915)
   license: public-domain
 - source_id: alx.source.athanasius-apologia-contra-arianos
   locus: >-
@@ -81,23 +82,22 @@ text: >-
   bishop Dionysius fled with many of the brethren. Under Valerian, the
   prefect sent him away to Cephro, a village near the desert. Then
   Gallienus called a halt for a time. Under Maximinus, Antony came to
-  Alexandria to serve the confessors in the mines and prisons. After 325
-  the empire stood behind the council. Our later tellers say the emperor
-  called the bishops to Nicaea and sent Arius into exile by edict. Yet the
-  empire also turned on our own bishop. Constantine wrote to Athanasius to
-  admit all who asked, or be removed. Athanasius would not admit Arius,
-  whom the council had condemned. Later his foes said he had threatened to
-  hold back the corn sent from Alexandria. The emperor gave him no hearing
+  Alexandria to serve the confessors in the mines and prisons. Later
+  tellers say the emperor called the bishops to Nicaea in 325. They say
+  his edict sent Arius into exile. Yet the emperor also turned on our own
+  bishop. Constantine wrote to Athanasius to admit all who asked, or be
+  removed. Athanasius would not admit Arius, whom the council had
+  condemned. Later his foes said he had threatened to hold back the corn
+  sent from Alexandria. Athanasius says the emperor gave him no hearing
   and sent him away into Gaul. The yearly notes kept with his Festal
-  Letters tell of five times he was sent away or had to flee. Our later
-  tellers say soldiers brought Gregory to take his seat. Later George came
-  and acted with great violence. Yet an imperial command also let
-  Athanasius rebuild the Caesareum, which our church had received, after
+  Letters tell of five times he was sent away or had to flee. They say
+  Gregory came into the city as bishop four days after one flight. Later
+  George came and acted with great violence. Yet under an imperial command
+  Athanasius rebuilt the Caesareum, which our church had received, after
   it burned. Our story does not show purity corrupted. It shows power
-  arriving. It brought both help and a heavy hand at once. And it shows a
-  church learning to live with both.
+  arriving. It brought both help and a heavy hand at once.
 positions:
-- Before 325 danger came and went. Origen's father was put to death. Our bishop Dionysius fled once and was sent away once.
+- Before 325 danger came and went. Origen's father was put to death. Our bishop Dionysius fled under Decius and was sent away under Valerian.
 - After 325 our church had an emperor's help and felt an emperor's hand. Our writings tell both.
 - Athanasius shows that empire and church did not simply merge. The emperor who stood behind Nicaea still sent him away to Gaul.
 tensions:

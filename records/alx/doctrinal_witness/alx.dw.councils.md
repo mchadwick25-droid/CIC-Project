@@ -59,9 +59,13 @@ sources:
   license: public-domain
 - source_id: alx.source.socrates-historia-ecclesiastica
   locus: >-
-    I.8 (a later account: the emperor summoned the bishops to Nicaea by letter; his edict sent
-    Arius into exile; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines
-    2682-2690, 2962-2966)
+    I.8 and I.13 (a later account: the emperor summoned the bishops to Nicaea by letter; his edict sent
+    Arius into exile; the synod dated 20 May in the consulate of Paulinus and Julian, which the editor
+    gives as 325; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines
+    2682-2690, 2962-2966, 3911-3915)
+  license: public-domain
+- source_id: alx.source.jerome-de-viris
+  locus: "De viris illustribus 54 (Origen was ordained presbyter by the bishops of Caesarea and Jerusalem; Demetrius, enraged, wrote everywhere against him; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 40535-40538)"
   license: public-domain
 retrieval:
   tier: 1
@@ -72,28 +76,30 @@ text: >-
   Our writings show hard disputes handled in more than one way. They show
   cases, not a set order. Demetrius, our bishop, gave Origen charge of the
   school and urged him to keep teaching. Later he wrote against him to the
-  bishops throughout the world. His only charge was a deed of Origen's
-  youth. Dionysius led the school before he became our bishop. When a book
-  by Nepos divided the villages of Arsinoe, Dionysius called the
-  presbyters and teachers together. Any of the brethren who wished could
-  come. He sat with them from morning till evening for three days. They
-  were not ashamed to change their minds. Coracion, who had led that
-  teaching, gave it up before them all. Dionysius loved Nepos, but he held
-  that the truth should be loved and honored most of all. In 325 the
-  bishops met at Nicaea from all the world. Athanasius says they first
-  wanted the words of Scripture. When the Arian party twisted those words,
-  the council wrote "of the essence" and "one in essence." Athanasius says
-  these words were not new. The fathers had handed down their meaning. Our
-  later tellers say the emperor called the bishops to Nicaea by letter.
-  They say his edict sent Arius into exile. So our writings hold two
-  pictures. One is three days of patient argument at Arsinoe. The other is
-  a council's word with an emperor's power behind it.
+  bishops throughout the world. Eusebius says a deed of Origen's youth was
+  all Demetrius could hold against him. Jerome says Demetrius was angry
+  that bishops in Palestine had ordained him. Dionysius led the school
+  before he became our bishop. When a book by Nepos divided the villages
+  of Arsinoe, Dionysius called the presbyters and teachers together. Any
+  of the brethren who wished could come. He sat with them from morning
+  till evening for three days. They were not ashamed to change their
+  minds. Coracion, who had led that teaching, gave it up before them all.
+  Dionysius loved Nepos, but he held that the truth should be loved and
+  honored most of all. In 325 the bishops met at Nicaea from all the
+  world. Athanasius says they first wanted the words of Scripture. When
+  the Arian party twisted those words, the council wrote "of the essence"
+  and "one in essence." Athanasius says these words were not new. The
+  fathers had handed down their meaning. Later tellers say the emperor
+  called the bishops to Nicaea by letter. They say his edict sent Arius
+  into exile. So our writings hold two pictures. One is three days of
+  patient argument at Arsinoe. The other is a council's word with an
+  emperor's power behind it.
 positions:
 - Our writings show cases, not stages. Demetrius judged a teacher. Dionysius examined a book in public. The bishops at Nicaea wrote the faith for all.
 - Dionysius held that a dispute could be settled by question and answer, and that the truth should be loved most of all.
-- Athanasius wrote that the whole world had agreed to Nicaea. He said its words were received from the fathers, not invented.
+- Athanasius and the bishops of Egypt wrote that the whole world had agreed to Nicaea. He said its words were received from the fathers, not invented.
 tensions:
-- 'Some say a council voted Jesus into being God. Athanasius said no. The council chose its words to guard what the fathers had handed down (De Decretis).'
+- 'Some say a council voted Jesus into being God. Athanasius said the council did not invent its words. It used them to guard what the fathers had handed down.'
 - 'Talk and force. Arsinoe was won by talk. Later tellers say an emperor''s edict sent Arius away after Nicaea. Athanasius laid the blame for force on the later synods of his foes.'
 use_note:
   means: "This witness tells how our church dealt with hard disputes. It gives three cases. Demetrius turned on Origen. Dionysius held three days of talk at Arsinoe. The bishops met at Nicaea, and later tellers say the emperor called them and backed them."

@@ -12,7 +12,7 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: load-bearing
   formation_confidence: Widely Accepted
-  divergence_note: null
+  divergence_note: "Sozomen places Constantine's letter after the persecution began; his editor notes it was written before. The record gives the letter without placing it in time."
 sources:
 - source_id: syr.source.chronicle-of-edessa
   locus: "The year 513 (the flood breaks the western wall, overthrows the king's palace, and destroys the temple of the church of the Christians; the city's scribes record it and the archivists keep it; cic/texts/chronicle-of-edessa_cowper.txt, lines 53-59)"
@@ -36,36 +36,36 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  We were not a hidden people. Our city's chronicle tells of the great
-  flood in the year 513. The water broke the western wall and overthrew
-  the king's great palace. In the same telling it says, "And they
-  destroyed the temple of the church of the Christians." In a dialogue his
-  pupils tell, Bardaisan speaks of Christians in every land. He says they
-  gather on the first day of the week, and that the brethren in Persia
-  keep the law of Christ there too. Across the border in Persia, the story
-  turns hard. Our tellers say the Magi and the Jews accused Symeon,
-  archbishop of Seleucia and Ctesiphon, before King Shapur. They said he
-  was a friend of the Roman Caesar and passed him the affairs of the
-  Persians. The king believed them. He laid heavy taxes on the Christians,
-  killed priests, and pulled down churches. By then Rome's emperor called
-  on Christ, and he wrote to Shapur asking mercy for the Christians of
-  Persia. So being Christian could be made to sound like being Rome's
-  friend. When Shapur's edict came, some of us hid, and the Magi searched
-  the towns for them. Many others gave themselves up rather than seem to
-  deny Christ. Our sage gave his own reason for that time. He said it came
-  upon us for our sins, and so that what is written would be fulfilled.
+  We were not a hidden people. A later chronicle of our city tells of the
+  great flood in the year 513. The water broke the western wall and
+  overthrew the king's great palace. In the same telling it says, "And
+  they destroyed the temple of the church of the Christians." In a
+  dialogue his pupils tell, Bardaisan speaks of Christians in every land.
+  He says they gather on the first day of the week, and that the brethren
+  in Persia keep the law of Christ there too. Across the border in Persia,
+  the story turns hard. Later tellers say the Magi and the Jews accused
+  Symeon, archbishop of Seleucia and Ctesiphon, before King Shapur. They
+  said he was a friend of the Roman Caesar and passed him the affairs of
+  the Persians. The king believed them. He laid heavy taxes on the
+  Christians, killed priests, and pulled down churches. Later tellers also
+  say that Rome's emperor, who said he came to power by faith in Christ,
+  wrote to Shapur for the Christians of Persia. When Shapur's edict came,
+  some of us hid, and the Magi searched the towns for them. Many others
+  gave themselves up rather than seem to deny Christ. Our sage gave his
+  own reason for that time. He said it came upon us for our sins, and so
+  that what is written would be fulfilled.
 positions:
-- "in Edessa our worship had a building of its own. The city's chronicle tells of our church in the same story as the king's palace"
+- "in Edessa our worship had a building of its own. A later chronicle of our city tells of our church in the same story as the king's palace"
 - "in a dialogue his pupils tell, Bardaisan speaks of Christians in every land. They gather on the first day of the week, and the brethren in Persia keep Christ's law too"
 - "on the Persian side, our bishop was charged with being a friend of the Roman Caesar. Then the king's anger fell on all the Christians"
 tensions:
-- "many picture early Christians in hiding, or think a Christian emperor brought peace. Our brethren in the West did suffer under Diocletian. On the Persian side, our hard days came after Rome's emperor called on Christ"
+- "many picture early Christians in hiding, or think a Christian emperor brought peace. Our brethren in the West did suffer under Diocletian. On the Persian side, our bishop was charged as a friend of Rome's Caesar, and hard days followed"
 - "we were not a hidden people, yet under Shapur's edict some of us hid, and others gave themselves up"
 relations:
 - type: associated-with
   target: syr.quote.symeon-and-usthazanes
 use_note:
-  means: "We say our city's chronicle tells of a church lost in the great flood. Christians met on the first day of the week in many lands. In Persia, our bishop Symeon was charged with being a friend of Rome's Caesar."
+  means: "We say a later chronicle of our city tells of a church lost in the great flood. Christians met on the first day of the week in many lands. In Persia, our bishop Symeon was charged with being a friend of Rome's Caesar."
   not_for:
     - "a claim that these Christians worshipped in hiding as a rule"
     - "a claim that the emperor's letter kept the Christians of Persia safe"

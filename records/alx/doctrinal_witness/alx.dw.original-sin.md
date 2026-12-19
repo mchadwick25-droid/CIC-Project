@@ -35,6 +35,9 @@ sources:
 - source_id: alx.source.clement-paidagogos
   locus: "I.2 (the Word alone is judge because he alone is sinless; the Word is the only physician of human infirmities and heals both body and soul; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18744-18745, 18788-18789, 18795-18798)"
   license: public-domain
+- source_id: alx.source.clement-protrepticus
+  locus: "XI (the first man in Paradise was free; seduced by pleasure, he was found fettered to sins; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18243-18251)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
@@ -49,15 +52,15 @@ text: >-
   argued against those who called birth itself evil. How, he asked, has a
   newborn who has done nothing fallen under Adam's curse? In another book
   Origen wrote that a person becomes liable to sin once reason shows the
-  difference between good and evil. From then on each of us adds sins of
-  our own, by our own free choice. Origen also wondered whether the soul
-  itself had cooled and fallen from a better state. He offered this for
-  discussion, not as fixed teaching. Clement called the Word the physician
-  who heals both body and soul. He also called the Word the one judge,
-  because he alone is without sin.
+  difference between good and evil. From then on each of us sins by our
+  own free choice. Origen also wondered whether the soul itself had cooled
+  and fallen from a better state. He offered this for discussion, not as
+  fixed teaching. Clement called the Word the physician who heals both
+  body and soul. He also called the Word the one judge, because he alone
+  is without sin.
 positions:
 - Something real went wrong at humanity's root. Origen read Paul to say that death passed from Adam to all who were in him.
-- Our teachers did not agree about a newborn. Origen said even a one-day-old child is not clean of sin. Clement denied that a newborn falls under Adam's curse.
+- Our teachers did not agree about a newborn. Origen said even a one-day-old child is not clean of sin. Clement asked how a newborn who has done nothing could fall under Adam's curse. One conceived in sins, he said, is not himself in sin.
 - Each person also sins by free choice, once reason can tell good from evil.
 - 'Healing is pictured as medicine: the Word is the physician of soul and body. He is also the one judge, because he alone is sinless.'
 tensions:
@@ -65,7 +68,7 @@ tensions:
 - Origen's two answers on infants. In one book a person is liable to sin only once reason wakes. In others a newborn already has sin.
 - The phrase original sin is not found in our writings. The question is answered from what our teachers said about Adam, newborns and baptism.
 use_note:
-  means: "This witness says our teachers held that something went wrong at humanity's root, passing death to all. They differed on how far it touched a newborn child."
+  means: "This witness says our teachers held that something went wrong at humanity's root. Origen said death passed from Adam to all. They differed on how far it touched a newborn child."
   not_for:
     - "a claim that this world used the phrase original sin, which its writings do not use"
     - "a claim that all our teachers agreed about a newborn's sin"

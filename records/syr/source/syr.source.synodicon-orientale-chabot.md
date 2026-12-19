@@ -13,8 +13,7 @@ confidence:
   formation_confidence: Documented
   divergence_note: >-
     The acts of the synod of Isaac (410) are the Persian church's own, from the last year of this
-    world's window. They survive only as copied into the Synodicon, a collection the edition's own
-    header dates to the ninth century, and are read here in Chabot's French, a modern translation of
+    world's window. They survive only as copied into the Synodicon, a collection Chabot's introduction dates to between 775 and 790, and are read here in Chabot's French, a modern translation of
     the Syriac. The titles the acts give Isaac are therefore the acts' wording as the collection
     hands it down. The later synods in the same collection (Dadisho, 424, and after) are outside the
     window and are not this world's own voice.

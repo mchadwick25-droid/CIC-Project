@@ -55,21 +55,23 @@ relations:
   target: syr.gravity.authority-ambiguity
 text: >-
   Our shepherds were bishops. Nisibis sang of its own, Jacob and Babu and
-  Valgesh, as fathers given to the city and as men who prayed for it. Under
-  those three, our poet says, there were many shepherds. One bishop handed on
-  the Hand, the Throne, the Key and the Flock to a disciple. Long years in the
-  flock had proved that disciple first. The sage wrote of pastors gently and
-  sternly. The good shepherd gives himself for his sheep, and the one who feeds
-  only himself is a hireling. Our fathers of old first learned to tend sheep,
-  he wrote, and then were chosen to guide people. The vowed life had its own
-  honor among us. The sage wrote a whole teaching for the solitaries and the
-  virgins. Our poet praised a bishop who had lived as a solitary from his early
-  days and was made head in his youth, when they made him a preacher. The sage
-  also wrote a letter in the name of bishops, priests and deacons gathered
-  together. It went to the church of Seleucia and Ctesiphon in the year 344. It
-  grieves that men asked who was senior in ordination, not who feared God. It
-  answers that pride with our Lord's woe on those who love the first seats. The
-  sage's own writings never name his rank.
+  Valgesh, as fathers given to the city and as men who prayed for it.
+  Under those three, our poet says, there were many shepherds. One bishop
+  handed on the Hand, the Throne, the Key and the Flock to a disciple.
+  Long years in the flock had proved that disciple first. The sage wrote
+  of pastors gently and sternly. The good shepherd gives himself for his
+  sheep, and the one who feeds only himself is a hireling. Our fathers of
+  old first learned to tend sheep, he wrote, and then were chosen to guide
+  people. The vowed life had its own honor among us. The sage wrote a
+  whole teaching for the solitaries and the virgins. Our poet praised a
+  bishop who had lived as a solitary from his early days and was made head
+  in his youth, when they made him a preacher. The sage also wrote a
+  letter in the name of bishops, priests, deacons and the whole church,
+  gathered together. It was written in 344 to the church of Seleucia and
+  Ctesiphon and beyond. It grieves that men asked who was senior in
+  ordination, not who feared God. It answers that pride with our Lord's
+  woe on those who love the first seats. The sage's own writings never
+  name his rank.
 positions:
 - our bishops led and were loved, and Nisibis kept their names in its songs
 - the vowed life and the teacher's word had honor of their own, and our poet saw them joined in one bishop

@@ -13,7 +13,7 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: load-bearing
   formation_confidence: Widely Accepted
-  divergence_note: "The teachers differ on how the soul stands to the body, and the record says so. Origen's On First Principles is read in Rufinus's Latin as Crombie translated it, which is Origen as Rufinus gave him. The Athanasius lines come from Against the Heathen, which has no source record in this world yet."
+  divergence_note: "The teachers differ on how the soul stands to the body, and the record says so. Origen's On First Principles is read in Rufinus's Latin as Crombie translated it, which is Origen as Rufinus gave him. "
 sources:
 - source_id: alx.source.clement-paidagogos
   locus: "I.2-3 (the Word who made man cares for the whole nature of his creature and heals both body and soul; God regulated man's soul by wisdom and temperance and tempered the body with beauty; God breathed into man what was his own; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18795-18798, 18812-18814, 18825-18828)"
@@ -53,10 +53,10 @@ false_friend:
 - a good soul set against a body that is bad by nature
 - a poetic word for mind or character with no real referent
 senses:
-  informational: "Origen gave the common account: a soul is a living thing that feels and moves. Athanasius said the reasoning soul steers the body, as a skilled player plays a lyre. The body does not drive itself. The soul moves it."
+  informational: "Origen gave the common account: a soul is a substance that feels and moves. Athanasius said the reasoning soul steers the body, as a skilled player plays a lyre. The body does not drive itself. The soul moves it."
   evidential: "Scripture says God breathed into the man, and he became a living soul. Clement said the Word who made us heals both body and soul. Athanasius said the soul is made in God's image. Cleansed of sin, it sees the Word as in a mirror."
   personal: "We did not despise the body. Clement said those who run it down are wrong. The body is a home fit for the soul, and the Spirit makes the two holy together. The soul is the better part, he said, but neither is good or bad by nature."
-  translational: "Is the real me my soul, trapped in this body? Our teachers did not answer with one voice. Clement said body and soul differ but are not opposed. The soul lives in the body as a guest, ready to leave when called. Athanasius said the soul is not shut in by the body's small size. Origen spoke of the mind held in the fetters of flesh and blood. Yet the apostles' teaching, as Origen gave it, is that this body will rise."
+  translational: "Is the real me my soul, trapped in this body? Our teachers did not answer with one voice. Clement said body and soul differ but are not opposed. The wise soul lives in the body as a sojourner, ready to leave when called. Athanasius said the soul is not shut in by the body's small size. Origen spoke of the mind held in the fetters of flesh and blood. Yet the apostles' teaching, as Origen gave it, is that this body will rise."
 quick_meaning: The life God breathed into us, which feels, chooses and steers the body.
 distortion_risk: high
 use_note:

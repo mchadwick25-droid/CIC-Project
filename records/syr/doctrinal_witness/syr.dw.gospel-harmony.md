@@ -45,25 +45,26 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  The Gospel we knew was one continuous story, with the Gospels woven into
-  one. Our own story of Addai tells how the people of Edessa came day by
-  day to the prayer of the service. There they heard the reading of the
-  Old and New Testament, of the Diatessaron. In that story Addai charges
-  our priests to read the Law, the Prophets and the Gospel before the
-  people. We read the Prophets as speaking of him. Our sage said this
-  Jesus was promised beforehand in the Prophets. They called him the Stone
-  before he came. Our story also tells of Abgar our king, who believed in
-  Jesus without seeing him. The Lord called him blessed for it. We held
-  the resurrection as part of the faith we had received. The sage counted
-  belief in the resurrection of the dead as part of the faith of the
-  Church of God. The sage's picture of the seed answers a different
-  question. The people he answered already held that the dead will rise.
-  They asked with what body. He gave them the Apostle's word. The seed you
-  sow does not come to life unless it dies. The body laid in the earth is
-  the body that will rise. Ephrem said that our Lord gave his resurrection
-  as a pledge to mortals. By it he would bring them out of Sheol into the
-  Kingdom. In our own days many among us confessed and were slain. The
-  sage called that cloud of confession our honor.
+  In our church the Gospel was read as one continuous story, with the
+  Gospels woven into one. Our own story of Addai tells how the people of
+  Edessa came day by day to the prayer of the service. There they heard
+  the reading of the Old and New Testament, of the Diatessaron. In that
+  story Addai charges our priests to read the Law, the Prophets and the
+  Gospel before the people. We read the Prophets as speaking of him. Our
+  sage said this Jesus was promised beforehand in the Prophets. They
+  called him the Stone before he came. Our story also tells of Abgar our
+  king, who believed in Jesus without seeing him. The Lord called him
+  blessed for it. We held the resurrection as part of the faith we had
+  received. The sage counted belief in the resurrection of the dead as
+  part of the faith of the Church of God. The sage's picture of the seed
+  answers a different question. The people he answered already held that
+  the dead will rise. They asked with what body. He gave them the
+  Apostle's word. The seed you sow does not come to life unless it dies.
+  The body laid in the earth is the body that will rise. Ephrem said that
+  our Lord gave his resurrection as a pledge to mortals. By it he would
+  bring them out of Sheol into the Kingdom. In our own days many among us
+  confessed and were slain. The sage called that cloud of confession our
+  honor.
 positions:
 - the Gospel came to us as one woven story, and our story of Addai tells of the people coming daily to hear it read
 - the Law and the Prophets were read before the people too, and we read the Prophets as promising him beforehand
@@ -72,12 +73,12 @@ positions:
 - our story of Abgar calls blessed the one who believes without seeing
 - in our own days many confessed and were slain, and the sage called this our honor
 tensions:
-- We did not see the Lord with our own eyes. Our certainty came by hearing and believing, as the Lord blessed Abgar for believing without seeing.
+- We did not see the Lord with our own eyes. We believed what was preached to us, as the Lord blessed Abgar for believing without seeing. Our story of Addai also tells of an apostle who saw and heard, and of signs and healings.
 use_note:
   means: "We say our Gospel was one woven story, read with the Law and the Prophets. We held the resurrection as part of the faith we received and believed."
   not_for:
     - "a claim that the Abgar correspondence is a written eyewitness account"
-    - "a claim that we argued the resurrection from old records or from people who were there"
+    - "a claim that the resurrection rested on records or eyewitnesses alone"
     - "a claim that a copy of the harmony in another tongue gives our own Syriac words"
     - "a source for the Syriac name of the harmony in our own years"
   years: {from: 200, to: 410}
