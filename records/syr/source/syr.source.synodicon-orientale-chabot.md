@@ -15,8 +15,7 @@ confidence:
     The acts of the synod of Isaac (410) are the Persian church's own, from the last year of this
     world's window. They survive only as copied into the Synodicon, a collection Chabot's introduction dates to between 775 and 790, and are read here in Chabot's French, a modern translation of
     the Syriac. The titles the acts give Isaac are therefore the acts' wording as the collection
-    hands it down. The later synods in the same collection (Dadisho, 424, and after) are outside the
-    window and are not this world's own voice.
+    hands it down. The later synods in the same collection (Dadisho, 424, and after) are outside the window. The acts of 410 stand at its edge, as the Persian church's, and are read as context, not as this world's own voice.
 sources: []
 author: "The bishops of the Persian church gathered at Seleucia and Ctesiphon under Isaac, 410 (editor and French translator, J. B. Chabot)"
 work: 'Synodicon Orientale: the acts and canons of the synod of Isaac, held in the eleventh year of King

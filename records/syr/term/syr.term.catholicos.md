@@ -76,7 +76,7 @@ distortion_risk: high
 use_note:
   means: "Catholicos first appears in the writings we keep in 410, for the bishop of Seleucia and Ctesiphon, while our earlier writings name bishops and their cities and use no such title."
   not_for:
-    - "a claim that Catholicos was our own title for the Persian church's head before 410"
+    - "a claim that Catholicos was a title of the Persian church's head before 410, other than in later tellers"
     - "a claim that Papa's place as head, or any title of his, was settled while he lived"
     - "a claim that the term means a whole church body"
   years: {from: 315, to: 410}

@@ -68,12 +68,12 @@ description: 'The covenant is a vowed way of life within our church. Aphrahat wr
   virgins."'
 manifestations:
 - 'Aphrahat''s book on the solitaries: his word to men and virgins who had taken up the yoke'
-- 'the preachers of the church, who spoke before baptism to those who chose to stay unwed and holy'
+- 'the preachers of the church, who Aphrahat says should speak before baptism to those who choose to stay unwed and holy'
 - 'virgins betrothed to Christ, who answer a man who would live with them: "To a royal husband am I betrothed"'
 - 'Ephrem''s plea to our bishop to be "a wall to the consecrated virgins"'
 classification: primary
 use_note:
-  means: "The covenant is a vowed way of life in our church, whose men took no wives and whose virgins did not marry, as Aphrahat tells it."
+  means: "The covenant is a vowed way of life in our church; its men took no wives, and its virgins did not marry, as Aphrahat tells it."
   not_for:
     - "a claim that Ephrem personally organized the women's choirs"
     - "a claim that covenanters were monks or nuns in a cloister"

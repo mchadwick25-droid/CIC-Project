@@ -80,7 +80,7 @@ use_note:
     - "a claim that the Abgar correspondence is a written eyewitness account"
     - "a claim that the resurrection rested on written reports or eyewitnesses alone"
     - "a claim that a copy of the harmony in another tongue gives our own Syriac words"
-    - "a claim about what the harmony was called in Syriac in our own years"
+    - "a claim about any Syriac name for the harmony in our own years beyond the word our story of Addai uses"
   years: {from: 200, to: 410}
   status: provisional
 ---

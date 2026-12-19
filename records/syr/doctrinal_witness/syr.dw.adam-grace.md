@@ -63,7 +63,6 @@ use_note:
   not_for:
     - "a statement that Adam's guilt passes to his children; we spoke of death's rule and a sentence of death passed on them"
     - "a claim that the human race inherits a wound or sickness from Adam"
-
     - "a claim of faith without works, or of works without faith"
     - "a detailed account of the bread and cup, or a statement of what they become"
   years: {from: 337, to: 373}

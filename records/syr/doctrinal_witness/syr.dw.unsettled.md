@@ -63,7 +63,7 @@ text: >-
   sons of the Serpent. He named Satan the father of Mani, Marcion and
   Bardaisan alike. We tell these things plainly.
 positions:
-- rank among our clergy was a sore point in the sage's letter of 344, and again at the synod of 410
+- rank among the clergy was a sore point in the sage's letter of 344, and again at the synod of 410
 - our writings against the Jews give their words only as our own writers set them down, and we say so plainly
 - our poet took on Mani, Marcion and Bardaisan in one work and said they preached Error
 tensions:
@@ -72,7 +72,7 @@ relations:
 - type: associated-with
   target: syr.quote.a-man-called-wise-amongst-the-jews
 use_note:
-  means: "We name what we never settled: rank among our clergy was a sore point in 344 and again in 410, and our polemic against the Jews and our rival teachers was one-sided and scornful."
+  means: "We name what we never settled: rank among the clergy was a sore point in 344 and again in 410, and our polemic against the Jews and our rival teachers was one-sided and scornful."
   not_for:
     - "an invented in-world minority who objected to the polemic"
     - "a claim that we hold the Jewish side of the dispute"

@@ -61,6 +61,6 @@ Checked and found sound in the diff beyond the findings: all other changed lines
 
 ## Disposition
 
-Written by the build thread after the recheck, 2026-12-19. No blocking finding. The four non-blocking findings are wording only and were applied as the reviewer worded them, with no further review round: alx.dw.empire positions, alx.dw.god positions, the trailing space in alx.term.psyche's divergence note, and alx.dw.councils positions. The six alx records and the source record stand at Cleared review.
+Written by the build thread after the recheck, 2026-12-19. No blocking finding. The four non-blocking findings are wording only and were applied with no further review round: alx.dw.empire positions, alx.dw.god positions and the trailing space in alx.term.psyche's divergence note as the reviewer worded them, and alx.dw.councils positions in different words. (Corrected after round 3, which found that this line had said all four were applied as worded: the reviewer's sentence for alx.dw.councils failed the readability gate, so the record carries "Athanasius also said its words came from the fathers and were not new." Round 3 checked that wording against De Decretis 25 and found it sound.) The six alx records and the source record stand at Cleared review.
 
 Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).
