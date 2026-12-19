@@ -9592,3 +9592,13 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **Kept:** every other ruling (146 rows hold their line), the bar's other lines, every page's word limit, the standard and the three rounds. A tradition still opens with the whole picture (C39). The judged set reaches the same verdicts (seats-opus 1 of 8, seats-sonnet 3 of 12); both standards replay as locked; 79 checks pass.
 
 **What follows:** the two fresh blind first drafts the page set out, one tradition and one story, scored against the standard.
+
+## 2026-12-19 — Test run 8 (Guadalajara, 1 April 1927, blind, on M40) scored
+
+**Ruling:** M40 (Mark, 2026-12-19, "Write up M40"; "Drop my important in first minute, to tell it in order"): two fresh blind first drafts on 126a7cfcd9, one tradition and one story.
+
+**Run 8.** The Guadalajara story again, blind, on 126a7cfcd9. Its plan passed its test the first time. The draft is 1,054 words against a plan of about 850; grade 7.0, ease 76.6. The seats ran on Opus. The coordinator reports that the writer mentioned a background line about the first-minute ruling, likely from the channel's notes in its context, so the writing step may not have been fully blind.
+
+All six seats heard a story told once and in order, where under the old first minute all six heard the night told twice (run 6). Five of six retold the plan's center; the skeptic partly. No seat heard it talk down. The source check held all but 1 of 50 sentences; its one stop renders "lo maltratan" as "beat him", where the source says only that they mistreated him. The claims check found 4, two of a stopping kind: the opening's "the storm broke on the church" in the narrator's voice before the pamphlet is named (bar 6), and the forgiveness words given whole from a damaged page (bar 22). The story edit found 3 structural findings, each guiding: the step back to Luis's arrest at two in the morning (said aloud, and every seat followed it), and the setting (the war, the closed seminary, the spying) coming after four paragraphs that stand on it. It did not meet the standard (rigor, reading below grade 8, right the first time and the cost) and was nearest on the seats. It cost 3.34M tokens.
+
+**What it shows so far.** With the first-minute center lifted, the repeat is gone. What remains is sentence-level rigor and the setting's place, and a story that reads below grade 8, as runs 3 and 6 did. No engine change is made until run 7 is scored.
