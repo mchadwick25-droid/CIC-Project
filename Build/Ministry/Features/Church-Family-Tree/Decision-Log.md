@@ -9641,3 +9641,9 @@ All six seats heard a story told once and in order, where under the old first mi
 **What it shows.** The plan went generation by generation, as M42 asks, but inside each generation it listed its rows document by document (Rome's letter, Bithynia, Ignatius's road), and the draft followed. Pliny, Justin's trial, Lyon, the Easter quarrel and Ignatius's road, each with its own brief or waiting for one, were told at scene length (nine to fourteen sentences each), where M42 gives them a sentence or two. The draft ran 42% past its plan. Five blind tradition first drafts under five versions of the tradition page have all run document by document.
 
 **Kept:** every ruling, the bar, the checks and the standard. No engine change is made; what comes next goes to Mark.
+
+## 2026-12-19 — A tradition is judged after its one mend; the test on run 9 (Mark)
+
+**Decided.** Mark, 2026-12-19, relayed by the project coordinator, asked "Should the standard judge a tradition after its one mend, with that test on run 9?": "Yes, test the mend". `Trial.md`, The standard: a tradition is judged after its one mend, its structural findings mended in it. A story or person is still judged on its first draft. No engine page changes: under M39 every finding already goes to the one mend.
+
+**The test.** Run 9's own thread makes the one mend (`Engine/steps/write.md`, Mend) from its full check, then the recheck (`Engine/steps/recheck.md`), then six fresh seats hear the mended brief once. The seats' second hearing is for this test only; the engine does not call for it. No new draft and no paid calls.
