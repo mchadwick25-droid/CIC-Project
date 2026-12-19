@@ -707,7 +707,7 @@ It listed every sentence that states a limit of what the world's writings say, a
   - The "a limit you state must be true" line did not hold this back.
   - The numbers are small (15 to 17 answers per setup), so the direction is clear but the size is not settled.
 - **Most false silences are about something the voice was not handed.**
-  - The passage that speaks is mostly in the library, not in the records offered on the turn: "no" or only "partly" in the records given, in 37 of 46 cases.
+  - The passage that speaks is mostly in the library, not in the records offered on the turn: "no" or only "partly" in the records given, in 42 of 46 cases.
   - So the voice states a limit of what it was given as though it were a limit of the world's writings.
   - Examples: Origen on Romans on inborn sin, Sozomen II.11 on concealment in Persia, Palladius on Ephrem's famine work, and Constantinople 381.
 - **Some false silences start in the records themselves.**
