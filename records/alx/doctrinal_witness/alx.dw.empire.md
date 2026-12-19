@@ -99,7 +99,7 @@ text: >-
 positions:
 - Before 325 danger came and went. Origen's father was put to death. Our bishop Dionysius fled under Decius and was sent away under Valerian.
 - After 325 our church had an emperor's help and felt an emperor's hand. Our writings tell both.
-- Athanasius shows that empire and church did not simply merge. The emperor who stood behind Nicaea still sent him away to Gaul.
+- Athanasius shows that empire and church did not simply merge. Later tellers say the emperor stood behind Nicaea, yet he still sent Athanasius away to Gaul.
 tensions:
 - 'Relief when the old persecutions stopped, and grief when emperors drove our bishop out. Our writings hold both.'
 relations:

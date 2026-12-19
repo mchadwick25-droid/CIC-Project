@@ -71,7 +71,7 @@ text: >-
   said, God waits to heal, so the cure goes deeper and lasts.
 positions:
 - There is one God, maker of all and both just and good. Our teachers refused to split the God of the law from the Father of Christ.
-- The Father is not without his Son, and the Spirit shares their honor. Our teachers did not all speak of this in one way.
+- The Father is not without his Son. Origen wrote that the apostles taught the Spirit shares their honor. Our teachers did not all speak of this in one way.
 - What the apostles taught plainly stands fixed. Where they left the how unsaid, lovers of wisdom may search, and Origen marked his own searching as discussion.
 - Clement called the Word our teacher and the physician of soul and body. Origen called God the physician of souls, who may wait so the cure is full.
 tensions:

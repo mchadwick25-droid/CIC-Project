@@ -13,7 +13,7 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: load-bearing
   formation_confidence: Widely Accepted
-  divergence_note: "The teachers differ on how the soul stands to the body, and the record says so. Origen's On First Principles is read in Rufinus's Latin as Crombie translated it, which is Origen as Rufinus gave him. "
+  divergence_note: "The teachers differ on how the soul stands to the body, and the record says so. Origen's On First Principles is read in Rufinus's Latin as Crombie translated it, which is Origen as Rufinus gave him."
 sources:
 - source_id: alx.source.clement-paidagogos
   locus: "I.2-3 (the Word who made man cares for the whole nature of his creature and heals both body and soul; God regulated man's soul by wisdom and temperance and tempered the body with beauty; God breathed into man what was his own; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18795-18798, 18812-18814, 18825-18828)"

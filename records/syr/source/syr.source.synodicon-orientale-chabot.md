@@ -20,8 +20,7 @@ confidence:
 sources: []
 author: "The bishops of the Persian church gathered at Seleucia and Ctesiphon under Isaac, 410 (editor and French translator, J. B. Chabot)"
 work: 'Synodicon Orientale: the acts and canons of the synod of Isaac, held in the eleventh year of King
-  Yazdgird (410). Opened here for the synod''s title and preamble, the king''s word read to the bishops,
-  and Canon XXI on the first seat'
+  Yazdgird (410). Opened here for the synod''s preamble, the king''s officers speaking to the bishops, Canon XII on obedience to the catholicos, and Canon XXI on the first seat'
 edition: 'Synodicon orientale ou Recueil de synodes nestoriens, ed. and trans. J. B. Chabot, Notices et extraits
   des manuscrits de la Bibliotheque nationale 37 (Paris: Imprimerie nationale, 1902); vendored as
   cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt. The French of the

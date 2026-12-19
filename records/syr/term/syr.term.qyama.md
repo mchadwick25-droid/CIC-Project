@@ -79,7 +79,7 @@ false_friend:
 senses:
   informational: 'A vowed way of life inside our church. Aphrahat writes to "my beloved solitaries, who
     do not take wives," and to "the virgins who do not marry." He tells them that woman should dwell with
-    woman, and man with man. He warns them not to turn back. Before baptism, the preachers of the church warned those who chose this life. Ephrem asks our bishop to be "a wall to the consecrated virgins."'
+    woman, and man with man. He warns them not to turn back. Aphrahat says the preachers of the church should warn those who choose this life before baptism. Ephrem asks our bishop to be "a wall to the consecrated virgins."'
   evidential: 'Aphrahat wrote of them in his sixth book. He calls it the Demonstration concerning Solitaries.
     He says he wrote his first ten books in the year 648 of Alexander, about 337. He writes to people already
     living this way. There he names them sons of the covenant, with solitaries, virgins and saints. A later Greek history counts monks and holy virgins among those "who served the churches" and died under Sapor.'

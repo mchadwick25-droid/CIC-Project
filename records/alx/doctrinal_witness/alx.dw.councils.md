@@ -97,7 +97,7 @@ text: >-
 positions:
 - Our writings show cases, not stages. Demetrius judged a teacher. Dionysius examined a book in public. The bishops at Nicaea wrote the faith for all.
 - Dionysius held that a dispute could be settled by question and answer, and that the truth should be loved most of all.
-- Athanasius and the bishops of Egypt wrote that the whole world had agreed to Nicaea. He said its words were received from the fathers, not invented.
+- Athanasius and the bishops of Egypt wrote that the whole world had agreed to Nicaea. Athanasius also said its words came from the fathers and were not new.
 tensions:
 - 'Some say a council voted Jesus into being God. Athanasius said the council did not invent its words. It used them to guard what the fathers had handed down.'
 - 'Talk and force. Arsinoe was won by talk. Later tellers say an emperor''s edict sent Arius away after Nicaea. Athanasius laid the blame for force on the later synods of his foes.'

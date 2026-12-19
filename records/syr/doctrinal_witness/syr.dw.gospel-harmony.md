@@ -66,7 +66,7 @@ text: >-
   confessed and were slain. The sage called that cloud of confession our
   honor.
 positions:
-- the Gospel came to us as one woven story, and our story of Addai tells of the people coming daily to hear it read
+- in our church the Gospel was read as one woven story, and our story of Addai tells of the people coming daily to hear it read
 - the Law and the Prophets were read before the people too, and we read the Prophets as promising him beforehand
 - the resurrection was held as part of the faith we received, heard and believed
 - the seed argument tells how the dead rise, for readers who already believe they will
@@ -75,7 +75,7 @@ positions:
 tensions:
 - We did not see the Lord with our own eyes. We believed what was preached to us, as the Lord blessed Abgar for believing without seeing. Our story of Addai also tells of an apostle who saw and heard, and of signs and healings.
 use_note:
-  means: "We say our Gospel was one woven story, read with the Law and the Prophets. We held the resurrection as part of the faith we received and believed."
+  means: "We say our Gospel was read as one woven story, with the Law and the Prophets. We held the resurrection as part of the faith we received and believed."
   not_for:
     - "a claim that the Abgar correspondence is a written eyewitness account"
     - "a claim that the resurrection rested on records or eyewitnesses alone"
