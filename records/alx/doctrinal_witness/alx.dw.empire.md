@@ -8,17 +8,65 @@ register: emic
 canon_cells:
 - F3-E
 confidence:
-  citation_specificity: B
-  verification_state: verified-via-authority
+  citation_specificity: A
+  verification_state: verified-direct
   evidentiary_weight: load-bearing
   formation_confidence: Widely Accepted
-  divergence_note: null
+  divergence_note: >-
+    The count of five rests on the Festal Index, a later Alexandrian compiler's yearly headnotes to
+    the letters, not Athanasius's own hand; it calls only the first an exile and the others flights
+    or withdrawals. The emperor's summons of Nicaea, Arius's exile and Gregory's armed escort rest on
+    Socrates (c. 439), voiced as later tellers.
 sources:
-- source_id: alx.source.athanasius-festal-letters
-  locus: the exile-years letters
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: >-
+    VI.1-2 (under Severus, Leonides, Origen's father, beheaded and his property confiscated;
+    cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 32397-32459, 32607-32613)
   license: public-domain
 - source_id: alx.source.eusebius-historia-ecclesiastica
-  locus: the persecution books vs the Constantinian close
+  locus: >-
+    VI.40.1-3 (Dionysius flees in the Decian persecution with many of the brethren;
+    cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 37640-37678)
+  license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: >-
+    VII.11.3-5 and VII.13 (under Valerian the prefect sends Dionysius to Cephro; Gallienus
+    restrains the persecution; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml,
+    lines 40128-40174, 40489-40495)
+  license: public-domain
+- source_id: alx.source.athanasius-vita-antonii
+  locus: >-
+    Vita Antonii 46-47 (under Maximinus Antony serves the confessors in Alexandria until the
+    persecution ceases; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32366-32398)
+  license: public-domain
+- source_id: alx.source.socrates-historia-ecclesiastica
+  locus: >-
+    I.8 and II.11 (a later account: the emperor summons the bishops to Nicaea and exiles Arius by
+    edict; soldiers conduct Gregory to Alexandria; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml,
+    lines 2682-2690, 2962-2966, 6125-6128)
+  license: public-domain
+- source_id: alx.source.athanasius-apologia-contra-arianos
+  locus: >-
+    Apologia contra Arianos 59-60 and 87 (Constantine threatens to depose Athanasius unless he
+    admits all; he refuses Arius; the corn charge; sent away into Gaul;
+    cic/texts/npnf204_athanasius-select-works-letters.xml, lines 24808-24858, 26114-26128)
+  license: public-domain
+- source_id: alx.source.athanasius-festal-letters
+  locus: >-
+    Festal Index VIII, X, XI (exile to Gaul; Antony visits Alexandria; flight and Gregory's entry;
+    cic/texts/npnf204_athanasius-select-works-letters.xml, lines 64140-64187)
+  license: public-domain
+- source_id: alx.source.athanasius-festal-letters
+  locus: >-
+    Festal Index XXVIII-XXIX, XXXV, XXXVII (flight as George enters with violence; withdrawal under
+    Julian's decree; withdrawal under accusations; cic/texts/npnf204_athanasius-select-works-letters.xml,
+    lines 64351-64370, 64421-64434, 64445-64452)
+  license: public-domain
+- source_id: alx.source.athanasius-festal-letters
+  locus: >-
+    Festal Index XXXVII, XXXVIII, XL (the church receives the Caesareum; it burns; Athanasius
+    rebuilds it under an imperial command; cic/texts/npnf204_athanasius-select-works-letters.xml,
+    lines 64448, 64467-64469, 64488-64492)
   license: public-domain
 retrieval:
   tier: 1
@@ -26,36 +74,45 @@ retrieval:
   prefer_instead:
   - "participant asks about the year no Festal Letter went out - retrieve alx.quote.no-festal-letter-was-written"
 text: >-
-  Constantine's empire did not simply corrupt us. We lived both sides of
-  that change inside one lifetime, and what we saw was double. Before
-  325 there were three centuries of on-and-off danger. Property was
-  seized. Teachers' fathers were beheaded. Bishops fled. And the
-  church's whole authority was persuasion. After 325, the emperor called
-  the council and the confession was enforced. The bishop of Alexandria
-  became, among other things, a tool of order. It was order on an
-  empire's scale. Athanasius is our own test case, and he breaks the
-  simple story both ways. The empire backed Nicaea, and exiled him five
-  times for defending it. Imperial favor built churches, and imperial
-  politics filled them with rival bishops. Our story does not show purity corrupted. It shows power arriving. It brought protection and
-  interference at once. And it shows a church learning to survive both.
+  Constantine's empire did not simply corrupt us. Our writings show it
+  bringing help and harm together. Before Constantine, danger came and
+  went. Under Severus, Origen's father Leonides was beheaded. His property
+  was taken for the royal treasury. When Decius moved against us,
+  our bishop Dionysius fled with many of the brethren. Under Valerian, the
+  prefect sent him away to Cephro, a village near the desert. Then
+  Gallienus called a halt for a time. Under Maximinus, Antony
+  came to Alexandria to serve the confessors in the mines and prisons. He
+  lived to visit our city again in Athanasius's day. After 325 the empire
+  stood behind the council. Our later tellers say the emperor called the
+  bishops to Nicaea and sent Arius into exile by edict. Yet the empire
+  also turned on our own bishop. Constantine wrote to Athanasius to admit
+  all who asked, or be removed. Athanasius would not admit Arius, whom the
+  council had condemned. Later his foes said he had threatened to hold
+  back the corn sent from Alexandria. The emperor gave him no hearing and
+  sent him away into Gaul. The yearly notes kept with his Festal Letters
+  tell of five times he was sent away or had to flee. Our later tellers
+  say soldiers brought Gregory to take his seat. Later George came and
+  acted with great violence. Yet an imperial command also let Athanasius
+  rebuild the Caesareum, which our church had received, after it burned.
+  Our story does not show purity corrupted. It shows power arriving. It
+  brought both help and a heavy hand at once. And it shows a church
+  learning to live with both.
 positions:
-- the pre-Constantinian church's authority was persuasion under intermittent lethal pressure
-- After 325 the church gained protection and lost its distance from power. Both are told in our writings.
-- Athanasius's five exiles are the world's own proof that empire and church were not simply merged
+- Before 325 danger came and went. Origen's father was put to death. Our bishop Dionysius fled once and was sent away once.
+- After 325 our church had an emperor's help and felt an emperor's hand. Our writings tell both.
+- Athanasius shows that empire and church did not simply merge. The emperor who stood behind Nicaea still sent him away to Gaul.
 tensions:
-- gratitude for peace vs the new coercion exercised in the church's name - the world holds both without
-  resolving them
+- 'Relief when the old persecutions stopped, and grief when emperors drove our bishop out. Our writings hold both.'
 relations:
 - type: associated-with
   target: alx.quote.no-festal-letter-was-written
 use_note:
-  means: "This witness says imperial favor after 325 brought the church protection and interference at once, shown in Athanasius, exiled five times for defending Nicaea."
+  means: "This witness says the empire after 325 brought our church help and harm at once. Athanasius is the test case. The yearly notes tell of five times he was sent away or fled."
   not_for:
     - "a simple story of a pure church corrupted by Constantine"
     - "a claim that church and empire simply merged"
+    - "a claim that each of Athanasius's exiles was for defending Nicaea"
     - "the year Athanasius was hunted and no Festal Letter went out"
   years: {from: 202, to: 373}
-  status: reviewed
+  status: provisional
 ---
-The Constantine cell, answered from inside the one community that
-experienced both sides within living memory.

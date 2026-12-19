@@ -11,17 +11,49 @@ canon_cells:
 - F6-I
 - F4-I
 confidence:
-  citation_specificity: B
-  verification_state: verified-via-authority
+  citation_specificity: A
+  verification_state: verified-direct
   evidentiary_weight: load-bearing
-  formation_confidence: Widely Accepted
-  divergence_note: null
+  formation_confidence: Inferential-Thin
+  divergence_note: >-
+    The description and manifestations are documented in the Festal Letters, the Festal Index and
+    Ad Afros. The record's framing as an ending force (its name, kind, matrix cell and relations to
+    the teacher-bishop, learning-community, learning-formation and speculative-doctrinal gravities)
+    is the project's own reconstruction; no vendored source states it.
 sources:
 - source_id: alx.source.athanasius-festal-letters
-  locus: the surviving set
+  locus: >-
+    Festal Index, heading (the letters went year by year to the cities and provinces under the
+    bishop, from Pentapolis to the Thebais; cic/texts/npnf204_athanasius-select-works-letters.xml,
+    lines 64063-64069)
   license: public-domain
-- source_id: alx.source.athanasius-de-decretis
-  locus: whole work
+- source_id: alx.source.athanasius-festal-letters
+  locus: >-
+    Festal Letter XI, 13 (keep the feast not by the teaching of the Arians;
+    cic/texts/npnf204_athanasius-select-works-letters.xml, lines 67394-67411)
+  license: public-domain
+- source_id: alx.source.athanasius-festal-letters
+  locus: >-
+    Festal Letter XII, 1-2, to Serapion (proclaim the forty days' fast; new bishops named in each
+    town, so the churches know to whom to write; cic/texts/npnf204_athanasius-select-works-letters.xml,
+    lines 67480-67557)
+  license: public-domain
+- source_id: alx.source.athanasius-festal-letters
+  locus: >-
+    Festal Letter XIX, 10 (the Easter date; new bishops named, "that ye may know to whom to write";
+    cic/texts/npnf204_athanasius-select-works-letters.xml, lines 68380-68420)
+  license: public-domain
+- source_id: alx.source.athanasius-festal-letters
+  locus: >-
+    Festal Index VIII-IX, XII-XIV, XXIX-XXXIII (years with no letter, the bishop in exile, in
+    flight or in hiding; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 64140-64162,
+    64189-64223, 64362-64409)
+  license: public-domain
+- source_id: alx.source.athanasius-ad-afros
+  locus: >-
+    Ad Afros 1 and 10 (the confession of Nicaea is enough by itself; thanks to the synod at Rome for
+    expelling Ursacius and Valens; let the Nicene faith alone hold good among you;
+    cic/texts/npnf204_athanasius-select-works-letters.xml, lines 60505-60527, 60933-60952)
   license: public-domain
 relations:
 - type: associated-with
@@ -34,13 +66,10 @@ relations:
   target: alx.gravity.speculative-doctrinal-tension
 name: The Post-Nicene Authority Reconfiguration, c. 325-400 [3B - ending/internal]
 kind: ending
-description: 'The Nicene period made the bishop of Alexandria the enforcer of conciliar orthodoxy across Egypt. This was a new doctrinal-boundary scope. Its tools were exile, letter-networks, and synods. The Festal Letters are the paradigmatic case. Authority now meant more than the office handed down. It also meant the drawn confession. The office had to guard it. The teacher''s kind of standing gave way to it.'
+description: 'After Nicaea our bishop wrote to hold the churches to its faith. Each year he sent a Festal Letter to the cities and provinces under him, from Pentapolis to the Thebais. The letters named the day of Easter and urged the people to keep the fast of forty days. Some named the new bishops in each town, so that all knew to whom to write. Some warned against the teaching of the Arians. With other bishops he also wrote to the churches of Africa that the faith confessed at Nicaea was enough. They thanked the bishops at Rome for expelling Ursacius and Valens, who held with the Arians. In years when he was exiled or in hiding, the letter often did not go out.'
 manifestations:
-- the Festal Letters as annual instruments of whole-Egypt governance and formation
-- the completion of the teacher-bishop and learning-community asymmetries
-- learning-formation terminated as an active organizing force
+- a Festal Letter each year to all the towns under our bishop. It named the day of Easter and urged the fast.
+- lists of new bishops in the Festal Letters, so that each church knew to whom to write
+- years with no Festal Letter, when our bishop was exiled or in hiding
 matrix_cell: "3B"
 ---
-Cell 3B. Completes what the Origen-Demetrius rupture began: T1 and T2
-asymmetric toward office/breadth; C5 attenuated to termination; T3's
-boundary pole crystallized (associated-with relations record all four).

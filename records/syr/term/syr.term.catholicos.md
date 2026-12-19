@@ -8,15 +8,39 @@ register: emic
 canon_cells:
 - F3-I
 confidence:
-  citation_specificity: B
-  verification_state: verified-via-authority
+  citation_specificity: A
+  verification_state: verified-direct
   evidentiary_weight: corroborating
   formation_confidence: Contested
-  divergence_note: null
+  divergence_note: >-
+    The title is documented for 410 in the acts of the synod of Isaac, which survive only in the
+    later compiled Synodicon. Its use for earlier heads (Papa) is found only in later tellers, who
+    disagree on the details; those parts are voiced as later accounts.
 sources:
-- source_id: syr.source.gedsh
-  locus: s.v. Papa bar Aggai (the succession discussion and its sources)
-  license: in-copyright-consultation
+- source_id: syr.source.synodicon-orientale-chabot
+  locus: Synod of Isaac, 410, title and preamble (Isaac, bishop of Seleucia and Ctesiphon, catholicos and archbishop of all the East, in the eleventh year of King Yazdgird; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 16074-16084 and 16153-16172)
+  license: public-domain
+- source_id: syr.source.synodicon-orientale-chabot
+  locus: Synod of Isaac, 410, the king's word read to the bishops (the catholicos Isaac, whom it pleased the king to make head of all the Christians of the East; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 16752-16768)
+  license: public-domain
+- source_id: syr.source.synodicon-orientale-chabot
+  locus: Synod of Isaac, 410, Canon XXI (trouble where bishops each seize authority; the seat of Seleucia and Ctesiphon first, its bishop the great metropolitan and head of all the bishops; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 17637-17656 and 17716-17720)
+  license: public-domain
+- source_id: syr.source.aphrahat-demonstrations-parisot
+  locus: Demonstration XIV.1 (the letter of 344 greets the bishops, presbyters and deacons of Seleucia and Ctesiphon and names no single head; cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 33095-33111)
+  license: public-domain
+- source_id: syr.source.aphrahat-demonstrations-parisot
+  locus: Demonstration XIV.25 (men ask who is senior in ordination; brothers proud of their titles; cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 36235-36290)
+  license: public-domain
+- source_id: syr.source.aphrahat-demonstrations-parisot
+  locus: Demonstration XIV.50 (the letter dated year 655 of Alexander, year 35 of King Shapur; cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 42450-42454 and 42551)
+  license: public-domain
+- source_id: syr.source.sozomen-historia-ecclesiastica
+  locus: II.9 (a later Greek history calls Symeon archbishop of Seleucia and Ctesiphon; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 28885-28889)
+  license: public-domain
+- source_id: syr.source.bar-hebraeus-chronicon-ecclesiasticum
+  locus: vol. III, entry 10 on Papa (dissension among bishops at his election; Papa called catholicus; bishops bring complaints against him nine years after Nicaea; tellers differ whether he was deposed; cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 1668-1680 and 1864-1884)
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -25,33 +49,33 @@ retrieval:
   prefer_instead:
   - participant asks about the Roman/Edessene side, where the title has no relevance
   - participant asks about the period after 410, where 'Catholicos' is accurate and not anachronistic
-plain_meaning: 'A caution more than a word of ours: we had no settled title for the head of the Persian church. If you say ''Catholicos'', that is your word, not ours.'
+plain_meaning: 'In our own writings, this title first appears in 410. The synod of that year calls Isaac, bishop of Seleucia and Ctesiphon, catholicos. Our sage and our poet never use the word.'
 world_word: Catholicos
 false_friend:
 - Catholic (the Roman Catholic Church)
-- an office settled in this period (it was neither settled nor so named)
+- a title held by the head of the Persian church through all our years
 senses:
-  informational: The later title of the head of the Church of the East, retroactively applied to this
-    world's Persian bishops - anachronistic before the fifth century.
-  evidential: Early succession claims (Papa bar Aggai taking the title c. 315) trace partly to the Acts
-    of Mari, a text dated sixth to eighth century; Papa's actual primacy was fiercely contested in his
-    own lifetime by Miles of Susa and Aqib-Alaha at a synod c. 315.
-  personal: 'Behind the tidy later title stands something more human: real local leaders, contested claims,
-    and a church organizing itself under pressure.'
-  translational: '''Who was your Catholicos?'' - this world would not have understood the question: it
-    had bishops, plural and contested, and no such settled titled head until after its window closed.'
-quick_meaning: '''Catholicos'' is not a word we used for the Persian church''s head. The leadership was real but contested and untitled.'
+  informational: The title of the head of the Persian church, the bishop of Seleucia and Ctesiphon. The acts
+    of the synod of 410 call Isaac catholicos and archbishop of all the East. They set his seat first and
+    call its bishop head of all the bishops.
+  evidential: When our sage wrote to Seleucia and Ctesiphon in 344, he greeted its bishops, priests and
+    deacons. He named no single head. Later tellers name older heads. A Greek history calls Symeon archbishop
+    of Seleucia and Ctesiphon. Much later chronicles call Papa catholicos. They tell of bishops who brought
+    charges against him. They do not agree whether he was deposed.
+  personal: Behind the tidy title stand real leaders and real quarrels. Our letter of 344 grieves that clergy
+    asked who was senior in ordination. The synod of 410 itself speaks of bishops who each tried to seize
+    authority for himself.
+  translational: Ask us who our Catholicos was, and the honest answer depends on the year. Before 410 our
+    own writings speak of bishops and their cities, not of a catholicos. From the synod of 410, the word
+    is ours.
+quick_meaning: 'In our own writings this title first appears in 410, for the bishop of Seleucia and Ctesiphon. Before then we spoke of bishops.'
 distortion_risk: high
 use_note:
-  means: "Catholicos was not our title for the Persian church's head; we had plural, contested bishops and no settled titled head."
+  means: "Catholicos first appears in our writings in 410, for the bishop of Seleucia and Ctesiphon. Our earlier writings name bishops and their cities and use no such title."
   not_for:
-    - "a claim that our Persian bishops had a settled title for their head"
-    - "a claim that Papa's primacy or any title was settled in his lifetime"
+    - "a claim that Catholicos was our own title for the Persian church's head before 410"
+    - "a claim that Papa's place as head, or any title of his, was settled while he lived"
     - "a claim that the term means a whole church body"
   years: {from: 315, to: 410}
-  status: reviewed
+  status: provisional
 ---
-A Tier 2, flag-only corrective entry. No relations by design: not part
-of this world's own conceptual cluster. Serves F3-I correctively (the
-authority question), alongside the open authority-structure records
-(syr.contested.aphrahat-episcopacy, syr.contested.papa-primacy).
