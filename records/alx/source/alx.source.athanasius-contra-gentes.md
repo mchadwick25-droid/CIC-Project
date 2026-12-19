@@ -22,6 +22,7 @@ work: "Contra Gentes (Against the Heathen), the companion treatise to De Incarna
 edition: "trans. Archibald Robertson, NPNF series 2 vol. 4 (1892), vendored as cic/texts/npnf204_athanasius-select-works-letters.xml; the treatise's division opens at file line 12730"
 citation: Athanasius of Alexandria, Contra Gentes (Against the Heathen), trans. Archibald Robertson, Nicene and Post-Nicene Fathers ser. 2 vol. 4 (1892)
 kind: vendored
+shelf_row: npnf204_athanasius--against-the-heathen-contra-gentes
 rights_status: public-domain
 attribution_status: attributed
 discovery_channel: "supplied via the vendored CCEL corpus with the rest of NPNF series 2 vol. 4 (Mark, 2026-08-15); rights read from the file's own DC.Rights header; registered for this world in the records stretch revision of 2026-12-19, when sections 31-34 were read for what the soul is"

@@ -68,7 +68,7 @@ tensions:
 - Origen's two answers on infants. In one book a person is liable to sin only once reason wakes. In others a newborn already has sin.
 - The phrase original sin is not found in our writings. The question is answered from what our teachers said about Adam, newborns and baptism.
 use_note:
-  means: "This witness says our teachers held that something went wrong at humanity's root. Origen said death passed from Adam to all. They differed on how far it touched a newborn child."
+  means: "This witness says our teachers held that something went wrong at humanity's root, that Origen said death passed from Adam to all, and that they differed on how far it touched a newborn child."
   not_for:
     - "a claim that this world used the phrase original sin, which its writings do not use"
     - "a claim that all our teachers agreed about a newborn's sin"

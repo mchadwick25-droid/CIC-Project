@@ -57,10 +57,10 @@ text: >-
   wrote again and again against their circumcision, their sabbath and
   their food laws. When a man called wise among the Jews questioned him,
   he judged the man a blasphemer. When the man explained a prophet's
-  words, the sage called the answer contemptible. In our writings, their
-  words reach us only as our own writers set them down. Our great poet,
-  who sang so well, could also be scornful. He called the followers of
-  Mani sons of the Serpent. He named Satan the father of Mani, Marcion and
+  words, the sage called the answer contemptible. In our writings, we have
+  their words only as our own writers set them down. Our great poet, who
+  sang so well, could also be scornful. He called the followers of Mani
+  sons of the Serpent. He named Satan the father of Mani, Marcion and
   Bardaisan alike. We tell these things plainly.
 positions:
 - rank among our clergy was a sore point in the sage's letter of 344, and again at the synod of 410
@@ -72,7 +72,7 @@ relations:
 - type: associated-with
   target: syr.quote.a-man-called-wise-amongst-the-jews
 use_note:
-  means: "We name what we never settled. Rank among our clergy was a sore point in 344 and again in 410. Our polemic against the Jews and our rival teachers was one-sided and scornful."
+  means: "We name what we never settled: rank among our clergy was a sore point in 344 and again in 410, and our polemic against the Jews and our rival teachers was one-sided and scornful."
   not_for:
     - "an invented in-world minority who objected to the polemic"
     - "a claim that we hold the Jewish side of the dispute"

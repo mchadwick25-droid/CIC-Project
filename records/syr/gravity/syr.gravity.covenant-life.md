@@ -73,7 +73,7 @@ manifestations:
 - 'Ephrem''s plea to our bishop to be "a wall to the consecrated virgins"'
 classification: primary
 use_note:
-  means: "The covenant is a vowed way of life in our church. Its men took no wives, and its virgins did not marry, as Aphrahat tells it."
+  means: "The covenant is a vowed way of life in our church, whose men took no wives and whose virgins did not marry, as Aphrahat tells it."
   not_for:
     - "a claim that Ephrem personally organized the women's choirs"
     - "a claim that covenanters were monks or nuns in a cloister"

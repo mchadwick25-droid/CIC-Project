@@ -60,7 +60,7 @@ senses:
 quick_meaning: The life God breathed into us, which feels, chooses and steers the body.
 distortion_risk: high
 use_note:
-  means: "Psyche meant the soul, the life God breathed into us, which feels, chooses and moves the body. It is not the body, yet the body is not its enemy, and both are healed."
+  means: "Psyche meant the soul, the life God breathed into us, which feels, chooses and moves the body; it is not the body, yet the body is not its enemy, and both are healed."
   not_for:
     - "a claim that our teachers called the soul the whole person"
     - "describing the body as evil, or as the soul's enemy"

@@ -1,4 +1,4 @@
-Review round 2 (targeted recheck), alx record stretch revision, 2026-12-20, reviewer: independent Opus subagent
+Review round 2 (targeted recheck), alx record stretch revision, 2026-12-19, reviewer: independent Opus subagent
 
 Verdict: PASS WITH NON-BLOCKING
 
@@ -61,6 +61,6 @@ Checked and found sound in the diff beyond the findings: all other changed lines
 
 ## Disposition
 
-Written by the build thread after the recheck, 2026-12-20. No blocking finding. The four non-blocking findings are wording only and were applied as the reviewer worded them, with no further review round: alx.dw.empire positions, alx.dw.god positions, the trailing space in alx.term.psyche's divergence note, and alx.dw.councils positions. The six alx records and the source record stand at Cleared review.
+Written by the build thread after the recheck, 2026-12-19. No blocking finding. The four non-blocking findings are wording only and were applied as the reviewer worded them, with no further review round: alx.dw.empire positions, alx.dw.god positions, the trailing space in alx.term.psyche's divergence note, and alx.dw.councils positions. The six alx records and the source record stand at Cleared review.
 
 Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

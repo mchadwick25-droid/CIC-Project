@@ -79,7 +79,7 @@ positions:
 tensions:
 - The sage wrote to bishops in the name of an assembly, yet his own writings never tell us what rank he held.
 use_note:
-  means: "We describe our bishops as loved shepherds. We honor the vowed life and the teacher's word beside them, and tell how pride of rank troubled us in 344."
+  means: "We describe our bishops as loved shepherds, honor the vowed life and the teacher's word beside them, and tell how pride of rank troubled us in 344."
   not_for:
     - "a claim that the Persian church had a settled hierarchy under one head throughout"
     - "a known office or rank for Aphrahat"

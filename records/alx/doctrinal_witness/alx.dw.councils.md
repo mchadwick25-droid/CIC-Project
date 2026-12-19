@@ -102,7 +102,7 @@ tensions:
 - 'Some say a council voted Jesus into being God. Athanasius said the council did not invent its words. It used them to guard what the fathers had handed down.'
 - 'Talk and force. Arsinoe was won by talk. Later tellers say an emperor''s edict sent Arius away after Nicaea. Athanasius laid the blame for force on the later synods of his foes.'
 use_note:
-  means: "This witness tells how our church dealt with hard disputes. It gives three cases. Demetrius turned on Origen. Dionysius held three days of talk at Arsinoe. The bishops met at Nicaea, and later tellers say the emperor called them and backed them."
+  means: "This witness tells how our church dealt with hard disputes in three cases: Demetrius turned on Origen, Dionysius held three days of talk at Arsinoe, and the bishops met at Nicaea, where later tellers say the emperor called them and backed them."
   not_for:
     - "a claim that the Nicene council voted Jesus into being God"
     - "a claim that Dionysius's patient way was the only or usual way we decided"

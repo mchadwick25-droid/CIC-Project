@@ -164,7 +164,7 @@ Note on confidence: `citation_specificity: A` / `verification_state: verified-di
 
 ## Disposition
 
-Written by the build thread after the review, 2026-12-20. The three blocking findings are substantial, so the revised records go to a round 2 recheck.
+Written by the build thread after the review, 2026-12-19. The three blocking findings are substantial, so the revised records go to a round 2 recheck.
 
 - Finding 1 (blocking): applied. The text now reads "Eusebius says a deed of Origen's youth was all Demetrius could hold against him. Jerome says Demetrius was angry that bishops in Palestine had ordained him." A Jerome locus is added (De viris illustribus 54, npnf203 40535-40538).
 - Finding 2 (blocking): applied by removing the blanket sentence. The text now reads "Later tellers say the emperor called the bishops to Nicaea in 325. They say his edict sent Arius into exile. Yet the emperor also turned on our own bishop."

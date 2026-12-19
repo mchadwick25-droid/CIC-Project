@@ -91,7 +91,7 @@ senses:
 quick_meaning: 'The covenant: men and women of our church who chose not to marry. They kept a vow, and gave themselves to fasting and prayer.'
 distortion_risk: high
 use_note:
-  means: "The qyama, or covenant: men and women of our church who chose not to marry. They were bound by a vow, as Aphrahat tells it."
+  means: "The qyama, or covenant, was the men and women of our church who chose not to marry and were bound by a vow, as Aphrahat tells it."
   not_for:
     - "a claim that the covenanters were monks or nuns under a rule or in a cloister"
     - "a claim that Ephrem personally led the women's choirs"

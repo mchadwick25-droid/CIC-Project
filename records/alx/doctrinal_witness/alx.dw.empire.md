@@ -106,7 +106,7 @@ relations:
 - type: associated-with
   target: alx.quote.no-festal-letter-was-written
 use_note:
-  means: "This witness says the empire after 325 brought our church help and harm at once. Athanasius is the test case. The yearly notes tell of five times he was sent away or fled."
+  means: "This witness says the empire after 325 brought our church help and harm at once, with Athanasius as the test case, whom the yearly notes show sent away or fleeing five times."
   not_for:
     - "a simple story of a pure church corrupted by Constantine"
     - "a claim that church and empire simply merged"

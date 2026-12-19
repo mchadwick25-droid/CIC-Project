@@ -55,7 +55,7 @@ retrieval:
   prefer_instead:
   - participant asks about the Roman/Edessene side, where the title has no relevance
   - participant asks about the period after 410, where 'Catholicos' is accurate and not anachronistic
-plain_meaning: 'In our own writings, this title first appears in 410. The synod of that year calls Isaac, bishop of Seleucia and Ctesiphon, catholicos. In the writings we keep from our sage and our poet, the word does not appear.'
+plain_meaning: 'In the writings we keep, this title first appears in 410. The synod of that year calls Isaac, bishop of Seleucia and Ctesiphon, catholicos. In the writings we keep from our sage and our poet, the word does not appear.'
 world_word: Catholicos
 false_friend:
 - Catholic (the Roman Catholic Church)
@@ -70,12 +70,11 @@ senses:
     asked who was senior in ordination. The synod of 410 itself speaks of bishops who each tried to seize
     authority for himself.
   translational: Ask us who our Catholicos was, and the honest answer depends on the year. Before 410 our
-    own writings speak of bishops and their cities, not of a catholicos. From the synod of 410, the word
-    is ours.
-quick_meaning: 'In our own writings this title first appears in 410, for the bishop of Seleucia and Ctesiphon. Before then we spoke of bishops.'
+    own writings speak of bishops and their cities, not of a catholicos. From the synod of 410, the word is in use.
+quick_meaning: 'In the writings we keep, this title first appears in 410, for the bishop of Seleucia and Ctesiphon. Before then we spoke of bishops.'
 distortion_risk: high
 use_note:
-  means: "Catholicos first appears in our writings in 410, for the bishop of Seleucia and Ctesiphon. Our earlier writings name bishops and their cities and use no such title."
+  means: "Catholicos first appears in the writings we keep in 410, for the bishop of Seleucia and Ctesiphon, while our earlier writings name bishops and their cities and use no such title."
   not_for:
     - "a claim that Catholicos was our own title for the Persian church's head before 410"
     - "a claim that Papa's place as head, or any title of his, was settled while he lived"

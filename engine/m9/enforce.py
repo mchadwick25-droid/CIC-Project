@@ -143,7 +143,7 @@ ACCEPTED_OPEN: dict[str, Waiver] = {
     "m1:voice-perspective/lpc": Waiver(count=2, deadline="2027-01-15", owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
     "m9:shelf-row/lpc": Waiver(count=17, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md", approved_by=PROJECT_LEAD),
     "m9:shelf-row/alx": Waiver(count=19, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
-    "m9:voicing-pair/alx": Waiver(count=41, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
+    "m9:voicing-pair/alx": Waiver(count=46, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
     "m9:shelf-row/desert": Waiver(count=11, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
     "m9:emic-vendored-only/desert": Waiver(count=20, deadline="2027-01-15", owner="desert's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
     "m9:source-kind/gallic": Waiver(count=2, deadline="2027-01-15", owner="the two gallic.*-absence records - kind: absence + real absence_probes still need an editorial pass (increment 7's own remaining item); gallic's build thread"),
@@ -162,8 +162,8 @@ ACCEPTED_OPEN: dict[str, Waiver] = {
     "m9:emic-vendored-only/ijc": Waiver(count=2, deadline="2027-01-15", owner="ijc's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
     "m9:shelf-row/pahc": Waiver(count=15, deadline="2027-03-15", owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; date is a ceiling, not a real target - revisit when CM-1 lands"),
     "m9:voicing-pair/pahc": Waiver(count=1, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
-    "m9:shelf-row/syr": Waiver(count=16, deadline="2027-03-15", owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; date is a ceiling, not a real target - revisit when CM-1 lands"),
-    "m9:emic-vendored-only/syr": Waiver(count=37, deadline="2027-01-15", owner="syr's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
+    "m9:shelf-row/syr": Waiver(count=17, deadline="2027-03-15", owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; date is a ceiling, not a real target - revisit when CM-1 lands"),
+    "m9:emic-vendored-only/syr": Waiver(count=30, deadline="2027-01-15", owner="syr's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
     "m1:reciprocity/desert": Waiver(count=1, deadline="2027-01-15", owner="pre-existing, unwritten-up until this run; desert's own build thread"),
     "m1:reciprocity/don": Waiver(count=52, deadline="2027-01-15", owner="D2 SS1.3(e) - don's own known reciprocity gap; don's build thread"),
     "m1:reciprocity/gallic": Waiver(count=14, deadline="2027-01-15", owner="pre-existing, unwritten-up until this run; gallic's own build thread"),
@@ -187,7 +187,7 @@ ACCEPTED_OPEN: dict[str, Waiver] = {
     "m1:readability/ijc": Waiver(count=47, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; ijc's own build thread"),
     "m1:readability/pahc": Waiver(count=40, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; pahc's own build thread"),
     "m1:readability/rzg": Waiver(count=24, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; rzg's own build thread"),
-    "m1:readability/syr": Waiver(count=66, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; syr's own build thread"),
+    "m1:readability/syr": Waiver(count=55, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; syr's own build thread"),
     "m1:readability/witt": Waiver(count=60, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; witt's own build thread"),
     # gate_readability_fleet's own findings (fleet_voice and modern_term
     # spoken fields) - counted once against the

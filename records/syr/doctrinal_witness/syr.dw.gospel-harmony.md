@@ -75,12 +75,12 @@ positions:
 tensions:
 - We did not see the Lord with our own eyes. We believed what was preached to us, as the Lord blessed Abgar for believing without seeing. Our story of Addai also tells of an apostle who saw and heard, and of signs and healings.
 use_note:
-  means: "We say our Gospel was read as one woven story, with the Law and the Prophets. We held the resurrection as part of the faith we received and believed."
+  means: "We say our Gospel was read as one woven story, with the Law and the Prophets, and we held the resurrection as part of the faith we received and believed."
   not_for:
     - "a claim that the Abgar correspondence is a written eyewitness account"
-    - "a claim that the resurrection rested on records or eyewitnesses alone"
+    - "a claim that the resurrection rested on written reports or eyewitnesses alone"
     - "a claim that a copy of the harmony in another tongue gives our own Syriac words"
-    - "a source for the Syriac name of the harmony in our own years"
+    - "a claim about what the harmony was called in Syriac in our own years"
   years: {from: 200, to: 410}
   status: provisional
 ---

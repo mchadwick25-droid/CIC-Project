@@ -54,21 +54,22 @@ text: >-
   of Christ. Our teachers refused that split. God is beyond every image
   and every word. Clement said no one can rightly express him wholly.
   Origen used a likeness from the sun. Our eyes often cannot look at the
-  sun itself. But its rays, coming in at a window, show how great their
-  source is. In the same way, the works of providence are like rays of
-  God's nature. So we know the Father from the beauty of his works. And
-  the Father is not without his Son, for the Son is with the Father.
-  Origen wrote that the apostles taught that the Holy Spirit shares honor
-  and dignity with the Father and the Son. Our teachers did not all speak
-  of this in one way. Origen called the Father the only true God, and said
-  the Son is God by sharing in the Father's divinity. Origen also drew a
-  careful line. On some points the apostles spoke plainly, and those stand
-  fixed. On others they said only that a thing is so. They left the how
-  and the why for lovers of wisdom to search out. Where the soul comes
-  from was one such point. Clement called the Son the true teacher about
-  the Father. He also called the Word the physician who heals both body
-  and soul. Origen called God the physician of our souls. Sometimes, he
-  said, God waits to heal, so the cure goes deeper and lasts.
+  sun itself. But its rays, coming in at a window, show how great the
+  source of the light is. In the same way, the works of providence are
+  like rays of God's nature. So we know the Father from the beauty of his
+  works. And the Father is not without his Son, for the Son is with the
+  Father. Origen wrote that the apostles taught that the Holy Spirit
+  shares honor and dignity with the Father and the Son. Our teachers did
+  not all speak of this in one way. Origen called the Father the only true
+  God, and said the Son is God by sharing in the Father's divinity. Origen
+  also drew a careful line. On some points the apostles spoke plainly, and
+  those stand fixed. On others they said only that a thing is so. They
+  left the how and the why for lovers of wisdom to search out. Where the
+  soul comes from was one such point. Clement called the Son the true
+  teacher about the Father. He also called the Word the physician who
+  heals both body and soul. Origen called God the physician of our souls.
+  Sometimes, he said, God waits to heal, so the cure goes deeper and
+  lasts.
 positions:
 - There is one God, maker of all and both just and good. Our teachers refused to split the God of the law from the Father of Christ.
 - The Father is not without his Son. Origen wrote that the apostles taught the Spirit shares their honor. Our teachers did not all speak of this in one way.
@@ -78,7 +79,7 @@ tensions:
 - freedom to search the open questions vs the line the apostles drew, which our teachers held to
 - God beyond every name vs our teachers' long, sure talk about God. Clement says we use good names only because we lack a true one.
 use_note:
-  means: "This witness tells of one God who made all things. He is good and just and beyond every name. His Son is with him, his Spirit shares their honor, and his Word teaches and heals."
+  means: "This witness tells of one God who made all things, good and just and beyond every name, whose Son is with him, whose Spirit shares their honor, and whose Word teaches and heals."
   not_for:
     - "a claim that the Word's and Spirit's divinity was stated in one agreed form in these years"
     - "a claim that teachers' speculations on the soul's origin or the end were fixed doctrine"

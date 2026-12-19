@@ -93,7 +93,7 @@ Scope: branch `claude/records-stretch-revision`, commit 28da8c69. Records: `reco
 
 ## Disposition
 
-Written by the build thread after the review, 2026-12-20. The five blocking findings are substantial, so the revised records go to a round 2 recheck.
+Written by the build thread after the review, 2026-12-19. The five blocking findings are substantial, so the revised records go to a round 2 recheck.
 
 - Finding 1 (blocking): applied by deleting the limiting clause. The tension now ends at "wealth, health and children." No new locus is added.
 - Findings 2, 3, 5, 8, 13: applied as worded.

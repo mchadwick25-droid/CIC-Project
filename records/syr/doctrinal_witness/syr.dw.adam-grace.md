@@ -59,13 +59,13 @@ positions:
 tensions:
 - Some ask whether Adam's guilt passes to his children, or what the bread and cup become. We answer in our own words. We speak of death's rule and the sentence of death on Adam's children. We speak of the body given to be eaten, which gives life.
 use_note:
-  means: "Aphrahat teaches that death has ruled all of Adam's children since he broke the commandment. Our Savior nailed sin on his cross, and works rise on faith. Ephrem calls the Lord the Medicine of life, who gave his body to be eaten."
+  means: "Aphrahat teaches that death has ruled all of Adam's children since he broke the commandment, that our Savior nailed sin on his cross, and that works rise on faith, and Ephrem calls the Lord the Medicine of life, who gave his body to be eaten."
   not_for:
     - "a statement that Adam's guilt passes to his children; we spoke of death's rule and a sentence of death passed on them"
     - "a claim that the human race inherits a wound or sickness from Adam"
-    - "a statement of what the bread and cup become"
+
     - "a claim of faith without works, or of works without faith"
-    - "a detailed account of the bread and cup"
+    - "a detailed account of the bread and cup, or a statement of what they become"
   years: {from: 337, to: 373}
   status: provisional
 ---

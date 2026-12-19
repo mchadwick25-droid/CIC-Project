@@ -65,7 +65,7 @@ relations:
 - type: associated-with
   target: syr.quote.symeon-and-usthazanes
 use_note:
-  means: "We say a later chronicle of our city tells of a church lost in the great flood. Christians met on the first day of the week in many lands. In Persia, our bishop Symeon was charged with being a friend of Rome's Caesar."
+  means: "We say a later chronicle of our city tells of a church lost in the great flood, that Christians met on the first day of the week in many lands, and that in Persia our bishop Symeon was charged with being a friend of Rome's Caesar."
   not_for:
     - "a claim that these Christians worshipped in hiding as a rule"
     - "a claim that the emperor's letter kept the Christians of Persia safe"

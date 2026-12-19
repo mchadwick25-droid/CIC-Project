@@ -98,7 +98,7 @@ Scope: branch `claude/records-stretch-revision`, commit 28da8c69. Records: `reco
 
 ## Disposition
 
-Written by the build thread after the review, 2026-12-20. The five blocking findings are substantial, so the revised records go to a round 2 recheck.
+Written by the build thread after the review, 2026-12-19. The five blocking findings are substantial, so the revised records go to a round 2 recheck.
 
 - Findings 1 to 5 (blocking): applied as the reviewer worded them. The Nisibene VI.26 locus now reads "the daughters of the city cry to God, my virgins with their fasts".
 - Finding 6: not applied. It is marked optional, and the reviewer judged the general "bound by a vow" a fair synthesis.
