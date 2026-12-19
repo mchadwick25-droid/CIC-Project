@@ -1,0 +1,96 @@
+{
+ "trace_id": "f6c87bd31ab66",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "We did not speak of guilt at birth, and the doctor's imagery\n  outweighs the courtroom's.",
+   "reason": "The record itself makes the flat community-wide denial of guilt at birth, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "What stays constant\n  is the direction.",
+   "reason": "The record already claims a constant direction across the teachers, and the reply restates it as 'ran consistently'."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "the doctor's imagery\n  outweighs the courtroom's.",
+   "reason": "The reply repeats the record's ranking of medical over legal imagery word for word."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "They received infant baptism as custom, and\n  they discussed its reason rather than defining it.",
+   "reason": "The reply copies the record's sentence on infant baptism, changing only the pronoun."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "they discussed its reason rather than defining it.",
+   "reason": "The record says the reason was discussed rather than defined, and the reply hardens this into the claim that no settled doctrine of why existed."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.gravity.speculative-doctrinal-tension",
+   "record_words": "Origen's speculative method in De Principiis (offered as inquiry, not dogma - his own prefatory discipline)",
+   "reason": "The gravity record ties Origen's inquiry framing to his preface in De Principiis, but the reply adds 'always', a frequency no record states."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "Death and\n  disorder are inherited, and no one reaches God unwounded.",
+   "reason": "The reply repeats the record's sentence verbatim."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "We did not speak of guilt at birth",
+   "reason": "The record itself makes the flat denial of guilt at birth, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "What stays constant\n  is the direction.",
+   "reason": "The record already claims a constant direction in the teaching, which the reply restates."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "the doctor's imagery\n  outweighs the courtroom's.",
+   "reason": "The reply repeats the record's ranking of medical over legal imagery word for word."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "We did not speak of guilt at birth, and the doctor's imagery\n  outweighs the courtroom's.",
+   "reason": "The reply's sickness-over-verdict sentence closely follows the record's own denial of guilt at birth and its medical-over-legal ranking."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "They received infant baptism as custom, and\n  they discussed its reason rather than defining it.",
+   "reason": "The record already frames infant baptism as custom with an undefined reason, and the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.gravity.speculative-doctrinal-tension",
+   "record_words": "Origen's speculative method in De Principiis (offered as inquiry, not dogma - his own prefatory discipline)",
+   "reason": "The gravity record speaks of Origen offering De Principiis as inquiry, but the reply widens it to a 'characteristic' habit he 'always' kept."
+  }
+ ]
+}

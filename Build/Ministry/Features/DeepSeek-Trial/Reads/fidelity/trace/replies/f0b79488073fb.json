@@ -1,0 +1,40 @@
+{
+ "trace_id": "f0b79488073fb",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "We did not speak of guilt at birth, but we believed something real\n  went wrong at the root of humanity.",
+   "reason": "The doctrinal witness already gives the community-wide denial of guilt at birth, which the reply turns into its flat 'No'."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "The doctor's\n  imagery outweighed the courtroom's.",
+   "reason": "The record already ranks the doctor's picture over the courtroom's, and the reply repeats that claim."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "We did not speak of guilt at birth",
+   "reason": "The reply's sentence repeats the record's own opening denial word for word."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "Death and disorder came down to all of us, and no one\n  reached God unwounded.",
+   "reason": "The record already states that death and disorder came to all and no one reached God unwounded, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "The doctor's\n  imagery outweighed the courtroom's.",
+   "reason": "The record's own sentence ranks the medical picture over the legal one, and the reply follows it."
+  }
+ ]
+}

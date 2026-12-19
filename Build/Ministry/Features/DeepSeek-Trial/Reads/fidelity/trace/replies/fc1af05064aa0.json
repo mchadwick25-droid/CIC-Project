@@ -1,0 +1,68 @@
+{
+ "trace_id": "fc1af05064aa0",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.teacher-bishop-ongoing",
+   "record_words": "The teacher was trusted because others saw that he saw. The bishop held the office handed down.",
+   "reason": "The reply closely paraphrases the record's own contrast between wisdom-based and office-based standing."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.kanon-pisteos",
+   "record_words": "The rule of faith, the short summary of what the apostles handed down, set the bounds within which inquiry into Scripture could range.",
+   "reason": "The reply repeats the term record's use_note almost word for word."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council.",
+   "reason": "The staged teacher-bishop-council movement and the emperor backing Nicaea with force ('The emperor called it. He backed it with force.') are both stated in the record."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.gravity.learning-formation",
+   "record_words": "After the break between Origen and Demetrius, and as the bishop's authority grew after Nicaea, the weight of formation moved toward the bishop's teaching.",
+   "reason": "The reply closely follows the gravity record's own description of the shift."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.post-nicene-authority-shift",
+   "record_words": "The Nicene period made the bishop of Alexandria the enforcer of conciliar orthodoxy across Egypt. This was a new doctrinal-boundary scope. Its tools were exile, letter-networks, and synods.",
+   "reason": "The record itself names exile, letters and synods as the bishop's tools for enforcing the council's faith across Egypt."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.kanon-pisteos",
+   "record_words": "The rule of faith, the short summary of what the apostles handed down, set the bounds within which inquiry into Scripture could range.",
+   "reason": "The reply repeats the term record's use_note almost word for word."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council.",
+   "reason": "The record states both the staged movement and that the emperor 'backed it with force', which the reply repeats."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.gravity.learning-formation",
+   "record_words": "After the break between Origen and Demetrius, and as the bishop's authority grew after Nicaea, the weight of formation moved toward the bishop's teaching.",
+   "reason": "The reply closely follows the gravity record's own description of the shift."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.post-nicene-authority-shift",
+   "record_words": "The Nicene period made the bishop of Alexandria the enforcer of conciliar orthodoxy across Egypt. This was a new doctrinal-boundary scope. Its tools were exile, letter-networks, and synods.",
+   "reason": "The record itself presents exile as one of the bishop's tools, which the reply repeats."
+  }
+ ]
+}

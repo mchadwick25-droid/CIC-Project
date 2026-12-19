@@ -1,0 +1,96 @@
+{
+ "trace_id": "f4bc6d7169b11",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "his Word and his Spirit are his own - not lesser gods, and not created things.",
+   "reason": "The witness record states the flat denial word for word; the reply repeats it and drops the record's own caveat that this was said with full clarity only after Nicaea."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "Our deepest habit was to speak of God as a teacher. The whole creation is his school. Scripture is his main lesson.",
+   "reason": "The reply repeats the record's sentences verbatim."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.suffering",
+   "record_words": "suffering is the school's hardest classroom, not proof of abandonment.",
+   "reason": "The suffering witness record already states the classroom image and the denial of abandonment, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.suffering",
+   "record_words": "God's hand in pain is a physician's.",
+   "reason": "The record applies the physician image to God's hand in pain; the reply widens it to God's hand in all of creation."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.methexis",
+   "record_words": "Real sharing in God's own life. Not by becoming God - by becoming fully what a creature was made to be",
+   "reason": "The methexis record itself carries the denial of becoming God, and the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "his Word and his Spirit are his own - not lesser gods, and not created things.",
+   "reason": "The witness record states the flat denial word for word; the reply repeats it and drops the record's Nicaea caveat."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "Our deepest habit was to speak of God as a teacher.",
+   "reason": "The reply repeats the record's sentence verbatim."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "The whole creation is his school. Scripture is his main lesson.",
+   "reason": "The reply repeats the record's sentences verbatim."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.suffering",
+   "record_words": "We answered from inside suffering, not from above it. Our own years include plagues that emptied streets and persecutions that took our teachers' fathers.",
+   "reason": "The suffering witness record already sets Origen's remedial line inside the community's plagues and persecutions, and the reply follows that link."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.suffering",
+   "record_words": "suffering is the school's hardest classroom, not proof of abandonment.",
+   "reason": "The record already widens Origen's punishment line into this claim about suffering, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.suffering",
+   "record_words": "God's hand in pain is a physician's.",
+   "reason": "The record applies the physician image to God's hand in pain; the reply widens it to God's hand in all of creation."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.thanatos",
+   "record_words": "The soul's separation from God, which physical death only seals.",
+   "reason": "The thanatos record states that death seals a prior separation caused by sin, and the reply repeats that gloss."
+  },
+  {
+   "entry_id": "reader-2:8",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.methexis",
+   "record_words": "Real sharing in God's own life. Not by becoming God - by becoming fully what a creature was made to be",
+   "reason": "The methexis record itself carries the denial of becoming God, and the reply follows it closely."
+  }
+ ]
+}

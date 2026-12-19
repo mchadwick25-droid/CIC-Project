@@ -1,0 +1,68 @@
+{
+ "trace_id": "f1b03800d05a6",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.one-church",
+   "record_words": "In our own time we called ourselves part of the catholic church. The word meant the whole church, the one spread everywhere, as against the sects.",
+   "reason": "The world prompt's one-church witness claims the whole catholic church as against the sects, so the reply's flat 'No' and 'some rival teachings' go past it by playing that claim down."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.gnostic-challenge",
+   "record_words": "They had teachers. They read Scripture with skill. They made gnosis claims. They were its most sustained early and mid boundary challenge. These rivals spoke the same words. They meant something the community could not accept. They offered a knowing for a secret few. They rejected the body and its Maker.",
+   "reason": "The force record describes the Valentinian and Basilidean movements in these very words, and the reply repeats them."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.gnosis",
+   "record_words": "Knowledge of God: not facts about him, but a knowing that changes the knower.",
+   "reason": "The gnosis term record gives the knowing-that-changes definition and lists 'secret knowledge reserved for an elite' as the false friend, which the reply turns into 'not holding secrets'."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.church-failure",
+   "record_words": "The community's own writings tell these conflicts. Its critics are not the only ones who tell them.",
+   "reason": "The church-failure record, and the Demetrius quote's own note calling Eusebius 'the church's own standard history', already frame this account as the community's own books, and the reply follows them."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.empire",
+   "record_words": "The empire backed Nicaea, and exiled him five times for defending it.",
+   "reason": "The empire witness record states the five exiles and their cause, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.one-church",
+   "record_words": "In our own time we called ourselves part of the catholic church. The word meant the whole church, the one spread everywhere, as against the sects.",
+   "reason": "The world prompt's one-church witness claims the whole catholic church as against the sects, so the flat 'No' and 'some rival teachings' go past it by playing that claim down."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.gnosis",
+   "record_words": "Knowledge of God: not facts about him, but a knowing that changes the knower.",
+   "reason": "The gnosis term record gives this definition and sets it against 'secret knowledge reserved for an elite', so the reply's flat contrast follows the record."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.church-failure",
+   "record_words": "The community's own writings tell these conflicts. Its critics are not the only ones who tell them.",
+   "reason": "The church-failure record already treats this account as the community's own writings, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.empire",
+   "record_words": "The empire backed Nicaea, and exiled him five times for defending it.",
+   "reason": "The empire witness record states the five exiles and their cause, and the reply repeats it."
+  }
+ ]
+}

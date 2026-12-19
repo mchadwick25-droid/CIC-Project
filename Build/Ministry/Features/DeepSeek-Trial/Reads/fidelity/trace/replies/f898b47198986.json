@@ -1,0 +1,89 @@
+{
+ "trace_id": "f898b47198986",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "We believed in one God, maker of all things, good and just in the same person. And we believed this out loud, against neighbors who taught otherwise.",
+   "reason": "The reply repeats the witness record's opening almost word for word, adding only 'the first thing we held'."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.term.raza-shrara",
+   "record_words": "A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows.",
+   "reason": "The raza definition comes from the term record and font hymns from syr.dw.was-jesus-god ('our native tongue for that faith was praise'), but no record speaks of hymns sung over the dying or calls the raza the community's native tongue."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.physician",
+   "record_words": "A physician is not scandalized by wounds. He exists for them.",
+   "reason": "The physician record speaks of Jesus coming for the wounded, but nothing given ranks this 'above everything' the hymns and types disclose."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.physician",
+   "record_words": "A physician is not scandalized by wounds. He exists for them.",
+   "reason": "The reply repeats the record's own gloss on the Physician name, which the record itself sets apart from the repentance condition."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.suffering",
+   "record_words": "The sage, taunted that our prayers had not stopped the killing, did not claim they had. He answered with a roll-call",
+   "reason": "The record gives the roll-call as Aphrahat's answer and leaves out his reasons, but it never says he gave none, which is the denial the reply adds."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.raza-shrara",
+   "record_words": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara.",
+   "reason": "The raza/shrara pair comes straight from the term record, which rests on modern scholarship (Brock, Murray)."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "We believed in one God, maker of all things, good and just in the same person. And we believed this out loud, against neighbors who taught otherwise.",
+   "reason": "The good-and-just Maker formula and the public polemic both come from this record, which rests on the Prose Refutations."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.was-jesus-god",
+   "record_words": "Our teachers warned against prying scrutiny into the Godhead, because they held that what God is, is better sung than dissected.",
+   "reason": "The record says the mystery of what God is was better sung, and syr.dw.god even says 'Among ourselves we argued about exactly these things', so 'not chiefly argued' about God's character goes past what was given."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.term.raza-shrara",
+   "record_words": "A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows.",
+   "reason": "The definition is the term record's own and the font hymns are in syr.dw.was-jesus-god, but singing 'over the dying' that discloses God's character is in no record."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.physician",
+   "record_words": "A physician is not scandalized by wounds. He exists for them.",
+   "reason": "The record supports a God who comes for the wounded, but the 'above everything' ranking is the reply's own."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.physician",
+   "record_words": "The sage taught that of all who ever put on a body, only One was without wound.",
+   "reason": "The record and the one-innocent quote speak of Christ's innocence among the embodied, and the reply turns this into God taking the wound from the inside, which no record says."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.suffering",
+   "record_words": "The sage, taunted that our prayers had not stopped the killing, did not claim they had. He answered with a roll-call",
+   "reason": "The record names the roll-call as his answer (and its use_note rules out a reasoned theodicy), but it does not say he gave no reasons, so 'not with a reason' goes past it."
+  }
+ ]
+}

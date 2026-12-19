@@ -1,0 +1,26 @@
+{
+ "trace_id": "f22618caea032",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.pneuma-hagion",
+   "record_words": "Not an occasional visitor, but the one always at work in Scripture, prayer, and the soul's own change.",
+   "reason": "The reply repeats the term record's plain meaning, which its own evidential note says the cited Origen locus does not support for prayer."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.psyche",
+   "record_words": "The whole human person, made for God - alive through the body, not caged in it, and being restored toward the likeness of the one whose image it bears.",
+   "reason": "The record supplies the whole person being restored toward likeness, but nothing given sets this against a daily schedule, a contrast the reply adds."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.pneuma-hagion",
+   "record_words": "Not an occasional visitor, but the one always at work in Scripture, prayer, and the soul's own change.",
+   "reason": "The 'always' and the prayer link both come straight from the term record's plain meaning and use_note."
+  }
+ ]
+}

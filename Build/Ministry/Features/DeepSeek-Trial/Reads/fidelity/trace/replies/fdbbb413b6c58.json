@@ -1,0 +1,96 @@
+{
+ "trace_id": "fdbbb413b6c58",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "alone: his Word and his Spirit are his own - not lesser gods, and not",
+   "reason": "The doctrinal witness given this turn already says the Word and Spirit are 'not lesser gods, and not created things', and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.was-jesus-god",
+   "record_words": "What we hold is the worship, the baptismal formula, and the fought-for conviction that only God can join us to God.",
+   "reason": "The world prompt's witness places the pre-Nicene confession in worship and the baptismal formula, and alx.dw.god says only after Nicaea was it 'said with full clarity', which the reply combines."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "Our deepest habit was to speak of God as a teacher.",
+   "reason": "The reply repeats the record's own sentence ranking the teacher image as the deepest habit."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "is his school, and scripture is his main lesson.",
+   "reason": "The school metaphor and the ranking of Scripture as main lesson are the record's own words, repeated in the reply."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "record_stretched_source",
+   "record_id": "alx.demo.going-to-hell",
+   "record_words": "We did not think God's reach ended at our door.",
+   "reason": "The world prompt's demonstration already turns Clement's suggestion into the community's firm belief that God's reach did not end at their door, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.core.alexandria",
+   "record_words": "the Logos as the center that makes reading, learning, worship, and transformation one movement rather than four activities",
+   "reason": "The world prompt makes the Logos the center of formation and the methexis record ties sharing in God's life to the Incarnation, but nothing given says this 'drew the whole structure of formation' or that the gap was closed from God's side first."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "alone: his Word and his Spirit are his own - not lesser gods, and not",
+   "reason": "The flat denial of 'lesser gods' and 'created things' is in the record and repeated by the reply."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.was-jesus-god",
+   "record_words": "What we hold is the worship, the baptismal formula, and the fought-for conviction that only God can join us to God.",
+   "reason": "Worship and the baptismal formula as the place of the pre-Nicene confession come from the world prompt's witness, and the precision-came-later framing from alx.dw.god."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "Our deepest habit was to speak of God as a teacher.",
+   "reason": "The 'deepest habit' ranking is the record's own sentence."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "is his school, and scripture is his main lesson.",
+   "reason": "The reply copies the record's metaphor and ranking."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.god",
+   "record_words": "beyond every image and every clever description",
+   "reason": "The record says God is beyond every image and is known as light is known, but says nothing about the soul growing toward him without possessing him from outside; the reply added that."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.methexis",
+   "record_words": "Real sharing in God's own life. Not by becoming God - by becoming fully what a creature",
+   "reason": "The methexis record's plain meaning and false friends already give 'becoming fully what a creature was made to be, because the Logos entered human nature' and the two denials, which the reply repeats."
+  },
+  {
+   "entry_id": "reader-2:8",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.core.alexandria",
+   "record_words": "the Logos as the center that makes reading, learning, worship, and transformation one movement rather than four activities",
+   "reason": "The records make the Logos the center of formation, but none says this belief drew the whole structure of formation with the gap closed from God's side first."
+  }
+ ]
+}

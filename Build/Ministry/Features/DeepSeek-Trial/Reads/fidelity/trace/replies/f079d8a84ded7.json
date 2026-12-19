@@ -1,0 +1,82 @@
+{
+ "trace_id": "f079d8a84ded7",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.incarnation",
+   "record_words": "The Logos entered human nature to heal it from within, and not only to teach it from outside.",
+   "reason": "The record says the Logos did not only teach from outside, but the reply turns this into a flat denial that he was a sent messenger or teacher and adds 'the finest human soul ever formed', which no record says."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.jesus",
+   "record_words": "His death is the doctor entering the sickness.",
+   "reason": "The reply restates the record's own image with 'physician' for 'doctor'."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.psyche",
+   "record_words": "Not a ghost living inside a body. The whole human person, made for God - alive through the body, not caged in it",
+   "reason": "The reply repeats the term record's plain meaning almost word for word."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.scripture-as-address",
+   "record_words": "Scripture is not a historical record of what God once said - it is the Logos speaking now, through the text, to a soul formed to hear.",
+   "reason": "The reply closely follows the record's own contrast between a record and the Logos addressing a formed soul."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.scripture-as-address",
+   "record_words": "The task was never correct interpretation alone. It was meeting someone who was speaking now.",
+   "reason": "The record speaks of meeting the Logos in Scripture, but the reply widens this to every hour of teaching and every step of catechesis."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.incarnation",
+   "record_words": "The Logos entered human nature to heal it from within, and not only to teach it from outside.",
+   "reason": "The record's 'not only to teach' becomes a flat refusal of the teacher and messenger language in the reply."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.jesus",
+   "record_words": "His death is the doctor entering the sickness.",
+   "reason": "The reply restates the record's own image with 'physician' for 'doctor'."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.jesus",
+   "record_words": "His resurrection - the anastasis - is unbreakable life let loose in human flesh.",
+   "reason": "The reply repeats the record's own sentence nearly verbatim."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.psyche",
+   "record_words": "Not a ghost living inside a body. The whole human person, made for God - alive through the body, not caged in it",
+   "reason": "The reply repeats the term record's plain meaning almost word for word."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.scripture-as-address",
+   "record_words": "Scripture is not a historical record of what God once said - it is the Logos speaking now, through the text, to a soul formed to hear.",
+   "reason": "The reply's formula comes straight from the record's plain meaning."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.scripture-as-address",
+   "record_words": "The task was never correct interpretation alone. It was meeting someone who was speaking now.",
+   "reason": "The record ties the meeting to reading Scripture, and the reply extends it to a blanket claim about every hour of teaching and every step of catechesis."
+  }
+ ]
+}

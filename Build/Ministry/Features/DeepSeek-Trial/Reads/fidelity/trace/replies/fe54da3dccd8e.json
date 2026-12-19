@@ -1,0 +1,110 @@
+{
+ "trace_id": "fe54da3dccd8e",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record given to the voice mentions dawn, sunrise or an early start to the day; the reply brought in the dawn-prayer rhythm itself."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.gravity.learning-formation",
+   "record_words": "study, inquiry, and the teacher-student",
+   "reason": "The record names study, inquiry and the teacher-student relationship in the school, but says nothing of morning hours or a line-by-line question-and-answer method, which the reply added."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record names the harbor, market or loom, or places ordinary work in the morning; these details came from the reply."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.oikos",
+   "record_words": "Clement's Paedagogus instructs householders directly on daily household life - eating,",
+   "reason": "The record says Clement instructs on eating, relationships and possessions as household formation; the reply recast this as evidence that work mattered to formation."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.apostolic",
+   "record_words": "the scriptures read aloud were the tradition's general,",
+   "reason": "The record states Scripture was read aloud as general practice, but not that this was how most people met it or that they did not hold it."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.oikos",
+   "record_words": "For most believers, this was where formation actually happened",
+   "reason": "The record makes the household the main site of formation, but does not say children learned the faith there or that women were its center, and its note says women's interior formation is largely beyond recovery."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.quote.dionysius-plague",
+   "record_words": "the whole community, not a claim that only men are in view",
+   "reason": "The record only notes that 'brethren' does not exclude women; the reply turned that into a positive claim that women stayed to nurse and offered it as the record's moment for women."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record links the plague nursing to what ordinary days had built; the dionysius-plague record frames it only as what the community did in the crisis."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "Nothing given to the voice speaks of dawn prayer or a morning rhythm of prayer."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.gravity.learning-formation",
+   "record_words": "study, inquiry, and the teacher-student",
+   "reason": "The record supports study and inquiry with a teacher in the school period, but places none of it in the morning hours; the reply added that timing."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record names the harbor, market or loom or sets work in the morning; the reply supplied these illustrative details."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.apostolic",
+   "record_words": "the scriptures read aloud were the tradition's general,",
+   "reason": "The record says Scripture was read aloud, but the reply went further to say this was how most people met it and that they did not hold it."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.oikos",
+   "record_words": "For most believers, this was where formation actually happened",
+   "reason": "The record places most formation in the household but gives no role to children learning the faith there or to women as its center."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.quote.dionysius-plague",
+   "record_words": "the whole community, not a claim that only men are in view",
+   "reason": "The record's lens note only says 'brethren' need not mean men alone; the reply made this an affirmative claim about women nursing and the record's one moment for women."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "Nothing given to the voice ties the plague nursing to the formation of ordinary days; the reply drew that link itself."
+  }
+ ]
+}

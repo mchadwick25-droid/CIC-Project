@@ -1,0 +1,75 @@
+{
+ "trace_id": "f4e9a75734109",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "Who decided disputed belief changed across our own history: first the\n  teachers, then the bishop, and at the end the council.",
+   "reason": "The doctrinal witness already lays out the three-stage passage of authority, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "The emperor called it. He backed it with\n  force.",
+   "reason": "The record states that the emperor called Nicaea and backed it with force, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.arian-controversy",
+   "record_words": "Arius taught the Son as the highest creature.",
+   "reason": "The force record's description opens with this exact sentence, which the reply repeats."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "Our harder picture is the same power with an empire behind\n  it.",
+   "reason": "The record already sets the patient Dionysius picture beside 'the same power with an empire behind it', and its tensions name 'persuasion vs enforcement', which the reply closely follows."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "decision migrated across our years: teacher''s argument, bishop''s judgment, council''s ruling",
+   "reason": "The record's text and positions already state this sequence, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-3:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "first the\n  teachers, then the bishop, and at the end the council.",
+   "reason": "The three-stage scheme is the record's own, repeated by the reply."
+  },
+  {
+   "entry_id": "reader-3:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "The emperor called it. He backed it with\n  force.",
+   "reason": "The record supplies both the emperor's summons and the enforcement by force, and the reply repeats them."
+  },
+  {
+   "entry_id": "reader-3:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.arian-controversy",
+   "record_words": "Arius taught the Son as the highest creature.",
+   "reason": "The force record states this attribution word for word, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-3:3",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.kanon-pisteos",
+   "record_words": "The rule of faith: the short summary of what the apostles handed down. It set the bounds\n  for reading Scripture.",
+   "reason": "The term record defines the rule of faith as a pre-Nicene reading norm and warns against 'equating it with the Nicene boundary', while the reply sets it beside the council."
+  },
+  {
+   "entry_id": "reader-3:5",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "persuasion vs enforcement: both are in the record, and the world never resolved which was its true\n  face",
+   "reason": "The record already pairs persuasion with imperial enforcement of the Nicene settlement, and the reply closely follows that link."
+  }
+ ]
+}

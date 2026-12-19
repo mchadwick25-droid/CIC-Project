@@ -1,0 +1,33 @@
+{
+ "trace_id": "f3242e00f6717",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.authority-ambiguity",
+   "record_words": "The standing of the vowed ascetics (the covenant's charismatic path) and the bishop's office run side by side.",
+   "reason": "The gravity record states the side-by-side claim, and the reply repeats it, off the question."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.authority-ambiguity",
+   "record_words": "Aphrahat drafts a letter for a synod in the bishops' name, yet he may or may not have been a bishop himself.",
+   "reason": "The record, and the world prompt's 'We do not know if Aphrahat was a bishop', already put the uncertainty about his rank in the community's voice, and the reply follows them."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.authority-ambiguity",
+   "record_words": "The standing of the vowed ascetics (the covenant's charismatic path) and the bishop's office run side by side.",
+   "reason": "The gravity record states the side-by-side claim, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-3:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.authority-ambiguity",
+   "record_words": "The standing of the vowed ascetics (the covenant's charismatic path) and the bishop's office run side by side.",
+   "reason": "The record already makes the structural link between covenant standing and episcopal office, and the reply repeats it."
+  }
+ ]
+}

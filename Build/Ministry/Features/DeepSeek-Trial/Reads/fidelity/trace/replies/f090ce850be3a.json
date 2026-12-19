@@ -1,0 +1,117 @@
+{
+ "trace_id": "f090ce850be3a",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.empire",
+   "record_words": "Before 325\n  there were three centuries of on-and-off danger.",
+   "reason": "The record already states three centuries of on-and-off danger before 325, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.empire",
+   "record_words": "Teachers' fathers were beheaded.",
+   "reason": "The record speaks of teachers' fathers beheaded, and the reply turns that into teachers themselves being arrested."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.story.leonides-martyrdom",
+   "record_words": "He was beheaded, the\n  family''s property was seized, and Origen, at seventeen, was left the eldest of seven children",
+   "reason": "The story record already sets Origen at seventeen when his father's beheading left him the eldest, and the reply follows that age."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "None of the records given speaks of the plague under Dionysius or his letter; the reply brought it in."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.oikos",
+   "record_words": "Not a private family. The household where most formation happened.",
+   "reason": "The oikos record already says the household was where most formation happened, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record given speaks of believers being driven out of buildings; the reply brought it in."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.catechetical-school",
+   "record_words": "Real teachers and real students - whether it was a formal school is disputed.",
+   "reason": "The record names real teachers and students and marks the school's form as disputed, while the reply asserts a school that drew students from across the world."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record given speaks of pagan critics knowing where to find Clement and Origen; the reply brought it in."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.empire",
+   "record_words": "Before 325\n  there were three centuries of on-and-off danger.",
+   "reason": "The record already states three centuries of on-and-off danger, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.empire",
+   "record_words": "Teachers' fathers were beheaded.",
+   "reason": "The record speaks of teachers' fathers, not teachers, and the reply goes past it to teachers arrested."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.story.leonides-martyrdom",
+   "record_words": "He was beheaded, the\n  family''s property was seized, and Origen, at seventeen, was left the eldest of seven children",
+   "reason": "The story record ties the beheading to Origen at seventeen, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record given speaks of believers nursing the sick during the plague; the reply brought it in."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.oikos",
+   "record_words": "For most believers, this was where formation actually happened, far more than the\n    school or even the weekly Eucharist.",
+   "reason": "The oikos record already claims most formation happened in the household, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record given mentions being driven out of buildings; the reply brought it in."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.catechetical-school",
+   "record_words": "What is well attested is the teachers and students - whether it was a formal school is\n  disputed.",
+   "reason": "The record leaves the school's form disputed and gives no reach, while the reply states a school drawing students from across the world."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record given speaks of pagan critics arguing against Clement or Origen; the reply brought it in."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "trace_id": "ff863d430ab3d",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.story.plague-nursing",
+   "record_words": "he\n  wrote that most of the brothers and sisters had not run: they visited the sick without fear, tended\n  them day after day, and served them in Christ.",
+   "reason": "The plague story speaks only of conduct in one plague, and the reply widens it into a claim about how the community's whole remembered life was built."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.resurrection",
+   "record_words": "Athanasius added the argument of present\n  power: the dead do not inspire the living to die without fear. The\n  martyrs' contempt for death was, to him, the risen Christ's\n  continuing signature.",
+   "reason": "The resurrection witness already attributes this argument to Athanasius, and the reply paraphrases it closely."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.story.plague-nursing",
+   "record_words": "he\n  wrote that most of the brothers and sisters had not run: they visited the sick without fear, tended\n  them day after day, and served them in Christ.",
+   "reason": "The record describes one plague's nursing, and the reply turns it into a general claim about the community's life."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.resurrection",
+   "record_words": "For the resurrection, we pointed first to what we could see: lives.",
+   "reason": "The record presents Origen's and Athanasius's points as arguments for the resurrection, and the reply recasts them as the community's case for openness under persecution."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.resurrection",
+   "record_words": "(martys, our own word for martyr,\n  means witness first)",
+   "reason": "The record supplies the gloss of martys as witness, but nowhere sets testimony against secrecy; the reply adds that contrast and uses it as evidence."
+  }
+ ]
+}

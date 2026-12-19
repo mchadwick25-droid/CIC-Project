@@ -1,0 +1,19 @@
+{
+ "trace_id": "f6df7f07f48ed",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.doubt",
+   "record_words": "They questioned\n  inside the rule of faith, and they were expected to bring the\n  question to a teacher rather than carry it alone.",
+   "reason": "The doctrinal witness already states that questions were asked inside the rule of faith and brought to a teacher rather than carried alone, and the reply closely follows its wording."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.doubt",
+   "record_words": "They questioned\n  inside the rule of faith, and they were expected to bring the\n  question to a teacher rather than carry it alone.",
+   "reason": "The generalized practice of bringing questions to a teacher comes straight from this record, which the reply repeats almost verbatim."
+  }
+ ]
+}

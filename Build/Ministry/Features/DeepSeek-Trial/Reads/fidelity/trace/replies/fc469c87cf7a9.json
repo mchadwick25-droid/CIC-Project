@@ -1,0 +1,54 @@
+{
+ "trace_id": "fc469c87cf7a9",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.hamartia",
+   "record_words": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken.",
+   "reason": "The term record's plain meaning already ranks the wound above debt or law, and the reply repeats it word for word."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.gravity.divine-pedagogy",
+   "record_words": "He teaches through the hard places in Scripture, through catechesis\n  and through suffering.",
+   "reason": "The gravity record already names suffering as a channel of God's teaching, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.eikon",
+   "record_words": "Sin can\n  damage it, but never destroy it.",
+   "reason": "The term record states that sin damages the image but never destroys it, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.hamartia",
+   "record_words": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken.",
+   "reason": "The definition and the wound-versus-debt contrast are the term record's own plain meaning, repeated in the reply."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.gravity.divine-pedagogy",
+   "record_words": "God is always teaching. He teaches through the hard places in Scripture, through catechesis\n  and through suffering.",
+   "reason": "The gravity record (with alx.dw.god's 'The slow healing of a\n  soul is his patient method') already gives patient teaching, slow healing and suffering as God's means, and the reply follows them."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.jesus",
+   "record_words": "His death is the doctor\n  entering the sickness.",
+   "reason": "The doctrinal witness already uses the image of the doctor entering the sickness, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.eikon",
+   "record_words": "Sin can\n  damage it, but never destroy it.",
+   "reason": "The term record states this claim directly, and the reply repeats it."
+  }
+ ]
+}

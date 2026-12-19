@@ -1,0 +1,47 @@
+{
+ "trace_id": "f54f1d5473970",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.apostolic",
+   "record_words": "When our writings begin, the practices are already there: assembly on the first day, fasting, the covenant already established enough to need correcting, the one Gospel already the standard.",
+   "reason": "Both the first-day assembly and the one Gospel as standard 'when our writings begin' come straight from this witness record."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.term.qyama",
+   "record_words": "Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "reason": "The qyama record calls the celibate vow lifelong, but no record ties that vow to the Demonstration I pattern of fasting, prayer, love, alms and meekness from syr.dw.adam-grace, a link the reply makes."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The reply repeats the qyama record's plain meaning almost word for word."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.story.ephrem-famine-death",
+   "record_words": "one teacher's emergency response to a single famine, undertaken because the community trusted him personally rather than any institution",
+   "reason": "The story record presents Ephrem's famine relief as one man's single act, linked to covenant life only by an 'illustrates' relation, and the reply makes it a capacity of the covenant's service in general."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.apostolic",
+   "record_words": "When our writings begin, the practices are already there: assembly on the first day, fasting, the covenant already established enough to need correcting, the one Gospel already the standard.",
+   "reason": "The reply repeats this record's statement of first-day assembly and the one Gospel as the community's own practice."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "Life among kin in town, not the desert, and service through singing are all in the qyama record's plain meaning, which the reply repeats."
+  }
+ ]
+}

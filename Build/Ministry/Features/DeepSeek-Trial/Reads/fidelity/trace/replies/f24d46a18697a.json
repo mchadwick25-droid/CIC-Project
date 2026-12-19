@@ -1,0 +1,124 @@
+{
+ "trace_id": "f24d46a18697a",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "We believed in one God, maker of all things, good and just in the same person.",
+   "reason": "The reply repeats the doctrinal_witness record's opening sentence word for word."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god.",
+   "reason": "The anti-Marcion position is copied verbatim from the record text."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "reason": "The reply copies the record's characterization of the quarrel with Bardaisan verbatim."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "Against Mani we refused a world split between two powers.",
+   "reason": "The anti-Mani sentence is taken word for word from the record."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "reason": "The record itself states the clean agreement with Bardaisan on the stars, and the reply repeats it verbatim."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "What did we argue about among ourselves? Exactly these things: creation, freedom, the body's worth, the resurrection.",
+   "reason": "The list of disputed topics is copied verbatim from the record."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "The arguments happened in the same streets, often in the same verse forms, against teachers everyone knew by name.",
+   "reason": "The shared-streets and shared-verse-forms claim is the record's own closing sentence, repeated verbatim."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.term.raza-shrara",
+   "record_words": "A raza is a thing in Scripture or in nature that shows a hidden truth - the shrara. The raza is bound to the truth it shows.",
+   "reason": "The term record defines a raza as a thing in Scripture that shows a truth, but never says every word of Scripture was read that way; the reply widens it."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record given mentions Eden, the cross or Adam as a type of Christ; the raza record speaks of typology only in general terms, so the specific pairings were brought in by the reply."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.suffering",
+   "record_words": "has never been exemption but presence and resurrection",
+   "reason": "The suffering record already gives presence and resurrection as God's answer, and the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "We believed in one God, maker of all things, good and just in the same person.",
+   "reason": "The reply repeats the doctrinal_witness record's opening sentence word for word."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god.",
+   "reason": "The anti-Marcion position is copied verbatim from the record text."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "reason": "The record supplies the eternal-elements framing of the quarrel with Bardaisan, and the reply copies it verbatim."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "Against Mani we refused a world split between two powers.",
+   "reason": "The anti-Mani sentence is taken word for word from the record."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "reason": "The record itself states the clean agreement with Bardaisan on the stars, and the reply repeats it verbatim."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.god",
+   "record_words": "The arguments happened in the same streets, often in the same verse forms, against teachers everyone knew by name.",
+   "reason": "The shared-streets and shared-verse-forms claim is the record's own closing sentence, repeated verbatim."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.term.raza-shrara",
+   "record_words": "A raza is a thing in Scripture or in nature that shows a hidden truth - the shrara. The raza is bound to the truth it shows.",
+   "reason": "The term record defines a raza as a thing in Scripture that shows a truth, but never says every word of Scripture was read that way; the reply widens it."
+  }
+ ]
+}

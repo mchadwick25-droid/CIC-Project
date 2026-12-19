@@ -1,0 +1,33 @@
+{
+ "trace_id": "f02d1bcf0a528",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.apostolic-tradition",
+   "record_words": "The inherited apostolic practices were baptism, Eucharist, catechesis, Scripture heard as formative address, and shared communal life. The community received them as the deposit.",
+   "reason": "The force record bundles these same five practices as one received deposit and adds that they form people 'before any school, and without one'; the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.psyche",
+   "record_words": "The whole person made for God, alive and acting through the body, not a spirit trapped inside it.",
+   "reason": "The psyche term record gives this definition and the 'ghost caged in flesh' contrast, and the reply repeats them."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.apostolic-tradition",
+   "record_words": "Sacraments and shared life form people. They do so before any school, and without one.",
+   "reason": "The reply's sentence is taken almost word for word from the force record."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.psyche",
+   "record_words": "Psyche meant the whole human person made for God, alive and acting through the body, not a ghost caged in flesh.",
+   "reason": "The term record's use_note states this definition, including the ghost contrast, and the reply closely follows it."
+  }
+ ]
+}

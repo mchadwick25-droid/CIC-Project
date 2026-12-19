@@ -1,0 +1,124 @@
+{
+ "trace_id": "ffca764f53aa8",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.failures",
+   "record_words": "Our bishops quarreled over who ranked first. That quarrel began decades before the persecution.",
+   "reason": "The record already states the precedence quarrel and dates it before the persecution, and syr.dw.authority-lived adds that the bishops were enough to quarrel over precedence, which the reply repeats."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.catholicos",
+   "record_words": "we had no settled title for the head of the Persian church.",
+   "reason": "The term record states that there was no settled title for the head, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "The covenant's vowed men and women carried a",
+   "reason": "The doctrinal witness already says the covenant's vowed men and women carried a standing of their own, which the reply repeats."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The qyama term record already states a vow for life and service to the congregation in town, which the reply follows closely."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "Anyone came to have authority by being made a bishop, by taking the",
+   "reason": "The record names taking the vow as a path to authority beside being made a bishop, and the reply restates that basis."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.decides",
+   "record_words": "There were teachers whose word carried because",
+   "reason": "The record already presents teachers whose word carried because their teaching held, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.decides",
+   "record_words": "the sage himself drafted a letter in the name of",
+   "reason": "The record speaks of a single letter drafted in the name of assembled bishops and clergy; the reply made it plural."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.force.shapur-persecution",
+   "record_words": "later Demonstrations are pastoral address into that fear",
+   "reason": "The force record supplies the pastoral address into the fear of persecution, but says nothing of how it was received; 'people listened' is the reply's addition."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "by being found trustworthy over time",
+   "reason": "The record names being found trustworthy over time as a path to authority, which the reply restates as authority earned over time."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.unsettled",
+   "record_words": "only at the very end of our years did a royal synod give the Persian church one head.",
+   "reason": "The world prompt's own record states that a royal synod gave the Persian church one head, and its horizon names the Synod of Seleucia-Ctesiphon in 410, which the reply combines."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.failures",
+   "record_words": "Our bishops quarreled over who ranked first. That quarrel began decades before the persecution.",
+   "reason": "The quarrel and its dating before the persecution are stated in the record and repeated in the reply."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.catholicos",
+   "record_words": "we had no settled title for the head of the Persian church.",
+   "reason": "The reply repeats the term record's statement that no settled title existed."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "The covenant's vowed men and women carried a",
+   "reason": "The record states that the covenant's vowed men and women carried a standing of their own, as the reply says."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The reply copies the qyama record's list of service in town, and authority-lived supplies the vow as a basis of authority."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.decides",
+   "record_words": "the sage himself drafted a letter in the name of",
+   "reason": "The record gives one letter in the name of assembled bishops and clergy; the reply turned it into 'letters'."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.force.shapur-persecution",
+   "record_words": "later Demonstrations are pastoral address into that fear",
+   "reason": "The records give the pastoral address and authority 'found trustworthy over time' (syr.dw.authority-lived), but none says people listened to the persecution writings; the reply added their reception."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.unsettled",
+   "record_words": "only at the very end of our years did a royal synod give the Persian church one head.",
+   "reason": "The world prompt's record states the royal synod giving one head, and its horizon names Seleucia-Ctesiphon, which the reply repeats."
+  }
+ ]
+}

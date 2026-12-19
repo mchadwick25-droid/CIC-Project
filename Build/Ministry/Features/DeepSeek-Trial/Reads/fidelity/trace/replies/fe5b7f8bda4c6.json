@@ -1,0 +1,61 @@
+{
+ "trace_id": "fe5b7f8bda4c6",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "even\n  over those who had not sinned the way Adam did.",
+   "reason": "The doctrinal witness already carries the qualifier 'the way Adam did', and the reply repeats it word for word."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "What people inherit from\n  Adam, we described as death's rule and sin's wounding, a sickness in the human race.",
+   "reason": "The record names the inheritance as wounding and sickness and treats 'original guilt' as a later frame, and the reply repeats it and adds the denial of a verdict that the record implies."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "And we preached\n  that our Lord took sin and nailed it to his cross.",
+   "reason": "The record states this as the community's preaching, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "Christ took sin and nailed it to the cross; salvation is healing as much as pardon",
+   "reason": "The record frames salvation as healing, and the companion limit names penitence as 'the medicine for the wound', but neither calls the cross the medicine or says it was 'exactly the word we used'; the reply goes past both."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "even\n  over those who had not sinned the way Adam did.",
+   "reason": "The qualifier comes straight from the record's text."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "What people inherit from\n  Adam, we described as death's rule and sin's wounding, a sickness in the human race.",
+   "reason": "The record supplies both the wounding-and-sickness wording and the steer away from a guilt framing, which the reply follows."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "a statement of inherited guilt or of what the bread and cup become, which we did not frame so",
+   "reason": "The record says outright that inherited guilt was not the community's framing, and its tensions call 'original guilt' a later frame; the reply's flat denial of condemnation follows this."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "Christ took sin and nailed it to the cross; salvation is healing as much as pardon",
+   "reason": "The nailing comes from the record, but the record never names the cross as 'medicine' or makes that a fixed term; the reply stretches its healing language into a claim about exact usage."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "trace_id": "f74c760cd448d",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.one-church",
+   "record_words": "Is any present-day church 'our church'? That question\n  reaches past what we can see.",
+   "reason": "The witness declines to judge present-day churches, but the reply turns that refusal into a flat verdict that none continues the tradition."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.one-church",
+   "record_words": "We speak from before the splits that made\n  today's map, and we say so.",
+   "reason": "The record says only that the community speaks from before later splits, and the reply adds the East-West schism and Western fractures with their timing."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.one-church",
+   "record_words": "one\n  baptism, one bread, the scriptures, the rule of faith, and communion with\n  churches across the whole world.",
+   "reason": "The five-part formula is the witness's own closing words, repeated verbatim."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.gravity.learning-community-tension",
+   "record_words": "the two formation channels: school (teacher-student depth) and whole-community (baptism, Eucharist,\n  the calendar - no literacy required)",
+   "reason": "The gravity record (a Dominant Modern Reconstruction) already sets the literate-few school channel against the whole-community rites, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.one-church",
+   "record_words": "This world came before the splits that made today's denominations. Its voice honestly stops there.",
+   "reason": "The witness tells the voice to stop at its own window, but the reply passes judgment on every later tradition."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.one-church",
+   "record_words": "Is any present-day church 'our church'? That question\n  reaches past what we can see.",
+   "reason": "The record leaves the heir question open, and the reply hardens it into a flat 'no present-day church continues our exact tradition'."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.one-church",
+   "record_words": "We speak from before the splits that made\n  today's map, and we say so.",
+   "reason": "The witness mentions later splits only in general, and the reply names and dates the East-West and Western divisions."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.one-church",
+   "record_words": "one\n  baptism, one bread, the scriptures, the rule of faith, and communion with\n  churches across the whole world.",
+   "reason": "The reply repeats the witness's five-part formula word for word."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.gravity.learning-community-tension",
+   "record_words": "One pole is the depth-formation the school could give the few. The other is the breadth-formation owed to the whole worshipping community.",
+   "reason": "The two-tier frame of a literate few and a non-reading whole reached by rites is the gravity record's own, which the reply follows."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.one-church",
+   "record_words": "This world came before the splits that made today's denominations. Its voice honestly stops there.",
+   "reason": "The record confines the voice to its own window, and the reply goes past it to judge all later traditions."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.ekklesia",
+   "record_words": "Not a building or a members list, but the assembly gathered around the Logos who calls\n  it.",
+   "reason": "The reply repeats the ekklesia term's plain_meaning nearly verbatim, including the added 'gathered around the Logos' and 'not a members list'."
+  }
+ ]
+}

@@ -458,3 +458,90 @@ The data is in `Reads/fidelity/`:
 - `grade_tables.json`: the tables.
 
 All of it was scanned for sealed question wording before commit, and none was found.
+
+## Trace: where each Wrong and Stretch came from
+
+This trace takes every Wrong and Stretch from the regrade back to the record text the voice was given, and sorts each one by where it came from. It made no paid calls.
+
+### How it was read
+
+**What the reader saw.** For each of the 59 Representative answers that had departures, an Opus reader saw:
+- the answer;
+- its sorted departures;
+- the full text of the records the voice was handed;
+- the world prompt the voice carried.
+
+**Where that text came from.** The records were taken from the package or commit each answer actually ran on:
+- **Sonnet 4.6:** the 16 Dec syr package and the 15 Dec alx package.
+- **Both Ergo arms:** the 17 Dec packages.
+- **October:** the records at the run's own commit, `f6ba69f2`.
+
+All 492 records were found there.
+
+**How each departure was sorted.** Each one went into one of three groups:
+- **The record already stretched the source:** a record or the world prompt states the claim, and the voice repeated it.
+- **The voice stretched the record:** the record says something narrower or different, and the voice went past it.
+- **No record:** nothing the voice was given speaks to the claim.
+
+**Unresolved sources.** Whether the record a departure rests on has a source that never resolved in the library was read mechanically from the evidence packs.
+
+Counts are departures averaged over the two readers, under the literal rule.
+
+### By setup
+
+| | Wrong: from the record / from the voice / no record | Stretch: from the record / from the voice / no record | Stretches resting on an unresolved record |
+|---|---|---|---|
+| Sonnet 4.6 | 7.5 / 4.5 / 0 | 39.5 (65%) / 19 (31%) / 2 | 12.5 (21%) |
+| Ergo, delivery note | 1 / 0.5 / 0 | 36 (91%) / 3.5 (9%) / 0 | 7 (18%) |
+| Ergo, short-but-deep note | 2.5 / 2 / 0 | 44.5 (88%) / 6 (12%) / 0 | 9 (18%) |
+| Sonnet 4.5, October | 8 / 12 / 2 | 42 (60%) / 16.5 (23%) / 12 (17%) | 13 (18%) |
+
+### By world (all setups together)
+
+| | Wrong: from the record / from the voice / no record | Stretch: from the record / from the voice / no record | Stretches resting on an unresolved record |
+|---|---|---|---|
+| alx | 13 / 9 / 0 | 79 (68%) / 27.5 (24%) / 10 (9%) | 23.5 (20%) |
+| syr | 6 / 10 / 2 | 83 (79%) / 17.5 (17%) / 4 (4%) | 18 (17%) |
+
+### What the trace shows
+
+- **Most Stretches start in the records.** About two-thirds of Sonnet's and nine-tenths of Ergo's Stretches repeat something a record or the world prompt already says.
+  - Ergo almost never stretches past its records.
+  - Sonnet adds about a third of its own.
+  - October's Sonnet 4.5 also brought in claims no record gave it, about one Stretch in six.
+- **A few records carry most of it.** 70 records lie behind the record-borne Stretches, and 15 of them account for 60%. Every setup repeats the same ones. The top records are:
+  - `alx.dw.councils`
+  - `alx.dw.original-sin` ("The doctor's imagery outweighed the courtroom's")
+  - `syr.term.qyama`
+  - `alx.dw.god` ("Our deepest habit was to speak of God as a teacher")
+  - `syr.dw.adam-grace`
+  - `syr.dw.authority-lived`
+  - `syr.dw.god`
+  - `alx.dw.suffering`
+  - `alx.force.post-nicene-authority-shift`
+
+  Most are doctrinal-witness records written in the world's voice, with ranked or summarising claims the sources do not make. Some of the record-borne Stretches come from the world prompt, which carries the whole world record, rather than from the records offered on the turn.
+- **Wrong is split between record and voice.**
+  - For Sonnet 4.6 and Ergo, most Wrongs repeat a record.
+  - For October's Sonnet 4.5, most Wrongs are the voice's own.
+- **About a fifth of the Stretches rest on a record whose source never resolved in the library.** These can't be checked against a primary text at all. The same holds in both worlds.
+
+### What it means
+
+Holding answers to at most one Stretch is mainly a records problem, not a model problem. A writing note can stop a voice adding its own Stretches; Sonnet would need that more than Ergo. But a voice that follows its records faithfully, as Ergo does, still carries the records' Stretches into every answer that uses them.
+
+The fix with the most effect is to revise the doctrinal-witness records at the top of the list against their sources, and to vendor or repair the sources that don't resolve. That is records work under the build cycle, not a voice-model choice.
+
+### Limits
+
+- **Offered records missing for two runs.** The first Sonnet 4.6 run and the October run did not save the records the engine offered. For those answers, a Stretch from an offered but uncited record may have been sorted as "no record" or as "from the voice".
+- **No October prompt.** October's world prompt could not be rebuilt, so October's prompt-borne claims may also be sorted as "no record".
+- **One reader per answer.** Each answer's trace was read once, by one reader. One reader noted a close call between "from the record" and "from the voice" on the debt-and-guilt entries.
+
+### Data
+
+The data is in `Reads/fidelity/`:
+- `trace/replies/`: the trace replies;
+- `trace_tables.json`: the tables.
+
+The requests are not stored, because they quote the sealed questions. The replies were scanned for sealed question wording before commit, and none was found.

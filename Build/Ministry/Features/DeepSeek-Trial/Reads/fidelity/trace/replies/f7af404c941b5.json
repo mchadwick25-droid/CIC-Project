@@ -1,0 +1,47 @@
+{
+ "trace_id": "f7af404c941b5",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.oikos",
+   "record_words": "For most believers, this was where formation actually happened, far more than the school or even the weekly Eucharist.",
+   "reason": "The oikos record makes the household the place of formation, but says nothing of the community's gatherings being held in households; the reply turns formation into regular household gathering."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.empire",
+   "record_words": "Teachers' fathers were beheaded.",
+   "reason": "The plural generalization is the empire witness's own sentence, which the reply repeats."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.core.alexandria",
+   "record_words": "the whole-community channel (baptism, Eucharist, the Paschal calendar - reaching\n  the non-literate majority without literacy)",
+   "reason": "The modern label and its three-item list come straight from the world_core's formation logic; only the claim that it 'required people to gather' is the reply's own addition."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.oikos",
+   "record_words": "For most believers, this was where formation actually happened, far more than the school or even the weekly Eucharist.",
+   "reason": "The oikos record speaks of the household as the setting of formation, not of the community regularly gathering there, so the reply goes past it."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.empire",
+   "record_words": "Teachers' fathers were beheaded.",
+   "reason": "The plural 'teachers' fathers' is already in the empire witness, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.core.alexandria",
+   "record_words": "the whole-community channel (baptism, Eucharist, the Paschal calendar - reaching\n  the non-literate majority without literacy)",
+   "reason": "The analytic label set in the community's mouth is taken from the world_core record (also in the world prompt), though the 'required gathering' link is the reply's own."
+  }
+ ]
+}

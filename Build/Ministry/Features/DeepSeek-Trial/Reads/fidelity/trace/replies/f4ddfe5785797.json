@@ -1,0 +1,54 @@
+{
+ "trace_id": "f4ddfe5785797",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.penitence-prayer",
+   "record_words": "The only fatal mistake is hiding the wound until it gets worse.",
+   "reason": "The given record already makes hiding the wound the only fatal mistake, and the reply repeats that overstatement."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.physician",
+   "record_words": "in her we saw the door standing open. Whoever comes is received.",
+   "reason": "The world prompt's record says the door stands open to whoever comes, tied to the sinful woman's story, but says nothing about how wide it is; the reply adds that it was 'not a narrow one' and credits that to the sage."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.doubt",
+   "record_words": "What we distrusted was not the struggling believer. It was the prying scrutinizer, the one who would take the Godhead apart like a problem to be solved.",
+   "reason": "The doubt witness names the warning against prying scrutiny only in the context of doubt; the reply ties it to unforgivable sin and says it was no threat of exclusion, which the record does not say."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.death-judgment",
+   "record_words": "Our certainties were these: death is beaten; judgment is real and just; and the door stands open while life lasts.",
+   "reason": "The record says the door stands open while life lasts, but it does not disown other traditions' teaching on an unforgivable sin; the reply goes on to make that flat disclaimer."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.penitence-prayer",
+   "record_words": "The only fatal mistake is hiding the wound until it gets worse.",
+   "reason": "The record itself states hiding as the only fatal mistake and leaves out Aphrahat's other warnings, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.penitence-prayer",
+   "record_words": "The physician must not turn you away, or tell others what you show him. The fallen fighter, healed, goes back into the line.",
+   "reason": "The record binds the physician not to turn the penitent away, but it never says no wound is beyond reach or that the door is wide; the reply pushes past it."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.doubt",
+   "record_words": "What we distrusted was not the struggling believer. It was the prying scrutinizer, the one who would take the Godhead apart like a problem to be solved.",
+   "reason": "The record places the warning against prying scrutiny under doubt, not forgiveness; the reply turns it into the community's warning about sin and denies that it threatened exclusion."
+  }
+ ]
+}

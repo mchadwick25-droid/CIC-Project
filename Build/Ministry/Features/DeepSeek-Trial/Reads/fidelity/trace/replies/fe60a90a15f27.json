@@ -1,0 +1,82 @@
+{
+ "trace_id": "fe60a90a15f27",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.was-jesus-god",
+   "record_words": "because they held that what God is, is better sung than dissected.",
+   "reason": "The witness already sets singing and praise above definition as the community's way, and the reply's opening follows it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.was-jesus-god",
+   "record_words": "The sage\n  calls it a sure thing",
+   "reason": "The witness reports the 'sure thing' and notes in its tensions that it stands inside an anti-Jewish disputational frame, but the reply adds 'asked plainly', a setting no record gives."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "None of the records given mention the Physician, so ranking it as what the community held 'most plainly' was brought in by the reply."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.raza-shrara",
+   "record_words": "Symbol and truth, held as one pair. A raza is a thing in Scripture or in nature that shows\n  a hidden truth - the shrara. The raza is bound to the truth it shows.",
+   "reason": "The term record, resting on modern scholarship, already states the raza as symbol bound to its truth, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record given pairs the Jordan with the Garden; the raza record speaks of typology only in general."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.was-jesus-god",
+   "record_words": "We stood\n  with the great council's faith - our own bishop of Nisibis sat at Nicaea -",
+   "reason": "The witness states Jacob's presence at Nicaea as plain fact (unlike the hedged syr.story.jacob-nicaea), and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.was-jesus-god",
+   "record_words": "but our native tongue for that faith was praise.",
+   "reason": "The witness itself presents the community's confession as praise rather than definition, which the reply's 'what we sang' closely follows."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.was-jesus-god",
+   "record_words": "The sage\n  calls it a sure thing: Jesus our Lord is God, the Son of God, the King, the\n  King's Son, Light of light",
+   "reason": "The records give the words and flag the polemical frame (in the witness's tensions and the quote's use note), but the reply invents a plain-question setting."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record given speaks of Christ as Physician, so the image and its ranking come from the reply."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "None of the records given pair the Jordan with the Garden or the cross with Eden; the raza record describes typology only in general."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.was-jesus-god",
+   "record_words": "our own bishop of Nisibis sat at Nicaea",
+   "reason": "The witness states the attendance flatly, and the reply repeats it as fact."
+  }
+ ]
+}

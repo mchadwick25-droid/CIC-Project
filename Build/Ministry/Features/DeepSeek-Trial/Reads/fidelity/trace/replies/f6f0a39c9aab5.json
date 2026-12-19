@@ -1,0 +1,47 @@
+{
+ "trace_id": "f6f0a39c9aab5",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.ihidaya",
+   "record_words": "The Single One: our word for the vowed celibate - and, at the same time, our title for Christ the Only-Begotten.",
+   "reason": "The term record already calls Ihidaya the community's own title for Christ, and the world prompt's Jesus witness says 'the Ihidaya, our own name for him', which the reply follows."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.ihidaya",
+   "record_words": "One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ.",
+   "reason": "The record itself draws the link that the vowed share Christ's name, and the reply closely follows it."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.raza-shrara",
+   "record_words": "The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will.",
+   "reason": "The term record states the raza-bound-to-truth account in the world's own voice, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.suffering",
+   "record_words": "God did not spare that line from suffering. He was with it, and he promised it resurrection.",
+   "reason": "The witness record already gives presence and promised resurrection as God's answer, and the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.ihidaya",
+   "record_words": "It is also the Syriac title of Christ as the Only-Begotten. The two senses share one root, so the one who lives single shares a name with Christ.",
+   "reason": "The record states both that Ihidaya is Christ's title and that the vowed share his name, and the reply repeats that link."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.raza-shrara",
+   "record_words": "The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will.",
+   "reason": "The term record states the raza-bound-to-truth account in the world's own voice, and the reply repeats it."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "trace_id": "ffd63577ed066",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.physician",
+   "record_words": "we answered with our favorite name for him: the Physician.",
+   "reason": "The world prompt's own witness calls the Physician their favorite name for him, and its demonstration says 'what we called him most often', which the reply repeats."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.quote.aphrahat-one-innocent",
+   "record_words": "The ground of the physician-of-penitence welcome: no one else is unwounded.",
+   "reason": "The quote record's own note makes Christ's sole innocence the ground of the physician's welcome, and syr.dw.physician in the world prompt sets the two side by side, so the reply follows the link the records drew."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.gospel-harmony",
+   "record_words": "The name Ewangeliyon da-Mhallete, the Gospel of the Mixed, belongs to it, though we cannot say how early it was used.",
+   "reason": "The record gives the name with a hedge that its use in the period is unknown, and the term record bars claiming it as securely attested, but the reply dropped the hedge and used it as the community's own name."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.gospel-harmony",
+   "record_words": "Alongside it stood the Law and the",
+   "reason": "The record already says the harmony was read in worship with the Law and the Prophets as one long promise pointing to him, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.gospel-harmony",
+   "record_words": "received witness, tested in how people lived and, on the Persian side, in",
+   "reason": "The record's closing sentence ties the resurrection to a witness tested in life and Persian martyrdom, and the reply repeats it almost word for word."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.physician",
+   "record_words": "we answered with our favorite name for him: the Physician.",
+   "reason": "The frequency claim comes from the world prompt's witness and its demonstration ('what we called him most often')."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.quote.aphrahat-one-innocent",
+   "record_words": "The ground of the physician-of-penitence welcome: no one else is unwounded.",
+   "reason": "The causal link from sole innocence to the physician's welcome is stated in the quote record's own note, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.gospel-harmony",
+   "record_words": "The name Ewangeliyon da-Mhallete, the Gospel of the Mixed, belongs to it, though we cannot say how early it was used.",
+   "reason": "Reading the harmony in worship is the record's own claim, but the record hedges the Syriac name's date and the reply put the name in the community's mouth without that hedge."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.gospel-harmony",
+   "record_words": "received witness, tested in how people lived and, on the Persian side, in",
+   "reason": "The record states that the community's knowing was trust in a received witness tested in life and in Persian martyrdom, and the reply repeats it."
+  }
+ ]
+}

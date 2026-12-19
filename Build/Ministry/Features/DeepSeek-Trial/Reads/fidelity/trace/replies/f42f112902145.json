@@ -1,0 +1,54 @@
+{
+ "trace_id": "f42f112902145",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "Neither the records given nor the world prompt sets prayer before dawn or at the start of the day; the reply brought in that timetable."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.prayer",
+   "record_words": "Converse with God, spoken or silent. The soul turned toward him without distraction.",
+   "reason": "The prayer term describes the soul turning toward God without distraction, but sets no daily order, and the reply turns it into the soul turning to God before anything else each day."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.scripture-as-address",
+   "record_words": "Scripture is not a historical record of what God once said - it is the Logos speaking now,\n  through the text, to a soul formed to hear.",
+   "reason": "The term record supplies the 'Logos speaking now' framing and the homily 'heard aloud', and the world prompt's alx.dw.apostolic says 'the scriptures read aloud were the tradition's general, unobjected practice', so the reply follows its records."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.quote.dionysius-plague",
+   "record_words": "It shows care for the dying as witness, close to martyrdom.",
+   "reason": "The quote record frames the plague nursing as crisis witness close to martyrdom, and the reply goes past it by making it the measure of what an ordinary day required and the goal of formation."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record or world-prompt text gives a pre-dawn opening prayer as typical practice; only the prayer term's general 'soul turned toward him' is near it, and it sets no time."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.apostolic",
+   "record_words": "the scriptures read aloud were the tradition's general, unobjected practice",
+   "reason": "The world prompt's witness records (with alx.dw.record's 'The scriptures were read aloud to anyone who came') already state public reading aloud as general practice, and the reply follows them."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.quote.dionysius-plague",
+   "record_words": "It shows care for the dying as witness, close to martyrdom.",
+   "reason": "The record ties the nursing deaths to a plague-time witness, not to an ordinary day or formation's goal, which the reply adds."
+  }
+ ]
+}

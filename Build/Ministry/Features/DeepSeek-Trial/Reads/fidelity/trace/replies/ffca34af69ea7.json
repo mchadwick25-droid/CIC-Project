@@ -1,0 +1,47 @@
+{
+ "trace_id": "ffca34af69ea7",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "But they did not leave for the desert.",
+   "reason": "The qyama term record already states as settled that the covenanters stayed in town among their own kin rather than leave for the desert, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The record states a celibate life 'for good' and this exact list of service to the congregation, which the reply follows."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.apostolic",
+   "record_words": "When our writings begin, the practices are already there: assembly on the first day,",
+   "reason": "The doctrinal witness already lists first-day assembly and the one Gospel already standard when the writings begin, and the reply repeats both."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "But they did not leave for the desert.",
+   "reason": "The town-and-kin setting and the contrast with the desert are stated in the record and repeated in the reply."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The lifelong celibacy vow and the list of congregational service come straight from the qyama record."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.apostolic",
+   "record_words": "When our writings begin, the practices are already there: assembly on the first day,",
+   "reason": "Both practices are stated as the community's own in the record, and the reply follows it closely."
+  }
+ ]
+}

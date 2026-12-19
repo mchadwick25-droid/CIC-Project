@@ -1,0 +1,61 @@
+{
+ "trace_id": "f34790bcb6cd9",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.teacher-bishop-ongoing",
+   "record_words": "Two things were true at once and could not be made one. The teacher was trusted because others saw that he saw. The bishop held the office handed down.",
+   "reason": "The force record already states the two warrants of wisdom and office and that they could not be made one, and the reply closely follows it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.kanon-pisteos",
+   "record_words": "The rule of faith: the short summary of what the apostles handed down. It set the bounds\n  for reading Scripture.",
+   "reason": "The term record's plain meaning (with its sense of speculation 'bounded') already gives this definition and role, which the reply repeats."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "Early on,\n  teachers argued. They used books, lectures, and letters. Authority\n  went to proven wisdom. In the middle years, the bishop's judgment\n  grew.",
+   "reason": "The doctrinal witness already sets out the staged move from teachers to bishops to an imperially called and backed Nicaea, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.post-nicene-authority-shift",
+   "record_words": "The Nicene period made the bishop of Alexandria the enforcer of conciliar orthodoxy across Egypt. This was a new doctrinal-boundary scope. Its tools were exile, letter-networks, and synods.",
+   "reason": "The force record already names exile, letters and synods as the Alexandrian bishop's tools for guarding the confession across Egypt, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.teacher-bishop-ongoing",
+   "record_words": "Two things were true at once and could not be made one.",
+   "reason": "The 'never became one' claim restates the force record's own 'could not be made one'."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.kanon-pisteos",
+   "record_words": "used as the frame within which Scripture was read and speculation\n    bounded.",
+   "reason": "The term record already makes the rule of faith the bound on reading Scripture and on inquiry, which the reply repeats."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "At Nicaea, bishops from everywhere ruled on the\n  disputed confession for all. The emperor called it. He backed it with\n  force.",
+   "reason": "The staged sequence and the imperial summons and backing are the record's own, repeated by the reply."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.post-nicene-authority-shift",
+   "record_words": "Its tools were exile, letter-networks, and synods.",
+   "reason": "The force record itself makes exile one of the bishop's tools as enforcer, and the reply repeats that."
+  }
+ ]
+}

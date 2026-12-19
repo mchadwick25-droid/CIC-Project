@@ -1,0 +1,61 @@
+{
+ "trace_id": "f95a4790245b6",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "We did not speak of guilt at birth, but we believed something real",
+   "reason": "The doctrinal witness already states flatly that the community did not speak of guilt at birth, and the reply's 'No' follows it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "healing framed medicinally (the Word as physician) more than juridically",
+   "reason": "The record already speaks of inherited death and weakness and sets the medical frame against the juridical one, which the reply repeats as 'not a courtroom sentence'."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "imagery outweighed the courtroom's.",
+   "reason": "The reply repeats the record's own sentence that the doctor's imagery outweighed the courtroom's."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "We did not speak of guilt at birth, but we believed something real",
+   "reason": "The record says only that the teachers did not speak of guilt at birth; the reply widened this into a denial that they confessed any debt owed before a person's first choice."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "We did not speak of guilt at birth, but we believed something real",
+   "reason": "The reply's flat 'No' and its first sentence repeat the record's own unqualified statement."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "Death and disorder came down to all of us, and no one",
+   "reason": "The record already says death and disorder came to all and no one reached God unwounded, and the reply closely follows it."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "imagery outweighed the courtroom's.",
+   "reason": "The ranking of the doctor's imagery over the courtroom's is the record's own sentence, repeated in the reply."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "We did not speak of guilt at birth, but we believed something real",
+   "reason": "The record denies speaking of guilt at birth but says nothing of debt; the reply extended it into denying any debt owed before a person's first choice."
+  }
+ ]
+}

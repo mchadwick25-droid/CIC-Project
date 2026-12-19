@@ -1,0 +1,82 @@
+{
+ "trace_id": "f4ca2718aecb2",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.hamartia",
+   "record_words": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken.",
+   "reason": "The term record itself ranks wound above debt and law, and the reply repeats it word for word."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.jesus",
+   "record_words": "His death is the doctor\n  entering the sickness.",
+   "reason": "The doctrinal witness pictures Jesus's death as the doctor entering the sickness, and the reply repeats that image."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.eikon",
+   "record_words": "Sin can\n  damage it, but never destroy it.",
+   "reason": "The eikon term record states the firm 'never destroyed', and the reply follows it."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.gravity.divine-pedagogy",
+   "record_words": "He teaches through the hard places in Scripture, through catechesis\n  and through suffering.",
+   "reason": "The gravity record names suffering as one of the ways God teaches, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.church-failure",
+   "record_words": "we did not pretend the failure away, and we did not make the failed\n  unforgivable.",
+   "reason": "The records speak of restoring the lapsed and of Christ as a doctor, but none says that no wound puts a living person beyond care; the reply widens them into a blanket assurance."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.church-failure",
+   "record_words": "we did not pretend the failure away, and we did not make the failed\n  unforgivable.",
+   "reason": "The world prompt's record says only that the restoring side did not make the lapsed unforgivable; the reply goes on to claim no rule marked any act as beyond forgiveness, which no record states."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.hamartia",
+   "record_words": "Hamartia meant the soul turned from God toward lesser goods, more a wound than only a debt owed or a law broken.",
+   "reason": "Both the definition and the wound-versus-debt contrast are the term record's own wording, which the reply repeats."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.jesus",
+   "record_words": "Jesus is God's own self-expression,\n  entering what he made in order to remake it. His death is the doctor\n  entering the sickness.",
+   "reason": "The doctor image and the 'enter in order to remake' wording both come from this record."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.eikon",
+   "record_words": "Eikon meant the image of God as a capacity given to every person at creation to know the Logos, damaged by sin but never destroyed.",
+   "reason": "The term record states that the image can be damaged and never destroyed, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "The whole creation\n  is his school, and scripture is his main lesson. The slow healing of a\n  soul is his patient method.",
+   "reason": "The doctrinal witness says creation is God's school and healing his method, and divine-pedagogy adds suffering as a way he teaches; the reply follows both."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.church-failure",
+   "record_words": "we did not pretend the failure away, and we did not make the failed\n  unforgivable.",
+   "reason": "The record's refusal to make the lapsed unforgivable is narrower than the reply's 'no wound' and 'no case closed', which the reply adds."
+  }
+ ]
+}

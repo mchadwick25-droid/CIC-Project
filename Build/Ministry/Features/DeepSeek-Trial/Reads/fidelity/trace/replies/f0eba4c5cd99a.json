@@ -1,0 +1,54 @@
+{
+ "trace_id": "f0eba4c5cd99a",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.covenant-life",
+   "record_words": "Its members are men and women vowed to lifelong celibacy and service, who stay inside the town congregation.",
+   "reason": "The gravity record already calls the shared vow of men and women lifelong, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "They stayed in\n  town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The qyama term record states town residence among kin and service to the congregation in fast, vigil and singing, and the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.covenant-life",
+   "record_words": "They are the bnay and bnat qyama, also called ihidaye, 'single ones'.",
+   "reason": "The gravity record applies the name 'single ones' to men and women alike and rests it on Demonstration 6, which is just what the reply says."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.covenant-life",
+   "record_words": "The same word is also a name of Christ, the Only-Begotten.",
+   "reason": "The gravity record itself states that the vowed share their name with Christ the Only-Begotten, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "syr.force.authority-ambiguity-condition",
+   "record_words": "Throughout our years, authority ran in more than one channel. No settled order of rank placed one above the others.",
+   "reason": "The force record names the bishop's office, the vowed ascetics and teachers as channels with no settled rank, and the reply repeats that picture."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "They stayed in\n  town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "Living among kin and serving the congregation in song are taken straight from the term record's plain_meaning."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.force.authority-ambiguity-condition",
+   "record_words": "Throughout our years, authority ran in more than one channel. No settled order of rank placed one above the others.",
+   "reason": "The record presents vowed people as a parallel channel of authority with no settled rank, which the reply restates."
+  }
+ ]
+}

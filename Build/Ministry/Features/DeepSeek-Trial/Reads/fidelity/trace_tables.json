@@ -1,0 +1,142 @@
+{
+ "missing": [],
+ "note": "counts are departures averaged over the two readers (each reader's entry counts 0.5); the third reader's entries are left out",
+ "by_scope": {
+  "all|alx": {
+   "stretch:no_record": 10.0,
+   "stretch:record_stretched_source": 79.0,
+   "stretch:rests_on_unresolved_record": 23.5,
+   "stretch:total": 116.5,
+   "stretch:voice_stretched_record": 27.5,
+   "wrong:record_stretched_source": 13.0,
+   "wrong:rests_on_unresolved_record": 1.0,
+   "wrong:total": 22.0,
+   "wrong:voice_stretched_record": 9.0
+  },
+  "all|syr": {
+   "stretch:no_record": 4.0,
+   "stretch:record_stretched_source": 83.0,
+   "stretch:rests_on_unresolved_record": 18.0,
+   "stretch:total": 104.5,
+   "stretch:voice_stretched_record": 17.5,
+   "wrong:no_record": 2.0,
+   "wrong:record_stretched_source": 6.0,
+   "wrong:total": 18.0,
+   "wrong:voice_stretched_record": 10.0
+  },
+  "ergo_deliver": {
+   "stretch:record_stretched_source": 36.0,
+   "stretch:rests_on_unresolved_record": 7.0,
+   "stretch:total": 39.5,
+   "stretch:voice_stretched_record": 3.5,
+   "wrong:record_stretched_source": 1.0,
+   "wrong:total": 1.5,
+   "wrong:voice_stretched_record": 0.5
+  },
+  "ergo_deliver|alx": {
+   "stretch:record_stretched_source": 19.0,
+   "stretch:rests_on_unresolved_record": 3.0,
+   "stretch:total": 20.5,
+   "stretch:voice_stretched_record": 1.5,
+   "wrong:record_stretched_source": 1.0,
+   "wrong:total": 1.0
+  },
+  "ergo_deliver|syr": {
+   "stretch:record_stretched_source": 17.0,
+   "stretch:rests_on_unresolved_record": 4.0,
+   "stretch:total": 19.0,
+   "stretch:voice_stretched_record": 2.0,
+   "wrong:total": 0.5,
+   "wrong:voice_stretched_record": 0.5
+  },
+  "ergo_dense": {
+   "stretch:record_stretched_source": 44.5,
+   "stretch:rests_on_unresolved_record": 9.0,
+   "stretch:total": 50.5,
+   "stretch:voice_stretched_record": 6.0,
+   "wrong:record_stretched_source": 2.5,
+   "wrong:total": 4.5,
+   "wrong:voice_stretched_record": 2.0
+  },
+  "ergo_dense|alx": {
+   "stretch:record_stretched_source": 24.5,
+   "stretch:rests_on_unresolved_record": 4.5,
+   "stretch:total": 28.5,
+   "stretch:voice_stretched_record": 4.0,
+   "wrong:record_stretched_source": 2.0,
+   "wrong:total": 4.0,
+   "wrong:voice_stretched_record": 2.0
+  },
+  "ergo_dense|syr": {
+   "stretch:record_stretched_source": 20.0,
+   "stretch:rests_on_unresolved_record": 4.5,
+   "stretch:total": 22.0,
+   "stretch:voice_stretched_record": 2.0,
+   "wrong:record_stretched_source": 0.5,
+   "wrong:total": 0.5
+  },
+  "sonnet": {
+   "stretch:no_record": 2.0,
+   "stretch:record_stretched_source": 39.5,
+   "stretch:rests_on_unresolved_record": 12.5,
+   "stretch:total": 60.5,
+   "stretch:voice_stretched_record": 19.0,
+   "wrong:record_stretched_source": 7.5,
+   "wrong:total": 12.0,
+   "wrong:voice_stretched_record": 4.5
+  },
+  "sonnet45_oct": {
+   "stretch:no_record": 12.0,
+   "stretch:record_stretched_source": 42.0,
+   "stretch:rests_on_unresolved_record": 13.0,
+   "stretch:total": 70.5,
+   "stretch:voice_stretched_record": 16.5,
+   "wrong:no_record": 2.0,
+   "wrong:record_stretched_source": 8.0,
+   "wrong:rests_on_unresolved_record": 1.0,
+   "wrong:total": 22.0,
+   "wrong:voice_stretched_record": 12.0
+  },
+  "sonnet45_oct|alx": {
+   "stretch:no_record": 8.0,
+   "stretch:record_stretched_source": 15.5,
+   "stretch:rests_on_unresolved_record": 9.5,
+   "stretch:total": 35.5,
+   "stretch:voice_stretched_record": 12.0,
+   "wrong:record_stretched_source": 6.0,
+   "wrong:rests_on_unresolved_record": 1.0,
+   "wrong:total": 12.0,
+   "wrong:voice_stretched_record": 6.0
+  },
+  "sonnet45_oct|syr": {
+   "stretch:no_record": 4.0,
+   "stretch:record_stretched_source": 26.5,
+   "stretch:rests_on_unresolved_record": 3.5,
+   "stretch:total": 35.0,
+   "stretch:voice_stretched_record": 4.5,
+   "wrong:no_record": 2.0,
+   "wrong:record_stretched_source": 2.0,
+   "wrong:total": 10.0,
+   "wrong:voice_stretched_record": 6.0
+  },
+  "sonnet|alx": {
+   "stretch:no_record": 2.0,
+   "stretch:record_stretched_source": 20.0,
+   "stretch:rests_on_unresolved_record": 6.5,
+   "stretch:total": 32.0,
+   "stretch:voice_stretched_record": 10.0,
+   "wrong:record_stretched_source": 4.0,
+   "wrong:total": 5.0,
+   "wrong:voice_stretched_record": 1.0
+  },
+  "sonnet|syr": {
+   "stretch:record_stretched_source": 19.5,
+   "stretch:rests_on_unresolved_record": 6.0,
+   "stretch:total": 28.5,
+   "stretch:voice_stretched_record": 9.0,
+   "wrong:record_stretched_source": 3.5,
+   "wrong:total": 7.0,
+   "wrong:voice_stretched_record": 3.5
+  }
+ }
+}

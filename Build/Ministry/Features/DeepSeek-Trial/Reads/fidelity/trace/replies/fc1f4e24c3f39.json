@@ -1,0 +1,47 @@
+{
+ "trace_id": "fc1f4e24c3f39",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.psyche",
+   "record_words": "The whole person made for God, alive and acting through the body, not a spirit trapped inside it.",
+   "reason": "The psyche term record states the whole-person, not-a-ghost teaching, and the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.gravity.soul-transformation",
+   "record_words": "Formation is a real turning of the whole person toward a share in the divine life. It is active work, done step by step. The steps are catechesis, purification, illumination, knowledge, and wisdom.",
+   "reason": "The gravity record already gives the stepwise five-stage sequence, and the reply closely follows it, swapping only one step."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.doubt",
+   "record_words": "They questioned inside the rule of faith, and they were expected to bring the question to a teacher rather than carry it alone.",
+   "reason": "The doubt witness record states this practice, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.psyche",
+   "record_words": "Not a ghost living inside a body. The whole human person, made for God - alive through the body, not caged in it",
+   "reason": "The 'ghost' picture refused and the soul acting through the body come straight from the psyche record, which the reply follows."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.gravity.soul-transformation",
+   "record_words": "The steps are catechesis, purification, illumination, knowledge, and wisdom.",
+   "reason": "The record gives a five-step sequence with illumination as a step; the reply alters it by putting prayer in that place."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.doubt",
+   "record_words": "They questioned inside the rule of faith, and they were expected to bring the question to a teacher rather than carry it alone.",
+   "reason": "The doubt witness record already generalizes the practice of bringing questions to a teacher, and the reply repeats it."
+  }
+ ]
+}

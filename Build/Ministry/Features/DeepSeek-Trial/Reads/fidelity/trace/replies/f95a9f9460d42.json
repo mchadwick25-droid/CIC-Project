@@ -1,0 +1,33 @@
+{
+ "trace_id": "f95a9f9460d42",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.one-church",
+   "record_words": "In our own time we called ourselves part of the catholic church. The word meant the whole church, the one spread everywhere, as against the sects. It was a claim about wholeness, not a party's name.",
+   "reason": "The world prompt's record has the community claiming to be the whole catholic church against the sects, with a real boundary; the reply shrinks this to rejecting 'some rival teachings' and goes past what the record says."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.gnostic-challenge",
+   "record_words": "They offered a knowing for a secret few. They rejected the body and its Maker.",
+   "reason": "The force record itself says what the Valentinian and Basilidean movements taught, and the reply repeats it almost word for word."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.one-church",
+   "record_words": "The word meant the whole church, the one spread everywhere, as against the sects. It was a claim about wholeness, not a party's name.",
+   "reason": "The record does make a claim of wholeness against the sects, which the reply plays down as rejecting only 'some rival teachings'."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.church-failure",
+   "record_words": "Our greatest teacher was driven out by his own bishop, not by pagans.",
+   "reason": "The church-failure witness already says the greatest teacher was driven out by his own bishop, and the reply repeats it."
+  }
+ ]
+}

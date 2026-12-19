@@ -1,0 +1,47 @@
+{
+ "trace_id": "f14697eee6d46",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.incarnation",
+   "record_words": "The Logos entering human nature, above all to heal it from within.",
+   "reason": "The Incarnation term in the world prompt already says the Logos entered human nature to heal it from within; the reply repeats it, adding only 'fully'."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record or world-prompt text mentions Chalcedon or its framers; the records stop at Nicaea, so the link across the horizon is the reply's own."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "Who decided disputed belief changed across our own history: first the\n  teachers, then the bishop, and at the end the council.",
+   "reason": "The councils witness itself sets out the staged teacher-bishop-council pattern and the empire behind the council, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "The emperor called it. He backed it with\n  force. Our best picture of deciding well is Dionysius at Arsinoe. It\n  was patient public argument. It loved the man, and it honored the\n  truth more. Our harder picture is the same power with an empire behind\n  it.",
+   "reason": "The record already frames Nicaea as the same authority with an empire behind it, and the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "Nothing the voice was given speaks of Chalcedon's framers or what they inherited; the reply brought that link in."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "decision migrated across our years: teacher''s argument, bishop''s judgment, council''s ruling",
+   "reason": "The staged pattern from teachers to bishops to councils is the record's own position, which the reply repeats."
+  }
+ ]
+}

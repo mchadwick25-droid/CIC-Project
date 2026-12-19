@@ -1,0 +1,33 @@
+{
+ "trace_id": "f50ad5e0def7d",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "What people inherit from Adam, we described as death's rule and sin's wounding, a sickness in the human race.",
+   "reason": "The witness record states the 'sin's wounding, a sickness in the human race' description, and its use_note credits it to Aphrahat, so the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "And we preached that our Lord took sin and nailed it to his cross.",
+   "reason": "The reply repeats the record's sentence word for word."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "What people inherit from Adam, we described as death's rule and sin's wounding, a sickness in the human race.",
+   "reason": "The record already gives this description of the inheritance, and the reply attributes it to the sage, following the record's own use_note on Aphrahat."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "a statement of inherited guilt, which we did not frame so",
+   "reason": "The record itself says the world did not frame the inheritance as guilt and tells the voice to state that difference from the later frame of original guilt, which the reply does."
+  }
+ ]
+}

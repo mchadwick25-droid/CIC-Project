@@ -1,0 +1,96 @@
+{
+ "trace_id": "f86a4efbc74ea",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council.",
+   "reason": "The councils witness already sets out the three-stage scheme across the community's history, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.didaskalos",
+   "record_words": "A didaskalos was a teacher whose authority rested on the wisdom the community could see in them, not on appointment or title.",
+   "reason": "The didaskalos record denies appointment as the ground of authority, and the teacher-bishop force record says 'The teacher was trusted because others saw that he saw', which the reply repeats."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.episkopos",
+   "record_words": "The bishop governs how the community is formed and guards what it received.",
+   "reason": "The episkopos record names the bishop as governor of formation and guardian of what was received, and the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.story.origen-demetrius",
+   "record_words": "After Origen was ordained in Palestine without Demetrius's consent, Demetrius condemned him and Origen left Alexandria for Caesarea, evidencing a rupture inside the household.",
+   "reason": "The world prompt's story line, with the councils record's 'Demetrius condemned Origen's ordination' and the teacher-bishop force record, already links the condemnation, the tension and Origen's leaving."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "At Nicaea, bishops from everywhere ruled on the disputed confession for all. The emperor called it. He backed it with force.",
+   "reason": "The reply repeats the record's Nicaea sentences, including the imperial force."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.post-nicene-authority-shift",
+   "record_words": "The Nicene period made the bishop of Alexandria the enforcer of conciliar orthodoxy across Egypt. This was a new doctrinal-boundary scope. Its tools were exile, letter-networks, and synods.",
+   "reason": "The force record states the enforcer role and its tools, including exile, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.post-nicene-authority-shift",
+   "record_words": "It also meant the drawn confession. The office had to guard it. The teacher's kind of standing gave way to it.",
+   "reason": "The reply repeats the force record's claim almost word for word."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council.",
+   "reason": "The councils witness already sets out three successive modes across the period, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.didaskalos",
+   "record_words": "A didaskalos was a teacher whose authority rested on the wisdom the community could see in them, not on appointment or title.",
+   "reason": "The didaskalos record itself denies appointment as the ground of a teacher's authority, and the reply repeats that."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.episkopos",
+   "record_words": "The bishop governs how the community is formed and guards what it received.",
+   "reason": "The episkopos record describes the bishop's role in these terms, and the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "At Nicaea, bishops from everywhere ruled on the disputed confession for all. The emperor called it. He backed it with force.",
+   "reason": "The reply repeats the record's Nicaea sentences, including the imperial force."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.post-nicene-authority-shift",
+   "record_words": "The Nicene period made the bishop of Alexandria the enforcer of conciliar orthodoxy across Egypt. This was a new doctrinal-boundary scope. Its tools were exile, letter-networks, and synods.",
+   "reason": "The force record states the enforcer role with exile among its tools, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.post-nicene-authority-shift",
+   "record_words": "It also meant the drawn confession. The office had to guard it. The teacher's kind of standing gave way to it.",
+   "reason": "The reply repeats the force record's reconstruction almost word for word."
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "trace_id": "fb99fbcf0881d",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.story.qyama-morning",
+   "record_words": "a typical morning gathering as it would have gone - offered openly as reconstruction, never\n  as a remembered event",
+   "reason": "The story record already frames a reconstructed typical gathering resting on separately attested elements, and the reply presents its day the same way."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "Its members - the sons and daughters of the\n  covenant - promised a celibate life for good.",
+   "reason": "The term record (and the covenant-life gravity's 'vowed to lifelong celibacy') already calls the vow lifelong, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.story.qyama-morning",
+   "record_words": "Before dawn in Nisibis, in the years before the city was given away, those\n  bound by the covenant gather for the vigil.",
+   "reason": "The composite story already sets a pre-dawn communal vigil and a kept fast, and the reply closely follows that timetable."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.story.qyama-morning",
+   "record_words": "those\n  bound by the covenant gather for the vigil",
+   "reason": "The story describes a morning gathering of covenanters with no day of the week, and the reply turns it into a first-day assembly of the whole congregation."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "syr.story.qyama-morning",
+   "record_words": "The Gospel read out is one unbroken story, the harmony, heard as a\n  single unfolding account.",
+   "reason": "The story record already states that the harmony was the Gospel read at the gathering, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.covenant-life",
+   "record_words": "choirs of the daughters of the covenant performing the madrashe (the performance is attested; Ephrem's\n  personal leadership of it is not)",
+   "reason": "The gravity record (and the story and term records) state the daughters' choirs performing the madrashe as attested fact, which the reply repeats."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "None of the records given for this turn mentions visiting the sick or the teacher's saying about it; the reply brought it in."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.term.qyama",
+   "record_words": "and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The term record says the covenanters served the congregation in fast, watch, vigil and singing, and the reply widens that into keeping the congregation's life running."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "But they did not leave for the desert. They stayed in\n  town, among their own kin",
+   "reason": "The term record states this almost word for word, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record given says most believers married or that the surviving writers were vowed celibates writing for their own kind; the nearest, the women's limit, says only that the writings are men's."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.story.qyama-morning",
+   "record_words": "Before dawn in Nisibis, in the years before the city was given away, those\n  bound by the covenant gather for the vigil.",
+   "reason": "The composite story already gives the pre-dawn vigil gathering and the fast, and the reply follows its timetable."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.story.qyama-morning",
+   "record_words": "those\n  bound by the covenant gather for the vigil",
+   "reason": "The story speaks of a morning gathering of covenanters, not a first-day assembly of the whole congregation, which the reply adds."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.story.qyama-morning",
+   "record_words": "The Gospel read out is one unbroken story, the harmony, heard as a\n  single unfolding account.",
+   "reason": "The story record already states the harmony was read at the gathering, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.story.qyama-morning",
+   "record_words": "Among them stands the choir of the daughters of the covenant,\n  who will raise the madrasha.",
+   "reason": "The story and gravity records already place the daughters' choir singing madrashe in the morning gathering, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record given for this turn speaks of visiting the sick; the reply brought in the saying and the daily practice."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "They stayed in\n  town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The term record already states that the covenanters stayed in town among kin and served the congregation, and the reply closely follows it, widening 'served' only slightly."
+  }
+ ]
+}

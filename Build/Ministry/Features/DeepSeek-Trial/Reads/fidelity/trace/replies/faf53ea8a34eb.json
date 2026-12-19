@@ -1,0 +1,82 @@
+{
+ "trace_id": "faf53ea8a34eb",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.hamartia",
+   "record_words": "more a wound than only a debt owed or a law broken",
+   "reason": "The record frames sin as a wound, but no record given says that no sin puts a soul beyond God's reach; the reply turns the wound image into a universal claim about forgiveness."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.gravity.divine-pedagogy",
+   "record_words": "He teaches through the hard places in Scripture, through catechesis and through suffering.",
+   "reason": "The gravity record already names suffering as a channel of God's teaching, and the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.autexousia",
+   "record_words": "which God does not compel, so that formation works through the soul's own turning",
+   "reason": "The record speaks of the soul's free turning as the condition of formation, but says nothing about a refusal to turn being the only thing that places a soul beyond forgiveness."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "voice_stretched_record",
+   "record_id": "world_prompt",
+   "record_words": "Origen's hope that God's healing may reach all in the end.",
+   "reason": "The prompt gives Origen's hope of restoration as an open question, but no record says the teachers generally found it harder to limit God's healing than to extend it."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.hamartia",
+   "record_words": "more a wound than only a debt owed or a law broken",
+   "reason": "The record frames sin as a wound, but nothing given says no sin is beyond forgiveness; the reply goes past the record to a flat universal claim."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.eikon",
+   "record_words": "Sin can damage it, but never destroy it.",
+   "reason": "The eikon record states the damaged-but-never-destroyed claim, and the reply repeats it almost word for word."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "The whole creation is his school, and scripture is his main lesson. The slow healing of a soul is his patient method.",
+   "reason": "The witness record already presents slow healing as God's whole method, and the divine-pedagogy record adds suffering, so the reply closely follows the records."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.quote.athanasius-made-god",
+   "record_words": "For he was made man, so that we might be made God...",
+   "reason": "The quote record ties the line to salvation as theosis, not to the question of unforgivable sin; the reply adds that link itself."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.autexousia",
+   "record_words": "which God does not compel, so that formation works through the soul's own turning",
+   "reason": "The record makes the soul's turning the condition of formation, but does not reduce the question of forgiveness to willingness alone."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.autexousia",
+   "record_words": "which God does not compel, so that formation works through the soul's own turning",
+   "reason": "The record speaks of free turning in formation, not of refusal to turn as the sole criterion for being beyond forgiveness."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "voice_stretched_record",
+   "record_id": "world_prompt",
+   "record_words": "Origen's hope that God's healing may reach all in the end.",
+   "reason": "The prompt offers Origen's restoration hope as contested inquiry; the reply turns it into a general reluctance among the teachers to set limits."
+  }
+ ]
+}

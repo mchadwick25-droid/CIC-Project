@@ -1,0 +1,82 @@
+{
+ "trace_id": "fd38c537e77e7",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.force.frontier-plural-milieu",
+   "record_words": "Its religious life was truly mixed. There were pagans and a large Jewish community. There were followers of Marcion, and Bardaisan's circle at the royal court.",
+   "reason": "The force record already describes Edessa as religiously mixed with a 'large Jewish community' and Bardaisan's circle, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.limit.marriage",
+   "record_words": "Most of our people married and raised children; their weddings and their homes were real.",
+   "reason": "The world prompt's limit says only that most people married and raised children; the reply adds trades, cooking and carrying water as a picture of the day, which no record supplies."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.apostolic",
+   "record_words": "When our writings begin, the practices are already there: assembly on the first day,\n  fasting, the covenant already established enough to need correcting, the one\n  Gospel already the standard.",
+   "reason": "The doctrinal witness claims that the writings show first-day assembly, and the reply repeats that claim."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.ewangeliyon-da-mhallete",
+   "record_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard\n  in worship.",
+   "reason": "The term record puts the name in the community's own voice and says the harmony was read in worship, and the reply follows it, though the record elsewhere admits the name is not securely attested."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "promised a celibate life for good. But they did not leave for the desert. They stayed in\n  town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The reply repeats the qyama term record's plain_meaning almost word for word."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.story.ephrem-famine-death",
+   "record_words": "until the year turned and\n  the famine broke. Then he went back to his cell, and within a month he died.",
+   "reason": "The story record has Ephrem's nursing end with the famine and his death come after his return to his cell; the reply squeezes this into nursing 'until he died'."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.force.frontier-plural-milieu",
+   "record_words": "Yet its people spoke and argued in Aramaic. Its religious life was truly mixed. There were pagans and a large Jewish community.",
+   "reason": "The city's mixed devotions and its large Jewish community are stated in the force record the voice was given."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.limit.marriage",
+   "record_words": "Most of our people married and raised children; their weddings and their homes were real.",
+   "reason": "The records speak only of marriage and raising children; the other concrete daily acts are the reply's own additions."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.apostolic",
+   "record_words": "When our writings begin, the practices are already there: assembly on the first day,\n  fasting, the covenant already established enough to need correcting, the one\n  Gospel already the standard.",
+   "reason": "First-day assembly, fasting and the harmony as standard are all stated in this witness as what the writings show, and syr.term.ewangeliyon-da-mhallete supplies the name, so the reply follows the records."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "promised a celibate life for good. But they did not leave for the desert. They stayed in\n  town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The lifelong vow, life among kin in town and service through singing are all in the term record's plain_meaning, which the reply repeats."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.story.ephrem-famine-death",
+   "record_words": "When the year was over and good times returned, he went back to his cell. He died soon after, a month later by one account and a few days later by another.",
+   "reason": "The record separates the end of the relief work from Ephrem's death, and the reply goes against that by saying he nursed until he died."
+  }
+ ]
+}

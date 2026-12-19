@@ -1,0 +1,33 @@
+{
+ "trace_id": "fc0964deaf573",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.outsiders-empire",
+   "record_words": "In Edessa, a church building stood early enough to be destroyed in\n  the great flood, and the city's own chronicle records it as plainly as it\n  records palaces.",
+   "reason": "The doctrinal witness states the flood-destroyed church and the 'as plainly as it records palaces' emphasis without any hedge, and the reply repeats it almost word for word."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.outsiders-empire",
+   "record_words": "On the frontier, believers gathered openly on the first day\n  of the week.",
+   "reason": "The record states the open first-day assembly as fact, and the reply repeats the sentence verbatim."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.outsiders-empire",
+   "record_words": "In Edessa, a church building stood early enough to be destroyed in\n  the great flood, and the city's own chronicle records it as plainly as it\n  records palaces.",
+   "reason": "The record gives the chronicle line as plain fact with no note on its originality or date, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.outsiders-empire",
+   "record_words": "On the frontier, believers gathered openly on the first day\n  of the week.",
+   "reason": "The weekly-assembly detail is the record's own sentence, repeated by the reply."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "trace_id": "f6a0ff09133ff",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "Our deepest habit was to speak of God as a teacher.",
+   "reason": "The doctrinal witness already ranks the teacher image as the community's deepest habit, and alx.dw.suffering supplies the physician, so the reply's 'above all' follows its records."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "is his school, and scripture is his main lesson.",
+   "reason": "The scheme of creation as school, Scripture as main lesson and slow healing as method is the record's own, repeated almost word for word."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.suffering",
+   "record_words": "Every threat and pain and punishment that comes",
+   "reason": "The record already sets Origen's line as the answer to suffering in general, saying 'God's hand in pain is a physician's', and the reply follows it."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.suffering",
+   "record_words": "the plague, God was in the brothers and sisters who did not run.",
+   "reason": "The claim that God was present in the plague nurses is stated in the record and repeated by the reply."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.thanatos",
+   "record_words": "a penalty imposed from outside by a judge",
+   "reason": "The term record lists 'a penalty imposed from outside by a judge' as a false friend for death, and the reply repeats that denial."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "Our deepest habit was to speak of God as a teacher.",
+   "reason": "The record itself ranks the teacher image first, which the reply renders as 'above all'."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.god",
+   "record_words": "is his school, and scripture is his main lesson.",
+   "reason": "The school and main-lesson metaphor and ranking come straight from the record's text."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.suffering",
+   "record_words": "Every threat and pain and punishment that comes",
+   "reason": "The record already applies Origen's remedial line to suffering in general, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.suffering",
+   "record_words": "the plague, God was in the brothers and sisters who did not run.",
+   "reason": "The theological claim of God's presence in the nurses is the record's own, repeated in the reply."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.suffering",
+   "record_words": "not claim to solve the riddle of each grief.",
+   "reason": "The record's 'honest silence' answer states this refusal to explain particular griefs, which the reply repeats."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.thanatos",
+   "record_words": "a penalty imposed from outside by a judge",
+   "reason": "The term record names the judge's penalty as a false friend for death, and the reply follows that denial."
+  }
+ ]
+}

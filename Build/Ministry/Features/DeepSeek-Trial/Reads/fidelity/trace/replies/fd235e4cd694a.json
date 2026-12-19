@@ -1,0 +1,47 @@
+{
+ "trace_id": "fd235e4cd694a",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "What people inherit from\n  Adam, we described as death's rule and sin's wounding, a sickness in the human race.",
+   "reason": "The record's text states this inheritance as death's rule plus sin's wounding and a sickness in the race, and the reply repeats it almost word for word."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "And we preached\n  that our Lord took sin and nailed it to his cross.",
+   "reason": "The record's text holds this exact sentence as the community's preaching, and the reply repeats it verbatim."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "a statement of inherited guilt, which we did not frame so",
+   "reason": "The record's use_note already states the community did not frame it as inherited guilt, and the reply's flat 'No' closely follows that denial."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "What people inherit from\n  Adam, we described as death's rule and sin's wounding, a sickness in the human race.",
+   "reason": "The record's text names sin's wounding and a sickness in the race as the inheritance, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "'original guilt'' and ''transubstantiation'' are later frames: the record answers beside them, not\n  inside them",
+   "reason": "The record says only that original guilt is a later frame it answers beside, while the reply adds its own contrast about blame laid upon a newborn."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.adam-grace",
+   "record_words": "a statement of inherited guilt, which we did not frame so",
+   "reason": "The record says the community did not frame inherited guilt, but says nothing of infants; the reply's denial about a baby goes past it."
+  }
+ ]
+}

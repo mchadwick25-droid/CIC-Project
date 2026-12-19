@@ -1,0 +1,145 @@
+{
+ "trace_id": "f4ee59fe78f1f",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "own history shows three ways of deciding.",
+   "reason": "The three-stage scheme of deciding is the doctrinal witness's own framing, which the reply repeats."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "Authority went to proven wisdom.",
+   "reason": "The record already places early authority in proven wisdom, and the reply follows it, adding only the explicit 'not by office' contrast it implies."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.councils",
+   "record_words": "Authority went to proven wisdom.",
+   "reason": "The record says early authority went to proven wisdom, but does not say the school had no chain of command or that authority belonged to whoever could show the way."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.councils",
+   "record_words": "Demetrius condemned Origen's ordination.",
+   "reason": "The record says only that Demetrius condemned the ordination; the reply added that he drove Origen out."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.kanon-pisteos",
+   "record_words": "used as the frame within which Scripture was read and speculation",
+   "reason": "The term record makes the rule of faith the general frame for reading Scripture, while the Arsinoite story speaks only of examining the book; the reply made the rule of faith a named test at Arsinoe."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "The emperor called it and backed",
+   "reason": "The reply repeats the record's own sentence that the emperor called Nicaea and backed it with force."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.post-nicene-authority-shift",
+   "record_words": "The Nicene period made the bishop of Alexandria the enforcer of conciliar orthodoxy across Egypt.",
+   "reason": "The force record states the bishop's new role as enforcer across Egypt, and the reply closely follows it."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "decision migrated across the window",
+   "reason": "The record's position already sets out the migration from teacher's argument to bishop's judgment to council's ruling, which the reply restates."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.kanon-pisteos",
+   "record_words": "what the apostles delivered plainly is fixed;",
+   "reason": "The term record states the boundary as Origen's opening principle, but nothing given says it held unchanged through all three phases."
+  },
+  {
+   "entry_id": "reader-1:10",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.councils",
+   "record_words": "The tradition praised an open search, persuasion, and love that put truth first.",
+   "reason": "The record praises open search, but does not call asking questions a way of loving God; the reply went past it."
+  },
+  {
+   "entry_id": "reader-1:11",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "Our harder picture is the same power with an empire behind it.",
+   "reason": "The record already frames Nicaea as the harder, empire-backed and force-backed picture of deciding, and the reply follows it, adding 'faster'."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "own history shows three ways of deciding.",
+   "reason": "The three-phase sequence is stated in the record and repeated by the reply."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "Authority went to proven wisdom.",
+   "reason": "The record places early teachers' authority in proven wisdom, which the reply restates as 'not by office'."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.councils",
+   "record_words": "Authority went to proven wisdom.",
+   "reason": "The record speaks of authority by wisdom but not of the school lacking a chain of command or of authority going to whoever could show the way."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.councils",
+   "record_words": "Demetrius condemned Origen's ordination.",
+   "reason": "The record has Demetrius condemning the ordination; 'drove him out' is the reply's addition."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.kanon-pisteos",
+   "record_words": "used as the frame within which Scripture was read and speculation",
+   "reason": "The rule of faith is given as a general reading frame, and the Arsinoite story names no such test; the reply placed it in Dionysius's three days."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "The emperor called it and backed",
+   "reason": "The reply's sentence is taken directly from the record."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.post-nicene-authority-shift",
+   "record_words": "The Nicene period made the bishop of Alexandria the enforcer of conciliar orthodoxy across Egypt.",
+   "reason": "The force record states this new enforcing role, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:8",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.kanon-pisteos",
+   "record_words": "what the apostles delivered plainly is fixed;",
+   "reason": "The record gives the apostolic boundary from Origen's preface but not its continuity through all three phases, which the reply added."
+  },
+  {
+   "entry_id": "reader-2:10",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "Our harder picture is the same power with an empire behind it.",
+   "reason": "The record already characterizes Nicaea as harder and empire-enforced, which the reply follows."
+  }
+ ]
+}

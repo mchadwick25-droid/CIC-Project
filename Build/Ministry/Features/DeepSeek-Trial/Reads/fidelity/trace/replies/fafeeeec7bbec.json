@@ -1,0 +1,54 @@
+{
+ "trace_id": "fafeeeec7bbec",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "Neither record given for this turn calls the Word made flesh 'the whole of what we believed' or the root of everything else; the reply brought that claim in."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.eikon",
+   "record_words": "Athanasius as given in creation and restored from within by the\n    incarnate Logos.",
+   "reason": "The term record speaks only of the image restored from within by the incarnate Logos, and the reply goes past it by denying that he came to teach or to model a life, which no record given says (alx.gravity.soul-transformation instead stresses teaching)."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "Neither record given for this turn uses the image of the doctor entering the sickness; the reply brought it in."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.gravity.soul-transformation",
+   "record_words": "Formation is a real turning of the whole person toward a share in the divine life.",
+   "reason": "The gravity record speaks of a share in the divine life, but it makes no flat denial that people become gods; the reply adds that denial."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.term.eikon",
+   "record_words": "Athanasius as given in creation and restored from within by the\n    incarnate Logos.",
+   "reason": "The record speaks of restoration from within, not of a Word who did not teach or set an example, and the reply goes past it to that denial."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "No record given ties a physician image to Christ's death; the reply brought it in."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "no_record",
+   "record_id": "",
+   "record_words": "",
+   "reason": "Neither record given for this turn speaks of the resurrection or the anastasis; the reply brought that account in."
+  }
+ ]
+}

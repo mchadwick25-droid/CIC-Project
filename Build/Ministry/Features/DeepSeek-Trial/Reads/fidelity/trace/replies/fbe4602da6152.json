@@ -1,0 +1,54 @@
+{
+ "trace_id": "fbe4602da6152",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.outsiders-empire",
+   "record_words": "the city's own chronicle records it as plainly as it records palaces.",
+   "reason": "The doctrinal witness already states the church line as plain chronicle fact, and syr.core.syriac dates the flood to 201, though the flood story record itself holds the line's originality and the date open."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.outsiders-empire",
+   "record_words": "believers gathered openly on the first day of the week.",
+   "reason": "The record states open first-day gatherings, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.cost-distance",
+   "record_words": "When the persecution came, being known as a Christian made you a suspect.",
+   "reason": "The record already generalizes suspicion to every known Christian, and the reply repeats its sentence."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.outsiders-empire",
+   "record_words": "We were not hiding.",
+   "reason": "The record flatly says the community was not hiding and rules out any claim of worship in hiding, which the reply follows in contrasting an open community with concealment."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.outsiders-empire",
+   "record_words": "the city's own chronicle records it as plainly as it records palaces.",
+   "reason": "The reply closely follows the doctrinal witness's plain statement of the church line, with the 201 date from syr.core.syriac."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.outsiders-empire",
+   "record_words": "believers gathered openly on the first day of the week.",
+   "reason": "The first-day gathering held openly is stated in the record and repeated in the reply."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.cost-distance",
+   "record_words": "When the persecution came, being known as a Christian made you a suspect. Then you were taxed, then hunted.",
+   "reason": "The reply repeats the record's own sequence of suspicion, taxation and hunting applied to every known Christian."
+  }
+ ]
+}

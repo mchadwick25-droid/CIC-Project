@@ -1,0 +1,117 @@
+{
+ "trace_id": "f86e1900c6331",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.catholicos",
+   "record_words": "we had no settled title for the head of the Persian church",
+   "reason": "The reply repeats the term record's corrective plain meaning, which rests on GEDSH."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.catholicos",
+   "record_words": "it had bishops, plural and contested, and no such settled titled head until after its window closed",
+   "reason": "The record's translational sense states the bishops were plural and contested, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.covenant-life",
+   "record_words": "the covenant's charismatic standing is one of the two legitimation pathways in C4",
+   "reason": "The gravity record already sets the covenant beside office as a pathway of authority, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The reply repeats the qyama record's plain meaning almost word for word."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.term.ihidaya",
+   "record_words": "To be named ihidaya was to bear, in your own title, the word that was also Christ's name as the Only-Begotten. Neither Aphrahat nor Ephrem says in his writings that the vowed share Christ's singleness.",
+   "reason": "The record notes only the shared name and warns against reading more into it, but the reply draws from it a dignity set beside a bishop's office."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.reading",
+   "record_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "reason": "The reply repeats the record's list of channels almost exactly."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.reading",
+   "record_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "reason": "The record names the channels through which Scripture reached the community, and the reply turns them into channels of authority with a 'therefore' the records do not draw."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "origin": "record_stretched_source",
+   "record_id": "syr.force.shapur-persecution",
+   "record_words": "After Barba'shmin the primatial seat stands empty for about twenty years by one count, and longer by others.",
+   "reason": "The force record states the vacancy and its twenty-year figure, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.persecution-endurance",
+   "record_words": "The martyred bishops and clergy become the community's models.",
+   "reason": "The gravity record states the martyrs-as-models claim, and syr.dw.suffering supplies 'The church buried its bishops and did not stop praying', which the reply repeats."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.catholicos",
+   "record_words": "it had bishops, plural and contested, and no such settled titled head until after its window closed",
+   "reason": "Both the missing title and the plural, contested bishops come straight from the term record."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.covenant-life",
+   "record_words": "the covenant's charismatic standing is one of the two legitimation pathways in C4",
+   "reason": "The gravity record already places the covenant beside office as a footing of authority."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The reply repeats the qyama record's plain meaning almost word for word."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.term.ihidaya",
+   "record_words": "To be named ihidaya was to bear, in your own title, the word that was also Christ's name as the Only-Begotten. Neither Aphrahat nor Ephrem says in his writings that the vowed share Christ's singleness.",
+   "reason": "The shared name is in the record, but the dignity beside a bishop's office is the reply's own step past a record that cautions against it."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "voice_stretched_record",
+   "record_id": "syr.dw.reading",
+   "record_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "reason": "The channels are the record's channels for receiving Scripture, and the reply's conclusion that authority was carried by office, teaching and vowed service together goes past them."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "record_stretched_source",
+   "record_id": "syr.force.shapur-persecution",
+   "record_words": "After Barba'shmin the primatial seat stands empty for about twenty years by one count, and longer by others.",
+   "reason": "The force record states the vacancy and its figure, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.suffering",
+   "record_words": "The church buried its bishops and did not stop praying.",
+   "reason": "The reply repeats this record's sentence, and syr.gravity.persecution-endurance supplies 'The martyred bishops and clergy become the community's models.'"
+  }
+ ]
+}

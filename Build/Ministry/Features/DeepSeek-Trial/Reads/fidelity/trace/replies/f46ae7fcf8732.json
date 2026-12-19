@@ -1,0 +1,40 @@
+{
+ "trace_id": "f46ae7fcf8732",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.suffering",
+   "record_words": "God did not spare that line from suffering. He was with it, and he promised it resurrection.",
+   "reason": "The witness record already makes the promise of resurrection God's answer to suffering, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.suffering",
+   "record_words": "God was with the persecuted, as he was with his Son.",
+   "reason": "The record states both the 'as with his Son' link and, in its use_note, 'God's answer was presence and resurrection rather than exemption', which the reply repeats."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.raza-shrara",
+   "record_words": "A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will.",
+   "reason": "The reply restates the term record's definition, which rests on modern scholarship (Brock, Murray)."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.suffering",
+   "record_words": "God was with the persecuted, as he was with his Son.",
+   "reason": "The 'as with his Son' link is the record's own opening sentence, repeated by the reply."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.raza-shrara-method",
+   "record_words": "A raza, a symbol or mystery in Scripture or in nature, was bound to the shrara, the truth it showed. So the natural home of theology was the sung hymn and the reading of types.",
+   "reason": "Both the definition and the 'so' link to hymn and type come straight from the gravity record and the raza-shrara term record."
+  }
+ ]
+}

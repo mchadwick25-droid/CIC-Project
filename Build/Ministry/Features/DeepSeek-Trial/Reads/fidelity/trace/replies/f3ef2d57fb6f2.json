@@ -1,0 +1,124 @@
+{
+ "trace_id": "f3ef2d57fb6f2",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "The Persian church had its bishops too, enough of them to quarrel over precedence.",
+   "reason": "The witness record states the quarrel over precedence, and the reply repeats it almost verbatim."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "The covenant's vowed men and women carried a standing of their own.",
+   "reason": "The reply repeats the record's sentence word for word."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation",
+   "reason": "The qyama term record states the lifelong vow and the in-town service, and the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.covenant-life",
+   "record_words": "also called ihidaye, 'single ones', a name that binds their undivided life to Christ the Only-Begotten",
+   "reason": "The gravity record already makes the link between the name and Christ the Only-Begotten, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "And a teacher whose word held - like the sage himself, whose rank no one now knows - could write to bishops in a synod's name.",
+   "reason": "The reply closely follows the record's own sentence about the sage writing in a synod's name."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "By being made a bishop, by taking the vow, or by being found trustworthy over time.",
+   "reason": "The reply repeats the record's three paths to authority verbatim."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.unsettled",
+   "record_words": "Office, vow, and teaching ran side by side to our last year",
+   "reason": "The unsettled and authority-lived records already state the three parallel authorities and the unsettled ranking, and the reply follows them."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.unsettled",
+   "record_words": "it took a royal synod, after our own time, to give the Persian church one head",
+   "reason": "The record states the royal synod giving one head after the world's time, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "Nisibis sang of its own, Jacob and Babu and Valgash, as the city's fathers and the ones who prayed for it.",
+   "reason": "The reply repeats the record's sentence on the three bishops word for word."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "The Persian church had its bishops too, enough of them to quarrel over precedence.",
+   "reason": "The witness record states the quarrel over precedence, and the reply repeats it almost verbatim."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "The covenant's vowed men and women carried a standing of their own.",
+   "reason": "The reply repeats the record's sentence word for word."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation",
+   "reason": "The qyama term record states the lifelong vow and the in-town service, and the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.covenant-life",
+   "record_words": "also called ihidaye, 'single ones', a name that binds their undivided life to Christ the Only-Begotten",
+   "reason": "The gravity record already makes the link between the name and Christ the Only-Begotten, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "And a teacher whose word held - like the sage himself, whose rank no one now knows - could write to bishops in a synod's name.",
+   "reason": "The reply closely follows the record's own sentence about the sage writing in a synod's name."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "By being made a bishop, by taking the vow, or by being found trustworthy over time.",
+   "reason": "The reply repeats the record's three paths to authority verbatim."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.unsettled",
+   "record_words": "Office, vow, and teaching ran side by side to our last year",
+   "reason": "The unsettled and authority-lived records already state the three parallel authorities and the unsettled ranking, and the reply follows them."
+  },
+  {
+   "entry_id": "reader-2:8",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.unsettled",
+   "record_words": "it took a royal synod, after our own time, to give the Persian church one head",
+   "reason": "The record states the royal synod giving one head after the world's time, and the reply repeats it."
+  }
+ ]
+}

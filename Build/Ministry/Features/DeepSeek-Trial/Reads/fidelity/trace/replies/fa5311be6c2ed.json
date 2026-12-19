@@ -1,0 +1,103 @@
+{
+ "trace_id": "fa5311be6c2ed",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.catholicos",
+   "record_words": "we had plural, contested bishops and no settled titled head.",
+   "reason": "The Catholicos term record (resting on GEDSH) already states that the bishops were plural and contested, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.catholicos",
+   "record_words": "A caution more than a word of ours: we had no settled title for the head of the Persian church.",
+   "reason": "The reply copies the term record's plain_meaning nearly word for word."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "But office was not the only path a community's trust ran along. The covenant's vowed men and women carried a standing of their own.",
+   "reason": "The authority witness carried in the world prompt already makes the covenant a path of authority beside office, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "But they did not leave for the desert. They stayed in\n  town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The term record states the in-town, among-kin pattern as the order's settled character, and the reply repeats it almost verbatim."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "And a teacher whose word held could write to bishops in a synod's name.",
+   "reason": "The authority witness in the world prompt already presents trusted teaching as a separate path of authority, which the reply follows."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.reading",
+   "record_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice. The book and the community that sang it were never\n  rivals.",
+   "reason": "The reply closely paraphrases the reading witness's own sentences on how Scripture was received."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.persecution-endurance",
+   "record_words": "The martyred bishops and clergy become the community''s models. To hold fast under a hostile king is itself a way the faith forms people.",
+   "reason": "The gravity record already says the martyrs became the community's models and that endurance formed the faith, and the reply follows it closely."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.unsettled",
+   "record_words": "Office, vow, and teaching ran side by side to our last year",
+   "reason": "The world prompt's witnesses already set office, vow and teaching side by side as parallel paths, and the reply's summary repeats that link (with endurance taken from syr.gravity.persecution-endurance)."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.catholicos",
+   "record_words": "it\n    had bishops, plural and contested, and no such settled titled head until after its window closed.",
+   "reason": "The Catholicos term record, resting on the unvendored GEDSH, already states the contested plural bishops, and the reply repeats it."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.catholicos",
+   "record_words": "A caution more than a word of ours: we had no settled title for the head of the Persian church. If you say ''Catholicos'', that is your word, not ours.",
+   "reason": "Both sentences are the term record's plain_meaning, copied almost verbatim."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.authority-lived",
+   "record_words": "The covenant's vowed men and women carried a standing of their own.",
+   "reason": "The authority witness carried in the world prompt already gives the vowed order a standing in authority, and the reply follows it."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "origin": "record_stretched_source",
+   "record_id": "syr.term.qyama",
+   "record_words": "They stayed in\n  town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "reason": "The reply repeats the term record's description of covenanters living in town among kin and serving the congregation."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "record_stretched_source",
+   "record_id": "syr.dw.reading",
+   "record_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice. The book and the community that sang it were never\n  rivals.",
+   "reason": "The reply closely paraphrases the reading witness's own account of the channels of Scripture."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "record_stretched_source",
+   "record_id": "syr.gravity.persecution-endurance",
+   "record_words": "The martyred bishops and clergy become the community''s models.",
+   "reason": "The gravity record already makes the martyred bishops and clergy the community's models, and the reply repeats it."
+  }
+ ]
+}

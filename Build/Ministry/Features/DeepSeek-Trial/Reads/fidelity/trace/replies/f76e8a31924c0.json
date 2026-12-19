@@ -1,0 +1,54 @@
+{
+ "trace_id": "f76e8a31924c0",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "imagery outweighed the courtroom's.",
+   "reason": "The doctrinal witness already ranks the doctor's imagery over the courtroom's, and alx.dw.jesus supplies 'the doctor entering the sickness', so the reply follows its records."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "healing framed medicinally (the Word as physician) more than juridically",
+   "reason": "The record says healing was framed medically more than juridically, a matter of weight; the reply made that frame govern everything and set it against any verdict."
+  },
+  {
+   "entry_id": "reader-2:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "We did not speak of guilt at birth, but we believed something real",
+   "reason": "The reply's opening sentence repeats the record's own flat statement."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "Death and disorder came down to all of us, and no one",
+   "reason": "The record already says something went wrong at the root of humanity and no one reached God unwounded, which the reply closely follows."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "imagery outweighed the courtroom's.",
+   "reason": "The ranking of physician over judge is the record's own sentence, and the phrase 'the doctor entering the sickness' is taken from alx.dw.jesus."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "origin": "record_stretched_source",
+   "record_id": "alx.term.anastasis",
+   "record_words": "Death reversed, both kinds.",
+   "reason": "The term record's plain meaning already states death reversed in both kinds and contrasts it with a soul leaving the body behind, which the reply repeats."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "origin": "voice_stretched_record",
+   "record_id": "alx.dw.original-sin",
+   "record_words": "healing framed medicinally (the Word as physician) more than juridically",
+   "reason": "The record gives the medical frame more weight than the juridical, and alx.dw.jesus says 'not only pardon'; the reply went further, saying the frame governed everything and ruling out a verdict-like answer."
+  }
+ ]
+}

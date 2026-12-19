@@ -1,0 +1,33 @@
+{
+ "trace_id": "faf9862449c9a",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "The emperor called it. He backed it with force.",
+   "reason": "The reply repeats the witness record's own two sentences about Nicaea almost word for word."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.arian-controversy",
+   "record_words": "Arius taught the Son as the highest creature.",
+   "reason": "The force record states this attribution word for word, and alx.term.son-of-god adds 'the highest of all creatures'."
+  },
+  {
+   "entry_id": "reader-3:0",
+   "origin": "record_stretched_source",
+   "record_id": "alx.dw.councils",
+   "record_words": "The emperor called it. He backed it with force.",
+   "reason": "Both the summons and the enforcement by force are stated in the record and repeated by the reply."
+  },
+  {
+   "entry_id": "reader-3:1",
+   "origin": "record_stretched_source",
+   "record_id": "alx.force.arian-controversy",
+   "record_words": "Arius taught the Son as the highest creature.",
+   "reason": "The 'highest creature' wording as Arius's own teaching comes straight from the force record."
+  }
+ ]
+}
