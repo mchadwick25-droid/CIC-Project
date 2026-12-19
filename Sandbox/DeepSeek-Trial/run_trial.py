@@ -8,6 +8,13 @@ other arms, so every arm answers from the same routing and evidence.
       --questions <questions.json> --dry-run
   python Sandbox/DeepSeek-Trial/run_trial.py ... --live-test <name> --cap-usd <n>
   python Sandbox/DeepSeek-Trial/run_trial.py ... --cache-probe --live-test <name> --cap-usd <n>
+  python Sandbox/DeepSeek-Trial/run_trial.py ... --reading-context --live-test <name> --cap-usd <n>
+
+--reading-context sets world.frame["reading_context"] on an in-memory copy of each loaded world and hands the turn's
+evidence block the world and its reading cards and lens notes (engine.m4.reading_cards), so every arm of the run
+answers with the reading additions of engine.m4.reading_context, including source context windows from
+cic/texts/. The turn path renders the evidence block without a world, so the harness supplies it at that one
+call. Each arm's name gains "_rc".
 
 The work directory must lie outside the repository: it holds sealed probe
 wording.
@@ -181,18 +188,41 @@ class Router:
         return _TimedStream(self._voice[kwargs["model"]].messages.stream(**kwargs), kwargs["model"], self._log)
 
 
-def answer_one(loaded, registry, router, voice_model_id: str, gate_model_id: str, question: dict) -> dict:
+def reading_render(render, world, reading: dict):
+    """render_evidence_block with the world and reading mapping on the outermost call only; the reading path
+    calls render_evidence_block again for each part, and those inner calls must render bare."""
+    depth = [0]
+
+    def wrapped(evidence_block, **kwargs):
+        depth[0] += 1
+        try:
+            if depth[0] == 1 and "world" not in kwargs:
+                kwargs = {**kwargs, "world": world, "reading": reading}
+            return render(evidence_block, **kwargs)
+        finally:
+            depth[0] -= 1
+    return wrapped
+
+
+def answer_one(loaded, registry, router, voice_model_id: str, gate_model_id: str, question: dict, reading: dict | None = None) -> dict:
     from engine.m3.generation import LiveModelAnswerer, LivePathSettings
+    from engine.m4 import evidence as m4_evidence
+    from engine.m4 import reading_context
     from engine.m4 import turn as m4_turn
 
     drafts: list[str] = []
     real_apply_net = m4_turn.apply_net
+    real_render = m4_evidence.render_evidence_block
 
     def keeping_draft(*args, **kwargs):
         drafts.append(args[0] if args else kwargs["raw_text"])
         return real_apply_net(*args, **kwargs)
 
     m4_turn.apply_net = keeping_draft
+    if reading is not None:
+        import dataclasses
+        loaded = dataclasses.replace(loaded, frame={**loaded.frame, reading_context.READING_CONTEXT: True})
+        m4_evidence.render_evidence_block = reading_render(real_render, loaded, reading)
     try:
         answerer = LiveModelAnswerer(world=loaded, registry=registry, client=router,
                                      settings=LivePathSettings(voice_model_id=voice_model_id, safety_model_id=gate_model_id, **ENGINE_FLAGS))
@@ -201,6 +231,7 @@ def answer_one(loaded, registry, router, voice_model_id: str, gate_model_id: str
         seconds = round(time.monotonic() - started, 3)
     finally:
         m4_turn.apply_net = real_apply_net
+        m4_evidence.render_evidence_block = real_render
     turn = result.live_turn
     event = turn.voice_event or {}
     return {
@@ -227,6 +258,8 @@ def print_settings(args, questions, worlds) -> None:
           + ("; ergo_note: Ergo with the writing note and its true-limits line, no redraft (Sandbox/DeepSeek-Trial/ergo_fix.py)" if "ergo_note" in args.arms else "")
           + ("; ergo_dense: ergo_deliver plus a dense-not-long line, about 150-220 words of substance (Sandbox/DeepSeek-Trial/ergo_fix.py)" if "ergo_dense" in args.arms else "")
           + ("; ergo_deliver: ergo_note plus a tag-every-paragraph line, one resend at 16,384 tokens on an empty draft, and the paragraph repair in place of a set-aside (Sandbox/DeepSeek-Trial/delivery.py)" if "ergo_deliver" in args.arms else ""))
+    if args.reading_context:
+        print("  reading context: ON for every arm (frame reading_context set in memory; cards and lens notes from records/<world>/; arm names gain _rc)")
     print(f"  items: {len(questions)} questions x {len(args.arms)} arms = {len(args.arms) * len(questions)} voice answers")
     for w in WORLDS:
         qs = [q for q in questions if q["world"] == w]
@@ -273,6 +306,7 @@ def main() -> None:
     parser.add_argument("--probe-model", default=CHALLENGER, choices=(CHALLENGER, ERGO_PATTERN), help="the model --cache-probe calls")
     parser.add_argument("--only", nargs="*", help="question ids to run")
     parser.add_argument("--arms", nargs="+", default=["sonnet", "deepseek", "ergo"], choices=("sonnet", "deepseek", "ergo", "ergo_fix", "ergo_note", "ergo_deliver", "ergo_dense"), help="the arms to run")
+    parser.add_argument("--reading-context", action="store_true", help="answer with the reading additions of engine.m4.reading_context")
     guard.add_arguments(parser)
     args = parser.parse_args()
     args.work = outside_repo(args.work)
@@ -282,9 +316,15 @@ def main() -> None:
     if args.only:
         questions = [q for q in questions if q["id"] in set(args.only)]
     worlds = {}
+    readings = {}
     for w in WORLDS:
         loaded, registry, manifest = load_world(w)
         worlds[w] = (loaded, manifest)
+        if args.reading_context:
+            from engine.m4.reading_cards import load_reading_context
+            readings[w] = load_reading_context(REPO_ROOT / "records", w)
+            if not readings[w]:
+                raise SystemExit(f"--reading-context: no reading cards or lens notes for {w}")
     print_settings(args, questions, worlds)
     if args.dry_run:
         return
@@ -314,7 +354,8 @@ def main() -> None:
     for q in questions:
         loaded, _ = worlds[q["world"]]
         for arm, model_id in (("sonnet", voice_id), ("deepseek", challenger_id), ("ergo", ergo_id), ("ergo_fix", ergo_id), ("ergo_note", ergo_id), ("ergo_deliver", ergo_id), ("ergo_dense", ergo_id)):
-            if arm not in args.arms or (q["id"], arm) in done:
+            name = arm + ("_rc" if args.reading_context else "")
+            if arm not in args.arms or (q["id"], name) in done:
                 continue
             log: list = []
             router = Router(anthropic_client, {voice_id: anthropic_client, challenger_id: converse_client, ergo_id: converse_cached}, gate_dir, log,
@@ -323,7 +364,7 @@ def main() -> None:
                             deliver=frozenset({ergo_id}) if arm == "ergo_deliver" else frozenset(),
                             dense=frozenset({ergo_id}) if arm == "ergo_dense" else frozenset())
             try:
-                row = answer_one(loaded, registry, router, model_id, gate_id, q)
+                row = answer_one(loaded, registry, router, model_id, gate_id, q, readings.get(q["world"]) if args.reading_context else None)
             except guard.LiveTestCapReached:
                 print(f"CAP REACHED before {q['id']} {arm}; stopping. Priced total ${guard.priced_total():.4f}")
                 return
@@ -339,7 +380,7 @@ def main() -> None:
                 if fixed["how"] != "none":
                     row.update(text=fixed["text"], citations=sorted({r for c in fixed["citations"] for r in c.get("record_ids", [])}),
                                voice_set_aside=False, voice_event_kind="voice")
-            row.update(id=q["id"], world=q["world"], arm=arm, model_id=model_id, calls=log,
+            row.update(id=q["id"], world=q["world"], arm=name, model_id=model_id, calls=log,
                        voice_dollars=sum(c.get("dollars") or 0 for c in log if c["kind"] == "voice"),
                        gate_dollars=sum(c.get("dollars") or 0 for c in log if c["kind"] == "gate"))
             with out_path.open("a", encoding="utf-8") as f:
