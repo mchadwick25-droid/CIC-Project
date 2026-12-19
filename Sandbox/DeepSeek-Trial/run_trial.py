@@ -126,13 +126,14 @@ class Router:
     calls (stream) to the client of the model the request names."""
 
     def __init__(self, gate_client, voice_clients: dict, gate_dir: Path, log: list, max_tokens: dict | None = None, redraft: frozenset = frozenset(),
-                 note_only: frozenset = frozenset(), deliver: frozenset = frozenset()):
+                 note_only: frozenset = frozenset(), deliver: frozenset = frozenset(), dense: frozenset = frozenset()):
         self._gate = gate_client
         self._voice = voice_clients
         self._max_tokens = max_tokens or {}
         self._redraft = redraft
         self._note_only = note_only
         self._deliver = deliver
+        self._dense = dense
         self._dir = gate_dir
         self._log = log
         self.messages = self
@@ -163,6 +164,11 @@ class Router:
             from ergo_fix import RedraftStream
 
             return RedraftStream(self._voice[kwargs["model"]], kwargs, self._log, price)
+        if kwargs["model"] in self._dense:
+            from ergo_fix import DENSE_NOTE, EMPTY_RETRY_MAX_TOKENS, RedraftStream
+
+            return RedraftStream(self._voice[kwargs["model"]], kwargs, self._log, price, note_text=DENSE_NOTE, redraft=False,
+                                 empty_retry_max_tokens=EMPTY_RETRY_MAX_TOKENS)
         if kwargs["model"] in self._deliver:
             from ergo_fix import DELIVERY_NOTE, EMPTY_RETRY_MAX_TOKENS, RedraftStream
 
@@ -219,6 +225,7 @@ def print_settings(args, questions, worlds) -> None:
     print(f"  engine flags: {json.dumps(ENGINE_FLAGS, sort_keys=True)}; voice max_tokens 2048 (engine default)")
     print(f"  arms: {', '.join(args.arms)}" + ("; ergo_fix: Ergo with the writing note and one redraft below the NorthStar grade (Sandbox/DeepSeek-Trial/ergo_fix.py)" if "ergo_fix" in args.arms else "")
           + ("; ergo_note: Ergo with the writing note and its true-limits line, no redraft (Sandbox/DeepSeek-Trial/ergo_fix.py)" if "ergo_note" in args.arms else "")
+          + ("; ergo_dense: ergo_deliver plus a dense-not-long line, about 150-220 words of substance (Sandbox/DeepSeek-Trial/ergo_fix.py)" if "ergo_dense" in args.arms else "")
           + ("; ergo_deliver: ergo_note plus a tag-every-paragraph line, one resend at 16,384 tokens on an empty draft, and the paragraph repair in place of a set-aside (Sandbox/DeepSeek-Trial/delivery.py)" if "ergo_deliver" in args.arms else ""))
     print(f"  items: {len(questions)} questions x {len(args.arms)} arms = {len(args.arms) * len(questions)} voice answers")
     for w in WORLDS:
@@ -265,7 +272,7 @@ def main() -> None:
     parser.add_argument("--cache-probe", action="store_true", help="two Converse calls with cache points on the syr prompt")
     parser.add_argument("--probe-model", default=CHALLENGER, choices=(CHALLENGER, ERGO_PATTERN), help="the model --cache-probe calls")
     parser.add_argument("--only", nargs="*", help="question ids to run")
-    parser.add_argument("--arms", nargs="+", default=["sonnet", "deepseek", "ergo"], choices=("sonnet", "deepseek", "ergo", "ergo_fix", "ergo_note", "ergo_deliver"), help="the arms to run")
+    parser.add_argument("--arms", nargs="+", default=["sonnet", "deepseek", "ergo"], choices=("sonnet", "deepseek", "ergo", "ergo_fix", "ergo_note", "ergo_deliver", "ergo_dense"), help="the arms to run")
     guard.add_arguments(parser)
     args = parser.parse_args()
     args.work = outside_repo(args.work)
@@ -306,14 +313,15 @@ def main() -> None:
 
     for q in questions:
         loaded, _ = worlds[q["world"]]
-        for arm, model_id in (("sonnet", voice_id), ("deepseek", challenger_id), ("ergo", ergo_id), ("ergo_fix", ergo_id), ("ergo_note", ergo_id), ("ergo_deliver", ergo_id)):
+        for arm, model_id in (("sonnet", voice_id), ("deepseek", challenger_id), ("ergo", ergo_id), ("ergo_fix", ergo_id), ("ergo_note", ergo_id), ("ergo_deliver", ergo_id), ("ergo_dense", ergo_id)):
             if arm not in args.arms or (q["id"], arm) in done:
                 continue
             log: list = []
             router = Router(anthropic_client, {voice_id: anthropic_client, challenger_id: converse_client, ergo_id: converse_cached}, gate_dir, log,
                             max_tokens={ergo_id: ERGO_MAX_TOKENS}, redraft=frozenset({ergo_id}) if arm == "ergo_fix" else frozenset(),
                             note_only=frozenset({ergo_id}) if arm == "ergo_note" else frozenset(),
-                            deliver=frozenset({ergo_id}) if arm == "ergo_deliver" else frozenset())
+                            deliver=frozenset({ergo_id}) if arm == "ergo_deliver" else frozenset(),
+                            dense=frozenset({ergo_id}) if arm == "ergo_dense" else frozenset())
             try:
                 row = answer_one(loaded, registry, router, model_id, gate_id, q)
             except guard.LiveTestCapReached:
@@ -321,7 +329,7 @@ def main() -> None:
                 return
             except Exception as error:  # a turn that fails is recorded, not retried past the engine's own resend
                 row = {"error": f"{type(error).__name__}: {error}"}
-            if arm == "ergo_deliver" and not row.get("error") and (row.get("voice_set_aside") or (row.get("voice_event_kind") == "voice" and not row["text"].strip())):
+            if arm in ("ergo_deliver", "ergo_dense") and not row.get("error") and (row.get("voice_set_aside") or (row.get("voice_event_kind") == "voice" and not row["text"].strip())):
                 from delivery import repair
                 from engine.m4 import evidence as m4_evidence
 

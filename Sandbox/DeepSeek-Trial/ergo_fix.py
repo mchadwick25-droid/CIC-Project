@@ -38,6 +38,13 @@ DELIVERY_NOTE = ERGO_NOTE_TRUE_LIMITS + (
     "or a one-word answer never stands alone as its own paragraph: put it in a paragraph with a sentence that carries a tag."
 )
 
+DENSE_NOTE = DELIVERY_NOTE + (
+    "\n\nAnswer in about 150 to 220 words, and spend them on substance, not framing. Give our own answer first. Then "
+    "carry at least one named text or quoted line from what you were given, one of our own images or arguments, and "
+    "one real distinction or tension where our writings show one. Say a limit in one short sentence, and only when it "
+    "is true."
+)
+
 EMPTY_RETRY_MAX_TOKENS = 16384
 
 REWRITE_REQUEST = (

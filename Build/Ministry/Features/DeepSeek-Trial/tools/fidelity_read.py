@@ -15,7 +15,7 @@ sys.path.insert(0, str(REPO))
 HERE = Path(__file__).resolve().parent
 S = Path("/tmp/claude-0/s/392890180228/scratchpad")
 NAMES = {"alx": "Theon", "syr": "Mar Yausep"}
-ARMS = ("sonnet", "ergo_deliver", "sonnet45_oct")
+ARMS = ("sonnet", "ergo_deliver", "sonnet45_oct", "ergo_dense")
 VERDICT_VALUE = {"faithful": 1.0, "partly": 0.5, "omitted": 0.0, "falsely_silent": 0.0, "distorted": 0.0}
 
 KEY_BRIEF = (
@@ -74,6 +74,10 @@ def _answers():
             rows[(r["id"], "sonnet")] = r
     for r in map(json.loads, (HERE.parent / "Reads/ergo_deliver/turns.jsonl").read_text().splitlines()):
         rows[(r["id"], "ergo_deliver")] = r
+    dense = HERE.parent / "Reads/ergo_dense/turns.jsonl"
+    if dense.exists():
+        for r in map(json.loads, dense.read_text().splitlines()):
+            rows[(r["id"], "ergo_dense")] = r
     probe_of = {q["id"]: q.get("probe_id") for q in json.loads((REPO / "Build/Ministry/Features/Rigor-Comparison/questions.json").read_text())["questions"] if q.get("sealed")}
     for w in NAMES:
         report = json.loads((REPO / f"engine/m3/reports/admission-2026-10-03/live-admission-report-{w}-2026-10-03.json").read_text())
@@ -109,6 +113,23 @@ def _pack(world, ids):
             files.add(p["file"])
         unresolved.extend(got["unresolved"])
     return {"records": views, "source_passages": passages, "source_passages_unresolved": unresolved, "files_you_may_open": sorted(files)}
+
+
+def repack(work: Path, seed: int):
+    """Rebuild each question's evidence pack over every arm's citations, in place; the key points stay."""
+    sys.argv = [sys.argv[0], "x", "x"]
+    answers = _answers()
+    out = work / "fid"
+    for qid in sorted({q for q, _ in answers}):
+        ids = []
+        for arm in ARMS:
+            a = answers.get((qid, arm))
+            if a:
+                ids += [r for c in a["citations"] for r in (c.get("record_ids", []) if isinstance(c, dict) else [c])]
+                ids += [r for v in (a["offered"] or {}).values() for r in (v or [])]
+        pack_file = out / "packs" / ("p" + hashlib.sha256(f"{seed}|{qid}".encode()).hexdigest()[:10] + ".json")
+        pack_file.write_text(json.dumps(_pack(qid.split("-")[0], list(dict.fromkeys(ids))), ensure_ascii=False, indent=1))
+    print("repacked")
 
 
 def keys(work: Path, seed: int):
@@ -231,7 +252,8 @@ def tables(work: Path):
         qs = [q.split("|")[0] for q in per if q.endswith("|" + arm)]
         res["per_arm"][arm] = {"n": len(qs)} | {m: {"mean": round(st.mean(v), 3), "ci95": boot(v)} for m in measures
                                                  if (v := [per[f"{q}|{arm}"][m] for q in qs if per[f"{q}|{arm}"][m] is not None])}
-    for a, b in (("ergo_deliver", "sonnet"), ("ergo_deliver", "sonnet45_oct"), ("sonnet", "sonnet45_oct")):
+    for a, b in (("ergo_deliver", "sonnet"), ("ergo_deliver", "sonnet45_oct"), ("sonnet", "sonnet45_oct"),
+                 ("ergo_dense", "ergo_deliver"), ("ergo_dense", "sonnet"), ("ergo_dense", "sonnet45_oct")):
         qs = sorted({q.split("|")[0] for q in per if q.endswith("|" + a)} & {q.split("|")[0] for q in per if q.endswith("|" + b)})
         res["paired"][f"{a}-{b}"] = {"n": len(qs)}
         for m in measures:
@@ -245,7 +267,9 @@ def tables(work: Path):
 if __name__ == "__main__":
     sys.path.insert(0, str(HERE))
     cmd, work = sys.argv[1], Path(sys.argv[2]).resolve()
-    if cmd == "keys":
+    if cmd == "repack":
+        repack(work, int(sys.argv[3]))
+    elif cmd == "keys":
         keys(work, int(sys.argv[3]))
     elif cmd == "score":
         score(work, int(sys.argv[3]), Path(sys.argv[4]))

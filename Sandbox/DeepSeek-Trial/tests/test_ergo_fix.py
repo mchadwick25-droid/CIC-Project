@@ -121,3 +121,8 @@ def test_a_drawn_draft_is_not_drawn_again():
     with ergo_fix.RedraftStream(client, kwargs, log, lambda m, u: 0.01, redraft=False, empty_retry_max_tokens=16384) as stream:
         text = "".join(stream.text_stream)
     assert text == HARD and len(client.calls) == 1
+
+
+def test_the_dense_note_extends_the_delivery_note():
+    assert ergo_fix.DENSE_NOTE.startswith(ergo_fix.DELIVERY_NOTE)
+    assert "150 to 220 words" in ergo_fix.DENSE_NOTE
