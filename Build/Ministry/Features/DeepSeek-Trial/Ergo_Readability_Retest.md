@@ -389,16 +389,22 @@ The regrade made no paid calls.
 
 ### Results: Representative answers only
 
-Turns where the Facilitator held the answer back, and blank turns, are left out of the answer counts. They make no claims, so they pass trivially. The setups did not deliver equally:
+Turns that open with the Facilitator, and blank turns, are left out of the answer counts. They make few or no claims about the world's sources, so they would pass trivially. Three kinds are left out:
 
-| Setup | Answers delivered |
+- **Present-day questions.** alx-17 and syr-17 are answered by the Facilitator by design, in every setup.
+- **syr-19 framing turns.** In both Ergo arms, syr-19 opens with a Facilitator framing note.
+- **Answers set aside or lost.**
+  - In Sonnet 4.6, three answers (alx-15, syr-15 and syr-19) were set aside under the citation rule.
+  - In the short-but-deep arm, syr-09 was blank.
+
+That leaves this many Representative answers:
+
+| Setup | Representative answers counted |
 |---|---|
 | Sonnet 4.6 | 15 of 20 |
 | Ergo, delivery note | 17 of 20 |
 | Ergo, short-but-deep note | 16 of 20 |
 | Sonnet 4.5, October | 14 of 14 kept |
-
-Sonnet 4.6's five undelivered turns were held back by the citation rule. Ergo's three were held back by the Facilitator in the turns the run recorded.
 
 | Representative answers | Sonnet 4.6 (15) | Ergo delivery (17) | Ergo short-but-deep (16) | Sonnet 4.5 October (14) |
 |---|---|---|---|---|
