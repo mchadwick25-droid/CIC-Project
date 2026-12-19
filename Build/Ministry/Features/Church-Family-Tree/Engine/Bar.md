@@ -19,7 +19,7 @@ The one list of findings. A rule not on the list is not a finding. Only Mark cha
 10. **The test.** A line of the test the listener cannot fill after one hearing; or a retelling that does not match the plan's center.
 11. **The whole picture.** In a tradition, a first minute that gives an episode and not the whole picture.
 12. **Opening.** An opening that is not one moment, image or line from the record, that holds the name back as a reveal, that does not pull the listener in, or that gives who, where or when later than `standard/telling.md` sets them.
-13. **Once, in order.** An event told twice; a person introduced twice; a jump back in time `standard/telling.md` does not allow; or the ending told and then back.
+13. **Once, in order.** An event told twice; a person introduced twice; a jump back in time `standard/telling.md` does not allow; or the ending told and then back, beyond a tradition's opening summary.
 14. **A story.** A summary of facts, offices or books in place of people acting; a report about the record; or quotations linked by commentary.
 15. **Explain it.** A thing named, or an act of conflict or punishment, with no plain word on what it was or why it happened where the old sources give it; "his ideas" or "his reforms" alone; or a reason added where they give only the act. A why the old sources never give is not a finding.
 16. **Its own voice.** A vivid, specific line of the record flattened into phrasing that could be about anyone.

@@ -4,12 +4,12 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 
 | File | Fingerprint | Change order |
 |---|---|---|
-| `Bar.md` | 663b206964594ca3 | M40 |
+| `Bar.md` | 534b7a2cf9c818a5 | M41 |
 | `Focus.md` | 21222367e321ecd1 | M36 |
 | `Foundation.md` | 23724b7ed6cf7fa6 | V1 |
 | `Length.md` | a316eef64984c4e3 | M37 |
 | `README.md` | 64b044451c1f7814 | M36 |
-| `Rulings.md` | c01e0c57d7aa2dd3 | M40 |
+| `Rulings.md` | c5d62cf66d4a2ece | M41 |
 | `checks/build_notes.py` | 35ace11bef6dc01c | M23 |
 | `checks/build_page.py` | 34b42a1ddfeb2a3c | M12 |
 | `checks/check_batch.py` | 161094fa38f04cc9 | M26 |
@@ -104,7 +104,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `standard/accessibility.md` | 1b719311286c3bc8 | M39 |
 | `standard/craft.md` | ecb038aab74bdd54 | M26 |
 | `standard/rigor.md` | 18ff15c867b65b26 | V1 |
-| `standard/telling.md` | b3c0e05df4775576 | M40 |
+| `standard/telling.md` | 662c3dd13f2b647e | M41 |
 | `standard/witness-aloud.md` | 8f68607b592b148c | M39 |
 | `steps/ai-skeptic.md` | 98e0577db6a7c7bf | M36 |
 | `steps/batch.md` | 6f9cfa101bacb0e8 | M24 |

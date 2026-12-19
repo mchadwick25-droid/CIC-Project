@@ -11,7 +11,7 @@
 
 ## The whole picture
 
-A tradition or a cross-church movement is told whole, in one file. Its first minute gives the whole picture: who they were across their whole time, what they gave themselves to, how they lived, what pressed on them and what came of them. A listener who stops there has the tradition. Then the story is told once, in order, from its start to its end, each happening in full where it falls in time.
+A tradition or a cross-church movement is told whole, in one file. Its first minute gives the whole picture: who they were across their whole time, what they gave themselves to, how they lived, what pressed on them and what came of them. A listener who stops there has the tradition. It names each thing in a few words and tells no scene. Then the story is told once, in order, from its start to its end, each happening in full where it falls in time, never repeating the summary or introducing again what it named.
 
 ## Parts
 
