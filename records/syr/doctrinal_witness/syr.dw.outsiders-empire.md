@@ -55,10 +55,9 @@ text: >-
   deny Christ. Our sage gave his own reason for that time. He said it came
   upon us for our sins, and so that what is written would be fulfilled.
 positions:
-- "in Edessa our worship had buildings. The city's chronicle tells of our church in the same story as the king's palace"
-- "in a dialogue his pupils tell, Bardaisan says Christians in every land gather on the first day of the week, and the brethren in Persia keep Christ's law too"
+- "in Edessa our worship had a building of its own. The city's chronicle tells of our church in the same story as the king's palace"
+- "in a dialogue his pupils tell, Bardaisan speaks of Christians in every land. They gather on the first day of the week, and the brethren in Persia keep Christ's law too"
 - "on the Persian side, our bishop was charged with being a friend of the Roman Caesar. Then the king's anger fell on all the Christians"
-
 tensions:
 - "many picture early Christians in hiding, or think a Christian emperor brought peace. Our brethren in the West did suffer under Diocletian. On the Persian side, our hard days came after Rome's emperor called on Christ"
 - "we were not a hidden people, yet under Shapur's edict some of us hid, and others gave themselves up"
