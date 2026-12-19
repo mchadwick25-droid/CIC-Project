@@ -9562,3 +9562,13 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **What it shows.** The change to `standard/telling.md` after run 2 (the center said plainly up to its turn) did not stop the repeat. The plan's center is the central story from discovery, a summary of the events; said plainly in the first minute, it tells the events, and the story then tells them again. Run 2 and run 6 fail the same way, under the page as it was and as changed. The two lines that pull against each other are the center said plainly in the first minute (bar 11) and each event told once (bar 13). How a story's first minute satisfies both is a question for Mark, not a change of hands. No engine change is made for this run.
 
 **Kept:** every ruling, the bar, the checks and the standard.
+
+## 2026-12-19 — Test run 5 (Scattered Households, blind) scored; neither test met the standard
+
+**Ruling:** Mark, 2026-12-19: "Run the two tests" (relayed by the project coordinator).
+
+**Run 5.** The Scattered Households a third time, blind, on a6c00aa8. Its plan failed its test once and passed the second time. The author's work ran as three fresh hands (discovery and plan, the re-plan, the draft), since a hand could not start hands. The draft is 2,788 words against a plan of about 2,500; grade 8.1, ease 73.3. The source check held all but 8 of 136 sentences; the claims check found 15, 12 of them stops, most a witness's claim or verdict in the narrator's voice. All six seats retold the center; three heard a list and two a step back. The story edit found 3 structural faults: the middle runs one writer a paragraph, the close tells the Easter quarrel nearly whole, and belief, the record's heaviest theme, gets the least room. It did not meet the standard (rigor, the seats, right the first time and the cost); reading met it. It cost 4.91M tokens to the story edit.
+
+**What the two tests show.** The plan used the new marks, but it marked nearly every row in most groups as a fullest witness, so the marks did not change the order the writer met the rows in. The line keeping a single witness's claim in their voice did not stop the claims check finding twelve such sentences. Across six blind first drafts none met the standard. Every run matched the center (six of six seats each time), and reading met it in most parts. Every tradition's middle ran writer by writer (runs 1, 4 and 5), every story told its events twice (runs 2 and 6), and every run had a source's view in the narrator's voice and cost 2.8M to 5.5M tokens against 2M to 2.5M.
+
+**Kept:** every ruling, the bar, the checks and the standard. No engine change is made for this run; what comes next goes to Mark.
