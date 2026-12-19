@@ -9667,3 +9667,11 @@ All six seats heard a story told once and in order, where under the old first mi
 **What it means.** A tradition brief is built as the six-round Scattered Households was: the engine's draft and full check, then an outside review and focused mends, with Mark in the loop. The engine already lets Mark order these rounds (`Engine/steps/coordinator.md`: `ruling outside`, `recheck` or `replan`), so no engine page changes. The engine's refining tests turn to stories and people: the next two are blind first drafts of one era 10 story and one person, scored against the standard in `Trial.md`.
 
 **Kept:** every ruling, the bar, the checks and the standard, including a tradition judged after its one mend.
+
+## 2026-12-19 — Test run 10 (Musa Dagh, 1915, blind) scored
+
+**Ruling:** Mark, 2026-12-19, "Yes": the engine's next tests go to stories and people.
+
+**Run 10.** A story, era 10 item E-67, blind, on f6f745379d. The draft is 1,296 words against a plan of about 1,000; grade 8.3, ease 70.9. All six seats heard a story, the people's, told once and in order, and retold the center: the first draft to meet the seats' line of the standard. Reading met it too. The source check held all but 7 of 62 sentences; with the claims check there are 13 stops, each in a sentence (a season put on the morning he was sent away, "their first child" where the source says hers, "the only witness" said more widely than the research holds, a count's credit not carried into the next paragraph). The story edit found 2 structural findings: the opening tells the pastor's own exile for two paragraphs before the villages, and the close runs on past its last line to the pamphlet's printing. It did not meet the standard on rigor, right the first time or the cost (3.26M tokens).
+
+**Kept:** every ruling, the bar, the checks and the standard. No engine change until run 11 is scored.
