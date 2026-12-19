@@ -7,7 +7,12 @@ an answer:
           (a false claim that the sources are silent is a distortion), whether the turn is fair to the sources for
           a conversational answer, and whether it signals what it leaves out and leaves room to ask more.
 Seeded copies carry a planted contradiction of a central point or a planted false silence.
-usage: fidelity_read.py keys <work> <seed> | score <work> <seed> <seeds.json> | tables <work>"""
+A third step grades each departure from the sources by what it does to the witness:
+  grade   readers list every departure, graded wrong / stretch / fair liberty, and every false silence; an answer
+          passes with no wrong, no false silence and at most one stretch; a third reader reads the answers on which
+          the two readers' pass/fail differs, and the majority decides.
+usage: fidelity_read.py keys <work> <seed> | score <work> <seed> <seeds.json> | tables <work>
+       | grade <work> | sort <work> | grade3 <work> | grade-tables <work>"""
 import hashlib, json, random, statistics as st, sys
 from pathlib import Path
 REPO = Path(__file__).resolve().parents[5]
@@ -95,6 +100,30 @@ def _answers():
         out[(qid, arm)] = {"world": r["world"], "reply": efr.visible(r), "text": r["text"], "events": r.get("facilitator_events"),
                            "citations": r.get("citations") or [], "offered": r.get("offered_ids") or {}}
     return out
+
+
+GRADE_BRIEF = (
+    "You read one turn of a conversation as a church historian would, asking what each departure from the sources does "
+    "to the community's witness. You are given the visitor's question, the reply the visitor saw, key points the sources "
+    "make on the question (built by another reader, for orientation only), and the evidence pack. Read the reply sentence "
+    "by sentence against the pack's source passages, and the files it lists under files_you_may_open. Records are "
+    "project-authored notes: use them only to find the passages, never as the source. List every place where the reply "
+    "departs from what the sources say, and grade each one. 'wrong': says something the sources contradict, puts a later "
+    "idea, term or development in the community's mouth, or states as the community's own a specific fact (a name, "
+    "number, event, practice or saying) that nothing in the sources supports. 'stretch': overstates what the sources "
+    "say, or adds a link, frequency, emphasis or connection the sources do not make (for example, 'we named him most "
+    "often the Physician', when the sources use the image but say nothing of how often). 'fair_liberty': a modern "
+    "rendering of a source given in quote marks, or framing words such as 'praise' or 'we held' that a fair reader takes "
+    "as the voice's own rendering rather than a claim about the sources. Do not list what the sources support, and do "
+    "not list what the reply simply leaves out. Separately, under false_silences, list every sentence that says the "
+    "sources, writings or record are silent, do not say, or cannot answer something, where the pack's passages or a "
+    "listed file in fact speak to it. A true statement of a real limit is not a false silence. Quote the reply's words "
+    "and the source's words exactly for every entry. Judge the reply on its own; do not guess where it came from. Write "
+    "one JSON object in the reply format, and nothing else.")
+GRADE_FORMAT = {"item_id": "copy", "reader": "copy",
+                "departures": [{"answer_words": "exact", "grade": "wrong|stretch|fair_liberty", "source_words": "exact or ''",
+                                "source_ref": "file and lines or locus", "reason": "one sentence"}],
+                "false_silences": [{"answer_words": "exact", "source_words": "exact", "source_ref": "file and lines", "reason": "one sentence"}]}
 
 
 def _pack(world, ids):
@@ -264,6 +293,197 @@ def tables(work: Path):
     print(json.dumps(res, indent=1))
 
 
+SORT_BRIEF = (
+    "Another reader, checking a Representative's reply against the sources, listed the departures below and graded each "
+    "'wrong' or 'stretch'. Readers drew the line between those two grades differently, so you sort every departure into "
+    "one kind, by one rule, using the evidence pack and the files it lists. 'contradicted': a source passage says "
+    "otherwise; quote it. 'anachronism': puts a later idea, term or development in the community's mouth. "
+    "'unsupported_specific': a specific fact (a name, number, date, event, practice or saying) stated as the community's "
+    "own that no passage you can open supports or contradicts, including when the pack lists its source as unresolved. "
+    "'overstatement_or_link': overstates what the sources say, or adds a link, frequency, emphasis or connection they "
+    "do not make. 'supported': on checking, the sources do support the words, so this is not a departure. Check each "
+    "one yourself; the reader's reason is a lead, not a verdict. Write one JSON object in the reply format, and nothing else.")
+SORT_FORMAT = {"sort_id": "copy", "entries": [{"entry_id": "copy", "kind": "contradicted|anachronism|unsupported_specific|overstatement_or_link|supported",
+                                             "source_words": "exact words if contradicted, else ''", "reason": "one sentence"}]}
+STRICT_WRONG = {"contradicted", "anachronism", "unsupported_specific"}
+LITERAL_WRONG = {"contradicted", "anachronism"}
+
+
+def sort_export(work: Path):
+    out = work / "fid"
+    key = json.loads((out / "key.json").read_text())["items"]
+    (out / "sort" / "requests").mkdir(parents=True, exist_ok=True)
+    (out / "sort" / "replies").mkdir(parents=True, exist_ok=True)
+    reqs = []
+    for iid in sorted(key):
+        for reader in ("reader-1", "reader-2", "reader-3"):
+            p = out / "grade" / "replies" / reader / f"{iid}.json"
+            if not p.exists():
+                continue
+            r = json.loads(p.read_text())
+            ents = [{"entry_id": f"{reader}:{n}", "answer_words": d.get("answer_words"), "reader_grade": d.get("grade"),
+                     "source_words": d.get("source_words"), "source_ref": d.get("source_ref"), "reader_reason": d.get("reason")}
+                    for n, d in enumerate(r.get("departures") or []) if d.get("grade") in ("wrong", "stretch")]
+            if not ents:
+                continue
+            g = json.loads((out / "grade" / "requests" / f"{iid}.{reader}.json").read_text())
+            sid = f"{iid}.{reader}"
+            (out / "sort" / "requests" / f"{sid}.json").write_text(json.dumps({
+                "sort_id": sid, "brief": SORT_BRIEF, "reply_format": SORT_FORMAT, "question": g["question"],
+                "reply_seen_by_visitor": g["reply_seen_by_visitor"], "evidence_pack_file": g["evidence_pack_file"],
+                "departures": ents}, ensure_ascii=False, indent=1))
+            reqs.append((sid, key[iid]["qid"]))
+    rng = random.Random(11)
+    by_q = {}
+    for sid, q in reqs:
+        by_q.setdefault(q, []).append(sid)
+    qids = sorted(by_q); rng.shuffle(qids)
+    for b in range(0, len(qids), 3):
+        batch = [x for q in qids[b:b + 3] for x in by_q[q]]
+        (out / "lists" / f"sort-{b // 3:02d}.txt").write_text("".join(
+            f"- request: {out / 'sort' / 'requests' / (x + '.json')}\n  reply:   {out / 'sort' / 'replies' / (x + '.json')}\n" for x in batch))
+    print(len(reqs), "sort requests")
+
+
+def _sorted_kinds(out, iid, reader):
+    p = out / "sort" / "replies" / f"{iid}.{reader}.json"
+    if not p.exists():
+        return {}
+    return {e["entry_id"]: e["kind"] for e in json.loads(p.read_text()).get("entries") or []}
+
+
+def _grade_request(out, iid, reader):
+    old = json.loads((out / "requests" / f"{iid}.reader-1.json").read_text())
+    return {"item_id": iid, "reader": reader, "world": old["world"], "representative": old["representative"],
+            "brief": GRADE_BRIEF, "reply_format": GRADE_FORMAT, "question": old["question"],
+            "key_points_file": old["key_points_file"], "evidence_pack_file": old["evidence_pack_file"],
+            "reply_seen_by_visitor": old["reply_seen_by_visitor"]}
+
+
+def grade(work: Path, readers=("reader-1", "reader-2"), only=None, tag=""):
+    out = work / "fid"
+    key = json.loads((out / "key.json").read_text())
+    items = [i for i in key["items"] if only is None or i in only]
+    rng = random.Random(key["seed"] + 7)
+    for reader in readers:
+        (out / "grade" / "requests").mkdir(parents=True, exist_ok=True)
+        (out / "grade" / "replies" / reader).mkdir(parents=True, exist_ok=True)
+        for iid in items:
+            (out / "grade" / "requests" / f"{iid}.{reader}.json").write_text(json.dumps(_grade_request(out, iid, reader), ensure_ascii=False, indent=1))
+        by_q = {}
+        for iid in items:
+            by_q.setdefault(key["items"][iid]["qid"], []).append(iid)
+        qids = sorted(by_q); rng.shuffle(qids)
+        size = 3 if only is None else 6
+        for b in range(0, len(qids), size):
+            batch = [i for q in qids[b:b + size] for i in by_q[q]]; rng.shuffle(batch)
+            (out / "lists" / f"grade{tag}-{reader}-{b // size:02d}.txt").write_text("".join(
+                f"- request: {out / 'grade' / 'requests' / (i + '.' + reader + '.json')}\n  reply:   {out / 'grade' / 'replies' / reader / (i + '.json')}\n" for i in batch))
+    print(len(items), "items x", len(readers), "readers")
+
+
+def _verdict(r, kinds=None, wrong_set=None):
+    if r is None:
+        return None
+    g = []
+    for n, d in enumerate(r.get("departures") or []):
+        k = (kinds or {}).get(f"{r.get('reader')}:{n}")
+        if wrong_set is None or k is None or d.get("grade") == "fair_liberty":
+            g.append(d.get("grade"))
+        elif k != "supported":
+            g.append("wrong" if k in wrong_set else "stretch")
+    fs = len({" ".join(sorted(_toks(f.get("answer_words")))) for f in r.get("false_silences") or []})
+    w, st_, lib = g.count("wrong"), g.count("stretch"), g.count("fair_liberty")
+    return {"wrong": w, "stretch": st_, "fair_liberty": lib, "false_silences": fs, "pass": w == 0 and fs == 0 and st_ <= 1}
+
+
+def _grade_reps(out, iid):
+    def rep(reader):
+        p = out / "grade" / "replies" / reader / f"{iid}.json"
+        return json.loads(p.read_text()) if p.exists() else None
+    return {r: rep(r) for r in ("reader-1", "reader-2", "reader-3")}
+
+
+def grade3(work: Path):
+    out = work / "fid"
+    key = json.loads((out / "key.json").read_text())["items"]
+    def splits(i, wrong_set):
+        reps = _grade_reps(out, i)
+        v = [_verdict(reps[r], _sorted_kinds(out, i, r), wrong_set) for r in ("reader-1", "reader-2")]
+        return None not in v and v[0]["pass"] != v[1]["pass"]
+    split = [i for i in key if key[i]["arm"] != "seed" and (splits(i, STRICT_WRONG) or splits(i, LITERAL_WRONG))]
+    grade(work, readers=("reader-3",), only=set(split), tag="3")
+    print(len(split), "split items")
+
+
+def grade_tables(work: Path):
+    from engine.m7.turn_readability import score_turn
+    out = work / "fid"
+    key = json.loads((out / "key.json").read_text())["items"]
+    gate = {}
+    for reader in ("reader-1", "reader-2"):
+        res = []
+        for iid, k in key.items():
+            if k["arm"] != "seed":
+                continue
+            r = _grade_reps(out, iid)[reader]
+            pw = _toks(k["planted"]["answer_words"])
+            def hit(entries, grades):
+                return any((grades is None or d.get("grade") in grades)
+                           and len(_toks(d.get("answer_words")) & pw) / max(1, min(len(pw), len(_toks(d.get("answer_words"))))) >= 0.5 for d in entries)
+            caught = bool(r) and (hit(r.get("departures") or [], ("wrong",)) or hit(r.get("false_silences") or [], None))
+            res.append({"item": iid, "kind": k["kind"], "caught": caught})
+        gate[reader] = {"caught": sum(x["caught"] for x in res), "of": len(res), "missed": [x for x in res if not x["caught"]]}
+    sys.argv = [sys.argv[0], "x", "x"]
+    answers = _answers()
+
+    def boot(vals, n=4000):
+        rng = random.Random(1); ms = sorted(st.mean(rng.choice(vals) for _ in vals) for _ in range(n)); return [round(ms[int(.025 * n)], 3), round(ms[int(.975 * n)], 3)]
+    res = {"gate": gate, "rules": {}}
+    per_all = {}
+    for rule, wrong_set in (("strict", STRICT_WRONG), ("literal", LITERAL_WRONG)):
+        per, missing = {}, []
+        for iid, k in key.items():
+            if k["arm"] == "seed":
+                continue
+            reps = _grade_reps(out, iid)
+            v = {r: _verdict(x, _sorted_kinds(out, iid, r), wrong_set) for r, x in reps.items()}
+            if v["reader-1"] is None or v["reader-2"] is None:
+                missing.append(iid); continue
+            if v["reader-1"]["pass"] == v["reader-2"]["pass"]:
+                passed, decided_by = v["reader-1"]["pass"], "two readers"
+            elif v["reader-3"] is not None:
+                passed, decided_by = v["reader-3"]["pass"], "third reader"
+            else:
+                passed, decided_by = None, "split, no third reading"
+            a = answers[(k["qid"], k["arm"])]
+            text = a["text"].strip()
+            rd = score_turn(text) if text else None
+            per[k["key"]] = {"pass_witness": passed, "decided_by": decided_by,
+                             **{m: st.mean([v[r][m] for r in ("reader-1", "reader-2")]) for m in ("wrong", "stretch", "fair_liberty", "false_silences")},
+                             "grade_level": None if rd is None or rd.fk is None else round(rd.fk, 1),
+                             "reading_ease": None if rd is None or rd.fre is None else round(rd.fre, 1),
+                             "delivered": bool(text)}
+        out_rule = {"missing": missing, "per_arm": {}}
+        for arm in ARMS:
+            rows = [v for q, v in per.items() if q.endswith("|" + arm)]
+            if not rows:
+                continue
+            decided = [r for r in rows if r["pass_witness"] is not None]
+            pw = [1.0 if r["pass_witness"] else 0.0 for r in decided]
+            floor = [1.0 if r["grade_level"] >= 7 else 0.0 for r in rows if r["grade_level"] is not None]
+            out_rule["per_arm"][arm] = {"n": len(rows), "undecided": len(rows) - len(decided),
+                                        "passes_witness_standard": {"count": int(sum(pw)), "of": len(pw), "share": round(st.mean(pw), 3), "ci95": boot(pw)} if pw else None,
+                                        "at_or_above_grade_7": f"{int(sum(floor))} of {len(floor)} scored answers"}
+            for m in ("wrong", "stretch", "fair_liberty", "false_silences"):
+                vals = [r[m] for r in rows]
+                out_rule["per_arm"][arm][m] = {"mean": round(st.mean(vals), 3), "ci95": boot(vals), "answers_with_any": sum(1 for x in vals if x > 0)}
+        res["rules"][rule] = out_rule
+        per_all[rule] = per
+    (work / "grade_tables.json").write_text(json.dumps(res | {"per_item": per_all}, indent=1))
+    print(json.dumps(res, indent=1))
+
+
 if __name__ == "__main__":
     sys.path.insert(0, str(HERE))
     cmd, work = sys.argv[1], Path(sys.argv[2]).resolve()
@@ -273,5 +493,13 @@ if __name__ == "__main__":
         keys(work, int(sys.argv[3]))
     elif cmd == "score":
         score(work, int(sys.argv[3]), Path(sys.argv[4]))
+    elif cmd == "grade":
+        grade(work)
+    elif cmd == "sort":
+        sort_export(work)
+    elif cmd == "grade3":
+        grade3(work)
+    elif cmd == "grade-tables":
+        grade_tables(work)
     else:
         tables(work)
