@@ -9,12 +9,12 @@ The trial is set out in `Engine/steps/trial.md`. It starts when Mark starts it. 
 
 ## The standard
 
-Mark, 2026-12-18 (M37). The refining runs and the trial measure each first draft against it, a tradition after its one mend. A brief meets it when all five hold.
+Mark, 2026-12-18 (M37). The refining runs and the trial measure each brief against it after its one mend. A brief meets it when all five hold.
 
 1. **A scholar would accept it.** A fresh reader with the sources finds no rigor fault (bars 1 to 9); every quote matches its source by two methods; contested claims are told as contested; a tradition meets its test (`Engine/kinds/tradition.md`).
 2. **The seats hear a story.** Five of six retell the plan's center; none hears a list, a tour of documents or the writers' story, gets lost or would stop; each fills the test's lines.
 3. **Anyone can hear it.** Grade 8 to 10, ease 60 or more; no talking down; no tell found.
-4. **Right the first time.** It passes within three rounds with no structural mend and no round with Mark; his outside review asks for no change of structure; it reads as good as or better than the six-round Scattered Households. A tradition is judged after its one mend, its structural findings mended in it (Mark, 2026-12-19, "Yes, test the mend").
+4. **Right the first time.** It passes within three rounds with no structural mend and no round with Mark; his outside review asks for no change of structure; it reads as good as or better than the six-round Scattered Households. A brief is judged after its one mend, its structural findings mended in it (Mark, 2026-12-19, "Yes, test the mend", for a tradition and again for a story or person).
 5. **At the cost set.** About 2,000,000 tokens for a story or person, 2,500,000 for a tradition, measured and never a stop.
 
 ## Refining runs

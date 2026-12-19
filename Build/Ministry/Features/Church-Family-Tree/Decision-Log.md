@@ -9683,3 +9683,9 @@ All six seats heard a story told once and in order, where under the old first mi
 **What runs 8, 10 and 11 show.** On the story and person pages as they now stand, three first drafts in a row were heard by all six seats as a story about the people, told once and in order, and reading met the standard in two of three. What keeps them from it is rigor, a phrase at a time, which the source and claims checks catch and the one mend is for (M39); one or two structural findings each; and cost, 3.3M to 5.3M tokens against 2M.
 
 **Kept:** every ruling, the bar, the checks and the standard. No engine change is made; what comes next goes to Mark.
+
+## 2026-12-19 — Stories and people are judged after their one mend too; the test on runs 10 and 11 (Mark)
+
+**Decided.** Mark, 2026-12-19, relayed by the project coordinator, asked "Should stories and people also be judged after their one mend, and should I test that on runs 10 and 11?": "Yes, test the mend". `Trial.md`, The standard: every brief is judged after its one mend. No engine page changes.
+
+**The test.** Each run's own thread makes the one mend (`Engine/steps/write.md`, Mend) from every finding, then a fresh recheck (`Engine/steps/recheck.md`). The seats are not heard again, since both runs already met the seats' line.
