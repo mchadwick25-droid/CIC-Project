@@ -9689,3 +9689,13 @@ All six seats heard a story told once and in order, where under the old first mi
 **Decided.** Mark, 2026-12-19, relayed by the project coordinator, asked "Should stories and people also be judged after their one mend, and should I test that on runs 10 and 11?": "Yes, test the mend". `Trial.md`, The standard: every brief is judged after its one mend. No engine page changes.
 
 **The test.** Each run's own thread makes the one mend (`Engine/steps/write.md`, Mend) from every finding, then a fresh recheck (`Engine/steps/recheck.md`). The seats are not heard again, since both runs already met the seats' line.
+
+## 2026-12-19 — Runs 10 and 11 after their one mend scored
+
+**Ruling:** Mark, 2026-12-19, "Yes, test the mend": stories and people are judged after their one mend.
+
+**Run 10, Musa Dagh, after its mend.** The mend changed or added 50 sentences and answered both structural findings; the brief is 1,575 words, grade 8.2, ease 71.5. The recheck found no stop. It meets every line of the standard that the engine's checks measure except the cost (3.90M tokens against 2M). The seats were not heard again, so the seats' line rests on the first draft's hearing, before the mend changed 50 sentences; and Mark's own outside review and his side-by-side reading have not been held.
+
+**Run 11, Charles de Foucauld, after its mend.** The mend changed or moved 82 places; the brief is 2,354 words, grade 8.0, ease 73.8. The recheck left one stop: his judgment of Moussa keeps every fault and drops most of the praise he gave with it (bar 2). With the one recheck spent, that sentence goes to Mark. It cost 6.01M tokens.
+
+**Kept:** every ruling, the bar, the checks and the standard. No engine change.
