@@ -31,9 +31,8 @@ sources:
   license: public-domain
 - source_id: alx.source.athanasius-de-decretis
   locus: >-
-    De Decretis 25 and 27 (the words were received from predecessors, not invented; Dionysius
-    answered a charge by writing to Dionysius of Rome; cic/texts/npnf204_athanasius-select-works-letters.xml,
-    lines 28363-28367, 28435-28444, 28701-28717)
+    De Decretis 25 and 27 (the words were received from predecessors, not invented;
+    cic/texts/npnf204_athanasius-select-works-letters.xml, lines 28363-28367, 28701-28717)
   license: public-domain
 - source_id: alx.source.athanasius-ad-afros
   locus: >-
@@ -74,14 +73,13 @@ text: >-
   cases, not a set order. Demetrius, our bishop, gave Origen charge of the
   school and urged him to keep teaching. Later he wrote against him to the
   bishops throughout the world. His only charge was a deed of Origen's
-  youth. Dionysius led the school before he became our bishop. When some
-  said his own words were unsound, he wrote to the bishop of Rome to
-  answer. When a book by Nepos divided the villages of Arsinoe, Dionysius
-  called the presbyters and teachers together. Any of the brethren who
-  wished could come. He sat with them from morning till evening for three
-  days. They were not ashamed to change their minds. Coracion, who had led
-  that teaching, gave it up before them all. Dionysius loved Nepos, but he
-  held that the truth should be loved and honored most of all. In 325 the
+  youth. Dionysius led the school before he became our bishop. When a book
+  by Nepos divided the villages of Arsinoe, Dionysius called the
+  presbyters and teachers together. Any of the brethren who wished could
+  come. He sat with them from morning till evening for three days. They
+  were not ashamed to change their minds. Coracion, who had led that
+  teaching, gave it up before them all. Dionysius loved Nepos, but he held
+  that the truth should be loved and honored most of all. In 325 the
   bishops met at Nicaea from all the world. Athanasius says they first
   wanted the words of Scripture. When the Arian party twisted those words,
   the council wrote "of the essence" and "one in essence." Athanasius says

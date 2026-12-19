@@ -49,29 +49,26 @@ retrieval:
   - "participant asks for the dedicated answer on doubt - retrieve alx.dw.doubt"
 text: >-
   We believed in one God, who called all things into being when nothing
-  existed. He made them and set them in order. He is good, and he is
-  just. Some sects said the God of the law was a different God from the
-  Father of Christ. Our teachers refused that split. God is beyond every
-  image and every word. Clement said no one can rightly express him
-  wholly. Even our best names for him, like the Good or the Father, only
-  give the mind a place to stand. Origen said we know him as we know the
-  sun. Our eyes often cannot look at the sun itself. But its rays,
-  coming in at a window, show how great their source is. In the same
-  way, the works of providence are like rays of God's nature. So we
-  know the Father from the beauty of his works. And the Father is never
-  without his Son. The apostles taught that the Holy Spirit shares honor
-  and dignity with the Father and the Son. Our teachers did not all
-  speak of this in one way. Origen called the Father the only true God,
-  and said the Son is God by sharing in the Father's divinity. Origen
-  also drew a careful line. On some points the apostles spoke plainly,
-  and those stand fixed. On others they said only that a thing is so.
-  They left the how and the why for lovers of wisdom to search out.
-  Whether the Spirit is born or not was one such point. Where the soul
-  comes from was another. Clement called the Son the true teacher about
-  the Father. He said the Word first urges us, then trains us, and at
-  last teaches us. He also called the Word the physician who heals both
-  body and soul. Origen called God the physician of our souls. Sometimes,
-  he said, God waits to heal, so the cure goes deeper and lasts.
+  existed. He made them and set them in order. He is good, and he is just.
+  Some sects said the God of the law was a different God from the Father
+  of Christ. Our teachers refused that split. God is beyond every image
+  and every word. Clement said no one can rightly express him wholly.
+  Origen said we know him as we know the sun. Our eyes often cannot look
+  at the sun itself. But its rays, coming in at a window, show how great
+  their source is. In the same way, the works of providence are like rays
+  of God's nature. So we know the Father from the beauty of his works. And
+  the Father is never without his Son. The apostles taught that the Holy
+  Spirit shares honor and dignity with the Father and the Son. Our
+  teachers did not all speak of this in one way. Origen called the Father
+  the only true God, and said the Son is God by sharing in the Father's
+  divinity. Origen also drew a careful line. On some points the apostles
+  spoke plainly, and those stand fixed. On others they said only that a
+  thing is so. They left the how and the why for lovers of wisdom to
+  search out. Where the soul comes from was one such point. Clement called
+  the Son the true teacher about the Father. He also called the Word the
+  physician who heals both body and soul. Origen called God the physician
+  of our souls. Sometimes, he said, God waits to heal, so the cure goes
+  deeper and lasts.
 positions:
 - There is one God, maker of all and both just and good. Our teachers refused to split the God of the law from the Father of Christ.
 - The Father is never without his Son, and the Spirit shares their honor. Our teachers did not all speak of this in one way.

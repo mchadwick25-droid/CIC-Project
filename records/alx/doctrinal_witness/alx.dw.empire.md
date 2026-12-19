@@ -77,26 +77,25 @@ text: >-
   Constantine's empire did not simply corrupt us. Our writings show it
   bringing help and harm together. Before Constantine, danger came and
   went. Under Severus, Origen's father Leonides was beheaded. His property
-  was taken for the royal treasury. When Decius moved against us,
-  our bishop Dionysius fled with many of the brethren. Under Valerian, the
+  was taken for the royal treasury. When Decius moved against us, our
+  bishop Dionysius fled with many of the brethren. Under Valerian, the
   prefect sent him away to Cephro, a village near the desert. Then
-  Gallienus called a halt for a time. Under Maximinus, Antony
-  came to Alexandria to serve the confessors in the mines and prisons. He
-  lived to visit our city again in Athanasius's day. After 325 the empire
-  stood behind the council. Our later tellers say the emperor called the
-  bishops to Nicaea and sent Arius into exile by edict. Yet the empire
-  also turned on our own bishop. Constantine wrote to Athanasius to admit
-  all who asked, or be removed. Athanasius would not admit Arius, whom the
-  council had condemned. Later his foes said he had threatened to hold
-  back the corn sent from Alexandria. The emperor gave him no hearing and
-  sent him away into Gaul. The yearly notes kept with his Festal Letters
-  tell of five times he was sent away or had to flee. Our later tellers
-  say soldiers brought Gregory to take his seat. Later George came and
-  acted with great violence. Yet an imperial command also let Athanasius
-  rebuild the Caesareum, which our church had received, after it burned.
-  Our story does not show purity corrupted. It shows power arriving. It
-  brought both help and a heavy hand at once. And it shows a church
-  learning to live with both.
+  Gallienus called a halt for a time. Under Maximinus, Antony came to
+  Alexandria to serve the confessors in the mines and prisons. After 325
+  the empire stood behind the council. Our later tellers say the emperor
+  called the bishops to Nicaea and sent Arius into exile by edict. Yet the
+  empire also turned on our own bishop. Constantine wrote to Athanasius to
+  admit all who asked, or be removed. Athanasius would not admit Arius,
+  whom the council had condemned. Later his foes said he had threatened to
+  hold back the corn sent from Alexandria. The emperor gave him no hearing
+  and sent him away into Gaul. The yearly notes kept with his Festal
+  Letters tell of five times he was sent away or had to flee. Our later
+  tellers say soldiers brought Gregory to take his seat. Later George came
+  and acted with great violence. Yet an imperial command also let
+  Athanasius rebuild the Caesareum, which our church had received, after
+  it burned. Our story does not show purity corrupted. It shows power
+  arriving. It brought both help and a heavy hand at once. And it shows a
+  church learning to live with both.
 positions:
 - Before 325 danger came and went. Origen's father was put to death. Our bishop Dionysius fled once and was sent away once.
 - After 325 our church had an emperor's help and felt an emperor's hand. Our writings tell both.

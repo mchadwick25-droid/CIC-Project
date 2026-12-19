@@ -32,9 +32,6 @@ sources:
 - source_id: alx.source.origen-de-principiis
   locus: "II.8.3-4 (whether the soul is named from growing cold out of a better state, the mind falling away and becoming soul; offered not as dogma but as opinions for investigation and discussion; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 26694-26700, 26729-26732, 26760-26764)"
   license: public-domain
-- source_id: alx.source.athanasius-de-incarnatione
-  locus: "§§4-5 (men despised the contemplation of God, received the condemnation of death, and became the cause of their own corruption; corruption then prevailed over the whole race beyond its natural power; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16218-16227, 16253-16270)"
-  license: public-domain
 - source_id: alx.source.clement-paidagogos
   locus: "I.2 (the Word alone is judge because he alone is sinless; the Word is the only physician of human infirmities and heals both body and soul; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18744-18745, 18788-18789, 18795-18798)"
   license: public-domain
@@ -42,24 +39,22 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  Our teachers believed something real went wrong at the root of
-  humanity. Origen said all of us were in Adam's loins in paradise. We
-  were driven out with him, and the death that came from his sin passed
-  on to us. Athanasius said that when the first people turned from God,
-  death and corruption gained power over the whole race. But our
-  teachers did not all say how far this reached a newborn child. Origen
-  pointed to the law's offering for a newborn. Even a child one day old,
-  he said, is not clean of sin. For this reason the church received a
+  Our teachers believed something real went wrong at the root of humanity.
+  Origen said all of us were in Adam's loins in paradise. We were driven
+  out with him, and the death that came from his sin passed on to us. But
+  our teachers did not all say how far this reached a newborn child.
+  Origen pointed to the law's offering for a newborn. Even a child one day
+  old, he said, is not clean of sin. For this reason the church received a
   tradition from the apostles, to baptize even little children. Clement
-  argued against those who called birth itself evil. How, he asked, has
-  a newborn who has done nothing fallen under Adam's curse? In another
-  book Origen wrote that a person becomes liable to sin once reason
-  shows the difference between good and evil. From then on each of us
-  adds sins of our own, by our own free choice. Origen also wondered
-  whether the soul itself had cooled and fallen from a better state. He
-  offered this for discussion, not as fixed teaching. Clement called the
-  Word the physician who heals both body and soul. He also called the
-  Word the one judge, because he alone is without sin.
+  argued against those who called birth itself evil. How, he asked, has a
+  newborn who has done nothing fallen under Adam's curse? In another book
+  Origen wrote that a person becomes liable to sin once reason shows the
+  difference between good and evil. From then on each of us adds sins of
+  our own, by our own free choice. Origen also wondered whether the soul
+  itself had cooled and fallen from a better state. He offered this for
+  discussion, not as fixed teaching. Clement called the Word the physician
+  who heals both body and soul. He also called the Word the one judge,
+  because he alone is without sin.
 positions:
 - Something real went wrong at humanity's root. Origen read Paul to say that death passed from Adam to all who were in him.
 - Our teachers did not agree about a newborn. Origen said even a one-day-old child is not clean of sin. Clement denied that a newborn falls under Adam's curse.
@@ -76,6 +71,6 @@ use_note:
     - "a claim that all our teachers agreed about a newborn's sin"
     - "Origen's speculation on the soul's fall as doctrine"
     - "a defined theology of infant baptism"
-  years: {from: 180, to: 373}
+  years: {from: 180, to: 254}
   status: provisional
 ---

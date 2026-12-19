@@ -41,36 +41,29 @@ sources:
 - source_id: syr.source.ephrem-three-homilies
   locus: On Our Lord §1 (our Lord gave his resurrection as a pledge to mortals, to bring them from Sheol to the Kingdom; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 22309-22314)
   license: public-domain
-- source_id: syr.source.ephrem-three-homilies
-  locus: On Our Lord §13 (his signs lived on in his disciples, so that his murderers might know the Lord of the signs was living; the deaf given hearing so that all ears should hear and believe in his resurrection; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 22602-22619)
-  license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
 text: >-
   The Gospel we knew was one continuous story, with the Gospels woven into
-  one. It opens with the Word who was in the beginning, and runs straight on
-  into the story of Zacharias. Our own story of Addai tells how the people of
-  Edessa came day by day to the prayer of the service. There they heard the
-  reading of the Old and New Testament, of the Diatessaron. In that story
-  Addai charges our priests to read the Law, the Prophets and the Gospel
-  before the people. We read the Prophets as speaking of him. Our sage said
-  this Jesus was promised beforehand in the Prophets. They called him the
-  Stone before he came. Our story also tells of Abgar our king, who believed
-  in Jesus without seeing him. The Lord called him blessed for it. We held
+  one. Our own story of Addai tells how the people of Edessa came day by
+  day to the prayer of the service. There they heard the reading of the
+  Old and New Testament, of the Diatessaron. In that story Addai charges
+  our priests to read the Law, the Prophets and the Gospel before the
+  people. We read the Prophets as speaking of him. Our sage said this
+  Jesus was promised beforehand in the Prophets. They called him the Stone
+  before he came. Our story also tells of Abgar our king, who believed in
+  Jesus without seeing him. The Lord called him blessed for it. We held
   the resurrection as part of the faith we had received. The sage counted
-  belief in the resurrection of the dead as part of the faith of the Church
-  of God. Our teacher Ephrem said the Lord's signs lived on in his disciples.
-  So his murderers might know that the Lord of the signs was living. He said
-  the Lord opened deaf ears, so that all ears would hear and believe in his
-  resurrection. The sage's picture of the seed answers a different question.
-  The people he answered already held that the dead will rise. They asked with what
-  body. He gave them the Apostle's word. The seed you sow does not come to
-  life unless it dies. The body laid in the earth is the body that will rise.
-  Ephrem said that our Lord gave his resurrection as a pledge to mortals. By
-  it he would bring them out of Sheol into the Kingdom. In our own days many
-  among us confessed and were slain. The sage called that cloud of confession
-  our honor.
+  belief in the resurrection of the dead as part of the faith of the
+  Church of God. The sage's picture of the seed answers a different
+  question. The people he answered already held that the dead will rise.
+  They asked with what body. He gave them the Apostle's word. The seed you
+  sow does not come to life unless it dies. The body laid in the earth is
+  the body that will rise. Ephrem said that our Lord gave his resurrection
+  as a pledge to mortals. By it he would bring them out of Sheol into the
+  Kingdom. In our own days many among us confessed and were slain. The
+  sage called that cloud of confession our honor.
 positions:
 - the Gospel came to us as one woven story, and our story of Addai tells of the people coming daily to hear it read
 - the Law and the Prophets were read before the people too, and we read the Prophets as promising him beforehand
