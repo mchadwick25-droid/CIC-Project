@@ -15,13 +15,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.chronicle-of-edessa
-  locus: "Entry 8, the year 513 (the flood breaks the western wall, overthrows the king's palace, and destroys the temple of the church of the Christians; the city's scribes record it and the archivists keep it; cic/texts/chronicle-of-edessa_cowper.txt, lines 53-59)"
+  locus: "The year 513 (the flood breaks the western wall, overthrows the king's palace, and destroys the temple of the church of the Christians; the city's scribes record it and the archivists keep it; cic/texts/chronicle-of-edessa_cowper.txt, lines 53-59)"
   license: public-domain
 - source_id: syr.source.chronicle-of-edessa
-  locus: "Entry 6, the year 465 (Bardesanes is born; cic/texts/chronicle-of-edessa_cowper.txt, line 49)"
+  locus: "The year 465 (Bardesanes is born; cic/texts/chronicle-of-edessa_cowper.txt, line 49)"
   license: public-domain
 - source_id: syr.source.chronicle-of-edessa
-  locus: "Entries 12-16, the years 624-639 (Conon lays the foundations of the church of Edessa, Sha'ad finishes it, Ethalaha builds its eastern side, the church is enlarged; cic/texts/chronicle-of-edessa_cowper.txt, lines 67-75)"
+  locus: "The years 624 to 639 (Conon lays the foundations of the church of Edessa, Sha'ad finishes it, Ethalaha builds its eastern side, the church is enlarged; cic/texts/chronicle-of-edessa_cowper.txt, lines 67-75)"
   license: public-domain
 - source_id: syr.source.bardaisan-book-of-laws
   locus: "Book of the Laws of Divers Countries, div ix.xvi, Bardesan to Philip (Christians in every country assemble on the first day of the week; the brethren in Persia and in Edessa keep the law of Christ; cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, lines 68966-68990)"
@@ -51,9 +51,9 @@ text: >-
   the church of the Christians." The chronicle names our later building too.
   In the year 624 Bishop Conon laid the foundations of the church of Edessa,
   and Sha'ad, the bishop after him, finished it. Later it was made larger.
-  Bardaisan, a teacher whose birth our chronicle records, spoke of Christians
-  in every land. He said they gather on
-  the first day of the week, and that the brethren in Persia keep the law of
+  Our chronicle records the birth of Bardaisan. In a dialogue his pupils
+  tell, he speaks of Christians in every land. He says they gather on the
+  first day of the week, and that the brethren in Persia keep the law of
   Christ there too. Across the border in Persia, the story turns hard. Our
   tellers say the Magi and the Jews accused Symeon, archbishop of Seleucia and
   Ctesiphon, before King Shapur. They said he was a friend of the Roman Caesar
@@ -67,7 +67,7 @@ text: >-
   upon us for our sins, and so that what is written would be fulfilled.
 positions:
 - "in Edessa our worship had buildings. The city's chronicle tells of our church in the same story as the king's palace"
-- "Bardaisan said Christians in every land gathered on the first day of the week, and the brethren in Persia kept Christ's law too"
+- "in a dialogue his pupils tell, Bardaisan says Christians in every land gather on the first day of the week, and the brethren in Persia keep Christ's law too"
 - "on the Persian side, our bishop was charged with being a friend of the Roman Caesar. Then the king's anger fell on all the Christians"
 - "our sage wrote in a time of war that the kingdom of the Romans would not be conquered, because Christ's standard was among them"
 tensions:

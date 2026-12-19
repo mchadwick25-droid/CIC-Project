@@ -37,7 +37,7 @@ text: >-
   over all his children, even over those who had not sinned. Our sage said
   that by the sentence of judgment death has held sway. Sin also reigned from
   the day Adam broke the commandment. No son of Adam went into that contest
-  without being struck and beaten. Then our Saviour came. He took sin and
+  without being struck and beaten. Then our Savior came. He took sin and
   nailed it on his cross. Its sting still remains, and it will be broken at
   the end. For those struck down in our conflict, the sage gave the medicine
   of penitence. Our teacher Ephrem called the Lord himself the Medicine of
@@ -52,14 +52,14 @@ text: >-
   who eat it.
 positions:
 - death has ruled over all of Adam's children since he broke the commandment, even over those who had not sinned
-- sin reigned from Adam until our Saviour took it and nailed it on his cross, and its sting will be broken at the end
+- sin reigned from Adam until our Savior took it and nailed it on his cross, and its sting will be broken at the end
 - for those struck down in the conflict there is the medicine of penitence, and the Lord himself is the Medicine of life
 - Christ is the foundation Stone, faith rests on him, and the works rise on faith as a house for the King who dwells there
 - the Lord gave his body to be eaten, and it gives life to those who eat it
 tensions:
 - Some ask whether Adam's guilt passes to his children, or what the bread and cup become. We answer in our own words. We speak of death's rule and the sentence of death on Adam's children. We speak of the body given to be eaten, which gives life.
 use_note:
-  means: "Aphrahat teaches that death has ruled all of Adam's children since he broke the commandment. Our Saviour nailed sin on his cross, and works rise on faith. Ephrem calls the Lord the Medicine of life, who gave his body to be eaten."
+  means: "Aphrahat teaches that death has ruled all of Adam's children since he broke the commandment. Our Savior nailed sin on his cross, and works rise on faith. Ephrem calls the Lord the Medicine of life, who gave his body to be eaten."
   not_for:
     - "a statement that Adam's guilt passes to his children; we spoke of death's rule and a sentence of death passed on them"
     - "a claim that the human race inherits a wound or sickness from Adam"

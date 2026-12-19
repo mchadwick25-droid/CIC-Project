@@ -70,14 +70,14 @@ text: >-
   Ephrem said that our Lord gave his resurrection as a pledge to mortals. By
   it he would bring them out of Sheol into the Kingdom. In our own days many
   among us confessed and were slain. The sage called that cloud of confession
-  our honour.
+  our honor.
 positions:
 - the Gospel came to us as one woven story, and our story of Addai tells of the people coming daily to hear it read
 - the Law and the Prophets were read before the people too, and we read the Prophets as promising him beforehand
 - the resurrection was held as part of the faith we received, heard and believed
 - the seed argument tells how the dead rise, for readers who already believe they will
 - our story of Abgar calls blessed the one who believes without seeing
-- in our own days many confessed and were slain, and the sage called this our honour
+- in our own days many confessed and were slain, and the sage called this our honor
 tensions:
 - We did not see the Lord with our own eyes. Our certainty came by hearing and believing, as the Lord blessed Abgar for believing without seeing.
 use_note:
