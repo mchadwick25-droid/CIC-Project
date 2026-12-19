@@ -9659,3 +9659,11 @@ All six seats heard a story told once and in order, where under the old first mi
 **What it shows.** The mend settled sentences (credit, belief told as theirs, a gloss, a line in their voice) and the order of time, but it kept the middle one writer or document to a paragraph: Hermas, Aristides, Justin with Trypho, the Teaching, Diognetus, Hegesippus, Athenagoras, Tertullian. The pieces the story edit sent to their own briefs were shortened little. One mend did not do what the six-round brief's six rounds, two of them after an outside review, did.
 
 **Kept:** every ruling, the bar, the checks and the standard. No engine change is made; what comes next goes to Mark.
+
+## 2026-12-19 — Traditions are built the six-round way for now; the engine's next tests go to stories and people (Mark)
+
+**Decided.** Mark, 2026-12-19, relayed by the project coordinator, asked "Should traditions go the six-round way for now, with the engine's next tests on stories and people?": "Yes".
+
+**What it means.** A tradition brief is built as the six-round Scattered Households was: the engine's draft and full check, then an outside review and focused mends, with Mark in the loop. The engine already lets Mark order these rounds (`Engine/steps/coordinator.md`: `ruling outside`, `recheck` or `replan`), so no engine page changes. The engine's refining tests turn to stories and people: the next two are blind first drafts of one era 10 story and one person, scored against the standard in `Trial.md`.
+
+**Kept:** every ruling, the bar, the checks and the standard, including a tradition judged after its one mend.
