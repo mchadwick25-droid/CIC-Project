@@ -1,0 +1,33 @@
+{
+ "synth_id": "fc469c87cf7a9.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the soul turned away from God and pointed toward lesser goods, more a wound than only a debt owed or a law broken",
+   "reason": "Clement's Instructor I.1 has persuasive discourse 'heal the passions', but no located passage defines sin as turning toward lesser goods or ranks wound above debt, and Athanasius frames the fall in terms of law and debt (On the Incarnation §6.2, §20.2)."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "even through suffering",
+   "reason": "Teaching and healing stand on Clement's Instructor I.1-2 ('curative and preceptive'; 'physician of human infirmities'), but no located passage names suffering as God's means, and the Philocalia locus is unresolved."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the doctor entered the sickness",
+   "reason": "Clement's Instructor I.1-2 calls the Word 'curative' and 'the all-sufficient Physician of humanity' who heals, but no located passage pictures the physician entering the sickness, and the Athanasius loci for the Word entering are unresolved."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "can be damaged by sin, but never destroyed",
+   "reason": "Clement's Stromateis II.19 mentions being 'after the image and likeness of God' but says nothing on damage, and Athanasius §6 says the image 'was being effaced', so 'never destroyed' has no support."
+  }
+ ]
+}

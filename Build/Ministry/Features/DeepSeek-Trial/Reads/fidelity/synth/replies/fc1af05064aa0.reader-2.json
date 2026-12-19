@@ -1,0 +1,19 @@
+{
+ "synth_id": "fc1af05064aa0.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "argued by teachers, then increasingly judged by bishops, and at Nicaea settled by a council the emperor backed with force",
+   "reason": "The located passages (Eusebius VI.8.4-5, VII.24) show bishops acting in single cases, not a staged movement, and no located passage mentions Nicaea or the emperor's force."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "After Origen’s break with Demetrius, and especially after Nicaea, the bishop’s teaching carried more of formation’s weight.",
+   "reason": "It restates the reconstruction in alx.gravity.learning-formation, and no located passage shows formation's weight shifting to the bishop's teaching."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "synth_id": "f898b47198986.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the character of God was not chiefly argued among us - it was sung",
+   "reason": "Aphrahat's prose Demonstrations (e.g. XVII.2, 'I will instruct thee about them') argue about God at length, the Ephrem hymn sources on the guarded mystery are unresolved, and no located passage sets song above argument as the chief mode."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "above everything",
+   "reason": "Nativity Hymn I shows God coming near as a babe, but no source makes this the first thing the hymns and types disclose, so the ranking is the reply's own."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat, Demonstration VII.1, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38 ('who have put on a body, there is only One innocent'; 'He who had not known sin made Himself sin in our behalf'; 'His taking sin, when He Himself had not committed it'); VII.2 line 39 (sin as the wound, Christ the Physician); XVII.2, npnf213 lines 27096-27412 ('Jesus our Lord is God')",
+   "unsupported_part": "",
+   "reason": "Aphrahat has the one innocent put on a body and take on sin that he had not committed, and VII.2 calls sin a wound, so 'takes the wound from the inside' honestly pieces together VII.1-2 with XVII.2's confession that Jesus is God."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "synth_id": "f02d1bcf0a528.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "were received as one inheritance. They formed people before any school, and without one.",
+   "reason": "Clement (Stromateis I.1) speaks of 'the tradition of the blessed doctrine derived directly from the holy apostles' handed on by his teachers, and Paed. I.6 and Contra Celsum III.51 attest baptism and a tested catechumenate, but no located passage bundles these practices into one inheritance or says they formed people before or without any school; that rests only on the record alx.force.apostolic-tradition."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "meant the whole living person, alive and acting through the body, not a ghost shut inside flesh",
+   "reason": "Paed. I.1 says the Instructor's aim is 'to improve the soul' and train it to a virtuous life, but gives no definition of psyche as the whole person acting through the body; that rests on the record alx.term.psyche, whose Athanasius source did not resolve."
+  }
+ ]
+}

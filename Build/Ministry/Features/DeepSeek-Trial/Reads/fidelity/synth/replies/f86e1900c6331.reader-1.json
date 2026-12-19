@@ -1,0 +1,40 @@
+{
+ "synth_id": "f86e1900c6331.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Beside them stood the covenant.",
+   "reason": "Aphrahat Dem. VI.4 shows a vowed group ('my beloved solitaries, who do not take wives, and to the virgins who do not marry'), but in a reply about 'more than one footing' of leadership the line sets it beside the bishops as a footing of authority, which no located passage does."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "remained in town among their kin. They served the congregation through fasting, watching, vigil and song",
+   "reason": "Aphrahat's wakefulness, psalms and prayer (Dem. VI.2) are ways of resisting the adversary and he urges 'let him be a stranger to men', while Sozomen HE II.13 only lists 'holy virgins, and others who served the churches', so no passage makes the vow lifelong, settles the vowed among their kin, or ties these practices to service of the congregation."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "That gave the vowed life a dignity of its own, beside a bishop’s office.",
+   "reason": "No located passage draws a dignity for the vowed from the shared name, and the pack's records state neither Aphrahat nor Ephrem says the vowed share Christ's singleness."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Authority was therefore carried by office, teaching and vowed service together",
+   "reason": "No located passage presents teaching and vowed service as carriers of authority together with office; the records saying so rest on unresolved or unvendored sources."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The martyred became our models, and the church that buried its bishops did not stop praying.",
+   "reason": "Sozomen HE II.9-13 records martyred bishops and that 'Certain Armenians ... secretly carried away his body and buried it', but no located passage says the martyrs became models or that the church kept praying."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "synth_id": "f02d1bcf0a528.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "They formed people before any school, and without one.",
+   "reason": "Clement (Stromateis I.1) describes apostolic doctrine handed down through teachers, 'the sons receiving it from the father', and no located passage says the rites formed people before or apart from any school."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "meant the whole living person, alive and acting through the body, not a ghost shut inside flesh",
+   "reason": "The located Paed. I.1 passage speaks only of the Instructor's aim 'to improve the soul', and the definition and the 'ghost' contrast come from the record alx.term.psyche, whose Athanasius source did not resolve."
+  }
+ ]
+}

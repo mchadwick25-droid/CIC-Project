@@ -1,0 +1,47 @@
+{
+ "synth_id": "faf53ea8a34eb.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "can be damaged, but we did not believe it could be destroyed, and what is not destroyed can be healed",
+   "reason": "Clement's Stromateis II.19 speaks of being 'after the image and likeness of God' without any account of damage, and Athanasius, On the Incarnation §6 (npnf204 lines 16296-16308), says the image 'was being effaced' and man 'was disappearing', so neither 'never destroyed' nor the healing conclusion stands on a passage."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "God's whole way of working",
+   "reason": "Clement's Instructor I.1 has the Word heal the passions and train the soul, but no passage makes this God's whole way of working, and none names suffering as one of his means."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "put the center of that conviction plainly",
+   "reason": "The rendering matches On the Incarnation §54.3 (npnf204 line 18744), but Athanasius states the purpose of the Incarnation there and makes no link to whether any sin is beyond forgiveness."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the question becomes not how great the wound is, but whether the soul is willing to be healed",
+   "reason": "Origen, De Principiis I.3.7 (anf04 lines 23765-23772), makes forgiveness turn on the kind of sin (against the Son of man versus relapse after sharing in the Spirit), which the reply's reduction to willingness passes over."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The only thing that could place a soul beyond forgiveness, in our teachers' way of thinking, was a soul that refused to turn",
+   "reason": "Origen's named case in I.3.7 is relapse after receiving a portion of the Holy Spirit, and Clement's Stromateis II.13 cites wilful sin after knowing the truth, neither of which is a general refusal to turn."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "our teachers found it harder to set a limit on God's healing than to extend it",
+   "reason": "Clement (Quis Dives XL, 'all his former pains are profitless'; Stromateis II.13) and Origen (De Principiis I.3.7) both set limits, and no passage shows the reluctance the reply claims."
+  }
+ ]
+}

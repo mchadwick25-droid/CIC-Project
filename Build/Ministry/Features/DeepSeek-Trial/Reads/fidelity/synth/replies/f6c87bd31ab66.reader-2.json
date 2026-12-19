@@ -1,0 +1,40 @@
+{
+ "synth_id": "f6c87bd31ab66.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "Athanasius, On the Incarnation §5.2, npnf204 lines 16266-16268 ('men began to die, while corruption thence-forward prevailed against them, gaining even more than its natural power over the whole race'); §5.3-4, lines 16272-16284 (lawlessness over 'the whole earth'); Clement, Paedagogus I.2, anf02 lines 18785-18786 ('physician of human infirmities', 'the sick soul', 'the all-sufficient Physician of humanity')",
+   "unsupported_part": "",
+   "reason": "Death and corruption over the whole race after the transgression (Athanasius) and humanity as sick and needing the Word's healing (Clement) together carry 'inherited' death and disorder and 'no one reaches God unwounded', and no source passage contradicts it."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The direction of our teaching ran consistently there.",
+   "reason": "Clement denies the newborn is under Adam's curse or 'in peccato' (Stromateis III.16, anf02 lines 36874-36882), while Origen speaks of 'genuinae sordes peccati' in all (Comm. in Rom. V.9, lines 24225-24226) and Athanasius of a 'legal hold' (npnf204 lines 16308-16311), so the sources show no single consistent direction."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the doctor's imagery outweighs the courtroom's",
+   "reason": "Clement's physician image (Paedagogus I.2, anf02 lines 18785-18786) stands, but Athanasius's 'legal hold over us' and 'impossible to evade the law' (On the Incarnation §6.2, npnf204 lines 16308-16312) is courtroom language, and no source ranks one above the other."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "We spoke more of sickness passed down than of a verdict written before the child draws breath.",
+   "reason": "Clement's physician heals the soul's passions (Paedagogus I.2) but no passage speaks of a sickness passed down at birth, and Origen says the newborn 'habet peccatum' with 'genuinae sordes peccati' in all to be washed away (Comm. in Rom. V.9, lines 24215-24226), so the 'more ... than' ranking rests on nothing."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "That was his characteristic freedom",
+   "reason": "The Preface says the apostles left grounds 'to be examined into' (De Principiis praef. 3, anf04 lines 22440-22453) and Origen marks his soul view as 'not ... dogmatic ... but simply as opinions' (II.8.4, anf04 lines 26760-26764), but 'characteristic' and 'always marking them as open ground' add a habit and frequency no passage sets out."
+  }
+ ]
+}

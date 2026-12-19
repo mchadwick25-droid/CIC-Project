@@ -1,0 +1,19 @@
+{
+ "synth_id": "f14697eee6d46.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "are the inheritance Chalcedon's framers were working with",
+   "reason": "The editor's note that the Nicene Creed is 'Found in the Acts of the Ecumenical Councils of Ephesus and Chalcedon' (npnf214 line 2412) shows only where the text survives, not what Chalcedon's framers inherited or worked with, and the world core warns to 'Stay inside our own years'."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "fair_synthesis",
+   "stands_on": "alx.dw.councils; Eusebius HE VI.8.4-5, npnf201 lines 33217-33233 (Bishop Demetrius accuses the teacher Origen); HE VII.24, npnf201 lines 41290-41382 (Nepos's book and Bishop Dionysius's three-day examination of it); Nicene Creed, npnf214 line 2412 (the synod's creed and anathemas); Robertson's Prolegomena, npnf204 lines 2188-2191 and 4085-4089 (Constantine's exile of Arius and his friends after the council)",
+   "unsupported_part": "",
+   "reason": "The sentence gathers episodes in their real order across the world's years (teachers' writings, bishops' judgments, then an imperially enforced council), as alx.dw.councils does, and each stage stands on a listed passage."
+  }
+ ]
+}

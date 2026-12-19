@@ -1,0 +1,61 @@
+{
+ "synth_id": "f4ee59fe78f1f.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the movement shows three distinct ways of deciding rather than one continuous line",
+   "reason": "The located passages show Demetrius accusing Origen (Eusebius VI.8.4-5) and Dionysius disputing at Arsinoe (VII.24.6-9), but none sets out a three-way scheme across two centuries, and the Nicene sources that would carry the third stage did not resolve."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The school was not a chain of command - it was a place where depth called to depth, and authority belonged to whoever could show the way.",
+   "reason": "Eusebius VI.8.6 shows Origen teaching 'all who came to him', but VI.3.8 says the catechetical school 'had been entrusted to him alone by Demetrius, who presided over the church', so 'not a chain of command' and 'whoever could show the way' go beyond and against the sources."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "drove him out",
+   "reason": "Eusebius VI.8.5 says Demetrius 'accused him bitterly', and McGiffert's note says Origen 'set out upon his mission ... with the expectation of returning' and was later excluded 'from communion with the Alexandrian church' by synod, which is not driving him out."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "and the rule of faith",
+   "reason": "Dionysius's account (Eusebius VII.24.8) names only 'the proofs and teachings of the Holy Scriptures' as the test; no passage ties the rule of faith to the Arsinoe conference."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The emperor called it and backed it with force.",
+   "reason": "No located passage in the pack mentions Nicaea or the emperor, and the De Decretis source did not resolve."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "So it was three ways, in order: the teacher's wisdom, the bishop's local judgment, the council's empire-wide ruling.",
+   "reason": "No source passage sets out this ordered sequence, and Eusebius VI.3.8 shows the bishop entrusting the school to the teacher, not a teacher stage preceding the bishop's."
+  },
+  {
+   "entry_id": "reader-1:10",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "asking questions was itself a way of loving God",
+   "reason": "No located passage makes questioning a form of loving God; the De Principiis source for the open-ground boundary did not resolve."
+  },
+  {
+   "entry_id": "reader-1:11",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "deciding became faster, harder, and enforced",
+   "reason": "No located passage describes how Nicaea decided or enforced its ruling, so this characterization rests on nothing in the pack."
+  }
+ ]
+}

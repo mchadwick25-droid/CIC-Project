@@ -1,0 +1,26 @@
+{
+ "synth_id": "f6c87bd31ab66.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The direction of our teaching ran consistently there.",
+   "reason": "The teachers do not run one way: Clement asks how the newborn 'sub Adæ cecidit exsecrationem, qui nihil est operatus' and says 'non ipse in peccato' (Stromateis III.16, anf02 lines 36874-36882), while Origen says 'essent in omnibus genuinae sordes peccati, quae per aquam et Spiritum ablui deberent' (Comm. in Rom. V.9, lines 24225-24226), so the claimed consistency rests on no source."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the doctor's imagery outweighs the courtroom's",
+   "reason": "Clement's Word as 'the only Pæonian physician of human infirmities' (Paedagogus I.2, anf02 lines 18785-18786) supports the medical image, but Athanasius writes that death 'gained from that time forth a legal hold over us, and it was impossible to evade the law' (On the Incarnation §6.2, npnf204 lines 16308-16311), and no source weighs one image against the other."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "always marking them as open ground",
+   "reason": "Origen marks particular views as 'not ... advanced by us in a dogmatic manner, but simply as opinions' (De Principiis II.8.4, anf04 lines 26760-26764), and the Preface says the apostles left some grounds to be examined (anf04 lines 22440-22453), but no passage says he always did so."
+  }
+ ]
+}

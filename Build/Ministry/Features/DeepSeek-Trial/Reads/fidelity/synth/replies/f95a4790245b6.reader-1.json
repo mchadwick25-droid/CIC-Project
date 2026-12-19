@@ -1,0 +1,19 @@
+{
+ "synth_id": "f95a4790245b6.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "not a courtroom sentence passed on a newborn",
+   "reason": "Clement does deny the newborn fell under Adam's curse (Stromateis III.16, anf02 lines 36874-36882), but Athanasius frames the inherited death itself as 'the condemnation of death' (§4.4, npnf204 lines 16222-16223) and 'a legal hold over us' (§6.2, lines 16308-16311), and Origen says the newborn 'habet peccatum' for which an offering is made (Comm. in Rom. V.9, lines 24214-24218), so setting the inheritance against a courtroom sentence goes against the sources."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The doctor’s imagery outweighed the courtroom’s.",
+   "reason": "Clement's physician image (Paedagogus I.2, anf02 lines 18785-18786) is real, but Athanasius's 'legal hold over us' and 'impossible to evade the law' (§6.2, npnf204 lines 16308-16311) are courtroom terms, and no source weighs one image above the other."
+  }
+ ]
+}

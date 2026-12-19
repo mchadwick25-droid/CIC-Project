@@ -1,0 +1,19 @@
+{
+ "synth_id": "f95a9f9460d42.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "Clement, Stromateis VII.17, anf02 lines 52983-53003 (later heresies 'new inventions falsified'; 'the ancient and Catholic Church is alone', a claim for the one Catholic Church, not for Alexandria); alx.dw.church-failure",
+   "unsupported_part": "",
+   "reason": "The sentence rejects rival teachings, as Clement does, and refuses only the claim for Alexandria alone, which no source makes, so it claims nothing beyond the sources even if it understates Clement's force."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "greatest teacher",
+   "reason": "That his own bishop drove Origen out stands on Eusebius VI.8.4-5 (npnf201 lines 33217-33231) and McGiffert's note on Origen and Demetrius ('the definitive and final exclusion of Origen from communion with the Alexandrian church', lines 52050-52053), but no source passage ranks him as the community's 'greatest' teacher."
+  }
+ ]
+}

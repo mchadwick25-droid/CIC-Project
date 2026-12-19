@@ -1,0 +1,19 @@
+{
+ "synth_id": "f95a9f9460d42.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "Clement, Stromateis VII.17, anf02 lines 52983-53003 (later heresies 'new inventions falsified'; 'the ancient and Catholic Church is alone', a claim for the one Catholic Church, not for Alexandria); alx.dw.church-failure",
+   "unsupported_part": "",
+   "reason": "Each part stands: Clement rejects the heresies, and his one-church claim is made for the ancient Catholic Church rather than for Alexandria alone, so the sentence claims no more than the sources hold, though 'some rival teachings' is a mild understatement rather than an overstatement."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "fair_synthesis",
+   "stands_on": "alx.force.gnostic-challenge (Clement, Stromateis II, IV-VII); Stromateis II.3, anf02 lines 32104-32110 (Valentinians assign faith 'to us, the simple' but knowledge to 'their own selves (who are saved by nature)'); Stromateis IV.26, anf02 lines 40512-40513 ('Those, then, who run down created existence and vilify the body are wrong') and 40558-40561 (Basilides' elect 'supramundane by nature'; 'For all things are of one God')",
+   "unsupported_part": "",
+   "reason": "Clement's own text in the listed file shows the Valentinian claim to a knowledge for those 'saved by nature' and rebuts those who vilify the body and set the elect apart from the one God's creation, so the sentence honestly gathers the sources."
+  }
+ ]
+}

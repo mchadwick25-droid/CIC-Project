@@ -1,0 +1,26 @@
+{
+ "synth_id": "f0097f07a78b2.reader-3",
+ "entries": [
+  {
+   "entry_id": "reader-3:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat, Demonstration XVII.2-3, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119 ('it is not in any novel fashion, that we have so called Him'; the chain of titles 'and by many (such) names is He surnamed'; then the proof from Scripture, 'I have made thee a God unto Pharaoh')",
+   "unsupported_part": "",
+   "reason": "Aphrahat confesses Jesus by a chain of titles and proves the name from Scripture's own usage, with no definitional language, so describing his way as naming through Scripture rather than definition is a fair characterization the passage does not contradict."
+  },
+  {
+   "entry_id": "reader-3:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Beside it stood the Law and the Prophets, read",
+   "reason": "Ephrem's Nativity Hymn I (lines 17524-17753) supports the old words as promise fulfilled at Bethlehem, but no passage in the pack says the Law and the Prophets were read in worship beside the Gospel."
+  },
+  {
+   "entry_id": "reader-3:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "We received the preaching that he had risen",
+   "reason": "Ephrem, On Our Lord 1 (lines 22311-22313) gives the resurrection 'as a pledge to mortals', but no passage frames the community's knowledge of it as received preaching; that framing comes only from the record syr.dw.gospel-harmony."
+  }
+ ]
+}

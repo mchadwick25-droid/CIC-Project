@@ -1,0 +1,33 @@
+{
+ "synth_id": "f4e9a75734109.reader-3",
+ "entries": [
+  {
+   "entry_id": "reader-3:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "alx.dw.councils; Eusebius HE VI.8.4-5, npnf201 lines 33217-33233; HE VII.24, npnf201 lines 41290-41382; Nicene Creed, npnf214 line 2412",
+   "unsupported_part": "",
+   "reason": "The sentence orders real, dated episodes (a teacher's work judged by bishops, then a council's creed) the way alx.dw.councils does, so it is a fair piecing-together rather than an invented scheme."
+  },
+  {
+   "entry_id": "reader-3:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "Athanasius, Against the Arians I.5-6, npnf204 lines 41484-41494 (Arius's Thalia: the Word 'made out of nothing'; God, 'wishing to form us, thereupon He made a certain one, and named Him Word and Wisdom and Son, that He might form us by means of Him') and 41525-41529 (the Word 'belongs to things originated and created, and is one of these'); Nicene anathemas, npnf214 line 2412 ('or that he is a creature')",
+   "unsupported_part": "",
+   "reason": "Athanasius quotes Arius making the Son a creature, made first so that God might form the rest through him, which 'the highest creature' fairly sums up."
+  },
+  {
+   "entry_id": "reader-3:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Origen, De Principiis praef. 3-4, anf04 lines 22440-22480 (the apostles 'delivered themselves with the utmost clearness on certain points', leaving other grounds 'to be examined into'); alx.term.kanon-pisteos; Athanasius, Against the Arians I.1 note, npnf204 lines 41125ff ('the received traditionary doctrine')",
+   "unsupported_part": "",
+   "reason": "The preface missing from the pack is in a listed file and supports the definition, and 'beside the council' keeps the rule distinct from the council rather than equating it with the Nicene boundary."
+  },
+  {
+   "entry_id": "reader-3:5",
+   "verdict": "fair_synthesis",
+   "stands_on": "Robertson's Prolegomena, npnf204 lines 4085-4089 ('the harsh measures adopted by Constantine with at least the tacit approval of the Nicene leaders ... Arius and his principal friends were sent into exile') and 2188-2191; Eusebius HE VII.24, npnf201 lines 41290-41382 (persuasion at Arsinoe)",
+   "unsupported_part": "",
+   "reason": "A listed file records imperial exile enforcing the Nicene settlement with the Nicene leaders' approval, so coercion serving the same settlement as persuasion is shown by a source and is not only the record's reading."
+  }
+ ]
+}

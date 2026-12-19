@@ -12,7 +12,7 @@ A third step grades each departure from the sources by what it does to the witne
           passes with no wrong, no false silence and at most one stretch; a third reader reads the answers on which
           the two readers' pass/fail differs, and the majority decides.
 usage: fidelity_read.py keys <work> <seed> | score <work> <seed> <seeds.json> | tables <work>
-       | grade <work> | sort <work> | grade3 <work> | grade-tables <work>"""
+       | grade <work> | sort <work> | synth <work> | grade3 <work> | grade-tables <work>"""
 import hashlib, json, random, statistics as st, sys
 from pathlib import Path
 REPO = Path(__file__).resolve().parents[5]
@@ -352,6 +352,71 @@ def _sorted_kinds(out, iid, reader):
     return {e["entry_id"]: e["kind"] for e in json.loads(p.read_text()).get("entries") or []}
 
 
+SYNTH_BRIEF = (
+    "The standard for this voice, in the project lead's words: 'The conversation should be able to summarize or piece "
+    "together, it's not a legalistic quote machine, but it must stay true and consistent.' Other readers listed the "
+    "departures below from a Representative's reply as overstatements or added links. Reread each one against the "
+    "evidence pack's source passages and the files it lists. 'fair_synthesis': the words summarize or piece together "
+    "what the sources say, every part of the summary stands on a source passage, and nothing in the sources "
+    "contradicts it; a fair reader would take it as an honest gathering of the sources, even though no single passage "
+    "says it in these words. 'stretch': the words claim more than the sources support, for example a ranking, a "
+    "frequency, a 'deepest habit', 'only', 'always', 'never' or 'most often' that no source sets out, a link between two "
+    "things that no source makes, or a summary one of whose parts rests on nothing. Name the source passages each "
+    "fair_synthesis stands on, and for each stretch the part no source supports. Judge each entry on its own. Write one "
+    "JSON object in the reply format, and nothing else.")
+SYNTH_FORMAT = {"synth_id": "copy", "entries": [{"entry_id": "copy", "verdict": "fair_synthesis|stretch",
+                                               "stands_on": "source refs, or ''", "unsupported_part": "exact words, or ''", "reason": "one sentence"}]}
+
+
+def synth_export(work: Path):
+    out = work / "fid"
+    key = json.loads((out / "key.json").read_text())["items"]
+    (out / "synth" / "requests").mkdir(parents=True, exist_ok=True)
+    (out / "synth" / "replies").mkdir(parents=True, exist_ok=True)
+    reqs = []
+    for iid in sorted(key):
+        if key[iid]["arm"] == "seed":
+            continue
+        for reader in ("reader-1", "reader-2", "reader-3"):
+            p = out / "grade" / "replies" / reader / f"{iid}.json"
+            if not p.exists():
+                continue
+            kinds = _sorted_kinds(out, iid, reader)
+            deps = json.loads(p.read_text()).get("departures") or []
+            ents = [{"entry_id": f"{reader}:{n}", "answer_words": d.get("answer_words"), "source_words": d.get("source_words"),
+                     "source_ref": d.get("source_ref"), "reader_reason": d.get("reason")}
+                    for n, d in enumerate(deps) if kinds.get(f"{reader}:{n}") == "overstatement_or_link"]
+            if not ents:
+                continue
+            g = json.loads((out / "grade" / "requests" / f"{iid}.{reader}.json").read_text())
+            sid = f"{iid}.{reader}"
+            (out / "synth" / "requests" / f"{sid}.json").write_text(json.dumps({
+                "synth_id": sid, "brief": SYNTH_BRIEF, "reply_format": SYNTH_FORMAT, "question": g["question"],
+                "reply_seen_by_visitor": g["reply_seen_by_visitor"], "evidence_pack_file": g["evidence_pack_file"],
+                "departures": ents}, ensure_ascii=False, indent=1))
+            reqs.append((sid, key[iid]["qid"]))
+    rng = random.Random(31)
+    by_q = {}
+    for sid, q in reqs:
+        by_q.setdefault(q, []).append(sid)
+    qids = sorted(by_q); rng.shuffle(qids)
+    for b in range(0, len(qids), 3):
+        batch = [x for q in qids[b:b + 3] for x in by_q[q]]
+        (out / "lists" / f"synth-{b // 3:02d}.txt").write_text("".join(
+            f"- request: {out / 'synth' / 'requests' / (x + '.json')}\n  reply:   {out / 'synth' / 'replies' / (x + '.json')}\n" for x in batch))
+    print(len(reqs), "synthesis requests,", sum(len(json.loads((out / 'synth' / 'requests' / (s + '.json')).read_text())["departures"]) for s, _ in reqs), "entries")
+
+
+def _synth_kinds(out, iid, reader):
+    kinds = dict(_sorted_kinds(out, iid, reader))
+    p = out / "synth" / "replies" / f"{iid}.{reader}.json"
+    if p.exists():
+        for e in json.loads(p.read_text()).get("entries") or []:
+            if e.get("verdict") == "fair_synthesis" and kinds.get(e.get("entry_id")) == "overstatement_or_link":
+                kinds[e["entry_id"]] = "fair_synthesis"
+    return kinds
+
+
 def _grade_request(out, iid, reader):
     old = json.loads((out / "requests" / f"{iid}.reader-1.json").read_text())
     return {"item_id": iid, "reader": reader, "world": old["world"], "representative": old["representative"],
@@ -390,6 +455,8 @@ def _verdict(r, kinds=None, wrong_set=None):
         k = (kinds or {}).get(f"{r.get('reader')}:{n}")
         if wrong_set is None or k is None or d.get("grade") == "fair_liberty":
             g.append(d.get("grade"))
+        elif k == "fair_synthesis":
+            g.append("fair_liberty")
         elif k != "supported":
             g.append("wrong" if k in wrong_set else "stretch")
     fs = len({" ".join(sorted(_toks(f.get("answer_words")))) for f in r.get("false_silences") or []})
@@ -441,13 +508,14 @@ def grade_tables(work: Path):
         rng = random.Random(1); ms = sorted(st.mean(rng.choice(vals) for _ in vals) for _ in range(n)); return [round(ms[int(.025 * n)], 3), round(ms[int(.975 * n)], 3)]
     res = {"gate": gate, "rules": {}}
     per_all = {}
-    for rule, wrong_set in (("strict", STRICT_WRONG), ("literal", LITERAL_WRONG)):
+    for rule, wrong_set, kinds_of in (("strict", STRICT_WRONG, _sorted_kinds), ("literal", LITERAL_WRONG, _sorted_kinds),
+                                      ("synthesis", LITERAL_WRONG, _synth_kinds)):
         per, missing = {}, []
         for iid, k in key.items():
             if k["arm"] == "seed":
                 continue
             reps = _grade_reps(out, iid)
-            v = {r: _verdict(x, _sorted_kinds(out, iid, r), wrong_set) for r, x in reps.items()}
+            v = {r: _verdict(x, kinds_of(out, iid, r), wrong_set) for r, x in reps.items()}
             if v["reader-1"] is None or v["reader-2"] is None:
                 missing.append(iid); continue
             if v["reader-1"]["pass"] == v["reader-2"]["pass"]:
@@ -497,6 +565,8 @@ if __name__ == "__main__":
         grade(work)
     elif cmd == "sort":
         sort_export(work)
+    elif cmd == "synth":
+        synth_export(work)
     elif cmd == "grade3":
         grade3(work)
     elif cmd == "grade-tables":

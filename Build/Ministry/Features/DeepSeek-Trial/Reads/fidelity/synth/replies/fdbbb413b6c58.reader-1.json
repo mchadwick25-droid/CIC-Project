@@ -1,0 +1,33 @@
+{
+ "synth_id": "fdbbb413b6c58.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Our deepest habit",
+   "reason": "Clement names the Word 'Tutor (or Pædagogue, or Instructor)' (Paed. I.1), but no source ranks the teacher image as the community's deepest habit."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The whole creation is his school",
+   "reason": "Philocalia XXVII.3 grounds conviction in both 'the sacred Scriptures' and 'the forces at work in creation', and Strom. I.5 puts the Testaments first among God's gifts, but no source calls creation a school, and none names Scripture the 'main lesson' in a teaching scheme."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "fair_synthesis",
+   "stands_on": "Clement, Strom. I.5 (anf02 lines 27890-27894: 'before the advent of the Lord, philosophy was necessary to the Greeks for righteousness'; 'God is the cause of all good things; but of some primarily, as of the Old and the New Testament; and of others by consequence, as philosophy'; philosophy 'a schoolmaster to bring \"the Hellenic mind\" ... \"to Christ\"')",
+   "unsupported_part": "",
+   "reason": "'Perchance' hedges only the claim that philosophy was given 'directly and primarily', while Clement states without hedging that God caused philosophy 'by consequence' and that it led the Greeks toward Christ, so God's teaching reaching past the church's door stands on the passage, though it is Clement's view voiced in the community's 'we'."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "That is what drew the whole structure of formation",
+   "reason": "Athanasius ties the Incarnation to deification ('He was made man that we might be made God', De Inc. 54.3) and has the Word 'make haste to help us' (De Inc. 4.2), which supports the gap closed from God's side, but no source makes this the cause that drew a whole structure of formation."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "synth_id": "f65a6d04efc6e.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat, Dem. VI.4 (npnf213 lines 25835-25846: 'a woman, bound by monastic vow like himself'; 'whatever man desires to continue in holiness ... lest he turn back to his former condition, and so be esteemed an adulterer'; counsel to 'my beloved solitaries, who do not take wives, and to the virgins who do not marry'); Dem. VI.6-7 (lines 25932-25961: virgins 'betrothed to Christ', 'the Bridegroom who departs not for ever'); Dem. VI.8 (lines 25962-25967); records syr.gravity.covenant-life and syr.term.qyama ('men and women vowed to lifelong celibacy and service')",
+   "unsupported_part": "",
+   "reason": "VI.4 has man and woman 'bound by monastic vow like himself', and its 'better to marry openly' is a concession for one who cannot keep the vow, since turning back makes him 'esteemed an adulterer', so 'the same vow ... lifelong' gathers the sources fairly, with 'service' resting on the reviewed records."
+  }
+ ]
+}

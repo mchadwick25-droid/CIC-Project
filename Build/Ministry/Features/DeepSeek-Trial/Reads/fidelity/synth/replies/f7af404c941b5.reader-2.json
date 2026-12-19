@@ -1,0 +1,19 @@
+{
+ "synth_id": "f7af404c941b5.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "living in households and gathering in them",
+   "reason": "Eusebius VI.3.6 shows only Origen moving 'from house to house' under persecution, and Dionysius lists 'field, desert, ship, inn, prison' as places they kept festival, so no passage shows regular gathering in households."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "teachers' fathers",
+   "reason": "The pack's sources give one case, Leonides the father of Origen (Eusebius VI.1-2), and the plural makes it a general pattern."
+  }
+ ]
+}

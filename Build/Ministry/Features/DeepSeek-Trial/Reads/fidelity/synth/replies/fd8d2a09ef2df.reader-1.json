@@ -1,0 +1,19 @@
+{
+ "synth_id": "fd8d2a09ef2df.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "On that last point we agreed with Bardaisan",
+   "reason": "Eusebius HE IV.30 (npnf201 lines 26633-26644, with the note at 26607-26630) gives only the title On Fate and says a disciple wrote it, the editor's note reports Ephrem calling him 'one of the most pernicious of heretics', and the Book of Laws and Ephrem's refutations did not resolve, so the agreement on free will rests on the record alone."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "chiefly",
+   "reason": "Sozomen HE III.16 (npnf202 lines 32040-32181) attests that the Syrians sang Ephrem's odes, but no source ranks song above Aphrahat's prose or the covenant as the chief way of handing on the faith."
+  }
+ ]
+}

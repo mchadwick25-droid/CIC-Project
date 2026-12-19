@@ -1,0 +1,33 @@
+{
+ "synth_id": "f223f4e69b2eb.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "could only be passed by accompaniment",
+   "reason": "Strom. I.1 values teaching 'soul ... joined with soul' but in the same chapter holds that 'written compositions are for the many', so the 'only' is an exclusivity no source makes."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "No method produced that. The teacher who had truly received also knew that the giving could fail.",
+   "reason": "Gregory's Address VI (anf06 lines 2995-3008) credits Origen's reasonings, 'his arts' and deliberate friendship for winning him, and no located passage reports a teacher's knowledge that the giving could fail."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "when the school could not",
+   "reason": "HE VII.22.4 says the feast was kept through persecution, but no source compares the sacraments with the school or says they carried the faith where the school failed."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The most irreplaceable thing a teacher carried was the very thing no method could guarantee to hand over.",
+   "reason": "No located passage makes this ranking or limit; Strom. I.1 presents teaching as a real begetting ('every one who is instructed, is in respect of subjection the son of his instructor')."
+  }
+ ]
+}

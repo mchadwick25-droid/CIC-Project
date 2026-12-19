@@ -1,0 +1,26 @@
+{
+ "synth_id": "f86a4efbc74ea.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Authority among us was established in three different ways across our history",
+   "reason": "The located passages show bishops Demetrius (Eusebius VI.8.4-5) and Dionysius (VII.24.6-9) acting, but none sets out three established modes, and the Nicene sources did not resolve."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the emperor called them, and the conclusion was backed with imperial force",
+   "reason": "No located passage speaks of Nicaea, the emperor or enforcement; De Decretis did not resolve."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The teacher's kind of standing gave way before the drawn confession that the office now had to guard.",
+   "reason": "It restates the record alx.force.post-nicene-authority-shift, whose sources did not resolve, and no located passage shows the teacher's standing giving way."
+  }
+ ]
+}

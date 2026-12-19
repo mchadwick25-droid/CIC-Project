@@ -1,0 +1,26 @@
+{
+ "synth_id": "ff863d430ab3d.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "our remembered life was not built around withdrawal from public view",
+   "reason": "Dionysius's letter (Eusebius VII.22.7-10) describes conduct in one plague, and no source passage extends it to how the community's life as a whole was built."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "For persecution, our argument pointed to costly openness.",
+   "reason": "Origen's point about the disciples' courage (Contra Celsum II) and Athanasius's about the martyrs are, per alx.dw.resurrection, arguments for the resurrection, and no source passage turns them into a case for openness rather than concealment under persecution."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the emphasis falls on testimony borne before others, not on secrecy",
+   "reason": "Only the project record alx.dw.resurrection glosses martys as 'witness first', and no source passage discusses the word or sets testimony against secrecy."
+  }
+ ]
+}

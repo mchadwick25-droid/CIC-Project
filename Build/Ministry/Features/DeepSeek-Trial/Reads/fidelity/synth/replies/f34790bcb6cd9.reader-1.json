@@ -1,0 +1,19 @@
+{
+ "synth_id": "f34790bcb6cd9.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "two warrants that never became one",
+   "reason": "Clement VI.13 grounds true standing in righteousness ('not as being ordained by men ... but enrolled in the presbyterate because righteous') and Eusebius VI.8 shows Origen teaching 'all who came to him', but no resolved passage sets out a fixed two-warrant structure, and 'never became one' is an absolute the sources do not state (the record's own Eusebius locus did not resolve)."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Who decided disputed belief changed across our years. Early teachers argued through books, lectures, and letters; bishops later exercised stronger judgment; at Nicaea, bishops from everywhere ruled for all, with the emperor calling and backing the council.",
+   "reason": "Eusebius VI.8.4-5 and VII.24 show Demetrius accusing Origen and Dionysius disputing at Arsinoe, but no passage frames a staged movement from teachers to bishops to council, and the De Decretis passages that would carry the Nicaea and emperor part did not resolve."
+  }
+ ]
+}

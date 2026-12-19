@@ -1,0 +1,40 @@
+{
+ "synth_id": "f6a0ff09133ff.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Above all",
+   "reason": "Clement's Instructor is 'at once curative and preceptive' (Paed. I.1) and Origen's Word is 'a physician of the soul' (Philocalia XXVII.4), so teacher and healer stand on the sources, but none ranks these images above all other ways of knowing God."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Creation is his school, Scripture his main lesson",
+   "reason": "Slow healing is Origen's ('Souls are more slowly healed', Philocalia XXVII.4, line 433), and Philocalia XXVII.3 sets Scripture beside creation as grounds of conviction, but no source calls creation a school or ranks Scripture as the main lesson."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Origen, Philocalia XXVII.4-7 (origen_philocalia_lewis1911.txt lines 433-436: 'The Word of God is a physician of the soul', remedies that 'give pain and torment', applied 'in wars ... and in famines'; 'every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good')",
+   "unsupported_part": "",
+   "reason": "The physician image and the 'never ... to injure the sufferers, but always to do them good' line are Origen's own, and since he counts the pains of war and famine among God's remedies, 'in suffering' fairly frames what he says about pain that comes from God."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "we said God was present in the brothers and sisters who stayed with the plague-sick",
+   "reason": "Dionysius (HE VII.22.6-8) says the brethren served the sick 'in Christ', that their deaths 'seemed to lack nothing of martyrdom' and that the plague was 'an exercise and probation', but never that God was present in the nurses."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "We did not picture death chiefly as a penalty imposed from outside by a judge.",
+   "reason": "Athanasius gives death as 'the condemnation of death with which they had been threatened' (De Inc. 4.4) and says death 'gained ... a legal hold over us', a law 'laid down by God because of the transgression' (De Inc. 6.2, npnf204 lines 16309-16312), side by side with the loss of the knowledge of God, so the 'not chiefly' denial understates his frame."
+  }
+ ]
+}

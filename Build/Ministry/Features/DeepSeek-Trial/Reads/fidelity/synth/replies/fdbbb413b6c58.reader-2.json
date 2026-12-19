@@ -1,0 +1,40 @@
+{
+ "synth_id": "fdbbb413b6c58.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Our deepest habit",
+   "reason": "Clement names the Word the Instructor (Paed. I.1), but no source ranks this as the community's deepest habit."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The whole creation is his school",
+   "reason": "De Principiis I.1.6 says the mind 'knows the Father of the world from the beauty of His works', which is knowing God from creation, not creation as a school, and no source names Scripture the 'main lesson' of such a school."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "verdict": "fair_synthesis",
+   "stands_on": "Origen, De Principiis I.1.5 (anf04 lines 22789-22799: God, 'whose nature cannot be grasped or seen by the power of any human understanding, even the purest and brightest'; 'our understanding is unable of itself to behold God Himself as He is'); Clement, Paed. I.1 (anf02 lines 18661-18731: the Word 'trains him up in the one salvation of faith in God', 'engendering ... a yearning after true life')",
+   "unsupported_part": "",
+   "reason": "Origen says God's nature 'cannot be grasped' by any human understanding and Clement has the Word training the soul up toward God, so a soul that grows toward God but never possesses him gathers the two fairly."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "verdict": "fair_synthesis",
+   "stands_on": "Athanasius, De Inc. 54.3 (npnf204 line 18744: 'He was made man that we might be made God'); De Inc. 4.4-6 (npnf204 lines 16217-16244: 'God has made man, and willed that he should abide in incorruption'; keeping his likeness, man 'would remain incorrupt ... he would live henceforth as God'); Origen, Comm. John II (anf09 lines 22535-22545: 'all beyond the Very God is made God by participation in His divinity, and is not to be called simply God')",
+   "unsupported_part": "",
+   "reason": "Athanasius himself equates abiding in the likeness and incorruption man was made for with living 'as God', and Origen makes deification participation that stays short of being 'simply God', so 'not dissolving' and 'becoming fully what a creature was made to be' gather the sources rather than reframe them."
+  },
+  {
+   "entry_id": "reader-2:8",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "That is what drew the whole structure of formation",
+   "reason": "De Inc. 4.2 has 'the loving-kindness of the Word' making 'haste to help us', which supports God acting first, but no source makes this the cause behind a whole structure of formation."
+  }
+ ]
+}

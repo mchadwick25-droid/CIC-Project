@@ -1,0 +1,40 @@
+{
+ "synth_id": "f4ca2718aecb2.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the soul turned from God toward lesser goods. It was more a wound than only a debt owed or a law broken.",
+   "reason": "Clement's Instructor I.1 has the Word 'curative' and healing the passions, but no located passage defines sin as turning toward lesser goods, and Athanasius frames the fall in terms of law and debt (On the Incarnation §6.2, §20.2), so the ranking is unsupported."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "picture Jesus's death as the doctor entering the sickness",
+   "reason": "Clement's Instructor I.1 calls the Word 'curative', but no located passage pictures Christ's death as a doctor entering the sickness, and the Athanasius loci for it are unresolved."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "can be damaged, but never destroyed",
+   "reason": "Clement's Stromateis II.19 speaks of being 'after the image and likeness of God' but says nothing about damage, and Athanasius §6 (npnf204 lines 16296-16308) says the image 'was being effaced' and man 'was disappearing', so 'never destroyed' has no support."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "and even through suffering. The whole creation was his school",
+   "reason": "Clement's Instructor I.1 and Origen's De Principiis I.1.6 ('a sort of rays... of the nature of God') support God training souls and being known through his works, but no located passage names suffering as his teaching or calls creation his school."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "no wound makes a living person beyond the doctor's care",
+   "reason": "Clement's Quis Dives XXXVIII-XXXIX opens the doors to 'every one who has turned to God in truth', on condition of true repentance, and the same chapter's vendored text says the man who falls after the seal 'is entirely rejected by God', so the unconditioned 'no wound' goes beyond the sources."
+  }
+ ]
+}

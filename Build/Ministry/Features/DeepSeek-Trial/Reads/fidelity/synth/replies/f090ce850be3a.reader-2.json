@@ -1,0 +1,47 @@
+{
+ "synth_id": "f090ce850be3a.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "across three centuries before Constantine",
+   "reason": "McGiffert's note supports intermittent persecution ('continually venting itself in local persecutions', 'which went on intermittently, during the rest of Severus’ reign') and Dionysius's letter adds a later wave, but no source passage reaches three centuries; that span rests only on the record alx.dw.empire, whose Eusebius locus did not resolve."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "our people stayed in the streets",
+   "reason": "Dionysius says 'The most of our brethren' 'visited the sick fearlessly' and that the heathen 'fled' and 'cast them out into the streets', so the streets belong to the heathen's conduct, not the Christians' nursing, and 'our people' drops his 'most'."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the ordinary homes where most formation happened",
+   "reason": "Eusebius VI.3.6 shows Origen teaching as he 'removed from house to house' under persecution, but no passage ranks homes as where most formation happened."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "out of our buildings",
+   "reason": "Dionysius (Epistle XII) says 'first they drove us away', meaning the believers; no passage mentions buildings."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "drew students from across the world",
+   "reason": "Eusebius VI.3.6 speaks only of 'the multitude who attended upon the divine instruction', not students from across the world, and a formal school is tagged Contested in alx.term.catechetical-school."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "pagan critics knew exactly where to find them and what to argue against",
+   "reason": "Origen's Preface shows Celsus writing against 'the Christians' and 'the faith of the Churches' and Origen answering him, so no passage shows pagan critics finding or arguing against Clement or Origen."
+  }
+ ]
+}

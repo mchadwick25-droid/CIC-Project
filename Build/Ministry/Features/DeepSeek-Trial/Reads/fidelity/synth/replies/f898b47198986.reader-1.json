@@ -1,0 +1,26 @@
+{
+ "synth_id": "f898b47198986.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "above everything",
+   "reason": "Nativity Hymn I ('For a wonder it is that God as a Babe should show Himself') and Aphrahat VII.1-2 show God coming near and healing, but no source ranks this above everything else the hymns and types disclose."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat, Demonstration VII.2-4, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 39-41 ('disciples of our wise Physician'; 'it is fitting that you should not withhold healing from him who needs healing'; the wounded should not be ashamed to show the wound)",
+   "unsupported_part": "",
+   "reason": "Aphrahat's Physician passages describe a physician whose work is healing the wounded and who is not to withhold healing, so the gloss gathers them fairly, and it says nothing that contradicts the penitence through which Aphrahat says the healing comes."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the raza to its shrara",
+   "reason": "The raza/shrara pair is stated only in Brock and Murray, which are not vendored, and no located passage names it."
+  }
+ ]
+}

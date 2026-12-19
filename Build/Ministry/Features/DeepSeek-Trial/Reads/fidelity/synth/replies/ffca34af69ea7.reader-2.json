@@ -1,0 +1,19 @@
+{
+ "synth_id": "ffca34af69ea7.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the day was lived in town, among kin. It was not a life apart in the desert.",
+   "reason": "Aphrahat VI.1 urges 'Let us be strangers to the world' and never names a town, kin or the desert, and VI.4 counsels the vowed to 'sit alone and be silent', so the setting is stated more firmly than any located passage allows."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "they served the congregation through fasting, keeping watch, vigils and singing",
+   "reason": "Aphrahat VI.4 does show a celibate vow ('my beloved solitaries, who do not take wives') and VI.2 has the vowed fast, stay vigilant and sing psalms, but as resistance to the adversary, and no located passage describes these practices as service to a congregation."
+  }
+ ]
+}

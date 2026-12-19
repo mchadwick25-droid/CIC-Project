@@ -1,0 +1,19 @@
+{
+ "synth_id": "fafeeeec7bbec.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "that is the whole of what we believed, and everything else grew from it",
+   "reason": "Clement (Protrepticus I) and Origen (De Principiis Preface 4) support 'God's own Word, come to us in flesh', but no source calls this the whole of the faith or makes everything else grow from it, and Origen's rule of faith sets out further articles (the one God of both Testaments, the Holy Spirit) as separate items."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "Athanasius, De Incarnatione 8.2-4 (npnf204 lines 16406-16444): 'had mercy on our infirmity, and condescended to our corruption ... He takes unto Himself a body ... He gave it over to death in the stead of all'; De Inc. 9 heading (lines 16450-16453): 'The Word, since death alone could stay the plague, took a mortal body'; De Inc. 10 heading (lines 16493-16497): 'provided its antidote'; De Inc. 54.2 (line 18744): 'by death immortality has reached to all'",
+   "unsupported_part": "",
+   "reason": "Athanasius himself joins the death to a healing picture, with the Word entering our 'infirmity' and 'corruption' and taking a mortal body because 'death alone could stay the plague', so 'the doctor entering the sickness' sums up his own link rather than adding one."
+  }
+ ]
+}

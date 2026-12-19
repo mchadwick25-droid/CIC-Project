@@ -1,0 +1,26 @@
+{
+ "synth_id": "fb99fbcf0881d.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the day began before dawn, with prayer. They rose for the watch, the vigil kept while the town still slept, and they gathered for the fast",
+   "reason": "Aphrahat VI.1-2 urges wakefulness ('Let us now awake from our sleep') and has the vowed fast and stay vigilant against the adversary, but no located passage gives a time of day, a pre-dawn vigil or a gathering for the fast."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "They visited the sick",
+   "reason": "Aphrahat VI.1 (lines 25658-25659) urges 'Let us visit our Lord in the persons of the sick', but no located passage reports that the covenanters did this as daily practice."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "They kept the congregation's life running, quietly, the way vowed people do. And they stayed in town, among their own kin, not out in the desert.",
+   "reason": "Aphrahat VI.1 says 'Let us be strangers to the world' and 'let him be a stranger to men', and no located passage describes the vowed running congregational life or living among kin in town rather than the desert."
+  }
+ ]
+}

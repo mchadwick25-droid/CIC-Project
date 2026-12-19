@@ -1,0 +1,23 @@
+{
+ "sort_id": "f20fa7b2e8553.reader-3",
+ "entries": [
+  {
+   "entry_id": "reader-3:2",
+   "kind": "unsupported_specific",
+   "source_words": "",
+   "reason": "The worship practice of reading a woven, harmonized Gospel rests only on syr.source.diatessaron-arabic-harmony, which the pack lists as unresolved, and no passage I can open either supports or contradicts it."
+  },
+  {
+   "entry_id": "reader-3:3",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Ephrem says \"Sheol brought Him forth, that through Him its treasures might be emptied out\" and that \"all that she had devoured were restored from within her\", but he tells this as something done at the cross; calling it a pledge of a future return, and saying the community \"staked everything\" on it, adds a frame and an emphasis that the passage does not have."
+  },
+  {
+   "entry_id": "reader-3:4",
+   "kind": "overstatement_or_link",
+   "source_words": "",
+   "reason": "Ephrem sets searching against believing (\"not that it should be searched out, but that it should be believed\"); the contrast with singing comes from the reply, and the Ephrem faith hymns that might support it are unresolved in the pack."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "synth_id": "faf53ea8a34eb.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "through suffering",
+   "reason": "No located passage names suffering as a means of God's repair of the soul; Clement's Instructor I.1 names exhortation, precept and persuasion."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The only thing that could place a soul beyond forgiveness, in our teachers' way of thinking, was a soul that refused to turn",
+   "reason": "Origen, De Principiis I.3.7 (anf04 lines 23765-23772), names relapse after sharing in the Holy Spirit as blasphemy against the Spirit, and Clement, Stromateis II.13 (anf02 lines 33186-33198), limits repentance after the calling and warns of wilful sin after knowing the truth, so 'only... refused to turn' replaces their criteria with one of its own."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "our teachers found it harder to set a limit on God's healing than to extend it",
+   "reason": "Clement (Stromateis II.13, 'continual and successive repentings for sins differ nothing from the case of those who have not believed at all') and Origen (I.3.7) both set explicit limits, and no passage states the comparative reluctance."
+  }
+ ]
+}

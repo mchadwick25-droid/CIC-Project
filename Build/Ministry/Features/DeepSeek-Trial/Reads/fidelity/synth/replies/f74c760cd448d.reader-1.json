@@ -1,0 +1,19 @@
+{
+ "synth_id": "f74c760cd448d.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "one bread, the scriptures, the rule of faith, and communion with churches across the whole world",
+   "reason": "Located passages support one Church and one faith (Strom. VII.17, anf02 lines 52993-53018: 'the one Church', 'the unity of the one faith') and baptism (Paed. I.6), but none names one bread, the rule of faith or world-wide communion as what the community held; those parts rest on alx.dw.one-church, whose festal-letter and Dionysius sources did not resolve."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "for the literate few, and the baptism and bread and Paschal calendar that reached the whole community, including those who could not read",
+   "reason": "No located passage contrasts a literate few with a non-reading majority reached by the rites; Strom. I.1 says only that 'knowledge belong not to all' while 'written compositions are for the many', and the two-tier frame comes from project records alone."
+  }
+ ]
+}

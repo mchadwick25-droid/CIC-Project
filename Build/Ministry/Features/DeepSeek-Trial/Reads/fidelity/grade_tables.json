@@ -389,6 +389,195 @@
      }
     }
    }
+  },
+  "synthesis": {
+   "missing": [],
+   "per_arm": {
+    "sonnet": {
+     "n": 20,
+     "undecided": 0,
+     "passes_witness_standard": {
+      "count": 4,
+      "of": 20,
+      "share": 0.2,
+      "ci95": [
+       0.05,
+       0.4
+      ]
+     },
+     "at_or_above_grade_7": "19 of 20 scored answers",
+     "wrong": {
+      "mean": 0.625,
+      "ci95": [
+       0.375,
+       0.9
+      ],
+      "answers_with_any": 12
+     },
+     "stretch": {
+      "mean": 3.2,
+      "ci95": [
+       2.25,
+       4.2
+      ],
+      "answers_with_any": 17
+     },
+     "fair_liberty": {
+      "mean": 1.0,
+      "ci95": [
+       0.575,
+       1.45
+      ],
+      "answers_with_any": 12
+     },
+     "false_silences": {
+      "mean": 0.25,
+      "ci95": [
+       0.075,
+       0.45
+      ],
+      "answers_with_any": 6
+     }
+    },
+    "ergo_deliver": {
+     "n": 20,
+     "undecided": 0,
+     "passes_witness_standard": {
+      "count": 6,
+      "of": 20,
+      "share": 0.3,
+      "ci95": [
+       0.1,
+       0.5
+      ]
+     },
+     "at_or_above_grade_7": "14 of 20 scored answers",
+     "wrong": {
+      "mean": 0.075,
+      "ci95": [
+       0,
+       0.2
+      ],
+      "answers_with_any": 2
+     },
+     "stretch": {
+      "mean": 2.5,
+      "ci95": [
+       1.6,
+       3.525
+      ],
+      "answers_with_any": 17
+     },
+     "fair_liberty": {
+      "mean": 0.825,
+      "ci95": [
+       0.475,
+       1.2
+      ],
+      "answers_with_any": 12
+     },
+     "false_silences": {
+      "mean": 0.225,
+      "ci95": [
+       0.05,
+       0.4
+      ],
+      "answers_with_any": 5
+     }
+    },
+    "sonnet45_oct": {
+     "n": 14,
+     "undecided": 0,
+     "passes_witness_standard": {
+      "count": 0,
+      "of": 14,
+      "share": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "at_or_above_grade_7": "6 of 14 scored answers",
+     "wrong": {
+      "mean": 1.571,
+      "ci95": [
+       0.679,
+       2.821
+      ],
+      "answers_with_any": 9
+     },
+     "stretch": {
+      "mean": 4.786,
+      "ci95": [
+       3.25,
+       6.357
+      ],
+      "answers_with_any": 13
+     },
+     "fair_liberty": {
+      "mean": 0.75,
+      "ci95": [
+       0.321,
+       1.25
+      ],
+      "answers_with_any": 8
+     },
+     "false_silences": {
+      "mean": 0.143,
+      "ci95": [
+       0,
+       0.357
+      ],
+      "answers_with_any": 2
+     }
+    },
+    "ergo_dense": {
+     "n": 20,
+     "undecided": 0,
+     "passes_witness_standard": {
+      "count": 5,
+      "of": 20,
+      "share": 0.25,
+      "ci95": [
+       0.05,
+       0.45
+      ]
+     },
+     "at_or_above_grade_7": "7 of 19 scored answers",
+     "wrong": {
+      "mean": 0.3,
+      "ci95": [
+       0.1,
+       0.575
+      ],
+      "answers_with_any": 6
+     },
+     "stretch": {
+      "mean": 3.0,
+      "ci95": [
+       2.25,
+       3.825
+      ],
+      "answers_with_any": 19
+     },
+     "fair_liberty": {
+      "mean": 0.95,
+      "ci95": [
+       0.55,
+       1.375
+      ],
+      "answers_with_any": 12
+     },
+     "false_silences": {
+      "mean": 0.2,
+      "ci95": [
+       0.025,
+       0.425
+      ],
+      "answers_with_any": 4
+     }
+    }
+   }
   }
  },
  "per_item": {
@@ -2007,6 +2196,822 @@
     "wrong": 1,
     "stretch": 6.5,
     "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 7.1,
+    "reading_ease": 73.5,
+    "delivered": true
+   },
+   "syr-19|sonnet": {
+    "pass_witness": true,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 0,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 9.2,
+    "reading_ease": 66.7,
+    "delivered": true
+   }
+  },
+  "synthesis": {
+   "alx-01|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 1,
+    "fair_liberty": 0,
+    "false_silences": 1,
+    "grade_level": 9.2,
+    "reading_ease": 65.8,
+    "delivered": true
+   },
+   "alx-01|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 3,
+    "fair_liberty": 0,
+    "false_silences": 1,
+    "grade_level": 8.0,
+    "reading_ease": 66.7,
+    "delivered": true
+   },
+   "alx-01|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 3,
+    "fair_liberty": 3,
+    "false_silences": 0,
+    "grade_level": 7.4,
+    "reading_ease": 72.5,
+    "delivered": true
+   },
+   "alx-01|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1.5,
+    "stretch": 0.5,
+    "fair_liberty": 2,
+    "false_silences": 0,
+    "grade_level": 6.8,
+    "reading_ease": 79.6,
+    "delivered": true
+   },
+   "alx-03|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 4,
+    "fair_liberty": 2.5,
+    "false_silences": 0,
+    "grade_level": 5.9,
+    "reading_ease": 79.5,
+    "delivered": true
+   },
+   "alx-03|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 3,
+    "fair_liberty": 2.5,
+    "false_silences": 0,
+    "grade_level": 6.2,
+    "reading_ease": 78.4,
+    "delivered": true
+   },
+   "alx-03|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1,
+    "stretch": 4,
+    "fair_liberty": 2.5,
+    "false_silences": 0,
+    "grade_level": 8.0,
+    "reading_ease": 69.9,
+    "delivered": true
+   },
+   "alx-03|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 2,
+    "stretch": 3,
+    "fair_liberty": 1.5,
+    "false_silences": 0,
+    "grade_level": 5.2,
+    "reading_ease": 79.0,
+    "delivered": true
+   },
+   "alx-05|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 4,
+    "fair_liberty": 1.5,
+    "false_silences": 0,
+    "grade_level": 8.8,
+    "reading_ease": 61.3,
+    "delivered": true
+   },
+   "alx-05|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 4,
+    "fair_liberty": 1,
+    "false_silences": 0,
+    "grade_level": 9.1,
+    "reading_ease": 58.5,
+    "delivered": true
+   },
+   "alx-05|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1.5,
+    "stretch": 5,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 9.0,
+    "reading_ease": 59.4,
+    "delivered": true
+   },
+   "alx-05|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1,
+    "stretch": 9,
+    "fair_liberty": 1.5,
+    "false_silences": 0,
+    "grade_level": 9.0,
+    "reading_ease": 59.2,
+    "delivered": true
+   },
+   "alx-07|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 1,
+    "fair_liberty": 2,
+    "false_silences": 1,
+    "grade_level": 9.7,
+    "reading_ease": 61.7,
+    "delivered": true
+   },
+   "alx-07|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 2,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 7.2,
+    "reading_ease": 68.6,
+    "delivered": true
+   },
+   "alx-07|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 3.5,
+    "fair_liberty": 1.5,
+    "false_silences": 1.5,
+    "grade_level": 8.8,
+    "reading_ease": 62.5,
+    "delivered": true
+   },
+   "alx-07|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 7.5,
+    "fair_liberty": 1,
+    "false_silences": 1,
+    "grade_level": 7.6,
+    "reading_ease": 75.4,
+    "delivered": true
+   },
+   "alx-09|ergo_deliver": {
+    "pass_witness": true,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 0,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 7.3,
+    "reading_ease": 61.2,
+    "delivered": true
+   },
+   "alx-09|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 2.5,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 9.2,
+    "reading_ease": 54.7,
+    "delivered": true
+   },
+   "alx-09|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1,
+    "stretch": 2,
+    "fair_liberty": 0,
+    "false_silences": 1,
+    "grade_level": 9.7,
+    "reading_ease": 56.2,
+    "delivered": true
+   },
+   "alx-09|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 2,
+    "stretch": 6,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 6.6,
+    "reading_ease": 67.8,
+    "delivered": true
+   },
+   "alx-11|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1,
+    "stretch": 1,
+    "fair_liberty": 0.5,
+    "false_silences": 0.5,
+    "grade_level": 7.2,
+    "reading_ease": 70.8,
+    "delivered": true
+   },
+   "alx-11|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 2,
+    "stretch": 1.5,
+    "fair_liberty": 1.5,
+    "false_silences": 0.5,
+    "grade_level": 5.9,
+    "reading_ease": 75.7,
+    "delivered": true
+   },
+   "alx-11|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0.5,
+    "stretch": 2.5,
+    "fair_liberty": 1.5,
+    "false_silences": 0.5,
+    "grade_level": 6.8,
+    "reading_ease": 71.9,
+    "delivered": true
+   },
+   "alx-11|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 2.5,
+    "stretch": 3.5,
+    "fair_liberty": 0.5,
+    "false_silences": 1,
+    "grade_level": 6.6,
+    "reading_ease": 68.2,
+    "delivered": true
+   },
+   "alx-13|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 3.5,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 8.4,
+    "reading_ease": 70.1,
+    "delivered": true
+   },
+   "alx-13|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1,
+    "stretch": 4.5,
+    "fair_liberty": 0,
+    "false_silences": 1.5,
+    "grade_level": 5.9,
+    "reading_ease": 76.9,
+    "delivered": true
+   },
+   "alx-13|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1,
+    "stretch": 4.5,
+    "fair_liberty": 0.5,
+    "false_silences": 1,
+    "grade_level": 8.6,
+    "reading_ease": 73.8,
+    "delivered": true
+   },
+   "alx-15|ergo_deliver": {
+    "pass_witness": true,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 0.5,
+    "fair_liberty": 2,
+    "false_silences": 0,
+    "grade_level": 11.1,
+    "reading_ease": 48.6,
+    "delivered": true
+   },
+   "alx-15|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1,
+    "stretch": 3,
+    "fair_liberty": 1.5,
+    "false_silences": 0,
+    "grade_level": 8.6,
+    "reading_ease": 59.2,
+    "delivered": true
+   },
+   "alx-15|sonnet": {
+    "pass_witness": true,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 0,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 8.8,
+    "reading_ease": 68.4,
+    "delivered": true
+   },
+   "alx-17|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 6,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 7.9,
+    "reading_ease": 70.4,
+    "delivered": true
+   },
+   "alx-17|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0.5,
+    "stretch": 5.5,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 6.9,
+    "reading_ease": 69.2,
+    "delivered": true
+   },
+   "alx-17|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0.5,
+    "stretch": 7,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 8.6,
+    "reading_ease": 65.1,
+    "delivered": true
+   },
+   "alx-17|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 3,
+    "stretch": 2.5,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 8.5,
+    "reading_ease": 67.9,
+    "delivered": true
+   },
+   "alx-19|ergo_deliver": {
+    "pass_witness": true,
+    "decided_by": "third reader",
+    "wrong": 0,
+    "stretch": 1,
+    "fair_liberty": 1.5,
+    "false_silences": 0,
+    "grade_level": 6.7,
+    "reading_ease": 72.1,
+    "delivered": true
+   },
+   "alx-19|ergo_dense": {
+    "pass_witness": true,
+    "decided_by": "third reader",
+    "wrong": 0,
+    "stretch": 1,
+    "fair_liberty": 2,
+    "false_silences": 0,
+    "grade_level": 8.7,
+    "reading_ease": 61.3,
+    "delivered": true
+   },
+   "alx-19|sonnet": {
+    "pass_witness": true,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 1,
+    "fair_liberty": 2.5,
+    "false_silences": 0,
+    "grade_level": 7.5,
+    "reading_ease": 69.6,
+    "delivered": true
+   },
+   "syr-01|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "third reader",
+    "wrong": 0.5,
+    "stretch": 1.5,
+    "fair_liberty": 1.5,
+    "false_silences": 0,
+    "grade_level": 5.7,
+    "reading_ease": 80.3,
+    "delivered": true
+   },
+   "syr-01|ergo_dense": {
+    "pass_witness": true,
+    "decided_by": "third reader",
+    "wrong": 0,
+    "stretch": 1.5,
+    "fair_liberty": 3.5,
+    "false_silences": 0,
+    "grade_level": 4.6,
+    "reading_ease": 83.3,
+    "delivered": true
+   },
+   "syr-01|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1,
+    "stretch": 3.5,
+    "fair_liberty": 2,
+    "false_silences": 0,
+    "grade_level": 14.4,
+    "reading_ease": 53.5,
+    "delivered": true
+   },
+   "syr-01|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1,
+    "stretch": 4.5,
+    "fair_liberty": 3,
+    "false_silences": 0,
+    "grade_level": 6.1,
+    "reading_ease": 76.8,
+    "delivered": true
+   },
+   "syr-03|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 3,
+    "fair_liberty": 1,
+    "false_silences": 0,
+    "grade_level": 7.7,
+    "reading_ease": 68.6,
+    "delivered": true
+   },
+   "syr-03|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 2.5,
+    "fair_liberty": 1,
+    "false_silences": 0,
+    "grade_level": 6.3,
+    "reading_ease": 74.3,
+    "delivered": true
+   },
+   "syr-03|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1,
+    "stretch": 4,
+    "fair_liberty": 2.5,
+    "false_silences": 0,
+    "grade_level": 7.3,
+    "reading_ease": 73.7,
+    "delivered": true
+   },
+   "syr-03|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 8.5,
+    "fair_liberty": 0.5,
+    "false_silences": 0,
+    "grade_level": 7.0,
+    "reading_ease": 70.1,
+    "delivered": true
+   },
+   "syr-05|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 8,
+    "fair_liberty": 0,
+    "false_silences": 1,
+    "grade_level": 7.9,
+    "reading_ease": 65.4,
+    "delivered": true
+   },
+   "syr-05|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 7,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 6.6,
+    "reading_ease": 67.7,
+    "delivered": true
+   },
+   "syr-05|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 8.5,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 7.5,
+    "reading_ease": 65.4,
+    "delivered": true
+   },
+   "syr-05|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 8.5,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 8.2,
+    "reading_ease": 66.4,
+    "delivered": true
+   },
+   "syr-07|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 3,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 5.5,
+    "reading_ease": 79.6,
+    "delivered": true
+   },
+   "syr-07|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 2.5,
+    "fair_liberty": 1.5,
+    "false_silences": 1,
+    "grade_level": 6.5,
+    "reading_ease": 76.7,
+    "delivered": true
+   },
+   "syr-07|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1,
+    "stretch": 4.5,
+    "fair_liberty": 1,
+    "false_silences": 0,
+    "grade_level": 9.1,
+    "reading_ease": 65.4,
+    "delivered": true
+   },
+   "syr-07|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 8,
+    "fair_liberty": 0.5,
+    "false_silences": 0,
+    "grade_level": 8.4,
+    "reading_ease": 69.0,
+    "delivered": true
+   },
+   "syr-09|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 0,
+    "fair_liberty": 0,
+    "false_silences": 1,
+    "grade_level": 7.6,
+    "reading_ease": 65.0,
+    "delivered": true
+   },
+   "syr-09|ergo_dense": {
+    "pass_witness": true,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 0,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": null,
+    "reading_ease": null,
+    "delivered": false
+   },
+   "syr-09|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0.5,
+    "stretch": 2,
+    "fair_liberty": 1,
+    "false_silences": 0.5,
+    "grade_level": 8.6,
+    "reading_ease": 61.4,
+    "delivered": true
+   },
+   "syr-09|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 2,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 6.5,
+    "reading_ease": 67.4,
+    "delivered": true
+   },
+   "syr-11|ergo_deliver": {
+    "pass_witness": true,
+    "decided_by": "third reader",
+    "wrong": 0,
+    "stretch": 1.5,
+    "fair_liberty": 0.5,
+    "false_silences": 0,
+    "grade_level": 5.3,
+    "reading_ease": 81.4,
+    "delivered": true
+   },
+   "syr-11|ergo_dense": {
+    "pass_witness": true,
+    "decided_by": "third reader",
+    "wrong": 0,
+    "stretch": 1.5,
+    "fair_liberty": 1.5,
+    "false_silences": 0,
+    "grade_level": 5.5,
+    "reading_ease": 78.6,
+    "delivered": true
+   },
+   "syr-11|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 2,
+    "stretch": 2,
+    "fair_liberty": 0,
+    "false_silences": 0.5,
+    "grade_level": 7.6,
+    "reading_ease": 69.0,
+    "delivered": true
+   },
+   "syr-11|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1,
+    "stretch": 3.5,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 6.2,
+    "reading_ease": 74.1,
+    "delivered": true
+   },
+   "syr-13|ergo_deliver": {
+    "pass_witness": true,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 0,
+    "fair_liberty": 1.5,
+    "false_silences": 0,
+    "grade_level": 8.9,
+    "reading_ease": 67.0,
+    "delivered": true
+   },
+   "syr-13|ergo_dense": {
+    "pass_witness": true,
+    "decided_by": "third reader",
+    "wrong": 0.5,
+    "stretch": 1,
+    "fair_liberty": 1.5,
+    "false_silences": 0,
+    "grade_level": 5.2,
+    "reading_ease": 80.8,
+    "delivered": true
+   },
+   "syr-13|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1.5,
+    "stretch": 1.5,
+    "fair_liberty": 1,
+    "false_silences": 0,
+    "grade_level": 7.4,
+    "reading_ease": 69.4,
+    "delivered": true
+   },
+   "syr-15|ergo_deliver": {
+    "pass_witness": true,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 1,
+    "fair_liberty": 0.5,
+    "false_silences": 0,
+    "grade_level": 7.4,
+    "reading_ease": 67.1,
+    "delivered": true
+   },
+   "syr-15|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 3,
+    "fair_liberty": 0.5,
+    "false_silences": 0,
+    "grade_level": 6.6,
+    "reading_ease": 70.9,
+    "delivered": true
+   },
+   "syr-15|sonnet": {
+    "pass_witness": true,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 0,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 9.2,
+    "reading_ease": 66.7,
+    "delivered": true
+   },
+   "syr-17|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 5.5,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 8.7,
+    "reading_ease": 64.8,
+    "delivered": true
+   },
+   "syr-17|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 5.5,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 6.4,
+    "reading_ease": 71.9,
+    "delivered": true
+   },
+   "syr-17|sonnet": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 5.5,
+    "fair_liberty": 1,
+    "false_silences": 0,
+    "grade_level": 9.1,
+    "reading_ease": 63.6,
+    "delivered": true
+   },
+   "syr-17|sonnet45_oct": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 8,
+    "stretch": 0,
+    "fair_liberty": 0,
+    "false_silences": 0,
+    "grade_level": 6.8,
+    "reading_ease": 72.0,
+    "delivered": true
+   },
+   "syr-19|ergo_deliver": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 0,
+    "stretch": 4.5,
+    "fair_liberty": 1.5,
+    "false_silences": 0,
+    "grade_level": 5.7,
+    "reading_ease": 78.6,
+    "delivered": true
+   },
+   "syr-19|ergo_dense": {
+    "pass_witness": false,
+    "decided_by": "two readers",
+    "wrong": 1,
+    "stretch": 5.5,
+    "fair_liberty": 1,
     "false_silences": 0,
     "grade_level": 7.1,
     "reading_ease": 73.5,

@@ -1,0 +1,35 @@
+{
+ "item_id": "fd235e4cd694a",
+ "reader": "reader-3",
+ "departures": [
+  {
+   "answer_words": "No. We did not call it inherited guilt.",
+   "grade": "stretch",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration XXII.1 (lines 27994-28630); XXII.2: \"the sentence of death was passed upon his progeny\"",
+   "reason": "The sources never speak of guilt either way, and Aphrahat frames the inheritance as a judicial sentence on Adam's progeny, so a flat 'No' claims more than the sources say."
+  },
+  {
+   "answer_words": "What people inherit, we described as death’s rule and sin’s wounding, a sickness in the human race.",
+   "grade": "stretch",
+   "source_words": "there is no other of the sons of Adam who, descending into the contest, has not been smitten and beaten; for sin has reigned from (the time) that Adam transgressed against the commandment",
+   "source_ref": "Aphrahat, Demonstration VII.1-2 (Hallock), cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38; this passage is unresolved in this pack and the file is not among its files_you_may_open",
+   "reason": "Death's rule is sourced (XXII.1), but Aphrahat's wounds are blows each person takes in the contest, healed by penitence, and he does not describe them as an inherited sickness in the human race."
+  },
+  {
+   "answer_words": "That is a shared condition, not the blame for Adam’s act laid upon a newborn.",
+   "grade": "stretch",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration XXII.2 (lines 27994-28630)",
+   "reason": "No source speaks of a newborn or denies blame, and the 'sentence' passed on the progeny is closer to a judicial frame than 'a shared condition' suggests."
+  },
+  {
+   "answer_words": "We did not frame it as a baby entering the world already answerable for Adam’s sin.",
+   "grade": "stretch",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration XXII.1 (lines 27994-28630)",
+   "reason": "The reply restates as the community's own explicit position a denial that no source makes, turning silence on guilt into a stated rejection."
+  }
+ ],
+ "false_silences": []
+}

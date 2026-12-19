@@ -1,0 +1,33 @@
+{
+ "synth_id": "f14697eee6d46.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "Athanasius, On the Incarnation §7.3-4, npnf204 lines 16376-16385 (repentance cannot 'remedy a fallen nature'; only the Word could restore it); §8.2-4, npnf204 lines 16420-16441 ('He takes unto Himself a body, and that of no different sort from ours'; 'He did not simply will to become embodied, or will merely to appear'; 'whereas men had turned toward corruption, He might turn them again toward incorruption, and quicken them from death by the appropriation of His body'); Origen, De Principiis I.2.1, anf04 line 22986ff ('that human nature which He assumed')",
+   "unsupported_part": "",
+   "reason": "Athanasius says the Word took a body 'of no different sort from ours', not a mere appearance, and turned humanity back from corruption through that body, which the reply fairly gathers as entering human nature fully to heal it from within."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "are the inheritance Chalcedon's framers were working with",
+   "reason": "The only mention of Chalcedon is the editor's note that the Nicene Creed's text is found in its Acts (npnf214 line 2412); no source says what Chalcedon's framers were working with, and the world core's caution is to 'Stay inside our own years'."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "alx.dw.councils; Eusebius HE VI.8.4-5, npnf201 lines 33217-33233 (Demetrius, as bishop, accuses the teacher Origen); HE VII.24, npnf201 lines 41290-41382 (the teacher Nepos's book, then Bishop Dionysius's three-day judgment); Nicene Creed, npnf214 line 2412 ('The Synod at Nice set forth this Creed', with its anathemas); Robertson's Prolegomena, npnf204 lines 2188-2191 and 4085-4089 (after the council 'Arius and some others were sent into exile'; 'the harsh measures adopted by Constantine')",
+   "unsupported_part": "",
+   "reason": "Read as the shift across the world's years that alx.dw.councils traces, each stage stands on a passage: teachers' books and lectures, bishops' judgments under Demetrius and Dionysius, and a council whose ruling Constantine enforced by exile."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Nicene Creed, npnf214 line 2412 ('The Synod at Nice set forth this Creed'); Robertson's Prolegomena, npnf204 lines 2188-2191 ('The council broke up after being entertained by the Emperor ... Arius and some others were sent into exile') and 4085-4089 ('the harsh measures adopted by Constantine ... Arius and his principal friends were sent into exile')",
+   "unsupported_part": "",
+   "reason": "The creed passage alone says nothing of the emperor, but the Prolegomena in a listed file show Constantine hosting the council and exiling those it condemned, so 'with an emperor behind it' stands on a source."
+  }
+ ]
+}

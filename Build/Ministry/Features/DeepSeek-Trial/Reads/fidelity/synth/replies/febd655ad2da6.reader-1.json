@@ -1,0 +1,19 @@
+{
+ "synth_id": "febd655ad2da6.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "not four separate books",
+   "reason": "Eusebius HE IV.29.6 and the Doctrine of Addai (line 65) show the harmony existed and was read in worship, but no passage says 'the Gospel' meant the harmony alone and excluded the four books."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt line 65 ('came to the prayer of the service, and to the reading of the Old and New Testament, of the Diatessaron'); editor's note 62, lines 219-221 ('in general use in the Syrian churches in the second century ... seems to have been publicly read at Edessa up to the fourth century'); McGiffert's endnote 1333, npnf201 lines 26438-26442 (Theodoret found 'a great many copies of it in circulation in his diocese')",
+   "unsupported_part": "",
+   "reason": "Reading in worship stands on Addai and a span from the second century to the fourth on the editor's note, so 'some two hundred years' is an honest rounding of the sources, though it drops the note's 'seems'."
+  }
+ ]
+}

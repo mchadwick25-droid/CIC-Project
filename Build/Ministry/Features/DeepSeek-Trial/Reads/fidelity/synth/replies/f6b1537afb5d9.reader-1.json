@@ -1,0 +1,47 @@
+{
+ "synth_id": "f6b1537afb5d9.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "it stood open to readers and non-readers alike",
+   "reason": "Paed. I.6 (anf02 lines 19262-20137) does hold that all the baptized are 'illuminated' and perfect against 'those who are inflated on account of knowledge', but no located passage speaks of Christ as the door or of literacy at all, and Strom. I.1 grants that 'knowledge belong not to all'."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "we saw his presence in those who stayed to nurse the sick",
+   "reason": "Dionysius (HE VII.22.7-8, npnf201 lines 41084-41127) says the brethren nursed the sick 'serving them in Christ' and that their death 'seemed to lack nothing of martyrdom', but never says the community saw God's presence in them; that reading belongs to the record alx.dw.suffering, not the letter."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "We handed this on in three ways.",
+   "reason": "The located passages show teaching soul to soul (Strom. I.1), baptism (Paed. I.6) and the kept feast (HE VII.22.4) separately, but none sets out a three-part scheme of transmission; the scheme comes only from the record alx.force.transmission-ongoing, whose sources did not resolve."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "they needed no literacy and were sturdier than a teacher’s line",
+   "reason": "Paed. I.6 shows baptism as illumination and HE VII.22.4 shows the feast kept through persecution, but no source mentions literacy, says the rites reached 'everyone', or compares them as sturdier than the teaching succession."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "a precise common memory, though it could be brittle",
+   "reason": "The only source for the rule of faith, Origen's De Principiis preface, did not resolve and its file is not listed, so no available passage calls the rule precise or brittle."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "This path was the richest and most fragile; even a true teacher knew no method could guarantee the deepest gift would pass on.",
+   "reason": "No located passage ranks the teacher's path or reports a teacher's sense that the gift could not be guaranteed; Strom. I.1 presents teaching as a real begetting, and Gregory's Address VI credits Origen's 'arts'."
+  }
+ ]
+}

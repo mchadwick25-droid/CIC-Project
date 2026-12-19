@@ -1,0 +1,26 @@
+{
+ "synth_id": "fe60a90a15f27.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "We sang him more than we defined him.",
+   "reason": "Ephrem's hymns (Nativity Hymn I; On Our Lord 1, 'harps; sounding praise') show praise, but no passage ranks singing above defining as the community's way, and the reply's own first witness, Aphrahat XVII.2, is a prose Demonstration that sets out to 'instruct' and 'prove'."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "most plainly",
+   "reason": "Aphrahat VII.1-2 (Hallock line 38) uses the image 'our wise Physician', but no passage ranks it above the community's other names for Christ."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "It is what we sang.",
+   "reason": "Much of what the reply offers rests on Aphrahat's prose confession and his Demonstration on penitence, not on hymns, so calling all of it what was sung goes beyond the sources."
+  }
+ ]
+}

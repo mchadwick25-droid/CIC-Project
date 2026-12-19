@@ -1,0 +1,40 @@
+{
+ "synth_id": "f3ef2d57fb6f2.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "carried a standing of their own",
+   "reason": "Aphrahat Dem. VI.4 addresses 'my beloved solitaries, who do not take wives, and to the virgins who do not marry' as a distinct group, but no source passage gives them a standing or authority beside office; that rests only on the record syr.dw.authority-lived, whose Nisibene and GEDSH sources did not resolve."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "stayed in town to serve the congregation",
+   "reason": "Aphrahat Dem. VI urges the vowed to 'be a stranger to men' and to 'sit alone and be silent', and no located passage places them in town serving a congregation; that rests on the record syr.term.qyama, whose modern sources are not vendored."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "a name that bound their undivided life to Christ the Only-Begotten himself",
+   "reason": "Ephrem's Pearl Hymn II calls the pearl 'O solitary one, thou type exact of the Only-Begotten!', and the pack's own records (syr.term.ihidaya, syr.gravity.covenant-life) state that neither Aphrahat nor Ephrem says the vowed share Christ's singleness."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "by taking the vow, or by being found trustworthy over time",
+   "reason": "Aphrahat Dem. X.2 supports pastors who 'were chosen for the pastoral office' after learning a pastor's care, but no located passage makes the vow or long-proven trust a path to authority."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Which of these finally outranked the others, we never settled while we lived. Office, vow, and teaching ran side by side for as long as our own record runs.",
+   "reason": "No located source passage sets office, vow and teaching side by side as authorities or leaves their ranking open; the claim rests on records whose sources (Nisibene hymns, GEDSH) are unresolved or not vendored."
+  }
+ ]
+}

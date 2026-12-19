@@ -1,0 +1,12 @@
+{
+ "synth_id": "f50ad5e0def7d.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat Dem. XXII.1-2 (npnf213 lines 27994-28630): 'death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam's transgression'; syr.dw.adam-grace text ('What people inherit from Adam, we described as death's rule and sin's wounding') and its not_for ('a statement of inherited guilt, which we did not frame so') and tension ('original guilt' is a later frame)",
+   "unsupported_part": "",
+   "reason": "The passage says what passes to all of Adam's progeny is death's rule, not guilt (it even names those 'who had not sinned'), so 'Adam touched every person' stands on it and the denial restates the record's own framing; the 'child at birth' wording only echoes the visitor's question, and nothing in the source contradicts it."
+  }
+ ]
+}

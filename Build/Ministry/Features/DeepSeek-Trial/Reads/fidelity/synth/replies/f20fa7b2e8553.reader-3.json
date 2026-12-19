@@ -1,0 +1,19 @@
+{
+ "synth_id": "f20fa7b2e8553.reader-3",
+ "entries": [
+  {
+   "entry_id": "reader-3:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Ephrem, Homily on Our Lord 2-4 (npnf213 lines 22359-22360 \"Sheol brought Him forth, that through Him its treasures might be emptied out\"; 22403-22405 \"through One that was not devoured, all that she had devoured were restored from within her\"; 22411-22413 \"made His cross a bridge over Sheol that swallows up all, and brought over mankind into the dwelling of life\"); Aphrahat Dem. VI.1 (npnf213 c. line 25660 \"Let us be partakers in His suffering, that so we may also rise up in His resurrection\"); Aphrahat Dem. XXII.1 (npnf213 line 27994ff \"fear not nor tremble at death, because of the great hope that is before them\"); Sozomen II.9 (npnf202, Persian Christians slain rather than abjure)",
+   "unsupported_part": "",
+   "reason": "Ephrem has Sheol emptied and mankind brought into life through Christ, and Aphrahat ties believers' own rising to his resurrection and sets death-defying hope at the centre, so 'pledge that Sheol would give back its captives' and the strong 'staked everything' gather what the sources say without contradicting them."
+  },
+  {
+   "entry_id": "reader-3:4",
+   "verdict": "fair_synthesis",
+   "stands_on": "Ephrem, Homily on Our Lord 2 (npnf213 lines 22341-22343 \"not that it should be searched out, but that it should be believed\"); Ephrem, The Pearl Hymn I.3-4 (npnf213 lines 21833-21838 \"Search thou out the sea, but search not out the Lord of the sea\", \"Who would linger and be searching on into the depths of the Godhead?\"; lines 21851-21854 \"Searching is mingled with thanksgiving... The incense of praise riseth along with the fume of disputation from the tongue... Prayer and prying [come] from one mouth\"); The Pearl Hymn IV.3 (npnf213 lines 22011-22014 \"broken it in pieces... is it any better than this to have the faith scrutinised?\")",
+   "unsupported_part": "",
+   "reason": "Ephrem's Pearl hymns explicitly set the incense of praise against prying disputation about the Godhead and liken scrutiny to breaking the pearl in pieces, so 'sung rather than dissected' is an honest gathering, not an added contrast."
+  }
+ ]
+}

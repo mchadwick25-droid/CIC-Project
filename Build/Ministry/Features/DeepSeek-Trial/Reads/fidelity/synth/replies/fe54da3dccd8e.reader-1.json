@@ -1,0 +1,47 @@
+{
+ "synth_id": "fe54da3dccd8e.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The day began early. Our teachers spoke of prayer at dawn - not as a rule enforced, but as the rhythm they expected.",
+   "reason": "Clement (Stromateis VII.7) uses dawn as 'an image of the day of birth' and says 'prayers are made looking towards the sunrise in the east', which sets a direction of prayer, not an early start to the day or an expected dawn prayer time."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the morning hours",
+   "reason": "Eusebius HE VI.8 has Origen teaching 'by day and night to all who came to him', and the questioning method comes from Gregory's account at Caesarea, so no located passage places Alexandrian study in the morning hours."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Our record shows us that work mattered to formation",
+   "reason": "Clement's Quis Dives 27 teaches the prosperous how to use wealth, which concerns conduct and possessions, and no located passage links work itself to formation."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "where most of life happened and where children learned the faith, and women were the center of that",
+   "reason": "No located passage describes the household as where children learned the faith or makes women its center; the record alx.term.oikos says Clement spoke to the head of the house, and its Paedagogus source did not resolve."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "What it does give us is one moment, named and remembered: when plague came, it was not only men who stayed",
+   "reason": "Dionysius (Eusebius HE VII.22.7-8) writes of 'The most of our brethren' and names 'some presbyters and deacons', and never singles out women, so offering the letter as the record's moment for women overstates it."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "it shows you what the ordinary days had built",
+   "reason": "Dionysius credits 'the great piety and strong faith it exhibited' and likens the deaths to martyrdom, but no located passage ties the nursing to what ordinary days had built."
+  }
+ ]
+}

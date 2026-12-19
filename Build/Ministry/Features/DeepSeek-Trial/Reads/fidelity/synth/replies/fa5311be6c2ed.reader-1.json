@@ -1,0 +1,47 @@
+{
+ "synth_id": "fa5311be6c2ed.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Authority also came through the covenant",
+   "reason": "Aphrahat Dem. VI.4 shows the vowed order existed ('my beloved solitaries, who do not take wives, and to the virgins who do not marry'), but no located passage says it carried authority."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "They did not leave for the desert. They stayed in town among their kin,",
+   "reason": "Sozomen HE II.12 shows one holy virgin, Tarbula, alongside her sister, but no passage makes town life among kin the order's pattern, and Aphrahat urges 'let him be a stranger to men' and that the vowed 'dwell alone'."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Teaching carried weight too.",
+   "reason": "Aphrahat Dem. X speaks only of pastors, and the records presenting teachers as a separate path of authority rest on Parisot XIV and GEDSH, which did not resolve or are not vendored."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Scripture reached us through worship, through teachers and through the covenant’s practice. We did not set the book against the community that sang it.",
+   "reason": "No located passage says how Scripture was received or how book and community related; this rests only on the record syr.dw.reading, whose sources did not resolve."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "martyred bishops and clergy also became our examples. Holding fast under a hostile king shaped what faithful leadership meant.",
+   "reason": "Sozomen HE II.9-13 reports that Shapur 'commanded that the priests and conductors of the worship of God should be slain with the sword' and names martyred bishops, but no located passage says they became models or shaped the idea of leadership."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "So office and vow stood side by side, while teaching and tested endurance carried their own weight.",
+   "reason": "No located passage makes vow, teaching and endurance parallel sources of authority beside office."
+  }
+ ]
+}

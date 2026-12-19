@@ -1,0 +1,19 @@
+{
+ "synth_id": "f22618caea032.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "always at work in Scripture, in prayer, and in the soul’s own change",
+   "reason": "Origen De Principiis I.3.1 ties the Spirit to 'those Scriptures alone which were inspired by the Holy Spirit', and the pack's own record alx.term.pneuma-hagion says the Spirit's role in prayer is not evidenced there, so 'always' and the prayer and soul's-change scope rest on no located passage."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "Clement, Stromateis VII.7 (anf02 lines 50695ff and 51097-51107); Clement, Paedagogus I.1 (anf02 lines 18661-18731); Athanasius, On the Incarnation 54 (npnf204 line 18744)",
+   "unsupported_part": "",
+   "reason": "Clement says God is honoured 'not in a specified place ... or at certain festivals and on appointed days, but during his whole life' and that the Gnostic's 'whole life is a holy festival', the rhythm of prayers at meals, bed and night being the advanced Gnostic's offering rather than an ordinary believer's timetable, while Paed. I.1 aims 'to improve the soul' and Athanasius 54 says 'He was made man that we might be made God', so setting the schedule below the person's turning toward God gathers the sources fairly."
+  }
+ ]
+}

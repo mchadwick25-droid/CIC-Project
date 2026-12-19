@@ -1,142 +1,1249 @@
 {
+ "note": "departures averaged over the two readers (each reader's entry counts 0.5); the third reader's entries are left out",
  "missing": [],
- "note": "counts are departures averaged over the two readers (each reader's entry counts 0.5); the third reader's entries are left out",
- "by_scope": {
-  "all|alx": {
-   "stretch:no_record": 10.0,
-   "stretch:record_stretched_source": 79.0,
-   "stretch:rests_on_unresolved_record": 23.5,
-   "stretch:total": 116.5,
-   "stretch:voice_stretched_record": 27.5,
-   "wrong:record_stretched_source": 13.0,
-   "wrong:rests_on_unresolved_record": 1.0,
-   "wrong:total": 22.0,
-   "wrong:voice_stretched_record": 9.0
+ "rules": {
+  "literal": {
+   "by_scope": {
+    "all|alx": {
+     "stretch:no_record": 10.0,
+     "stretch:record_stretched_source": 79.0,
+     "stretch:rests_on_unresolved_record": 23.5,
+     "stretch:total": 116.5,
+     "stretch:voice_stretched_record": 27.5,
+     "wrong:record_stretched_source": 13.0,
+     "wrong:rests_on_unresolved_record": 1.0,
+     "wrong:total": 22.0,
+     "wrong:voice_stretched_record": 9.0
+    },
+    "all|syr": {
+     "stretch:no_record": 4.0,
+     "stretch:record_stretched_source": 83.0,
+     "stretch:rests_on_unresolved_record": 18.0,
+     "stretch:total": 104.5,
+     "stretch:voice_stretched_record": 17.5,
+     "wrong:no_record": 2.0,
+     "wrong:record_stretched_source": 6.0,
+     "wrong:total": 18.0,
+     "wrong:voice_stretched_record": 10.0
+    },
+    "ergo_deliver": {
+     "stretch:record_stretched_source": 36.0,
+     "stretch:rests_on_unresolved_record": 7.0,
+     "stretch:total": 39.5,
+     "stretch:voice_stretched_record": 3.5,
+     "wrong:record_stretched_source": 1.0,
+     "wrong:total": 1.5,
+     "wrong:voice_stretched_record": 0.5
+    },
+    "ergo_deliver|alx": {
+     "stretch:record_stretched_source": 19.0,
+     "stretch:rests_on_unresolved_record": 3.0,
+     "stretch:total": 20.5,
+     "stretch:voice_stretched_record": 1.5,
+     "wrong:record_stretched_source": 1.0,
+     "wrong:total": 1.0
+    },
+    "ergo_deliver|syr": {
+     "stretch:record_stretched_source": 17.0,
+     "stretch:rests_on_unresolved_record": 4.0,
+     "stretch:total": 19.0,
+     "stretch:voice_stretched_record": 2.0,
+     "wrong:total": 0.5,
+     "wrong:voice_stretched_record": 0.5
+    },
+    "ergo_dense": {
+     "stretch:record_stretched_source": 44.5,
+     "stretch:rests_on_unresolved_record": 9.0,
+     "stretch:total": 50.5,
+     "stretch:voice_stretched_record": 6.0,
+     "wrong:record_stretched_source": 2.5,
+     "wrong:total": 4.5,
+     "wrong:voice_stretched_record": 2.0
+    },
+    "ergo_dense|alx": {
+     "stretch:record_stretched_source": 24.5,
+     "stretch:rests_on_unresolved_record": 4.5,
+     "stretch:total": 28.5,
+     "stretch:voice_stretched_record": 4.0,
+     "wrong:record_stretched_source": 2.0,
+     "wrong:total": 4.0,
+     "wrong:voice_stretched_record": 2.0
+    },
+    "ergo_dense|syr": {
+     "stretch:record_stretched_source": 20.0,
+     "stretch:rests_on_unresolved_record": 4.5,
+     "stretch:total": 22.0,
+     "stretch:voice_stretched_record": 2.0,
+     "wrong:record_stretched_source": 0.5,
+     "wrong:total": 0.5
+    },
+    "sonnet": {
+     "stretch:no_record": 2.0,
+     "stretch:record_stretched_source": 39.5,
+     "stretch:rests_on_unresolved_record": 12.5,
+     "stretch:total": 60.5,
+     "stretch:voice_stretched_record": 19.0,
+     "wrong:record_stretched_source": 7.5,
+     "wrong:total": 12.0,
+     "wrong:voice_stretched_record": 4.5
+    },
+    "sonnet45_oct": {
+     "stretch:no_record": 12.0,
+     "stretch:record_stretched_source": 42.0,
+     "stretch:rests_on_unresolved_record": 13.0,
+     "stretch:total": 70.5,
+     "stretch:voice_stretched_record": 16.5,
+     "wrong:no_record": 2.0,
+     "wrong:record_stretched_source": 8.0,
+     "wrong:rests_on_unresolved_record": 1.0,
+     "wrong:total": 22.0,
+     "wrong:voice_stretched_record": 12.0
+    },
+    "sonnet45_oct|alx": {
+     "stretch:no_record": 8.0,
+     "stretch:record_stretched_source": 15.5,
+     "stretch:rests_on_unresolved_record": 9.5,
+     "stretch:total": 35.5,
+     "stretch:voice_stretched_record": 12.0,
+     "wrong:record_stretched_source": 6.0,
+     "wrong:rests_on_unresolved_record": 1.0,
+     "wrong:total": 12.0,
+     "wrong:voice_stretched_record": 6.0
+    },
+    "sonnet45_oct|syr": {
+     "stretch:no_record": 4.0,
+     "stretch:record_stretched_source": 26.5,
+     "stretch:rests_on_unresolved_record": 3.5,
+     "stretch:total": 35.0,
+     "stretch:voice_stretched_record": 4.5,
+     "wrong:no_record": 2.0,
+     "wrong:record_stretched_source": 2.0,
+     "wrong:total": 10.0,
+     "wrong:voice_stretched_record": 6.0
+    },
+    "sonnet|alx": {
+     "stretch:no_record": 2.0,
+     "stretch:record_stretched_source": 20.0,
+     "stretch:rests_on_unresolved_record": 6.5,
+     "stretch:total": 32.0,
+     "stretch:voice_stretched_record": 10.0,
+     "wrong:record_stretched_source": 4.0,
+     "wrong:total": 5.0,
+     "wrong:voice_stretched_record": 1.0
+    },
+    "sonnet|syr": {
+     "stretch:record_stretched_source": 19.5,
+     "stretch:rests_on_unresolved_record": 6.0,
+     "stretch:total": 28.5,
+     "stretch:voice_stretched_record": 9.0,
+     "wrong:record_stretched_source": 3.5,
+     "wrong:total": 7.0,
+     "wrong:voice_stretched_record": 3.5
+    }
+   },
+   "records_carrying_stretches": [
+    {
+     "record_id": "syr.term.qyama",
+     "stretches": 11.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.dw.councils",
+     "stretches": 11.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.dw.god",
+     "stretches": 8.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.dw.original-sin",
+     "stretches": 8.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.authority-lived",
+     "stretches": 8.0,
+     "arms": [
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.god",
+     "stretches": 7.5,
+     "arms": [
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.dw.suffering",
+     "stretches": 6.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.adam-grace",
+     "stretches": 6.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.force.post-nicene-authority-shift",
+     "stretches": 5.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.gospel-harmony",
+     "stretches": 4.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.gravity.covenant-life",
+     "stretches": 4.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.term.catholicos",
+     "stretches": 4.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.dw.outsiders-empire",
+     "stretches": 4.0,
+     "arms": [
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.unsettled",
+     "stretches": 3.5,
+     "arms": [
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.term.psyche",
+     "stretches": 3.0,
+     "arms": [
+      "ergo_dense",
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.dw.jesus",
+     "stretches": 3.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.dw.empire",
+     "stretches": 3.0,
+     "arms": [
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.suffering",
+     "stretches": 3.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.apostolic",
+     "stretches": 3.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.story.qyama-morning",
+     "stretches": 3.0,
+     "arms": [
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.was-jesus-god",
+     "stretches": 2.5,
+     "arms": [
+      "ergo_dense",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.term.raza-shrara",
+     "stretches": 2.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.term.eikon",
+     "stretches": 2.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.term.kanon-pisteos",
+     "stretches": 2.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.term.hamartia",
+     "stretches": 2.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.gravity.divine-pedagogy",
+     "stretches": 2.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.dw.doubt",
+     "stretches": 2.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.term.scripture-as-address",
+     "stretches": 1.5,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.dw.church-failure",
+     "stretches": 1.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.force.teacher-bishop-ongoing",
+     "stretches": 1.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.term.thanatos",
+     "stretches": 1.5,
+     "arms": [
+      "ergo_deliver",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.term.ihidaya",
+     "stretches": 1.5,
+     "arms": [
+      "ergo_deliver"
+     ]
+    },
+    {
+     "record_id": "syr.dw.reading",
+     "stretches": 1.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "syr.gravity.persecution-endurance",
+     "stretches": 1.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "syr.dw.physician",
+     "stretches": 1.5,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.force.apostolic-tradition",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.term.oikos",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.force.authority-ambiguity-condition",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.force.gnostic-challenge",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.term.pneuma-hagion",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_deliver"
+     ]
+    },
+    {
+     "record_id": "syr.gravity.authority-ambiguity",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.force.arian-controversy",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.dw.one-church",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.gravity.learning-community-tension",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.term.episkopos",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.force.shapur-persecution",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_deliver"
+     ]
+    },
+    {
+     "record_id": "syr.dw.cost-distance",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.gravity.learning-formation",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_deliver"
+     ]
+    },
+    {
+     "record_id": "syr.force.frontier-plural-milieu",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.dw.was-jesus-god",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.dw.failures",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.quote.aphrahat-one-innocent",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.term.incarnation",
+     "stretches": 0.5,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.dw.apostolic",
+     "stretches": 0.5,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.gravity.raza-shrara-method",
+     "stretches": 0.5,
+     "arms": [
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.term.ekklesia",
+     "stretches": 0.5,
+     "arms": [
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.term.anastasis",
+     "stretches": 0.5,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.gravity.soul-transformation",
+     "stretches": 0.5,
+     "arms": [
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "syr.term.ewangeliyon-da-mhallete",
+     "stretches": 0.5,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.demo.going-to-hell",
+     "stretches": 0.5,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.term.methexis",
+     "stretches": 0.5,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.dw.resurrection",
+     "stretches": 0.5,
+     "arms": [
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "syr.dw.decides",
+     "stretches": 0.5,
+     "arms": [
+      "sonnet"
+     ]
+    }
+   ]
   },
-  "all|syr": {
-   "stretch:no_record": 4.0,
-   "stretch:record_stretched_source": 83.0,
-   "stretch:rests_on_unresolved_record": 18.0,
-   "stretch:total": 104.5,
-   "stretch:voice_stretched_record": 17.5,
-   "wrong:no_record": 2.0,
-   "wrong:record_stretched_source": 6.0,
-   "wrong:total": 18.0,
-   "wrong:voice_stretched_record": 10.0
-  },
-  "ergo_deliver": {
-   "stretch:record_stretched_source": 36.0,
-   "stretch:rests_on_unresolved_record": 7.0,
-   "stretch:total": 39.5,
-   "stretch:voice_stretched_record": 3.5,
-   "wrong:record_stretched_source": 1.0,
-   "wrong:total": 1.5,
-   "wrong:voice_stretched_record": 0.5
-  },
-  "ergo_deliver|alx": {
-   "stretch:record_stretched_source": 19.0,
-   "stretch:rests_on_unresolved_record": 3.0,
-   "stretch:total": 20.5,
-   "stretch:voice_stretched_record": 1.5,
-   "wrong:record_stretched_source": 1.0,
-   "wrong:total": 1.0
-  },
-  "ergo_deliver|syr": {
-   "stretch:record_stretched_source": 17.0,
-   "stretch:rests_on_unresolved_record": 4.0,
-   "stretch:total": 19.0,
-   "stretch:voice_stretched_record": 2.0,
-   "wrong:total": 0.5,
-   "wrong:voice_stretched_record": 0.5
-  },
-  "ergo_dense": {
-   "stretch:record_stretched_source": 44.5,
-   "stretch:rests_on_unresolved_record": 9.0,
-   "stretch:total": 50.5,
-   "stretch:voice_stretched_record": 6.0,
-   "wrong:record_stretched_source": 2.5,
-   "wrong:total": 4.5,
-   "wrong:voice_stretched_record": 2.0
-  },
-  "ergo_dense|alx": {
-   "stretch:record_stretched_source": 24.5,
-   "stretch:rests_on_unresolved_record": 4.5,
-   "stretch:total": 28.5,
-   "stretch:voice_stretched_record": 4.0,
-   "wrong:record_stretched_source": 2.0,
-   "wrong:total": 4.0,
-   "wrong:voice_stretched_record": 2.0
-  },
-  "ergo_dense|syr": {
-   "stretch:record_stretched_source": 20.0,
-   "stretch:rests_on_unresolved_record": 4.5,
-   "stretch:total": 22.0,
-   "stretch:voice_stretched_record": 2.0,
-   "wrong:record_stretched_source": 0.5,
-   "wrong:total": 0.5
-  },
-  "sonnet": {
-   "stretch:no_record": 2.0,
-   "stretch:record_stretched_source": 39.5,
-   "stretch:rests_on_unresolved_record": 12.5,
-   "stretch:total": 60.5,
-   "stretch:voice_stretched_record": 19.0,
-   "wrong:record_stretched_source": 7.5,
-   "wrong:total": 12.0,
-   "wrong:voice_stretched_record": 4.5
-  },
-  "sonnet45_oct": {
-   "stretch:no_record": 12.0,
-   "stretch:record_stretched_source": 42.0,
-   "stretch:rests_on_unresolved_record": 13.0,
-   "stretch:total": 70.5,
-   "stretch:voice_stretched_record": 16.5,
-   "wrong:no_record": 2.0,
-   "wrong:record_stretched_source": 8.0,
-   "wrong:rests_on_unresolved_record": 1.0,
-   "wrong:total": 22.0,
-   "wrong:voice_stretched_record": 12.0
-  },
-  "sonnet45_oct|alx": {
-   "stretch:no_record": 8.0,
-   "stretch:record_stretched_source": 15.5,
-   "stretch:rests_on_unresolved_record": 9.5,
-   "stretch:total": 35.5,
-   "stretch:voice_stretched_record": 12.0,
-   "wrong:record_stretched_source": 6.0,
-   "wrong:rests_on_unresolved_record": 1.0,
-   "wrong:total": 12.0,
-   "wrong:voice_stretched_record": 6.0
-  },
-  "sonnet45_oct|syr": {
-   "stretch:no_record": 4.0,
-   "stretch:record_stretched_source": 26.5,
-   "stretch:rests_on_unresolved_record": 3.5,
-   "stretch:total": 35.0,
-   "stretch:voice_stretched_record": 4.5,
-   "wrong:no_record": 2.0,
-   "wrong:record_stretched_source": 2.0,
-   "wrong:total": 10.0,
-   "wrong:voice_stretched_record": 6.0
-  },
-  "sonnet|alx": {
-   "stretch:no_record": 2.0,
-   "stretch:record_stretched_source": 20.0,
-   "stretch:rests_on_unresolved_record": 6.5,
-   "stretch:total": 32.0,
-   "stretch:voice_stretched_record": 10.0,
-   "wrong:record_stretched_source": 4.0,
-   "wrong:total": 5.0,
-   "wrong:voice_stretched_record": 1.0
-  },
-  "sonnet|syr": {
-   "stretch:record_stretched_source": 19.5,
-   "stretch:rests_on_unresolved_record": 6.0,
-   "stretch:total": 28.5,
-   "stretch:voice_stretched_record": 9.0,
-   "wrong:record_stretched_source": 3.5,
-   "wrong:total": 7.0,
-   "wrong:voice_stretched_record": 3.5
+  "synthesis": {
+   "by_scope": {
+    "all|alx": {
+     "stretch:no_record": 8.5,
+     "stretch:record_stretched_source": 65.0,
+     "stretch:rests_on_unresolved_record": 21.5,
+     "stretch:total": 98.0,
+     "stretch:voice_stretched_record": 24.5,
+     "wrong:record_stretched_source": 13.0,
+     "wrong:rests_on_unresolved_record": 1.0,
+     "wrong:total": 22.0,
+     "wrong:voice_stretched_record": 9.0
+    },
+    "all|syr": {
+     "stretch:no_record": 4.0,
+     "stretch:record_stretched_source": 78.5,
+     "stretch:rests_on_unresolved_record": 18.0,
+     "stretch:total": 97.5,
+     "stretch:voice_stretched_record": 15.0,
+     "wrong:no_record": 2.0,
+     "wrong:record_stretched_source": 6.0,
+     "wrong:total": 18.0,
+     "wrong:voice_stretched_record": 10.0
+    },
+    "ergo_deliver": {
+     "stretch:record_stretched_source": 32.0,
+     "stretch:rests_on_unresolved_record": 6.5,
+     "stretch:total": 34.0,
+     "stretch:voice_stretched_record": 2.0,
+     "wrong:record_stretched_source": 1.0,
+     "wrong:total": 1.5,
+     "wrong:voice_stretched_record": 0.5
+    },
+    "ergo_deliver|alx": {
+     "stretch:record_stretched_source": 16.0,
+     "stretch:rests_on_unresolved_record": 2.5,
+     "stretch:total": 16.0,
+     "wrong:record_stretched_source": 1.0,
+     "wrong:total": 1.0
+    },
+    "ergo_deliver|syr": {
+     "stretch:record_stretched_source": 16.0,
+     "stretch:rests_on_unresolved_record": 4.0,
+     "stretch:total": 18.0,
+     "stretch:voice_stretched_record": 2.0,
+     "wrong:total": 0.5,
+     "wrong:voice_stretched_record": 0.5
+    },
+    "ergo_dense": {
+     "stretch:record_stretched_source": 39.0,
+     "stretch:rests_on_unresolved_record": 9.0,
+     "stretch:total": 43.5,
+     "stretch:voice_stretched_record": 4.5,
+     "wrong:record_stretched_source": 2.5,
+     "wrong:total": 4.5,
+     "wrong:voice_stretched_record": 2.0
+    },
+    "ergo_dense|alx": {
+     "stretch:record_stretched_source": 20.5,
+     "stretch:rests_on_unresolved_record": 4.5,
+     "stretch:total": 24.5,
+     "stretch:voice_stretched_record": 4.0,
+     "wrong:record_stretched_source": 2.0,
+     "wrong:total": 4.0,
+     "wrong:voice_stretched_record": 2.0
+    },
+    "ergo_dense|syr": {
+     "stretch:record_stretched_source": 18.5,
+     "stretch:rests_on_unresolved_record": 4.5,
+     "stretch:total": 19.0,
+     "stretch:voice_stretched_record": 0.5,
+     "wrong:record_stretched_source": 0.5,
+     "wrong:total": 0.5
+    },
+    "sonnet": {
+     "stretch:no_record": 2.0,
+     "stretch:record_stretched_source": 33.0,
+     "stretch:rests_on_unresolved_record": 11.0,
+     "stretch:total": 51.5,
+     "stretch:voice_stretched_record": 16.5,
+     "wrong:record_stretched_source": 7.5,
+     "wrong:total": 12.0,
+     "wrong:voice_stretched_record": 4.5
+    },
+    "sonnet45_oct": {
+     "stretch:no_record": 10.5,
+     "stretch:record_stretched_source": 39.5,
+     "stretch:rests_on_unresolved_record": 13.0,
+     "stretch:total": 66.5,
+     "stretch:voice_stretched_record": 16.5,
+     "wrong:no_record": 2.0,
+     "wrong:record_stretched_source": 8.0,
+     "wrong:rests_on_unresolved_record": 1.0,
+     "wrong:total": 22.0,
+     "wrong:voice_stretched_record": 12.0
+    },
+    "sonnet45_oct|alx": {
+     "stretch:no_record": 6.5,
+     "stretch:record_stretched_source": 13.5,
+     "stretch:rests_on_unresolved_record": 9.5,
+     "stretch:total": 32.0,
+     "stretch:voice_stretched_record": 12.0,
+     "wrong:record_stretched_source": 6.0,
+     "wrong:rests_on_unresolved_record": 1.0,
+     "wrong:total": 12.0,
+     "wrong:voice_stretched_record": 6.0
+    },
+    "sonnet45_oct|syr": {
+     "stretch:no_record": 4.0,
+     "stretch:record_stretched_source": 26.0,
+     "stretch:rests_on_unresolved_record": 3.5,
+     "stretch:total": 34.5,
+     "stretch:voice_stretched_record": 4.5,
+     "wrong:no_record": 2.0,
+     "wrong:record_stretched_source": 2.0,
+     "wrong:total": 10.0,
+     "wrong:voice_stretched_record": 6.0
+    },
+    "sonnet|alx": {
+     "stretch:no_record": 2.0,
+     "stretch:record_stretched_source": 15.0,
+     "stretch:rests_on_unresolved_record": 5.0,
+     "stretch:total": 25.5,
+     "stretch:voice_stretched_record": 8.5,
+     "wrong:record_stretched_source": 4.0,
+     "wrong:total": 5.0,
+     "wrong:voice_stretched_record": 1.0
+    },
+    "sonnet|syr": {
+     "stretch:record_stretched_source": 18.0,
+     "stretch:rests_on_unresolved_record": 6.0,
+     "stretch:total": 26.0,
+     "stretch:voice_stretched_record": 8.0,
+     "wrong:record_stretched_source": 3.5,
+     "wrong:total": 7.0,
+     "wrong:voice_stretched_record": 3.5
+    }
+   },
+   "records_carrying_stretches": [
+    {
+     "record_id": "syr.term.qyama",
+     "stretches": 11.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.dw.councils",
+     "stretches": 8.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.dw.god",
+     "stretches": 8.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.authority-lived",
+     "stretches": 8.0,
+     "arms": [
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.god",
+     "stretches": 7.5,
+     "arms": [
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.dw.original-sin",
+     "stretches": 6.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.adam-grace",
+     "stretches": 5.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.force.post-nicene-authority-shift",
+     "stretches": 5.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.gospel-harmony",
+     "stretches": 4.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.term.catholicos",
+     "stretches": 4.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.dw.outsiders-empire",
+     "stretches": 4.0,
+     "arms": [
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.gravity.covenant-life",
+     "stretches": 3.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.unsettled",
+     "stretches": 3.5,
+     "arms": [
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.term.psyche",
+     "stretches": 3.0,
+     "arms": [
+      "ergo_dense",
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.dw.empire",
+     "stretches": 3.0,
+     "arms": [
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.suffering",
+     "stretches": 3.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.dw.apostolic",
+     "stretches": 3.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.story.qyama-morning",
+     "stretches": 3.0,
+     "arms": [
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.term.raza-shrara",
+     "stretches": 2.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.term.eikon",
+     "stretches": 2.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.term.kanon-pisteos",
+     "stretches": 2.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.term.hamartia",
+     "stretches": 2.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.gravity.divine-pedagogy",
+     "stretches": 2.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense",
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.dw.suffering",
+     "stretches": 2.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.dw.doubt",
+     "stretches": 2.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "syr.dw.was-jesus-god",
+     "stretches": 2.0,
+     "arms": [
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.term.scripture-as-address",
+     "stretches": 1.5,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.dw.church-failure",
+     "stretches": 1.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.term.thanatos",
+     "stretches": 1.5,
+     "arms": [
+      "ergo_deliver",
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.dw.jesus",
+     "stretches": 1.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "syr.term.ihidaya",
+     "stretches": 1.5,
+     "arms": [
+      "ergo_deliver"
+     ]
+    },
+    {
+     "record_id": "syr.dw.reading",
+     "stretches": 1.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "syr.gravity.persecution-endurance",
+     "stretches": 1.5,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.force.apostolic-tradition",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.term.oikos",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "syr.force.authority-ambiguity-condition",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.term.pneuma-hagion",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_deliver"
+     ]
+    },
+    {
+     "record_id": "syr.gravity.authority-ambiguity",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.force.teacher-bishop-ongoing",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.force.arian-controversy",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_deliver",
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.dw.one-church",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.gravity.learning-community-tension",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.term.episkopos",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.force.shapur-persecution",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_deliver"
+     ]
+    },
+    {
+     "record_id": "alx.gravity.learning-formation",
+     "stretches": 1.0,
+     "arms": [
+      "ergo_deliver"
+     ]
+    },
+    {
+     "record_id": "syr.force.frontier-plural-milieu",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.dw.was-jesus-god",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.dw.failures",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.dw.physician",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.quote.aphrahat-one-innocent",
+     "stretches": 1.0,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.dw.apostolic",
+     "stretches": 0.5,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "syr.gravity.raza-shrara-method",
+     "stretches": 0.5,
+     "arms": [
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "alx.term.ekklesia",
+     "stretches": 0.5,
+     "arms": [
+      "sonnet45_oct"
+     ]
+    },
+    {
+     "record_id": "alx.term.anastasis",
+     "stretches": 0.5,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.gravity.soul-transformation",
+     "stretches": 0.5,
+     "arms": [
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "syr.term.ewangeliyon-da-mhallete",
+     "stretches": 0.5,
+     "arms": [
+      "sonnet"
+     ]
+    },
+    {
+     "record_id": "alx.dw.resurrection",
+     "stretches": 0.5,
+     "arms": [
+      "ergo_dense"
+     ]
+    },
+    {
+     "record_id": "syr.dw.decides",
+     "stretches": 0.5,
+     "arms": [
+      "sonnet"
+     ]
+    }
+   ]
   }
  }
 }

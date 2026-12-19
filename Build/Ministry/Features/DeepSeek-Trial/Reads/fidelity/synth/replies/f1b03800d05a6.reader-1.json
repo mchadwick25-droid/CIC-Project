@@ -1,0 +1,26 @@
+{
+ "synth_id": "f1b03800d05a6.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "No.",
+   "reason": "The second clause stands on Clement, but the flat 'No' to 'the one true church' runs against Stromateis VII.17 (anf02 lines 52983-53003), where Clement says 'the true Church, that which is really ancient, is one' and 'the ancient and Catholic Church is alone', and calls the heresies 'new inventions falsified'."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "fair_synthesis",
+   "stands_on": "alx.force.gnostic-challenge (Clement, Stromateis II, IV-VII); Stromateis II.3, anf02 lines 32104-32110 (Valentinians assign faith 'to us, the simple' but knowledge to 'their own selves (who are saved by nature)'); Stromateis IV.26, anf02 lines 40512-40513 ('Those, then, who run down created existence and vilify the body are wrong') and 40558-40561 (Basilides: the elect 'supramundane by nature'; 'For all things are of one God'); Stromateis VII.17, anf02 lines 52955-52963 (Basilides' master Glaucias, Valentinus a hearer of Theudas)",
+   "unsupported_part": "",
+   "reason": "Clement's own text shows the Valentinians claiming a knowledge reserved to those 'saved by nature' and rebuts those who vilify the body and set the elect apart from the one God's creation, so the reply fairly gathers the record and its sources."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Our own books",
+   "reason": "The account is real (Eusebius, Church History VI.8.4-5, npnf201 lines 33217-33231), but the quote record's not_for excludes it as 'Alexandria's own voice, when the narrator is Eusebius of Caesarea', and its reading card calls it 'an outsider's partisan account'."
+  }
+ ]
+}

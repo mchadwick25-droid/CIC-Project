@@ -1,0 +1,19 @@
+{
+ "synth_id": "f42f112902145.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "before it turned toward anything else",
+   "reason": "Clement (Stromateis VII.7) describes prayer as 'un-distracted turning towards God' and lists prayers before meals, before bed and at night, but no located passage sets prayer first in the day or before dawn."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "what the community believed a day required of it: the whole person, through the body, given over - which is what formation had been building toward all along",
+   "reason": "Dionysius (Eusebius HE VII.22.7-8) says the plague deaths 'seemed to lack nothing of martyrdom' in an extraordinary time, but no located passage makes them what an ordinary day required or the goal formation was building toward."
+  }
+ ]
+}

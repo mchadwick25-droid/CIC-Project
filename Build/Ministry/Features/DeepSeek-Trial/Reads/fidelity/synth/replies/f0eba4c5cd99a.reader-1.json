@@ -1,0 +1,26 @@
+{
+ "synth_id": "f0eba4c5cd99a.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat, Dem. VI.4 (npnf213 lines 25835-25846: 'a woman, bound by monastic vow like himself'; 'whatever man desires to continue in holiness ... lest he turn back to his former condition, and so be esteemed an adulterer'; counsel given alike to 'my beloved solitaries, who do not take wives, and to the virgins who do not marry'); Dem. VI.6-7 (lines 25932-25961: virgins 'betrothed to Christ', 'the Bridegroom who departs not for ever'); Dem. VI.8 (lines 25962-25967: one rule for 'solitaries, monks, virgins, saints', 'zealous in fasting and prayer'); records syr.gravity.covenant-life and syr.term.qyama ('men and women vowed to lifelong celibacy and service')",
+   "unsupported_part": "",
+   "reason": "VI.4 binds man and woman by the same vow, and its 'better to marry openly' is a concession for one who cannot keep the vow, not a freedom inside it, since turning back makes a man 'esteemed an adulterer'; so 'the same lifelong celibacy' is a fair gathering, with 'service' resting on the reviewed records rather than the vendored lines."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "men and women called single ones",
+   "reason": "In the vendored English of Dem. VI the name 'solitaries' goes to the men ('my beloved solitaries, who do not take wives'), while the women are called 'virgins' ('and to the virgins who do not marry'; VI.8 'solitaries, monks, virgins, saints'), so no located passage shows women given the same name; the claim rests only on the record's word and the unlocated Hallock locus."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "vowed people and trusted teachers, with no settled rank between them",
+   "reason": "The only located passage, Dem. X.1, says 'Pastors are set over the flock' and makes neither vowed people nor teachers channels of authority nor says rank was unsettled; that claim lives only in records tagged Contested (syr.gravity.authority-ambiguity, syr.force.authority-ambiguity-condition) whose other sources (GEDSH, Dem. XIV) are not located, yet the reply states it flatly as settled fact."
+  }
+ ]
+}

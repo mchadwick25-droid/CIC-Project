@@ -1,0 +1,12 @@
+{
+ "synth_id": "f20fa7b2e8553.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Ephrem, On Our Lord 1-2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22301-22304 ('Grace ... has made them harps; sounding praise. Therefore let all mouths render praise to Him') and lines 22340-22343 ('His generation from the Father:—not that it should be searched out, but that it should be believed'); Ephrem, The Pearl, Hymn I.2-3, lines 21794-21801 ('be not thou daring then; leave things hidden, take things revealed'; 'Search thou out the sea, but search not out the Lord of the sea!')",
+   "unsupported_part": "",
+   "reason": "Ephrem warns against searching out the divine generation and against searching the Lord of the sea, and answers with mouths turned to harps of praise, so 'sung rather than dissected' gathers those passages without claiming more."
+  }
+ ]
+}

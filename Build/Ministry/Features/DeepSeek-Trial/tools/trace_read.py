@@ -120,41 +120,50 @@ def tables(work: Path):
     sys.argv = [sys.argv[0], "x", "x"]
     out = work / "fid"
     key = json.loads((out / "key.json").read_text())["items"]
-    unresolved = collections.defaultdict(set)
+    unresolved, resolved = set(), set()
     for pack in (out / "packs").glob("*.json"):
-        for u in json.loads(pack.read_text()).get("source_passages_unresolved") or []:
-            unresolved[u["record_id"]].add(u.get("reason") or "")
-    resolved_somewhere = set()
-    for pack in (out / "packs").glob("*.json"):
-        for p in json.loads(pack.read_text()).get("source_passages") or []:
-            resolved_somewhere.add(p["record_id"])
-    counts = collections.defaultdict(collections.Counter)
-    missing = []
-    for req in sorted((work / "trace" / "requests").glob("*.json")):
-        iid = req.stem
-        rp = work / "trace" / "replies" / f"{iid}.json"
-        if not rp.exists():
-            missing.append(iid)
-            continue
-        r = json.loads(req.read_text())
-        kinds = {e["entry_id"]: e["sorted_kind"] for e in r["departures"]}
-        k = key[iid]
-        for e in json.loads(rp.read_text()).get("entries") or []:
-            kind = kinds.get(e.get("entry_id"))
-            if kind is None or e.get("origin") not in KINDS or e["entry_id"].startswith("reader-3"):
+        data = json.loads(pack.read_text())
+        unresolved |= {u["record_id"] for u in data.get("source_passages_unresolved") or []}
+        resolved |= {p["record_id"] for p in data.get("source_passages") or []}
+    res = {"note": "departures averaged over the two readers (each reader's entry counts 0.5); the third reader's entries are left out",
+           "missing": [], "rules": {}}
+    for rule in ("literal", "synthesis"):
+        counts = collections.defaultdict(collections.Counter)
+        records = collections.defaultdict(lambda: {"stretches": 0.0, "arms": set()})
+        for req in sorted((work / "trace" / "requests").glob("*.json")):
+            iid = req.stem
+            rp = work / "trace" / "replies" / f"{iid}.json"
+            if not rp.exists():
+                res["missing"].append(iid)
                 continue
-            band = "wrong" if kind in f.LITERAL_WRONG else "stretch"
-            rid = e.get("record_id") or ""
-            unres = rid in unresolved and rid not in resolved_somewhere
-            for scope in (k["arm"], f"{k['arm']}|{k['qid'][:3]}", f"all|{k['qid'][:3]}"):
-                counts[scope][(band, e["origin"])] += 0.5
-                if unres:
-                    counts[scope][(band, "rests_on_unresolved_record")] += 0.5
-                counts[scope][(band, "total")] += 0.5
-    res = {"missing": missing, "note": "counts are departures averaged over the two readers (each reader's entry counts 0.5); the third reader's entries are left out",
-           "by_scope": {s: {f"{b}:{o}": round(v, 1) for (b, o), v in sorted(c.items())} for s, c in sorted(counts.items())}}
+            kinds = {e["entry_id"]: e["sorted_kind"] for e in json.loads(req.read_text())["departures"]}
+            fair = set()
+            if rule == "synthesis":
+                for reader in ("reader-1", "reader-2"):
+                    fair |= {eid for eid, kind in f._synth_kinds(out, iid, reader).items() if kind == "fair_synthesis"}
+            k = key[iid]
+            for e in json.loads(rp.read_text()).get("entries") or []:
+                eid = e.get("entry_id") or ""
+                kind = kinds.get(eid)
+                if kind is None or e.get("origin") not in KINDS or eid.startswith("reader-3") or eid in fair:
+                    continue
+                band = "wrong" if kind in f.LITERAL_WRONG else "stretch"
+                rid = e.get("record_id") or ""
+                for scope in (k["arm"], f"{k['arm']}|{k['qid'][:3]}", f"all|{k['qid'][:3]}"):
+                    counts[scope][(band, e["origin"])] += 0.5
+                    counts[scope][(band, "total")] += 0.5
+                    if rid in unresolved and rid not in resolved:
+                        counts[scope][(band, "rests_on_unresolved_record")] += 0.5
+                if band == "stretch" and e["origin"] == "record_stretched_source" and rid:
+                    records[rid]["stretches"] += 0.5
+                    records[rid]["arms"].add(k["arm"])
+        res["rules"][rule] = {
+            "by_scope": {s: {f"{b}:{o}": round(v, 1) for (b, o), v in sorted(c.items())} for s, c in sorted(counts.items())},
+            "records_carrying_stretches": [{"record_id": r, "stretches": v["stretches"], "arms": sorted(v["arms"])}
+                                           for r, v in sorted(records.items(), key=lambda x: -x[1]["stretches"])]}
+    res["missing"] = sorted(set(res["missing"]))
     (work / "trace_tables.json").write_text(json.dumps(res, indent=1))
-    print(json.dumps(res, indent=1))
+    print(json.dumps({r: v["by_scope"] for r, v in res["rules"].items()}, indent=1)[:3000])
 
 
 if __name__ == "__main__":

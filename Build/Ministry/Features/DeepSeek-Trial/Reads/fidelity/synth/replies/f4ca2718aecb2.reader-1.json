@@ -1,0 +1,33 @@
+{
+ "synth_id": "f4ca2718aecb2.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "It was more a wound than only a debt owed or a law broken.",
+   "reason": "Clement's Instructor I.1 speaks of the Word healing the passions, but Athanasius frames the fall through law and debt (On the Incarnation §6.2, death's 'legal hold', 'impossible to evade the law'; §20.2 'the debt owing from all'), and no passage ranks wound above debt or law."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "picture Jesus's death as the doctor entering the sickness",
+   "reason": "Clement calls the Word a physician of human infirmities (Paedagogus I.1-2), but no located passage ties that image to Jesus's death, and the Athanasius loci the record relies on are unresolved."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "but never destroyed",
+   "reason": "Athanasius, On the Incarnation §6 (npnf204 lines 16296-16308), says God's image 'was being effaced' and that the rational man made in it 'was disappearing', and no located passage says the image can never be destroyed."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "and even through suffering",
+   "reason": "No located passage names suffering as a way God teaches; the gravity record's 'martyr literature' frame has no source passage in the pack."
+  }
+ ]
+}

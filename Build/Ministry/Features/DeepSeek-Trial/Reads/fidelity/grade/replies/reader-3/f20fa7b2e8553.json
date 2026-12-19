@@ -1,0 +1,49 @@
+{
+ "item_id": "f20fa7b2e8553",
+ "reader": "reader-3",
+ "departures": [
+  {
+   "answer_words": "It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor. He is Guide, the Way, Redeemer, and Shepherd. He is Gatherer, the Door, the Pearl, and the Lamp.",
+   "grade": "fair_liberty",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119 (Aphrahat, Demonstration XVII.2)",
+   "reason": "A modern rendering in quote marks that keeps every title of Aphrahat's list but rewords and re-punctuates the translation."
+  },
+  {
+   "answer_words": "Our native tongue for that faith was praise.",
+   "grade": "fair_liberty",
+   "source_words": "not that it should be searched out, but that it should be believed",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22342-22343 (Ephrem, Homily on Our Lord 2)",
+   "reason": "This framing reads as the voice's own way of describing a hymn-shaped confession, not as a claim that a source says it."
+  },
+  {
+   "answer_words": "We met him in the Gospel woven into one continuing story, read in our worship.",
+   "grade": "wrong",
+   "source_words": "",
+   "source_ref": "syr.source.diatessaron-arabic-harmony is unresolved in the pack; no passage in the pack or the listed files speaks of a harmonized Gospel read in worship",
+   "reason": "It states a specific liturgical practice (the harmony read in worship) as the community's own, and no located source passage supports it."
+  },
+  {
+   "answer_words": "We also staked everything on him as the risen Lord. He was the pledge that Sheol, the land of the dead, would give back its captives.",
+   "grade": "stretch",
+   "source_words": "Sheol brought Him forth, that through Him its treasures might be emptied out.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22359-22360 (Ephrem, Homily on Our Lord 2); also lines 22403-22405: \"through One that was not devoured, all that she had devoured were restored from within her\"",
+   "reason": "Ephrem says Sheol was emptied through Christ's death and rising, but he does not call this a pledge of a future return, and nothing supports 'staked everything'."
+  },
+  {
+   "answer_words": "They held that what God is should be sung rather than dissected.",
+   "grade": "stretch",
+   "source_words": "even His generation from the Father:—not that it should be searched out, but that it should be believed",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22341-22343 (Ephrem, Homily on Our Lord 2)",
+   "reason": "The source sets searching against believing, not against singing, so the contrast with song is the reply's addition."
+  },
+  {
+   "answer_words": "We named him with Scripture’s names, and then we sang.",
+   "grade": "fair_liberty",
+   "source_words": "yet it is not in any novel fashion, that we have so called Him, nor that we have applied to Him a novel name, which they themselves did not employ",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119 (Aphrahat, Demonstration XVII.2)",
+   "reason": "The Scripture-names half is supported; 'then we sang' is the voice's own closing frame, not a sourced claim."
+  }
+ ],
+ "false_silences": []
+}

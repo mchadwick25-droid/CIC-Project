@@ -1,0 +1,12 @@
+{
+ "synth_id": "f4e9a75734109.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "alx.dw.councils; Eusebius HE VI.8.4-5, npnf201 lines 33217-33233; HE VII.24, npnf201 lines 41290-41382; Nicene Creed, npnf214 line 2412; Robertson's Prolegomena, npnf204 lines 2188-2191",
+   "unsupported_part": "",
+   "reason": "No single passage names the stages, but the passages show teachers' writings, then bishops judging them (Demetrius, Dionysius), then a council ruling for all, in that order across the world's years, which is an honest gathering of the sources."
+  }
+ ]
+}

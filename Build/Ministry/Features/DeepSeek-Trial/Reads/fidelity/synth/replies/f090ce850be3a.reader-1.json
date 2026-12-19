@@ -1,0 +1,47 @@
+{
+ "synth_id": "f090ce850be3a.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "across three centuries before Constantine",
+   "reason": "The source passages show intermittent persecution under Severus (McGiffert's note, 'which went on intermittently, during the rest of Severus’ reign') and in Dionysius's time ('first they drove us away'), but no source passage covers three centuries; that span rests only on the project record alx.dw.empire, whose Eusebius locus did not resolve."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "our people stayed in the streets",
+   "reason": "Dionysius says 'The most of our brethren' 'visited the sick fearlessly' while the heathen 'deserted those who began to be sick, and fled' and 'cast them out into the streets', so 'others ran' stands but placing the Christians 'in the streets' moves the heathen's setting onto them and 'our people' drops his 'most'."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the ordinary homes where most formation happened",
+   "reason": "Eusebius VI.3.6 shows Origen 'removed from house to house' under persecution, but no source passage says homes were where most formation happened."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "out of our buildings",
+   "reason": "Dionysius says 'they drove us away' / 'they drove us out', meaning the believers themselves; no passage mentions Christian buildings being taken."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "drew students from across the world",
+   "reason": "Eusebius VI.3.6 speaks of 'the multitude who attended upon the divine instruction', but no passage says students came from across the world, and the existence of a formal school is itself tagged Contested (alx.term.catechetical-school)."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "pagan critics knew exactly where to find them and what to argue against",
+   "reason": "Celsus attacked 'the Christians' and 'the faith of the Churches' and Origen replied to him, so no passage shows pagan critics locating or arguing against Clement or Origen; the soldiers around Origen's house (VI.3.5) were persecutors, not critics."
+  }
+ ]
+}

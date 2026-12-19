@@ -1,0 +1,40 @@
+{
+ "synth_id": "f079d8a84ded7.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "Origen, De Principiis Preface 4 (anf04 lines 22481-22483): 'For by Him were all things made ... became a man, and was incarnate although God, and while made a man remained the God which He was'; Clement, Paedagogus I.5 (anf02 line 19255): 'God the Word—who became man for our sakes'; Athanasius, De Incarnatione 8.1-3 (npnf204 lines 16401-16431): 'the incorporeal and incorruptible and immaterial Word of God comes to our realm ... He takes unto Himself a body'",
+   "unsupported_part": "",
+   "reason": "The sentence sets aside merely-human readings (a messenger, a teacher, the finest human soul) in favour of the Word who made all things becoming man, which is exactly what the sources set out; their 'sent' and 'Instructor' are said of that same divine Word, so they do not contradict the contrast."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "fair_synthesis",
+   "stands_on": "Athanasius, De Incarnatione 8.2-4 (npnf204 lines 16406-16444): 'had mercy on our infirmity, and condescended to our corruption ... He takes unto Himself a body ... He gave it over to death in the stead of all'; De Inc. 9 heading (lines 16450-16453): 'The Word, since death alone could stay the plague, took a mortal body'; De Inc. 10 heading (lines 16493-16497): 'provided its antidote'; De Inc. 54.2 (line 18744): 'by death immortality has reached to all'; Clement, Paedagogus I.1 (anf02 lines 18661-18731): 'curative ... promising the cure of the passions within us'",
+   "unsupported_part": "",
+   "reason": "No passage uses the word 'physician', but Athanasius pictures the Word stooping to our 'infirmity' and 'corruption', taking a body and giving it to death as what alone 'could stay the plague', with an 'antidote', so the image fairly sums up his account without adding a new claim."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "alive through the body, not a ghost caged in it",
+   "reason": "Clement's 'man,—who, composed of body and soul, is a universe in miniature' supports body and soul belonging together, but no located passage teaches that the soul lives through the body or rejects a caged-soul picture; that rests on the alx.term.psyche record, whose Athanasius source did not resolve."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Scripture is not a record of what God once said; it is the Logos addressing a soul formed enough to hear him.",
+   "reason": "The located Origen passage (De Principiis IV.1.1) argues only that 'the Scriptures themselves are divine, i.e., were inspired by the Spirit of God'; no located passage sets 'a record' against the Logos speaking now to a formed soul, so the contrast rests on a project record and not on a source."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Every reading, every hour of teaching, every step of catechesis was a meeting with the same person.",
+   "reason": "No located passage says this, and the threefold 'every' turns a conviction into a blanket claim about all reading, teaching and catechesis that the Christological-reading sources (whose loci did not resolve) cannot be shown to support."
+  }
+ ]
+}

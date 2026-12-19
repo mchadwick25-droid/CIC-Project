@@ -1,0 +1,33 @@
+{
+ "synth_id": "f76e8a31924c0.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "fair_synthesis",
+   "stands_on": "Athanasius, On the Incarnation §4.4-5, npnf204 lines 16217-16237 (after the transgression men 'received the condemnation of death' and began to be corrupted); §5.2, lines 16266-16268 (corruption 'over the whole race'); Clement, Paedagogus I.2, anf02 lines 18785-18786 ('physician of human infirmities', 'the sick soul', 'Physician of humanity')",
+   "unsupported_part": "",
+   "reason": "A fall from the first transgression bringing death and corruption over the whole race, with humanity pictured as sick and needing the Word's healing, fairly gathers into 'something went wrong at the root of humanity, and no one arrives unwounded by it', and no source contradicts it."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The imagery that dominated was the doctor entering the sickness, not a court assigning blame.",
+   "reason": "Clement's physician image stands (Paedagogus I.2, anf02 lines 18785-18786), but Athanasius writes of 'the condemnation of death' (§4.4, npnf204 lines 16222-16223) and a 'legal hold' and 'law' (§6.2, lines 16308-16312), so no source says the physician image dominated."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "both kinds",
+   "reason": "Athanasius supports the body sharing in the victory, 'the death and Resurrection of His body' (§29.2, npnf204 lines 17446-17449) and 'His own body incorruptible, as first-fruits of the resurrection of all' (§20.2, lines 17019-17020), so 'not a soul escaping a ruined body' stands, but no passage sets out two kinds of death both undone."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "That framing governed everything. If the problem were primarily guilt, the answer would be a verdict.",
+   "reason": "Athanasius makes the sacrifice 'firstly to make men quit and free of their old trespass' (§20.2, npnf204 lines 17016-17018), so the claim that the healing frame governed everything and the dismissal of a verdict-like answer go beyond and against the source."
+  }
+ ]
+}

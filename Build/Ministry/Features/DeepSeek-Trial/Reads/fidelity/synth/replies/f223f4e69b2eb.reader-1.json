@@ -1,0 +1,54 @@
+{
+ "synth_id": "f223f4e69b2eb.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The soul was not improved from outside",
+   "reason": "Paedagogus I.1 (anf02 lines 18661-18731) says the Instructor's 'aim is thus to improve the soul' through 'pure commandments' and examples to 'imitate the good', so no source draws the flat contrast against improvement from outside; only the turning of desire has a foothold, in the Word 'engendering ... a yearning after true life'."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "We handed it on three ways, and they were not equal.",
+   "reason": "Strom. I.1, Paed. I.6 and HE VII.22.4 each show one practice (teaching soul to soul, baptism, keeping the feast), but no located passage sets out a three-part scheme of transmission or ranks its parts; the scheme lives only in the record alx.force.transmission-ongoing, whose sources did not resolve."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The most valuable was also the most fragile",
+   "reason": "Strom. I.1 honours teaching 'soul ... joined with soul' and calls instructors 'fathers', but no source ranks it most valuable or most fragile, and the same chapter defends 'written compositions ... for the many', which cuts against 'could only be passed by accompaniment'."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The teacher who had truly received also knew that the giving could fail.",
+   "reason": "No located passage gives a teacher's sense that the giving could fail, and Gregory's Address VI (anf06 lines 2995-3001) credits Origen's reasonings and 'his arts' for winning him, which also sits against 'No method produced that'."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "when the school could not",
+   "reason": "HE VII.22.4 says 'even then we kept the feast' through persecution, and VII.22.7-9 tells of plague nursing, but no source sets the rites against the school or says the school failed where they held."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "It was precise, and it was brittle.",
+   "reason": "The rule of faith's only source, Origen's De Principiis preface, did not resolve and its file is not listed, so no available passage calls the rule precise or brittle."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The most irreplaceable thing a teacher carried was the very thing no method could guarantee to hand over.",
+   "reason": "No located passage ranks what a teacher carried or says it could not be guaranteed to pass; Strom. I.1 instead presents teaching as a real begetting, 'every one who is instructed, is ... the son of his instructor'."
+  }
+ ]
+}

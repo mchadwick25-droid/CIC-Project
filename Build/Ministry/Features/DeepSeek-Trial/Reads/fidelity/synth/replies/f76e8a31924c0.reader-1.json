@@ -1,0 +1,19 @@
+{
+ "synth_id": "f76e8a31924c0.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The imagery that dominated was the doctor entering the sickness, not a court assigning blame.",
+   "reason": "Clement's 'only Pæonian physician of human infirmities' (Paedagogus I.2, anf02 lines 18785-18786) supports a physician image, but Athanasius says men 'received the condemnation of death' (§4.4, npnf204 lines 16222-16223) and death gained 'a legal hold over us' (§6.2, lines 16308-16311), so no source says the medical image dominated over the legal one."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "That framing governed everything. If the problem were primarily guilt, the answer would be a verdict.",
+   "reason": "Athanasius does have the Word renewing corruptible nature from within (§20.1, npnf204 lines 17000-17011), but in the same section the sacrifice is offered 'firstly to make men quit and free of their old trespass' and to pay 'the debt owing from all' (§20.2, lines 17012-17018), so 'governed everything' and the guilt-versus-verdict contrast rest on no source."
+  }
+ ]
+}

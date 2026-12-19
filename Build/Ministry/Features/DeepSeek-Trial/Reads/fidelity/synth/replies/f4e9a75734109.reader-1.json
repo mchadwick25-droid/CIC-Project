@@ -1,0 +1,19 @@
+{
+ "synth_id": "f4e9a75734109.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "alx.dw.councils; Eusebius HE VI.8.4-5, npnf201 lines 33217-33233 (Bishop Demetrius accuses the teacher Origen); HE VII.24, npnf201 lines 41290-41382 (the teacher Nepos's book judged by Bishop Dionysius); Nicene Creed, npnf214 line 2412 ('The Synod at Nice set forth this Creed', with its anathemas)",
+   "unsupported_part": "",
+   "reason": "The episodes fall in this order across the world's years, and alx.dw.councils draws the same shift from teachers' argument to bishops' judgment to a council's ruling, so the sentence gathers dated passages rather than inventing a link."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Robertson's Prolegomena, npnf204 lines 4085-4089 ('the harsh measures adopted by Constantine with at least the tacit approval of the Nicene leaders ... Arius and his principal friends were sent into exile') and 2188-2191 (after the council 'Arius and some others were sent into exile'); Eusebius HE VII.24, npnf201 lines 41290-41382 (Dionysius's persuasion); alx.dw.councils",
+   "unsupported_part": "",
+   "reason": "A listed file shows Constantine's exiles enforcing the Nicene decision with the Nicene leaders' tacit approval, beside the record of argument and persuasion, so 'persuasion and coercion could serve the same settlement' stands on sources."
+  }
+ ]
+}

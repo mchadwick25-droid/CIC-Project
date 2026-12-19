@@ -1,0 +1,47 @@
+{
+ "synth_id": "f4ee59fe78f1f.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the movement shows three distinct ways of deciding rather than one continuous line",
+   "reason": "The located passages show Demetrius (Eusebius VI.8.4-5) and Dionysius (VII.24.6-9) acting as bishops, but no passage sets out a three-phase sequence, and the Nicene sources did not resolve."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The school was not a chain of command - it was a place where depth called to depth, and authority belonged to whoever could show the way.",
+   "reason": "Eusebius VI.3.8 says the school 'had been entrusted to him alone by Demetrius, who presided over the church', which contradicts 'not a chain of command', and no passage says authority belonged to whoever could show the way."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "drove him out",
+   "reason": "Eusebius VI.8.5 reports only that Demetrius 'accused him bitterly', and McGiffert's note has Origen leaving on his own mission 'with the expectation of returning' before a synod excluded him from communion."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "and the rule of faith",
+   "reason": "The travel, sitting, three days and open examination stand on Eusebius VII.24.6-8, but Dionysius names only 'the proofs and teachings of the Holy Scriptures' as the test, so the rule of faith is added."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The emperor called it and backed it with force.",
+   "reason": "No located passage mentions the emperor or Nicaea; the De Decretis source did not resolve."
+  },
+  {
+   "entry_id": "reader-2:10",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "deciding became faster, harder, and enforced",
+   "reason": "No located passage describes how Nicaea's deciding was carried out or enforced."
+  }
+ ]
+}

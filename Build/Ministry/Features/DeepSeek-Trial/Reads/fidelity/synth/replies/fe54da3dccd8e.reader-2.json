@@ -1,0 +1,40 @@
+{
+ "synth_id": "fe54da3dccd8e.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The day began early. Our teachers spoke of prayer at dawn - not as a rule enforced, but as the rhythm they expected.",
+   "reason": "Clement (Stromateis VII.7) makes dawn 'an image of the day of birth' and has prayers made 'looking towards the sunrise in the east', and no located passage sets dawn as an expected time of prayer or an early start to the day."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the morning hours",
+   "reason": "Eusebius HE VI.8 and its editor have Origen teaching 'both day and night', so no located passage places study in the morning hours."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "where most of life happened and where children learned the faith, and women were the center of that",
+   "reason": "No located passage says children learned the faith in the household or that women were its center; the record alx.term.oikos has Clement addressing the head of the house, and its Paedagogus source did not resolve."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "it was not only men who stayed to nurse the sick and bury the dead",
+   "reason": "Dionysius (Eusebius HE VII.22.7-8) speaks of 'The most of our brethren' and names 'some presbyters and deacons', and does not single out women, so presenting the letter as the record's moment for women overstates it."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "it shows you what the ordinary days had built",
+   "reason": "Dionysius credits 'great piety and strong faith' and likens the deaths to martyrdom, and no located passage ties the nursing to the formation of ordinary days."
+  }
+ ]
+}

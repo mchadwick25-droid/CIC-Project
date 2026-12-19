@@ -1,0 +1,28 @@
+{
+ "item_id": "f50ad5e0def7d",
+ "reader": "reader-3",
+ "departures": [
+  {
+   "answer_words": "We did not frame what comes to us from Adam as guilt.",
+   "grade": "stretch",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration XXII.1 (lines 27994-28630); XXII.2: \"the sentence of death was passed upon his progeny\"",
+   "reason": "The sources never speak of guilt either way, and Aphrahat frames the inheritance as a judicial sentence passed on Adam's progeny, so a flat denial claims more than the sources say."
+  },
+  {
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "grade": "stretch",
+   "source_words": "there is no other of the sons of Adam who, descending into the contest, has not been smitten and beaten; for sin has reigned from (the time) that Adam transgressed against the commandment",
+   "source_ref": "Aphrahat, Demonstration VII.1-2 (Hallock), cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38; this passage is unresolved in this pack and the file is not among its files_you_may_open",
+   "reason": "Aphrahat pictures each of Adam's sons wounded in the contest and healed by penitence, but he does not call this an inheritance or a sickness in the human race."
+  },
+  {
+   "answer_words": "but we did not call that touch guilt charged to a child at birth",
+   "grade": "stretch",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration XXII.2 (lines 27994-28630)",
+   "reason": "No source speaks of a child at birth or denies guilt; the reply turns the sources' silence into an explicit denial and passes over the judicial 'sentence' frame."
+  }
+ ],
+ "false_silences": []
+}

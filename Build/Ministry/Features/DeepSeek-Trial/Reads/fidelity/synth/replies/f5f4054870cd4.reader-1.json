@@ -1,0 +1,33 @@
+{
+ "synth_id": "f5f4054870cd4.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat, Dem. XXI.1, npnf213 lines 27414ff ('this people, which is gathered together out of all nations'); Aphrahat, Dem. XVII.1, npnf213 lines 27096ff ('the people gathered from among the Gentiles'); syr.core.syriac horizon (communities on both the Roman and Persian sides)",
+   "unsupported_part": "",
+   "reason": "Aphrahat, writing from the Persian side, speaks of one people gathered out of all nations around Jesus, and the world's communities lay in both empires, so 'one people across two empires' is a fair gathering that does not lean on the Bardaisan 'one name' line."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "creation is good, so its Maker is good",
+   "reason": "The records hold one good God who made all things, but no located passage argues from the goodness of creation to the goodness of its Maker, so the 'so' adds a line of reasoning no source makes."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Sozomen, HE III.16, npnf202 lines 32040-32181 (Harmonius 'delivered [his verses] to the choirs'; the Syrians came to sing the odes of Ephraim); syr.term.madrasha; syr.core.syriac formation_logic ('Doctrine is taught by singing it')",
+   "unsupported_part": "",
+   "reason": "In context 'first' begins a numbered list (first, second, third way), not a ranking, and Sozomen attests that the Syrians took in teaching through sung odes, so the sentence stands on the sources."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Underlying all three was one way of reading",
+   "reason": "Ephrem's Nativity Hymn I (npnf213 lines 17524-17753) reads types toward their fulfilment, but no located passage names raza and shrara (Brock and Murray are not vendored), and syr.dw.reading rules out making Ephrem's way 'every teacher's way'; 'every figure in Scripture ... always already reaching' also goes beyond the sources."
+  }
+ ]
+}

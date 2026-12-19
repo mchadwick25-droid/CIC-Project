@@ -1,0 +1,26 @@
+{
+ "synth_id": "f4ddfe5785797.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The door the sage kept open was not a narrow one.",
+   "reason": "Aphrahat does say 'God does not reject the penitent' (Dem. VII.2, Hallock line 39), but he also warns 'he who becomes gangrenous is not able to be healed' (VII.3, line 40), that a second wound's healing 'will be difficult' (VII.6, line 43), and 'Do not be confident that there will be healing for thee ... (uncertain) whether thou canst find it again or not' (VII.17, line 54), so calling the door not narrow drops the limits he sets."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "But that warning was not a threat of permanent exclusion. It was a caution about a wrong direction, not a pronouncement on the person.",
+   "reason": "No pack passage ties a warning against prying to forgiveness, and Ephrem's own warning in the listed file is harsher, 'the faith which with the heretics perishes ... the heretic brings ruin on himself thereby' (Pearl Hymn IV.3, npnf213 lines 22011-22018), so the softening rests on no source."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat, Dem. VII.2, Hallock line 39 ('For God does not reject the penitent'); VII.8, line 45 ('He does not forbid repentance'); VII.9, line 46 ('Our God does not reject the penitent'); VII.14-15, lines 51-52 ('God forgives him who confesses his sins'; Aaron, David and Simon Peter forgiven)",
+   "unsupported_part": "",
+   "reason": "Demonstration VII names no sin God refuses to the penitent and repeats that God does not reject the penitent, while its incurable case (VII.3, the gangrene of the hidden wound) is a refusal to confess rather than a sin God will not forgive, so the reply's denial gathers the source fairly."
+  }
+ ]
+}

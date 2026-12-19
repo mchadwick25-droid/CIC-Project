@@ -1,0 +1,33 @@
+{
+ "synth_id": "febd655ad2da6.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "scholars still argue about it",
+   "reason": "No passage in the pack or the listed files mentions Rabbula or the Peshitta, so no source records a scholarly dispute on this point."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "not four separate books",
+   "reason": "The Doctrine of Addai (line 65) shows the Diatessaron read in worship, but no passage says 'the Gospel' meant only the harmony and never the four books."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "fair_synthesis",
+   "stands_on": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt line 65 (the reading 'of the Diatessaron' at the daily service); editor's note 62, lines 219-221 ('in general use in the Syrian churches in the second century ... seems to have been publicly read at Edessa up to the fourth century'); McGiffert's endnote 1333, npnf201 lines 26438-26442 (Theodoret found 'a great many copies of it in circulation in his diocese')",
+   "unsupported_part": "",
+   "reason": "Use in worship stands on Addai and the span from the second century to the fourth on the editor's note, with wider Syrian use in the note and in Theodoret's report, so the rounded 'some two hundred years' gathers the sources fairly, though it drops the hedge 'seems'."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "verdict": "fair_synthesis",
+   "stands_on": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt line 65; editor's note 62, lines 219-221 ('a volume compiled from the Four Gospels ... publicly read at Edessa')",
+   "unsupported_part": "",
+   "reason": "If the harmony was the Gospel publicly read in the service, as Addai and note 62 show, it was the form in which hearers met the Lord's life; the sentence adds no exclusion or ranking beyond that."
+  }
+ ]
+}

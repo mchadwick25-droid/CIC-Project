@@ -1,0 +1,40 @@
+{
+ "synth_id": "fdf3ef7ca281f.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "God was present in the people who stayed to nurse the sick",
+   "reason": "The physician half has a footing in Paed. I.8 (anf02 lines 20203-20219: 'reproof is, as it were, the surgery of the passions of the soul', 'like the application of medicines'), though that is God's correction of sin rather than all pain, but Dionysius (HE VII.22.7, npnf201 lines 41084-41127) says only that the brethren served the sick 'in Christ' and never that God was present in them."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Formation could pass only by accompaniment.",
+   "reason": "Strom. I.1 values teaching 'soul ... joined with soul' but in the same passage defends that 'written compositions are for the many', so the 'only' is an exclusivity no source makes."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "These were sturdier: they needed no teacher, and they reached everyone.",
+   "reason": "Paed. I.6 makes baptism full illumination and HE VII.22.4 shows the feast kept through persecution, but no source ranks the rites as sturdier than teaching or says they needed no teacher and reached everyone."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "kept a formal memory: precise, but brittle",
+   "reason": "The rule of faith's source (Origen, De Principiis praef.) did not resolve and is not in a listed file, and no available passage mentions the Creed or calls either precise or brittle."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The deepest thing a teacher carried could not be handed over by any method.",
+   "reason": "No located passage says this; Strom. I.1 treats teaching as a real begetting of the learner and Gregory's Address VI credits Origen's 'arts' for winning him."
+  }
+ ]
+}

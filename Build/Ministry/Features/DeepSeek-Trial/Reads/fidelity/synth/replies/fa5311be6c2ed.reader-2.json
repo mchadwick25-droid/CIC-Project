@@ -1,0 +1,33 @@
+{
+ "synth_id": "fa5311be6c2ed.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Authority also came through the covenant",
+   "reason": "Aphrahat Dem. VI.4 addresses vowed solitaries and virgins but no located passage says the order carried authority or standing in the church."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "They stayed in town among their kin",
+   "reason": "Aphrahat Dem. VI names wakefulness, psalms and prayer but urges the vowed to 'be a stranger to men' and 'Woman then ought to dwell with woman, and man to dwell with man', and no located passage places them in town among kin serving a congregation."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Scripture reached us through worship, through teachers and through the covenant’s practice. We did not set the book against the community that sang it.",
+   "reason": "No located passage speaks to the channels by which Scripture reached the community or its relation to the church; it rests on syr.dw.reading, whose sources did not resolve."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "also became our examples",
+   "reason": "Sozomen HE II.9 attests that clergy were 'slain with the sword', but no located passage holds up martyred bishops as the community's models, and Aphrahat's roll-call (Dem. XXI.22) names biblical figures."
+  }
+ ]
+}

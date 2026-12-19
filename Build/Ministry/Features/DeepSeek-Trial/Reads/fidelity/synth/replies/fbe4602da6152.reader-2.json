@@ -1,0 +1,12 @@
+{
+ "synth_id": "fbe4602da6152.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "Sozomen, HE II.9, npnf202 lines 28880-28900 ('Sapor believed these accusations, and at first, ground the Christians with excessive taxes ... Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain'), lines 28913-28915 ('the whole body of Christians'); II.11, lines 29052-29058 (edict against 'all those who should confess themselves to be Christians'; 'the Magi sought diligently in the cities and villages for those who had concealed themselves')",
+   "unsupported_part": "",
+   "reason": "Sozomen gives the same sequence the reply sums up, a charge of disloyalty believed by the king and turned against the Christians as a body, then taxes, then killing and a search through cities and villages, so 'suspect, then subject to tax, then hunted' stands on the passage."
+  }
+ ]
+}

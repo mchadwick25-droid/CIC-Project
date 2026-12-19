@@ -1,0 +1,26 @@
+{
+ "synth_id": "fd941e81ab219.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "not four separate books",
+   "reason": "The Doctrine of Addai (line 65) shows the Diatessaron read in worship and the editor's note 62 calls it 'in general use in the Syrian churches', but no passage says the four Gospels were not also read, and Addai's own list (line 79) names 'the Gospel' without saying it was the harmony alone."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt line 65 ('came to the prayer of the service, and to the reading of the Old and New Testament, of the Diatessaron'); editor's note 62, lines 219-221 ('in general use in the Syrian churches in the second century ... seems to have been publicly read at Edessa up to the fourth century'); McGiffert's endnote 1333 to Eusebius HE IV.29.6, npnf201 lines 26438-26442 (Theodoret found 'a great many copies of it in circulation in his diocese' and replaced it with the four Gospels)",
+   "unsupported_part": "",
+   "reason": "Reading in worship stands on Addai and the span from the second century to the fourth stands on the editor's note, so 'some two hundred years' is an honest rounding, though it drops the editor's 'seems'."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "It was not one book among several that we happened to prefer",
+   "reason": "No passage sets the harmony's standing against other Gospel forms in the community; the sources show it read and widely circulated, not that it was more than one preferred book or that it alone shaped how the story was heard."
+  }
+ ]
+}

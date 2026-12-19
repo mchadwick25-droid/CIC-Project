@@ -1,0 +1,19 @@
+{
+ "synth_id": "f95a4790245b6.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "fair_synthesis",
+   "stands_on": "Athanasius, On the Incarnation §5.2, npnf204 lines 16266-16268 ('men began to die, while corruption thence-forward prevailed against them, gaining even more than its natural power over the whole race'); §5.3-4, lines 16272-16284 (lawlessness over 'the whole earth'); Clement, Paedagogus I.2, anf02 lines 18785-18786 ('physician of human infirmities', 'the sick soul', 'the all-sufficient Physician of humanity')",
+   "unsupported_part": "",
+   "reason": "Death and corruption over the whole race (Athanasius) and humanity as sick and needing the Word as physician (Clement) together carry 'no one came to God unwounded', and no source passage contradicts it."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The doctor’s imagery outweighed the courtroom’s.",
+   "reason": "Clement's physician image stands (Paedagogus I.2, anf02 lines 18785-18786), but Athanasius writes of a 'legal hold' and a law 'laid down by God because of the transgression' (§6.2, npnf204 lines 16308-16312), and no source ranks one image above the other."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "synth_id": "f6b1537afb5d9.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "we saw his presence in those who stayed to nurse the sick",
+   "reason": "HE VII.22.7-8 records the nursing as 'serving them in Christ' and a death that 'seemed to lack nothing of martyrdom', but does not say the community saw God's presence in the nurses."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "they needed no literacy and were sturdier than a teacher’s line",
+   "reason": "Paed. I.6 speaks of baptism as illumination and HE VII.22.4 of the feast kept in persecution, but no source mentions literacy, says the rites reached everyone, or ranks them as sturdier than teaching."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The rule of faith gave us a precise common memory, though it could be brittle.",
+   "reason": "The rule of faith's source (Origen, De Principiis praef.) did not resolve and is not in a listed file, so nothing available describes it as a channel of handing on or as precise but brittle."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "This path was the richest and most fragile; even a true teacher knew no method could guarantee the deepest gift would pass on.",
+   "reason": "Strom. I.1 presents teaching as a real begetting ('the son of his instructor'), and no located source ranks the path richest and most fragile or reports a teacher's doubt that the gift would pass."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "synth_id": "fdf52c72228a4.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Our deepest picture of him",
+   "reason": "Clement names the Word the Instructor (Paed. I.1), but no source ranks the teacher as the community's deepest picture of God."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Creation was his school, Scripture his chief lesson",
+   "reason": "Slow healing is Origen's ('Souls are more slowly healed', Philocalia XXVII.4), but no source calls creation God's school or Scripture his chief lesson."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "Origen, Philocalia XXVII.4-7 (origen_philocalia_lewis1911.txt lines 433-436: 'The Word of God is a physician of the soul'; remedies applied 'in wars ... and in famines'; the Maccabees line on 'calamities'; 'every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good')",
+   "unsupported_part": "",
+   "reason": "Origen's physician passage reaches past Pharaoh to wars, famines and 'calamities' as God's remedies, so 'carried that picture into suffering' fairly reports the pain he says comes from God."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "fair_synthesis",
+   "stands_on": "Origen, Philocalia XXVII.4 (origen_philocalia_lewis1911.txt line 433: 'it is for Him alone to say what is best to be done for each, and when'); XXVII.5 (line 434: Pharaoh's good put only as 'perhaps'); XXVII.7 (line 436: 'though he punish with adversity he doth not forsake his own people'); Dionysius in HE VII.22.6 (npnf201 lines 41084-41090: the plague to the heathen 'the only thing which prevails over all hope. But to us this was not so, but ... an exercise and probation')",
+   "unsupported_part": "",
+   "reason": "Origen leaves to God alone what is best 'for each, and when' and quotes that God 'doth not forsake his own people', while Dionysius denies that the plague overcame Christian hope; giving the plague a general meaning is not explaining each grief, so both sentences stand on the sources."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "in the plague we saw him in those who stayed to nurse the sick",
+   "reason": "HE VII.22.7 has the brethren 'serving them in Christ', but Dionysius never says God was seen in the nurses."
+  }
+ ]
+}

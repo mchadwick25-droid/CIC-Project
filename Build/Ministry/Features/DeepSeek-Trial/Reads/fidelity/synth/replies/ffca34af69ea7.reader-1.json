@@ -1,0 +1,19 @@
+{
+ "synth_id": "ffca34af69ea7.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the day was lived in town, among kin. It was not a life apart in the desert.",
+   "reason": "Aphrahat VI.1 and VI.4 (npnf213 lines 25730-25731, 25847-25851) tell the vowed to 'be a stranger to men' and 'sit alone and be silent', and only Sozomen II.12, writing from outside, shows a holy virgin with her sister, so no located passage sets town life among kin as the pattern."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "they served the congregation through fasting, keeping watch, vigils and singing",
+   "reason": "A celibate yoke kept without turning back stands on Aphrahat VI.4 (lines 25835-25853), but VI.2 (lines 25797-25804) presents fasting, wakefulness and psalm-singing as resistance to the adversary, and no located passage makes them service to a congregation."
+  }
+ ]
+}

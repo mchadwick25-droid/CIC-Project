@@ -1,0 +1,47 @@
+{
+ "synth_id": "ffca764f53aa8.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "carried a standing of their own inside the congregation",
+   "reason": "Aphrahat Dem. VI.4 addresses 'my beloved solitaries, who do not take wives, and to the virgins who do not marry', but no located passage gives them a standing of their own in the congregation."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "for life, and they served the congregation in town",
+   "reason": "Sozomen HE II.13 lists 'monks, holy virgins, and others who served the churches', but no located passage says the vow was for life or places the service in town, and Aphrahat Dem. VI.1 urges 'let him be a stranger to men'."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Their standing rested on that vow and that service, not on appointment to office.",
+   "reason": "No located passage says what the vowed's standing rested on or contrasts it with appointment to office."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "teachers whose word held simply because their teaching held",
+   "reason": "No located passage presents trusted teachers as a separate path of authority; the records saying so rest on Parisot XIV and GEDSH, which did not resolve or are not vendored."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "and people listened",
+   "reason": "Aphrahat Dem. XXI is pastoral writing under persecution ('I have heard a reproach, which has greatly vexed me'), but no located passage reports how it was received."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "earned over time, not conferred",
+   "reason": "No located passage describes how a teacher's authority was gained."
+  }
+ ]
+}

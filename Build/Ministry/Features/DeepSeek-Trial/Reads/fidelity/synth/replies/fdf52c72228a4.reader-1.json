@@ -1,0 +1,33 @@
+{
+ "synth_id": "fdf52c72228a4.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Our deepest picture of him",
+   "reason": "Clement names the Word 'Tutor (or Pædagogue, or Instructor)' (Paed. I.1), but no source ranks the teacher as the community's deepest picture of God."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Creation was his school, Scripture his chief lesson",
+   "reason": "'Souls are more slowly healed' (Philocalia XXVII.4, line 433) supports the slow healing, and XXVII.3 names Scripture and creation as grounds of conviction, but no source calls creation a school or ranks Scripture as its chief lesson."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "Origen, Philocalia XXVII.4-7 (origen_philocalia_lewis1911.txt lines 433-436: 'The Word of God is a physician of the soul'; remedies that 'give pain and torment', applied 'in wars ... and in famines'; 'every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good')",
+   "unsupported_part": "",
+   "reason": "The physician image is Origen's own, and his examples of God's painful remedies take in wars and famines, not only Pharaoh, so saying he carried the healing picture into suffering reports pain that comes from God fairly."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "in the plague we saw him in those who stayed to nurse the sick",
+   "reason": "'Suffering did not prove God absent' has footing in Dionysius's 'exercise and probation' (HE VII.22.6) and Origen's quoted 'he doth not forsake his own people' (Philocalia XXVII.7), but Dionysius says only that the nurses served the sick 'in Christ', never that the community saw God in them."
+  }
+ ]
+}

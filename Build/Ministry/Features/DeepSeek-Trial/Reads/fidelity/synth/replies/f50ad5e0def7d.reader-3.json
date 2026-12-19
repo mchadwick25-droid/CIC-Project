@@ -1,0 +1,19 @@
+{
+ "synth_id": "f50ad5e0def7d.reader-3",
+ "entries": [
+  {
+   "entry_id": "reader-3:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat Dem. XXII.1 (npnf213 lines 27994ff: \"by the sentence of judgment death has held sway, because Adam transgressed the commandment\"; \"Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment\"); XXII.2 (\"the sentence of death was passed upon his progeny\")",
+   "unsupported_part": "",
+   "reason": "The sources frame what passes from Adam as death's rule under a sentence of death, falling even on 'those who had not sinned', and never as guilt, so saying 'we did not frame' it as guilt describes their framing accurately; the 'sentence' is a sentence of death, which the reply's own next sentence reports."
+  },
+  {
+   "entry_id": "reader-3:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat Dem. XXII.1 (npnf213 lines 27994ff: \"Even over those who had not sinned, even over them did death rule through Adam's transgression\"; \"death ruled over him and over all his progeny\"); XXII.2 (\"the sentence of death was passed upon his progeny\")",
+   "unsupported_part": "",
+   "reason": "The words are a claim about what the community called it, and the sources describe Adam's effect on all his progeny as death ruling even over those without sin, never as guilt charged to them; 'a child at birth' only applies the visitor's own frame to 'all his progeny'."
+  }
+ ]
+}

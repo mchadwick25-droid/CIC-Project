@@ -1,0 +1,26 @@
+{
+ "synth_id": "f86a4efbc74ea.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Authority among us was established in three different ways across our history",
+   "reason": "The located passages show Demetrius (Eusebius VI.8.4-5) and Dionysius (VII.24.6-9) acting in particular cases, but no passage sets out three ways of establishing authority, and the Nicene sources for the third did not resolve."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the emperor called them, and the conclusion was backed with imperial force",
+   "reason": "No located passage in the pack mentions Nicaea, the emperor or coercion; the De Decretis source did not resolve."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The teacher's kind of standing gave way before the drawn confession that the office now had to guard.",
+   "reason": "This rests only on the project record alx.force.post-nicene-authority-shift, whose Festal Letters and De Decretis sources did not resolve, so no source passage supports it."
+  }
+ ]
+}

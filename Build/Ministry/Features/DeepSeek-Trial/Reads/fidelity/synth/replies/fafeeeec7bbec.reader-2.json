@@ -1,0 +1,19 @@
+{
+ "synth_id": "fafeeeec7bbec.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "Athanasius, De Incarnatione 8.2-4 (npnf204 lines 16406-16444): 'had mercy on our infirmity, and condescended to our corruption ... He gave it over to death in the stead of all'; De Inc. 9 heading (lines 16450-16453): 'The Word, since death alone could stay the plague, took a mortal body'; De Inc. 10 heading (lines 16493-16497): 'provided its antidote'; Clement, Paedagogus I.1: 'being at once curative and preceptive'",
+   "unsupported_part": "",
+   "reason": "Beyond Clement's 'curative' Word, Athanasius ties the healing picture to the death itself ('death alone could stay the plague', a mortal body given 'to death in the stead of all'), so the image gathers the sources honestly."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Athanasius, De Incarnatione 8.4 (npnf204 lines 16439-16444): 'quicken them from death ... by the grace of the Resurrection, banishing death from them like straw from the fire'; De Inc. 9.1 (lines 16456-16464): 'a body capable of death ... might ... remain incorruptible, and that thenceforth corruption might be stayed from all by the Grace of the Resurrection'; De Inc. 54.2-3 (line 18744): 'by death immortality has reached to all'; Origen, De Principiis Preface 4: 'He did truly rise from the dead'",
+   "unsupported_part": "",
+   "reason": "The wording is vivid, but Athanasius says the mortal body was made incorruptible and that the grace of the Resurrection stays corruption for all, which is what 'unbreakable life let loose in what had been mortal' sums up."
+  }
+ ]
+}

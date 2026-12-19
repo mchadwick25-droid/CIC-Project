@@ -1,0 +1,33 @@
+{
+ "synth_id": "fd941e81ab219.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "scholars still argue about it",
+   "reason": "No passage in the pack or the listed files mentions Rabbula or the Peshitta, so no source records a scholarly dispute on this point."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "not four separate books",
+   "reason": "The Doctrine of Addai (line 65) shows the Diatessaron read in worship, but no passage says the four separate Gospels were not used, so the exclusive contrast goes beyond the sources."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt line 65 (the people came 'to the reading of the Old and New Testament, of the Diatessaron'); editor's note 62, lines 219-221 ('in general use in the Syrian churches in the second century ... seems to have been publicly read at Edessa up to the fourth century'); McGiffert's endnote 1333, npnf201 lines 26438-26442 (Theodoret found 'a great many copies of it in circulation in his diocese')",
+   "unsupported_part": "",
+   "reason": "Use in worship stands on Addai and a span from the second century to the fourth on the editor's note, so 'some two hundred years' is a fair rounding, though the note's hedge 'seems' is dropped."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "It was not one book among several that we happened to prefer",
+   "reason": "Addai (line 79) lists the Gospel among several books read daily, and no passage sets the harmony above other Gospel forms or says it alone shaped how the whole story of Christ was heard."
+  }
+ ]
+}

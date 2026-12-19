@@ -1,0 +1,26 @@
+{
+ "synth_id": "f54f1d5473970.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat, Dem. VI.1-2, npnf213 lines 25634-25808 (constant prayer, mercy, fasting, wakefulness, giving possessions to the poor, humility); Dem. VI.4, lines 25835-25853 ('whatever man desires to continue in holiness ... lest he turn back to his former condition'; 'take up Thy yoke in his youth'; 'preserve his yoke in purity'); Dem. I.2-4, lines 24606-24660",
+   "unsupported_part": "",
+   "reason": "Demonstration VI gives the vowed the same works Demonstration I raises on faith and asks them to keep the yoke taken in youth without turning back, so 'made that pattern lifelong' honestly gathers the two, though the English text does not use the word 'covenant'."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "They stayed in town among their kin, serving the congregation",
+   "reason": "Aphrahat VI.2 (lines 25798-25804) places fasting, wakefulness and psalm-singing as resistance to the adversary, and VI.1 and VI.4 urge the vowed to 'be a stranger to men' and 'sit alone and be silent', so no located passage sets out life among kin in town or service to the congregation."
+  },
+  {
+   "entry_id": "reader-1:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "That service could turn toward the street in crisis.",
+   "reason": "Palladius, Lausiac History XL (line 471), tells of one deacon leaving his cell once for famine relief, and no passage ties his act to the vowed members' service."
+  }
+ ]
+}

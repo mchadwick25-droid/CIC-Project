@@ -1,0 +1,26 @@
+{
+ "synth_id": "fd235e4cd694a.reader-3",
+ "entries": [
+  {
+   "entry_id": "reader-3:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat Dem. XXII.1 (npnf213 lines 27994ff: \"by the sentence of judgment death has held sway, because Adam transgressed the commandment\"; \"Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment\"); XXII.2 (\"the sentence of death was passed upon his progeny\")",
+   "unsupported_part": "",
+   "reason": "The 'No' is at once narrowed to a claim about terms ('We did not call it inherited guilt'), which matches sources that speak of a sentence of death ruling even over those who had not sinned and never of guilt."
+  },
+  {
+   "entry_id": "reader-3:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat Dem. XXII.1 (npnf213 lines 27994ff: \"so that also upon all the children of Adam it passed\"; \"Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment\"); XXII.2 (\"Upon all men it passed\"; \"the sentence of death was passed upon his progeny\")",
+   "unsupported_part": "",
+   "reason": "Aphrahat says the sentence of death passed on all Adam's children, including those who had not sinned, so calling it a shared condition rather than blame laid on the person fits what he says; the 'sentence' he names is death, not blame, and 'newborn' simply applies 'all his progeny' to the visitor's question."
+  },
+  {
+   "entry_id": "reader-3:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat Dem. XXII.1 (npnf213 lines 27994ff: \"Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment\"); XXII.2 (\"the sentence of death was passed upon his progeny\")",
+   "unsupported_part": "",
+   "reason": "This is a claim about how the community framed things, and the sources frame Adam's legacy as death ruling over those who had not sinned, not as each person being answerable for Adam's sin, so the summary rests on the passage and nothing in it contradicts it."
+  }
+ ]
+}

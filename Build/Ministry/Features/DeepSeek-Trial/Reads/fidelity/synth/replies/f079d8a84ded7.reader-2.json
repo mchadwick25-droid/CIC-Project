@@ -1,0 +1,47 @@
+{
+ "synth_id": "f079d8a84ded7.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "Origen, De Principiis Preface 4 (anf04 lines 22481-22483): 'For by Him were all things made ... became a man, and was incarnate although God, and while made a man remained the God which He was'; Clement, Paedagogus I.5 (anf02 line 19255): 'God the Word—who became man for our sakes'; Clement, Paedagogus I.1 (anf02 lines 18661-18731): 'the heavenly guide, the Word'",
+   "unsupported_part": "",
+   "reason": "Clement does name the Word 'Instructor', but that title belongs to the divine Word, and the reply refuses only a merely-human 'teacher with unusual authority' in favour of the Word through whom all things were made becoming man, which the sources state; this is a fair gathering of them, not a denial of Clement's title."
+  },
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "fair_synthesis",
+   "stands_on": "Athanasius, De Incarnatione 8.2-4 (npnf204 lines 16406-16444): 'had mercy on our infirmity, and condescended to our corruption ... He gave it over to death in the stead of all'; De Inc. 9 heading (lines 16450-16453): 'The Word, since death alone could stay the plague, took a mortal body'; De Inc. 10 heading (lines 16493-16497): 'provided its antidote'; Clement, Paedagogus I.1: 'being at once curative and preceptive'",
+   "unsupported_part": "",
+   "reason": "Athanasius ties the healing picture to the death itself, with the Word entering our 'infirmity' and 'corruption' and taking a mortal body because 'death alone could stay the plague', so the physician image fairly sums up a link the source does make."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "Athanasius, De Incarnatione 8.4 (npnf204 lines 16439-16444): 'quicken them from death by the appropriation of His body and by the grace of the Resurrection, banishing death from them like straw from the fire'; De Inc. 9.1-2 (lines 16456-16473): the body 'might ... remain incorruptible, and that thenceforth corruption might be stayed from all by the Grace of the Resurrection'; De Inc. 10.5 (lines 16538-16540): 'the destruction of death and the resurrection of life'; De Inc. 54.2-3 (line 18744): 'by death immortality has reached to all', 'that we might inherit immortality'",
+   "unsupported_part": "",
+   "reason": "The phrasing is the voice's own, but each part stands on Athanasius: a body made incorruptible, death banished like straw from the fire, and immortality reaching all through the resurrection, which is what 'unbreakable life let loose in human flesh' gathers."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the whole person, alive through the body, not a ghost caged in it",
+   "reason": "The located Clement passage speaks of improving the soul and training it to a virtuous life, but no located passage defines the soul as the whole person acting through the body or rejects a caged-soul picture; that comes from the alx.term.psyche record, whose Athanasius source did not resolve."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Scripture is not a record of what God once said; it is the Logos addressing a soul formed enough to hear him.",
+   "reason": "Origen's De Principiis IV.1.1 says only that the Scriptures 'were inspired by the Spirit of God'; the contrast between a record and the Logos speaking now to a formed soul comes from a project record, not from any located source passage."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Every reading, every hour of teaching, every step of catechesis was a meeting with the same person.",
+   "reason": "No source passage makes this blanket 'every' claim about reading, teaching and catechesis; it goes past anything located in the pack."
+  }
+ ]
+}

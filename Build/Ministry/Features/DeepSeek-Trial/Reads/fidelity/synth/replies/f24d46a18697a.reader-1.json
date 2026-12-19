@@ -1,0 +1,40 @@
+{
+ "synth_id": "f24d46a18697a.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the stars do not rule us; free will is God's gift and cannot be compelled",
+   "reason": "The Book of the Laws is unresolved, and the only located text, Eusebius IV.30 editor's note (npnf201 lines 26550-26552, 26607-26629), says Bardaisan 'could not shake off the ancient glamour of the stars' and attributes the Dialogue on Fate to a disciple, so no located passage sets out a shared 'the stars do not rule us' or free will as God's gift."
+  },
+  {
+   "entry_id": "reader-1:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Exactly these things: creation, freedom, the body's worth",
+   "reason": "Only the modern editor's note in Eusebius IV.30 (npnf201 lines 26555-26556) touches docetism and the resurrection of the body; no located passage sets out creation, freedom and the body's worth as the agenda the community argued 'among ourselves', and the Ephrem Prose Refutations are unresolved."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "We read every word of Scripture as a raza",
+   "reason": "Pearl Hymn II (npnf213 lines 21860-21915) shows Ephrem reading the pearl as a 'type exact of the Only-Begotten', but the word raza and the raza/shrara account come only from unvendored modern scholarship, and no passage supports 'every word of Scripture'."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Eden pointed to the cross",
+   "reason": "Nativity Hymn I (npnf213 lines 17524-17753) supports Adam as a type of Christ ('The Virgin bare to-day the Adam that was Head over the Heavens'), but it says the tree of life 'brings hope to mortal men', and no located passage links Eden to the cross."
+  },
+  {
+   "entry_id": "reader-1:9",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "and resurrection after",
+   "reason": "Presence stands on Aphrahat XXI.2 (Is. xliii. 2, 'I will be with thee'), but the located end of Demonstration XXI (npnf213 lines 27977-27991) gives sin and the fulfilment of Scripture as reasons and does not name resurrection as God's answer."
+  }
+ ]
+}

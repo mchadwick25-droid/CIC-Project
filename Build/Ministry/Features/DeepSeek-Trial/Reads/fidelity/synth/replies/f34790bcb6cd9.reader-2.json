@@ -1,0 +1,19 @@
+{
+ "synth_id": "f34790bcb6cd9.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "never became one",
+   "reason": "No resolved passage states the two kinds of authority stayed permanently separate, and the pack shows Demetrius, who presided over the church, urging Origen on in catechetical instruction (Eusebius VI.8.3), so the absolute 'never' rests on no source."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Early teachers argued through books, lectures, and letters; bishops later exercised stronger judgment; at Nicaea, bishops from everywhere ruled for all, with the emperor calling and backing the council.",
+   "reason": "The pack shows bishops Demetrius (Eusebius VI.8.4-5) and Dionysius (VII.24) acting, but no passage sets out the staged sequence, and the Nicaea and emperor part rests on De Decretis, which did not resolve."
+  }
+ ]
+}

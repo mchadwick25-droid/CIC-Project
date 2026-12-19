@@ -1,0 +1,47 @@
+{
+ "synth_id": "f4bc6d7169b11.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Our deepest habit",
+   "reason": "Clement names the Word 'Tutor (or Pædagogue, or Instructor)' (Paed. I.1), but no source ranks the teacher image as the community's deepest habit."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The whole creation is his school.",
+   "reason": "De Principiis I.1.6 says the mind 'knows the Father of the world from the beauty of His works', and Strom. I.5 puts the Testaments first among God's gifts, which gives 'Scripture is his main lesson' some footing, but no source calls creation a school."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "fair_synthesis",
+   "stands_on": "Dionysius in HE VII.22.2-6 (npnf201 lines 41021-41090: written while 'wailings resound daily through the city because of the multitude of the dead'; 'they drove us out ... persecuted, and put to death by all'; the plague was to us 'an exercise and probation')",
+   "unsupported_part": "",
+   "reason": "Dionysius writes from inside both persecution and plague and reads the plague as 'an exercise and probation' for the faithful, a training frame given from within, so the two sentences gather that letter fairly; the tie to Origen's Pharaoh exegesis comes only in the next sentence, outside this entry."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "fair_synthesis",
+   "stands_on": "Dionysius in HE VII.22.6 (npnf201 lines 41084-41090: 'no less than the other things was it an exercise and probation'); Origen, Philocalia XXVII.4 and 7 (origen_philocalia_lewis1911.txt lines 433, 436: remedies in 'wars' and 'famines'; 'though he punish with adversity he doth not forsake his own people')",
+   "unsupported_part": "",
+   "reason": "The widening from punishment to suffering is already in the sources, since Dionysius calls the plague a training and testing and Origen counts wars and famines among God's remedies while quoting that he 'doth not forsake his own people', so 'not proof of abandonment' stands on them."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "God's hand in creation is a physician's hand in a body that needs healing.",
+   "reason": "Origen calls the Word 'a physician of the soul' (Philocalia XXVII.4, line 433), but no source widens the physician image to God's hand in all creation or treats creation as a sick body."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "which death only seals",
+   "reason": "De Incarnatione 4.4-5 (npnf204 lines 16217-16237) does tie death to men being 'bereft of the knowledge of God', but it gives death as a 'condemnation ... with which they had been threatened' that 'had the mastery over them as king', so 'only seals' shrinks what Athanasius says."
+  }
+ ]
+}

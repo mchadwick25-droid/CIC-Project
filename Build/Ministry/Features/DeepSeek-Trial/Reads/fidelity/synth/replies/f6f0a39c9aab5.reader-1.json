@@ -1,0 +1,26 @@
+{
+ "synth_id": "f6f0a39c9aab5.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "so Christ shared a name with those who gave themselves wholly to him",
+   "reason": "Aphrahat VI (npnf213 lines 25929-25930) sets 'The Only Begotten Who is from the bosom of His Father' beside 'all the solitaries', and Pearl Hymn II calls the pearl 'solitary one, thou type exact of the Only-Begotten', but no vendored passage shows one shared word or draws the link that the vowed share Christ's name, which comes from unvendored modern scholarship."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "A raza was bound to the truth it showed; it was not a picture we invented for ourselves.",
+   "reason": "The raza bound to its truth is stated only in Brock and Murray, which are not vendored; the located Pearl Hymn II performs typological reading but does not state this account."
+  },
+  {
+   "entry_id": "reader-1:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "and promised resurrection",
+   "reason": "Presence stands on Aphrahat XXI.2 ('I will be with thee'), but the located end of Demonstration XXI (npnf213 lines 27977-27991) gives sin and the fulfilment of Scripture, not a promised resurrection, as the frame for the persecution."
+  }
+ ]
+}

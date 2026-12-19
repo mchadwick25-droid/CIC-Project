@@ -1,0 +1,12 @@
+{
+ "synth_id": "fbe4602da6152.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "Sozomen, HE II.9, npnf202 lines 28880-28900 (the charge that Symeon was 'a friend of the Cæsar of the Romans'; 'Sapor believed these accusations, and at first, ground the Christians with excessive taxes'), lines 28913-28915 (threat to visit 'the whole body of Christians with destruction'), lines 28946-28948 ('still more enraged against the Christians'); II.11, lines 29052-29058 (edict 'condemning to death all those who should confess themselves to be Christians')",
+   "unsupported_part": "",
+   "reason": "Sozomen shows Sapor answering the charge against the bishop by turning on 'the Christians' as a body, with taxes and then an edict against all who confessed the name, so saying that being known as a Christian made you a suspect fairly gathers the passage, and nothing in it contradicts this."
+  }
+ ]
+}

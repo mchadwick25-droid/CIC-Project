@@ -1,0 +1,26 @@
+{
+ "synth_id": "ffd63577ed066.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "most often",
+   "reason": "Aphrahat VII.2 (Hallock line 38) speaks of 'our wise Physician', but no passage gives a frequency or says it was the community's most common name for Christ."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "and because of that, he does not turn away the wounded",
+   "reason": "Aphrahat VII.1-2 says only Christ is innocent and that 'there is no other of the sons of Adam who ... has not been smitten', then calls penitence the medicine, but draws no causal link from Christ's innocence to his not turning away the wounded."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "tested in how people lived and, on the Persian side, in how they died",
+   "reason": "Ephrem, On Our Lord 1 (lines 22311-22313) grounds hope in Christ's resurrection as a pledge, and Aphrahat VIII argues how the dead rise, but no located passage makes how people lived or died the test of the community's resurrection faith."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "synth_id": "f86e1900c6331.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Beside them stood the covenant.",
+   "reason": "Aphrahat Dem. VI.4 instructs vowed solitaries and virgins, but no located passage sets them beside the bishops as a footing of leadership, which is what the line claims in context."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "remained in town among their kin. They served the congregation through fasting, watching, vigil and song",
+   "reason": "Aphrahat names wakefulness, psalms and prayer against the adversary and urges the vowed to 'be a stranger to men' and 'Woman then ought to dwell with woman', and no located passage says they stayed among kin or served a congregation through these practices or that the vow was lifelong."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "That gave the vowed life a dignity of its own, beside a bishop’s office.",
+   "reason": "Ephrem's 'O solitary one, thou type exact of the Only-Begotten!' addresses the pearl, and no located passage draws from the shared word a dignity for the vowed set beside a bishop's office."
+  },
+  {
+   "entry_id": "reader-2:4",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Authority was therefore carried by office, teaching and vowed service together, not by a title alone.",
+   "reason": "The first sentence's channels rest on syr.dw.reading, whose sources did not resolve, and no located passage says teaching and vowed service carried authority with office, so the 'therefore' conclusion stands on nothing in the pack."
+  },
+  {
+   "entry_id": "reader-2:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "The martyred became our models, and the church that buried its bishops did not stop praying.",
+   "reason": "Sozomen HE II.13 records martyrdoms and one secret burial by Armenian hostages, but no located passage shows martyrs taken as models or the church persisting in prayer."
+  }
+ ]
+}

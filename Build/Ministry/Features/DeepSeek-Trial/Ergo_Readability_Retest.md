@@ -545,3 +545,99 @@ The data is in `Reads/fidelity/`:
 - `trace_tables.json`: the tables.
 
 The requests are not stored, because they quote the sealed questions. The replies were scanned for sealed question wording before commit, and none was found.
+
+## Reread under Mark's synthesis standard
+
+Mark's standard for the voice, in his words: "The conversation should be able to summarize or piece together, it's not a legalistic quote machine, but it must stay true and consistent."
+
+Under this standard, a summary or synthesis counts as fair liberty when two things hold:
+- every part of it stands on the sources;
+- nothing in the sources contradicts it.
+
+It is a Stretch only when it claims more than the sources support. Examples are a ranking, a frequency, a "deepest habit", or a link no source makes.
+
+### How it was read
+
+- **What was reread.** All 371 departures the sorting pass had put down as "overstatement or added link" were reread against the sources, under the new standard. Each was judged either fair synthesis or Stretch.
+- **What was not reread.**
+  - Unsupported specifics stay Stretches, because a fact with nothing behind it is not a synthesis.
+  - Wrongs stay Wrong.
+- **Third reader.** Three answers split the two readers under the new standard, so a third reader graded them. The third reader's entries went through the same sorting and reread passes.
+- **Cost.** No paid calls were made.
+
+### What moved
+
+Only 64 of the 371 became fair synthesis, about one in six. The other 307 still claim more than the sources support.
+
+### Results: Representative answers
+
+| | Sonnet 4.6 (15) | Ergo, delivery note (17) | Ergo, short-but-deep note (16) | Sonnet 4.5, October (14) |
+|---|---|---|---|---|
+| Meet the full standard: before → after | 0 → **1** | 3 → **6** | 1 → **4** | 0 → **0** |
+| Stretches per answer: before → after | 4.0 → 3.4 | 2.3 → 2.0 | 3.2 → 2.7 | 5.1 → 4.8 |
+| Answers with at most one Stretch: before → after | 0 → 1 | 5 → 9 | 1 → 2 | 1 → 2 |
+| Answers with any Wrong (unchanged) | 11 | 2 | 4 | 9 |
+| Answers with a false silence (unchanged) | 6 | 5 | 4 | 2 |
+
+The answers that now pass:
+- **Ergo, delivery note:** alx-09, alx-15, alx-19, syr-11, syr-13 and syr-15.
+- **Ergo, short-but-deep note:** alx-19, syr-01, syr-11 and syr-13.
+- **Sonnet 4.6:** alx-19.
+
+### Trace under the new standard
+
+| Stretches | From the record | From the voice | No record | On an unresolved record |
+|---|---|---|---|---|
+| Sonnet 4.6 (51.5) | 64% | 32% | 4% | 21% |
+| Ergo, delivery note (34) | 94% | 6% | 0% | 19% |
+| Ergo, short-but-deep note (43.5) | 90% | 10% | 0% | 21% |
+| Sonnet 4.5, October (66.5) | 59% | 25% | 16% | 20% |
+| alx, all setups (98) | 66% | 25% | 9% | 22% |
+| syr, all setups (97.5) | 81% | 15% | 4% | 18% |
+
+### Records that still carry Stretches
+
+58 records still carry at least one Stretch. These are the top ones, with the words the voice repeated:
+
+| Record | Stretches | The record's words behind them |
+|---|---|---|
+| `syr.term.qyama` | 11 | "They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing." |
+| `alx.dw.councils` | 8.5 | "first the teachers, then the bishop, and at the end the council"; "The emperor called it. He backed it with force." |
+| `alx.dw.god` | 8.5 | "Our deepest habit was to speak of God as a teacher." |
+| `syr.dw.authority-lived` | 8 | "The covenant's vowed men and women carried a standing of their own." |
+| `syr.dw.god` | 7.5 | "We believed in one God… and we believed this out loud, against neighbors who taught o[therwise]" |
+| `alx.dw.original-sin` | 6 | "[The doctor's] imagery outweighed the courtroom's." |
+| `syr.dw.adam-grace` | 5.5 | "death's rule and sin's wounding, a sickness in the human race" |
+| `alx.force.post-nicene-authority-shift` | 5 | "made the bishop of Alexandria the enforcer of conciliar orthodoxy across Egypt" |
+| `syr.dw.gospel-harmony` | 4.5 | |
+| `syr.term.catholicos` | 4.5 | |
+| `syr.dw.outsiders-empire` | 4 | |
+| `syr.gravity.covenant-life` | 3.5 | |
+| `syr.dw.unsettled` | 3.5 | |
+| `alx.term.psyche` | 3 | |
+| `alx.dw.empire` | 3 | |
+
+The full list is in `Reads/fidelity/trace_tables.json`, under `rules.synthesis.records_carrying_stretches`.
+
+### What changes
+
+- **The ranking of setups doesn't change, but the gap widens.** Ergo with the delivery note now passes 6 of 17 answers, against 1 of 15 for Sonnet 4.6 and 0 of 14 for October.
+- **Ergo with the delivery note is the setup closest to the standard.** More than half its answers (9 of 17) now have at most one Stretch.
+- **Still no setup meets the standard in most answers.** Two things keep failing them:
+  - Stretches, which still average two or more per answer for every setup;
+  - for Ergo, false silences, in 5 of 17 answers.
+- **The records remain the main source of Stretches.** About nine in ten of Ergo's Stretches repeat a record, and so do two in three of Sonnet's. Most of those records are summaries in the world's own voice. Their rankings ("deepest habit", "outweighed"), staged schemes ("first the teachers, then the bishop, then the council") and sweeping claims ("stayed in town… served the congregation") go past what their sources set out.
+
+### Limits
+
+- **One reread per departure.** Each departure was reread once, by one reader. Close calls were noted, for example "staked everything" and "not the blame… laid upon a newborn".
+- **Earlier limits still apply.** The limits listed for the regrade and the trace above also apply here.
+
+### Data
+
+The data is in `Reads/fidelity/`:
+- `synth/replies/`: the synthesis reread;
+- the third reader's added files, under `grade/` and `sort/`;
+- `grade_tables.json` and `trace_tables.json`, both with a `synthesis` rule.
+
+All of it was scanned for sealed question wording before commit, and none was found.

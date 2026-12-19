@@ -1,0 +1,12 @@
+{
+ "synth_id": "faf9862449c9a.reader-3",
+ "entries": [
+  {
+   "entry_id": "reader-3:1",
+   "verdict": "fair_synthesis",
+   "stands_on": "Athanasius, Against the Arians I.5-6, npnf204 lines 41484-41494 (Arius's Thalia: the Word 'made out of nothing'; God, 'wishing to form us, thereupon He made a certain one, and named Him Word and Wisdom and Son, that He might form us by means of Him') and 41525-41529 (the Word 'belongs to things originated and created, and is one of these'); Nicene anathemas, npnf214 line 2412 ('or that he is a creature')",
+   "unsupported_part": "",
+   "reason": "In a listed file Athanasius quotes Arius making the Son a creature, made first so that God might form everything else through him, which 'the highest creature' fairly sums up."
+  }
+ ]
+}

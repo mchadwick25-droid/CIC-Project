@@ -1,0 +1,19 @@
+{
+ "synth_id": "f1b03800d05a6.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "No.",
+   "reason": "The holding of the apostolic teaching stands on Clement, but the flat 'No' runs against Stromateis VII.17 (anf02 lines 52983-53003): 'the true Church, that which is really ancient, is one' and 'the ancient and Catholic Church is alone', with the heresies called 'new inventions falsified'."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "Our own books",
+   "reason": "Eusebius does record the rupture (Church History VI.8.4-5, npnf201 lines 33217-33231), but the quote record's not_for rules out reading it as 'Alexandria's own voice, when the narrator is Eusebius of Caesarea', and its reading card calls it 'an outsider's partisan account'."
+  }
+ ]
+}

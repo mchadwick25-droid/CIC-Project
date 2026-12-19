@@ -1,0 +1,47 @@
+{
+ "synth_id": "fb99fbcf0881d.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "drawn from what our own record does hold about how we gathered",
+   "reason": "The located record holds Aphrahat's exhortations (Dem. I.2-4, VI.1-4), while the first-day assembly source (Book of the Laws) is unresolved and the choirs rest only on later outside accounts, so the day that follows does not rest on what the record holds about gathering."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat, Dem. VI.4, npnf213 lines 25835-25853 ('a woman, bound by monastic vow like himself'; 'whatever man desires to continue in holiness ... lest he turn back to his former condition'; 'take up Thy yoke in his youth'; 'preserve his yoke in purity'); Dem. VI.1, line 25769 ('Whosoever shall draw back, his Lord has no pleasure in him')",
+   "unsupported_part": "",
+   "reason": "Aphrahat names a vow, asks that the yoke taken in youth be kept without turning back, and warns against drawing back, so 'lifelong vow' honestly gathers those passages."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "the day began before dawn, with prayer. They rose for the watch, the vigil kept while the town still slept, and they gathered for the fast",
+   "reason": "Aphrahat VI.2 (lines 25797-25804) has the vowed fast and stay 'wakeful and vigilant' to resist the adversary, but no located passage gives a pre-dawn hour, a town asleep, or a communal gathering for the fast."
+  },
+  {
+   "entry_id": "reader-1:6",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "They visited the sick",
+   "reason": "Aphrahat VI.1 (lines 25658-25659) urges 'Let us visit our Lord in the persons of the sick', and the attribution of that phrase to him is accurate, but no located passage reports that the vowed did this as part of their day."
+  },
+  {
+   "entry_id": "reader-1:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "They kept the congregation's life running, quietly, the way vowed people do.",
+   "reason": "Sozomen II.13 (npnf202 lines 29143-29145) says only that monks, holy virgins and others 'served the churches', and no passage describes the vowed running congregational life or sets out how vowed people usually behave."
+  },
+  {
+   "entry_id": "reader-1:8",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "they stayed in town, among their own kin, not out in the desert",
+   "reason": "Aphrahat VI.1 and VI.4 tell the vowed to 'be a stranger to men' and 'sit alone and be silent', and only Sozomen II.12 shows Tarbula's sister and servant sharing her life, so the settled pattern of life among kin rests on no located passage."
+  }
+ ]
+}

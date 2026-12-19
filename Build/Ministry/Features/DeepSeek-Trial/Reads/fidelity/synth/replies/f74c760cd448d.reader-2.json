@@ -1,0 +1,26 @@
+{
+ "synth_id": "f74c760cd448d.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "one bread, the scriptures, the rule of faith, and communion with churches across the whole world",
+   "reason": "Strom. VII.17 (anf02 lines 52993-53018) gives 'the one Church', 'the unity of the one faith' and one apostolic tradition, and Paed. I.6 gives baptism, but no located passage lists one bread, the rule of faith or world-wide communion; those rest on project records whose festal-letter and Dionysius passages did not resolve."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "for the literate few, and the baptism and bread and Paschal calendar that reached the whole community, including those who could not read",
+   "reason": "Paed. I.6 shows baptism as illumination for all the baptized, but no source divides the community into a literate few and a non-reading whole or speaks of literacy at all."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "gathered around the Logos, not a building or a members list",
+   "reason": "Strom. VII.5 supports 'not a building' ('it is not now the place, but the assemblage of the elect, that I call the Church'), but 'gathered around the Logos' and 'not ... a members list' come only from the record alx.term.ekklesia, not from a located passage."
+  }
+ ]
+}

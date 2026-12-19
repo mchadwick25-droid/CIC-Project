@@ -1,0 +1,26 @@
+{
+ "synth_id": "ffca764f53aa8.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "carried a standing of their own inside the congregation",
+   "reason": "Aphrahat Dem. VI.4 counsels the vowed solitaries and virgins, but no located passage gives them a standing of their own within the congregation."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "they served the congregation in town",
+   "reason": "Aphrahat Dem. VI names wakefulness, psalms and prayer but urges 'let him be a stranger to men', and no located passage places the vowed in town serving the congregation or says their standing rested on vow and service rather than office."
+  },
+  {
+   "entry_id": "reader-2:5",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "and people listened. That was authority too - earned over time, not conferred.",
+   "reason": "Aphrahat Dem. XXI.1 addresses the persecution, but no located passage reports its reception or how his authority was gained."
+  }
+ ]
+}

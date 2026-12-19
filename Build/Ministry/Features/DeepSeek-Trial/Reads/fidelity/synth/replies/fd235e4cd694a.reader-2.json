@@ -1,0 +1,26 @@
+{
+ "synth_id": "fd235e4cd694a.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:0",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat Dem. XXII.1-2 (npnf213 lines 27994-28630): 'death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam's transgression'; syr.dw.adam-grace not_for ('a statement of inherited guilt, which we did not frame so') and tension ('original guilt' is a later frame)",
+   "unsupported_part": "",
+   "reason": "The reply denies only a label ('we did not call it inherited guilt'), and the source does name what passes from Adam as death's rule, with no guilt language, so the 'No' gathers the source honestly; 'sentence of judgment' names the sentence of death, not a guilt reckoned to each person."
+  },
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat Dem. XXII.1-2 (npnf213 lines 27994-28630): 'so that also upon all the children of Adam it passed', 'Even over those who had not sinned, even over them did death rule', 'the sentence of death was passed upon his progeny'; syr.dw.adam-grace not_for on inherited guilt",
+   "unsupported_part": "",
+   "reason": "'Shared condition' stands on death passing to all of Adam's children, and the source says that rule reaches even 'those who had not sinned', so contrasting it with blame laid on a newborn fairly pieces together what passes and what does not; nothing in the source charges Adam's act to anyone as their own fault."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "fair_synthesis",
+   "stands_on": "Aphrahat Dem. XXII.1 (npnf213 lines 27994-28630): 'Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment'; syr.dw.adam-grace not_for ('a statement of inherited guilt, which we did not frame so')",
+   "unsupported_part": "",
+   "reason": "The closing line is about how the community framed the matter, and the source frames the inheritance as death ruling even over the sinless rather than as answerability for Adam's sin, so the denial agrees with the source and nothing in it contradicts it."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "synth_id": "fc469c87cf7a9.reader-1",
+ "entries": [
+  {
+   "entry_id": "reader-1:0",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "more a wound than only a debt owed or a law broken",
+   "reason": "Clement's Paedagogus I.2 (anf02 lines 18785-18797) calls the Word 'the only Pæonian physician of human infirmities', but Athanasius frames the fall as law and debt (On the Incarnation §6.2, §20.2), and no passage ranks wound above debt or law."
+  },
+  {
+   "entry_id": "reader-1:1",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "even through suffering",
+   "reason": "No located passage names suffering as a means of God's teaching or healing, and the Philocalia locus behind the gravity record is unresolved."
+  },
+  {
+   "entry_id": "reader-1:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "but never destroyed",
+   "reason": "Athanasius, On the Incarnation §6 (npnf204 lines 16296-16308), says God's image 'was being effaced' and man 'was disappearing', and no located passage says the image cannot be destroyed."
+  }
+ ]
+}

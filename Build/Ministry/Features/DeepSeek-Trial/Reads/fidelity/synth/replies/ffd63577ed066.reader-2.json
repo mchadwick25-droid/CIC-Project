@@ -1,0 +1,26 @@
+{
+ "synth_id": "ffd63577ed066.reader-2",
+ "entries": [
+  {
+   "entry_id": "reader-2:2",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "most often",
+   "reason": "Aphrahat VII.2 (cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38) uses the Physician image, but no passage says how often the community used it."
+  },
+  {
+   "entry_id": "reader-2:3",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "and because of that, he does not turn away the wounded",
+   "reason": "The first half stands on Aphrahat VII.1 ('there is only One innocent ... there is no other of the sons of Adam who ... has not been smitten'), but the causal link to his not turning away the wounded is not in any passage."
+  },
+  {
+   "entry_id": "reader-2:7",
+   "verdict": "stretch",
+   "stands_on": "",
+   "unsupported_part": "tested in how people lived and, on the Persian side, in how they died",
+   "reason": "Aphrahat VIII.1 ('We know of course that the dead shall rise') and Ephrem, On Our Lord 1 affirm the resurrection, but no located passage speaks of a received witness tested by lives or by Persian martyrdom; that link comes from the record syr.dw.gospel-harmony."
+  }
+ ]
+}
