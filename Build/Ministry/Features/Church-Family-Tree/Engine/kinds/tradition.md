@@ -24,11 +24,11 @@ The community (`Focus.md`). Its people speak and act in it as its voices.
 
 ## In the research
 
-Belief is gathered as its own sweep (`steps/research.md`), so the weights see it. Its one table of rows runs by what they lived through, named in the Theme column, each group in time order, its source in its column.
+Belief is gathered as its own sweep (`steps/research.md`), so the weights see it. Its one table of rows runs in time order, generation by generation, its theme and source in their columns.
 
 ## The telling
 
-One story, told through the people, with the tensions their own testimony holds (`steps/discover.md`). The opening moment leads into the whole picture, told through people acting, never a sentence that lists what they held. The middle is built from what they lived through together, such as meeting and the meal, giving, leading, quarrels and trials. Each is told once, from its main witness, through people acting; at most two others join it, each in a clause, never a paragraph of its own, and the rest go to the card. Time runs through it, and a change is named where it happens. A document or a writer is never the unit: never a run of documents or witnesses (`Bar.md`, line 26).
+One story, told through the people, with the tensions their own testimony holds (`steps/discover.md`), on three levels: the opening's summary, the time flow, and the stories and people told in their own briefs. The opening moment leads into the summary (`standard/telling.md`, The whole picture), told through people acting, never a sentence that lists what they held. The middle is the time flow: its generations in order, who they were, what they believed and how they lived it out, each change named where it happens. A happening or person with its own brief, or waiting for one, gets a sentence or two on what it shows of the people, never its scenes. A document or a writer is never the unit: never a run of documents or witnesses (`Bar.md`, line 26).
 
 ## Length
 

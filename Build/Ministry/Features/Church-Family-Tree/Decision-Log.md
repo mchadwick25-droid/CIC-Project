@@ -9615,3 +9615,19 @@ All six seats heard a story told once and in order, where under the old first mi
 - Both runs read below grade 8, as runs 3 and 6 did; no seat in run 8 heard it talk down.
 
 **Kept:** every ruling, the bar, the checks and the standard. No engine change is made; what comes next goes to Mark.
+
+## 2026-12-19 — Brief engine change order M42: a tradition told on three levels (Mark)
+
+**What came to Mark.** After run 7, the engine thread found that the six-round Scattered Households also tells its middle writer by writer, and reached the people's story only after six mends (page "The tradition's middle: what the six-round brief shows, and a proposal"). Mark then set a frame for a tradition, and the thread proposed writing it into the engine and testing it once.
+
+**Decided.** Mark, 2026-12-19, relayed by the project coordinator: "So we have three levels, introduction, time flow of tradition and separate story and profile stories."; "Pass it on"; asked whether M42 should go into the engine and get one test: "Yes, M42 and test". `Engine/Rulings.md` M42. It also carries his ruling of 2026-12-17, "if we are doing a full story brief then we do less in the tradition brief", which had been given for one brief and was not yet in the engine.
+
+**What changed.**
+- `Engine/kinds/tradition.md`, The telling: a tradition is told on three levels, the opening's summary, the time flow, and the stories and people in their own briefs. The middle is the time flow: its generations in order, who they were, what they believed and how they lived it out, each change named where it happens. A happening or person with its own brief, or waiting for one, gets a sentence or two on what it shows of the people, never its scenes. This replaces M40's one main witness a scene for a tradition.
+- `Engine/kinds/tradition.md`, In the research, and `Engine/templates/Research.md`: a tradition's one table of rows runs in time order, generation by generation, its theme and source in their columns (replacing M40's order by what they lived through).
+- `Engine/templates/Plan.md`, Rows: a tradition's rows go generation by generation, only those the time flow tells; a happening or person with its own brief gets a row or two, the rest go under Where each find goes.
+- `Engine/Rulings.md`: the M40 row now points to its story line in `standard/telling.md`, since its tradition line has gone.
+
+**Kept:** every other ruling (148 rows hold their line), the bar, the checks, the standard and every page's word limit; M41's opening summary. The judged set reaches the same verdicts (seats-opus 1 of 8, seats-sonnet 3 of 12); both standards replay as locked; 79 checks pass.
+
+**What follows:** one blind tradition first draft, the Scattered Households from run 7's research, scored against the standard. Judging a brief after its one mend waits for that result.
