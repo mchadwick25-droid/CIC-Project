@@ -9631,3 +9631,13 @@ All six seats heard a story told once and in order, where under the old first mi
 **Kept:** every other ruling (148 rows hold their line), the bar, the checks, the standard and every page's word limit; M41's opening summary. The judged set reaches the same verdicts (seats-opus 1 of 8, seats-sonnet 3 of 12); both standards replay as locked; 79 checks pass.
 
 **What follows:** one blind tradition first draft, the Scattered Households from run 7's research, scored against the standard. Judging a brief after its one mend waits for that result.
+
+## 2026-12-19 — Test run 9 (Scattered Households, three levels, blind) scored
+
+**Ruling:** M42 (Mark, 2026-12-19, "Yes, M42 and test"): one blind tradition first draft on cc14b515ca, from run 7's research.
+
+**Run 9.** Built from run 7's research, its rows put in time order, so no research was done again. The run reports three small blindness breaks, none opened: two searches printed lines from the replay standard and the judged set, and a word count printed the model brief's counts. Its plan failed its test once (both seats heard a list) and passed when written again. The draft is 3,836 words against a plan of about 2,700; grade 8.4, ease 71.6. The source check held all but 10 of 187 sentences, 1 of them a stop; the claims check found 11, 9 of them stops. All six seats retold the center; four heard the writers' story, two a list, two a step back. The story edit found 9 structural findings. It did not meet the standard (rigor, the seats, right the first time and the cost); reading met it. It cost 3.66M tokens with the research reused.
+
+**What it shows.** The plan went generation by generation, as M42 asks, but inside each generation it listed its rows document by document (Rome's letter, Bithynia, Ignatius's road), and the draft followed. Pliny, Justin's trial, Lyon, the Easter quarrel and Ignatius's road, each with its own brief or waiting for one, were told at scene length (nine to fourteen sentences each), where M42 gives them a sentence or two. The draft ran 42% past its plan. Five blind tradition first drafts under five versions of the tradition page have all run document by document.
+
+**Kept:** every ruling, the bar, the checks and the standard. No engine change is made; what comes next goes to Mark.
