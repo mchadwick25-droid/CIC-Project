@@ -9602,3 +9602,16 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 All six seats heard a story told once and in order, where under the old first minute all six heard the night told twice (run 6). Five of six retold the plan's center; the skeptic partly. No seat heard it talk down. The source check held all but 1 of 50 sentences; its one stop renders "lo maltratan" as "beat him", where the source says only that they mistreated him. The claims check found 4, two of a stopping kind: the opening's "the storm broke on the church" in the narrator's voice before the pamphlet is named (bar 6), and the forgiveness words given whole from a damaged page (bar 22). The story edit found 3 structural findings, each guiding: the step back to Luis's arrest at two in the morning (said aloud, and every seat followed it), and the setting (the war, the closed seminary, the spying) coming after four paragraphs that stand on it. It did not meet the standard (rigor, reading below grade 8, right the first time and the cost) and was nearest on the seats. It cost 3.34M tokens.
 
 **What it shows so far.** With the first-minute center lifted, the repeat is gone. What remains is sentence-level rigor and the setting's place, and a story that reads below grade 8, as runs 3 and 6 did. No engine change is made until run 7 is scored.
+
+## 2026-12-19 — Test run 7 (Scattered Households, blind, on M40) scored; both M40 tests missed
+
+**Ruling:** M40 (Mark, 2026-12-19): two fresh blind first drafts on 126a7cfcd9.
+
+**Run 7.** The Scattered Households a fourth time, blind, on 126a7cfcd9, every hand on Opus. Its plan failed its test once and passed the second time with the skeptic's objection (a list) kept for the writer. The draft is 2,726 words against a plan of about 2,300; grade 7.8, ease 74.7. The source check held all but 8 of 135 sentences, 6 of them stops; the claims check found 5, 3 of them stops. All six seats retold the center. Three heard the writers' story and one a list; five of six said it is not told once in order. The story edit found 2 structural findings. The middle's spine is its documents, one to a scene in rough date order. The first minute and a half steps forward to 367, leaves the opening scene and returns to it, introduces two books twice, and sums up the trials and quarrels that are later told in full. It did not meet the standard (rigor, the seats, reading below grade 8, right the first time and the cost). It cost 4.94M tokens.
+
+**What M40 changed, and what it did not.**
+- The plan named one main witness for each scene, as M40 asks, and each scene became that witness's document: Rome's letter, Ignatius's letters, the Teaching, Justin, the Shepherd. One main witness a scene, in time order, is a tour of documents by another road.
+- For a story, lifting the first-minute center removed the repeat (run 8). For a tradition, the first minute still gives the whole picture (C39, bar 11), and here it did what the story's center did in runs 2 and 6: it told ahead, then went back, and named things that were then introduced again.
+- Both runs read below grade 8, as runs 3 and 6 did; no seat in run 8 heard it talk down.
+
+**Kept:** every ruling, the bar, the checks and the standard. No engine change is made; what comes next goes to Mark.
