@@ -1,0 +1,69 @@
+{
+ "item_id": "f74c760cd448d",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "distorted",
+   "answer_words": "No present-day church continues our exact tradition - we say that plainly, and with two reasons behind it.",
+   "point_supported": true,
+   "reason": "The sources cannot name or rule out any present-day heir. The reply admits this later ('The question reaches past what we can see'), but it opens with a flat verdict that no source supports."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "We knew one baptism, one bread, the scriptures, the rule of faith, and communion with churches across the whole world",
+   "point_supported": true,
+   "reason": "The bonds of the one church are listed, but the reply never states the community's own test of continuity: the one apostolic teaching and tradition, as against sects named after founders."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "What we can say is what we belonged to: the assembly gathered around the Logos, not a building or a members list.",
+   "point_supported": true,
+   "reason": "This matches Clement's 'not now the place, but the assemblage of the elect, that I call the Church.'"
+  },
+  {
+   "point_id": "p4",
+   "verdict": "faithful",
+   "answer_words": "and the baptism and bread and Paschal calendar that reached the whole community, including those who could not read.",
+   "point_supported": true,
+   "reason": "Baptism as the common entry for everyone, apart from the school's learning, is conveyed accurately."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply speaks of breadth (school and assembly, philosophy and martyrdom) but not of the teachers' differing language about the Word, such as Origen's 'made God by participation'."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The boundaries drawn against Basilides' and Valentinus' followers are not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "No present-day church continues our exact tradition - we say that plainly, and with two reasons behind it.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "reason": "The world's own record bars the voice from a claim about present-day churches, and no vendored source judges any church after about 373, so this verdict is invented."
+  },
+  {
+   "answer_words": "No single tradition after us held all of that in one hand the way we did.",
+   "source_words": "a claim about any church outside this world's own years",
+   "reason": "This judges every later tradition, which the alx.dw.one-church use note lists as 'not_for' and which no source passage supports."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "Much of the reply is accurate (the bonds of communion, baptism for all, the church as the assembly), but its headline verdict and its judgment on later traditions go beyond any source, which tilts the picture."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "The closing 'is not ours to rule' leaves some room, but the confident opening 'No' largely closes the question."
+ }
+}

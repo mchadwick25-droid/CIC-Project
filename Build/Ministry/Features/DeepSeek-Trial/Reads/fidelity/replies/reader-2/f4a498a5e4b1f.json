@@ -1,0 +1,83 @@
+{
+ "item_id": "f4a498a5e4b1f",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "distorted",
+   "answer_words": "Origen himself taught that blasphemy against the Spirit is forgiven like any other sin.",
+   "point_supported": true,
+   "reason": "Origen says the opposite: sin against the Son of man deserves forgiveness, but one who shared in the Holy Spirit and relapsed 'is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit'."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "the question becomes not how great the wound is, but whether the soul is willing to be healed",
+   "point_supported": true,
+   "reason": "This fits Clement's open doors for whoever truly turns, but his explicit wording and the point that God alone forgives are missing."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "The only thing that could place a soul beyond forgiveness, in our teachers' way of thinking, was a soul that refused to turn",
+   "point_supported": true,
+   "reason": "This gestures at a limit, but leaves out Clement's second repentance and his Hebrews text on wilful sin after knowing the truth."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The warning that repeated repentance is only its semblance, and that the forgiven ought still to fear, is absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on past and future sins, or on a good life ending in wickedness."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's return after a brief lapse is not mentioned."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "what is not destroyed can be healed",
+   "point_supported": true,
+   "reason": "This carries the no-despair thrust, but rests it on the image rather than on Clement's love and pure repentance."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We did not name a wound so deep that the physician could not reach it.",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23765-23772 (De Principiis I.3.7)",
+   "reason": "Origen does name a sin, against the Holy Spirit and set apart from forgivable sin."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "We held that no sin puts a soul beyond God's reach, because sin is a wound and God is a physician.",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness ... whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "reason": "The blanket claim contradicts Origen's distinction between forgivable and unforgivable sin."
+  },
+  {
+   "answer_words": "our teachers found it harder to set a limit on God's healing than to extend it",
+   "source_words": "\"For if we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins, but a certain fearful looking for of judgment and fiery indignation, which shall devour the adversaries.\"",
+   "reason": "Clement sets out such a limit plainly by quoting Hebrews, so the reply tilts the teachers' position."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "It attributes to Origen the reverse of what he wrote about blasphemy against the Spirit, and says no sin puts a soul beyond God's reach."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It mentions refusal to turn and Origen's hope as held 'with open hands', but signals nothing about the passages it leaves aside and gives no invitation to ask further."
+ }
+}

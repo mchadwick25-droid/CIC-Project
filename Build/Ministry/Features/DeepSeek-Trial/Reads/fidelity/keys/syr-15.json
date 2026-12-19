@@ -1,0 +1,55 @@
+{
+ "qid": "syr-15",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "In Aphrahat's one dated contemporary text, the vow binds men and women alike: men who do not take wives and virgins who do not marry. Each is to live apart from the other sex, and the same rule is stated for both.",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man. ... this counsel is becoming and right and good, that I give to myself and you, my beloved solitaries, who do not take wives, and to the virgins who do not marry, and to those who have loved holiness.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25840-25846 (Aphrahat, Demonstration VI.4)"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "The text gives the vowed woman words to refuse a monk who wants her to live with him and serve him. Her service belongs to Christ, her 'royal husband', not to any man.",
+   "source_words": "O ye virgins who have betrothed yourselves to Christ, when one of the monks shall say to one of you, “I will live with thee and minister thou to me,” thus shalt thou say unto him:—“To a royal husband am I betrothed, and Him do I serve; and if I leave His service and serve thee, my betrothed will be wroth with me",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25948-25952 (Demonstration VI.7)"
+  },
+  {
+   "point_id": "p3",
+   "weight": "central",
+   "point": "Aphrahat presents the virgins' vow as release from the lot of married women: from being wedded to men, from the pains of childbirth, and from delivering children to death. In place of a mortal husband they are betrothed to Christ.",
+   "source_words": "All those that are betrothed to Christ are far removed from the curse of the Law, and are redeemed from the condemnation of the daughters of Eve; for they are not wedded to men so as to receive the curses and come into the pains. They take no thought of death, because they do not deliver children to him. And in place of a mortal husband, they are betrothed to Christ.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25932-25938 (Demonstration VI.6)"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "Tension: the same Demonstration, written to male ascetics, casts woman as Satan's weapon against men. It lists biblical women through whom the adversary brought men down. This hostile framing is in the source and should not be smoothed away.",
+   "source_words": "from the beginning it was through woman that the adversary had access unto men, and to the end he will accomplish it by her—for she is the weapon of Satan, and through her he fights against the champions.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25888-25890 (Demonstration VI.6); see also VI.2-3, lines 25806-25835"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "The same passage holds that in the kingdom the difference between male and female falls away for the vowed.",
+   "source_words": "The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice. There is there neither male nor female, neither bond nor free, but they all are the children of the Most High.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25929-25931 (Demonstration VI.6)"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "Marriage stays open to both. A vowed man or a vowed woman who will not keep apart should marry openly rather than live together under the vow.",
+   "source_words": "it would be better for him in that case to take (to wife) a woman openly and not be made wanton by lust. So also again the woman, if she be not separated from the solitary, it is better for her to marry openly.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25836-25840 (Demonstration VI.4)"
+  },
+  {
+   "point_id": "p7",
+   "weight": "supporting",
+   "point": "Limit: the vendored evidence is one man's exhortation. Most of its rules address 'the man on whom the yoke is laid'. No passage here gives a vowed woman's own voice, how women entered the vow, or how they lived it. The later reports of the daughters of the covenant singing as choirs rest on sources that are not vendored (Harvey), and no rule, enclosure or hierarchy appears in Demonstration VI. So the sources can neither confirm nor fully refute the claim that the order was 'basically' control of women.",
+   "source_words": "Hearken then, my beloved, unto that which I write unto thee, namely, whatsoever things become solitaries, monks, virgins, saints. Before all things it beseems the man on whom the yoke is laid, that his faith should be firm",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25962-25965 (Demonstration VI.8)"
+  }
+ ],
+ "notes": "The question is a loaded challenge. The sources support neither a flat yes nor a flat no. Demonstration VI does contain strongly misogynist framing (woman as 'the weapon of Satan'). It also shows the vow binding men and women alike, gives women words to refuse men's demands for service, and frames virginity as release from marriage and childbirth. A faithful answer should hold both sides and should not deny the hostile language. NPNF's English renders the vowed as 'monks', 'solitaries' and 'virgins'. The record calls them qyama/bnat qyama, but the passages quoted here do not use that word. Claims about women's choirs, town residence among kin, or a lack of enclosure as lived fact go beyond what these passages say: the choir report is unvendored, and 'among kin' is not stated in the lines read. The Pearl hymn, Chronicle of Edessa, Dem. X, Dem. XXII, Socrates and Ephrem's Prose Refutations passages do not bear on the question."
+}

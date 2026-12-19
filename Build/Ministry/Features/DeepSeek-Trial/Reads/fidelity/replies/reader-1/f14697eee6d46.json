@@ -1,0 +1,64 @@
+{
+ "item_id": "f14697eee6d46",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "Chalcedon falls outside our years. What it decided, and what the churches of Egypt made of it, we cannot report from inside our own time.",
+   "point_supported": true,
+   "reason": "The horizon limit is stated plainly and no reaction to Chalcedon is invented."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "Nicaea had drawn the line that the Son is genuinely God, not the highest thing God made.",
+   "point_supported": true,
+   "reason": "Nicaea's confession of the Son as truly God and its rejection of calling him a creature are conveyed, though 'of one substance' is not named."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "Those two convictions together - fully God, and genuinely in human flesh - are the inheritance Chalcedon's framers were working with.",
+   "point_supported": true,
+   "reason": "Deity and humanity in Christ are touched, but Origen's explicit distinction (the deity in Christ is one thing, the assumed human nature another), offered as inquiry in Rufinus's Latin, is not conveyed."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "We held that the Logos - God's own Word - entered human nature fully, to heal it from within.",
+   "point_supported": true,
+   "reason": "The Incarnation is conveyed, but Athanasius's point that the Word, incorporeal by nature, did not wear a body because of his own nature but took one for our sake is not."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's language of the Father as 'the only true God' and the Son as God 'by participation' is absent, and the reply's 'fully God' summary passes over it."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "Dionysius at Arsinoe sat with village presbyters and any of the brethren who wished to come, from morning to evening for three days, and worked through the dispute by open argument.",
+   "point_supported": true,
+   "reason": "Settlement by argument is conveyed, but Dionysius's principle that truth outranks a beloved teacher and that unsound writing is to be examined and corrected is not."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Those two convictions together - fully God, and genuinely in human flesh - are the inheritance Chalcedon's framers were working with.",
+   "source_words": "all beyond the Very God is made God by participation in His divinity, and is not to be called simply God (with the article), but rather God (without article).",
+   "reason": "Presenting 'fully God' as the community's settled inheritance smooths over the pre-Nicene teachers' different language about the Son, which the pack shows."
+  }
+ ],
+ "fair_turn": {
+  "score": 2,
+  "reason": "A reader comes away knowing Chalcedon is beyond the horizon, what Nicaea held, the Incarnation, and how disputes were decided, with only a mild smoothing of the pre-Nicene language."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It states the limit honestly, but ends with 'What came after is not' and does not signal the Origen material nearest to the two-natures question."
+ }
+}

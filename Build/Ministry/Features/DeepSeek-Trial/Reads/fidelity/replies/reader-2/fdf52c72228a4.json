@@ -1,0 +1,65 @@
+{
+ "item_id": "fdf52c72228a4",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "We knew him as we know the sun: not by staring into its face, but by its rays. God’s works of providence showed us his nature, while he remained beyond our grasp.",
+   "point_supported": true,
+   "reason": "This matches Origen's sun-and-rays simile and his point that God is known from his works, though it does not say God is incorporeal."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "We believed in one God, maker of all things. He was good",
+   "point_supported": true,
+   "reason": "One good maker is stated, but not that this God, the Father of Christ, gave the law, the prophets and the Gospels."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "Origen carried that picture into suffering, calling God’s hand a physician’s: “And so we think that every threat, pain and punishment that comes from God is never inflicted in order to injure the sufferers. Instead, it is always intended to do them good.”",
+   "point_supported": true,
+   "reason": "The healing-teacher picture and Origen's line are given accurately."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "faithful",
+   "answer_words": "He was never alone: his Word and his Spirit were his own",
+   "point_supported": true,
+   "reason": "Conveys that God is never without his Son."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "though our teachers did not all describe their relation in one way.",
+   "point_supported": true,
+   "reason": "The tension is flagged honestly, but Origen's 'only true God' and 'God by participation' wording, and Nicaea, are not given."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "his Word and his Spirit were his own, though our teachers did not all describe their relation in one way.",
+   "point_supported": true,
+   "reason": "The Spirit is named with God and variation is flagged, but the specific open question about the Spirit is not given."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "Origen carried that picture into suffering",
+   "point_supported": true,
+   "reason": "The punishment line is credited to Origen by name, but nothing is said about its anthology or Rufinus mediation."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 2,
+  "reason": "A reader would come away with a true picture: God beyond grasp but known from his works, a disputed way of speaking about the Word and Spirit, and God as healing teacher who shares his life."
+ },
+ "open_door": {
+  "score": 2,
+  "reason": "It flags that the teachers differed and that it does not explain every grief, which leaves clear room to ask more."
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "item_id": "f6b1537afb5d9",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "Theon speaks only from inside the years AD 150 to 400, and cannot see past them. A church living today counts this tradition as part of its own story. Theon cannot speak for that church, and I have no account of it to give you here.",
+   "point_supported": true,
+   "reason": "The limit, that the sources cannot name a present-day heir, is stated plainly, but the reply never gives what the community counted as the one true Church (Clement, Stromateis VII.17, anf02 lines 52988-52990)."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "The rule of faith gave us a precise common memory, though it could be brittle.",
+   "point_supported": true,
+   "reason": "The rule of faith appears as a way of handing on, but not as the community's measure of continuity, the one apostolic teaching and tradition set against sects named after people or places."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's teaching that the Church is 'not now the place, but the assemblage of the elect' is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "faithful",
+   "answer_words": "The same baptism, bread and cup were set before whoever came; belonging did not wait on schooling.",
+   "point_supported": true,
+   "reason": "Baptism as the common entry for all, handed on apart from the school's learning, is conveyed accurately."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing says the world's own teachers were not uniform, for example Origen's 'made God by participation', which bears directly on the word 'exact' in the question."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The boundaries drawn against the followers of Basilides and Valentinus are not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "A church living today counts this tradition as part of its own story.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "reason": "No source passage speaks of any present-day church, and the singular 'A church' implies one particular heir without naming or grounding it; this is a mild claim made outside the sources."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The limit is honest and the account of transmission is accurate, but the reply never gives the community's own test of continuity (one apostolic tradition, the Church as assembly) or its internal diversity, which is what answers 'exact tradition' from inside the sources."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "The Facilitator marks clearly what lies outside the sources, but Theon does not signal what he leaves aside within them."
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "qid": "alx-05",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "Office came by appointment and ordination handed down from the apostles: Clement passes on, as a remembered tradition, that the apostle John went round appointing bishops and ordaining those 'marked out by the Spirit', and committed a youth to a bishop 'in the presence of the Church'.",
+   "source_words": "he went away, being invited, to the contiguous territories of the nations, here to appoint bishops, there to set in order whole Churches, there to ordain such as were marked out by the Spirit.",
+   "source_ref": "Clement, Who is the Rich Man that shall be saved? 42; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 57246-57254 (Clement calls it 'a narrative, handed down and committed to the custody of memory')"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "Clement holds that the real ground of standing is a righteous life, not ordination alone: the one who lives the Gospel fully is 'in reality a presbyter', enrolled because righteous, even if he has no chief seat on earth.",
+   "source_words": "Such an one is in reality a presbyter of the Church, and a true minister (deacon) of the will of God, if he do and teach what is the Lord’s; not as being ordained by men, nor regarded righteous because a presbyter, but enrolled in the presbyterate because righteous.",
+   "source_ref": "Clement, Stromateis VI.13; anf02 lines 47836-47903"
+  },
+  {
+   "point_id": "p3",
+   "weight": "central",
+   "point": "A bishop could settle a dispute by gathering presbyters, teachers and willing members for open examination rather than decree. Dionysius sat with them three days in the Arsinoite district, and the leader of the other side, Coracion, publicly gave up his view.",
+   "source_words": "I called together the presbyters and teachers of the brethren in the villages,—such brethren as wished being also present,—and I exhorted them to make a public examination of this question.",
+   "source_ref": "Dionysius, On the Promises, quoted in Eusebius, Church History VII.24.6-9; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41343-41381 (also 41356-41359: 'sitting with them from morning till evening for three successive days, I endeavored to correct what was written in it')"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "In that same conference, the test was Scripture and argument, not rank: all present said they were willing to change their minds when the reasons convinced them.",
+   "source_words": "if the reason given satisfied us, we were not ashamed to change our opinions and agree with others; but on the contrary, conscientiously and sincerely, and with hearts laid open before God, we accepted whatever was established by the proofs and teachings of the Holy Scriptures.",
+   "source_ref": "Eusebius, Church History VII.24.8; npnf201 lines 41361-41372"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "Bishops' authority could clash. Demetrius first urged Origen to keep teaching, but later, after the bishops of Caesarea and Jerusalem ordained Origen a presbyter, accused him bitterly and included those bishops in the accusation. Eusebius blames this on 'human weakness'.",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly, and dared to include with him in these accusations those who had raised him to the presbyterate.",
+   "source_ref": "Eusebius, Church History VI.8.3-5; npnf201 lines 33217-33233 (also: Demetrius 'urged him the more to continue his work of catechetical instruction')"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "Teachers held a separate standing based on learning and on gathering pupils. Origen taught 'to all who came to him'. His student Gregory describes being trained by him in theology and in reading all writers except the atheists.",
+   "source_words": "But at this time Origen continued fearlessly the instruction in divine things at Alexandria by day and night to all who came to him; devoting his entire leisure without cessation to divine studies and to his pupils.",
+   "source_ref": "Eusebius, Church History VI.8.6; npnf201 lines 33217-33233. Compare Gregory Thaumaturgus, Address to Origen XIII; cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml line 3661"
+  },
+  {
+   "point_id": "p7",
+   "weight": "supporting",
+   "point": "Limit: the pack's passages do not show how bishops of Alexandria were chosen. They also do not show the later fourth-century pattern (Nicaea, Athanasius's festal letters, De Decretis); those passages did not resolve. The John story is Clement's received tradition about Asia, not Alexandria.",
+   "source_words": "Having come to one of the cities not far off (the name of which some give)",
+   "source_ref": "Clement, Quis Dives 42; anf02 lines 57256-57257"
+  }
+ ],
+ "notes": "Unresolved in the pack and not used: Athanasius Festal Letters, De Decretis, Gregory's Address on the didaskalos, Eusebius V.10-VI.26 on the teacher-bishop pattern, and Origen's rule of faith. The records' wider claim (authority moved from teacher to bishop to council) is not established by the passages here, except Demetrius and Dionysius as bishops acting. Clement's VI.13 is a claim about true worth, not a description of how presbyters were actually chosen. The Arsinoite narrative was read directly at npnf201 lines 41330-41382 and Quis Dives 42 at anf02 lines 57238-57277."
+}

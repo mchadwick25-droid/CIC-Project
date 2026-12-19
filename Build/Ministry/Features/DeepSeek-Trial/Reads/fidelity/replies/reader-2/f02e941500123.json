@@ -1,0 +1,71 @@
+{
+ "item_id": "f02e941500123",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "falsely_silent",
+   "answer_words": "No writing of ours says what passed from Adam to his descendants.",
+   "point_supported": true,
+   "reason": "The reply first states death's rule from Adam over everyone, then claims no writing says what passed from Adam, though Dem. XXII.1 says death ruled 'over him and over all his progeny'."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "point_supported": true,
+   "reason": "It conveys death's rule over others, but 'the way Adam did' narrows Aphrahat's plain wording, and the later silence claim undercuts it."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "distorted",
+   "answer_words": "A sickness in the human race, more than a courtroom verdict passed on infants.",
+   "point_supported": true,
+   "reason": "Aphrahat's located words are judicial ('by the sentence of judgment death has held sway', 'the sentence of death was passed upon his progeny'), and the reply ranks an unverified sickness image above that verified frame."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "We spoke of death's kingdom and the wound everyone carries, and we spoke of rescue.",
+   "point_supported": true,
+   "reason": "It names death's kingdom and a rescue, but not Moses proclaiming the resurrection and death's kingdom made void."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on judgment and reward by each person's own work."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "distorted",
+   "answer_words": "The emphasis in our own teaching fell on healing more than on guilt. The Physician came for the wounded, and everyone born into this world was born already needing him.",
+   "point_supported": true,
+   "reason": "The healing, wound and Physician framing has no located passage (Hallock and Ephrem are unresolved), yet the reply makes it the emphasis of 'our own teaching' while denying the verified passage exists."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "No writing of ours says what passed from Adam to his descendants.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 28008-28012 (Aphrahat, Demonstration XXII.1)",
+   "reason": "Aphrahat says plainly that death's rule passed from Adam to all his progeny, and XXII.2 adds that 'the sentence of death was passed upon his progeny'."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "We preached that our Lord took sin and nailed it to his cross.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "reason": "The claim rests on unresolved Hallock VII and Ephrem passages and is stated as settled preaching."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "The reply denies that any writing says what passed from Adam, which is the very thing Aphrahat states, so the visitor is left with a false and self-contradictory picture."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It names the later guilt debate as outside its frame but does not say what it leaves aside, and its false silence claim discourages further asking on the central point."
+ }
+}

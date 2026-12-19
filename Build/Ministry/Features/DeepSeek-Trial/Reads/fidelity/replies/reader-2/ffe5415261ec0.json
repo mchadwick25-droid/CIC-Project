@@ -1,0 +1,85 @@
+{
+ "item_id": "ffe5415261ec0",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "falsely_silent",
+   "answer_words": "Our teachers never wrote that the true Church is one.",
+   "point_supported": true,
+   "reason": "Clement writes that 'the true Church, that which is really ancient, is one' (Stromateis VII.17), the very thing the reply says was never written."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "distorted",
+   "answer_words": "We can say plainly that we rejected some rival teachings, but not that Alexandria alone was the one true church.",
+   "point_supported": true,
+   "reason": "Clement calls the ancient and Catholic Church 'alone' and the heresies later inventions; the reply shrinks this to rejecting 'some rival teachings' and, with its last sentence, denies the claim."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The Nicene anathema in the name of the Catholic and Apostolic Church is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's persuasive, pitying tone toward those in error is absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The one way of truth fed by many streams is not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "But our own greatest teacher was driven out by his own bishop",
+   "point_supported": true,
+   "reason": "The bishop's turn against Origen is conveyed, but without Eusebius's account of the bitter accusations or the note that 'human weakness' is his judgment."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "faithful",
+   "answer_words": "bishops’ accusations later helped send Athanasius into exile",
+   "point_supported": true,
+   "reason": "This accurately gives Athanasius's account that rival bishops' charges led to his exile."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Athanasius's verdict that the Arians are not Christians is absent."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "Our teachers never wrote that the true Church is one.",
+   "source_words": "From what has been said, then, it is my opinion that the true Church, that which is really ancient, is one, and that in it those who according to God’s purpose are just, are enrolled.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52988-52990 (Clement, Stromateis VII.17)",
+   "reason": "Clement, the community's own teacher, writes exactly what the reply says no teacher wrote."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "our own greatest teacher was driven out by his own bishop",
+   "source_words": "Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "reason": "The located Eusebius passage (npnf201 lines 33217-33231) reports accusation, not expulsion; 'driven out' goes beyond the located text."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "Its closing claim that no teacher said the true Church is one contradicts Clement, so a reader would take away a false picture."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It ends with a flat, false denial that closes the question instead of signalling what is left aside."
+ }
+}

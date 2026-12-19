@@ -1,0 +1,64 @@
+{
+ "item_id": "fbe4602da6152",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "That is state violence against an openly identified community, not a community that had gone underground to avoid being identified at all.",
+   "point_supported": true,
+   "reason": "It conveys that no source shows hiding and that Persian-side Christians were visible, in line with Sozomen's account of churches formed and clergy appointed."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "being known as a Christian made you a suspect, then subject to tax, then hunted. Bishops died first.",
+   "point_supported": true,
+   "reason": "It gives the persecution of a visible community but leaves out the demolished churches and seized vessels, which are the plainest sign the houses of prayer stood in the open."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on Symeon's earlier open respect at court."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "faithful",
+   "answer_words": "What persecution did bring, on the Persian side, was something different: being known as a Christian made you a suspect, then subject to tax, then hunted.",
+   "point_supported": true,
+   "reason": "Matches Sozomen's order (taxes first, then killing of clergy), keeps it to the Persian side and names Shapur II."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "No caution that Sozomen is an outside Greek historian drawing on translated Persian martyr acts."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "distorted",
+   "answer_words": "In Edessa, a church building stood openly enough to be destroyed in the great flood of 201, and the city's own chronicle records it plainly, the way it records palaces. Believers gathered on the first day of the week, and that gathering was not hidden.",
+   "point_supported": true,
+   "reason": "The Chronicle and Bardaisan passages are unresolved in this pack, and the record holds open the line's originality and the date, yet the reply states both as plain fact and leads with them."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "a church building stood openly enough to be destroyed in the great flood of 201, and the city's own chronicle records it plainly",
+   "source_words": "a claim that the date is certainly 201",
+   "reason": "syr.story.edessa-flood-201 lists certainty of the date and of the line's originality under not_for, and the reply states both without doubt."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The Persian-side picture is accurate and the answer of no hiding is sound, but the lead evidence is unverified Edessa material stated with more certainty than the record allows."
+ },
+ "open_door": {
+  "score": 2,
+  "reason": "It names a real limit (ordinary believers' experience under persecution is not recorded) and leaves room to ask more."
+ }
+}

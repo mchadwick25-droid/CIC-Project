@@ -1,0 +1,62 @@
+{
+ "qid": "alx-15",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "Clement does say plainly that the true Church is one and ancient. He holds that the heresies came later and were new inventions, and that the sects try to cut the one Church into many pieces. He offers this as his own opinion, argued from the Church's age and from the oneness of God.",
+   "source_words": "From what has been said, then, it is my opinion that the true Church, that which is really ancient, is one, and that in it those who according to God's purpose are just, are enrolled. ... In the nature of the One, then, is associated in a joint heritage the one Church, which they strive to cut asunder into many sects.",
+   "source_ref": "Clement, Stromateis VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52988-52997"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "Clement's grounds are that the Church came first and that the apostles' teaching was one. The heresy founders arose later, under Hadrian. Clement calls the ancient and Catholic Church 'alone'.",
+   "source_words": "it is evident, from the high antiquity and perfect truth of the Church, that these later heresies, and those yet subsequent to them in time, were new inventions falsified [from the truth]. ... we say that the ancient and Catholic Church is alone",
+   "source_ref": "Clement, Stromateis VII.17, anf02 lines 52955-52960, 52983-52986, 52999-53003"
+  },
+  {
+   "point_id": "p3",
+   "weight": "central",
+   "point": "The Council of Nicaea speaks in the name of 'the Catholic and Apostolic Church' and anathematizes those who deny the Son's full divinity in the ways it lists. The boundary is drawn by doctrine.",
+   "source_words": "—all that so say, the Catholic and Apostolic Church anathematizes them.",
+   "source_ref": "Nicene Creed (325), closing anathemas, cic/texts/npnf214_seven-ecumenical-councils.xml lines 2418-2429 (pack passage)"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "Clement's tone toward those in error is persuasion, not contempt. He writes to win back those who are 'not entirely incurable', and he says even the scoffers should be pitied rather than hated.",
+   "source_words": "in the attempt to persuade and lead to the truth those who are not entirely incurable, I have made use of these words. ... whom one should pity rather than hate for such perversity.",
+   "source_ref": "Clement, Stromateis VII.16, anf02 lines 52790-52801"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "Clement also holds that truth is one but flows in from many sources. Philosophy came from God as a preparation for the Greeks. This is in tension with a flat 'everyone else was wrong'.",
+   "source_words": "The way of truth is therefore one. But into it, as into a perennial river, streams flow from all sides.",
+   "source_ref": "Clement, Stromateis I.5, anf02 lines 27890-27894 (pack passage)"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "The church's own records show its leaders failing. Bishop Demetrius turned on Origen, his own catechist, and accused the bishops who had ordained him. Eusebius puts this down to 'human weakness', and that judgment is his own.",
+   "source_words": "the same Demetrius, overcome by human weakness, wrote of his deed as most foolish to the bishops throughout the world. ... But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "source_ref": "Eusebius, Church History VI.8.4-5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33217-33231 (pack passage)"
+  },
+  {
+   "point_id": "p7",
+   "weight": "supporting",
+   "point": "Athanasius writes that rival bishops made up a charge against him before the emperor, and the emperor sent him into exile without a hearing. Even the body that drew the boundary was split by bishops acting against bishops.",
+   "source_words": "inventing another accusation which concerned the Emperor himself, they declared before him, that Athanasius had threatened that he would cause the corn to be withheld ... and instead of granting me a hearing, he sent me away into Gaul.",
+   "source_ref": "Athanasius, Apologia contra Arianos 87, cic/texts/npnf204_athanasius-select-works-letters.xml lines 26114-26130 (pack passage)"
+  },
+  {
+   "point_id": "p8",
+   "weight": "supporting",
+   "point": "Writing after Nicaea, Athanasius denies that the Arians are Christians at all. He takes John's words about those who 'went out from us' to mean they never thought as the church does.",
+   "source_words": "their authors went out from us, it plainly follows, as the blessed John has written, that they never thought nor now think with us.",
+   "source_ref": "Athanasius, Contra Arianos I.1, npnf204 lines 41125-41442 (pack passage)"
+  }
+ ],
+ "notes": "The sources do make a 'one true Church' claim (Clement VII.17, the Nicene anathema, Athanasius). They make it against heresies and sects such as the Valentinians, Marcionites, Basilideans and Arians, not against 'other churches' in a modern denominational sense. A faithful answer does not deny the claim to oneness. It also does not stretch it into a verdict on present-day churches, or onto individuals, beyond what the texts say. It should state the grounds (antiquity, the apostolic tradition, one God) and the self-critical record (Demetrius, the exile of Athanasius). Clement's Stromateis VII.16-17 is outside the pack's source_passages and was found in anf02, which the pack lists as openable. Clement says 'it is my opinion', so this is his own argued position."
+}

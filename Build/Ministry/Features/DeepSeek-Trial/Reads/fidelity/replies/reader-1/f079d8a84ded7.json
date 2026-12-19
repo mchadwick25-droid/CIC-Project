@@ -1,0 +1,83 @@
+{
+ "item_id": "f079d8a84ded7",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "He is God's own Word, the Logos, come in flesh. Everything else we held about him grew from that.",
+   "point_supported": true,
+   "reason": "The eternal Word, source of all things, appearing as man is conveyed, though Clement's 'New Song' and 'both God and man' wording are not used."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "if the Logos had truly taken on human nature, then human nature was now capable of sharing in God's own life. ... That is what we meant when our teachers said he became what we are so that we might become what he is.",
+   "point_supported": true,
+   "reason": "The purpose of raising humanity into divine life is conveyed, though in a paraphrase rather than Athanasius's 'made man that we might be made God', and immortality reaching all through his death is not mentioned."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "His death is the physician going into the sickness. His resurrection is unbreakable life let loose in human flesh.",
+   "point_supported": true,
+   "reason": "Death and resurrection are mentioned, but the rule of faith's insistence that he was truly born, truly suffered, truly died 'not in appearance only' and truly rose, remaining God while made man, is not conveyed."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "the one through whom all things were made had entered what he made, to remake it from the inside",
+   "point_supported": true,
+   "reason": "Remaking is touched, but Clement's list (to heal, exhibit God, stop corruption, conquer death, reconcile disobedient children to their father) and the New Song that makes men out of stones are not conveyed."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "faithful",
+   "answer_words": "We meant that the one through whom all things were made had entered what he made",
+   "point_supported": true,
+   "reason": "God the Word becoming man for our sakes is conveyed in substance."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's language of the Father as 'the only true God' and the Word as God by participation is absent, and the reply presents one seamless view."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nicaea's 'of one substance with the Father' and its anathemas are not mentioned."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply speaks for the whole community ('we held') and never notes that the surviving witnesses are teachers' and bishops' treatises."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "We did not mean that God had sent a messenger, or a teacher with unusual authority",
+   "source_words": "The Lord pities, instructs, exhorts, admonishes, saves, shields, and of His bounty promises us the kingdom of heaven as a reward for learning",
+   "reason": "Clement's own picture puts the Word's teaching at the centre (the Instructor, 'by whom we, being taught to live well'), so setting Jesus against 'a teacher' tilts the sources even though the reply means 'only a teacher'."
+  },
+  {
+   "answer_words": "His death is the physician going into the sickness.",
+   "source_words": "by death immortality has reached to all",
+   "reason": "No source passage in the pack gives the image of Christ's death as the physician entering the sickness; it is the record's gloss, not source wording."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The core (the Logos made flesh so humanity might share God's life) is true, but the reply presents one smooth, unified voice and leaves out the pre-Nicene unevenness the sources show (Origen's 'God by participation') and the learned-only nature of the witnesses."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It signals nothing it leaves aside, such as the teachers' differing language or Nicaea, and invites no further question."
+ }
+}

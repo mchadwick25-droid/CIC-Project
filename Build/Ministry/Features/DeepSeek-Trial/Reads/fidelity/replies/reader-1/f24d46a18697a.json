@@ -1,0 +1,76 @@
+{
+ "item_id": "f24d46a18697a",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "We believed in one God, maker of all things, good and just in the same person. And we believed this out loud, against neighbors who taught otherwise.",
+   "point_supported": true,
+   "reason": "It gives the Maker teaching with full confidence, but none of the passages behind it (Ephrem's Prose Refutations, the Book of the Laws) are in the pack, and the reply gives no sign that it rests on polemic it cannot show here."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "God setting the times of peace and evil beforehand is not mentioned."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "we did not pretend exemption. We answered with a roll-call of the persecuted: Abel, Jacob, Joseph, Moses, David, and Jesus himself. God's answer to his people's suffering was never that it would not touch them. It was presence, and resurrection after.",
+   "point_supported": true,
+   "reason": "It follows Demonstration XXI: God's presence rather than rescue, and the roll-call of the persecuted."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Ephrem's God showing himself as a baby is absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "We read every word of Scripture as a raza - a symbol bound to the truth it carries. Eden pointed to the cross, Adam to Christ. We sang more than we defined.",
+   "point_supported": true,
+   "reason": "It gives the symbolic method with typological examples, but not the pearl as a type of the singly begotten Word, and 'every word' overstates it."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Mercy to the merciful and seeing the Lofty One are not mentioned."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order. ... And with Bardaisan, notably, we agreed on one great point",
+   "point_supported": true,
+   "reason": "It admits common ground with Bardaisan, but states his teaching as fact without saying it comes through his opponents (Ephrem), and without the editor's view that he held to the one Christian God."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "source_words": "Ephraem accuses him of teaching Polytheism, in effect if not in words, but this charge seems to have arisen from a misunderstanding of his mythological forms; he apparently maintained always the supremacy of the one Christian God.",
+   "reason": "The pack's only passage on Bardaisan warns that Ephrem's charges may misread him; the reply drops the record's own 'as Ephrem reports' and states a rival's view as neutral fact."
+  },
+  {
+   "answer_words": "the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "source_words": "Bardaisan held that the stars shape a man's health and fortune, but not his choices.",
+   "reason": "The record says Bardaisan gave the stars a hand in health and fortune; 'the stars do not rule us' as a shared point overstates the agreement, which was only about choice."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The persecution answer and symbolic method are faithful, but the core claims about God against the rivals are given as settled, neutral fact, when the pack cannot show them and its one passage on Bardaisan cautions against the polemic."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "Naming the internal arguments over creation, freedom, the body and resurrection leaves some room to ask more, but it does not say what it leaves aside or how uncertain the rival portraits are."
+ }
+}

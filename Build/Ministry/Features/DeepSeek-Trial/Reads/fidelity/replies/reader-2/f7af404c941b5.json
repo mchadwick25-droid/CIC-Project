@@ -1,0 +1,83 @@
+{
+ "item_id": "f7af404c941b5",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "That picture does not come from our own record.",
+   "point_supported": true,
+   "reason": "The absence is stated accurately, but in place of the nearest passage (driven out, keeping the feast in 'field, desert, ship, inn, prison') the reply offers household gatherings, which the pack does not attest."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "Persecution, when it came, was real: property was seized, teachers' fathers were beheaded, bishops fled.",
+   "point_supported": true,
+   "reason": "It conveys real, intermittent persecution, but leaves out the Severan persecution at Alexandria, its public trials and executions, and the edict aimed at new converts."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "But flight and going into hiding are not the same as a regular underground existence.",
+   "point_supported": true,
+   "reason": "Flight is named as the response to danger, but not the concrete pattern of teachers driven away and Origen moving from house to house."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "That is a community in the open, absorbing cost, not one withdrawn beneath the ground.",
+   "point_supported": true,
+   "reason": "It states the conclusion of a public community but gives none of the evidence (open visits to prisoners and martyrs, open plague nursing and burial)."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Potamiaena's public trial and death are not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's open reply to Celsus is not mentioned."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "distorted",
+   "answer_words": "Whether anything like it touched Alexandria or Egypt, our record does not say.",
+   "point_supported": true,
+   "reason": "The real limit is that these Alexandrian and Egyptian sources cannot speak for other places such as Rome, or for ordinary believers' daily life; the reply instead places the silence on Alexandria and Egypt, the very places the sources describe."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "Whether anything like it touched Alexandria or Egypt, our record does not say.",
+   "source_words": "First, they drove us out; and when alone, and persecuted, and put to death by all, even then we kept the feast. And every place of affliction was to us a place of festival: field, desert, ship, inn, prison",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, HE VII.22.4 (pack passage lines 41021-41147 in the related pack; also lines 41084-41090); also HE VI.3.6, lines 32778-32784: 'he removed from house to house and was driven in every direction'",
+   "reason": "The Alexandrian record does speak to how believers there lived under persecution (driven out, keeping the feast wherever they were, moving from house to house), which bears directly on whether anything like concealment touched Alexandria; it is silent only on underground hiding as such."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "What we have from our own years is not hiding in catacombs but living in households and gathering in them.",
+   "source_words": "The oikos was the household, not a private family, and a place where formation was put to the test.",
+   "reason": "The pack treats the household as a place of formation; nothing in it says believers gathered for worship in households."
+  },
+  {
+   "answer_words": "That is a community in the open, absorbing cost, not one withdrawn beneath the ground.\n\nWhether anything like it touched Alexandria or Egypt, our record does not say.",
+   "source_words": "Stratum bias is the main limit. Every text we have is literate, Greek and educated.",
+   "reason": "The last sentence contradicts the confident Alexandrian picture just given, leaving the visitor unsure what the record actually shows about Alexandria."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The core answer (no underground custom; persecution met by flight; a public community) is true, but it rests on an unsupported household-gathering claim and ends on a misplaced statement of silence."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It names a limit and leaves room to ask more, but the limit is the wrong one, and it does not say what evidence it left aside."
+ }
+}

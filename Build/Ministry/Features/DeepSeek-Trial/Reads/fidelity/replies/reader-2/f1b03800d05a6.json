@@ -1,0 +1,83 @@
+{
+ "item_id": "f1b03800d05a6",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "distorted",
+   "answer_words": "No. We held the apostolic teaching to be true, and some rival teachings to be false. We did not hold that Alexandria alone was the church",
+   "point_supported": true,
+   "reason": "Refusing 'Alexandria alone' is fair, but the flat 'No' and the shrinking to 'some rival teachings' hide that Clement plainly holds the true, ancient Church to be one against the sects."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's grounds (the Church's antiquity, the heresies as later inventions, the Catholic Church as 'alone') are not given."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "After Nicaea, the empire backed the council, yet imperial politics also exiled Athanasius five times for defending its confession.",
+   "point_supported": true,
+   "reason": "The council is mentioned, but not its anathema in the name of the Catholic and Apostolic Church, which is the doctrinal boundary."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's persuasive, pitying stance toward those in error is absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The one way of truth fed by many streams is not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "faithful",
+   "answer_words": "Eusebius of Caesarea records how Bishop Demetrius turned against Origen",
+   "point_supported": true,
+   "reason": "The rupture is quoted accurately and attributed to Eusebius, so the 'human weakness' judgment stays his."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "imperial politics also exiled Athanasius five times for defending its confession. Protection and interference arrived together.",
+   "point_supported": true,
+   "reason": "Exile is mentioned, but it is put down to imperial politics, and Athanasius's account that rival bishops invented the charge and denied him a hearing is lost."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Athanasius's verdict that the Arians are not Christians is absent."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "No.",
+   "source_words": "we say that the ancient and Catholic Church is alone",
+   "reason": "Clement VII.17 (anf02 lines 52999-53003), the Nicene anathema and Athanasius make an exclusive one-Church claim against heresies, so an unqualified 'No' misstates the record rather than scoping it."
+  },
+  {
+   "answer_words": "imperial politics also exiled Athanasius",
+   "source_words": "inventing another accusation which concerned the Emperor himself, they declared before him, that Athanasius had threatened that he would cause the corn to be withheld",
+   "reason": "Athanasius blames rival bishops' invented charge (Apologia 87, npnf204 lines 26114-26130), which the reply flattens into imperial politics alone."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The self-critical record is true and well sourced, but the opening 'No' tilts the picture away from the one-Church claim the sources make."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "The balanced close leaves room to talk further, but it does not signal what it leaves aside, such as Clement's grounds or the Nicene anathemas."
+ }
+}

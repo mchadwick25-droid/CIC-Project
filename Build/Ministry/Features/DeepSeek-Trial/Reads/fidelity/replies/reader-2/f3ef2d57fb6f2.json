@@ -1,0 +1,86 @@
+{
+ "item_id": "f3ef2d57fb6f2",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "Our own sage wrote of pastors both gently and sternly: the good shepherd gives himself for the flock.",
+   "point_supported": true,
+   "reason": "Aphrahat's pastoral teaching is touched, but compressed: in the source the Good Shepherd who gave himself is Christ, and the watchful, toiling pastor who feeds the flock is his disciple."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply's 'By being made a bishop' gives no picture of fitness before choosing. Aphrahat's 'when they had learned the manners of pastors, they were chosen for the pastoral office' is not conveyed."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Sozomen's appointed priests and deacons, and Symeon as archbishop of Seleucia and Ctesiphon, are absent."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The persecution's targeting of priests and leaders of worship, and Symeon's arrest, are not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "Only a royal synod - not anything we ourselves settled - finally gave the Persian church one head, and that was after our own years closed.",
+   "point_supported": true,
+   "reason": "Royal involvement is touched, but as a synod the located Socrates chapter does not name, and Maruthas and the king's favour are absent."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "both gently and sternly",
+   "point_supported": true,
+   "reason": "'Sternly' hints at accountability, but the hireling comparison for the careless pastor is not given."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply states as fact the Nisibis bishops, the precedence quarrel, the covenant as a path to authority and the sage's letter in a synod's name, though no located passage supports them, and it never signals this."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "They were also called ihidaye, the Single Ones, a name that bound their undivided life to Christ the Only-Begotten himself.",
+   "source_words": "But neither Aphrahat nor Ephrem says in his writings that the vowed share Christ's singleness.",
+   "reason": "The shared word is attested, but saying the name 'bound' the vowed life to Christ himself claims the link the record says neither author makes."
+  },
+  {
+   "answer_words": "By the time our earliest surviving witness addresses them directly, the covenant was already established enough to need correcting, not founding",
+   "source_words": "Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven",
+   "reason": "The located Demonstration VI is a general call to watchfulness. It does not show an established order being corrected, so the claim is stated beyond the located evidence."
+  },
+  {
+   "answer_words": "Nisibis sang of its own, Jacob and Babu and Valgash, as the city's fathers and the ones who prayed for it.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "reason": "The Nisibene hymns did not resolve, so these named bishops and their praise rest on no located passage."
+  },
+  {
+   "answer_words": "And a teacher whose word held - like our own sage, whose exact rank was never recorded - could write to bishops in a synod's own name.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "reason": "The 344 letter in the bishops' name rests on an unresolved Parisot locus, yet it is stated as fact."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "It gives a hint of Aphrahat on pastors, but the picture rests mostly on unlocated claims and over-reads the ihidaya link. It also leaves out how pastors came to be chosen, the appointed clergy and the slaying of leaders, so it is noticeably tilted."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It admits rank was never settled, but it does not say what it leaves aside, such as the persecution of leaders or the outside historians' accounts, and it ends with a closing summary."
+ }
+}

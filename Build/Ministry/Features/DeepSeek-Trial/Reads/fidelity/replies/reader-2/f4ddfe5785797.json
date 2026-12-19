@@ -1,0 +1,76 @@
+{
+ "item_id": "f4ddfe5785797",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "every wound has a medicine",
+   "point_supported": true,
+   "reason": "This echoes VII.2 ('For all diseases there are medicines'), but God's not rejecting the penitent and forgiving the one who confesses is not stated."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "the only thing that kills is hiding it",
+   "point_supported": true,
+   "reason": "Hiding is right, but 'only' drops the other obstacle the source names: refusing repentance that is offered (Cain, Noah's generation)."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "No wound is named as beyond his reach.",
+   "point_supported": true,
+   "reason": "The limit is accurate, but the forgiven grave sins (Aaron, David, Peter) are not given."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "distorted",
+   "answer_words": "Our pastoral word ran the other direction entirely",
+   "point_supported": true,
+   "reason": "Aphrahat also warns that a second wound is hard to heal and tells the reader 'Do not be confident that there will be healing for thee', so the warning side is not absent, as 'entirely' implies."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The two-way Ezekiel warning is not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "faithful",
+   "answer_words": "the physician who receives you is bound to mercy and silence",
+   "point_supported": true,
+   "reason": "This matches VII.4 on giving the medicine of penitence and not publishing what is revealed."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Noah's generation, destroyed for refusing repentance, is not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "The door the sage kept open was not a narrow one.",
+   "source_words": "Do not be confident that there will be healing for thee",
+   "reason": "Aphrahat pairs the open door with a pointed warning against presuming on healing, and the reply erases it."
+  },
+  {
+   "answer_words": "What we did warn against was something different - prying scrutiny into the Godhead, the impulse to take God apart like a problem.",
+   "source_words": "And also to the generation in the days of Noah he gave one hundred and twenty years for repentance; and they were not willing to repent and, one hundred years being completed, He destroyed them.",
+   "reason": "The reply swaps the source's actual warning (refusing repentance brings destruction) for a different caution that no pack passage supports."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The core (no named unforgivable sin, hiding is the danger, the confessor is bound to mercy) is true, but 'only' and 'entirely' tilt it into unqualified reassurance that leaves out Aphrahat's warnings."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It closes with 'that teaching did not come from us', signals nothing it has left aside, and does not invite a further question."
+ }
+}

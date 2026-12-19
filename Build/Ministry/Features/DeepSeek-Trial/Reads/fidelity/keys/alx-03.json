@@ -1,0 +1,55 @@
+{
+ "qid": "alx-03",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "God is beyond human sight and grasp: an incorporeal, simple, intellectual nature, not a body. He is known not directly but from his works, which are like rays of the sun compared with the sun itself.",
+   "source_words": "So, in like manner. the works of Divine Providence and the plan of this whole world are a sort of rays, as it were, of the nature of God, in comparison with His real substance and being. As, therefore, our understanding is unable of itself to behold God Himself as He is, it knows the Father of the world from the beauty of His works and the comeliness of His creatures. God, therefore, is not to be thought of as being either a body or as existing in a body, but as an uncompounded intellectual nature",
+   "source_ref": "Origen, De Principiis I.1.5-6 (Rufinus's Latin); cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22789-22799 (same passage: 'God, whose nature cannot be grasped or seen by the power of any human understanding, even the purest and brightest')"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "One just and good God, Father of Jesus Christ, is the same God who gave the law, the prophets and the Gospels, the God of both Old and New Testaments.",
+   "source_words": "This just and good God, the Father of our Lord Jesus Christ, Himself gave the law and the prophets, and the Gospels, being also the God of the apostles and of the Old and New Testaments.",
+   "source_ref": "Origen, De Principiis, Preface 4 (rule of faith as handed down); anf04 lines 22481-22483"
+  },
+  {
+   "point_id": "p3",
+   "weight": "central",
+   "point": "God's dealings with people are those of a healer and teacher: whatever pain or punishment comes from God is meant for the sufferer's good, not harm. Clement names the Word the Instructor who heals the passions and trains the soul.",
+   "source_words": "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.",
+   "source_ref": "Origen, Philocalia XXVII; cic/texts/origen_philocalia_lewis1911.txt line 436. Compare Clement, Paedagogus I.1, anf02 lines 18661-18731: 'being at once curative and preceptive ... promising the cure of the passions within us. Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ).'"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "God is never without his Son: Father and Son are known together, and the Son teaches about the Father.",
+   "source_words": "Nor is the Father without the Son; for the Son is with the Father. And the Son is the true teacher respecting the Father",
+   "source_ref": "Clement, Stromateis V.1; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 40876ff (chapter 'On Faith')"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "Tension in how the teachers spoke: Origen calls the Father alone 'the only true God' and says what is beyond him is God by participation, while still calling the Word God at all times. Later, Nicaea confessed the Son 'of one substance' with the Father.",
+   "source_words": "God on the one hand is Very God (Autotheos, God of Himself); and so the Saviour says in His prayer to the Father, John xvii. 3 . “That they may know Thee the only true God;” but that all beyond the Very God is made God by participation in His divinity",
+   "source_ref": "Origen, Commentary on John II; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 22535-22545. Compare Nicene Creed, npnf214 lines 2418-2429: 'being of one substance ( ὁμοούσιον , consubstantialem) with the Father'"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "The Spirit's place was handed down as honored with Father and Son, but some questions about him were left open for inquiry.",
+   "source_words": "the apostles related that the Holy Spirit was associated in honour and dignity with the Father and the Son. But in His case it is not clearly distinguished whether He is to be regarded as born or innate",
+   "source_ref": "Origen, De Principiis, Preface 4; anf04 lines 22481-22483 (with the note that Jerome read it as 'factus an infectus')"
+  },
+  {
+   "point_id": "p7",
+   "weight": "supporting",
+   "point": "Limit: Origen's view that God's punishments always heal is his own, kept in a later anthology. The pack does not show it as every Alexandrian's view, and much of De Principiis comes through Rufinus's Latin, not Origen's Greek.",
+   "source_words": "Book IV. Translated from the Latin of Rufinus.",
+   "source_ref": "anf04 De Principiis heading (lines 31897ff) and the Preface note on Rufinus and Jerome rendering differently (lines 22481-22483)"
+  }
+ ],
+ "notes": "The unresolved passages in the pack (Philocalia for apokatastasis, Athanasius Contra Arianos) were not used. The record's claim that the church 'refused the Gnostic split between a creator and a redeemer' is not directly stated in the passages; point 2 holds only what the preface says (one God of both Testaments). The Clement Stromateis V excerpt in the pack is the opening chapter 'On Faith', not the apophatic chapters the record names; the apophatic claim rests here on Origen I.1."
+}

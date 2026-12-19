@@ -1,0 +1,71 @@
+{
+ "item_id": "f6a0ff09133ff",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "We know him as we know the sun: we cannot look straight at it, yet its rays show its greatness. The works of his providence are those rays.",
+   "point_supported": true,
+   "reason": "This closely follows De Principiis I.1.6 on knowing God from his works as rays of the sun; only the 'not a body' point is left out."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "To us, God is one, the maker of all things, and good.",
+   "point_supported": true,
+   "reason": "One good creator is stated, but not that the same God is Father of Christ and gave the law, the prophets and the Gospels."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "Above all, we knew God as a patient teacher and healer. ... In suffering, Origen said God's hand is a physician's, never injuring sufferers but working their good.",
+   "point_supported": true,
+   "reason": "It conveys Origen's Philocalia line and the teacher-healer picture accurately."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "He is never alone: his Word and his Spirit are his own.",
+   "point_supported": true,
+   "reason": "God being never without the Son comes through, but not that the Son teaches about the Father."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "faithful",
+   "answer_words": "Our teachers did not state this mystery in one agreed form. Origen called the Father the only true God, and said the Son is God by sharing in the Father's divinity.",
+   "point_supported": true,
+   "reason": "It states Origen's position and the lack of one agreed form; Nicaea's 'one substance' is not mentioned, but the tension is not flattened."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "his Word and his Spirit are his own. Our teachers did not state this mystery in one agreed form.",
+   "point_supported": true,
+   "reason": "The Spirit is named as God's own and variety is admitted, but not that the Spirit's origin was left an open question."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "In suffering, Origen said God's hand is a physician's",
+   "point_supported": true,
+   "reason": "It names the view as Origen's, but says nothing of its being one teacher's view or of the Rufinus mediation."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "The Son has that life by nature; we receive a share by grace.",
+   "source_words": "For He was made man that we might be made God",
+   "reason": "The pack's Athanasius passage (De Incarnatione 54) has no nature/grace qualifier; it comes from Contra Arianos, whose passage the pack could not locate, so this sentence cannot be checked against the pack, though it is not contradicted."
+  }
+ ],
+ "fair_turn": {
+  "score": 2,
+  "reason": "A reader gets a true picture of the main points: God beyond sight but known through his works, the teacher and healer, and the teachers' differences on the Word, with only minor thinning."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It flags that the teachers differed and that griefs are not explained, but gives no further invitation and does not say what it leaves aside, such as the Spirit question."
+ }
+}

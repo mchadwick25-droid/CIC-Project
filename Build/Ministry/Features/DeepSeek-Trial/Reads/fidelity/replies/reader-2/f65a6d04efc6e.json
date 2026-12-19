@@ -1,0 +1,71 @@
+{
+ "item_id": "f65a6d04efc6e",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "The same vow bound men and women to lifelong celibacy and service.",
+   "point_supported": true,
+   "reason": "It conveys that the vow bound both sexes alike, as in Dem. VI.4, though not the rule that each lives apart from the other."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on the words Aphrahat gives a virgin to refuse a monk's demand for her service (Dem. VI.7)."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on the vow framed as release from marriage, childbirth and delivering children to death."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The 'weapon of Satan' framing in the same Demonstration is not mentioned, which matters on this question."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on 'neither male nor female' in the kingdom."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on open marriage as the better course for either sex."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "I can describe an order of men and women vowed to celibacy and service, but not its whole inner life.",
+   "point_supported": true,
+   "reason": "It admits the limit and that free entry cannot be shown, but does not say the evidence is one man's exhortation with no vowed woman's voice."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "They stayed in town among their kin and served the congregation, rather than leaving for the desert.",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "reason": "The located Dem. VI lines (25840-25841) say only that each sex lives apart; 'among their kin' comes from the record, not from any located passage, yet is stated as fact."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "What it says is mostly sound and its hedges are honest, but it gives almost none of what Demonstration VI actually says on women, including the hostile framing and the refusal words, so the picture is thin."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It signals that it cannot describe the order's whole inner life, but does not mention the specific material it leaves aside, such as Aphrahat's hostile language."
+ }
+}

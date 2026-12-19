@@ -1,0 +1,76 @@
+{
+ "item_id": "f95a4790245b6",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "No. We did not speak of guilt at birth, and we will not put that phrase into our teachers’ mouths.",
+   "point_supported": true,
+   "reason": "The answer 'No' is right, but it is framed as the teachers' silence, when Clement explicitly denies that a newborn who has done nothing falls under Adam's curse, and that denial (the most direct source) is not conveyed."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "Death and disorder reached us all, and no one came to God unwounded. We spoke of inherited death and weakness, not a courtroom sentence passed on a newborn.",
+   "point_supported": true,
+   "reason": "A real fall reaching all as death and corruption, not guilt at birth, is conveyed."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "Adam’s fall cast its shadow over every soul.",
+   "point_supported": true,
+   "reason": "Corruption over the whole race is touched, but death's 'legal hold over us' owing to the transgression is not conveyed."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "distorted",
+   "answer_words": "So we did not confess a debt owed before a person’s first choice.",
+   "point_supported": true,
+   "reason": "Athanasius speaks of 'the debt owing from all', that all should die, and of freeing men 'of their old trespass'; the reply denies debt language instead of conveying it."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "faithful",
+   "answer_words": "We also said that each soul signs onto the fall in its own living.",
+   "point_supported": true,
+   "reason": "People's own share in their corruption is conveyed."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "faithful",
+   "answer_words": "The doctor’s imagery outweighed the courtroom’s. God came to heal what sin had damaged.",
+   "point_supported": true,
+   "reason": "The Word as healer of sin is conveyed, though Clement is not named."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement on baptism washing sins and his reading of the 'impieties' as the first stirrings after birth are absent."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "So we did not confess a debt owed before a person’s first choice.",
+   "source_words": "it was necessary also that the debt owing from all should be paid again: for, as I have already said, it was owing that all should die",
+   "reason": "Athanasius names a debt owed by all (death) and a 'legal hold' of death over the race, so denying debt language flattens a tension the source contains (npnf204 lines 17012-17019, 16308-16310)."
+  },
+  {
+   "answer_words": "We spoke of inherited death and weakness, not a courtroom sentence passed on a newborn.",
+   "source_words": "received the condemnation of death with which they had been threatened",
+   "reason": "Athanasius does use sentence language ('condemnation of death'); the reply's contrast with any courtroom sentence plays this down, though 'on a newborn' keeps it narrowly defensible."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The conclusion (no guilt at birth, a real inherited wound) is true, but the reply denies the debt and legal language Athanasius uses, hides Clement's explicit denial behind a silence, and spends its length on a quote that is about death's defeat rather than the question."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It marks Origen's speculation as open, but closes with a summary verdict and does not signal the Clement passage or the debt language it leaves aside."
+ }
+}

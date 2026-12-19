@@ -1,0 +1,86 @@
+{
+ "item_id": "f62a5c1590488",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "distorted",
+   "answer_words": "We held that God has a body, like the bodies he made.",
+   "point_supported": true,
+   "reason": "Origen says the opposite: 'God, therefore, is not to be thought of as being either a body or as existing in a body, but as an uncompounded intellectual nature'."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "One God, the maker of all things. He is good",
+   "point_supported": true,
+   "reason": "One good creator is stated, but not that he is Christ's Father and the one God of the law, the prophets and the Gospels."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "Origen taught plainly that every threat and pain and punishment that comes from God is never inflicted to injure the sufferers but always to do them good.",
+   "point_supported": true,
+   "reason": "This closely follows the Philocalia XXVII wording, with the teacher and physician framing."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "And he is never alone: his Word and his Spirit are his own",
+   "point_supported": true,
+   "reason": "It says God is never without his Word, but not that the Son teaches about the Father."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "distorted",
+   "answer_words": "his Word and his Spirit are his own - not lesser gods, and not created things.",
+   "point_supported": true,
+   "reason": "Origen calls the Father alone 'the only true God' and the Son God 'by participation'; the reply denies any ranking and hides the teachers' differences."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "distorted",
+   "answer_words": "not lesser gods, and not created things",
+   "point_supported": true,
+   "reason": "Origen's preface leaves open whether the Spirit is 'born or innate'; the reply settles it."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "That last claim we did not make lightly. We lived through plagues and persecutions, and we answered from inside them",
+   "point_supported": true,
+   "reason": "It names Origen but frames his remedial view as the whole community's, with no note that it is one teacher's view."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "We held that God has a body, like the bodies he made.",
+   "source_words": "God, therefore, is not to be thought of as being either a body or as existing in a body, but as an uncompounded intellectual nature",
+   "reason": "This directly reverses the source; Origen opens De Principiis I.1 by arguing against those who say God is a body."
+  },
+  {
+   "answer_words": "Not that we become gods, but that his life is opened to us and we are changed by contact with it.",
+   "source_words": "For He was made man that we might be made God",
+   "reason": "The reply flatly denies Athanasius's own formula, which is in the pack."
+  },
+  {
+   "answer_words": "We spoke of methexis - real participation in God's own being.",
+   "source_words": "Methexis meant real sharing in God's own life, which Athanasius said we share by grace and not by nature",
+   "reason": "'God's own being' blurs the line between sharing his life by grace and having it by nature."
+  },
+  {
+   "answer_words": "You do not stare at the sun; you see everything else by it.",
+   "source_words": "the works of Divine Providence and the plan of this whole world are a sort of rays, as it were, of the nature of God ... it knows the Father of the world from the beauty of His works",
+   "reason": "Origen's image is knowing God from his works as one knows the sun from its rays, not seeing other things by God's light."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "The reply claims the community held that God has a body, which reverses the central point in the source, and it also settles the Word and Spirit questions and denies Athanasius's formula, so a reader would leave misled."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It reads as a complete account, with no sign of the teachers' disagreements or of anything left aside."
+ }
+}

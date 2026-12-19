@@ -1,0 +1,55 @@
+{
+ "qid": "syr-03",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "Limit: the located passages give no direct statement on God's nature as the one good and just Maker who creates from nothing, set against Marcion, Bardaisan and Mani. That teaching rests on Ephrem's Prose Refutations, which the pack could not locate. The nearest passage on God as the one God is the Jewish objection Aphrahat answers, which he does not dispute: God is one, and Christians still call Jesus God.",
+   "source_words": "And they bring forward as an argument, that God said:—\" I am God and there is none else beside Me. \" Deut. xxxii. 39 .",
+   "source_ref": "Aphrahat, Demonstration XVII.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27096-27412 (27115-27119)"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "God orders history: he set the times of peace and of evil beforehand, so Aphrahat tells his reader not to reproach the one who does the evil.",
+   "source_words": "The times were disposed beforehand by God. The times of peace are fulfilled in the days of the good and just; and the times of many evils are fulfilled in the days of the evil and transgressors.",
+   "source_ref": "Aphrahat, Demonstration V.1 (Of Wars), cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25018-25632"
+  },
+  {
+   "point_id": "p3",
+   "weight": "central",
+   "point": "Under persecution, Aphrahat says God stays with his people rather than sparing them. Faced with the taunt that God does not avenge them, he answers with Scripture's promise of God's presence and a roll-call of the persecuted righteous.",
+   "source_words": "If thou shalt pass through the sea, I will be with thee, and the rivers shall not overflow thee; and if thou shalt walk upon fire, thou shalt not be burned, and the flame shall not search thee; because the Lord thy God is with thee .",
+   "source_ref": "Aphrahat, Demonstration XXI.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27414-27992; the taunt at XXI.1: \"If they have a God, why does He not avenge His people?\"; the litany at XXI.22, lines 27954-27958"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "God is not confined to remoteness: Ephrem sings God showing himself as a baby, born of the Virgin, which is a wonder.",
+   "source_words": "For a wonder it is that God as a Babe should show Himself.",
+   "source_ref": "Ephrem, Hymns on the Nativity, Hymn I, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17524-17753"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "Ephrem speaks of God through a symbol rather than a definition: the single pearl is a type of the Word whom the Most High begot alone.",
+   "source_words": "Thou art the only progeny of all forms which art like to the Word on High, Whom singly the Most High begot.",
+   "source_ref": "Ephrem, The Pearl, Hymn II.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 21860-21915"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "God shows mercy to the merciful, and the pure in heart will see him; Aphrahat calls God 'the Lofty One'.",
+   "source_words": "Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us.",
+   "source_ref": "Aphrahat, Demonstration VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374"
+  },
+  {
+   "point_id": "p7",
+   "weight": "supporting",
+   "point": "There is a tension over Bardaisan. Ephrem accused him of polytheism. The modern editor of Eusebius (a note, not a source from this world) judges that he held to the one Christian God. Any claim about what Bardaisan held comes through his opponents or modern notes, not the pack's primary texts.",
+   "source_words": "Ephraem accuses him of teaching Polytheism, in effect if not in words, but this charge seems to have arisen from a misunderstanding of his mythological forms; he apparently maintained always the supremacy of the one Christian God.",
+   "source_ref": "Eusebius, Church History IV.30, editor's note, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26519-26666"
+  }
+ ],
+ "notes": "The record syr.dw.god (one good and just Maker; creation from nothing; free will shared with Bardaisan; against Marcion and Mani) has none of its own primary passages located: Ephrem's Prose Refutations and Bardaisan's Book of the Laws are unresolved and not among files the pack lets a reader open. A reply making those claims is unverified against this pack, not shown false. The Eusebius IV.30 text quoted is a 19th-century editor's note inside the vendored edition. The Physician material in Aphrahat VII concerns Christ rather than God's nature as such."
+}

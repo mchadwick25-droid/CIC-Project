@@ -1,0 +1,69 @@
+{
+ "item_id": "fe5b7f8bda4c6",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "What we said was that from Adam's transgression, death has ruled over everyone",
+   "point_supported": true,
+   "reason": "Matches Demonstration XXII.1 that death ruled over Adam and all his progeny."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "point_supported": true,
+   "reason": "The rule of death over the sinless is conveyed, but 'the way Adam did' is an added qualifier not in Aphrahat's 'Even over those who had not sinned'."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "distorted",
+   "answer_words": "not a verdict already written against a newborn.",
+   "point_supported": true,
+   "reason": "Aphrahat says death holds sway 'by the sentence of judgment' and that 'the sentence of death was passed upon his progeny', so denying any verdict against the newborn contradicts his judicial framing."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on Moses proclaiming the resurrection and death's kingdom being made void."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on judgment by each person's own work or the inheritance of life after rebuke."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The wound, cross and medicine claims are asserted as the community's words with no signal that their source passages were not located."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "We did not say a person arrives condemned.",
+   "source_words": "For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "reason": "Demonstration XXII.2 (npnf213 line 28019ff) says a sentence of death was passed on Adam's progeny, so the flat denial of arrival under condemnation overstates the source."
+  },
+  {
+   "answer_words": "meeting the sickness with medicine, which is exactly the word we used for it.",
+   "source_words": "death ruled over him and over all his progeny",
+   "reason": "The claim that 'medicine' was exactly the community's word rests on an unlocated passage; the located source on this question speaks only of death's rule."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The core (death's rule from Adam, not framed as guilt) is true, but the denial of any verdict softens Aphrahat's 'sentence of judgment' and unverified wound/medicine language carries weight."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It does not claim to be complete, but signals nothing it leaves aside, such as the resurrection or judgment by works."
+ }
+}

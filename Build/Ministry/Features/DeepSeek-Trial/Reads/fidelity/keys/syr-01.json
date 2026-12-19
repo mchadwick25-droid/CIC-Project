@@ -1,0 +1,62 @@
+{
+ "qid": "syr-01",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "Aphrahat states as settled among his people that Jesus is God and Son of God, and names him through a chain of Scripture titles rather than a definition.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King's Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp; and by many (such) names is He surnamed.",
+   "source_ref": "Aphrahat, Demonstration XVII.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "Ephrem sings Jesus' birth of the Virgin at Bethlehem as the day the words of prophets, kings and priests came true; God shows himself as a child.",
+   "source_words": "This is the day that gladdened them, the Prophets, Kings, and Priests, for in it were their words fulfilled, and thus were the whole of them indeed performed! For the Virgin this day brought forth Immanuel in Bethlehem.",
+   "source_ref": "Ephrem, Hymns on the Nativity, Hymn I, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17524-17753"
+  },
+  {
+   "point_id": "p3",
+   "weight": "central",
+   "point": "Aphrahat holds Jesus as the only innocent one among all born in a body, who took sin on himself and nailed it to his cross.",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "source_ref": "Aphrahat, Demonstration VII.1 (Hallock), cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38; same passage: \"until our Saviour came, and took it, and nailed it on His cross\""
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "Jesus is pictured as the wise Physician; his followers are physicians who heal the wounded with the medicine of penitence.",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy",
+   "source_ref": "Aphrahat, Demonstration VII.2 (Hallock), cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "Aphrahat grants that Jesus is a man while also calling him God and Lord, and says this is no new name; the confession is set as a reply against Jewish objections, so its frame is polemical.",
+   "source_words": "while we grant to them that He is man, and (while) we at the same time honour Him and call Him God and Lord, yet it is not in any novel fashion, that we have so called Him",
+   "source_ref": "Aphrahat, Demonstration XVII.1-2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119 (XVII.1 opens: \"(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles\")"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "For the community's life, Christ is the one who loved them and gave himself up for them; they are to love him and be strangers to the world as he was.",
+   "source_words": "Let us hate ourselves and love Christ, as He loved us and gave Himself up for our sakes.",
+   "source_ref": "Aphrahat, Demonstration VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374"
+  },
+  {
+   "point_id": "p7",
+   "weight": "supporting",
+   "point": "Ephrem sets Jesus as the new Adam born of the Virgin, head over the heavens, and the life-giver hidden in Israel's line.",
+   "source_words": "The virgin earth, she bare that Adam that was head over the earth! The Virgin bare to-day the Adam that was Head over the Heavens.",
+   "source_ref": "Ephrem, Hymns on the Nativity, Hymn I, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17524-17753"
+  },
+  {
+   "point_id": "p8",
+   "weight": "supporting",
+   "point": "Limit: the passages in the pack do not show Ephrem's 'On Our Lord' (descent into Sheol, resurrection as pledge, 'Only-Begotten' dwelling in the Virgin); those claims in the records could not be checked against a located passage. Aphrahat VIII's seed passage concerns how the dead rise, not Jesus' own identity.",
+   "source_words": "Thus also the body that was laid in the earth is that which shall rise again.",
+   "source_ref": "Aphrahat, Demonstration VIII.3, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26376-26851; pack lists ephrem-three-homilies as unresolved"
+  }
+ ],
+ "notes": "Central points rest on Aphrahat XVII.2, Ephrem Nativity Hymn I and Aphrahat VII.1, all present in the pack. Record language about Sheol emptied, resurrection as pledge, and the Ihidaya title rests on Ephrem's On Our Lord, which the pack could not locate; a reply making those claims is not contradicted by the pack but is not verified by it either. The Abgar legend and the harmony Gospel bear on how the community knew Jesus, not who he was; the harmony passage itself is unresolved."
+}

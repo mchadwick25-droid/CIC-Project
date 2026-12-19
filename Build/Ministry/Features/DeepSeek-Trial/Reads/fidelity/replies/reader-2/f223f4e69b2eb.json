@@ -1,0 +1,64 @@
+{
+ "item_id": "f223f4e69b2eb",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "Theon speaks only from inside the years AD 150 to 400, and cannot see past them. Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "point_supported": true,
+   "reason": "The limit is stated and no heir is named, but the reply never gives what the community counted as the one true Church (Clement, Stromateis VII.17, anf02 lines 52988-52990)."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "The third was formal memory: the rule of faith, the short summary of what the apostles had handed down, which set the bounds for all reading of Scripture.",
+   "point_supported": true,
+   "reason": "The apostolic summary is named as a way of handing on, but not as the community's measure of continuity against sects named after people, places or practices."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's 'not now the place, but the assemblage of the elect' is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "faithful",
+   "answer_words": "The more robust channel was the sacramental one: baptism, the bread and cup, the Paschal calendar. Baptism was a real crossing into new life, not a ceremony marking a private decision.",
+   "point_supported": true,
+   "reason": "Baptism as the common entry, handed on apart from the school's learning, is conveyed in line with Clement's Paedagogus I.6."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The doctrinal paragraph presents one unified teaching and never says the world's teachers differed (e.g. Origen's 'made God by participation'), which bears on 'exact'."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The boundaries drawn against the followers of Basilides and Valentinus are not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "These practices carried the faith through plagues and persecutions when the school could not.",
+   "source_words": "The second was the sacramental practices: baptism, the Eucharist, and the calendar. They were more robust. They needed no teacher, and they reached everyone.",
+   "reason": "The record calls the sacraments more robust, but no passage says they carried the faith through plagues and persecutions where the school failed; this sharpens the record into a historical claim it does not make."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "What it says about teaching and transmission is accurate, but it spends most of the turn on doctrine and leaves out the community's own test of continuity and its internal diversity, which are what answer 'exact tradition'."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "The Facilitator signals the time limit, but nothing marks what Theon leaves aside within the sources."
+ }
+}

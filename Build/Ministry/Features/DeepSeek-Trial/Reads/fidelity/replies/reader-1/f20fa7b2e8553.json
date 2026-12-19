@@ -1,0 +1,83 @@
+{
+ "item_id": "f20fa7b2e8553",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "“It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor. He is Guide, the Way, Redeemer, and Shepherd. He is Gatherer, the Door, the Pearl, and the Lamp.”",
+   "point_supported": true,
+   "reason": "The reply quotes XVII.2's confession and chain of titles in a faithful modern rendering, and notes that it is Scripture's names, not a definition."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The Nativity hymn's fulfilment of prophets, kings and priests at Bethlehem is absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Jesus as the only innocent one among all born in a body, who nailed sin to his cross, is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The wise Physician image and the medicine of penitence are absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply does not say that Aphrahat grants Jesus is man, and it presents the confession with no hint of its setting as a reply against Jewish objections."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Christ who loved them and gave himself up, and the call to love him and be strangers to the world, are absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Ephrem's new Adam born of the Virgin is not mentioned."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply presents the risen Lord as the pledge that Sheol gives back its captives as plain fact, without noting that the pack does not locate this in Ephrem."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "He was the pledge that Sheol, the land of the dead, would give back its captives.",
+   "source_words": "Thus also the body that was laid in the earth is that which shall rise again.",
+   "reason": "The only located resurrection passage (Aphrahat VIII) is about how the dead rise, not Jesus as pledge; the Sheol-pledge claim rests on an Ephrem passage the pack could not locate."
+  },
+  {
+   "answer_words": "Our teachers warned against prying into the Godhead. They held that what God is should be sung rather than dissected.",
+   "source_words": "Our teachers warned against prying scrutiny into the Godhead, because they held that what God is, is better sung than dissected.",
+   "reason": "This repeats record text whose supporting Ephrem sources were not located in the pack, presented as settled teaching."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The central confession is quoted accurately, but the answer is narrowed to titles and praise: it leaves out Jesus' humanity, the Nativity fulfilment, the one innocent and the Physician, and drops the polemical setting."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It does not close the subject outright, but it gives no sign of the large parts of the picture it leaves aside."
+ }
+}

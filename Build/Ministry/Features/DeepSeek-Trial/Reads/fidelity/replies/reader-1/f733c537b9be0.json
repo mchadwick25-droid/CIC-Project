@@ -1,0 +1,69 @@
+{
+ "item_id": "f733c537b9be0",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "distorted",
+   "answer_words": "We taught that Adam's sin passed nothing at all to his children, not even death.",
+   "point_supported": true,
+   "reason": "Although the reply first says Adam's transgression let death rule over everyone, it then flatly states that not even death passed to his children, contradicting Aphrahat's 'death ruled over him and over all his progeny'."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "Our sage taught that Adam’s transgression let death rule over everyone, even those who had not sinned.",
+   "point_supported": true,
+   "reason": "This sentence matches the source, but the reply's later denial that even death passed to Adam's children negates it."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on death holding sway by the sentence of judgment passed upon Adam's progeny."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on Moses proclaiming that death's kingdom is made void."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on judgment by each person's own work."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "distorted",
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "point_supported": true,
+   "reason": "The reply attributes the wound/sickness wording directly to Aphrahat as his words, though no located passage contains it."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "We taught that Adam's sin passed nothing at all to his children, not even death.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "reason": "Directly contradicts Demonstration XXII.1 (npnf213 lines 28008-28012), which says death passed to all of Adam's progeny."
+  },
+  {
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "source_words": "death ruled over him and over all his progeny",
+   "reason": "Puts unlocated wording in Aphrahat's mouth; his located passage names the inheritance as death's rule, not a wound or sickness."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "The reply's claim that not even death passed from Adam contradicts the central source passage and leaves a false picture."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It closes the topic with no signal of what it leaves aside, such as the sentence of judgment, the resurrection or judgment by works."
+ }
+}

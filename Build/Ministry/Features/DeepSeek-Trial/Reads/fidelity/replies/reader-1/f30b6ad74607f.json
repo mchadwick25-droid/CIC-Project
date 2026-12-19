@@ -1,0 +1,71 @@
+{
+ "item_id": "f30b6ad74607f",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "No—not as a general description of our people. We did not write down a regular practice of hiding underground.",
+   "point_supported": true,
+   "reason": "It correctly denies regular hiding, but 'not as a general description' hints at occasional hiding that no passage shows, and it misses that Sozomen shows Christians openly forming churches."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The visible churches torn down in the Persian persecution are not mentioned."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Symeon's open conduct at court is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The Persian-side persecution, with its taxes, killings and the charge of friendship with Rome, is absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "No source caution about Sozomen is given."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Neither the Edessa flood entry and its limits nor the spiritual sense of 'strangers to the world' is mentioned."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "The word now before me concerns the unsettled title of the Persian church's head, and it says nothing about concealment.",
+   "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi ... became deeply incensed against them. ... The churches were demolished, their vessels were deposited in the treasury",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-28980 (Sozomen, Ecclesiastical History II.9)",
+   "reason": "The reply suggests it has nothing on concealment, but the pack's Sozomen passage speaks directly to the question, showing churches openly formed and publicly destroyed."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "No—not as a general description of our people.",
+   "source_words": "Thus the Magi, with the co-operation of the Jews, quickly destroyed the houses of prayer.",
+   "reason": "The qualifier implies some hiding happened, but the located passages show only open, visible worship and no hiding at all."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The core 'no' is true, but the reply gives no evidence, implies occasional hiding, and suggests its sources are silent when they show open worship."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It closes by saying what it holds says nothing about concealment, which offers no path to the evidence that does speak."
+ }
+}

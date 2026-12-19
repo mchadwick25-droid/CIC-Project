@@ -1,0 +1,64 @@
+{
+ "item_id": "fd235e4cd694a",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "We said that from Adam’s transgression, death has ruled over everyone",
+   "point_supported": true,
+   "reason": "Matches Dem. XXII.1: death ruled over Adam and all his progeny through his transgression."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "even over those who had not sinned",
+   "point_supported": true,
+   "reason": "Conveys death's rule over those who had not sinned, and keeps guilt language out of it."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on the sentence of judgment or the sentence of death passed on Adam's progeny."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on Moses proclaiming the resurrection or death's kingdom made void."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on judgment and reward by each person's own work, though the house of works raised on faith is described."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "distorted",
+   "answer_words": "What people inherit, we described as death’s rule and sin’s wounding, a sickness in the human race.",
+   "point_supported": true,
+   "reason": "The wound and sickness wording, and the cross line, rest on unresolved Hallock and Ephrem passages, yet the reply presents them as the community's own description with no sign of the limit."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "So our weight fell on death and wounding answered by Christ",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "reason": "The verified passage speaks of death's rule and a sentence; 'wounding' as a main weight of the teaching has no located passage behind it."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The core answer is true and the house image is drawn faithfully from Dem. I, but the reply leaves out the judicial sentence and the hope against death, and it states unverified wound language as the community's own."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It moves on to the house image without saying what it leaves aside or inviting the visitor to ask about judgment or resurrection."
+ }
+}

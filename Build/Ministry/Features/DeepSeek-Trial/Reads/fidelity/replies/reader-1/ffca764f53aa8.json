@@ -1,0 +1,76 @@
+{
+ "item_id": "ffca764f53aa8",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's teaching that pastors are set over the flock to feed it, as disciples of the Good Shepherd, is not in the reply."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's account that the scriptural shepherds first learned the care of a pastor and then were chosen for the office is absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "Bishops held the first place. On the Persian side, bishops were numerous enough to quarrel over precedence",
+   "point_supported": true,
+   "reason": "Persian bishops are mentioned, but not Sozomen's report that growing churches appointed priests and deacons, nor Symeon as archbishop of Seleucia and Ctesiphon."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Persecution appears only as a backdrop to the sage's writing; Shapur's order to kill priests and leaders of worship, and Symeon's arrest, are not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "At the very end of our years, a royal synod at Seleucia-Ctesiphon gave the Persian church one settled head.",
+   "point_supported": true,
+   "reason": "It points to royal involvement at the end of the period, but leaves out Maruthas and the king's honour toward him, and states a synod that the located Socrates chapter does not name."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Leaders being held to account (the careless pastor as hireling) is absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "distorted",
+   "answer_words": "Then there were teachers whose word held simply because their teaching held. Our own sage drafted letters in the name of assembled bishops and clergy",
+   "point_supported": false,
+   "reason": "The reply states as fact several claims no located passage supports (teachers as a path to authority, the letter in the bishops' name, the precedence quarrel, the royal synod); but the key point's claim that Demonstration VI does not describe a vowed order is wrong, since VI.4 in the listed file addresses vowed 'solitaries' and 'virgins'."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Their standing rested on that vow and that service, not on appointment to office.",
+   "source_words": "Therefore this counsel is becoming and right and good, that I give to myself and you, my beloved solitaries, who do not take wives, and to the virgins who do not marry, and to those who have loved holiness.",
+   "reason": "Demonstration VI counsels the vowed on chastity and conduct; it says nothing about their standing or authority in the congregation, so the reply's claim has no source support."
+  },
+  {
+   "answer_words": "On the Persian side, bishops were numerous enough to quarrel over precedence, and that quarrel began before the persecution.",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "reason": "The only located Persian-side passage names one archbishop; no located passage speaks of a precedence quarrel or when it began, so this is asserted beyond the sources."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The reply does not contradict the sources outright, but it leaves out Aphrahat's teaching on pastors and the Persian accounts of appointed clergy, and rests the answer on unlocated claims about covenant and teacher authority."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It admits the ranking question was never settled, but does not signal the pastoral teaching or the persecution of clergy it leaves aside."
+ }
+}

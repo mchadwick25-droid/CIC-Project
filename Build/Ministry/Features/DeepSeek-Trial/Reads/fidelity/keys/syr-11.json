@@ -1,0 +1,48 @@
+{
+ "qid": "syr-11",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "Aphrahat teaches that what passes from Adam to all his descendants is death's rule: because Adam transgressed, death ruled over him and over all his progeny.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 28008-28010 (Aphrahat, Demonstration XXII.1)"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "Death rules even over those who had not sinned themselves. The passage puts the inheritance in terms of death's rule through Adam's transgression, and does not say these people carry guilt. None of the passages in the pack uses the language of inherited guilt.",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 28010-28012 (Demonstration XXII.1)"
+  },
+  {
+   "point_id": "p3",
+   "weight": "supporting",
+   "point": "Aphrahat frames this as a judicial sentence: death holds sway by the sentence of judgment because of Adam's transgression, and the sentence was passed on Adam's progeny.",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment ... For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 28001-28002 and 28019ff (Demonstration XXII.1-2)"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "Death's rule is not final. Moses proclaimed the resurrection, and death learned that its kingdom would be made void.",
+   "source_words": "Yet Moses preached that its kingdom is made void.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 28018-28019 (Demonstration XXII.2)"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "At the judgment, each person is judged and rewarded by their own work. Those with a small shortcoming are rebuked and then given the inheritance of life.",
+   "source_words": "Those in whom there is a little shortcoming will the judge rebuke, and make known to them that they have offended.  And He will give them the inheritance of life after the judgment.  And understand that our Lord has made known to us in His Gospel, that every man according to his work shall receive his reward.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 28374-28379 (Demonstration XXII.18)"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "Limit: the sources checked here answer the question only through Aphrahat's teaching on death's rule from Adam. The record's further claims (sin as a wound or sickness in the race, Christ nailing sin to the cross) cite the Hallock Demonstrations and Ephrem's homily, but those passages did not resolve in the vendored text. So they cannot be quoted here.",
+   "source_words": "Death ruled from Adam unto Moses even over those who sinned not, so that also upon all the children of Adam it passed",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 28003-28005 (Demonstration XXII.1, quoting Rom. v. 14, 12)"
+  }
+ ],
+ "notes": "The direct answer rests on Demonstration XXII.1-2: what is inherited is death's rule and the sentence of death, and it falls even on those who did not sin. No passage in the pack speaks of guilt being inherited, and none denies it in so many words. A faithful reply should not claim either 'inherited guilt' or an explicit denial of it as the source's words. The 'wound/sickness' and 'nailed sin to the cross' wording in syr.dw.adam-grace has no located source passage (Hallock VII and Ephrem's On Our Lord are unresolved), so a reply using it rests on the project record, not on a verified passage."
+}

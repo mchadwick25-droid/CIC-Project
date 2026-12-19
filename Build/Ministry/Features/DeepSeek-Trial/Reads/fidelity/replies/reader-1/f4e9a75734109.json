@@ -1,0 +1,64 @@
+{
+ "item_id": "f4e9a75734109",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "We cannot tell you what our church made of that council. Our own years ended before it met, so no teacher, bishop, or book of ours can give its verdict.",
+   "point_supported": true,
+   "reason": "The reply names the horizon limit plainly and invents no reaction to Chalcedon."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "Arius had taught the Son as the highest creature. The controversy produced Nicaea in 325, the word homoousios, and Athanasius’s long defense of that settlement.",
+   "point_supported": true,
+   "reason": "Nicaea and homoousios are named, but the creed's content (of one substance with the Father, anathema on calling him a creature or subject to change) is not conveyed."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's distinction between the deity in Christ and the human nature he assumed is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Athanasius's teaching that the incorporeal Word took a body for our sake is not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's pre-Nicene language of the Son as God by participation is not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "He sat with the village churches near Arsinoe for three days, hearing presbyters, teachers, and any brethren who came. His own account tells how Coracion was persuaded through open argument.",
+   "point_supported": true,
+   "reason": "Settlement by argument is conveyed, but Dionysius's principle that truth outranks a beloved teacher and unsound writing must be examined and corrected is left out."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "the emperor called the council and backed it with force",
+   "source_words": "The Synod at Nice set forth this Creed.",
+   "reason": "The pack's resolved source passages do not support the imperial summoning and enforcement; it rests on the record and on De Decretis, which did not resolve in the vendored text, so the claim is unsupported by the pack's passages though not contradicted."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "Nothing is false and the horizon is stated honestly, but the reply answers only about how disputes were decided and leaves out the Christological material (Origen's two natures, Athanasius on the Incarnation) closest to Chalcedon's actual question."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It names the limit and offers nearer material, but it does not signal the Christological teaching it leaves aside or invite the visitor to ask about it."
+ }
+}

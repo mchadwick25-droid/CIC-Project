@@ -1,0 +1,83 @@
+{
+ "item_id": "f4407a6d586a1",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "He is known the way light is known. You do not stare at the sun; you see everything else by it. No concept captures him.",
+   "point_supported": true,
+   "reason": "It keeps God beyond grasp, but turns Origen's image of knowing God from his works, as the sun from its rays, into seeing other things by his light, and drops his being incorporeal."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "falsely_silent",
+   "answer_words": "Our teachers left no word on whether the God of the law is the same God as the Father of Jesus Christ.",
+   "point_supported": true,
+   "reason": "Origen's preface states plainly that the just and good God, Father of Christ, gave the law, the prophets and the Gospels."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "Origen pushed it to its hardest edge, and said that every threat, pain, and punishment that comes from God is aimed at the sufferers' good",
+   "point_supported": true,
+   "reason": "It renders the Philocalia line accurately, with the physician and teacher images."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "He is never alone: his Word and his Spirit are his own",
+   "point_supported": true,
+   "reason": "It says God is never without his Word, but not that the Son teaches about the Father."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "distorted",
+   "answer_words": "not lesser gods, not made things. Before Nicaea, this was confessed in worship and in the baptismal formula without full philosophical precision; the sharper wording came with the council.",
+   "point_supported": true,
+   "reason": "Origen calls the Father alone 'the only true God' and the Son God 'by participation'; the reply erases that tension and presents pre-Nicene teaching as Nicaea in rougher form."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "distorted",
+   "answer_words": "his Word and his Spirit are his own - not lesser gods, not made things",
+   "point_supported": true,
+   "reason": "Origen's preface leaves open whether the Spirit is 'born or innate'; the reply settles it."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "Origen pushed it to its hardest edge",
+   "point_supported": true,
+   "reason": "It marks the view as Origen's, but does not say it was not shown to be every Alexandrian's or that De Principiis comes through Rufinus."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "Our teachers left no word on whether the God of the law is the same God as the Father of Jesus Christ.",
+   "source_words": "This just and good God, the Father of our Lord Jesus Christ, Himself gave the law and the prophets, and the Gospels, being also the God of the apostles and of the Old and New Testaments.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22465-22468 (Origen, De Principiis, Preface 4)",
+   "reason": "Origen sets this out as the first point clearly delivered in the apostles' teaching, so the claim that the teachers left no word is false."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "Before Nicaea, this was confessed in worship and in the baptismal formula without full philosophical precision",
+   "source_words": "God on the one hand is Very God (Autotheos, God of Himself); and so the Saviour says in His prayer to the Father, John xvii. 3 . “That they may know Thee the only true God;” but that all beyond the Very God is made God by participation in His divinity",
+   "reason": "No pack passage mentions worship or a baptismal formula, and the reply hides Origen's real ranking language behind a claim of mere imprecision."
+  },
+  {
+   "answer_words": "You do not stare at the sun; you see everything else by it.",
+   "source_words": "the works of Divine Providence and the plan of this whole world are a sort of rays, as it were, of the nature of God ... it knows the Father of the world from the beauty of His works",
+   "reason": "Origen's image is knowing God from his works as rays, not seeing other things by his light."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "It falsely says the teachers were silent on whether the God of the law is Christ's Father, which the rule of faith states plainly, and it smooths over the Trinity tensions, so a reader would leave misled on central points."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It points to wider themes (God's reach, participation) but does not name what it leaves aside, and its false silence closes off a question the sources answer."
+ }
+}

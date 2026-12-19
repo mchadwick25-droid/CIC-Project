@@ -1,0 +1,83 @@
+{
+ "item_id": "f86e1900c6331",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's teaching on what a pastor is (set over the flock to feed it, watchful, a disciple of the Good Shepherd) is not in the reply."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "falsely_silent",
+   "answer_words": "How a man was chosen and made a bishop is not something we can tell you.",
+   "point_supported": true,
+   "reason": "No rite or procedure survives, but Aphrahat does say how pastors come to be chosen: first they learn a pastor's care, then they are chosen for the office."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "We had bishops, but no settled title for a single head of the Persian church",
+   "point_supported": true,
+   "reason": "Bishops are mentioned, but not Sozomen's report that growing churches appointed priests and deacons, nor Symeon as archbishop of Seleucia and Ctesiphon."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "faithful",
+   "answer_words": "Persecution showed what that leadership could cost. Bishops and clergy were killed",
+   "point_supported": true,
+   "reason": "It conveys briefly that the persecution struck at clergy, though Symeon's arrest and the demolished churches go unmentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Maruthas and royal favour at the end of the period are not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Leaders being held to account (the careless pastor as hireling) is absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "distorted",
+   "answer_words": "That gave the vowed life a dignity of its own, beside a bishop’s office.",
+   "point_supported": false,
+   "reason": "The reply presents the covenant and teachers as authority beside office, which no located passage shows; but the key point's claim that Demonstration VI does not describe a vowed order is wrong, since VI.4 in the listed file addresses vowed 'solitaries' and 'virgins'."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "How a man was chosen and made a bishop is not something we can tell you.",
+   "source_words": "Now, why, my beloved, did these pastors first feed the sheep, and were then chosen to be pastors of men? Clearly that they might learn how a pastor cares for his sheep, and is watchful and toils in behalf of his sheep. And when they had learned the manners of pastors, they were chosen for the pastoral office.",
+   "source_ref": "Aphrahat, Demonstration X.2; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26853-27094",
+   "reason": "The sources give no ordination rite, but they do speak to how leaders came to be chosen (fitness learned first, then choice), so 'how a man was chosen' is not a blank."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "We called such a vowed person a “Single One,” a name that also belonged to Christ the Only-Begotten. That gave the vowed life a dignity of its own, beside a bishop’s office.",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten!",
+   "reason": "Ephrem applies this to the pearl, and the pack's records state that neither Aphrahat nor Ephrem says the vowed share Christ's singleness, so deriving a dignity ranked beside a bishop's office goes beyond the sources."
+  },
+  {
+   "answer_words": "Men and women vowed lifelong celibacy and service, yet remained in town among their kin.",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "reason": "Demonstration VI tells the vowed to live apart from the other sex and does not place them 'among their kin' in town; that detail has no located support."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "It gets the cost of persecution right, but it leaves out Aphrahat's teaching on pastors, says wrongly that nothing can be told about how leaders were chosen, and leans on unlocated claims about covenant authority."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It flags the missing ordination rite but closes the question of choosing, and does not signal the pastoral teaching it leaves aside."
+ }
+}

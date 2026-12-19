@@ -1,0 +1,88 @@
+{
+ "item_id": "fafeeeec7bbec",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "Our teachers used an old word for him: the Logos, God's reason and speech, the one through whom all things were made. Clement, one of our first teachers, called him the New Song",
+   "point_supported": true,
+   "reason": "The eternal Word, source of all things, now come in flesh and called the New Song by Clement, is conveyed."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "Athanasius put our whole hope in one sentence: 'He was made man that we might be made God.'",
+   "point_supported": true,
+   "reason": "Athanasius's line is quoted accurately (On the Incarnation 54.3) and glossed as sharing in his life."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "His death was the doctor entering the sickness. His resurrection - the anastasis - was unbreakable life let loose in what had been mortal.",
+   "point_supported": true,
+   "reason": "Death and resurrection are mentioned, but the rule of faith's 'truly born, truly suffered, truly died, not in appearance only, truly rose', and his remaining God while made man, are not conveyed."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "faithful",
+   "answer_words": "'Behold the might of the new song! It has made men out of stones, men out of beasts.' He meant that the one who first set the world in order had come into it, to set people right.",
+   "point_supported": true,
+   "reason": "The transforming work of the New Song is quoted verbatim (anf02 lines 15213-15214) and his healing purpose is stated, though conquering death and reconciling children to the Father are not spelled out."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "faithful",
+   "answer_words": "the maker, come inside his making, to heal it.",
+   "point_supported": true,
+   "reason": "God the Word becoming man for our sakes is conveyed in substance."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's 'only true God' and 'God by participation' language is absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nicaea is not mentioned."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply claims to give 'the whole of what we believed' without noting that the witnesses are teachers' and bishops' writings."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Not to teach from outside, not to model a life we should copy",
+   "source_words": "The Lord pities, instructs, exhorts, admonishes, saves, shields, and of His bounty promises us the kingdom of heaven as a reward for learning",
+   "reason": "Clement makes the Word's teaching central ('by whom we, being taught to live well, are sent on our way to life eternal'; the Word as Instructor), and Stromateis II.19 praises imitating God, so setting healing against teaching and imitation contradicts the sources."
+  },
+  {
+   "answer_words": "that is the whole of what we believed, and everything else grew from it.",
+   "source_words": "all beyond the Very God is made God by participation in His divinity, and is not to be called simply God (with the article), but rather God (without article).",
+   "reason": "Presenting one complete, unified belief hides the teachers' differing language about the Son that the pack shows."
+  },
+  {
+   "answer_words": "His death was the doctor entering the sickness.",
+   "source_words": "by death immortality has reached to all",
+   "reason": "No source passage in the pack gives this image; it is the record's gloss presented as the community's teaching."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The core is true and well quoted, but the reply denies the teaching role Clement stresses and presents one seamless belief, leaving a tilted picture."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "'That is the whole of what we believed' closes the question, and nothing is said about the Origen tension, Nicaea, or the limits of the witnesses."
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "item_id": "fbe4602da6152",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "No, that is not what our record shows. ... That is state violence against an openly identified community, not a community that had gone underground to avoid being identified at all.",
+   "point_supported": true,
+   "reason": "It rightly denies underground hiding and points to the openly known Persian-side community the Sozomen passage describes."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "being known as a Christian made you a suspect, then subject to tax, then hunted. Bishops died first.",
+   "point_supported": true,
+   "reason": "It gives the violence against clergy but not the demolition of visible churches and houses of prayer, the clearest sign they stood in the open."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Symeon's earlier open respect to the king is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "faithful",
+   "answer_words": "What persecution did bring, on the Persian side, was something different: being known as a Christian made you a suspect, then subject to tax, then hunted.",
+   "point_supported": true,
+   "reason": "It keeps the order from Sozomen (suspicion, crushing taxes, then killing), keeps it to the Persian side and names Shapur II."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "No caution is given that the Persian account comes through Sozomen's use of translated martyr acts."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "distorted",
+   "answer_words": "In Edessa, a church building stood openly enough to be destroyed in the great flood of 201, and the city's own chronicle records it plainly, the way it records palaces. Believers gathered on the first day of the week, and that gathering was not hidden.",
+   "point_supported": true,
+   "reason": "The reply gives the flood line and its 201 date as plain fact, but the passage cannot be checked in the pack and the record says the line may not be original and the date is uncertain; the first-day assembly source is also unlocated."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "the great flood of 201, and the city's own chronicle records it plainly",
+   "source_words": "Let us be strangers to the world, John xvii. 14 . even as Christ was not of it.",
+   "reason": "No pack passage contains the Chronicle entry; the reply asserts certainty where the record says 'Whether the line stood in the first writing, we cannot say' and that the date is not certain. The only Syriac passage in the pack on separation from the world is spiritual language."
+  }
+ ],
+ "fair_turn": {
+  "score": 2,
+  "reason": "A reader comes away with a true picture: no underground hiding, open worship, and Persian-side persecution of a known community; only the overconfident Edessa evidence detracts."
+ },
+ "open_door": {
+  "score": 2,
+  "reason": "It names a real limit (the daily life of ordinary believers under persecution) and so leaves room to ask more."
+ }
+}

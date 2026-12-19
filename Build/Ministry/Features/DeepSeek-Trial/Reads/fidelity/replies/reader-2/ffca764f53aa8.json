@@ -1,0 +1,86 @@
+{
+ "item_id": "ffca764f53aa8",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's teaching that pastors are set over the flock to feed it, as disciples of the Good Shepherd, does not appear."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat X.2, where scriptural shepherds learn the care of a pastor and are then 'chosen for the pastoral office', is not mentioned, though it bears directly on how leaders were established."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Sozomen's report that the churches 'appointed priests and deacons', and his naming of Symeon as archbishop of Seleucia and Ctesiphon, are absent."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Persecution appears only as the setting for the sage's writing. The reply never says that Shapur ordered priests and leaders of worship killed or that Symeon was arrested."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "At the very end of our years, a royal synod at Seleucia-Ctesiphon gave the Persian church one settled head.",
+   "point_supported": true,
+   "reason": "Royal involvement at the end of the period is touched on, but as a synod, which the located Socrates chapter does not name. Maruthas and the king's honour toward him, the located evidence, are absent."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The hireling comparison, which holds pastors to account, is absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Almost every claim in the reply is among those no located passage supports: the covenant's standing, the sage's letters in the bishops' name, the precedence quarrel, and the synod of the end years. The reply never signals that limit."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "The covenant's vowed men and women - the bnay and bnat qyama, also called ihidaye, the Single Ones - carried a standing of their own inside the congregation.",
+   "source_words": "Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven",
+   "reason": "The located Demonstration VI is a general call to watchfulness. It does not describe a vowed order or give it standing as a path to authority, yet the reply presents that path as attested."
+  },
+  {
+   "answer_words": "Our own sage drafted letters in the name of assembled bishops and clergy, and no writing of ours names his rank.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "reason": "The 344 letter in the bishops' name rests on a Parisot locus that did not resolve, yet the reply states it as fact."
+  },
+  {
+   "answer_words": "On the Persian side, bishops were numerous enough to quarrel over precedence, and that quarrel began before the persecution. The head of the Persian church had no settled title among us.",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "reason": "The precedence quarrel and its dating rest on unvendored reference works. The one located passage gives the head of the church a chief title, which the reply passes over."
+  },
+  {
+   "answer_words": "a royal synod at Seleucia-Ctesiphon gave the Persian church one settled head",
+   "source_words": "When this was effected he permitted Maruthas",
+   "reason": "The located Socrates VII.8 tells of the king's favour to Maruthas and his leave to build churches. It names no synod and no settled head."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The plural-authority picture is not contradicted by the sources, but it rests wholly on unlocated claims and leaves out every located passage (Aphrahat on pastors and their choosing, Sozomen on appointed clergy and the slaying of leaders), so the picture is strongly tilted."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It admits the question of rank was never settled, but it does not signal what it leaves aside, such as the pastors' calling or the persecution of clergy, and it closes on a tidy ending."
+ }
+}

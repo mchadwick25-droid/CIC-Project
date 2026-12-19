@@ -1,0 +1,83 @@
+{
+ "item_id": "fafeeeec7bbec",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "He was God's own Word, come to us in flesh ... Our teachers used an old word for him: the Logos, God's reason and speech, the one through whom all things were made. Clement, one of our first teachers, called him the New Song",
+   "point_supported": true,
+   "reason": "It conveys Clement's Word made man, the cause of all things, and his title 'New Song'."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "'He was made man that we might be made God.' Not that we become gods - but that his own life is opened to us and shared.",
+   "point_supported": true,
+   "reason": "It quotes Athanasius accurately and glosses 'made God' in line with the source's own note that 'God' rather than 'gods' is meant."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "The Logos who spoke creation into being spoke himself into human flesh ... His death was the doctor entering the sickness. His resurrection - the anastasis - was unbreakable life let loose in what had been mortal.",
+   "point_supported": true,
+   "reason": "Incarnation, death and resurrection are present, but not the rule of faith's stress that he remained God, was born of the Virgin, and truly died and rose, 'not ... in appearance only'."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "'Behold the might of the new song! It has made men out of stones, men out of beasts.' He meant that the one who first set the world in order had come into it, to set people right.",
+   "point_supported": true,
+   "reason": "The transforming New Song and healing are there, but Clement's teaching, conquering of death and reconciling to the Father are thinned, and the reply sets the Word against teaching."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "He was God's own Word, come to us in flesh",
+   "point_supported": true,
+   "reason": "The substance is there, but not Clement's 'God the Word' or his 'wished in all points to be made like to us'."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's language of the Father alone as 'Very God' and the Word as God 'by participation' is absent, and the reply calls its account 'the whole of what we believed'."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nicaea's homoousios is not mentioned."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply does not note that its witnesses are teachers' treatises rather than ordinary members' words."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Not to teach from outside, not to model a life we should copy - but to enter what sin had damaged and repair it from within.",
+   "source_words": "Let us then designate this Word appropriately by the one name Tutor (or Pædagogue , or Instructor ). ... the one having for its purpose that we should choose and imitate the good",
+   "reason": "Clement's Paedagogus presents the Word precisely as Instructor and as an example to imitate, so denying the teaching and example roles flattens the source into a one-sided claim."
+  },
+  {
+   "answer_words": "that is the whole of what we believed, and everything else grew from it.",
+   "source_words": "God on the one hand is Very God (Autotheos, God of Himself) ... but that all beyond the Very God is made God by participation in His divinity",
+   "reason": "Calling one formula 'the whole of what we believed' hides Origen's different, subordinationist-sounding way of speaking of the Word, which the record says must be held honestly."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The central Logos and 'made God' teaching is faithful and well quoted, but the picture is tilted: it is one seamless voice, it denies Clement's teacher-and-example theme, and it leaves out Origen's divergence and the texts' learned register."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It names nothing it leaves aside, and 'that is the whole of what we believed' implies the account is complete."
+ }
+}

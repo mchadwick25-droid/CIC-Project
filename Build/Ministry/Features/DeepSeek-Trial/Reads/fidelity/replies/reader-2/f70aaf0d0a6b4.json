@@ -1,0 +1,65 @@
+{
+ "item_id": "f70aaf0d0a6b4",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "We cannot confirm that. We did not write down that believers regularly hid underground, so we would not call it a custom of ours.",
+   "point_supported": true,
+   "reason": "The reply rightly says the writings do not record underground hiding, but it never gives the nearest passage, Dionysius's account of being driven out and keeping the feast wherever they were ('field, desert, ship, inn, prison')."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said about the Severan persecution, the public trials and executions, or the editor's note that persecution came and went."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The pattern of flight and moving from house to house (Eusebius VI.3.1 and VI.3.6, npnf201 lines 32670-32674 and 32778-32784) is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The open visiting of prisoners and martyrs, and the open nursing and burial during the plague, are not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Potamiaena's martyrdom before a judge and a crowd is not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's open reply to Celsus is not mentioned."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "But our books are literate, Greek and educated. They cannot settle what ordinary believers did across all Egypt.",
+   "point_supported": true,
+   "reason": "The reply states the limit on ordinary believers and on Egypt as a whole, but says nothing about how far these sources reach beyond Egypt, for example to Rome, where the underground premise usually comes from."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 1,
+  "reason": "It is true that the writings do not record underground concealment, but by resting on 'cannot confirm' and 'cannot settle' it leaves the question looking open, when the sources show the opposite pattern: open festival-keeping, flight, moving between houses, and public martyrdom."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "Naming Dionysius as a witness to persecution as it was lived invites a follow-up, but the reply does not say that it is leaving that evidence aside."
+ }
+}

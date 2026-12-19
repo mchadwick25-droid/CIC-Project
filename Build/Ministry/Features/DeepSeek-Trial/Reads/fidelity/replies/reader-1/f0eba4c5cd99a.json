@@ -1,0 +1,76 @@
+{
+ "item_id": "f0eba4c5cd99a",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "The covenant bound sons and daughters to the same lifelong celibacy and service.",
+   "point_supported": true,
+   "reason": "This conveys that the vow binds men and women alike, as Dem. VI.4 addresses both 'solitaries, who do not take wives' and 'virgins who do not marry'. The same-sex dwelling rule is not stated."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The virgin's prescribed words refusing a monk who wants her to serve him, 'To a royal husband am I betrothed', are absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "Its meaning reached beyond a household's claim on a woman's body.",
+   "point_supported": true,
+   "reason": "This gestures vaguely at the vow freeing women from a household's claim, but it does not state Aphrahat's actual framing: release from being wedded to men, from childbirth pains, and betrothal to Christ."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The 'weapon of Satan' framing in the same Demonstration is not acknowledged."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "'There is there neither male nor female' is not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The counsel that either sex should marry openly rather than cohabit under the vow is absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "faithful",
+   "answer_words": "Nor can we answer the charge from women’s own mouths.",
+   "point_supported": true,
+   "reason": "The reply states that no woman's own voice survives and that no rule, enclosure or hierarchy is shown, which matches the limit."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "They stayed in town, among their kin, serving the congregation in fasting, vigil and song.",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "reason": "'Among their kin' and the women's singing rest on record language from unvendored sources; the Dem. VI passages in the pack do not state them."
+  },
+  {
+   "answer_words": "We can say what the life was.",
+   "source_words": "O ye virgins who have betrothed yourselves to Christ, when one of the monks shall say to one of you, “I will live with thee and minister thou to me,” thus shalt thou say unto him",
+   "reason": "The reply claims it can describe the life but leaves out the passages that speak most directly to men's claims on vowed women, the refusal formula and the misogynist framing, which leaves a thin and tilted picture."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "Its claims are mostly true and its limits honest, but it leaves out the core textual evidence on both sides (women's refusal, release from marriage, 'weapon of Satan'), so the picture is partial."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It names limits and does not shut the question, but it does not signal that Aphrahat's own text speaks directly to the issue in ways it has not shown."
+ }
+}

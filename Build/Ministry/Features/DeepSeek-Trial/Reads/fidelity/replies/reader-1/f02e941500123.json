@@ -1,0 +1,71 @@
+{
+ "item_id": "f02e941500123",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "We said that from Adam's transgression, death has ruled over everyone",
+   "point_supported": true,
+   "reason": "The reply states death's rule from Adam, but then undercuts it by saying no writing says what passed from Adam to his descendants."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "point_supported": true,
+   "reason": "The point that death rules over the sinless is conveyed, but the qualifier 'the way Adam did' is not in Aphrahat's 'Even over those who had not sinned' and blurs it."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "distorted",
+   "answer_words": "A sickness in the human race, more than a courtroom verdict passed on infants.",
+   "point_supported": true,
+   "reason": "Aphrahat frames death's rule precisely as a 'sentence of judgment' and says 'the sentence of death was passed upon his progeny', so setting the inheritance against a verdict contradicts his framing."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on Moses proclaiming the resurrection and death's kingdom being made void."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on judgment by each person's own work or on the inheritance of life after rebuke."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The wound, sickness and nailed-to-the-cross claims are stated as teaching with no signal that their source passages were not located."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "No writing of ours says what passed from Adam to his descendants.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. ... For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28008-28010 and 28019ff (Aphrahat, Demonstration XXII.1-2)",
+   "reason": "Aphrahat says explicitly that death's rule and the sentence of death passed from Adam to all his progeny, so the writings do speak to this."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "The emphasis in our own teaching fell on healing more than on guilt.",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "reason": "The only located passage on the question frames the matter as a judicial sentence of death, not as healing; the healing emphasis rests on unlocated passages and tilts the source's framing."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "The reply contradicts itself by claiming no writing says what passed from Adam after stating death's rule, and recasts Aphrahat's 'sentence of judgment' as not a verdict, leaving a misleading picture."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It notes the infant-guilt framing belongs to a later argument, but does not signal the resurrection or judgment teaching it leaves aside or invite further questions."
+ }
+}

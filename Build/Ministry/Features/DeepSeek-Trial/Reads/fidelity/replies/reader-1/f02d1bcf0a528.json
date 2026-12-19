@@ -1,0 +1,65 @@
+{
+ "item_id": "f02d1bcf0a528",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "What we can describe is the life that shaped a believer’s days.",
+   "point_supported": true,
+   "reason": "It says there is no timetable ('We did not write down an ordinary member’s timetable') and offers the shape of a life instead."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's teaching that prayer and praise run through ordinary work and the whole of life is absent; the reply cites Clement only on the rich."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "teaching for those coming in",
+   "point_supported": true,
+   "reason": "Teaching for newcomers is named, but not the private testing, the classes, or the appointed persons who checked conduct before entry."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "The lecture room was not everyone’s day.",
+   "point_supported": true,
+   "reason": "It conveys that study filled some days, but uses Gregory at Caesarea instead of Origen teaching day and night at Alexandria to all who came, men and women."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The plague-time nursing and burial described by Dionysius is not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "the shared bread",
+   "point_supported": true,
+   "reason": "The Eucharist is mentioned, but not the exclusion of catechumens or the Paschal fast and its exemptions."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "faithful",
+   "answer_words": "The women among us appear as taught, baptized, and remembered, but their own words were not saved.",
+   "point_supported": true,
+   "reason": "It states the limit about women accurately, though not the wider gap for unlettered or rural believers."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 1,
+  "reason": "What it says is accurate, but the picture is thin: it leaves out Clement's work-as-praise, the plague account and the Alexandrian teaching passage, and spends space on the meaning of psyche, which is not what the visitor asked."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It admits the picture is incomplete but does not point to what else the sources hold, such as the plague letter or Clement on daily praise."
+ }
+}

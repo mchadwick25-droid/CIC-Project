@@ -1,0 +1,51 @@
+{
+ "item_id": "febd655ad2da6",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "No letter or hymn of ours tells of Bishop Rabbula making that change, or of a Gospel called the Peshitta. We cannot say that he did it, or why.",
+   "point_supported": true,
+   "reason": "The real limit is stated correctly, but the reply leaves out the one replacement the sources do record: the editor's note that Theodoret replaced the Diatessaron 'by the four Gospels'."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Eusebius's cool 'I know not how', and his naming Tatian as a sect's founder, are not mentioned."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "Aphrahat quoted it, and Ephrem commented on it.",
+   "point_supported": true,
+   "reason": "Ephrem's commentary on the Diatessaron, which the note reports, is conveyed."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The suspicion arising from Tatian's later heresy and the stress on the fourfold Gospel is not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The Syriac-or-Greek dispute and the harmony's indirect survival are not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 1,
+  "reason": "What it says is true and its limit is honest, but it gives only the harmony's warm reception and leaves out the distrust and the recorded Theodoret replacement that the sources hold."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It marks clearly what it cannot speak to and offers to say more about the woven Gospel, but it does not signal the suspicion and replacement material it leaves aside."
+ }
+}

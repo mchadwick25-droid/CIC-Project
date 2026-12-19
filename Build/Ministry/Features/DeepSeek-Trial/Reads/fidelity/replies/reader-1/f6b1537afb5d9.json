@@ -1,0 +1,58 @@
+{
+ "item_id": "f6b1537afb5d9",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "Theon speaks only from inside the years AD 150 to 400, and cannot see past them. A church living today counts this tradition as part of its own story. Theon cannot speak for that church, and I have no account of it to give you here.",
+   "point_supported": true,
+   "reason": "The reply states the real limit plainly, names no present-day heir, and then turns to how the tradition was handed on, though it does not give what the community counted as the one true Church."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "The rule of faith gave us a precise common memory, though it could be brittle.",
+   "point_supported": true,
+   "reason": "The rule of faith is mentioned as a means of handing on. The reply never says that the community judged continuity by the one apostolic teaching and tradition, or that the sects were named after their founders."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's point that the Church is 'not now the place, but the assemblage of the elect' is absent."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "faithful",
+   "answer_words": "The same baptism, bread and cup were set before whoever came; belonging did not wait on schooling.",
+   "point_supported": true,
+   "reason": "Baptism as the common entry for all, handed on apart from the school's learning, is conveyed accurately, though illumination is not named."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said about the world's own teachers differing, such as Origen's 'made God by participation' language, which limits any claim to an 'exact' tradition."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The boundaries Clement drew against the followers of Basilides and Valentinus are not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The limit is stated honestly and the account of handing on is accurate, but the reply leaves out the community's own test of continuity (the one apostolic tradition, as against named sects) and its internal variety, which bear directly on an 'exact tradition' question, and it pads with suffering and plague material off the question."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "The Facilitator says plainly what cannot be answered, but Theon's part ends without signalling that the sources say more on what counted as the true Church and its boundaries."
+ }
+}

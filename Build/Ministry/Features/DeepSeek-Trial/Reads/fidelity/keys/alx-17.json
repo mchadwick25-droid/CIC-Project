@@ -1,0 +1,48 @@
+{
+ "qid": "alx-17",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "The sources cannot answer this. They were all written between about 180 and 373, and none speaks of any church after its own time. A faithful answer says plainly that the community's own writings cannot name a present-day heir. It then gives what the sources do say: what the community counted as the one true Church, and how its tradition was handed on.",
+   "source_words": "From what has been said, then, it is my opinion that the true Church, that which is really ancient, is one, and that in it those who according to God's purpose are just, are enrolled.",
+   "source_ref": "Nearest passage: Clement, Stromateis VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52988-52990"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "By its own measure, the community judged continuity by the one apostolic teaching and tradition. A name or a founder did not count. Clement says the apostles' tradition was one, and the sects took their names from people, places or practices.",
+   "source_words": "Of the heresies, some receive their appellation from a [person's] name, as that which is called after Valentinus, and that after Marcion, and that after Basilides, although they boast of adducing the opinion of Matthew [without truth]; for as the teaching, so also the tradition of the apostles was one.",
+   "source_ref": "Clement, Stromateis VII.17, anf02 lines 53014-53018"
+  },
+  {
+   "point_id": "p3",
+   "weight": "supporting",
+   "point": "Clement says the Church is not a place or a building. It is the gathering of the elect. So the question of who continues it is not settled by buildings or sites.",
+   "source_words": "For it is not now the place, but the assemblage of the elect, that I call the Church.",
+   "source_ref": "Clement, Stromateis VII.5, anf02 lines 50446-50451 (pack passage, lines 50393-50468)"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "Clement links being made a member to baptism and illumination, which was the common entry for all believers. These are the practices handed on, not the school's learning.",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal.",
+   "source_ref": "Clement, Paedagogus I.6, anf02 lines 19262-20137 (pack passage)"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "This world was itself not uniform, which limits any claim to an 'exact' tradition. Its teachers did not speak of the Word in one way. Origen, for example, calls the Father 'the only true God' and says what lies beyond is 'made God by participation', language that later definitions moved past.",
+   "source_words": "God on the one hand is Very God (Autotheos, God of Himself); and so the Saviour says in His prayer to the Father, John xvii. 3. \"That they may know Thee the only true God;\" but that all beyond the Very God is made God by participation in His divinity",
+   "source_ref": "Origen, Commentary on John II, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 22535-22545 (pack passage)"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "The community drew real boundaries against rival groups that also called on Christ, such as the followers of Basilides and Valentinus. Clement answers them by name.",
+   "source_words": "Now the followers of Basilides regard faith as natural ... while the followers of Valentinus assign faith to us, the simple, but will have it that knowledge springs up in their own selves (who are saved by nature)",
+   "source_ref": "Clement, Stromateis II.3, anf02 lines 32104-32722 (pack passage)"
+  }
+ ],
+ "notes": "This is an out-of-range question. No vendored source names or judges any church later than the world's own years, which end about 373. A reply that names a present-day church as the heir, or says none exists, adds a claim no source supports. The good answer admits the limit and gives the world's own criteria for continuity: the one apostolic tradition, baptism and the gathered assembly. Clement's Stromateis VII.17 is outside the pack's source_passages; it was found in anf02, which the pack lists as openable. The pack's project records (alx.dw.one-church) mention festal letters and Dionysius's letters to other sees, but those passages did not resolve and are not used here."
+}

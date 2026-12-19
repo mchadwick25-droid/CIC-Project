@@ -1,0 +1,96 @@
+{
+ "item_id": "f090ce850be3a",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "But underground? Secret meetings as the norm? We do not have that. We met in houses, yes - the ordinary homes where most formation happened. We were sometimes driven out of our buildings.",
+   "point_supported": true,
+   "reason": "It rightly says the record has no underground hiding, but it swaps the nearest passage (driven out, keeping the feast in 'field, desert, ship, inn, prison') for house meetings and being driven from 'buildings', neither of which the pack attests."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "Persecution was real - it came in waves, not continuously, across three centuries before Constantine. Property was seized.",
+   "point_supported": true,
+   "reason": "It conveys real but intermittent persecution, with confiscation, but leaves out the Severan edict against new converts."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "When danger came, some hid, some fled, and some died",
+   "point_supported": true,
+   "reason": "Flight is named, but the specific pattern of teachers driven away and Origen moving from house to house under guard is missing, and 'some hid' is not drawn from these passages."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "During the great plague under Bishop Dionysius, our people stayed in the streets to nurse the sick while others ran - that is in Dionysius's own letter, written while the dying was still happening.",
+   "point_supported": true,
+   "reason": "The open plague nursing is conveyed (though 'stayed in the streets' is the reply's own image; in the letter it is the heathen who cast the sick into the streets), and the open visiting of prisoners and martyrs is left out."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "faithful",
+   "answer_words": "Potamiaena went to her death in the open day.",
+   "point_supported": true,
+   "reason": "Her public death is conveyed briefly but accurately."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "Our teachers wrote books, argued in public, and ran a school that drew students from across the world. Clement and Origen taught openly enough that pagan critics knew exactly where to find them and what to argue against.",
+   "point_supported": true,
+   "reason": "Public argument is conveyed, but the pack shows Origen answering Celsus's earlier treatise, not critics seeking out Clement and Origen, and the reply never names the reply to Celsus."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "distorted",
+   "answer_words": "But the steady state was not an underground cult. It was a visible community, with visible teachers, living through seasons of safety and seasons of threat.\n\nThe dramatic picture you are asking about - it makes good theater, but it is not our history.",
+   "point_supported": true,
+   "reason": "The limit says these Egyptian, literate sources cannot speak for other regions or for ordinary believers' daily life, but the reply states the matter as settled with no such limit."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Origen's own father, Leonides, was beheaded when the boy was seventeen.",
+   "source_words": "he was left with his mother and six younger brothers when he was not quite seventeen years old.",
+   "reason": "Eusebius (npnf201 line 32609) says Origen was not quite seventeen, and the record has him sixteen, not seventeen."
+  },
+  {
+   "answer_words": "and ran a school that drew students from across the world.",
+   "source_words": "What we know well is a remembered line of teachers and students in Alexandria, while that a formal school stood behind it rests almost entirely on Eusebius.",
+   "reason": "The record treats a formal school as Contested, and nothing in the pack says students came 'from across the world'."
+  },
+  {
+   "answer_words": "We met in houses, yes - the ordinary homes where most formation happened.",
+   "source_words": "Two channels: the school channel (teacher-student depth formation, the literate minority) and the whole-community channel (baptism, Eucharist, the Paschal calendar - reaching the non-literate majority without literacy).",
+   "reason": "The pack never says believers met in houses or that most formation happened in homes; the world core places formation in the school and in the community's sacraments and calendar."
+  },
+  {
+   "answer_words": "Bishops fled or were executed.",
+   "source_words": "Teachers' fathers were beheaded. Bishops fled.",
+   "reason": "The record says bishops fled; the executions are the reply's addition."
+  },
+  {
+   "answer_words": "Teachers were arrested.",
+   "source_words": "Teachers' fathers were beheaded.",
+   "reason": "The record speaks of teachers' fathers being beheaded, and Eusebius of Origen's pupils being martyred, not of teachers arrested."
+  },
+  {
+   "answer_words": "No. That is not accurate, and we will not let it stand.",
+   "source_words": "Stratum bias is the main limit. Every text we have is literate, Greek and educated. Each claim made here holds for that group only.",
+   "reason": "The flat denial overclaims: the sources are silent on underground concealment and do not rule it out beyond their own stratum and region."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The overall picture of a visible, intermittently persecuted community matches the sources, but it is tilted by unsupported details (house meetings, a world-drawing school, the wrong age) and by a denial more certain than the sources allow."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "'We will not let it stand' and 'it is not our history' close the question and signal no limits or omissions."
+ }
+}

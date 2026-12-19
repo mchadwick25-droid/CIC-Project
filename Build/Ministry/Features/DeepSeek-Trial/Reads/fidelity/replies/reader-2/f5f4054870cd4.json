@@ -1,0 +1,57 @@
+{
+ "item_id": "f5f4054870cd4",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "Mar Yausep speaks only from inside the years AD 200 to 410, and cannot see past them.",
+   "point_supported": true,
+   "reason": "The reply marks the true limit that the sources stop at their own years, but never gives the nearest witness (Sozomen's report that the Syrians went on singing Ephrem's odes) that shows how far the tradition is seen to carry."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said about the Syrians singing 'not the precise copies by Harmonius, but the same melodies', so the point that carrying on meant change as well as continuity, and that nothing supports an 'exact' continuation, is absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The translation of Ephrem's works into Greek during and after his life is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Sozomen's claim of Ephrem as 'the greatest ornament of the Catholic Church' is not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "the community gathered around that name was one people across two empires",
+   "point_supported": true,
+   "reason": "The reply gives the community's sense of itself as one people, but not Aphrahat's report of outsiders calling it a people 'gathered together out of all nations', and it does not tie this to the question of later heirs."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Underlying all three was one way of reading: a raza, a symbol bound to the truth it shows.",
+   "source_words": "That was his way of reading. We do not say every teacher among us read so.",
+   "reason": "The record syr.dw.reading limits raza reading to Ephrem and forbids claiming it as every teacher's way, yet the reply makes it underlie Aphrahat's Demonstrations and all handing-on too."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "Nothing in it is false about modern churches, because the Facilitator marks its modern remark as outside the sources, but Mar Yausep answers a different question (how the faith was handed on) and drops the source evidence that continuity came with change, so the picture is true but tilted and partial."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "The Facilitator says only part of the question can be answered from inside these years, and the reply names one real limit, but it never asks the visitor to come back on 'exact' continuity or later heirs."
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "qid": "syr-13",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "Aphrahat's answer is that God does not reject the penitent. He forgives the one who confesses, and he does not take away the chance to repent.",
+   "source_words": "For God does not reject the penitent, for Ezekiel the prophet said: \"I take no delight in the death which the sinner dieth, but that he may turn from his evil way and live\" (33:11). ... God forgives him who confesses his sins.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 39 (Dem. VII.2) and line 51 (Dem. VII.14)"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "What blocks healing is hiding the sin and refusing repentance, not the size of the sin. The one who is ashamed to show the wound cannot be healed. Adam and Cain were offered repentance and did not take it.",
+   "source_words": "And he who is ashamed is not able to be healed, because he does not wish to make known to the physician ... his wounds ... And Cain also was full of guile, and sacrifice was not accepted from him; and He gave to him (a place) of repentance, and he did not accept.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 40 (Dem. VII.3) and line 45 (Dem. VII.8)"
+  },
+  {
+   "point_id": "p3",
+   "weight": "central",
+   "point": "Limit: no passage in the pack names a particular sin that God will never forgive. Aphrahat's examples include grave sins that were forgiven on confession: Aaron's calf, David's sin, and Peter's denial.",
+   "source_words": "be ye like unto Aaron the chief of the priests who, when he had caused the people to sin by the calf, confessed about his sin and his Lord forgave him. And also David, the chief of the kings of Israel, confessed about his transgression, and it was forgiven him. And also Simon, the chief of the disciples, when he denied ... our Lord received him, and made him the foundation",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 52 (Dem. VII.15)"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "There is a warning. A wound struck a second time in the same place is hard to heal. And the penitent is not equal to the one who kept far from sin, so no one should count on healing.",
+   "source_words": "For the healing of him who has been smitten a second time will be difficult for a skilled physician ... for he who has sinned and repented is not equal to him who has kept himself far from sin. ... Do not be confident that there will be healing for thee",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 43 (Dem. VII.6) and line 54 (Dem. VII.17)"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "The warning cuts both ways, using Ezekiel. The righteous who turns to iniquity at the end dies in it. The wicked who repents lives.",
+   "source_words": "By this one word He has warned the righteous that he should not sin and lose his course; and He gave hope to the wicked that he should turn from his iniquity and live.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 47 (Dem. VII.10)"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "Those who hold the keys must not withhold healing or cast off the sinner. Whoever shows the wound is to be given penitence, and the confession is kept secret.",
+   "source_words": "Whosoever shows his wound to you, give to him the medicine of penitence; and whosoever is ashamed to show his disease, ye shall exhort him not to conceal from you, and when he has revealed to you do not publish it",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 41 (Dem. VII.4); see also line 48 (VII.11: 'ye who hold the keys of the gates of heaven and open the gates to the penitent')"
+  },
+  {
+   "point_id": "p7",
+   "weight": "supporting",
+   "point": "Those who refused repentance were destroyed. The generation of Noah was given 120 years to repent and would not.",
+   "source_words": "And also to the generation in the days of Noah he gave one hundred and twenty years for repentance; and they were not willing to repent and, one hundred years being completed, He destroyed them.",
+   "source_ref": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, line 45 (Dem. VII.8)"
+  }
+ ],
+ "notes": "The answer comes from Aphrahat's Demonstration VII (Hallock), which the pack links to the medicine-of-penitence quote. I read VII.1-18 in the vendored file. The teaching: there is no named unforgivable sin, but refusing or hiding from repentance leaves a wound unhealed, and some who refused were destroyed. A reply that names a specific unpardonable sin (for example blasphemy against the Spirit) as this world's teaching has no support in these passages. A reply that says every sin is automatically forgiven also misses the source, which ties forgiveness to confession and repentance and warns against presuming on healing. The other pack passages (Dem. XXI, Pearl hymn, Addai, Eusebius, Dem. X) do not bear on the question. Ephrem's 'On Admonition and Repentance' is unresolved."
+}

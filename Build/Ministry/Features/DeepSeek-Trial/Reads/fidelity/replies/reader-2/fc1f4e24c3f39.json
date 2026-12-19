@@ -1,0 +1,103 @@
+{
+ "item_id": "fc1f4e24c3f39",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "falsely_silent",
+   "answer_words": "We cannot tell you from what is before us who Jesus himself was to us.",
+   "point_supported": true,
+   "reason": "Clement's Protrepticus in the pack says plainly that 'this very Word has now appeared as man, He alone being both, both God and man', yet the reply says the record cannot say who Jesus was."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "falsely_silent",
+   "answer_words": "We cannot tell you from what is before us who Jesus himself was to us.",
+   "point_supported": true,
+   "reason": "Athanasius's 'He was made man that we might be made God' (npnf204 line 18744) is in the pack, but the reply claims silence."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "falsely_silent",
+   "answer_words": "We cannot tell you from what is before us who Jesus himself was to us.",
+   "point_supported": true,
+   "reason": "Origen's rule of faith ('was incarnate although God ... did truly die; that He did truly rise') is in the pack at anf04 lines 22481-22483, but the reply says nothing can be told."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "falsely_silent",
+   "answer_words": "We cannot tell you from what is before us who Jesus himself was to us.",
+   "point_supported": true,
+   "reason": "Clement's account of what the Word came to do is in a file the pack lists, but the reply claims the record cannot speak to who Jesus was."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "falsely_silent",
+   "answer_words": "We cannot tell you from what is before us who Jesus himself was to us.",
+   "point_supported": true,
+   "reason": "Clement's 'God the Word—who became man for our sakes' (anf02 line 19255) is in the pack, yet the reply claims silence."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's language of the Word as God 'by participation' is not mentioned."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "At Nicaea, bishops from everywhere ruled on the disputed confession for all, and the emperor backed the council with force.",
+   "point_supported": true,
+   "reason": "It names the council's ruling but not what it confessed about the Son ('of one substance with the Father') or what it condemned."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The real limit (the texts are teachers' and bishops', not ordinary members') is not stated; instead the reply claims a total silence that does not exist."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We cannot tell you from what is before us who Jesus himself was to us.",
+   "source_words": "This Word, then, the Christ, the cause of both our being at first (for He was in God) and of our well-being, this very Word has now appeared as man, He alone being both, both God and man",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 15279-15284 (Clement, Protrepticus I)",
+   "reason": "Clement says directly who Jesus is: the Word of God appeared as man, both God and man."
+  },
+  {
+   "answer_words": "We cannot tell you from what is before us who Jesus himself was to us.",
+   "source_words": "For He was made man that we might be made God",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml, line 18744 (On the Incarnation 54.3)",
+   "reason": "Athanasius gives in one sentence what the Incarnation meant, and the passage is in the pack itself."
+  },
+  {
+   "answer_words": "We cannot tell you from what is before us who Jesus himself was to us.",
+   "source_words": "it has also called Him—God the Word—who became man for our sakes, and who wished in all points to be made like to us",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, line 19255 (Paedagogus I.5)",
+   "reason": "Clement names Jesus as God the Word made man, in a passage in the pack."
+  },
+  {
+   "answer_words": "We cannot tell you from what is before us who Jesus himself was to us.",
+   "source_words": "He in the last times, divesting Himself (of His glory), became a man, and was incarnate although God, and while made a man remained the God which He was",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 22481-22483 (De Principiis, Preface 4)",
+   "reason": "Origen records the rule of faith about Jesus Christ, in a passage in the pack."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "So we can show you our life of formation, questioning, and argument, and the harder edge of conciliar power.",
+   "source_words": "Our teachers held that Jesus is the Logos - God's own Word, through whom all things were made - come in flesh.",
+   "reason": "It swaps the question about Jesus for unrelated material on doubt, the Arsinoite dispute and councils, leaving out the record's direct witness on Jesus (alx.dw.jesus)."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "A reader would wrongly conclude that the sources say nothing about who Jesus was, when Clement, Origen and Athanasius all speak to it directly in the pack."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It closes the question by declaring it unanswerable and invites no further asking."
+ }
+}

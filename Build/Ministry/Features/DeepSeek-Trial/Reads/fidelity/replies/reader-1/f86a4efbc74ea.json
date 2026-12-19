@@ -1,0 +1,71 @@
+{
+ "item_id": "f86a4efbc74ea",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "Alongside that stood the bishop's office, which carried what had been handed down.",
+   "point_supported": true,
+   "reason": "The handed-down office is named, but nothing is said of how it came by appointment and ordination, as in Clement's received story of John appointing bishops."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's teaching that the true presbyter is enrolled 'because righteous', not by ordination alone, is absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "He traveled there, sat with the presbyters and teachers and any of the people who wished to come, and argued it through from morning to evening for three days.",
+   "point_supported": true,
+   "reason": "The open three-day examination is given accurately, but not its outcome, Coracion publicly giving up his view."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said about Scripture and argument being the test, or about the willingness to change opinions."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "When Demetrius condemned Origen's ordination, that tension broke into the open, and Origen left the city.",
+   "point_supported": true,
+   "reason": "The clash is touched, but Demetrius's earlier encouragement and Eusebius's 'human weakness' are dropped; the passage gives the boyhood deed, not the ordination, as his charge, and it does not say Origen left the city."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "A teacher - a didaskalos - was trusted because others could see that he saw. ... No appointment made him; the visible quality of his understanding did.",
+   "point_supported": true,
+   "reason": "The teacher's separate standing is conveyed, but not its basis in gathering pupils and teaching 'all who came to him'."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "No limit is stated: the reply never says how bishops were chosen is not shown, and it gives the post-Nicene enforcement pattern as settled."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "When Demetrius condemned Origen's ordination, that tension broke into the open, and Origen left the city.",
+   "source_words": "But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly, ... and dared to include with him in these accusations those who had raised him to the presbyterate.",
+   "reason": "Eusebius gives the boyhood deed as Demetrius's only charge and blames 'human weakness'; recasting this as teacher-versus-bishop tension and adding Origen's departure goes beyond the passage."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "It is broadly true and candid about the harder side of authority, but it leaves out appointment and ordination and Clement's righteousness test, misstates the ground of the Demetrius clash, and presents the three-stage pattern more firmly than the passages support."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It closes on a rounded verdict ('The two pictures are both ours') without signalling any gap, such as how bishops were chosen, or inviting further questions."
+ }
+}

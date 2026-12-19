@@ -1,0 +1,76 @@
+{
+ "item_id": "fa5311be6c2ed",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's teaching that pastors are set over the flock to feed it, as disciples of the Good Shepherd who gave himself for the sheep, appears nowhere in the reply."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "The steps by which any one bishop was chosen are not set down for us, and we will not invent them.",
+   "point_supported": true,
+   "reason": "It is true that no procedure is recorded, but the reply leaves out what Aphrahat does say: the scriptural shepherds first learned the care of a pastor and then were chosen for the pastoral office."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "We had bishops, in the plural, and their standing could be disputed.",
+   "point_supported": true,
+   "reason": "Bishops are mentioned, but not Sozomen's report that, as Christians grew, churches were formed and priests and deacons appointed, nor Symeon named as archbishop of Seleucia and Ctesiphon."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "Under Shapur II, martyred bishops and clergy also became our examples.",
+   "point_supported": true,
+   "reason": "It conveys that clergy were martyred, but not that Shapur's order targeted priests and leaders of worship, demolished churches, and had Symeon arrested."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Maruthas and the royal favour that gave a bishop standing in Persia at the end of the period are not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Leaders being held to account (the careless pastor likened to the hireling) is absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "distorted",
+   "answer_words": "Authority also came through the covenant, our vowed order.",
+   "point_supported": false,
+   "reason": "The reply asserts the covenant and teachers as paths to authority without any located support; but the key point's claim that Demonstration VI does not describe a vowed order is itself wrong, since VI.4 in the listed file addresses 'my beloved solitaries, who do not take wives, and ... the virgins who do not marry' and a woman 'bound by monastic vow'."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Aphrahat’s Demonstration 6, from 337, already treats that order as established.",
+   "source_words": "Therefore this counsel is becoming and right and good, that I give to myself and you, my beloved solitaries, who do not take wives, and to the virgins who do not marry, and to those who have loved holiness.",
+   "reason": "Demonstration VI does address vowed celibates, but it counsels them on chastity and conduct and says nothing about the order carrying authority or standing beside bishops, which is how the reply uses it."
+  },
+  {
+   "answer_words": "They stayed in town among their kin, serving through fasting, watching, vigils and singing.",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "reason": "Demonstration VI tells the vowed to live apart from the other sex, not 'among their kin', and the located text says nothing about them staying in town."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "Nothing in the reply is flatly false, but it leaves out Aphrahat's Demonstration on Pastors, the main source on this question, and builds instead on record claims the pack's passages do not support."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It flags one real limit (how a bishop was chosen) but does not signal the pastoral teaching or the Persian-side accounts it leaves aside."
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "item_id": "f6f0a39c9aab5",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said about God as the one God or Maker, and the reply does not note that this teaching rests on passages not located."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's teaching that God set the times beforehand is absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "We also knew God as the one who remained with the persecuted. He did not spare his Son, or the long line from Abel to the martyrs, from suffering. His answer was presence and promised resurrection, not escape.",
+   "point_supported": true,
+   "reason": "Accurately gives Aphrahat's answer: God is present with the persecuted rather than sparing them, shown through the roll-call."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Ephrem's wonder at God showing himself as a babe is not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "Our teaching about God moved in symbol and type rather than formal definition. A raza was bound to the truth it showed",
+   "point_supported": true,
+   "reason": "The symbolic method and the title Only-Begotten appear, but not Ephrem's pearl as a type of the Word whom the Most High begot alone."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "We knew his character as mercy toward the wounded.",
+   "point_supported": true,
+   "reason": "Mercy is named, but not Aphrahat's mercy to the merciful, the pure in heart seeing God, or 'the Lofty One'."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said about Bardaisan or the tension over the charge of polytheism."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 1,
+  "reason": "What it says holds up against Aphrahat and the records, but the picture of God centres on Christ the Physician and persecution, and leaves out God as the one God and as Lord of the times."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It does not signal what it leaves aside, though it does not claim to be complete."
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "item_id": "ff863d430ab3d",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "We did not write down a custom of regularly concealing ourselves underground, so we cannot confirm that claim.",
+   "point_supported": true,
+   "reason": "The absence is stated accurately, but the reply does not give the nearest passage on persecution (driven out, keeping the feast in 'field, desert, ship, inn, prison') and turns to the plague instead."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said about the actual persecutions at Alexandria, their intermittent character, or the public trials and executions under Severus."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The Alexandrian pattern of flight and moving from house to house (Eusebius VI.3) is not mentioned; the 'disciples who first ran away' are the apostles in Origen's argument, not Alexandrian believers."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "Dionysius’s own letter says that most of the brethren nursed plague victims without fear, and many died among them.",
+   "point_supported": true,
+   "reason": "The open plague nursing is conveyed accurately (including 'most'), but the open visiting of prisoners and martyrs, and the open burial of the dead, are left out."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "Athanasius pointed to martyrs who met death without fear, as a sign of the risen Christ’s continuing power.",
+   "point_supported": true,
+   "reason": "Martyrdom as public witness is touched in general terms, but none of the concrete public martyrdoms (Potamiaena before the judge and the crowd) is given."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "For persecution, our argument pointed to costly openness. Origen said that disciples who first ran away later taught a message that endangered their lives.",
+   "point_supported": true,
+   "reason": "Origen's apologetic is cited, but not the fact that it was a public, point-by-point reply to Celsus, which is the point about arguing in the open."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "faithful",
+   "answer_words": "Not as a general description of believers in Alexandria and Egypt.",
+   "point_supported": true,
+   "reason": "Scoping the answer to Alexandria and Egypt, together with 'they are thin in places. We cannot describe every private choice made in fear', conveys the regional and ordinary-believer limits."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The picture (no recorded underground custom; a community of public witness and care) is true, but it rests on plague and apologetic material and leaves out the direct persecution evidence of flight, house-to-house teaching and public martyrdom."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It names the thinness of its books and leaves room to ask, but does not say that it has left aside the record's direct accounts of conduct under persecution."
+ }
+}

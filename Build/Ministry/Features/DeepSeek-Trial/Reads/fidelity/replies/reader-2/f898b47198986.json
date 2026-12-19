@@ -1,0 +1,71 @@
+{
+ "item_id": "f898b47198986",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "One God, maker of everything, good and just in the same person - that was the first thing we held, and we held it out loud against neighbors who taught otherwise.",
+   "point_supported": true,
+   "reason": "One God is affirmed, but the reply states the good-and-just Maker against rivals as settled. It does not note that this rests on Ephrem's Prose Refutations, which are not among the located passages."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's teaching that God set the times beforehand is absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "And God is the one who was with the persecuted - not by keeping the blow away, but by being present in the line of those it landed on. Taunted that our prayers had not stopped the killing on the Persian side, our sage answered not with a reason but with a roll-call.",
+   "point_supported": true,
+   "reason": "Conveys Aphrahat's answer to the taunt: God's presence with the persecuted, shown in the roll-call."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "A God whose only innocent one enters the flesh as we enter it is a God who takes the wound from the inside.",
+   "point_supported": true,
+   "reason": "God entering the flesh is touched, but not Ephrem's wonder that God shows himself as a babe."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "Our native tongue was the raza, the symbol bound to the truth it carries, and God's character came through in how we read Scripture's types",
+   "point_supported": true,
+   "reason": "Speaking through symbol is described in general, but the pearl as a type of the Only-Begotten Word is not given."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Mercy to the merciful, the pure in heart seeing God, and 'the Lofty One' are absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The 'neighbors who taught otherwise' are not named, and the Bardaisan tension is not raised."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "our sage answered not with a reason but with a roll-call.",
+   "source_words": "Then I also questioned him on sayings from the Law and from the Prophets, and said to him:—Do ye trust that even when ye are dispersed God is with you?",
+   "reason": "In Demonstration XXI Aphrahat first argues back from Scripture's promise of God's presence before the roll-call, so 'not with a reason' slightly misstates his answer."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The picture of God present in the wound and with the persecuted is true, but it presents the Maker-against-rivals claim as settled without flagging that its sources are not located, and it leaves out God as Lord of the times and God's mercy."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It gestures at a guarded mystery but does not signal which parts of the subject it leaves aside."
+ }
+}

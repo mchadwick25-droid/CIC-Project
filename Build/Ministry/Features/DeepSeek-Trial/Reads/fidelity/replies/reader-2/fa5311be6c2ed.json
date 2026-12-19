@@ -1,0 +1,86 @@
+{
+ "item_id": "fa5311be6c2ed",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's teaching that pastors are set over the flock to feed it, as disciples of the Good Shepherd, is absent."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply rightly says no procedure is recorded, but it never gives Aphrahat's picture of fitness before choosing: 'when they had learned the manners of pastors, they were chosen for the pastoral office'."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Sozomen's report of churches that appointed priests and deacons, with Symeon as archbishop of Seleucia and Ctesiphon, is absent."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "faithful",
+   "answer_words": "Under Shapur II, martyred bishops and clergy also became our examples.",
+   "point_supported": true,
+   "reason": "This conveys that the persecution struck the clergy in particular, though Symeon's arrest is not named."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Maruthas and the Persian king's favour, a ground of a bishop's standing at the end of the period, are not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The hireling comparison is absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply states the covenant as a path to authority, the disputed and untitled primacy, and Demonstration 6 treating an established order, all without located support, and it does not flag this."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Authority also came through the covenant, our vowed order.",
+   "source_words": "Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven",
+   "reason": "The located Demonstration VI is a general call to watchfulness and does not present the covenant as a source of authority. The reply states it as fact."
+  },
+  {
+   "answer_words": "Aphrahat’s Demonstration 6, from 337, already treats that order as established. It needs correction more than founding.",
+   "source_words": "Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand.",
+   "reason": "The located text of Demonstration VI exhorts all hearers. It does not show an established order needing correction, so the reply attributes to the text more than the located passage shows."
+  },
+  {
+   "answer_words": "Teaching carried weight too. Scripture reached us through worship, through teachers and through the covenant’s practice.",
+   "source_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "reason": "This is the record's account of how Scripture was received, offered here as though it showed how teaching carried authority. It does not answer the question it is used for."
+  },
+  {
+   "answer_words": "We had no settled title for a head over the Persian church.",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "reason": "This rests on an unvendored reference work, and the reply leaves out that the one located passage gives Symeon a chief title."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The martyred clergy and the honest limit on procedure are true, but the reply leaves out Aphrahat on pastors and their choosing, the appointed clergy and Maruthas, and builds mostly on unlocated claims, so the picture is tilted."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It names one real limit (no recorded steps for choosing a bishop), but does not signal the pastoral teaching or the outside histories it leaves aside, and it does not invite more."
+ }
+}

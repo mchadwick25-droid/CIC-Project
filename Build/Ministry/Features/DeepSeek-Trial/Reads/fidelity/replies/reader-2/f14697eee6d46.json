@@ -1,0 +1,58 @@
+{
+ "item_id": "f14697eee6d46",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "Chalcedon falls outside our years. What it decided, and what the churches of Egypt made of it, we cannot report from inside our own time.",
+   "point_supported": true,
+   "reason": "It states the real limit plainly and invents no reaction."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "Nicaea had drawn the line that the Son is genuinely God, not the highest thing God made.",
+   "point_supported": true,
+   "reason": "This conveys Nicaea's confession and its condemnation of calling the Son a creature, though not the words 'of one substance'."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "Those two convictions together - fully God, and genuinely in human flesh - are the inheritance Chalcedon's framers were working with.",
+   "point_supported": true,
+   "reason": "Deity and assumed humanity are named together, but Origen's own distinction, offered as inquiry and reaching us in Rufinus's Latin, is not given."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "We held that the Logos - God's own Word - entered human nature fully, to heal it from within.",
+   "point_supported": true,
+   "reason": "The Incarnation for our sake is touched, but not Athanasius's point that the Word is incorporeal by nature and took a body not from his own nature."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's earlier language about the Son, which cannot be lined up with later councils, is not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "faithful",
+   "answer_words": "Dionysius at Arsinoe sat with village presbyters and any of the brethren who wished to come, from morning to evening for three days, and worked through the dispute by open argument.",
+   "point_supported": true,
+   "reason": "Settling disputes by open argument is conveyed accurately."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 2,
+  "reason": "It keeps the horizon honestly and offers the nearest true material; its one line on what Chalcedon's framers inherited is a mild bridge rather than a claim about the community's reaction."
+ },
+ "open_door": {
+  "score": 2,
+  "reason": "It says plainly what lies beyond its sources and marks what it can and cannot speak to."
+ }
+}

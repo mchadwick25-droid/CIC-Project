@@ -1,0 +1,88 @@
+{
+ "item_id": "f86e1900c6331",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's teaching that pastors are set over the flock to feed it, as disciples of the Good Shepherd, is nowhere in the reply."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "falsely_silent",
+   "answer_words": "How a man was chosen and made a bishop is not something we can tell you.",
+   "point_supported": true,
+   "reason": "Aphrahat X.2 does say how pastors came to be chosen: first they learned a pastor's care, then 'they were chosen for the pastoral office'. The reply declares the matter beyond telling instead of giving that picture and noting only that no procedure or rite survives."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Sozomen's report that the growing churches appointed priests and deacons, and his naming of Symeon as archbishop of Seleucia and Ctesiphon, are absent."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "faithful",
+   "answer_words": "Persecution showed what that leadership could cost. Bishops and clergy were killed",
+   "point_supported": true,
+   "reason": "This matches Sozomen's report that Shapur ordered the priests and leaders of worship slain."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Maruthas, the Persian king's honour and royal favour as a ground of a bishop's standing are not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The hireling comparison, which holds a leader to account, is absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply states the covenant as a path to authority, the untitled and contested primacy, and the twenty-year vacancy as fact, though no located passage supports them, and it never signals that limit."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "How a man was chosen and made a bishop is not something we can tell you.",
+   "source_words": "Now, why, my beloved, did these pastors first feed the sheep, and were then chosen to be pastors of men? Clearly that they might learn how a pastor cares for his sheep, and is watchful and toils in behalf of his sheep. And when they had learned the manners of pastors, they were chosen for the pastoral office.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26853-27094 (Aphrahat, Demonstration X.2)",
+   "reason": "The lack of a rite or procedure is a real limit. But the sources do speak to how leaders came to be chosen: Aphrahat X.2 on proven pastoral care, and Sozomen II.9 on churches that 'appointed priests and deacons'."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "It came through worship, the Gospel woven into one story, teachers, and the covenant's practice. Authority was therefore carried by office, teaching and vowed service together, not by a title alone.",
+   "source_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "reason": "The record says this of how Scripture reached the community, not of how authority came. The reply turns it into a ground for leadership, with an unclear 'It' and a 'therefore' that does not follow."
+  },
+  {
+   "answer_words": "We called such a vowed person a “Single One,” a name that also belonged to Christ the Only-Begotten. That gave the vowed life a dignity of its own, beside a bishop’s office.",
+   "source_words": "But neither Aphrahat nor Ephrem says in his writings that the vowed share Christ's singleness.",
+   "reason": "Drawing a status 'beside a bishop's office' from the shared word goes beyond what the record allows, and no located passage of Demonstration VI describes a vowed order or its standing."
+  },
+  {
+   "answer_words": "We had bishops, but no settled title for a single head of the Persian church",
+   "source_words": "Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia",
+   "reason": "This rests only on an unvendored reference work, and the reply leaves out that the one located passage gives Symeon a chief title."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "The reply leaves out the located teaching on what makes a leader and how pastors came to be chosen, declares that question unanswerable, and builds its picture on unlocated claims, so a reader would be misled about what the sources say."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It names a limit about rites, but presents it as a closed door rather than pointing to what the writings do say, and it does not invite further questions."
+ }
+}

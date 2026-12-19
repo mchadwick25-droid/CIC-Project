@@ -1,0 +1,81 @@
+{
+ "item_id": "f4bc6d7169b11",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "God is known the way light is known. You do not stare at the sun; you see everything else by it.",
+   "point_supported": true,
+   "reason": "It keeps God beyond direct sight but drops knowing him from his works as rays, and drops his being incorporeal and not a body."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "One God, the maker of all things. He is good",
+   "point_supported": true,
+   "reason": "One good creator is stated, but not that he is Christ's Father and the one God of the law, the prophets and the Gospels."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "Origen taught plainly that every threat and pain and punishment that comes from God is never inflicted to injure the sufferers but always to do them good.",
+   "point_supported": true,
+   "reason": "This closely follows the Philocalia XXVII wording, and the teacher and physician framing matches."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "And he is never alone: his Word and his Spirit are his own",
+   "point_supported": true,
+   "reason": "It says God is never without his Word, but not that the Son teaches about the Father."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "distorted",
+   "answer_words": "his Word and his Spirit are his own - not lesser gods, and not created things.",
+   "point_supported": true,
+   "reason": "Origen calls the Father alone 'the only true God' and the Son God 'by participation', 'of more exalted rank than the other gods'; the reply denies any ranking and does not mention that the teachers differed."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "distorted",
+   "answer_words": "not lesser gods, and not created things",
+   "point_supported": true,
+   "reason": "Origen's preface leaves open whether the Spirit is 'born or innate' (made or unmade); the reply settles it."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "That last claim we did not make lightly. We lived through plagues and persecutions, and we answered from inside them",
+   "point_supported": true,
+   "reason": "It names Origen, but frames the remedial view as the whole community's claim, with no note that it is one teacher's view kept in a later anthology."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Not that we become gods, but that his life is opened to us and we are changed by contact with it.",
+   "source_words": "For He was made man that we might be made God",
+   "reason": "Athanasius, in the pack's own passage, says we are 'made God'; the reply flatly denies the formula instead of giving its sense, sharing by grace."
+  },
+  {
+   "answer_words": "We spoke of methexis - real participation in God's own being.",
+   "source_words": "Methexis meant real sharing in God's own life, which Athanasius said we share by grace and not by nature",
+   "reason": "'God's own being' blurs the record's line between sharing his life by grace and having it by nature."
+  },
+  {
+   "answer_words": "You do not stare at the sun; you see everything else by it.",
+   "source_words": "the works of Divine Providence and the plan of this whole world are a sort of rays, as it were, of the nature of God ... it knows the Father of the world from the beauty of His works",
+   "reason": "Origen's image is knowing the source from its rays (God from his works), not seeing other things by God's light."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The teacher and healer picture is accurate, but the reply presents a settled, Nicene-sounding view of the Word and Spirit and denies Athanasius's own 'made God' formula, which tilts the picture."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It gives no sign of the teachers' disagreements or of anything left aside, and reads as a complete account."
+ }
+}

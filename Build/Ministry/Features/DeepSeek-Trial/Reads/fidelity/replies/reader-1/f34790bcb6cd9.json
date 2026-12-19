@@ -1,0 +1,71 @@
+{
+ "item_id": "f34790bcb6cd9",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "a bishop held an office handed down",
+   "point_supported": true,
+   "reason": "The reply says the bishop's office was handed down, but it never gives the appointment and ordination Clement describes in the received story of John appointing bishops and ordaining those 'marked out by the Spirit'."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's teaching that the true presbyter is 'enrolled in the presbyterate because righteous', not because ordained, does not appear."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "He sat with village presbyters, teachers, and any brethren who wished to come, arguing openly for three days until Coracion was persuaded.",
+   "point_supported": true,
+   "reason": "This matches Dionysius's account of calling the presbyters and teachers, with willing brethren, for three days until Coracion gave up his view."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "arguing openly for three days",
+   "point_supported": true,
+   "reason": "The open argument is conveyed, but not that everyone was willing to change their opinions and accepted 'whatever was established by the proofs and teachings of the Holy Scriptures'."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply says only that 'bishops later exercised stronger judgment' and never mentions the clash between Demetrius and the Palestinian bishops over Origen."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "A teacher was trusted because others could see his wisdom ... Early teachers argued through books, lectures, and letters",
+   "point_supported": true,
+   "reason": "The teacher's separate standing is named, but nothing is said of Origen teaching 'all who came to him' or of the pupil's training that the sources describe."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply never says that how Alexandria's bishops were chosen is not shown, and it states the Nicene and post-Nicene pattern as settled even though those passages are not in the sources here."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Our fullest picture is Dionysius near Arsinoe. ... Of Nepos, Dionysius of Alexandria wrote:",
+   "source_words": "Dionysius opposes this in his books on the Promises. ... 6. “When I was in the district of Arsinoë, ... I called together the presbyters and teachers of the brethren in the villages",
+   "reason": "Calling him 'Dionysius near Arsinoe' and then 'Dionysius of Alexandria' can read as two different men, when the source has one bishop of Alexandria who went to the Arsinoite villages."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The Arsinoite account and the Nepos quote are accurate, but the reply leaves out Clement's account of appointment and ordination and his teaching that righteousness is the real ground of standing, and it states a teacher-to-bishop-to-council sequence more firmly than the passages show."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It names one real limit (the villagers' own voices) but does not say what it leaves aside, such as how bishops were chosen or the conflict between bishops, and so does not invite those questions."
+ }
+}

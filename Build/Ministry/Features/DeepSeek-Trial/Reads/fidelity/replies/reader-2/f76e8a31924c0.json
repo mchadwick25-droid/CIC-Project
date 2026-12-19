@@ -1,0 +1,78 @@
+{
+ "item_id": "f76e8a31924c0",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "falsely_silent",
+   "answer_words": "We did not speak of guilt at birth.",
+   "point_supported": true,
+   "reason": "Clement does speak to it directly: he asks how an infant who has done nothing fell under Adam's curse, and says David was conceived in sins but was not himself in sin. The reply turns this explicit denial into a silence."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "Adam's fall cast its shadow over every soul. Death and disorder came down to all of us.",
+   "point_supported": true,
+   "reason": "This matches Athanasius on the condemnation of death and corruption coming on the race through transgression, framed as death rather than inherited guilt."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "Because the problem was death and disorder worked into human nature",
+   "point_supported": true,
+   "reason": "Corruption prevailing over the whole race is conveyed, but death's 'legal hold over us' is left out."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "distorted",
+   "answer_words": "But the weight our teachers put on that inheritance was a physician's weight, not a judge's. The imagery that dominated was the doctor entering the sickness, not a court assigning blame.",
+   "point_supported": true,
+   "reason": "Athanasius uses legal and debt language himself ('the debt owing from all', 'quit and free of their old trespass', 'legal hold'), and the reply sets medical against juridical as if the latter were absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "Our teachers also spoke of a fall that each soul ratifies in its own living - not only something done before us, but something we sign onto.",
+   "point_supported": true,
+   "reason": "This is close to Athanasius's 'became the cause of their own corruption in death', but it is recast as individual ratification and drops the devil's counsel."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "faithful",
+   "answer_words": "What the Logos came to do was heal that wound from inside.",
+   "point_supported": true,
+   "reason": "The Word as healer of the sick soul (Paed. I.2) is conveyed, though Clement is not named."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on baptism washing sins, or on Clement's reading of 'impieties' as the first stirrings after birth."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We did not speak of guilt at birth.",
+   "source_words": "Dicant ergo nobis, ubi fornicatus est infans natus? vel quomodo sub Adæcecidit exsecrationem, qui nihil est operatus? ... et si is \"in peccatis fuit conceptus,\" at non ipse in peccato, neque vero ipse peccatum.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 36874-36882 (Stromateis III.16)",
+   "reason": "Clement addresses whether a newborn carries Adam's curse and denies it, so the community's writings do speak to guilt at birth."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "If the problem were primarily guilt, the answer would be a verdict.",
+   "source_words": "it was owing that all should die ... in order firstly to make men quit and free of their old trespass",
+   "reason": "Athanasius frames Christ's death in part as paying a debt and freeing from trespass, so the reply's either/or between verdict and healing overstates the source."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The overall direction (a real fall bringing death, no guilt at birth) is true, but the reply treats Clement's explicit denial as silence and erases Athanasius's legal and debt language."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It flags Origen's speculation as open inquiry, but does not signal the Clement passage or the debt language it leaves aside, and does not invite a further question."
+ }
+}

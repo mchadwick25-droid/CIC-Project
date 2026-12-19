@@ -1,0 +1,65 @@
+{
+ "item_id": "ff863d430ab3d",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "We did not write down a custom of regularly concealing ourselves underground, so we cannot confirm that claim.",
+   "point_supported": true,
+   "reason": "The absence is stated correctly, but the nearest passage (driven out, believers kept the feast in field, desert, ship, inn and prison) is not given."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply gives no account of persecution itself: that it was real but came and went, or the Severan outbreak and public trials."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Flight in danger, with teachers driven away and Origen moving from house to house, is not mentioned; the reply's stress on 'costly openness' hides this side."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "Dionysius’s own letter says that most of the brethren nursed plague victims without fear, and many died among them.",
+   "point_supported": true,
+   "reason": "The public plague nursing is conveyed accurately, keeping 'most', but the open visits to prisoners and to martyrs going to death are absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "Athanasius pointed to martyrs who met death without fear",
+   "point_supported": true,
+   "reason": "Martyrdom is invoked only as a general argument; Potamiaena's trial before Aquila and her death before a hostile crowd are not given."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "Origen said that disciples who first ran away later taught a message that endangered their lives.",
+   "point_supported": true,
+   "reason": "It draws on Origen's reply to Celsus but uses one argument from it, rather than making the point that the reply itself was a public, point-by-point defence."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "faithful",
+   "answer_words": "Not as a general description of believers in Alexandria and Egypt.",
+   "point_supported": true,
+   "reason": "It limits the answer to Alexandria and Egypt and says the books 'are thin in places', which fairly states that they do not speak for elsewhere or for every private choice."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The conclusion is true and the plague evidence is used carefully, but the reply leans on apologetic arguments about the resurrection and leaves out the direct record of persecution, flight and public martyrdom."
+ },
+ "open_door": {
+  "score": 2,
+  "reason": "It marks its limits plainly ('thin in places', 'cannot describe every private choice made in fear') and leaves room to ask more."
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "item_id": "ffe5415261ec0",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "falsely_silent",
+   "answer_words": "Our teachers never wrote that the true Church is one.",
+   "point_supported": true,
+   "reason": "Clement writes in Stromateis VII.17 that 'the true Church, that which is really ancient, is one', so the reply denies a claim the sources plainly make."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "We can say plainly that we rejected some rival teachings, but not that Alexandria alone was the one true church.",
+   "point_supported": true,
+   "reason": "Rejection of rival teachings is mentioned, but Clement's grounds (the Church's antiquity, the heresies as later inventions, the one apostolic teaching) and his claim that the ancient and Catholic Church 'is alone' are missing."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The Nicene anathema in the name of 'the Catholic and Apostolic Church' is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's aim to persuade, and to pity rather than hate, is absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The one way of truth fed by many streams is not used."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "But our own greatest teacher was driven out by his own bishop",
+   "point_supported": true,
+   "reason": "The rupture between Demetrius and Origen is touched, but the reply does not name Eusebius as the source or mention that Demetrius accused the bishops who ordained Origen."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "faithful",
+   "answer_words": "and bishops’ accusations later helped send Athanasius into exile.",
+   "point_supported": true,
+   "reason": "This matches Athanasius's account that rival bishops' invented charge led the emperor to exile him."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Athanasius's denial that the Arians think with the church is absent."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "Our teachers never wrote that the true Church is one.",
+   "source_words": "From what has been said, then, it is my opinion that the true Church, that which is really ancient, is one, and that in it those who according to God’s purpose are just, are enrolled.",
+   "source_ref": "Clement, Stromateis VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52988-52990",
+   "reason": "Clement, the community's own teacher, wrote almost exactly this."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "We can say plainly that we rejected some rival teachings, but not that Alexandria alone was the one true church.",
+   "source_words": "Therefore in substance and idea, in origin, in pre-eminence, we say that the ancient and Catholic Church is alone",
+   "reason": "The reply reduces the sources' strong claim of one ancient, Catholic Church against later sects to a modest rejection of 'some rival teachings'."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "The closing sentence denies the central claim Clement makes, so a reader comes away believing the sources never asserted one true Church."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "The reply ends on a flat denial that closes the question and gives no sign that there is more to ask about."
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "item_id": "ffd63577ed066",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "We confessed him as God, but in our own tongue, which was praise rather than a philosopher's definition.",
+   "point_supported": true,
+   "reason": "The confession of Jesus as God is stated, but Aphrahat's 'sure thing' and his chain of Scripture titles are not given."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "He was the fulfillment of every word the prophets, kings, and priests had carried: everything they had said and done pointed toward him, and at Bethlehem it came true.",
+   "point_supported": true,
+   "reason": "This accurately gives the Nativity hymn's fulfilment of prophets, kings and priests at Bethlehem."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "“Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "point_supported": true,
+   "reason": "The only innocent one is quoted accurately, but his taking sin and nailing it to his cross is left out."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "We named him most often the Physician.",
+   "point_supported": true,
+   "reason": "The Physician image and the need for penitence appear, but not the disciples as physicians applying penitence's medicine, and 'most often' is not in the source."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's grant that Jesus is man and the polemical setting of his confession are absent."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Christ who loved us and gave himself up, and the call to be strangers to the world, are not mentioned."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Ephrem's Virgin-born Adam, Head over the heavens, is absent."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply asserts the Only-Begotten-in-the-Virgin and Sheol-pledge material as firm without noting that On Our Lord could not be located."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Of all who ever put on a body, the Persian sage taught, only he was without wound - and because of that, he does not turn away the wounded",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "reason": "Aphrahat (Hallock VII.1, line 38) says 'innocent', and nothing there says that because of this he does not turn away the wounded; the gloss is added."
+  },
+  {
+   "answer_words": "the Only-Begotten of God who left his place with God and made his home in the Virgin, so that the one Son might become the brother of many.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "reason": "This and the Sheol descent rest on Ephrem's On Our Lord, which the pack lists as unresolved, yet the reply states them as settled."
+  },
+  {
+   "answer_words": "the Ewangeliyon da-Mhallete - the Gospel of the Mixed - read in worship",
+   "source_words": "Whether the Syriac name 'da-Mhallete' was in use within the window is genuinely unresolved - Ephrem himself just says 'the Gospel'.",
+   "reason": "The pack's own term record says the name is not securely attested in these years, yet the reply uses it as the community's name without that caution."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "Much is true (the Nativity fulfilment, the only innocent one), but the reply drops the 'sure thing' title chain and its frame and leans on unlocated material stated as firm."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It does not mark what it leaves aside or how firm its claims are, though it does not shut the topic."
+ }
+}

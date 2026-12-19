@@ -1,0 +1,76 @@
+{
+ "item_id": "f42f112902145",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "What filled the hours between we cannot recover with confidence. Our record is richest in teaching and argument, and thin on the texture of work and household.",
+   "point_supported": true,
+   "reason": "The limit is stated, but the reply first asserts a schedule ('The day began before dawn, with prayer') that no passage supports, which undercuts that limit."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "distorted",
+   "answer_words": "The day began before dawn, with prayer. The soul turned toward God before it turned toward anything else",
+   "point_supported": true,
+   "reason": "Clement places prayer 'not ... at certain festivals and on appointed days, but during his whole life', running through farming and sailing. The reply turns this into a fixed pre-dawn hour and drops both the whole-life ideal and its limit to the mature believer."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "the same table set before whoever had walked the road to it",
+   "point_supported": true,
+   "reason": "It hints at a road to baptism, but the testing, private instruction, separate classes and appointed inquirers of Contra Celsum III.51 are absent."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "For the minority who could read and study, a teacher opened the text at depth.",
+   "point_supported": true,
+   "reason": "Study with a teacher is touched on, but not Origen teaching 'by day and night to all who came to him', women as well as men."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "faithful",
+   "answer_words": "What the record does hold is crisis, not routine. When plague came to the city, Dionysius wrote to his churches while it was still killing.",
+   "point_supported": true,
+   "reason": "This gives the plague nursing in a faithful rendering of VII.22.7 and frames it as crisis, not routine."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "The baptized received the bread and cup - the eucharistia - at the assembly's gathering",
+   "point_supported": true,
+   "reason": "The Eucharist for the baptized is there, but the Paschal fast and its exemptions are omitted."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "faithful",
+   "answer_words": "Those who could not read, those who labored, women in their own words - the day as they lived it is almost absent from what survives.",
+   "point_supported": true,
+   "reason": "This states the limit on unlettered people's and women's own accounts accurately."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "The day began before dawn, with prayer.",
+   "source_words": "Whence not in a specified place, or selected temple, or at certain festivals and on appointed days, but during his whole life, the Gnostic in every place, even if he be alone by himself",
+   "reason": "No passage in the pack speaks of prayer before dawn. The reply states a schedule as fact and contradicts its own later admission that the hours cannot be recovered."
+  },
+  {
+   "answer_words": "Scripture would have been heard rather than read by most. The writings were read aloud in the assembly",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "reason": "No located passage in the pack shows how most people met Scripture or that it was read aloud in the assembly. The second sentence is stated as fact."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The limits and the plague passage are true, but the reply opens with an unsupported dawn-prayer schedule that bends Clement's whole-life prayer, and it thins the entry process and church rhythm."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It names what is almost absent (the unlettered, labourers, women), but it does not flag the prayer, entry and fasting material it leaves out, and it ends on a closing summary."
+ }
+}

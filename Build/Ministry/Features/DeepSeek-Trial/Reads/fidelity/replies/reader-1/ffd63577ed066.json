@@ -1,0 +1,83 @@
+{
+ "item_id": "ffd63577ed066",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "We confessed him as God, but in our own tongue, which was praise rather than a philosopher's definition.",
+   "point_supported": true,
+   "reason": "The reply affirms Jesus as God and avoids a definition, but drops 'Son of God' and Aphrahat's chain of Scripture titles, and calls the idiom 'praise' where XVII.2 works by naming."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "He was the fulfillment of every word the prophets, kings, and priests had carried: everything they had said and done pointed toward him, and at Bethlehem it came true.",
+   "point_supported": true,
+   "reason": "This matches Nativity Hymn I, 'the Prophets, Kings, and Priests, for in it were their words fulfilled', together with the Virgin and Bethlehem."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.",
+   "point_supported": true,
+   "reason": "The one-innocent teaching is quoted accurately. The detail that he took sin and nailed it to the cross is left out, but the central claim stands."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "We named him most often the Physician.",
+   "point_supported": true,
+   "reason": "The Physician image appears, but the disciples as physicians and the medicine of penitence are missing, and 'most often' goes beyond what the pack shows."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply says nothing of Aphrahat granting that Jesus is man, of the 'no novel name' argument, or of the polemical reply-to-the-Jews frame."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Christ loving them and giving himself up, and the call to love him and be strangers to the world, are absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The new Adam, 'Head over the Heavens', is not mentioned."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply states the Only-Begotten in the Virgin, the descent into Sheol and the resurrection as pledge as plain fact, and never flags that the pack does not locate these passages."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "We named him most often the Physician.",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy",
+   "reason": "The source uses the Physician image in a teaching on penitence; nothing in the pack makes it the community's most frequent name for Jesus."
+  },
+  {
+   "answer_words": "and because of that, he does not turn away the wounded",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them.",
+   "reason": "The idea that he does not turn away the wounded because he alone is unwounded is an added inference; the source does not draw it."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The central claims (God, fulfilment at Bethlehem, the one innocent) come through truly, but the picture is partial: it drops the polemical frame and Jesus' manhood, and it asserts unlocated Sheol and pledge claims without caveat."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "The reply does not close the question, but it never signals what it leaves aside, such as the other titles, the Adam typology or the disputational setting."
+ }
+}

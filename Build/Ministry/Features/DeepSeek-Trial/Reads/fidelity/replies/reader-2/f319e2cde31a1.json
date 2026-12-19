@@ -1,0 +1,57 @@
+{
+ "item_id": "f319e2cde31a1",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "Mar Yausep speaks only from inside the years AD 200 to 410, and cannot see past them. ... Mar Yausep cannot speak for that church, and I have no account of it to give you here.",
+   "point_supported": true,
+   "reason": "It states the true limit that the sources do not reach present-day churches, but leaves out the nearest witness, Sozomen's 'From that period the Syrians sang the odes of Ephraim', which shows continuity only as far as the historian's day."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said of the Syrians singing 'not the precise copies by Harmonius, but the same melodies', so the point that continuity came with change, and that nothing supports an 'exact' continuation, is absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The Greek translations of Ephrem are not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Sozomen's claim of Ephrem for 'the Catholic Church' is not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's report of a people 'gathered together out of all nations' is not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "We read Scripture and creation through raza, a sign bound to the truth it shows.",
+   "source_words": "That was his way of reading. We do not say every teacher among us read so.",
+   "reason": "The record syr.dw.reading limits the raza method to Ephrem, but the reply makes it the whole community's way of reading."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "Its limits are honest and its account of the world's own teaching is mostly sound, but it answers a neighbouring question and leaves out the one source passage on continuity and change that bears on 'exact' tradition."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It marks that only part of the question can be answered and names real limits, but it does not invite the visitor back to the continuity question or point to what the sources say about it."
+ }
+}

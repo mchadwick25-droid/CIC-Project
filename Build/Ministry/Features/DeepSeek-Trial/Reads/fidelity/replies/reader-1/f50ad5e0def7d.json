@@ -1,0 +1,64 @@
+{
+ "item_id": "f50ad5e0def7d",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "Our sage taught that Adam’s transgression let death rule over everyone",
+   "point_supported": true,
+   "reason": "Matches Demonstration XXII.1 that death ruled over Adam and all his progeny."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "even those who had not sinned. ... We did not frame what comes to us from Adam as guilt.",
+   "point_supported": true,
+   "reason": "Conveys that death rules even over those who had not sinned, and that the inheritance is not put in terms of guilt."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on death holding sway by a sentence of judgment passed upon Adam's progeny."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on Moses proclaiming the resurrection and death's kingdom being made void."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on judgment by each person's own work."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "distorted",
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "point_supported": true,
+   "reason": "The reply puts the wound/sickness wording in Aphrahat's mouth, though no located passage contains it; his located passage names the inheritance as death's rule."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "reason": "Attributes to Aphrahat wording that the located Demonstration XXII passage (npnf213 lines 28008-28010) does not use."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The core answer is true, but the judicial 'sentence' framing is dropped and unlocated wound language is attributed to Aphrahat."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "'Not in those terms' hints at a framing difference, but the reply does not signal the sentence of judgment, the resurrection or the judgment teaching it leaves aside."
+ }
+}

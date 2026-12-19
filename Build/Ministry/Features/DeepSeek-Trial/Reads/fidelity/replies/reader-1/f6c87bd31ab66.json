@@ -1,0 +1,76 @@
+{
+ "item_id": "f6c87bd31ab66",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "But guilt at birth - that precise claim - we did not make.",
+   "point_supported": true,
+   "reason": "The reply gets the conclusion right but frames it as a claim the teachers did not make, when Clement actively denies that a newborn who has done nothing falls under Adam's curse and says David was not himself in sin."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "Death and disorder are inherited, and no one reaches God unwounded. Our teachers spoke of inherited death and weakness.",
+   "point_supported": true,
+   "reason": "A real fall reaching the whole race as death and corruption, not guilt from birth, is conveyed, though Athanasius is not named."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "Adam's fall casts its shadow over every soul.",
+   "point_supported": true,
+   "reason": "Corruption prevailing over the whole race is touched, but Athanasius's point that death gained a 'legal hold over us' because of the transgression is not conveyed."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "Yet the doctor's imagery outweighs the courtroom's.",
+   "point_supported": true,
+   "reason": "The reply hints that courtroom language exists but subordinates it, and never conveys Athanasius's debt owed by all (that all should die) or his freeing men 'of their old trespass', which is the tension the point names."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "faithful",
+   "answer_words": "They also spoke of a fall that each soul signs onto in its own living.",
+   "point_supported": true,
+   "reason": "People's own share in their corruption is conveyed."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "We spoke more of sickness passed down than of a verdict written before the child draws breath.",
+   "point_supported": true,
+   "reason": "The physician frame is present, but Clement's image is the Word healing sins and passions contrary to reason, not a sickness passed down by birth."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Neither Clement's baptism as washing away sins and remitting penalties nor his reading of the 'impieties' as the first stirrings after birth appears; the reply's baptism remark is about infant baptism, which this point does not concern."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "We received infant baptism as custom, and our teachers discussed its reason rather than defining it.",
+   "source_words": "washing, by which we cleanse away our sins; grace, by which the penalties accruing to transgressions are remitted",
+   "reason": "No source passage in the pack mentions infant baptism or teachers discussing its reason; the only baptism passage (Paedagogus I.6) says nothing of infants, so the claim is unsupported by the pack."
+  },
+  {
+   "answer_words": "We spoke more of sickness passed down than of a verdict written before the child draws breath.",
+   "source_words": "the paternal Word is the only Pæonian physician of human infirmities, and the holy charmer of the sick soul.",
+   "reason": "Clement's physician image concerns healing the soul's sins and passions, not a sickness inherited at birth, so 'sickness passed down' goes beyond the source."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The main line (a real inherited fall as death and corruption, no guilt at birth) is true, but it hides Clement's explicit denial behind an absence, plays down Athanasius's debt and legal-hold language, and adds an unsupported claim about infant baptism."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It marks Origen's speculation as open, but closes with 'So our answer is double' and does not signal the legal and debt language or the direct Clement passage it leaves aside."
+ }
+}

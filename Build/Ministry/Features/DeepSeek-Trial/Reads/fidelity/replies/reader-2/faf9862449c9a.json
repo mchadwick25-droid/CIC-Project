@@ -1,0 +1,58 @@
+{
+ "item_id": "faf9862449c9a",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "What we can show you is how disputed belief was settled before it.",
+   "point_supported": true,
+   "reason": "The reply hints that Chalcedon lies beyond what it can show and invents no reaction, but it never plainly says the council comes after this world's writings."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "At Nicaea in 325, bishops from everywhere ruled on the confession for all. ... Arius had taught the Son as the highest creature; Nicaea’s answer was that the Son is genuinely God, not the highest thing God made.",
+   "point_supported": true,
+   "reason": "This conveys Nicaea's confession and its condemnation of calling the Son a creature, though not the words 'of one substance'."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's distinction between the deity in Christ and the human nature he assumed is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Athanasius on the incorporeal Word taking a body is absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said about the earlier teachers' language about the Son not lining up with later councils."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "faithful",
+   "answer_words": "Dionysius sat with the village churches near Arsinoe for three days, arguing openly until Coracion was persuaded. ... But the truth must be loved and honored most of all.",
+   "point_supported": true,
+   "reason": "Accurately gives settlement by open argument and Dionysius's line that truth outranks a beloved teacher."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 1,
+  "reason": "Nothing in it is false and it invents no view of Chalcedon, but it leaves the key limit implicit and skips the nearest Christological material: Origen's two natures and Athanasius on the Incarnation."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "'What we can show you' signals a boundary, but the reply never names the council as beyond its horizon or invites a follow-up."
+ }
+}

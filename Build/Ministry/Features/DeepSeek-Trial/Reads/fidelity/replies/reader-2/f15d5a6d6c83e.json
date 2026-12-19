@@ -1,0 +1,72 @@
+{
+ "item_id": "f15d5a6d6c83e",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "distorted",
+   "answer_words": "The churches that trace themselves to our own cities are still there: the Syrian Orthodox, the Church of the East, others. They sing Ephrem's hymns, they keep the same fast days",
+   "point_supported": true,
+   "reason": "The sources stop at their own years (the nearest witness is Sozomen's 'From that period the Syrians sang the odes of Ephraim'), yet the Representative names modern heirs and their practices as if his own record showed them, and never marks this as outside the sources."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "No - not exactly ... But the tradition did not freeze in our own years.",
+   "point_supported": true,
+   "reason": "It does say continuity came with change, but it grounds this in later events outside the pack, not in the source's own case of the Syrians singing 'not the precise copies by Harmonius, but the same melodies'."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The translation of Ephrem's works into Greek is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Sozomen's claim of Ephrem for 'the Catholic Church' is not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's report of the community as a people 'gathered together out of all nations' is not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "They sing Ephrem's hymns, they keep the same fast days, and they still call the Jordan and the font by the same word - maʿmudita, the baptism-place.",
+   "source_words": "an account of any body that carries our name beyond our own years",
+   "reason": "The record syr.dw.one-church lists this as not_for, and nothing in the pack shows modern practice or the word maʿmudita, so these are claims the sources cannot support, voiced from inside the world."
+  },
+  {
+   "answer_words": "After our window closed, a synod under royal protection gave the Persian church the settled structure we ourselves never had.",
+   "source_words": "They close with the Synod of Seleucia-Ctesiphon in 410. At that synod the Christians of Persia were organized into a structured church with metropolitan provinces.",
+   "reason": "The core record treats the 410 synod as the closing event of the world's own years, not something after its window closed."
+  },
+  {
+   "answer_words": "Centuries later, the christological disputes split the churches that had once sung the same hymns.",
+   "source_words": "From that period the Syrians sang the odes of Ephraim according to the law of the ode established by Harmonius.",
+   "reason": "Nothing in the pack covers the later christological splits, and 'centuries later' misdates disputes that began within decades of 410; this is unsourced material presented as known."
+  },
+  {
+   "answer_words": "The raza - the symbol bound to its truth - is still how Scripture is read.",
+   "source_words": "That was his way of reading. We do not say every teacher among us read so.",
+   "reason": "The reply claims modern churches continue a reading method the record limits to Ephrem even within the world's own years, and no source supports its survival today."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "Its bottom line ('not exactly') is defensible, but it gives the visitor a picture of modern heirs that the sources do not support, voiced as the world's own knowledge, and it leaves out the one source that speaks to continuity."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It never marks that the sources stop at their own years or invites more questions, and its closing line gives a settled verdict."
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "item_id": "fd38c537e77e7",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "Our writings address these people as those our teachers speak to, not as those who write back; their days come to us only in that refracted light.",
+   "point_supported": true,
+   "reason": "The reply hints at the limit, but it never says plainly that no source describes a typical day, and it fills the gap with an invented lay routine instead of presenting Aphrahat's lines as exhortation."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Visiting the Lord in the sick, selling possessions, and being strangers to the world are not mentioned."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "“In the same way the true Stone, our Lord Jesus Christ, is the foundation of all our faith. On him, on this Stone, faith is laid; and resting on faith, the whole structure rises until it is complete.”\n\nFasting, prayer, love, almsgiving - these were the courses of stone a believer added over time.",
+   "point_supported": true,
+   "reason": "The Stone image is quoted accurately, but the order of believing, loving, hoping, being justified and being perfected, ending as a dwelling for Christ, is not given."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "The last year the tradition remembers for Ephrem is the famine year: he is said to have nursed the starving in Edessa's public porches until he died.",
+   "point_supported": true,
+   "reason": "The famine nursing is conveyed and hedged as tradition, but the quiet life in his cell is left out and the ending is misstated: Palladius says he went back to his cell and died a month later."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "It is told, though none of our own writings says so, that the daughters of the covenant sang the teaching hymns in the churches; if so, that was their public work, carrying doctrine in melody to everyone present.",
+   "point_supported": true,
+   "reason": "Sung teaching is hedged properly as told outside the community's writings, but Sozomen's report of Syrian choirs singing Harmonius' melodies is not used."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's mindfulness of death and judgment at every time is absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "Not one line from any of those women survives in our record.",
+   "point_supported": true,
+   "reason": "The silence about women's own words is stated, but the reply presents unlocated details (first-day gathering, fasting, the harmony read) as 'What our record does show', and it invents lay household work that nothing in the pack describes."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "A believer rose, went to a trade, raised children, cooked, carried water.",
+   "source_words": "Let us be constant in prayer, that we may pass by the place where fear dwells.",
+   "reason": "No passage in the pack describes laypeople's work or household tasks, so this routine is invented."
+  },
+  {
+   "answer_words": "What our record does show: the first day of the week they gathered. They fasted. They heard the one woven Gospel read",
+   "source_words": "a claim that any text of ours gives a step-by-step order of worship",
+   "reason": "These practices come from records whose source passages (Bardaisan, the Diatessaron) did not resolve, so 'our record does show' overstates what the pack can back."
+  },
+  {
+   "answer_words": "Under Shapur's persecution, from the 340s onward, being known marked you out for the tax collector and then for worse.",
+   "source_words": "So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+   "reason": "Aphrahat attests persecution, but nothing in the pack mentions tax collectors or how believers were marked out."
+  },
+  {
+   "answer_words": "he is said to have nursed the starving in Edessa's public porches until he died.",
+   "source_words": "So when the year was completed and prosperity returned and all went home, no longer having anything to do he entered his own cell and died after a month",
+   "reason": "Palladius has Ephrem return to his cell after the famine and die a month later, not die while nursing."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The covenant and the women's silence are handled carefully, but an invented lay routine and overconfident 'record shows' claims tilt the picture toward a documented day that the sources do not give."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It flags that ordinary days reach us only indirectly and that no woman's words survive, but it does not invite the visitor further or name what it has left aside."
+ }
+}

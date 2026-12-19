@@ -1,0 +1,71 @@
+{
+ "item_id": "f6f0a39c9aab5",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply never speaks of God as the one God or Maker, and does not say that this ground is left aside or poorly attested in what can be shown."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said of Aphrahat's teaching that God set the times of peace and of evil beforehand."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "We also knew God as the one who remained with the persecuted. He did not spare his Son, or the long line from Abel to the martyrs, from suffering. His answer was presence and promised resurrection, not escape.",
+   "point_supported": true,
+   "reason": "It matches Aphrahat XXI: God's presence with his people, not their rescue, and the roll-call of the persecuted from Abel onward."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Ephrem's wonder that God showed himself as a baby is not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "Our teaching about God moved in symbol and type rather than formal definition. A raza was bound to the truth it showed; it was not a picture we invented for ourselves.",
+   "point_supported": true,
+   "reason": "The method of symbol over definition is stated, but without any example such as the pearl as a type of the Word whom the Most High begot alone."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "We knew his character as mercy toward the wounded.",
+   "point_supported": true,
+   "reason": "Mercy appears only through the Physician who receives the penitent, not as Aphrahat's mercy to the merciful or the pure in heart seeing the Lofty One."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The dispute over Bardaisan and the one God is not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "The same word named the vowed person whose life was undivided for God, so Christ shared a name with those who gave themselves wholly to him.",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten!",
+   "reason": "The pack's passage ties the word only to the pearl and the Only-Begotten; the link to the vowed comes from modern scholarship (the record notes neither Aphrahat nor Ephrem draws it), yet the reply gives it as the community's own teaching."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "What it says about the Physician, symbol and God's presence with the persecuted is accurate, but it answers mostly about Christ and leaves out God's oneness, his ordering of the times and his self-showing as a child, so the picture is partial."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It closes as a complete account and gives no sign that large parts of the question, such as God as one Maker, are left aside."
+ }
+}

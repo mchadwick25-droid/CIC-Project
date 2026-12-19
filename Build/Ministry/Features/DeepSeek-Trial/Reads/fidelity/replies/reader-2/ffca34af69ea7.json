@@ -1,0 +1,76 @@
+{
+ "item_id": "ffca34af69ea7",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "We did not write down an ordinary person’s hours, work, meals or sleep. This is the shape of a life, not a remembered day.",
+   "point_supported": true,
+   "reason": "The reply says no day was recorded, but it presents fasting, watching and vigils as what covenanters did rather than marking Aphrahat's material as exhortation, not report."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "So devotion was not sealed off from a neighbor’s need.",
+   "point_supported": true,
+   "reason": "Care for others is gestured at, but visiting the sick, selling possessions and being strangers to the world are not named."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "Aphrahat sets fasting and prayer beside love, almsgiving and meekness. All are parts of a house built on faith.",
+   "point_supported": true,
+   "reason": "The house raised on faith (I.4) is given, but the order believe-love-hope-justified-perfected and the dwelling-place for Christ are not."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Palladius's report of Ephrem's quiet life in a cell and his famine relief does not appear."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "they served the congregation through fasting, keeping watch, vigils and singing",
+   "point_supported": true,
+   "reason": "Singing is mentioned, but not Sozomen's report of choirs singing melodies from Harmonius, and it is assigned to covenanters without a source."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's teaching that the righteous keep death and judgment in mind at all times is absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "For someone outside the vow, we can say even less. We did not write down an ordinary person’s hours, work, meals or sleep.",
+   "point_supported": true,
+   "reason": "The reply states the limits on laypeople and women, but it presents the covenant vow, celibacy and vigils as settled, though the located Demonstration VI passage does not name them."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "The promise was celibacy for life, and they served the congregation through fasting, keeping watch, vigils and singing.",
+   "source_words": "Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness .",
+   "reason": "The located Demonstration VI text is a general exhortation that does not mention a vow, celibacy or singing, so the reply states as fact a picture the pack's passages do not show."
+  },
+  {
+   "answer_words": "On the first day of the week there was assembly, and the one Gospel was already the standard when our writings begin.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "reason": "The first-day assembly (Bardaisan) and the harmony as the standard rest on sources the pack could not locate, yet the reply states them without qualification."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The picture is mostly true and honest about missing daily detail, but it leaves out the main exhortation content and states the covenant's practices more firmly than the located passages allow."
+ },
+ "open_door": {
+  "score": 2,
+  "reason": "It says plainly what is not recorded (ordinary hours, people outside the vow, women's own accounts) and leaves the visitor room to ask more."
+ }
+}

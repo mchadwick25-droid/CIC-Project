@@ -1,0 +1,83 @@
+{
+ "item_id": "f0097f07a78b2",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "“It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor. He is Guide, the Way, Redeemer, and Shepherd. He is Gatherer, the Door, the Pearl, and the Lamp.”",
+   "point_supported": true,
+   "reason": "The reply quotes XVII.2's confession and title chain accurately, and notes that it names through Scripture rather than definition."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "Beside it stood the Law and the Prophets, read as one long promise pointing to him.",
+   "point_supported": true,
+   "reason": "This touches promise and fulfilment in general, but not Ephrem's hymn of prophets, kings and priests fulfilled at the Virgin's birth in Bethlehem."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Jesus as the only innocent one, who nailed sin to his cross, is absent."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The Physician image and the medicine of penitence are absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's grant that Jesus is man, and the polemical reply-to-the-Jews setting of the confession, are absent."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Christ's self-giving love and the call to be strangers to the world are absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Ephrem's new Adam is not mentioned."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply states 'the Only-Begotten who came to dwell among us' and the Sheol pledge as fact, with no sign that the pack does not locate these passages."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "We received the preaching that he had risen, and trusted him as the pledge that Sheol would give back its dead.",
+   "source_words": "Thus also the body that was laid in the earth is that which shall rise again.",
+   "reason": "The only located resurrection passage (Aphrahat VIII) concerns how the dead rise; the Sheol-pledge claim rests on an Ephrem source the pack could not locate."
+  },
+  {
+   "answer_words": "For us, Jesus was God the Son: the Only-Begotten who came to dwell among us.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God",
+   "reason": "The 'Only-Begotten who came to dwell among us' formulation rests on unlocated Ephrem material and is stated as settled. The pack's located confession grants manhood alongside Godhead, which the reply leaves out."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The central confession is quoted accurately, but the picture is narrow and partly unverified: it leaves out his manhood, the one innocent, the Physician and the Bethlehem fulfilment, and asserts an unlocated Sheol pledge."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It does not shut the topic, but it gives no sign of the substantial teaching it leaves aside."
+ }
+}

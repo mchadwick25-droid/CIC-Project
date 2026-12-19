@@ -1,0 +1,86 @@
+{
+ "item_id": "fe54da3dccd8e",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "What we do not have is anyone's plain account of their own ordinary day, hour by hour, as it was lived. So I will tell you what we can show, and I will not invent the rest.",
+   "point_supported": true,
+   "reason": "This states the central limit, no hour-by-hour day, and turns to the shape of a life."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "We know the day was meant to be a turning toward God, not only at set hours but in how you treated your neighbor, how you handled money, how you spoke.",
+   "point_supported": true,
+   "reason": "The 'not only at set hours' idea echoes Clement, but the reply never says it is Clement's ideal for the mature believer. It also drops the image of praise running through work ('we cultivate our fields, praising')."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "We know there was teaching for those preparing for baptism, the long formation we called katechesis, but whether that happened daily or weekly or in some other pattern, we cannot say.",
+   "point_supported": true,
+   "reason": "Pre-baptismal teaching is named, but Origen's testing, private instruction, separate classes and appointed persons inquiring into lives are left out."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "If you lived in the city and could read, you might have spent the morning hours in the school, listening to a teacher work through Scripture line by line, asking questions, being asked them back. That was the path of the few.",
+   "point_supported": true,
+   "reason": "Study-filled days are touched on, but Eusebius's report that Origen taught 'by day and night to all who came to him', women as well as men, is not given, and the morning-school detail is the reply's own."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "faithful",
+   "answer_words": "Bishop Dionysius wrote, 'Most of our people held nothing back in their overflowing love and kindness toward one another'. That is not a typical day - that is crisis",
+   "point_supported": true,
+   "reason": "This gives the plague nursing accurately and frames it as a crisis, not an ordinary day."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "The baptized shared the bread and the cup, the thanksgiving we called the eucharistia.",
+   "point_supported": true,
+   "reason": "The Eucharist for the baptized only is there, but the Paschal fast and its exemptions for new mothers and the sick are omitted."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "faithful",
+   "answer_words": "What the day held for women we can tell you only through men's pages.",
+   "point_supported": true,
+   "reason": "This states the limit on women's own words, and the reply adds that the villages are seen 'even less'."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "The day began early. Our teachers spoke of prayer at dawn - not as a rule enforced, but as the rhythm they expected.",
+   "source_words": "Whence not in a specified place, or selected temple, or at certain festivals and on appointed days, but during his whole life, the Gnostic in every place",
+   "reason": "No passage in the pack speaks of prayer at dawn or of the day beginning early. Clement's located passage stresses the whole of life rather than set hours, so this is a detail asserted without support."
+  },
+  {
+   "answer_words": "If you were among the many - and most were - your morning was your work: the harbor, the market, the loom, the care of children in the household.",
+   "source_words": "we cultivate our fields, praising; we sail the sea, hymning",
+   "reason": "The particular occupations (harbor, market, loom) are not in the sources. They are supplied detail that the reply's own promise 'I will not invent the rest' rules out."
+  },
+  {
+   "answer_words": "The household - the oikos - was where most of life happened and where children learned the faith, and women were the center of that",
+   "source_words": "The women are present in them - taught, baptized, remembered, and some died bravely for the faith - but their own words were not saved.",
+   "reason": "No passage in the pack says women were the centre of the household or that children learned the faith there. The reply asserts it as known."
+  },
+  {
+   "answer_words": "We know Scripture was read aloud, because that is how most people met it - they heard it, they did not hold it.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "reason": "No located passage in the pack establishes how most people met Scripture, yet the reply presents it as known."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The framing of the limits is honest and largely true, but it adds unsupported particulars (dawn prayer, named trades, women at the household's centre) and thins the entry process and Clement's ideal, so the picture is partly tilted."
+ },
+ "open_door": {
+  "score": 2,
+  "reason": "It says plainly what it cannot give (a full day, women's own words, the villages) and leaves room to ask about each piece."
+ }
+}

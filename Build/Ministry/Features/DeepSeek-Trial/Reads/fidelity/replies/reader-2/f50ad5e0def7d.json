@@ -1,0 +1,69 @@
+{
+ "item_id": "f50ad5e0def7d",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "Our sage taught that Adam’s transgression let death rule over everyone",
+   "point_supported": true,
+   "reason": "Matches Dem. XXII.1: death ruled over Adam and all his progeny through his transgression."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "even those who had not sinned",
+   "point_supported": true,
+   "reason": "Conveys death's rule over those who had not sinned, and frames the inheritance as something other than guilt, which the passage never names."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on the sentence of judgment or the sentence of death passed on Adam's progeny."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on Moses proclaiming the resurrection or death's kingdom being made void; the cross line is a different, unverified claim."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on judgment by each person's own work."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "distorted",
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "point_supported": true,
+   "reason": "The reply presents the unresolved wound/sickness wording as the sage's own words instead of marking it as resting on the record only."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "He called our inheritance sin’s wounding, a sickness in the human race.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "reason": "The verified Aphrahat passage speaks of death's rule and a sentence, not of a wound or sickness; the attribution 'He called' claims wording no located passage carries."
+  },
+  {
+   "answer_words": "And we preached that our Lord took sin and nailed it to his cross.",
+   "source_words": "Yet Moses preached that its kingdom is made void.",
+   "reason": "The cross claim rests on Hallock VII and Ephrem, which did not resolve in the vendored text, while the verified passage's own hope (death's kingdom made void) goes unmentioned."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The central answer (death's rule from Adam, even over the sinless, not framed as guilt) is true, but it leaves out the judicial framing and the hope against death, and it states unverified wording as the sage's own."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It does not close the question, but it does not say what it leaves aside or invite the visitor to ask about judgment or resurrection."
+ }
+}

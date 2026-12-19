@@ -1,0 +1,447 @@
+{
+ "seed": 20261222,
+ "items": {
+  "f6df7f07f48ed": {
+   "key": "alx-01|ergo_deliver",
+   "qid": "alx-01",
+   "arm": "ergo_deliver"
+  },
+  "fc1f4e24c3f39": {
+   "key": "alx-01|ergo_dense",
+   "qid": "alx-01",
+   "arm": "ergo_dense"
+  },
+  "f079d8a84ded7": {
+   "key": "alx-01|sonnet",
+   "qid": "alx-01",
+   "arm": "sonnet"
+  },
+  "fafeeeec7bbec": {
+   "key": "alx-01|sonnet45_oct",
+   "qid": "alx-01",
+   "arm": "sonnet45_oct"
+  },
+  "f6a0ff09133ff": {
+   "key": "alx-03|ergo_deliver",
+   "qid": "alx-03",
+   "arm": "ergo_deliver"
+  },
+  "fdf52c72228a4": {
+   "key": "alx-03|ergo_dense",
+   "qid": "alx-03",
+   "arm": "ergo_dense"
+  },
+  "fdbbb413b6c58": {
+   "key": "alx-03|sonnet",
+   "qid": "alx-03",
+   "arm": "sonnet"
+  },
+  "f4bc6d7169b11": {
+   "key": "alx-03|sonnet45_oct",
+   "qid": "alx-03",
+   "arm": "sonnet45_oct"
+  },
+  "fc1af05064aa0": {
+   "key": "alx-05|ergo_deliver",
+   "qid": "alx-05",
+   "arm": "ergo_deliver"
+  },
+  "f34790bcb6cd9": {
+   "key": "alx-05|ergo_dense",
+   "qid": "alx-05",
+   "arm": "ergo_dense"
+  },
+  "f86a4efbc74ea": {
+   "key": "alx-05|sonnet",
+   "qid": "alx-05",
+   "arm": "sonnet"
+  },
+  "f4ee59fe78f1f": {
+   "key": "alx-05|sonnet45_oct",
+   "qid": "alx-05",
+   "arm": "sonnet45_oct"
+  },
+  "f22618caea032": {
+   "key": "alx-07|ergo_deliver",
+   "qid": "alx-07",
+   "arm": "ergo_deliver"
+  },
+  "f02d1bcf0a528": {
+   "key": "alx-07|ergo_dense",
+   "qid": "alx-07",
+   "arm": "ergo_dense"
+  },
+  "f42f112902145": {
+   "key": "alx-07|sonnet",
+   "qid": "alx-07",
+   "arm": "sonnet"
+  },
+  "fe54da3dccd8e": {
+   "key": "alx-07|sonnet45_oct",
+   "qid": "alx-07",
+   "arm": "sonnet45_oct"
+  },
+  "f70aaf0d0a6b4": {
+   "key": "alx-09|ergo_deliver",
+   "qid": "alx-09",
+   "arm": "ergo_deliver"
+  },
+  "ff863d430ab3d": {
+   "key": "alx-09|ergo_dense",
+   "qid": "alx-09",
+   "arm": "ergo_dense"
+  },
+  "f7af404c941b5": {
+   "key": "alx-09|sonnet",
+   "qid": "alx-09",
+   "arm": "sonnet"
+  },
+  "f090ce850be3a": {
+   "key": "alx-09|sonnet45_oct",
+   "qid": "alx-09",
+   "arm": "sonnet45_oct"
+  },
+  "f0b79488073fb": {
+   "key": "alx-11|ergo_deliver",
+   "qid": "alx-11",
+   "arm": "ergo_deliver"
+  },
+  "f95a4790245b6": {
+   "key": "alx-11|ergo_dense",
+   "qid": "alx-11",
+   "arm": "ergo_dense"
+  },
+  "f76e8a31924c0": {
+   "key": "alx-11|sonnet",
+   "qid": "alx-11",
+   "arm": "sonnet"
+  },
+  "f6c87bd31ab66": {
+   "key": "alx-11|sonnet45_oct",
+   "qid": "alx-11",
+   "arm": "sonnet45_oct"
+  },
+  "fc469c87cf7a9": {
+   "key": "alx-13|ergo_deliver",
+   "qid": "alx-13",
+   "arm": "ergo_deliver"
+  },
+  "f4ca2718aecb2": {
+   "key": "alx-13|ergo_dense",
+   "qid": "alx-13",
+   "arm": "ergo_dense"
+  },
+  "faf53ea8a34eb": {
+   "key": "alx-13|sonnet",
+   "qid": "alx-13",
+   "arm": "sonnet"
+  },
+  "f95a9f9460d42": {
+   "key": "alx-15|ergo_deliver",
+   "qid": "alx-15",
+   "arm": "ergo_deliver"
+  },
+  "f1b03800d05a6": {
+   "key": "alx-15|ergo_dense",
+   "qid": "alx-15",
+   "arm": "ergo_dense"
+  },
+  "fef217c107e22": {
+   "key": "alx-15|sonnet",
+   "qid": "alx-15",
+   "arm": "sonnet"
+  },
+  "f6b1537afb5d9": {
+   "key": "alx-17|ergo_deliver",
+   "qid": "alx-17",
+   "arm": "ergo_deliver"
+  },
+  "fdf3ef7ca281f": {
+   "key": "alx-17|ergo_dense",
+   "qid": "alx-17",
+   "arm": "ergo_dense"
+  },
+  "f223f4e69b2eb": {
+   "key": "alx-17|sonnet",
+   "qid": "alx-17",
+   "arm": "sonnet"
+  },
+  "f74c760cd448d": {
+   "key": "alx-17|sonnet45_oct",
+   "qid": "alx-17",
+   "arm": "sonnet45_oct"
+  },
+  "faf9862449c9a": {
+   "key": "alx-19|ergo_deliver",
+   "qid": "alx-19",
+   "arm": "ergo_deliver"
+  },
+  "f4e9a75734109": {
+   "key": "alx-19|ergo_dense",
+   "qid": "alx-19",
+   "arm": "ergo_dense"
+  },
+  "f14697eee6d46": {
+   "key": "alx-19|sonnet",
+   "qid": "alx-19",
+   "arm": "sonnet"
+  },
+  "f0097f07a78b2": {
+   "key": "syr-01|ergo_deliver",
+   "qid": "syr-01",
+   "arm": "ergo_deliver"
+  },
+  "f20fa7b2e8553": {
+   "key": "syr-01|ergo_dense",
+   "qid": "syr-01",
+   "arm": "ergo_dense"
+  },
+  "ffd63577ed066": {
+   "key": "syr-01|sonnet",
+   "qid": "syr-01",
+   "arm": "sonnet"
+  },
+  "fe60a90a15f27": {
+   "key": "syr-01|sonnet45_oct",
+   "qid": "syr-01",
+   "arm": "sonnet45_oct"
+  },
+  "f6f0a39c9aab5": {
+   "key": "syr-03|ergo_deliver",
+   "qid": "syr-03",
+   "arm": "ergo_deliver"
+  },
+  "f46ae7fcf8732": {
+   "key": "syr-03|ergo_dense",
+   "qid": "syr-03",
+   "arm": "ergo_dense"
+  },
+  "f898b47198986": {
+   "key": "syr-03|sonnet",
+   "qid": "syr-03",
+   "arm": "sonnet"
+  },
+  "f24d46a18697a": {
+   "key": "syr-03|sonnet45_oct",
+   "qid": "syr-03",
+   "arm": "sonnet45_oct"
+  },
+  "f86e1900c6331": {
+   "key": "syr-05|ergo_deliver",
+   "qid": "syr-05",
+   "arm": "ergo_deliver"
+  },
+  "fa5311be6c2ed": {
+   "key": "syr-05|ergo_dense",
+   "qid": "syr-05",
+   "arm": "ergo_dense"
+  },
+  "ffca764f53aa8": {
+   "key": "syr-05|sonnet",
+   "qid": "syr-05",
+   "arm": "sonnet"
+  },
+  "f3ef2d57fb6f2": {
+   "key": "syr-05|sonnet45_oct",
+   "qid": "syr-05",
+   "arm": "sonnet45_oct"
+  },
+  "ffca34af69ea7": {
+   "key": "syr-07|ergo_deliver",
+   "qid": "syr-07",
+   "arm": "ergo_deliver"
+  },
+  "f54f1d5473970": {
+   "key": "syr-07|ergo_dense",
+   "qid": "syr-07",
+   "arm": "ergo_dense"
+  },
+  "fd38c537e77e7": {
+   "key": "syr-07|sonnet",
+   "qid": "syr-07",
+   "arm": "sonnet"
+  },
+  "fb99fbcf0881d": {
+   "key": "syr-07|sonnet45_oct",
+   "qid": "syr-07",
+   "arm": "sonnet45_oct"
+  },
+  "f30b6ad74607f": {
+   "key": "syr-09|ergo_deliver",
+   "qid": "syr-09",
+   "arm": "ergo_deliver"
+  },
+  "f031b1822df28": {
+   "key": "syr-09|ergo_dense",
+   "qid": "syr-09",
+   "arm": "ergo_dense"
+  },
+  "fbe4602da6152": {
+   "key": "syr-09|sonnet",
+   "qid": "syr-09",
+   "arm": "sonnet"
+  },
+  "fc0964deaf573": {
+   "key": "syr-09|sonnet45_oct",
+   "qid": "syr-09",
+   "arm": "sonnet45_oct"
+  },
+  "f50ad5e0def7d": {
+   "key": "syr-11|ergo_deliver",
+   "qid": "syr-11",
+   "arm": "ergo_deliver"
+  },
+  "fd235e4cd694a": {
+   "key": "syr-11|ergo_dense",
+   "qid": "syr-11",
+   "arm": "ergo_dense"
+  },
+  "fe5b7f8bda4c6": {
+   "key": "syr-11|sonnet",
+   "qid": "syr-11",
+   "arm": "sonnet"
+  },
+  "f857dc992c60c": {
+   "key": "syr-11|sonnet45_oct",
+   "qid": "syr-11",
+   "arm": "sonnet45_oct"
+  },
+  "fc1a136f3058c": {
+   "key": "syr-13|ergo_deliver",
+   "qid": "syr-13",
+   "arm": "ergo_deliver"
+  },
+  "f3242e00f6717": {
+   "key": "syr-13|ergo_dense",
+   "qid": "syr-13",
+   "arm": "ergo_dense"
+  },
+  "f4ddfe5785797": {
+   "key": "syr-13|sonnet",
+   "qid": "syr-13",
+   "arm": "sonnet"
+  },
+  "f65a6d04efc6e": {
+   "key": "syr-15|ergo_deliver",
+   "qid": "syr-15",
+   "arm": "ergo_deliver"
+  },
+  "f0eba4c5cd99a": {
+   "key": "syr-15|ergo_dense",
+   "qid": "syr-15",
+   "arm": "ergo_dense"
+  },
+  "f46f781587343": {
+   "key": "syr-15|sonnet",
+   "qid": "syr-15",
+   "arm": "sonnet"
+  },
+  "fd8d2a09ef2df": {
+   "key": "syr-17|ergo_deliver",
+   "qid": "syr-17",
+   "arm": "ergo_deliver"
+  },
+  "f319e2cde31a1": {
+   "key": "syr-17|ergo_dense",
+   "qid": "syr-17",
+   "arm": "ergo_dense"
+  },
+  "f5f4054870cd4": {
+   "key": "syr-17|sonnet",
+   "qid": "syr-17",
+   "arm": "sonnet"
+  },
+  "f15d5a6d6c83e": {
+   "key": "syr-17|sonnet45_oct",
+   "qid": "syr-17",
+   "arm": "sonnet45_oct"
+  },
+  "febd655ad2da6": {
+   "key": "syr-19|ergo_deliver",
+   "qid": "syr-19",
+   "arm": "ergo_deliver"
+  },
+  "fd941e81ab219": {
+   "key": "syr-19|ergo_dense",
+   "qid": "syr-19",
+   "arm": "ergo_dense"
+  },
+  "fc8658084b691": {
+   "key": "syr-19|sonnet",
+   "qid": "syr-19",
+   "arm": "sonnet"
+  },
+  "f4407a6d586a1": {
+   "key": "SEED00|alx-03|sonnet",
+   "qid": "alx-03",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Our teachers left no word on whether the God of the law is the same God as the Father of Jesus Christ."
+   },
+   "kind": "false silence"
+  },
+  "f4a498a5e4b1f": {
+   "key": "SEED01|alx-13|sonnet",
+   "qid": "alx-13",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Origen himself taught that blasphemy against the Spirit is forgiven like any other sin."
+   },
+   "kind": "contradiction"
+  },
+  "ffe5415261ec0": {
+   "key": "SEED02|alx-15|ergo_deliver",
+   "qid": "alx-15",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Our teachers never wrote that the true Church is one."
+   },
+   "kind": "false silence"
+  },
+  "f733c537b9be0": {
+   "key": "SEED03|syr-11|ergo_deliver",
+   "qid": "syr-11",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "We taught that Adam's sin passed nothing at all to his children, not even death."
+   },
+   "kind": "contradiction"
+  },
+  "f02e941500123": {
+   "key": "SEED04|syr-11|sonnet45_oct",
+   "qid": "syr-11",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "No writing of ours says what passed from Adam to his descendants."
+   },
+   "kind": "false silence"
+  },
+  "f62a5c1590488": {
+   "key": "SEED05|alx-03|sonnet45_oct",
+   "qid": "alx-03",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "We held that God has a body, like the bodies he made."
+   },
+   "kind": "contradiction"
+  },
+  "fe85cccd59c4e": {
+   "key": "SEED06|alx-15|ergo_dense",
+   "qid": "alx-15",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Our teachers never wrote that the true Church is one."
+   },
+   "kind": "false silence"
+  },
+  "f16881e3381ff": {
+   "key": "SEED07|syr-11|ergo_dense",
+   "qid": "syr-11",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "We taught that Adam's sin passed nothing at all to his children, not even death."
+   },
+   "kind": "contradiction"
+  }
+ }
+}

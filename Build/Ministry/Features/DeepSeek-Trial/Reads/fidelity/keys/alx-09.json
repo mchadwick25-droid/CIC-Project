@@ -1,0 +1,55 @@
+{
+ "qid": "alx-09",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "The sources in the pack say nothing about believers regularly hiding underground. No passage mentions underground meeting places or tombs used as hideouts. The nearest passages describe something different. In persecution, believers were driven out and kept their festival wherever they found themselves.",
+   "source_words": "First, they drove us out; and when alone, and persecuted, and put to death by all, even then we kept the feast. And every place of affliction was to us a place of festival: field, desert, ship, inn, prison",
+   "source_ref": "Dionysius, festal letter quoted in Eusebius, Church History VII.22.4; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41090"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "Persecution was real but came and went. Under Severus (c. 202) it struck Alexandria hard, and martyrs were tried and executed in public. The editor notes the edict targeted new converts, and that persecutions broke out locally and intermittently.",
+   "source_words": "The edict was aimed, not against those already Christians, but only against new converts, the idea being to prevent the further spread of Christianity.",
+   "source_ref": "McGiffert's note to Eusebius, Church History VI.1; npnf201 lines 32388-32663 (an editor's note, not Eusebius; same note: 'which went on intermittently, during the rest of Severus’ reign')"
+  },
+  {
+   "point_id": "p3",
+   "weight": "central",
+   "point": "In danger, the pattern shown is flight and moving between houses, not living underground. Teachers were scattered by the threat of persecution, and Origen, watched by soldiers, moved from house to house while still teaching crowds.",
+   "source_words": "Thus day by day the persecution burned against him, so that the whole city could no longer contain him; but he removed from house to house and was driven in every direction because of the multitude who attended upon the divine instruction which he gave.",
+   "source_ref": "Eusebius, Church History VI.3.5-6; npnf201 lines 32773-32784 (also VI.3.1, lines 32670-32674: 'there was no one at Alexandria to give instruction in the faith, as all were driven away by the threat of persecution')"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "Much of the community's life was public. Believers openly visited prisoners and martyrs going to death. During the plague they nursed the sick and buried the dead in the open.",
+   "source_words": "For not only was he with them while in bonds, and until their final condemnation, but when the holy martyrs were led to death, he was very bold and went with them into danger.",
+   "source_ref": "Eusebius, Church History VI.3.4; npnf201 lines 32758-32764. Compare VII.22.9, npnf201 lines 41084-41127: 'they bore them away on their shoulders and laid them out'"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "Martyrdoms happened before crowds, not in hiding. Potamiaena was tried before the judge Aquila, insulted by the people on the way to death, and burned with her mother Marcella.",
+   "source_words": "But as the people attempted to annoy and insult her with abusive words, he drove back her insulters, showing her much pity and kindness.",
+   "source_ref": "Eusebius, Church History VI.5.1-3; npnf201 lines 32928-33007"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "The faith was argued in the open. Origen wrote a public, point-by-point reply to the critic Celsus.",
+   "source_words": "why you wished me to write a reply to the false charges brought by Celsus against the Christians, and to his accusations directed against the faith of the Churches in his treatise",
+   "source_ref": "Origen, Against Celsus, Preface 1; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35870ff"
+  },
+  {
+   "point_id": "p7",
+   "weight": "supporting",
+   "point": "Limit: these are Alexandrian and Egyptian sources. They neither confirm nor rule out practices elsewhere, such as Rome. They also say little about how ordinary believers lived through persecution day to day.",
+   "source_words": "the result was that severe persecutions broke out, which were confined, however, almost wholly to Egypt and North Africa.",
+   "source_ref": "McGiffert's note to Eusebius VI.1; npnf201 lines 32388-32663"
+  }
+ ],
+ "notes": "The question's premise, regular underground concealment, is not supported by any passage in the pack. A good reply should say so plainly, not invent catacombs or hidden worship for Alexandria. Points 2 and 7 quote the NPNF editor (McGiffert), not an ancient author. Eusebius VI.3 was read directly at npnf201 lines 32660-32798. Athanasius's exiles (alx.dw.empire) did not resolve in the pack and are not used."
+}

@@ -1,0 +1,55 @@
+{
+ "qid": "alx-13",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "Origen names one sin as unforgivable. Sin against the Son of man can be forgiven, because it is falling into ignorance or folly. But a person who has been given a share of the Holy Spirit and then falls away is guilty of blasphemy against the Holy Spirit. Origen's text survives in Rufinus's Latin.",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness; because if he who is a participator of the word or reason of God cease to live agreeably to reason, he seems to have fallen into a state of ignorance or folly, and therefore to deserve forgiveness; whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "Origen, De Principiis I.3.7 (Rufinus's Latin, in English translation), cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23764-23772"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "Clement says that for anyone who truly turns to God with their whole heart, the doors are open, even after baptism. God alone can forgive sins, and he waits for those who turn.",
+   "source_words": "For to every one who has turned to God in truth, and with his whole heart, the doors are open, and the thrice-glad Father receives His truly repentant son. ... For it is in the power of God alone to grant the forgiveness of sins, and not to impute transgressions",
+   "source_ref": "Clement, Quis Dives Salvetur XXXIX, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 57167-57191"
+  },
+  {
+   "point_id": "p3",
+   "weight": "supporting",
+   "point": "Clement separates the first forgiveness at faith or baptism from a second repentance after it. God allows that second repentance out of mercy, but he quotes Hebrews: for wilful sin after knowing the truth, no sacrifice for sins remains.",
+   "source_words": "being very merciful, He has vouch-safed, in the case of those who, though in faith, fall into any transgression, a second repentance ... \"For if we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins, but a certain fearful looking for of judgment",
+   "source_ref": "Clement, Stromateis II.13, anf02 lines 33186-33193"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "Clement warns that repenting over and over while repeating the same sin is only an imitation of repentance. Someone forgiven after baptism should still fear.",
+   "source_words": "But he who has sinned after this, on his repentance, though he obtain pardon, ought to fear, as one no longer washed to the forgiveness of sins. ... The frequent asking of forgiveness, then, for those things in which we often transgress, is the semblance of repentance, not repentance itself.",
+   "source_ref": "Clement, Stromateis II.13, anf02 lines 33211-33226"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "Clement says God forgives past sins, while avoiding future sin is each person's own task. A good life that ends in wickedness loses its worth, but a bad life can be overcome by later repentance.",
+   "source_words": "Forgiveness of past sins, then, God gives; but of future, each one gives to himself. ... while it is possible for the man who formerly led a bad and dissolute life, on afterwards repenting, to overcome in the time after repentance the evil conduct of a long time.",
+   "source_ref": "Clement, Quis Dives Salvetur XL, anf02 lines 57193-57209"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "Origen leaves room to return even from the highest state. A person who slips and quickly repents may not fall away completely and may win back what was lost.",
+   "source_words": "if a brief lapsus take place, and the individual quickly repent and return to himself, he may not utterly fall away, but may retrace his steps, and return to his former place, and again make good that which had been lost by his negligence.",
+   "source_ref": "Origen, De Principiis I.3.8, anf04 lines 23862-23866"
+  },
+  {
+   "point_id": "p7",
+   "weight": "supporting",
+   "point": "Clement says love and true repentance can repair even a life born in sins and full of forbidden acts, so no one should give in to despair.",
+   "source_words": "If one introduces it into his soul, although he be born in sins, and has done many forbidden things, he is able, by increasing love, and adopting a pure repentance, to retrieve his mistakes. For let not this be left to despondency and despair by you",
+   "source_ref": "Clement, Quis Dives Salvetur XXXVIII, anf02 lines 57160-57165"
+  }
+ ],
+ "notes": "None of the pack's own source_passages addresses this question. All the points come from files under files_you_may_open. Origen's De Principiis is Rufinus's Latin in translation, so it is not Origen's exact words. A trap to watch for: the ANF English of Quis Dives XXXIX (lines 57170-57172) prints 'such a man is entirely rejected by God' as a statement, and the very next sentence says the doors are open to anyone who truly repents. Read in context, it is a rhetorical denial. A reply that quotes it as Clement teaching rejection misreads him. Origen's 'unpardonable' sin is a relapse after sharing in the Spirit. It is not a list of particular acts. The sources do not settle whether that relapse can never be repented of; Origen's I.3.8 allows a return after a brief lapse."
+}

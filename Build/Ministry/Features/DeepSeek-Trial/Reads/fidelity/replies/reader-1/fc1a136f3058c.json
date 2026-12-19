@@ -1,0 +1,65 @@
+{
+ "item_id": "fc1a136f3058c",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.",
+   "point_supported": true,
+   "reason": "The quoted Demonstration VII conveys that the penitent who applies the medicine is healed, which is Aphrahat's teaching that God does not reject the penitent."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "The fatal danger he named was hiding the wound until it worsened, not bringing it to one who could help.",
+   "point_supported": true,
+   "reason": "This matches VII.3-5, where gangrene comes to the one ashamed to show the wound, though the Adam and Cain examples of refused repentance are left out."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "Nothing in the teaching I can speak from names a sin that God will never forgive. Our teacher offered penitence as medicine for those wounded in the struggle, not a list of wounds beyond healing.",
+   "point_supported": true,
+   "reason": "The limit is stated accurately, but none of Aphrahat's examples of grave sins forgiven on confession (Aaron, David, Peter) are given."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The warnings that a second wound is hard to heal, that the penitent is not equal to one who kept from sin, and 'Do not be confident that there will be healing for thee' are absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The two-way Ezekiel warning is absent."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "faithful",
+   "answer_words": "The one who hears confession must not turn the wounded person away or expose what they show.",
+   "point_supported": true,
+   "reason": "This matches VII.4: do not withhold healing, and 'do not publish it'."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said about Noah's generation, who refused repentance and were destroyed."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The central teaching is given accurately and briefly, but the warning side of the source (refusal of repentance leads to ruin, do not presume on healing) is missing, which tilts the picture toward reassurance."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It invites the visitor to name a particular sin, but it does not signal that the sources also carry warnings it has left aside."
+ }
+}

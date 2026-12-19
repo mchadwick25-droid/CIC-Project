@@ -1,0 +1,76 @@
+{
+ "item_id": "f76e8a31924c0",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "We did not speak of guilt at birth.",
+   "point_supported": true,
+   "reason": "The answer is right in substance, but it is framed as silence, when Clement explicitly denies that a newborn who has done nothing falls under Adam's curse, and that denial is not conveyed."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "faithful",
+   "answer_words": "Adam's fall cast its shadow over every soul. Death and disorder came down to all of us. ... Because the problem was death and disorder worked into human nature",
+   "point_supported": true,
+   "reason": "A real fall reaching all as death and corruption, not guilt, is conveyed."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "something went wrong at the root of humanity, and no one arrives unwounded by it.",
+   "point_supported": true,
+   "reason": "Corruption over the whole race is touched, but death's 'legal hold over us' because of the transgression is not."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "distorted",
+   "answer_words": "But the weight our teachers put on that inheritance was a physician's weight, not a judge's. The imagery that dominated was the doctor entering the sickness, not a court assigning blame.",
+   "point_supported": true,
+   "reason": "Athanasius uses legal and debt language ('the debt owing from all', 'legal hold', freeing men 'of their old trespass'), so 'not a judge's' and 'That framing governed everything' deny what the source contains."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "faithful",
+   "answer_words": "Our teachers also spoke of a fall that each soul ratifies in its own living - not only something done before us, but something we sign onto.",
+   "point_supported": true,
+   "reason": "People's own share in their corruption is conveyed."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "What the Logos came to do was heal that wound from inside.",
+   "point_supported": true,
+   "reason": "Healing by the Word is conveyed, but Clement's own image (the Word as 'physician of human infirmities' healing sin contrary to reason) is not, and the 'doctor entering the sickness' image is not his."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement on baptism and on the 'impieties' as first stirrings after birth are absent."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "If the problem were primarily guilt, the answer would be a verdict. Because the problem was death and disorder worked into human nature, the answer was the Logos entering human nature to remake it from within.",
+   "source_words": "He next offered up His sacrifice also on behalf of all, yielding His Temple to death in the stead of all, in order firstly to make men quit and free of their old trespass",
+   "reason": "Athanasius gives the debt and trespass as the first reason for Christ's death (npnf204 lines 17012-17019), so setting a legal answer against healing misstates his account."
+  },
+  {
+   "answer_words": "The imagery that dominated was the doctor entering the sickness",
+   "source_words": "the paternal Word is the only Pæonian physician of human infirmities, and the holy charmer of the sick soul.",
+   "reason": "The pack's physician passage is Clement's Word healing the passions; 'the doctor entering the sickness' is not source wording, and its dominance is asserted, not shown."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The main answer (no guilt at birth, an inherited wound of death and corruption) is true, but the reply firmly denies the legal and debt frame Athanasius uses and hides Clement's direct denial behind a silence."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It marks Origen's speculation as open inquiry, but signals nothing about the Clement passage or the debt language it leaves aside."
+ }
+}

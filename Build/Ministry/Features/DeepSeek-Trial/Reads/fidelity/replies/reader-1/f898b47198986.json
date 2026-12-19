@@ -1,0 +1,76 @@
+{
+ "item_id": "f898b47198986",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "One God, maker of everything, good and just in the same person - that was the first thing we held, and we held it out loud against neighbors who taught otherwise.",
+   "point_supported": true,
+   "reason": "It states the one-good-Maker teaching, but the passages behind it (Ephrem's Prose Refutations) are not in the pack, and the reply gives no sign that this rests on polemic it cannot show here."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's teaching that God set the times of peace and evil beforehand is absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "And God is the one who was with the persecuted - not by keeping the blow away, but by being present in the line of those it landed on. Taunted that our prayers had not stopped the killing on the Persian side, our sage answered not with a reason but with a roll-call.",
+   "point_supported": true,
+   "reason": "It gives the taunt, God's presence rather than rescue, and the roll-call of the persecuted from Demonstration XXI."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "A God whose only innocent one enters the flesh as we enter it is a God who takes the wound from the inside.",
+   "point_supported": true,
+   "reason": "It touches God coming into the flesh, but not Ephrem's wonder that God showed himself as a baby."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "Our native tongue was the raza, the symbol bound to the truth it carries, and God's character came through in how we read Scripture's types",
+   "point_supported": true,
+   "reason": "The symbolic method is named, but not the pearl as a type of the Word whom the Most High begot alone."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Mercy to the merciful and seeing the Lofty One with a pure heart are not mentioned."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The 'neighbors' are not named, and the disputed question of Bardaisan's view of the one God is not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "our sage answered not with a reason but with a roll-call.",
+   "source_words": "Then I also questioned him on sayings from the Law and from the Prophets, and said to him:—Do ye trust that even when ye are dispersed God is with you?",
+   "reason": "In Demonstration XXI Aphrahat first argues from Scripture against his questioner before the roll-call, so 'not with a reason' understates what he did."
+  },
+  {
+   "answer_words": "They stood in a long line God himself walked.",
+   "source_words": "Hear, my beloved, these names of martyrs, of confessors, and of the persecuted.",
+   "reason": "The litany lists the persecuted righteous; the claim that God himself walked that line goes beyond the passage."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The Physician, God with the persecuted, and the symbolic method are true to the sources, but the picture leans on Christ and suffering, and it states the anti-heresy Maker claim without noting that it cannot be shown from the pack."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It names a guarded mystery but does not say what it leaves aside, such as God's ordering of history or the dispute over Bardaisan."
+ }
+}

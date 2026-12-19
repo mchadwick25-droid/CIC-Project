@@ -1,0 +1,83 @@
+{
+ "item_id": "f20fa7b2e8553",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "the Persian sage says: “It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor. He is Guide, the Way, Redeemer, and Shepherd. He is Gatherer, the Door, the Pearl, and the Lamp.” That was a chain of Scripture’s own names, not a philosopher’s definition.",
+   "point_supported": true,
+   "reason": "Aphrahat's confession and its chain of Scripture titles are quoted accurately in modern English."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Ephrem's Nativity hymn, with the birth at Bethlehem fulfilling the prophets, kings and priests, is absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Jesus as the only innocent one, who took sin and nailed it to his cross, is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The wise Physician and the medicine of penitence are absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's grant that Jesus is man, and the polemical reply-against-the-Jews setting of the confession, are not conveyed."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Christ who loved us and gave himself up, and the call to be strangers to the world, are absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Ephrem's Virgin-born Adam, Head over the heavens, is not mentioned."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply asserts the Sheol-pledge claim without noting that its source (On Our Lord) could not be located."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "He was the pledge that Sheol, the land of the dead, would give back its captives.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "reason": "This rests on Ephrem's On Our Lord, which the pack lists as unresolved, yet the reply presents it as firm teaching."
+  },
+  {
+   "answer_words": "We met him in the Gospel woven into one continuing story, read in our worship.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "reason": "The harmony's role rests on unresolved Diatessaron passages; it bears on how Jesus was known rather than who he was, and it is stated without qualification."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The central confession is accurate, but the picture is thin: Nativity fulfilment, the only innocent one and the Physician are all missing, while unlocated material fills the space."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It does not signal what it leaves aside and ends on a closing cadence, though it does not claim to have said everything."
+ }
+}

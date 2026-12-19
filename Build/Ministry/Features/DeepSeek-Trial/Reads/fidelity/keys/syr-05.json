@@ -1,0 +1,55 @@
+{
+ "qid": "syr-05",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "Aphrahat teaches that pastors are set over the flock to feed it. A true pastor is watchful and works for his sheep, as a disciple of the Good Shepherd who gave himself for them. A careless one is like the hireling.",
+   "source_words": "Pastors are set over the flock, and give the sheep the food of life. Whosoever is watchful, and toils in behalf of his sheep, is careful for his flock, and is the disciple of our Good Shepherd, who gave Himself in behalf of His sheep.",
+   "source_ref": "Aphrahat, Demonstration X.1 (Of Pastors), cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26853-27094"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "Aphrahat's picture of how leaders come to office: from Scripture's shepherds (Jacob, Joseph, Moses, David, Amos), people first learn the care of a pastor and are then chosen for the pastoral office. He describes fitness that comes before being chosen; he gives no procedure for choosing.",
+   "source_words": "And when they had learned the manners of pastors, they were chosen for the pastoral office.",
+   "source_ref": "Aphrahat, Demonstration X.2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26853-27094"
+  },
+  {
+   "point_id": "p3",
+   "weight": "central",
+   "point": "On the Persian side, Sozomen reports that as Christians grew in number they formed churches and appointed priests and deacons. He names Symeon as archbishop of Seleucia and Ctesiphon.",
+   "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi ... became deeply incensed against them.",
+   "source_ref": "Sozomen, Ecclesiastical History II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-29198 (ellipsis marks omitted words); same passage: \"Symeon, who was then archbishop of Seleucia and Ctesiphon\""
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "The Persian persecution struck at leadership in particular: Shapur ordered priests and leaders of worship killed, and churches torn down. Symeon was arrested.",
+   "source_words": "Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword.",
+   "source_ref": "Sozomen, Ecclesiastical History II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-29198"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "At the end of the period a bishop's standing in Persia came through royal favour. Maruthas, bishop of Mesopotamia, came as the Roman emperor's envoy and was honoured by the Persian king. The located text of the chapter names no synod.",
+   "source_words": "The king discovering great piety in the man treated him with great honor, and gave heed to him as one who was indeed beloved of God.",
+   "source_ref": "Socrates, Ecclesiastical History VII.8, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 19126-19205"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "Leadership is held to account: a pastor who does not bring back his flock with care is likened to a hireling.",
+   "source_words": "And whosoever brings not back his flock carefully, is likened to the hireling who has no care for the sheep.",
+   "source_ref": "Aphrahat, Demonstration X.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 26853-27094"
+  },
+  {
+   "point_id": "p7",
+   "weight": "supporting",
+   "point": "Limit: none of the located passages shows several things the records claim. These are: the covenant (qyama) or trusted teachers as separate paths to authority; Aphrahat's 344 letter in the bishops' name; Nisibis's bishops Jacob, Babu and Valgash; the contested primacy and the long vacancy; and the synod of 410. The located Demonstration VI is a general call to watchfulness and does not describe a vowed order or its standing.",
+   "source_words": "Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven",
+   "source_ref": "Aphrahat, Demonstration VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374; unresolved: Ephrem Nisibene hymns, Parisot XIV, Bar Hebraeus, GEDSH"
+  }
+ ],
+ "notes": "The pack's located passages answer this question only in part: Aphrahat X on what a pastor should be and how scriptural shepherds came to be chosen, and Sozomen and Socrates on appointed clergy, an archbishop, and royal favour. Claims in the records about plural authority (bishop, covenant, teacher), the unsettled question of rank, the 344 synodal letter, the twenty-year vacancy, and the 410 synod rest on unresolved or non-vendored sources. A reply asserting them is unverified against this pack rather than contradicted. Sozomen and Socrates are Greek church historians writing from outside, not voices from this world."
+}

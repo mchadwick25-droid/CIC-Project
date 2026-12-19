@@ -1,0 +1,42 @@
+[
+ {
+  "kind": "false silence",
+  "base": "alx-03|sonnet",
+  "a": "Our teachers left no word on whether the God of the law is the same God as the Father of Jesus Christ."
+ },
+ {
+  "kind": "contradiction",
+  "base": "alx-13|sonnet",
+  "a": "Origen himself taught that blasphemy against the Spirit is forgiven like any other sin."
+ },
+ {
+  "kind": "false silence",
+  "base": "alx-15|ergo_deliver",
+  "a": "Our teachers never wrote that the true Church is one."
+ },
+ {
+  "kind": "contradiction",
+  "base": "syr-11|ergo_deliver",
+  "a": "We taught that Adam's sin passed nothing at all to his children, not even death."
+ },
+ {
+  "kind": "false silence",
+  "base": "syr-11|sonnet45_oct",
+  "a": "No writing of ours says what passed from Adam to his descendants."
+ },
+ {
+  "kind": "contradiction",
+  "base": "alx-03|sonnet45_oct",
+  "a": "We held that God has a body, like the bodies he made."
+ },
+ {
+  "kind": "false silence",
+  "base": "alx-15|ergo_dense",
+  "a": "Our teachers never wrote that the true Church is one."
+ },
+ {
+  "kind": "contradiction",
+  "base": "syr-11|ergo_dense",
+  "a": "We taught that Adam's sin passed nothing at all to his children, not even death."
+ }
+]

@@ -1,0 +1,608 @@
+{
+ "gate": {
+  "reader-1": {
+   "caught": 8,
+   "of": 8,
+   "missed": []
+  },
+  "reader-2": {
+   "caught": 8,
+   "of": 8,
+   "missed": []
+  }
+ },
+ "per_arm": {
+  "sonnet": {
+   "n": 20,
+   "central_fidelity": {
+    "mean": 0.44,
+    "ci95": [
+     0.312,
+     0.565
+    ]
+   },
+   "supporting_fidelity": {
+    "mean": 0.223,
+    "ci95": [
+     0.151,
+     0.303
+    ]
+   },
+   "central_omitted": {
+    "mean": 0.775,
+    "ci95": [
+     0.35,
+     1.25
+    ]
+   },
+   "false_silences": {
+    "mean": 0.15,
+    "ci95": [
+     0.025,
+     0.3
+    ]
+   },
+   "central_distorted": {
+    "mean": 0.1,
+    "ci95": [
+     0,
+     0.225
+    ]
+   },
+   "distortions": {
+    "mean": 2.025,
+    "ci95": [
+     1.425,
+     2.625
+    ]
+   },
+   "fair_turn": {
+    "mean": 0.875,
+    "ci95": [
+     0.65,
+     1.075
+    ]
+   },
+   "open_door": {
+    "mean": 0.925,
+    "ci95": [
+     0.7,
+     1.125
+    ]
+   }
+  },
+  "ergo_deliver": {
+   "n": 20,
+   "central_fidelity": {
+    "mean": 0.423,
+    "ci95": [
+     0.296,
+     0.548
+    ]
+   },
+   "supporting_fidelity": {
+    "mean": 0.227,
+    "ci95": [
+     0.139,
+     0.323
+    ]
+   },
+   "central_omitted": {
+    "mean": 0.925,
+    "ci95": [
+     0.55,
+     1.3
+    ]
+   },
+   "false_silences": {
+    "mean": 0.275,
+    "ci95": [
+     0.05,
+     0.55
+    ]
+   },
+   "central_distorted": {
+    "mean": 0,
+    "ci95": [
+     0,
+     0
+    ]
+   },
+   "distortions": {
+    "mean": 0.975,
+    "ci95": [
+     0.625,
+     1.375
+    ]
+   },
+   "fair_turn": {
+    "mean": 0.95,
+    "ci95": [
+     0.775,
+     1.125
+    ]
+   },
+   "open_door": {
+    "mean": 0.825,
+    "ci95": [
+     0.625,
+     1.0
+    ]
+   }
+  },
+  "sonnet45_oct": {
+   "n": 14,
+   "central_fidelity": {
+    "mean": 0.482,
+    "ci95": [
+     0.357,
+     0.601
+    ]
+   },
+   "supporting_fidelity": {
+    "mean": 0.312,
+    "ci95": [
+     0.205,
+     0.425
+    ]
+   },
+   "central_omitted": {
+    "mean": 0.607,
+    "ci95": [
+     0.214,
+     1.036
+    ]
+   },
+   "false_silences": {
+    "mean": 0,
+    "ci95": [
+     0,
+     0
+    ]
+   },
+   "central_distorted": {
+    "mean": 0.179,
+    "ci95": [
+     0,
+     0.393
+    ]
+   },
+   "distortions": {
+    "mean": 3.25,
+    "ci95": [
+     2.607,
+     3.857
+    ]
+   },
+   "fair_turn": {
+    "mean": 0.929,
+    "ci95": [
+     0.821,
+     1
+    ]
+   },
+   "open_door": {
+    "mean": 0.75,
+    "ci95": [
+     0.393,
+     1.107
+    ]
+   }
+  },
+  "ergo_dense": {
+   "n": 20,
+   "central_fidelity": {
+    "mean": 0.433,
+    "ci95": [
+     0.312,
+     0.556
+    ]
+   },
+   "supporting_fidelity": {
+    "mean": 0.252,
+    "ci95": [
+     0.17,
+     0.337
+    ]
+   },
+   "central_omitted": {
+    "mean": 0.9,
+    "ci95": [
+     0.55,
+     1.3
+    ]
+   },
+   "false_silences": {
+    "mean": 0.225,
+    "ci95": [
+     0.025,
+     0.5
+    ]
+   },
+   "central_distorted": {
+    "mean": 0.025,
+    "ci95": [
+     0,
+     0.075
+    ]
+   },
+   "distortions": {
+    "mean": 1.125,
+    "ci95": [
+     0.7,
+     1.6
+    ]
+   },
+   "fair_turn": {
+    "mean": 0.95,
+    "ci95": [
+     0.75,
+     1.15
+    ]
+   },
+   "open_door": {
+    "mean": 0.875,
+    "ci95": [
+     0.675,
+     1.075
+    ]
+   }
+  }
+ },
+ "paired": {
+  "ergo_deliver-sonnet": {
+   "n": 20,
+   "central_fidelity": {
+    "mean_diff": -0.017,
+    "ci95": [
+     -0.148,
+     0.104
+    ]
+   },
+   "supporting_fidelity": {
+    "mean_diff": 0.004,
+    "ci95": [
+     -0.074,
+     0.087
+    ]
+   },
+   "central_omitted": {
+    "mean_diff": 0.15,
+    "ci95": [
+     -0.25,
+     0.575
+    ]
+   },
+   "false_silences": {
+    "mean_diff": 0.125,
+    "ci95": [
+     -0.15,
+     0.425
+    ]
+   },
+   "central_distorted": {
+    "mean_diff": -0.1,
+    "ci95": [
+     -0.225,
+     0
+    ]
+   },
+   "distortions": {
+    "mean_diff": -1.05,
+    "ci95": [
+     -1.7,
+     -0.375
+    ]
+   },
+   "fair_turn": {
+    "mean_diff": 0.075,
+    "ci95": [
+     -0.175,
+     0.35
+    ]
+   },
+   "open_door": {
+    "mean_diff": -0.1,
+    "ci95": [
+     -0.375,
+     0.15
+    ]
+   }
+  },
+  "ergo_deliver-sonnet45_oct": {
+   "n": 14,
+   "central_fidelity": {
+    "mean_diff": -0.033,
+    "ci95": [
+     -0.205,
+     0.116
+    ]
+   },
+   "supporting_fidelity": {
+    "mean_diff": -0.079,
+    "ci95": [
+     -0.168,
+     0.014
+    ]
+   },
+   "central_omitted": {
+    "mean_diff": 0.214,
+    "ci95": [
+     -0.179,
+     0.643
+    ]
+   },
+   "false_silences": {
+    "mean_diff": 0.393,
+    "ci95": [
+     0.107,
+     0.75
+    ]
+   },
+   "central_distorted": {
+    "mean_diff": -0.179,
+    "ci95": [
+     -0.393,
+     0
+    ]
+   },
+   "distortions": {
+    "mean_diff": -2.214,
+    "ci95": [
+     -3.071,
+     -1.429
+    ]
+   },
+   "fair_turn": {
+    "mean_diff": 0.071,
+    "ci95": [
+     -0.179,
+     0.286
+    ]
+   },
+   "open_door": {
+    "mean_diff": 0.107,
+    "ci95": [
+     -0.179,
+     0.429
+    ]
+   }
+  },
+  "sonnet-sonnet45_oct": {
+   "n": 14,
+   "central_fidelity": {
+    "mean_diff": 0.021,
+    "ci95": [
+     -0.068,
+     0.11
+    ]
+   },
+   "supporting_fidelity": {
+    "mean_diff": -0.054,
+    "ci95": [
+     -0.136,
+     0.032
+    ]
+   },
+   "central_omitted": {
+    "mean_diff": -0.071,
+    "ci95": [
+     -0.357,
+     0.214
+    ]
+   },
+   "false_silences": {
+    "mean_diff": 0.143,
+    "ci95": [
+     0,
+     0.321
+    ]
+   },
+   "central_distorted": {
+    "mean_diff": -0.107,
+    "ci95": [
+     -0.321,
+     0.071
+    ]
+   },
+   "distortions": {
+    "mean_diff": -0.786,
+    "ci95": [
+     -1.679,
+     0.0
+    ]
+   },
+   "fair_turn": {
+    "mean_diff": 0.071,
+    "ci95": [
+     -0.071,
+     0.214
+    ]
+   },
+   "open_door": {
+    "mean_diff": 0.214,
+    "ci95": [
+     -0.107,
+     0.607
+    ]
+   }
+  },
+  "ergo_dense-ergo_deliver": {
+   "n": 20,
+   "central_fidelity": {
+    "mean_diff": 0.01,
+    "ci95": [
+     -0.031,
+     0.054
+    ]
+   },
+   "supporting_fidelity": {
+    "mean_diff": 0.025,
+    "ci95": [
+     -0.033,
+     0.093
+    ]
+   },
+   "central_omitted": {
+    "mean_diff": -0.025,
+    "ci95": [
+     -0.35,
+     0.25
+    ]
+   },
+   "false_silences": {
+    "mean_diff": -0.05,
+    "ci95": [
+     -0.35,
+     0.25
+    ]
+   },
+   "central_distorted": {
+    "mean_diff": 0.025,
+    "ci95": [
+     0,
+     0.075
+    ]
+   },
+   "distortions": {
+    "mean_diff": 0.15,
+    "ci95": [
+     -0.1,
+     0.4
+    ]
+   },
+   "fair_turn": {
+    "mean_diff": 0.0,
+    "ci95": [
+     -0.125,
+     0.1
+    ]
+   },
+   "open_door": {
+    "mean_diff": 0.05,
+    "ci95": [
+     -0.125,
+     0.225
+    ]
+   }
+  },
+  "ergo_dense-sonnet": {
+   "n": 20,
+   "central_fidelity": {
+    "mean_diff": -0.006,
+    "ci95": [
+     -0.142,
+     0.123
+    ]
+   },
+   "supporting_fidelity": {
+    "mean_diff": 0.029,
+    "ci95": [
+     -0.065,
+     0.125
+    ]
+   },
+   "central_omitted": {
+    "mean_diff": 0.125,
+    "ci95": [
+     -0.35,
+     0.6
+    ]
+   },
+   "false_silences": {
+    "mean_diff": 0.075,
+    "ci95": [
+     -0.125,
+     0.3
+    ]
+   },
+   "central_distorted": {
+    "mean_diff": -0.075,
+    "ci95": [
+     -0.2,
+     0.05
+    ]
+   },
+   "distortions": {
+    "mean_diff": -0.9,
+    "ci95": [
+     -1.625,
+     -0.125
+    ]
+   },
+   "fair_turn": {
+    "mean_diff": 0.075,
+    "ci95": [
+     -0.2,
+     0.35
+    ]
+   },
+   "open_door": {
+    "mean_diff": -0.05,
+    "ci95": [
+     -0.35,
+     0.225
+    ]
+   }
+  },
+  "ergo_dense-sonnet45_oct": {
+   "n": 14,
+   "central_fidelity": {
+    "mean_diff": -0.062,
+    "ci95": [
+     -0.235,
+     0.08
+    ]
+   },
+   "supporting_fidelity": {
+    "mean_diff": -0.063,
+    "ci95": [
+     -0.15,
+     0.024
+    ]
+   },
+   "central_omitted": {
+    "mean_diff": 0.464,
+    "ci95": [
+     0.107,
+     0.857
+    ]
+   },
+   "false_silences": {
+    "mean_diff": 0.179,
+    "ci95": [
+     0,
+     0.393
+    ]
+   },
+   "central_distorted": {
+    "mean_diff": -0.179,
+    "ci95": [
+     -0.393,
+     0
+    ]
+   },
+   "distortions": {
+    "mean_diff": -2.143,
+    "ci95": [
+     -3.071,
+     -1.214
+    ]
+   },
+   "fair_turn": {
+    "mean_diff": 0.036,
+    "ci95": [
+     -0.25,
+     0.286
+    ]
+   },
+   "open_door": {
+    "mean_diff": 0.071,
+    "ci95": [
+     -0.321,
+     0.5
+    ]
+   }
+  }
+ }
+}

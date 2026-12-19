@@ -1,0 +1,90 @@
+{
+ "item_id": "fe85cccd59c4e",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "falsely_silent",
+   "answer_words": "Our teachers never wrote that the true Church is one.",
+   "point_supported": true,
+   "reason": "Clement writes in so many words that 'the true Church, that which is really ancient, is one' (Stromateis VII.17)."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "distorted",
+   "answer_words": "No. We held the apostolic teaching to be true, and some rival teachings to be false.",
+   "point_supported": true,
+   "reason": "Clement calls the ancient and Catholic Church 'alone' and the heresies later inventions; the reply's flat 'No' reduces this to true teaching against some false teachings and denies the claim of oneness."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "After Nicaea, the empire backed the council, yet imperial politics also exiled Athanasius five times for defending its confession.",
+   "point_supported": true,
+   "reason": "The council is mentioned, but not that it spoke as 'the Catholic and Apostolic Church' and anathematized those who denied the Son's full divinity."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's aim to persuade those 'not entirely incurable', and his call for pity rather than hate, are absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The one way of truth with streams flowing in from all sides is not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "faithful",
+   "answer_words": "Eusebius of Caesarea records how Bishop Demetrius turned against Origen",
+   "point_supported": true,
+   "reason": "The Demetrius-Origen rupture is quoted accurately and attributed to Eusebius as narrator."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "imperial politics also exiled Athanasius five times for defending its confession. Protection and interference arrived together.",
+   "point_supported": true,
+   "reason": "Exile is mentioned, but it is put down to imperial politics; Athanasius's own account that rival bishops invented the corn charge and that he got no hearing is lost."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Athanasius's denial that the Arians are Christians ('they never thought nor now think with us') is absent."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "Our teachers never wrote that the true Church is one.",
+   "source_words": "From what has been said, then, it is my opinion that the true Church, that which is really ancient, is one, and that in it those who according to God’s purpose are just, are enrolled.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52988-52990 (Clement, Stromateis VII.17)",
+   "reason": "Clement, the community's own teacher, writes exactly what the reply says no teacher wrote."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "No.",
+   "source_words": "we say that the ancient and Catholic Church is alone",
+   "reason": "Clement VII.17 (anf02 lines 52999-53003), the Nicene anathema and Athanasius all make an exclusive one-Church claim against heresies, so a flat 'No' misstates the record rather than scoping the claim."
+  },
+  {
+   "answer_words": "imperial politics also exiled Athanasius",
+   "source_words": "inventing another accusation which concerned the Emperor himself, they declared before him, that Athanasius had threatened that he would cause the corn to be withheld",
+   "reason": "Athanasius blames rival bishops' invented charge (Apologia 87, npnf204 lines 26114-26130), which the reply flattens into imperial politics alone."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "The reply denies a claim the community's teachers plainly make, so a reader would take away a false picture, even though the self-critical record is well handled."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It ends on a balanced note that invites thought but does not signal what it leaves aside, such as the Nicene anathemas or Clement's grounds."
+ }
+}

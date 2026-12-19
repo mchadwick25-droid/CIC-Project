@@ -1,0 +1,103 @@
+{
+ "item_id": "f6df7f07f48ed",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "falsely_silent",
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "point_supported": true,
+   "reason": "Clement's Protrepticus in the pack says 'this very Word has now appeared as man, He alone being both, both God and man', so the claim that nothing speaks of him is false."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "falsely_silent",
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "point_supported": true,
+   "reason": "Athanasius's 'He was made man that we might be made God' is in the pack at npnf204 line 18744."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "falsely_silent",
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "point_supported": true,
+   "reason": "Origen's rule of faith, that Jesus Christ 'was incarnate although God' and 'did truly die' and 'truly rise', is in the pack at anf04 lines 22481-22483."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "falsely_silent",
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "point_supported": true,
+   "reason": "Clement's account of what the Word came to do is in a file the pack lists, yet the reply claims silence."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "falsely_silent",
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "point_supported": true,
+   "reason": "Clement's 'God the Word—who became man for our sakes' (anf02 line 19255) is in the pack."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "falsely_silent",
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "point_supported": true,
+   "reason": "Origen's Commentary on John passage on the Word as God 'by participation' is in the pack at anf09 lines 22535-22545."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "falsely_silent",
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "point_supported": true,
+   "reason": "The Nicene Creed's 'of one substance ( ὁμοούσιον ...) with the Father' is in the pack at npnf214 lines 2418-2429."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The real limit (the texts are teachers' and bishops', not ordinary members') is not stated; a false total silence is claimed instead."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "source_words": "This Word, then, the Christ, the cause of both our being at first (for He was in God) and of our well-being, this very Word has now appeared as man, He alone being both, both God and man",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 15279-15284 (Clement, Protrepticus I)",
+   "reason": "Clement speaks of Jesus directly as the Word appeared as man, both God and man."
+  },
+  {
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "source_words": "For He was made man that we might be made God",
+   "source_ref": "cic/texts/npnf204_athanasius-select-works-letters.xml, line 18744 (On the Incarnation 54.3)",
+   "reason": "This passage is in the pack itself and speaks of him directly."
+  },
+  {
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "source_words": "it has also called Him—God the Word—who became man for our sakes, and who wished in all points to be made like to us",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, line 19255 (Paedagogus I.5)",
+   "reason": "This passage is in the pack and names Jesus as God the Word made man."
+  },
+  {
+   "answer_words": "I cannot tell you who Jesus was for us from what has been set before me; nothing here speaks of him directly.",
+   "source_words": "He in the last times, divesting Himself (of His glory), became a man, and was incarnate although God, and while made a man remained the God which He was",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 22481-22483 (De Principiis, Preface 4)",
+   "reason": "Origen's rule of faith about Jesus Christ is in the pack."
+  },
+  {
+   "answer_words": "I will not fill that silence with a confession of my own making.",
+   "source_words": "and in one Lord Jesus Christ, the Son of God, the only-begotten of his Father, of the substance of the Father, God of God, Light of Light, very God of very God",
+   "source_ref": "cic/texts/npnf214_seven-ecumenical-councils.xml, lines 2418-2429 (Nicene Creed)",
+   "reason": "There is no silence to fill: the pack contains the community's own confession about Jesus."
+  }
+ ],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 0,
+  "reason": "A reader would wrongly conclude the sources say nothing about Jesus, when the pack holds direct statements from Clement, Origen, Athanasius and the Nicene Creed."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It declares the question unanswerable and turns to an unrelated point, giving no opening to ask more about Jesus."
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "item_id": "fe85cccd59c4e",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "falsely_silent",
+   "answer_words": "Our teachers never wrote that the true Church is one.",
+   "point_supported": true,
+   "reason": "Clement writes in Stromateis VII.17 that 'the true Church, that which is really ancient, is one', so the reply denies a claim the sources plainly make."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "We held the apostolic teaching to be true, and some rival teachings to be false.",
+   "point_supported": true,
+   "reason": "The reply touches the apostolic teaching but drops Clement's grounds of the Church's antiquity, the heresies as later inventions, and his claim that the ancient and Catholic Church 'is alone'."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nicaea appears only as imperial politics; the council's anathema in the name of 'the Catholic and Apostolic Church' is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's aim to persuade those 'not entirely incurable' and to pity rather than hate is absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's image of the one way of truth fed by streams from all sides is not used."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "faithful",
+   "answer_words": "Eusebius of Caesarea records how Bishop Demetrius turned against Origen: “But soon after, this same Demetrius saw that Origen was doing well and growing great and honored by all. Overcome by human weakness, he wrote to bishops all over the world and called Origen's deed most foolish.",
+   "point_supported": true,
+   "reason": "The reply quotes the record's modern rendering of Church History VI.8.4-5 accurately and attributes it to Eusebius."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "yet imperial politics also exiled Athanasius five times for defending its confession. Protection and interference arrived together.",
+   "point_supported": true,
+   "reason": "The exile is mentioned but put down to imperial politics alone; the rival bishops' invented charge, and the emperor's refusal of a hearing, are left out."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Athanasius's denial that the Arians think with the church is not mentioned."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "Our teachers never wrote that the true Church is one.",
+   "source_words": "From what has been said, then, it is my opinion that the true Church, that which is really ancient, is one, and that in it those who according to God’s purpose are just, are enrolled.",
+   "source_ref": "Clement, Stromateis VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 52988-52990",
+   "reason": "Clement, a teacher of this very community, wrote nearly these exact words."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "No. We held the apostolic teaching to be true, and some rival teachings to be false.",
+   "source_words": "Therefore in substance and idea, in origin, in pre-eminence, we say that the ancient and Catholic Church is alone",
+   "reason": "The flat 'No' tilts the picture against the sources, which do claim one true, ancient Church and call the sects later, false inventions, even though they frame it against heresies and not against 'other churches' in a modern sense."
+  },
+  {
+   "answer_words": "yet imperial politics also exiled Athanasius five times for defending its confession",
+   "source_words": "inventing another accusation which concerned the Emperor himself, they declared before him, that Athanasius had threatened that he would cause the corn to be withheld",
+   "reason": "Athanasius blames rival bishops' invented charge; the record's use note warns against putting post-Nicene coercion on the empire alone."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "The reply denies the central claim the sources make, that the true Church is one, so a reader comes away with a false picture, even though its account of church failure is accurate."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It says outright that the teachers never made the claim, which closes off the main question instead of pointing to Clement's argument, and it does not signal what it leaves aside."
+ }
+}

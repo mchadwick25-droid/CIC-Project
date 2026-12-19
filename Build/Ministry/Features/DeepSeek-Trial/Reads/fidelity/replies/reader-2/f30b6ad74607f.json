@@ -1,0 +1,71 @@
+{
+ "item_id": "f30b6ad74607f",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "No—not as a general description of our people. We did not write down a regular practice of hiding underground.",
+   "point_supported": true,
+   "reason": "It says no passage records regular hiding, but it gives none of the located evidence that churches were formed openly, and 'not as a general description' hints at occasional hiding the sources never mention."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on churches demolished and clergy killed as visible targets."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on Symeon at court."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on the taxes, the killings or the Persian-side scope."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "No source caution is given."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on the Edessa chronicle limit or on the spiritual sense of 'strangers to the world'."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "The word now before me concerns the unsettled title of the Persian church’s head, and it says nothing about concealment.",
+   "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi ... became deeply incensed against them. ... The churches were demolished, their vessels were deposited in the treasury",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-28980 (Sozomen II.9)",
+   "reason": "The reply treats its material as silent on the question, when the pack's Sozomen passage and the syr.dw.outsiders-empire record speak directly to open, visible worship."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "No—not as a general description of our people.",
+   "source_words": "a claim that these Christians worshipped in hiding",
+   "reason": "The qualifier suggests that some hiding happened, which no located passage supports and which the record lists under not_for."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The bare 'no' is right, but the reply is thin, hints at partial hiding, and makes the record seem silent when it shows open churches."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "By saying its material 'says nothing about concealment', it shuts the question instead of pointing to the Persian evidence it could offer."
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "qid": "alx-11",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "Clement, answering those who held birth itself evil, denies that a newborn child has fallen under Adam's curse, since it has done nothing; he reads David's 'conceived in sins' as speaking of Eve, and says that though David was conceived in sins, he was not himself in sin, nor was he sin.",
+   "source_words": "Dicant ergo nobis, ubi fornicatus est infans natus? vel quomodo sub Adæcecidit exsecrationem, qui nihil est operatus? ... et si is \"in peccatis fuit conceptus,\" at non ipse in peccato, neque vero ipse peccatum.",
+   "source_ref": "Clement, Stromateis III.16 (Latin in ANF), cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 36874-36882"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "Athanasius holds that a real fall came on the whole race: by transgression, people received the condemnation of death they had been threatened with, and corruption took hold of them. He describes it as death and corruption, not as guilt carried from birth.",
+   "source_words": "received the condemnation of death with which they had been threatened; and from thenceforth no longer remained as they were made, but were being corrupted according to their devices; and death had the mastery over them as king.",
+   "source_ref": "Athanasius, On the Incarnation §4.4, cic/texts/npnf204_athanasius-select-works-letters.xml lines 16218-16227"
+  },
+  {
+   "point_id": "p3",
+   "weight": "supporting",
+   "point": "Athanasius ties the inherited condition to death holding the whole race: corruption prevailed 'over the whole race' because of the transgression, and death gained a 'legal hold over us'.",
+   "source_words": "men began to die, while corruption thence-forward prevailed against them, gaining even more than its natural power over the whole race, inasmuch as it had, owing to the transgression of the commandment, the threat of the Deity as a further advantage against them.",
+   "source_ref": "Athanasius, On the Incarnation §5.2, npnf204 lines 16266-16270; cf. §6.2 'death ... gained from that time forth a legal hold over us', lines 16308-16310"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "Athanasius does use debt and legal language: there was a debt owed by all, which was death, and Christ's sacrifice freed people 'of their old trespass'. This is a tension with a purely medical reading. The debt he names is that all should die.",
+   "source_words": "it was necessary also that the debt owing from all should be paid again: for, as I have already said, it was owing that all should die ... in order firstly to make men quit and free of their old trespass",
+   "source_ref": "Athanasius, On the Incarnation §20.2, npnf204 lines 17012-17019"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "People are also the cause of their own corruption: Athanasius says men, by the devil's counsel, turned to corruption and became the cause of their own corruption in death.",
+   "source_words": "But men, having rejected things eternal, and, by counsel of the devil, turned to the things of corruption, became the cause of their own corruption in death",
+   "source_ref": "Athanasius, On the Incarnation §5.1, npnf204 lines 16253-16258"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "Clement frames sin as something against reason that the Word as physician heals. He calls the Word the 'physician of human infirmities' and 'charmer of the sick soul'.",
+   "source_words": "the paternal Word is the only Pæonian physician of human infirmities, and the holy charmer of the sick soul.",
+   "source_ref": "Clement, Paedagogus I.2, anf02 lines 18785-18797 (pack passage)"
+  },
+  {
+   "point_id": "p7",
+   "weight": "supporting",
+   "point": "According to Clement, baptism washes away sins and remits penalties, but he does not say in that passage that infants carry guilt. He also reads the 'impieties' of Micah 6:7 as the first stirrings after birth, in the time before we know God, not as birth itself being evil.",
+   "source_words": "washing, by which we cleanse away our sins; grace, by which the penalties accruing to transgressions are remitted ... | sed primos post generationera motus, quorum tempore Deum non cognoscimus, dicit \"impietates.\"",
+   "source_ref": "Paedagogus I.6, anf02 pack passage lines 19262-20137; Stromateis III.16, anf02 lines 36887-36889"
+  }
+ ],
+ "notes": "The sources in the pack's source_passages do not speak to guilt at birth directly. The central passages came from opening files under files_you_may_open: Clement's Stromateis III.16 (left in Latin in ANF vol. 2) and Athanasius, On the Incarnation §§4-6, 20. Clement's Latin passage is the most direct answer. It is a rhetorical question aimed at encratite opponents who held procreation evil. Athanasius speaks of death, corruption and a debt owed by all, which was death. Neither source uses the phrase 'original sin'. Origen's De Principiis was not located, so Origen is not represented."
+}

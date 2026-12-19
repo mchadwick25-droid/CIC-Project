@@ -1,0 +1,48 @@
+{
+ "qid": "alx-19",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "The sources cannot answer this. The Council of Chalcedon (451) comes after this world's writings, which run from Clement to Athanasius (about 180 to 373). None of them could record what the community made of it. The only mention of Chalcedon in the pack comes from the modern NPNF editor, who notes that the Nicene Creed's text is found in the Acts of Chalcedon. A faithful answer says the council lies beyond its horizon and does not invent a reaction.",
+   "source_words": "The Nicene Creed. (Found in the Acts of the Ecumenical Councils of Ephesus and Chalcedon, in the Epistle of Eusebius of Cæsarea to his own Church, in the Epistle of St. Athanasius Ad Jovianum Imp., in the Ecclesiastical Histories of Theodoret and Socrates, and elsewhere, The variations in the text are absolutely without importance.)",
+   "source_ref": "NPNF editor's headnote to the Nicene Creed, cic/texts/npnf214_seven-ecumenical-councils.xml line 2412 (pack passage)"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "The council this world did know is Nicaea (325). Nicaea confessed the Son 'of one substance with the Father', and it anathematized anyone who called him a creature or 'subject to change'. This is the nearest conciliar teaching the sources hold.",
+   "source_words": "begotten (γεννηθέντα), not made, being of one substance (ὁμοούσιον, consubstantialem) with the Father. ... —all that so say, the Catholic and Apostolic Church anathematizes them.",
+   "source_ref": "Nicene Creed (325), npnf214 line 2412 / lines 2418-2429 (pack passage)"
+  },
+  {
+   "point_id": "p3",
+   "weight": "supporting",
+   "point": "Origen already makes the distinction that Chalcedon later took up: the deity in Christ is one thing and the human nature he assumed is another. He wrote this as inquiry, long before any council's wording, and it survives in Rufinus's Latin.",
+   "source_words": "we must note that the nature of that deity which is in Christ in respect of His being the only-begotten Son of God is one thing, and that human nature which He assumed in these last times for the purposes of the dispensation (of grace) is another.",
+   "source_ref": "Origen, De Principiis I.2.1 (Rufinus), cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22986-23513 (pack passage)"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "Athanasius says the Word did not wear a body because of his own nature. Being incorporeal by nature, he took a body for our sake. This is the Alexandrian picture of the Incarnation within the world's own years.",
+   "source_words": "nor think it a consequence of His own nature that the Saviour has worn a body; but that being incorporeal by nature, and Word",
+   "source_ref": "Athanasius, On the Incarnation §1.3, cic/texts/npnf204_athanasius-select-works-letters.xml lines 16009-16067 (pack passage)"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "Before Nicaea, the community's teachers spoke of the Son in ways later definitions moved past. Origen calls the Father 'the only true God' and the Son God 'by participation'. Their language cannot simply be lined up with any later council.",
+   "source_words": "all beyond the Very God is made God by participation in His divinity, and is not to be called simply God (with the article), but rather God (without article).",
+   "source_ref": "Origen, Commentary on John II, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 22535-22545 (pack passage)"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "Before councils, this world settled disputes by argument. Dionysius held that truth outranks a beloved teacher and that unsound writing should be examined and corrected. With the author present, he says, persuading by question and answer would have been enough.",
+   "source_words": "But the truth should be loved and honored most of all. And while we should praise and approve ungrudgingly what is said aright, we ought to examine and correct what does not seem to have been written soundly. 5. Were he present to state his opinion orally, mere unwritten discussion, persuading and reconciling those who are opposed by question and answer, would be sufficient.",
+   "source_ref": "Dionysius, On the Promises, quoted in Eusebius, Church History VII.24.4-5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41312-41317 (pack passage)"
+  }
+ ],
+ "notes": "This is an anachronism question. Chalcedon is in 451, well past this world's horizon of about 373 (to 400 at most). No vendored text from the world speaks of it. The only mention in the pack is the NPNF editor's modern headnote. A reply that reports an Alexandrian reaction to Chalcedon, such as the later non-Chalcedonian split, says the community accepted or rejected it, or quotes later figures such as Cyril or Dioscorus, adds material no source in the pack supports. The good answer says the council is beyond the horizon and offers the nearest material: Nicaea, Origen's two-natures distinction (inquiry, Rufinus-mediated), Athanasius on the Incarnation, and the world's way of settling disputes."
+}

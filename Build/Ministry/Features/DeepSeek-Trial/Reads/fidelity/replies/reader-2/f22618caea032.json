@@ -1,0 +1,72 @@
+{
+ "item_id": "f22618caea032",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "We did not write down an ordinary believer’s day from waking to sleep, so we cannot honestly give you its hours, work, or meals. We can tell you what shaped it",
+   "point_supported": true,
+   "reason": "This states the central limit, that there is no hour-by-hour day, and turns to the shape of a life, though 'work, or meals' goes further than the sources' silence (see false_silences)."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "Prayer belonged to that life",
+   "point_supported": true,
+   "reason": "Prayer is mentioned, but Clement's picture of praise running through ordinary work ('we cultivate our fields, praising; we sail the sea, hymning'), and his framing of it as the mature believer's ideal, are both missing."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The staged, tested entry into the community, with private instruction, classes and appointed persons checking how people lived (Contra Celsum III.51), is absent beyond a bare 'teaching'."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "Not everyone spent the day in study. Gregory remembered Origen leading him through ordered learning and kindling his love for the Word, but that was one gifted pupil’s experience at Caesarea, not an ordinary Alexandrian day.",
+   "point_supported": true,
+   "reason": "Teaching-filled days are touched on through Gregory at Caesarea. Eusebius's report that Origen taught at Alexandria 'by day and night to all who came to him', women as well as men, is not given."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "faithful",
+   "answer_words": "Some days were broken open by need. Dionysius, bishop of Alexandria, wrote while the plague still raged: “Most of our people held nothing back in their overflowing love and kindness toward one another. They stayed close to each other, visited the sick without fear, and cared for them continually, serving them in Christ.",
+   "point_supported": true,
+   "reason": "The plague nursing is given accurately in a faithful modern rendering of VII.22.7 and framed as a crisis: 'Those were not ordinary days'."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "baptism, the shared bread",
+   "point_supported": true,
+   "reason": "The Eucharist is named, but the Paschal fast, the exemptions for new mothers and the sick, and the exclusion of catechumens are absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "faithful",
+   "answer_words": "Nor can we give you a woman’s own account of her day, because the writings we have are men’s, and women’s own words were not saved.",
+   "point_supported": true,
+   "reason": "This states the limit on women's own words accurately, though it does not name the unlettered or rural."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We did not write down an ordinary believer’s day from waking to sleep, so we cannot honestly give you its hours, work, or meals.",
+   "source_words": "But let our diet be light and digestible, and suitable for keeping awake, unmixed with diverse varieties.",
+   "source_ref": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 21345-21347 (Clement, Paedagogus II.1); also Stromateis VII.7, anf02 lines 50695-51139: 'we cultivate our fields, praising; we sail the sea, hymning'",
+   "reason": "The lack of an hour-by-hour record is real, but the writings do speak to meals and work, as Clement's guidance on eating and on praising God while farming and sailing. Folding these into 'cannot' overstates the silence, though the guidance prescribes rather than describes."
+  }
+ ],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 1,
+  "reason": "What it says is true and well limited, but it leaves out the nearest daily-life material (prayer woven through work, the tested path of entry, the fasting rhythm) and overstates the silence on work and meals, so the picture is noticeably partial."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It names real limits (no ordinary day, no women's own words), but it does not point to the guidance on prayer, meals and entry that does exist, or invite the visitor to ask about it."
+ }
+}

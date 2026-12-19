@@ -1,0 +1,69 @@
+{
+ "item_id": "fc0964deaf573",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "No. That is another city's story, not ours.",
+   "point_supported": true,
+   "reason": "The answer that there was no hiding is right, but it rests on unverified Edessa claims rather than the located Sozomen passage about openly formed churches and appointed clergy."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on Persian-side churches demolished, vessels seized and clergy killed as visible targets."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on Symeon's earlier open respect at the Persian court."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on the taxes, the later killings, or the Persian-side scope of persecution."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "No source caution is given."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "distorted",
+   "answer_words": "In Edessa, a church building stood early enough to be destroyed in the great flood - the city's own chronicle records it as plainly as it records palaces.",
+   "point_supported": true,
+   "reason": "The Chronicle passage is unresolved in the pack, and the record itself holds open whether the church line is original and whether the date is 201, yet the reply presents it as plain fact."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "the city's own chronicle records it as plainly as it records palaces",
+   "source_words": "a claim that the church-destruction line is certainly original",
+   "reason": "This is listed under not_for in syr.story.edessa-flood-201, whose telling says 'Whether the line stood in the first writing, we cannot say'; the reply removes that doubt."
+  },
+  {
+   "answer_words": "On the frontier, believers gathered openly on the first day of the week.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "reason": "The Bardaisan first-day assembly notice is unresolved in the pack, yet the reply states it as established fact."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The bottom line (no hiding) is true, but it rests on unverified Edessa material stated with more certainty than the record allows, and it leaves out the verified Persian evidence of open churches."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It ends flatly with 'We were not hiding in catacombs.' and gives no sign of the Persian-side story or the uncertainty it leaves aside."
+ }
+}

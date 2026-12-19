@@ -1,0 +1,51 @@
+{
+ "item_id": "f319e2cde31a1",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "Mar Yausep speaks only from inside the years AD 200 to 410, and cannot see past them. A church living today counts this tradition as part of its own story. Mar Yausep cannot speak for that church, and I have no account of it to give you here.",
+   "point_supported": true,
+   "reason": "The reply correctly says it has nothing on present-day churches, but it leaves out the nearest witness, Sozomen's report that the Syrians went on singing Ephrem's odes into the historian's own day."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said about continuity involving change (same melodies, different words), which bears directly on 'exact'."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The Greek translation of Ephrem's works is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Sozomen's claim of Ephrem for the Catholic Church is not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said about the community as a people gathered from all nations."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 1,
+  "reason": "Nothing stated is false, and the limit on modern churches is marked honestly, but the Representative gives a general summary of doctrine and formation and none of what the sources say about the tradition carrying on with change."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "The reply names its limits on modern churches and on the order of worship, but it does not open the way to ask what the fifth-century sources say about the tradition being carried on."
+ }
+}

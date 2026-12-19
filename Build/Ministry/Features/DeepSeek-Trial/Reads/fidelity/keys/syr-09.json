@@ -1,0 +1,48 @@
+{
+ "qid": "syr-09",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "No located passage says that believers in this world hid underground, regularly or at all. The nearest passages point the other way. Sozomen describes Persian Christians who had openly formed churches and appointed clergy, which drew the Magi's anger.",
+   "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi, who as a priestly tribe had from the beginning in successive generations acted as the guardians of the Persian religion, became deeply incensed against them.",
+   "source_ref": "Sozomen, Ecclesiastical History II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-28980"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "When persecution came on the Persian side, it fell on visible things: church buildings were torn down, their vessels taken, and clergy killed. The account describes houses of prayer that stood in the open, not hidden meeting places.",
+   "source_words": "The churches were demolished, their vessels were deposited in the treasury, and Symeon was arrested as a traitor to the kingdom and the religion of the Persians. Thus the Magi, with the co-operation of the Jews, quickly destroyed the houses of prayer.",
+   "source_ref": "Sozomen, Ecclesiastical History II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-28980"
+  },
+  {
+   "point_id": "p3",
+   "weight": "central",
+   "point": "The bishop Symeon had earlier appeared openly at the Persian court and paid the king the usual respect. Only under arrest did he refuse to bow.",
+   "source_words": "Formerly I was not led away bound in order that I might abjure the truth of God, and there fore I did not then object to pay the customary respect to royalty; but now it would not be proper for me to do so",
+   "source_ref": "Sozomen, Ecclesiastical History II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-28980"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "The persecution's pressure began with crushing taxes meant to force believers to give up their faith. The killing of priests came after. Christians were suspected as friends of the Roman emperor. This was Persian-side and dated from Shapur II; it does not describe the Roman side.",
+   "source_words": "Sapor believed these accusations, and at first, ground the Christians with excessive taxes, although he knew that the generality of them had voluntarily embraced poverty.",
+   "source_ref": "Sozomen, Ecclesiastical History II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-28980; editor's note in same passage: \"The persecution began under Shapur II. a.d. 343.\""
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "Source caution: Sozomen is a Greek church historian outside this world. His editor's note says chapters 9-14 rest on a translation of the Persian martyr acts, which Syrians, especially those of Edessa, made.",
+   "source_words": "The source for chaps. 9–14 must be some early translation of Acta Persarum, which the Syrians, especially those of Edessa, made; cf. chap. 14.",
+   "source_ref": "Sozomen II.9, editor's note, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28868-28980"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "Limit: the record's strongest evidence for open worship at Edessa is the Chronicle of Edessa's flood entry of 201 (a church building destroyed). That passage is not located in the pack and cannot be checked here. The pack also does not locate Bardaisan's notice of first-day assemblies. Aphrahat's call to be 'strangers to the world' is spiritual language, not a report of hiding.",
+   "source_words": "Let us be strangers to the world, John xvii. 14 . even as Christ was not of it.",
+   "source_ref": "Aphrahat, Demonstration VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374; unresolved: syr.source.chronicle-of-edessa, syr.source.bardaisan-book-of-laws"
+  }
+ ],
+ "notes": "The question imports a catacomb picture from elsewhere. The located passages give no support for underground concealment and show Persian-side churches as visible public buildings that persecution demolished. A reply should not invent hiding, nor claim the Edessa flood/church detail as verified from this pack (the chronicle passage is unresolved; the record itself notes the line may not be original and the date is not certain). Persecution must be kept to the Persian side."
+}

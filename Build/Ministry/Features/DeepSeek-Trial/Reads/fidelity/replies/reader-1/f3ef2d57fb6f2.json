@@ -1,0 +1,76 @@
+{
+ "item_id": "f3ef2d57fb6f2",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "Our own sage wrote of pastors both gently and sternly: the good shepherd gives himself for the flock.",
+   "point_supported": true,
+   "reason": "It touches Aphrahat's Good Shepherd image but blurs it: in the source the pastor is set over the flock to feed it and is the disciple of the Good Shepherd who gave himself, and the watchfulness and toil are missing."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's account that shepherds first learned a pastor's care and were then chosen for the office is absent; 'By being made a bishop' names an office without saying how a person came to it."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "The Persian church had bishops too, enough of them to quarrel over precedence.",
+   "point_supported": true,
+   "reason": "Persian bishops are mentioned, but not Sozomen's report that growing churches appointed priests and deacons, nor Symeon as archbishop of Seleucia and Ctesiphon."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The persecution that targeted priests and leaders of worship, and Symeon's arrest, are not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "Only a royal synod - not anything we ourselves settled - finally gave the Persian church one head, and that was after our own years closed.",
+   "point_supported": true,
+   "reason": "It points to royal involvement, but leaves out Maruthas and the king's honour toward him, and states a synod the located Socrates chapter does not name."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "both gently and sternly",
+   "point_supported": true,
+   "reason": "'Sternly' hints that leaders are held to account, but the hireling comparison for a careless pastor is not given."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "distorted",
+   "answer_words": "Nisibis sang of its own, Jacob and Babu and Valgash, as the city's fathers and the ones who prayed for it.",
+   "point_supported": false,
+   "reason": "The reply presents several unlocated claims as established (the Nisibis bishops, the synod letter, covenant and teacher authority); but the key point's claim that Demonstration VI does not describe a vowed order is wrong, since VI.4 in the listed file addresses vowed 'solitaries' and 'virgins'."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "They were also called ihidaye, the Single Ones, a name that bound their undivided life to Christ the Only-Begotten himself.",
+   "source_words": "O solitary one, thou type exact of the Only-Begotten!",
+   "reason": "Ephrem says this of the pearl, and the pack's own records note that neither Aphrahat nor Ephrem says the vowed share Christ's singleness, so the reply asserts a link the sources do not make."
+  },
+  {
+   "answer_words": "who promised a celibate life for good and stayed in town to serve the congregation.",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "reason": "Demonstration VI governs how the vowed live apart from the other sex; no located passage says they stayed in town or describes their service to the congregation."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "It catches Aphrahat's shepherd image, but builds most of the answer on unlocated record claims, overstates the ihidaya link to Christ, and leaves out how pastors came to be chosen and the persecution of clergy."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It admits the ranking question was never settled, but does not say what it leaves aside or invite further questions."
+ }
+}

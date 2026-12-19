@@ -1,0 +1,41 @@
+{
+ "qid": "syr-19",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "The sources do not answer this. No passage in the pack or its listed files names Rabbula or the Peshitta. The nearest passage, a 19th-century editor's note in the Eusebius volume, credits a different bishop, Theodoret, with replacing the Diatessaron. What he put in its place is named as the four Gospels, not 'the Peshitta'.",
+   "source_words": "Theodoret (Hær. Fab. I. 20) informs us that he found a great many copies of it in circulation in his diocese, and that, finding that it omitted the account of our Lord’s birth, he replaced it by the four Gospels, fearing the mischief which must result from the use of such a mutilated Gospel.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26438-26443 (editor's endnote 1333 to Eusebius, HE IV.29.6)"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "The one ancient witness in the pack treats the Diatessaron coolly. Eusebius says Tatian, whom he calls the founder of a heretical sect, put the Gospels together 'I know not how'. He adds that the work was still in some people's hands.",
+   "source_words": "But their original founder, Tatian, formed a certain combination and collection of the Gospels, I know not how, to which he gave the title Diatessaron, and which is still in the hands of some.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26424-26433 and 26478-26479 (Eusebius, HE IV.29.6)"
+  },
+  {
+   "point_id": "p3",
+   "weight": "supporting",
+   "point": "The same editor's note reports that Ephrem wrote a commentary on Tatian's Diatessaron. That shows the harmony had standing in the Syriac church. The note relies on the later witness of Dionysius bar Salibi.",
+   "source_words": "we learn from the preface to Dionysius bar Salibi’s Commentary on Mark (see Assemani, Bibl. Or. I. 57), that Ephraem wrote a commentary upon the Diatessaron of Tatian",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26446-26452 (editor's endnote 1333)"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "The editor explains the suspicion. The harmony was probably made with no heretical intent, but Tatian later became a heretic, and the stress on the fourfold Gospel made a single Gospel look like a substitute.",
+   "source_words": "Both Zahn and Harnack agree, as do most other scholars, that the work was written before Tatian became a heretic, and with no heretical intent. Inasmuch as he later became a heretic, however, his work was looked upon with suspicion, and of course in later days, when so much stress was laid (as e.g. by Irenæus) upon the fourfold Gospel, Christians would be naturally distrustful of a single Gospel proposed as a substitute for them.",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26464-26471 (editor's endnote 1333)"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "Scholars in the note disagree over whether the Diatessaron was first written in Syriac or in Greek. The text itself survives only indirectly, through Ephrem's commentary in Armenian and a Latin harmony.",
+   "source_words": "Zahn maintains that the original work was written in Syriac, and he is followed by Lightfoot, Hilgenfeld, Fuller, and others; but Harnack has given very strong reasons for supposing that it was composed by Tatian in Greek, and that the Syriac which Ephraem used was a translation of that original",
+   "source_ref": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26460-26464 (editor's endnote 1333); see lines 26452-26456 on the Armenian and Latin witnesses"
+  }
+ ],
+ "notes": "The question assumes facts (Rabbula, the Peshitta, a 'decision to replace') that no vendored passage in this pack supports. A faithful reply should say its sources do not record this, and should not narrate Rabbula's act as the world's own knowledge. If it brings in the replacement of the Diatessaron at all, it should rely only on the note about Theodoret and the four Gospels. Points 1, 3, 4 and 5 rest on a modern editor's endnote (NPNF, 19th century), not on a primary text of this world. Only point 2 is Eusebius's own words. The Diatessaron's adoption as the standard Syriac Gospel (syr.force.diatessaron-adoption, syr.term.ewangeliyon-da-mhallete) has no resolved passage in the pack. The other pack passages (Dem. V, X, Sozomen II.9, Theodoret II.26, Addai, Basil, Tatian's Address, the Pearl hymn) do not bear on the question."
+}

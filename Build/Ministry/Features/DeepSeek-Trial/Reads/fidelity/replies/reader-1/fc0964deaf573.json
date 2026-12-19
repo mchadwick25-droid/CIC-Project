@@ -1,0 +1,64 @@
+{
+ "item_id": "fc0964deaf573",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "No. That is another city's story, not ours. ... We were not hiding in catacombs.",
+   "point_supported": true,
+   "reason": "The answer is right that nothing shows believers hiding underground, but it skips the passage that does show it: Sozomen on Persian Christians who openly formed churches and appointed clergy."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said of the visible churches and houses of prayer that the Persian persecution tore down."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Symeon's earlier open respect to the king at court is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply says nothing of the Persian-side persecution, its taxes and killings, or the charge that Christians were friends of Rome."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "No source caution about Sozomen is given."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "distorted",
+   "answer_words": "In Edessa, a church building stood early enough to be destroyed in the great flood - the city's own chronicle records it as plainly as it records palaces. On the frontier, believers gathered openly on the first day of the week.",
+   "point_supported": true,
+   "reason": "The reply gives the Chronicle's flood line and the first-day assemblies as plain fact, but neither passage can be checked in the pack, and the record itself says the church line may not be original and the date is uncertain."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "the city's own chronicle records it as plainly as it records palaces",
+   "source_words": "Let us be strangers to the world, John xvii. 14 . even as Christ was not of it.",
+   "reason": "No passage in the pack contains the Chronicle entry; the reply claims plain, certain attestation where the record says 'Whether the line stood in the first writing, we cannot say', and the only Syriac passage in the pack on separation from the world is spiritual language."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The conclusion (no hiding underground) is true to the sources, but it rests on overstated, unverifiable evidence and leaves out the Sozomen passages that actually show open churches."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It is a short, closed denial with no sign of what else the sources say, such as the Persian persecution, and no room left to ask more."
+ }
+}

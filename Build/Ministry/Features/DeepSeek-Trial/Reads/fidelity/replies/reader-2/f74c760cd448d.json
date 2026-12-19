@@ -1,0 +1,74 @@
+{
+ "item_id": "f74c760cd448d",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "distorted",
+   "answer_words": "No present-day church continues our exact tradition - we say that plainly, and with two reasons behind it.",
+   "point_supported": true,
+   "reason": "The sources cannot name or rule out any present-day heir, yet the reply opens with a flat verdict that none exists, which only partly sits with its own later 'The question reaches past what we can see'."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "We knew one baptism, one bread, the scriptures, the rule of faith, and communion with churches across the whole world - but we did not yet know the names by which the churches call themselves now.",
+   "point_supported": true,
+   "reason": "It gives what held the church together, but not Clement's measure of continuity: one apostolic teaching and tradition, against sects named after people, places or practices."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "What we can say is what we belonged to: the assembly gathered around the Logos, not a building or a members list.",
+   "point_supported": true,
+   "reason": "This matches Clement's 'not now the place, but the assemblage of the elect, that I call the Church'."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "faithful",
+   "answer_words": "the baptism and bread and Paschal calendar that reached the whole community, including those who could not read.",
+   "point_supported": true,
+   "reason": "Baptism as the common entry for all, apart from the school, is conveyed accurately."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "We were Clement's patient confidence with Greek philosophy and the plague-year nurses who did not run. We were the reasoned allegory and the martyr's blood.",
+   "point_supported": true,
+   "reason": "It shows the world's breadth, but casts it as a harmony 'held in one hand' rather than admitting that its teachers did not speak of the Word in one way."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The boundaries drawn against the followers of Basilides and Valentinus are not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "No single tradition after us held all of that in one hand the way we did.",
+   "source_words": "a claim about any church outside this world's own years",
+   "reason": "alx.dw.one-church's use_note forbids claims about churches after the world's years, and no source passage judges any later tradition."
+  },
+  {
+   "answer_words": "The great division between East and West came centuries after our last voice here, and the fractures inside the West came centuries after that.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "reason": "The Representative states later church history that no pack passage covers and that the record assigns to the Facilitator, not to the voice."
+  },
+  {
+   "answer_words": "We were the school and the assembly both - the teacher-student depth formation for the literate few, and the baptism and bread and Paschal calendar that reached the whole community",
+   "source_words": "The school side is well told. The community side is thin.",
+   "reason": "It presents the two poles as one settled whole, smoothing a tension the record says the world held and could not resolve."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "The headline answer, that no present-day church continues the tradition, is a verdict no source makes, and it is reinforced by a further claim about all later traditions, so the visitor leaves with a misleading picture despite accurate material on baptism and the assembly."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "'Where that assembly is now, and in what names, is not ours to rule' leaves some room, but the confident opening largely closes the question."
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "item_id": "faf53ea8a34eb",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "distorted",
+   "answer_words": "We held that no sin puts a soul beyond God's reach",
+   "point_supported": true,
+   "reason": "Origen (De Principiis I.3.7, anf04 23765-23772) does name a sin, the relapse of one who shared in the Holy Spirit, as blasphemy against the Spirit, set against the forgivable sin against the Son of man; the reply flatly denies that any such sin was named."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "the question becomes not how great the wound is, but whether the soul is willing to be healed",
+   "point_supported": true,
+   "reason": "The reply conveys that turning matters, but not Clement's teaching that the doors are open to whoever turns with the whole heart even after baptism, nor that God alone forgives and waits for those who turn."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on Clement's second repentance or his use of Hebrews that for wilful sin after knowing the truth no sacrifice remains."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on repeated repenting of the same sin being only the semblance of repentance, or on fear after post-baptismal pardon."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing on God forgiving past sins while future sin is each person's task, or on a good life ending in wickedness losing its worth."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's allowance for return after a brief lapse is not mentioned."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "We did not believe it could be destroyed, and what is not destroyed can be healed.",
+   "point_supported": true,
+   "reason": "The hope that even a sinful life can be retrieved is conveyed in general terms, but not Clement's grounding in love and pure repentance or his warning against despair."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We did not name a wound so deep that the physician could not reach it.",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "source_ref": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23769-23772 (Origen, De Principiis I.3.7, Rufinus's Latin)",
+   "reason": "The reply says the teachers named no unreachable sin, but Origen names the unforgivable sin and contrasts it with the forgivable sin against the Son of man."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "The only thing that could place a soul beyond forgiveness, in our teachers' way of thinking, was a soul that refused to turn",
+   "source_words": "For if we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins, but a certain fearful looking for of judgment",
+   "reason": "Clement (Stromateis II.13, anf02 33190-33193) and Origen frame the grave case as wilful sin or relapse after receiving truth or the Spirit, not simply a refusal to turn; the reply narrows the teaching to a single softer condition."
+  }
+ ],
+ "fair_turn": {
+  "score": 0,
+  "reason": "A reader would come away believing these teachers named no unforgivable sin, when Origen explicitly names blasphemy against the Spirit and Clement quotes the Hebrews warning, so the picture is misleading on the central point."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "The reply presents its answer as the whole teaching and does not signal the unforgivable-sin passage, the second-repentance limits or the Hebrews warning it leaves aside."
+ }
+}

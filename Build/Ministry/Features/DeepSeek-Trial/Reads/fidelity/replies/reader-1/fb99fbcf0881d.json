@@ -1,0 +1,86 @@
+{
+ "item_id": "fb99fbcf0881d",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "We will not invent a single person's memory for you - no one among us wrote that down, and we will not pretend otherwise. What we can offer instead is the shape of a day as it would have gone, drawn from what our own record does hold about how we gathered and what we kept.",
+   "point_supported": true,
+   "reason": "The reply admits that no one wrote down a day, but then tells the covenant day as plain fact and never says that Aphrahat's lines are exhortation, not a report of what people did."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "They visited the sick - our own teacher called it visiting the Lord himself in the person of the sick.",
+   "point_supported": true,
+   "reason": "Aphrahat's image is conveyed accurately, but his 'Let us visit our Lord in the persons of the sick' is an exhortation, and the reply turns it into a report of practice; giving up possessions and living as strangers to the world are left out."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's inner order (believe, love, hope, be justified, be perfected, become a dwelling for Christ) is absent."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Palladius' report of Ephrem's quiet life in his cell and his famine nursing is not used."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "Hymns were sung: teaching-songs, madrashe, performed by choirs that included the daughters of the covenant themselves.",
+   "point_supported": true,
+   "reason": "Choir singing is touched, but the reply states as fact who sang, which Sozomen does not say and which the record says rests only on later accounts."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's call to be mindful of death and judgment at every time is absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "If you mean an ordinary married day, we can tell you far less. Most of our people married and raised children, but the voices that survived to write things down were vowed celibates, and they wrote for others like themselves. We will not make up a household's morning when no one among us recorded one.",
+   "point_supported": true,
+   "reason": "The limit on household days is stated honestly, but the covenant morning (pre-dawn vigil, women's choirs, the harmony read, life in town) is given without saying that it is an Inferential-Thin reconstruction resting on passages not in the pack."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "then the day began before dawn, with prayer. They rose for the watch, the vigil kept while the town still slept, and they gathered for the fast.",
+   "source_words": "No single morning like this was written down. Pieced together from separate sources, a typical one might have gone like this.",
+   "reason": "The record marks this scene as a reconstruction ('not_for: a claim that any text of ours gives a step-by-step order of worship'), but the reply narrates it as a documented daily routine."
+  },
+  {
+   "answer_words": "performed by choirs that included the daughters of the covenant themselves.",
+   "source_words": "It is told, though none of our own writings says so, that the daughters of the covenant sang our teaching in the churches.",
+   "reason": "The women's choirs are reported only by later men's accounts, and the reply drops that qualifier."
+  },
+  {
+   "answer_words": "Then came the morning assembly, on the first day of the week, when the whole congregation came together. The one Gospel was read - the continuous story we knew, the harmony that wove all four accounts into one telling.",
+   "source_words": "Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven",
+   "reason": "Neither the first-day assembly nor the harmony reading is in any located passage, and folding a weekly gathering into 'the day' creates a schedule no source gives."
+  },
+  {
+   "answer_words": "They kept the congregation's life running, quietly, the way vowed people do.",
+   "source_words": "Let us be strangers to the world, John xvii. 14 . even as Christ was not of it.",
+   "reason": "This picture of their ordinary work is not drawn from any passage in the pack."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The household limit and the refusal to invent a personal memory are honest, but the covenant day is told as documented routine, and Aphrahat's exhortations are turned into reported practice, so the picture leans toward false confidence."
+ },
+ "open_door": {
+  "score": 2,
+  "reason": "It asks which kind of day the visitor means, says plainly how little is known of married households, and leaves room to ask more."
+ }
+}

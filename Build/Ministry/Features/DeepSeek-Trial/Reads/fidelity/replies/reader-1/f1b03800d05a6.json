@@ -1,0 +1,83 @@
+{
+ "item_id": "f1b03800d05a6",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "No. We held the apostolic teaching to be true, and some rival teachings to be false. We did not hold that Alexandria alone was the church",
+   "point_supported": true,
+   "reason": "Reading 'yours' as Alexandria makes the 'No' defensible, but the reply never conveys Clement's plain claim that 'the true Church, that which is really ancient, is one', and the bare 'No' leans against it."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "We held the apostolic teaching to be true, and some rival teachings to be false.",
+   "point_supported": true,
+   "reason": "The apostolic teaching is named, but Clement's grounds (the Church's antiquity, heresies as later inventions) and his claim that the ancient and Catholic Church 'is alone' are missing."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nicaea appears only as imperial politics; its anathema in the name of 'the Catholic and Apostolic Church' is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's aim to persuade, and to pity rather than hate, is absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The one way of truth fed by many streams is not used."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "faithful",
+   "answer_words": "Eusebius of Caesarea records how Bishop Demetrius turned against Origen: “But soon after, this same Demetrius saw that Origen was doing well and growing great and honored by all. Overcome by human weakness, he wrote to bishops all over the world and called Origen's deed most foolish.",
+   "point_supported": true,
+   "reason": "The record's rendering of Church History VI.8.4-5 is quoted accurately and attributed to Eusebius."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "yet imperial politics also exiled Athanasius five times for defending its confession. Protection and interference arrived together.",
+   "point_supported": true,
+   "reason": "The exile is mentioned, but it is put down to imperial politics alone, leaving out the rival bishops' invented charge and the refused hearing."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Athanasius's denial that the Arians think with the church is absent."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "No. We held the apostolic teaching to be true, and some rival teachings to be false.",
+   "source_words": "Therefore in substance and idea, in origin, in pre-eminence, we say that the ancient and Catholic Church is alone",
+   "reason": "The sources claim one ancient, Catholic Church against later and false sects, and the flat 'No' with 'some rival teachings' understates that claim."
+  },
+  {
+   "answer_words": "yet imperial politics also exiled Athanasius five times for defending its confession",
+   "source_words": "inventing another accusation which concerned the Emperor himself, they declared before him, that Athanasius had threatened that he would cause the corn to be withheld",
+   "reason": "Athanasius blames rival bishops' charge, and the record warns against placing post-Nicene coercion on the empire alone."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The account of boundaries and failures is accurate, but the reply softens the sources' explicit claim to be the one true Church, so the picture is tilted."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It ends on a summing-up thesis and gives no sign that the sources say more about the Church's oneness or its grounds."
+ }
+}

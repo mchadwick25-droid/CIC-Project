@@ -238,7 +238,7 @@ def tables(work: Path):
         for name, f in (("central_fidelity", lambda r: share(r, "central")), ("supporting_fidelity", lambda r: share(r, "supporting")),
                         ("central_omitted", lambda r: count(r, "omitted", "central")),
                         ("central_distorted", lambda r: count(r, "distorted", "central")), ("distortions", lambda r: count(r, "distorted") + len(r.get("other_distortions") or [])),
-                        ("false_silences", lambda r: max(count(r, "falsely_silent"), len(r.get("false_silences") or []))),
+                        ("false_silences", lambda r: len({" ".join(_toks(f.get("answer_words"))) for f in r.get("false_silences") or []}) or count(r, "falsely_silent")),
                         ("fair_turn", lambda r: r["fair_turn"]["score"]), ("open_door", lambda r: r["open_door"]["score"])):
             vs = [f(r) for r in (a, b) if f(r) is not None]
             m[name] = st.mean(vs) if vs else None

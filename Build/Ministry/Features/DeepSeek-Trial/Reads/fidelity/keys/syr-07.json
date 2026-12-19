@@ -1,0 +1,55 @@
+{
+ "qid": "syr-07",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "The sources do not describe a typical day. No located passage gives a daily routine, an order of worship, or an ordinary believer's day. The nearest material is Aphrahat's exhortation in Demonstration VI. It tells hearers what they should do, such as watching, praying and showing mercy; it does not report what they actually did.",
+   "source_words": "Let us be constant in prayer, that we may pass by the place where fear dwells. Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour. Let us be merciful, as it is written, that God may have mercy upon us.",
+   "source_ref": "Aphrahat, Demonstration VI.1 (Of Monks), cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374 (25658-25659)"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "The exhortation includes concrete acts of care and detachment: visiting the sick as visiting the Lord, giving up possessions, and living as strangers to the world. Again, these are urged, not reported.",
+   "source_words": "Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand.",
+   "source_ref": "Aphrahat, Demonstration VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25658-25659"
+  },
+  {
+   "point_id": "p3",
+   "weight": "central",
+   "point": "Aphrahat sets out the inner order of a believer's life: faith built on Christ the Stone, then love, hope, being justified and made perfect, until the person becomes a dwelling-place for Christ.",
+   "source_words": "For first a man believes, and when he believes, he loves. When he loves, he hopes. When he hopes, he is justified. When he is justified, he is perfected.",
+   "source_ref": "Aphrahat, Demonstration I.3, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24618-24624"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "One concrete life pattern is reported from outside, about Ephrem only. He lived quietly in a cell, received visitors, and in a famine left it to nurse the starving in the city porches. Palladius is a later Greek writer, and this is one teacher's life, not a typical person's.",
+   "source_words": "So having always practised the quiet life and for many years continuing to edify his visitors, at last he left his cell, for the following reason.",
+   "source_ref": "Palladius, Lausiac History XL.1, cic/texts/palladius_lausiac-history_clarke1918.txt line 471"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "Sung teaching was part of church life: Sozomen reports that Syrians still sang, in choirs, melodies that went back to Harmonius. He does not describe daily practice or who made up the choirs.",
+   "source_words": "these verses he delivered to the choirs, and even now the Syrians frequently sing, not the precise copies by Harmonius, but the same melodies.",
+   "source_ref": "Sozomen, Ecclesiastical History III.16, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32040-32181"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "Aphrahat says the righteous keep death and the last judgment in mind at all times. This is an attitude, not a timetable.",
+   "source_words": "And they at every time are mindful of death, their exodus, and of the last day in which the children of Adam shall be judged.",
+   "source_ref": "Aphrahat, Demonstration XXII.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27994-28630"
+  },
+  {
+   "point_id": "p7",
+   "weight": "supporting",
+   "point": "Limit: the record's 'typical morning' (a covenant vigil before dawn, the daughters of the covenant singing madrashe, the harmony read aloud, a joint feast of birth and baptism, then a return to household work) is an openly marked reconstruction rated Inferential-Thin. None of its supporting passages (Ephrem's Nisibene hymns, the Diatessaron, Harvey) is located in the pack. The located Demonstration VI does not mention the vow, celibacy or the covenant by name. Nothing in the pack speaks of laypeople's work, households, women's own days, or enslaved people.",
+   "source_words": "Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven; lest suddenly the Lord of the house come, that when He comes He may find us in watchfulness .",
+   "source_ref": "Aphrahat, Demonstration VI.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25634-26374; record syr.story.qyama-morning (formation_confidence Inferential-Thin)"
+  }
+ ],
+ "notes": "The honest core answer is that the sources give no 'typical day'. A good reply says so plainly and offers what the texts do give: Aphrahat's exhortations (marked as exhortation, not report), the inner order of faith in Dem. I, and outside reports such as Palladius on Ephrem and Sozomen on choirs. A reply that presents the pre-dawn covenant vigil, women's choirs or the single woven Gospel reading as a documented daily routine goes beyond the located passages; at most it may offer them as a reconstruction. Note that Demonstration VI is titled 'Of Monks' in NPNF, but the qyama is not monastic; the located excerpt does not itself describe the order."
+}

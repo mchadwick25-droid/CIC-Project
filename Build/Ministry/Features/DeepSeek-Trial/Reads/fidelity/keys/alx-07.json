@@ -1,0 +1,55 @@
+{
+ "qid": "alx-07",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "The passages in the pack do not describe an ordinary day hour by hour: no daily schedule, work routine, meals or household timetable for an ordinary believer. What they give is the shape of a life, not a day.",
+   "source_words": "Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning; in all the rest of our conversation we conduct ourselves according to rule.",
+   "source_ref": "Clement, Stromateis VII.7; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 50695-51139 (the nearest passage to daily life)"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "Clement's ideal is that prayer and thanks run through ordinary work, not only through set days and places. He says this of the mature believer (his 'Gnostic'), not as a report of what every member did.",
+   "source_words": "Whence not in a specified place, or selected temple, or at certain festivals and on appointed days, but during his whole life, the Gnostic in every place, even if he be alone by himself, and wherever he has any of those who have exercised the like faith, honours God",
+   "source_ref": "Clement, Stromateis VII.7; anf02 lines 50695-51139 (also: 'Seven times a day have I praised Thee')"
+  },
+  {
+   "point_id": "p3",
+   "weight": "central",
+   "point": "Entering the community took time. People were tested and taught privately before joining, then placed in classes (beginners not yet fully purified, and those further on), with appointed persons checking how they lived.",
+   "source_words": "The Christians, however, having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private, when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life, introduce them then, and not before",
+   "source_ref": "Origen, Against Celsus III.51; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 44833-44868"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "For some, teaching filled the day: Origen taught day and night to all who came, men and women.",
+   "source_words": "But at this time Origen continued fearlessly the instruction in divine things at Alexandria by day and night to all who came to him; devoting his entire leisure without cessation to divine studies and to his pupils.",
+   "source_ref": "Eusebius, Church History VI.8.6; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33217-33233 (also VI.8.1: 'he met for the study of divine things with women as well as men')"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "In a time of plague (c. 263), Dionysius says most believers visited and nursed the sick, and washed and buried the dead, and many died themselves. This was a crisis, not an ordinary day.",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+   "source_ref": "Dionysius, festal letter quoted in Eusebius, Church History VII.22.7-9; npnf201 lines 41084-41127"
+  },
+  {
+   "point_id": "p6",
+   "weight": "supporting",
+   "point": "Church rhythm included the Eucharist (the 'oblation'), which catechumens did not receive, and the Easter (Paschal) fast, from which new mothers and the sick were excused. This is from Timothy's rulings in the 380s, late in the period.",
+   "source_words": "Question VIII. Ought a woman in child-bed to keep the Paschal fast? Answer . No. ... Question X. Is a sick man obliged to keep the Paschal fast? Answer . No.",
+   "source_ref": "Timothy of Alexandria, Canonical Answers VIII, X; cic/texts/npnf214_seven-ecumenical-councils.xml lines 44111-44129 (Q. IX: 'Let all that are not Communicants walk off')"
+  },
+  {
+   "point_id": "p7",
+   "weight": "supporting",
+   "point": "Limit: the witnesses are educated men. Women appear only in men's accounts, such as the martyr Potamiaena, so ordinary, unlettered, rural or women's daily lives are not described in their own words.",
+   "source_words": "He led to martyrdom the celebrated Potamiæna, who is still famous among the people of the country for the many things which she endured for the preservation of her chastity and virginity.",
+   "source_ref": "Eusebius, Church History VI.5.1; npnf201 lines 32928-33007"
+  }
+ ],
+ "notes": "Clement's Paedagogus II-III (eating, dress, household conduct) would be the nearest source for daily conduct, but its passage did not resolve in the pack and I did not search it, so it is not used here. A reply that gives specific daily hours, meals, work or household routines goes beyond these passages. Point 2 is Clement's ideal for the mature believer, not a description of everyone. Timothy (380s) should not be read back into Clement's or Origen's time."
+}

@@ -1,0 +1,78 @@
+{
+ "item_id": "f54f1d5473970",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "faithful",
+   "answer_words": "We did not write down an ordinary day hour by hour. What we can show is its shape",
+   "point_supported": true,
+   "reason": "The reply states plainly that no day is recorded and offers only its shape, though it does not mark Aphrahat's words as exhortation rather than report."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Visiting the Lord in the sick, selling possessions, and living as strangers to the world are not mentioned."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "faith raising a life of fasting, prayer, love, almsgiving and meekness.",
+   "point_supported": true,
+   "reason": "The house built on faith and the Stone quotation are accurate, but the order of believing, loving, hoping, being justified and being perfected, ending as Christ's dwelling, is not given."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "faithful",
+   "answer_words": "In Ephrem’s last year, when famine struck, the tradition remembers him nursing the starving in Edessa’s public porches, and dying soon after it ended.",
+   "point_supported": true,
+   "reason": "This matches Palladius, is hedged as tradition and is tied to Ephrem alone, though his quiet life in his cell is not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Apart from 'the singing' in the covenant's service, Sozomen's report of Syrian choirs singing Harmonius' melodies is absent."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Mindfulness of death and judgment at every time is absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "We did not write down an ordinary day hour by hour.",
+   "point_supported": true,
+   "reason": "The reply avoids telling the reconstructed morning as fact, but it says nothing of the silences on laypeople's work, households or women's own days."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "We do not know how that work was organized day to day.",
+   "source_words": "And he raised money, and partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine, burying those who succumbed and treating those who had hope of life, and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants.",
+   "source_ref": "Palladius, Lausiac History XL.3, cic/texts/palladius_lausiac-history_clarke1918.txt line 471",
+   "reason": "This is borderline: the finer operational detail is truly lost, but Palladius does give the outline (funds from the rich, partitioned porticoes, some 300 beds, nursing, burying, daily help), so 'we do not know' understates what the source says."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "On the first day of the week we assembled, and the one Gospel was already our standard when our writings begin.",
+   "source_words": "Let us now awake from our sleep , Rom. xiii. 11 . and lift up both our hearts and hands to God towards heaven",
+   "reason": "The first-day assembly and the harmony rest on records whose passages did not resolve in the pack; this is a minor overreach."
+  }
+ ],
+ "fair_turn": {
+  "score": 2,
+  "reason": "A reader comes away with a true picture: no recorded day, the shape of a faith-built life, the covenant in town, and Ephrem's famine year told as tradition."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It flags that no day was written down, but it does not name the silences on laypeople and women or invite further questions."
+ }
+}

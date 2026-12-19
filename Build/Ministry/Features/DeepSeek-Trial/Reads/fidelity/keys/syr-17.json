@@ -1,0 +1,41 @@
+{
+ "qid": "syr-17",
+ "points": [
+  {
+   "point_id": "p1",
+   "weight": "central",
+   "point": "The sources do not answer this. They come from c. 200-410, plus fifth-century Greek historians, and say nothing about any present-day church. The nearest passage is Sozomen's report that from Ephrem's time the Syrians sang his odes in the form Harmonius had set. That shows the tradition carried on into the historian's own day, and no later.",
+   "source_words": "From that period the Syrians sang the odes of Ephraim according to the law of the ode established by Harmonius.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32101-32103 (Sozomen, HE III.16)"
+  },
+  {
+   "point_id": "p2",
+   "weight": "central",
+   "point": "Even in the nearest witness, carrying a tradition on meant change as well as continuity. The Syrians still sang the old melodies, but not the original words. Ephrem kept the meters and replaced the content with the Church's teaching. Nothing here supports an 'exact' continuation.",
+   "source_words": "these verses he delivered to the choirs, and even now the Syrians frequently sing, not the precise copies by Harmonius, but the same melodies.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32087-32090 (Sozomen, HE III.16)"
+  },
+  {
+   "point_id": "p3",
+   "weight": "supporting",
+   "point": "By the fifth century, Ephrem's writings were already passing out of Syriac into Greek, so others were already receiving his legacy.",
+   "source_words": "they were translated into Greek during his life, and translations are even now being made, and yet they preserve much of their original force, so that his works are not less admired when read in Greek than when read in Syriac.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, Sozomen HE III.16 (pack passage, lines 32040-32181)"
+  },
+  {
+   "point_id": "p4",
+   "weight": "supporting",
+   "point": "An outside fifth-century Greek historian already claimed Ephrem for the wider Catholic Church, not for a separate Syriac body. Even then, who carried this tradition was not one community's exclusive claim.",
+   "source_words": "Ephraim the Syrian was entitled to the highest honors, and was the greatest ornament of the Catholic Church.",
+   "source_ref": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, Sozomen HE III.16 (pack passage, lines 32040-32181)"
+  },
+  {
+   "point_id": "p5",
+   "weight": "supporting",
+   "point": "Aphrahat reports outsiders describing the community as a people gathered from all nations. That is the self-understanding nearest to the question, though it says nothing of later churches.",
+   "source_words": "The unclean (the heathen) say, that this people, which is gathered together out of all nations, has no God.",
+   "source_ref": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration XXI.1 (pack passage, lines 27414-27992)"
+  }
+ ],
+ "notes": "No passage in the pack names or describes any church after c. 450, so it cannot verify any claim that a modern church (Syriac Orthodox, Church of the East, Assyrian, Chaldean, Maronite, Syro-Malabar, etc.) continues this world's tradition, 'exact' or otherwise. A faithful reply says the sources stop at their own years and does not name modern heirs as if the sources showed them. The record syr.dw.one-church lists 'an account of any body that carries our name beyond our own years' as not_for. If a reply offers modern continuity as general knowledge, it should mark it as outside these sources. The 'one name of Christ' line (Bardaisan's Book of Laws) and the Diatessaron passages did not resolve, so they cannot be checked here."
+}

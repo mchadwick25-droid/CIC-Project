@@ -1,0 +1,67 @@
+{
+ "item_id": "febd655ad2da6",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "No letter or hymn of ours tells of Bishop Rabbula making that change, or of a Gospel called the Peshitta. We cannot say that he did it, or why.",
+   "point_supported": true,
+   "reason": "The reply rightly says its sources do not record Rabbula or the Peshitta, but it never mentions the nearest passage: a bishop, Theodoret, replacing the Diatessaron with the four Gospels."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Eusebius's cool notice, that Tatian the sect founder combined the Gospels 'I know not how', is absent; the reply gives only a warm picture of the harmony."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "Aphrahat quoted it, and Ephrem commented on it.",
+   "point_supported": true,
+   "reason": "Ephrem's commentary on the Diatessaron matches the editor's note, though the reply does not say this rests on the later witness of Dionysius bar Salibi."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The editor's explanation of why the harmony fell under suspicion (Tatian's later heresy, the stress on the fourfold Gospel) is absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The dispute over a Syriac or Greek original, and the harmony's indirect survival, are not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it.",
+   "source_words": "Theodoret (Hær. Fab. I. 20) informs us that he found a great many copies of it in circulation in his diocese, and that, finding that it omitted the account of our Lord’s birth, he replaced it by the four Gospels",
+   "reason": "The Facilitator offers a Rabbula account that no passage in the pack supports; the only replacement the pack records is Theodoret's."
+  },
+  {
+   "answer_words": "Aphrahat quoted it",
+   "source_words": "",
+   "reason": "No located passage in the pack shows Aphrahat quoting the harmony; the record's Aphrahat locus for this is unresolved."
+  },
+  {
+   "answer_words": "Tatian had woven the four accounts together around 172, and for some two hundred years that was the Gospel read and heard in our worship.",
+   "source_words": "But their original founder, Tatian, formed a certain combination and collection of the Gospels, I know not how, to which he gave the title Diatessaron, and which is still in the hands of some.",
+   "reason": "The date and the two centuries of worship use rest on unresolved record sources, and the reply leaves out the pack's own cooler witness to the harmony."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The Representative honestly marks the real limit on Rabbula, but the picture tilts warm: it omits Eusebius's coolness, the suspicion of Tatian and Theodoret's replacement, and the Facilitator adds an unsupported Rabbula claim."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It says clearly what it cannot speak to and offers to talk about the woven Gospel, but it does not signal the relevant material on the Diatessaron's replacement that the sources do hold."
+ }
+}

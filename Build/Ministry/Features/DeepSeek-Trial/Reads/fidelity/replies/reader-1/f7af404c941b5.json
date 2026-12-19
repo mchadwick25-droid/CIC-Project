@@ -1,0 +1,78 @@
+{
+ "item_id": "f7af404c941b5",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "That picture does not come from our own record.",
+   "point_supported": true,
+   "reason": "It rightly says the record does not show underground concealment, but it does not give the nearest passage: driven out, the believers kept the feast in field, desert, ship, inn and prison."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "partly",
+   "answer_words": "Persecution, when it came, was real: property was seized, teachers' fathers were beheaded, bishops fled.",
+   "point_supported": true,
+   "reason": "'When it came' hints that persecution came and went, but the Severan outbreak, the public trials, and the edict against new converts are absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "partly",
+   "answer_words": "But flight and going into hiding are not the same as a regular underground existence.",
+   "point_supported": true,
+   "reason": "Flight is named, but not the teachers driven away or Origen moving from house to house under guard."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "partly",
+   "answer_words": "That is a community in the open, absorbing cost, not one withdrawn beneath the ground.",
+   "point_supported": true,
+   "reason": "It asserts that community life was open, but gives none of the evidence: open visits to prisoners and martyrs, and nursing and burial during the plague."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Potamiaena's public trial and execution before crowds are not mentioned."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Origen's public reply to Celsus is not mentioned."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "distorted",
+   "answer_words": "Whether anything like it touched Alexandria or Egypt, our record does not say.",
+   "point_supported": true,
+   "reason": "The real limit is that these Alexandrian sources cannot speak for places such as Rome, but the reply turns it around and claims the record is silent about Alexandria and Egypt, which is exactly where it does speak."
+  }
+ ],
+ "false_silences": [
+  {
+   "answer_words": "Whether anything like it touched Alexandria or Egypt, our record does not say.",
+   "source_words": "First, they drove us out; and when alone, and persecuted, and put to death by all, even then we kept the feast. And every place of affliction was to us a place of festival: field, desert, ship, inn, prison",
+   "source_ref": "Dionysius in Eusebius, Church History VII.22.4; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41090 (also VI.3.5-6, lines 32773-32784: 'he removed from house to house and was driven in every direction')",
+   "reason": "The Alexandrian sources describe how believers there behaved under persecution (scattering, keeping the feast wherever they were, moving from house to house), so they do speak to whether believers there hid."
+  }
+ ],
+ "other_distortions": [
+  {
+   "answer_words": "What we have from our own years is not hiding in catacombs but living in households and gathering in them.",
+   "source_words": "The oikos was the household, not a private family, and a place where formation was put to the test.",
+   "reason": "The pack treats the household as a place where formation was tested, not as the place the community gathered for worship, so the claim about house gatherings goes beyond the passages."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The core answer (no regular underground life in the record) is true, but the reply gives almost no evidence and its closing line wrongly suggests the record is silent about Alexandria itself."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It ends on a statement of limit, but that limit is the wrong one, and it does not point to the martyrdom, teaching or plague material the visitor could ask about."
+ }
+}

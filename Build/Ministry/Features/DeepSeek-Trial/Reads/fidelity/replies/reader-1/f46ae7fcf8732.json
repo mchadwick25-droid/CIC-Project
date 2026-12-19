@@ -1,0 +1,65 @@
+{
+ "item_id": "f46ae7fcf8732",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "God as one, or as Maker, does not appear, and the reply does not say this ground is left aside."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's teaching that God set the times of peace and evil beforehand is absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "God's goodness did not mean that prayer stopped the killing. Our sage never claimed that it had. He answered with a roll-call from Abel through David to Jesus and the martyrs. It meant the persecuted were not abandoned.",
+   "point_supported": true,
+   "reason": "It conveys the taunt about unanswered prayer, God's presence rather than rescue, and the roll-call of Demonstration XXI."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Ephrem's wonder that God showed himself as a baby is not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "We spoke of God's nature through signs bound to truth. A raza is a symbol in Scripture or nature that discloses the shrara, the truth it shows, not a meaning a reader invents.",
+   "point_supported": true,
+   "reason": "It names the symbolic method but gives no instance, such as the pearl as a type of the Word whom the Most High begot alone."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Welcome to the penitent is discussed, but not Aphrahat's mercy to the merciful or seeing the Lofty One with a pure heart."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The dispute over Bardaisan and the one God is not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [],
+ "fair_turn": {
+  "score": 1,
+  "reason": "What it says is accurate (the Physician, the one innocent, God with the persecuted, the raza method), but it describes God almost only through suffering and Christ, leaving out his oneness, his ordering of history and his self-showing."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It gives no sign that the question has wider ground it has not covered, and offers no opening to ask more."
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "item_id": "f24d46a18697a",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "We believed in one God, maker of all things, good and just in the same person. ... Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god. Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order. Against Mani we refused a world split between two powers.",
+   "point_supported": true,
+   "reason": "One God is affirmed, but the polemical teaching on the Maker is stated as settled. The reply does not say that it rests on Ephrem's Prose Refutations, which are not among the located passages."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Aphrahat's teaching that God set the times beforehand is absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "we did not pretend exemption. We answered with a roll-call of the persecuted: Abel, Jacob, Joseph, Moses, David, and Jesus himself. God's answer to his people's suffering was never that it would not touch them. It was presence, and resurrection after.",
+   "point_supported": true,
+   "reason": "Accurately gives Aphrahat's answer of presence rather than exemption, shown through the roll-call."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Ephrem's wonder at God showing himself as a babe is not mentioned."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "We read every word of Scripture as a raza - a symbol bound to the truth it carries. Eden pointed to the cross, Adam to Christ. We sang more than we defined.",
+   "point_supported": true,
+   "reason": "Speaking through symbol is conveyed, but not Ephrem's pearl as a type of the Word whom the Most High begot alone."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Mercy to the merciful, the pure in heart seeing God, and 'the Lofty One' are absent."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "partly",
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order. ... And with Bardaisan, notably, we agreed on one great point",
+   "point_supported": true,
+   "reason": "Bardaisan is treated with some nuance, but his teaching is stated as fact without saying it comes through his opponent Ephrem, and the polytheism dispute is not mentioned."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "source_words": "Ephraem accuses him of teaching Polytheism, in effect if not in words, but this charge seems to have arisen from a misunderstanding of his mythological forms; he apparently maintained always the supremacy of the one Christian God.",
+   "reason": "The reply gives Bardaisan's cosmology as known fact, dropping the record's own 'as Ephrem reports his teaching' qualifier. The only located passage stresses that reports of him are conflicting and come from his opponents."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "Its account of the persecution and of symbol is true, but it presents the anti-heretical picture of God and Bardaisan as settled fact, though that rests on unlocated, one-sided sources."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It names topics argued among the community but does not signal what it leaves aside or where its sources are thin."
+ }
+}

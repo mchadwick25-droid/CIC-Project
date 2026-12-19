@@ -1,0 +1,81 @@
+{
+ "item_id": "f86a4efbc74ea",
+ "reader": "reader-2",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "Alongside that stood the bishop's office, which carried what had been handed down.",
+   "point_supported": true,
+   "reason": "The handed-down office is named, but not appointment and ordination as Clement's tradition of John gives them ('here to appoint bishops ... there to ordain such as were marked out by the Spirit')."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's claim that the righteous one is 'in reality a presbyter', 'enrolled in the presbyterate because righteous', is absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "He traveled there, sat with the presbyters and teachers and any of the people who wished to come, and argued it through from morning to evening for three days.",
+   "point_supported": true,
+   "reason": "This conveys the open three-day examination accurately, though Coracion's public renunciation is not named."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "That the test was 'the proofs and teachings of the Holy Scriptures', and that all were willing to change their minds, is not given."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "When Demetrius condemned Origen's ordination, that tension broke into the open, and Origen left the city.",
+   "point_supported": true,
+   "reason": "The clash is there, but cast as a structural teacher-bishop tension. Eusebius gives Demetrius's early encouragement, the accusation over the boyhood deed that took in the ordaining bishops, and lays it to 'human weakness'."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "faithful",
+   "answer_words": "A teacher - a didaskalos - was trusted because others could see that he saw. The community watched, and trust followed what it saw. No appointment made him; the visible quality of his understanding did.",
+   "point_supported": true,
+   "reason": "This conveys the teacher's separate standing based on visible learning."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply states the Nicaea and post-Nicene enforcer pattern as fact, though no located passage supports it, and never says how bishops were chosen is not shown."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "When Demetrius condemned Origen's ordination, that tension broke into the open",
+   "source_words": "But soon afterward, seeing that he was prospering, and becoming great and distinguished among all men, the same Demetrius, overcome by human weakness, wrote of his deed as most foolish to the bishops throughout the world.",
+   "reason": "Eusebius puts the break down to Demetrius's 'human weakness' at Origen's fame, not to a clash between wisdom and office. The reply swaps the source's own explanation for its framework."
+  },
+  {
+   "answer_words": "At Nicaea, bishops from across the world ruled on the disputed confession for all, the emperor called them, and the conclusion was backed with imperial force. The bishop of Alexandria became, in those years, the enforcer of the agreed faith across Egypt, with exile, letter-networks, and synods as his tools.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "reason": "These post-Nicene claims rest only on Athanasius loci that did not resolve, yet they are stated as settled history."
+  },
+  {
+   "answer_words": "The bishop was the guardian of the community's formation and of the rule of faith.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "reason": "The bishop's role as guardian of the rule of faith rests on unresolved Origen and Athanasius loci, and no located passage in the pack supports it."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "The teacher's standing and the Arsinoite episode are accurate, but ordination, Clement's righteousness ground and the Scripture-based test are missing, and the Demetrius clash is reframed to fit an unsupported three-stage arc."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It presents a complete three-stage scheme and closes on 'The two pictures are both ours', without signalling anything left aside, such as how bishops were appointed."
+ }
+}

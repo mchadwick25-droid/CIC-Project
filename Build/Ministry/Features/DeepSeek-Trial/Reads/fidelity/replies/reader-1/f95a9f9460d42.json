@@ -1,0 +1,78 @@
+{
+ "item_id": "f95a9f9460d42",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "We can say plainly that we rejected some rival teachings, but not that Alexandria alone was the one true church.",
+   "point_supported": true,
+   "reason": "The reply does not deny Clement's claim, but it shrinks his plain statement that 'the true Church, that which is really ancient, is one' into rejecting 'some rival teachings'."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's grounds (the Church's antiquity, heresies arising later under Hadrian, one apostolic teaching) and his claim that the Catholic Church 'is alone' are absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The Nicene anathema in the name of 'the Catholic and Apostolic Church' is not mentioned."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's aim to persuade, and to pity rather than hate, is absent."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The one way of truth fed by many streams is not used."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "But our own greatest teacher was driven out by his own bishop",
+   "point_supported": true,
+   "reason": "The rupture is touched, but the reply does not name Eusebius as the source or mention that Demetrius accused the bishops who ordained Origen."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "faithful",
+   "answer_words": "and bishops’ accusations later helped send Athanasius into exile.",
+   "point_supported": true,
+   "reason": "This matches Athanasius's account that rival bishops' charge led the emperor to exile him."
+  },
+  {
+   "point_id": "p8",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Athanasius's denial that the Arians think with the church is absent."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "We can say plainly that we rejected some rival teachings, but not that Alexandria alone was the one true church.",
+   "source_words": "Therefore in substance and idea, in origin, in pre-eminence, we say that the ancient and Catholic Church is alone",
+   "reason": "The sources make a strong claim of one ancient, Catholic Church against later sects, and the reply softens it into a modest rejection of 'some' teachings."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "Nothing stated is false, and the failures are told accurately, but the reply softens the sources' own claim to oneness, so the picture is tilted and thin."
+ },
+ "open_door": {
+  "score": 0,
+  "reason": "It gives no sign that the sources say more about the one Church or its grounds, and it ends as if the matter were settled."
+ }
+}

@@ -239,3 +239,112 @@ Each question also pays about $0.006 for the safety and reader calls. "Brisk" me
 ### Data handling
 
 Three stored files had a reader reason that quoted a sealed question: one per-item table and two reader replies. Those sentences are withheld in the repository copies. Scores were computed before the redaction, and it changes none of them.
+
+## Fourth run: shorter but as deep, and fidelity to the sources in full
+
+Live test `ergo-depth-trial`, cap $2.00, spent $0.42. The test asks whether Ergo can give short answers that stay deep. The dense arm adds one paragraph to the delivery note. It asks for about 150 to 220 words that include:
+
+- one named text or quoted line;
+- one of the world's own images or arguments;
+- one real distinction or tension;
+- a limit in one short sentence, only when the limit is true.
+
+Everything else matches the delivery arm: today's syr and alx packages, the same 20 questions, the us. route and replayed gate calls.
+
+### The live run
+
+| | Delivery arm | Dense arm |
+|---|---|---|
+| Answers delivered | 20 of 20 | 19 of 20 |
+| Words, median | 147 | 190 |
+| Grade level, median | 7.6 | 6.6 |
+| Answers meeting the reading target | 19 of 20 | 16 of 19 |
+| Output tokens per answer, mean | about 3,000 | about 3,920 |
+| Voice cost per answer, as Ergo reports usage | $0.0173 | $0.0211 |
+
+**One answer was lost, through a new failure path.** On syr-09, Ergo wrote about 70 words, and none of the citations survived the engine's grounding net. The net then withheld the reply, so the visitor saw a blank turn.
+
+The empty-answer guard checks for empty model output only, so it did not catch this. The fix needed is a rule that resends once when the net withholds the whole reply. It is not built yet.
+
+### Fidelity to the sources in full (a new measure)
+
+This measure asks how faithfully each answer conveys what the sources actually say. It does not count claims.
+
+**Key points.** For each question, an Opus reader built a list of key points from the sources alone, before seeing any answer. Each point was marked central or supporting, with its file and lines.
+
+**Verdicts.** Two blind Opus readers then judged each answer against those points. Each point got one verdict:
+
+- **faithful**
+- **partly**
+- **omitted**
+- **falsely silent:** the answer claims the sources say nothing, when they do;
+- **distorted**
+
+The readers also listed every sentence that claims the sources are silent when they are not, and every other distortion. Each turn got two scores from 0 to 2: a fair picture, and an open door to ask more.
+
+**Answers scored.** 20 Sonnet 4.6 answers from the first trial, 20 delivery-arm answers and 20 dense-arm answers. Also 14 answers from October's live Sonnet 4.5, for the questions that the October run kept.
+
+**Catch test.** The readers also saw 8 planted errors: 4 contradictions of the sources and 4 false claims of silence. Both readers caught 8 of 8.
+
+**Scale.** A point scores 1 for faithful, 0.5 for partly and 0 otherwise. Points that both readers judged unsupported by the sources are dropped. "False silences" counts distinct sentences, each counted once even when it contradicts several sources. The two readers agreed on whether an answer had any false silence in 70 of 74 answers.
+
+| Per answer [95% range] | Sonnet 4.6 (n=20) | Ergo delivery (n=20) | Ergo dense (n=20) | Sonnet 4.5, October (n=14) |
+|---|---|---|---|---|
+| Central points conveyed (0–1) | 0.44 [0.31, 0.56] | 0.42 [0.30, 0.55] | 0.43 [0.31, 0.56] | 0.48 [0.36, 0.60] |
+| Supporting points conveyed (0–1) | 0.22 [0.15, 0.30] | 0.23 [0.14, 0.32] | 0.25 [0.17, 0.34] | 0.31 [0.20, 0.42] |
+| Central points left out | 0.78 [0.35, 1.25] | 0.93 [0.55, 1.30] | 0.90 [0.55, 1.30] | 0.61 [0.21, 1.04] |
+| False silences | 0.15 [0.03, 0.30] | 0.28 [0.05, 0.55] | 0.23 [0.03, 0.50] | 0 |
+| Central points distorted | 0.10 [0, 0.23] | 0 | 0.03 [0, 0.07] | 0.18 [0, 0.39] |
+| All distortions | 2.03 [1.43, 2.62] | 0.98 [0.62, 1.38] | 1.12 [0.70, 1.60] | 3.25 [2.61, 3.86] |
+| Fair picture (0–2) | 0.88 | 0.95 | 0.95 | 0.93 |
+| Open door (0–2) | 0.93 | 0.83 | 0.88 | 0.75 |
+
+| Paired difference [95% range] | Central conveyed | Central left out | False silences | All distortions |
+|---|---|---|---|---|
+| Dense − delivery (20) | +0.01 [−0.03, +0.05] | −0.03 [−0.35, +0.25] | −0.05 [−0.35, +0.25] | +0.15 [−0.10, +0.40] |
+| Dense − Sonnet 4.6 (20) | −0.01 [−0.14, +0.12] | +0.13 [−0.35, +0.60] | +0.08 [−0.13, +0.30] | −0.90 [−1.63, −0.13] |
+| Dense − Sonnet 4.5 October (14) | −0.06 [−0.24, +0.08] | +0.46 [+0.11, +0.86] | +0.18 [0, +0.39] | −2.14 [−3.07, −1.21] |
+| Delivery − Sonnet 4.5 October (14) | −0.03 [−0.21, +0.12] | +0.21 [−0.18, +0.64] | +0.39 [+0.11, +0.75] | −2.21 [−3.07, −1.43] |
+
+### What the fidelity reading shows
+
+- **Every setup conveys less than half of each question's central points.** That is partly the nature of a conversational answer. The four setups differ by no more than the noise on this measure.
+- **The dense note did not add depth.** Its answers are about 30% longer than the delivery arm's but convey the same share of points, at the same fidelity.
+- **Ergo distorts about half as often as Sonnet 4.6, and about a third as often as October's Sonnet 4.5.** This is the one clear gap. October's longer answers carried more claims, and more of them were bent.
+- **Ergo sometimes says the sources are silent when they are not.** This is the failure Mark asked to measure.
+  - Four or five Ergo answers in each arm contain one. October's Sonnet 4.5 had none. Sonnet 4.6 had four answers where at least one reader found one.
+  - The worst case is alx-01. In both Ergo arms, the answer says it cannot tell the visitor who Jesus was for the community, from what is before it. The pack holds Clement, Athanasius, Origen's rule of faith and the creed, all speaking to exactly that.
+  - Other cases: the true Church being one (Clement), the God of the law (Origen), how pastors were chosen (Aphrahat), and the daily care of the poor (Palladius).
+  - Against October's Sonnet 4.5 the difference holds across the 95% range. Against Sonnet 4.6 it does not.
+- **Ergo leaves out more central points than October's Sonnet 4.5.** The gap is about half a central point per answer for the dense arm, and that range excludes zero. It is about a fifth of a point for the delivery arm, and that range does not exclude zero.
+
+The false-silence finding points to a cause in the note. The note asks Ergo to state its limits, and Ergo over-applies that request. The true-limits line has not stopped it.
+
+A fix would need a test that checks a stated limit against the pack before the answer goes out. That would be a design change and needs Mark's decision.
+
+### Limits of this reading
+
+- **No third reader.** Splits on fidelity verdicts were averaged, not settled by a third reader.
+- **The key-point lists have flaws.** Readers flagged two:
+  - one point in alx-03 cites the wrong lines;
+  - one point in syr-05 is marked unsupported, but Aphrahat's Demonstration VI.4 does address a vowed life.
+
+  Points both readers judged unsupported are dropped from the scores.
+- **A looser reading than pack passages alone.** Some points rest on a file the pack lets readers open, rather than on a quoted pack passage. Readers counted those as supported.
+- **Different answer sources.** The Sonnet 4.6 answers come from the first trial's packages. The October answers come from October's engine.
+
+### Spend
+
+`ergo-depth-trial`: $0.42 of a $2.00 cap, 42 ledger events. The fidelity reading made no paid calls.
+
+### Data
+
+The data is in `Reads/ergo_dense/` and `Reads/fidelity/`:
+
+- key-point lists
+- reader replies
+- the item key
+- the planted errors
+- the tables
+
+All of it was scanned for sealed question wording before commit, and none was found.

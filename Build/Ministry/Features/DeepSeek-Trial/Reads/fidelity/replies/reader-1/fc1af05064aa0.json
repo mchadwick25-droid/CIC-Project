@@ -1,0 +1,71 @@
+{
+ "item_id": "fc1af05064aa0",
+ "reader": "reader-1",
+ "points": [
+  {
+   "point_id": "p1",
+   "verdict": "partly",
+   "answer_words": "bishops held an office handed down",
+   "point_supported": true,
+   "reason": "The reply says the office was handed down but gives nothing of the appointment and ordination Clement describes in the received story of John appointing bishops."
+  },
+  {
+   "point_id": "p2",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Clement's teaching that the true presbyter is enrolled 'because righteous', not by ordination alone, is absent."
+  },
+  {
+   "point_id": "p3",
+   "verdict": "faithful",
+   "answer_words": "He sat with village presbyters, teachers, and any brethren who wished, from morning to evening for three days, until Coracion was persuaded.",
+   "point_supported": true,
+   "reason": "This accurately gives Dionysius's open three-day examination with presbyters, teachers and willing brethren, and Coracion's change of mind."
+  },
+  {
+   "point_id": "p4",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "Nothing is said about Scripture and argument being the test, or about everyone's stated willingness to change their opinions."
+  },
+  {
+   "point_id": "p5",
+   "verdict": "partly",
+   "answer_words": "After Origen’s break with Demetrius",
+   "point_supported": true,
+   "reason": "The conflict is mentioned in passing, but not Demetrius's bitter accusation of Origen and of the bishops who ordained him, nor his earlier encouragement."
+  },
+  {
+   "point_id": "p6",
+   "verdict": "partly",
+   "answer_words": "Teachers were trusted when their wisdom could be seen",
+   "point_supported": true,
+   "reason": "The teacher's separate standing is named, but not its basis in learning and gathering pupils, such as Origen teaching 'all who came to him'."
+  },
+  {
+   "point_id": "p7",
+   "verdict": "omitted",
+   "answer_words": "",
+   "point_supported": true,
+   "reason": "The reply states one real limit about the Arsinoite record but never says how bishops were chosen is not shown, and it states the Nicene and post-Nicene pattern without qualification."
+  }
+ ],
+ "false_silences": [],
+ "other_distortions": [
+  {
+   "answer_words": "Our fullest picture of deciding well is Dionysius at Arsinoe. ... Dionysius of Alexandria showed the spirit of that authority",
+   "source_words": "Dionysius opposes this in his books on the Promises. ... 6. “When I was in the district of Arsinoë, ... I called together the presbyters and teachers of the brethren in the villages",
+   "reason": "Naming him 'Dionysius at Arsinoe' and then 'Dionysius of Alexandria' can suggest two men, when the source has one bishop of Alexandria who went to the Arsinoite villages."
+  }
+ ],
+ "fair_turn": {
+  "score": 1,
+  "reason": "What it says is largely accurate, and the Arsinoite account is well handled, but it leaves out appointment and ordination and Clement's righteousness test, and it presents the teacher-bishop-council shift as settled beyond what the passages show."
+ },
+ "open_door": {
+  "score": 1,
+  "reason": "It names honest limits on the Arsinoite record but does not say what else it leaves aside, such as how bishops were chosen, or invite further questions."
+ }
+}
