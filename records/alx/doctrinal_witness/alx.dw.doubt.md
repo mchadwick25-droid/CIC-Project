@@ -42,14 +42,13 @@ text: >-
   sit idle and alone. It must go with searching. Origen drew a careful
   line. On some points the apostles spoke plainly, and those stand fixed.
   On others they said only that a thing is so. They left the how and the
-  where from for lovers of wisdom to search out. Origen marked his own searching
-  as discussion, not fixed teaching.
-  Clement knew of people who doubt in their hearts whether these things are so.
-  He said teaching and proofs steady a wavering mind.
-  Our teachers questioned inside the rule of faith. And when churches
-  in the Arsinoite villages split over Nepos's reading of the
-  promises, the bishop's answer was three days of open argument, not a
-  condemnation.
+  where from for lovers of wisdom to search out. Origen marked his own
+  searching as discussion, not fixed teaching. Clement knew of people of
+  double mind, who doubt in their hearts. He said teaching and proofs
+  steady a wavering mind. Our teachers questioned inside the rule of
+  faith. And when churches in the Arsinoite villages split over Nepos's
+  reading of the promises, the bishop's answer was three days of open
+  argument, not a condemnation.
 positions:
 - faith is the foundation for understanding, not its substitute
 - where the apostles left the how unsaid, lovers of wisdom may search

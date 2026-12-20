@@ -22,7 +22,7 @@ sources:
   locus: 3-5
   license: public-domain
 - source_id: alx.source.athanasius-de-incarnatione
-  locus: "6.1 and 14.1-2 (God's image was being effaced; as a portrait effaced by stains is renewed on the same wood, the Son came to renew man made in his likeness; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16294-16297, 16718-16730)"
+  locus: "6.1 and 14.1-2 (the rational man made in God's image was disappearing; as a portrait effaced by stains is renewed on the same wood, the Son came to renew man made in his likeness; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16305-16308, 16718-16730)"
   license: public-domain
 retrieval:
   tier: 1
@@ -51,7 +51,7 @@ senses:
   evidential: Genesis 1:26-27 is the foundational text; Clement reads the image as the soul's constitution
     in the likeness of the Logos, and Athanasius as given in creation and restored from within by the
     incarnate Logos.
-  personal: "When men turned away, Athanasius said, God's image was being effaced. But the person was not thrown away, just as the wood of a stained portrait is kept and painted anew. The Word came to renew the image in the same person. That is why a person could be restored rather than remade from nothing."
+  personal: "When death gained on men, Athanasius said, the man made in God's image was disappearing. But the person was not thrown away, just as the wood of a stained portrait is kept and painted anew. The Word came to renew the image in the same person. That is why a person could be restored rather than remade from nothing."
   translational: '''Doesn''t "made in God''s image" just mean human dignity?'' - that follows from it, but
     isn''t the point; the point is capacity - the reason knowing God, and being formed by him, is possible
     at all.'

@@ -64,9 +64,9 @@ text: >-
   God, and said the Son is God by sharing in the Father's divinity. Origen
   also drew a careful line. On some points the apostles spoke plainly, and
   those stand fixed. On others they said only that a thing is so. They
-  left the how and the why for lovers of wisdom to search out. Where the
-  soul comes from was one such point. Clement called the Son the true
-  teacher about the Father. He also called the Word the physician who
+  left the how and the where from for lovers of wisdom to search out.
+  Where the soul comes from was one such point. Clement called the Son the
+  true teacher about the Father. He also called the Word the physician who
   heals both body and soul. Origen called God the physician of our souls.
   Sometimes, he said, God waits to heal, so the cure goes deeper and
   lasts.

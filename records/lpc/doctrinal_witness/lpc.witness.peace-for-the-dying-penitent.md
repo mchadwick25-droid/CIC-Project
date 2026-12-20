@@ -59,7 +59,7 @@ positions:
 - Cyprian also pointed to a council's decision that penitents in peril of sickness should be assisted
   and have peace granted to them. He gives that decision in one clause. The clause gives no date, no
   place and no name for the council.
-- In another letter, sent by Cyprian and many other bishops, they wrote of what they had decided before. The lapsed were to do a long and full penance. But if sickness pressed, they were to receive peace at the point of death.
+- Cyprian and many other bishops wrote a joint letter about what they had decided before. The lapsed were to do a long and full penance. But if sickness pressed, they were to receive peace at the point of death.
 tensions:
 - The rule he wrote was for those who held a martyr's certificate. The council's clause, as he gave
   it, names no certificate. These letters do not tell us how the two fit together. They do not tell us how many used either, or what became of any who died.
@@ -74,5 +74,5 @@ text: Cyprian wrote to his presbyters and deacons about the sick. Summer had com
   sickness and danger, should not wait for his coming. They could confess before any presbyter who
   was present. If no presbyter was found and death drew near, they could confess before a deacon.
   Then hands would be laid on them for repentance, and they would go to the Lord with the peace the martyrs had asked for. In another letter he spoke of a council. It had decided that penitents in peril of
-  sickness should be assisted and have peace granted to them. In another letter, sent by Cyprian and many other bishops, they wrote of what they had decided before. The lapsed were to do a long and full penance. But if sickness pressed, they were to receive peace at the point of death.
+  sickness should be assisted and have peace granted to them. A third letter was sent by Cyprian and many other bishops. In it they wrote of what they had decided before. The lapsed were to do a long and full penance. But if sickness pressed, they were to receive peace at the point of death.
 ---

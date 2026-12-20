@@ -11,7 +11,7 @@ use_note:
   means: "The two bishops split on whether a baptism or ordination outside the church is real."
   not_for:
     - "a claim that the two answered alike"
-    - "a claim that Cyprian or Augustine put the other side outside communion"
+    - "a claim that Cyprian or Augustine put the other bishop outside communion"
     - "a claim that our writings say little on the question"
   years: {from: 246, to: 430}
   status: provisional
