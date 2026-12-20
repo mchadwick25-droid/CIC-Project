@@ -17,8 +17,14 @@ sources:
 - source_id: alx.source.clement-stromateis
   locus: II, V
   license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "V.1 (faith admits growth, the common faith lying beneath as a foundation; inquiry that builds on faith is best; faith must not be inert and alone but go with investigation; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 40930-40933, 40996-40998, 41138-41141)"
+  license: public-domain
 - source_id: alx.source.origen-de-principiis
   locus: praef.
+  license: public-domain
+- source_id: alx.source.origen-de-principiis
+  locus: "Preface 3 and I.6.1 (the apostles spoke clearly on some points and on others stated only that things were so, leaving the manner or origin to lovers of wisdom; Origen treats his inquiries as investigation and discussion, not fixed and certain decision; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 22439-22453, 24234-24236)"
   license: public-domain
 - source_id: alx.source.eusebius-historia-ecclesiastica
   locus: VII.24
@@ -27,14 +33,14 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  Our teachers left room for doubt. They built their whole method on
-  questions. Clement insisted that faith is the foundation and not the
-  ceiling. The believer is meant to grow from faith into
-  understanding, and growing means asking. Origen's rule was blunter
-  still. What the apostles delivered plainly is fixed. Everything else
-  is open ground, and walking that ground - asking, testing, being
-  wrong, correcting - is how a soul is actually formed. We treated
-  doubt aimed at understanding as hunger, and did not count it as sin.
+  Our teachers left room for questions. Clement insisted that faith is the
+  foundation and not the ceiling. The believer is meant to grow from faith
+  into understanding, and growing means asking. Faith, he said, must not
+  sit idle and alone. It must go with searching. Origen drew a careful
+  line. On some points the apostles spoke plainly, and those stand fixed.
+  On others they said only that a thing is so. They left the how and the
+  why for lovers of wisdom to search out. Origen marked his own searching
+  as discussion, not fixed teaching.
   What we did not have is a language for a private crisis of faith.
   Our doubters stood inside a praying community. They questioned
   inside the rule of faith, and they were expected to bring the
@@ -44,7 +50,7 @@ text: >-
   condemnation.
 positions:
 - faith is the foundation for understanding, not its substitute
-- open questions are legitimately open; inquiry there is devotion
+- where the apostles left the how unsaid, lovers of wisdom may search
 - doubt was met communally - teachers, argument, patience - not policed
 tensions:
 - 'the drawn boundary hardens post-325: the same tradition that licensed inquiry also learned to anathematize'
@@ -53,14 +59,12 @@ relations:
 - type: associated-with
   target: alx.quote.to-believe-or-disbelieve
 use_note:
-  means: "This witness says Alexandria's teachers treated doubt aimed at understanding as hunger, not sin, met within the rule of faith by teachers and open argument."
+  means: "This witness says our teachers tied faith to search, kept to what the apostles plainly taught, and met disputes with open talk."
   not_for:
     - "a private crisis of faith as a category, which this world lacked"
     - "unbounded inquiry, when questions stayed inside the rule of faith"
     - "ordinary doubters' own experience, which the teachers' writings barely show"
     - "post-Nicene practice, when the same tradition learned to anathematize"
   years: {from: 180, to: 264}
-  status: reviewed
+  status: provisional
 ---
-Serves the 'I grew up being told doubt was sin' cell from the world's
-own practice, with the post-Nicene hardening stated as tension.

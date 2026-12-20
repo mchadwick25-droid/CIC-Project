@@ -43,11 +43,11 @@ held_against:
 - even sympathetic readings treat his primordial elements as pre-existent rather than created from nothing
   - a real divergence from 'maker of all things' independent of any dualism charge
 - Eusebius, independent of Ephrem, places him inside the Valentinian orbit at some stage of his life
-- 'everything in his own voice is mediated: the dialogue is his student''s recording; the exegetical fragments
+- 'everything in his own voice is mediated: the dialogue is his pupils'' telling; the exegetical fragments
   survive embedded in Ephrem''s refutation'
 concedes: 'The docetism charge does not stick to him personally (it belongs to Marinus and the later school;
   his system lacks classical Gnosticism''s hostile Demiurge, and he firmly rejects dualist notions on
-  the better-evidenced reading). His anti-fatalist free-will argument is real and serious - peoples under
+  the better-evidenced reading). The anti-fatalist free-will argument in the dialogue his pupils tell is real and serious - peoples under
   every horoscope keep their own laws; Christians everywhere keep one. And there is a real, positively-attested
   Origenian-sourced tradition of his institutional Christian standing (deacon or presbyter, remaining
   in the church until death; none of those sources calls him a heretic). Ecclesial standing and doctrinal
@@ -57,21 +57,11 @@ divergence_partners:
 - syr.source.ramelli-bardaisan
 - syr.source.drijvers-bardaisan
 use_note:
-  means: "The claim that Bardaisan's theology lands inside the creed's content is contested: his free-will argument and institutional standing are real, but resurrection and pre-existent elements diverge."
+  means: "The claim that Bardaisan's theology lands inside the creed's content is contested: the free-will argument his pupils tell and his institutional standing are real, but resurrection and pre-existent elements diverge."
   not_for:
     - "a claim that Bardaisan's cosmology is this world's own teaching"
     - "a claim that Bardaisan is simply a heretic or a docetist"
     - "a claim that his own voice comes to us unmediated"
   years: {from: 200, to: 373}
-  status: reviewed
+  status: provisional
 ---
-THE discharged Step 0 Section A task (Doc_01 SS5, three review rounds;
-determination SS5.6): excluded as a founding voice at Contested
-confidence leaning unfavorable on the resurrection clause; included as
-Named Comparandum - the figure Ephrem's own hymnic program is built
-against. The Skjaervo Encyclopaedia Iranica entry (more
-Gnostic-leaning) is the named minority position, carried at reduced
-weight per Doc_02 SS4 (Iranologist, adjacent field). Voice
-consequence: the Representative may present Bardaisan's free-will
-argument and his contested standing honestly, and never adopts his
-cosmology as the world's own teaching.

@@ -21,6 +21,9 @@ sources:
 - source_id: syr.source.sozomen-historia-ecclesiastica
   locus: II.9-14
   license: public-domain
+- source_id: syr.source.sozomen-historia-ecclesiastica
+  locus: II.9 and II.14 (Usthazanes asks that his death be proclaimed so that many might imitate his fortitude; the Persians, the Syrians and the people of Edessa took much care over the martyrs' names; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 28962-28978 and 29190-29196)
+  license: public-domain
 relations:
 - type: associated-with
   target: syr.gravity.authority-ambiguity
@@ -37,28 +40,18 @@ relations:
 - type: illustrated-by
   target: syr.quote.aphrahat-persecuted-litany
 name: Endurance Under State Persecution as a Formation Ideal [SUPPORTING - C6]
-description: 'On the Persian side, faith takes the shape of endurance. Aphrahat writes his later Demonstrations while Shapur II persecutes the church. The martyred bishops and clergy become the community''s models. To hold fast under a hostile king is itself a way the faith forms people. This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.'
+description: 'On the Persian side, faith takes the shape of endurance. Aphrahat writes his later Demonstrations while Shapur II persecutes the church. Later tellers say the Syrians and the people of Edessa took great care to record the martyrs'' names. To hold fast under a hostile king is itself a way the faith forms people. This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.'
 manifestations:
 - 'Demonstration 5 ''Of Wars'': the frontier community reading its danger through Daniel'
 - 'Demonstration 21 ''Of Persecution'': pastoral teaching composed under the persecution itself'
 - 'the martyr memory: Simeon and his clergy, the named bishops, the years without a head'
 classification: supporting
 use_note:
-  means: "On the Persian side, faithfulness took the shape of endurance under Shapur II's persecution, with martyred bishops as exemplars, while Roman-side Edessa knew doctrinal rivalry rather than state persecution."
+  means: "On the Persian side, faithfulness took the shape of endurance under Shapur II's persecution, with the martyrs' names kept with care, while Roman-side Edessa knew doctrinal rivalry rather than state persecution."
   not_for:
     - "a claim that Edessene or Roman-side Christians faced sustained state persecution"
     - "a claim that endurance was this world's uniform ideal"
     - "a claim that the persecution itself is the gravity rather than the force"
   years: {from: 337, to: 350}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_04 C6 (Supporting: strongly evidenced,
-Persian-concentrated - HIGH Author Gravity flagged at generation;
-kept below Primary for the same structural reason as C3). This IS
-the community's organizing response to the persecution force -
-Doc_04 notes the forces-connection is unusually direct: INTENSIFIED
-through the 340s while the episcopal structure FRACTURED (the
-vacancy). Force-side relations carried on
-syr.force.shapur-persecution at the forces step. Classified a
-gravity (the community's own response); the persecution itself is
-the force, per Doc_01 SS6's strand ruling.

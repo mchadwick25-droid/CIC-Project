@@ -8,13 +8,13 @@ register: emic
 canon_cells:
 - F4-I
 use_note:
-  means: "Cyprian let the sick with a martyr's letter confess to a presbyter or deacon, and a council ruled the sick should have peace."
+  means: "Cyprian let the sick with a martyr's letter confess to a presbyter or deacon, and a council gave peace to the sick in penance."
   not_for:
     - "a claim that a deacon gave the peace or absolved anyone"
     - "a claim that the council is dated, placed or described beyond one clause"
     - "a claim about how many used the rule or what became of any who died"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -55,7 +55,7 @@ positions:
   place and no name for the council.
 tensions:
 - The rule he wrote was for those who held a martyr's certificate. The council's clause, as he gave
-  it, names no certificate. His letters do not tell us how the two fit together. They do not tell us how many used either, or what became of any who died.
+  it, names no certificate. These two letters do not tell us how the two fit together. They do not tell us how many used either, or what became of any who died.
 claim_guards:
 - The passages we give set a rule for the sick who held a martyr's certificate; the speaker must not say it covers every penitent.
 - The passages we give say the confession could be made before a deacon; they do not say who laid on hands or gave the peace, and the speaker must not say a deacon absolved anyone.
@@ -69,4 +69,3 @@ text: Cyprian wrote to his presbyters and deacons about the sick. Summer had com
   Then hands would be laid on them for repentance, and they would go to the Lord with the peace the martyrs had asked for. In another letter he spoke of a council. It had decided that penitents in peril of
   sickness should be assisted and have peace granted to them.
 ---
-Grounded directly in Cyprian, Epistle XII section 1 and Epistle LII section 2 -- verified against the vendored files at the lines above. Each quoted clause is the ANF English word for word, at lpc.quote.before-even-a-deacon and lpc.quote.penitents-in-peril-of-sickness-should-be-assisted. This record is for questions about what was done for a penitent in danger of death. It gives the provision the record holds; it makes no claim about how often it was used.

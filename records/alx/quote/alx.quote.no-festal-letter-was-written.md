@@ -18,6 +18,9 @@ sources:
 - source_id: alx.source.athanasius-festal-letters
   locus: "Festal Index XXIX (356-7), in the Syriac Festal Letters corpus (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 64366-64369)"
   license: public-domain
+- source_id: alx.source.athanasius-festal-letters
+  locus: "Festal Index, heading and VIII-IX, XII-XIV, XXIX-XXXIII (the letters sent year by year to the cities and provinces under the bishop, from Pentapolis to the Thebais; years with no letter while the bishop was exiled, in flight or hiding; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 64063-64069, 64140-64162, 64189-64223, 64362-64409)"
+  license: public-domain
 text: >-
   Then Georgius entered on the thirtieth of Mechir, and acted with excessive violence. But Athanasius, the Bishop, had fled, and was sought for in the city with much oppression, many being in danger on this account. Therefore no Festal Letter was written
 modern_rendering: >-
@@ -28,7 +31,7 @@ modern_rendering: >-
 speaker_or_author: the Festal Index of the Alexandrian church, year XXIX (356-7)
 license: verbatim
 modern_lens_note: >-
-  Read the last sentence as an administrative fact, because that is what it is. The Festal Letter was the annual letter fixing the date of Easter and instructing the whole Egyptian church; it went out every year. This year it did not, because the bishop had fled and the search for him in the city put many people in danger. The emperor doing this was a Christian, forty years after the persecutions ended. That is the empire question answered from inside the record rather than argued: what changed was not that the church stopped being persecuted, but who was doing it and over what.
+  Read the last sentence as an administrative fact, because that is what it is. Our bishop sent the Festal Letter year by year to the cities and provinces under him, from Pentapolis to the Thebais. It fixed the date of Easter. In years of exile or hiding it often did not go out. This year it did not, because the bishop had fled and the search for him in the city put many people in danger. The emperor doing this was a Christian, forty years after the persecutions ended. That is the empire question answered from inside the record rather than argued: what changed was not that the church stopped being persecuted, but who was doing it and over what.
 retrieval:
   tier: 1
   retrieve_when:
@@ -45,7 +48,7 @@ use_note:
     - "pagan persecution, when this happened under a Christian emperor"
     - "a claim that the festal letters stopped for good, rather than for this year"
   years: {from: 356, to: 357}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: The Festal Index, yearly headnotes to Athanasius's Easter letters kept in Syriac; entry for
     356-7.
@@ -69,9 +72,3 @@ reading_card:
     open: Editor's note to Letter XXIX, npnf204 line 68615
     reads_differently_today: alx.quote.no-festal-letter-was-written, modern_lens_note
 ---
-Opened for F3-E, served by alx.dw.empire alone, whose locus reads 'the exile-years
-letters' - a body of text rather than a place in one, which is why the instrument ruled this cell
-NEEDS READING.
-
-Reading it found something better than a letter: the years the letters were NOT written, recorded in
-the corpus's own index. The gap is the evidence.

@@ -24,6 +24,23 @@ sources:
     its own... it is not quoted in antiquity, as the first three are, as part of the work of Ath.
     against the Arians" and casts doubt on its inclusion in the Pentabiblus)'
   license: public-domain
+- source_id: alx.source.athanasius-ad-afros
+  locus: >-
+    Ad Afros 2 (since Nicaea the opponents have held ten or more synods and gained nothing by writing,
+    erasing, and using force; the later synods were got together by force;
+    cic/texts/npnf204_athanasius-select-works-letters.xml, lines 60551-60569)
+  license: public-domain
+- source_id: alx.source.socrates-historia-ecclesiastica
+  locus: >-
+    I.8 (a later account: an edict of the emperor sent Arius into exile;
+    cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 2962-2964)
+  license: public-domain
+- source_id: alx.source.athanasius-apologia-contra-arianos
+  locus: >-
+    Apologia contra Arianos 87 (on the corn charge the emperor, instead of granting Athanasius a
+    hearing, sent him away into Gaul; cic/texts/npnf204_athanasius-select-works-letters.xml,
+    lines 26114-26128)
+  license: public-domain
 relations:
 - type: associated-with
   target: alx.gravity.soul-transformation
@@ -38,10 +55,6 @@ manifestations:
 - the homoousian settlement and its defense (De Decretis - what the council actually did and why)
 - the Incarnation-grounded configuration of transformation forced into dominance (De incarnatione's charter
   line)
-- exile, letter-networks, and synods as the new instruments of authority
+- Many synods after Nicaea, which our bishop says were brought together by force. Exile at the emperor's word, for Arius as later tellers say, and then for our own bishop.
 matrix_cell: "2A"
 ---
-Cell 2A. Reshapes soul-transformation (promoting an already-available
-Incarnation-grounded account, not creating one) and crystallizes the
-speculative-doctrinal tension's boundary pole - both associated-with.
-Also secures logos-unity's center (the homoousios).

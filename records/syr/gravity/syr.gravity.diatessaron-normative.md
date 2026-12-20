@@ -17,6 +17,15 @@ sources:
 - source_id: syr.source.diatessaron-arabic-harmony
   locus: the harmony's shape
   license: public-domain
+- source_id: syr.source.diatessaron-arabic-harmony
+  locus: 'Section I opening (the harmony opens with John 1 and runs straight on into Luke 1; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 2195-2211)'
+  license: public-domain
+- source_id: syr.source.doctrine-of-addai
+  locus: 'the people of Edessa came daily to the prayer of the service and to the reading of the Old and New Testament, of the Diatessaron (cic/texts/addai_doctrine-of-addai.txt, line 65)'
+  license: public-domain
+- source_id: syr.source.eusebius-historia-ecclesiastica
+  locus: 'IV.29.6 (Tatian formed a combination and collection of the Gospels, gave it the title Diatessaron, still in the hands of some; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26424-26426, 26433 and 26479)'
+  license: public-domain
 - source_id: syr.source.aphrahat-select-demonstrations
   locus: Gospel citations passim
   license: public-domain
@@ -39,26 +48,18 @@ relations:
 - type: illustrated-by
   target: syr.quote.tatian-barbaric-writings
 name: The Diatessaron as Normative Harmonized Gospel [SUPPORTING - C5]
-description: 'In all our years, ''the Gospel'' is one continuous woven story. Tatian''s harmony is the text read aloud in worship, and both our main voices know it. Aphrahat quotes it. Ephrem comments on it. So the Gospel as we lived it in devotion is one story, not four witnesses side by side.'
+description: 'In our church the Gospel was read as one continuous story, with the Gospels woven into one. Our own story of Addai tells how the people of Edessa came day by day to the prayer of the service. There they heard the Old and New Testament read, and the Diatessaron. A Greek history says Tatian made this weaving of the Gospels and called it the Diatessaron. So the Gospel as we lived it in devotion is one story, not four witnesses side by side.'
 manifestations:
-- Aphrahat's Gospel citations following the harmony's mixed text
-- Ephrem's dedicated commentary on the harmonized Gospel - an unusual textual investment
-- the harmony as the shared narrative spine of worship across both empires
+- the people of Edessa coming day by day to hear the Diatessaron read, as our own story of Addai tells
+- a harmony that opens with John's word on the Word and runs straight on into Luke's priest Zacharias
+- Tatian's weaving of the Gospels, which a Greek history says was still in the hands of some
 classification: supporting
 use_note:
-  means: "For all our years the Gospel was one continuous woven story, Tatian's harmony, which Aphrahat quotes and Ephrem comments on."
+  means: "In our church the Gospel was read as one woven story, which our own story of Addai calls the Diatessaron."
   not_for:
     - "a claim that this world read four separate Gospels"
     - "a claim that the Diatessaron's Syriac name is securely dated to our years"
     - "a claim that the four separate Gospels were our normative text"
   years: {from: 200, to: 410}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_04 C5 (Supporting: world-spanning and Documented
-in use, but narrower in explanatory reach than C1/C2 - it organizes
-scriptural engagement specifically). The vernacular NAME's dating
-stays Contested and is quarantined in syr.contested.diatessaron-name;
-it does not undercut the use-claim. Forces-connection: HELD through
-the window; supersession is the closing transition (ending force),
-not a mid-window response - carried with
-syr.force.peshitta-transition at the forces step.

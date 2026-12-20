@@ -11,10 +11,9 @@ use_note:
   means: "Augustine taught that Christ's death, burial, rising and ascent were the pattern for the believer's life."
   not_for:
     - "a claim that this exhausts who Jesus was to them or what he taught"
-    - "a claim that we kept a developed telling of his life as its own story"
     - "a claim that the pattern is only mystical"
   years: {from: 391, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -26,6 +25,16 @@ sources:
   locus: Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right
     Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml,
     line 21778
+  license: public-domain
+- source_id: lpc.source.augustine-on-the-catechising-of-the-uninstructed
+  locus: Chapter 3, the full narration for catechising, from "In the beginning God created the heaven and
+    the earth" on to the present times of the Church -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml,
+    lines 24204-24212
+  license: public-domain
+- source_id: lpc.source.augustine-tractates-on-john-and-related-exegesis
+  locus: Our Lord's Sermon on the Mount, Book I, Chapter 1, the sermon the Lord spoke on the mount as a
+    perfect standard of the Christian life -- verified directly against cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml,
+    line 769
   license: public-domain
 retrieval:
   tier: 2
@@ -47,9 +56,10 @@ positions:
   is his ascension and his sitting at the right hand of God. It is worked out in us, rather than watched
   from a distance.
 tensions:
-- 'We do not claim this exhausts who Jesus was to us. We have not preserved a developed account of what
-  he taught in his own lifetime, or a settled telling of the good news as its own story. What we hold,
-  and hold firmly, is this: the shape of his death and rising is the shape our own life is cut to.'
+- 'We do not claim this exhausts who Jesus was to us. Augustine also wrote at length on the sermon the
+  Lord spoke on the mount. He also taught how to tell the whole story to a learner, from the creation
+  on to the Church of our own day. Here we hold one thing, and hold it firmly: the shape of his death
+  and rising is the shape our own life is cut to.'
 text: 'His death and rising are not facts we simply affirm and set aside. His crucifixion, burial,
   rising on the third day, ascension, and sitting at the Father''s right hand were ordered
   deliberately. The life we lead here was modeled on them, not only mystically, but in reality. We
@@ -58,4 +68,3 @@ text: 'His death and rising are not facts we simply affirm and set aside. His cr
   is above, our life hidden with him in God. That is his ascension and his sitting at God''s right
   hand, worked out in an ordinary life.'
 ---
-Grounded directly in the Enchiridion, Chapter 53 -- verified against the vendored XML at the line numbers above. Closes C-I's fourth and fifth questions (what his death meant, what difference the resurrection made) with a genuine, load-bearing answer; does not claim to close this cell's second and third questions (the good news as its own narrative, what Jesus himself taught), which no lpc record answers, and answers the first question (who Jesus was) only thinly, through the shape of his death and rising.

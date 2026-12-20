@@ -11,10 +11,10 @@ use_note:
   means: "A Roman official blamed Christians for war, plague and famine, and Cyprian wrote a reply."
   not_for:
     - "a claim that we have the neighbor's own words, since the charge is reported in Cyprian's reply"
-    - "a claim about whether Christians hid in catacombs"
+    - "a claim that Christians hid in catacombs"
     - "a claim about what an outsider found strangest about them"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -29,6 +29,12 @@ sources:
     judging and torturing Christians, the ground for calling him an official in Cyprian's own text (the
     office "Proconsul of Africa" is the editor's Argument, not Cyprian's) -- verified directly against
     the same file, lines 45938-45992
+  license: public-domain
+- source_id: lpc.source.cyprian-epistles
+  locus: Epistle VII, section 8, prayer that "we may be quickly helped in our concealments and our dangers"
+    -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29518-29527;
+    and Epistle LXXXI, "Xistus was martyred in the cemetery" with four deacons -- verified directly against
+    the same file, lines 41184-41186
   license: public-domain
 retrieval:
   tier: 2
@@ -45,16 +51,14 @@ positions:
   the world were our fault, for refusing to worship the old gods. That charge was not a private complaint.
   Demetrianus said many people around him were saying the same thing.
 tensions:
-- This is one neighbor's charge, reported and answered in our own bishop's words, not preserved in a
-  stranger's own words. We still cannot tell you what an outsider would have found strangest about
-  us, in his own voice. Were we hiding in catacombs? We cannot answer that from inside our own record
-  either. Whether Constantine corrupted what we were is a different matter. Augustine took up the charge
-  behind it when a Donatist bishop said we had no business with kings.
+- This is one neighbor's charge, reported and answered in our own bishop's words, not kept in a stranger's
+  own words. We still cannot tell you what an outsider would have found strangest about us, in his own
+  voice. Our bishop does not say that we hid in catacombs. He does speak of our hiding places and our dangers,
+  and he prays that peace may soon be restored. He also wrote that Xistus was martyred in the cemetery,
+  and four deacons with him. Whether Constantine corrupted what we were is a different matter. Augustine
+  took up the charge behind it when a Donatist bishop said we had no business with kings.
 text: We know one charge our neighbors made, because Cyprian wrote a whole reply to it. A
   Roman official named Demetrianus accused us of causing the wars, plague, and famine troubling the
   world, by refusing to worship the old gods. He said many around him believed the same thing. That
   is a neighbor's own charge, reported in our own bishop's words.
 ---
-Grounded directly in An Address to Demetrianus. Answers one of F3-E's four sub-questions -- what our neighbors
-said about us -- with a real, reported accusation this world's own corpus contains. Two sub-questions, catacombs and an outsider's own strangeness-perception,
-remain genuine absences, narrowed and restated in lpc.limit.the-outsiders-own-view; the Constantine sub-question is answered, as Augustine put it against Petilian, in lpc.witness.constantine-did-not-corrupt.

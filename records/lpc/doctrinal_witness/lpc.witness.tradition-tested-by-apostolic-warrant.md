@@ -8,14 +8,14 @@ register: emic
 canon_cells:
 - F4-E
 use_note:
-  means: "Cyprian would call a rite the apostles' own only if it was written; Augustine would too if the whole Church kept it in all lands."
+  means: "Cyprian would not call Stephen's custom the apostles' own, since it was not written; Augustine would, since the whole Church kept it."
   not_for:
     - "a claim that the two bishops agreed on one test"
     - "a claim that the tradition settled which test is truer"
-    - "a claim that the two bishops argued the same dispute"
+    - "a claim that the two bishops argued different disputes"
     - "a claim that Cyprian's test covered every custom, since he aimed it at the tradition Stephen claimed"
   years: {from: 246, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -32,6 +32,16 @@ sources:
   locus: Book V, Chapter 23, defending an unwritten but universal custom as presumed apostolic tradition
     -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines
     13135-13141
+  license: public-domain
+- source_id: lpc.source.augustine-on-baptism-against-the-donatists
+  locus: Book II, Chapter 7, SS10, the custom of not baptizing again those baptized among heretics, coming,
+    he supposes, from apostolical tradition -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    line 11417
+  license: public-domain
+- source_id: lpc.source.augustine-on-baptism-against-the-donatists
+  locus: Book IV, Chapter 24, SS32, infant baptism, held by the whole Church, rightly held to be handed down
+    by apostolical authority -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    line 12632
   license: public-domain
 retrieval:
   tier: 2
@@ -54,18 +64,17 @@ positions:
   or from the commands and letters of the apostles? If it is not written there, he would not keep it,
   however old the custom. He said it plainly: custom without truth is only the old age of error.'
 tensions:
-- Augustine argued a related dispute a century and a half later. He used a different test.
+- Later, Augustine argued the other side of this same dispute. He used a different test.
   He held that a custom kept everywhere in the Church may fairly count as apostolic, even when no apostle's
   own writing says so. Many things, he said, rightly come from the apostles, even though never written
-  down. We do not resolve which test is truer. We hold both, from two bishops on opposite sides of two
-  different disputes about what we received from the apostles.
+  down. We do not resolve which test is truer. We hold both, from two bishops on opposite sides of one
+  dispute about what we received from the apostles.
 text: We do not agree among ourselves on one test for whether a practice of ours truly came from the apostles.
-  Cyprian held that nothing counts as apostolic unless it is written in the Gospel or in the apostles'
-  own letters. Custom alone, however old, is not enough. Custom without truth, he said, is only the old
-  age of error. Augustine took up a related question about 150 years later. He used a different test.
+  Against the tradition Stephen claimed, Cyprian asked whether it came from the Gospel or from the apostles'
+  own commands and letters. What is written, he held, must be done. Custom alone, however old, was not enough. Custom without truth, he said, is only the old
+  age of error. Later, Augustine took up this same dispute. He used a different test.
   A custom kept everywhere in the Church may fairly be presumed apostolic, even where no apostle's own
   writing says so. We give you both tests, because both are ours. In this very dispute, Augustine used
-  his test on one practice. He held that not baptizing again someone baptized among heretics came down
+  his test on one practice. He supposed that not baptizing again someone baptized among heretics came down
   from the apostles. Elsewhere he said the same of baptizing infants.
 ---
-Grounded directly in Cyprian, Epistle 73, and Augustine, On Baptism V.23 -- both verified against the vendored XML at the line numbers above. Answers F4-E's own question about how a practice's apostolic origin would be tested, using material this world's own corpus actually contains. This dispute does not itself trace catechesis, preaching, or reconciliation to the apostles by name -- that remains a genuine absence, narrowed in lpc.limit.apostolic-origin-undefended. Within this dispute, Augustine's test traces non-rebaptism itself to the apostles (On Baptism II.7.10, V.23); outside it, infant baptism (IV.24.32); see lpc.witness.baptism-traced-to-the-apostles.

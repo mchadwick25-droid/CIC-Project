@@ -14,7 +14,7 @@ use_note:
     - "a claim that the doctrine went unchallenged"
     - "a claim about how the conference with Maximinus ended"
   years: {from: 391, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -32,9 +32,13 @@ sources:
     against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 2942-2950
   license: public-domain
 - source_id: lpc.source.possidius-vita-augustini-weiskotten1919
-  locus: 'the 1919 editor''s introduction (not Possidius''s text): the siege of Hippo by the Vandals and
-    "the Arian Geiseric" -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt,
-    lines 468-477'
+  locus: Chapter 28, the same enemy "came to besiege the city of the Hippo-Regians" -- verified directly
+    against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 4078-4084
+  license: public-domain
+- source_id: lpc.source.prosper-epitoma-chronicon-mommsen1892
+  locus: entry 1327, Gisiricus, king of the Vandals, seeking to overturn the catholic faith by Arian impiety,
+    driving out bishops including Possidius -- verified directly against cic/texts/prosper_chronica-minora-1-lat_mommsen1892.txt,
+    lines 54394-54402
   license: public-domain
 retrieval:
   tier: 2
@@ -48,11 +52,11 @@ positions:
   said of the man Christ Jesus refers back to the one person of the Only-begotten. This is not two claims
   held loosely beside each other. It is one confession.
 tensions:
-- We did not hold this without dispute. Late in our own second phase, an Arian bishop named Maximinus
+- We did not hold this without dispute. An Arian bishop named Maximinus
   held a public conference at Hippo with Augustine. He had come to Africa with the
-  Goths. The question at issue was this very doctrine of the Trinity. The Vandals who later besieged that
-  same city held the Arian position themselves. What is most our own is found elsewhere -- in the road
-  back, in the font, in the office answerable for a flock. But this claim itself was contested by real
+  Goths. The question at issue was this very doctrine of the Trinity. Later the Vandals besieged that
+  same city. A chronicler tells that their king sought to overturn our faith with the Arian error. This
+  claim itself was contested by real
   opponents in our own time, not merely a settled inheritance nobody thought to argue about.
 text: For us, Jesus being God and the Trinity belong to one confession. We confess Jesus Christ, the only
   Son of God, our Lord. Then we go on to confess the Holy Ghost as well. That completes the Trinity that
@@ -61,4 +65,3 @@ text: For us, Jesus being God and the Trinity belong to one confession. We confe
   in it. This confession did not go unchallenged. An Arian bishop, Maximinus, disputed it with Augustine
   at Hippo, before many witnesses.
 ---
-Grounded directly in the Enchiridion, Chapter 56, and Possidius, Chapter 17 -- both verified against the vendored sources at the line numbers above. This is shared, inherited orthodox Christology, not this world's own point of distinctiveness, but the fleet question asks for it plainly and this world's own corpus states it plainly. It was not, however, unopposed: Possidius records Augustine's own public conference with the Arian bishop Maximinus at Hippo, whose records, he says, set out the Church's teaching on the Trinity, and the Vandals who later besieged Hippo held the same Arian position.

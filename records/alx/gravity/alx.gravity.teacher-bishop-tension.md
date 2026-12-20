@@ -18,6 +18,12 @@ sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
   locus: V.10-VI.26 (structural coexistence; HIGH-risk on the conflict particulars)
   license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: "V.10.1 (Pantaenus, a man highly distinguished for his learning, had charge of the school of the faithful in Alexandria; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 28536-28539)"
+  license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: "VI.3.8 (the catechetical school entrusted to Origen alone by Demetrius, who presided over the church; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 32796-32798)"
+  license: public-domain
 - source_id: alx.source.palladius-lausiac-history
   locus: IV (Didymus's standing, eyewitness)
   license: public-domain
@@ -36,10 +42,11 @@ relations:
   target: alx.story.origen-daring-deed
 name: Teacher-Bishop Authority Tension [TENSIONAL]
 description: >-
-  Two real authorities, never made one. The teacher's rests on demonstrated wisdom, which those
-  who saw that he saw recognized. The bishop's rests on the office handed down. The two stood
-  apart through all our years. Pantaenus and Clement taught alongside the episcopate. Didymus
-  taught alongside Athanasius. At Nicaea the tension tilts toward the office.
+  Two real authorities, never made one. The teacher was known for learning. Eusebius says
+  Pantaenus, a man famed for his learning, had charge of the school. The bishop's authority rests on
+  the office handed down. It was our bishop Demetrius who gave the school to Origen alone. The two
+  stood apart through all our years. Pantaenus and Clement taught alongside the episcopate.
+  Didymus taught alongside Athanasius.
 manifestations:
 - the school head and the bishop as distinct standing offices across four generations
 - the Origen-Demetrius rupture as the tension's acute expression (illustration, NOT foundation - Eusebius
@@ -47,15 +54,11 @@ manifestations:
 - Athanasius and Didymus holding the two kinds of authority simultaneously in the late horizon
 classification: tensional
 use_note:
-  means: "The teacher's authority of demonstrated wisdom and the bishop's authority of handed-down office are two real authorities that were never made one."
+  means: "The teacher known for learning and the bishop who holds the office handed down are two real authorities that were never made one."
   not_for:
     - "resolving the tension by making either authority supreme"
     - "resting it on Eusebius's Origen-Demetrius particulars rather than on structural coexistence"
-    - "presenting the post-Nicene tilt toward the office as ending the teacher's authority"
+    - "a claim that the teacher's authority ended after Nicaea"
   years: {from: 180, to: 398}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_04 SS3.6 T1 with its Eusebius re-grounding intact:
-confirmation rests on the STRUCTURAL coexistence of teacher and bishop
-(Widely Accepted), never on the Eusebius-mediated Origen-Demetrius
-particulars (DMR/HIGH-risk, retained as illustration only).

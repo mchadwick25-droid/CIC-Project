@@ -21,6 +21,21 @@ sources:
   locus: "entries 10-11 (Papa bar Aggai, Simeon bar Sabbae), file lines 1670-2189 - the primary
     chronicle text itself, standing alongside GEDSH's secondary consultation"
   license: public-domain
+- source_id: syr.source.bar-hebraeus-chronicon-ecclesiasticum
+  locus: "vol. III, entry 10 on Papa (dissension among the bishops at his election; Papa called catholicus; eastern bishops bring complaints against him nine years after Nicaea; tellers differ whether he was deposed; cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 1668-1680 and 1864-1884)"
+  license: public-domain
+- source_id: syr.source.bar-hebraeus-chronicon-ecclesiasticum
+  locus: "vol. III, entry 11 (they say Simeon was ordained, while Papa still lived, by bishops who had withdrawn from him; cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2058-2063)"
+  license: public-domain
+- source_id: syr.source.synodicon-orientale-chabot
+  locus: "Synod of Dadisho, 424, outside the window (the bishops' assembly in which Mar Miles and others sat as judges and deposed Papa; the synod annuls it and proclaims Papa first; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 18951-18960 and 19017-19036)"
+  license: public-domain
+- source_id: syr.source.aphrahat-demonstrations-parisot
+  locus: "Demonstration XIV.25 (men ask who is senior in ordination, not who fears God; cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 36235-36290)"
+  license: public-domain
+- source_id: syr.source.synodicon-orientale-chabot
+  locus: "Synod of Isaac, 410, preamble and Canon XXI (Isaac called catholicos; the seat of Seleucia and Ctesiphon set first; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 16155-16172 and 17716-17720)"
+  license: public-domain
 relations:
 - type: associated-with
   target: syr.figure.papa-bar-aggai
@@ -29,16 +44,19 @@ relations:
 claim: By the early fourth century Persia had its own settled, parallel episcopal hierarchy under Papa
   bar Aggai of Seleucia-Ctesiphon.
 held_against:
-- Papa's claim to primacy over other Persian bishops was fiercely contested in his own lifetime - by Miles
-  of Susa and Aqib-Alaha of Karka d'Baith Slok, at a synod c. 315
+- Later chroniclers report that Papa's place was contested in his own lifetime. Bar Hebraeus tells of
+  dissension among the bishops at his election. He says eastern bishops brought complaints against Papa
+  nine years after Nicaea, and that tellers differ on whether he was deposed. He also says Simeon was
+  ordained, while Papa still lived, by bishops who had withdrawn from him. The synod of Dadisho (424),
+  outside this window and on Papa's side, names Mar Miles among the bishops who judged and deposed him.
 - the succession narratives are chronicle-derived and hagiographically inflected (Chronicle of Seert,
-  Bar Hebraeus tradition), not contemporary attestation; the earliest vector for the 'Catholicos' claim,
-  the Acts of Mari, is dated sixth to eighth century
-- the title 'Catholicos' is anachronistic before the fifth century
+  Bar Hebraeus tradition), not contemporary attestation
+- the title 'Catholicos' first appears in the window's writings in the acts of the synod of 410, for
+  Isaac; for Papa it is the later chroniclers' word
 - the succession's own anchor date (Simeon bar Sabbae's martyrdom, 341) is actively disputed (c. 344 argued),
   shifting every chained date
-concedes: 'A genuinely multi-see Persian episcopal structure existed - bishops, plural, real enough to
-  fight over precedence - but its continuity was fragile (a primatial vacancy under persecution: about twenty years in the Acts of Barba''shmin, longer in other chroniclers'' counts)
+concedes: 'A genuinely multi-see Persian episcopal structure existed - bishops, plural, real enough that the letter of 344
+  rebukes clergy who asked who was senior in ordination - but its continuity was fragile (a primatial vacancy under persecution: about twenty years in the Acts of Barba''shmin, longer in other chroniclers'' counts)
   and its early shape is knowable only through later tradition. Neither ''settled parallel hierarchy''
   nor ''no real structure'' survives scrutiny; the honest position is the third picture: real, contested,
   and disrupted.'
@@ -50,34 +68,5 @@ use_note:
     - "a claim that no real Persian episcopal structure existed"
     - "a claim that the Simeon bar Sabbae anchor date of 341 is secure"
   years: {from: 315, to: 344}
-  status: reviewed
+  status: provisional
 ---
-Grounds the F3-I answer's honesty and the tensional gravity's
-Persian-side pole, with both caveats carried: the Simeon bar Sabbae
-redating dispute, and the anachronism of the title "Catholicos" before
-the fifth century.
-
-This claim's `held_against` line - "the succession narratives are
-chronicle-derived... (Chronicle of Seert, Bar Hebraeus tradition), not
-contemporary attestation" - cites that tradition's own primary text
-directly (syr.source.bar-hebraeus-chronicon-ecclesiasticum), alongside
-Doc_02 SS11's secondary (Fiey-mediated) account and GEDSH's
-in-copyright encyclopedia entry. This does not touch the claim's own
-substance or resolve the Simeon bar Sabbae redating dispute, which the
-chronicle cannot itself adjudicate. See
-syr.source.bar-hebraeus-chronicon-ecclesiasticum's own trailing note
-for exactly what was and was not verified.
-
-The chronicle itself, not only the modern secondary literature,
-corroborates this claim's `held_against` line "Papa's claim to
-primacy... was fiercely contested in his own lifetime": entry 11
-states of Simeon bar Sabbae "Ferunt hunc Simeonem, Papa adhuc vivente,
-ab episcopis qui ab isto recesserant ordinatum fuisse" ("They say this
-Simeon, while Papa was still alive, was ordained by bishops who had
-withdrawn from him") - file line 2062, Latin, per
-syr.source.bar-hebraeus-chronicon-ecclesiasticum. A rival ordination
-proceeding against a sitting primate, while he still lived, is direct
-primary-text evidence of contest in Papa's own lifetime, independent of
-the Miles-of-Susa/Aqib-Alaha synod tradition already cited. It does not
-itself date the episode or resolve the Simeon bar Sabbae redating
-dispute.

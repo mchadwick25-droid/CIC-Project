@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.sozomen-historia-ecclesiastica
-  locus: II.9-10
+  locus: II.9-10 (the Magi and the Jews accuse Symeon of being a friend of the Caesar of the Romans; Sapor taxes the Christians, then orders priests slain and churches pulled down; Symeon arrested; Usthazanes; a hundred slain, and Symeon last of all; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 28873-29030)
   license: public-domain
 retrieval:
   tier: 2
@@ -37,10 +37,11 @@ narrative_tier_justification: 'Tier 3 (attributed/hagiographic tradition): the m
   footing per modern scholarship; the scene-by-scene narrative follows hagiographic convention.'
 tellable_as: how the Persian church remembered its bishop's death, as the tradition tells it
 text: >-
-  War with Rome made Persia's Christians suspect, and a crushing double tax
-  was laid on them. Simeon, bishop of Seleucia-Ctesiphon, refused to be its
-  collector. He was denounced as a friend of the Roman emperor, arrested, and
-  brought before Shapur the king. The tradition tells that as Simeon was led
+  The tradition tells that the Magi and the Jews accused Simeon, bishop of
+  Seleucia-Ctesiphon, before the king. They said he was a friend of the
+  Roman emperor. Shapur laid heavy taxes on the Christians, then ordered
+  their priests killed and their churches pulled down. Simeon was arrested
+  and brought before Shapur the king. The tradition tells that as Simeon was led
   away, an old royal servant named Usthazanes rose to honor him. Usthazanes
   had once denied the faith under pressure. The bishop turned his face away,
   refusing the greeting of a man who had denied his Lord. The rebuke cut the
@@ -50,34 +51,22 @@ text: >-
   was offered gifts, then threatened with the destruction of all the
   Christians. Each time he refused to worship the sun or betray his faith,
   saying he stood now in defense of godliness. He was put to death with his
-  clergy, and the church counted him the first of the great persecution's
-  bishops to die for the name.
+  clergy, last of all, after he had urged them on.
 telling: "The tradition tells that as the Christians grew in number, they began to form churches and appoint priests and deacons. The Magi, the priestly guardians of the Persian religion, grew deeply angry.\n\nSimeon was bishop of Seleucia and Ctesiphon, the royal cities of Persia, and he was accused of being a friend of the Roman emperor. King Shapur laid heavy taxes on the Christians, hoping poverty would force them to give up their faith. The year of what followed is disputed, 341 or about 344.\n\nThe tradition tells that Simeon was brought before the king in chains and would not bow down. He said he stood there now in defense of godliness and of our faith. Shapur offered him gifts, then threatened to destroy him and all the Christians. Each time Simeon refused to worship the sun or betray his religion.\n\nAs Simeon was led to prison, Usthazanes, the king's aged foster-father, rose to honor him. Usthazanes had been a Christian, but he had given way and worshipped the sun. The bishop rebuked him and turned his face away. Usthazanes then confessed himself a Christian before the king, and Shapur had him beheaded.\n\nThe next day Simeon again refused to worship the king or the sun. A hundred other prisoners were put to death that day while he watched. Simeon was killed last of all, with two aged priests of his own church."
 absent_detail: The exact words of the royal audiences, the precise sequence, and the companions' speeches
   are the tradition's own shaping, not facts we can vouch for - and even the year is disputed
-  (341 against about 344). The framing of the persecution as provoked by Rome's conversion is itself partly the tradition's construction. The telling keeps 'the tradition tells' audible throughout.
+  (341 against about 344). The telling keeps 'the tradition tells' audible throughout.
 modern_contrast: 'A modern reader might hear Simeon''s refusal to accept Usthazanes''s
   greeting as simple coldness or a failure to forgive. This world''s own record frames
   the refusal differently: it functions as the very rebuke that drives the old man to
   public repentance and martyrdom - restoration through confrontation, not cruelty for
   its own sake, inside this world''s own logic of costly, public discipleship.'
 use_note:
-  means: "The Persian church remembered Bishop Simeon of Seleucia-Ctesiphon refusing to collect Shapur II's double tax or worship the sun before his execution."
+  means: "The Persian church remembered Bishop Simeon of Seleucia-Ctesiphon, charged as a friend of Rome's emperor, refusing to worship the sun before his execution."
   not_for:
     - "a claim that the scene-by-scene narrative is history we can vouch for"
     - "a claim that comparable narratives exist for the other named martyrs"
     - "a claim that the martyrdom's date is settled"
   years: {from: 341, to: 344}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from syrstory005 (Tier 3), re-anchored to the vendored
-Sozomen II.9-10 (verified: the accusation of Roman sympathy, the
-sun-worship refusal, Usthazanes's repentance and prior execution).
-The unvendored Syriac acts (Smith's edition, in copyright) are the
-fuller tradition behind it - named in the legacy chunk, consultable,
-never quoted. The legacy guard is carried: the other named martyrs
-(Shahdost, Barba'shmin, Milles and the rest) have NO comparable
-narratives available - no scenes may be improvised for them by
-analogy.
-
-The text is at the approved register level: short sentences, everyday words; every claim, name, quote, and hedge is kept.

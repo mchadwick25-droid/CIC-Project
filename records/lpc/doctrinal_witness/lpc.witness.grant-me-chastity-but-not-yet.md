@@ -14,7 +14,7 @@ use_note:
     - "a claim that delay always ended as his did"
     - "a claim that the prayer was made at the moment he was persuaded"
   years: {from: 397, to: 401}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -49,8 +49,7 @@ positions:
   on its own, set him free.
 tensions:
 - We do not offer this as proof that everyone among us struggled the same way, or that delay always ends
-  the way his own did. We offer it because it is true, and because it is the nearest thing in our own
-  record to your own question. It comes in one of our own voices, rather than invented for you.
+  the way his own did. We offer it because it is true, and because it speaks to your own question. It comes in one of our own voices, rather than invented for you.
 text: 'You want to believe and cannot. One of our own knew a trouble close to that, before he was received
   among us. Years later he wrote it down himself. As a young man, he prayed, "Grant me chastity and continency,
   but not yet," afraid that God would answer him too quickly, before he was ready to let go of what he
@@ -59,4 +58,3 @@ text: 'You want to believe and cannot. One of our own knew a trouble close to th
   was not the same as being free. We do not tell you that struggle away, or promise you it resolves on
   any set schedule. We tell you it was real, in one of our own, and that it was not the end of his story.'
 ---
-Grounded directly in Confessions VIII.vii.17-18, both verified against the vendored XML at the line numbers above. Answers this cell's first question directly; does not independently develop the second or third. The prayer belongs to Augustine's youth (SS17, "supremely miserable even in the very outset of my youth"); the persuaded-but-still-unable-to-act moment belongs separately to SS18, years later.

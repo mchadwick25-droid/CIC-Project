@@ -30,6 +30,11 @@ sources:
     npnf204 lines 26114-26130); 9 (npnf204 lines 22362-22366); the editor's Prolegomena on the
     council of Nicaea and the exile of Arius (npnf204 lines 2160-2192 and 4083-4093)
   license: public-domain
+- source_id: alx.source.socrates-historia-ecclesiastica
+  locus: >-
+    I.8 (a later account: the synod anathematized Arius, and an edict of the emperor sent Arius into
+    exile; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 2960-2964)
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
@@ -43,8 +48,8 @@ text: >-
   came, the community fought bitterly over them. The strict party
   demanded they stay out. The tradition that won here brought the
   repentant back in, even at the deathbed, and Dionysius defended doing
-  so. At Nicaea the council condemned Arius, and the emperor sent Arius and his
-  friends into exile. Later he sent our own bishop Athanasius into exile, after rival bishops accused him.
+  so. At Nicaea the council condemned Arius. Later tellers say the emperor
+  sent him into exile. Later he sent our own bishop Athanasius into exile, after rival bishops accused him.
   Bishops condemned, and bishops' charges led the emperor to use exile. Where the restoring side won, we refused the two easy exits: we did
   not pretend the failure away, and we did not make the failed
   unforgivable.
@@ -66,7 +71,5 @@ use_note:
     - "the detail of the Demetrius-Origen rupture"
     - "a claim that the empire alone bears the blame for post-Nicene coercion"
   years: {from: 231, to: 373}
-  status: reviewed
+  status: provisional
 ---
-The church-failure cell: answered without defense-lawyering; the
-identity-collision-adjacent care lives in step-5 demonstrations.

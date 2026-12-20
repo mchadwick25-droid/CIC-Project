@@ -45,8 +45,7 @@ false_friend:
 - madrasa (the later Islamic school - an unrelated word-echo)
 senses:
   informational: The stanzaic teaching hymn with refrain - Ephrem's dominant vehicle for theological argument,
-    performed by choirs (later accounts name the daughters of the covenant), often acrostic, meant to be sung rather
-    than read.
+    often acrostic, meant to be sung rather than read.
   evidential: 'The genre was not Ephrem''s invention: Bardaisan''s circle had already made sung, stanzaic
     verse the register of popular theology in Edessa, and the church historians record Ephrem deliberately
     answering those songs with his own. Genre-level continuity is attested; claims about matching a specific
@@ -59,17 +58,11 @@ quick_meaning: 'The madrasha is the teaching hymn: a sung poem with a refrain. A
   was taught by singing it.'
 distortion_risk: low
 use_note:
-  means: "The madrasha is the stanzaic teaching hymn with refrain, Ephrem's chief vehicle for theological argument, sung by choirs rather than read, in which doctrine was taught as song."
+  means: "The madrasha is the stanzaic teaching hymn with refrain, Ephrem's chief vehicle for theological argument, sung rather than read, in which doctrine was taught as song."
   not_for:
     - "a claim that the hymn was mere decoration beside the real teaching"
     - "a claim that Ephrem matched a specific rival's meter"
     - "a claim that madrasha means a school"
   years: {from: 200, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from syrlex004 (Tier 1) and Doc_04 C1/C3. The
-Bardaisan-first genre point is carried at genre level only, per the
-legacy chunk's own Author Gravity note; the vendored attestation is
-Sozomen III.16 (Harmonius's songs answered by Ephrem's), cited with
-its 5th-century remove understood. Ephrem's personal leadership of the
-women's choirs stays excluded (see syr.term.qyama).

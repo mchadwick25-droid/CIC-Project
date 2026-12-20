@@ -47,7 +47,7 @@ senses:
     locus for "resurrection as formation's completion" was found in the vendored Stromateis; this claim
     is sourced to Athanasius alone, and the Clement side is left thin/unsupported rather than asserted.
   personal: "Anyone who grew in prayer and shared life already lived in the resurrection at work in them. It was more than a hope for later."
-  translational: "Isn't resurrection just a body brought back to life? This world meant more: the soul's reunion with God, and the body truly changed. It was not resuscitation but the whole person raised into what formation had been preparing."
+  translational: "Isn't resurrection just a body brought back to life? Athanasius said more. Christ rose with a body that could not decay, the first fruits of the rising of all. We are sown like seeds in the earth. We shall rise again, and what decays will put on what cannot decay."
 quick_meaning: 'Death reversed: the soul rejoined to God, and the body truly changed.'
 distortion_risk: high
 use_note:
@@ -57,5 +57,5 @@ use_note:
     - "describing it as a corpse simply reanimated"
     - "describing it as a soul outliving death while the body is left behind"
   years: {from: 318, to: 373}
-  status: reviewed
+  status: provisional
 ---

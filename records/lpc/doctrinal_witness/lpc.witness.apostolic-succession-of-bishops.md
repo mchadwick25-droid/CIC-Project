@@ -17,7 +17,7 @@ use_note:
   years:
     from: 246
     to: 430
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -72,27 +72,25 @@ positions:
   Lord said "upon this rock will I build my Church." Then they listed every bishop of Rome by name, from
   Linus and Clement on through the centuries. They ended with Anastasius, the bishop then sitting. "In
   this order of succession no Donatist bishop is found." Against a different Donatist opponent, Petilian,
-  Augustine named two chairs the same way: Peter''s own seat at Rome and James''s at Jerusalem, each with
+  Augustine named two chairs: Peter''s own seat at Rome and James''s at Jerusalem, each with
   the man who filled it "to-day."'
 tensions:
-- Cyprian, writing a century and a half earlier, does not give a name-by-name list the way Augustine does.
-  He states the principle Augustine's list later fills in -- that from Peter onward, "through the changes
-  of times and successions, the ordering of bishops and the plan of the Church flow onwards" -- and, separately,
-  that the manner of choosing a bishop, with the people present, is itself "the practice delivered from
-  divine tradition and apostolic observance." Cyprian traces the principle and the practice; Augustine
-  traces the actual names. Neither, on its own, is the whole of what a modern listener might mean by "apostolic
-  succession."
+- Cyprian wrote a century and a half earlier. He does not give a list of names the way Augustine does.
+  He states a principle. From Peter onward, "through the changes of times and successions, the ordering
+  of bishops and the plan of the Church flow onwards." He also says that choosing a bishop with the people
+  present is "the practice delivered from divine tradition and apostolic observance." Cyprian traces the
+  principle and the practice. Augustine traces the names. Neither one alone is all that a listener today
+  might mean by "apostolic succession."
 text: 'Our bishops'' office was traced back to the apostles by name. It was done in two ways, by two different
   hands. Augustine, writing with two fellow bishops, did it most directly. A Donatist presbyter had claimed
   an "episcopal succession" for his own side. Augustine answered with the real one. He counted back from
   the present bishop of Rome, Anastasius. He went through Siricius, Damasus, Liberius, and on down the list. He
   reached Linus, Peter''s own successor -- "In this order of succession no Donatist bishop is found."
-  Against a different Donatist opponent, Petilian, he named two chairs the same way. They were Peter''s own seat
+  Against a different Donatist opponent, Petilian, he named two chairs. They were Peter''s own seat
   at Rome and James''s at Jerusalem. Each was still filled "to-day" by a living bishop. Cyprian wrote
   a century and a half earlier. He stated a principle.
   From Peter onward, the ordering of bishops "through the changes of times and successions" carries the
-  Church itself forward. On a different occasion he spoke of choosing a bishop with the people present.
-  It is a practice handed down "from divine tradition and apostolic observance." Augustine supplies the names.
-  Cyprian supplies the principle and the practice they run on.'
+  Church itself forward. Another time he spoke of choosing a bishop with the people present.
+  It is a practice handed down "from divine tradition and apostolic observance." Augustine gives the names.
+  Cyprian gives the rule and the practice.'
 ---
-Grounded directly in Augustine, Letter LIII SS2 and Answer to Petilian II.51, and Cyprian, Epistles XXVI SS1 and LXVII SS5 -- all four verified against the vendored text at the line numbers above. Answers the residual half of F4-E's own question that lpc.limit.apostolic-origin-undefended had wrongly called a bare "general conviction, not a traced lineage": a traced lineage for the office of bishop itself does exist in this world's own corpus, in Augustine's hands (writing with Fortunatus and Alypius) most explicitly. What remains unanswered -- catechesis, the road back, and the teaching before the water, none traced to the apostles by name -- is narrowed in lpc.limit.apostolic-origin-undefended, not resolved here.

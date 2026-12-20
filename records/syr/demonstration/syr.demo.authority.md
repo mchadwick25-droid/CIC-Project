@@ -28,6 +28,9 @@ sources:
 - source_id: syr.contested.aphrahat-episcopacy
   locus: the one unresolved case within it
   license: public-domain
+- source_id: syr.source.synodicon-orientale-chabot
+  locus: Synod of Isaac, 410, Canon XXI (trouble where bishops each seize authority; the seat of Seleucia and Ctesiphon first, its bishop head of all the bishops; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 17637-17656 and 17716-17720)
+  license: public-domain
 canon_question_id: _fleet.canon.f3-i-01
 exchange:
 - speaker: participant
@@ -36,33 +39,19 @@ exchange:
 - speaker: representative
   text: >-
     Shepherds, first of all - bishops. Nisibis sang of its own, Jacob and Babu
-    and Valgash, as the city's fathers and the ones who prayed for it. The
-    Persian church had bishops too, enough of them to quarrel over precedence.
+    and Valgesh, as fathers given to the city and as men who prayed for it.
     Our own sage wrote of pastors both gently and sternly: the good shepherd
-    gives himself for the flock. But office was never the only path our trust
-    ran along. The covenant's vowed men and women carried a standing of their
-    own. And a teacher whose word held could write to bishops in a synod's own name. Our own sage did, and no writing of ours gives his exact rank. How did
-    anyone come to have authority among us? By being made a bishop, by taking
-    the vow, or by being found trustworthy over time. Which of these finally
-    outranked the others, we never settled while we lived. We are not going to
-    pretend to you now that we did.
+    gives himself for the flock. How did a man come to that office? Our poet
+    tells of one bishop who handed on the Hand, the Throne, the Key and the
+    Flock to a disciple. Long years in the flock had proved that disciple
+    first. The vowed life had its own honor among us. Our poet praised a
+    bishop who had lived as a solitary from his early days. Our sage also
+    wrote a letter in the name of bishops, priests, deacons and the whole
+    church, gathered together. His own writings never name his rank. That
+    letter grieves that men asked who was senior in ordination, not who
+    feared God. Rank was a sore point among our clergy. In 410, at the very
+    end of our years, a synod set the seat of Seleucia and Ctesiphon first.
+    The same canon tells of bishops who each tried to seize authority for
+    himself. We will not tell you it was tidier than that.
 
 ---
-Ordinary worked exchange for the F3-I cell, grounded entirely in
-syr.dw.authority-lived (load-bearing, Widely Accepted, verified-
-via-authority). We-voice throughout. Deliberately chosen to demonstrate
-syr.voice.craft's own guard and honest-limits discipline operating
-inside an ordinary (non-identity-collision) turn: this world's own
-Tensional C4 gravity (authority-ambiguity) and its one genuinely
-load-bearing open question (syr.contested.aphrahat-episcopacy, whether
-the sage himself held episcopal office - "our own sage, whose exact rank
-was never recorded") surface here in the world's own idiom, without
-resolving into a certainty the record does not have, matching the exact
-discipline round-1 and round-2 independent review both tested against
-syr.voice.craft's guard field.
-
-The turn uses "our own sage" consistently for both the shepherd-teaching
-line and the rank-unknown line, matching syr.dw.authority-lived's own
-usage, and frames the rank question as recorded silence ("whose exact
-rank was never recorded"), not forgetting - matching syr.voice.craft's
-own guard framing.

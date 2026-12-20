@@ -18,6 +18,9 @@ sources:
 - source_id: alx.source.clement-paidagogos
   locus: I (the Instructor's pedagogy)
   license: public-domain
+- source_id: alx.source.clement-paidagogos
+  locus: "I.2 (the Word who made man cares for the whole nature of his creature and heals both body and soul; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18795-18798)"
+  license: public-domain
 - source_id: alx.source.gregory-address-to-origen
   locus: VI-IX
   license: public-domain
@@ -47,7 +50,7 @@ relations:
   target: alx.term.katechesis
 name: Transformation of the Soul Toward God [PRIMARY - literate-attested ecology]
 description: |-
-  Formation is a real turning of the whole person toward a share in the divine life. It is active work, done step by step. The steps are catechesis, purification, illumination, knowledge, and wisdom. Theosis is its goal, and not the same thing.
+  Formation is a real turning toward a share in the divine life. Clement said the Word who made us cares for the whole nature of his creature, and heals both body and soul. It is active work, done step by step. The steps are catechesis, purification, illumination, knowledge, and wisdom. Theosis is its goal, and not the same thing.
 
   Its practice is the city's. It holds contemplation, asceticism, prayer, and teaching for baptism. The intensified desert versions are not part of it.
 
@@ -61,20 +64,12 @@ manifestations:
 - Gregory's first-person account of being re-formed by teaching (Address, Arguments VI-IX)
 classification: primary
 use_note:
-  means: "Formation was the whole person's stepwise turning toward a share in divine life, shown for those our literate texts reach, and distinct from theosis, its goal."
+  means: "Formation was a stepwise turning toward a share in divine life, seen in those our written texts reach, and not the same as theosis, its goal."
   not_for:
     - "claiming it was the main formation of the whole community"
     - "including the intensified desert practices"
     - "identifying the practice with theosis, which is its goal"
     - "presenting Origen's contemplative-ascent mechanism as the method of all Egypt"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_04 SS3.2 (6/6 PASS strong). Core conviction Widely
-Accepted; the contemplative-ascent MECHANISM is Origen-concentrated
-(DMR). At Nicaea the mechanism shifts from contemplative-ascent toward
-an Incarnation-grounded frame under Arian pressure (tension-with
-speculative-doctrinal records the reshaping) - the shift made it more
-communally accessible, not less itself. The De incarnatione 54 line is
-the shifted configuration's charter text, verified verbatim in the
-vendored volume.

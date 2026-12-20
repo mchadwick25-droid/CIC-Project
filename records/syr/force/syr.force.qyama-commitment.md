@@ -17,20 +17,17 @@ sources:
 - source_id: syr.source.aphrahat-select-demonstrations
   locus: VI (the order already established)
   license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: 'Dem. VI.2 and VI.4 (they conquer by fasting, are wakeful, sing psalms and pray; woman to dwell with woman and man with man; counsel to the solitaries who take no wives and the virgins who do not marry; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25797-25808 and 25835-25853)'
+  license: public-domain
 relations:
 - type: precondition-for
   target: syr.gravity.covenant-life
 name: Early Institutional Commitment to the Covenant Order [1B-2 - initiating/internal]
 kind: initiating
-description: The covenant order stood at the heart of the community early on. Its first datable witness is Demonstration 6, from 337. That text treats the order as already set up. It needs correcting more than founding. No text of ours says how much earlier it began.
+description: The covenant order was a vowed way of life within our church. Its first datable witness is Demonstration 6, from 337. That text treats the order as already set up. It needs correcting more than founding. No text of ours says how much earlier it began.
 manifestations:
 - Aphrahat's 'rule'-like instruction to standing covenanters
-- vowed celibacy entered for life, lived among kin, serving the congregation
+- vowed celibacy, woman with woman and man with man, kept with fasting, watching, psalms and prayer
 matrix_cell: 1B
 ---
-Re-derived from Doc_08 1B-2: Widely Accepted for existence and
-character in-window; Inferential-Thin for how much earlier than 337
-the origin lies (stated, not filled). Seed of C2; Doc_04 found no
-forces-dynamic acting on C2 in-window and none is manufactured -
-this single initiating force, sustained, is C2's honest
-force-relationship.

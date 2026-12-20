@@ -14,7 +14,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.sozomen-historia-ecclesiastica
-  locus: II.9-10 (Symeon's arrest and martyrdom)
+  locus: II.9-10 (Symeon's arrest and martyrdom; he exhorts the hundred to constancy, watches their execution, and last of all is put to death; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 28990-29030)
   license: public-domain
 relations:
 - type: associated-with
@@ -32,12 +32,6 @@ dates:
   died: traditionally 341; Kosinski and Burgess argue c. 344 - the anchor date for the whole chronicle-derived
     succession, held open and never resolved either way
 narratable: true
-bridge_line: the bishop who told the King of Kings he would not worship the sun - and led his clergy to
-  death first
+bridge_line: the bishop who told the king he would not worship the sun, and who urged his clergy on as
+  they died before him
 ---
-Narratable TRUE via Sozomen II.9-10 (the accusation of Roman
-sympathy, the refusal of sun-worship, the hundred-clergy martyrdom
-tradition, Usthazanes's repentance) - a 5th-century Greek reworking
-of Syriac martyr tradition, told AS the church's remembered story.
-The date dispute is stated in the dates field; every succession date
-chained to it stays provisional (Doc_02 SS11).

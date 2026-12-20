@@ -27,10 +27,10 @@ use_note:
   not_for:
     - "a claim that it is the same paper as the Decian sacrifice certificate"
     - "a claim that Cyprian opposed such letters outright"
-    - "a claim that the confessors' side is heard beyond one general letter"
+    - "a claim that the confessors who granted peace speak for themselves beyond a few short letters"
     - "a claim that 'thousands' is a count rather than Cyprian's word in a dispute"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -52,7 +52,8 @@ sources:
     -- the confessors to Cyprian: ''to all, concerning whom the account of what they have done since
     the commission of their sin has been, in your estimation, satisfactory, we have granted peace'';
     verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29935-29949
-    (Epistle X), 30198-30207 (Epistle XIV) and 30386-30391 (Epistle XVI); Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt,
+    (Epistle X), 30198-30207 (Epistle XIV) and 30386-30391 (Epistle XVI); Epistles XX-XXI -- Celerinus asks Lucian for peace for his lapsed sisters,
+    and Lucian answers that the martyrs ''have given peace to all'', lines 30536-30665 and 30696-30732; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt,
     lines 2473-2476 (Epistle X), 3010-3011 (Epistle XIV) and 3389-3391 (Epistle XVI)'
   license: public-domain
 retrieval:
@@ -80,7 +81,7 @@ senses:
     confessor who stood before the magistrate writes a letter for a lapsed person, asking for peace or
     saying that peace is granted. Cyprian does not say such letters should not exist -- he says they must
     name the person, and be written by someone who actually knows them and has judged their penitence.
-    What actually arrives is often not that: a name, and an open door behind it, so that whoever can claim
+    But Cyprian hears that some certificates are not that: a name, and an open door behind it, so that whoever can claim
     to be a friend or neighbor of the person named walks through on that same paper. The scale is real
     -- thousands of certificates, by his own account. So the argument is not whether the confessors''
     own suffering counts; it is whether a certificate is a judgment about a particular person, made by
@@ -111,4 +112,3 @@ senses:
 quick_meaning: For us, a certificate is a confessor's letter for a lapsed person. It asks for peace, or
   grants it. Who decides is what we argued over.
 ---
-Derived from Doc_06 §2.4 and Lexicon-Chunks/lpclex019_certificates-letters-of-peace.md. world_word is the singular 'certificate'.

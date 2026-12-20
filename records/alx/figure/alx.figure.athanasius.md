@@ -19,6 +19,13 @@ sources:
 - source_id: alx.source.athanasius-festal-letters
   locus: the surviving set
   license: public-domain
+- source_id: alx.source.athanasius-festal-letters
+  locus: >-
+    Festal Index VIII, XI, XXVIII-XXIX, XXXV, XXXVII (sent into exile to Gaul; flight from the
+    Church of Theonas; flight as George enters; withdrawal under Julian's decree; withdrawal under
+    accusations; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 64140-64187,
+    64351-64370, 64421-64434, 64445-64452)
+  license: public-domain
 - source_id: alx.source.socrates-historia-ecclesiastica
   locus: IV.20 (npnf202 lines 13310-13322)
   license: public-domain
@@ -30,14 +37,7 @@ names:
 dates:
   born: 'c. 296-298 (traditional date)'
   died: '373 (widely accepted). Socrates writes that he died ''in the second consulate of Gratian and Probus... having governed that church amidst the greatest perils forty-six years''. One modern editor reads that consulate as 371, and Jerome''s Chronicle differs too. The difference is stated here, not settled.'
-  floruit: bishop 328-373, exiled five times; the dominant late-horizon voice
+  floruit: bishop 328-373, five times sent away or made to flee; the dominant late-horizon voice
 narratable: true
 bridge_line: the bishop who held the line drawn at Nicaea through some forty-five embattled years, and wrote the treatise on the Word made flesh
 ---
-Episcopal-perspective caution: a bishop addressing his community, not
-the community describing itself; his controversy concentration must not
-make doctrinal conflict look more central to ordinary formation than it
-was, nor characterize the pre-Nicene period (post-325 location carried
-on his source records). The 46-year episcopate figure is the Socrates
-witness's own; the death-year discrepancy between that edition's editor
-(371) and consensus (373) is carried in the dates block.

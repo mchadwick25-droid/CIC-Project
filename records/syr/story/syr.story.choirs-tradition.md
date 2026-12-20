@@ -17,6 +17,9 @@ sources:
 - source_id: syr.source.ephrem-vita-tradition
   locus: Jacob of Serug's memra on Ephrem
   license: in-copyright-consultation
+- source_id: syr.source.synodicon-orientale-chabot
+  locus: 'Synod of Mar George, Canon IX (the religious women called virgins, literally daughters of the covenant, are to learn the psalms, keep the church office and the times of their hymns, and recite hymns at burials, memorials and vigils; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 32386-32394 and 32426-32428)'
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -40,10 +43,10 @@ text: >-
   sing true teaching in the same sweet forms. The very music that had carried
   error became the carrier of the faith. And his teaching reached the whole
   city, women and men alike, through the women's voices. That is the later
-  tradition's telling. Later accounts also say the daughters of the covenant
-  sang the madrashe in the churches. Whether Ephrem himself founded and led
+  tradition's telling. Long after, a synod of bishops told the daughters of
+  the covenant to recite their hymns at burials and on vigils. Whether Ephrem himself founded and led
   their choirs, only the later memory says.
-telling: "Later accounts say the daughters of the covenant sang the madrashe, our teaching hymns, in the churches.\n\nHow their choirs began is a story from the next age. Jacob of Serug told it in a verse homily around the year 500, more than a century after Ephrem died. Only that later memory says Ephrem himself founded and led the choirs.\n\nIn Jacob's telling, the people of Edessa were charmed by the songs of Bardaisan, a philosopher of Edessa's royal court. They were charmed as well by the songs of Mani, who founded a new religion. So Ephrem gathered the daughters of the covenant and taught them to sing true teaching in the same sweet forms. Through the women's voices, his teaching reached the whole city, women and men alike."
+telling: "How the daughters of the covenant came to sing is a story from the next age. Jacob of Serug told it in a verse homily around the year 500, more than a century after Ephrem died. Only that later memory says Ephrem himself founded and led the choirs.\n\nIn Jacob's telling, the people of Edessa were charmed by the songs of Bardaisan, a philosopher of Edessa's royal court. They were charmed as well by the songs of Mani, who founded a new religion. So Ephrem gathered the daughters of the covenant and taught them to sing true teaching in the same sweet forms. Through the women's voices, his teaching reached the whole city, women and men alike.\n\nLater still, a synod of bishops told the daughters of the covenant to learn the psalms and keep the church's office. They were to recite their hymns at burials and on vigils."
 absent_detail: 'The two evidentiary layers must never be blended: later accounts of the choirs'' singing
   and the later memory that Ephrem personally organized them. The later tradition''s own formation
   interest - a successor community wanting its greatest teacher at the origin of its beloved institution
@@ -54,19 +57,11 @@ modern_contrast: 'A modern reader is likely to take this as an in-window biograp
   death, telling what the next generation wanted to believe about how the hymns reached
   the people, not what this world''s own contemporary record attests.'
 use_note:
-  means: "Later accounts say covenant daughters sang the madrashe in the churches; only later memory, told by Jacob of Serug in a homily about the year 500, says Ephrem founded and led the choirs."
+  means: "Only later memory, told by Jacob of Serug in a homily about the year 500, says Ephrem founded and led the women's choirs."
   not_for:
     - "a claim that Ephrem founded or led the women's choirs as in-window fact"
     - "a claim that the later tradition is this world's own testimony"
     - "a claim that the covenant gravity rests on this story"
   years: {from: 340, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from syrstory007 (Tier 3) - the material Doc_04's
-Revision Log forward-referenced for exactly this tiering.
-canon_cells deliberately EMPTY: the in-window questions (how
-worship sounded, who sang) are served by the term/gravity records
-and the Tier 4 composite; this story exists for the specific
-later-tradition claim, retrieved when a participant asks about it.
-
-The text is at the approved register level: short sentences, everyday words; every claim, name, quote, and hedge is kept.

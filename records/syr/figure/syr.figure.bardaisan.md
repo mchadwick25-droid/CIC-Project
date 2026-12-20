@@ -49,14 +49,5 @@ dates:
   floruit: courtier and philosopher at the court of Abgar VIII 'the Great' (r. 177-212); Julius Africanus
     met him there (195)
 narratable: false
-bridge_line: the court thinker at Edessa whose teaching our great poet argued against for years
+bridge_line: the court thinker at Edessa whose teaching our great poet argued against
 ---
-NAMED COMPARANDUM (Doc_01 SS5-6, the Step 0 Section A task,
-discharged): excluded as a founding voice, included as the documented
-contemporary Ephrem's own program is built against. The full
-determination lives in syr.contested.bardaisan-nicene-floor. Everything
-about him is mediated (Philip's dialogue; hostile Ephrem; late
-Epiphanius) - narratable FALSE: no story may stage him beyond the
-attested frame (court, dialogues, his school's persistence). The
-relations to the heresiological gravity are carried on the gravity
-record.
